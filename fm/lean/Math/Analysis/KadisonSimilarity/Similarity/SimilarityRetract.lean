@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.FactorizationGeometry
-import analysis.kadison_similarity.similarity.SimilarityCompleteBound
+import Analysis.KadisonSimilarity.Derivation.FactorizationGeometry
+import Analysis.KadisonSimilarity.Similarity.SimilarityCompleteBound
 
 namespace OAI
 

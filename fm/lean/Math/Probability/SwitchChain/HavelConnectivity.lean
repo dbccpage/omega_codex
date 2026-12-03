@@ -1,7 +1,7 @@
-import probability.switch_chain.HavelInduction
-import probability.switch_chain.FrozenRows
-import probability.switch_chain.SwitchWitness
-import probability.switch_chain.NeighborAlignment
+import Probability.SwitchChain.HavelInduction
+import Probability.SwitchChain.FrozenRows
+import Probability.SwitchChain.SwitchWitness
+import Probability.SwitchChain.NeighborAlignment
 
 namespace OAI
 

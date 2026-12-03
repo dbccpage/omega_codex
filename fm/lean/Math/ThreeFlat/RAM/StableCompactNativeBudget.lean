@@ -1,5 +1,5 @@
-import three_flat.routing.StableCompactNative
-import three_flat.ram.StableCompactAddress
+import ThreeFlat.Routing.StableCompactNative
+import ThreeFlat.RAM.StableCompactAddress
 
 namespace OAI
 /-! # Address capacity and program sizes of the native stable compactor -/

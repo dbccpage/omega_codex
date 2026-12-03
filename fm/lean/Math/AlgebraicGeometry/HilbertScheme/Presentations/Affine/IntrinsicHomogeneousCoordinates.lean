@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicPolynomialFamily
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicPolynomialFamily
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealEquivalence
 
 /-! # Intrinsic Homogeneous Coordinates -/
 

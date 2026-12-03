@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.PointedLifts
-import algebraic_geometry.pel_moduli.integral_model.IsogenyComplement
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.PointedLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyComplement
 
 /-! # Parameter Descent -/
 

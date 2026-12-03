@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ProhibitedWords
+import NumberTheory.TwoPoint.Walks.ProhibitedWords
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

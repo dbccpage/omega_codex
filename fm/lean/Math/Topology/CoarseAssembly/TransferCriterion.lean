@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.TensorFibers
-import topology.coarse_assembly.TransferLift
-import topology.coarse_assembly.RoeTransfer
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.TensorFibers
+import Topology.CoarseAssembly.TransferLift
+import Topology.CoarseAssembly.RoeTransfer
 
 namespace OAI
 

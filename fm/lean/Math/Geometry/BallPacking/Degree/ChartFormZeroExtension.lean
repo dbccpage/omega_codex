@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.degree.HomotopyFlux
+import Geometry.BallPacking.Degree.HomotopyFlux
 
 namespace OAI
 

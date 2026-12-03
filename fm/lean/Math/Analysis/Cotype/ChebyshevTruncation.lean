@@ -1,4 +1,4 @@
-import analysis.cotype.ChebyshevBounds
+import Analysis.Cotype.ChebyshevBounds
 
 namespace OAI
 

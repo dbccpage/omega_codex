@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLatticeGeometry
-import analysis.lipschitz_hilbert.trees.SourceLatticeSpectrum
-import analysis.lipschitz_hilbert.estimates.TopCovariantData
+import Analysis.LipschitzHilbert.Trees.SourceLatticeGeometry
+import Analysis.LipschitzHilbert.Trees.SourceLatticeSpectrum
+import Analysis.LipschitzHilbert.Estimates.TopCovariantData
 
 namespace OAI
 

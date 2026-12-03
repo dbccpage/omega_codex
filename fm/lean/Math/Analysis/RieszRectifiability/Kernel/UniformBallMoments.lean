@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BallLocalization
-import analysis.riesz_rectifiability.kernel.BoundedBoxContainment
+import Analysis.RieszRectifiability.Kernel.BallLocalization
+import Analysis.RieszRectifiability.Kernel.BoundedBoxContainment
 
 namespace OAI
 

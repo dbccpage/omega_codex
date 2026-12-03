@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.DerivativeAdjoints
+import Dynamics.TriangleBilliards.DerivativeAdjoints
 
 namespace OAI
 

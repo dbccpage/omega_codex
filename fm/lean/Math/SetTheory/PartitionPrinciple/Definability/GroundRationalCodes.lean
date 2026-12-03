@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.RationalCodeLaws
-import set_theory.partition_principle.geometry.GroundFiniteWordLaws
+import SetTheory.PartitionPrinciple.Definability.RationalCodeLaws
+import SetTheory.PartitionPrinciple.Geometry.GroundFiniteWordLaws
 
 namespace OAI
 

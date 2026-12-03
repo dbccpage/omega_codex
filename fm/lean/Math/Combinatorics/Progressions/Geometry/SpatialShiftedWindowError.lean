@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteWindowWeightError
-import combinatorics.progressions.estimates.PhysicalAmbientVolumeRatio
+import Combinatorics.Progressions.Estimates.FiniteWindowWeightError
+import Combinatorics.Progressions.Estimates.PhysicalAmbientVolumeRatio
 
 namespace OAI
 

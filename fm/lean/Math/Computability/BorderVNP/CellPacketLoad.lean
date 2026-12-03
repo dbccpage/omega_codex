@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketChunk
+import Computability.BorderVNP.CellPacketChunk
 
 /-! # Native reading of a three-word sparse cell descriptor -/
 

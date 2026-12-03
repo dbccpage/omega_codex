@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteDependentLaw
-import combinatorics.contingency_tables.transport.RejectionLaw
+import Combinatorics.ContingencyTables.Transport.FiniteDependentLaw
+import Combinatorics.ContingencyTables.Transport.RejectionLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.space_simulation.one_tape.Trial
-import computability.space_simulation.one_tape.Sizes
+import Computability.SpaceSimulation.OneTape.Trial
+import Computability.SpaceSimulation.OneTape.Sizes
 
 namespace OAI
 

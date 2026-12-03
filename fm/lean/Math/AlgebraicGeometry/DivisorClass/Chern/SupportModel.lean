@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AnalyticUniformizerSupport
-import algebraic_geometry.divisor_class.chern.ConcreteResidue
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticUniformizerSupport
+import AlgebraicGeometry.DivisorClass.Chern.ConcreteResidue
 
 /-! # Support Model -/
 

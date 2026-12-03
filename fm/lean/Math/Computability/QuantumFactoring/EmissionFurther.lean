@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NetworkStackCompiler
+import Computability.QuantumFactoring.NetworkStackCompiler
 
 namespace OAI
 

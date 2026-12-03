@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ShiftedCompleteCohomologyVanishing
-import group_theory.polycyclic_recognition.finiteness.CompletedCohomologyAdditive
+import GroupTheory.PolycyclicRecognition.Finiteness.ShiftedCompleteCohomologyVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.CompletedCohomologyAdditive
 
 namespace OAI
 

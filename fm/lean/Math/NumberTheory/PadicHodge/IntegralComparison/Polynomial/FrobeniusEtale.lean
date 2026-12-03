@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.geometric.FrobeniusFactorShiftEtale
-import number_theory.padic_hodge.integral_comparison.polynomial.DegreeGeometry
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.FrobeniusFactorShiftEtale
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.DegreeGeometry
 
 /-! # Frobenius Etale -/
 

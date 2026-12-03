@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.ScalarFirstJet
-import representation_theory.theta.geometric.GaugeDerivativeHolomorphic
-import representation_theory.theta.geometric.PolarizationConnection
+import RepresentationTheory.Theta.Geometric.ScalarFirstJet
+import RepresentationTheory.Theta.Geometric.GaugeDerivativeHolomorphic
+import RepresentationTheory.Theta.Geometric.PolarizationConnection
 
 /-! # Gauge First Jet -/
 

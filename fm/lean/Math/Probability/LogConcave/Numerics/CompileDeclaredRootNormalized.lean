@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.numerics.CentersBoundPicard
-import probability.log_concave.numerics.CompileDeclaredRootShift
-import probability.log_concave.oracle_programs.TerminalMeanProgram
+import Probability.LogConcave.Numerics.CentersBoundPicard
+import Probability.LogConcave.Numerics.CompileDeclaredRootShift
+import Probability.LogConcave.OraclePrograms.TerminalMeanProgram
 
 namespace OAI
 

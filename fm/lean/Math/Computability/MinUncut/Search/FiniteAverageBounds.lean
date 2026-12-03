@@ -1,8 +1,8 @@
 import Mathlib
-import computability.min_uncut.estimates.FirstError
-import computability.min_uncut.analysis.FreshCorrelation
-import computability.min_uncut.analysis.FiniteGaussianLaw
-import computability.min_uncut.estimates.TableTestFunctions
+import Computability.MinUncut.Estimates.FirstError
+import Computability.MinUncut.Analysis.FreshCorrelation
+import Computability.MinUncut.Analysis.FiniteGaussianLaw
+import Computability.MinUncut.Estimates.TableTestFunctions
 
 namespace OAI
 

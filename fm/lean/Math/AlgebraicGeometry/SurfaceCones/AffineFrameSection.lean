@@ -1,5 +1,5 @@
-import algebraic_geometry.surface_cones.AffineExteriorSections
-import algebraic_geometry.surface_cones.ScalarPullback
+import AlgebraicGeometry.SurfaceCones.AffineExteriorSections
+import AlgebraicGeometry.SurfaceCones.ScalarPullback
 
 namespace OAI
 

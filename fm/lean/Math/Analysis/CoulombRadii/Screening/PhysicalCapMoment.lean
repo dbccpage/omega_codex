@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.screening.ScaledFieldCap
-import analysis.coulomb_radii.screening.LogTailMoment
+import Analysis.CoulombRadii.Screening.ScaledFieldCap
+import Analysis.CoulombRadii.Screening.LogTailMoment
 
 namespace OAI
 

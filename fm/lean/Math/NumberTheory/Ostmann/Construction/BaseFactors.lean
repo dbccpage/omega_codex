@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HistoryFactorization
-import number_theory.ostmann.SchwartzCutoff
+import NumberTheory.Ostmann.Construction.HistoryFactorization
+import NumberTheory.Ostmann.SchwartzCutoff
 
 namespace OAI
 

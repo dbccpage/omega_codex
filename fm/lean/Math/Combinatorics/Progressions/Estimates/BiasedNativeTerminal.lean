@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BiasedSynchronizedSquareFamily
+import Combinatorics.Progressions.Estimates.BiasedSynchronizedSquareFamily
 
 namespace OAI
 

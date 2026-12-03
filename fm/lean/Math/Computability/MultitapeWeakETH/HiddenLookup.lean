@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkHiddenPackets
-import computability.integer_multiplication.Match
+import Computability.MultitapeWeakETH.ShrinkHiddenPackets
+import Computability.IntegerMultiplication.Match
 
 /-! # Addressing both ends of an absorbed wire in the parsed bit fields -/
 

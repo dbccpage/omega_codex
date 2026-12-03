@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternHalfLogGoodMaskedPriors
-import number_theory.ostmann.arithmetic.MovingTemplateLogFamilyRate
-import number_theory.ostmann.arithmetic.MovingPatternEnumeration
+import NumberTheory.Ostmann.Arithmetic.MovingPatternHalfLogGoodMaskedPriors
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogFamilyRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternEnumeration
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.RationalLogScaleProgram
-import mathematical_physics.continuum_coulomb.one_particle.CalibrationRationalBracket
+import MathematicalPhysics.ContinuumCoulomb.Programs.RationalLogScaleProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibrationRationalBracket
 
 namespace OAI
 

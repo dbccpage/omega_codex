@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.CoverStepFullHom
-import algebra.auslander_reiten.evaluation.EvaluatedMiddleShift
+import Algebra.AuslanderReiten.Resolutions.CoverStepFullHom
+import Algebra.AuslanderReiten.Evaluation.EvaluatedMiddleShift
 
 namespace OAI
 

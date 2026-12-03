@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SelectedDistanceAssembly
+import MeasureTheory.Falconer.Estimates.SelectedDistanceAssembly
 
 namespace OAI
 

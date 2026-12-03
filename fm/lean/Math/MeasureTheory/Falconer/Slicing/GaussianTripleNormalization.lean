@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianTripleBand
+import MeasureTheory.Falconer.Slicing.GaussianTripleBand
 
 namespace OAI
 

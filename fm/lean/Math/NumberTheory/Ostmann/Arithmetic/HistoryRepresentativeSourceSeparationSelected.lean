@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationModuli
-import number_theory.ostmann.construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationModuli
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
 
 namespace OAI
 

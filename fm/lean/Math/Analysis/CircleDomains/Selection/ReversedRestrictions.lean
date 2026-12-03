@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.ReversedPhysicalOccupation
-import analysis.circle_domains.probability.AffinePhysicalTimeMeasure
+import Analysis.CircleDomains.Probability.ReversedPhysicalOccupation
+import Analysis.CircleDomains.Probability.AffinePhysicalTimeMeasure
 
 namespace OAI
 

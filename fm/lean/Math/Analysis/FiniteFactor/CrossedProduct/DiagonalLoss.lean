@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.ProjectionEvent
-import analysis.finite_factor.L2UniformAbsoluteContinuity
+import Analysis.FiniteFactor.CrossedProduct.ProjectionEvent
+import Analysis.FiniteFactor.L2UniformAbsoluteContinuity
 
 namespace OAI
 

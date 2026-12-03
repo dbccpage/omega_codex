@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.sobolev.ScaledCutoffPairings
-import geometry.rcd.heat.HeatBlockIntegrals
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Sobolev.ScaledCutoffPairings
+import Geometry.RCD.Heat.HeatBlockIntegrals
 
 namespace OAI
 

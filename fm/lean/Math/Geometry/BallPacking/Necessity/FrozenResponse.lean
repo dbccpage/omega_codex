@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.FrozenInverse
+import Geometry.BallPacking.Necessity.FrozenInverse
 
 namespace OAI
 

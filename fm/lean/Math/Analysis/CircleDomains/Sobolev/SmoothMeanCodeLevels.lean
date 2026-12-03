@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.RankedCodeTraces
-import analysis.circle_domains.sobolev.SmoothMeanBandWeight
+import Analysis.CircleDomains.Rigidity.RankedCodeTraces
+import Analysis.CircleDomains.Sobolev.SmoothMeanBandWeight
 
 namespace OAI
 

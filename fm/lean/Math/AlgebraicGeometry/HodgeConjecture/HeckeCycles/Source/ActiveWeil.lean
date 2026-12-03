@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ActiveMetaplectic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.WeilReindexBare
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.WeilData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ActiveMetaplectic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.WeilReindexBare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.WeilData
 
 /-! # Active Weil -/
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedSampledMaterialValues
-import hierarchy.DescentDatedOperandMatchedFields
-import hierarchy.DescentDatedOperandRawFields
-import hierarchy.DescentDatedOperandNarrowSockets
-import hierarchy.DescentDatedOperandTransferredRead
-import hierarchy.DescentDatedReturnedTicketDigits
+import Hierarchy.DescentDatedSampledMaterialValues
+import Hierarchy.DescentDatedOperandMatchedFields
+import Hierarchy.DescentDatedOperandRawFields
+import Hierarchy.DescentDatedOperandNarrowSockets
+import Hierarchy.DescentDatedOperandTransferredRead
+import Hierarchy.DescentDatedReturnedTicketDigits
 
 namespace OAI
 /-! # All widened ticket inputs read one actual signed host and its selected earlier donor -/

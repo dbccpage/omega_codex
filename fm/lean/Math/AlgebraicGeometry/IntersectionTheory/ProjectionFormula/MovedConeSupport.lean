@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BlockSupport
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BlockSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeCodimension
 
 /-! # Moved Cone Support -/
 

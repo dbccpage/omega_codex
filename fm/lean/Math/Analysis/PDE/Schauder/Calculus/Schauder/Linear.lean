@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Compact
+import Analysis.PDE.Schauder.Calculus.Schauder.Compact
 
 /-! Real linear changes of variables for the actual Hessian and the elliptic operator. -/
 

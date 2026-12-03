@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.SphereEigenMatrixEquation
+import Geometry.NodalSets.Spectral.SphereEigenMatrixEquation
 
 namespace OAI
 

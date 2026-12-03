@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticAdjacentSquare
-import probability.invariant_ising.magnetic.MagneticTerminalOrder
-import probability.invariant_ising.magnetic.MagneticHeightLists
-import probability.invariant_ising.magnetic.MagneticFieldInverseConvex
+import Probability.InvariantIsing.Magnetic.MagneticAdjacentSquare
+import Probability.InvariantIsing.Magnetic.MagneticTerminalOrder
+import Probability.InvariantIsing.Magnetic.MagneticHeightLists
+import Probability.InvariantIsing.Magnetic.MagneticFieldInverseConvex
 
 namespace OAI
 

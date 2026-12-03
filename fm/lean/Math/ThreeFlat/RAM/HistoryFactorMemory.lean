@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryInterpreter
-import three_flat.ram.ExpressionRowWords
+import ThreeFlat.RAM.HistoryInterpreter
+import ThreeFlat.RAM.ExpressionRowWords
 
 namespace OAI
 /-! # Packing the compact factor and coefficient arrays in interpreter memory -/

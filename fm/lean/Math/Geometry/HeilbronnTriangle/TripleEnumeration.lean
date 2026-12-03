@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.NormDecomposition
+import Geometry.HeilbronnTriangle.NormDecomposition
 
 namespace OAI
 

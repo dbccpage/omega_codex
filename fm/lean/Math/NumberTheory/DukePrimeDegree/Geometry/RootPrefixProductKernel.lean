@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RemainingLeafProduct
-import number_theory.duke_prime_degree.geometry.RemainingProjectiveEquality
-import number_theory.prime_packets.DisintegrationEntropy
+import NumberTheory.DukePrimeDegree.Geometry.RemainingLeafProduct
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProjectiveEquality
+import NumberTheory.PrimePackets.DisintegrationEntropy
 
 namespace OAI
 

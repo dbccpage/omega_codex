@@ -1,5 +1,5 @@
-import geometry.relativity.cks.AngularGeometry
-import geometry.relativity.cks.SmoothOuterDEC
+import Geometry.Relativity.CKS.AngularGeometry
+import Geometry.Relativity.CKS.SmoothOuterDEC
 
 namespace OAI
 

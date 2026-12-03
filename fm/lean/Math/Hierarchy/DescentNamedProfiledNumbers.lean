@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedProfiledAdmission
-import hierarchy.DescentRegisteredPositivePitch
-import hierarchy.DescentRegisteredReceiverWidth
-import hierarchy.DescentRegisteredDegreeOnCut
-import hierarchy.DescentRegisterCandidateFloor
+import Hierarchy.DescentNamedProfiledAdmission
+import Hierarchy.DescentRegisteredPositivePitch
+import Hierarchy.DescentRegisteredReceiverWidth
+import Hierarchy.DescentRegisteredDegreeOnCut
+import Hierarchy.DescentRegisterCandidateFloor
 
 namespace OAI
 /-! # The native numeric admission checks at a profiled chronological date -/

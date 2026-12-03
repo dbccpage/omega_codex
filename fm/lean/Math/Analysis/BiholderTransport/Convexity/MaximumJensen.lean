@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MaximumRow
-import analysis.biholder_transport.convexity.JensenAtFirstLimit
+import Analysis.BiholderTransport.Regularity.MaximumRow
+import Analysis.BiholderTransport.Convexity.JensenAtFirstLimit
 
 namespace OAI
 

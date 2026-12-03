@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstDyadicRadius
+import NumberTheory.DirichletL.Descent.FirstDyadicRadius
 
 namespace OAI
 

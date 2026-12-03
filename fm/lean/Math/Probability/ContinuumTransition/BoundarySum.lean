@@ -1,4 +1,4 @@
-import probability.continuum_transition.KacBlocks
+import Probability.ContinuumTransition.KacBlocks
 
 namespace OAI
 

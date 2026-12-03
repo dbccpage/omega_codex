@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.BoundedSurfaceCorrection
-import geometry.surface_immersion.geometry.QuantitativeMetricExpansion
+import Geometry.SurfaceImmersion.Correction.BoundedSurfaceCorrection
+import Geometry.SurfaceImmersion.Geometry.QuantitativeMetricExpansion
 
 namespace OAI
 

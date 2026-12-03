@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.QuantileReference
-import probability.perceptron.variational.RoundedMarkedSelection
-import probability.perceptron.variational.LabelSingleRestoredValue
+import Probability.Perceptron.Variational.QuantileReference
+import Probability.Perceptron.Variational.RoundedMarkedSelection
+import Probability.Perceptron.Variational.LabelSingleRestoredValue
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesCounts
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesEdges
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesShells
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesCounts
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesEdges
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesShells
 
 namespace OAI
 

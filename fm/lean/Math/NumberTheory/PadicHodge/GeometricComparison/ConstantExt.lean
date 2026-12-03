@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctorSquare
-import number_theory.padic_hodge.integral_comparison.constant_section.ComplexNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctorSquare
+import NumberTheory.PadicHodge.IntegralComparison.ConstantSection.ComplexNaturality
 
 /-! # Constant Ext -/
 

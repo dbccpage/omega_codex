@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.LipschitzSquareWeakLimit
+import Analysis.RieszRectifiability.Limits.LipschitzSquareWeakLimit
 
 namespace OAI
 

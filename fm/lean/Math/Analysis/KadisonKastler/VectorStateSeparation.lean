@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularStateAction
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.ModularStateAction
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.local.PlanarRadialIntegral
+import RepresentationTheory.Weil.Local.PlanarRadialIntegral
 
 /-! # Radial Majorant -/
 

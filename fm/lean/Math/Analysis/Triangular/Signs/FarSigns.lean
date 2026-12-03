@@ -1,6 +1,6 @@
-import analysis.triangular.signs.SineGlobal
-import analysis.triangular.construction.FarCurvature
-import analysis.triangular.signs.NearSigns
+import Analysis.Triangular.Signs.SineGlobal
+import Analysis.Triangular.Construction.FarCurvature
+import Analysis.Triangular.Signs.NearSigns
 
 namespace OAI
 

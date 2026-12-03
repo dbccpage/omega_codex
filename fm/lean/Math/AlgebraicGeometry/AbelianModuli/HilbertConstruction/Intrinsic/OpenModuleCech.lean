@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ModuleDescentRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.CechObjectDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ModuleDescentRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.CechObjectDescent
 
 /-! # Open Module Cech -/
 

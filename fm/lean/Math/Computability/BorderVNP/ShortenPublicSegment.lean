@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPreparedBins
+import Computability.BorderVNP.ShortenPreparedBins
 
 /-!
 # Reading an oriented segment from its two public endpoint records

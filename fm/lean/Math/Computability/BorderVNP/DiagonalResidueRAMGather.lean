@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMLoad
+import Computability.BorderVNP.DiagonalResidueRAMLoad
 
 /-!
 # Native indirect gather of the public residue query

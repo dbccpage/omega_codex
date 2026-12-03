@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpatialAssociator
+import Analysis.KadisonKastler.SpatialAssociator
 
 namespace OAI
 

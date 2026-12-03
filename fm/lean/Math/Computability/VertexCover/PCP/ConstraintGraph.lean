@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.encoding.BinaryFormula
+import Computability.VertexCover.Encoding.BinaryFormula
 
 namespace OAI
 

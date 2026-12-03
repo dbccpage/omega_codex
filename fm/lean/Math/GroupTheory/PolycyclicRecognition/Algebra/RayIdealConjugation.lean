@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RayIdealTemplates
-import group_theory.polycyclic_recognition.geometry.CartanBoxDilation
-import group_theory.polycyclic_recognition.geometry.CartanAdjointAction
+import GroupTheory.PolycyclicRecognition.Algebra.RayIdealTemplates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxDilation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanAdjointAction
 
 namespace OAI
 

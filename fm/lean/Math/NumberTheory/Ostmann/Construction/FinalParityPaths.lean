@@ -3,7 +3,7 @@ import Mathlib.Data.Fintype.Perm
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.BigOperators
-import number_theory.ostmann.characters.AnchorPairCode
+import NumberTheory.Ostmann.Characters.AnchorPairCode
 
 namespace OAI
 

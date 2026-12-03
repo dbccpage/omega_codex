@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.FrameExistence
-import algebraic_geometry.pel_moduli.integral_model.integral.CharacteristicZeroLevelCover
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.FrameExistence
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.CharacteristicZeroLevelCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
 
 /-! # Frame Characteristic Zero -/
 

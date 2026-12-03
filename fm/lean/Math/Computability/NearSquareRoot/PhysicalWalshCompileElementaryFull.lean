@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileElementaryRaw
-import computability.near_square_root.PhysicalWalshElementaryRouter
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryRaw
+import Computability.NearSquareRoot.PhysicalWalshElementaryRouter
 
 /-! # A complete effective elementary router on the raw XOR operands -/
 

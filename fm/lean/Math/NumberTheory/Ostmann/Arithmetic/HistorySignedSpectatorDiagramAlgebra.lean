@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramPrime
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramPrime
 
 namespace OAI
 

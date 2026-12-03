@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicLossBudget
+import NumberTheory.DirichletL.Hecke.DyadicLossBudget
 
 namespace OAI
 

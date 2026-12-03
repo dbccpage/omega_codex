@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalModuleFunctor
-import group_theory.polycyclic_recognition.finiteness.BicomplexDiagonalComponents
+import GroupTheory.PolycyclicRecognition.Algebra.RationalModuleFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexDiagonalComponents
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.calculus.finite_extension.halfspace.extension.Sublevel
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Sublevel
 
 /-! Finite-order regular-sublevel extension is invariant under a linear
 change to Euclidean coordinates; in particular it applies to product spaces

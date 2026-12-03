@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedCountImage
-import hierarchy.DescentDatedSeedWideProgram
-import hierarchy.DescentSeedNativeWideNode
+import Hierarchy.DescentSeedCountImage
+import Hierarchy.DescentDatedSeedWideProgram
+import Hierarchy.DescentSeedNativeWideNode
 
 namespace OAI
 

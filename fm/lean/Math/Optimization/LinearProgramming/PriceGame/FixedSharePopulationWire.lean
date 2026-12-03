@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlEncodingPopulation
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPopulation
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! A fixed polynomial for the whole physical population word, including the

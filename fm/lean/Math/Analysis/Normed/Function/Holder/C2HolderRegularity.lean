@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderBanach
+import Analysis.Normed.Function.Holder.C2HolderBanach
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

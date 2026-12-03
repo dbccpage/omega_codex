@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinaryUniformAxes
-import hierarchy.DescentProfiledOrdinaryCeiling
+import Hierarchy.DescentProfiledOrdinaryUniformAxes
+import Hierarchy.DescentProfiledOrdinaryCeiling
 
 namespace OAI
 /-! The public profile decode, orientation tables, donors and count plane share

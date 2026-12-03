@@ -1,5 +1,5 @@
-import computability.bin_packing.expanders.SpectralCut
-import three_flat.concentrator.Greedy
+import Computability.BinPacking.Expanders.SpectralCut
+import ThreeFlat.Concentrator.Greedy
 
 namespace OAI
 /-! # The large-set edge bound for the first concentrator pass -/

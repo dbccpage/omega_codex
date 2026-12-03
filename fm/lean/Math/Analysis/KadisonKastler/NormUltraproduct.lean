@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.VaryingSequence
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
+import Analysis.KadisonKastler.VaryingSequence
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
 
 namespace OAI
 

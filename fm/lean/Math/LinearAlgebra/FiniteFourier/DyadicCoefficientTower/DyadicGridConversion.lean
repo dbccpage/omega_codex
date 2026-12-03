@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.at_two_cost.AtTwoCost
-import linear_algebra.finite_fourier.dyadic_coefficient_tower.DyadicPrimeWordPacking
-import linear_algebra.finite_fourier.DyadicWordTransport
-import linear_algebra.finite_fourier.convolution_grid.JetOccupiedGridCircuit
+import LinearAlgebra.FiniteFourier.AtTwoCost.AtTwoCost
+import LinearAlgebra.FiniteFourier.DyadicCoefficientTower.DyadicPrimeWordPacking
+import LinearAlgebra.FiniteFourier.DyadicWordTransport
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.JetOccupiedGridCircuit
 
 /-! # Tensor compilation of the dyadic prime-axis changes of basis
 

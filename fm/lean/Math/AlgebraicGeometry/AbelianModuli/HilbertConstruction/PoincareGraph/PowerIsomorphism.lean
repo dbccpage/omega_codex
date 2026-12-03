@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.Quadratic
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Classes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.Quadratic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Classes
 
 /-! # Power Isomorphism -/
 

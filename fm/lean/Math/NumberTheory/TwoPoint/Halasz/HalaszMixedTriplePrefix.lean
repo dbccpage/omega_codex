@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszMixedBounds
-import number_theory.two_point.halasz.HalaszBoundedTriple
+import NumberTheory.TwoPoint.Halasz.HalaszMixedBounds
+import NumberTheory.TwoPoint.Halasz.HalaszBoundedTriple
 
 namespace OAI
 

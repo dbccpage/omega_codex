@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.UltrapowerMatrixCut
-import analysis.weak_infiniteness.RectangularCStar
-import analysis.jiang_su.nonunital.MatrixDiagonal
+import Analysis.PureInfiniteness.UltrapowerMatrixCut
+import Analysis.WeakInfiniteness.RectangularCStar
+import Analysis.JiangSu.Nonunital.MatrixDiagonal
 
 namespace OAI
 

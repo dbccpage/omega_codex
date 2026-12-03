@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedResidualParameters
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCounterterms
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedResidualParameters
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCounterterms
 
 namespace OAI
 

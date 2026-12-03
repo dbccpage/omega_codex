@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedProfiledExecution
-import hierarchy.DescentNamedProfiledNumbers
-import hierarchy.DescentRegisteredSnapshotInput
-import hierarchy.DescentPostedResetRankOperands
+import Hierarchy.DescentNamedProfiledExecution
+import Hierarchy.DescentNamedProfiledNumbers
+import Hierarchy.DescentRegisteredSnapshotInput
+import Hierarchy.DescentPostedResetRankOperands
 
 namespace OAI
 /-! # The issued chronological rank directory for a named branch on its original memory -/

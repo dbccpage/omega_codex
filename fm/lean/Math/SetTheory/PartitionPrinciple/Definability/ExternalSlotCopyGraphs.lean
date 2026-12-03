@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundExternalTileSlotSupports
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalTileSlotSupports
 
 namespace OAI
 

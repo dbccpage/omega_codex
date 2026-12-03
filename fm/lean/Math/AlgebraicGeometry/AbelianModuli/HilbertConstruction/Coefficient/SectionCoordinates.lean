@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ComponentRatios
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.AlgebraPresheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ComponentRatios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.AlgebraPresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Gluing
 
 /-! # Section Coordinates -/
 

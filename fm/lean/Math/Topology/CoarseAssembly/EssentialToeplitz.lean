@@ -1,5 +1,5 @@
-import topology.coarse_assembly.OperatorNormalization
-import topology.coarse_assembly.CompactIndex
+import Topology.CoarseAssembly.OperatorNormalization
+import Topology.CoarseAssembly.CompactIndex
 
 namespace OAI
 

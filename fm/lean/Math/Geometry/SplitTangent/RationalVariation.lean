@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.split_tangent.RationalFamilies
-import geometry.split_tangent.RationalFamilyCover
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.Basic
-import geometry.split_tangent.OpenManifold
+import Geometry.SplitTangent.RationalFamilies
+import Geometry.SplitTangent.RationalFamilyCover
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.OpenManifold
 
 namespace OAI
 

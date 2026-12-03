@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.BilinearCentralLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.BilinearCentralLieModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListGraph
-import mathematical_physics.continuum_coulomb.quantum.QuantumListPathStep
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListPathStep
 
 namespace OAI
 

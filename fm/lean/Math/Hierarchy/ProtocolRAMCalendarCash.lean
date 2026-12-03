@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarInventory
+import Hierarchy.ProtocolRAMCalendarInventory
 
 namespace OAI
 /-! # Appending actual signed payments to the chronological calendar account -/

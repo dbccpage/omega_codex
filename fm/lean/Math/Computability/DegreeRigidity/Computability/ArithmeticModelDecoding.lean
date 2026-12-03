@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.DecodingTheorem
-import computability.degree_rigidity.computability.ArithmeticBounded
+import Computability.DegreeRigidity.SetModels.DecodingTheorem
+import Computability.DegreeRigidity.Computability.ArithmeticBounded
 
 namespace OAI
 

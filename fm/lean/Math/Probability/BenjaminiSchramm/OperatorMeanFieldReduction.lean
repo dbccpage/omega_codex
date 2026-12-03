@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.MeanFieldReduction
-import probability.benjamini_schramm.VolumeLower
+import Probability.BenjaminiSchramm.MeanFieldReduction
+import Probability.BenjaminiSchramm.VolumeLower
 
 namespace OAI
 

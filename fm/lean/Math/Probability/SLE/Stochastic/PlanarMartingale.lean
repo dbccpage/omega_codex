@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarCompensated
-import probability.sle.stochastic.PlanarCutoffStop
+import Probability.SLE.Stochastic.PlanarCompensated
+import Probability.SLE.Stochastic.PlanarCutoffStop
 
 namespace OAI
 

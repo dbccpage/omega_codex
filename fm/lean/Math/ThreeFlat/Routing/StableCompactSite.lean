@@ -1,4 +1,4 @@
-import three_flat.routing.StableCompactPredicates
+import ThreeFlat.Routing.StableCompactPredicates
 
 namespace OAI
 /-! # The polynomial-size local verifier for a site of the compaction circuit -/

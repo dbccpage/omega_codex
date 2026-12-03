@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.CurveLaws
-import linear_algebra.matrix_multiplication.numerical.ComplexCertificates
+import LinearAlgebra.MatrixMultiplication.Entropy.CurveLaws
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexCertificates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.Linear
-import analysis.pde.schauder.calculus.schauder.Perturbation
-import analysis.pde.dirichlet.Hessian
+import Analysis.PDE.Schauder.Calculus.Schauder.Linear
+import Analysis.PDE.Schauder.Calculus.Schauder.Perturbation
+import Analysis.PDE.Dirichlet.Hessian
 
 open Set
 open scoped Matrix.Norms.Elementwise

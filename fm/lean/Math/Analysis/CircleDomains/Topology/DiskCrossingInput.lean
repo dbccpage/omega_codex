@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CircleQuantileArcs
+import Analysis.CircleDomains.Topology.CircleQuantileArcs
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 namespace OAI

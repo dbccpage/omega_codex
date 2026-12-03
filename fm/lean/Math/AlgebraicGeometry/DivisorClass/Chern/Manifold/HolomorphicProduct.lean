@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.DolbeaultProduct
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
-import algebraic_geometry.divisor_class.chern.SmoothHolomorphicScalar
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DolbeaultProduct
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.SmoothHolomorphicScalar
 
 /-! # Holomorphic Product -/
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.PersistentOneRealDefinition
-import computability.degree_rigidity.syntax.SetSatisfactionBounded
-import computability.degree_rigidity.constructibility.PersistentExtensionName
+import Computability.DegreeRigidity.Constructibility.PersistentOneRealDefinition
+import Computability.DegreeRigidity.Syntax.SetSatisfactionBounded
+import Computability.DegreeRigidity.Constructibility.PersistentExtensionName
 
 namespace OAI
 

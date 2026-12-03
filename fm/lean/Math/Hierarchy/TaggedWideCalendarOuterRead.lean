@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideCalendarDateWords
-import hierarchy.TaggedWireShelfReads
-import hierarchy.TaggedWideCalendarDatedState
-import hierarchy.TaggedWideBranchEndpointPlacement
+import Hierarchy.TaggedWideCalendarDateWords
+import Hierarchy.TaggedWireShelfReads
+import Hierarchy.TaggedWideCalendarDatedState
+import Hierarchy.TaggedWideBranchEndpointPlacement
 
 namespace OAI
 /-! # The named party data words on the original adjacent calendar sheets -/

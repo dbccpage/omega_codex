@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPanelTags
-import hierarchy.DescentAllTaggedOrdinals
+import Hierarchy.DescentMatchedPanelTags
+import Hierarchy.DescentAllTaggedOrdinals
 
 namespace OAI
 /-! All seven physical operand words at the actor selected by the scheduled reset. -/

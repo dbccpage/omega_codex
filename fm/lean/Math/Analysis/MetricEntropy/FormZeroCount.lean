@@ -1,6 +1,6 @@
-import analysis.metric_entropy.FormPolynomials
-import analysis.metric_entropy.PolynomialZeroBound
-import analysis.metric_entropy.DirectionTuples
+import Analysis.MetricEntropy.FormPolynomials
+import Analysis.MetricEntropy.PolynomialZeroBound
+import Analysis.MetricEntropy.DirectionTuples
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

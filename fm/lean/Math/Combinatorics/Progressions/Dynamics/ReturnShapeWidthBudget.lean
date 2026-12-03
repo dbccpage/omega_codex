@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RefinementMatchingGeometry
+import Combinatorics.Progressions.Estimates.RefinementMatchingGeometry
 
 namespace OAI
 

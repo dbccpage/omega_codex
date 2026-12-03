@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CongrAeLeft
-import geometry.weak_hessian.calculus.NormSqLintegralEnorm
+import Geometry.WeakHessian.Sobolev.CongrAeLeft
+import Geometry.WeakHessian.Calculus.NormSqLintegralEnorm
 
 namespace OAI
 

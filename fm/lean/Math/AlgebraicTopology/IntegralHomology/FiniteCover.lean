@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.MayerVietoris
-import algebraic_topology.integral_homology.OpenUnion
+import AlgebraicTopology.IntegralHomology.MayerVietoris
+import AlgebraicTopology.IntegralHomology.OpenUnion
 
 namespace OAI
 

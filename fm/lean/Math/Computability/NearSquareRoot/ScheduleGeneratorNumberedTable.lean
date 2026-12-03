@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetNumbering
-import computability.near_square_root.ScheduleGeneratorTable
+import Computability.NearSquareRoot.CommonAlphabetNumbering
+import Computability.NearSquareRoot.ScheduleGeneratorTable
 
 /-! # Effective ROM serialization with numbered states, letters, and tracks -/
 

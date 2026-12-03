@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.FlatUnion
+import NumberTheory.PadicHodge.PeriodInvariants.FlatUnion
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.Data.Fintype.Sets
 

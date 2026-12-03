@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.middle.Traversal
+import Geometry.Convex.GeneralMahler.Middle.Traversal
 
 namespace OAI
 /-! log-bound profiles and Guard induction. -/

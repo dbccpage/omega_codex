@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeResidual
-import linear_algebra.finite_fourier.AtTwoEndpointBlocks
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeResidual
+import LinearAlgebra.FiniteFourier.AtTwoEndpointBlocks
 
 /-! # Uniform depth of the residual prime-axis transforms
 

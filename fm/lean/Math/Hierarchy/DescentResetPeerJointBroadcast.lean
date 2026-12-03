@@ -1,5 +1,5 @@
-import hierarchy.DescentResetHaloBroadcast
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentResetHaloBroadcast
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Packing the four joint peer ranks of each compact reset host -/

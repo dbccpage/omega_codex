@@ -1,4 +1,4 @@
-import representation_theory.weil.local.BruhatApproximation
+import RepresentationTheory.Weil.Local.BruhatApproximation
 import Mathlib.Topology.MetricSpace.Thickening
 
 /-! # Compact Approximation -/

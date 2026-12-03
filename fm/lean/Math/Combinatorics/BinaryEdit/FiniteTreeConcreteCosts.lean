@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.FiniteTreeGeometry
-import combinatorics.binary_edit.FiniteTreeCosts
+import Combinatorics.BinaryEdit.FiniteTreeGeometry
+import Combinatorics.BinaryEdit.FiniteTreeCosts
 
 namespace OAI
 

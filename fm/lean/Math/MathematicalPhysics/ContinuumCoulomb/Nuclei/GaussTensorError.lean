@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.Cubature
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.Cubature
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

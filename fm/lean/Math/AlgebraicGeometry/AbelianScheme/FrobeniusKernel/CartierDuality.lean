@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityCanonical
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityCanonical
 
 /-! # Cartier Duality -/
 

@@ -1,4 +1,4 @@
-import analysis.nodal_length.Carleman
+import Analysis.NodalLength.Carleman
 
 namespace OAI
 

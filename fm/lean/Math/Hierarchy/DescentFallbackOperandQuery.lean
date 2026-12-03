@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandFamilyBook
-import hierarchy.DescentPrivateTreeGeometry
-import hierarchy.DescentResetLocalRoster
+import Hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentPrivateTreeGeometry
+import Hierarchy.DescentResetLocalRoster
 
 namespace OAI
 /-! # Directed reset operand addresses from measured tree paths and public socket fields -/

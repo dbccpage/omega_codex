@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.MautnerRootPair
-import number_theory.duke_prime_degree.geometry.LatticeGroupDecomposition
+import NumberTheory.DukePrimeDegree.Dynamics.MautnerRootPair
+import NumberTheory.DukePrimeDegree.Geometry.LatticeGroupDecomposition
 import Mathlib.MeasureTheory.Function.LpSpace.DomAct.Continuous
 
 namespace OAI

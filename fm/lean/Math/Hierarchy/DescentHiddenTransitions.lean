@@ -1,7 +1,7 @@
-import hierarchy.DescentArchiveRankData
-import hierarchy.DescentHiddenOrder
-import hierarchy.DescentScheduledBitHistory
-import hierarchy.DescentStageEdgeReceipt
+import Hierarchy.DescentArchiveRankData
+import Hierarchy.DescentHiddenOrder
+import Hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentStageEdgeReceipt
 
 namespace OAI
 /-! # Stable private-word and public-cable addresses under the full ordinary normalization -/

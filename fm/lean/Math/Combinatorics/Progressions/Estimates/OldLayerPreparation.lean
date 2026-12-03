@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PreparedPolynomialIdentity
+import Combinatorics.Progressions.Polynomial.PreparedPolynomialIdentity
 
 namespace OAI
 

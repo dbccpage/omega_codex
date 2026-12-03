@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.WordTransferPeriods
+import NumberTheory.Ostmann.Construction.WordTransferPeriods
 
 namespace OAI
 

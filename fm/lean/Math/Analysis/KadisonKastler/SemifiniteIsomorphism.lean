@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FactorIsomorphism
+import Analysis.KadisonKastler.FactorIsomorphism
 
 namespace OAI
 

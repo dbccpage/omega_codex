@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaSmoothLocalWeak
-import number_theory.cubic_moment.theta.CubicThetaCoordinateSectionPairing
-import number_theory.cubic_moment.theta.CubicThetaArithmeticChartWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothLocalWeak
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateSectionPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticChartWeak
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Logic.Equiv.Prod
-import number_theory.ostmann.characters.TreeLeafProducts
-import number_theory.ostmann.arithmetic.SequentialSupport
+import NumberTheory.Ostmann.Characters.TreeLeafProducts
+import NumberTheory.Ostmann.Arithmetic.SequentialSupport
 
 namespace OAI
 

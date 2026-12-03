@@ -1,4 +1,4 @@
-import analysis.pureness.projections.QuotientMatchLimits
+import Analysis.Pureness.Projections.QuotientMatchLimits
 import Mathlib.Order.Zorn
 
 namespace OAI

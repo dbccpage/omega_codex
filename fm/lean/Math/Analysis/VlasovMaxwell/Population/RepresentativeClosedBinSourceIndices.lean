@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.ProjectedSourceStableFarBound
+import Analysis.VlasovMaxwell.Retarded.ProjectedSourceStableFarBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.EntropyScalars
-import information_theory.boolean_noise.CurvatureCertificates
+import InformationTheory.BooleanNoise.EntropyScalars
+import InformationTheory.BooleanNoise.CurvatureCertificates
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 namespace OAI

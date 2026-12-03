@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.PrincipalSectionIdeal
-import algebraic_geometry.seshadri.geometry.GeometricDivision
-import algebraic_geometry.seshadri.sheaves.CartierTensor
+import AlgebraicGeometry.Seshadri.Divisors.PrincipalSectionIdeal
+import AlgebraicGeometry.Seshadri.Geometry.GeometricDivision
+import AlgebraicGeometry.Seshadri.Sheaves.CartierTensor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReduction
+import Computability.BorderVNP.DiagonalReduction
 
 /-! # Polynomial bit bounds for a common reduction of the whole signed diagonal -/
 

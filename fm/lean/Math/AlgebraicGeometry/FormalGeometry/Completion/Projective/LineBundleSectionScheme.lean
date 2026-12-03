@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.UniversalFrameScheme
+import AlgebraicGeometry.FormalGeometry.Completion.UniversalFrameScheme
 
 /-! # Line Bundle Section Scheme -/
 

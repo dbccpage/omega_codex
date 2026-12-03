@@ -1,5 +1,5 @@
-import representation_theory.weil.local.FunctionsMetaplectic
-import representation_theory.weil.local.Gaussian
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
+import RepresentationTheory.Weil.Local.Gaussian
 
 /-! # Real Test Space -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.QuantumTorusAlgebra
-import combinatorics.chromatic.walls.AdjointExpansion
-import combinatorics.chromatic.walls.TorusPositive
-import combinatorics.chromatic.walls.TranslatedCompletion
+import Combinatorics.Chromatic.GradedAlgebra.QuantumTorusAlgebra
+import Combinatorics.Chromatic.Walls.AdjointExpansion
+import Combinatorics.Chromatic.Walls.TorusPositive
+import Combinatorics.Chromatic.Walls.TranslatedCompletion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicIntegralCoordinates
-import representation_theory.hecke.radial_dilation.DiagonalUnits
-import representation_theory.theta.geometric.SphericalGU
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicIntegralCoordinates
+import RepresentationTheory.Hecke.RadialDilation.DiagonalUnits
+import RepresentationTheory.Theta.Geometric.SphericalGU
 
 /-! # Reduction -/
 

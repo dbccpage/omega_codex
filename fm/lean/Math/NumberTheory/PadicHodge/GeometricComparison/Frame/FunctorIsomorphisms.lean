@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.SheafSectionNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_frame.GeometricMap
+import NumberTheory.PadicHodge.GeometricComparison.Frame.SheafSectionNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.GeometricMap
 
 /-! # Functor Isomorphisms -/
 

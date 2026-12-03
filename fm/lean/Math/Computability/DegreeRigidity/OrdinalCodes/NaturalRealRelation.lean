@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalNaturalRelationReal
-import computability.degree_rigidity.set_models.ModelArithmeticComprehension
+import Computability.DegreeRigidity.SetModels.InternalNaturalRelationReal
+import Computability.DegreeRigidity.SetModels.ModelArithmeticComprehension
 
 namespace OAI
 

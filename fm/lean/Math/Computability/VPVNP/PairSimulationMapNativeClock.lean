@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationMapRowLoop
-import computability.vpvnp.PairSimulationMapSelectors
-import computability.vpvnp.PairSimulationMapTotalCheck
-import computability.vpvnp.PairSimulationEntryWork
+import Computability.VPVNP.PairSimulationMapRowLoop
+import Computability.VPVNP.PairSimulationMapSelectors
+import Computability.VPVNP.PairSimulationMapTotalCheck
+import Computability.VPVNP.PairSimulationEntryWork
 
 /-!
 # Instruction budgets for a complete fixed-template map call

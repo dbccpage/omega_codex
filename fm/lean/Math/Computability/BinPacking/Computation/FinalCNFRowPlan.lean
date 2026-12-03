@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.FinalCNFRowTrace
-import computability.bin_packing.pcp.RoundTableGap
+import Computability.BinPacking.Computation.FinalCNFRowTrace
+import Computability.BinPacking.PCP.RoundTableGap
 
 namespace OAI
 

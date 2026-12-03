@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialGroupLaws
-import group_theory.polycyclic_recognition.algebra.GeneratorSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialGroupLaws
+import GroupTheory.PolycyclicRecognition.Algebra.GeneratorSchemes
 
 namespace OAI
 

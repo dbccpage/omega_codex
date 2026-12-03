@@ -1,4 +1,4 @@
-import probability.signed_sweeps.PairCovariance
+import Probability.SignedSweeps.PairCovariance
 
 namespace OAI
 

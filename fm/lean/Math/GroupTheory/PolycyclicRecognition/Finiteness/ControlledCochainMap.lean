@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ControlledCochainComplex
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledCochainComplex
 
 namespace OAI
 

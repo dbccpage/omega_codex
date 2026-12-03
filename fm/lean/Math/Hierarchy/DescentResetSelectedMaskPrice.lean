@@ -1,6 +1,6 @@
-import hierarchy.DescentResetMaskWordVolume
-import hierarchy.DescentNamedMaskWork
-import hierarchy.DescentResetSelectedPrimitivePrice
+import Hierarchy.DescentResetMaskWordVolume
+import Hierarchy.DescentNamedMaskWork
+import Hierarchy.DescentResetSelectedPrimitivePrice
 
 namespace OAI
 /-! # Rank and mask traffic at the selected date's genuine clipped pitch -/

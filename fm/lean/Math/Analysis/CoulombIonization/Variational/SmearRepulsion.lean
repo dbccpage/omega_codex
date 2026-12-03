@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.FermiDensity
+import Analysis.CoulombIonization.Localization.FermiDensity
 
 namespace OAI
 

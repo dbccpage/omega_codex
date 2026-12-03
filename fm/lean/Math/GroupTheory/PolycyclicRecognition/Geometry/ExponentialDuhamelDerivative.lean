@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialDuhamel
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialDuhamel
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.Calculus.Deriv.Slope
 

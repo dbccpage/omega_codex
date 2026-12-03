@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSupportedParsedFields
-import computability.border_vnp.DiagonalJointBootedSupport
+import Computability.BorderVNP.DiagonalSupportedParsedFields
+import Computability.BorderVNP.DiagonalJointBootedSupport
 
 /-! # The pre-call decoder on the physical signed bodies of all supported teams -/
 

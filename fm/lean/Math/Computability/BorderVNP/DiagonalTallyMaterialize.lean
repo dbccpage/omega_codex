@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyGather
+import Computability.BorderVNP.DiagonalTallyGather
 
 /-! # Native materialization of assignment-dependent tally records
 

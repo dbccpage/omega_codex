@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TomitaPolarCorePairing
-import analysis.kadison_kastler.TomitaVectorFixed
+import Analysis.KadisonKastler.TomitaPolarCorePairing
+import Analysis.KadisonKastler.TomitaVectorFixed
 
 namespace OAI
 

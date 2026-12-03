@@ -1,5 +1,5 @@
-import representation_theory.weil.local.NonarchimedeanFourier
-import representation_theory.weil.unitary_splitting.Heisenberg
+import RepresentationTheory.Weil.Local.NonarchimedeanFourier
+import RepresentationTheory.Weil.UnitarySplitting.Heisenberg
 
 /-! # Integral Heisenberg -/
 

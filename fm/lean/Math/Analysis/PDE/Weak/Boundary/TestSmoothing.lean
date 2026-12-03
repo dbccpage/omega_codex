@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.BumpFunction.SmoothApprox
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
-import analysis.pde.weak.boundary.weak.Division
+import Analysis.PDE.Weak.Boundary.Weak.Division
 
 /-! Smooth approximation of compactly supported C¹ tests, including their
 actual directional derivatives.  These lemmas use normalized convolution,

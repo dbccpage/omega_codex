@@ -1,8 +1,8 @@
-import analysis.ancient_flat.evolution.CutoffCore
-import analysis.ancient_flat.evolution.InitialSource
-import analysis.ancient_flat.evolution.BackwardModel
-import analysis.ancient_flat.evolution.InitialPaste
-import analysis.ancient_flat.evolution.InitialCoefficients
+import Analysis.AncientFlat.Evolution.CutoffCore
+import Analysis.AncientFlat.Evolution.InitialSource
+import Analysis.AncientFlat.Evolution.BackwardModel
+import Analysis.AncientFlat.Evolution.InitialPaste
+import Analysis.AncientFlat.Evolution.InitialCoefficients
 
 namespace OAI
 noncomputable section

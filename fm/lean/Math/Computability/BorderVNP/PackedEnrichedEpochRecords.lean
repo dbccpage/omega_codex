@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedEnriched
-import computability.border_vnp.ShortenEpochRoundDenseExecutionRecords
+import Computability.BorderVNP.PackedHistoryNormalizedEnriched
+import Computability.BorderVNP.ShortenEpochRoundDenseExecutionRecords
 
 /-! # Physical records on the richer named processor state
 

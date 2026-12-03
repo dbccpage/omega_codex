@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.PlacedProjective
-import topology.artin_groups.complexes.Shift
+import Topology.ArtinGroups.Complexes.PlacedProjective
+import Topology.ArtinGroups.Complexes.Shift
 
 namespace OAI
 

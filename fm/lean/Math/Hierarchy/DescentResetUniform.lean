@@ -1,4 +1,4 @@
-import hierarchy.DescentResetReadout
+import Hierarchy.DescentResetReadout
 
 namespace OAI
 /-! # Installing a measured finite router on literal uniform cable occurrences -/

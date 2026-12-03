@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundFinalInsertionExceptions
-import set_theory.partition_principle.geometry.GroundHeightPushforward
+import SetTheory.PartitionPrinciple.Geometry.GroundFinalInsertionExceptions
+import SetTheory.PartitionPrinciple.Geometry.GroundHeightPushforward
 
 namespace OAI
 

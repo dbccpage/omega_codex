@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomRetainedReports
-import computability.border_vnp.PackedGridSeedNativeNames
-import computability.border_vnp.CubePhysicalGridReportSlots
+import Computability.BorderVNP.PackedBottomRetainedReports
+import Computability.BorderVNP.PackedGridSeedNativeNames
+import Computability.BorderVNP.CubePhysicalGridReportSlots
 
 /-! # The selected power bit of a true native report occurrence
 

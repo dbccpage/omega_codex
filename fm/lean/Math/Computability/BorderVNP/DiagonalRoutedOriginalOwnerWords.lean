@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalRoutedSourceReports
+import Computability.BorderVNP.DiagonalRoutedSourceReports
 
 /-! # Original row ownership under a registered change of owner representation -/
 

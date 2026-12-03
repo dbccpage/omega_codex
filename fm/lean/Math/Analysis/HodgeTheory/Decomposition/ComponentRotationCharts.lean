@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.ComponentRotation
-import analysis.hodge_theory.decomposition.ComplexRotationDifferentials
-import analysis.hodge_theory.decomposition.ProjectiveCovectorConnection
+import Analysis.HodgeTheory.Decomposition.ComponentRotation
+import Analysis.HodgeTheory.Decomposition.ComplexRotationDifferentials
+import Analysis.HodgeTheory.Decomposition.ProjectiveCovectorConnection
 
 /-! # Component Rotation Charts -/
 

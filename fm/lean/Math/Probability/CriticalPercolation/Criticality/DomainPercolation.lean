@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.product_measure.LevelContactMeasurability
-import probability.critical_percolation.criticality.TwoPoint
-import probability.critical_percolation.criticality.ContractingDomains
-import probability.critical_percolation.criticality.DescendingFan
-import probability.critical_percolation.criticality.IntrinsicCriticalFragility
-import probability.critical_percolation.criticality.UniformDescendingFan
+import Probability.CriticalPercolation.ProductMeasure.LevelContactMeasurability
+import Probability.CriticalPercolation.Criticality.TwoPoint
+import Probability.CriticalPercolation.Criticality.ContractingDomains
+import Probability.CriticalPercolation.Criticality.DescendingFan
+import Probability.CriticalPercolation.Criticality.IntrinsicCriticalFragility
+import Probability.CriticalPercolation.Criticality.UniformDescendingFan
 
 namespace OAI
 

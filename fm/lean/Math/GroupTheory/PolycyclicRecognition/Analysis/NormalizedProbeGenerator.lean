@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanPivotCancellation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPivotCancellation
 
 namespace OAI
 

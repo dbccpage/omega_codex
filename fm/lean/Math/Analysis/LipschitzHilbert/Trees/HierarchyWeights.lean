@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.ExponentialVariation
+import Analysis.LipschitzHilbert.Estimates.ExponentialVariation
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

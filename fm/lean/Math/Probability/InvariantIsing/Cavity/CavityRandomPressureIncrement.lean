@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityTreePressureIncrement
-import probability.invariant_ising.cavity.CavityRandomTreeLogLaw
+import Probability.InvariantIsing.Cavity.CavityTreePressureIncrement
+import Probability.InvariantIsing.Cavity.CavityRandomTreeLogLaw
 
 namespace OAI
 

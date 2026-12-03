@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.NormalCoordinates3
-import analysis.biholder_transport.regularity.PrefixAction
-import analysis.biholder_transport.regularity.StationaryPullback
+import Analysis.BiholderTransport.Coordinates.NormalCoordinates3
+import Analysis.BiholderTransport.Regularity.PrefixAction
+import Analysis.BiholderTransport.Regularity.StationaryPullback
 
 namespace OAI
 

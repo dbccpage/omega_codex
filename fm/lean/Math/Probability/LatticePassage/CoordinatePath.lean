@@ -1,4 +1,4 @@
-import probability.lattice_passage.Geodesic
+import Probability.LatticePassage.Geodesic
 
 namespace OAI
 

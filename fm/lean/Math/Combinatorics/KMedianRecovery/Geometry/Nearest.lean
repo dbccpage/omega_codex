@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.LinearPayment
-import combinatorics.k_median_recovery.recovery.Form
+import Combinatorics.KMedianRecovery.Strictness.LinearPayment
+import Combinatorics.KMedianRecovery.Recovery.Form
 
 namespace OAI
 

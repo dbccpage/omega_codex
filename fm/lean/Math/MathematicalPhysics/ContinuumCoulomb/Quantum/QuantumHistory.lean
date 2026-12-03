@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPrefix
-import mathematical_physics.continuum_coulomb.quantum.ClockPathBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPrefix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.ClockPathBound
 
 namespace OAI
 

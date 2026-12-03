@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SmoothCechTotal
-import algebraic_topology.de_rham.comparison.SmoothCechRefinement
+import AlgebraicTopology.DeRham.Comparison.SmoothCechTotal
+import AlgebraicTopology.DeRham.Comparison.SmoothCechRefinement
 
 /-! # Smooth Cech Total Refinement -/
 

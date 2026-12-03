@@ -1,8 +1,8 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.selection.CountableMixedStages
-import analysis.circle_domains.selection.RealCoordinateData
-import analysis.circle_domains.selection.RealStageBands
-import analysis.circle_domains.transfer.EnlargedRealModels
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Selection.CountableMixedStages
+import Analysis.CircleDomains.Selection.RealCoordinateData
+import Analysis.CircleDomains.Selection.RealStageBands
+import Analysis.CircleDomains.Transfer.EnlargedRealModels
 
 namespace OAI
 

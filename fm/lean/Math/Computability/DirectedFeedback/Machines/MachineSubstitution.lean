@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.SumBox
-import computability.directed_feedback.machines.MachineEmbedding
+import Computability.DirectedFeedback.RankGraph.SumBox
+import Computability.DirectedFeedback.Machines.MachineEmbedding
 
 namespace OAI
 

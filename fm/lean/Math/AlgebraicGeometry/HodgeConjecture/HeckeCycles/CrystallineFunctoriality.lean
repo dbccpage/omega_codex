@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.CrystallineSheafCoherence
-import number_theory.padic_hodge.geometric_comparison.crystalline.CoefficientAdapter
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineSheafCoherence
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.CoefficientAdapter
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 
 /-! # Crystalline Functoriality -/
 

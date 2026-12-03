@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.hardness.Classes
-import combinatorics.k_median.hardness.Threads
-import combinatorics.k_median.hardness.Verdict
+import Combinatorics.KMedian.Hardness.Classes
+import Combinatorics.KMedian.Hardness.Threads
+import Combinatorics.KMedian.Hardness.Verdict
 
 namespace OAI
 

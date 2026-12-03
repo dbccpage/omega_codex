@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.CodingOnePoint
+import Computability.DegreeRigidity.Effective.CodingOnePoint
 
 namespace OAI
 

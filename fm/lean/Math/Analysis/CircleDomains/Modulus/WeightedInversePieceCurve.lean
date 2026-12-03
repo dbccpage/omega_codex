@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.InverseOnDerivativeField
-import analysis.circle_domains.sobolev.WeightedDifferentiableCurve
-import analysis.circle_domains.topology.VerticalLevelCurve
+import Analysis.CircleDomains.Sobolev.InverseOnDerivativeField
+import Analysis.CircleDomains.Sobolev.WeightedDifferentiableCurve
+import Analysis.CircleDomains.Topology.VerticalLevelCurve
 
 namespace OAI
 

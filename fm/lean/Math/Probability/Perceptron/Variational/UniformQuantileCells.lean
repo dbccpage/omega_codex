@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.FiniteFieldModel
+import Probability.Perceptron.Variational.FiniteFieldModel
 
 namespace OAI
 

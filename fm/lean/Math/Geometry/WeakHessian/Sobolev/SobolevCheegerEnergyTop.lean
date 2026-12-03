@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerEnergyComparable
-import geometry.weak_hessian.measure.AeIntegralPositiveLipschitz
+import Geometry.WeakHessian.Sobolev.CheegerEnergyComparable
+import Geometry.WeakHessian.Measure.AeIntegralPositiveLipschitz
 
 namespace OAI
 

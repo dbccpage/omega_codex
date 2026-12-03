@@ -1,5 +1,5 @@
-import geometry.nikodym.ManifoldMaximal
-import geometry.nikodym.abstract.Sectional
+import Geometry.Nikodym.ManifoldMaximal
+import Geometry.Nikodym.Abstract.Sectional
 
 open OAI.Analysis.Fourier.Wave
 

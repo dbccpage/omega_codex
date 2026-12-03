@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CorrectionScales
+import Geometry.SurfaceImmersion.Correction.CorrectionScales
 
 namespace OAI
 

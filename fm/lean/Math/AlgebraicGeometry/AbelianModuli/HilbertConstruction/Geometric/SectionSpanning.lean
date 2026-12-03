@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ScalarSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionValueAdditive
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LinearCombinationNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ScalarSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionValueAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LinearCombinationNonvanishing
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 
 /-! # Section Spanning -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeProductCoefficient
+import Combinatorics.Progressions.Estimates.NativeProductCoefficient
 
 namespace OAI
 

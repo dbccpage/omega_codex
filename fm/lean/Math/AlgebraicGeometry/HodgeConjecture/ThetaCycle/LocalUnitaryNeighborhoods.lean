@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.LocalCoefficientNeighborhoods
-import algebraic_geometry.hodge_conjecture.theta_cycle.MatrixUnitNeighborhoods
-import representation_theory.theta.adelic.SpecialUnitary
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LocalCoefficientNeighborhoods
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MatrixUnitNeighborhoods
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
 
 /-! # Local Unitary Neighborhoods -/
 

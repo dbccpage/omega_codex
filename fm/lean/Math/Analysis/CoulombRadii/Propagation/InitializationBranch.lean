@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationRegularity
-import analysis.coulomb_radii.variational.WeakAdd
+import Analysis.CoulombRadii.Propagation.PropagationRegularity
+import Analysis.CoulombRadii.Variational.WeakAdd
 
 namespace OAI
 

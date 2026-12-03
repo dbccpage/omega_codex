@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.AnalyticProductCharts
-import algebraic_geometry.cycle_class.thom.product.PresentationPoints
+import AlgebraicGeometry.CycleClass.Thom.AnalyticProductCharts
+import AlgebraicGeometry.CycleClass.Thom.Product.PresentationPoints
 
 /-! # Analytic Product Maps -/
 

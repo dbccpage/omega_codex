@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPacketActorEvent
-import hierarchy.DescentNamedPacketRankEntry
+import Hierarchy.DescentNamedPacketActorEvent
+import Hierarchy.DescentNamedPacketRankEntry
 
 namespace OAI
 /-! # A recorded reset writes all next actor planes in one chronological execution -/

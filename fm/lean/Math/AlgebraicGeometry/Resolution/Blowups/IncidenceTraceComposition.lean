@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.control_prefix.HomogenizedTransport
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.HomogenizedTransport
 
 /-! # Incidence Trace Composition -/
 

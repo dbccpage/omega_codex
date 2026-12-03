@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.fixed_lists.Main
+import Probability.ThorpShuffle.FixedLists.Main
 
 namespace OAI
 

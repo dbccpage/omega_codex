@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_support.regularity.Regularity
-import probability.sk_support.moments.FiniteStrictConvex
-import probability.sk_support.parabolic.ForwardSigns
-import probability.sk_support.backward.BackwardRescale
-import probability.sk_support.diffusion.TerminalShapes
+import Probability.SKSupport.Regularity.Regularity
+import Probability.SKSupport.Moments.FiniteStrictConvex
+import Probability.SKSupport.Parabolic.ForwardSigns
+import Probability.SKSupport.Backward.BackwardRescale
+import Probability.SKSupport.Diffusion.TerminalShapes
 
 namespace OAI
 

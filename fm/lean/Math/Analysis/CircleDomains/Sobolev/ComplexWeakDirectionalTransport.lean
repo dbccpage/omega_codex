@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.ComplexSobolevTransport
+import Analysis.CircleDomains.Sobolev.ComplexSobolevTransport
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 namespace OAI

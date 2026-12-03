@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.ComplexRectangleLimit
+import Analysis.CircleDomains.Uniformization.ComplexRectangleLimit
 
 namespace OAI
 

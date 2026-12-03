@@ -1,4 +1,4 @@
-import probability.sle.MomentGauge
+import Probability.SLE.MomentGauge
 
 namespace OAI
 

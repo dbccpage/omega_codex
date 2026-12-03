@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasisRefinement
-import algorithms.subexponential_sat.subexp.GlobalDescriptorOrder
-import algorithms.subexponential_sat.subexp.GlobalBasisValidity
-import algorithms.subexponential_sat.subexp.GlobalBasisProgramExecution
-import algorithms.subexponential_sat.SubexpNodeBankMapCallback
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisRefinement
+import Algorithms.SubexponentialSAT.Subexp.GlobalDescriptorOrder
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisValidity
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisProgramExecution
+import Algorithms.SubexponentialSAT.SubexpNodeBankMapCallback
 
 namespace OAI.Algorithms
 

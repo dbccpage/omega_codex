@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ContinuousArrivalSupport
+import NumberTheory.Jacobsthal.Paths.ContinuousArrivalSupport
 
 namespace OAI
 

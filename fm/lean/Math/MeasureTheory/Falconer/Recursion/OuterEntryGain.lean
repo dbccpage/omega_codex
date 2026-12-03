@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.OuterAngularBound
-import measure_theory.falconer.recursion.ProfileEntry
+import MeasureTheory.Falconer.Angular.OuterAngularBound
+import MeasureTheory.Falconer.Recursion.ProfileEntry
 
 namespace OAI
 

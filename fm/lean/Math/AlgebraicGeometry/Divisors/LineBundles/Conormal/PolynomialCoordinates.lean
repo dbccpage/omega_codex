@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.section.ConormalBasis
+import AlgebraicGeometry.Divisors.LineBundles.Section.ConormalBasis
 
 /-! # Polynomial Coordinates -/
 

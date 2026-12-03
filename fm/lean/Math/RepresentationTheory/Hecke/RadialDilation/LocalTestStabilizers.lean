@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.ContinuousTestFamilies
-import representation_theory.hecke.radial_dilation.Haar
-import representation_theory.weil.unitary_splitting.LocalTest
-import representation_theory.weil.local.LinearSubstitution
+import RepresentationTheory.Hecke.RadialDilation.ContinuousTestFamilies
+import RepresentationTheory.Hecke.RadialDilation.Haar
+import RepresentationTheory.Weil.UnitarySplitting.LocalTest
+import RepresentationTheory.Weil.Local.LinearSubstitution
 
 /-! # Local Test Stabilizers -/
 

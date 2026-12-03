@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_bridges.LengthTransform
+import Combinatorics.HoneycombBridges.LengthTransform
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalAdmissibleRange
-import computability.border_vnp.DiagonalEpochScales
-import computability.border_vnp.DiagonalExternalSewResourceScale
-import computability.border_vnp.PackedHistoryBudget
-import computability.border_vnp.RoutingISAEvalClock
+import Computability.BorderVNP.DiagonalAdmissibleRange
+import Computability.BorderVNP.DiagonalEpochScales
+import Computability.BorderVNP.DiagonalExternalSewResourceScale
+import Computability.BorderVNP.PackedHistoryBudget
+import Computability.BorderVNP.RoutingISAEvalClock
 
 /-! # Public, local and geometric work on one admissible range of processor sizes -/
 

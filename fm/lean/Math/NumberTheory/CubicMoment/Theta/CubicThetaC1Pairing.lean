@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaC1GradientLinear
-import number_theory.cubic_moment.theta.CubicThetaChartRestrictedIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaC1GradientLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaChartRestrictedIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedProbabilityLaw
-import analysis.rcd_heat.ProbabilityCutoff
+import Geometry.RCD.Coordinates.NormalizedProbabilityLaw
+import Analysis.RCDHeat.ProbabilityCutoff
 
 namespace OAI
 

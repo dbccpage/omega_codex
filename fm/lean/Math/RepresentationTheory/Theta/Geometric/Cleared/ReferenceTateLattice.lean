@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cleared.ReferenceTateMap
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedSourceDecomposition
+import RepresentationTheory.Theta.Geometric.Cleared.ReferenceTateMap
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedSourceDecomposition
 
 /-! # Reference Tate Lattice -/
 

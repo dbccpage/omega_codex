@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.PolicyPositiveBand
-import measure_theory.falconer.shells.PolicyPrefixShell
-import measure_theory.falconer.angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Shells.PolicyPositiveBand
+import MeasureTheory.Falconer.Shells.PolicyPrefixShell
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
 
 namespace OAI
 

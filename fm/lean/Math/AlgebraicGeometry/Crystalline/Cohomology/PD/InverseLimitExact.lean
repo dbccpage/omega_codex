@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.pd.InverseLimitUniversal
-import algebraic_geometry.crystalline.cohomology.SequentialModule
+import AlgebraicGeometry.Crystalline.Cohomology.PD.InverseLimitUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.SequentialModule
 
 /-! # Inverse Limit Exact -/
 

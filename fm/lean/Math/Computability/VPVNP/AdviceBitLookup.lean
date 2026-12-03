@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-! # Reading a bit at a unary address in circuit advice
 

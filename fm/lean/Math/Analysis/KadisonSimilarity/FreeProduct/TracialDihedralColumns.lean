@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.ActualArcCompression
-import analysis.kadison_similarity.free_product.BaseSymmetry
-import analysis.kadison_similarity.free_product.WordPropagationTransfer
+import Analysis.KadisonSimilarity.FreeProduct.ActualArcCompression
+import Analysis.KadisonSimilarity.FreeProduct.BaseSymmetry
+import Analysis.KadisonSimilarity.FreeProduct.WordPropagationTransfer
 
 namespace OAI
 

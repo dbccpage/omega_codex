@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalDeployedJointClock
-import computability.border_vnp.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalDeployedJointClock
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
 
 /-! # Joint time of the original prefixes on the selected calendar -/
 

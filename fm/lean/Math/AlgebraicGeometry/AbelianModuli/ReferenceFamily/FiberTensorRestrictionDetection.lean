@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleHomDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleHomDerivation
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Fiber Tensor Restriction Detection -/

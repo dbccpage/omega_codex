@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterPhaseBounds
-import number_theory.ostmann.characters.SourceTemplateLeafMask
-import number_theory.ostmann.characters.SourceTemplateTruncation
+import NumberTheory.Ostmann.Characters.CharacterPhaseBounds
+import NumberTheory.Ostmann.Characters.SourceTemplateLeafMask
+import NumberTheory.Ostmann.Characters.SourceTemplateTruncation
 
 namespace OAI
 

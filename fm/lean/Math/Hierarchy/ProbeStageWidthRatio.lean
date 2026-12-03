@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageScale
-import hierarchy.TaggedShorterBudget
+import Hierarchy.ProbeStageScale
+import Hierarchy.TaggedShorterBudget
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeMatrixRoot
-import linear_algebra.finite_fourier.PrimeWindowRows
+import LinearAlgebra.FiniteFourier.PrimeMatrixRoot
+import LinearAlgebra.FiniteFourier.PrimeWindowRows
 
 /-! # The common-width pencil acting on repair rows
 

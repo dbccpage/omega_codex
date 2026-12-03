@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanSmallWordFactors
-import group_theory.polycyclic_recognition.geometry.CartanPathLifts
-import group_theory.polycyclic_recognition.analysis.MetricFactorComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSmallWordFactors
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPathLifts
+import GroupTheory.PolycyclicRecognition.Analysis.MetricFactorComparison
 
 namespace OAI
 

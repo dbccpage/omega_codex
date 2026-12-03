@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedShortAxis
-import combinatorics.progressions.estimates.PrincipalAxisInterpolation
+import Combinatorics.Progressions.Estimates.AllocatedShortAxis
+import Combinatorics.Progressions.Estimates.PrincipalAxisInterpolation
 
 namespace OAI
 

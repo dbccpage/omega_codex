@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.entropy.BaseConditionalReaders
+import LinearAlgebra.MatrixMultiplication.Entropy.BaseConditionalReaders
 
 namespace OAI
 

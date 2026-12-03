@@ -1,4 +1,4 @@
-import computability.wl_identification.PolynomialWords
+import Computability.WLIdentification.PolynomialWords
 
 namespace OAI
 

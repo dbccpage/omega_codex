@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionMultiplicity
-import computability.border_vnp.RoutingDemand
+import Computability.BorderVNP.TransmissionMultiplicity
+import Computability.BorderVNP.RoutingDemand
 
 /-! # Native cost of copying or checking assigned transmission bits
 

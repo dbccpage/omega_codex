@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ParameterEnumeration
-import algebraic_geometry.isogenies.neighbor_counting.CompactDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ParameterEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactDetection
 
 /-! # Compact Kernels -/
 

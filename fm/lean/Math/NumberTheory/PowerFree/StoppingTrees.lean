@@ -1,4 +1,4 @@
-import number_theory.power_free.ResidueBounds
+import NumberTheory.PowerFree.ResidueBounds
 
 namespace OAI
 

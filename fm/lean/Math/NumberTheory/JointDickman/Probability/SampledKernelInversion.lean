@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.SampledHistogram
-import number_theory.joint_dickman.probability.FiniteFourierKernel
-import number_theory.joint_dickman.probability.ProjectedResidueKernel
+import NumberTheory.JointDickman.Probability.SampledHistogram
+import NumberTheory.JointDickman.Probability.FiniteFourierKernel
+import NumberTheory.JointDickman.Probability.ProjectedResidueKernel
 
 namespace OAI
 

@@ -28,9 +28,9 @@
     on an arbitrary codomain. Estate E012 remains OPEN. Not PROVEN.
 -/
 
-import projection_obstruction.factorization.projection_factor.fibers.Core
-import projection_obstruction.factorization.projection_factor.fibers.FiberDynamicsCongruence
-import projection_obstruction.factorization.projection_factor.fibers.SelectedProjectedMap
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.FiberDynamicsCongruence
+import ProjectionObstruction.Factorization.ProjectionFactor.Fibers.SelectedProjectedMap
 
 namespace ProjectionFiber.E012
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorNetwork
-import computability.vpvnp.SlotGraph
+import Computability.VPVNP.CursorNetwork
+import Computability.VPVNP.SlotGraph
 
 /-!
 # Zero-width parallel slots of the cursor network

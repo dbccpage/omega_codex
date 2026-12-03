@@ -1,4 +1,4 @@
-import probability.radial_transition.BoltzmannMeasure
+import Probability.RadialTransition.BoltzmannMeasure
 
 namespace OAI
 

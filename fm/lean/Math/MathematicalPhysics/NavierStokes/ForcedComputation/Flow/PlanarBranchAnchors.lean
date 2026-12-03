@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarBranchStages
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarBranchOrder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarBranchStages
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarBranchOrder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetProductFibers
-import number_theory.ostmann.tree.RationalProfileLeaves
+import NumberTheory.Ostmann.Characters.QuartetProductFibers
+import NumberTheory.Ostmann.Tree.RationalProfileLeaves
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.CommonFreeSpanBounds
-import combinatorics.progressions.linear.HomogeneousLieSpan
-import combinatorics.progressions.linear.MarkedLieSpan
+import Combinatorics.Progressions.Linear.CommonFreeSpanBounds
+import Combinatorics.Progressions.Linear.HomogeneousLieSpan
+import Combinatorics.Progressions.Linear.MarkedLieSpan
 
 namespace OAI
 

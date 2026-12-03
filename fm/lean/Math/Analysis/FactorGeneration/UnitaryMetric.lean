@@ -1,6 +1,6 @@
 import Mathlib.Topology.MetricSpace.Isometry
 import Mathlib.Topology.Metrizable.Basic
-import analysis.factor_generation.HilbertLimits
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

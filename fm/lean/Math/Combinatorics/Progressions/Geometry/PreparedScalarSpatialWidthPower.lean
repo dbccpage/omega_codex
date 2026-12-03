@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CanonicalEmptyLayerGeometry
-import combinatorics.progressions.estimates.IndexedComparableScalarGeometryData
+import Combinatorics.Progressions.Estimates.CanonicalEmptyLayerGeometry
+import Combinatorics.Progressions.Estimates.IndexedComparableScalarGeometryData
 
 namespace OAI
 

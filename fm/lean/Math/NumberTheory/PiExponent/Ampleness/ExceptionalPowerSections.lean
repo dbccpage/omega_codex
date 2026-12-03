@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.ReesExceptional
-import number_theory.pi_exponent.local_algebra.GlobalInvertibleIdeal
-import number_theory.pi_exponent.local_algebra.IdealTensorPowers
+import NumberTheory.PiExponent.Ampleness.ReesExceptional
+import NumberTheory.PiExponent.LocalAlgebra.GlobalInvertibleIdeal
+import NumberTheory.PiExponent.LocalAlgebra.IdealTensorPowers
 
 namespace OAI
 

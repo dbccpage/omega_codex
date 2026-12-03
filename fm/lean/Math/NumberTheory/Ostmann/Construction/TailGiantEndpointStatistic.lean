@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CompleteTailGiantMean
-import number_theory.ostmann.construction.PrimePhysicalTest
+import NumberTheory.Ostmann.Construction.CompleteTailGiantMean
+import NumberTheory.Ostmann.Construction.PrimePhysicalTest
 
 namespace OAI
 

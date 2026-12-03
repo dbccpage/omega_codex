@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.entropy.ProdFst
+import Probability.SKGap.Entropy.ProdFst
 
 namespace OAI
 

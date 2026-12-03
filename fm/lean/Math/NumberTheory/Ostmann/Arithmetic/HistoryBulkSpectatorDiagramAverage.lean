@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorDiagramAverageReference
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorDiagramAverageSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorDiagramAverageReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorDiagramAverageSource
 
 namespace OAI
 

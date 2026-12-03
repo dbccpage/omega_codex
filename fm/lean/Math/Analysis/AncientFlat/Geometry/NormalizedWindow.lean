@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.MovingSource
-import analysis.ancient_flat.evolution.SemigroupNormalize
+import Analysis.AncientFlat.Evolution.MovingSource
+import Analysis.AncientFlat.Evolution.SemigroupNormalize
 
 namespace OAI
 noncomputable section

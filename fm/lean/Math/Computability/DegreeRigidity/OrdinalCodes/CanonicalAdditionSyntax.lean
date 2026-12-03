@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.CanonicalOmegaSyntax
-import computability.degree_rigidity.set_models.SetModelPairing
+import Computability.DegreeRigidity.OrdinalCodes.CanonicalOmegaSyntax
+import Computability.DegreeRigidity.SetModels.SetModelPairing
 
 namespace OAI
 

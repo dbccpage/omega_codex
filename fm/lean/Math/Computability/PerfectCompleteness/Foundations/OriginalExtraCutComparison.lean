@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.ExtraCutCall
-import computability.perfect_completeness.foundations.OriginalPrefixContinuation
-import computability.perfect_completeness.sampling.CommonProductVariationLemmas
+import Computability.PerfectCompleteness.Foundations.ExtraCutCall
+import Computability.PerfectCompleteness.Foundations.OriginalPrefixContinuation
+import Computability.PerfectCompleteness.Sampling.CommonProductVariationLemmas
 
 namespace OAI
 

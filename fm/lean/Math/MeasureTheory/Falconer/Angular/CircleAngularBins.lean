@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SelectedAngularBins
-import measure_theory.falconer.angular.StationaryArcLength
+import MeasureTheory.Falconer.Angular.SelectedAngularBins
+import MeasureTheory.Falconer.Angular.StationaryArcLength
 
 namespace OAI
 

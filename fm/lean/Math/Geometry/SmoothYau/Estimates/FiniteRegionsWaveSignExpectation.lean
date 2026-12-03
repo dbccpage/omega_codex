@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.NormIteratedFDerivCompLinear
-import geometry.smooth_yau.smoothness.ProbabilityBadJet
+import Geometry.SmoothYau.Smoothness.NormIteratedFDerivCompLinear
+import Geometry.SmoothYau.Smoothness.ProbabilityBadJet
 
 namespace OAI
 

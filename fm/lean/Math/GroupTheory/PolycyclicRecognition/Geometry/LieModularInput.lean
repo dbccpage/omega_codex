@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.LieModelUnimodular
-import group_theory.polycyclic_recognition.geometry.LieExponential
+import GroupTheory.PolycyclicRecognition.Geometry.LieModelUnimodular
+import GroupTheory.PolycyclicRecognition.Geometry.LieExponential
 import Mathlib.MeasureTheory.Group.ModularCharacter
 import Mathlib.Analysis.Complex.Exponential
 

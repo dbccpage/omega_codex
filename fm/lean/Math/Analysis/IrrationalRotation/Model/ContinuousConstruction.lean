@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.BackgroundData
-import analysis.irrational_rotation.model.ParameterSmoothing
+import Analysis.IrrationalRotation.Model.BackgroundData
+import Analysis.IrrationalRotation.Model.ParameterSmoothing
 
 namespace OAI
 

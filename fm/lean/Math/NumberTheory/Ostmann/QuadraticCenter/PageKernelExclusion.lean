@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.ConductorKernelCandidates
-import number_theory.ostmann.construction.RetainedCharacterPrimeBound
-import number_theory.ostmann.quadratic_center.ExceptionalKernelFamilyBound
+import NumberTheory.Ostmann.QuadraticCenter.ConductorKernelCandidates
+import NumberTheory.Ostmann.Construction.RetainedCharacterPrimeBound
+import NumberTheory.Ostmann.QuadraticCenter.ExceptionalKernelFamilyBound
 
 namespace OAI
 

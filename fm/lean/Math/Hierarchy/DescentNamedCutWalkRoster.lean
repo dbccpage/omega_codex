@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCutPublishedHeaders
-import hierarchy.DescentOrdinaryRegisteredRows
+import Hierarchy.DescentNamedCutPublishedHeaders
+import Hierarchy.DescentOrdinaryRegisteredRows
 
 namespace OAI
 /-! Actual W-page geometry of the two four-hop orderings at a named ordinary cut. -/

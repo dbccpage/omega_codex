@@ -1,8 +1,8 @@
-import number_theory.egyptian_fractions.CyclicKernel
-import number_theory.egyptian_fractions.GeometricCharacterBound
-import number_theory.egyptian_fractions.CyclicInterval
-import number_theory.egyptian_fractions.FejerBudget
-import number_theory.egyptian_fractions.FejerSampleMean
+import NumberTheory.EgyptianFractions.CyclicKernel
+import NumberTheory.EgyptianFractions.GeometricCharacterBound
+import NumberTheory.EgyptianFractions.CyclicInterval
+import NumberTheory.EgyptianFractions.FejerBudget
+import NumberTheory.EgyptianFractions.FejerSampleMean
 
 namespace OAI
 noncomputable section

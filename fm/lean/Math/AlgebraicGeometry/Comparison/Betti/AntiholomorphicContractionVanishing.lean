@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AntiholomorphicContraction
-import analysis.hodge_theory.decomposition.InfinitesimalTypeEigen
+import AlgebraicGeometry.Comparison.Betti.AntiholomorphicContraction
+import Analysis.HodgeTheory.Decomposition.InfinitesimalTypeEigen
 
 /-! # Antiholomorphic Contraction Vanishing -/
 

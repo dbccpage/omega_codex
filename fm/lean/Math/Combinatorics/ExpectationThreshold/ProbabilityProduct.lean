@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.ProbabilityFinite
+import Combinatorics.ExpectationThreshold.ProbabilityFinite
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 

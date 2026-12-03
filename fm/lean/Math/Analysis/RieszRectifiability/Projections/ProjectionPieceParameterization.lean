@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.PairwisePlaneProjection
-import analysis.riesz_rectifiability.foundations.CoordinatePieceParameterization
+import Analysis.RieszRectifiability.Projections.PairwisePlaneProjection
+import Analysis.RieszRectifiability.Foundations.CoordinatePieceParameterization
 
 namespace OAI
 

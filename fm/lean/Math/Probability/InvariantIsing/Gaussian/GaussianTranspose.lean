@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternSingularMinimum
+import Probability.InvariantIsing.Gaussian.GaussianPatternSingularMinimum
 
 namespace OAI
 

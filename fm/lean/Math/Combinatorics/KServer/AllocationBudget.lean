@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.ScheduleBudget
+import Combinatorics.KServer.ScheduleBudget
 
 namespace OAI
 

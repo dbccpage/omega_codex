@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalIncomingMap
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalPrincipal
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingSectionHomotopy
-import number_theory.padic_hodge.integral_comparison.incoming.Composition
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalIncomingMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalPrincipal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingSectionHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.Composition
 
 /-! # Principal Comparison -/
 

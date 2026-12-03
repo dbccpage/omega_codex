@@ -1,6 +1,6 @@
-import measure_theory.falconer.incidence.RelativeBlockBallBound
-import measure_theory.falconer.incidence.BlockDepthBracket
-import measure_theory.falconer.geometry.LocalPointBalls
+import MeasureTheory.Falconer.Incidence.RelativeBlockBallBound
+import MeasureTheory.Falconer.Incidence.BlockDepthBracket
+import MeasureTheory.Falconer.Geometry.LocalPointBalls
 
 namespace OAI
 

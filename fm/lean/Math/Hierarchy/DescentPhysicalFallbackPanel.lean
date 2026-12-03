@@ -1,7 +1,7 @@
-import hierarchy.DescentIssuedFallbackPanel
-import hierarchy.DescentPrivateTreeRoutes
-import hierarchy.DescentWholeGrain
-import hierarchy.DescentCommonBlockAddress
+import Hierarchy.DescentIssuedFallbackPanel
+import Hierarchy.DescentPrivateTreeRoutes
+import Hierarchy.DescentWholeGrain
+import Hierarchy.DescentCommonBlockAddress
 
 namespace OAI
 /-! # The bounded local fallback panel at the genuine flattened old stage -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalDetectionOf
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalDetectionOf
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 

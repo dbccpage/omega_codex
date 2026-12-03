@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeFrozenMarkedLocalMark
+import Combinatorics.Progressions.Estimates.NativeFrozenMarkedLocalMark
 
 namespace OAI
 

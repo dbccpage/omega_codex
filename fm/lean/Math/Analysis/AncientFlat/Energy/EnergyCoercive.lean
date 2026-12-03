@@ -1,4 +1,4 @@
-import analysis.ancient_flat.energy.EnergyPrincipal
+import Analysis.AncientFlat.Energy.EnergyPrincipal
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SubarcIntersectionCount
-import analysis.circle_domains.probability.LevelLawQuantifiers
+import Analysis.CircleDomains.Topology.SubarcIntersectionCount
+import Analysis.CircleDomains.Probability.LevelLawQuantifiers
 
 namespace OAI
 

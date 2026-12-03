@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalHessian
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.SobolevExponential
-import geometry.prescribed_ricci.PathUniformSobolevBase
-import geometry.prescribed_ricci.SmoothPositivePath
-import geometry.prescribed_ricci.UniformSchwartz
-import geometry.prescribed_potential.VolumeNormalization
+import Geometry.PrescribedPotential.GlobalHessian
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.SobolevExponential
+import Geometry.PrescribedRicci.PathUniformSobolevBase
+import Geometry.PrescribedRicci.SmoothPositivePath
+import Geometry.PrescribedRicci.UniformSchwartz
+import Geometry.PrescribedPotential.VolumeNormalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.PathWitness
+import Hierarchy.PathWitness
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

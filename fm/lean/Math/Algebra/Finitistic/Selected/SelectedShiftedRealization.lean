@@ -1,6 +1,6 @@
-import algebra.finitistic.selected.SelectedOrdinaryAlgebra
-import algebra.finitistic.selected.SelectedDerivedFunctor
-import algebra.finitistic.ordinary.OrdinaryShiftDerivedTensor
+import Algebra.Finitistic.Selected.SelectedOrdinaryAlgebra
+import Algebra.Finitistic.Selected.SelectedDerivedFunctor
+import Algebra.Finitistic.Ordinary.OrdinaryShiftDerivedTensor
 
 namespace OAI
 noncomputable section

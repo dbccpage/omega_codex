@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalShrinkFamily
-import three_flat.diagonal.CompressorArcImage
-import three_flat.diagonal.SlotImageViews
+import ThreeFlat.Diagonal.PhysicalShrinkFamily
+import ThreeFlat.Diagonal.CompressorArcImage
+import ThreeFlat.Diagonal.SlotImageViews
 
 namespace OAI
 /-! # The actual binary shrinking move's old graph in the physical RAM tables -/

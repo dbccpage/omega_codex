@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.Metric
-import geometry.isometric_immersion.calculus.SmoothCurry
-import geometry.isometric_immersion.volterra.VolterraInverse
+import Geometry.IsometricImmersion.Metric
+import Geometry.IsometricImmersion.Calculus.SmoothCurry
+import Geometry.IsometricImmersion.Volterra.VolterraInverse
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.FunProp

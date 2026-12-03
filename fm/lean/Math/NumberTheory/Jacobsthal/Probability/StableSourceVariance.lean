@@ -1,6 +1,6 @@
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
-import number_theory.jacobsthal.analysis.PairDensityExpansion
-import number_theory.jacobsthal.primes.WeightedChebyshev
+import NumberTheory.Jacobsthal.Analysis.PairDensityExpansion
+import NumberTheory.Jacobsthal.Primes.WeightedChebyshev
 
 namespace OAI
 

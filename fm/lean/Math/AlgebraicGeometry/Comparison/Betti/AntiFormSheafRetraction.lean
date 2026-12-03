@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PureManifoldDolbeaultSheaf
-import algebraic_geometry.comparison.betti.open.ChartEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.PureManifoldDolbeaultSheaf
+import AlgebraicGeometry.Comparison.Betti.Open.ChartEvaluation
 
 /-! # Anti Form Sheaf Retraction -/
 

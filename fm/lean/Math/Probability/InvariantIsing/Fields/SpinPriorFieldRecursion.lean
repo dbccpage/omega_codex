@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.SpinPriorFlatVariance
-import probability.invariant_ising.arrays.TensorZeroAmplitude
+import Probability.InvariantIsing.Fields.SpinPriorFlatVariance
+import Probability.InvariantIsing.Arrays.TensorZeroAmplitude
 
 namespace OAI
 

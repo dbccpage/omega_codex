@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticKernelConductor
-import number_theory.ostmann.zero_density.PublishedRealZeros
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelConductor
+import NumberTheory.Ostmann.ZeroDensity.PublishedRealZeros
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.MarkedPoisson
+import Probability.DilutedSpin.MarkedPoisson
 
 namespace OAI
 

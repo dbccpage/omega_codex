@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.variational.FieldL2
+import Probability.SKRatio.Variational.FieldL2
 
 namespace OAI
 

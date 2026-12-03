@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvillePhaseError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvillePhaseError
 
 namespace OAI
 

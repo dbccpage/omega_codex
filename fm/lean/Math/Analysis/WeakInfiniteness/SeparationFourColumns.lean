@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.FourColumnNorm
-import analysis.weak_infiniteness.NonunitalSpectralTools2
-import analysis.weak_infiniteness.SupportedCorner
+import Analysis.WeakInfiniteness.FourColumnNorm
+import Analysis.WeakInfiniteness.NonunitalSpectralTools2
+import Analysis.WeakInfiniteness.SupportedCorner
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.Archimedean.Basic
-import combinatorics.progressions.fourier.PolynomialSpectrumAccuracy
+import Combinatorics.Progressions.Fourier.PolynomialSpectrumAccuracy
 
 namespace OAI
 

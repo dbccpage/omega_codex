@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ChartCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.ChartMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ChartCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.ChartMaps
 
 /-! # Overlap Coordinates -/
 

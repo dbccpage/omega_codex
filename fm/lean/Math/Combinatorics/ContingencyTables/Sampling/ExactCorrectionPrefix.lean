@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactResidualInput
-import combinatorics.contingency_tables.sampling.ExactMatrixTableLaw
+import Combinatorics.ContingencyTables.Sampling.ExactResidualInput
+import Combinatorics.ContingencyTables.Sampling.ExactMatrixTableLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionFlatWalshNodeIndex
-import computability.near_square_root.PrecisionFlatWalshNodeIdeal
-import computability.near_square_root.PrecisionPlanNode
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIndex
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIdeal
+import Computability.NearSquareRoot.PrecisionPlanNode
 
 /-! # Reassembling exact Walsh row banks in physical tape order -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableBootOps
+import Optimization.LinearProgramming.RAM.CallableBootOps
 
 /-! Copy the staged odd words into the physical bank and erase each staging cell
 in the same iteration. The lowest six words are retained for the final restoration. -/

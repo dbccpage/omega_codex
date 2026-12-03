@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.UniformSobolevApproximation
-import analysis.circle_domains.probability.SummableErrorExtraction
+import Analysis.CircleDomains.Sobolev.UniformSobolevApproximation
+import Analysis.CircleDomains.Probability.SummableErrorExtraction
 
 namespace OAI
 

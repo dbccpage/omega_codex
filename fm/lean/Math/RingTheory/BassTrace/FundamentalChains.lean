@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.FacetGeometry
+import RingTheory.BassTrace.FacetGeometry
 
 namespace OAI
 

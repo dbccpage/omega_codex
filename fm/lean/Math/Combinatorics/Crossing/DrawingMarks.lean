@@ -1,6 +1,6 @@
-import combinatorics.crossing.FiniteIntersectionDrawing
-import combinatorics.crossing.CrossingIncidence
-import combinatorics.crossing.PathSubarc
+import Combinatorics.Crossing.FiniteIntersectionDrawing
+import Combinatorics.Crossing.CrossingIncidence
+import Combinatorics.Crossing.PathSubarc
 
 namespace OAI
 

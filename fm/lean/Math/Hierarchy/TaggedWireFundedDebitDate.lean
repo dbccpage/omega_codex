@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedAttemptLedger
-import hierarchy.TaggedWireElectedDebitRole
+import Hierarchy.TaggedWireFundedAttemptLedger
+import Hierarchy.TaggedWireElectedDebitRole
 
 namespace OAI
 /-! # Recover the original per-occurrence catalyst receipt of a chosen native ballot -/

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutMatrixProgramPrimitives
-import algorithms.subexponential_sat.SubexpNodeIndexProgram
-import algorithms.subexponential_sat.subexp.PackingMetadata
-import algorithms.subexponential_sat.subexp.SeedIndexFormulas
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutMatrixProgramPrimitives
+import Algorithms.SubexponentialSAT.SubexpNodeIndexProgram
+import Algorithms.SubexponentialSAT.Subexp.PackingMetadata
+import Algorithms.SubexponentialSAT.Subexp.SeedIndexFormulas
 
 namespace OAI.Algorithms
 

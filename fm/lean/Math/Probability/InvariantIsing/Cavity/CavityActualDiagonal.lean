@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPerturbationRates
-import probability.invariant_ising.spectral.SpectralDiagonalPerturbation
+import Probability.InvariantIsing.Cavity.CavityPerturbationRates
+import Probability.InvariantIsing.Spectral.SpectralDiagonalPerturbation
 
 namespace OAI
 

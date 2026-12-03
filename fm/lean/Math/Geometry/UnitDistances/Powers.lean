@@ -1,4 +1,4 @@
-import geometry.unit_distances.Sampling
+import Geometry.UnitDistances.Sampling
 
 namespace OAI
 

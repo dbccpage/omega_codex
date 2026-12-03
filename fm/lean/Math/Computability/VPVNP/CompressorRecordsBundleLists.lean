@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordPlacement
-import computability.vpvnp.SlotDemandKernel
+import Computability.VPVNP.CompressorRecordPlacement
+import Computability.VPVNP.SlotDemandKernel
 import Mathlib.Data.List.NodupEquivFin
 
 /-!

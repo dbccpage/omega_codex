@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CovectorPair
-import analysis.hodge_theory.decomposition.MetricFiber
+import Analysis.HodgeTheory.Decomposition.CovectorPair
+import Analysis.HodgeTheory.Decomposition.MetricFiber
 
 /-! # Exterior Pair -/
 

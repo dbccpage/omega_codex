@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleBankHistogramSum
-import computability.vpvnp.PairShrinkRoleMapLabels
-import computability.vpvnp.PairShrinkSiteSources
+import Computability.VPVNP.PairShrinkRoleBankHistogramSum
+import Computability.VPVNP.PairShrinkRoleMapLabels
+import Computability.VPVNP.PairShrinkSiteSources
 
 /-!
 # The scheduled exponent in the physical shrinking histogram

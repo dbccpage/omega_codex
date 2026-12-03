@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.RelativeSourceDensityParameter
+import Combinatorics.Progressions.Probability.RelativeSourceDensityParameter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.toric.RadialDiskSmooth
-import geometry.ball_packing.normal.MovingPrimitiveNaturality
+import Geometry.BallPacking.Toric.RadialDiskSmooth
+import Geometry.BallPacking.Normal.MovingPrimitiveNaturality
 
 namespace OAI
 

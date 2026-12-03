@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorReduction
+import RingTheory.Multiplicity.TensorReduction
 
 namespace OAI
 

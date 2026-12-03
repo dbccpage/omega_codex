@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemReindexed
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentResetStemReindexed
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Memory geometry of the stem issuer for all output blocks -/

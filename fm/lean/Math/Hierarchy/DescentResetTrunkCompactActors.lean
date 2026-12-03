@@ -1,7 +1,7 @@
-import hierarchy.DescentResetPeerActorChart
-import hierarchy.DescentResetTrunkCompactPointer
-import hierarchy.DescentResetTrunkGathered
-import hierarchy.DescentResetActorRasterRun
+import Hierarchy.DescentResetPeerActorChart
+import Hierarchy.DescentResetTrunkCompactPointer
+import Hierarchy.DescentResetTrunkGathered
+import Hierarchy.DescentResetActorRasterRun
 
 namespace OAI
 /-! # The compact trunk pointer on the actual reset actor directory -/

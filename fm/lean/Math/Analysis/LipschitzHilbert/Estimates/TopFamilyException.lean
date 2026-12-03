@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopAreaAverage
-import analysis.lipschitz_hilbert.estimates.ExponentialThreshold
+import Analysis.LipschitzHilbert.Estimates.TopAreaAverage
+import Analysis.LipschitzHilbert.Estimates.ExponentialThreshold
 
 namespace OAI
 

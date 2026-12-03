@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PrimeRowMoments
-import number_theory.two_point.bounds.PrimeTupleMass
-import number_theory.two_point.bounds.ActualCenterDegree
+import NumberTheory.TwoPoint.Bounds.PrimeRowMoments
+import NumberTheory.TwoPoint.Bounds.PrimeTupleMass
+import NumberTheory.TwoPoint.Bounds.ActualCenterDegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTRamareWeights
-import number_theory.two_point_correlations.MRTBoundaryMean
+import NumberTheory.TwoPointCorrelations.MRTRamareWeights
+import NumberTheory.TwoPointCorrelations.MRTBoundaryMean
 
 namespace OAI
 

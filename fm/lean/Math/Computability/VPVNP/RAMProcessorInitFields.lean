@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeRecordBuffer
-import computability.vpvnp.RAMTapeWordOperands
-import computability.vpvnp.RAMTapeUnaryWordValue
+import Computability.VPVNP.RAMTapeRecordBuffer
+import Computability.VPVNP.RAMTapeWordOperands
+import Computability.VPVNP.RAMTapeUnaryWordValue
 
 /-!
 # Staging the site's prescribed initialization record

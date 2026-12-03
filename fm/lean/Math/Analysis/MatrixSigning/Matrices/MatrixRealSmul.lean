@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.Model
-import analysis.matrix_signing.potential.VarianceH
+import Analysis.MatrixSigning.Model
+import Analysis.MatrixSigning.Potential.VarianceH
 
 namespace OAI
 

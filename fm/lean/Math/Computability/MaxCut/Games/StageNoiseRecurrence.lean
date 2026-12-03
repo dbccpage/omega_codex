@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.BaseDetection
+import Computability.MaxCut.Games.BaseDetection
 
 namespace OAI
 

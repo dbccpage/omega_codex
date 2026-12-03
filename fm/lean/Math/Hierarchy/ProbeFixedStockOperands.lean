@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripPlacedInputs
-import hierarchy.ProbeFixedElectionPages
+import Hierarchy.ProbeStripPlacedInputs
+import Hierarchy.ProbeFixedElectionPages
 
 namespace OAI
 /-! # The placed stock, packet, wire, and scatter operands on the fixed calendar -/

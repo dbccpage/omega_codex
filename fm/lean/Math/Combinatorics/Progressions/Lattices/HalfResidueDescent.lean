@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DescentPartitionLengths
-import combinatorics.progressions.lattices.FixedAffineResidueDescent
+import Combinatorics.Progressions.Estimates.DescentPartitionLengths
+import Combinatorics.Progressions.Lattices.FixedAffineResidueDescent
 
 namespace OAI
 

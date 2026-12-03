@@ -1,6 +1,6 @@
-import computability.vpvnp.Compression
-import computability.vpvnp.RegularArcGraph
-import computability.vpvnp.GraphRounding
+import Computability.VPVNP.Compression
+import Computability.VPVNP.RegularArcGraph
+import Computability.VPVNP.GraphRounding
 
 /-!
 # Energy of the degree-restoring step

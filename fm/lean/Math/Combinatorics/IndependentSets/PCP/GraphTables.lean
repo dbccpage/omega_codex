@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.ConstraintGraph
-import combinatorics.independent_sets.encoding.GameEncoding
+import Combinatorics.IndependentSets.PCP.ConstraintGraph
+import Combinatorics.IndependentSets.Encoding.GameEncoding
 
 namespace OAI
 

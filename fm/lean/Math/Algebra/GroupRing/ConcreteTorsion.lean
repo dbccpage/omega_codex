@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.TypedComponent
-import algebra.group_ring.ConeTorsion
+import Algebra.GroupRing.TypedComponent
+import Algebra.GroupRing.ConeTorsion
 
 namespace OAI
 

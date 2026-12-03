@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.stability.OrdinaryWordEvent
-import probability.sk_gap.matrix.StartedTraceBudget
-import probability.sk_gap.localization.ClosedMarkedControl
-import probability.sk_gap.localization.StartedSmall
+import Probability.SKGap.Stability.OrdinaryWordEvent
+import Probability.SKGap.Matrix.StartedTraceBudget
+import Probability.SKGap.Localization.ClosedMarkedControl
+import Probability.SKGap.Localization.StartedSmall
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CanonicalGaussianUpper
-import geometry.rcd.heat.KernelGaussianDifference
+import Geometry.RCD.Heat.CanonicalGaussianUpper
+import Geometry.RCD.Heat.KernelGaussianDifference
 
 namespace OAI
 

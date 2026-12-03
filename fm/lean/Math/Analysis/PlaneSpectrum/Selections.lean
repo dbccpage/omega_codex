@@ -1,4 +1,4 @@
-import analysis.plane_spectrum.NumberFields
+import Analysis.PlaneSpectrum.NumberFields
 
 namespace OAI
 

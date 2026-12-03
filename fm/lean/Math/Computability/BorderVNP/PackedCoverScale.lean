@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckTower
-import computability.border_vnp.TeamScales
+import Computability.BorderVNP.CoverDeckTower
+import Computability.BorderVNP.TeamScales
 
 /-!
 # Choosing the initial product cover in §7.1

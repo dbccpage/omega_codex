@@ -1,4 +1,4 @@
-import hierarchy.DescentOperandWidth
+import Hierarchy.DescentOperandWidth
 
 namespace OAI
 /-! The reset operand field accommodates both the signed serial and the old socket number. -/

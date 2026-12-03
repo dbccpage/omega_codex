@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.LocalAverageAmplitude
-import combinatorics.progressions.estimates.RealWeightPMF
-import combinatorics.progressions.linear.TruncatedProjectionError
+import Combinatorics.Progressions.Estimates.LocalAverageAmplitude
+import Combinatorics.Progressions.Estimates.RealWeightPMF
+import Combinatorics.Progressions.Linear.TruncatedProjectionError
 
 namespace OAI
 

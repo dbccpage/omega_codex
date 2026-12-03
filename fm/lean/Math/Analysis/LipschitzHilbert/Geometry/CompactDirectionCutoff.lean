@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineSamplingHomeomorph
+import Analysis.LipschitzHilbert.Fourier.LineSamplingHomeomorph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.IntegralPairings
+import RepresentationTheory.KazhdanLusztig.IntegralPairings
 
 namespace OAI
 

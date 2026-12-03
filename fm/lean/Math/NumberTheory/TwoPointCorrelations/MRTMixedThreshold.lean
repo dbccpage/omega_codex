@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTAmplificationGrowth
+import NumberTheory.TwoPointCorrelations.MRTAmplificationGrowth
 
 namespace OAI
 

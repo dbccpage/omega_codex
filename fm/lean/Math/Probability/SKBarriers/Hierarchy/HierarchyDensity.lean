@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyGaussianLaw
-import probability.sk_barriers.spin_glass.SpinStein
-import probability.sk_barriers.hierarchy.HierarchyLevels
+import Probability.SKBarriers.Hierarchy.HierarchyGaussianLaw
+import Probability.SKBarriers.SpinGlass.SpinStein
+import Probability.SKBarriers.Hierarchy.HierarchyLevels
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.IndependentRotationComparison
-import combinatorics.chromatic.quantum_torus.IndependentElementReindex
+import Combinatorics.Chromatic.Walls.IndependentRotationComparison
+import Combinatorics.Chromatic.QuantumTorus.IndependentElementReindex
 
 namespace OAI
 

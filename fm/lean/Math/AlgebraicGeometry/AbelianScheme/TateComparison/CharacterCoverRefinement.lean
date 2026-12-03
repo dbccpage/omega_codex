@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ParameterCharacterSquares
+import AlgebraicGeometry.AbelianScheme.TateComparison.ParameterCharacterSquares
 
 /-! # Character Cover Refinement -/
 

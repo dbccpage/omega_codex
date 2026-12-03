@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.TimeChainPressureAlgebra
+import Probability.SKBarriers.Hierarchy.TimeChainPressureAlgebra
 
 namespace OAI
 

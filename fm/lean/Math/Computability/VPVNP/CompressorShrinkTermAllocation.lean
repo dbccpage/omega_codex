@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkTermPhases
+import Computability.VPVNP.CompressorShrinkTermPhases
 
 /-!
 # Allocation of the shrinking term phase

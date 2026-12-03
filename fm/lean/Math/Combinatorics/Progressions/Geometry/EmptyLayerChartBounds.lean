@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.NormalizedBasisBounds
-import combinatorics.progressions.linear.OrthogonalBasisChart
-import combinatorics.progressions.sampling.SamplingRankProjectedContainment
+import Combinatorics.Progressions.Linear.NormalizedBasisBounds
+import Combinatorics.Progressions.Linear.OrthogonalBasisChart
+import Combinatorics.Progressions.Sampling.SamplingRankProjectedContainment
 
 namespace OAI
 

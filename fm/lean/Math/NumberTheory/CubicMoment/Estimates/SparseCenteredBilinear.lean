@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.SparseProductEnvelope
-import number_theory.cubic_moment.estimates.SparseStoppedModel
-import number_theory.cubic_moment.estimates.SparseLateGeometry
-import number_theory.cubic_moment.estimates.BilinearKernelIdentity
+import NumberTheory.CubicMoment.Estimates.SparseProductEnvelope
+import NumberTheory.CubicMoment.Estimates.SparseStoppedModel
+import NumberTheory.CubicMoment.Estimates.SparseLateGeometry
+import NumberTheory.CubicMoment.Estimates.BilinearKernelIdentity
 
 namespace OAI
 

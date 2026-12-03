@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorBlockIndex
-import computability.vpvnp.CompressorScriptWindow
-import computability.vpvnp.CompressorShrinkResidentHeaders
-import computability.vpvnp.CompressorShrinkResidentRun
-import computability.vpvnp.CompressorHeaderOperands
+import Computability.VPVNP.CompressorBlockIndex
+import Computability.VPVNP.CompressorScriptWindow
+import Computability.VPVNP.CompressorShrinkResidentHeaders
+import Computability.VPVNP.CompressorShrinkResidentRun
+import Computability.VPVNP.CompressorHeaderOperands
 
 /-! # The twelve resident-directory visits in the installed compressor script
 

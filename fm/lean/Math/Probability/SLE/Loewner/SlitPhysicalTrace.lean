@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitPhysicalClock
-import probability.sle.geometry.FiniteSimpleSlit
+import Probability.SLE.Loewner.SlitPhysicalClock
+import Probability.SLE.Geometry.FiniteSimpleSlit
 
 namespace OAI
 

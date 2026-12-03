@@ -1,5 +1,5 @@
-import probability.fk_maps.ConditionedTrees
-import probability.fk_maps.NodeMetric
+import Probability.FKMaps.ConditionedTrees
+import Probability.FKMaps.NodeMetric
 
 namespace OAI
 

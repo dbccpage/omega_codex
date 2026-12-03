@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GoodPrimeLogCells
-import number_theory.ostmann.construction.RetainedPrimeNormalization
+import NumberTheory.Ostmann.Construction.GoodPrimeLogCells
+import NumberTheory.Ostmann.Construction.RetainedPrimeNormalization
 
 namespace OAI
 

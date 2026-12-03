@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTerm
-import number_theory.ostmann.arithmetic.HistoryRepresentativeIntegerAdmissible
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTerm
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeIntegerAdmissible
 
 namespace OAI
 

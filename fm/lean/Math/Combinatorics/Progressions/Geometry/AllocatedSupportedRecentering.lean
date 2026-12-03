@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSlicedCoarseSource
+import Combinatorics.Progressions.Estimates.AllocatedSlicedCoarseSource
 
 namespace OAI
 

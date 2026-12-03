@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePairDirectoryKernel
+import Computability.BorderVNP.CubePairDirectoryKernel
 import Mathlib.Tactic.IntervalCases
 
 /-! # Building the ordered label-pair directory by one native traversal

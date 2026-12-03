@@ -1,5 +1,5 @@
-import hierarchy.DescentStageVenueBookLayout
-import hierarchy.DescentVenueShapeRate
+import Hierarchy.DescentStageVenueBookLayout
+import Hierarchy.DescentVenueShapeRate
 
 namespace OAI
 /-! # Uniform public address width of the successor input books -/

@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.GenericPosition
+import Analysis.LiebThirring.GenericPosition
 
 namespace OAI
 

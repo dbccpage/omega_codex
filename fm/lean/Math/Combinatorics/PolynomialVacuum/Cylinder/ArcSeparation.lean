@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcVerticalWeight
+import Combinatorics.PolynomialVacuum.Cylinder.ArcVerticalWeight
 
 namespace OAI
 

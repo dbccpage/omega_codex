@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingParallel
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingScale
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingParallel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingScale
 
 namespace OAI
 

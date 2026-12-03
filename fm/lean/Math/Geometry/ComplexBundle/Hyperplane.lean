@@ -1,6 +1,6 @@
-import geometry.complex_bundle.ProjectionBundle
-import geometry.complex_bundle.Projective
-import geometry.complex_bundle.Pullback
+import Geometry.ComplexBundle.ProjectionBundle
+import Geometry.ComplexBundle.Projective
+import Geometry.ComplexBundle.Pullback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.SupportedIso
-import number_theory.padic_hodge.integral_comparison.koszul.SectionCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.SupportedIso
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.SectionCoefficient
 
 /-! # Scalar Coordinates -/
 

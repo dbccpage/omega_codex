@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.MatrixGroup
+import NumberTheory.Quaternion.Arithmetic.MatrixGroup
 
 /-! # Split Criterion -/
 

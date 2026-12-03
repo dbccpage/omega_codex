@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.BinJointEvents
-import number_theory.joint_dickman.analysis.CanonicalCharacterPairsDischarge
+import NumberTheory.JointDickman.Amplification.BinJointEvents
+import NumberTheory.JointDickman.Analysis.CanonicalCharacterPairsDischarge
 
 namespace OAI
 

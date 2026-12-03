@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireEarnedCoordinate
+import Hierarchy.TaggedWireEarnedCoordinate
 
 namespace OAI
 /-! # An elected native packet installs zero width on every self-loop -/

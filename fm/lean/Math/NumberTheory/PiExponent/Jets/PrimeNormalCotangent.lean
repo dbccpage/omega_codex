@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
 import Mathlib.RingTheory.RegularLocalRing.Polynomial
-import number_theory.pi_exponent.jets.PolynomialTangentDifferential
-import number_theory.pi_exponent.jets.ResidueConormalPairing
+import NumberTheory.PiExponent.Jets.PolynomialTangentDifferential
+import NumberTheory.PiExponent.Jets.ResidueConormalPairing
 
 namespace OAI
 

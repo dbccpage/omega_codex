@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Option
-import number_theory.jacobsthal.estimates.FrozenSuffixData
+import NumberTheory.Jacobsthal.Estimates.FrozenSuffixData
 
 namespace OAI
 

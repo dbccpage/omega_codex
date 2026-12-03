@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedPanelPublicCapacity
-import hierarchy.DescentNamedOperandRequests
-import hierarchy.DescentNamedVenueMovement
-import hierarchy.DescentNamedLiveSigned
-import hierarchy.DescentNamedPrimaryValues
-import hierarchy.DescentNamedIssuedOrdinal
+import Hierarchy.DescentNamedPanelPublicCapacity
+import Hierarchy.DescentNamedOperandRequests
+import Hierarchy.DescentNamedVenueMovement
+import Hierarchy.DescentNamedLiveSigned
+import Hierarchy.DescentNamedPrimaryValues
+import Hierarchy.DescentNamedIssuedOrdinal
 
 namespace OAI
 /-! The carried archive, weighted controls and signed candidates on one reached actor state. -/

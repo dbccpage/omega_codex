@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalityGridCell
+import NumberTheory.TotientAsymptotic.NormalityGridCell
 
 namespace OAI
 

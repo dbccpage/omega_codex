@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.FiniteGraphSatisfaction
+import Computability.DegreeRigidity.Syntax.FiniteGraphSatisfaction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Real.Sqrt
-import number_theory.siegel_zeros.determinants.GeneratedGreedyDivisibility
-import number_theory.siegel_zeros.structure.Radicand
+import NumberTheory.SiegelZeros.Determinants.GeneratedGreedyDivisibility
+import NumberTheory.SiegelZeros.Structure.Radicand
 
 namespace OAI
 

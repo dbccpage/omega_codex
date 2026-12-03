@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.TupleEntryDvdLocation
-import number_theory.ordinary_correlations.absolute_defect.ShiftedPowerLeExponential
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TupleEntryDvdLocation
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ShiftedPowerLeExponential
 
 namespace OAI
 

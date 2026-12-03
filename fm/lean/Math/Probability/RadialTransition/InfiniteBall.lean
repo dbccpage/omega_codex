@@ -1,4 +1,4 @@
-import probability.radial_transition.InitialSeparation
+import Probability.RadialTransition.InitialSeparation
 
 namespace OAI
 

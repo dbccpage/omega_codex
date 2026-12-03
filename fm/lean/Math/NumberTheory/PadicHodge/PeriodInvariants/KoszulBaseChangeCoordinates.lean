@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.KoszulSemilinearBaseChange
-import number_theory.padic_hodge.period_invariants.FiniteTensorCoordinates
+import NumberTheory.PadicHodge.PeriodInvariants.KoszulSemilinearBaseChange
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteTensorCoordinates
 
 /-! # Koszul Base Change Coordinates -/
 

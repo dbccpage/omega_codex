@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.GraphWordFilling
+import Geometry.HyperbolicGroups.GraphWordFilling
 
 namespace OAI
 

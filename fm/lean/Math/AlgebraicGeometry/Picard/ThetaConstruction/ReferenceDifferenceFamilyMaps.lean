@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.ReferenceLineValues
-import algebraic_geometry.picard.theta_construction.DifferenceBaseChangeValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranslationFamilyMaps
+import AlgebraicGeometry.Picard.ThetaConstruction.ReferenceLineValues
+import AlgebraicGeometry.Picard.ThetaConstruction.DifferenceBaseChangeValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranslationFamilyMaps
 
 /-! # Reference Difference Family Maps -/
 

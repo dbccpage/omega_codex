@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.Pairs
-import algebraic_geometry.hodge_conjecture.cm_reduction.Descent
+import AlgebraicGeometry.HodgeConjecture.Pairs
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Descent
 
 /-! # Opposite Pairs -/
 

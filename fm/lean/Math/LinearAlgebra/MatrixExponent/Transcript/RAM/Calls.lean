@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.coloring.Vector
+import LinearAlgebra.MatrixExponent.Coloring.Vector
 import Mathlib.Data.Fin.VecNotation
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.install.Products
-import linear_algebra.matrix_exponent.transcript.Seats
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Install.Products
+import LinearAlgebra.MatrixExponent.Transcript.Seats
 
 section
 /-!

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ReconstructedCoprimalityBound
+import NumberTheory.Ostmann.Arithmetic.ReconstructedCoprimalityBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.FixedDomainBootstrap
+import Analysis.PDE.Dirichlet.Rough.FixedDomainBootstrap
 
 noncomputable section
 open Set

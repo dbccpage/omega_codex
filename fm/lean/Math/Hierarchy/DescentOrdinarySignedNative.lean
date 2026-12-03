@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinarySignedDate
-import hierarchy.DescentOrdinaryDonorSources
-import hierarchy.DescentOrdinaryRankSweep
+import Hierarchy.DescentOrdinarySignedDate
+import Hierarchy.DescentOrdinaryDonorSources
+import Hierarchy.DescentOrdinaryRankSweep
 
 namespace OAI
 /-! Final ordinary signed publication from measured donor material and its

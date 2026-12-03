@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionCokernelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionCokernelComparison
 
 /-! # Injective Cokernel Sequence -/
 

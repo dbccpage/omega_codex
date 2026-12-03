@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.PELId
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineBaseChange
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.GenericReduced
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.PELId
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.GenericReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
 
 /-! # Added Generic Family -/
 

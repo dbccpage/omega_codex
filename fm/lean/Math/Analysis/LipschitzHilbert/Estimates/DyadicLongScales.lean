@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
 import Mathlib.Data.Finset.Max
 
 namespace OAI

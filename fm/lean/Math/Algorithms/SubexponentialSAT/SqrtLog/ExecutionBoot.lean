@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ExecutionStartup
-import algorithms.subexponential_sat.sqrt_log.SparsifyProgramMain
-import algorithms.subexponential_sat.sqrt_log.ExecutionController
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionStartup
+import Algorithms.SubexponentialSAT.SqrtLog.SparsifyProgramMain
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionController
 
 namespace OAI.Algorithms
 

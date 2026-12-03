@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularPicard
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularPicard
 
 namespace OAI
 

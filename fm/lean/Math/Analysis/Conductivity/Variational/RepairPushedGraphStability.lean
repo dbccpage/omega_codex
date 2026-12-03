@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.ContDiffClmDet
-import analysis.conductivity.variational.GramRankDetNe
-import analysis.conductivity.variational.UniformNormBound
+import Analysis.Conductivity.Variational.ContDiffClmDet
+import Analysis.Conductivity.Variational.GramRankDetNe
+import Analysis.Conductivity.Variational.UniformNormBound
 
 namespace OAI
 

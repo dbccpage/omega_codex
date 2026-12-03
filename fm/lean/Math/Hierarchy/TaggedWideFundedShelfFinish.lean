@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarFinish
-import hierarchy.TaggedWireShelfContents
+import Hierarchy.TaggedWideCalendarFinish
+import Hierarchy.TaggedWireShelfContents
 
 namespace OAI
 /-! # Evaluating the paid fixed-calendar shelf with the five words returned by its native run -/

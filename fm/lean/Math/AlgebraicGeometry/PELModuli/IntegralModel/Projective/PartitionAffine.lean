@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.Neighborhoods
-import algebraic_geometry.pel_moduli.integral_model.DisjointOpenCoverFinite
-import algebraic_geometry.foundations.scheme.IntegralProjective
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.Neighborhoods
+import AlgebraicGeometry.PELModuli.IntegralModel.DisjointOpenCoverFinite
+import AlgebraicGeometry.Foundations.Scheme.IntegralProjective
 import Mathlib.Algebra.CharZero.Infinite
 
 /-! # Partition Affine -/

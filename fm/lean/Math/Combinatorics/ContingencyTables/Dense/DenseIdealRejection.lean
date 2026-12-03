@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseRationalTrial
-import combinatorics.contingency_tables.dense.DenseErrorArithmetic
+import Combinatorics.ContingencyTables.Dense.DenseRationalTrial
+import Combinatorics.ContingencyTables.Dense.DenseErrorArithmetic
 
 namespace OAI
 

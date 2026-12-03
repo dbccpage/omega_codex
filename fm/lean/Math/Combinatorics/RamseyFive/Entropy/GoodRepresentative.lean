@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.BlockSelected
-import combinatorics.ramsey_five.entropy.OriginalLevelLaw
-import combinatorics.ramsey_five.geometry.ProjectiveExpectedLevelLoss
-import combinatorics.ramsey_five.entropy.EventWeight
+import Combinatorics.RamseyFive.Entropy.BlockSelected
+import Combinatorics.RamseyFive.Entropy.OriginalLevelLaw
+import Combinatorics.RamseyFive.Geometry.ProjectiveExpectedLevelLoss
+import Combinatorics.RamseyFive.Entropy.EventWeight
 
 namespace OAI
 

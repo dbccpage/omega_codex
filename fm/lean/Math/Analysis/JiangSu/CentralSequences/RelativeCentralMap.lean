@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.NormCentralSequenceAlgebra
-import analysis.jiang_su.central_sequences.RelativeCentralQuotient
-import analysis.jiang_su.central_sequences.UnitalTraceKernelSigma
-import analysis.jiang_su.nonunital.NormMaps
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.NormCentralSequenceAlgebra
+import Analysis.JiangSu.CentralSequences.RelativeCentralQuotient
+import Analysis.JiangSu.CentralSequences.UnitalTraceKernelSigma
+import Analysis.JiangSu.Nonunital.NormMaps
 
 namespace OAI
 

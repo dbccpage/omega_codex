@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.MedianTubeFailure
+import Probability.Ballisticity.Geometry.MedianTubeFailure
 
 namespace OAI
 

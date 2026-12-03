@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.RankedMemoAddressWork
-import combinatorics.edit_approximation.refinement.ComputedExecutionWork
-import combinatorics.edit_approximation.geometry.HeightPowerWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.RankedMemoAddressWork
+import Combinatorics.EditApproximation.Refinement.ComputedExecutionWork
+import Combinatorics.EditApproximation.Geometry.HeightPowerWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

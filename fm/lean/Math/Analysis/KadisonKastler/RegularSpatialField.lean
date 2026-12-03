@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularFieldMembership
-import analysis.kadison_kastler.SpatialSliceRecovery
+import Analysis.KadisonKastler.RegularFieldMembership
+import Analysis.KadisonKastler.SpatialSliceRecovery
 
 namespace OAI
 

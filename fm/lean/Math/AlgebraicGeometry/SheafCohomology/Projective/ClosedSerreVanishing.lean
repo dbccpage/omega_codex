@@ -7,10 +7,10 @@ in Vilin97/Clawristotle.
 This file has been modified.
 -/
 import Mathlib.Data.Finset.Lattice.Fold
-import algebraic_geometry.sheaf_cohomology.projective.SerreVanishing
-import algebraic_geometry.sheaf_cohomology.projective.TwistProjectionFormula
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechPushforward
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.SerreVanishing
+import AlgebraicGeometry.SheafCohomology.Projective.TwistProjectionFormula
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechPushforward
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Closed Serre Vanishing -/
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.FiniteWaveDerivativeBounds
-import geometry.nodal_sets.waves.LatticeCount
-import geometry.nodal_sets.waves.LocalCompactWaves
+import Geometry.NodalSets.Waves.FiniteWaveDerivativeBounds
+import Geometry.NodalSets.Waves.LatticeCount
+import Geometry.NodalSets.Waves.LocalCompactWaves
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DiagonalSingleEnergy
-import number_theory.ostmann.construction.SelectedCounterpartFirstSquare
-import number_theory.ostmann.construction.SelectedDiagonalNormalizer
+import NumberTheory.Ostmann.Construction.DiagonalSingleEnergy
+import NumberTheory.Ostmann.Construction.SelectedCounterpartFirstSquare
+import NumberTheory.Ostmann.Construction.SelectedDiagonalNormalizer
 
 namespace OAI
 

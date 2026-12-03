@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CentralizerExtensionSplitting
+import GroupTheory.PolycyclicRecognition.Algebra.CentralizerExtensionSplitting
 
 namespace OAI
 

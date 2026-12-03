@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.Local
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.Local
 
 /-! # From Incoming Square -/
 

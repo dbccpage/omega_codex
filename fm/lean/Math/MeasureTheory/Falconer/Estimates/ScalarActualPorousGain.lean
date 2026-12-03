@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarNonporousTail
-import measure_theory.falconer.recursion.ScalarTerminalPruning
+import MeasureTheory.Falconer.Estimates.ScalarNonporousTail
+import MeasureTheory.Falconer.Recursion.ScalarTerminalPruning
 
 namespace OAI
 

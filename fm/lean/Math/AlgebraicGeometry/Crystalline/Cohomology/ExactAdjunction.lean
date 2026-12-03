@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.ExactInjective
+import AlgebraicGeometry.Crystalline.Cohomology.ExactInjective
 import Mathlib.CategoryTheory.Abelian.Injective.Ext
 import Mathlib.CategoryTheory.Adjunction.Additive
 

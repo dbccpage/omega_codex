@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.TwoScaleRatio
+import MeasureTheory.Falconer.Estimates.TwoScaleRatio
 
 namespace OAI
 

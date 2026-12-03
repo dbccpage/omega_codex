@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.NormalizedRigidityFromTrace
-import analysis.circle_domains.rigidity.AxialCommonPointTrace
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.NormalizedRigidityFromTrace
+import Analysis.CircleDomains.Rigidity.AxialCommonPointTrace
 
 namespace OAI
 

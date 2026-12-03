@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FrameProductMap
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.SheafProduct
-import number_theory.padic_hodge.integral_comparison.crystalline.ConeProduct
-import number_theory.padic_hodge.integral_comparison.presheaf.ConeCechMap
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FrameProductMap
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.SheafProduct
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ConeProduct
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ConeCechMap
 
 /-! # Frame Sheaf Product Map -/
 

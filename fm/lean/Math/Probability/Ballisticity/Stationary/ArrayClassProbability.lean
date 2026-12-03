@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.walk.ArrayGrowthEvent
-import probability.ballisticity.entropy.EntropyEvent
-import probability.ballisticity.stationary.ArrayMassSurvival
-import probability.ballisticity.estimates.EventRate
+import Probability.Ballisticity.Walk.ArrayGrowthEvent
+import Probability.Ballisticity.Entropy.EntropyEvent
+import Probability.Ballisticity.Stationary.ArrayMassSurvival
+import Probability.Ballisticity.Estimates.EventRate
 
 namespace OAI
 

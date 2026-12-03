@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkABBuffers
-import computability.vpvnp.PairSimulationReverseSlices
+import Computability.VPVNP.PairShrinkABBuffers
+import Computability.VPVNP.PairSimulationReverseSlices
 
 /-!
 # Native AB copies from the independent old half-wire buffers

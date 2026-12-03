@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatDaviesKernel
-import geometry.rcd.coordinates.HeatNormalizationVolume
-import geometry.rcd.heat.GaussianUpperAlgebra
+import Geometry.RCD.Heat.HeatDaviesKernel
+import Geometry.RCD.Coordinates.HeatNormalizationVolume
+import Geometry.RCD.Heat.GaussianUpperAlgebra
 
 namespace OAI
 

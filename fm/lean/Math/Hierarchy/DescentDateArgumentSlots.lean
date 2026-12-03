@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedArchiveWidths
-import hierarchy.DescentInitialArgumentCapacity
+import Hierarchy.DescentDatedArchiveWidths
+import Hierarchy.DescentInitialArgumentCapacity
 
 namespace OAI
 /-! # Every actual predecessor register fits the common retained argument multiplicity -/

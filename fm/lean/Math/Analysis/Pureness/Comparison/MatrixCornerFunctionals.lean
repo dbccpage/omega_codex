@@ -1,7 +1,7 @@
-import analysis.pureness.stabilization.MatrixPositive
-import analysis.pureness.comparison.MatrixUnitCorners
-import analysis.pureness.comparison.PositiveReflection
-import analysis.pureness.comparison.TracialExtendedTrace
+import Analysis.Pureness.Stabilization.MatrixPositive
+import Analysis.Pureness.Comparison.MatrixUnitCorners
+import Analysis.Pureness.Comparison.PositiveReflection
+import Analysis.Pureness.Comparison.TracialExtendedTrace
 
 namespace OAI
 noncomputable section

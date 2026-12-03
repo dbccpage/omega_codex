@@ -1,12 +1,12 @@
 import Mathlib
-import geometry.integral_fillings.charts.LinearMass
-import geometry.integral_fillings.charts.ExactMass
-import geometry.integral_fillings.charts.JacobianBound
-import geometry.integral_fillings.geometry.Comparison
-import geometry.integral_fillings.charts.CurrentAxioms
-import geometry.integral_fillings.slicing.CoordinateChart
-import geometry.integral_fillings.slicing.CoordinateIntegral
-import geometry.integral_fillings.currents.MassTests
+import Geometry.IntegralFillings.Charts.LinearMass
+import Geometry.IntegralFillings.Charts.ExactMass
+import Geometry.IntegralFillings.Charts.JacobianBound
+import Geometry.IntegralFillings.Geometry.Comparison
+import Geometry.IntegralFillings.Charts.CurrentAxioms
+import Geometry.IntegralFillings.Slicing.CoordinateChart
+import Geometry.IntegralFillings.Slicing.CoordinateIntegral
+import Geometry.IntegralFillings.Currents.MassTests
 
 namespace OAI
 

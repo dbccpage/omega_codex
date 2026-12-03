@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.control_prefix.FixedLabels
-import algebraic_geometry.resolution.blowups.uniform.IncidenceControlPrefix
-import algebraic_geometry.resolution.blowups.global.HomogenizedTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.FixedLabels
+import AlgebraicGeometry.Resolution.Blowups.Uniform.IncidenceControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizedTransform
 
 /-! # Homogenized Transport -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixGroupLeaves
-import number_theory.duke_prime_degree.geometry.UpperRootBasedMeasure
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixGroupLeaves
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootBasedMeasure
 
 namespace OAI
 

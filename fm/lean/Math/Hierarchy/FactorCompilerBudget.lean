@@ -1,4 +1,4 @@
-import hierarchy.TickResourceBounds
+import Hierarchy.TickResourceBounds
 
 namespace OAI
 /-! # Word-table and setup-clock cost of the factor compiler -/

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ActualResidueSpatialFreezing
+import Combinatorics.Progressions.Lattices.ActualResidueSpatialFreezing
 
 namespace OAI
 

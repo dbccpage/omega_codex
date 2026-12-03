@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.games.LabelBound
-import computability.max_cut.games.AdviceImageLaw
-import computability.max_cut.encoding.ActualInputRows
+import Computability.MaxCut.Games.LabelBound
+import Computability.MaxCut.Games.AdviceImageLaw
+import Computability.MaxCut.Encoding.ActualInputRows
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.primitive.PrimitiveSeedBounds
-import geometry.surface_immersion.correction.AtlasPolynomialValueBounds
-import geometry.surface_immersion.correction.AtlasPrimitiveMean
-import geometry.surface_immersion.geometry.InitialInputBounds
+import Geometry.SurfaceImmersion.Primitive.PrimitiveSeedBounds
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialValueBounds
+import Geometry.SurfaceImmersion.Correction.AtlasPrimitiveMean
+import Geometry.SurfaceImmersion.Geometry.InitialInputBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.TwoRadius
-import analysis.fourier.restriction.AnnularNorm
+import Analysis.Fourier.Restriction.TwoRadius
+import Analysis.Fourier.Restriction.AnnularNorm
 
 open OAI.Analysis.Fourier.Wave
 

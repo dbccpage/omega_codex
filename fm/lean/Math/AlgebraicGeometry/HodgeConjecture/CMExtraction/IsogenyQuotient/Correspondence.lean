@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReducedCorrespondenceSquares
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.RestrictionKernel
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.FineKernelData
-import representation_theory.hecke.OrdinaryCharacterIntegralModelOf
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELFamily
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReducedCorrespondenceSquares
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.RestrictionKernel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.FineKernelData
+import RepresentationTheory.Hecke.OrdinaryCharacterIntegralModelOf
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELFamily
 
 /-! # Correspondence -/
 

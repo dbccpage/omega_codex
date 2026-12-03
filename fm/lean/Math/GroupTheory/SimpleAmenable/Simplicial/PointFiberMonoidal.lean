@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PointFiberEvaluation
+import GroupTheory.SimpleAmenable.Configurations.PointFiberEvaluation
 
 namespace OAI
 

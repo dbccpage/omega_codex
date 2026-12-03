@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.SmallTrace
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.SmallTrace
 
 /-! # Trace Equiv -/
 

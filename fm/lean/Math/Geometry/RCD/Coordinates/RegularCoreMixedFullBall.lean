@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.RegularCoreMixedHessian
-import geometry.rcd.metric.RationalInteriorBalls
-import geometry.rcd.coordinates.HessianCoordinateForm
-import geometry.rcd.sobolev.SymmetricGammaForm
-import geometry.rcd.coordinates.FiniteBilinearAE
+import Geometry.RCD.Coordinates.RegularCoreMixedHessian
+import Geometry.RCD.Metric.RationalInteriorBalls
+import Geometry.RCD.Coordinates.HessianCoordinateForm
+import Geometry.RCD.Sobolev.SymmetricGammaForm
+import Geometry.RCD.Coordinates.FiniteBilinearAE
 
 namespace OAI
 

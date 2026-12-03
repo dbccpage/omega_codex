@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.AffineChartNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.AffineChartNaturality
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Projective Isomorphism -/

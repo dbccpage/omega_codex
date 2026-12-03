@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.criticality.InterpolationUniform
-import probability.critical_percolation.graph_geometry.RestrictVertices
-import probability.critical_percolation.modular.FiniteClusterTransport
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Criticality.InterpolationUniform
+import Probability.CriticalPercolation.GraphGeometry.RestrictVertices
+import Probability.CriticalPercolation.Modular.FiniteClusterTransport
 
 namespace OAI
 

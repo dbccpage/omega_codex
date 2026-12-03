@@ -1,8 +1,8 @@
-import hierarchy.DescentPhysicalOrdinaryReturn
-import hierarchy.DescentDatedOrdinarySignedPhase
-import hierarchy.DescentOrdinaryVenueMachine
-import hierarchy.DescentDatedBeforeSignedMaterial
-import hierarchy.DescentDatedOrdinaryMark
+import Hierarchy.DescentPhysicalOrdinaryReturn
+import Hierarchy.DescentDatedOrdinarySignedPhase
+import Hierarchy.DescentOrdinaryVenueMachine
+import Hierarchy.DescentDatedBeforeSignedMaterial
+import Hierarchy.DescentDatedOrdinaryMark
 
 namespace OAI
 /-! # Source-ordered ordinary material, compact peer roster, survivor outlets, and result banks -/

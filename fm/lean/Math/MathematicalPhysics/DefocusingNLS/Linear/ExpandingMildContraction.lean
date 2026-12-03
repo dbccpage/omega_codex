@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelContinuity
 import Mathlib.Topology.MetricSpace.Contracting
 import Mathlib.Topology.ContinuousMap.Compact
 

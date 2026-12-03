@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDatedRows
-import hierarchy.TaggedWirePaidSelection
+import Hierarchy.TaggedWideDatedRows
+import Hierarchy.TaggedWirePaidSelection
 
 namespace OAI
 /-! # Orientation of the original paid, commodity and reserve endpoint reads -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.interpolation.RestrictedReplicas
+import Probability.SKBarriers.Interpolation.RestrictedReplicas
 
 namespace OAI
 

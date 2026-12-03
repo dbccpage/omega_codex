@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NumericalIdeal
+import Computability.DegreeRigidity.OrdinalCodes.NumericalIdeal
 
 namespace OAI
 

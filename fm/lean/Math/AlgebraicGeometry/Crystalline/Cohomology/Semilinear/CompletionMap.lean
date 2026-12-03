@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.AdicCompletionSemilinear
-import number_theory.padic_hodge.period_invariants.AdicCompletionLinear
-import number_theory.padic_hodge.period_invariants.SemilinearComplexMap
+import NumberTheory.PadicHodge.PeriodInvariants.AdicCompletionSemilinear
+import NumberTheory.PadicHodge.PeriodInvariants.AdicCompletionLinear
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexMap
 
 /-! # Completion Map -/
 

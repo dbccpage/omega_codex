@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.FramedRadialSmallness
-import geometry.rcd.harmonic.RadialVolumeUnits
-import geometry.rcd.harmonic.FirstOrderLocalization
+import Geometry.RCD.Coordinates.FramedRadialSmallness
+import Geometry.RCD.Harmonic.RadialVolumeUnits
+import Geometry.RCD.Harmonic.FirstOrderLocalization
 
 namespace OAI
 

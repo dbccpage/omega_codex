@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryRoutingProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumPreparedLattice
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryRoutingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPreparedLattice
 
 namespace OAI
 

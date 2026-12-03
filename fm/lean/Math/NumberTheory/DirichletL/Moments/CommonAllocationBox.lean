@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CommonAllocation
-import number_theory.dirichlet_l.moments.FirstSectors
+import NumberTheory.DirichletL.Moments.CommonAllocation
+import NumberTheory.DirichletL.Moments.FirstSectors
 
 namespace OAI
 

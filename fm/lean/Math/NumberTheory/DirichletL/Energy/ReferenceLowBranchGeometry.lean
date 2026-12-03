@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceDeletionClipped
+import NumberTheory.DirichletL.Energy.ReferenceDeletionClipped
 
 namespace OAI
 

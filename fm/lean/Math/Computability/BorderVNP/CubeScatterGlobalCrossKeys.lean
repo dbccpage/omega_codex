@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterRowCrossKeys
-import computability.border_vnp.CubeScatterAssignment
+import Computability.BorderVNP.CubeScatterRowCrossKeys
+import Computability.BorderVNP.CubeScatterAssignment
 
 /-! # Reassembling every strict row into one global shared-cut assignment -/
 

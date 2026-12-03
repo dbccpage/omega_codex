@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.IsolatedSpectrum
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.IsolatedSpectrum
 
 namespace OAI
 

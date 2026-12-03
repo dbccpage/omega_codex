@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedHookQuery
+import Computability.BorderVNP.PackedInheritedHookQuery
 
 /-! # Word template for a terminal-side clipped-hook record
 

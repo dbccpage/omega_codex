@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.StackExpansion
+import Combinatorics.PolynomialVacuum.Pairing.StackExpansion
 
 namespace OAI
 

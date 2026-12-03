@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.reduction.HonestLargeSumIndependent
-import computability.vertex_cover.machines.Primitives
-import computability.vertex_cover.machines.ProfileSlot
-import computability.vertex_cover.machines.ProfileCompat
-import computability.vertex_cover.machines.NormRepresentation
+import Computability.VertexCover.Reduction.HonestLargeSumIndependent
+import Computability.VertexCover.Machines.Primitives
+import Computability.VertexCover.Machines.ProfileSlot
+import Computability.VertexCover.Machines.ProfileCompat
+import Computability.VertexCover.Machines.NormRepresentation
 
 namespace OAI
 

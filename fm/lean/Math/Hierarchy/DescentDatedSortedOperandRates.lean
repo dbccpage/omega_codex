@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectorWordScale
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentSelectorWordScale
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Uniform local rate of the sorted path decoder and its physical candidate scan -/

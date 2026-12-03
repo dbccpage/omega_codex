@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.HotQuadraticGain
+import MathematicalPhysics.Boltzmann.Branching.HotQuadraticGain
 
 namespace OAI
 

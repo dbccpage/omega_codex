@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.ConvexExtension
-import analysis.pde.schauder.calculus.schauder.Perturbation
+import Analysis.PDE.Elliptic.Boundary.ConvexExtension
+import Analysis.PDE.Schauder.Calculus.Schauder.Perturbation
 
 /-! Closed half-chart geometry and extension of the actual interior equation.
 No equation on the flat boundary is assumed. -/

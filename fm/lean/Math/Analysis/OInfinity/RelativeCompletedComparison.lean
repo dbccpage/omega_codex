@@ -1,4 +1,4 @@
-import analysis.o_infinity.BufferedProperComparison
+import Analysis.OInfinity.BufferedProperComparison
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedSeedPosition
-import hierarchy.DescentSeedLoaderHeld
-import hierarchy.DescentNamedSeedHeldGeometry
-import hierarchy.DescentSeedNativeStartup
+import Hierarchy.DescentNamedSeedPosition
+import Hierarchy.DescentSeedLoaderHeld
+import Hierarchy.DescentNamedSeedHeldGeometry
+import Hierarchy.DescentSeedNativeStartup
 
 namespace OAI
 /-! # Reached initial registers on the actual counted ballot and the full seed output -/

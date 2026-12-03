@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.ProtrusionAlternatives
-import analysis.circle_domains.modulus.SelectableBarrierExclusion
-import analysis.circle_domains.selection.CoordinateExclusionTest
+import Analysis.CircleDomains.Selection.ProtrusionAlternatives
+import Analysis.CircleDomains.Modulus.SelectableBarrierExclusion
+import Analysis.CircleDomains.Selection.CoordinateExclusionTest
 
 namespace OAI
 

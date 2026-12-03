@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_controlled.Ideal
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Ideal
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Closed Transform Map -/

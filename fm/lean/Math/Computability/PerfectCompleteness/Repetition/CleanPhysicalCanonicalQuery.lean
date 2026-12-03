@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.WholeCutGroupedProjection
-import computability.perfect_completeness.foundations.HierarchicalProjectedSliceLemmas
+import Computability.PerfectCompleteness.Decoding.WholeCutGroupedProjection
+import Computability.PerfectCompleteness.Foundations.HierarchicalProjectedSliceLemmas
 
 namespace OAI
 

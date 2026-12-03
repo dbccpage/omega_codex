@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.CostState
+import Probability.ParisiFinite.CostState
 
 namespace OAI
 

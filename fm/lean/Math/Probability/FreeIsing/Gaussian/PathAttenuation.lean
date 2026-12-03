@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.InfiniteBlockIndependence
-import probability.free_ising.gaussian.Attenuation
+import Probability.FreeIsing.Estimates.InfiniteBlockIndependence
+import Probability.FreeIsing.Gaussian.Attenuation
 
 namespace OAI
 

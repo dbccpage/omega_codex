@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialRayAttachment
+import NumberTheory.DirichletL.Inversion.InitialRayAttachment
 
 namespace OAI
 

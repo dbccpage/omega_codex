@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SmoothDefectBounds
+import Geometry.NodalSets.Elliptic.SmoothDefectBounds
 
 namespace OAI
 

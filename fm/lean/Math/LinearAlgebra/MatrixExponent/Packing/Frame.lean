@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.CompareExchange
 
 /-! # Double counting the two ends of directed wires -/
 

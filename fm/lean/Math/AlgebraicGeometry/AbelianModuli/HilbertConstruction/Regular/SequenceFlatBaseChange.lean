@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 import Mathlib.RingTheory.Flat.Localization
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceBasic
 
 /-! # Sequence Flat Base Change -/
 

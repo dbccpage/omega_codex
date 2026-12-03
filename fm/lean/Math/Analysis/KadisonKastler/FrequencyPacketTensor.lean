@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularActionPackets
-import analysis.kadison_kastler.L2TensorCoordinates
+import Analysis.KadisonKastler.RegularActionPackets
+import Analysis.KadisonKastler.L2TensorCoordinates
 
 namespace OAI
 

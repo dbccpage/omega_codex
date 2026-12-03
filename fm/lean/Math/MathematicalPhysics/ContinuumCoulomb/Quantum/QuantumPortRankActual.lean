@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortRankProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortRankProgram
 
 namespace OAI
 

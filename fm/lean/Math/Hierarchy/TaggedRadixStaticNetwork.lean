@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixStatic
-import hierarchy.TaggedRadixStages
+import Hierarchy.TaggedRadixStatic
+import Hierarchy.TaggedRadixStages
 
 namespace OAI
 /-! # Trivalent equality cells for a fixed rectangular row map -/

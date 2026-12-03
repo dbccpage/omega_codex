@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ForceSupport
+import LinearAlgebra.FiniteFourier.ForceSupport
 
 /-! # Lifting a force through a two-phase contraction
 

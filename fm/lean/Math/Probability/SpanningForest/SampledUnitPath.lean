@@ -1,6 +1,6 @@
-import probability.spanning_forest.DyadicPathLimit
-import probability.spanning_forest.DyadicGaussianBound
-import probability.spanning_forest.DyadicTimes
+import Probability.SpanningForest.DyadicPathLimit
+import Probability.SpanningForest.DyadicGaussianBound
+import Probability.SpanningForest.DyadicTimes
 
 namespace OAI
 

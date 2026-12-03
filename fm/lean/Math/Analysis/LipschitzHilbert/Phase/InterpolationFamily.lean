@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.FourthMoment
+import Analysis.LipschitzHilbert.Phase.FourthMoment
 import Mathlib.Analysis.Complex.Hadamard
 import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
 

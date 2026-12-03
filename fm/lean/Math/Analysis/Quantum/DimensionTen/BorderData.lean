@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.AlgebraData
+import Analysis.Quantum.PPTSquare.AlgebraData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicEndpointCharge
-import computability.border_vnp.ShortenPublicSegmentJoin
+import Computability.BorderVNP.ShortenPublicEndpointCharge
+import Computability.BorderVNP.ShortenPublicSegmentJoin
 
 /-! # Wiring a complete successor table into the next segment classifier -/
 

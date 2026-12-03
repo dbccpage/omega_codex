@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.machines.PoweringMachineRotor
+import Computability.MinUncut.Machines.PoweringMachineRotor
 
 namespace OAI
 

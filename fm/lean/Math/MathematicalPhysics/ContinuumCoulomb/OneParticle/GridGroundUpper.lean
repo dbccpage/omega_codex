@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ShiftedHubbardBounds
-import mathematical_physics.continuum_coulomb.nuclei.SlabSections
-import mathematical_physics.continuum_coulomb.one_particle.CenteredGaussLabels
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ShiftedHubbardBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabSections
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CenteredGaussLabels
 
 namespace OAI
 

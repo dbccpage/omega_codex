@@ -1,6 +1,6 @@
-import number_theory.catalan.estimates.RealEnergyChebyshev
-import number_theory.catalan.estimates.RealEnergyDiagonal
-import number_theory.catalan.estimates.TwoAdicQuadratic
+import NumberTheory.Catalan.Estimates.RealEnergyChebyshev
+import NumberTheory.Catalan.Estimates.RealEnergyDiagonal
+import NumberTheory.Catalan.Estimates.TwoAdicQuadratic
 
 namespace OAI
 

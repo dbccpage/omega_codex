@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.AddressMachineProgram
-import computability.max_cut.games.AddressOdometerSchedule
+import Computability.MaxCut.Machines.AddressMachineProgram
+import Computability.MaxCut.Games.AddressOdometerSchedule
 
 namespace OAI
 

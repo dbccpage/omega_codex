@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicCompactProjector
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactProjector
 
 /-! # Intrinsic Compact One -/
 

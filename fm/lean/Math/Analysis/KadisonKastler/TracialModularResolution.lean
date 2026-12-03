@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConstructedModularData
+import Analysis.KadisonKastler.ConstructedModularData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SurfaceVolumeLower
+import Geometry.Relativity.CKS.SurfaceVolumeLower
 
 namespace OAI
 

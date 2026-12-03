@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryOriginReturn
+import Hierarchy.DescentOrdinaryOriginReturn
 
 namespace OAI
 /-! # One shared donor table and the dated cost of issuing the origin rows -/

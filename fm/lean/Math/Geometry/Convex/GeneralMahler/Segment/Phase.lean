@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.segment.Cost
+import Geometry.Convex.GeneralMahler.Segment.Cost
 
 namespace OAI
 /-! Circular means on normalized interval and variance inequality. -/

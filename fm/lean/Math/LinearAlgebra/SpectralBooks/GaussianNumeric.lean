@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GaussianTest
-import linear_algebra.spectral_books.StudentTwo
+import LinearAlgebra.SpectralBooks.GaussianTest
+import LinearAlgebra.SpectralBooks.StudentTwo
 import Mathlib.Analysis.Real.Pi.Bounds
 
 /-! # A strict rational lower bound for the Gaussian square exponent -/

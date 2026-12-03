@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.assembly.terminal.DictionaryHeaders
-import linear_algebra.matrix_exponent.assembly.SpanTiles
-import linear_algebra.matrix_exponent.routing.control.Keys
-import linear_algebra.matrix_exponent.assembly.terminal.OuterRows
-import linear_algebra.matrix_exponent.assembly.terminal.ContractRates
-import linear_algebra.matrix_exponent.assembly.history.BoardPush
-import linear_algebra.matrix_exponent.assembly.template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
+import LinearAlgebra.MatrixExponent.Assembly.SpanTiles
+import LinearAlgebra.MatrixExponent.Routing.Control.Keys
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.OuterRows
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.ContractRates
+import LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
 
 /-! Permute whole padded chunks, fixing each zero-width or exterior span. -/
 

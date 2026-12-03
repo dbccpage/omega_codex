@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RetainedArithmeticEmission
+import Computability.QuantumFactoring.RetainedArithmeticEmission
 
 namespace OAI
 

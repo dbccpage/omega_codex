@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.analysis.SmoothingRho
-import computability.min_uncut.games.JointInner
-import computability.min_uncut.analysis.RowProjectedGradient
+import Computability.MinUncut.Analysis.SmoothingRho
+import Computability.MinUncut.Games.JointInner
+import Computability.MinUncut.Analysis.RowProjectedGradient
 
 namespace OAI
 

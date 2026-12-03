@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.ResidualSectors
+import NumberTheory.DirichletL.CubicSieve.ResidualSectors
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionPlanNode
-import computability.near_square_root.KernelPassBank
-import computability.near_square_root.PrecisionFlatWalshNodeIndex
-import computability.near_square_root.PrecisionFlatWalshKernel
+import Computability.NearSquareRoot.PrecisionPlanNode
+import Computability.NearSquareRoot.KernelPassBank
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIndex
+import Computability.NearSquareRoot.PrecisionFlatWalshKernel
 
 /-! # Restricting a physical row plan to a kernel address fiber
 

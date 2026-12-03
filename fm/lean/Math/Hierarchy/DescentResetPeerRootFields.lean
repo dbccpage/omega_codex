@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedGoodHeaders
-import hierarchy.DescentFallbackPeriodRun
-import hierarchy.DescentResetPrivatePeerChip
+import Hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentFallbackPeriodRun
+import Hierarchy.DescentResetPrivatePeerChip
 
 namespace OAI
 /-! # The same five private edge fields at the public and measured layer precisions -/

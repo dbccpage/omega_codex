@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LocalAlgebra
+import MathematicalPhysics.Heisenberg.LocalAlgebra
 
 namespace OAI
 

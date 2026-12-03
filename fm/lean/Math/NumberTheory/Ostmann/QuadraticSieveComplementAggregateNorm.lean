@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateNorm
-import number_theory.ostmann.QuadraticSieveSquarefreeDyadic
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateNorm
+import NumberTheory.Ostmann.QuadraticSieveSquarefreeDyadic
 
 namespace OAI
 

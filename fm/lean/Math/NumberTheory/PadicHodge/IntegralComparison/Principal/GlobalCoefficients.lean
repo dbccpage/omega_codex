@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.CoverCoefficients
-import number_theory.padic_hodge.integral_comparison.ordered.EdgeCoefficientHomology
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CoverCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.EdgeCoefficientHomology
 
 /-! # Global Coefficients -/
 

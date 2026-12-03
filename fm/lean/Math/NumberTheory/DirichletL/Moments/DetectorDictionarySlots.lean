@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionary
-import number_theory.dirichlet_l.hecke.DetectorRelativePrime
+import NumberTheory.DirichletL.Moments.DetectorDictionary
+import NumberTheory.DirichletL.Hecke.DetectorRelativePrime
 
 namespace OAI
 

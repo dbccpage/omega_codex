@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.transcript.ram.Calls
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.transcript.Seats
+import LinearAlgebra.MatrixExponent.Transcript.RAM.Calls
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Transcript.Seats
 
 section
 /-!

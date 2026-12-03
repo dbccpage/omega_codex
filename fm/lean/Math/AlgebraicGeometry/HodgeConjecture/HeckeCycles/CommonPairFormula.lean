@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonPairSpecialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonPairImages
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EquationValues
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonPairSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonPairImages
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EquationValues
 
 /-! # Common Pair Formula -/
 

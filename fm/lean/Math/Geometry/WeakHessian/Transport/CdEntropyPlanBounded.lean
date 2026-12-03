@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.CdEntropyBoundFinite
+import Geometry.WeakHessian.Entropy.CdEntropyBoundFinite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarFailureVote
-import hierarchy.ProtocolRAMCalendarElection
+import Hierarchy.ProtocolRAMCalendarFailureVote
+import Hierarchy.ProtocolRAMCalendarElection
 
 namespace OAI
 /-! # Native threshold readiness from the incoming market tape -/

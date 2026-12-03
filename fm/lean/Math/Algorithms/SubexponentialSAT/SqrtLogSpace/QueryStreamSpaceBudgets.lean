@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamCorrect
 
 /-! Fixed polynomial space for the actual complete conditioned query.
 Retained words and local arithmetic work are counted independently of the

@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkPublishedChildren
-import three_flat.diagonal.CompressorIncidentColumns
+import ThreeFlat.Diagonal.ShrinkPublishedChildren
+import ThreeFlat.Diagonal.CompressorIncidentColumns
 
 namespace OAI
 /-! # The live and zero-padded motif rows in the retained site directory -/

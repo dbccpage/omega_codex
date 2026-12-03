@@ -1,6 +1,6 @@
-import hierarchy.ProbePermutationRoute
-import hierarchy.ProbeStageMaskCost
-import hierarchy.FixedMaskAdvice
+import Hierarchy.ProbePermutationRoute
+import Hierarchy.ProbeStageMaskCost
+import Hierarchy.FixedMaskAdvice
 
 namespace OAI
 /-! # The advised permutation route and its total fallback charges -/

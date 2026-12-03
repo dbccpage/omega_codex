@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalStageBirthTags
-import computability.border_vnp.DiagonalTagReadRetained
-import computability.border_vnp.DiagonalTaggedProgramModels
+import Computability.BorderVNP.DiagonalStageBirthTags
+import Computability.BorderVNP.DiagonalTagReadRetained
+import Computability.BorderVNP.DiagonalTaggedProgramModels
 
 /-! # Complete pointwise tagged models of a physically normalized crossing stage -/
 

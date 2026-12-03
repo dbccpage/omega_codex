@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ReverseEndpointTest
-import number_theory.joint_dickman.amplification.EndpointRowEnvelope
+import NumberTheory.JointDickman.Amplification.ReverseEndpointTest
+import NumberTheory.JointDickman.Amplification.EndpointRowEnvelope
 
 namespace OAI
 

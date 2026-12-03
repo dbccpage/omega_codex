@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CechConstants
-import algebraic_geometry.formal_geometry.completion.BaseCechCycles
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CechConstants
+import AlgebraicGeometry.FormalGeometry.Completion.BaseCechCycles
 
 /-! # Infinitesimal Cech Constants -/
 

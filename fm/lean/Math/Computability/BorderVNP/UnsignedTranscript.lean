@@ -1,6 +1,6 @@
-import computability.vpvnp.BooleanTranscript
-import computability.vpvnp.HardnessWeights
-import computability.vpvnp.MatchClauses
+import Computability.VPVNP.BooleanTranscript
+import Computability.VPVNP.HardnessWeights
+import Computability.VPVNP.MatchClauses
 
 /-! # Clause constraints for the signed path transcript
 

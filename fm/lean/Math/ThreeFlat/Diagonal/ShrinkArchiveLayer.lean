@@ -1,14 +1,14 @@
-import three_flat.diagonal.ShrinkPublishedIncidents
-import three_flat.diagonal.ShrinkPublishedHalves
-import three_flat.diagonal.PhysicalShrinkBase
-import three_flat.diagonal.PhysicalShrinkPrefix
-import three_flat.diagonal.ShrinkRecordBase
-import three_flat.diagonal.PhysicalArchiveRows
-import three_flat.diagonal.PhysicalIncidentWidth
-import three_flat.diagonal.NavigationArchiveFields
-import three_flat.diagonal.NavigationStageBounds
-import three_flat.diagonal.CompressorHalfPorts
-import three_flat.ram.NavigationNodeRows
+import ThreeFlat.Diagonal.ShrinkPublishedIncidents
+import ThreeFlat.Diagonal.ShrinkPublishedHalves
+import ThreeFlat.Diagonal.PhysicalShrinkBase
+import ThreeFlat.Diagonal.PhysicalShrinkPrefix
+import ThreeFlat.Diagonal.ShrinkRecordBase
+import ThreeFlat.Diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalIncidentWidth
+import ThreeFlat.Diagonal.NavigationArchiveFields
+import ThreeFlat.Diagonal.NavigationStageBounds
+import ThreeFlat.Diagonal.CompressorHalfPorts
+import ThreeFlat.RAM.NavigationNodeRows
 
 namespace OAI
 /-! # Numbered successor sites and the child, half-width and motif rows of a shrink layer -/

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.GridMeasure
-import combinatorics.contingency_tables.transport.BoxGeometry
+import Combinatorics.ContingencyTables.Dense.GridMeasure
+import Combinatorics.ContingencyTables.Transport.BoxGeometry
 import Mathlib.Data.Int.Interval
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Data.Fintype.Pi

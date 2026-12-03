@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticResidueDecomposition
+import NumberTheory.Ostmann.Quadratic.QuadraticResidueDecomposition
 
 namespace OAI
 

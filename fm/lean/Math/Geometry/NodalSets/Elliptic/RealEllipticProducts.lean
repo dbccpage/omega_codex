@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ChartOperatorIdentity
-import geometry.nodal_sets.elliptic.RealWeightedElliptic
+import Geometry.NodalSets.Charts.ChartOperatorIdentity
+import Geometry.NodalSets.Elliptic.RealWeightedElliptic
 
 namespace OAI
 

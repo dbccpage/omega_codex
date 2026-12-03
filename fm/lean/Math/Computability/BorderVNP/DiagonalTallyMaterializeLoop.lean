@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyMaterialize
+import Computability.BorderVNP.DiagonalTallyMaterialize
 
 /-! # Execution of the complete native sparse record producer -/
 

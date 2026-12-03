@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.SubdivisionSigns
-import algebraic_geometry.cycle_class.geometric.SubdivisionOperator
-import algebraic_geometry.cycle_class.geometric.PermutationLast
-import algebraic_topology.cohomology.singular.ChainDual
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionSigns
+import AlgebraicGeometry.CycleClass.Geometric.SubdivisionOperator
+import AlgebraicGeometry.CycleClass.Geometric.PermutationLast
+import AlgebraicTopology.Cohomology.Singular.ChainDual
 import Mathlib.GroupTheory.Perm.Fin
 
 /-! # Subdivision Boundary -/

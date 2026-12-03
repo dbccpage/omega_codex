@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.ThirdDerivativeLimit
+import Analysis.PDE.Dirichlet.ThirdDerivativeLimit
 
 open Set Filter
 open scoped Topology

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.InitialGraph
-import computability.directed_feedback.encoding.VerifierCNF
+import Computability.DirectedFeedback.Games.InitialGraph
+import Computability.DirectedFeedback.Encoding.VerifierCNF
 
 namespace OAI
 

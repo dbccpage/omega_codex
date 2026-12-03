@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.KaplanskyRange
+import Analysis.Commutator.KaplanskyRange
 
 namespace OAI
 

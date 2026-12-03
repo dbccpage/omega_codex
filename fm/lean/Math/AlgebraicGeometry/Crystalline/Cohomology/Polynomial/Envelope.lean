@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialUniversal
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
 import Mathlib.Algebra.Polynomial.AlgebraMap
 
 /-! # Envelope -/

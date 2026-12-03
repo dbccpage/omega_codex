@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AngleBounds
+import Analysis.LienardCycles.AngleBounds
 
 namespace OAI
 

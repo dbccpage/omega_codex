@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalNodeWordFits
-import three_flat.diagonal.PhysicalIndividualCharge
-import three_flat.diagonal.PhysicalRegisterSpace
+import ThreeFlat.Diagonal.PhysicalNodeWordFits
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.PhysicalRegisterSpace
 
 namespace OAI
 /-! # Word-sized cursor fees for the original fold schedule -/

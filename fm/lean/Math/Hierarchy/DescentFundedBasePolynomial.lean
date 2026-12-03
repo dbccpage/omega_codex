@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorExponentBounds
-import hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentDonorExponentBounds
+import Hierarchy.DescentPublicDegreeNumbers
 
 namespace OAI
 /-! The predecessor census, actor tickets and old packet fit a single calendar exponent. -/

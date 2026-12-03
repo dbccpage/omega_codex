@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Uturn
+import Computability.IntegerMultiplication.Phase.Uturn
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleCommonDegree
-import number_theory.pi_exponent.ampleness.AmpleFromCover
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Ampleness.AmpleCommonDegree
+import NumberTheory.PiExponent.Ampleness.AmpleFromCover
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
 
 namespace OAI
 

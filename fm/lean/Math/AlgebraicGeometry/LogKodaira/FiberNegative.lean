@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.NonzeroFiber
+import AlgebraicGeometry.LogKodaira.NonzeroFiber
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.construction.CellTowers
+import SetTheory.PartitionConsistency.Construction.CellTowers
 
 namespace OAI
 

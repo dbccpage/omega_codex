@@ -1,9 +1,9 @@
-import computability.vpvnp.PairSimulationDFSHooks
-import computability.vpvnp.PairShrinkPartyColumns
-import computability.vpvnp.PairShrinkCallHeader
-import computability.vpvnp.PairShrinkCallDemandCells
-import computability.vpvnp.PairShrinkCallSupplyCells
-import computability.vpvnp.PairShrinkSurvivingSelected
+import Computability.VPVNP.PairSimulationDFSHooks
+import Computability.VPVNP.PairShrinkPartyColumns
+import Computability.VPVNP.PairShrinkCallHeader
+import Computability.VPVNP.PairShrinkCallDemandCells
+import Computability.VPVNP.PairShrinkCallSupplyCells
+import Computability.VPVNP.PairShrinkSurvivingSelected
 
 /-!
 # Executing the selected resident shrinking-party columns

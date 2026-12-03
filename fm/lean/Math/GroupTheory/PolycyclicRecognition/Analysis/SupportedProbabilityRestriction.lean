@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactProbabilityDensity
+import GroupTheory.PolycyclicRecognition.Analysis.CompactProbabilityDensity
 
 namespace OAI
 

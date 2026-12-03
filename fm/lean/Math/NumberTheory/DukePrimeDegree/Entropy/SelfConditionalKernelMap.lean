@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.SelfConditionalKernel
-import number_theory.duke_prime_degree.dynamics.KernelStabilizerMeasurable
+import NumberTheory.DukePrimeDegree.Entropy.SelfConditionalKernel
+import NumberTheory.DukePrimeDegree.Dynamics.KernelStabilizerMeasurable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.SelectedCycles
+import Algebra.FrobeniusObstruction.SelectedCycles
 
 namespace OAI
 

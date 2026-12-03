@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.AnchoredDustBlock
-import analysis.circle_domains.topology.ShrinkingBlockCompactness
+import Analysis.CircleDomains.Selection.AnchoredDustBlock
+import Analysis.CircleDomains.Topology.ShrinkingBlockCompactness
 
 namespace OAI
 

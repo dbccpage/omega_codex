@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.ELpNormSq
-import geometry.weak_hessian.transport.AeActionData
+import Geometry.WeakHessian.Calculus.ELpNormSq
+import Geometry.WeakHessian.Transport.AeActionData
 
 namespace OAI
 

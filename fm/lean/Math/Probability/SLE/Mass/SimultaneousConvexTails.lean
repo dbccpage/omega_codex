@@ -1,4 +1,4 @@
-import probability.sle.mass.HilbertConvexTails
+import Probability.SLE.Mass.HilbertConvexTails
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

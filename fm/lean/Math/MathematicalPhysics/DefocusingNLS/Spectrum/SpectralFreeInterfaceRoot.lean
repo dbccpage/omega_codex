@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeRobinPropagation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeRobinPropagation
 
 namespace OAI
 

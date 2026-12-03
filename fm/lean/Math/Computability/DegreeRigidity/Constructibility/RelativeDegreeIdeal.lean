@@ -1,7 +1,7 @@
-import computability.degree_rigidity.set_models.DegreeUniverseWithoutChoice
-import computability.degree_rigidity.constructibility.RelativeModelComparison
-import computability.degree_rigidity.set_models.ElementaryModelIdeal
-import computability.degree_rigidity.representation.NativeModelCompatibility
+import Computability.DegreeRigidity.SetModels.DegreeUniverseWithoutChoice
+import Computability.DegreeRigidity.Constructibility.RelativeModelComparison
+import Computability.DegreeRigidity.SetModels.ElementaryModelIdeal
+import Computability.DegreeRigidity.Representation.NativeModelCompatibility
 
 namespace OAI
 

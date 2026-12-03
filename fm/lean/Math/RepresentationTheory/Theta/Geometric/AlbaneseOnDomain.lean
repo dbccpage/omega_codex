@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AlbaneseLift
-import representation_theory.theta.geometric.projective.FormOnDomain
+import RepresentationTheory.Theta.Geometric.AlbaneseLift
+import RepresentationTheory.Theta.Geometric.Projective.FormOnDomain
 
 /-! # Albanese On Domain -/
 

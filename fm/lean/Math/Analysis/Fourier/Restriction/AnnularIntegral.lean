@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Polar
+import Analysis.Fourier.Restriction.Polar
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.pureness.operators.RowContractionNormalization
+import Analysis.Pureness.Operators.RowContractionNormalization
 
 namespace OAI
 noncomputable section

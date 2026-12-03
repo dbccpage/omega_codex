@@ -1,4 +1,4 @@
-import algebra.finitistic.selection.GroupSelection
+import Algebra.Finitistic.Selection.GroupSelection
 import Mathlib.GroupTheory.FinitelyPresentedGroup
 import Mathlib.Tactic.DeriveFintype
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ClosedSectionGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.ClosedSectionGeneration
 
 /-! # Closed Morphism Reflection -/
 

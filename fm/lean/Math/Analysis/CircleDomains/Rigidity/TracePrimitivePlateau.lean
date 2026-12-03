@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TracePrimitiveContinuity
+import Analysis.CircleDomains.Rigidity.TracePrimitiveContinuity
 
 namespace OAI
 

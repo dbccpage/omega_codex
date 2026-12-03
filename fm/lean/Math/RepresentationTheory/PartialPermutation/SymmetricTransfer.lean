@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.partial_permutation.ReciprocalTransfer
-import representation_theory.partial_permutation.Equivalences
+import RepresentationTheory.PartialPermutation.ReciprocalTransfer
+import RepresentationTheory.PartialPermutation.Equivalences
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.DoubleCount
+import NumberTheory.ShortEgyptian.DoubleCount
 
 namespace OAI
 

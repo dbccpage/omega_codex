@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Patterns
+import Geometry.LatticeCovering.Patterns
 
 namespace OAI
 

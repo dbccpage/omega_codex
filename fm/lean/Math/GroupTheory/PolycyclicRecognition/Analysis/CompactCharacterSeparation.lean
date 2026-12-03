@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CompactFiniteDimensionalHull
+import GroupTheory.PolycyclicRecognition.Analysis.CompactFiniteDimensionalHull
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.LocallyConvex.Separation
 

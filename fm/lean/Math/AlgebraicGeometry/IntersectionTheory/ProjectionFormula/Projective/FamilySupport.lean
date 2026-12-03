@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.MatrixFamily
-import algebraic_geometry.intersection_theory.projection_formula.relative.ScalarComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.MatrixFamily
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ScalarComposition
 
 /-! # Family Support -/
 

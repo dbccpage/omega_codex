@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LocalWeakSourceUniqueness
-import geometry.rcd.heat.LocalLogarithmicLaplacian
-import geometry.rcd.sobolev.WeakLaplacianDomain
+import Geometry.RCD.Sobolev.LocalWeakSourceUniqueness
+import Geometry.RCD.Heat.LocalLogarithmicLaplacian
+import Geometry.RCD.Sobolev.WeakLaplacianDomain
 
 namespace OAI
 

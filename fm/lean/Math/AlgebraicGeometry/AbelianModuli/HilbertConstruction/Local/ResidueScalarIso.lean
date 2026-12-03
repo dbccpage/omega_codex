@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualFunctor
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 

@@ -1,5 +1,5 @@
-import analysis.modular_theory.AlgebraicAdjoint
-import analysis.operator_algebra.BicommutantStrongStar
+import Analysis.ModularTheory.AlgebraicAdjoint
+import Analysis.OperatorAlgebra.BicommutantStrongStar
 
 namespace OAI
 

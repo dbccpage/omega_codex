@@ -1,4 +1,4 @@
-import analysis.planar_endpoint.Fourier
+import Analysis.PlanarEndpoint.Fourier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.SourceTrivializationTop
+import AlgebraicGeometry.Quotients.FiniteDescent.SourceTrivializationTop
 
 /-! # Localized Basis Algebra -/
 

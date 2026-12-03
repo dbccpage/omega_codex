@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.IntersectionLimit
+import NumberTheory.TotientAsymptotic.IntersectionLimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.SectionLineProgram
+import Combinatorics.Chromatic.Walls.SectionLineProgram
 
 namespace OAI
 

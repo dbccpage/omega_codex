@@ -1,7 +1,7 @@
-import analysis.factor_generation.NormalTrace
-import analysis.factor_generation.TraceTransport
-import analysis.factor_generation.UnitaryMetric
-import analysis.relative_generation.Topology
+import Analysis.FactorGeneration.NormalTrace
+import Analysis.FactorGeneration.TraceTransport
+import Analysis.FactorGeneration.UnitaryMetric
+import Analysis.RelativeGeneration.Topology
 
 namespace OAI
 

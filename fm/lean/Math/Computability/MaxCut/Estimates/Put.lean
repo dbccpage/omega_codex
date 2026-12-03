@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.estimates.Sample
+import Computability.MaxCut.Estimates.Sample
 
 namespace OAI
 

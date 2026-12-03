@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.GeodesicExtensionTower
-import linear_algebra.spectral_books.GeodesicExtensionSegments
-import linear_algebra.spectral_books.MetricLimitComplete
-import linear_algebra.spectral_books.SpectralMetricLimit
+import LinearAlgebra.SpectralBooks.GeodesicExtensionTower
+import LinearAlgebra.SpectralBooks.GeodesicExtensionSegments
+import LinearAlgebra.SpectralBooks.MetricLimitComplete
+import LinearAlgebra.SpectralBooks.SpectralMetricLimit
 
 /-! # A complete geodesic extension of a spectral space with exact midpoints
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GroupedProduct
-import linear_algebra.spectral_books.StretchProducts
-import linear_algebra.spectral_books.StretchPriceUpper
+import LinearAlgebra.SpectralBooks.GroupedProduct
+import LinearAlgebra.SpectralBooks.StretchProducts
+import LinearAlgebra.SpectralBooks.StretchPriceUpper
 
 /-! # The sum of prices at the two collapsed placements
 

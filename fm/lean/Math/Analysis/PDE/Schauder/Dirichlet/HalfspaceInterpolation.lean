@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Interpolation
+import Analysis.PDE.Schauder.Calculus.Schauder.Interpolation
 
 /-! One-sided mollification for interpolation on a closed halfspace.
 The convolution is centered one kernel radius inward, so no value or

@@ -1,4 +1,4 @@
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # A native ROM expression for one word of a guarded block network

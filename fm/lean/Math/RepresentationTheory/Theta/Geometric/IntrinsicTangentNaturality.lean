@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.TangentCharts
-import representation_theory.theta.geometric.JetOpenNaturality
+import RepresentationTheory.Theta.Geometric.Intrinsic.TangentCharts
+import RepresentationTheory.Theta.Geometric.JetOpenNaturality
 
 /-! # Intrinsic Tangent Naturality -/
 

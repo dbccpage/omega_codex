@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.uniform.Interior
+import Analysis.PDE.Dirichlet.Uniform.Interior
 
 /-! Interior Evans--Krylov with constants chosen before the radius.  Scaling
 the potential by R⁻² preserves its actual Hessian, while both logarithmic

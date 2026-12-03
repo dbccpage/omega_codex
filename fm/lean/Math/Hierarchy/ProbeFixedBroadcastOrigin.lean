@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProbeFixedBroadcastPages
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProbeFixedBroadcastPages
 
 namespace OAI
 /-! # Both full charge pages on the physical signed boot output -/

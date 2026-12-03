@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.Composition
-import number_theory.padic_hodge.geometric_comparison.de_rham.IsoCohomology
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Composition
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.IsoCohomology
 
 /-! # Functor -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedConcreteSlicedForecastPrecision
+import Combinatorics.Progressions.Sampling.PreparedConcreteSlicedForecastPrecision
 
 namespace OAI
 

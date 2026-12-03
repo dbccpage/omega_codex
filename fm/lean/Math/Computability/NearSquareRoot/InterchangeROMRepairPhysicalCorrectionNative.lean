@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalCorrectionCost
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskEmit
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalCorrectionCost
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskEmit
+import Computability.NearSquareRoot.KernelComputableAddress
 
 /-! # Native sign-dependent Hermite leaf from a raw selected repair table -/
 

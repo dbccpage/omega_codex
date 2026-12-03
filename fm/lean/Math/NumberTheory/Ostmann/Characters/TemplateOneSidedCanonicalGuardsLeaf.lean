@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SourceTemplateLeafMask
-import number_theory.ostmann.characters.TemplateLeafSymbolic
-import number_theory.ostmann.characters.TemplateOneSidedCanonicalGuardsPivot
+import NumberTheory.Ostmann.Characters.SourceTemplateLeafMask
+import NumberTheory.Ostmann.Characters.TemplateLeafSymbolic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCanonicalGuardsPivot
 
 namespace OAI
 

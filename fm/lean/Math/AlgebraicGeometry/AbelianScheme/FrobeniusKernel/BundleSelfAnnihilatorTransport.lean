@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PoincareBundleTorsionPoint
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BundleCanonicalWeilValue
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PoincareBundleTorsionPoint
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BundleCanonicalWeilValue
 
 /-! # Bundle Self Annihilator Transport -/
 

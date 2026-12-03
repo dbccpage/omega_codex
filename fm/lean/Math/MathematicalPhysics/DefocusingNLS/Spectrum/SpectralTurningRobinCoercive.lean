@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningActionGrowth
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningActionGrowth
 
 namespace OAI
 

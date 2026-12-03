@@ -1,4 +1,4 @@
-import probability.signed_sweeps.OccupiedCounts
+import Probability.SignedSweeps.OccupiedCounts
 
 namespace OAI
 

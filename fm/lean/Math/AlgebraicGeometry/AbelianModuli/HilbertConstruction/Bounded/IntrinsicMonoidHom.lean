@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.MonoidHomParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedMonoidHomEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.MonoidHomParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedMonoidHomEquations
 
 /-! # Intrinsic Monoid Hom -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.conformal.OpenMapMaxSphere
-import geometry.cannon.beltrami.CauchySymbol
+import Geometry.Cannon.Conformal.OpenMapMaxSphere
+import Geometry.Cannon.Beltrami.CauchySymbol
 
 namespace OAI
 

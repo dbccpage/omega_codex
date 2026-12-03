@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CanonicalRankExistenceData
+import NumberTheory.DirichletL.Descent.CanonicalRankExistenceData
 
 namespace OAI
 

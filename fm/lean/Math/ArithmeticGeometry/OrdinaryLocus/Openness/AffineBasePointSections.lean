@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ScalarRingCycleEquiv
-import arithmetic_geometry.ordinary_locus.openness.CechModelSectionCompatibility
+import ArithmeticGeometry.OrdinaryLocus.Openness.ScalarRingCycleEquiv
+import ArithmeticGeometry.OrdinaryLocus.Openness.CechModelSectionCompatibility
 import Mathlib.AlgebraicGeometry.AffineScheme
 
 /-! # Affine Base Point Sections -/

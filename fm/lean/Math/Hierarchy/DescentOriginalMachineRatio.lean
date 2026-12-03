@@ -1,10 +1,10 @@
-import hierarchy.DescentSeedOperandLanePositive
-import hierarchy.DescentTerminalCubicRecordBits
-import hierarchy.DescentNormalizedWordPurchase
-import hierarchy.DescentNamedEarnedCensusRate
-import hierarchy.DescentNormalizedPreflightWitness
-import hierarchy.DescentNormalizedLastLookup
-import hierarchy.DescentOriginalRoleTableRoom
+import Hierarchy.DescentSeedOperandLanePositive
+import Hierarchy.DescentTerminalCubicRecordBits
+import Hierarchy.DescentNormalizedWordPurchase
+import Hierarchy.DescentNamedEarnedCensusRate
+import Hierarchy.DescentNormalizedPreflightWitness
+import Hierarchy.DescentNormalizedLastLookup
+import Hierarchy.DescentOriginalRoleTableRoom
 
 namespace OAI
 /-! # A single machine-word ratio for the original seed, all dates, replay and final census -/

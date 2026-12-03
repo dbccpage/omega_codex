@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.CayleyFurther
-import algebra.group_ring.WordResponse
+import Algebra.GroupRing.CayleyFurther
+import Algebra.GroupRing.WordResponse
 
 namespace OAI
 

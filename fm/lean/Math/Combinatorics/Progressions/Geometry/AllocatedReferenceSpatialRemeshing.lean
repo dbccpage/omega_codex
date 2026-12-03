@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointSource
-import combinatorics.progressions.probability.FiniteSpatialReferenceMass
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointSource
+import Combinatorics.Progressions.Probability.FiniteSpatialReferenceMass
 
 namespace OAI
 

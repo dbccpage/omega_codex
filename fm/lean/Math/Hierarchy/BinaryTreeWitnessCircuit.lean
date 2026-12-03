@@ -1,7 +1,7 @@
-import hierarchy.BinaryTreeMessages
-import hierarchy.BinaryTreeCircuitRows
-import hierarchy.BinaryTreeWitnessSize
-import hierarchy.GraphFamilyBounds
+import Hierarchy.BinaryTreeMessages
+import Hierarchy.BinaryTreeCircuitRows
+import Hierarchy.BinaryTreeWitnessSize
+import Hierarchy.GraphFamilyBounds
 
 namespace OAI
 /-! # Polynomial-size circuits for the complete binary tree contractions

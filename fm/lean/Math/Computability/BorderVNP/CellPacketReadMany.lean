@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketReadScalar
-import computability.quantum_factoring.BitStackListCode
+import Computability.BorderVNP.CellPacketReadScalar
+import Computability.QuantumFactoring.BitStackListCode
 
 /-! # Bounded counted-list traversal for the native packet decoder -/
 

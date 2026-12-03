@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.binary.NumericParserProgram
-import combinatorics.k_median.hardness.Model
-import combinatorics.k_median.hardness.Composition
+import Combinatorics.KMedian.Binary.NumericParserProgram
+import Combinatorics.KMedian.Hardness.Model
+import Combinatorics.KMedian.Hardness.Composition
 
 namespace OAI
 

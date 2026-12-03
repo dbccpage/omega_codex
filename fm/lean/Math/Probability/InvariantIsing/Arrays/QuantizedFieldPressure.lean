@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticZeroPopulationLimit
-import probability.invariant_ising.magnetic.MagneticFiniteLawExtension
-import probability.invariant_ising.fields.FieldQuantizer
+import Probability.InvariantIsing.Magnetic.MagneticZeroPopulationLimit
+import Probability.InvariantIsing.Magnetic.MagneticFiniteLawExtension
+import Probability.InvariantIsing.Fields.FieldQuantizer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedSignedTerms
-import computability.border_vnp.DiagonalNativeWiredFiber
-import computability.border_vnp.DiagonalFixedSignedSites
+import Computability.BorderVNP.DiagonalSelectedSignedTerms
+import Computability.BorderVNP.DiagonalNativeWiredFiber
+import Computability.BorderVNP.DiagonalFixedSignedSites
 
 /-! # Complete selected executions on the path type of the original row expansion -/
 

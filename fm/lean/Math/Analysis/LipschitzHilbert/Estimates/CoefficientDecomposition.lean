@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularErrorConvolution
+import Analysis.LipschitzHilbert.Phase.AngularErrorConvolution
 
 namespace OAI
 

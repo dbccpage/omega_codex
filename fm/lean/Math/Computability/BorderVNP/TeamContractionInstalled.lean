@@ -1,9 +1,9 @@
-import computability.border_vnp.TeamContractionSignedSum
-import computability.border_vnp.TeamContractionAllPaths
-import computability.border_vnp.TransmissionSiteRowChecks
-import computability.border_vnp.TeamSiteProcessorRowIff
-import computability.border_vnp.TeamSiteProcessorRowClock
-import computability.border_vnp.TeamSiteConsistencyScale
+import Computability.BorderVNP.TeamContractionSignedSum
+import Computability.BorderVNP.TeamContractionAllPaths
+import Computability.BorderVNP.TransmissionSiteRowChecks
+import Computability.BorderVNP.TeamSiteProcessorRowIff
+import Computability.BorderVNP.TeamSiteProcessorRowClock
+import Computability.BorderVNP.TeamSiteConsistencyScale
 
 /-! # The signed RAM value in a physically installed team
 

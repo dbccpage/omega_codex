@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.MeasureBounds
-import analysis.riesz_rectifiability.limits.WeakCellMass
+import Analysis.RieszRectifiability.Foundations.MeasureBounds
+import Analysis.RieszRectifiability.Limits.WeakCellMass
 
 namespace OAI
 

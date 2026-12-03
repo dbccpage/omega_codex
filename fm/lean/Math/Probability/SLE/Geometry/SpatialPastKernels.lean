@@ -1,4 +1,4 @@
-import probability.sle.geometry.JointRadiusKernel
+import Probability.SLE.Geometry.JointRadiusKernel
 import Mathlib.Analysis.ODE.ExistUnique
 
 namespace OAI

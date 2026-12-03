@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalProgramEffects
+import ThreeFlat.Diagonal.PhysicalProgramEffects
 
 namespace OAI
 /-! # The ordered effects of a repeated shrink–refresh block -/

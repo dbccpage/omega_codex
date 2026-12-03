@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ChargedRandomExpansion
-import combinatorics.edit_approximation.geometry.ChargedRandomMemo
+import Combinatorics.EditApproximation.Geometry.ChargedRandomExpansion
+import Combinatorics.EditApproximation.Geometry.ChargedRandomMemo
 
 namespace OAI
 

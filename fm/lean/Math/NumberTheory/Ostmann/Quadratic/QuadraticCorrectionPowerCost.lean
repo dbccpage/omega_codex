@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticCorrectionPolynomial
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.sphere.Block
-import linear_algebra.matrix_exponent.sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Block
+import LinearAlgebra.MatrixExponent.Sphere.Seam
 
 
 /-!

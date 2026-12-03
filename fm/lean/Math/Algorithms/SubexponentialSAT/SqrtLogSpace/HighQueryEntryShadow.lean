@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryProgram
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyExecution
 
 /-! The proof shadow erases exactly the five suspended caller words. Actual
 query sources, reusable workspace, reference and temporary bytes are retained.

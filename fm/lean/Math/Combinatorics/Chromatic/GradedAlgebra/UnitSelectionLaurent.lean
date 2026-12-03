@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.EnergyLaurentSeries
-import combinatorics.chromatic.quantum_torus.WeakUnitRecursion
+import Combinatorics.Chromatic.GradedAlgebra.EnergyLaurentSeries
+import Combinatorics.Chromatic.QuantumTorus.WeakUnitRecursion
 
 namespace OAI
 

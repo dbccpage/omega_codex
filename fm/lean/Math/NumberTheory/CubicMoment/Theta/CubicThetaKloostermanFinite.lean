@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaKloostermanResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanResidue
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.Charts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.Charts
 import Mathlib.LinearAlgebra.Basis.Basic
 
 /-! # Chart Kernels -/

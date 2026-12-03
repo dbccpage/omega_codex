@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRegularSmallBall
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRegularSmallBall
 
 namespace OAI
 

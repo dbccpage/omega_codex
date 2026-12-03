@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.FiberComparison
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FiberComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
 
 /-! # Model Comparison -/
 

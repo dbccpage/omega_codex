@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Polynomial.Ideal
-import algebraic_geometry.plane_curves.CoefficientIdeals
-import algebraic_geometry.plane_curves.RationalKernels
-import algebraic_geometry.plane_curves.SquareLinear
+import AlgebraicGeometry.PlaneCurves.CoefficientIdeals
+import AlgebraicGeometry.PlaneCurves.RationalKernels
+import AlgebraicGeometry.PlaneCurves.SquareLinear
 
 namespace OAI
 

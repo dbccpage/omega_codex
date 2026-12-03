@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SobolevCapacityScale
-import analysis.circle_domains.sobolev.SobolevEnergyMeasure
-import analysis.circle_domains.modulus.LengthContent
+import Analysis.CircleDomains.Sobolev.SobolevCapacityScale
+import Analysis.CircleDomains.Sobolev.SobolevEnergyMeasure
+import Analysis.CircleDomains.Modulus.LengthContent
 
 namespace OAI
 

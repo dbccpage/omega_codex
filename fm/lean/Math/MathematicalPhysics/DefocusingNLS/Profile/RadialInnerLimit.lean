@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerCompactness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerCompactness
 import Mathlib.Analysis.Calculus.UniformLimitsDeriv
 
 namespace OAI

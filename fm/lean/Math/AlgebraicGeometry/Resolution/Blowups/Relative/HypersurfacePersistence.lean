@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Hypersurface Persistence -/
 

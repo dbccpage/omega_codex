@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.CanonicalLocalCompletion
-import computability.perfect_completeness.construction.FlexibleLocalCompletionLemmas
-import computability.perfect_completeness.reduction.FixedQueryCodec
+import Computability.PerfectCompleteness.Construction.CanonicalLocalCompletion
+import Computability.PerfectCompleteness.Construction.FlexibleLocalCompletionLemmas
+import Computability.PerfectCompleteness.Reduction.FixedQueryCodec
 
 namespace OAI
 

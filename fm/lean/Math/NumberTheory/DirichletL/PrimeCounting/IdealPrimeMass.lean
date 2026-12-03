@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.IdealMangoldt
-import number_theory.dirichlet_l.prime_counting.PrimeMass
+import NumberTheory.DirichletL.IdealMangoldt
+import NumberTheory.DirichletL.PrimeCounting.PrimeMass
 
 namespace OAI
 

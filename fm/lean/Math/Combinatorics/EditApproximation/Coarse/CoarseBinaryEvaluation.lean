@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseArrayRepresentation
-import combinatorics.edit_approximation.coarse.CoarseThresholdStep
-import combinatorics.edit_approximation.coarse.CoarseGridTransfers
+import Combinatorics.EditApproximation.Coarse.CoarseArrayRepresentation
+import Combinatorics.EditApproximation.Coarse.CoarseThresholdStep
+import Combinatorics.EditApproximation.Coarse.CoarseGridTransfers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.MatrixPresentation
+import AlgebraicGeometry.CharacterVarieties.Foundation.MatrixPresentation
 
 namespace OAI
 

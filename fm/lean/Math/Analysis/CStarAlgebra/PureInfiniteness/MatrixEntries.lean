@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Stabilization
+import Analysis.CStarAlgebra.PureInfiniteness.Stabilization
 
 namespace OAI
 

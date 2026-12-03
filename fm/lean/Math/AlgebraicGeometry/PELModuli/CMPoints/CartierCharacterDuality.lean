@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.CartierDualityCanonicalPairing
-import algebraic_geometry.pel_moduli.cm_points.CharacterIsoNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicWeilAdjoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SourcePolarizationAdjoints
+import AlgebraicGeometry.PELModuli.CMPoints.CartierDualityCanonicalPairing
+import AlgebraicGeometry.PELModuli.CMPoints.CharacterIsoNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicWeilAdjoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SourcePolarizationAdjoints
 
 /-! # Cartier Character Duality -/
 

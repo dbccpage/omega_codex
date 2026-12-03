@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtPrefix
-import number_theory.cubic_moment.estimates.PrimePowerDivisors
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtPrefix
+import NumberTheory.CubicMoment.Estimates.PrimePowerDivisors
 
 namespace OAI
 

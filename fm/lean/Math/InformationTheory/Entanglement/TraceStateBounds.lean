@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertChannel
+import InformationTheory.Entanglement.HilbertChannel
 
 namespace OAI
 

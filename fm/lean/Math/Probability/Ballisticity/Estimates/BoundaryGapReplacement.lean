@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.WeightedTestPerturbation
+import Probability.Ballisticity.Estimates.WeightedTestPerturbation
 
 namespace OAI
 

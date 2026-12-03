@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PublishedPointedOperations
-import analysis.kadison_kastler.PointedCyclicEquivalence
-import analysis.kadison_kastler.PointedMatrixSum
+import Analysis.KadisonKastler.PublishedPointedOperations
+import Analysis.KadisonKastler.PointedCyclicEquivalence
+import Analysis.KadisonKastler.PointedMatrixSum
 
 namespace OAI
 

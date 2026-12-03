@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.VirtualCast
-import combinatorics.k_median_recovery.algorithms.CompletionResultGuarantee
+import Combinatorics.KMedianRecovery.Recovery.VirtualCast
+import Combinatorics.KMedianRecovery.Algorithms.CompletionResultGuarantee
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalNodeArchiveBounds
-import three_flat.diagonal.TickBucketScanValues
-import three_flat.ram.TickScanRanges
+import ThreeFlat.Diagonal.PhysicalNodeArchiveBounds
+import ThreeFlat.Diagonal.TickBucketScanValues
+import ThreeFlat.RAM.TickScanRanges
 
 namespace OAI
 /-! # Every packed node-header word fits at the actual cursor layout -/

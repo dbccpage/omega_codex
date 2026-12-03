@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedEvolution
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedEvolution
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.AcyclicSideComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.AcyclicSideComparison
 import Mathlib.Algebra.Homology.ShortComplex.Ab
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 

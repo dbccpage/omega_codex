@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Fields
 
 /-! # Spec Field -/
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.AdjacentPrimeRecovery
-import number_theory.jacobsthal.primes.FullHistoryPrimeOccupation
+import NumberTheory.Jacobsthal.Primes.AdjacentPrimeRecovery
+import NumberTheory.Jacobsthal.Primes.FullHistoryPrimeOccupation
 
 namespace OAI
 

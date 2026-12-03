@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.BandTrees
-import combinatorics.planar_l1.MainStep
+import Combinatorics.PlanarL1.BandTrees
+import Combinatorics.PlanarL1.MainStep
 
 namespace OAI
 

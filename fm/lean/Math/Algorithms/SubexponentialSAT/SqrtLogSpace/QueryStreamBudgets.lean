@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamCorrect
-import algorithms.subexponential_sat.sqrt_log_space.ResourceBudgets
-import algorithms.subexponential_sat.sqrt_log.ExecutionRuntime
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ResourceBudgets
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionRuntime
 
 /-! Fixed polynomial time envelopes for the actual conditioned stream. The
 same original assembled resource pays the support/tuple work; all remaining

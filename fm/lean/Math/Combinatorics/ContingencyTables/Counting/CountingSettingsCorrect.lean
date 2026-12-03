@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CountingComputedSettings
+import Combinatorics.ContingencyTables.Counting.CountingComputedSettings
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.DriftMoments
-import probability.free_ising.energy.FiniteIsingFieldEnergy
-import probability.free_ising.stochastic.FiniteIsingBrownianEnergy
-import probability.free_ising.trees.GibbsField
+import Probability.FreeIsing.Brownian.DriftMoments
+import Probability.FreeIsing.Energy.FiniteIsingFieldEnergy
+import Probability.FreeIsing.Stochastic.FiniteIsingBrownianEnergy
+import Probability.FreeIsing.Trees.GibbsField
 
 namespace OAI
 

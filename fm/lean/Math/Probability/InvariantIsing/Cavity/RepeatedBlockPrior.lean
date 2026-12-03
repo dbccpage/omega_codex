@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedSpinSymmetry
+import Probability.InvariantIsing.Magnetic.RestrictedSpinSymmetry
 
 namespace OAI
 

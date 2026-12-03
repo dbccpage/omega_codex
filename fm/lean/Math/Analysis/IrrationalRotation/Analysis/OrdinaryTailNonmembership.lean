@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.OrdinaryTailSubspaces
-import analysis.irrational_rotation.product.ProductCovariance
-import analysis.irrational_rotation.rotation.RotationHalfline
+import Analysis.IrrationalRotation.Analysis.OrdinaryTailSubspaces
+import Analysis.IrrationalRotation.Product.ProductCovariance
+import Analysis.IrrationalRotation.Rotation.RotationHalfline
 
 namespace OAI
 

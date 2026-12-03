@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.gluing.RelayGeometry
-import probability.critical_percolation.gluing.CorridorGraph
-import probability.critical_percolation.gluing.ConditionalGluing
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Gluing.RelayGeometry
+import Probability.CriticalPercolation.Gluing.CorridorGraph
+import Probability.CriticalPercolation.Gluing.ConditionalGluing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorHermitianDisk
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorHermitianDisk
 
 namespace OAI
 

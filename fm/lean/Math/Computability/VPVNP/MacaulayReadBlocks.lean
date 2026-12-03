@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayReadRouter
-import computability.vpvnp.MacaulayRowIndex
+import Computability.VPVNP.MacaulayReadRouter
+import Computability.VPVNP.MacaulayRowIndex
 
 /-! # Joining the three physical row blocks on the determinant engine's ABI
 

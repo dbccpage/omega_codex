@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.MixedWordBasis
-import group_theory.polycyclic_recognition.analysis.BoxWordExpansion
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.MixedWordBasis
+import GroupTheory.PolycyclicRecognition.Analysis.BoxWordExpansion
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
 
 namespace OAI
 

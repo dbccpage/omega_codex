@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RelativeImmersionHPrinciple
+import Geometry.SurfaceImmersion.Whitney.RelativeImmersionHPrinciple
 
 namespace OAI
 

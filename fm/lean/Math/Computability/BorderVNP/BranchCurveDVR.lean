@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchCurvePlace
+import Computability.BorderVNP.BranchCurvePlace
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.RingTheory.Valuation.Discrete.IsDiscreteValuationRing

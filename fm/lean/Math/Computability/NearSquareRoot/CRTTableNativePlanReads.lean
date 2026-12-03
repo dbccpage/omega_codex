@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableNativePlanSpec
-import computability.near_square_root.SynchronizedPermutationQuery
-import computability.near_square_root.CRTControlledFlatNumber
+import Computability.NearSquareRoot.CRTTableNativePlanSpec
+import Computability.NearSquareRoot.SynchronizedPermutationQuery
+import Computability.NearSquareRoot.CRTControlledFlatNumber
 
 /-! # Reading the prepared native row at the actual padded record address -/
 

@@ -1,9 +1,9 @@
-import computability.unique_games.machines.MachineRadixStepLemmas
-import computability.unique_games.pcp.ClauseVerifierLemmas
-import computability.unique_games.pcp.FoldedEquationLemmas
-import computability.unique_games.pcp.HonestTestLemmas
-import computability.unique_games.pcp.SourceAddressArithmeticLemmas
-import computability.unique_games.pcp.SourceOccurrences
+import Computability.UniqueGames.Machines.MachineRadixStepLemmas
+import Computability.UniqueGames.PCP.ClauseVerifierLemmas
+import Computability.UniqueGames.PCP.FoldedEquationLemmas
+import Computability.UniqueGames.PCP.HonestTestLemmas
+import Computability.UniqueGames.PCP.SourceAddressArithmeticLemmas
+import Computability.UniqueGames.PCP.SourceOccurrences
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialModelWords
-import group_theory.polycyclic_recognition.algebra.PolynomialParameterExtension
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelWords
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialParameterExtension
 
 namespace OAI
 

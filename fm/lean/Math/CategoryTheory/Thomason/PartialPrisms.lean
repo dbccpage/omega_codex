@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.PartialTables
+import CategoryTheory.Thomason.PartialTables
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.RadialIntegrals
+import NumberTheory.PrimePackets.RadialIntegrals
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
-import algebraic_geometry.picard.poincare_bundle.bilinear.TransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.TransportComposition
 
 /-! # Line Bilinear -/
 

@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.AtomicRootLimits
-import number_theory.duke_prime_degree.geometry.HorosphereIsolatedLimit
-import number_theory.duke_prime_degree.geometry.HorosphereRootExtraction
-import number_theory.duke_prime_degree.entropy.LowEntropySupportReduction
+import NumberTheory.DukePrimeDegree.Geometry.AtomicRootLimits
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereIsolatedLimit
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereRootExtraction
+import NumberTheory.DukePrimeDegree.Entropy.LowEntropySupportReduction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.IntegerBase
+import ArithmeticGeometry.Models.IntegerBase
 import Mathlib.RingTheory.FiniteType
 
 /-! # Type Integer Factorization -/

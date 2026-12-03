@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterStreams
-import computability.border_vnp.CubeScatterDispatch
+import Computability.BorderVNP.CubeScatterStreams
+import Computability.BorderVNP.CubeScatterDispatch
 
 /-! # Native scatter of an actual selected cube packet -/
 

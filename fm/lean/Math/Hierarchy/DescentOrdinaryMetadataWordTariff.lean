@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryWordTariff
-import hierarchy.DescentDatedNodeMetadataVolume
+import Hierarchy.DescentOrdinaryWordTariff
+import Hierarchy.DescentDatedNodeMetadataVolume
 
 namespace OAI
 /-! # Both ordinary node-metadata columns are charged at the public bus width -/

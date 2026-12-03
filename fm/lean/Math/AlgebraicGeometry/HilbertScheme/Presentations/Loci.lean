@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.Open
-import algebraic_geometry.hilbert_scheme.presentations.Endomorphisms
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.Open
+import AlgebraicGeometry.HilbertScheme.Presentations.Endomorphisms
 
 /-! # Loci -/
 

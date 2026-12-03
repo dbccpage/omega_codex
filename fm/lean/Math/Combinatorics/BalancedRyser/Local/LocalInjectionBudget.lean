@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.AffineInjectionGuards
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.LocalAsymptotics
+import Combinatorics.BalancedRyser.Incidence.AffineInjectionGuards
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.LocalAsymptotics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.FiniteJetMaps
-import representation_theory.restricted_tilting.CompletionTriviality
+import RepresentationTheory.RestrictedTilting.FiniteJetMaps
+import RepresentationTheory.RestrictedTilting.CompletionTriviality
 
 namespace OAI
 

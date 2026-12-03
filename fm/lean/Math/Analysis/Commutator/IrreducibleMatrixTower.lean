@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.MatrixTowerClosure
-import analysis.commutator.MatrixTowerDiffuse
-import analysis.commutator.MatrixTowerIrreducible
+import Analysis.Commutator.MatrixTowerClosure
+import Analysis.Commutator.MatrixTowerDiffuse
+import Analysis.Commutator.MatrixTowerIrreducible
 
 namespace OAI
 

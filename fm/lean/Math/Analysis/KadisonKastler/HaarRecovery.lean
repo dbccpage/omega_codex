@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConcreteScalarRecovery
-import analysis.kadison_kastler.SpectralRecovery
-import analysis.kadison_kastler.FreeHaarClosure
+import Analysis.KadisonKastler.ConcreteScalarRecovery
+import Analysis.KadisonKastler.SpectralRecovery
+import Analysis.KadisonKastler.FreeHaarClosure
 
 namespace OAI
 

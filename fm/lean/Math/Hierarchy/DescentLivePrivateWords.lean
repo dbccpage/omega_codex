@@ -1,4 +1,4 @@
-import hierarchy.DescentKernelHistory
+import Hierarchy.DescentKernelHistory
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

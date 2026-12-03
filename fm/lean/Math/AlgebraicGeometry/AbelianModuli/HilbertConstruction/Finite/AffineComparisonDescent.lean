@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ComparisonTensorIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
-import algebraic_geometry.abelian_moduli.hilbert_construction.NaturalTensorMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ComparisonTensorIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NaturalTensorMapDescent
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Affine Comparison Descent -/

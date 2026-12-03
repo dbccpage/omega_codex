@@ -5,8 +5,8 @@ import Mathlib.FieldTheory.RatFunc.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-import number_theory.catalan.arithmetic.PalindromicPrimeGeom
-import number_theory.catalan.estimates.PalindromicReversalMultiplicities
+import NumberTheory.Catalan.Arithmetic.PalindromicPrimeGeom
+import NumberTheory.Catalan.Estimates.PalindromicReversalMultiplicities
 
 namespace OAI
 

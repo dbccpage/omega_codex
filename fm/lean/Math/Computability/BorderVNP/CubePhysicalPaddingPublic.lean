@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalPadding
-import computability.border_vnp.CubeScales
+import Computability.BorderVNP.CubePhysicalPadding
+import Computability.BorderVNP.CubeScales
 
 /-! # Public label selection for a packed network
 

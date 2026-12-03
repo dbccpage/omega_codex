@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticDyadicGrowth
-import number_theory.ostmann.quadratic.QuadraticPrimeDilation
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticPrimeDilation
 
 namespace OAI
 

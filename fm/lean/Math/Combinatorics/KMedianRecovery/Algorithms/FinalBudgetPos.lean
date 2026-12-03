@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.sampling.TerminalPrefix
-import combinatorics.k_median_recovery.recovery.InitialCoupling2
-import combinatorics.k_median_recovery.recovery.RegularCardBounds
-import combinatorics.k_median_recovery.strictness.ValidExecutionClusterStrictness
+import Combinatorics.KMedianRecovery.Sampling.TerminalPrefix
+import Combinatorics.KMedianRecovery.Recovery.InitialCoupling2
+import Combinatorics.KMedianRecovery.Recovery.RegularCardBounds
+import Combinatorics.KMedianRecovery.Strictness.ValidExecutionClusterStrictness
 
 namespace OAI
 

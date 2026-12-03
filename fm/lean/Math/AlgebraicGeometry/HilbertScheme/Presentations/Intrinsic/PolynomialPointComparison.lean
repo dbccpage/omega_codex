@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientPoint
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientPoint
 
 /-! # Polynomial Point Comparison -/
 

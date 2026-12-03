@@ -1,4 +1,4 @@
-import combinatorics.square_difference.TupleReflection
+import Combinatorics.SquareDifference.TupleReflection
 
 namespace OAI
 

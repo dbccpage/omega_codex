@@ -1,6 +1,6 @@
-import category_theory.isomorphisms.IsoConjugateMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.GraphHilbertBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyKernelRecovery
+import CategoryTheory.Isomorphisms.IsoConjugateMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.GraphHilbertBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyKernelRecovery
 
 /-! # Graph Isomorphism Transport -/
 

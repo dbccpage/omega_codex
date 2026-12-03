@@ -1,4 +1,4 @@
-import hierarchy.FactorAllocation
+import Hierarchy.FactorAllocation
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

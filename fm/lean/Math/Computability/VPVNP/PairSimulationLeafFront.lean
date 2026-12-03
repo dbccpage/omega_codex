@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationRoutePrepare
-import computability.vpvnp.PairSimulationLeafCachedSources
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.PairSimulationLeafRouteFork
+import Computability.VPVNP.PairSimulationRoutePrepare
+import Computability.VPVNP.PairSimulationLeafCachedSources
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.PairSimulationLeafRouteFork
 
 /-!
 # The deterministic front of a physical cursor leaf

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_history.Sums
-import linear_algebra.matrix_multiplication.field_construction.ZeroLeafRateFormula
-import linear_algebra.matrix_multiplication.field_parameters.Contractions
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Sums
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ZeroLeafRateFormula
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Contractions
 
 namespace OAI
 

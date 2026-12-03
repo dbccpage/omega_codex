@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.presentation.ResolutionTerms
-import number_theory.padic_hodge.integral_comparison.free.PresentationLinearSections
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.ResolutionTerms
+import NumberTheory.PadicHodge.IntegralComparison.Free.PresentationLinearSections
 
 /-! # Resolution Coordinates -/
 

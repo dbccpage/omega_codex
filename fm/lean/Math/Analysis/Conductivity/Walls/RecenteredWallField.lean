@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalAttachedAssembly
-import analysis.conductivity.walls.ParametricWallOperators
-import analysis.conductivity.walls.FlattenedWall
+import Analysis.Conductivity.Branching.PhysicalAttachedAssembly
+import Analysis.Conductivity.Walls.ParametricWallOperators
+import Analysis.Conductivity.Walls.FlattenedWall
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.SpectralArcTransport
+import Analysis.KadisonSimilarity.FreeProduct.SpectralArcTransport
 
 namespace OAI
 

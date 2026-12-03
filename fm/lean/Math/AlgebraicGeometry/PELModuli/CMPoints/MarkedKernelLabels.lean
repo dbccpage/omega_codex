@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PointwiseComparison
-import algebraic_geometry.pel_moduli.cm_points.MarkedCoefficientLabel
+import AlgebraicGeometry.PELModuli.CMPoints.PointwiseComparison
+import AlgebraicGeometry.PELModuli.CMPoints.MarkedCoefficientLabel
 
 /-! # Marked Kernel Labels -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.FixedBasis
-import algebraic_geometry.abelian_moduli.reference_family.reference.Lattice
-import representation_theory.theta.geometric.torus.Hom
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FixedBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Lattice
+import RepresentationTheory.Theta.Geometric.Torus.Hom
 
 /-! # Fiber Comparison -/
 

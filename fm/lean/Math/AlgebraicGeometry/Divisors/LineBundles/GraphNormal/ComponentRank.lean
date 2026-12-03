@@ -1,10 +1,10 @@
-import algebraic_geometry.divisors.line_bundles.graph.TargetComponent
-import algebraic_geometry.divisors.line_bundles.smooth.RelativeOpenSquare
-import algebraic_geometry.divisors.line_bundles.section.AffineNeighborhoodInside
-import algebraic_geometry.divisors.line_bundles.affine.SectionChartConormalRank
-import algebraic_geometry.divisors.line_bundles.conormal.AffineSpaceRankChart
-import algebraic_geometry.divisors.line_bundles.graph.Conormal
-import algebraic_geometry.divisors.line_bundles.affine_bundle.FiberRankOpen
+import AlgebraicGeometry.Divisors.LineBundles.Graph.TargetComponent
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.RelativeOpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.Section.AffineNeighborhoodInside
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionChartConormalRank
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.AffineSpaceRankChart
+import AlgebraicGeometry.Divisors.LineBundles.Graph.Conormal
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.FiberRankOpen
 
 /-! # Component Rank -/
 

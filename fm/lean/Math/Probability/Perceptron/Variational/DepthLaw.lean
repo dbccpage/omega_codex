@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.LabelReference
+import Probability.Perceptron.Variational.LabelReference
 
 namespace OAI
 

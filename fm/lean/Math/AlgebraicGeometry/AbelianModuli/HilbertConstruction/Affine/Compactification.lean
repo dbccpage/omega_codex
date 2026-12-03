@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomogenizedProjectiveClosure
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomogenizedProjectiveClosure
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheaf
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.RingTheory.Extension.Presentation.Basic

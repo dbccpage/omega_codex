@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_coefficient.Purity
-import number_theory.padic_hodge.integral_comparison.affine.LinearResolutionPurity
-import number_theory.padic_hodge.integral_comparison.affine.LocalExactness
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveCoefficient.Purity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LinearResolutionPurity
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalExactness
 
 /-! # Finite Projective Purity -/
 

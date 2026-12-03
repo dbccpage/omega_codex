@@ -1,6 +1,6 @@
-import algebra.finitistic.dimension.PDResidueAssociativity
-import algebra.finitistic.dimension.PDBaseBarConsumer
-import algebra.finitistic.bar.SplitProjectiveTail
+import Algebra.Finitistic.Dimension.PDResidueAssociativity
+import Algebra.Finitistic.Dimension.PDBaseBarConsumer
+import Algebra.Finitistic.Bar.SplitProjectiveTail
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RelativelyClosedGates
-import analysis.circle_domains.modulus.NormalizedLimitEquivalence
+import Analysis.CircleDomains.Topology.RelativelyClosedGates
+import Analysis.CircleDomains.Modulus.NormalizedLimitEquivalence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.DifferentialKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.DifferentialKernels
 
 /-! # Differential Tensor Kernel -/
 

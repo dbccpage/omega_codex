@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.WindowSchauder
-import analysis.ancient_flat.geometry.ParabolicAverage
+import Analysis.AncientFlat.Geometry.WindowSchauder
+import Analysis.AncientFlat.Geometry.ParabolicAverage
 
 namespace OAI
 noncomputable section

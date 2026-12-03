@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RectangleBoundary
+import NumberTheory.Ostmann.ZeroDensity.RectangleBoundary
 
 namespace OAI
 

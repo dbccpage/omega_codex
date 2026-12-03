@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.PositiveCycle
-import algebraic_geometry.intersection_theory.projection_formula.normalization.DivisorComparison
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.DivisorComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorRestriction
 
 /-! # Positive Divisor -/
 

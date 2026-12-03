@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.brownian.ContinuousKernel
-import probability.sk_gap.matrix.GOEResidualCov
+import Probability.SKGap.Brownian.ContinuousKernel
+import Probability.SKGap.Matrix.GOEResidualCov
 
 namespace OAI
 

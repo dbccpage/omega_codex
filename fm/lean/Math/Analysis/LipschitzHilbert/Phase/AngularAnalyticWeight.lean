@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularPacketAmplitude
+import Analysis.LipschitzHilbert.Phase.AngularPacketAmplitude
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 

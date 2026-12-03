@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ProjectedJetSequencesNot
+import Analysis.SymmetricDomains.ProjectedJetSequencesNot
 
 namespace OAI
 

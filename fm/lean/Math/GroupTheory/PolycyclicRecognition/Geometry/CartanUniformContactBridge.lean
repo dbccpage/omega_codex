@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformCompactProbeBridge
-import group_theory.polycyclic_recognition.geometry.CartanSampledBridge
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformCompactProbeBridge
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSampledBridge
 
 namespace OAI
 

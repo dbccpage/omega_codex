@@ -1,4 +1,4 @@
-import topology.artin_groups.harmonic.PositiveDegreeHom
+import Topology.ArtinGroups.Harmonic.PositiveDegreeHom
 
 namespace OAI
 

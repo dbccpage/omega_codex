@@ -1,5 +1,5 @@
-import computability.vpvnp.Separation
-import computability.vpvnp.valiant.Project
+import Computability.VPVNP.Separation
+import Computability.VPVNP.Valiant.Project
 
 /-! # Exact VP and VNP in the binary gate model -/
 

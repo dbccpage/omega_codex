@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.projective.NegativeHomology
-import algebraic_geometry.comparison.betti.projective.NegativeTopCoefficients
-import algebraic_geometry.comparison.betti.projective.LaurentHomology
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentTop
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativeHomology
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativeTopCoefficients
+import AlgebraicGeometry.Comparison.Betti.Projective.LaurentHomology
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentTop
 
 /-! # Negative Isomorphism -/
 

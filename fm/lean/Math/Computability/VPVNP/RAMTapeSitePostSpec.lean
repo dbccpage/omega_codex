@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSitePostBank
-import computability.vpvnp.RAMValidatorPost
+import Computability.VPVNP.RAMTapeSitePostBank
+import Computability.VPVNP.RAMValidatorPost
 
 /-!
 # Correctness of the physical sort and boundary decisions

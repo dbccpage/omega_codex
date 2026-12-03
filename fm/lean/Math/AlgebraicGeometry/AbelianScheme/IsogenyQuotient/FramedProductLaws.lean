@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.BilinearProducts
-import algebraic_geometry.picard.poincare_bundle.bilinear.InterchangeTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.BilinearProducts
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.InterchangeTransport
 
 /-! # Framed Product Laws -/
 

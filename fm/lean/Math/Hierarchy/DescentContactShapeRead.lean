@@ -1,4 +1,4 @@
-import hierarchy.DescentContactReceiver
+import Hierarchy.DescentContactReceiver
 
 namespace OAI
 /-! # Both root and socket read from a directed contact's actual endpoint shape -/

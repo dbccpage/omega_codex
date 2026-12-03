@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketPathProduct
-import analysis.lipschitz_hilbert.trees.SourcePathCostBudget
-import analysis.lipschitz_hilbert.trees.SourceMarkedStop
+import Analysis.LipschitzHilbert.Packets.SourcePacketPathProduct
+import Analysis.LipschitzHilbert.Trees.SourcePathCostBudget
+import Analysis.LipschitzHilbert.Trees.SourceMarkedStop
 
 namespace OAI
 

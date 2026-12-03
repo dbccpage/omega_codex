@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PoincareFixed
-import algebraic_geometry.abelian_moduli.reference_family.CartesianFiberComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareFixed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianFiberComparison
 
 /-! # Poincare Fixed Comparison -/
 

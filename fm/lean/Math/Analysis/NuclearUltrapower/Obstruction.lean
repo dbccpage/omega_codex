@@ -1,6 +1,6 @@
-import analysis.nuclear_ultrapower.GroupObstruction
-import analysis.nuclear_ultrapower.Kazhdan
-import analysis.nuclear_ultrapower.Model
+import Analysis.NuclearUltrapower.GroupObstruction
+import Analysis.NuclearUltrapower.Kazhdan
+import Analysis.NuclearUltrapower.Model
 
 namespace OAI
 

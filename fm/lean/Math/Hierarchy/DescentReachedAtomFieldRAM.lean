@@ -1,7 +1,7 @@
-import hierarchy.DescentOrdinaryPopulationWord
-import hierarchy.DescentOrdinaryPrimitiveWords
-import hierarchy.DescentReachedAtomHalo
-import hierarchy.DescentOrdinaryAtomVenueRead
+import Hierarchy.DescentOrdinaryPopulationWord
+import Hierarchy.DescentOrdinaryPrimitiveWords
+import Hierarchy.DescentReachedAtomHalo
+import Hierarchy.DescentOrdinaryAtomVenueRead
 
 namespace OAI
 /-! # Reading the packed coefficient field at the actual reached node number -/

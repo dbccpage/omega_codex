@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeWordSlice
-import computability.vpvnp.RAMTapeUnaryWordValue
+import Computability.VPVNP.RAMTapeWordSlice
+import Computability.VPVNP.RAMTapeUnaryWordValue
 
 /-!
 # Exact endpoint words for a processor's cost interval

@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.HilbertSeparable
+import Analysis.FiniteFactor.CrossedProduct.HilbertSeparable
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Topology.Algebra.Module.Basic
 

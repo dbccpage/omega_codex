@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceSlotAdjacent
-import three_flat.diagonal.TraceAdjacent
-import three_flat.routing.SortStage
+import ThreeFlat.Diagonal.TraceSlotAdjacent
+import ThreeFlat.Diagonal.TraceAdjacent
+import ThreeFlat.Routing.SortStage
 
 namespace OAI
 /-! # Stable sorting of bounded memory events by a single binary key

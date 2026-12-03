@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.SchemePoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ConstantPointMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.SchemePoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ConstantPointMap
 
 /-! # Point Retraction -/
 

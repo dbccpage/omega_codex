@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerJointAux
+import Hierarchy.DescentResetPeerJointAux
 
 namespace OAI
 /-! # The four finite fields at the receiver's own sparse address -/

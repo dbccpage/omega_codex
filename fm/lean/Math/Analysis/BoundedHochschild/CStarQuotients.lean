@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.BlockSpans
+import Analysis.BoundedHochschild.BlockSpans
 
 namespace OAI
 

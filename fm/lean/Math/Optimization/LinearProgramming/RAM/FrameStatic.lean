@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.FrameHeaders
-import optimization.linear_programming.ram.RAMFrame
+import Optimization.LinearProgramming.RAM.FrameHeaders
+import Optimization.LinearProgramming.RAM.RAMFrame
 
 /-! Compute the first unused address-register index for a block writing only statically
 addressed index cells. In particular this works uniformly for address-header assemblers. -/

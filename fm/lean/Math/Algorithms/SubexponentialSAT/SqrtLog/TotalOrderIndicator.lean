@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.TotalOrderArray
-import algorithms.subexponential_sat.sqrt_log.TotalOrderDegree
-import algorithms.subexponential_sat.sqrt_log.IdempotentTernary
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.TotalOrderArray
+import Algorithms.SubexponentialSAT.SqrtLog.TotalOrderDegree
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentTernary
 
 namespace OAI.Algorithms
 

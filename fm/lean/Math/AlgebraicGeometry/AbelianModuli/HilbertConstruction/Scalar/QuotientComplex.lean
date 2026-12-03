@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
 import Mathlib.RingTheory.QuotSMulTop
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.RegularCategory
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.RegularCategory
 import Mathlib.Algebra.Homology.Linear
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.HomologySequence

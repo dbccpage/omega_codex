@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ContainedSupportedProgressionKernels
+import Combinatorics.Progressions.Linear.ContainedSupportedProgressionKernels
 
 namespace OAI
 

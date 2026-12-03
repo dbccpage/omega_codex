@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.boundary.gradient.Field
-import analysis.pde.schauder.dirichlet.UniformThirdRegularity
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Field
+import Analysis.PDE.Schauder.Dirichlet.UniformThirdRegularity
 
 noncomputable section
 open Set Module

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticVariational
-import probability.invariant_ising.core.FiniteVariationalBounds
+import Probability.InvariantIsing.Magnetic.MagneticVariational
+import Probability.InvariantIsing.Core.FiniteVariationalBounds
 
 namespace OAI
 

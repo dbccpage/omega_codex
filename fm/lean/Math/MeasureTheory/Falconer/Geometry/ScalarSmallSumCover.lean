@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ScalarRuzsaCovering
-import measure_theory.falconer.estimates.ScalarMixedRefinement
+import MeasureTheory.Falconer.Geometry.ScalarRuzsaCovering
+import MeasureTheory.Falconer.Estimates.ScalarMixedRefinement
 
 namespace OAI
 

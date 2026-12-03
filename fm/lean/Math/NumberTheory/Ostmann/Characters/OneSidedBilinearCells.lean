@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.OneSidedBilinearProgressions
-import number_theory.ostmann.characters.PolynomialSupportPartitionTotal
+import NumberTheory.Ostmann.Characters.OneSidedBilinearProgressions
+import NumberTheory.Ostmann.Characters.PolynomialSupportPartitionTotal
 
 namespace OAI
 

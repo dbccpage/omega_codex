@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FamilyRecognition
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Reembedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FamilyRecognition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Reembedding
 
 /-! # Family Kernel Recovery -/
 

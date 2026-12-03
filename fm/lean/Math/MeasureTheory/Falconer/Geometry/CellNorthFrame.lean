@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.MaskedGeometry
-import measure_theory.falconer.angular.NorthRotation
-import measure_theory.falconer.radial.RadialFreezing
+import MeasureTheory.Falconer.Geometry.MaskedGeometry
+import MeasureTheory.Falconer.Angular.NorthRotation
+import MeasureTheory.Falconer.Radial.RadialFreezing
 
 namespace OAI
 

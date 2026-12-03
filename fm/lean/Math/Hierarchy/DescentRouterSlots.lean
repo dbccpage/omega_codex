@@ -1,4 +1,4 @@
-import hierarchy.DescentRouterBank
+import Hierarchy.DescentRouterBank
 
 namespace OAI
 /-! # Named actual terminals and local bundle words of a physical two-sided bank -/

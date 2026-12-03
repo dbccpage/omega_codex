@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarControlSources
-import hierarchy.DescentDatedPublicValues
+import Hierarchy.DescentCalendarControlSources
+import Hierarchy.DescentDatedPublicValues
 
 namespace OAI
 /-! Native registers of the public range decoder and their zero/shape dispatch at every real host. -/

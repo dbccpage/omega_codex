@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileCodeEquality
-import combinatorics.contingency_tables.dense.DenseIntegerProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileCodeEquality
+import Combinatorics.ContingencyTables.Dense.DenseIntegerProgram
 
 namespace OAI
 

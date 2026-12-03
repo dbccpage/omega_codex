@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingForwardEnergy
-import number_theory.joint_dickman.counting.CoarseCountingConvolutionDischarge
+import NumberTheory.JointDickman.Counting.CountingForwardEnergy
+import NumberTheory.JointDickman.Counting.CoarseCountingConvolutionDischarge
 
 namespace OAI
 

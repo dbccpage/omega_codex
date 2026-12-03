@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.MarkedSource
-import number_theory.dirichlet_l.reflection.SlotCoefficients
+import NumberTheory.DirichletL.Reflection.MarkedSource
+import NumberTheory.DirichletL.Reflection.SlotCoefficients
 
 namespace OAI
 

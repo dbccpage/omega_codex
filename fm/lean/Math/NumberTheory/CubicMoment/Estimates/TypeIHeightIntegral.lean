@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TypeIHeightRanges
-import number_theory.cubic_moment.estimates.HeightIntegralMajorant
-import number_theory.cubic_moment.estimates.HeightEndpointRegularity
+import NumberTheory.CubicMoment.Estimates.TypeIHeightRanges
+import NumberTheory.CubicMoment.Estimates.HeightIntegralMajorant
+import NumberTheory.CubicMoment.Estimates.HeightEndpointRegularity
 
 namespace OAI
 

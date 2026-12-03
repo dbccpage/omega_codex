@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedAnalyzedGlobal
-import analysis.lipschitz_hilbert.estimates.TopWeightedPair
-import analysis.lipschitz_hilbert.packets.PlanarPacketScaling
+import Analysis.LipschitzHilbert.Packets.SourceSupportedAnalyzedGlobal
+import Analysis.LipschitzHilbert.Estimates.TopWeightedPair
+import Analysis.LipschitzHilbert.Packets.PlanarPacketScaling
 
 namespace OAI
 

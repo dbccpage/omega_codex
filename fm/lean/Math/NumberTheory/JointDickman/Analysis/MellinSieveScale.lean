@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinSieveHighFrequency
+import NumberTheory.JointDickman.Analysis.MellinSieveHighFrequency
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.CavityReference
+import Combinatorics.TriangleRemoval.Stability.CavityReference
 
 namespace OAI
 

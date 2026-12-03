@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.PrimitiveWords
+import GroupTheory.SimpleAmenable.CentralCovers.PrimitiveWords
 
 namespace OAI
 

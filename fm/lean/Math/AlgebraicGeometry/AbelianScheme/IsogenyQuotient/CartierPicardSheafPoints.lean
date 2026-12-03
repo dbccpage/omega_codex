@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardSheaf
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTorsionMaps
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RepresentedCharacterSections
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardSheaf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTorsionMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RepresentedCharacterSections
 
 /-! # Cartier Picard Sheaf Points -/
 

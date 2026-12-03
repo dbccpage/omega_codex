@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderPathLifting
+import CategoryTheory.Globular.CylinderPathLifting
 
 namespace OAI
 

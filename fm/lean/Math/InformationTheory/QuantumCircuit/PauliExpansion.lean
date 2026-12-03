@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.PauliBasis
+import InformationTheory.QuantumCircuit.PauliBasis
 
 namespace OAI
 

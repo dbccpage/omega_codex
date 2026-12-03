@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.ToricCoordinates
-import algebraic_geometry.seshadri.cohomology.ToricSpan
-import algebraic_geometry.seshadri.geometry.NestedChart
-import algebraic_geometry.seshadri.cohomology.PlanePairs
+import AlgebraicGeometry.Seshadri.Cohomology.ToricCoordinates
+import AlgebraicGeometry.Seshadri.Cohomology.ToricSpan
+import AlgebraicGeometry.Seshadri.Geometry.NestedChart
+import AlgebraicGeometry.Seshadri.Cohomology.PlanePairs
 
 namespace OAI
 

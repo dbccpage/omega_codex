@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.line.KahlerCommutator
-import algebraic_geometry.divisor_class.chern.ConnectionChartDerivative
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Connection
-import algebraic_geometry.divisor_class.chern.holomorphic_line.AntiForms
-import analysis.hodge_theory.decomposition.ProjectiveConnection
+import AlgebraicGeometry.DivisorClass.Chern.Line.KahlerCommutator
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionChartDerivative
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Connection
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.AntiForms
+import Analysis.HodgeTheory.Decomposition.ProjectiveConnection
 
 /-! # Kahler -/
 

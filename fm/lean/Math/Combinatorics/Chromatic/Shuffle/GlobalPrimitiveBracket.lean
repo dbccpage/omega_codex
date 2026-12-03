@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalPrimitiveGeneration
-import combinatorics.chromatic.shuffle.GlobalSeriesEvaluation
+import Combinatorics.Chromatic.Shuffle.GlobalPrimitiveGeneration
+import Combinatorics.Chromatic.Shuffle.GlobalSeriesEvaluation
 
 namespace OAI
 

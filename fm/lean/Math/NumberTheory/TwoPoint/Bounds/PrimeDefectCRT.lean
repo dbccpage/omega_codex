@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeDefectMean
-import number_theory.two_point.bounds.CRTComparison
+import NumberTheory.TwoPoint.Bounds.PrimeDefectMean
+import NumberTheory.TwoPoint.Bounds.CRTComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.IncidentCoarseRounding
+import MeasureTheory.Falconer.Estimates.IncidentCoarseRounding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.DiagonalCarrier
-import analysis.lipschitz_hilbert.phase.GraphPhaseAverage
+import Analysis.LipschitzHilbert.Phase.DiagonalCarrier
+import Analysis.LipschitzHilbert.Phase.GraphPhaseAverage
 
 namespace OAI
 

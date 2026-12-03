@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FullAtomFourierEnergy
+import NumberTheory.Ostmann.Construction.FullAtomFourierEnergy
 
 namespace OAI
 

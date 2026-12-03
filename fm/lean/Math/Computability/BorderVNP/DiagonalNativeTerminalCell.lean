@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryTerminalReturn
-import computability.border_vnp.DiagonalNativeHistoryCell
+import Computability.BorderVNP.CellPacketGeometryTerminalReturn
+import Computability.BorderVNP.DiagonalNativeHistoryCell
 
 /-! # Restoring the true owned cell from the native terminal geometry return -/
 

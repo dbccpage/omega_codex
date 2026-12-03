@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.CoreFiltering
-import combinatorics.uniform_k_server.SideLinear
-import combinatorics.uniform_k_server.SideFiniteInput
+import Combinatorics.UniformKServer.CoreFiltering
+import Combinatorics.UniformKServer.SideLinear
+import Combinatorics.UniformKServer.SideFiniteInput
 
 namespace OAI
 

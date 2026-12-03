@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalRefreshFamily
-import three_flat.diagonal.SlotBaseChart
-import three_flat.diagonal.SlotImageViews
-import three_flat.diagonal.CompressorShiftSlices
+import ThreeFlat.Diagonal.PhysicalRefreshFamily
+import ThreeFlat.Diagonal.SlotBaseChart
+import ThreeFlat.Diagonal.SlotImageViews
+import ThreeFlat.Diagonal.CompressorShiftSlices
 
 namespace OAI
 /-! # The physical refresh record and RAM share their old graph and demand order -/

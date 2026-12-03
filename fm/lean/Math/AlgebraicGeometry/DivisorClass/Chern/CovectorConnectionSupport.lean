@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.RoughSmooth
-import algebraic_geometry.divisor_class.chern.line.TensorIntegration
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Line.TensorIntegration
 
 /-! # Covector Connection Support -/
 

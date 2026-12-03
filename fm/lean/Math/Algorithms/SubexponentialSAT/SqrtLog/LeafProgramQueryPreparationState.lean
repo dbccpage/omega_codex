@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryPackingFront
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryPackingMetadata
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryArithmeticState
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryGuard
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryProtected
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryPackingFront
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryPackingMetadata
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryArithmeticState
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryGuard
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryProtected
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.InverseMoments
+import Probability.SLE.InverseMoments
 
 namespace OAI
 

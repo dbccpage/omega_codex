@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.BoundaryQuotients
-import category_theory.thomason.PosetComparison
+import CategoryTheory.Thomason.BoundaryQuotients
+import CategoryTheory.Thomason.PosetComparison
 
 namespace OAI
 

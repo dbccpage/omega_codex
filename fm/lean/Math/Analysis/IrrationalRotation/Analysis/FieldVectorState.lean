@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.FieldTraceCyclic
+import Analysis.IrrationalRotation.Operators.FieldTraceCyclic
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 
 namespace OAI

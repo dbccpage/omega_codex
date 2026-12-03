@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRegularMultiplierIdentity
-import number_theory.ostmann.arithmetic.MovingRegularCollisionSupport
+import NumberTheory.Ostmann.Arithmetic.MovingRegularMultiplierIdentity
+import NumberTheory.Ostmann.Arithmetic.MovingRegularCollisionSupport
 
 namespace OAI
 

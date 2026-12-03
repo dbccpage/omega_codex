@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogNormCells
-import number_theory.cubic_moment.estimates.ThinCellCutoff
+import NumberTheory.CubicMoment.Estimates.LogNormCells
+import NumberTheory.CubicMoment.Estimates.ThinCellCutoff
 
 namespace OAI
 

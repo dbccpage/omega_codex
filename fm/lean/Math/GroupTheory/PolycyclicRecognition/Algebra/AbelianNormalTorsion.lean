@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.AbelianNormalFieldRank
-import group_theory.polycyclic_recognition.analysis.FiniteIntegralTorsion
-import group_theory.polycyclic_recognition.algebra.FiniteTorsionPowerSubgroup
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalFieldRank
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIntegralTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteTorsionPowerSubgroup
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.Algebra.Field.ZMod
 

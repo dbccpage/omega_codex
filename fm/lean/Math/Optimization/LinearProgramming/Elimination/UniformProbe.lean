@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.UniformDecision
-import optimization.linear_programming.elimination.UniformFlag
+import Optimization.LinearProgramming.Elimination.UniformDecision
+import Optimization.LinearProgramming.Elimination.UniformFlag
 
 /-! A single fixed scalar/address-RAM probe inserts one candidate, tests its masked Gram
 determinant and erases it on dependence. Its workspace layout is independent of all answers. -/

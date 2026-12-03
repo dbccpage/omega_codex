@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ActualProfiles
+import NumberTheory.DirichletL.Descent.ActualProfiles
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

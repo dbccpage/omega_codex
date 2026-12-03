@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFirstMassLimit
-import mathematical_physics.defocusing_nls.profile.RadialUniformGaugeEnergy
-import mathematical_physics.defocusing_nls.profile.RadialUniformGaugeFirstBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFirstMassLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformGaugeEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformGaugeFirstBoundary
 
 namespace OAI
 

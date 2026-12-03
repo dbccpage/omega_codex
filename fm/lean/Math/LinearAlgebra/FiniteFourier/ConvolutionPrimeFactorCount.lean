@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionAxisCount
+import LinearAlgebra.FiniteFourier.ConvolutionAxisCount
 import Mathlib.Data.Nat.Factorization.Basic
 
 /-! # The number of odd-prime color constraints -/

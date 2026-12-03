@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateLifting
-import number_theory.padic_hodge.integral_comparison.free.DividedReduction
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateLifting
+import NumberTheory.PadicHodge.IntegralComparison.Free.DividedReduction
 
 /-! # Divided Coordinate Lift -/
 

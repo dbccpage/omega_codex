@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.LayerCoordinates
+import Geometry.BallPacking.Annuli.LayerCoordinates
 
 namespace OAI
 

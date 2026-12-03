@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanFacetSupportedAgreement
-import group_theory.polycyclic_recognition.analysis.GoodSheetProfileAgreement
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFacetSupportedAgreement
+import GroupTheory.PolycyclicRecognition.Analysis.GoodSheetProfileAgreement
 
 namespace OAI
 

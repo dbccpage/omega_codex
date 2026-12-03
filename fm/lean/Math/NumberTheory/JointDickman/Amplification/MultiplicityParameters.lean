@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SmallCandidateMultiplicity
+import NumberTheory.JointDickman.Amplification.SmallCandidateMultiplicity
 
 namespace OAI
 

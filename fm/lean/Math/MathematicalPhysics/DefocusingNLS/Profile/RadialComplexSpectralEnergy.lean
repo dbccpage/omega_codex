@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralTesting
 
 namespace OAI
 

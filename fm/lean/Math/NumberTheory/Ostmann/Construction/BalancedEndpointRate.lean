@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.construction.BalancedHalfInitialStatistic
+import NumberTheory.Ostmann.Construction.BalancedHalfInitialStatistic
 
 namespace OAI
 

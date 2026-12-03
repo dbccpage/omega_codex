@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.DampedBoundedEndpointTransport
-import mathematical_physics.boltzmann.branching.DampedEndpointHistories
-import mathematical_physics.boltzmann.branching.DampedBranchingBlocks
-import mathematical_physics.boltzmann.branching.ScaledBlockMass
-import mathematical_physics.boltzmann.compactness.LocalizedDampedBalance
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.DampedBoundedEndpointTransport
+import MathematicalPhysics.Boltzmann.Branching.DampedEndpointHistories
+import MathematicalPhysics.Boltzmann.Branching.DampedBranchingBlocks
+import MathematicalPhysics.Boltzmann.Branching.ScaledBlockMass
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedDampedBalance
 
 namespace OAI
 

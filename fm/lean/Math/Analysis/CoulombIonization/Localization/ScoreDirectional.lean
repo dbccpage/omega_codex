@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.WeightedMoments
-import analysis.coulomb_ionization.localization.ObservationScoreMoments
+import Analysis.CoulombIonization.Localization.WeightedMoments
+import Analysis.CoulombIonization.Localization.ObservationScoreMoments
 
 namespace OAI
 

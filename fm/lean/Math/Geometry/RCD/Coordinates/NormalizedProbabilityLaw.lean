@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.MeasuredTestScaling
+import Geometry.RCD.Sobolev.MeasuredTestScaling
 import Mathlib.MeasureTheory.Measure.Portmanteau
 
 namespace OAI

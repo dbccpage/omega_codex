@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageWorkBanks
-import hierarchy.ProbeStageRecordSpace
+import Hierarchy.ProbeStageWorkBanks
+import Hierarchy.ProbeStageRecordSpace
 
 namespace OAI
 /-! # Public addresses of the three fields of every physical tile -/

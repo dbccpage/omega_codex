@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.split_tangent.HolomorphicHypersurfaces
-import geometry.split_tangent.Basic
-import geometry.split_tangent.ProjectiveLineFrame
-import geometry.split_tangent.RationalCurveFrames
+import Geometry.SplitTangent.HolomorphicHypersurfaces
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.ProjectiveLineFrame
+import Geometry.SplitTangent.RationalCurveFrames
 
 namespace OAI
 

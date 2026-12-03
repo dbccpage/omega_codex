@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalSiteControls
-import hierarchy.DescentTerminalPlacedChipInit
-import hierarchy.DescentTerminalPurchasedFields
-import hierarchy.DescentTerminalMaskedReached
+import Hierarchy.DescentTerminalSiteControls
+import Hierarchy.DescentTerminalPlacedChipInit
+import Hierarchy.DescentTerminalPurchasedFields
+import Hierarchy.DescentTerminalMaskedReached
 
 namespace OAI
 /-! # Original primitive field reads at the true reached row in the terminal sockets -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PermuteJoinBlock
+import Analysis.CoulombRadii.FieldAnalysis.PermuteJoinBlock
 
 namespace OAI
 

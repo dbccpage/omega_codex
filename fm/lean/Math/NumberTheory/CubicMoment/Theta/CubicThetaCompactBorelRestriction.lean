@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaBorelTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaBorelTransport
 
 namespace OAI
 

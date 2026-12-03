@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalShrinkFamily
+import ThreeFlat.Diagonal.PhysicalShrinkFamily
 
 namespace OAI
 /-! # Cardinality of the predecessor after the shrink lane cast -/

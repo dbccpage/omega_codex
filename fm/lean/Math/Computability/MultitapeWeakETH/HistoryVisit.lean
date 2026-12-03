@@ -1,9 +1,9 @@
-import computability.multitape_weak_eth.HistoryChildBank
-import computability.multitape_weak_eth.HistoryStageDispatch
-import computability.multitape_weak_eth.ShrinkKernelReader
-import computability.multitape_weak_eth.HistoryRefreshQuery
-import computability.multitape_weak_eth.SourceReader
-import computability.multitape_weak_eth.WitnessWalk
+import Computability.MultitapeWeakETH.HistoryChildBank
+import Computability.MultitapeWeakETH.HistoryStageDispatch
+import Computability.MultitapeWeakETH.ShrinkKernelReader
+import Computability.MultitapeWeakETH.HistoryRefreshQuery
+import Computability.MultitapeWeakETH.SourceReader
+import Computability.MultitapeWeakETH.WitnessWalk
 
 /-! # A tape visitor for the three chronological witness roles -/
 

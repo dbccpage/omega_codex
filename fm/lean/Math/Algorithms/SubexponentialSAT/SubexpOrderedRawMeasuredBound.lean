@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainMeasuredBound
-import algorithms.subexponential_sat.SubexpOrderedRawBootBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainMeasuredBound
+import Algorithms.SubexponentialSAT.SubexpOrderedRawBootBounds
 
 namespace OAI.Algorithms
 

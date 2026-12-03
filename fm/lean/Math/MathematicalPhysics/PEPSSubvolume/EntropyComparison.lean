@@ -1,7 +1,7 @@
 import Mathlib
-import mathematical_physics.peps_filters.LocalOperators
-import mathematical_physics.peps_subvolume.EntropyHolder
-import mathematical_physics.peps_subvolume.PhysicalCurve
+import MathematicalPhysics.PEPSFilters.LocalOperators
+import MathematicalPhysics.PEPSSubvolume.EntropyHolder
+import MathematicalPhysics.PEPSSubvolume.PhysicalCurve
 
 namespace OAI
 

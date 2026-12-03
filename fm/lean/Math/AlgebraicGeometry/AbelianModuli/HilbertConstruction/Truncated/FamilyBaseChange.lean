@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.ProjectiveFamily
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.QuotientBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.ProjectiveFamily
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.QuotientBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChange
 
 /-! # Family Base Change -/
 

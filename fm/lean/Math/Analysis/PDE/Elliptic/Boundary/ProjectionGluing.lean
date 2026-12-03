@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.HolderGluing
+import Analysis.PDE.Elliptic.Boundary.HolderGluing
 
 /-! Boundary trace, boundary approach, and relative interior Hölder
 estimates combine uniformly, with no assumed closed-domain Hölder bound. -/

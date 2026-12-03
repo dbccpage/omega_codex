@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLargeTupleRestrictedSmoothed
-import number_theory.cubic_moment.theta.CubicThetaCentralAngularPrimeProductSmoothedBilinear
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleRestrictedSmoothed
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralAngularPrimeProductSmoothedBilinear
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentMeasuredHistory
-import hierarchy.DescentResetSplicePrice
+import Hierarchy.DescentMeasuredHistory
+import Hierarchy.DescentResetSplicePrice
 
 namespace OAI
 /-! # Following every profile through the measured subrounds of one reset epoch -/

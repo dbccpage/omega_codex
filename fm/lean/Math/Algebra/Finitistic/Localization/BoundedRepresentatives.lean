@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.BoundedHomotopy
+import Algebra.Finitistic.Localization.BoundedHomotopy
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PrecenterNativeSelectionBudget
-import combinatorics.progressions.estimates.CenteredFiniteSliceResidualEnvelope
+import Combinatorics.Progressions.Dynamics.PrecenterNativeSelectionBudget
+import Combinatorics.Progressions.Estimates.CenteredFiniteSliceResidualEnvelope
 
 namespace OAI
 

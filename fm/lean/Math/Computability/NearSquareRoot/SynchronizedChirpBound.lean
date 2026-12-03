@@ -1,5 +1,5 @@
-import computability.near_square_root.ChirpIncrement
-import computability.near_square_root.ChirpPartition
+import Computability.NearSquareRoot.ChirpIncrement
+import Computability.NearSquareRoot.ChirpPartition
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Tactic

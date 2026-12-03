@@ -1,7 +1,7 @@
-import number_theory.ostmann.tree.Autocorrelation
-import number_theory.ostmann.tree.Mellin
-import number_theory.ostmann.tree.PairMobius
-import number_theory.ostmann.tree.UnitSums
+import NumberTheory.Ostmann.Tree.Autocorrelation
+import NumberTheory.Ostmann.Tree.Mellin
+import NumberTheory.Ostmann.Tree.PairMobius
+import NumberTheory.Ostmann.Tree.UnitSums
 
 namespace OAI
 

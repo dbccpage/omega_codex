@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.SuffixParityFaces
+import Algebra.Finitistic.Bar.SuffixParityFaces
 
 namespace OAI
 open CategoryTheory TensorProduct TrivSqZeroExt

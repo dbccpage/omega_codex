@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSourceLookupWords
-import computability.border_vnp.DiagonalSourceOwnedLookup
+import Computability.BorderVNP.DiagonalSourceLookupWords
+import Computability.BorderVNP.DiagonalSourceOwnedLookup
 
 /-! # Lookup of the signed packet at the ownership return of the reconstructed source -/
 

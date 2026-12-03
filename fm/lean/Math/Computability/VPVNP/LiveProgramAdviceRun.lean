@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveProgramAdviceSplice
-import computability.vpvnp.LiveProgramAdvicePackRun
-import computability.vpvnp.LiveDeterministicPaths
-import computability.vpvnp.LiveEvaluatorAdviceResources
+import Computability.VPVNP.LiveProgramAdviceSplice
+import Computability.VPVNP.LiveProgramAdvicePackRun
+import Computability.VPVNP.LiveDeterministicPaths
+import Computability.VPVNP.LiveEvaluatorAdviceResources
 
 /-!
 # The four linked advice stages of the live program

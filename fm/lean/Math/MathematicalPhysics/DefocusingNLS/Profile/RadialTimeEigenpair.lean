@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialTimeCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTimeCalculus
 
 namespace OAI
 

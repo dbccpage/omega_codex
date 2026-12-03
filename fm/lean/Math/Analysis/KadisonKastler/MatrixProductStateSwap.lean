@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixBlockSwap
-import analysis.kadison_kastler.ProductStateCentralizer
-import analysis.kadison_kastler.PublishedKaplansky
+import Analysis.KadisonKastler.MatrixBlockSwap
+import Analysis.KadisonKastler.ProductStateCentralizer
+import Analysis.KadisonKastler.PublishedKaplansky
 
 namespace OAI
 

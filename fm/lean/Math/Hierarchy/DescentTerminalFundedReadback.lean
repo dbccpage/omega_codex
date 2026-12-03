@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorShelf
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorShelf
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Physical readbacks shared by the funded dated program and the final verifier -/

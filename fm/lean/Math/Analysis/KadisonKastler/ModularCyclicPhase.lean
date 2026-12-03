@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.ResolventMeasureFaithful
-import analysis.kadison_kastler.ResolventMultiplierBounds
-import analysis.kadison_kastler.ResolventMultiplierLimit
-import analysis.kadison_kastler.ModularSpectralPhase
+import Analysis.KadisonKastler.ResolventMeasureFaithful
+import Analysis.KadisonKastler.ResolventMultiplierBounds
+import Analysis.KadisonKastler.ResolventMultiplierLimit
+import Analysis.KadisonKastler.ModularSpectralPhase
 
 namespace OAI
 

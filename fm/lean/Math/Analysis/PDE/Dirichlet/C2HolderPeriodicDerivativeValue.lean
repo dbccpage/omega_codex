@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.C2HolderNonlinear
+import Analysis.PDE.Dirichlet.C2HolderNonlinear
 
 open Set
 open scoped Matrix.Norms.Elementwise ContDiff

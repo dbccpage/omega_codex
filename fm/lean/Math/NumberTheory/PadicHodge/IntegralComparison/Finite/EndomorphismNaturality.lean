@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.PullbackCharacter
-import number_theory.padic_hodge.integral_comparison.endomorphism.CoverSquares
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PullbackCharacter
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.CoverSquares
 
 /-! # Endomorphism Naturality -/
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.AdaptedChartFamilyLemmas
-import geometry.nodal_sets.charts.ChartHessianLemmas
-import geometry.nodal_sets.elliptic.PhaseContactFamily
+import Geometry.NodalSets.Charts.AdaptedChartFamilyLemmas
+import Geometry.NodalSets.Charts.ChartHessianLemmas
+import Geometry.NodalSets.Elliptic.PhaseContactFamily
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.foundations.scheme.OpenImmersionPoints
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.complex_points.analytic.LocalizationPointTopology
-import algebraic_geometry.complex_points.analytic.AffineOpenLifts
+import AlgebraicGeometry.Foundations.Scheme.OpenImmersionPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.ComplexPoints.Analytic.LocalizationPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOpenLifts
 
 /-! # Open Immersion -/
 

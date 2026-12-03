@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorChoice
-import hierarchy.ProtocolRAMPruneFlag
+import Hierarchy.DescentExteriorChoice
+import Hierarchy.ProtocolRAMPruneFlag
 
 namespace OAI
 /-! # One zero coefficient authenticates every native exterior proposal -/

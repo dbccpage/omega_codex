@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenConditions
-import computability.degree_rigidity.cohen_forcing.EncodedForcing
-import computability.degree_rigidity.set_models.SetModelArithmeticSyntax
+import Computability.DegreeRigidity.CohenForcing.InternalCohenConditions
+import Computability.DegreeRigidity.CohenForcing.EncodedForcing
+import Computability.DegreeRigidity.SetModels.SetModelArithmeticSyntax
 
 namespace OAI
 

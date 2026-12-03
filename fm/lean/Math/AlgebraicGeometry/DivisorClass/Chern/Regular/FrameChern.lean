@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.FrameAnalyticTransitions
-import algebraic_geometry.divisor_class.chern.Iso
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FrameAnalyticTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Iso
 
 /-! # Frame Chern -/
 

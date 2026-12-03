@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPaperRadius
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPaperRadius
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic
 

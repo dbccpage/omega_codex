@@ -1,8 +1,8 @@
-import hierarchy.DescentPaddedRasterValue
-import hierarchy.DescentOrdinaryOriginReturn
-import hierarchy.DescentOrdinaryOriginSupport
-import hierarchy.DescentReachedPaidRaster
-import hierarchy.DescentReachedAtomFieldRAM
+import Hierarchy.DescentPaddedRasterValue
+import Hierarchy.DescentOrdinaryOriginReturn
+import Hierarchy.DescentOrdinaryOriginSupport
+import Hierarchy.DescentReachedPaidRaster
+import Hierarchy.DescentReachedAtomFieldRAM
 
 namespace OAI
 /-! The actual dated signed venue and full old archive supply every returned positive node ordinal. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.AllowanceOrbit
-import analysis.laughlin_fock.FourHighest
+import Analysis.LaughlinFock.AllowanceOrbit
+import Analysis.LaughlinFock.FourHighest
 
 namespace OAI
 

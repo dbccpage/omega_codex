@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ActiveTailSlicedProfileComparison
-import combinatorics.progressions.estimates.AllocatedContinuousProxyAveraging
+import Combinatorics.Progressions.Estimates.ActiveTailSlicedProfileComparison
+import Combinatorics.Progressions.Estimates.AllocatedContinuousProxyAveraging
 
 namespace OAI
 

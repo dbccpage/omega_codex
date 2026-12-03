@@ -1,4 +1,4 @@
-import probability.matroid_secretary.secretary.PrefixObservationModel
+import Probability.MatroidSecretary.Secretary.PrefixObservationModel
 
 /-!
 # Online information model for the full-seed secretary consequence

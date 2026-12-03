@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.HilbertFlow
+import Dynamics.TriangleBilliards.HilbertFlow
 
 namespace OAI
 

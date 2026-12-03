@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.affine.ChartSectionEpi
-import number_theory.padic_hodge.geometric_comparison.affine.CechCokernel
-import algebraic_geometry.crystalline.cohomology.InjectiveCycle
-import algebraic_geometry.crystalline.cohomology.SheafGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Affine.ChartSectionEpi
+import NumberTheory.PadicHodge.GeometricComparison.Affine.CechCokernel
+import AlgebraicGeometry.Crystalline.Cohomology.InjectiveCycle
+import AlgebraicGeometry.Crystalline.Cohomology.SheafGlobal
 
 /-! # Chart Ext Vanishing -/
 

@@ -1,7 +1,7 @@
-import probability.free_ising.ising.CopyOrbitAverage
-import probability.free_ising.ising.CopyWeightedCut
-import probability.free_ising.trees.InfiniteCanonicalPathResponse
-import probability.free_ising.trees.PathPrefix
+import Probability.FreeIsing.Ising.CopyOrbitAverage
+import Probability.FreeIsing.Ising.CopyWeightedCut
+import Probability.FreeIsing.Trees.InfiniteCanonicalPathResponse
+import Probability.FreeIsing.Trees.PathPrefix
 
 namespace OAI
 

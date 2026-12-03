@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarVariationDischarge
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarProcessorMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarVariationDischarge
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarProcessorMain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavityErrorLimit
-import probability.diluted_spin.IncrementCavityProxy
+import Probability.DilutedSpin.CavityErrorLimit
+import Probability.DilutedSpin.IncrementCavityProxy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.product_measure.MonotoneIndicatorUpper
-import probability.critical_percolation.graph_geometry.UniformGeometry
-import probability.critical_percolation.criticality.TwoPointSelf
+import Probability.CriticalPercolation.ProductMeasure.MonotoneIndicatorUpper
+import Probability.CriticalPercolation.GraphGeometry.UniformGeometry
+import Probability.CriticalPercolation.Criticality.TwoPointSelf
 
 namespace OAI
 

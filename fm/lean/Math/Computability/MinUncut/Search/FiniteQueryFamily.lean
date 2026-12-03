@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.SignedGraph
-import computability.min_uncut.analysis.GaussianRows
+import Computability.MinUncut.Graphs.SignedGraph
+import Computability.MinUncut.Analysis.GaussianRows
 
 namespace OAI
 

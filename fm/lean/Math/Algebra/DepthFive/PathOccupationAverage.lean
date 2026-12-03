@@ -1,5 +1,5 @@
-import algebra.depth_five.PathOccupationGroups
-import algebra.depth_five.BidegreeOccupationSum
+import Algebra.DepthFive.PathOccupationGroups
+import Algebra.DepthFive.BidegreeOccupationSum
 
 namespace OAI
 

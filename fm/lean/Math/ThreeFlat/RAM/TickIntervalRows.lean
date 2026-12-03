@@ -1,5 +1,5 @@
-import three_flat.ram.TickIntervalFill
-import three_flat.diagonal.TickGroupIntervals
+import ThreeFlat.RAM.TickIntervalFill
+import ThreeFlat.Diagonal.TickGroupIntervals
 
 namespace OAI
 /-! # The descriptor layout, clipped payload and register invariants of the interval cursor -/

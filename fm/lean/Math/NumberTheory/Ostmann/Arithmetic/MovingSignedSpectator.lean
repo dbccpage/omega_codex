@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSpectatorCongruence
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCongruence
 
 namespace OAI
 

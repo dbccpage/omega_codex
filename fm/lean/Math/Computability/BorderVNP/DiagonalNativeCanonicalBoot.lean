@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativePositivePacket
-import computability.border_vnp.PackedHistoryEvaluation
+import Computability.BorderVNP.DiagonalNativePositivePacket
+import Computability.BorderVNP.PackedHistoryEvaluation
 
 /-! # The positive team on the boot trace used by the checked adaptive profile -/
 

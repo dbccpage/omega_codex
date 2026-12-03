@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ComponentRatios
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ComponentRatios
 
 /-! # Component Ratio Local Coordinates -/
 

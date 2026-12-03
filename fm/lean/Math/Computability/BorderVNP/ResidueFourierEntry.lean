@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueFourier
-import computability.border_vnp.BranchGridExtension
+import Computability.BorderVNP.ResidueFourier
+import Computability.BorderVNP.BranchGridExtension
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.Algebra.MonoidAlgebra.Lift
 

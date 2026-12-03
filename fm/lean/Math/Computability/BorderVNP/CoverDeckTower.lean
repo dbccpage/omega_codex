@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckAddress
-import computability.border_vnp.CoverDeckSelection
+import Computability.BorderVNP.CoverDeckAddress
+import Computability.BorderVNP.CoverDeckSelection
 
 /-!
 # Deck residues in the product cover

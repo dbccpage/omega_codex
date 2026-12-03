@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.NoetherianIdealSheafColon
+import AlgebraicGeometry.Resolution.Blowups.NoetherianIdealSheafColon
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 
 /-! # Colon Restriction -/

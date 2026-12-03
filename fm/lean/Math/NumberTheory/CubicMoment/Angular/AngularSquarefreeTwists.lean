@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeCoordinateCollection
-import number_theory.cubic_moment.angular.AngularResidueLift
+import NumberTheory.CubicMoment.Angular.AngularPrimeCoordinateCollection
+import NumberTheory.CubicMoment.Angular.AngularResidueLift
 
 namespace OAI
 

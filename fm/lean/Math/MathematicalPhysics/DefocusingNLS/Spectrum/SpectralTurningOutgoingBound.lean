@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingComparison
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPositiveReverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPositiveReverse
 
 namespace OAI
 

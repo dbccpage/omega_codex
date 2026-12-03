@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialDerivativeInterpolation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDerivativeInterpolation
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 
 namespace OAI

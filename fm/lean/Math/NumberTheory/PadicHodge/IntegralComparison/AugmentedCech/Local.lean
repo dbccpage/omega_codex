@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.HomologyFunctor
-import number_theory.padic_hodge.integral_comparison.CohomologyEndpoints
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.HomologyFunctor
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyEndpoints
 
 /-! # Local -/
 

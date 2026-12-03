@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.PlainGlobalActual
-import number_theory.dirichlet_l.moments.CoreFloor
-import number_theory.dirichlet_l.moments.DetectorDictionary
+import NumberTheory.DirichletL.Moments.PlainGlobalActual
+import NumberTheory.DirichletL.Moments.CoreFloor
+import NumberTheory.DirichletL.Moments.DetectorDictionary
 
 namespace OAI
 

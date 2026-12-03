@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SurjectiveBase
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.WedgeAlgebra
+import NumberTheory.PadicHodge.GeometricComparison.SurjectiveBase
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.WedgeAlgebra
 
 /-! # Surjective Base Product -/
 

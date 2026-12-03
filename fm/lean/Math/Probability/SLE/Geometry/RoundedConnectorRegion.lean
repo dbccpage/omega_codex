@@ -1,5 +1,5 @@
-import probability.sle.geometry.RoundedConnectorGeometry
-import probability.sle.geometry.RoundedConnectorBands
+import Probability.SLE.Geometry.RoundedConnectorGeometry
+import Probability.SLE.Geometry.RoundedConnectorBands
 
 namespace OAI
 

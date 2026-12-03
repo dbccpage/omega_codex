@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.UniformPrimitiveNormal
-import geometry.surface_immersion.primitive.UniformMixedProfile
-import geometry.surface_immersion.primitive.UniformScaledLongitudinalProfile
+import Geometry.SurfaceImmersion.Primitive.UniformPrimitiveNormal
+import Geometry.SurfaceImmersion.Primitive.UniformMixedProfile
+import Geometry.SurfaceImmersion.Primitive.UniformScaledLongitudinalProfile
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.cotype.L2MomentLifts
+import Analysis.Cotype.L2MomentLifts
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

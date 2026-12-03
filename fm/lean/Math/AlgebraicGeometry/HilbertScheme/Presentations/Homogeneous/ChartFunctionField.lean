@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.RationalCoordinateDegrees
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Dehomogenization
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalCoordinateDegrees
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Dehomogenization
 
 /-! # Chart Function Field -/
 

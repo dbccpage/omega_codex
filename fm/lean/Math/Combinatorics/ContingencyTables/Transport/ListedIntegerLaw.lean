@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.CanonicalIntegerLaw
-import combinatorics.contingency_tables.transport.BooleanIntegerLaw
-import combinatorics.contingency_tables.transport.ListedBooleanDraw
+import Combinatorics.ContingencyTables.Transport.CanonicalIntegerLaw
+import Combinatorics.ContingencyTables.Transport.BooleanIntegerLaw
+import Combinatorics.ContingencyTables.Transport.ListedBooleanDraw
 
 namespace OAI
 

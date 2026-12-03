@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.Principal
-import number_theory.padic_hodge.integral_comparison.supported.PDLogarithmicBoundary
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechLargeTop
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Principal
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDLogarithmicBoundary
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechLargeTop
 
 /-! # Residue Class -/
 

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.compression.CompressionWorkBounds
-import combinatorics.low_space_subset_sum.counting.ResidueMatchAccounting
-import combinatorics.low_space_subset_sum.streams.DictionaryPrefixes
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionWorkBounds
+import Combinatorics.LowSpaceSubsetSum.Counting.ResidueMatchAccounting
+import Combinatorics.LowSpaceSubsetSum.Streams.DictionaryPrefixes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoordinateFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineSchemeModels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoordinateFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineSchemeModels
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Open Diagram -/

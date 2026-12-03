@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ParentChildRetention
-import measure_theory.falconer.estimates.LocalPrefixCenters
+import MeasureTheory.Falconer.Estimates.ParentChildRetention
+import MeasureTheory.Falconer.Estimates.LocalPrefixCenters
 
 namespace OAI
 

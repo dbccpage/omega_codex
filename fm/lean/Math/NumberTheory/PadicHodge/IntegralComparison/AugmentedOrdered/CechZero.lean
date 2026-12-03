@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.Cech
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.Cech
 
 /-! # Cech Zero -/
 

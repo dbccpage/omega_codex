@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverProductSamplesDeck
-import computability.border_vnp.ShortenEpochConcentration
+import Computability.BorderVNP.CoverProductSamplesDeck
+import Computability.BorderVNP.ShortenEpochConcentration
 
 /-!
 # Counts of the actual wires in one moved pack

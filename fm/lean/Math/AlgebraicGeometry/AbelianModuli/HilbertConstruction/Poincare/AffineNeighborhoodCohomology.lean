@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineLocalizedModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.PointLocalAlgebraCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineLocalizedModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.PointLocalAlgebraCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineVanishing
 
 /-! # Affine Neighborhood Cohomology -/
 

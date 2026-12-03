@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCoreCatalogueOperands
-import hierarchy.ProtocolRAMCatalogueRowFields
-import hierarchy.ProbePositiveSiteRows
+import Hierarchy.ProtocolRAMCoreCatalogueOperands
+import Hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProbePositiveSiteRows
 
 namespace OAI
 /-! # Five native core-catalogue fields at the format's original row ordinal -/

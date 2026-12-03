@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.HereditaryCorner
+import Analysis.Pureness.Comparison.HereditaryCorner
 import Mathlib.Analysis.CStarAlgebra.Projection
 
 namespace OAI

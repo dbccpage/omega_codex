@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredRays
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredEnergyUniform
-import number_theory.dirichlet_l.descent.GlobalPriorityFilteredEnergy
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredRays
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredEnergyUniform
+import NumberTheory.DirichletL.Descent.GlobalPriorityFilteredEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SourceStructureBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SourceStructureBaseChange
 
 /-! # Pushforward Structure Base Change -/
 

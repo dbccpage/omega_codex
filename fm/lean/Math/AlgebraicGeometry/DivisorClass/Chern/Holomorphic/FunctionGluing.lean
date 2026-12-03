@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_section.Data
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSection.Data
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Function Gluing -/

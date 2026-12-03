@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.CompensatedSquareLimit
-import probability.free_ising.estimates.MessageFunction
-import probability.free_ising.ising.ObservationComparison
+import Probability.FreeIsing.Estimates.CompensatedSquareLimit
+import Probability.FreeIsing.Estimates.MessageFunction
+import Probability.FreeIsing.Ising.ObservationComparison
 
 namespace OAI
 

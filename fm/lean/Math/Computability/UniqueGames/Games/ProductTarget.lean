@@ -1,8 +1,8 @@
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.Nat.Digits.Lemmas
-import computability.unique_games.games.FinishBoundsLemmas
-import computability.unique_games.machines.MachineBinaryInputReductionLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
+import Computability.UniqueGames.Machines.MachineBinaryInputReductionLemmas
 
 namespace OAI
 

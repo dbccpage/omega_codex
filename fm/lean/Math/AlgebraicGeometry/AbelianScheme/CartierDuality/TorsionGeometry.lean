@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.TorsionSheaves
-import algebraic_geometry.abelian_scheme.cartier_duality.GeometricFiniteness
-import algebraic_geometry.abelian_scheme.torsion_quotient.Left
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationFlat
+import AlgebraicGeometry.AbelianScheme.CartierDuality.TorsionSheaves
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GeometricFiniteness
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Left
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationFlat
 
 /-! # Torsion Geometry -/
 

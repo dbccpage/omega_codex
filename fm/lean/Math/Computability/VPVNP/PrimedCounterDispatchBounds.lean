@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterDispatchPrefix
+import Computability.VPVNP.PrimedCounterDispatchPrefix
 
 /-!
 # Cursor bounds and the outer dispatch tests

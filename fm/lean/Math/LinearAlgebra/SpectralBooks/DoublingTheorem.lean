@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GroupedDoubling
-import linear_algebra.spectral_books.WireCollapse
+import LinearAlgebra.SpectralBooks.GroupedDoubling
+import LinearAlgebra.SpectralBooks.WireCollapse
 
 /-! # Doubling a spectral price over every field -/
 

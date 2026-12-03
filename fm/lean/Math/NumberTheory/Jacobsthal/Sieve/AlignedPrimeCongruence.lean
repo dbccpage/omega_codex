@@ -6,8 +6,8 @@ import Mathlib.Data.Finset.Max
 import Mathlib.Order.Interval.Finset.Nat
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import number_theory.jacobsthal.estimates.FactorDividesAbscissa
-import number_theory.jacobsthal.primes.PrimeHitRepresentative
+import NumberTheory.Jacobsthal.Estimates.FactorDividesAbscissa
+import NumberTheory.Jacobsthal.Primes.PrimeHitRepresentative
 
 namespace OAI
 

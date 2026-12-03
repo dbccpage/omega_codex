@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.ChowInjective
-import algebraic_geometry.divisors.line_bundles.affine_line.ChowSurjective
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ChowInjective
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ChowSurjective
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
 
 /-! # Chow Equiv -/
 

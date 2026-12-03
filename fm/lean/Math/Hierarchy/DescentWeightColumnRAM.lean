@@ -1,5 +1,5 @@
-import hierarchy.DescentCorrelationRAM
-import hierarchy.DescentMixingIntegerWeights
+import Hierarchy.DescentCorrelationRAM
+import Hierarchy.DescentMixingIntegerWeights
 
 namespace OAI
 /-! # Publishing a chosen depth's true integer estimator coefficients -/

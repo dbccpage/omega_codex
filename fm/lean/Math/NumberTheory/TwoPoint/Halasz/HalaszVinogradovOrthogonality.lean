@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszVinogradovDiagonal
+import NumberTheory.TwoPoint.Halasz.HalaszVinogradovDiagonal
 import Mathlib.Analysis.Fourier.AddCircle
 import Mathlib.MeasureTheory.Integral.Pi
 import Mathlib.MeasureTheory.Function.LocallyIntegrable

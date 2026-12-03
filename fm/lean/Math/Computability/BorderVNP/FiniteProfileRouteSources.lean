@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteProfileTeamFront
-import computability.border_vnp.CubeRouteProfileInputs
+import Computability.BorderVNP.FiniteProfileTeamFront
+import Computability.BorderVNP.CubeRouteProfileInputs
 
 /-! # Routing sources at the end of the finite processor's actual profile prefix
 

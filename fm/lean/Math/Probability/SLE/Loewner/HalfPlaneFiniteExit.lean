@@ -1,5 +1,5 @@
-import probability.sle.geometry.NoBoundaryAtoms
-import probability.sle.geometry.HalfPlaneChartBoundary
+import Probability.SLE.Geometry.NoBoundaryAtoms
+import Probability.SLE.Geometry.HalfPlaneChartBoundary
 
 namespace OAI
 

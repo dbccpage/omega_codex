@@ -1,4 +1,4 @@
-import computability.finite_compiler.Effectivity
+import Computability.FiniteCompiler.Effectivity
 
 namespace OAI
 

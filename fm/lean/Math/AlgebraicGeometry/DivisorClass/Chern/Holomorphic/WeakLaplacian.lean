@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.Green
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianHilbertPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.Green
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianHilbertPair
 
 /-! # Weak Laplacian -/
 

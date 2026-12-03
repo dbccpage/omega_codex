@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.detector.RowRadicalConductor
-import number_theory.dirichlet_l.hecke.DyadicReflectedControl
-import number_theory.dirichlet_l.prime_rows.DiskControl
-import number_theory.dirichlet_l.prime_rows.BufferedBin
-import number_theory.dirichlet_l.prime_rows.PrincipalMask
-import number_theory.dirichlet_l.prime_rows.Valuation
+import NumberTheory.DirichletL.Detector.RowRadicalConductor
+import NumberTheory.DirichletL.Hecke.DyadicReflectedControl
+import NumberTheory.DirichletL.PrimeRows.DiskControl
+import NumberTheory.DirichletL.PrimeRows.BufferedBin
+import NumberTheory.DirichletL.PrimeRows.PrincipalMask
+import NumberTheory.DirichletL.PrimeRows.Valuation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.CRTWindowScore
-import combinatorics.progressions.polynomial.PolynomialShearParameterBudget
+import Combinatorics.Progressions.Lattices.CRTWindowScore
+import Combinatorics.Progressions.Polynomial.PolynomialShearParameterBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSourceWalk
-import computability.vpvnp.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorSourceWalk
+import Computability.VPVNP.CompressorRefreshStageFrame
 
 /-!
 # Joining chronological source evidence

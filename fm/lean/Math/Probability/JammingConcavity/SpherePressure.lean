@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.DeletionMeasurePreservingSelectRows
+import Probability.JammingConcavity.DeletionMeasurePreservingSelectRows
 
 namespace OAI
 

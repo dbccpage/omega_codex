@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.HolderOscillation
+import Analysis.PDE.Elliptic.Boundary.HolderOscillation
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 /-! A genuine quantitative boundary C¹,α expansion for classical elliptic

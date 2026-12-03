@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.FiniteLaw
+import Probability.TraceReconstruction.FiniteLaw
 
 namespace OAI
 

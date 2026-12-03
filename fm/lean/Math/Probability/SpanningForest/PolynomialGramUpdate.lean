@@ -1,4 +1,4 @@
-import probability.spanning_forest.GramDeterminantUpdate
+import Probability.SpanningForest.GramDeterminantUpdate
 
 namespace OAI
 

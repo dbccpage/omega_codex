@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialTestBound
-import measure_theory.falconer.radial.MollifiedRadialBound
+import MeasureTheory.Falconer.Radial.RadialTestBound
+import MeasureTheory.Falconer.Radial.MollifiedRadialBound
 
 namespace OAI
 

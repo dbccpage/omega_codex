@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTerminalReachableFrame
-import computability.vpvnp.PairSimulationSharedBitControl
-import computability.vpvnp.PairSimulationVertexControlFrame
-import computability.vpvnp.LiveTerminalReachableFrame
+import Computability.VPVNP.PairTerminalReachableFrame
+import Computability.VPVNP.PairSimulationSharedBitControl
+import Computability.VPVNP.PairSimulationVertexControlFrame
+import Computability.VPVNP.LiveTerminalReachableFrame
 
 /-!
 # Reachable frames of the actual terminal bit and vertex workers

@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedLayerWalshCompiler
-import computability.near_square_root.PhysicalWalshCompileNodeRoutedFor
+import Computability.NearSquareRoot.FixedLayerWalshCompiler
+import Computability.NearSquareRoot.PhysicalWalshCompileNodeRoutedFor
 
 /-! # Literal compiled pieces for a specified signed template selector -/
 

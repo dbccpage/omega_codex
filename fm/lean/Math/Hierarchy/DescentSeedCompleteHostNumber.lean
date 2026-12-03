@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedCompleteHostCount
+import Hierarchy.DescentSeedCompleteHostCount
 
 namespace OAI
 /-! # Exact natural shared host count at the physical first date -/

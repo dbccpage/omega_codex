@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockPowerPathLimit
+import Probability.SKFluctuations.ClockPowerPathLimit
 
 namespace OAI
 

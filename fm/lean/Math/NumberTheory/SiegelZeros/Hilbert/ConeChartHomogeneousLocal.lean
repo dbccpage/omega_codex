@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.intersection.ConeProjectivePoint
-import number_theory.siegel_zeros.local_algebra.AffineProjChartPolynomialEquiv
+import NumberTheory.SiegelZeros.Intersection.ConeProjectivePoint
+import NumberTheory.SiegelZeros.LocalAlgebra.AffineProjChartPolynomialEquiv
 
 namespace OAI
 

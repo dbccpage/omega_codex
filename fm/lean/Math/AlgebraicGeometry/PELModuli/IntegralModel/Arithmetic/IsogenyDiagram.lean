@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.IsogenyQuotientComparison
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.QuotientFactor
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyQuotientComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.QuotientFactor
 
 /-! # Isogeny Diagram -/
 

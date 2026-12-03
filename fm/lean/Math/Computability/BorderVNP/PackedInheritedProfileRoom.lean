@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedVirtualRead
-import computability.border_vnp.PackedBankPacketLocality
+import Computability.BorderVNP.PackedInheritedVirtualRead
+import Computability.BorderVNP.PackedBankPacketLocality
 
 /-! # Address bounds for the intrinsic profile birth packets
 

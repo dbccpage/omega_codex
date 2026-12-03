@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.TwoLiftStates
+import Combinatorics.ContingencyTables.Transport.TwoLiftStates
 
 namespace OAI
 

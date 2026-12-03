@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.EuclideanRadialGreen
-import geometry.rcd.coordinates.FrozenJetTransport
+import Geometry.RCD.Harmonic.EuclideanRadialGreen
+import Geometry.RCD.Coordinates.FrozenJetTransport
 
 namespace OAI
 

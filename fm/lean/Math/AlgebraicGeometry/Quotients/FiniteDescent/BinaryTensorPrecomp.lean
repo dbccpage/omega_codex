@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.BinaryTensorId
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorId
 
 /-! # Binary Tensor Precomp -/
 

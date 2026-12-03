@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalGridBlockHosts
-import computability.border_vnp.DiagonalExternalSewFieldRows
+import Computability.BorderVNP.DiagonalExternalGridBlockHosts
+import Computability.BorderVNP.DiagonalExternalSewFieldRows
 
 /-! # Recovering a sewn block host from the actual grouped terminal port
 

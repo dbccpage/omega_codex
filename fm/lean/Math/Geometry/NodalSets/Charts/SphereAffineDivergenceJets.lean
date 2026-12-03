@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.IntrinsicDivergenceCoefficients
-import geometry.nodal_sets.elliptic.RealAffinePartialJets
-import geometry.nodal_sets.elliptic.SmallRoundPerturbation
+import Geometry.NodalSets.Coefficients.IntrinsicDivergenceCoefficients
+import Geometry.NodalSets.Elliptic.RealAffinePartialJets
+import Geometry.NodalSets.Elliptic.SmallRoundPerturbation
 
 namespace OAI
 

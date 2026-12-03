@@ -1,6 +1,6 @@
-import hierarchy.TaggedData
-import hierarchy.Catalyst
-import hierarchy.CorrectionProducts
+import Hierarchy.TaggedData
+import Hierarchy.Catalyst
+import Hierarchy.CorrectionProducts
 
 namespace OAI
 /-! # Local projection to the exposed permutation tags -/

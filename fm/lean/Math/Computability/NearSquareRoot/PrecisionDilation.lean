@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionPairProgram
-import computability.near_square_root.PrecisionPhaseTable
-import computability.near_square_root.PrecisionPhaseSelection
-import computability.near_square_root.PrecisionScaledChirp
-import computability.near_square_root.SynchronizedShortTransform
+import Computability.NearSquareRoot.PrecisionPairProgram
+import Computability.NearSquareRoot.PrecisionPhaseTable
+import Computability.NearSquareRoot.PrecisionPhaseSelection
+import Computability.NearSquareRoot.PrecisionScaledChirp
+import Computability.NearSquareRoot.SynchronizedShortTransform
 
 /-! # Computing the six dilation coefficients of a padded chirp
 

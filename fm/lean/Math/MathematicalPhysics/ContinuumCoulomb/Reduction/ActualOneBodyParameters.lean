@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.reduction.ActualOneBodyScale
-import mathematical_physics.continuum_coulomb.many_body.FiniteBoxScale
-import mathematical_physics.continuum_coulomb.one_particle.ScalarScaleBudgets
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ActualOneBodyScale
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteBoxScale
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ScalarScaleBudgets
 
 namespace OAI
 

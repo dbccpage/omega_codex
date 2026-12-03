@@ -1,5 +1,5 @@
-import analysis.mass_action.Model
-import analysis.mass_action.ODEUniqueness
+import Analysis.MassAction.Model
+import Analysis.MassAction.ODEUniqueness
 
 namespace OAI
 

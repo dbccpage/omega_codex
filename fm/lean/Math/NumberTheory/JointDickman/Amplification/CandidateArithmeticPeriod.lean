@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ActualArithmeticLimit
+import NumberTheory.JointDickman.Amplification.ActualArithmeticLimit
 
 namespace OAI
 

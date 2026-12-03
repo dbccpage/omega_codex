@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinPhysicalOperators
+import MathematicalPhysics.Heisenberg.SpinPhysicalOperators
 
 namespace OAI
 

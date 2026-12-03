@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteWeightCountPrefix
+import NumberTheory.JointDickman.Amplification.FiniteWeightCountPrefix
 
 namespace OAI
 

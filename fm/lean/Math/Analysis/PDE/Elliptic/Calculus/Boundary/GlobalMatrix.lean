@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.calculus.boundary.ChartFields
-import analysis.pde.dirichlet.CalculusBoundaryIsometry
-import analysis.pde.schauder.dirichlet.EuclideanCoefficientHolder
+import Analysis.PDE.Elliptic.Calculus.Boundary.ChartFields
+import Analysis.PDE.Dirichlet.CalculusBoundaryIsometry
+import Analysis.PDE.Schauder.Dirichlet.EuclideanCoefficientHolder
 
 /-! A genuine globally Hölder matrix representative of the transformed
 coefficient on a closed convex chart patch. -/

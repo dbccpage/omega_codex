@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPhysicalFiber
+import Computability.NearSquareRoot.SynchronizedPhysicalFiber
 import Mathlib.Data.Nat.Bitwise
 
 /-! # A butterfly partner in the packed Walsh address space -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.TwoFluxDivergence
-import analysis.conductivity.variational.LocalizedFirstPotential
+import Analysis.Conductivity.Flux.TwoFluxDivergence
+import Analysis.Conductivity.Variational.LocalizedFirstPotential
 
 namespace OAI
 

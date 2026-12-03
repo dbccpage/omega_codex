@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Isotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Isotropy
 
 /-! # Pairing From Points -/
 

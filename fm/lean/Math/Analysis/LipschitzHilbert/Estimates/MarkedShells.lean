@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SeparatedPacking
+import Analysis.LipschitzHilbert.Geometry.SeparatedPacking
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Algebra.Order.Archimedean.Basic

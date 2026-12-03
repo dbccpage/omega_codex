@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ProperlyInfiniteBound
-import analysis.commutator.TwoIsometries
+import Analysis.Commutator.ProperlyInfiniteBound
+import Analysis.Commutator.TwoIsometries
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidSweepBill
-import hierarchy.DescentPaidSweepRun
+import Hierarchy.DescentPaidSweepBill
+import Hierarchy.DescentPaidSweepRun
 
 namespace OAI
 /-! # Literal ticks and printed hardware for the charged-mask and actor sweeps -/

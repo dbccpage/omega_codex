@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCursorPlacement
-import hierarchy.TaggedWideDatedHistoryRange
-import hierarchy.TaggedWireTransportAt
+import Hierarchy.TaggedWideCursorPlacement
+import Hierarchy.TaggedWideDatedHistoryRange
+import Hierarchy.TaggedWireTransportAt
 
 namespace OAI
 /-! # Placing a complete funded cursor's reachable site bits in their original role cells -/

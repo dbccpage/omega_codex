@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingPeriodicModel
-import number_theory.joint_dickman.counting.CountingCoefficientRegularity
-import number_theory.joint_dickman.amplification.CoarseCenteredWeight
+import NumberTheory.JointDickman.Counting.CountingPeriodicModel
+import NumberTheory.JointDickman.Counting.CountingCoefficientRegularity
+import NumberTheory.JointDickman.Amplification.CoarseCenteredWeight
 
 namespace OAI
 

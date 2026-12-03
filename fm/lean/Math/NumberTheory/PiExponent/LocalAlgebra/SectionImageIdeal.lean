@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.FrameSections
-import number_theory.pi_exponent.approximation.GlobalSectionClearing
+import NumberTheory.PiExponent.Approximation.FrameSections
+import NumberTheory.PiExponent.Approximation.GlobalSectionClearing
 
 namespace OAI
 

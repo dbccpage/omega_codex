@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.UniformDivisorShell
+import NumberTheory.DirichletL.Moments.UniformDivisorShell
 
 namespace OAI
 

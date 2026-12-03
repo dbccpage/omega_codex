@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.Row
-import combinatorics.independent_sets.expansion.PoweringPlanBudget
-import combinatorics.independent_sets.machines.PoweringMachineRowHeaders
+import Combinatorics.IndependentSets.Expansion.Row
+import Combinatorics.IndependentSets.Expansion.PoweringPlanBudget
+import Combinatorics.IndependentSets.Machines.PoweringMachineRowHeaders
 
 namespace OAI
 

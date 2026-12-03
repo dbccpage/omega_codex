@@ -1,7 +1,7 @@
-import representation_theory.kazhdan_lusztig.Bruhat
-import representation_theory.kazhdan_lusztig.Dihedral
-import representation_theory.kazhdan_lusztig.ReflectionPlane
-import representation_theory.kazhdan_lusztig.Sheaves
+import RepresentationTheory.KazhdanLusztig.Bruhat
+import RepresentationTheory.KazhdanLusztig.Dihedral
+import RepresentationTheory.KazhdanLusztig.ReflectionPlane
+import RepresentationTheory.KazhdanLusztig.Sheaves
 
 namespace OAI
 

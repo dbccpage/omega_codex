@@ -1,8 +1,8 @@
-import analysis.circle_domains.sobolev.HolomorphicInjOnDerivative
-import analysis.circle_domains.topology.ImageCoreJordan
-import analysis.circle_domains.topology.ClosedJordanCore
-import analysis.circle_domains.topology.RoundCircleParametrization
-import analysis.circle_domains.modulus.NormalizedLimitEquivalence
+import Analysis.CircleDomains.Sobolev.HolomorphicInjOnDerivative
+import Analysis.CircleDomains.Topology.ImageCoreJordan
+import Analysis.CircleDomains.Topology.ClosedJordanCore
+import Analysis.CircleDomains.Topology.RoundCircleParametrization
+import Analysis.CircleDomains.Modulus.NormalizedLimitEquivalence
 
 namespace OAI
 

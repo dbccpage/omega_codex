@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.assembly.FlatPatchSum
-import geometry.isometric_immersion.calculus.MetricTwoJet
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Assembly.FlatPatchSum
+import Geometry.IsometricImmersion.Calculus.MetricTwoJet
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 import Mathlib.Analysis.Matrix.Normed
 
 namespace OAI

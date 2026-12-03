@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralForcedMomentum
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleOriginMomentum
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForcedMomentum
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleOriginMomentum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.TransformExtraction
+import NumberTheory.Ostmann.Construction.TransformExtraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.AnalyticTransition
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AnalyticTransition
 
 namespace OAI
 

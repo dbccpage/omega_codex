@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedFinalToleranceBudgets
-import combinatorics.progressions.estimates.SharedWidthPreparedLateToleranceFreeTrimSource
+import Combinatorics.Progressions.Dynamics.PreparedFinalToleranceBudgets
+import Combinatorics.Progressions.Estimates.SharedWidthPreparedLateToleranceFreeTrimSource
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaInvertedUnfold
-import number_theory.cubic_moment.theta.CubicThetaInvertedGaussian
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedUnfold
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedGaussian
 
 namespace OAI
 

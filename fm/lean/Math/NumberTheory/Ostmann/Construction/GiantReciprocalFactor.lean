@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.LogCutoffPolynomial
-import number_theory.ostmann.characters.ReciprocalPolynomialFactor
+import NumberTheory.Ostmann.Characters.LogCutoffPolynomial
+import NumberTheory.Ostmann.Characters.ReciprocalPolynomialFactor
 
 namespace OAI
 

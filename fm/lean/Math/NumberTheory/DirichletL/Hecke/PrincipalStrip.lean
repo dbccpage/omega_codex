@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Presentation
-import number_theory.dirichlet_l.hecke.Origin
+import NumberTheory.DirichletL.Hecke.Presentation
+import NumberTheory.DirichletL.Hecke.Origin
 
 namespace OAI
 

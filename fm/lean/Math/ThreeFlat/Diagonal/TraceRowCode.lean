@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBankExecution
-import three_flat.diagonal.TraceRows
-import computability.vpvnp.RAMSerialization
+import ThreeFlat.Diagonal.TraceBankExecution
+import ThreeFlat.Diagonal.TraceRows
+import Computability.VPVNP.RAMSerialization
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

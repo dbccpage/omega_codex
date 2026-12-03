@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveAbelContinuation
+import NumberTheory.TwoPoint.Fourier.ModFiveAbelContinuation
 
 namespace OAI
 

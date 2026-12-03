@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorReadInterface
+import Computability.VPVNP.EvaluatorReadInterface
 
 /-!
 # The binary evaluator from its two deterministic coordinate readers

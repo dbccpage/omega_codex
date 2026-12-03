@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalFragmentCommonRows
+import Computability.BorderVNP.DiagonalExternalFragmentCommonRows
 
 /-! # The same native pair-width column at every original team -/
 

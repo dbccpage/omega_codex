@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.SplitScalarPowerBounds
+import RepresentationTheory.Hecke.RadialDilation.SplitScalarPowerBounds
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 
 /-! # Finite Completion Norm -/

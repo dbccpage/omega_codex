@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.LatticeReciprocal
+import Geometry.HeilbronnTriangle.LatticeReciprocal
 
 namespace OAI
 

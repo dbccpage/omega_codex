@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.VelocityCoordinateData
+import Geometry.SurfaceImmersion.Primitive.VelocityCoordinateData
 
 namespace OAI
 

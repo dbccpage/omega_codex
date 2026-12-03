@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalAwayTopology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedAwayHomeomorph
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalAwayTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedAwayHomeomorph
 
 /-! # Rational Away Coordinates -/
 

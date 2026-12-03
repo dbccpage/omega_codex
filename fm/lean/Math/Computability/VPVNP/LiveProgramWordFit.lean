@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveLayoutWordFit
-import computability.vpvnp.LiveHeaderSitePowers
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.RAMTapePublicInputOperands
+import Computability.VPVNP.LiveLayoutWordFit
+import Computability.VPVNP.LiveHeaderSitePowers
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.RAMTapePublicInputOperands
 
 /-!
 # Word fit of the executable live program's public bank

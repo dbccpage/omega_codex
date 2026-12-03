@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.TransportedForm
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NonzeroTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.TransportedForm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NonzeroTest
 
 /-! # Transported Nonzero -/
 

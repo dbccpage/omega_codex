@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceBoundaryPacketError
+import Analysis.LipschitzHilbert.Packets.SourceBoundaryPacketError
 
 namespace OAI
 

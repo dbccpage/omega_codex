@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.SaturatedMonomialIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.SaturatedMonomialIdeals
 import Mathlib.RingTheory.MvPolynomial.Groebner
 import Mathlib.LinearAlgebra.Projection
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
-import number_theory.ostmann.quadratic.QuadraticFourierDerivative
+import NumberTheory.Ostmann.Quadratic.QuadraticFourierDerivative
 
 namespace OAI
 

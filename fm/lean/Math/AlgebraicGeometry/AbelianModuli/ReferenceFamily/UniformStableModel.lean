@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.Fine
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationInjectivity
-import algebraic_geometry.abelian_moduli.reference_family.UniformStableChartPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.Fine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationInjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniformStableChartPoint
 
 /-! # Uniform Stable Model -/
 

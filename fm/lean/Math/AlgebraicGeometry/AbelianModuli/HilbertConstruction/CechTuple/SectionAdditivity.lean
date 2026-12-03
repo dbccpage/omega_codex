@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech_tuple.SectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CechTuple.SectionIdentity
 
 /-! # Section Additivity -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.SmoothTestPDE
-import analysis.biholder_transport.regularity.CenteredQuadratic
-import analysis.biholder_transport.contact.ContactJetCalculus
+import Analysis.BiholderTransport.Contact.SmoothTestPDE
+import Analysis.BiholderTransport.Regularity.CenteredQuadratic
+import Analysis.BiholderTransport.Contact.ContactJetCalculus
 
 namespace OAI
 

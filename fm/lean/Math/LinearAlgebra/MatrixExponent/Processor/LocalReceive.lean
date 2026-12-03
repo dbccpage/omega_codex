@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.processor.PacketNet
-import linear_algebra.matrix_exponent.processor.Guard
-import linear_algebra.matrix_exponent.diagonal.Replay
-import linear_algebra.matrix_exponent.processor.Skip
-import linear_algebra.matrix_exponent.processor.vector.Cases
-import linear_algebra.matrix_exponent.processor.AddressSize
-import linear_algebra.matrix_exponent.processor.DispatchSize
-import linear_algebra.matrix_exponent.diagonal.TemplateSize
+import LinearAlgebra.MatrixExponent.Processor.PacketNet
+import LinearAlgebra.MatrixExponent.Processor.Guard
+import LinearAlgebra.MatrixExponent.Diagonal.Replay
+import LinearAlgebra.MatrixExponent.Processor.Skip
+import LinearAlgebra.MatrixExponent.Processor.Vector.Cases
+import LinearAlgebra.MatrixExponent.Processor.AddressSize
+import LinearAlgebra.MatrixExponent.Processor.DispatchSize
+import LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
 
 /-! # Exact semantics of the worker's packet kernel -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankBoxLayout
+import Computability.BorderVNP.PackedBankBoxLayout
 
 /-! # Sparse records for the repeated paid-term tensor
 

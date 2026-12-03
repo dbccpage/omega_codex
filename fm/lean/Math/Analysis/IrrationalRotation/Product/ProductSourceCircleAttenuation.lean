@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductSourceCocycleAttenuation
-import analysis.irrational_rotation.product.ProductCircleConditioning
+import Analysis.IrrationalRotation.Product.ProductSourceCocycleAttenuation
+import Analysis.IrrationalRotation.Product.ProductCircleConditioning
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.TermBounds
-import optimization.linear_programming.primal_dual.JointCell
+import Optimization.LinearProgramming.RAM.TermBounds
+import Optimization.LinearProgramming.PrimalDual.JointCell
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.Algebra.Polynomial.Degree.Support
 import Mathlib.Tactic.FinCases

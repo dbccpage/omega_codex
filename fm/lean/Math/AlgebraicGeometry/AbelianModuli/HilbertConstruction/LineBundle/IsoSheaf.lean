@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.HomSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.IsoSheafGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.HomSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.IsoSheafGluing
 
 /-! # Iso Sheaf -/
 

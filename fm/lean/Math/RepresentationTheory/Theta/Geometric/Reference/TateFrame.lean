@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.intrinsic.TateIntegralSpan
-import representation_theory.theta.geometric.reference.ModuliPoints
-import representation_theory.theta.geometric.JointRationalCompletion
-import representation_theory.theta.geometric.SplitLocalLattice
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MarkedAction
+import RepresentationTheory.Theta.Geometric.Intrinsic.TateIntegralSpan
+import RepresentationTheory.Theta.Geometric.Reference.ModuliPoints
+import RepresentationTheory.Theta.Geometric.JointRationalCompletion
+import RepresentationTheory.Theta.Geometric.SplitLocalLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MarkedAction
 
 /-! # Tate Frame -/
 

@@ -1,4 +1,4 @@
-import probability.matroid_prophet.Constants
+import Probability.MatroidProphet.Constants
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring

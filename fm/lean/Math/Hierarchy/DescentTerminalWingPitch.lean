@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBookMeasured
+import Hierarchy.DescentTerminalBookMeasured
 
 namespace OAI
 /-! Rows whose group population fits one word have a unique integer representation at every covering pitch. -/

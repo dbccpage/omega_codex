@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkGraph
-import three_flat.diagonal.ShrinkLayout
+import ThreeFlat.Diagonal.ShrinkGraph
+import ThreeFlat.Diagonal.ShrinkLayout
 
 namespace OAI
 /-! # The slot of each physical supply word -/

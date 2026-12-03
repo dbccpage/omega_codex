@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.OperatorSums
+import Analysis.InterpolatedFactors.OperatorSums
 
 namespace OAI
 

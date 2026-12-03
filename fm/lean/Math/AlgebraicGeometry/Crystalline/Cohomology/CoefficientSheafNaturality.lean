@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.CoefficientSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.CoefficientSheaf
 
 /-! # Coefficient Sheaf Naturality -/
 

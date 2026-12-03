@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.IntervalDifferencing
+import NumberTheory.ShortEgyptian.IntervalDifferencing
 
 namespace OAI
 

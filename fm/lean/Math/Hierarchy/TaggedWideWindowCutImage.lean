@@ -1,8 +1,8 @@
-import hierarchy.TaggedWidePackedWindowReads
-import hierarchy.TaggedWideWindowLocal
-import hierarchy.TaggedWideWindowFullLocal
-import hierarchy.TaggedWidePrintedCutReceipt
-import hierarchy.TaggedWideWindowPrintedCut
+import Hierarchy.TaggedWidePackedWindowReads
+import Hierarchy.TaggedWideWindowLocal
+import Hierarchy.TaggedWideWindowFullLocal
+import Hierarchy.TaggedWidePrintedCutReceipt
+import Hierarchy.TaggedWideWindowPrintedCut
 
 namespace OAI
 /-! # Native local-program evaluation of the funded window cut -/

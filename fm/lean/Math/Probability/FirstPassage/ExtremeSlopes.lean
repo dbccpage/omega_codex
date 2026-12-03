@@ -1,4 +1,4 @@
-import probability.first_passage.Supports
+import Probability.FirstPassage.Supports
 import Mathlib.Analysis.Convex.Deriv
 
 namespace OAI

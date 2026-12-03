@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralSecondCorePower
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeightExt
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralSecondCorePower
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeightExt
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakOperator
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedDiagonalGoodNormalizerBasic
+import NumberTheory.Ostmann.Construction.SelectedDiagonalGoodNormalizerBasic
 
 namespace OAI
 

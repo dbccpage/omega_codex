@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FiniteChainSlowdown
+import Combinatorics.ContingencyTables.Transport.FiniteChainSlowdown
 
 namespace OAI
 

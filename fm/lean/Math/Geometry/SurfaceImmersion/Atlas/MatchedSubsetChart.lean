@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SubmersionFiberLineChart
+import Geometry.SurfaceImmersion.Atlas.SubmersionFiberLineChart
 
 namespace OAI
 

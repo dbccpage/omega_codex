@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackEngineSpec
+import Computability.VPVNP.RankQueryStackEngineSpec
 
 /-! # One abstract determinant transition in the linked bit-stack control -/
 

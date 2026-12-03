@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.darboux.QInitialEnergy
-import geometry.isometric_immersion.energy.LocalQResidualL2
-import geometry.isometric_immersion.metrics.MetricHorizontalRequests
+import Geometry.IsometricImmersion.Darboux.QInitialEnergy
+import Geometry.IsometricImmersion.Energy.LocalQResidualL2
+import Geometry.IsometricImmersion.Metrics.MetricHorizontalRequests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SuccessorPaidParameters
-import number_theory.dirichlet_l.moments.LiveCapacity
+import NumberTheory.DirichletL.Moments.SuccessorPaidParameters
+import NumberTheory.DirichletL.Moments.LiveCapacity
 
 namespace OAI
 

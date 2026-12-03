@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.HorizontalAssociativity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.VerticalAssociativity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.LeftUnitLaws
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.RightUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.HorizontalAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.VerticalAssociativity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.LeftUnitLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.RightUnitLaws
 
 /-! # Poincare Multiplications -/
 

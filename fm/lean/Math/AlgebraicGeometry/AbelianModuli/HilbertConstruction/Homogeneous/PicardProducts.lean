@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.SheafMonoid
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Picard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.SheafMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Picard
 
 /-! # Picard Products -/
 

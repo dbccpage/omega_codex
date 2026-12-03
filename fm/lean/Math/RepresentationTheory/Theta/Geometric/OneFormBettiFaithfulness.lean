@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.BettiConjugationInvolution
-import representation_theory.theta.geometric.AbelianHodgeOne
-import representation_theory.theta.geometric.AbelianHolomorphicAlgebraization
-import algebraic_geometry.hodge_conjecture.cm_extraction.KaehlerClasses
+import RepresentationTheory.Theta.Geometric.BettiConjugationInvolution
+import RepresentationTheory.Theta.Geometric.AbelianHodgeOne
+import RepresentationTheory.Theta.Geometric.AbelianHolomorphicAlgebraization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.KaehlerClasses
 
 /-! # One Form Betti Faithfulness -/
 

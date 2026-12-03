@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.BilinearRational
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerTopTrace
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.BilinearRational
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerTopTrace
 
 /-! # Cup Scalar Extension -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.three_state_clauses.PositiveMoments
+import Probability.ThreeStateClauses.PositiveMoments
 
 namespace OAI
 

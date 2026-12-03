@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineHorizontalBound
+import Probability.SLE.Gauge.SerpentineHorizontalBound
 
 namespace OAI
 

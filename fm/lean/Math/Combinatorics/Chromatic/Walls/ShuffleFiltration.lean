@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.histories.ShuffleLeafFiltration
-import combinatorics.chromatic.quantum_torus.ProductUnitFiltration
-import combinatorics.chromatic.shuffle.GridShapeFiltration
+import Combinatorics.Chromatic.Histories.ShuffleLeafFiltration
+import Combinatorics.Chromatic.QuantumTorus.ProductUnitFiltration
+import Combinatorics.Chromatic.Shuffle.GridShapeFiltration
 
 namespace OAI
 

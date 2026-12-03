@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.UnbandedPrimeGrid
-import number_theory.totient_asymptotic.UnbandedGridVolume
-import number_theory.totient_asymptotic.UnbandedEnlargementLower
-import number_theory.totient_asymptotic.PrimeBoxInput
+import NumberTheory.TotientAsymptotic.UnbandedPrimeGrid
+import NumberTheory.TotientAsymptotic.UnbandedGridVolume
+import NumberTheory.TotientAsymptotic.UnbandedEnlargementLower
+import NumberTheory.TotientAsymptotic.PrimeBoxInput
 
 namespace OAI
 

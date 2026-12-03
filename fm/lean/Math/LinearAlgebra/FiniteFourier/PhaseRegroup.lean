@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PhasePrice
-import linear_algebra.finite_fourier.MatrixWire
+import LinearAlgebra.FiniteFourier.PhasePrice
+import LinearAlgebra.FiniteFourier.MatrixWire
 
 /-! # Prices at the two collapsed rectangle placements
 

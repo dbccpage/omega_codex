@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueCoefficientField
+import Computability.BorderVNP.ResidueCoefficientField
 import Mathlib.RingTheory.AdicCompletion.RingHom
 import Mathlib.RingTheory.PowerSeries.Trunc
 import Mathlib.RingTheory.PowerSeries.Inverse

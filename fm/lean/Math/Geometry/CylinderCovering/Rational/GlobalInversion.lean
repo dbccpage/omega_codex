@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.Wedge
-import geometry.cylinder_covering.convexity.RelaxedInversion
-import geometry.cylinder_covering.rational.Lipschitz
-import geometry.cylinder_covering.rational.GlobalInversionDefinitions
+import Geometry.CylinderCovering.Rational.Wedge
+import Geometry.CylinderCovering.Convexity.RelaxedInversion
+import Geometry.CylinderCovering.Rational.Lipschitz
+import Geometry.CylinderCovering.Rational.GlobalInversionDefinitions
 
 namespace OAI
 

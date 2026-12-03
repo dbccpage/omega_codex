@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMSources
-import computability.border_vnp.ResidueEntryReaderExtension
+import Computability.BorderVNP.DiagonalResidueRAMSources
+import Computability.BorderVNP.ResidueEntryReaderExtension
 
 /-!
 # The staged native residue-entry routine over the ground field

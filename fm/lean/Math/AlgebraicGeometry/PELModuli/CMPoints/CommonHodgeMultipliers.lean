@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.RealizedIsogenies
-import algebraic_geometry.pel_moduli.cm_points.Products
+import AlgebraicGeometry.PELModuli.CMPoints.RealizedIsogenies
+import AlgebraicGeometry.PELModuli.CMPoints.Products
 
 /-! # Common Hodge Multipliers -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.ChildCentralL2
+import Analysis.Conductivity.Branching.ChildCentralL2
 
 namespace OAI
 

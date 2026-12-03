@@ -1,4 +1,4 @@
-import dynamics.standard_map.TreeLocalAffine
+import Dynamics.StandardMap.TreeLocalAffine
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.IdealSiteBoxRadius
+import Combinatorics.Progressions.Geometry.IdealSiteBoxRadius
 
 namespace OAI
 

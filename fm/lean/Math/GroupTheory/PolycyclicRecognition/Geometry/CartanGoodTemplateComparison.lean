@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCoupledProfileComparison
-import group_theory.polycyclic_recognition.algebra.SequenceSubsequences
-import group_theory.polycyclic_recognition.geometry.CartanComparisonSchemes
-import group_theory.polycyclic_recognition.geometry.CartanTemplateSupports
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoupledProfileComparison
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubsequences
+import GroupTheory.PolycyclicRecognition.Geometry.CartanComparisonSchemes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTemplateSupports
 
 namespace OAI
 

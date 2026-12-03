@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.analytic.PointCharts
-import algebraic_geometry.seshadri.jets.EtaleAnalytic
+import AlgebraicGeometry.Seshadri.Analytic.PointCharts
+import AlgebraicGeometry.Seshadri.Jets.EtaleAnalytic
 
 namespace OAI
 

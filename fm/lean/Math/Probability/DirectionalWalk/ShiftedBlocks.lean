@@ -1,4 +1,4 @@
-import probability.directional_walk.AxisCubes
+import Probability.DirectionalWalk.AxisCubes
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.NeumannPhysical
-import analysis.coulomb_ionization.field_analysis.RotationTrace
+import Analysis.CoulombIonization.FieldAnalysis.NeumannPhysical
+import Analysis.CoulombIonization.FieldAnalysis.RotationTrace
 
 namespace OAI
 

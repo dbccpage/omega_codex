@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ProgressivePrimitiveFubini
-import probability.free_ising.stochastic.SimpleIntegralIsometry
+import Probability.FreeIsing.Estimates.ProgressivePrimitiveFubini
+import Probability.FreeIsing.Stochastic.SimpleIntegralIsometry
 
 namespace OAI
 

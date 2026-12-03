@@ -1,6 +1,6 @@
 import Mathlib.Geometry.Manifold.PartitionOfUnity
-import geometry.nodal_sets.charts.SphereChartOpenMap
-import geometry.nodal_sets.coefficients.FiniteSphereCoefficientAtlas
+import Geometry.NodalSets.Charts.SphereChartOpenMap
+import Geometry.NodalSets.Coefficients.FiniteSphereCoefficientAtlas
 
 namespace OAI
 

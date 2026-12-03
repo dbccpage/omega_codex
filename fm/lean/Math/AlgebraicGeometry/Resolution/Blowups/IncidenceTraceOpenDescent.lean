@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.uniform.ControlPrefixOpenExtension
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ControlPrefixOpenExtension
 
 /-! # Incidence Trace Open Descent -/
 

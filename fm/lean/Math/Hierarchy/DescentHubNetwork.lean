@@ -1,4 +1,4 @@
-import hierarchy.DescentInitialHost
+import Hierarchy.DescentInitialHost
 
 namespace OAI
 /-! # The normalized hub and tether construction as an actual network -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.QuantileLimit
-import probability.perceptron.variational.GlobalContact
-import probability.perceptron.interpolation.FieldArray
+import Probability.Perceptron.Variational.QuantileLimit
+import Probability.Perceptron.Variational.GlobalContact
+import Probability.Perceptron.Interpolation.FieldArray
 
 namespace OAI
 

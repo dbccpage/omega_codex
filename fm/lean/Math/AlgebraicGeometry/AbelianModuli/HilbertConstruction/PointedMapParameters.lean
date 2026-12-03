@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedMonoidHomEquations
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.MorphismEqualityParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedMonoidHomEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.MorphismEqualityParameters
 
 /-! # Pointed Map Parameters -/
 

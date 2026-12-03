@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.TorsionFactorIso
-import algebraic_geometry.pel_moduli.cm_points.BlockRetraction
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.PELModuli.CMPoints.TorsionFactorIso
+import AlgebraicGeometry.PELModuli.CMPoints.BlockRetraction
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Polarized Torsion Finiteness -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchParseFamily
-import computability.border_vnp.BranchWeightedAffineEquation
-import computability.border_vnp.BranchSliceTable
+import Computability.BorderVNP.BranchParseFamily
+import Computability.BorderVNP.BranchWeightedAffineEquation
+import Computability.BorderVNP.BranchSliceTable
 
 /-! # The numbered universal table in the affine-equation reader
 

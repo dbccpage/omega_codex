@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.matrix.Square
-import analysis.mutually_unbiased.moments.Moments
+import Analysis.MutuallyUnbiased.Matrix.Square
+import Analysis.MutuallyUnbiased.Moments.Moments
 
 namespace OAI
 

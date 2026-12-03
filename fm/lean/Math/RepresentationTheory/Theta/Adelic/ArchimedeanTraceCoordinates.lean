@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.MinkowskiCoordinatesPosition
+import RepresentationTheory.Theta.Adelic.MinkowskiCoordinatesPosition
 import Mathlib.Algebra.Order.Archimedean.Real.Hom
 import Mathlib.RingTheory.Trace.Basic
 

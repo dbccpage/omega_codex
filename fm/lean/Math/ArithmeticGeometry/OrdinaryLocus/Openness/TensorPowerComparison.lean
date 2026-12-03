@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.PicardEq
-import algebraic_geometry.quotients.finite_descent.PicardPowersAdd
+import ArithmeticGeometry.OrdinaryLocus.Openness.PicardEq
+import AlgebraicGeometry.Quotients.FiniteDescent.PicardPowersAdd
 
 /-! # Tensor Power Comparison -/
 

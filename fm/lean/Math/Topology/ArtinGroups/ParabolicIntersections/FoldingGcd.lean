@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.FoldingHead
-import topology.artin_groups.parabolic_intersections.BraidRestriction
+import Topology.ArtinGroups.ParabolicIntersections.FoldingHead
+import Topology.ArtinGroups.ParabolicIntersections.BraidRestriction
 
 namespace OAI
 

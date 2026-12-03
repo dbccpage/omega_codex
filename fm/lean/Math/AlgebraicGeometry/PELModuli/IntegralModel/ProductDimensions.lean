@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.ProductGeometry
-import algebraic_topology.kunneth.CohomologyTensorNe
+import AlgebraicGeometry.PELModuli.IntegralModel.ProductGeometry
+import AlgebraicTopology.Kunneth.CohomologyTensorNe
 import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas

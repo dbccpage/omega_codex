@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.QuadraticNormSquareClasses
-import representation_theory.weil.local.PrincipalSquareClasses
-import representation_theory.weil.local.CompactGroupIndex
+import RepresentationTheory.Theta.Adelic.QuadraticNormSquareClasses
+import RepresentationTheory.Weil.Local.PrincipalSquareClasses
+import RepresentationTheory.Weil.Local.CompactGroupIndex
 
 /-! # Quadratic Local Square Comparison -/
 

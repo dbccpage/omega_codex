@@ -1,4 +1,4 @@
-import number_theory.two_point.Main
+import NumberTheory.TwoPoint.Main
 
 namespace OAI
 

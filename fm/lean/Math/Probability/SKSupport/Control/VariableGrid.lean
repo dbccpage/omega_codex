@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.diffusion.ExpectedFeedbackStep
-import probability.sk_support.foundations.SumRangeBlocks
-import probability.sk_support.backward.Backward
+import Probability.SKSupport.Diffusion.ExpectedFeedbackStep
+import Probability.SKSupport.Foundations.SumRangeBlocks
+import Probability.SKSupport.Backward.Backward
 
 namespace OAI
 

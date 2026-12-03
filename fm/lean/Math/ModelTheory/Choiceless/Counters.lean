@@ -1,4 +1,4 @@
-import model_theory.choiceless.GaussMachine
+import ModelTheory.Choiceless.GaussMachine
 
 namespace OAI
 

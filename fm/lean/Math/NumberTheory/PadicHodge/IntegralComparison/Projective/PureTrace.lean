@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_refinement.Serre
-import number_theory.padic_hodge.integral_comparison.projective_tower.RefinementTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.Serre
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.RefinementTrace
 
 /-! # Pure Trace -/
 

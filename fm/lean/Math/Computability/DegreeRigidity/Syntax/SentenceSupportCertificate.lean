@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SentenceCodeFamily
+import Computability.DegreeRigidity.Syntax.SentenceCodeFamily
 
 namespace OAI
 

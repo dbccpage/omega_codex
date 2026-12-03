@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityFiniteOriginalIntegrability
-import probability.invariant_ising.cavity.CavityFiniteCovarianceBound
-import probability.invariant_ising.cavity.CavitySpectralUpperEigenvalues
-import probability.invariant_ising.cavity.CavitySpectralDensitySquare
+import Probability.InvariantIsing.Cavity.CavityFiniteOriginalIntegrability
+import Probability.InvariantIsing.Cavity.CavityFiniteCovarianceBound
+import Probability.InvariantIsing.Cavity.CavitySpectralUpperEigenvalues
+import Probability.InvariantIsing.Cavity.CavitySpectralDensitySquare
 
 namespace OAI
 

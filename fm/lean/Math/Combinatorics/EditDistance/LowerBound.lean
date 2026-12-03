@@ -1,6 +1,6 @@
-import combinatorics.edit_distance.DepthInversion
-import combinatorics.edit_distance.FiniteLower
-import combinatorics.edit_distance.DistortionMonotonicity
+import Combinatorics.EditDistance.DepthInversion
+import Combinatorics.EditDistance.FiniteLower
+import Combinatorics.EditDistance.DistortionMonotonicity
 
 namespace OAI
 

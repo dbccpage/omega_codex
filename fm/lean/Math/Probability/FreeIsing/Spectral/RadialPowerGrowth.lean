@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.RadialRepresentation
+import Probability.FreeIsing.Estimates.RadialRepresentation
 
 namespace OAI
 

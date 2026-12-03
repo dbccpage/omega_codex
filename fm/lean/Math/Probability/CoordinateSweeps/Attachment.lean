@@ -1,7 +1,7 @@
 import Mathlib
-import probability.coordinate_sweeps.PlacementMoment
-import representation_theory.young.Restriction
-import probability.coordinate_sweeps.Induction
+import Probability.CoordinateSweeps.PlacementMoment
+import RepresentationTheory.Young.Restriction
+import Probability.CoordinateSweeps.Induction
 
 namespace OAI
 

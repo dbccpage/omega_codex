@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.LiftedCoefficientOf
-import algebraic_geometry.crystalline.cohomology.LiftedPolynomial
-import algebraic_geometry.crystalline.cohomology.big.AffineComparison
-import algebraic_geometry.crystalline.cohomology.mapped.ComplexHomology
-import number_theory.padic_hodge.integral_comparison.global.Crystalline
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedCoefficientOf
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedPolynomial
+import AlgebraicGeometry.Crystalline.Cohomology.Big.AffineComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Mapped.ComplexHomology
+import NumberTheory.PadicHodge.IntegralComparison.Global.Crystalline
 
 /-! # Integral Comparison -/
 

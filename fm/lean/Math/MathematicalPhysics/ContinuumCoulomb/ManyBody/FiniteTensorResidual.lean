@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.TensorOperatorResidual
-import mathematical_physics.continuum_coulomb.many_body.SpinTensorResidual
-import mathematical_physics.continuum_coulomb.one_particle.CoreTensorFiber
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.TensorOperatorResidual
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.SpinTensorResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoreTensorFiber
 
 namespace OAI
 

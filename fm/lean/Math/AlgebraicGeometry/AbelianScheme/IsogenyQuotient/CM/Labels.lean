@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ConjugateLabels
-import algebraic_geometry.pel_moduli.cm_points.Arithmetic
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ConjugateLabels
+import AlgebraicGeometry.PELModuli.CMPoints.Arithmetic
 
 /-! # Labels -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualZeroGluing
-import algebraic_geometry.pel_moduli.integral_model.FramedLineRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualZeroGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.FramedLineRecovery
 
 /-! # Dual Zero Unit Recovery -/
 

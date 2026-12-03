@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PrincipalHomeomorphOrientation
-import analysis.circle_domains.selection.PrincipalMobiusIdentity
-import analysis.circle_domains.uniformization.ConformalEqOn
+import Analysis.CircleDomains.Topology.PrincipalHomeomorphOrientation
+import Analysis.CircleDomains.Selection.PrincipalMobiusIdentity
+import Analysis.CircleDomains.Uniformization.ConformalEqOn
 
 namespace OAI
 

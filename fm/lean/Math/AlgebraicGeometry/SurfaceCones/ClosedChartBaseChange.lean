@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.ChartDominance
+import AlgebraicGeometry.SurfaceCones.ChartDominance
 
 namespace OAI
 

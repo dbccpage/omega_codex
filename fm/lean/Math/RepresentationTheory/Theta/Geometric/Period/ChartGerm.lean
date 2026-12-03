@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.period.TestDensity
-import representation_theory.theta.geometric.period.GermRetraction
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodJetDifferentials
+import RepresentationTheory.Theta.Geometric.Period.TestDensity
+import RepresentationTheory.Theta.Geometric.Period.GermRetraction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodJetDifferentials
 
 /-! # Chart Germ -/
 

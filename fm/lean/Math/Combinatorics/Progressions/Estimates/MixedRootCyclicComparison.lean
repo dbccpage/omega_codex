@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.MixedRootLosses
+import Combinatorics.Progressions.Estimates.MixedRootLosses
 
 namespace OAI
 

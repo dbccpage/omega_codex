@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorEncoding
+import Computability.VPVNP.LiveEvaluatorEncoding
 import Mathlib.Data.ZMod.Defs
 
 /-!

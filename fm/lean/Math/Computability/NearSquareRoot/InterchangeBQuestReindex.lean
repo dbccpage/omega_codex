@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeBQuestCore
+import Computability.NearSquareRoot.InterchangeBQuestCore
 
 /-!
 # Reindexing a bounded family of oracle programs

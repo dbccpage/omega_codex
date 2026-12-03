@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.TaggedProductConditions
+import Computability.DegreeRigidity.CohenForcing.TaggedProductConditions
 
 namespace OAI
 

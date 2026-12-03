@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.PartialAlignment
-import combinatorics.balanced_ryser.local.ReuseExtensionArithmetic
-import combinatorics.balanced_ryser.local.ReuseTargetDirections
+import Combinatorics.BalancedRyser.Local.PartialAlignment
+import Combinatorics.BalancedRyser.Local.ReuseExtensionArithmetic
+import Combinatorics.BalancedRyser.Local.ReuseTargetDirections
 
 namespace OAI
 

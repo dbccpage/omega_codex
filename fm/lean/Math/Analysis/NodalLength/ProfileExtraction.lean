@@ -1,4 +1,4 @@
-import analysis.nodal_length.ProfileTests
+import Analysis.NodalLength.ProfileTests
 
 namespace OAI
 

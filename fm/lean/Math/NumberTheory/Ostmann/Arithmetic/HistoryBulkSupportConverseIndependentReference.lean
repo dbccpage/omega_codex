@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseIndependent
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseReferenceEvent
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseIndependent
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseReferenceEvent
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorInclusion
-import algebraic_geometry.seshadri.local_algebra.IdealEquation
-import algebraic_geometry.seshadri.sheaves.TensorPowerDistribution
-import algebraic_geometry.seshadri.intersection.MixedIntersection
-import algebraic_geometry.seshadri.intersection.ArbitraryCartierEuler
+import AlgebraicGeometry.Seshadri.Sheaves.TensorInclusion
+import AlgebraicGeometry.Seshadri.LocalAlgebra.IdealEquation
+import AlgebraicGeometry.Seshadri.Sheaves.TensorPowerDistribution
+import AlgebraicGeometry.Seshadri.Intersection.MixedIntersection
+import AlgebraicGeometry.Seshadri.Intersection.ArbitraryCartierEuler
 
 namespace OAI
 

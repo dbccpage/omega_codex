@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.TargetMetricEnergy
-import geometry.nodal_sets.charts.TargetProductChart
+import Geometry.NodalSets.Charts.TargetMetricEnergy
+import Geometry.NodalSets.Charts.TargetProductChart
 
 namespace OAI
 

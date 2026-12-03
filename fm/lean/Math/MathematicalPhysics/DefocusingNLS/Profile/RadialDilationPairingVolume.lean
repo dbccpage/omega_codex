@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialDilationPairingBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDilationPairingBoundary
 
 namespace OAI
 

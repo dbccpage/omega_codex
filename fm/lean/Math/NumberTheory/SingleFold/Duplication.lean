@@ -1,4 +1,4 @@
-import number_theory.single_fold.Rank
+import NumberTheory.SingleFold.Rank
 
 namespace OAI
 

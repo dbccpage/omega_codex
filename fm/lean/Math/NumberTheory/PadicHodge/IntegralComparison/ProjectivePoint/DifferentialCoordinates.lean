@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueSingleCoordinates
-import number_theory.padic_hodge.integral_comparison.projective_point.SectionCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented.SingleTopNaturality
-import number_theory.padic_hodge.integral_comparison.principal.DifferentialSymbolRestriction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.SectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.SingleTopNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DifferentialSymbolRestriction
 
 /-! # Differential Coordinates -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.rational_matrix.Squares
+import Combinatorics.ThinTrees.RationalMatrix.Squares
 
 namespace OAI
 

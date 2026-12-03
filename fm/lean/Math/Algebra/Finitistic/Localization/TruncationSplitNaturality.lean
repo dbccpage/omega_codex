@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.TwoDegreeSplitting
+import Algebra.Finitistic.Localization.TwoDegreeSplitting
 
 namespace OAI
 noncomputable section

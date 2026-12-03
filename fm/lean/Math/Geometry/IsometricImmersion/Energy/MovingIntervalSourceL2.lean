@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.MovingIntervalSobolev
-import geometry.isometric_immersion.energy.FiniteSumL2
+import Geometry.IsometricImmersion.Energy.MovingIntervalSobolev
+import Geometry.IsometricImmersion.Energy.FiniteSumL2
 
 namespace OAI
 

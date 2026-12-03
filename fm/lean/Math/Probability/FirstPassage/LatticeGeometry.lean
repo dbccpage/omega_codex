@@ -1,4 +1,4 @@
-import probability.first_passage.SpatialModulus
+import Probability.FirstPassage.SpatialModulus
 import Mathlib.Tactic.FinCases
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

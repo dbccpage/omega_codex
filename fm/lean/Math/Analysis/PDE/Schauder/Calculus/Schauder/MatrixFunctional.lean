@@ -1,6 +1,6 @@
-import analysis.pde.schauder.calculus.schauder.Coefficient
-import analysis.pde.schauder.calculus.schauder.Perturbation
-import analysis.normed.function.holder.banach.Linear
+import Analysis.PDE.Schauder.Calculus.Schauder.Coefficient
+import Analysis.PDE.Schauder.Calculus.Schauder.Perturbation
+import Analysis.Normed.Function.Holder.Banach.Linear
 
 /-! Real matrix coefficients as bounded functionals on the genuine Fréchet Hessian. -/
 

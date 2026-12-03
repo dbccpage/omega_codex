@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorContactField
-import probability.invariant_ising.fields.SpinPriorArrayLaw
-import probability.invariant_ising.arrays.TensorFieldTailBridge
+import Probability.InvariantIsing.Fields.SpinPriorContactField
+import Probability.InvariantIsing.Fields.SpinPriorArrayLaw
+import Probability.InvariantIsing.Arrays.TensorFieldTailBridge
 
 namespace OAI
 

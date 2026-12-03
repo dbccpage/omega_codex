@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveEvaluatorReindexImage
+import Computability.VPVNP.LiveEvaluatorReindexImage
 
 /-!
 # Joining the physical prefix and runtime initialization writes

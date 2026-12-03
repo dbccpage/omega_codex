@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshSuccessorImage
-import three_flat.diagonal.RefreshSparseCopy
+import ThreeFlat.Diagonal.RefreshSuccessorImage
+import ThreeFlat.Diagonal.RefreshSparseCopy
 
 namespace OAI
 /-! # The third publication sweep and its archive of per-motif supply widths -/

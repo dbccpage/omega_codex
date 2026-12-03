@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.TaggedRows
+import Combinatorics.FiniteCircle.TaggedRows
 
 namespace OAI
 

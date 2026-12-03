@@ -1,8 +1,8 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteLeaf
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighborsFour
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawProgram
-import computability.quantum_factoring.BitStackOptions
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteLeaf
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighborsFour
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawProgram
+import Computability.QuantumFactoring.BitStackOptions
 
 namespace OAI
 

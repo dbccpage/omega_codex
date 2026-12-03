@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.HausdorffArea
+import RingTheory.BassTrace.HausdorffArea
 
 namespace OAI
 

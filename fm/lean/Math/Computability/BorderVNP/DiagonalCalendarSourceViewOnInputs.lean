@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarRoutedAt
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalFrozenExecutionRange
-import computability.border_vnp.DiagonalCalendarCanonicalReportSource
-import computability.border_vnp.DiagonalAdmittedCanonicalSource
-import computability.border_vnp.DiagonalCalendarOwnerAdmission
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarCanonicalReportSource
+import Computability.BorderVNP.DiagonalAdmittedCanonicalSource
+import Computability.BorderVNP.DiagonalCalendarOwnerAdmission
 
 /-! # The actual checked site and its reached source on the issued calendar -/
 

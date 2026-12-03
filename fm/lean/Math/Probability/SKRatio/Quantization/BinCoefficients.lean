@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinGeometry
+import Probability.SKRatio.Quantization.BinGeometry
 
 namespace OAI
 

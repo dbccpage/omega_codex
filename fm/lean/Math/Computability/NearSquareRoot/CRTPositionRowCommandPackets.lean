@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTPositionRowCommandCaps
-import computability.near_square_root.CRTControlledRowPackets
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.CRTPositionRowCommandCaps
+import Computability.NearSquareRoot.CRTControlledRowPackets
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Fixed commands for carving and collecting the high-prefix row packets -/
 

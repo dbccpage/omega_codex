@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingSiteTest
+import NumberTheory.JointDickman.Counting.CountingSiteTest
 
 namespace OAI
 

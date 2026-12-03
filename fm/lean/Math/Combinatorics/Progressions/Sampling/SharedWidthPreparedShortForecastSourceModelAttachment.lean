@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SharedWidthPreparedPerturbativeCertifiedSource
-import combinatorics.progressions.sampling.PreparedShortForecastRawSourceBounds
+import Combinatorics.Progressions.Estimates.SharedWidthPreparedPerturbativeCertifiedSource
+import Combinatorics.Progressions.Sampling.PreparedShortForecastRawSourceBounds
 
 namespace OAI
 

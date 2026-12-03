@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.CandidateMultiplicityBound
-import number_theory.joint_dickman.probability.ArithmeticSplitWeights
+import NumberTheory.JointDickman.Amplification.CandidateMultiplicityBound
+import NumberTheory.JointDickman.Probability.ArithmeticSplitWeights
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkHistoryDirectory
-import computability.vpvnp.CompressorRefreshTraversalHeaders
-import computability.vpvnp.CompressorSlotWidthState
-import computability.vpvnp.CompressorRecordsDemandOutput
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorSlotWidthState
+import Computability.VPVNP.CompressorRecordsDemandOutput
 
 /-! # Physical incidence pointers after the shrinking substep header
 

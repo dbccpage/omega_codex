@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Jacobi
+import Analysis.InterpolatedFactors.Jacobi
 
 namespace OAI
 

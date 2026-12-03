@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.BoundedCoefficientEvaluation
-import combinatorics.progressions.estimates.UniformParameterNet
-import combinatorics.progressions.polynomial.PolynomialPatchShearOrbitConverse
+import Combinatorics.Progressions.Estimates.BoundedCoefficientEvaluation
+import Combinatorics.Progressions.Estimates.UniformParameterNet
+import Combinatorics.Progressions.Polynomial.PolynomialPatchShearOrbitConverse
 
 namespace OAI
 

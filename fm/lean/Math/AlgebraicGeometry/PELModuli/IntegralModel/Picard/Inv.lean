@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardInjection
-import algebraic_geometry.picard.homomorphisms.SchemePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardInjection
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 
 /-! # Inv -/
 

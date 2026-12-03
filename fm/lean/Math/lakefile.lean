@@ -104,49 +104,49 @@ require mathlib from git
 -- Imported problem statements have their own non-default target.
 lean_lib ComparatorChallenges where globs := #[`ComparatorChallenges.+]
 
-lean_lib algebra where globs := #[`algebra.+]
-lean_lib algebraic_geometry where globs := #[`algebraic_geometry.+]
-lean_lib algebraic_topology where globs := #[`algebraic_topology.+]
-lean_lib algorithms where globs := #[`algorithms.+]
+lean_lib algebra where globs := #[`Algebra.+]
+lean_lib algebraic_geometry where globs := #[`AlgebraicGeometry.+]
+lean_lib algebraic_topology where globs := #[`AlgebraicTopology.+]
+lean_lib algorithms where globs := #[`Algorithms.+]
 lean_lib analysis where
-  roots := #[`analysis, `Analysis]
-  globs := #[`analysis.+, .one `Analysis]
-lean_lib arithmetic_geometry where globs := #[`arithmetic_geometry.+]
-lean_lib category_theory where globs := #[`category_theory.+]
-lean_lib combinatorics where globs := #[`combinatorics.+]
-lean_lib computability where globs := #[`computability.+]
-lean_lib dynamics where globs := #[`dynamics.+]
-lean_lib game_theory where globs := #[`game_theory.+]
+  roots := #[`Analysis]
+  globs := #[`Analysis.+, .one `Analysis]
+lean_lib arithmetic_geometry where globs := #[`ArithmeticGeometry.+]
+lean_lib category_theory where globs := #[`CategoryTheory.+]
+lean_lib combinatorics where globs := #[`Combinatorics.+]
+lean_lib computability where globs := #[`Computability.+]
+lean_lib dynamics where globs := #[`Dynamics.+]
+lean_lib game_theory where globs := #[`GameTheory.+]
 lean_lib geometry where
-  roots := #[`geometry, `Geometry]
-  globs := #[`geometry.+, .one `Geometry]
-lean_lib group_theory where globs := #[`group_theory.+]
-lean_lib hierarchy where globs := #[`hierarchy.+]
-lean_lib hodge_conjecture_cm_abelian_varieties where globs := #[`hodge_conjecture_cm_abelian_varieties.+]
-lean_lib hyperbolic_obstruction where globs := #[`hyperbolic_obstruction.+]
-lean_lib information_theory where globs := #[`information_theory.+]
-lean_lib internal where globs := #[`internal.+]
-lean_lib lie_theory where globs := #[`lie_theory.+]
+  roots := #[`Geometry]
+  globs := #[`Geometry.+, .one `Geometry]
+lean_lib group_theory where globs := #[`GroupTheory.+]
+lean_lib hierarchy where globs := #[`Hierarchy.+]
+lean_lib hodge_conjecture_cm_abelian_varieties where globs := #[`HodgeConjectureCMAbelianVarieties.+]
+lean_lib hyperbolic_obstruction where globs := #[`HyperbolicObstruction.+]
+lean_lib information_theory where globs := #[`InformationTheory.+]
+lean_lib internal where globs := #[`Internal.+]
+lean_lib lie_theory where globs := #[`LieTheory.+]
 lean_lib linear_algebra where
-  roots := #[`linear_algebra, `LinearAlgebra]
-  globs := #[`linear_algebra.+, .one `LinearAlgebra]
-lean_lib mathematical_physics where globs := #[`mathematical_physics.+]
+  roots := #[`LinearAlgebra]
+  globs := #[`LinearAlgebra.+, .one `LinearAlgebra]
+lean_lib mathematical_physics where globs := #[`MathematicalPhysics.+]
 lean_lib measure_theory where
-  roots := #[`measure_theory, `MeasureTheory]
-  globs := #[`measure_theory.+, .one `MeasureTheory]
-lean_lib model_theory where globs := #[`model_theory.+]
-lean_lib number_theory where globs := #[`number_theory.+, .one `NumberTheory.FermatPrimes]
-lean_lib optimization where globs := #[`optimization.+]
-lean_lib order where globs := #[`order.+]
-lean_lib physlib where globs := #[`physlib.+]
-lean_lib physlib_alpha where globs := #[`physlib_alpha.+]
-lean_lib probability where globs := #[`probability.+]
-lean_lib quantum_info where globs := #[`quantum_info.+]
-lean_lib representation_theory where globs := #[`representation_theory.+]
-lean_lib ring_theory where globs := #[`ring_theory.+]
-lean_lib set_theory where globs := #[`set_theory.+]
-lean_lib three_flat where globs := #[`three_flat.+]
-lean_lib topology where globs := #[`topology.+]
+  roots := #[`MeasureTheory]
+  globs := #[`MeasureTheory.+, .one `MeasureTheory]
+lean_lib model_theory where globs := #[`ModelTheory.+]
+lean_lib number_theory where globs := #[`NumberTheory.+]
+lean_lib optimization where globs := #[`Optimization.+]
+lean_lib order where globs := #[`Order.+]
+lean_lib physlib where globs := #[`Physlib.+]
+lean_lib physlib_alpha where globs := #[`PhyslibAlpha.+]
+lean_lib probability where globs := #[`Probability.+]
+lean_lib quantum_info where globs := #[`QuantumInfo.+]
+lean_lib representation_theory where globs := #[`RepresentationTheory.+]
+lean_lib ring_theory where globs := #[`RingTheory.+]
+lean_lib set_theory where globs := #[`SetTheory.+]
+lean_lib three_flat where globs := #[`ThreeFlat.+]
+lean_lib topology where globs := #[`Topology.+]
 
 -- Core modules shared with the root Lake project. The imports below resolve from
 -- its remaining Lean source tree until their owning libraries move into FM.
@@ -197,9 +197,9 @@ lean_lib computation where
 lean_lib finite_to_continuum where
   leanOptions := #[⟨`autoImplicit, true⟩]
   globs := #[`FiniteToContinuum.+]
-lean_lib fqcd where globs := #[`fqcd.+]
-lean_lib projection_obstruction where globs := #[`projection_obstruction.+]
-lean_lib tensor where globs := #[`tensor.+]
+lean_lib fqcd where globs := #[`FQCD.+]
+lean_lib projection_obstruction where globs := #[`ProjectionObstruction.+]
+lean_lib tensor where globs := #[`Tensor.+]
 
 private def preResolutionPatchNames : Array Lean.Name := #[
   `iut, `«tate-curves-theta», `genl, `heights, `pi1, `«orbicurve-cores», `oka,
@@ -233,7 +233,7 @@ private def planDependencyPatch (root : FilePath) (dependency : Dependency) : IO
   unless revision.length == 40 && revision.toList.all (fun c =>
       c.isDigit || ('a' <= c && c <= 'f')) do
     throw <| IO.userError s!"{label}: expected a full lowercase Git commit, got {revision}."
-  let patch := root / "patches" / s!"{label}-lean4341.patch"
+  let patch := root / "Patches" / s!"{label}-lean4341.patch"
   unless ← patch.pathExists do
     throw <| IO.userError s!"Missing compatibility patch: {patch}"
   let directory := root / ".lake" / "packages" / label
@@ -352,7 +352,7 @@ post_update pkg do
       error s!"{label}: expected commit {revision}, got {head.stdout}\n{head.stderr}"
     let patchNames := #[s!"{label}-lean4341.patch"]
     for patchName in patchNames do
-      let patch := pkg.dir / "patches" / FilePath.mk patchName
+      let patch := pkg.dir / "Patches" / FilePath.mk patchName
       unless ← patch.pathExists do
         error s!"Missing compatibility patch: {patch}"
       let reverse ← checkPatch patchDirectory patch #["--reverse"]

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.MixedRadix
+import Analysis.IrrationalRotation.Sampling.MixedRadix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszNearEnergy
-import number_theory.two_point.short_intervals.MRTTypicalCoarse
+import NumberTheory.TwoPoint.Halasz.HalaszNearEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalCoarse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.PositiveIntegrals
+import Analysis.LaughlinFock.PositiveIntegrals
 
 namespace OAI
 

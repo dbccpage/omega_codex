@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.probability.TypicalScoreAggregate
-import combinatorics.ramsey_five.probability.AbsScoreTerm
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Probability.TypicalScoreAggregate
+import Combinatorics.RamseyFive.Probability.AbsScoreTerm
 
 namespace OAI
 

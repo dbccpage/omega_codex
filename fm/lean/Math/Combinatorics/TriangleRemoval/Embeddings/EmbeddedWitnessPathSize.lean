@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.LegalCollisionPairs
-import combinatorics.triangle_removal.process.WitnessDimensions
-import combinatorics.triangle_removal.queries.AddressHead
-import combinatorics.triangle_removal.process.IndexedAttachmentOlder
-import combinatorics.triangle_removal.process.ThreeChooseBound
+import Combinatorics.TriangleRemoval.Queries.LegalCollisionPairs
+import Combinatorics.TriangleRemoval.Process.WitnessDimensions
+import Combinatorics.TriangleRemoval.Queries.AddressHead
+import Combinatorics.TriangleRemoval.Process.IndexedAttachmentOlder
+import Combinatorics.TriangleRemoval.Process.ThreeChooseBound
 
 namespace OAI
 

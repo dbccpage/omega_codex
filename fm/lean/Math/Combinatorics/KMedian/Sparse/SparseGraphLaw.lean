@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMap
-import combinatorics.k_median.sparse.SparseGraphRun
-import combinatorics.k_median.sparse.SparseCardinalRounding
-import combinatorics.k_median.sparse.SparseSupport
+import Combinatorics.KMedian.Sparse.SparseMap
+import Combinatorics.KMedian.Sparse.SparseGraphRun
+import Combinatorics.KMedian.Sparse.SparseCardinalRounding
+import Combinatorics.KMedian.Sparse.SparseSupport
 
 namespace OAI
 

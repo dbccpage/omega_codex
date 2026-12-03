@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.complexity.OnlineInitialDataCost
-import combinatorics.matching_count.algorithm.Algorithm
-import combinatorics.matching_count.complexity.OnlineRunCost
-import combinatorics.matching_count.machines.OnlineBounds
+import Combinatorics.MatchingCount.Complexity.OnlineInitialDataCost
+import Combinatorics.MatchingCount.Algorithm.Algorithm
+import Combinatorics.MatchingCount.Complexity.OnlineRunCost
+import Combinatorics.MatchingCount.Machines.OnlineBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.traces.DimensionContent
-import analysis.pureness.operators.ContinuousOrthogonalSeparation
+import Analysis.Pureness.Traces.DimensionContent
+import Analysis.Pureness.Operators.ContinuousOrthogonalSeparation
 
 namespace OAI
 noncomputable section

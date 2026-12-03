@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.ManuscriptCaseTwoYAllPrecision
+import NumberTheory.Catalan.Estimates.ManuscriptCaseTwoYAllPrecision
 
 namespace OAI
 

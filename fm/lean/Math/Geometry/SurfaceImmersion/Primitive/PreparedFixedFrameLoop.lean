@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PreparedCircularDefiners
-import geometry.surface_immersion.atlas.IntrinsicPhaseChartGeometry
-import geometry.surface_immersion.primitive.ActualFixedFrameLoop
+import Geometry.SurfaceImmersion.Primitive.PreparedCircularDefiners
+import Geometry.SurfaceImmersion.Atlas.IntrinsicPhaseChartGeometry
+import Geometry.SurfaceImmersion.Primitive.ActualFixedFrameLoop
 
 namespace OAI
 

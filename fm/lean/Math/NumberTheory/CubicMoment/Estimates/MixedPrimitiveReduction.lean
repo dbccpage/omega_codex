@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.PrimaryCharacterNonprincipal
-import number_theory.cubic_moment.estimates.PrimaryIdealMoments
-import number_theory.cubic_moment.estimates.ResidueIdealCharacters
-import number_theory.cubic_moment.estimates.ConductorLocal
+import NumberTheory.CubicMoment.Estimates.PrimaryCharacterNonprincipal
+import NumberTheory.CubicMoment.Estimates.PrimaryIdealMoments
+import NumberTheory.CubicMoment.Estimates.ResidueIdealCharacters
+import NumberTheory.CubicMoment.Estimates.ConductorLocal
 
 namespace OAI
 

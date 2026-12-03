@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageTypedRows
-import three_flat.ram.HistoryStageSnapshots
+import ThreeFlat.RAM.HistoryStageTypedRows
+import ThreeFlat.RAM.HistoryStageSnapshots
 
 namespace OAI
 /-! # Command, map, and copy words of a selected stage in its native memory -/

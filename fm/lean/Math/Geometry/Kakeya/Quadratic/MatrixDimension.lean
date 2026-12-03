@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.DimensionMinimum
+import Geometry.Kakeya.Quadratic.DimensionMinimum
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 open OAI.Analysis.Fourier.Wave

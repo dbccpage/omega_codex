@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.ClosedBall
-import algebraic_geometry.cycle_class.geometric.ConvexComplement
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
-import algebraic_geometry.cycle_class.geometric.LocalHomologyPresheaf
+import AlgebraicGeometry.CycleClass.Geometric.ClosedBall
+import AlgebraicGeometry.CycleClass.Geometric.ConvexComplement
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomologyPresheaf
 
 /-! # Convex Support Homology -/
 

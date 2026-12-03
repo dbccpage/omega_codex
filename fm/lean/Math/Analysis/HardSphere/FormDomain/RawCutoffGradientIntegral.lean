@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.NormalizationDerivative
-import analysis.hard_sphere.comparison.RawAngleLiftSumSquares
+import Analysis.HardSphere.Geometry.NormalizationDerivative
+import Analysis.HardSphere.Comparison.RawAngleLiftSumSquares
 
 namespace OAI
 

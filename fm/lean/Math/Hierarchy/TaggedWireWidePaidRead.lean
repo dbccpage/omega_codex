@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideSignedFits
-import hierarchy.ProbeFixedWideSignedHeader
-import hierarchy.TaggedWirePaidSelection
-import hierarchy.ProbePublicStageCount
+import Hierarchy.ProbeFixedWideSignedFits
+import Hierarchy.ProbeFixedWideSignedHeader
+import Hierarchy.TaggedWirePaidSelection
+import Hierarchy.ProbePublicStageCount
 
 namespace OAI
 /-! # Original paid socket operands on the authentic signed placement -/

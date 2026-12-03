@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.CrossingAvoidance
-import analysis.irrational_rotation.couplings.ConditionalKernelSupport
+import Analysis.IrrationalRotation.Analysis.CrossingAvoidance
+import Analysis.IrrationalRotation.Couplings.ConditionalKernelSupport
 import Mathlib.Probability.Independence.Conditional
 
 namespace OAI

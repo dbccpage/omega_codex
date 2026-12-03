@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.PrimeDyadicCoverSource
-import number_theory.ostmann.characters.TemplateNormAsymptoticNormalization
-import number_theory.ostmann.characters.TemplateNormAsymptoticPrecision
+import NumberTheory.Ostmann.Characters.PrimeDyadicCoverSource
+import NumberTheory.Ostmann.Characters.TemplateNormAsymptoticNormalization
+import NumberTheory.Ostmann.Characters.TemplateNormAsymptoticPrecision
 
 namespace OAI
 

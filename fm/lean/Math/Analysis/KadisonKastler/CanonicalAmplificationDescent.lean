@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CanonicalAmplification
-import analysis.kadison_kastler.UCPDescent
+import Analysis.KadisonKastler.CanonicalAmplification
+import Analysis.KadisonKastler.UCPDescent
 
 namespace OAI
 

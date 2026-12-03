@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticCenteredMoments
+import Probability.InvariantIsing.Magnetic.MagneticCenteredMoments
 
 namespace OAI
 

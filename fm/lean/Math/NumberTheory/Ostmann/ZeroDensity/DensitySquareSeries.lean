@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityMollifierProduct
+import NumberTheory.Ostmann.ZeroDensity.DensityMollifierProduct
 
 namespace OAI
 

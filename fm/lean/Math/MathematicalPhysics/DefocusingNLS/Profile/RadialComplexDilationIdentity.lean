@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexVirial
-import mathematical_physics.defocusing_nls.profile.RadialComplexGaugeAction
-import mathematical_physics.defocusing_nls.spectrum.SpectralDilationPairing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexVirial
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexGaugeAction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDilationPairing
 
 namespace OAI
 

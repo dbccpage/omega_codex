@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.MetricCoefficients
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricIntegration
+import Analysis.HodgeTheory.Decomposition.MetricCoefficients
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricIntegration
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 /-! # Measure Volume -/

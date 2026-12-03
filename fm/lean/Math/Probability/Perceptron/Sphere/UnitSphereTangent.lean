@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.sphere.SphereIsometryMap
-import probability.perceptron.variational.TensorFeatures
+import Probability.Perceptron.Sphere.SphereIsometryMap
+import Probability.Perceptron.Variational.TensorFeatures
 
 namespace OAI
 

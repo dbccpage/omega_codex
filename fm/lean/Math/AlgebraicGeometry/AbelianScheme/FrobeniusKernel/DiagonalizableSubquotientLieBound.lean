@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FiniteSubquotientCharacterRank
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TangentRank
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FiniteSubquotientCharacterRank
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TangentRank
 
 /-! # Diagonalizable Subquotient Lie Bound -/
 

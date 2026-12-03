@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityBlockFactor
-import probability.invariant_ising.cavity.CavityCappedLog
+import Probability.InvariantIsing.Cavity.CavityBlockFactor
+import Probability.InvariantIsing.Cavity.CavityCappedLog
 
 namespace OAI
 

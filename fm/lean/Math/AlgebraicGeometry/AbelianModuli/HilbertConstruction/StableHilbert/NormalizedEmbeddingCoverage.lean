@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.EmbeddingCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmbeddingSourceTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LabelEnumeration
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EmbeddingNumerics
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.EmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmbeddingSourceTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LabelEnumeration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EmbeddingNumerics
 
 /-! # Normalized Embedding Coverage -/
 

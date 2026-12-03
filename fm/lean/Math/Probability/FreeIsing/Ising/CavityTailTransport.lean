@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.InfiniteComponentCavity
-import probability.free_ising.ising.CopySmallLogLoss
+import Probability.FreeIsing.Estimates.InfiniteComponentCavity
+import Probability.FreeIsing.Ising.CopySmallLogLoss
 
 namespace OAI
 

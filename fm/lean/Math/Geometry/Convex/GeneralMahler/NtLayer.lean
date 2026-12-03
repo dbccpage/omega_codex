@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.EdgeBand
+import Geometry.Convex.GeneralMahler.EdgeBand
 
 namespace OAI
 /-! Nonthreshold kernel and integration over the ordered halves.

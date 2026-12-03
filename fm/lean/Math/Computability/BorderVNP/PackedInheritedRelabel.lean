@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedAddresses
+import Computability.BorderVNP.PackedInheritedAddresses
 
 /-! # Incidence addresses in an injectively named singleton cell -/
 

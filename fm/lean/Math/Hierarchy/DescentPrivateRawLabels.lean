@@ -1,8 +1,8 @@
-import hierarchy.DescentPrivateWireOrigin
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentCableDonorNames
-import hierarchy.DescentPackedOperand
-import hierarchy.DescentRecordedBranch
+import Hierarchy.DescentPrivateWireOrigin
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentCableDonorNames
+import Hierarchy.DescentPackedOperand
+import Hierarchy.DescentRecordedBranch
 
 namespace OAI
 /-! # The two true raw-cable captures in the short private-word directory -/

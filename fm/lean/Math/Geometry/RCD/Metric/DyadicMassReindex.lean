@@ -1,6 +1,6 @@
-import geometry.rcd.heat.GaussianUpperHeatIncrement
-import geometry.rcd.heat.HeatExteriorDecay
-import geometry.rcd.coordinates.NormalizationRebase
+import Geometry.RCD.Heat.GaussianUpperHeatIncrement
+import Geometry.RCD.Heat.HeatExteriorDecay
+import Geometry.RCD.Coordinates.NormalizationRebase
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkResidueIntegral
-import number_theory.ostmann.zero_density.BulkHaarDensity
-import number_theory.ostmann.arithmetic.BulkSeparatedKernelBound
+import NumberTheory.Ostmann.Arithmetic.BulkResidueIntegral
+import NumberTheory.Ostmann.ZeroDensity.BulkHaarDensity
+import NumberTheory.Ostmann.Arithmetic.BulkSeparatedKernelBound
 
 namespace OAI
 

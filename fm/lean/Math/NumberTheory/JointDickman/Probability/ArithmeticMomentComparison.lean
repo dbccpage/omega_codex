@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ArithmeticModelError
+import NumberTheory.JointDickman.Amplification.ArithmeticModelError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PlaneComponentRelation
-import analysis.circle_domains.topology.BoundaryBumping
+import Analysis.CircleDomains.Topology.PlaneComponentRelation
+import Analysis.CircleDomains.Topology.BoundaryBumping
 
 namespace OAI
 

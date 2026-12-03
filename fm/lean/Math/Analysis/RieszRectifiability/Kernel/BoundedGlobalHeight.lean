@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.BoundedBoxHeight
-import analysis.riesz_rectifiability.projections.GlobalProjectionLimit
+import Analysis.RieszRectifiability.Kernel.BoundedBoxHeight
+import Analysis.RieszRectifiability.Projections.GlobalProjectionLimit
 
 namespace OAI
 

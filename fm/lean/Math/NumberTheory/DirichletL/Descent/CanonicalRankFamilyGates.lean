@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalRankPuncture
-import number_theory.dirichlet_l.descent.CanonicalRankMonotone
+import NumberTheory.DirichletL.Descent.CanonicalRankPuncture
+import NumberTheory.DirichletL.Descent.CanonicalRankMonotone
 
 namespace OAI
 

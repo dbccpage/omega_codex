@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedBufferedSiteTwist
-import combinatorics.progressions.estimates.FiniteWindowVolumeCancellation
-import combinatorics.progressions.lattices.AllocatedNormalizedProductResidueCover
+import Combinatorics.Progressions.Estimates.AllocatedBufferedSiteTwist
+import Combinatorics.Progressions.Estimates.FiniteWindowVolumeCancellation
+import Combinatorics.Progressions.Lattices.AllocatedNormalizedProductResidueCover
 
 namespace OAI
 

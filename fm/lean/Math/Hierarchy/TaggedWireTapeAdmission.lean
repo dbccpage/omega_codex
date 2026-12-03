@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePathEncoding
-import hierarchy.TaggedWireCalendarShelf
+import Hierarchy.TaggedWirePathEncoding
+import Hierarchy.TaggedWireCalendarShelf
 
 namespace OAI
 /-! # The native calendar tape and its unique accepted chronological path -/

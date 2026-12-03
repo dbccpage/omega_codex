@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.RepeatedWordEvents
+import NumberTheory.Jacobsthal.Probability.RepeatedWordEvents
 
 namespace OAI
 

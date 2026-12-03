@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.NearTFReaction
-import analysis.coulomb_ionization.field_analysis.WeakHarmonicOscillation
+import Analysis.CoulombIonization.ThomasFermi.NearTFReaction
+import Analysis.CoulombIonization.FieldAnalysis.WeakHarmonicOscillation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine.SectionChartConormal
-import algebraic_geometry.divisors.line_bundles.section.QuotientConormalRank
-import algebraic_geometry.divisors.line_bundles.section.OpenRelativeDimension
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionChartConormal
+import AlgebraicGeometry.Divisors.LineBundles.Section.QuotientConormalRank
+import AlgebraicGeometry.Divisors.LineBundles.Section.OpenRelativeDimension
 
 /-! # Section Chart Conormal Rank -/
 

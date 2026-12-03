@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.LevelIncidence
-import analysis.circle_domains.rigidity.ComponentTrace
+import Analysis.CircleDomains.Modulus.LevelIncidence
+import Analysis.CircleDomains.Rigidity.ComponentTrace
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

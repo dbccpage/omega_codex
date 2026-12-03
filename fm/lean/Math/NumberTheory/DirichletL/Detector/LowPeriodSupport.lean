@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowPrimeFamily
-import number_theory.dirichlet_l.hecke.RowClosure
+import NumberTheory.DirichletL.Detector.LowPrimeFamily
+import NumberTheory.DirichletL.Hecke.RowClosure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryBufferedOutput
+import Computability.BorderVNP.CellPacketGeometryBufferedOutput
 
 /-! # Separation of consecutive descriptor sections in the actual sorted bank -/
 

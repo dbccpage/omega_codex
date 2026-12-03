@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.SmoothClosed
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothClosed
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Smooth Stalk -/

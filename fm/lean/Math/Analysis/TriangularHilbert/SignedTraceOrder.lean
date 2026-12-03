@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.PlaneDissipation
+import Analysis.TriangularHilbert.PlaneDissipation
 
 namespace OAI
 

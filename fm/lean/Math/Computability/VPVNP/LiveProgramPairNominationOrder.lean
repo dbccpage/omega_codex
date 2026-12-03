@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramPairPreparation
-import computability.vpvnp.PrimedCounterTranscriptCountLabels
+import Computability.VPVNP.LiveProgramPairPreparation
+import Computability.VPVNP.PrimedCounterTranscriptCountLabels
 
 /-! # The live nomination order and the auxiliary machine's initial memory -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialShootingInnerEquation
-import mathematical_physics.defocusing_nls.profile.RadialExteriorShootingFamily
-import mathematical_physics.defocusing_nls.profile.RadialPhysicalFactor
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingInnerEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorShootingFamily
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhysicalFactor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.LineBundleIsoGluing
+import RepresentationTheory.Theta.Geometric.LineBundleIsoGluing
 
 /-! # Framed Unit Isomorphisms -/
 

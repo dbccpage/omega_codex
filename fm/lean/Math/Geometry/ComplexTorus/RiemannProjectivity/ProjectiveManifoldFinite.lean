@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.ProjectiveManifoldIs
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeNormalization
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HolomorphicDimension
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AlgebraicCone
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveManifoldIs
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeNormalization
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HolomorphicDimension
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AlgebraicCone
 
 /-! # Projective Manifold Finite -/
 

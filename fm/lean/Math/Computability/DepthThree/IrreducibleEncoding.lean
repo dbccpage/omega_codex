@@ -1,5 +1,5 @@
-import computability.depth_three.AlgebraPolynomial
-import computability.depth_three.IrreduciblePolynomial
+import Computability.DepthThree.AlgebraPolynomial
+import Computability.DepthThree.IrreduciblePolynomial
 
 namespace OAI
 

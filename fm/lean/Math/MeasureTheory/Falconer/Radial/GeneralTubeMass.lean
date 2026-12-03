@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.GeneralTransverseCount
+import MeasureTheory.Falconer.Estimates.GeneralTransverseCount
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

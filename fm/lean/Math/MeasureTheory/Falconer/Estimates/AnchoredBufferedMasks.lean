@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.AnchoredMasks
+import MeasureTheory.Falconer.Estimates.AnchoredMasks
 
 namespace OAI
 

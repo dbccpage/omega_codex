@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.PushBoundary
-import geometry.cat0_fillings.charts.Postcompose
+import Geometry.CAT0Fillings.Currents.PushBoundary
+import Geometry.CAT0Fillings.Charts.Postcompose
 
 namespace OAI
 

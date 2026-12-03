@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBootedJointClock
-import computability.border_vnp.DiagonalSignedWriterReceipt
-import computability.border_vnp.DiagonalAdmittedEndpointWidths
+import Computability.BorderVNP.DiagonalBootedJointClock
+import Computability.BorderVNP.DiagonalSignedWriterReceipt
+import Computability.BorderVNP.DiagonalAdmittedEndpointWidths
 
 /-! # The two front windows of a team's paid writer on its calibrated route -/
 

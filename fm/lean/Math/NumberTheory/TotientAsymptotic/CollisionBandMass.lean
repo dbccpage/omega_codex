@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CollisionBandData
+import NumberTheory.TotientAsymptotic.CollisionBandData
 
 namespace OAI
 

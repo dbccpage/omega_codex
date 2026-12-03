@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.harmonic.ScaledPinchingField
-import geometry.rcd.coordinates.RegularInitialChart
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Harmonic.ScaledPinchingField
+import Geometry.RCD.Coordinates.RegularInitialChart
 
 namespace OAI
 

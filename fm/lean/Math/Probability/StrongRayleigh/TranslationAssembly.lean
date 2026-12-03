@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.Translation
-import probability.strong_rayleigh.DeterminantalUniqueness
+import Probability.StrongRayleigh.Translation
+import Probability.StrongRayleigh.DeterminantalUniqueness
 
 namespace OAI
 

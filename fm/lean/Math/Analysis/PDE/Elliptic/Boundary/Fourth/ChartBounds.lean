@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.fourth.ChartJets
+import Analysis.PDE.Elliptic.Boundary.Fourth.ChartJets
 
 noncomputable section
 open Set

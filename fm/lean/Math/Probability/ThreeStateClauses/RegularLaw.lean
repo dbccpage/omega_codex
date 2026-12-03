@@ -1,7 +1,7 @@
 import Mathlib
-import probability.three_state_clauses.Basic
-import probability.three_state_clauses.PosteriorLaw
-import probability.three_state_clauses.Products
+import Probability.ThreeStateClauses.Basic
+import Probability.ThreeStateClauses.PosteriorLaw
+import Probability.ThreeStateClauses.Products
 
 namespace OAI
 

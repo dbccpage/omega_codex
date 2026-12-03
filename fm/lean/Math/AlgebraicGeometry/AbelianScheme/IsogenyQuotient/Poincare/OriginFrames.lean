@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ProductIsomorphisms
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.PoincareLine
-import algebraic_geometry.picard.poincare_bundle.poincare.KernelTrivialization
-import algebraic_geometry.picard.poincare_bundle.GlobalFrameNaturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ProductIsomorphisms
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.PoincareLine
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.KernelTrivialization
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalFrameNaturality
 
 /-! # Origin Frames -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.Descent
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.Descent
 import Mathlib.Algebra.Category.ModuleCat.Products
 
 /-! # Cech Lift -/

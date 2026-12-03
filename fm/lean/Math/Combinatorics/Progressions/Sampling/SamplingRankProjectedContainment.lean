@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import combinatorics.progressions.estimates.RationalApproximationScaling
-import combinatorics.progressions.estimates.VectorCoefficientScaling
-import combinatorics.progressions.lattices.RealSpanIntegerDefiningRows
-import combinatorics.progressions.polynomial.TranslationTopDegree
+import Combinatorics.Progressions.Estimates.RationalApproximationScaling
+import Combinatorics.Progressions.Estimates.VectorCoefficientScaling
+import Combinatorics.Progressions.Lattices.RealSpanIntegerDefiningRows
+import Combinatorics.Progressions.Polynomial.TranslationTopDegree
 
 namespace OAI
 

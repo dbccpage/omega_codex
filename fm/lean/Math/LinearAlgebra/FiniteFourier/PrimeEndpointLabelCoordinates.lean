@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeEndpointLabel
+import LinearAlgebra.FiniteFourier.PrimeEndpointLabel
 import Mathlib.LinearAlgebra.Dimension.Free
 
 /-! # Digit-basis coordinates for the whole label endpoint -/

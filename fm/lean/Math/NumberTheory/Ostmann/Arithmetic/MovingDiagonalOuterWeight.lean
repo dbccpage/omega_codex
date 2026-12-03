@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOuterKernel
-import number_theory.ostmann.construction.SelectedPrimeFubini
+import NumberTheory.Ostmann.Arithmetic.MovingOuterKernel
+import NumberTheory.Ostmann.Construction.SelectedPrimeFubini
 
 namespace OAI
 

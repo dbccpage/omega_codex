@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GaussianCompletion
+import NumberTheory.DirichletL.Detector.GaussianCompletion
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 
 namespace OAI

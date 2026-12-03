@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereGlobalSmoothCompactness
-import geometry.nodal_sets.charts.SphereLimitEquation
-import geometry.nodal_sets.charts.SphereWeightedPairingLimit
+import Geometry.NodalSets.Charts.SphereGlobalSmoothCompactness
+import Geometry.NodalSets.Charts.SphereLimitEquation
+import Geometry.NodalSets.Charts.SphereWeightedPairingLimit
 
 namespace OAI
 

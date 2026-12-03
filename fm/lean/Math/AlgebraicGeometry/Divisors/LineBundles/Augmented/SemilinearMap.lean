@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.ScalarGrading
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.ScalarGrading
 import Mathlib.LinearAlgebra.Prod
 
 /-! # Semilinear Map -/

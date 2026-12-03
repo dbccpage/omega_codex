@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.entire_functions.AvoidZeroRadii
+import NumberTheory.SiegelZeros.EntireFunctions.AvoidZeroRadii
 
 namespace OAI
 

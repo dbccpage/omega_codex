@@ -1,5 +1,5 @@
-import hierarchy.ProbeFeed
-import hierarchy.ProbeStopping
+import Hierarchy.ProbeFeed
+import Hierarchy.ProbeStopping
 
 namespace OAI
 /-! # The actual reserve-feed bound after exhausting the fixed MIS-repair fuel -/

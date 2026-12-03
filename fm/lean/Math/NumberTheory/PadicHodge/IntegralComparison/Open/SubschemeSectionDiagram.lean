@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenReindex
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenReindex
 
 /-! # Subscheme Section Diagram -/
 

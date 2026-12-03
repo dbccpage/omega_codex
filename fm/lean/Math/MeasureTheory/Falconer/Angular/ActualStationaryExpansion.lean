@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.ActualStationaryAmplitude
-import measure_theory.falconer.angular.StationaryRemainderScale
+import MeasureTheory.Falconer.Angular.ActualStationaryAmplitude
+import MeasureTheory.Falconer.Angular.StationaryRemainderScale
 
 namespace OAI
 

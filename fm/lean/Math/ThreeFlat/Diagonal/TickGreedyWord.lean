@@ -1,6 +1,6 @@
-import three_flat.diagonal.Scheduling
-import three_flat.diagonal.DefectBudget
-import three_flat.diagonal.GroupCount
+import ThreeFlat.Diagonal.Scheduling
+import ThreeFlat.Diagonal.DefectBudget
+import ThreeFlat.Diagonal.GroupCount
 
 namespace OAI
 /-! # Cleared-denominator greedy scores fit the physical RAM word -/

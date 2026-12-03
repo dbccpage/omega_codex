@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.FinitePairingCancellation
+import Analysis.RieszRectifiability.Nets.FinitePairingCancellation
 
 namespace OAI
 

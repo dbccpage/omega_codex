@@ -1,8 +1,8 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepIndex
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawFamilyProgram
-import computability.quantum_factoring.BitStackTabulate
-import computability.quantum_factoring.BitStackListIndex
-import computability.quantum_factoring.BitStackListLength
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepIndex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawFamilyProgram
+import Computability.QuantumFactoring.BitStackTabulate
+import Computability.QuantumFactoring.BitStackListIndex
+import Computability.QuantumFactoring.BitStackListLength
 
 namespace OAI
 

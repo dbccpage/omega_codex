@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.Projection
+import Optimization.LinearProgramming.Compression.Projection
 
 /-! Bounded affine tests for the projection of a finite system. -/
 

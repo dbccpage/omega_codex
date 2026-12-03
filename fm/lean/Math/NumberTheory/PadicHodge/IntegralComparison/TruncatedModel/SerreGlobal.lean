@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SourceGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveGlobal
-import number_theory.padic_hodge.integral_comparison.intrinsic.FiniteEtaleSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic.TopFormSourceCoordinates
-import number_theory.padic_hodge.integral_comparison.intrinsic.RefinedTransferTrace
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SourceGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FiniteEtaleSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TopFormSourceCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.RefinedTransferTrace
 
 /-! # Serre Global -/
 

@@ -1,4 +1,4 @@
-import probability.posterior_replicas.kernels.PosteriorExperiment
+import Probability.PosteriorReplicas.Kernels.PosteriorExperiment
 
 namespace OAI
 

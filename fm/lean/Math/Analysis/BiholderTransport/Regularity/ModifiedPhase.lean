@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondTaylorComposition
-import analysis.biholder_transport.regularity.ActualCenterRay
-import analysis.biholder_transport.contact.PhaseContact
+import Analysis.BiholderTransport.Calculus.SecondTaylorComposition
+import Analysis.BiholderTransport.Regularity.ActualCenterRay
+import Analysis.BiholderTransport.Contact.PhaseContact
 
 namespace OAI
 

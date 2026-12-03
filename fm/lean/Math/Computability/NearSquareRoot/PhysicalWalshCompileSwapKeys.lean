@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileSwapLiteral
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.PhysicalWalshOpen
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapLiteral
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshOpen
 
 /-! # Named ruler emitters for the three high-field interchange stages -/
 

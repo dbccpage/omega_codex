@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AffineKernelNumeratorActual
-import number_theory.ostmann.quadratic_center.KernelSieveBound
+import NumberTheory.Ostmann.QuadraticCenter.AffineKernelNumeratorActual
+import NumberTheory.Ostmann.QuadraticCenter.KernelSieveBound
 
 namespace OAI
 

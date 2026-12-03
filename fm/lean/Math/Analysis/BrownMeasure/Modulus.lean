@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.brown_measure.Polar
+import Analysis.BrownMeasure.Polar
 
 namespace OAI
 

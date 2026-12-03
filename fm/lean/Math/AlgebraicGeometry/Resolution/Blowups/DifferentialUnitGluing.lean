@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialSheafRestriction
-import algebraic_geometry.resolution.blowups.ComplexAffineDifferentialIdeal
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialSheafRestriction
+import AlgebraicGeometry.Resolution.Blowups.ComplexAffineDifferentialIdeal
 
 /-! # Differential Unit Gluing -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.SectorSpeeds
+import Computability.VPVNP.SectorSpeeds
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Analysis.Normed.Module.Seminorm.Basic
 import Mathlib.Tactic.Module

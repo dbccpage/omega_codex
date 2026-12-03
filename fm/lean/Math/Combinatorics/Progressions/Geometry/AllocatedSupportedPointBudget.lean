@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedActiveResiduePointMass
+import Combinatorics.Progressions.Lattices.AllocatedActiveResiduePointMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.MatchedRealMaskSobolev
-import analysis.circle_domains.sobolev.DustSobolevExtension
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.MatchedRealMaskSobolev
+import Analysis.CircleDomains.Sobolev.DustSobolevExtension
 
 namespace OAI
 

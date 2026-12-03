@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.Toffoli
-import information_theory.quantum_circuit.Spectral
+import InformationTheory.QuantumCircuit.Toffoli
+import InformationTheory.QuantumCircuit.Spectral
 
 namespace OAI
 

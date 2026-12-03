@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointKernelExpansion
+import Probability.SLE.Multipoint.MultipointKernelExpansion
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

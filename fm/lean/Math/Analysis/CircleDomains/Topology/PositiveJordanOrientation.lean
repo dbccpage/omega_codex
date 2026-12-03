@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.JordanArgumentIncrement
+import Analysis.CircleDomains.Topology.JordanArgumentIncrement
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalFrozenSignedTask
 
 /-! # Exact scalar numbers in the selected signed task's physical report bank -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.FiniteLineMax
+import Analysis.TriangularHilbert.FiniteLineMax
 
 namespace OAI
 

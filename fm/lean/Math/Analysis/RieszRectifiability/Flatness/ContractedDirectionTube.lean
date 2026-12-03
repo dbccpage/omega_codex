@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.SpanCoefficientControl
-import analysis.riesz_rectifiability.flatness.AffineTubeMass
+import Analysis.RieszRectifiability.Kernel.SpanCoefficientControl
+import Analysis.RieszRectifiability.Flatness.AffineTubeMass
 
 namespace OAI
 

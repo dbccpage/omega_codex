@@ -1,4 +1,4 @@
-import group_theory.universal_group.GeneralPosition
+import GroupTheory.UniversalGroup.GeneralPosition
 
 namespace OAI
 

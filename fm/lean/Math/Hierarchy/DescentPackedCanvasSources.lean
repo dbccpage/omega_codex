@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCanvasPriming
-import hierarchy.DescentGLPackedBlocks
+import Hierarchy.DescentPackedCanvasPriming
+import Hierarchy.DescentGLPackedBlocks
 
 namespace OAI
 /-! # True packed site and peer traffic registers from one old signed graph image -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ComplexTupleProfiles
+import NumberTheory.TwoPoint.Bounds.ComplexTupleProfiles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Representatives
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Representatives
 
 /-! # Intrinsic One -/
 

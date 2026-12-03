@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.pcp.PreprocessingTableSpectral
-import computability.vertex_cover.pcp.PoweringTableSemantics
-import computability.vertex_cover.pcp.PoweringGap
+import Computability.VertexCover.PCP.PreprocessingTableSpectral
+import Computability.VertexCover.PCP.PoweringTableSemantics
+import Computability.VertexCover.PCP.PoweringGap
 
 namespace OAI
 

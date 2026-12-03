@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkBlockInputs
-import computability.vpvnp.CompressorShrinkABSliceRecipe
-import computability.vpvnp.CompressorSurvivingNative
+import Computability.VPVNP.CompressorShrinkBlockInputs
+import Computability.VPVNP.CompressorShrinkABSliceRecipe
+import Computability.VPVNP.CompressorSurvivingNative
 
 /-!
 # Physical AB intersections and selected-role subdivisions of a block

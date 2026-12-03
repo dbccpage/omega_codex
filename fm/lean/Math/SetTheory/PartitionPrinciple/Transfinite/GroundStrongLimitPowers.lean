@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundBelowFunctionGraphs
-import set_theory.partition_principle.definability.GroundPowerImageGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundBelowFunctionGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundPowerImageGraphs
 
 namespace OAI
 

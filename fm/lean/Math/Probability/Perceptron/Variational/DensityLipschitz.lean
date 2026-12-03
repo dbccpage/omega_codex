@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.DensityDerivative
-import probability.perceptron.variational.FieldContinuity
+import Probability.Perceptron.Variational.DensityDerivative
+import Probability.Perceptron.Variational.FieldContinuity
 
 namespace OAI
 

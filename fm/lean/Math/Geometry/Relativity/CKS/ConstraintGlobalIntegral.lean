@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ConstraintCanonical
-import geometry.relativity.cks.ConstraintVolumeCoordinate
+import Geometry.Relativity.CKS.ConstraintCanonical
+import Geometry.Relativity.CKS.ConstraintVolumeCoordinate
 
 namespace OAI
 

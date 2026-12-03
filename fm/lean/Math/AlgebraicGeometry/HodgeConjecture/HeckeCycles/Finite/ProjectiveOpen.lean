@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.CosetPhase
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.ProjectiveLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.CosetPhase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.ProjectiveLevel
 
 /-! # Projective Open -/
 

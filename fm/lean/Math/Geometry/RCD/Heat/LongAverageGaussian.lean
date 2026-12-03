@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ShortAverageGaussian
+import Geometry.RCD.Heat.ShortAverageGaussian
 
 namespace OAI
 

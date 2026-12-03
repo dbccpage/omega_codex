@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.SquareArrayPadding
-import analysis.kadison_similarity.representation.FiniteAmplificationReduction
+import Analysis.KadisonSimilarity.Representation.SquareArrayPadding
+import Analysis.KadisonSimilarity.Representation.FiniteAmplificationReduction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ShortMoebiusPolynomials
-import number_theory.cubic_moment.estimates.IdealMellinSeries
-import number_theory.cubic_moment.estimates.StructuredConvolution
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusPolynomials
+import NumberTheory.CubicMoment.Estimates.IdealMellinSeries
+import NumberTheory.CubicMoment.Estimates.StructuredConvolution
 
 namespace OAI
 

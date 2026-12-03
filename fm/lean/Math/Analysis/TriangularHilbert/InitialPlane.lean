@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.InitialAlgebra
+import Analysis.TriangularHilbert.InitialAlgebra
 
 namespace OAI
 

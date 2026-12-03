@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GeodesicExtension
-import linear_algebra.spectral_books.spectral_ultralimit.GeodesicExtensionFilter
+import LinearAlgebra.SpectralBooks.GeodesicExtension
+import LinearAlgebra.SpectralBooks.SpectralUltralimit.GeodesicExtensionFilter
 
 /-!
 # Complete geodesic extension of an arbitrary pointed spectral space

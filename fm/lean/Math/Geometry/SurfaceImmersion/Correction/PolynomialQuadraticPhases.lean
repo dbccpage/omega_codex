@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.RealQuadraticVariation
+import Geometry.SurfaceImmersion.Geometry.RealQuadraticVariation
 
 namespace OAI
 

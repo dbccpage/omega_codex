@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.Expressions
+import Computability.DeterministicSum.Expressions
 
 namespace OAI
 

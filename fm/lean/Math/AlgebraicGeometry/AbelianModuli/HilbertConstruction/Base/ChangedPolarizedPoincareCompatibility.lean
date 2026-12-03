@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedPolarizedPoincareComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.DualComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedPolarizedPoincareComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.DualComparison
 
 /-! # Changed Polarized Poincare Compatibility -/
 

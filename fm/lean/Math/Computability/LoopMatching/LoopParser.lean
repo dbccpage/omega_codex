@@ -1,5 +1,5 @@
-import computability.loop_matching.CountedParser
-import computability.loop_matching.InputDecode
+import Computability.LoopMatching.CountedParser
+import Computability.LoopMatching.InputDecode
 
 namespace OAI
 

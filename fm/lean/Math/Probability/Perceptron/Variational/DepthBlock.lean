@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.BlockFocus
+import Probability.Perceptron.Variational.BlockFocus
 
 namespace OAI
 

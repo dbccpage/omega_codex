@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RieszIntegrability
-import number_theory.cubic_moment.estimates.RieszHeatKernel
+import NumberTheory.CubicMoment.Estimates.RieszIntegrability
+import NumberTheory.CubicMoment.Estimates.RieszHeatKernel
 
 namespace OAI
 

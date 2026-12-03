@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.capture.Flex
-import analysis.fourier_l_log_l.dyadic.Span
+import Analysis.FourierLLogL.Capture.Flex
+import Analysis.FourierLLogL.Dyadic.Span
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

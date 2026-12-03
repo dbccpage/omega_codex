@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.PrimeAmbient
-import algebraic_geometry.cycle_class.thom.normal.ParameterRestriction
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PrimeAmbient
+import AlgebraicGeometry.CycleClass.Thom.Normal.ParameterRestriction
 
 /-! # Prime Parameter -/
 

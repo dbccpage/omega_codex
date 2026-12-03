@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.frame.CosimplicialTransformation
+import NumberTheory.PadicHodge.IntegralComparison.Frame.CosimplicialTransformation
 
 /-! # Cosimplicial Refinement -/
 

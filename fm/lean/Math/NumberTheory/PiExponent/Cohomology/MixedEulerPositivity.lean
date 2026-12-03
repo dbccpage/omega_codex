@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AmpleDivisorDimension
-import number_theory.pi_exponent.cohomology.MixedEulerRestriction
+import NumberTheory.PiExponent.Ampleness.AmpleDivisorDimension
+import NumberTheory.PiExponent.Cohomology.MixedEulerRestriction
 
 namespace OAI
 

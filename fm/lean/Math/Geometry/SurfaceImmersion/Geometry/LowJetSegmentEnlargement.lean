@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LowJetSegment
+import Geometry.SurfaceImmersion.Geometry.LowJetSegment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.RecursiveCodeLaw
-import analysis.circle_domains.probability.PositiveBarrierLaw
+import Analysis.CircleDomains.Probability.RecursiveCodeLaw
+import Analysis.CircleDomains.Probability.PositiveBarrierLaw
 
 namespace OAI
 

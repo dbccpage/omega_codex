@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.ProbabilityMeasureEmbedding
+import Analysis.CircleDomains.Probability.ProbabilityMeasureEmbedding
 import Mathlib.MeasureTheory.Measure.Portmanteau
 
 namespace OAI

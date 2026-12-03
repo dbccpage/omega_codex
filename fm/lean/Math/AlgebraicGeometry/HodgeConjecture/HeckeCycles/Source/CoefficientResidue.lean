@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RestrictedPlace
-import representation_theory.hecke.CoefficientResidueSquare
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RestrictedPlace
+import RepresentationTheory.Hecke.CoefficientResidueSquare
 
 /-! # Coefficient Residue -/
 

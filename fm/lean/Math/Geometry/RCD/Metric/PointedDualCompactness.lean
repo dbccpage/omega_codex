@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PointedDualLimit
-import geometry.rcd.metric.CountablePointedCompactness
+import Geometry.RCD.Metric.PointedDualLimit
+import Geometry.RCD.Metric.CountablePointedCompactness
 
 namespace OAI
 

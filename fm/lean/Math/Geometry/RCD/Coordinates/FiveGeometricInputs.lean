@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.SixGeometricInputs
-import geometry.rcd.coordinates.InitialSplittingConstruction
+import Geometry.RCD.Coordinates.SixGeometricInputs
+import Geometry.RCD.Coordinates.InitialSplittingConstruction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeMarginalRecursion
+import NumberTheory.Jacobsthal.Primes.PrimeMarginalRecursion
 
 namespace OAI
 

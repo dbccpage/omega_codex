@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSMassCoefficient
+import Geometry.Relativity.CKS.CKSMassCoefficient
 
 namespace OAI
 

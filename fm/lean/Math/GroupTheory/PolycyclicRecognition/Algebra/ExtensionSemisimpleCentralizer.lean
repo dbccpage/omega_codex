@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.SemisimpleCentralizerCorrection
+import GroupTheory.PolycyclicRecognition.Lattices.SemisimpleCentralizerCorrection
 import Mathlib.GroupTheory.GroupExtension.Basic
 import Mathlib.GroupTheory.Subgroup.Centralizer
 

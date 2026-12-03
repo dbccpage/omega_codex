@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.LocalHomSections
+import AlgebraicGeometry.Picard.Homomorphisms.LocalHomSections
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Module Hom Gluing -/

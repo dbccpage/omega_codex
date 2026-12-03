@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSpillPooledPosition
-import hierarchy.ProtocolRAMTurnCanonicalGeometry
-import hierarchy.ProtocolRAMDateSpillTurnInputs
+import Hierarchy.TaggedWideSpillPooledPosition
+import Hierarchy.ProtocolRAMTurnCanonicalGeometry
+import Hierarchy.ProtocolRAMDateSpillTurnInputs
 
 namespace OAI
 /-! # The actual stored turn count and register-ordered sparse geometry -/

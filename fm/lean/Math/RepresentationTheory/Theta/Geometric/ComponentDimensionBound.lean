@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.universal.DimensionBound
-import representation_theory.theta.geometric.ComponentVarieties
-import representation_theory.theta.geometric.ComponentFormFaithfulness
+import RepresentationTheory.Theta.Geometric.Universal.DimensionBound
+import RepresentationTheory.Theta.Geometric.ComponentVarieties
+import RepresentationTheory.Theta.Geometric.ComponentFormFaithfulness
 
 /-! # Component Dimension Bound -/
 

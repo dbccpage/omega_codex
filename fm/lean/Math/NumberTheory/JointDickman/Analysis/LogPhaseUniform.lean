@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.LogPhaseTerminal
-import number_theory.joint_dickman.analysis.LogPhaseIntervalBudget
-import number_theory.joint_dickman.amplification.FinitePowerSaving
+import NumberTheory.JointDickman.Analysis.LogPhaseTerminal
+import NumberTheory.JointDickman.Analysis.LogPhaseIntervalBudget
+import NumberTheory.JointDickman.Amplification.FinitePowerSaving
 
 namespace OAI
 

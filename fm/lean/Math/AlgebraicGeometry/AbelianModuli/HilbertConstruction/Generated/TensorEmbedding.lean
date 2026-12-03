@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.SectionProductSegre
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.LineBundleSectionCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.ProjectiveEmbeddings
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.SectionProductSegre
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.LineBundleSectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.ProjectiveEmbeddings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
 
 /-! # Tensor Embedding -/
 

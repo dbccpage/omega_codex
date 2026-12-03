@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.CandidateRetentionKernel
-import number_theory.joint_dickman.amplification.SignedProductGcd
-import number_theory.joint_dickman.amplification.AmplificationPositiveMass
+import NumberTheory.JointDickman.Probability.CandidateRetentionKernel
+import NumberTheory.JointDickman.Amplification.SignedProductGcd
+import NumberTheory.JointDickman.Amplification.AmplificationPositiveMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.point.SupportRegularFunction
-import algebraic_geometry.divisors.line_bundles.support.PrincipalLaws
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.Support.PrincipalLaws
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
 
 /-! # Cartier Pushforward -/
 

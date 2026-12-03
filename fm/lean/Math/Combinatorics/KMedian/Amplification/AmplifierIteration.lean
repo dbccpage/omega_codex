@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.AmplifierTableSize
-import combinatorics.k_median.machines.CSPTableBounds
+import Combinatorics.KMedian.Amplification.AmplifierTableSize
+import Combinatorics.KMedian.Machines.CSPTableBounds
 
 namespace OAI
 

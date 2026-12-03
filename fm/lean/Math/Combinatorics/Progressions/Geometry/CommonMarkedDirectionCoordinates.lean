@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ControlledMarkedDirectionModel
+import Combinatorics.Progressions.Estimates.ControlledMarkedDirectionModel
 
 namespace OAI
 

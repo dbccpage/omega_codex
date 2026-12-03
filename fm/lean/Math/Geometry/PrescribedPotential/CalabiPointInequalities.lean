@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiBochner
-import geometry.prescribed_potential.CalabiResidualBound
+import Geometry.PrescribedPotential.CalabiBochner
+import Geometry.PrescribedPotential.CalabiResidualBound
 
 namespace OAI
 

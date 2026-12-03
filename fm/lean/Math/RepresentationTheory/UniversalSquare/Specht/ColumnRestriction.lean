@@ -1,9 +1,9 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.specht.SplitFlag
-import representation_theory.universal_square.specht.ColumnTensorSplit
-import representation_theory.universal_square.support.ProductInduction
-import representation_theory.universal_square.specht.CyclicRestriction
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Specht.SplitFlag
+import RepresentationTheory.UniversalSquare.Specht.ColumnTensorSplit
+import RepresentationTheory.UniversalSquare.Support.ProductInduction
+import RepresentationTheory.UniversalSquare.Specht.CyclicRestriction
 
 namespace OAI
 

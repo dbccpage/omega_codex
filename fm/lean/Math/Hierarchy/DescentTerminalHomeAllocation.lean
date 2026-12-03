@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHomeExponent
-import hierarchy.DescentStaticPortNames
+import Hierarchy.DescentTerminalHomeExponent
+import Hierarchy.DescentStaticPortNames
 
 namespace OAI
 /-! # Concrete addresses and instruction count for the terminal home counter -/

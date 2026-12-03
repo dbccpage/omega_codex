@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.FiniteProductTrace
-import number_theory.padic_hodge.period_invariants.FiniteEtaleIntegralTrace
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteProductTrace
+import NumberTheory.PadicHodge.PeriodInvariants.FiniteEtaleIntegralTrace
 
 /-! # Etale Field Trace Pairing -/
 

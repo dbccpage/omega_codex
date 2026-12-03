@@ -1,4 +1,4 @@
-import geometry.doubling_hilbert.Grids
+import Geometry.DoublingHilbert.Grids
 
 namespace OAI
 

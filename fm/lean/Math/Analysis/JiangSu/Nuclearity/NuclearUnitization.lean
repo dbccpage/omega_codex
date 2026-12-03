@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nuclearity.NuclearDefinition
-import analysis.jiang_su.tensor_products.FaithfulTensorCrossNorm
-import analysis.jiang_su.c_star_algebras.ApproximateUnitSequence
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nuclearity.NuclearDefinition
+import Analysis.JiangSu.TensorProducts.FaithfulTensorCrossNorm
+import Analysis.JiangSu.CStarAlgebras.ApproximateUnitSequence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.walk.RegularPath
-import probability.ballisticity.geometry.TubePrefix
+import Probability.Ballisticity.Walk.RegularPath
+import Probability.Ballisticity.Geometry.TubePrefix
 
 namespace OAI
 

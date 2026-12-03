@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.HSpacePathObstruction
+import Geometry.HyperbolicGroups.HSpacePathObstruction
 
 namespace OAI
 

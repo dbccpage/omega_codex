@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormFrameBasis
-import algebraic_geometry.quotients.finite_descent.SchemeTrivializationBasis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormFrameBasis
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeTrivializationBasis
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Norm Rank Basis -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.DualPoints
-import algebraic_geometry.group_schemes.EtaleCyclic
+import AlgebraicGeometry.GroupSchemes.DualPoints
+import AlgebraicGeometry.GroupSchemes.EtaleCyclic
 
 /-! # Like Characters -/
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.CountableAuxiliaryEntropy
-import number_theory.duke_prime_degree.entropy.ConullFiberEntropyOrder
+import NumberTheory.DukePrimeDegree.Entropy.CountableAuxiliaryEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ConullFiberEntropyOrder
 
 namespace OAI
 

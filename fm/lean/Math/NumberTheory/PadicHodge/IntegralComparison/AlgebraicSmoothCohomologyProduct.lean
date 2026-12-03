@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth.TotalLeibniz
-import number_theory.padic_hodge.integral_comparison.cochain.CupNaturality
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.CohomologyCup
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.TotalLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.CupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.CohomologyCup
 
 /-! # Algebraic Smooth Cohomology Product -/
 

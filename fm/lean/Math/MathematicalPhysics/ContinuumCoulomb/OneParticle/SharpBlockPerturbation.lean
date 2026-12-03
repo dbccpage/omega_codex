@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.Perturbation
-import mathematical_physics.continuum_coulomb.quantum.ClockWeightedBound
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Perturbation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.ClockWeightedBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.switch_chain.DisjointGraphAffine
-import probability.switch_chain.DisjointProjectionCell
-import probability.switch_chain.PairAffineInteraction
-import probability.switch_chain.CrossTogglePairs
+import Probability.SwitchChain.DisjointGraphAffine
+import Probability.SwitchChain.DisjointProjectionCell
+import Probability.SwitchChain.PairAffineInteraction
+import Probability.SwitchChain.CrossTogglePairs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.HarmonicConditioning
-import number_theory.jacobsthal.estimates.SourceInitialDiscard
+import NumberTheory.Jacobsthal.Estimates.HarmonicConditioning
+import NumberTheory.Jacobsthal.Estimates.SourceInitialDiscard
 
 namespace OAI
 

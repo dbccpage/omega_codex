@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalSiteControls
+import Hierarchy.DescentTerminalSiteControls
 
 namespace OAI
 /-! # The original primitive book acquires the terminal decoder's controls -/

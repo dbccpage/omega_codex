@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingRecursiveWeight
-import number_theory.ostmann.arithmetic.MovingFrequencyCoefficient
+import NumberTheory.Ostmann.Construction.InitialMovingRecursiveWeight
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyCoefficient
 
 namespace OAI
 

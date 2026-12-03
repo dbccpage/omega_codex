@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LiePoints
-import algebraic_geometry.abelian_scheme.torsion_quotient.SubgroupFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.LiePoints
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SubgroupFunctor
 
 /-! # Lie Algebraic -/
 

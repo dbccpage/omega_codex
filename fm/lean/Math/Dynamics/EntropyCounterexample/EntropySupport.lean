@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.SparseVisits
-import dynamics.entropy_counterexample.EntropyNeighborhood
-import dynamics.entropy_counterexample.EntropyCoding
-import dynamics.entropy_counterexample.EntropySparseCover
+import Dynamics.EntropyCounterexample.SparseVisits
+import Dynamics.EntropyCounterexample.EntropyNeighborhood
+import Dynamics.EntropyCounterexample.EntropyCoding
+import Dynamics.EntropyCounterexample.EntropySparseCover
 
-import dynamics.entropy_counterexample.EntropyLocalization
+import Dynamics.EntropyCounterexample.EntropyLocalization

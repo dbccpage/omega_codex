@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.quivers.CotestPlacement
+import Topology.ArtinGroups.Quivers.CotestPlacement
 
 namespace OAI
 

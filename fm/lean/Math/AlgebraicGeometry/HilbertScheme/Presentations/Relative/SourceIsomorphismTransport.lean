@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.MorphismIsomorphismLocus
-import algebraic_geometry.hilbert_scheme.presentations.PullbackIsomorphismTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.MorphismIsomorphismLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.PullbackIsomorphismTransport
 
 /-! # Source Isomorphism Transport -/
 

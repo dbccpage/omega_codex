@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.PointOrbits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.InvariantAffine
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.PointOrbits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.InvariantAffine
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! # Auxiliary Affine Neighborhood Descent -/

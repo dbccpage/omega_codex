@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLocalFactorAlgebra
-import algorithms.subexponential_sat.SubexpConvolutionAlgebra
-import algorithms.subexponential_sat.SubexpResidueInverse
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLocalFactorAlgebra
+import Algorithms.SubexponentialSAT.SubexpConvolutionAlgebra
+import Algorithms.SubexponentialSAT.SubexpResidueInverse
 
 namespace OAI.Algorithms
 

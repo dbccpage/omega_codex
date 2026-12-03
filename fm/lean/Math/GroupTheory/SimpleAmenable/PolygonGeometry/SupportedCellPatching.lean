@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.InvariantPatching
-import group_theory.simple_amenable.polygon_geometry.LocalCoordinateClassifier
-import group_theory.simple_amenable.central_covers.SmallFormalGlobal
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.central_covers.SmallStarRelators
+import GroupTheory.SimpleAmenable.PolygonGeometry.InvariantPatching
+import GroupTheory.SimpleAmenable.PolygonGeometry.LocalCoordinateClassifier
+import GroupTheory.SimpleAmenable.CentralCovers.SmallFormalGlobal
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.CentralCovers.SmallStarRelators
 
 namespace OAI
 

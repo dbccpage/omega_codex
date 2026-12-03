@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.RationalMapProducts
+import Combinatorics.ContingencyTables.Transport.RationalMapProducts
 
 namespace OAI
 

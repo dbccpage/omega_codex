@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMFlowLinks
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.PrimedInputRAMFlowLinks
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Advancing the field offsets of one decoded motif copy

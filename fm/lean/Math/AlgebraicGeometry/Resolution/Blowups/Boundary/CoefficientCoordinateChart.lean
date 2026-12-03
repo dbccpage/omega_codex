@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.CoefficientRefinement
-import algebraic_geometry.resolution.blowups.FixedNormalBoundaryOpen
-import algebraic_geometry.resolution.blowups.boundary.TransverseCoordinateFiber
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoefficientRefinement
+import AlgebraicGeometry.Resolution.Blowups.FixedNormalBoundaryOpen
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TransverseCoordinateFiber
 
 /-! # Coefficient Coordinate Chart -/
 

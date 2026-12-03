@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteGoodPartTransfer
-import combinatorics.progressions.probability.ObservedProductDensity
+import Combinatorics.Progressions.Estimates.FiniteGoodPartTransfer
+import Combinatorics.Progressions.Probability.ObservedProductDensity
 
 namespace OAI
 

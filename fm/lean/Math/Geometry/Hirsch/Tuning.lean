@@ -1,4 +1,4 @@
-import geometry.hirsch.Foil
+import Geometry.Hirsch.Foil
 
 noncomputable section
 

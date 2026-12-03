@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.SixVariableDarboux
-import geometry.isometric_immersion.calculus.QuotientLowBounds
+import Geometry.IsometricImmersion.Darboux.SixVariableDarboux
+import Geometry.IsometricImmersion.Calculus.QuotientLowBounds
 
 namespace OAI
 

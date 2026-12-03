@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetrospectiveSlots
-import computability.quantum_factoring.FlatDataView
+import Computability.QuantumFactoring.RetrospectiveSlots
+import Computability.QuantumFactoring.FlatDataView
 
 namespace OAI
 

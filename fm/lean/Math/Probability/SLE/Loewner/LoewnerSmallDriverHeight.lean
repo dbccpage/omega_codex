@@ -1,6 +1,6 @@
-import probability.sle.loewner.LoewnerInverseCompactness
-import probability.sle.loewner.VerticalMapDerivative
-import probability.sle.loewner.LoewnerHeightClearance
+import Probability.SLE.Loewner.LoewnerInverseCompactness
+import Probability.SLE.Loewner.VerticalMapDerivative
+import Probability.SLE.Loewner.LoewnerHeightClearance
 
 namespace OAI
 

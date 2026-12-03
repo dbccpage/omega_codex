@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.flow.FlowDerivative
+import Analysis.VlasovMaxwell.Flow.FlowDerivative
 
 namespace OAI
 

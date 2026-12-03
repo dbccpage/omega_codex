@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.RestrictedAxisBaseChange
-import representation_theory.theta.geometric.normalized.ClosedFiberFrames
+import RepresentationTheory.Theta.Geometric.RestrictedAxisBaseChange
+import RepresentationTheory.Theta.Geometric.Normalized.ClosedFiberFrames
 
 /-! # Section Pullback -/
 

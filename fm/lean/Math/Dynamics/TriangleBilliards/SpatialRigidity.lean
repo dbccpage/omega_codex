@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.SmoothingLimits
+import Dynamics.TriangleBilliards.SmoothingLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.fixed_dimension.GroupParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FixedDimension.GroupParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveComposition
 
 /-! # Group Global Parameter -/
 

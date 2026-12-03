@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialEtaCRTGuard
-import number_theory.ostmann.construction.InitialEtaStatePhysical
-import number_theory.ostmann.construction.JoinedRemaining
+import NumberTheory.Ostmann.Construction.InitialEtaCRTGuard
+import NumberTheory.Ostmann.Construction.InitialEtaStatePhysical
+import NumberTheory.Ostmann.Construction.JoinedRemaining
 
 namespace OAI
 

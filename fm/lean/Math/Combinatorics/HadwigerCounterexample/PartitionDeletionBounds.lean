@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.WeightedPartitions
-import combinatorics.hadwiger_counterexample.UltrafilterRates
+import Combinatorics.HadwigerCounterexample.WeightedPartitions
+import Combinatorics.HadwigerCounterexample.UltrafilterRates
 
 namespace OAI
 

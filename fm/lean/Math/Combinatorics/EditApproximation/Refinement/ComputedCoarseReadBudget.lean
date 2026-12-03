@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseReadBudget
-import combinatorics.edit_approximation.refinement.ComputedCoarseCandidateWork
+import Combinatorics.EditApproximation.Coarse.CoarseReadBudget
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseCandidateWork
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SurfaceCurveExterior
-import geometry.surface_immersion.geometry.CurveSecondTransition
+import Geometry.SurfaceImmersion.Geometry.SurfaceCurveExterior
+import Geometry.SurfaceImmersion.Geometry.CurveSecondTransition
 
 namespace OAI
 

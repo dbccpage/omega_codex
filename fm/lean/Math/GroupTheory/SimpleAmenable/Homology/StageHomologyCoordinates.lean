@@ -1,9 +1,9 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.PeriodizationCovariance
-import group_theory.simple_amenable.configurations.LabelledStringEquiv
-import group_theory.simple_amenable.simplicial.FinitePowerConnected
-import group_theory.simple_amenable.homology.StageCoefficients
-import group_theory.simple_amenable.simplicial.StageSimplicialColimit
+import GroupTheory.SimpleAmenable.RandomFields.PeriodizationCovariance
+import GroupTheory.SimpleAmenable.Configurations.LabelledStringEquiv
+import GroupTheory.SimpleAmenable.Simplicial.FinitePowerConnected
+import GroupTheory.SimpleAmenable.Homology.StageCoefficients
+import GroupTheory.SimpleAmenable.Simplicial.StageSimplicialColimit
 
 namespace OAI
 

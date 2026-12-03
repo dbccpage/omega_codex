@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseBundleLaw
+import Combinatorics.KMedian.Sparse.SparseBundleLaw
 
 namespace OAI
 

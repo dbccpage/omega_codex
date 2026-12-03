@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_counting.Progressions
+import NumberTheory.DirichletL.PrimeCounting.Progressions
 
 namespace OAI
 

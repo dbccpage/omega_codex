@@ -1,5 +1,5 @@
-import geometry.triangular_covering.CoordinateCover
-import geometry.triangular_covering.Projection
+import Geometry.TriangularCovering.CoordinateCover
+import Geometry.TriangularCovering.Projection
 
 namespace OAI
 

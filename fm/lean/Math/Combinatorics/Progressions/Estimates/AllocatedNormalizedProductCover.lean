@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedFullGridChartModelMeasurable
+import Combinatorics.Progressions.Sampling.AllocatedFullGridChartModelMeasurable
 
 namespace OAI
 

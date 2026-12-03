@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.ImplicitCoefficient
+import Probability.SKGap.Stability.ImplicitCoefficient
 
 namespace OAI
 

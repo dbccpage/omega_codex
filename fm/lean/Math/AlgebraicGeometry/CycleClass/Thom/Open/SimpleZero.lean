@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.InclusionLocalInverse
-import algebraic_geometry.cycle_class.thom.LocalDualLocalInverse
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionLocalInverse
+import AlgebraicGeometry.CycleClass.Thom.LocalDualLocalInverse
 
 /-! # Simple Zero -/
 

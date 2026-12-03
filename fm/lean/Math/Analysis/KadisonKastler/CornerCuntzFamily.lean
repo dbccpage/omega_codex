@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CuntzMatrices
-import analysis.kadison_kastler.InflatedConjugacy
+import Analysis.KadisonKastler.CuntzMatrices
+import Analysis.KadisonKastler.InflatedConjugacy
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

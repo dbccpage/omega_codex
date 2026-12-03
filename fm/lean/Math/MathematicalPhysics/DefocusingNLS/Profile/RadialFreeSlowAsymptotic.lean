@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowEquation
-import mathematical_physics.defocusing_nls.profile.RadialFreeEulerExpansion
-import mathematical_physics.defocusing_nls.profile.RadialExteriorExpansionEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeEulerExpansion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorExpansionEquation
 
 namespace OAI
 

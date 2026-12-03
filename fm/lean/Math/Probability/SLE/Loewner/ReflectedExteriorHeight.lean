@@ -1,4 +1,4 @@
-import probability.sle.loewner.ReflectedExteriorAnalytic
+import Probability.SLE.Loewner.ReflectedExteriorAnalytic
 
 namespace OAI
 

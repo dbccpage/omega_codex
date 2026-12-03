@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalReportReaders
-import computability.border_vnp.DiagonalReceivedReportUseReadback
-import computability.border_vnp.DiagonalReceivedCellScalarRead
+import Computability.BorderVNP.CubePhysicalReportReaders
+import Computability.BorderVNP.DiagonalReceivedReportUseReadback
+import Computability.BorderVNP.DiagonalReceivedCellScalarRead
 
 /-! # Complete scalar readers on the decoded physical path -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeSmoothLimit
-import geometry.taming_compatibility.hodge.HodgeL2
-import geometry.taming_compatibility.hodge.HodgeSubprobMass
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothLimit
+import Geometry.TamingCompatibility.Hodge.HodgeL2
+import Geometry.TamingCompatibility.Hodge.HodgeSubprobMass
 
 namespace OAI
 

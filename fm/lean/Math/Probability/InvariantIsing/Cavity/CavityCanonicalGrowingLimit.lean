@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGrowingGeometricLimit
-import probability.invariant_ising.cavity.CavityGroupPartition
+import Probability.InvariantIsing.Cavity.CavityGrowingGeometricLimit
+import Probability.InvariantIsing.Cavity.CavityGroupPartition
 
 namespace OAI
 

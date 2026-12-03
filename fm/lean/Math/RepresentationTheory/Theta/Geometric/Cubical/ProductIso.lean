@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cubical.GaugeTransitions
-import representation_theory.theta.geometric.ProductGluing
+import RepresentationTheory.Theta.Geometric.Cubical.GaugeTransitions
+import RepresentationTheory.Theta.Geometric.ProductGluing
 
 /-! # Product Iso -/
 

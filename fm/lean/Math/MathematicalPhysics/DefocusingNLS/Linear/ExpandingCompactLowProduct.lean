@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLowMassLimit
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactMassLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLowMassLimit
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactMassLimit
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.CubeArithmetic
-import probability.memory_precision.KernelCube
-import probability.memory_precision.Precision
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.CubeArithmetic
+import Probability.MemoryPrecision.KernelCube
+import Probability.MemoryPrecision.Precision
 
 namespace OAI
 

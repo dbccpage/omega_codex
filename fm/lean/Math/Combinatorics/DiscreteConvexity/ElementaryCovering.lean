@@ -1,6 +1,6 @@
-import combinatorics.discrete_convexity.CoveringPairCost
-import combinatorics.discrete_convexity.CoveringResidualCost
-import combinatorics.discrete_convexity.ProbabilisticExistence
+import Combinatorics.DiscreteConvexity.CoveringPairCost
+import Combinatorics.DiscreteConvexity.CoveringResidualCost
+import Combinatorics.DiscreteConvexity.ProbabilisticExistence
 
 namespace OAI
 

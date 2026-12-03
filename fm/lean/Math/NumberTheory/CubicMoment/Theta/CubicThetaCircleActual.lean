@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCircleNormalized
-import number_theory.cubic_moment.theta.CubicThetaCircleTrace
-import number_theory.cubic_moment.theta.CubicThetaJointMajorant
+import NumberTheory.CubicMoment.Theta.CubicThetaCircleNormalized
+import NumberTheory.CubicMoment.Theta.CubicThetaCircleTrace
+import NumberTheory.CubicMoment.Theta.CubicThetaJointMajorant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Native comparisons and counts across a short aperture -/

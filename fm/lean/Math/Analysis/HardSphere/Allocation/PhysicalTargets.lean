@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalDatum
+import Analysis.HardSphere.Allocation.PhysicalDatum
 
 namespace OAI
 

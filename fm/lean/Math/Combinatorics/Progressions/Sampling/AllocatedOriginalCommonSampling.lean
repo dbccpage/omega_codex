@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedCommonCoarseBudget
-import combinatorics.progressions.estimates.AllocatedUniformPeriodSizes
+import Combinatorics.Progressions.Dynamics.AllocatedCommonCoarseBudget
+import Combinatorics.Progressions.Estimates.AllocatedUniformPeriodSizes
 
 namespace OAI
 

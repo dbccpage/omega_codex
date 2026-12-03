@@ -1,7 +1,7 @@
-import probability.sle.geometry.CanonicalRestartWitness
-import probability.sle.loewner.RestartDriverScaling
-import probability.sle.geometry.NormalizedRestartKernel
-import probability.sle.geometry.BoundaryScaleLaw
+import Probability.SLE.Geometry.CanonicalRestartWitness
+import Probability.SLE.Loewner.RestartDriverScaling
+import Probability.SLE.Geometry.NormalizedRestartKernel
+import Probability.SLE.Geometry.BoundaryScaleLaw
 
 namespace OAI
 

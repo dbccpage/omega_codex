@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.TagSubbinWidths
+import NumberTheory.Jacobsthal.Paths.TagSubbinWidths
 
 namespace OAI
 

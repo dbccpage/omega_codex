@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSignedComposition
-import hierarchy.TaggedWireDatedAttemptOperator
+import Hierarchy.TaggedWireSignedComposition
+import Hierarchy.TaggedWireDatedAttemptOperator
 
 namespace OAI
 /-! # Signed packet pass with the native debit readings of each completed branch -/

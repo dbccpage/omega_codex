@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.NormalizedDual
-import combinatorics.k_median_recovery.recovery.GridFloor
+import Combinatorics.KMedianRecovery.Strictness.NormalizedDual
+import Combinatorics.KMedianRecovery.Recovery.GridFloor
 
 namespace OAI
 

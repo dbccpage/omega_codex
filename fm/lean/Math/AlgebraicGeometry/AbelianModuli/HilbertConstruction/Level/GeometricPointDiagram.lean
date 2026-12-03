@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LevelPullbackGeometry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LevelPullbackGeometry
 
 /-! # Geometric Point Diagram -/
 

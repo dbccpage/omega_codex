@@ -1,4 +1,4 @@
-import combinatorics.k_median_recovery.recovery.State2
+import Combinatorics.KMedianRecovery.Recovery.State2
 
 namespace OAI
 

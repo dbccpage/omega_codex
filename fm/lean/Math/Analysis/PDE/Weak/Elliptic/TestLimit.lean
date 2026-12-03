@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.DifferenceBound
+import Analysis.PDE.Weak.Elliptic.DifferenceBound
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 noncomputable section

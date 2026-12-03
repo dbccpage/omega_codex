@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.WeightedSliceFamilyLaw
+import Combinatorics.Progressions.Probability.WeightedSliceFamilyLaw
 
 namespace OAI
 

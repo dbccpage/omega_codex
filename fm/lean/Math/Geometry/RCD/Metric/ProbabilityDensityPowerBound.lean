@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.ProbabilityDensityPairing
+import Geometry.RCD.Harmonic.ProbabilityDensityPairing
 
 namespace OAI
 

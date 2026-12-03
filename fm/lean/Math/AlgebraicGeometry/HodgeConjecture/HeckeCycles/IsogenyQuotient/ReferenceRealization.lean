@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.Fine
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.ParameterClassification
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntegralHecke
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.Fine
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.ParameterClassification
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntegralHecke
 
 /-! # Reference Realization -/
 

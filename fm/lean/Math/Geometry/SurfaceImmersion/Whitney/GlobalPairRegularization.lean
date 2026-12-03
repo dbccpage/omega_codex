@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.CompactRelativePairRegularization
-import geometry.surface_immersion.geometry.FiniteInjectivityCover
-import geometry.surface_immersion.geometry.FrozenPairGeometry
+import Geometry.SurfaceImmersion.Whitney.CompactRelativePairRegularization
+import Geometry.SurfaceImmersion.Geometry.FiniteInjectivityCover
+import Geometry.SurfaceImmersion.Geometry.FrozenPairGeometry
 
 namespace OAI
 

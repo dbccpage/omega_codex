@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference.MarkedChernSimilitude
-import representation_theory.theta.geometric.reference.PELFamily
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
-import algebraic_geometry.abelian_scheme.tate_comparison.Marking
+import RepresentationTheory.Theta.Geometric.Reference.MarkedChernSimilitude
+import RepresentationTheory.Theta.Geometric.Reference.PELFamily
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.TateComparison.Marking
 
 /-! # Isogeny Construction -/
 

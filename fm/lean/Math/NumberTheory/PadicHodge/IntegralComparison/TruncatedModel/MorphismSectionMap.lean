@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismOpenPairs
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismResolution
-import number_theory.padic_hodge.geometric_comparison.bounded.LargeOpenMap
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctorChange
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismOpenPairs
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismResolution
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LargeOpenMap
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctorChange
 
 /-! # Morphism Section Map -/
 

@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.Line
-import number_theory.ordinary_correlations.absolute_defect.IntegralInverseFiveQuarters
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.Line
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.IntegralInverseFiveQuarters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.matroid_secretary.pivots.MarkedPivotContract
+import Probability.MatroidSecretary.Pivots.MarkedPivotContract
 
 namespace OAI
 

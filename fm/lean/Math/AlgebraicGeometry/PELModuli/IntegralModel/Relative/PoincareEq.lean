@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.HomogeneousPicardEvaluation
-import algebraic_geometry.pel_moduli.integral_model.relative.DualGroupLaw
-import algebraic_geometry.pel_moduli.integral_model.relative.PicardFunctions
-import algebraic_geometry.picard.homomorphisms.PoincareDetection
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.HomogeneousPicardEvaluation
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.DualGroupLaw
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PicardFunctions
+import AlgebraicGeometry.Picard.Homomorphisms.PoincareDetection
 
 /-! # Poincare Eq -/
 

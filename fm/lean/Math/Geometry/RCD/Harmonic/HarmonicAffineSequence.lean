@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.HarmonicMomentCompactnessInput
-import geometry.rcd.harmonic.EuclideanHarmonicContraction
+import Geometry.RCD.Harmonic.HarmonicMomentCompactnessInput
+import Geometry.RCD.Harmonic.EuclideanHarmonicContraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CollisionNormalityDomain
+import NumberTheory.TotientAsymptotic.CollisionNormalityDomain
 
 namespace OAI
 

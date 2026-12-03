@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformSmallHeight
-import group_theory.polycyclic_recognition.geometry.CartanBridgeAbsorption
-import group_theory.polycyclic_recognition.geometry.UniformWeightedSectionError
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformSmallHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBridgeAbsorption
+import GroupTheory.PolycyclicRecognition.Geometry.UniformWeightedSectionError
 
 namespace OAI
 

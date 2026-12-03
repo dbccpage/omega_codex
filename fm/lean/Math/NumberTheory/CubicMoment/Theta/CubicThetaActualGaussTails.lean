@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialGaussTail
-import number_theory.cubic_moment.theta.CubicThetaGaussTail
-import number_theory.cubic_moment.estimates.HeckeDischargedMains
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialGaussTail
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussTail
+import NumberTheory.CubicMoment.Estimates.HeckeDischargedMains
 
 namespace OAI
 

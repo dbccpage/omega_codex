@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.FinitePacking
+import Analysis.TracialSplitting.FinitePacking
 
 namespace OAI
 

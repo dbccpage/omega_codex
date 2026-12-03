@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralBaseIso
-import number_theory.padic_hodge.geometric_comparison.IdealQuotientEq
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralBaseIso
+import NumberTheory.PadicHodge.GeometricComparison.IdealQuotientEq
 
 /-! # Integral Reduced Base Iso -/
 

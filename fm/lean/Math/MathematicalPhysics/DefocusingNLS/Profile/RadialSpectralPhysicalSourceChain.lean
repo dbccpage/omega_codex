@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralPhysicalKernel
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPhysicalSourcePencil
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralPhysicalKernel
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPhysicalSourcePencil
 
 namespace OAI
 

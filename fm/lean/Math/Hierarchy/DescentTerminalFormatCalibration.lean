@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRangeCalibration
-import hierarchy.DescentTerminalSharedTables
+import Hierarchy.DescentTerminalRangeCalibration
+import Hierarchy.DescentTerminalSharedTables
 
 namespace OAI
 /-! # The three literal lookup bounds for the normalized terminal epoch -/

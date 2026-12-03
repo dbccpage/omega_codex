@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGridErrorBound
+import NumberTheory.Ostmann.Quadratic.QuadraticGridErrorBound
 
 namespace OAI
 

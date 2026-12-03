@@ -1,6 +1,6 @@
 import Mathlib
-import probability.coordinate_sweeps.Conditioning
-import combinatorics.graphs.Coverage
+import Probability.CoordinateSweeps.Conditioning
+import Combinatorics.Graphs.Coverage
 
 namespace OAI
 

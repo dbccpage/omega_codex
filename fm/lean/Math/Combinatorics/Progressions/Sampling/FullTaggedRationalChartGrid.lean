@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FullTaggedRationalRetraction
+import Combinatorics.Progressions.Estimates.FullTaggedRationalRetraction
 
 namespace OAI
 

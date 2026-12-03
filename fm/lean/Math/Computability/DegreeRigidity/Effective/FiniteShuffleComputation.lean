@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.FiniteShuffleCertificate
-import computability.degree_rigidity.cohen_forcing.EncodedForcing
+import Computability.DegreeRigidity.Effective.FiniteShuffleCertificate
+import Computability.DegreeRigidity.CohenForcing.EncodedForcing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterNative
-import computability.vpvnp.PrimedCounterTranscriptCountLabels
-import computability.vpvnp.RAMValidatorPaths
+import Computability.VPVNP.PrimedCounterNative
+import Computability.VPVNP.PrimedCounterTranscriptCountLabels
+import Computability.VPVNP.RAMValidatorPaths
 
 /-!
 # The auxiliary RAM transcript computes the primed coefficient

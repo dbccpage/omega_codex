@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalizedComponentDiagramExists
-import algebraic_geometry.pel_moduli.integral_model.fixed.ArithmeticIsomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalizedComponentDiagramExists
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.ArithmeticIsomorphisms
 
 /-! # Localized Component Section -/
 

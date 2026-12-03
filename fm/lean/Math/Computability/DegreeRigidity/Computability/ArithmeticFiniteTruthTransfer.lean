@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticTruthRequirements
-import computability.degree_rigidity.computability.ArithmeticSourceTruth
+import Computability.DegreeRigidity.Computability.ArithmeticTruthRequirements
+import Computability.DegreeRigidity.Computability.ArithmeticSourceTruth
 
 namespace OAI
 

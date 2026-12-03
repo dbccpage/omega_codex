@@ -1,4 +1,4 @@
-import geometry.kahler.BaseNegativeScaleBound
+import Geometry.Kahler.BaseNegativeScaleBound
 
 namespace OAI
 

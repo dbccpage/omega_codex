@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceHistory
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliMonomial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceHistory
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliMonomial
 
 namespace OAI
 

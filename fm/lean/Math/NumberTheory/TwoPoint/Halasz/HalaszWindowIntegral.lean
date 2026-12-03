@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszCauchySchwarz
-import number_theory.two_point.halasz.HalaszPerronWindowKernel
+import NumberTheory.TwoPoint.Halasz.HalaszCauchySchwarz
+import NumberTheory.TwoPoint.Halasz.HalaszPerronWindowKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.ParameterKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CompositeParameterPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TargetDetermination
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.ParameterKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CompositeParameterPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TargetDetermination
 
 /-! # Parameter Multiset -/
 

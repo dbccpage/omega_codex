@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import three_flat.ram.TickAuxRequestROM
-import three_flat.ram.TickCheckedStream
+import ThreeFlat.RAM.TickAuxRequestROM
+import ThreeFlat.RAM.TickCheckedStream
 
 namespace OAI
 /-! # Generating and executing auxiliary comparison records from the runtime header -/

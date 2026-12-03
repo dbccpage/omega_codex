@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.complex.CovectorForms
-import representation_theory.theta.geometric.complex.CovectorPurity
-import algebraic_geometry.comparison.betti.holomorphic.CoefficientCriterion
+import RepresentationTheory.Theta.Geometric.Complex.CovectorForms
+import RepresentationTheory.Theta.Geometric.Complex.CovectorPurity
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoefficientCriterion
 
 /-! # Covector Derivative -/
 

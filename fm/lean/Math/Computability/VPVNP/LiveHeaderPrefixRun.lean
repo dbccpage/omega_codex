@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderPrefix
-import computability.vpvnp.LiveHeaderUnique
+import Computability.VPVNP.LiveHeaderPrefix
+import Computability.VPVNP.LiveHeaderUnique
 
 /-! # Executing a partial header schedule and ruling out paths after rejection -/
 

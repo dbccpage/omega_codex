@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PrincipalCoverFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.PrincipalCoverFlat
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Finite Cover Cocycles -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.PullbackTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.PullbackTransport
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Finite Target Fibers -/

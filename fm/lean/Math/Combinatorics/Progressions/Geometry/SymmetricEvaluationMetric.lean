@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MomentEvaluationBounds
-import combinatorics.progressions.estimates.SymmetricEvaluationLowerBound
+import Combinatorics.Progressions.Estimates.MomentEvaluationBounds
+import Combinatorics.Progressions.Estimates.SymmetricEvaluationLowerBound
 
 namespace OAI
 

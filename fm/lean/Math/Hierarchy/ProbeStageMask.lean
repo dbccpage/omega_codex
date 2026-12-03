@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageAllocation
+import Hierarchy.ProbeStageAllocation
 
 namespace OAI
 /-! # Candidate masks, permanent full colors, and amortized fallback scans -/

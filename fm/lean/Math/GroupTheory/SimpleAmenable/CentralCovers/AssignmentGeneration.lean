@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.DirectFactors
-import group_theory.simple_amenable.polygon_geometry.CanonicalSectors
+import GroupTheory.SimpleAmenable.CentralCovers.DirectFactors
+import GroupTheory.SimpleAmenable.PolygonGeometry.CanonicalSectors
 
 namespace OAI
 

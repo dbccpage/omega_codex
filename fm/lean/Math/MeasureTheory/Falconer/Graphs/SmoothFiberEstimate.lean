@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.FiberSlice
-import measure_theory.falconer.radial.ProjectedDiameter
+import MeasureTheory.Falconer.Graphs.FiberSlice
+import MeasureTheory.Falconer.Radial.ProjectedDiameter
 
 namespace OAI
 

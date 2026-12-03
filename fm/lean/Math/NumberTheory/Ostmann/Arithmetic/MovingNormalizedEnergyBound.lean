@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingNormalizedStatistic
-import number_theory.ostmann.arithmetic.MovingOriginalPrimeStatisticBound
+import NumberTheory.Ostmann.Arithmetic.MovingNormalizedStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPrimeStatisticBound
 
 namespace OAI
 

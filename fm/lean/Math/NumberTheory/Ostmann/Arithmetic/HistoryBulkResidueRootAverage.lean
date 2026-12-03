@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueRootAverageBounds
-import number_theory.ostmann.arithmetic.HistoryBulkResidueRootAverageMean
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueRootAverageBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueRootAverageMean
 
 namespace OAI
 

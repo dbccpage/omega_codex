@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTMultiplicativeReduction
-import number_theory.two_point.halasz.HalaszHyperbolaRows
+import NumberTheory.TwoPoint.ShortIntervals.MRTMultiplicativeReduction
+import NumberTheory.TwoPoint.Halasz.HalaszHyperbolaRows
 
 namespace OAI
 

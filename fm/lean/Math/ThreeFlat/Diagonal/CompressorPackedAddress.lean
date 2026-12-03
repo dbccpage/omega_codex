@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorNativePlacement
+import ThreeFlat.Diagonal.CompressorNativePlacement
 
 namespace OAI
 /-! # Word-addressed parent maps and ordered child arrays

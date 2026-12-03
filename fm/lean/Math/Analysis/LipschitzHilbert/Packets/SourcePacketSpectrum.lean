@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSliceFourierDerivative
+import Analysis.LipschitzHilbert.Fourier.PlanarSliceFourierDerivative
 
 namespace OAI
 

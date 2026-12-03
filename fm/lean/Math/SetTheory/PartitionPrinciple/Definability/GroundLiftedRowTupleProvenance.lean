@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundSelectedSupportTupleFamilies
-import set_theory.partition_principle.forcing.RenamedPairNameFamilies
-import set_theory.partition_principle.transfinite.GroundCountableProducts
+import SetTheory.PartitionPrinciple.Definability.GroundSelectedSupportTupleFamilies
+import SetTheory.PartitionPrinciple.Forcing.RenamedPairNameFamilies
+import SetTheory.PartitionPrinciple.Transfinite.GroundCountableProducts
 
 namespace OAI
 

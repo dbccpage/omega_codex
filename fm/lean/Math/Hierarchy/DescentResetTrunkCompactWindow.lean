@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTrunkCompactGather
-import hierarchy.DescentResetTrunkCompactActors
+import Hierarchy.DescentResetTrunkCompactGather
+import Hierarchy.DescentResetTrunkCompactActors
 
 namespace OAI
 /-! # The compact stem emitter and compact trunk share the original actor enumeration -/

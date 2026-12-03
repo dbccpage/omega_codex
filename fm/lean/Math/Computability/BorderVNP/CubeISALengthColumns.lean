@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALengthScan
+import Computability.BorderVNP.CubeISALengthScan
 
 /-! # Reading every public column sum without modular overflow
 

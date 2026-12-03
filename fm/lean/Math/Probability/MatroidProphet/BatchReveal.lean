@@ -1,4 +1,4 @@
-import probability.matroid_prophet.AdaptiveResampling
+import Probability.MatroidProphet.AdaptiveResampling
 
 namespace OAI
 

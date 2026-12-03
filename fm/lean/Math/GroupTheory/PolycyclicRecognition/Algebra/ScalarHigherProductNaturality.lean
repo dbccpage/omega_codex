@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ScalarHigherExteriorDetection
-import group_theory.polycyclic_recognition.algebra.TupleBarProductNaturality
-import group_theory.polycyclic_recognition.finiteness.ExteriorSquareHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarHigherExteriorDetection
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarProductNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.ExteriorSquareHomologyNaturality
 
 namespace OAI
 

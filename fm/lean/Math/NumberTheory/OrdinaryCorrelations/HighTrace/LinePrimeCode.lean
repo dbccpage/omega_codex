@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.AmplitudeGeOne
-import number_theory.ordinary_correlations.high_trace.NumericalLine
-import number_theory.ordinary_correlations.high_trace.TotalCodeMass
+import NumberTheory.OrdinaryCorrelations.HighTrace.AmplitudeGeOne
+import NumberTheory.OrdinaryCorrelations.HighTrace.NumericalLine
+import NumberTheory.OrdinaryCorrelations.HighTrace.TotalCodeMass
 
 namespace OAI
 

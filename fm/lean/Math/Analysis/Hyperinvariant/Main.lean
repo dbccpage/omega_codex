@@ -1,7 +1,7 @@
-import analysis.hyperinvariant.Witness
-import analysis.hyperinvariant.HilbertClassification
-import analysis.hyperinvariant.Transport
-import analysis.hyperinvariant.CommutantTopology
+import Analysis.Hyperinvariant.Witness
+import Analysis.Hyperinvariant.HilbertClassification
+import Analysis.Hyperinvariant.Transport
+import Analysis.Hyperinvariant.CommutantTopology
 
 namespace OAI
 

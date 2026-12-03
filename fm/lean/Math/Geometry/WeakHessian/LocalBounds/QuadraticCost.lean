@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.entropy.DensityConvergence
-import geometry.weak_hessian.sobolev.QuadraticGradient
-import geometry.weak_hessian.calculus.NormalizedRadial
+import Geometry.WeakHessian.Entropy.DensityConvergence
+import Geometry.WeakHessian.Sobolev.QuadraticGradient
+import Geometry.WeakHessian.Calculus.NormalizedRadial
 
 namespace OAI
 

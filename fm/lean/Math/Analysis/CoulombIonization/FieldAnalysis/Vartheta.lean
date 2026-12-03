@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.CubeDensity
-import analysis.coulomb_ionization.field_analysis.CubeRotations
+import Analysis.CoulombIonization.FieldAnalysis.CubeDensity
+import Analysis.CoulombIonization.FieldAnalysis.CubeRotations
 
 namespace OAI
 

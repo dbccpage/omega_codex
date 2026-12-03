@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.SourceQuestionOrderLemmas
-import computability.perfect_completeness.sampling.WholeArrayProductLaw
+import Computability.PerfectCompleteness.Construction.SourceQuestionOrderLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArrayProductLaw
 
 namespace OAI
 

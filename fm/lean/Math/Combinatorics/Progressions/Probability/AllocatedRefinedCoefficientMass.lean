@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.AllocatedAmbientBoxTests
-import combinatorics.progressions.sampling.AllocatedFullGridCoefficientBudget
+import Combinatorics.Progressions.Geometry.AllocatedAmbientBoxTests
+import Combinatorics.Progressions.Sampling.AllocatedFullGridCoefficientBudget
 
 namespace OAI
 

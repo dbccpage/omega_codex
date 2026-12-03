@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalCone
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalCone
 
 /-! # Local Cone Naturality -/
 

@@ -1,6 +1,6 @@
-import computability.space_simulation.register.Comp
-import computability.space_simulation.stack.PortIO
-import computability.space_simulation.stack.ToTM
+import Computability.SpaceSimulation.Register.Comp
+import Computability.SpaceSimulation.Stack.PortIO
+import Computability.SpaceSimulation.Stack.ToTM
 
 namespace OAI
 

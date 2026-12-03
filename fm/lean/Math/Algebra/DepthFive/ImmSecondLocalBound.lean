@@ -1,5 +1,5 @@
-import algebra.depth_five.ImmSecondTrace
-import algebra.depth_five.FockLayerProfile
+import Algebra.DepthFive.ImmSecondTrace
+import Algebra.DepthFive.FockLayerProfile
 
 namespace OAI
 

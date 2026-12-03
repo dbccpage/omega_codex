@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.GraphLaw
-import combinatorics.k_median.geometry.ChunkCharges
-import combinatorics.k_median.process.GeneratorAverage
+import Combinatorics.KMedian.Geometry.GraphLaw
+import Combinatorics.KMedian.Geometry.ChunkCharges
+import Combinatorics.KMedian.Process.GeneratorAverage
 
 namespace OAI
 

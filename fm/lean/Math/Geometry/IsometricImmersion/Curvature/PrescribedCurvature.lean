@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.volterra.VolterraGlue
-import geometry.isometric_immersion.metrics.WarpedMetric
+import Geometry.IsometricImmersion.Volterra.VolterraGlue
+import Geometry.IsometricImmersion.Metrics.WarpedMetric
 
 namespace OAI
 

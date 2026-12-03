@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.Diagonalization
+import Analysis.TracialSplitting.Diagonalization
 
 namespace OAI
 

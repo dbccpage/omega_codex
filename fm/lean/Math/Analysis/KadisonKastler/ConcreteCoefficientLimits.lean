@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConcreteClippedDrift
-import analysis.kadison_kastler.UltrapowerExpectation
+import Analysis.KadisonKastler.ConcreteClippedDrift
+import Analysis.KadisonKastler.UltrapowerExpectation
 
 namespace OAI
 

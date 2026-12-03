@@ -1,4 +1,4 @@
-import hierarchy.DescentCoarseCoordinates
+import Hierarchy.DescentCoarseCoordinates
 import Mathlib.Data.Nat.Bitwise
 
 namespace OAI

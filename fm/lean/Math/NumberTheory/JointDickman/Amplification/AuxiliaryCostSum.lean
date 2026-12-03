@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryCostLimit
+import NumberTheory.JointDickman.Amplification.AuxiliaryCostLimit
 
 namespace OAI
 

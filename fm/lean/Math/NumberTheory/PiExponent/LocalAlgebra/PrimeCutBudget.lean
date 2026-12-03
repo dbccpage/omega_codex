@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.ProperHypersurfaceHilbert
-import number_theory.pi_exponent.local_algebra.ComponentMultiplicitySum
-import number_theory.pi_exponent.local_algebra.PrimeHilbertComparison
+import NumberTheory.PiExponent.Geometry.ProperHypersurfaceHilbert
+import NumberTheory.PiExponent.LocalAlgebra.ComponentMultiplicitySum
+import NumberTheory.PiExponent.LocalAlgebra.PrimeHilbertComparison
 
 namespace OAI
 

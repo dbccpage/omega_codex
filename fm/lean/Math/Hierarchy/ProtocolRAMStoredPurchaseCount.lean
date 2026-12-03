@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPurchaseShelfRecords
-import hierarchy.ProbeLiveSlots
+import Hierarchy.ProtocolRAMPurchaseShelfRecords
+import Hierarchy.ProbeLiveSlots
 
 namespace OAI
 /-! # Number of actual retained chains in the stored signed decisions -/

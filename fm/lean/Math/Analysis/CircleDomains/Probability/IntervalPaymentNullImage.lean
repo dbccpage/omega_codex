@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.LocalNullImage
-import analysis.circle_domains.modulus.PathVariation
+import Analysis.CircleDomains.Probability.LocalNullImage
+import Analysis.CircleDomains.Modulus.PathVariation
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

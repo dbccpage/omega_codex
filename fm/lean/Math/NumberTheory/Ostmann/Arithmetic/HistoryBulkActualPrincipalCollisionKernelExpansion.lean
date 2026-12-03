@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageValue
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReferenceBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageValue
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReferenceBasic
 
 namespace OAI
 

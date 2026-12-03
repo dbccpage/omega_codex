@@ -1,4 +1,4 @@
-import probability.sat_variance.BlockKilling
+import Probability.SATVariance.BlockKilling
 
 namespace OAI
 

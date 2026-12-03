@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.NormalProjection
+import Geometry.Immersion.ClosedSurface.NormalProjection
 
 namespace OAI
 

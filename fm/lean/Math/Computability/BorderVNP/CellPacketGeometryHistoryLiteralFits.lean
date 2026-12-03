@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryHistoryGateCost
-import computability.border_vnp.CellPacketGeometryHistoryCells
-import computability.border_vnp.CellPacketFields
+import Computability.BorderVNP.CellPacketGeometryHistoryGateCost
+import Computability.BorderVNP.CellPacketGeometryHistoryCells
+import Computability.BorderVNP.CellPacketFields
 
 /-! # Width of the true history counts and hardwired public scalar literals -/
 

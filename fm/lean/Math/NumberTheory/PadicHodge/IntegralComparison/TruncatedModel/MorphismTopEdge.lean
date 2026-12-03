@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismGeometricAdditive
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTopEdgeBase
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismGeometricAdditive
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTopEdgeBase
 
 /-! # Morphism Top Edge -/
 

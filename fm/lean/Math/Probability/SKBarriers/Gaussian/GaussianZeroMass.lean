@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.gaussian.BoundedDerivatives
-import probability.sk_barriers.calculus.MarginalSecondDerivative
-import probability.sk_barriers.hierarchy.HierarchyRegularity
+import Probability.SKBarriers.Gaussian.BoundedDerivatives
+import Probability.SKBarriers.Calculus.MarginalSecondDerivative
+import Probability.SKBarriers.Hierarchy.HierarchyRegularity
 
 namespace OAI
 

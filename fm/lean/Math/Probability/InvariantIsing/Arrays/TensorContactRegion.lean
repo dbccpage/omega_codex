@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorObjectiveContinuity
+import Probability.InvariantIsing.Arrays.TensorObjectiveContinuity
 
 namespace OAI
 

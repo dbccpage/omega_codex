@@ -1,10 +1,10 @@
-import geometry.cylinder_covering.radial.SweepDefinitions
-import geometry.cylinder_covering.radial.Intercept
-import geometry.cylinder_covering.radial.Integral
-import geometry.cylinder_covering.radial.Riemann
-import geometry.cylinder_covering.radial.AreaConvergence
-import geometry.cylinder_covering.radial.Projection
-import geometry.cylinder_covering.radial.Freezing
+import Geometry.CylinderCovering.Radial.SweepDefinitions
+import Geometry.CylinderCovering.Radial.Intercept
+import Geometry.CylinderCovering.Radial.Integral
+import Geometry.CylinderCovering.Radial.Riemann
+import Geometry.CylinderCovering.Radial.AreaConvergence
+import Geometry.CylinderCovering.Radial.Projection
+import Geometry.CylinderCovering.Radial.Freezing
 
 namespace OAI
 

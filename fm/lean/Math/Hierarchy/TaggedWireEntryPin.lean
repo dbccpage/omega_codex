@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireEntrySource
-import hierarchy.TaggedWireTransportAt
+import Hierarchy.TaggedWireEntrySource
+import Hierarchy.TaggedWireTransportAt
 
 namespace OAI
 /-! # Literal initial-state socket and bit read by one genuine original routing pin -/

@@ -6,7 +6,7 @@ This file has been modified.
 -/
 import Mathlib.Algebra.Homology.HomologicalBicomplex
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
-import algebraic_geometry.abelian_moduli.hilbert_construction.FlasqueIntrinsicCechExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FlasqueIntrinsicCechExactness
 
 /-! # Injective Bicomplex -/
 

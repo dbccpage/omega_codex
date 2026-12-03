@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.GradientEnergy
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothEstimate
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevIs
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpComponents
+import Analysis.HodgeTheory.Decomposition.GradientEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothEstimate
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevIs
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpComponents
 
 /-! # Schwartz Coordinates -/
 

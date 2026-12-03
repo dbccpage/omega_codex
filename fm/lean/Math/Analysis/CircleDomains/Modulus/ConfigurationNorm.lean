@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.HitConfigurations
+import Analysis.CircleDomains.Selection.HitConfigurations
 import Mathlib.Topology.MetricSpace.Infsep
 
 namespace OAI

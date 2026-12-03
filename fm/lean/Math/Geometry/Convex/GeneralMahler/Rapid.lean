@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Growth
+import Geometry.Convex.GeneralMahler.Growth
 
 namespace OAI
 /-! Polynomial growth and rapid layer decay with polynomial loss in

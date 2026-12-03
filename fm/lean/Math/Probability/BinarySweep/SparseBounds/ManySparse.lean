@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.HilbertMainCases
-import probability.binary_sweep.finite_laws.HilbertTranspose
-import probability.binary_sweep.sparse_bounds.FewSparse
+import Probability.BinarySweep.FiniteLaws.HilbertMainCases
+import Probability.BinarySweep.FiniteLaws.HilbertTranspose
+import Probability.BinarySweep.SparseBounds.FewSparse
 
 namespace OAI
 

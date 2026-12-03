@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualNoncomparableMain
-import measure_theory.falconer.radial.ActualSingleRadialError
+import MeasureTheory.Falconer.Estimates.ActualNoncomparableMain
+import MeasureTheory.Falconer.Radial.ActualSingleRadialError
 
 namespace OAI
 

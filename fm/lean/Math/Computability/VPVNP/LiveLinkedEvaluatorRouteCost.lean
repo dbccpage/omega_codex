@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveOutsideTailStages
-import computability.vpvnp.LiveLinkedEvaluatorCount
+import Computability.VPVNP.LiveOutsideTailStages
+import Computability.VPVNP.LiveLinkedEvaluatorCount
 
 /-!
 # Costs of the incoming and outgoing routes to the evaluator

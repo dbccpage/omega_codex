@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Branches
+import AlgebraicGeometry.AbelianScheme.TateComparison.Branches
 
 /-! # Graph Form Trace -/
 

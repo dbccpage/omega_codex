@@ -1,6 +1,6 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.MeasurableTests
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.MeasurableTests
 
 namespace OAI
 

@@ -1,12 +1,12 @@
-import three_flat.diagonal.RefreshPartyNumbering
-import three_flat.diagonal.FixedMotifMaxWidth
-import three_flat.ram.HistoryPhysicalFamilies
-import three_flat.diagonal.RefreshSiteTree
-import three_flat.diagonal.ShrinkSelectedSupply
-import three_flat.ram.HistoryGatherBody
-import three_flat.ram.HistoryScopeMeaning
-import three_flat.ram.ExpressionReads
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.Diagonal.RefreshPartyNumbering
+import ThreeFlat.Diagonal.FixedMotifMaxWidth
+import ThreeFlat.RAM.HistoryPhysicalFamilies
+import ThreeFlat.Diagonal.RefreshSiteTree
+import ThreeFlat.Diagonal.ShrinkSelectedSupply
+import ThreeFlat.RAM.HistoryGatherBody
+import ThreeFlat.RAM.HistoryScopeMeaning
+import ThreeFlat.RAM.ExpressionReads
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Exact memory and runtime of the physical party gather -/

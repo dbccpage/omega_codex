@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IdealNeighborhood
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IdealNeighborhood
 import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 

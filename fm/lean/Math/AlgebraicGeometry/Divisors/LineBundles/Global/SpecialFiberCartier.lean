@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global.SpecialFiberPrincipalKernel
-import algebraic_geometry.divisors.line_bundles.principal.ImmersionCodimension
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecialFiberPrincipalKernel
+import AlgebraicGeometry.Divisors.LineBundles.Principal.ImmersionCodimension
 
 /-! # Special Fiber Cartier -/
 

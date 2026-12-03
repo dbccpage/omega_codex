@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.OrdinaryFormBase
-import number_theory.padic_hodge.integral_comparison.open.SectionAlgebraIso
-import number_theory.padic_hodge.integral_comparison.module.SheafificationRestriction
-import number_theory.padic_hodge.integral_comparison.SchemeModuleSheafification
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryFormBase
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionAlgebraIso
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafificationRestriction
+import NumberTheory.PadicHodge.IntegralComparison.SchemeModuleSheafification
 import Mathlib.Algebra.Category.ModuleCat.Presheaf.Pushforward
 
 /-! # Ordinary Form Open -/

@@ -1,5 +1,5 @@
-import combinatorics.crossing.FiniteLineAvoidance
-import combinatorics.crossing.SegmentSides
+import Combinatorics.Crossing.FiniteLineAvoidance
+import Combinatorics.Crossing.SegmentSides
 
 namespace OAI
 

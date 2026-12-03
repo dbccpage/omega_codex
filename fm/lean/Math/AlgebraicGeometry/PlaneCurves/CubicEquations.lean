@@ -1,7 +1,7 @@
-import algebraic_geometry.plane_curves.HomogeneousIdeals
-import algebraic_geometry.plane_curves.LineIntersections
-import algebraic_geometry.plane_curves.LineNormalData
-import algebraic_geometry.plane_curves.LowDegree
+import AlgebraicGeometry.PlaneCurves.HomogeneousIdeals
+import AlgebraicGeometry.PlaneCurves.LineIntersections
+import AlgebraicGeometry.PlaneCurves.LineNormalData
+import AlgebraicGeometry.PlaneCurves.LowDegree
 
 namespace OAI
 

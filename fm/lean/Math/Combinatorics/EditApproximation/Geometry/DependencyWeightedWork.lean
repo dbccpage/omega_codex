@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.DependencyExpansion
-import combinatorics.edit_approximation.geometry.DependencyPathEnvelope
-import combinatorics.edit_approximation.geometry.WeightedTreeWork
+import Combinatorics.EditApproximation.Geometry.DependencyExpansion
+import Combinatorics.EditApproximation.Geometry.DependencyPathEnvelope
+import Combinatorics.EditApproximation.Geometry.WeightedTreeWork
 
 namespace OAI
 

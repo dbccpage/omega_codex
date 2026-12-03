@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.diffusion.FiniteTransition
-import probability.sk_support.density.DensityHeat
-import probability.sk_support.density.GaussianDecay
+import Probability.SKSupport.Diffusion.FiniteTransition
+import Probability.SKSupport.Density.DensityHeat
+import Probability.SKSupport.Density.GaussianDecay
 
 namespace OAI
 

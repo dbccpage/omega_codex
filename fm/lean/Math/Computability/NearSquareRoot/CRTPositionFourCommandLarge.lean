@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionFourCommandRun
-import computability.near_square_root.CRTPositionFourCommandWidths
+import Computability.NearSquareRoot.CRTPositionFourCommandRun
+import Computability.NearSquareRoot.CRTPositionFourCommandWidths
 
 /-! # Uniform large-width runs for explicit reserve parameters -/
 

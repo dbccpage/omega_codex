@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.EmbeddingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.EmbeddingKernelIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.EmbeddingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.EmbeddingKernelIso
 
 /-! # Projective Families -/
 

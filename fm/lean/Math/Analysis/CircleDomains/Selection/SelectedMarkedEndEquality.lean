@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.OrderedProtrusionAvailability
-import analysis.circle_domains.selection.SelectedExclusionUnion
-import analysis.circle_domains.selection.FullSelectedCompatibility
+import Analysis.CircleDomains.Selection.OrderedProtrusionAvailability
+import Analysis.CircleDomains.Selection.SelectedExclusionUnion
+import Analysis.CircleDomains.Selection.FullSelectedCompatibility
 
 namespace OAI
 

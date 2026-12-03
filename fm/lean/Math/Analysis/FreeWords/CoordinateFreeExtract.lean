@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FreePreimage
-import analysis.free_words.VariableUltraBundle
+import Analysis.FreeWords.FreePreimage
+import Analysis.FreeWords.VariableUltraBundle
 
 namespace OAI
 

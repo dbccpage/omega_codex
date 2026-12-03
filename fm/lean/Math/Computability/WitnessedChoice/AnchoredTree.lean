@@ -1,4 +1,4 @@
-import computability.witnessed_choice.GridGeometry
+import Computability.WitnessedChoice.GridGeometry
 
 namespace OAI
 

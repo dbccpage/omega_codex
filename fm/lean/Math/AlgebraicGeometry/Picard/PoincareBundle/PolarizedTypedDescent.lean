@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.PolarizationTorsionPairing
-import algebraic_geometry.picard.poincare_bundle.reference.TypedDescent
+import AlgebraicGeometry.Picard.PoincareBundle.PolarizationTorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.TypedDescent
 
 /-! # Polarized Typed Descent -/
 

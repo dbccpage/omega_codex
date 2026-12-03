@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPlanarRouteRealization
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathIteratedBound
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPlanarRouteRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathIteratedBound
 
 namespace OAI
 

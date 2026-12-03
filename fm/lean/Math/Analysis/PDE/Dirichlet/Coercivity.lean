@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.Symbol
+import Analysis.PDE.Dirichlet.Symbol
 
 open Set Metric
 open scoped Matrix ComplexOrder

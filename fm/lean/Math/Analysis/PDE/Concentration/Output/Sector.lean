@@ -1,6 +1,6 @@
-import analysis.pde.concentration.SectorCutoffs
-import analysis.pde.concentration.input.Geometry
-import analysis.pde.concentration.DensityBounds
+import Analysis.PDE.Concentration.SectorCutoffs
+import Analysis.PDE.Concentration.Input.Geometry
+import Analysis.PDE.Concentration.DensityBounds
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

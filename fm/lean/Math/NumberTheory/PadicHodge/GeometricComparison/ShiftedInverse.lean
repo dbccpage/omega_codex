@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ShiftedHomSquare
-import number_theory.padic_hodge.geometric_comparison.InverseHom
+import AlgebraicGeometry.Comparison.Betti.ShiftedHomSquare
+import NumberTheory.PadicHodge.GeometricComparison.InverseHom
 
 /-! # Shifted Inverse -/
 

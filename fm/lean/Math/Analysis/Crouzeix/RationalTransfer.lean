@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.Definitions
-import analysis.crouzeix.RationalEvaluation
-import analysis.crouzeix.Realization
+import Analysis.Crouzeix.Definitions
+import Analysis.Crouzeix.RationalEvaluation
+import Analysis.Crouzeix.Realization
 
 namespace OAI
 

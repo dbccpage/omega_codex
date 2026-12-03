@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
-import number_theory.padic_hodge.integral_comparison.zero.ObjectExt
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.Zero.ObjectExt
 
 /-! # Empty Crystalline Cohomology -/
 

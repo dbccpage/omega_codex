@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticPreparedWitnessSelections
-import set_theory.partition_principle.geometry.GroundPreparedSelectionProfiles
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticPreparedWitnessSelections
+import SetTheory.PartitionPrinciple.Geometry.GroundPreparedSelectionProfiles
 
 namespace OAI
 

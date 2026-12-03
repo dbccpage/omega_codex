@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.CoverComparisons
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.AmbientTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.Gluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.CoverComparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.AmbientTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.Gluing
 
 /-! # Family Descent Data -/
 

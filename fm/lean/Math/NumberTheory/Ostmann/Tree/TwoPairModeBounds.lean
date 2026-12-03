@@ -1,6 +1,6 @@
-import number_theory.ostmann.tree.BadConvolution
-import number_theory.ostmann.tree.FriendlyRightConvolution
-import number_theory.ostmann.tree.TwoPairMellin
+import NumberTheory.Ostmann.Tree.BadConvolution
+import NumberTheory.Ostmann.Tree.FriendlyRightConvolution
+import NumberTheory.Ostmann.Tree.TwoPairMellin
 
 namespace OAI
 

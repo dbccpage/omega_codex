@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ShiftedProductTestError
+import Combinatorics.Progressions.Estimates.ShiftedProductTestError
 
 namespace OAI
 

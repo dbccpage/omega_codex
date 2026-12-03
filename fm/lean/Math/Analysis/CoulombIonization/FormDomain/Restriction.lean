@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.Weighted
+import Analysis.CoulombIonization.Variational.Weighted
 
 namespace OAI
 

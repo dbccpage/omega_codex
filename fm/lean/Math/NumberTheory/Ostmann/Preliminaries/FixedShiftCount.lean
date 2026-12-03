@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.FixedShiftTailCount
-import number_theory.ostmann.preliminaries.FixedShiftInitialSegment
+import NumberTheory.Ostmann.Preliminaries.FixedShiftTailCount
+import NumberTheory.Ostmann.Preliminaries.FixedShiftInitialSegment
 
 namespace OAI
 

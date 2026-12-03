@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.PublishedCentralDecomposition
-import analysis.kadison_kastler.PositiveCompressionFullness
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.PositiveCompressionFullness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.BoundedLists
+import NumberTheory.OrdinaryCorrelations.HighTrace.BoundedLists
 
 namespace OAI
 

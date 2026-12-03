@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgram
-import computability.vpvnp.LiveStagePaths
-import computability.vpvnp.RAMChoicePrefix
+import Computability.VPVNP.LiveProgram
+import Computability.VPVNP.LiveStagePaths
+import Computability.VPVNP.RAMChoicePrefix
 
 /-!
 # Native path factorization at the three header decisions

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.processes.PointMassOne
-import probability.binary_sweep.analytic.FiniteAverageGap
+import Probability.BinarySweep.Processes.PointMassOne
+import Probability.BinarySweep.Analytic.FiniteAverageGap
 
 namespace OAI
 

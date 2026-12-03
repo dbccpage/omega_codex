@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SquarefreeDivisorMoment
-import number_theory.cubic_moment.decomposition.StoppedCoefficientBounds
+import NumberTheory.CubicMoment.Estimates.SquarefreeDivisorMoment
+import NumberTheory.CubicMoment.Decomposition.StoppedCoefficientBounds
 
 namespace OAI
 

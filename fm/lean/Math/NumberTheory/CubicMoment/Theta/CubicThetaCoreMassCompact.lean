@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreBumpIntegral
-import number_theory.cubic_moment.theta.CubicThetaCompactDensityBound
-import number_theory.cubic_moment.theta.CubicThetaCompactDomination
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreBumpIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactDensityBound
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactDomination
 
 namespace OAI
 

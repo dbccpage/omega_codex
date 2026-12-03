@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mellin.LogProfiles
+import NumberTheory.DirichletL.Mellin.LogProfiles
 
 namespace OAI
 

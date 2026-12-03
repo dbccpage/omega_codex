@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.SelectedJoint
-import combinatorics.independent_sets.repetition.PartialReveal
+import Combinatorics.IndependentSets.Repetition.SelectedJoint
+import Combinatorics.IndependentSets.Repetition.PartialReveal
 
 namespace OAI
 

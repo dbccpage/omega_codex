@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorFlatPhysical
-import hierarchy.DescentCalendarPublicSocketField
+import Hierarchy.DescentRotorFlatPhysical
+import Hierarchy.DescentCalendarPublicSocketField
 
 namespace OAI
 /-! Recover the signed face and the physical layer/batch of any issued private rotor slot. -/

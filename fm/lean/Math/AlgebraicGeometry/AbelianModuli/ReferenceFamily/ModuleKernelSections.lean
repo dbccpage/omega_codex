@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.ModuleHomOf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleHomOf
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Kernels
 

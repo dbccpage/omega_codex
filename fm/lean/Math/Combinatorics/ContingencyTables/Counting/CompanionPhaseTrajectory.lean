@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionBooleanKernel
+import Combinatorics.ContingencyTables.Counting.CompanionBooleanKernel
 import Mathlib.Data.List.OfFn
 
 namespace OAI

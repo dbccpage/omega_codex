@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.CartesianCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.FlatQuotientCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.CartesianCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.FlatQuotientCohomology
 
 /-! # Affine Flat Base Change -/
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.Data
-import number_theory.arithmetic_groups.Diagonal
-import representation_theory.theta.geometric.CompactLattice
+import RepresentationTheory.Theta.Geometric.Data
+import NumberTheory.ArithmeticGroups.Diagonal
+import RepresentationTheory.Theta.Geometric.CompactLattice
 
 /-! # Domain -/
 

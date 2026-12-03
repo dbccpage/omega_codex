@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistedSectionsDetectMono
-import algebraic_geometry.sheaf_cohomology.projective.CoherentQuotientFiniteType
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedSectionsDetectMono
+import AlgebraicGeometry.SheafCohomology.Projective.CoherentQuotientFiniteType
 
 /-! # Twisted Sections Detect Iso -/
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.BrunBlockMean
-import number_theory.joint_dickman.arithmetic.BrunGeometric
-import number_theory.joint_dickman.arithmetic.BrunBlocks
+import NumberTheory.JointDickman.Arithmetic.BrunBlockMean
+import NumberTheory.JointDickman.Arithmetic.BrunGeometric
+import NumberTheory.JointDickman.Arithmetic.BrunBlocks
 
 namespace OAI
 

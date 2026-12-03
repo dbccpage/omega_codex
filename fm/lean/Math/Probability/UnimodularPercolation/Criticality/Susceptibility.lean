@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.kernel.DistinctMoments
+import Probability.UnimodularPercolation.Kernel.DistinctMoments
 
 namespace OAI
 

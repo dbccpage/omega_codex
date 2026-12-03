@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.ResidueCharacter
+import NumberTheory.DirichletL.ResidueCharacter
 import Mathlib.RingTheory.PrincipalIdealDomain
 
 namespace OAI

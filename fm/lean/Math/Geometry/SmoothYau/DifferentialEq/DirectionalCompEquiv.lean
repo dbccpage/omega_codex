@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CoefficientEllipticFlux
-import geometry.smooth_yau.smoothness.TestAsSmooth
-import geometry.smooth_yau.spectrum.JointLocalLaplacian
+import Geometry.SmoothYau.Estimates.CoefficientEllipticFlux
+import Geometry.SmoothYau.Smoothness.TestAsSmooth
+import Geometry.SmoothYau.Spectrum.JointLocalLaplacian
 
 namespace OAI
 

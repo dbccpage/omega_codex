@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.CellFieldNormalizationBarrier
-import analysis.coulomb_ionization.thomas_fermi.CellDensityBoundBarrier
+import Analysis.CoulombIonization.FieldAnalysis.CellFieldNormalizationBarrier
+import Analysis.CoulombIonization.ThomasFermi.CellDensityBoundBarrier
 
 namespace OAI
 

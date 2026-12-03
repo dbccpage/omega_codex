@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.cascade.Recursion
+import Probability.SphericalField.Cascade.Recursion
 
 namespace OAI
 

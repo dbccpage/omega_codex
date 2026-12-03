@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicStalk
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicStalk
 
 /-! # Stalk Values -/
 

@@ -1,4 +1,4 @@
-import probability.classical_on.PinnedCylinder
+import Probability.ClassicalON.PinnedCylinder
 
 namespace OAI
 

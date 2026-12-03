@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireCoreSpillLayout
-import hierarchy.TaggedWireSettledMatrix
-import hierarchy.TaggedWireNativeOrder
-import hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.TaggedWireCoreSpillLayout
+import Hierarchy.TaggedWireSettledMatrix
+import Hierarchy.TaggedWireNativeOrder
+import Hierarchy.ProtocolRAMRepairCommodity
 
 namespace OAI
 /-! # The mixed-radix input basis of the dated spill circuit

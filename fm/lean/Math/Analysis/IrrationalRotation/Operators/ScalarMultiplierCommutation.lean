@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.ScalarMultiplier
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplier
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

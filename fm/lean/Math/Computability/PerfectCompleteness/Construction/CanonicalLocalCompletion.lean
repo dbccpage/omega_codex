@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.FlexibleLocalCompletionLemmas
-import computability.perfect_completeness.foundations.LegalOutputLemmas
-import computability.perfect_completeness.machines.CanonicalLabelEncoding
-import computability.perfect_completeness.machines.LocalCompletionMachineLemmas
+import Computability.PerfectCompleteness.Construction.FlexibleLocalCompletionLemmas
+import Computability.PerfectCompleteness.Foundations.LegalOutputLemmas
+import Computability.PerfectCompleteness.Machines.CanonicalLabelEncoding
+import Computability.PerfectCompleteness.Machines.LocalCompletionMachineLemmas
 
 namespace OAI
 

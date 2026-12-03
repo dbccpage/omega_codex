@@ -1,5 +1,5 @@
-import analysis.planar_packing.RationalEnvelopes
-import analysis.planar_packing.certificate.TailCoefficients
+import Analysis.PlanarPacking.RationalEnvelopes
+import Analysis.PlanarPacking.Certificate.TailCoefficients
 
 namespace OAI
 

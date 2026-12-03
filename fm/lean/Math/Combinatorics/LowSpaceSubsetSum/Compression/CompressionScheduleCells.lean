@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.compression.CompressionPreparedCells
-import combinatorics.low_space_subset_sum.storage.ResidueLoopCells
-import combinatorics.low_space_subset_sum.compression.BudgetedCompressionSchedule
+import Combinatorics.LowSpaceSubsetSum.Compression.CompressionPreparedCells
+import Combinatorics.LowSpaceSubsetSum.Storage.ResidueLoopCells
+import Combinatorics.LowSpaceSubsetSum.Compression.BudgetedCompressionSchedule
 
 namespace OAI
 

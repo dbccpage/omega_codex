@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.HeadLift
-import analysis.hard_sphere.cutoffs.RawAngleLift
+import Analysis.HardSphere.Geometry.HeadLift
+import Analysis.HardSphere.Cutoffs.RawAngleLift
 
 namespace OAI
 

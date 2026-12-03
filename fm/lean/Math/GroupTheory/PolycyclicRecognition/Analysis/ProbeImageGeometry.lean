@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ProbeImageBridge
-import group_theory.polycyclic_recognition.analysis.CoarsePathConcatenation
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeImageBridge
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePathConcatenation
 
 namespace OAI
 

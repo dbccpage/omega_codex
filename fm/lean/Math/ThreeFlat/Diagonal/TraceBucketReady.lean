@@ -1,7 +1,7 @@
-import three_flat.ram.TraceBucketCapacityFits
-import three_flat.diagonal.TraceBucketAtomCorrect
-import three_flat.diagonal.TraceBucketRomFits
-import three_flat.ram.RawTickBuilder
+import ThreeFlat.RAM.TraceBucketCapacityFits
+import ThreeFlat.Diagonal.TraceBucketAtomCorrect
+import ThreeFlat.Diagonal.TraceBucketRomFits
+import ThreeFlat.RAM.RawTickBuilder
 
 namespace OAI
 /-! # A physically loaded trace drives the fixed native initial-atom program -/

@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.AnalyticReducedness
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.AnalyticReducedness
 
 namespace OAI
 

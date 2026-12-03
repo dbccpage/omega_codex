@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.dynamics.HeatBathStationary
+import Probability.SKBarriers.Dynamics.HeatBathStationary
 
 namespace OAI
 

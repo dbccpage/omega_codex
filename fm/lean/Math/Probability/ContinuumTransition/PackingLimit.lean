@@ -1,4 +1,4 @@
-import probability.continuum_transition.FreeUpper
+import Probability.ContinuumTransition.FreeUpper
 
 namespace OAI
 

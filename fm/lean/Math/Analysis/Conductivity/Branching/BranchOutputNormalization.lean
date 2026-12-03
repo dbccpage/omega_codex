@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.CentralPairRegularity
-import analysis.conductivity.fourier.TorusSpectralContinuation
-import analysis.conductivity.branching.TorusEndingCorrection
+import Analysis.Conductivity.Sobolev.CentralPairRegularity
+import Analysis.Conductivity.Fourier.TorusSpectralContinuation
+import Analysis.Conductivity.Branching.TorusEndingCorrection
 
 namespace OAI
 

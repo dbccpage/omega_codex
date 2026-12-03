@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global.IntegralOrderSequenceExtension
-import algebraic_geometry.resolution.blowups.global_boundary.SequenceCompatibility
-import algebraic_geometry.resolution.blowups.SupportedBoundaryCenterExtension
-import algebraic_geometry.resolution.blowups.CanonicalBoundaryOpenTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.IntegralOrderSequenceExtension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.SequenceCompatibility
+import AlgebraicGeometry.Resolution.Blowups.SupportedBoundaryCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.CanonicalBoundaryOpenTransport
 
 /-! # Order Sequence Extension -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.Stability
-import number_theory.ostmann.supply.LogImbalanceVariance
-import number_theory.ostmann.preliminaries.PrimeReciprocalLogBudget
+import NumberTheory.Ostmann.Preliminaries.Stability
+import NumberTheory.Ostmann.Supply.LogImbalanceVariance
+import NumberTheory.Ostmann.Preliminaries.PrimeReciprocalLogBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightRayPermutation
+import GroupTheory.PolycyclicRecognition.Geometry.WeightRayPermutation
 import Mathlib.Analysis.Normed.Operator.Banach
 
 namespace OAI

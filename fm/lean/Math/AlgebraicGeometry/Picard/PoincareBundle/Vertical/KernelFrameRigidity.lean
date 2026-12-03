@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.TransverseFrameUnits
-import algebraic_geometry.picard.poincare_bundle.affine.FamilyFrameUniqueness
-import algebraic_geometry.picard.poincare_bundle.PullSectionEquality
+import AlgebraicGeometry.Picard.PoincareBundle.TransverseFrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.FamilyFrameUniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.PullSectionEquality
 
 /-! # Kernel Frame Rigidity -/
 

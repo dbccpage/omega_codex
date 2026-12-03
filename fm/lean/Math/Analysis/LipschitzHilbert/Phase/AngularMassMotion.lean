@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.AngularBoundaryLocality
-import analysis.lipschitz_hilbert.estimates.ExponentialVariation
-import analysis.lipschitz_hilbert.phase.AngularSourceAmplitude
+import Analysis.LipschitzHilbert.Phase.AngularBoundaryLocality
+import Analysis.LipschitzHilbert.Estimates.ExponentialVariation
+import Analysis.LipschitzHilbert.Phase.AngularSourceAmplitude
 
 namespace OAI
 

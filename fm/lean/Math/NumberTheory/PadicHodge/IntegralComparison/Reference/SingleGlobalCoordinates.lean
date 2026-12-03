@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.SingleAdditiveCoordinates
-import number_theory.padic_hodge.integral_comparison.reference.SinglePresheafCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.PresheafSingleIndexedCoordinates
-import number_theory.padic_hodge.integral_comparison.global.PureIndexedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.SingleAdditiveCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Reference.SinglePresheafCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafSingleIndexedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Global.PureIndexedCoordinates
 
 /-! # Single Global Coordinates -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftMap
-import algebraic_geometry.isogenies.neighbor_counting.LiftBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftMap
+import AlgebraicGeometry.Isogenies.NeighborCounting.LiftBaseChange
 
 /-! # Lift Base Change -/
 

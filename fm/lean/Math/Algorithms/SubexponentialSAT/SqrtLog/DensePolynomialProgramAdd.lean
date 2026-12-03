@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.DensePolynomialPrograms
-import algorithms.subexponential_sat.sqrt_log.RingProgramModel
-import algorithms.subexponential_sat.sqrt_log.RingProgramSerialization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.DensePolynomialPrograms
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramModel
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramSerialization
 
 namespace OAI.Algorithms
 

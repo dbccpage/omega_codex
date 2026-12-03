@@ -1,6 +1,6 @@
-import analysis.pureness.completion.SharedMatrixBridge
-import analysis.pureness.stabilization.MatrixAdditionAssoc
-import analysis.pureness.cuntz.CuntzOrder
+import Analysis.Pureness.Completion.SharedMatrixBridge
+import Analysis.Pureness.Stabilization.MatrixAdditionAssoc
+import Analysis.Pureness.Cuntz.CuntzOrder
 
 namespace OAI
 open scoped CStarAlgebra

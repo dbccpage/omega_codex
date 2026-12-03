@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.HodgeTruncationId
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeTruncationId
 
 /-! # Hodge Truncation Term -/
 

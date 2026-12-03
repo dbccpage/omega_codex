@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.ArithmeticEncodingSize
-import analysis.matrix_signing.arithmetic.RationalAddSigned
-import analysis.matrix_signing.arithmetic.RationalMagnitudeCorrect
-import analysis.matrix_signing.arithmetic.SignedRationalSerializer
+import Analysis.MatrixSigning.Arithmetic.ArithmeticEncodingSize
+import Analysis.MatrixSigning.Arithmetic.RationalAddSigned
+import Analysis.MatrixSigning.Arithmetic.RationalMagnitudeCorrect
+import Analysis.MatrixSigning.Arithmetic.SignedRationalSerializer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.DualPointNaturality
-import algebraic_geometry.picard.poincare_bundle.product.Covers
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.DualPointNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Dual Cover -/
 

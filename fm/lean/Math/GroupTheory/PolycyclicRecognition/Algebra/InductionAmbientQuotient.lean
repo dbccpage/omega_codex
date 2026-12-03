@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AscendingCoinvariantRelations
-import group_theory.polycyclic_recognition.algebra.SubgroupInductionExact
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingCoinvariantRelations
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupInductionExact
 
 namespace OAI
 

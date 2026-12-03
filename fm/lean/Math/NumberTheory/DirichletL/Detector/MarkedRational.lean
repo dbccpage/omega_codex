@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.MarkedLocal
+import NumberTheory.DirichletL.Detector.MarkedLocal
 
 namespace OAI
 

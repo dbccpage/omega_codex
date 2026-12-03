@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderCompactLimit
-import analysis.normed.function.holder.C2HolderNorm
+import Analysis.Normed.Function.Holder.C2HolderCompactLimit
+import Analysis.Normed.Function.Holder.C2HolderNorm
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

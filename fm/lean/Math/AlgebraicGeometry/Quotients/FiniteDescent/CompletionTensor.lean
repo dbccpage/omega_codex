@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.CokernelCompletion
-import algebraic_geometry.quotients.finite_descent.KernelTransportConstruction
-import algebraic_geometry.quotients.finite_descent.CompletionCokernelEq
+import AlgebraicGeometry.Quotients.FiniteDescent.CokernelCompletion
+import AlgebraicGeometry.Quotients.FiniteDescent.KernelTransportConstruction
+import AlgebraicGeometry.Quotients.FiniteDescent.CompletionCokernelEq
 
 /-! # Completion Tensor -/
 

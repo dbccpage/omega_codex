@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.MatrixTraceUniqueness
-import analysis.kadison_similarity.derivation.TracialCornerCyclicity
-import analysis.kadison_similarity.tracial.TracialMatrixTower
+import Analysis.KadisonSimilarity.Tracial.MatrixTraceUniqueness
+import Analysis.KadisonSimilarity.Derivation.TracialCornerCyclicity
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
 
 namespace OAI
 

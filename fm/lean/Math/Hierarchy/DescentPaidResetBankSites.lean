@@ -1,7 +1,7 @@
-import hierarchy.DescentPaidResetBank
-import hierarchy.DescentInstalledRotorLayers
-import hierarchy.DescentBatchedReentry
-import hierarchy.DescentPackedInstalledPrivate
+import Hierarchy.DescentPaidResetBank
+import Hierarchy.DescentInstalledRotorLayers
+import Hierarchy.DescentBatchedReentry
+import Hierarchy.DescentPackedInstalledPrivate
 
 namespace OAI
 /-! # Mixed-bank population at a genuine selected reset site -/

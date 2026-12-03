@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.LocalizationPolynomialMembership
-import algebraic_geometry.hilbert_scheme.presentations.saturation.PrimeDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.LocalizationPolynomialMembership
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.PrimeDescent
 
 /-! # Localization Saturation Membership -/
 

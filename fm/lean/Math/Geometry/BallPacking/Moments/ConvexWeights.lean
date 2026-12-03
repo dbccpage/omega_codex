@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.moments.AnalyticBoundary
-import geometry.ball_packing.forms.ManifoldExteriorAlgebra
+import Geometry.BallPacking.Moments.AnalyticBoundary
+import Geometry.BallPacking.Forms.ManifoldExteriorAlgebra
 
 namespace OAI
 

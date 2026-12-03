@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionJetCircuit
-import linear_algebra.finite_fourier.ConvolutionJetCircuitDescent
+import LinearAlgebra.FiniteFourier.ConvolutionJetCircuit
+import LinearAlgebra.FiniteFourier.ConvolutionJetCircuitDescent
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Basic
 
 /-! # Cyclotomic jet multiplication over the Gaussian and Eisenstein orders

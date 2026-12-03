@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IdentityPEL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.HeckeTargets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IdentityPEL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.HeckeTargets
 
 /-! # Target Realization -/
 

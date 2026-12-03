@@ -1,5 +1,5 @@
-import computability.vpvnp.GrassmannTypes
-import computability.vpvnp.SparseGrassmann
+import Computability.VPVNP.GrassmannTypes
+import Computability.VPVNP.SparseGrassmann
 
 /-!
 # Passing the strict Grassmann inequality to a sparse walk

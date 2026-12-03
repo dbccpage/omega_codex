@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialGainMachine
-import optimization.linear_programming.price_game.ControlBoundedFeedback
+import Optimization.LinearProgramming.PriceGame.ControlTrialGainMachine
+import Optimization.LinearProgramming.PriceGame.ControlBoundedFeedback
 
 /-! The complete physical feedback primitive on a suspended packed child. -/
 namespace OAI

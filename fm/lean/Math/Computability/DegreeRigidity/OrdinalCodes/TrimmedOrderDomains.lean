@@ -1,6 +1,6 @@
-import computability.degree_rigidity.constructibility.FiniteStageSetBounds
-import computability.degree_rigidity.ordinal_codes.OrdinalProductSets
-import computability.degree_rigidity.ordinal_codes.OrdinalSumSets
+import Computability.DegreeRigidity.Constructibility.FiniteStageSetBounds
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalProductSets
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalSumSets
 
 namespace OAI
 

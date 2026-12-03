@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.lie.OrderBases
-import number_theory.arithmetic_groups.lattices.KillingRestriction
-import number_theory.arithmetic_groups.lattices.SemilinearTrace
+import NumberTheory.ArithmeticGroups.Lattices.Lie.OrderBases
+import NumberTheory.ArithmeticGroups.Lattices.KillingRestriction
+import NumberTheory.ArithmeticGroups.Lattices.SemilinearTrace
 
 /-! # Killing Form -/
 

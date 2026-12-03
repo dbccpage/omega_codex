@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.free_relative.ScalarComparison
-import algebraic_geometry.crystalline.cohomology.pd.RelativeScalarMap
-import algebraic_geometry.crystalline.cohomology.pd.FormTranslations
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.ScalarComparison
+import AlgebraicGeometry.Crystalline.Cohomology.PD.RelativeScalarMap
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormTranslations
 
 /-! # Scalar Naturality -/
 

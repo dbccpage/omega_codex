@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # A fixed setup, a once-only lookup, and a bounded scan per operand page -/

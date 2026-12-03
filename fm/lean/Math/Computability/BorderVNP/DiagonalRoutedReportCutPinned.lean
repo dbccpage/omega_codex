@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPinnedBroadcastRouting
-import computability.border_vnp.DiagonalRoutedReportCutBroadcast
-import computability.border_vnp.DiagonalBareOwnedHandoff
+import Computability.BorderVNP.DiagonalPinnedBroadcastRouting
+import Computability.BorderVNP.DiagonalRoutedReportCutBroadcast
+import Computability.BorderVNP.DiagonalBareOwnedHandoff
 
 /-! # Actual report inputs at the positive pinned preparation -/
 

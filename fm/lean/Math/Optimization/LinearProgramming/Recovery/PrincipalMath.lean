@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.EquationWitness
-import optimization.linear_programming.recovery.ConstraintBases
+import Optimization.LinearProgramming.Recovery.EquationWitness
+import Optimization.LinearProgramming.Recovery.ConstraintBases
 
 /-! Relate the results of the physical marked tests to the concrete normalized
 witness. The truth predicate below appears only in the specification and proofs. -/

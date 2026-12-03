@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.exterior.FormTransport
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.FormTransport
 
 /-! # Form Section Iso -/
 

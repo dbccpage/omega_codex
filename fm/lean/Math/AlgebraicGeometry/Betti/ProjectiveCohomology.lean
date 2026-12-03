@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
-import algebraic_geometry.foundations.scheme.TranscendenceDimension
-import algebraic_geometry.betti.Scheme
-import algebraic_topology.de_rham.comparison.ManifoldPureClasses
-import analysis.differential_forms.manifold.CovectorAction
-import analysis.differential_forms.manifold.ExteriorCovectorEquivalence
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
+import AlgebraicGeometry.Foundations.Scheme.TranscendenceDimension
+import AlgebraicGeometry.Betti.Scheme
+import AlgebraicTopology.DeRham.Comparison.ManifoldPureClasses
+import Analysis.DifferentialForms.Manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.ExteriorCovectorEquivalence
 
 /-! # Projective Cohomology -/
 

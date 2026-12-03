@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Window
+import Computability.IntegerMultiplication.Fourier.Window
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.GCongr

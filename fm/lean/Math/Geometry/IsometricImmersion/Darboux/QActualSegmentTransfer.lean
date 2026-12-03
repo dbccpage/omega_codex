@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.QMetricJetTransfer
-import geometry.isometric_immersion.darboux.QSegmentAveraging
+import Geometry.IsometricImmersion.Darboux.QMetricJetTransfer
+import Geometry.IsometricImmersion.Darboux.QSegmentAveraging
 
 namespace OAI
 

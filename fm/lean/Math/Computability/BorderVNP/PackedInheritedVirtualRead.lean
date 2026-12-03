@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedVirtualBank
+import Computability.BorderVNP.PackedInheritedVirtualBank
 
 /-! # Reading intrinsic site bits through a virtual physical cell
 

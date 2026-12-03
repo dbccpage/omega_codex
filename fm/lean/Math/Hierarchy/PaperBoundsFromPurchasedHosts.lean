@@ -1,7 +1,7 @@
-import hierarchy.PaperThreeFlatSpectralDescent
-import hierarchy.DescentSpectralPurchasedHosts
-import hierarchy.TaggedWideCalendarReduction
-import hierarchy.GridTraceConstruction
+import Hierarchy.PaperThreeFlatSpectralDescent
+import Hierarchy.DescentSpectralPurchasedHosts
+import Hierarchy.TaggedWideCalendarReduction
+import Hierarchy.GridTraceConstruction
 
 namespace OAI
 /-! # All-field bounds from the selected native host on the fixed spectral rotor -/

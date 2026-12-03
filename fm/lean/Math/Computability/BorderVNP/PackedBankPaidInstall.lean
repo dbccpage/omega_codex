@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankBoxPhysical
-import computability.border_vnp.PackedBankInstalledAddresses
+import Computability.BorderVNP.PackedBankBoxPhysical
+import Computability.BorderVNP.PackedBankInstalledAddresses
 
 /-! # The installed public directory supplies the actual paid-site fragment
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.EtaleLineSumCounts
-import algebraic_geometry.isogenies.neighbor_counting.ThreeParameterCounts
+import AlgebraicGeometry.Isogenies.NeighborCounting.EtaleLineSumCounts
+import AlgebraicGeometry.Isogenies.NeighborCounting.ThreeParameterCounts
 
 /-! # Canonical Values -/
 

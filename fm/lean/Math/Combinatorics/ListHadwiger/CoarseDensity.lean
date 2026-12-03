@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.TerminalGrouping
+import Combinatorics.ListHadwiger.TerminalGrouping
 
 namespace OAI
 

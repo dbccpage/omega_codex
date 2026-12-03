@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundExternalRequestSetRecognition
+import SetTheory.PartitionPrinciple.Definability.GroundExternalRequestSetRecognition
 
 namespace OAI
 

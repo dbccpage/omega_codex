@@ -1,7 +1,7 @@
 import Mathlib
-import probability.spherical_field.quantiles.Convergence
-import probability.spherical_field.quantiles.FiniteStationary
-import probability.spherical_field.fields.DepthUniform
+import Probability.SphericalField.Quantiles.Convergence
+import Probability.SphericalField.Quantiles.FiniteStationary
+import Probability.SphericalField.Fields.DepthUniform
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import model_theory.choiceless.LowerBound
+import ModelTheory.Choiceless.LowerBound
 
 namespace OAI
 

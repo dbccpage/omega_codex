@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeReaderOwned
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
-import computability.border_vnp.DiagonalJointSparseWindow
+import Computability.BorderVNP.DiagonalNativeReaderOwned
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.DiagonalJointSparseWindow
 
 /-! # Depositing the deployed boot fields on a joint prefix's actual owned banks -/
 

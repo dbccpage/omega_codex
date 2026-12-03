@@ -1,13 +1,13 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import linear_algebra.matrix_exponent.sphere.control.View
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.assembly.template.Presents
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
+import LinearAlgebra.MatrixExponent.Sphere.Control.View
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Assembly.Template.Presents
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
 
 section
 /-! # Fan-in two formulas on a finite alphabet -/

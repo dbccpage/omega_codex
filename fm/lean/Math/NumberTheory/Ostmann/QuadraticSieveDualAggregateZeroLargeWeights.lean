@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateNormBlocks
-import number_theory.ostmann.QuadraticSieveDualCorrectionRows
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateNormBlocks
+import NumberTheory.Ostmann.QuadraticSieveDualCorrectionRows
 
 namespace OAI
 

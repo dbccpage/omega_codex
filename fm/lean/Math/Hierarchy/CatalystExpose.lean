@@ -1,8 +1,8 @@
-import hierarchy.CatalystSampleRestriction
-import hierarchy.GridSum
-import hierarchy.CorrectionFrame
-import hierarchy.CorrectionProducts
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
+import Hierarchy.CatalystSampleRestriction
+import Hierarchy.GridSum
+import Hierarchy.CorrectionFrame
+import Hierarchy.CorrectionProducts
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
 
 namespace OAI
 /-! # Exposing all tick inputs at their common data site

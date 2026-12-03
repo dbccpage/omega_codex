@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverOwnerRegistered
-import three_flat.diagonal.PhysicalTypedAdmission
-import three_flat.diagonal.HistoryCursorVisits
+import Hierarchy.TraceReceiverOwnerRegistered
+import ThreeFlat.Diagonal.PhysicalTypedAdmission
+import ThreeFlat.Diagonal.HistoryCursorVisits
 
 namespace OAI
 /-! # Selected stream space and native work charged through actual node parents -/

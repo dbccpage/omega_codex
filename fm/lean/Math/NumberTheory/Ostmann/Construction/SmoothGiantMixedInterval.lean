@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SmoothGiantIntervalBridge
-import number_theory.ostmann.characters.MixedExternalAverage
+import NumberTheory.Ostmann.Construction.SmoothGiantIntervalBridge
+import NumberTheory.Ostmann.Characters.MixedExternalAverage
 
 namespace OAI
 

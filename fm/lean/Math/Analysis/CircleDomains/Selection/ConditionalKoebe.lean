@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.modulus.NormalizedUniformization
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Modulus.NormalizedUniformization
 
 namespace OAI
 

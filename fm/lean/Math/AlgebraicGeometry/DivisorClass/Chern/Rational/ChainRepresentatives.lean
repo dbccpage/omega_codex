@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.RationalizedChainClasses
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
+import AlgebraicTopology.Duality.Poincare.RationalizedChainClasses
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
 
 /-! # Chain Representatives -/
 

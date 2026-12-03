@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.CompactLipschitzH1
-import analysis.conductivity.geometry.CollarLip
-import analysis.conductivity.geometry.CollarInteriorFacts
+import Analysis.Conductivity.Sobolev.CompactLipschitzH1
+import Analysis.Conductivity.Geometry.CollarLip
+import Analysis.Conductivity.Geometry.CollarInteriorFacts
 
 namespace OAI
 

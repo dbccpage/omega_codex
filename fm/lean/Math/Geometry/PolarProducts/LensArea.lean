@@ -1,4 +1,4 @@
-import geometry.polar_products.LensMap
+import Geometry.PolarProducts.LensMap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.Pairings
-import algebra.depth_five.LocalMomentPolynomials
+import Algebra.DepthFive.Pairings
+import Algebra.DepthFive.LocalMomentPolynomials
 
 namespace OAI
 

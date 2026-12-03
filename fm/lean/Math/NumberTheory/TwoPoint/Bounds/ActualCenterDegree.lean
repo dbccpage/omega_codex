@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PrimeDegreeTail
-import number_theory.two_point.walks.TuplePrimeArithmetic
+import NumberTheory.TwoPoint.Bounds.PrimeDegreeTail
+import NumberTheory.TwoPoint.Walks.TuplePrimeArithmetic
 
 namespace OAI
 

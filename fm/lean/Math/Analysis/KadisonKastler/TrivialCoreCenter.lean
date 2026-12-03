@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CoreHalfFrequencyWindow
-import analysis.kadison_kastler.CoreFrequencyTranslation
+import Analysis.KadisonKastler.CoreHalfFrequencyWindow
+import Analysis.KadisonKastler.CoreFrequencyTranslation
 
 namespace OAI
 

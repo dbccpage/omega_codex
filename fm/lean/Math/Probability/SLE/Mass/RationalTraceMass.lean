@@ -1,4 +1,4 @@
-import probability.sle.mass.RationalTraceMassControl
+import Probability.SLE.Mass.RationalTraceMassControl
 import Mathlib.Topology.Sequences
 
 namespace OAI

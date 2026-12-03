@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickChronology
-import three_flat.ram.LiteralTable
+import ThreeFlat.Diagonal.TickChronology
+import ThreeFlat.RAM.LiteralTable
 
 namespace OAI
 /-! # A fixed-size native program computing the tick phase

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CoreTraceReciprocal
+import Analysis.KadisonKastler.CoreTraceReciprocal
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import probability.strong_rayleigh.AsymptoticReadout
-import probability.strong_rayleigh.UniformSource
-import probability.strong_rayleigh.BrownianReadout
-import probability.strong_rayleigh.DecoderUniqueness
+import Probability.StrongRayleigh.AsymptoticReadout
+import Probability.StrongRayleigh.UniformSource
+import Probability.StrongRayleigh.BrownianReadout
+import Probability.StrongRayleigh.DecoderUniqueness
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.BondMeanOrder
+import Probability.ClassicalON.BondMeanOrder
 
 namespace OAI
 

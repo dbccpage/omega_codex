@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.Homogenization
-import algebraic_geometry.resolution.blowups.global_surface.BoundDecrease
-import algebraic_geometry.resolution.blowups.global.OrderBoundPreservation
-import algebraic_geometry.resolution.blowups.global.HomogenizedTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Homogenization
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.BoundDecrease
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderBoundPreservation
+import AlgebraicGeometry.Resolution.Blowups.Global.HomogenizedTransform
 
 /-! # Reference Transform Bound -/
 

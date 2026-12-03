@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedDecodedSourceKey
-import hierarchy.DescentIssuedOperandKey
-import hierarchy.DescentDatedSampledDenseTicket
-import hierarchy.DescentDatedSortedBroadcast
+import Hierarchy.DescentDatedDecodedSourceKey
+import Hierarchy.DescentIssuedOperandKey
+import Hierarchy.DescentDatedSampledDenseTicket
+import Hierarchy.DescentDatedSortedBroadcast
 
 namespace OAI
 /-! The dense source ordinate and old private alias read by the concrete resolver job. -/

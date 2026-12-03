@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSelectedPreclipStrict
-import hierarchy.TaggedWireFundedSignedApertures
-import hierarchy.TaggedWireFundedPreclipStrict
+import Hierarchy.TaggedWideSelectedPreclipStrict
+import Hierarchy.TaggedWireFundedSignedApertures
+import Hierarchy.TaggedWireFundedPreclipStrict
 
 namespace OAI
 /-! # Native bounds on the selected corrected date and its incoming chord widths -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ContinuousFlowAffinity
+import GroupTheory.PolycyclicRecognition.Geometry.ContinuousFlowAffinity
 
 namespace OAI
 

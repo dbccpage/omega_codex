@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.product_measure.MonotoneBernoulli
-import probability.critical_percolation.clusters.ClusterCountFlip
-import probability.critical_percolation.modular.PeakReturn
-import probability.critical_percolation.modular.CriticalHeavyIdentity
+import Probability.CriticalPercolation.ProductMeasure.MonotoneBernoulli
+import Probability.CriticalPercolation.Clusters.ClusterCountFlip
+import Probability.CriticalPercolation.Modular.PeakReturn
+import Probability.CriticalPercolation.Modular.CriticalHeavyIdentity
 
 namespace OAI
 

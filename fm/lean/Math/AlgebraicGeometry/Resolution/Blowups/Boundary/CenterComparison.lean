@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.ShearedCoordinates
-import algebraic_geometry.resolution.blowups.NonzeroPartialCenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Etale.ShearedCoordinates
+import AlgebraicGeometry.Resolution.Blowups.NonzeroPartialCenterComparison
 
 /-! # Center Comparison -/
 

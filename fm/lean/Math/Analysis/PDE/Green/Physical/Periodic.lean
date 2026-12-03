@@ -1,5 +1,5 @@
-import analysis.pde.green.MovingFiberSmooth
-import analysis.pde.green.DensitySmooth
+import Analysis.PDE.Green.MovingFiberSmooth
+import Analysis.PDE.Green.DensitySmooth
 
 /-! Smoothness of actual periodic-cell physical fiber integrals. -/
 

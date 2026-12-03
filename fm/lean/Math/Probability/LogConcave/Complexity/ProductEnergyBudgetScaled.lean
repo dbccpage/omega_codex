@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.TensorGrad
+import Probability.LogConcave.Sampling.TensorGrad
 
 namespace OAI
 

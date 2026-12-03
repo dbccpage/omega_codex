@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralDividedDifferenceLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDividedDifferenceLimit
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorDiagramAverageLeaf
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSkeleton
-import number_theory.ostmann.arithmetic.HistoryPairedFrequencyAverageHaarBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorDiagramAverageLeaf
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSkeleton
+import NumberTheory.Ostmann.Arithmetic.HistoryPairedFrequencyAverageHaarBasic
 
 namespace OAI
 

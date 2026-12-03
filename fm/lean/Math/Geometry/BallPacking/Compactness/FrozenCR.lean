@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.compactness.JetCauchy
+import Geometry.BallPacking.Compactness.JetCauchy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.first_passage.ExtremeSlopes
+import Probability.FirstPassage.ExtremeSlopes
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Inv
 

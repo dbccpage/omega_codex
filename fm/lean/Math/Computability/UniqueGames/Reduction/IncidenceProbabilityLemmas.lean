@@ -5,11 +5,11 @@ import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.reduction.ActualSourceLemmas
-import computability.unique_games.reduction.SourceIncidenceLemmas
-import computability.unique_games.reduction.WeightedSource
-import computability.unique_games.soundness.ExpectationComparisonLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Reduction.ActualSourceLemmas
+import Computability.UniqueGames.Reduction.SourceIncidenceLemmas
+import Computability.UniqueGames.Reduction.WeightedSource
+import Computability.UniqueGames.Soundness.ExpectationComparisonLemmas
 
 namespace OAI
 

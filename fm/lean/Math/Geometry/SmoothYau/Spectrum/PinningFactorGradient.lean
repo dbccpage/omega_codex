@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RectangularFactorization
-import geometry.smooth_yau.smoothness.ChartJetBoundGlobalValue
+import Geometry.SmoothYau.Estimates.RectangularFactorization
+import Geometry.SmoothYau.Smoothness.ChartJetBoundGlobalValue
 
 namespace OAI
 

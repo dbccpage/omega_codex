@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseQuotient
-import number_theory.ostmann.characters.TemplatePivotCollapse
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseQuotient
+import NumberTheory.Ostmann.Characters.TemplatePivotCollapse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPaddedSignedInputs
-import hierarchy.DescentResetSignedTokens
-import hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentPaddedSignedInputs
+import Hierarchy.DescentResetSignedTokens
+import Hierarchy.DescentDatedVenueSources
 
 namespace OAI
 /-! # The dated signed-cable input to the next reset's token raster -/

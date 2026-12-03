@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryVisitChildren
-import computability.multitape_weak_eth.WitnessPushNames
+import Computability.MultitapeWeakETH.HistoryVisitChildren
+import Computability.MultitapeWeakETH.WitnessPushNames
 
 /-! # Following a chronological branch through the factor expansion -/
 

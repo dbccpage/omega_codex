@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.WindowGeometry
-import analysis.ancient_flat.geometry.WindowJets
+import Analysis.AncientFlat.Geometry.WindowGeometry
+import Analysis.AncientFlat.Geometry.WindowJets
 
 namespace OAI
 noncomputable section

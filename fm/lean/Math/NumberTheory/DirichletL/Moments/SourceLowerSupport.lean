@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SourceZeroEnergy
-import number_theory.dirichlet_l.moments.SecondPhysicalCost
+import NumberTheory.DirichletL.Moments.SourceZeroEnergy
+import NumberTheory.DirichletL.Moments.SecondPhysicalCost
 
 namespace OAI
 

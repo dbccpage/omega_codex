@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.Averaging
-import algebraic_geometry.abelian_variety.CompactIntegral
+import AlgebraicGeometry.AbelianVariety.Averaging
+import AlgebraicGeometry.AbelianVariety.CompactIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 /-! # Averaging Derivative -/

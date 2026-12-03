@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.transform.MetaplecticMellinGrowth
-import number_theory.cubic_moment.estimates.MellinPositiveTest
-import number_theory.cubic_moment.transform.MetaplecticContinuationProof
-import number_theory.cubic_moment.transform.MetaplecticMellinShift
+import NumberTheory.CubicMoment.Transform.MetaplecticMellinGrowth
+import NumberTheory.CubicMoment.Estimates.MellinPositiveTest
+import NumberTheory.CubicMoment.Transform.MetaplecticContinuationProof
+import NumberTheory.CubicMoment.Transform.MetaplecticMellinShift
 
 namespace OAI
 

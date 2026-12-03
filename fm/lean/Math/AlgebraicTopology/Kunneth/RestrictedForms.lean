@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.DeRham
-import algebraic_topology.de_rham.comparison.RadialHomotopyIdentity
-import algebraic_topology.de_rham.comparison.RadialHomotopySmooth
+import Analysis.DifferentialForms.Manifold.DeRham
+import AlgebraicTopology.DeRham.Comparison.RadialHomotopyIdentity
+import AlgebraicTopology.DeRham.Comparison.RadialHomotopySmooth
 import Mathlib.Analysis.Convex.Star
 
 /-! # Restricted Forms -/

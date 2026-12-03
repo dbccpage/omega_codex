@@ -1,8 +1,8 @@
-import analysis.coulomb_transport.Density
-import analysis.coulomb_transport.DisjointSquares
-import analysis.coulomb_transport.SmoothPushforward
-import analysis.coulomb_transport.LocalBranchMeasure
-import analysis.coulomb_transport.JacobianSquareRoot
+import Analysis.CoulombTransport.Density
+import Analysis.CoulombTransport.DisjointSquares
+import Analysis.CoulombTransport.SmoothPushforward
+import Analysis.CoulombTransport.LocalBranchMeasure
+import Analysis.CoulombTransport.JacobianSquareRoot
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageTableCorrect
-import computability.near_square_root.InterchangeROMStageTableMatrix
-import computability.near_square_root.InterchangeROMStageVerifyIndex
+import Computability.NearSquareRoot.InterchangeROMStageTableCorrect
+import Computability.NearSquareRoot.InterchangeROMStageTableMatrix
+import Computability.NearSquareRoot.InterchangeROMStageVerifyIndex
 
 /-! # Source-row coverage of the five rectangle tables
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.RemainingBags
-import combinatorics.matching_count.sampling.TreeUnitSampler
+import Combinatorics.MatchingCount.Graphs.RemainingBags
+import Combinatorics.MatchingCount.Sampling.TreeUnitSampler
 
 namespace OAI
 

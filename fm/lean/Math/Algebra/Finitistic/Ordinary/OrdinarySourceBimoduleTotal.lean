@@ -1,7 +1,7 @@
-import algebra.finitistic.ordinary.OrdinaryGenuineBimoduleComparison
-import algebra.finitistic.ordinary.OrdinaryBimoduleTotalAssociativity
-import algebra.finitistic.ordinary.OrdinaryBimoduleTotalCongruence
-import algebra.finitistic.ordinary.OrdinaryTensorTotalAcyclic
+import Algebra.Finitistic.Ordinary.OrdinaryGenuineBimoduleComparison
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTotalAssociativity
+import Algebra.Finitistic.Ordinary.OrdinaryBimoduleTotalCongruence
+import Algebra.Finitistic.Ordinary.OrdinaryTensorTotalAcyclic
 
 namespace OAI
 noncomputable section

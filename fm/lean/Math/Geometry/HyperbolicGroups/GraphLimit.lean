@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.OrbitLimit
-import geometry.hyperbolic_groups.GraphAction
-import geometry.hyperbolic_groups.GraphSquares
+import Geometry.HyperbolicGroups.OrbitLimit
+import Geometry.HyperbolicGroups.GraphAction
+import Geometry.HyperbolicGroups.GraphSquares
 
 namespace OAI
 

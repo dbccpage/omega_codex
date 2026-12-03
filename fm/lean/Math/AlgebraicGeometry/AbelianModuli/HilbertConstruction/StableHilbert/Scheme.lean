@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.ChartPullbacks
-import algebraic_geometry.hilbert_scheme.presentations.relative.MonoFamilyGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.ChartPullbacks
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.MonoFamilyGluing
 
 /-! # Scheme -/
 

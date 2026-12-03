@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.CutCircleIndex
+import AlgebraicGeometry.CharacterVarieties.Foundation.CutCircleIndex
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.LinearAlgebra.Matrix.ToLin
 

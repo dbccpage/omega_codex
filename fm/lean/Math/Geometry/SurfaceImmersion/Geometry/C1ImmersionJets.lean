@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.C1ManifoldSmoothing
+import Geometry.SurfaceImmersion.Correction.C1ManifoldSmoothing
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

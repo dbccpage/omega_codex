@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveLinkedEvaluatorRoutes
-import computability.vpvnp.LiveLinkedEvaluatorTransition
-import computability.vpvnp.LiveEvaluatorGatheredGroup
+import Computability.VPVNP.LiveLinkedEvaluatorRoutes
+import Computability.VPVNP.LiveLinkedEvaluatorTransition
+import Computability.VPVNP.LiveEvaluatorGatheredGroup
 
 /-!
 # Evaluator configuration images after linked routes

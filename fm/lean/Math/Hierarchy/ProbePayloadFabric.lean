@@ -1,5 +1,5 @@
-import hierarchy.ProbeMaskedRoute
-import hierarchy.ProbeStageTemplateSize
+import Hierarchy.ProbeMaskedRoute
+import Hierarchy.ProbeStageTemplateSize
 
 namespace OAI
 /-! # The exact physical route of every payload through the recursively advised fabric -/

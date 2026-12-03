@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.uniform.CenterAtlasGluing
-import algebraic_geometry.resolution.blowups.SupportedBoundaryCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CenterAtlasGluing
+import AlgebraicGeometry.Resolution.Blowups.SupportedBoundaryCenterExtension
 
 /-! # Supported Center Extension -/
 

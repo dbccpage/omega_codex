@@ -1,5 +1,5 @@
-import probability.first_passage.EndpointMesh
-import probability.first_passage.PathConcatenation
+import Probability.FirstPassage.EndpointMesh
+import Probability.FirstPassage.PathConcatenation
 
 namespace OAI
 

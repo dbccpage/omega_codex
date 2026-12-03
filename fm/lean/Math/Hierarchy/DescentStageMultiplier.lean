@@ -1,6 +1,6 @@
-import hierarchy.DescentUniformColony
-import hierarchy.DescentColonyReindex
-import hierarchy.DescentMeasuredHistory
+import Hierarchy.DescentUniformColony
+import Hierarchy.DescentColonyReindex
+import Hierarchy.DescentMeasuredHistory
 
 namespace OAI
 /-! # Exact return of the concrete binary multiplier in the chosen physical stage -/

@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.modules.FiniteModuleEvaluation
-import algebra.auslander_reiten.fibers.FiniteFiberSides
-import algebra.auslander_reiten.stable.StableProjectiveSummand
-import algebra.auslander_reiten.tensor.EnvelopingBalancedProduct
+import Algebra.AuslanderReiten.Modules.FiniteModuleEvaluation
+import Algebra.AuslanderReiten.Fibers.FiniteFiberSides
+import Algebra.AuslanderReiten.Stable.StableProjectiveSummand
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedProduct
 
 namespace OAI
 

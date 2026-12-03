@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.BalancedMonomials
-import algebraic_geometry.hodge_conjecture.cm_reduction.MultilinearTransfer
+import AlgebraicGeometry.HodgeConjecture.BalancedMonomials
+import AlgebraicGeometry.HodgeConjecture.CMReduction.MultilinearTransfer
 
 /-! # Line Transfer -/
 

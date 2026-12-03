@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.numerics.RationalWideStep
+import Combinatorics.EditApproximation.Numerics.RationalWideStep
 
 namespace OAI
 

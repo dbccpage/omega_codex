@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenMeasuredNode
-import computability.border_vnp.PackedTerminalEndpointFields
+import Computability.BorderVNP.PackedFrozenMeasuredNode
+import Computability.BorderVNP.PackedTerminalEndpointFields
 
 /-! # The measured old-endpoint fields on occupied and vacant cable rows
 

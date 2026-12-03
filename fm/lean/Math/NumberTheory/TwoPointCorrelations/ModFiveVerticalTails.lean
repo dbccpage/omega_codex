@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveRightBound
+import NumberTheory.TwoPointCorrelations.ModFiveRightBound
 import Mathlib.MeasureTheory.Measure.Lebesgue.Integral
 
 namespace OAI

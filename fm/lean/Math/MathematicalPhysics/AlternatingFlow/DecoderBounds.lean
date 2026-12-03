@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.EffectiveProfiles
-import mathematical_physics.alternating_flow.Names
+import MathematicalPhysics.AlternatingFlow.EffectiveProfiles
+import MathematicalPhysics.AlternatingFlow.Names
 
 namespace OAI
 

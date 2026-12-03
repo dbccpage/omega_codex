@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackLifts
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackLifts
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameFunctor
 
 /-! # Pullback Coordinates -/
 

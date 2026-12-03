@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialEtaCoordinates
-import number_theory.ostmann.construction.InitialEtaStatePrior
-import number_theory.ostmann.construction.OffDiagonalParent
+import NumberTheory.Ostmann.Construction.InitialEtaCoordinates
+import NumberTheory.Ostmann.Construction.InitialEtaStatePrior
+import NumberTheory.Ostmann.Construction.OffDiagonalParent
 
 namespace OAI
 

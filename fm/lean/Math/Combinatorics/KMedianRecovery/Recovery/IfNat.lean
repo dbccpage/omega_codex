@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Basic2
-import combinatorics.k_median_recovery.strictness.IndexedPaymentCoeff
+import Combinatorics.KMedianRecovery.Recovery.Basic2
+import Combinatorics.KMedianRecovery.Strictness.IndexedPaymentCoeff
 
 namespace OAI
 

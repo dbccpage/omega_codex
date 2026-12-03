@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.HodgeFrozenGradient
-import analysis.hodge_theory.decomposition.SmoothFrozenExtension
+import Analysis.HodgeTheory.Decomposition.HodgeFrozenGradient
+import Analysis.HodgeTheory.Decomposition.SmoothFrozenExtension
 
 /-! # Garding Extension -/
 

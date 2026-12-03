@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceRadialLoss
-import analysis.lipschitz_hilbert.phase.AngularCommonTranslation
+import Analysis.LipschitzHilbert.Trees.SourceRadialLoss
+import Analysis.LipschitzHilbert.Phase.AngularCommonTranslation
 
 namespace OAI
 

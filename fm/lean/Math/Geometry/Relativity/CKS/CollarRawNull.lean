@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarNullMap
-import geometry.relativity.cks.CollarRawCurvature
+import Geometry.Relativity.CKS.CollarNullMap
+import Geometry.Relativity.CKS.CollarRawCurvature
 
 namespace OAI
 

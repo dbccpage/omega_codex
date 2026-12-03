@@ -1,6 +1,6 @@
-import computability.border_vnp.CellDirectoryRuntime
-import computability.border_vnp.CellPrivateBudget
-import computability.border_vnp.RoutingISACompactPacket
+import Computability.BorderVNP.CellDirectoryRuntime
+import Computability.BorderVNP.CellPrivateBudget
+import Computability.BorderVNP.RoutingISACompactPacket
 
 /-! # Physical input and tape allowances for a sparse cell contraction -/
 

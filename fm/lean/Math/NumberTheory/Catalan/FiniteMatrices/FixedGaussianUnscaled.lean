@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Field.ZMod
-import number_theory.catalan.finite_matrices.FixedDeterminantsNonzero
+import NumberTheory.Catalan.FiniteMatrices.FixedDeterminantsNonzero
 
 namespace OAI
 

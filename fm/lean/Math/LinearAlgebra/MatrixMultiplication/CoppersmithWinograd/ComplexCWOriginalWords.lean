@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCoppersmithWinograd
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCoppersmithWinograd
 import Mathlib.Data.Fintype.Pi
 
 namespace OAI

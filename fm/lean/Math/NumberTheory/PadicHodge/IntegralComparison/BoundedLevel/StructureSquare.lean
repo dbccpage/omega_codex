@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_level.StructureCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeStructureUnit
-import number_theory.padic_hodge.integral_comparison.bounded_level.FrameSheaves
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.StructureCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeStructureUnit
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.FrameSheaves
 
 /-! # Structure Square -/
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallMemory
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.CallMemory
+import Optimization.LinearProgramming.RAM.Array
 
 /-! The caller's odd scalar and address registers both use translated addresses.
 The even register bank, including the callee's encoded addresses, is untouched. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.Difference
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.DiagonalComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.Difference
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.DiagonalComparison
 
 /-! # Diagonal Pullback -/
 

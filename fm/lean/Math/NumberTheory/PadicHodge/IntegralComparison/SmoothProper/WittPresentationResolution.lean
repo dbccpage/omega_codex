@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameCover
-import number_theory.padic_hodge.integral_comparison.CoveringPresentationResolution
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameCover
+import NumberTheory.PadicHodge.IntegralComparison.CoveringPresentationResolution
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
 
 /-! # Witt Presentation Resolution -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.BoundedAKS
+import Computability.QuantumFactoring.BoundedAKS
 
 namespace OAI
 

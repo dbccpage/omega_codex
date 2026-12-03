@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamRowDispatch
+import Computability.BorderVNP.CubeTeamRowDispatch
 
 /-! # Chronological memory and vertex-directory image of the owned row scan -/
 

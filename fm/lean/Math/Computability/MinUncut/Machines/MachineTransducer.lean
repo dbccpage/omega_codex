@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.search.ArithmeticExpression
-import computability.min_uncut.machines.MachineSubstitution
+import Computability.MinUncut.Search.ArithmeticExpression
+import Computability.MinUncut.Machines.MachineSubstitution
 
 namespace OAI
 

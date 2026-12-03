@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.UnitRadial
+import Geometry.Borsuk.Simplicial.UnitRadial
 
 namespace OAI
 

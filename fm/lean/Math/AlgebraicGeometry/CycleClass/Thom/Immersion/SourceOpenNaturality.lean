@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.hodge_conjecture.degree_two.SupportOpenRestriction
-import algebraic_geometry.cycle_class.thom.immersion.IntersectOpenNaturality
-import algebraic_geometry.cycle_class.thom.immersion.SupportedSourceNaturality
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Immersion.IntersectOpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SupportedSourceNaturality
 
 /-! # Source Open Naturality -/
 

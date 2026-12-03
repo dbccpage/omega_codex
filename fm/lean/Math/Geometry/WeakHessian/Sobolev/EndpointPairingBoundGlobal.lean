@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.MapEvalReal
-import geometry.weak_hessian.sobolev.AeEndpointGlobal
+import Geometry.WeakHessian.Transport.MapEvalReal
+import Geometry.WeakHessian.Sobolev.AeEndpointGlobal
 
 namespace OAI
 

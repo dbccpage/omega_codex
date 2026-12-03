@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticVoronoi
-import number_theory.cubic_moment.angular.AngularDualContour
-import number_theory.cubic_moment.estimates.MellinWeightFamily
+import NumberTheory.CubicMoment.Transform.MetaplecticVoronoi
+import NumberTheory.CubicMoment.Angular.AngularDualContour
+import NumberTheory.CubicMoment.Estimates.MellinWeightFamily
 
 namespace OAI
 

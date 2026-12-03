@@ -1,4 +1,4 @@
-import probability.free_ising.ising.CopyEdgeCorrelations
+import Probability.FreeIsing.Ising.CopyEdgeCorrelations
 
 namespace OAI
 

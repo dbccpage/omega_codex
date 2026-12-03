@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ComplexMixedJets
-import geometry.surface_immersion.atlas.WeightedCoefficientVariation
+import Geometry.SurfaceImmersion.Geometry.ComplexMixedJets
+import Geometry.SurfaceImmersion.Atlas.WeightedCoefficientVariation
 
 namespace OAI
 

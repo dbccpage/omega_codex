@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CoareaL2Errors
+import Analysis.CircleDomains.Sobolev.CoareaL2Errors
 
 namespace OAI
 

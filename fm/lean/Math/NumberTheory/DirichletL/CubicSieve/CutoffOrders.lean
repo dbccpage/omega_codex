@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.BarrierPotential
+import NumberTheory.DirichletL.Eisenstein.BarrierPotential
 
 namespace OAI
 

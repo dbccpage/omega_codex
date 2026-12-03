@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CauchyPolarCalculus
+import AlgebraicGeometry.DivisorClass.Chern.CauchyPolarCalculus
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 
 /-! # Cauchy Polar Integrals -/

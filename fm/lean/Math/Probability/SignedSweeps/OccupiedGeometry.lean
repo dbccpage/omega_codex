@@ -1,4 +1,4 @@
-import probability.signed_sweeps.SignedTypeAngle
+import Probability.SignedSweeps.SignedTypeAngle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.CompositeUnitMixing
+import NumberTheory.EgyptianFractions.CompositeUnitMixing
 
 namespace OAI
 noncomputable section

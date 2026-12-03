@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteFiberTest
-import combinatorics.progressions.estimates.FiniteReciprocalTenthTail
-import combinatorics.progressions.lattices.CommonIntegerIntervalCorrelation
+import Combinatorics.Progressions.Estimates.FiniteFiberTest
+import Combinatorics.Progressions.Estimates.FiniteReciprocalTenthTail
+import Combinatorics.Progressions.Lattices.CommonIntegerIntervalCorrelation
 
 namespace OAI
 

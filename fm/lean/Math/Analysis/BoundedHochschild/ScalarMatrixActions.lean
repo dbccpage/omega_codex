@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PositiveBlockRegularization
+import Analysis.BoundedHochschild.PositiveBlockRegularization
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 
 namespace OAI

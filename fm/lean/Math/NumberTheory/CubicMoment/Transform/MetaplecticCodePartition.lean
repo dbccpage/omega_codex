@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticCodeDyads
+import NumberTheory.CubicMoment.Transform.MetaplecticCodeDyads
 
 namespace OAI
 

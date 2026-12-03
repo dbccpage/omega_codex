@@ -1,4 +1,4 @@
-import analysis.pde.green.physical.Fubini
+import Analysis.PDE.Green.Physical.Fubini
 
 /-! Smoothness of the actual combined energy in the original three real
 extended-time coordinates, with ordinary Euclidean fiber volume. -/

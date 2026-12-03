@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Point
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.ProjectiveFunctoriality
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Point
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.ProjectiveFunctoriality
 
 /-! # Point Naturality -/
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.product.ProductInvariantProjectionObstruction
-import analysis.irrational_rotation.spectral.ProductBrownMeasure
-import analysis.irrational_rotation.product.ProductFactorComplete
-import analysis.irrational_rotation.spectral.ProductPolarComplete
+import Analysis.IrrationalRotation.Product.ProductInvariantProjectionObstruction
+import Analysis.IrrationalRotation.Spectral.ProductBrownMeasure
+import Analysis.IrrationalRotation.Product.ProductFactorComplete
+import Analysis.IrrationalRotation.Spectral.ProductPolarComplete
 
 namespace OAI
 

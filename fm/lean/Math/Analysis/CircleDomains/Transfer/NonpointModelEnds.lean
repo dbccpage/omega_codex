@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.ModelProjectionFibers
-import analysis.circle_domains.topology.BoundedRoundDisks
-import analysis.circle_domains.topology.ComponentTopology
+import Analysis.CircleDomains.Transfer.ModelProjectionFibers
+import Analysis.CircleDomains.Topology.BoundedRoundDisks
+import Analysis.CircleDomains.Topology.ComponentTopology
 
 namespace OAI
 

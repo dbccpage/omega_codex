@@ -1,4 +1,4 @@
-import probability.directional_walk.RadiusMoment
+import Probability.DirectionalWalk.RadiusMoment
 
 namespace OAI
 

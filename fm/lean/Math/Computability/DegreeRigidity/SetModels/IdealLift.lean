@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.IdealInterpretation
-import computability.degree_rigidity.effective.CodingBounds
+import Computability.DegreeRigidity.SetModels.IdealInterpretation
+import Computability.DegreeRigidity.Effective.CodingBounds
 
 namespace OAI
 

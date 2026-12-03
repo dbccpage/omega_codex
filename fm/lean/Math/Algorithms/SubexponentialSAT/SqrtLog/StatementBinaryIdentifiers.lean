@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.RawIdEncoding
-import algorithms.subexponential_sat.sqrt_log.StatementCanonical
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.RawIdEncoding
+import Algorithms.SubexponentialSAT.SqrtLog.StatementCanonical
 
 namespace OAI.Algorithms
 

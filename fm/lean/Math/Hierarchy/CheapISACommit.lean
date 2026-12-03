@@ -1,5 +1,5 @@
-import hierarchy.CheapISAHandlers
-import hierarchy.CheapISADecode
+import Hierarchy.CheapISAHandlers
+import Hierarchy.CheapISADecode
 
 namespace OAI
 /-! # The widened instruction decoder preserves the original registers and RAM -/

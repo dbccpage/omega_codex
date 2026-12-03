@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.FixedDeterminant
-import representation_theory.theta.adelic.QuadraticIntegralCoefficients
-import representation_theory.theta.adelic.IntegralModulus
-import representation_theory.theta.adelic.IntegralQuadraticIdeles
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
+import RepresentationTheory.Theta.Adelic.FixedDeterminant
+import RepresentationTheory.Theta.Adelic.QuadraticIntegralCoefficients
+import RepresentationTheory.Theta.Adelic.IntegralModulus
+import RepresentationTheory.Theta.Adelic.IntegralQuadraticIdeles
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
 
 /-! # Integral Normalization Scalars -/
 

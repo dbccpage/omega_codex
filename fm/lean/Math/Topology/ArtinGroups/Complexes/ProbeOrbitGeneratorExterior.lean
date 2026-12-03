@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.ProbeSwapIso
-import topology.artin_groups.complexes.IsolatedIndexCycle
-import topology.artin_groups.quivers.ProbeLeaf
+import Topology.ArtinGroups.Quivers.ProbeSwapIso
+import Topology.ArtinGroups.Complexes.IsolatedIndexCycle
+import Topology.ArtinGroups.Quivers.ProbeLeaf
 
 namespace OAI
 

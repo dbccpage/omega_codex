@@ -1,7 +1,7 @@
-import computability.degree_rigidity.effective.GuardedComputability
-import computability.degree_rigidity.cohen_forcing.CohenCompleteness
-import computability.degree_rigidity.effective.CodingDiagonal
-import computability.degree_rigidity.effective.CodingExtraction
+import Computability.DegreeRigidity.Effective.GuardedComputability
+import Computability.DegreeRigidity.CohenForcing.CohenCompleteness
+import Computability.DegreeRigidity.Effective.CodingDiagonal
+import Computability.DegreeRigidity.Effective.CodingExtraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Geodesic
+import Analysis.MatrixScaling.Geodesic
 
 namespace OAI
 

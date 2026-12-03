@@ -1,10 +1,10 @@
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.InnerProductSpace.PiL2
-import combinatorics.gotsman_linial.ProjectionBlocks
-import combinatorics.gotsman_linial.ProjectionTrace
-import combinatorics.gotsman_linial.WalshDimensions
-import combinatorics.gotsman_linial.CoordinateMultipliers
+import Combinatorics.GotsmanLinial.ProjectionBlocks
+import Combinatorics.GotsmanLinial.ProjectionTrace
+import Combinatorics.GotsmanLinial.WalshDimensions
+import Combinatorics.GotsmanLinial.CoordinateMultipliers
 
 namespace OAI
 

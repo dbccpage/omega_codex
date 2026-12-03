@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.EnumerationDecoding
-import computability.degree_rigidity.set_models.FixedArithmetic
+import Computability.DegreeRigidity.SetModels.EnumerationDecoding
+import Computability.DegreeRigidity.SetModels.FixedArithmetic
 
 namespace OAI
 

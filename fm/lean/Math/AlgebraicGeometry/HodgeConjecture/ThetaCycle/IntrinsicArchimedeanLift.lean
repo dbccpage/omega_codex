@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ArchimedeanUnitaryPerfect
-import algebraic_geometry.hodge_conjecture.theta_cycle.PerfectOscillatorUniqueness
-import representation_theory.theta.adelic.SiegelBranchData
-import representation_theory.theta.adelic.FiniteCharacterNontrivial
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ArchimedeanUnitaryPerfect
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PerfectOscillatorUniqueness
+import RepresentationTheory.Theta.Adelic.SiegelBranchData
+import RepresentationTheory.Theta.Adelic.FiniteCharacterNontrivial
 
 /-! # Intrinsic Archimedean Lift -/
 

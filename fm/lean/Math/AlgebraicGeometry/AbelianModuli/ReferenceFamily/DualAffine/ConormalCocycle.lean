@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.ConormalCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.TransitionCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.ConormalCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.TransitionCocycle
 
 /-! # Conormal Cocycle -/
 

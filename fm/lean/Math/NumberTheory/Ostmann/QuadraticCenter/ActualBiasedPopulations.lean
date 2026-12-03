@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.ActualBiasedPopulationsBasic
-import number_theory.ostmann.quadratic_center.BiasedCommonCenter
-import number_theory.ostmann.quadratic_center.CommonCenterBiasSelection
+import NumberTheory.Ostmann.QuadraticCenter.ActualBiasedPopulationsBasic
+import NumberTheory.Ostmann.QuadraticCenter.BiasedCommonCenter
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterBiasSelection
 
 namespace OAI
 

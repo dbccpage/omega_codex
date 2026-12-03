@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeSectionsAsAlgebra
-import algebraic_geometry.quotients.finite_descent.CubeTensorPushoutCoordinates
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeSectionsAsAlgebra
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeTensorPushoutCoordinates
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Cube Product Sections -/

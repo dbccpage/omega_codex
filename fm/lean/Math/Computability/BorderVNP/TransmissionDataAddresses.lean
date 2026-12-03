@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDataKeys
-import computability.border_vnp.TransmissionDataSlabs
+import Computability.BorderVNP.TransmissionDataKeys
+import Computability.BorderVNP.TransmissionDataSlabs
 
 /-! # Absolute cell-bank addresses of the true compacted demands -/
 

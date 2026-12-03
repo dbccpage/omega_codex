@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshWidthWriter
+import ThreeFlat.Diagonal.RefreshWidthWriter
 
 namespace OAI
 /-! # Uniform instruction counts of the refresh demand and width expressions -/

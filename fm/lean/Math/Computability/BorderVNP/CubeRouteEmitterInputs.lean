@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeRoutePinnedEntry
-import computability.border_vnp.CubeScatterSharedArenaEmission
-import computability.border_vnp.CubeTeamOwnedScannerWords
-import computability.border_vnp.CubeRoutePreparedSchedule
+import Computability.BorderVNP.CubeRoutePinnedEntry
+import Computability.BorderVNP.CubeScatterSharedArenaEmission
+import Computability.BorderVNP.CubeTeamOwnedScannerWords
+import Computability.BorderVNP.CubeRoutePreparedSchedule
 
 /-! # Physical writer operands obtained from the nine-stage group computation -/
 

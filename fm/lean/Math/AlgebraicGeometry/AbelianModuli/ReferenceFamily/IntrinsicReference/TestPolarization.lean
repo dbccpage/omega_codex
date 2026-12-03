@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestRationalMarking
-import algebraic_geometry.abelian_moduli.reference_family.reference.ToPolarizedForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestRationalMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ToPolarizedForm
 
 /-! # Test Polarization -/
 

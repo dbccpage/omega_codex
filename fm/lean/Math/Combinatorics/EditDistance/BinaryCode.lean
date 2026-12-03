@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.DelimiterAlignment
+import Combinatorics.EditDistance.DelimiterAlignment
 
 namespace OAI
 

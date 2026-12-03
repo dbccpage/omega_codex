@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopeExecutionCaps
-import algorithms.subexponential_sat.sqrt_log.NodeEnvelopePadding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopeExecutionCaps
+import Algorithms.SubexponentialSAT.SqrtLog.NodeEnvelopePadding
 
 namespace OAI.Algorithms
 

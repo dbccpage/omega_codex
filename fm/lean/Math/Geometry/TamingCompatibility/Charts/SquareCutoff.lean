@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.MatrixH1Smooth
-import geometry.taming_compatibility.elliptic.DirectionalPrincipal
-import geometry.taming_compatibility.differential_forms.ScalarSquare
-import geometry.taming_compatibility.differential_forms.SquareLower
+import Geometry.TamingCompatibility.Elliptic.MatrixH1Smooth
+import Geometry.TamingCompatibility.Elliptic.DirectionalPrincipal
+import Geometry.TamingCompatibility.DifferentialForms.ScalarSquare
+import Geometry.TamingCompatibility.DifferentialForms.SquareLower
 
 namespace OAI
 

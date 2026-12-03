@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousContourDecomposition
-import mathematical_physics.defocusing_nls.linear.HomogeneousSemigroupDecay
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousContourDecomposition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSemigroupDecay
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeDiscrepancy
-import hierarchy.ProbeStripThreshold
-import hierarchy.ProbePaddedFailure
+import Hierarchy.ProbeDiscrepancy
+import Hierarchy.ProbeStripThreshold
+import Hierarchy.ProbePaddedFailure
 
 namespace OAI
 /-! # A single public density lower bound for all failed native strip tests -/

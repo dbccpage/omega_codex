@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.SpectralResidual
+import Analysis.WeakInfiniteness.SpectralResidual
 
 namespace OAI
 

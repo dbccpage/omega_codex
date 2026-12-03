@@ -1,5 +1,5 @@
-import analysis.laughlin.finite_flux.Row05
-import analysis.laughlin.finite_flux.Row052
+import Analysis.Laughlin.FiniteFlux.Row05
+import Analysis.Laughlin.FiniteFlux.Row052
 
 namespace OAI
 

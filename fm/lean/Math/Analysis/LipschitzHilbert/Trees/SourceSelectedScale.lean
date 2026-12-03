@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedPrefix
-import analysis.lipschitz_hilbert.trees.SourceLabeledComparableEnergy
-import analysis.lipschitz_hilbert.trees.SourceFiberGram
-import analysis.lipschitz_hilbert.trees.SourceL2Sums
-import analysis.lipschitz_hilbert.geometry.SourceFarGramReduction
+import Analysis.LipschitzHilbert.Trees.SourceSelectedPrefix
+import Analysis.LipschitzHilbert.Trees.SourceLabeledComparableEnergy
+import Analysis.LipschitzHilbert.Trees.SourceFiberGram
+import Analysis.LipschitzHilbert.Trees.SourceL2Sums
+import Analysis.LipschitzHilbert.Geometry.SourceFarGramReduction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.PolynomialLinearSolver
-import geometry.surface_immersion.correction.PolynomialLinearMeanData
-import geometry.surface_immersion.atlas.LinearPhaseCutoffBounds
-import geometry.surface_immersion.atlas.PhaseDenominatorNeighborhood
+import Geometry.SurfaceImmersion.Correction.PolynomialLinearSolver
+import Geometry.SurfaceImmersion.Correction.PolynomialLinearMeanData
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseCutoffBounds
+import Geometry.SurfaceImmersion.Atlas.PhaseDenominatorNeighborhood
 
 namespace OAI
 

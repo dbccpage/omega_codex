@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PoissonTailPower
+import NumberTheory.CubicMoment.Estimates.PoissonTailPower
 
 namespace OAI
 

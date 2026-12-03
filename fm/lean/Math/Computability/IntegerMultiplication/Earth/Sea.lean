@@ -1,5 +1,5 @@
-import computability.integer_multiplication.earth.Stamp
-import computability.integer_multiplication.strip.Pacing
+import Computability.IntegerMultiplication.Earth.Stamp
+import Computability.IntegerMultiplication.Strip.Pacing
 
 namespace OAI
 namespace Computability

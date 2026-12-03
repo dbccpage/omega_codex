@@ -1,7 +1,7 @@
-import combinatorics.polynomial_vacuum.algebra.BaseThree
-import combinatorics.polynomial_vacuum.algebra.InterpolatedCups
-import combinatorics.polynomial_vacuum.algebra.InterpolatedZero
-import combinatorics.polynomial_vacuum.algebra.InterpolatedDegrees
+import Combinatorics.PolynomialVacuum.Algebra.BaseThree
+import Combinatorics.PolynomialVacuum.Algebra.InterpolatedCups
+import Combinatorics.PolynomialVacuum.Algebra.InterpolatedZero
+import Combinatorics.PolynomialVacuum.Algebra.InterpolatedDegrees
 
 namespace OAI
 

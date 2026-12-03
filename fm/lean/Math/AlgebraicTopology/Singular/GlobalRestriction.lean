@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SheafCochainRestriction
-import algebraic_topology.singular.SheafSubdivisionCochain
+import AlgebraicTopology.Singular.SheafCochainRestriction
+import AlgebraicTopology.Singular.SheafSubdivisionCochain
 
 /-! # Global Restriction -/
 

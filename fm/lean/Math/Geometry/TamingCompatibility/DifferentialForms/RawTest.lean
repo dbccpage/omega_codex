@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.ScalarRegularityBase
-import geometry.taming_compatibility.differential_forms.ComplexReal
-import geometry.taming_compatibility.functional.RawNormal
+import Geometry.TamingCompatibility.Elliptic.ScalarRegularityBase
+import Geometry.TamingCompatibility.DifferentialForms.ComplexReal
+import Geometry.TamingCompatibility.Functional.RawNormal
 
 namespace OAI
 

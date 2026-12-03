@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.TerminalCut
-import combinatorics.hadwiger_counterexample.ProductLaws
-import combinatorics.hadwiger_counterexample.SampledGraphs
+import Combinatorics.HadwigerCounterexample.TerminalCut
+import Combinatorics.HadwigerCounterexample.ProductLaws
+import Combinatorics.HadwigerCounterexample.SampledGraphs
 import Mathlib.Data.Fintype.Powerset
 
 namespace OAI

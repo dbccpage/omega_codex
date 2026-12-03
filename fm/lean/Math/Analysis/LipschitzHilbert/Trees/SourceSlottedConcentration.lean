@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSlottedCoefficient
-import analysis.lipschitz_hilbert.trees.SourceCrossConcentration
+import Analysis.LipschitzHilbert.Trees.SourceSlottedCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceCrossConcentration
 
 namespace OAI
 

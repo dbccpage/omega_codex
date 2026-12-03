@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.CoherentCohomology
-import number_theory.padic_hodge.geometric_comparison.integral.FormCoherence
-import number_theory.padic_hodge.geometric_comparison.ExtRight
+import NumberTheory.PadicHodge.GeometricComparison.Integral.CoherentCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FormCoherence
+import NumberTheory.PadicHodge.GeometricComparison.ExtRight
 
 /-! # Intrinsic Form Cohomology -/
 

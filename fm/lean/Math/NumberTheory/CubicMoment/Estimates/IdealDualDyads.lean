@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeSmoothApproximation
-import number_theory.cubic_gram.InnerExtension
+import NumberTheory.CubicMoment.Estimates.HeckeSmoothApproximation
+import NumberTheory.CubicGram.InnerExtension
 
 namespace OAI
 

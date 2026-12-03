@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTShortEnergy
-import number_theory.two_point.PublishedInputs
-import number_theory.two_point.short_intervals.MRTDyadicMeanSquare
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortEnergy
+import NumberTheory.TwoPoint.PublishedInputs
+import NumberTheory.TwoPoint.ShortIntervals.MRTDyadicMeanSquare
 
 namespace OAI
 

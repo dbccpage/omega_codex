@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BitMemoWork
-import combinatorics.edit_approximation.geometry.RankedMemoKernelFresh
+import Combinatorics.EditApproximation.Binary.BitMemoWork
+import Combinatorics.EditApproximation.Geometry.RankedMemoKernelFresh
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularFrozenIntegration
-import analysis.lipschitz_hilbert.trees.SourceLongErrorGlobal
+import Analysis.LipschitzHilbert.Phase.SourceAngularFrozenIntegration
+import Analysis.LipschitzHilbert.Trees.SourceLongErrorGlobal
 
 namespace OAI
 

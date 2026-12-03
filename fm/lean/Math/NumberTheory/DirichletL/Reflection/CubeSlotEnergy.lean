@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.CubeSlotBounds
-import number_theory.dirichlet_l.reflection.InactiveEnergy
+import NumberTheory.DirichletL.Reflection.CubeSlotBounds
+import NumberTheory.DirichletL.Reflection.InactiveEnergy
 
 namespace OAI
 

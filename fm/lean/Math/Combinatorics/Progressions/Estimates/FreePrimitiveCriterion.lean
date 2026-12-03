@@ -3,8 +3,8 @@ import Mathlib.Algebra.FreeMonoid.FreeSemigroup
 import Mathlib.Algebra.Lie.Nilpotent
 import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.RingTheory.TensorProduct.Basic
-import combinatorics.progressions.estimates.TensorContraction
-import combinatorics.progressions.linear.DynkinProjection
+import Combinatorics.Progressions.Estimates.TensorContraction
+import Combinatorics.Progressions.Linear.DynkinProjection
 
 namespace OAI
 

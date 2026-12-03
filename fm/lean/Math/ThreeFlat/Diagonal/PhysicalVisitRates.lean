@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryMotifRates
-import three_flat.ram.HistoryStageTariff
+import ThreeFlat.RAM.HistoryMotifRates
+import ThreeFlat.RAM.HistoryStageTariff
 
 namespace OAI
 /-! # Native compiler clock and per-level visit rate of a physical block -/

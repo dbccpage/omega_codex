@@ -1,5 +1,5 @@
-import algebraic_topology.products.CapBoundary
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicTopology.Products.CapBoundary
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Integral Cap Coefficients -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.Polynomial
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.ProductChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.Polynomial
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.ProductChart
 
 /-! # Family Chart -/
 

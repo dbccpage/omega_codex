@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Test Maps -/

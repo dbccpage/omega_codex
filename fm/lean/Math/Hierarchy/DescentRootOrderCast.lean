@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedImage
-import hierarchy.DescentPackedZip
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentDatedImage
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Reusing each inverse-layout comparison at a different per-lane payload width -/

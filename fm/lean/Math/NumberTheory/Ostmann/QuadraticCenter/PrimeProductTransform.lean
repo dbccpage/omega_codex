@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AmplifierWeight
-import number_theory.ostmann.quadratic_center.IntegratedDistinct
-import number_theory.ostmann.quadratic_center.PrimeBlockCenter
+import NumberTheory.Ostmann.QuadraticCenter.AmplifierWeight
+import NumberTheory.Ostmann.QuadraticCenter.IntegratedDistinct
+import NumberTheory.Ostmann.QuadraticCenter.PrimeBlockCenter
 
 namespace OAI
 

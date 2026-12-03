@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.List.Lex
-import computability.bin_packing.trees.TreeAvoidance
+import Computability.BinPacking.Trees.TreeAvoidance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePositivity
+import NumberTheory.TwoPoint.Fourier.ModFivePositivity
 import Mathlib.Analysis.Calculus.LogDeriv
 
 namespace OAI

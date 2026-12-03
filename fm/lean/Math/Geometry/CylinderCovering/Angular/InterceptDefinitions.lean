@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.ConstructionDefinitions
+import Geometry.CylinderCovering.Angular.ConstructionDefinitions
 
 namespace OAI
 

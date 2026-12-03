@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.FiniteLogScaleAvoidance
+import Analysis.BiholderTransport.Coordinates.FiniteLogScaleAvoidance
 
 namespace OAI
 

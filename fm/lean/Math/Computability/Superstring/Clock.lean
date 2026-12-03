@@ -1,4 +1,4 @@
-import computability.superstring.Programs
+import Computability.Superstring.Programs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PolynomialRootProbability
+import NumberTheory.Ostmann.Arithmetic.PolynomialRootProbability
 
 namespace OAI
 

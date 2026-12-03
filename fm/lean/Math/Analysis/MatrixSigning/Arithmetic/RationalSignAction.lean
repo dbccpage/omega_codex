@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.SignedRationalSerializer
-import analysis.matrix_signing.arithmetic.SingleRationalParser
+import Analysis.MatrixSigning.Arithmetic.SignedRationalSerializer
+import Analysis.MatrixSigning.Arithmetic.SingleRationalParser
 
 namespace OAI
 

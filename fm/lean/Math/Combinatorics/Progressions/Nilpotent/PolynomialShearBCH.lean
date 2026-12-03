@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialShearFactorialIntegrality
-import combinatorics.progressions.polynomial.WeightedPolynomialEndomorphisms
+import Combinatorics.Progressions.Polynomial.PolynomialShearFactorialIntegrality
+import Combinatorics.Progressions.Polynomial.WeightedPolynomialEndomorphisms
 
 namespace OAI
 

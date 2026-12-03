@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDResidueRing
+import Algebra.Finitistic.Dimension.PDResidueRing
 
 namespace OAI
 noncomputable section

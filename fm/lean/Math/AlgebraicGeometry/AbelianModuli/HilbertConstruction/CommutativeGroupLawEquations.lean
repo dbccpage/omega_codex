@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.Operations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.Operations
 
 /-! # Commutative Group Law Equations -/
 

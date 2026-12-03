@@ -1,6 +1,6 @@
-import category_theory.thomason.gray.GrayMappingEndpointEvaluation
-import category_theory.thomason.gray.TopologicalConePrism
-import category_theory.thomason.simplicial.SingularPathSpaceAdjunction
+import CategoryTheory.Thomason.Gray.GrayMappingEndpointEvaluation
+import CategoryTheory.Thomason.Gray.TopologicalConePrism
+import CategoryTheory.Thomason.Simplicial.SingularPathSpaceAdjunction
 
 namespace OAI
 

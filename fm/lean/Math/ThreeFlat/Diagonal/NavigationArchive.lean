@@ -1,14 +1,14 @@
-import three_flat.ram.HeaderScanLayout
-import three_flat.diagonal.NavigationHistoryWindow
-import three_flat.diagonal.NavigationPackedMount
-import three_flat.diagonal.NavigationArchiveDirectory
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.ram.AdmissionPost
-import three_flat.diagonal.NavigationBody
-import three_flat.diagonal.SharedHistoryRegister
-import three_flat.diagonal.ProgramDirectory
-import three_flat.ram.InitialRelayBootstrap
-import three_flat.ram.TerminalWireArchive
+import ThreeFlat.RAM.HeaderScanLayout
+import ThreeFlat.Diagonal.NavigationHistoryWindow
+import ThreeFlat.Diagonal.NavigationPackedMount
+import ThreeFlat.Diagonal.NavigationArchiveDirectory
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.RAM.AdmissionPost
+import ThreeFlat.Diagonal.NavigationBody
+import ThreeFlat.Diagonal.SharedHistoryRegister
+import ThreeFlat.Diagonal.ProgramDirectory
+import ThreeFlat.RAM.InitialRelayBootstrap
+import ThreeFlat.RAM.TerminalWireArchive
 
 namespace OAI
 /-! # Two-stage startup and physical suffix verification for the diagonal tick navigator -/

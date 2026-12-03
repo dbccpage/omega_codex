@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentExponentialSurjective
-import group_theory.polycyclic_recognition.algebra.DynkinTranslationHomeomorph
-import group_theory.polycyclic_recognition.analysis.TranslationCovering
-import group_theory.polycyclic_recognition.algebra.NilpotentCoordinatesInput
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentExponentialSurjective
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinTranslationHomeomorph
+import GroupTheory.PolycyclicRecognition.Analysis.TranslationCovering
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentCoordinatesInput
 
 namespace OAI
 

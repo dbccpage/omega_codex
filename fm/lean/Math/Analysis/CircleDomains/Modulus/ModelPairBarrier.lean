@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.CompactPairCutoff
-import analysis.circle_domains.topology.ModelOuterCutoff
-import analysis.circle_domains.transfer.ModelScalarPullback
+import Analysis.CircleDomains.Topology.CompactPairCutoff
+import Analysis.CircleDomains.Topology.ModelOuterCutoff
+import Analysis.CircleDomains.Transfer.ModelScalarPullback
 
 namespace OAI
 

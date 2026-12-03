@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Execution
+import Optimization.LinearProgramming.RAM.Execution
 import Mathlib.Algebra.Order.BigOperators.Group.List
 import Lean.Elab.Tactic.Omega
 

@@ -1,4 +1,4 @@
-import information_theory.entanglement.WeakStateUnique
+import InformationTheory.Entanglement.WeakStateUnique
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSourceFields
-import hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentResetSourceFields
+import Hierarchy.DescentIssuedGoodHeaders
 
 namespace OAI
 /-! # Computing the raw incidence prefix at an installed reset cable's source -/

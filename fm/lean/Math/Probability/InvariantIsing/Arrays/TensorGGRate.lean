@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.PerturbationMinimumRates
-import probability.invariant_ising.arrays.MonomialEnumeration
+import Probability.InvariantIsing.Arrays.PerturbationMinimumRates
+import Probability.InvariantIsing.Arrays.MonomialEnumeration
 
 namespace OAI
 

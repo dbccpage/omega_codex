@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.PeriodicLoaderFlow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.PeriodicLoaderFlow
 
 namespace OAI
 

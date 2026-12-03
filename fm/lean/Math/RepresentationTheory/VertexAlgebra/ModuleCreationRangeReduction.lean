@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleCreationTotality
-import representation_theory.vertex_algebra.ModuleIntegrationUniqueness
+import RepresentationTheory.VertexAlgebra.ModuleCreationTotality
+import RepresentationTheory.VertexAlgebra.ModuleIntegrationUniqueness
 
 namespace OAI
 

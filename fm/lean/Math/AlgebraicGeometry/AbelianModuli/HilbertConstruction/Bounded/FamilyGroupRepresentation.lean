@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FamilyGroupPointClassification
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FamilyOperationFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.LawsBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FamilyGroupPointClassification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FamilyOperationFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.LawsBaseChange
 
 /-! # Family Group Representation -/
 

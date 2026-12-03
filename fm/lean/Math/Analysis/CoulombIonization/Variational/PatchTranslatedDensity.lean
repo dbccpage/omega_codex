@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.PatchBounded
+import Analysis.CoulombIonization.Variational.PatchBounded
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.AdditionSieveGeometry
+import NumberTheory.JointDickman.Arithmetic.AdditionSieveGeometry
 
 namespace OAI
 

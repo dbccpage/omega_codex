@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Refinement
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBicomplex
-import algebraic_geometry.comparison.betti.TotalExists
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBicomplex
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 
 /-! # Refined Reindex -/
 

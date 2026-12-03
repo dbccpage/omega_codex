@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph_normal.Codimension
-import algebraic_geometry.divisors.line_bundles.graph_normal.InverseChow
-import algebraic_geometry.divisors.line_bundles.graph_normal.ChowFamily
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.Codimension
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.InverseChow
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ChowFamily
 
 /-! # Inverse Equation -/
 

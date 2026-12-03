@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiTreeMaximality
-import geometry.rcd.transport.RenyiDisjointAdditivity
+import Geometry.RCD.Transport.RenyiTreeMaximality
+import Geometry.RCD.Transport.RenyiDisjointAdditivity
 
 namespace OAI
 

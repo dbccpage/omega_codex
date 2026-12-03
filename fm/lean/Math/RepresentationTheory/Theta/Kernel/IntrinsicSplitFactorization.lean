@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicSplitWedge
-import representation_theory.theta.kernel.IntrinsicBlockSummability
-import representation_theory.theta.kernel.IntrinsicDecomposition
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitWedge
+import RepresentationTheory.Theta.Kernel.IntrinsicBlockSummability
+import RepresentationTheory.Theta.Kernel.IntrinsicDecomposition
 
 /-! # Intrinsic Split Factorization -/
 

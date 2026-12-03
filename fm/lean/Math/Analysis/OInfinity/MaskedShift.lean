@@ -1,4 +1,4 @@
-import analysis.o_infinity.MaskedRotations
+import Analysis.OInfinity.MaskedRotations
 
 namespace OAI
 

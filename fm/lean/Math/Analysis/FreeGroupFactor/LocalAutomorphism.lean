@@ -1,4 +1,4 @@
-import analysis.free_group_factor.Nielsen
+import Analysis.FreeGroupFactor.Nielsen
 
 namespace OAI
 

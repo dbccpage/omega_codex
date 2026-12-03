@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.FixedRadialChoice
-import geometry.smooth_yau.nodal_measure.ActualProfileSpeedNonneg
+import Geometry.SmoothYau.Estimates.FixedRadialChoice
+import Geometry.SmoothYau.NodalMeasure.ActualProfileSpeedNonneg
 
 namespace OAI
 

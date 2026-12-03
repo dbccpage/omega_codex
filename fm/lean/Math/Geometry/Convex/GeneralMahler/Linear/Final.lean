@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.linear.Eq25
-import geometry.convex.general_mahler.linear.Eq26
-import geometry.convex.general_mahler.linear.Eq27
+import Geometry.Convex.GeneralMahler.Linear.Eq25
+import Geometry.Convex.GeneralMahler.Linear.Eq26
+import Geometry.Convex.GeneralMahler.Linear.Eq27
 
 namespace OAI
 /-! §06 final inequalities before rigidity. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Charts
-import algebraic_geometry.intersection_theory.projection_formula.LocalizationStalks
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Charts
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizationStalks
 
 /-! # Localization -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.RealLieAutomorphismPowerLog
-import group_theory.polycyclic_recognition.algebra.FiniteLogCoefficientBound
+import GroupTheory.PolycyclicRecognition.Geometry.RealLieAutomorphismPowerLog
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteLogCoefficientBound
 
 namespace OAI
 

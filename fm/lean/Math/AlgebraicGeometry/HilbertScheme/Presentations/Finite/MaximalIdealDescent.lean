@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.ObstructionModuleDescent
-import algebraic_geometry.hilbert_scheme.presentations.IdealObstructionBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.Tower
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ObstructionModuleDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealObstructionBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.Tower
 
 /-! # Maximal Ideal Descent -/
 

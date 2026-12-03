@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Algebra
-import analysis.factor_generation.FiniteComparison
+import Analysis.KadisonKastler.Algebra
+import Analysis.FactorGeneration.FiniteComparison
 
 namespace OAI
 

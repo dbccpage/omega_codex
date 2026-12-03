@@ -1,6 +1,6 @@
-import hierarchy.TaggedSortLiftFour
-import hierarchy.TaggedSortLiftParallel
-import hierarchy.DescentSortLiftHeight
+import Hierarchy.TaggedSortLiftFour
+import Hierarchy.TaggedSortLiftParallel
+import Hierarchy.DescentSortLiftHeight
 import Mathlib.Tactic.Positivity
 
 namespace OAI

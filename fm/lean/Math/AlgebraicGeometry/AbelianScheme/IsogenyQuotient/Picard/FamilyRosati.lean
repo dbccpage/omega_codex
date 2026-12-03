@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.PELFamily
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.Rosati
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.PELFamily
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.Rosati
 
 /-! # Family Rosati -/
 

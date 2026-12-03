@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.PerfectChoiceKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsChoiceIsotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ProjectorAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.PerfectChoiceKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsChoiceIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProjectorAdjoints
 
 /-! # Points Perfect Kernel -/
 

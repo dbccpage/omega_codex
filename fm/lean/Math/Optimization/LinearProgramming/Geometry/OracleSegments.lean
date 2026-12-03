@@ -1,4 +1,4 @@
-import optimization.linear_programming.contraction.MachineExchange
+import Optimization.LinearProgramming.Contraction.MachineExchange
 
 /-! Relocatable blocks of the genuine scalar-oracle RAM. Both clocks and the full answer
 history survive composition, with a scalar memory invariant at every executed instruction. -/

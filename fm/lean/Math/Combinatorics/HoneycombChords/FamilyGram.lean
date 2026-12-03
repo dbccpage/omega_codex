@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.PositivePencils
-import combinatorics.honeycomb_chords.NewtonKernel
+import Combinatorics.HoneycombChords.PositivePencils
+import Combinatorics.HoneycombChords.NewtonKernel
 
 namespace OAI
 

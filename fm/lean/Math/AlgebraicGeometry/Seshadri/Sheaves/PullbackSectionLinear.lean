@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.SectionGermSystem
-import algebraic_geometry.seshadri.divisors.IdealSectionLifting
+import AlgebraicGeometry.Seshadri.Divisors.SectionGermSystem
+import AlgebraicGeometry.Seshadri.Divisors.IdealSectionLifting
 
 namespace OAI
 

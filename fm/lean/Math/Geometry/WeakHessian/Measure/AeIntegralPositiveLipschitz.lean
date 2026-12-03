@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactThickenedIndicator
-import geometry.weak_hessian.entropy.GradientParallelogramDefect
+import Geometry.WeakHessian.Calculus.CompactThickenedIndicator
+import Geometry.WeakHessian.Entropy.GradientParallelogramDefect
 
 namespace OAI
 

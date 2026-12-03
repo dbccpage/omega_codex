@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.NonnegativeSparseWeight
-import number_theory.ostmann.characters.TensorUnitFullMean
-import number_theory.ostmann.characters.SparseTruncationRate
+import NumberTheory.Ostmann.Supply.NonnegativeSparseWeight
+import NumberTheory.Ostmann.Characters.TensorUnitFullMean
+import NumberTheory.Ostmann.Characters.SparseTruncationRate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.BaseChangeFunctionDescent
-import representation_theory.theta.geometric.affine.FunctionLineDescent
-import representation_theory.theta.geometric.affine.Dominance
+import RepresentationTheory.Theta.Geometric.BaseChangeFunctionDescent
+import RepresentationTheory.Theta.Geometric.Affine.FunctionLineDescent
+import RepresentationTheory.Theta.Geometric.Affine.Dominance
 
 /-! # Base Change Line Descent -/
 

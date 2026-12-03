@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RecursiveReductionBounds
-import analysis.circle_domains.probability.PhysicalLawRebasing
-import analysis.circle_domains.topology.SubarcPointAvoidance
+import Analysis.CircleDomains.Selection.RecursiveReductionBounds
+import Analysis.CircleDomains.Probability.PhysicalLawRebasing
+import Analysis.CircleDomains.Topology.SubarcPointAvoidance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryTerminalTape
-import three_flat.diagonal.PhysicalRecordFamily
-import three_flat.ram.TickDecodedWire
+import ThreeFlat.RAM.HistoryTerminalTape
+import ThreeFlat.Diagonal.PhysicalRecordFamily
+import ThreeFlat.RAM.TickDecodedWire
 
 namespace OAI
 /-! # Real boundary labels at the selected terminal map addresses -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DyadicNoncubeMoment
-import number_theory.cubic_moment.angular.AngularFullNoncubeMoment
-import number_theory.cubic_moment.estimates.ExceptionalBenchmark
+import NumberTheory.CubicMoment.Estimates.DyadicNoncubeMoment
+import NumberTheory.CubicMoment.Angular.AngularFullNoncubeMoment
+import NumberTheory.CubicMoment.Estimates.ExceptionalBenchmark
 
 namespace OAI
 

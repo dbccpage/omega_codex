@@ -1,7 +1,7 @@
-import hierarchy.DescentPrefixArgumentCapacity
-import hierarchy.DescentRegisteredOrdinaryMeterRoom
-import hierarchy.DescentOrdinaryRegisteredHeaderRoom
-import hierarchy.DescentArchivePointerRows
+import Hierarchy.DescentPrefixArgumentCapacity
+import Hierarchy.DescentRegisteredOrdinaryMeterRoom
+import Hierarchy.DescentOrdinaryRegisteredHeaderRoom
+import Hierarchy.DescentArchivePointerRows
 
 namespace OAI
 /-! Numerical room for the writer at the true source and successor archives of an ordinary cut. -/

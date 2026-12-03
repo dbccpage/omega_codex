@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.FullTimeSusceptibility
-import probability.sk_barriers.parisi.CDFOriginStability
-import probability.sk_barriers.parisi.CDFUpperArea
+import Probability.SKBarriers.Scalar.FullTimeSusceptibility
+import Probability.SKBarriers.Parisi.CDFOriginStability
+import Probability.SKBarriers.Parisi.CDFUpperArea
 
 namespace OAI
 

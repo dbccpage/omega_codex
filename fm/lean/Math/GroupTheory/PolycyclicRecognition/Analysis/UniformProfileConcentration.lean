@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.AffineProfileConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.AffineProfileConcentration
 import Mathlib.MeasureTheory.Measure.Prod
-import group_theory.polycyclic_recognition.analysis.SupportedGoodSetSelection
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedGoodSetSelection
 
 namespace OAI
 

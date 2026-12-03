@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.LogPhaseDifferencingBudget
-import number_theory.joint_dickman.amplification.CorrelationPhase
+import NumberTheory.JointDickman.Analysis.LogPhaseDifferencingBudget
+import NumberTheory.JointDickman.Amplification.CorrelationPhase
 
 namespace OAI
 noncomputable section

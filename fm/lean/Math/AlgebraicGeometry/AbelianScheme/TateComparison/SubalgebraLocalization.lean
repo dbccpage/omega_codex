@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SpanDenominatorClearing
+import AlgebraicGeometry.AbelianScheme.TateComparison.SpanDenominatorClearing
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Subalgebra Localization -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPowerWords
+import Computability.BorderVNP.DiagonalPowerWords
 
 /-! # Reading a single fine unary site as a one-bit power word -/
 

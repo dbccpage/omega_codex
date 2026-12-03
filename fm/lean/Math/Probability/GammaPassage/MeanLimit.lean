@@ -1,4 +1,4 @@
-import probability.gamma_passage.Stationarity
+import Probability.GammaPassage.Stationarity
 import Mathlib.Analysis.Subadditive
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.BalancedLatentMean
-import probability.free_ising.trees.NoisyCutLevelIndependence
+import Probability.FreeIsing.Estimates.BalancedLatentMean
+import Probability.FreeIsing.Trees.NoisyCutLevelIndependence
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.AffineMomentAlgebraLemmas
-import combinatorics.balanced_ryser.incidence.Projective2
-import combinatorics.balanced_ryser.incidence.ProjectiveStability
-import combinatorics.balanced_ryser.incidence.Stability
+import Combinatorics.BalancedRyser.Incidence.AffineMomentAlgebraLemmas
+import Combinatorics.BalancedRyser.Incidence.Projective2
+import Combinatorics.BalancedRyser.Incidence.ProjectiveStability
+import Combinatorics.BalancedRyser.Incidence.Stability
 
 namespace OAI
 

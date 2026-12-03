@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.Completion
-import analysis.factor_generation.CyclicPredual
-import analysis.factor_generation.NormalTrace
+import Analysis.FactorGeneration.CyclicPredual
+import Analysis.FactorGeneration.NormalTrace
 
 namespace OAI
 

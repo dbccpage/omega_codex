@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryBalancedActions
+import Algebra.Finitistic.Ordinary.OrdinaryBalancedActions
 
 namespace OAI
 noncomputable section

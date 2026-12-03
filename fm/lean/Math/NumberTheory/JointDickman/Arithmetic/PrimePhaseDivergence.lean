@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ZetaUniformSublog
-import number_theory.joint_dickman.analysis.CharacterDistanceEuler
+import NumberTheory.JointDickman.Analysis.ZetaUniformSublog
+import NumberTheory.JointDickman.Analysis.CharacterDistanceEuler
 
 namespace OAI
 

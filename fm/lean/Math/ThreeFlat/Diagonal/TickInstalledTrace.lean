@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceDiagonal
-import three_flat.ram.TickMountedPins
+import ThreeFlat.Diagonal.TraceDiagonal
+import ThreeFlat.RAM.TickMountedPins
 
 namespace OAI
 /-! # Running the bounded native tick through the common self-advice trace -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.GroupFermionicCoefficients
+import Analysis.CoulombRadii.FieldAnalysis.GroupFermionicCoefficients
 
 namespace OAI
 

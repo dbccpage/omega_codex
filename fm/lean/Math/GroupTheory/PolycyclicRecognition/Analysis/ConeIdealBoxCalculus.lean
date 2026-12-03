@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MixedWordBoxModel
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Analysis.MixedWordBoxModel
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
 
 namespace OAI
 

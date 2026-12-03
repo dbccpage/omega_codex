@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.MatrixPath
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveI
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormMatrix
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.MatrixPath
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveI
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormMatrix
 
 /-! # Matrix Family -/
 

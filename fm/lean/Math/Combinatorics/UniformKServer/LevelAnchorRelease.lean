@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.HeavyAnchorGeometry
-import combinatorics.uniform_k_server.HeavyKeyGeometry
+import Combinatorics.UniformKServer.HeavyAnchorGeometry
+import Combinatorics.UniformKServer.HeavyKeyGeometry
 
 namespace OAI
 

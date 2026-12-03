@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFiniteCascadeBlock
+import Probability.InvariantIsing.Cavity.CavityFiniteCascadeBlock
 
 namespace OAI
 

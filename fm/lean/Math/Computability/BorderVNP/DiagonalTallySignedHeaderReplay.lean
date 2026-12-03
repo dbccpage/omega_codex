@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallySignedHeaderRoom
-import computability.border_vnp.RoutingISASignedReaderKeepArguments
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoom
+import Computability.BorderVNP.RoutingISASignedReaderKeepArguments
 
 /-! # Retaining the parsed subtotal array through real cell argument preparation -/
 

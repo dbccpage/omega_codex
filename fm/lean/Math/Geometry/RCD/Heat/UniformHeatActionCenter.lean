@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatReferenceMass
-import geometry.rcd.heat.CenteredActionLower
+import Geometry.RCD.Heat.CompactHeatReferenceMass
+import Geometry.RCD.Heat.CenteredActionLower
 
 namespace OAI
 

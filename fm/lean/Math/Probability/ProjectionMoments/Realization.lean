@@ -1,4 +1,4 @@
-import probability.projection_moments.Kernels
+import Probability.ProjectionMoments.Kernels
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.NaturalHomOpen
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.TupleSubfunctors
-import algebraic_geometry.hilbert_scheme.presentations.Loci
-import algebraic_geometry.hilbert_scheme.presentations.projective.PresentationProper
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedSubfunctorRange
+import AlgebraicGeometry.HilbertScheme.Presentations.NaturalHomOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.TupleSubfunctors
+import AlgebraicGeometry.HilbertScheme.Presentations.Loci
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.PresentationProper
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedSubfunctorRange
 
 /-! # Hom Package Assembly -/
 

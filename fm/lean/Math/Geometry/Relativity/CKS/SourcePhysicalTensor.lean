@@ -1,6 +1,6 @@
-import geometry.relativity.cks.LogPhysicalTensor
-import geometry.relativity.cks.SourceMassRegularity
-import geometry.relativity.cks.CollarLogSlices
+import Geometry.Relativity.CKS.LogPhysicalTensor
+import Geometry.Relativity.CKS.SourceMassRegularity
+import Geometry.Relativity.CKS.CollarLogSlices
 
 namespace OAI
 

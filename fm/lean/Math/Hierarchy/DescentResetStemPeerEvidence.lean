@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemRawSeen
-import hierarchy.DescentResetStemPeerCriterion
-import hierarchy.DescentResetStemShapeTemplate
+import Hierarchy.DescentResetStemRawSeen
+import Hierarchy.DescentResetStemPeerCriterion
+import Hierarchy.DescentResetStemShapeTemplate
 
 namespace OAI
 /-! # The native one-based peer ticket agrees with the complete raw stem relation -/

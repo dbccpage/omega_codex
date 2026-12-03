@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.Cup
-import number_theory.padic_hodge.integral_comparison.small.CrystallineSeparatedProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.Cup
+import NumberTheory.PadicHodge.IntegralComparison.Small.CrystallineSeparatedProduct
 
 /-! # Cech Cup -/
 

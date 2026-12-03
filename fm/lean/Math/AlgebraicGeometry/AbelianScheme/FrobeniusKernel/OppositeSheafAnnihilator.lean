@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OppositeSheafPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OppositeSheafPairing
 
 /-! # Opposite Sheaf Annihilator -/
 

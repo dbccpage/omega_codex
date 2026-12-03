@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.BookCAT0
-import linear_algebra.spectral_books.BookIndependence
-import linear_algebra.spectral_books.MinkowskiSupport
+import LinearAlgebra.SpectralBooks.BookCAT0
+import LinearAlgebra.SpectralBooks.BookIndependence
+import LinearAlgebra.SpectralBooks.MinkowskiSupport
 
 /-!
 # Diagonal independence for the finite sites of two doubled cubes

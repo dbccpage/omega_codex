@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.LiteralWeakHessian
-import geometry.prescribed_potential.GlobalSmooth
+import Geometry.PrescribedPotential.LiteralWeakHessian
+import Geometry.PrescribedPotential.GlobalSmooth
 
 namespace OAI
 

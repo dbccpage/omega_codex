@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MartingaleLocalMaximal
-import analysis.lipschitz_hilbert.estimates.FirstExceed
+import Analysis.LipschitzHilbert.Estimates.MartingaleLocalMaximal
+import Analysis.LipschitzHilbert.Estimates.FirstExceed
 
 namespace OAI
 

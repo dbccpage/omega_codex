@@ -1,5 +1,5 @@
-import analysis.naimark.HNN
-import analysis.naimark.DirectLimit
+import Analysis.Naimark.HNN
+import Analysis.Naimark.DirectLimit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.TubeSecondForm
-import analysis.affine_bernstein.SupportVariation
+import Analysis.AffineBernstein.TubeSecondForm
+import Analysis.AffineBernstein.SupportVariation
 
 namespace OAI
 

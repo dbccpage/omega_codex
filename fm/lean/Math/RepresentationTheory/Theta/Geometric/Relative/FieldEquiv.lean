@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.relative.MarkedTransport
-import representation_theory.theta.geometric.family.PELCoordinates
+import RepresentationTheory.Theta.Geometric.Relative.MarkedTransport
+import RepresentationTheory.Theta.Geometric.Family.PELCoordinates
 
 /-! # Field Equiv -/
 

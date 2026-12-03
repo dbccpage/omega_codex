@@ -1,6 +1,6 @@
 import Mathlib.NumberTheory.DirichletCharacter.Orthogonality
-import number_theory.ostmann.zero_density.CharacterCanonicalRieszDecay
-import number_theory.ostmann.zero_density.PrincipalRieszIntegral
+import NumberTheory.Ostmann.ZeroDensity.CharacterCanonicalRieszDecay
+import NumberTheory.Ostmann.ZeroDensity.PrincipalRieszIntegral
 
 namespace OAI
 

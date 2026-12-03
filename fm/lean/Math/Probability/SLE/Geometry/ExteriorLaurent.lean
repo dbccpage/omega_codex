@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitExteriorChart
-import probability.sle.geometry.SymmetricSlope
+import Probability.SLE.Loewner.SlitExteriorChart
+import Probability.SLE.Geometry.SymmetricSlope
 
 namespace OAI
 

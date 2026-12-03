@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AntisymmetricBoxPolynomial
+import Combinatorics.Progressions.Polynomial.AntisymmetricBoxPolynomial
 
 namespace OAI
 

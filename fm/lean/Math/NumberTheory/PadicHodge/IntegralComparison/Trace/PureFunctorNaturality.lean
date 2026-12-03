@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.trace.PureSerre
-import number_theory.padic_hodge.integral_comparison.TopCechRightExact
-import number_theory.padic_hodge.integral_comparison.affine.LocalDualInvariance
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureSerre
+import NumberTheory.PadicHodge.IntegralComparison.TopCechRightExact
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalDualInvariance
 
 /-! # Pure Functor Naturality -/
 

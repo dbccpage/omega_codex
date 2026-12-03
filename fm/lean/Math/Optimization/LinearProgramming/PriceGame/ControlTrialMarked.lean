@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialGuarded
+import Optimization.LinearProgramming.PriceGame.ControlTrialGuarded
 
 /-! Attach data invariants to the recursive call semantics and preserve them at every
 intermediate first-order program counter, including the reply replay phases. -/

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerEquivLaw
-import combinatorics.contingency_tables.transport.RationalMapProducts
+import Combinatorics.ContingencyTables.Transport.IntegerEquivLaw
+import Combinatorics.ContingencyTables.Transport.RationalMapProducts
 
 namespace OAI
 

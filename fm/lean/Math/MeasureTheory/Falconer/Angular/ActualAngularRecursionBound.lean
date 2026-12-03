@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.RecursiveCellInvariants
-import measure_theory.falconer.recursion.BranchExponent
+import MeasureTheory.Falconer.Recursion.RecursiveCellInvariants
+import MeasureTheory.Falconer.Recursion.BranchExponent
 
 namespace OAI
 

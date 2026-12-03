@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.BilinearPart
-import number_theory.ordinary_correlations.absolute_defect.UniformSmoothHarmonicBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BilinearPart
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.UniformSmoothHarmonicBound
 
 namespace OAI
 

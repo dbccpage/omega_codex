@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.FiniteEtaleLift
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FiniteEtaleLift
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 
 /-! # Finite Etale Iff -/
 

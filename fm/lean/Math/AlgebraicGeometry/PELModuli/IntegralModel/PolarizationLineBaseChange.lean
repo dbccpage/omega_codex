@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.PolarizationLine
-import algebraic_geometry.pel_moduli.integral_model.cm.EmbeddedGraphPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.PolarizationLine
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.EmbeddedGraphPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Polarization Line Base Change -/
 

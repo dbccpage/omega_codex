@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatLiYauParameter
-import geometry.rcd.heat.LocalizedLiYauIntegral
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Heat.HeatLiYauParameter
+import Geometry.RCD.Heat.LocalizedLiYauIntegral
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
 
 namespace OAI
 

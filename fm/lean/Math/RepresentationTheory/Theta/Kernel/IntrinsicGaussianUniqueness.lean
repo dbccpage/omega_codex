@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.Analysis
-import representation_theory.weil.local.RealGenerators
-import representation_theory.weil.local.FourierEquivalence
+import RepresentationTheory.Theta.Kernel.Analysis
+import RepresentationTheory.Weil.Local.RealGenerators
+import RepresentationTheory.Weil.Local.FourierEquivalence
 
 /-! # Intrinsic Gaussian Uniqueness -/
 

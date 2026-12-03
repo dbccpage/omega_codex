@@ -1,6 +1,6 @@
-import computability.vpvnp.BalancedPowerObstruction
-import computability.vpvnp.SharpPowerLengths
-import computability.vpvnp.PolynomialPowerGap
+import Computability.VPVNP.BalancedPowerObstruction
+import Computability.VPVNP.SharpPowerLengths
+import Computability.VPVNP.PolynomialPowerGap
 
 /-!
 # Balanced layout comparison with polynomial overhead in the power

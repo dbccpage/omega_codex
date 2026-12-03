@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.AverageOscillation
+import Analysis.CircleDomains.Modulus.AverageOscillation
 
 namespace OAI
 

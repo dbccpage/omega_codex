@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.coordinates.BoundedSourceIntegral
-import geometry.rcd.sobolev.CutoffEnergyBound
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Coordinates.BoundedSourceIntegral
+import Geometry.RCD.Sobolev.CutoffEnergyBound
 
 namespace OAI
 

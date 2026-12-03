@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.HeightOneEscape
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HeightOneEscape
 import Mathlib.RingTheory.LocalRing.Quotient
 
 /-! # Curve Escape -/

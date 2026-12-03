@@ -1,6 +1,6 @@
 import Mathlib
 import Mathlib.Algebra.Group.Action.Pointwise.Finset
-import combinatorics.progressions.sampling.FiniteSamplingMoment
+import Combinatorics.Progressions.Sampling.FiniteSamplingMoment
 
 namespace OAI
 

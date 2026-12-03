@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.PoweringMasterState
+import Computability.BinPacking.Computation.PoweringMasterState
 
 namespace OAI
 

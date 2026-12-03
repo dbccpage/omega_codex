@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaSquarefreeMassEuler
+import NumberTheory.CubicMoment.Theta.CubicThetaSquarefreeMassEuler
 
 namespace OAI
 

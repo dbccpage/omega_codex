@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.BasePowers
-import algebraic_geometry.crystalline.cohomology.FreeOrdinaryPDForms
-import algebraic_geometry.crystalline.cohomology.OrdinaryPolynomialEq
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.BasePowers
+import AlgebraicGeometry.Crystalline.Cohomology.FreeOrdinaryPDForms
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryPolynomialEq
 
 /-! # Ordinary PD Forms -/
 

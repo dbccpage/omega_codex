@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.StructureSectionEquivalence
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.CharacterAverageSectionValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.CharacterAverageValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.ConjugateRanges
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.StructureSectionEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.CharacterAverageSectionValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.CharacterAverageValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.ConjugateRanges
 
 /-! # Character Section Projectors -/
 

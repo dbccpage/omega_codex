@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.RealGeneratedModel
-import computability.degree_rigidity.cohen_forcing.InternalCohenBooleanReading
+import Computability.DegreeRigidity.Representation.RealGeneratedModel
+import Computability.DegreeRigidity.CohenForcing.InternalCohenBooleanReading
 
 namespace OAI
 

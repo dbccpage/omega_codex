@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireOriginalWork
-import hierarchy.ProbeFixedWideDated
-import hierarchy.ProbeFixedWideDatedCost
-import hierarchy.TaggedWideDatedSocketWork
+import Hierarchy.TaggedWireOriginalWork
+import Hierarchy.ProbeFixedWideDated
+import Hierarchy.ProbeFixedWideDatedCost
+import Hierarchy.TaggedWideDatedSocketWork
 
 namespace OAI
 /-! Dated socket work on the original wide priced board. -/

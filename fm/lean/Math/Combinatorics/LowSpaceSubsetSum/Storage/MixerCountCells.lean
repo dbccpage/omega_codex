@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.storage.MixerWeightCells
-import combinatorics.low_space_subset_sum.storage.SumReaderCells
-import combinatorics.low_space_subset_sum.counting.MixerHalfLists
+import Combinatorics.LowSpaceSubsetSum.Storage.MixerWeightCells
+import Combinatorics.LowSpaceSubsetSum.Storage.SumReaderCells
+import Combinatorics.LowSpaceSubsetSum.Counting.MixerHalfLists
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.uniformization.EventualRelativeShrink
-import geometry.cannon.conformal.Distinct
-import geometry.cannon.conformal.QuasiMobius
+import Geometry.Cannon.Uniformization.EventualRelativeShrink
+import Geometry.Cannon.Conformal.Distinct
+import Geometry.Cannon.Conformal.QuasiMobius
 
 namespace OAI
 

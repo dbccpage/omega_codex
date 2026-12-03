@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.FermionQuantization
+import MathematicalPhysics.BFSS.FermionQuantization
 
 namespace OAI
 

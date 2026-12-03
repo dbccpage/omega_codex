@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailPairDeletion
-import number_theory.ostmann.characters.SparseWeightGrowth
+import NumberTheory.Ostmann.Construction.TailPairDeletion
+import NumberTheory.Ostmann.Characters.SparseWeightGrowth
 
 namespace OAI
 

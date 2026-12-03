@@ -1,7 +1,7 @@
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
-import algebraic_geometry.stable_coordinate.BundleCharts
-import algebraic_geometry.stable_coordinate.BundlePrincipalization
-import algebraic_geometry.stable_coordinate.FactorialClosure
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.BundleCharts
+import AlgebraicGeometry.StableCoordinate.BundlePrincipalization
+import AlgebraicGeometry.StableCoordinate.FactorialClosure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshSplitImage
-import three_flat.diagonal.RefreshSparseImage
-import three_flat.diagonal.RefreshStageRuns
+import ThreeFlat.Diagonal.RefreshSplitImage
+import ThreeFlat.Diagonal.RefreshSparseImage
+import ThreeFlat.Diagonal.RefreshStageRuns
 
 namespace OAI
 /-! # Exact histogram descriptor table produced by the complete refresh preparation -/

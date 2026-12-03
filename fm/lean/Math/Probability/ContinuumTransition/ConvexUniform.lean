@@ -1,4 +1,4 @@
-import probability.continuum_transition.ConvexSupport
+import Probability.ContinuumTransition.ConvexSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryNormalizedProfile
-import computability.border_vnp.PackedHistoryBroadcastRAM
+import Computability.BorderVNP.PackedHistoryNormalizedProfile
+import Computability.BorderVNP.PackedHistoryBroadcastRAM
 
 /-! # Exact enriched pack histories in the copied physical common header -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeDifference
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeDifference
 
 namespace OAI
 

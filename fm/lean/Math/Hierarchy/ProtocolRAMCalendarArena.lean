@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarMesh
+import Hierarchy.ProtocolRAMCalendarMesh
 
 namespace OAI
 /-! # Disjoint chronological allocation of all observed mode and stock words -/

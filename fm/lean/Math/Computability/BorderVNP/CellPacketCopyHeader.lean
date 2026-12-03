@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketCopyHeaderLoop
+import Computability.BorderVNP.CellPacketCopyHeaderLoop
 
 /-! # Native opaque-payload header decoder
 

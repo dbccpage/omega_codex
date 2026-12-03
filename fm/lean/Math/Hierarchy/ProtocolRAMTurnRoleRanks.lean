@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnAfterReplay
-import hierarchy.TaggedWireTurnLive
+import Hierarchy.ProtocolRAMTurnAfterReplay
+import Hierarchy.TaggedWireTurnLive
 
 namespace OAI
 /-! # The old and settled native role banks and the real bit-offset ranks coexist -/

@@ -1,6 +1,6 @@
-import probability.sle.LowerPositivity
-import probability.sle.gauge.ExactGaugeComparison
-import probability.sle.gauge.GaugeCompletion
+import Probability.SLE.LowerPositivity
+import Probability.SLE.Gauge.ExactGaugeComparison
+import Probability.SLE.Gauge.GaugeCompletion
 
 namespace OAI
 

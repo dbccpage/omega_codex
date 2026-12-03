@@ -1,5 +1,5 @@
-import computability.vpvnp.LivePublicExpr
-import computability.vpvnp.PrimedInputRAMOpcodeParameters
+import Computability.VPVNP.LivePublicExpr
+import Computability.VPVNP.PrimedInputRAMOpcodeParameters
 
 /-!
 # Length expressions for the two kinds of incident fields

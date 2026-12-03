@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.HeightOne
+import Combinatorics.StripMass.HeightOne
 
 namespace OAI
 

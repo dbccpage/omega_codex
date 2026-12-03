@@ -1,4 +1,4 @@
-import computability.vpvnp.Hamiltonian
+import Computability.VPVNP.Hamiltonian
 import Mathlib.Dynamics.PeriodicPts.Defs
 
 /-!

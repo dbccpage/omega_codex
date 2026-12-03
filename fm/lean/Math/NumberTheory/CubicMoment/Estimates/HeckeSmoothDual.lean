@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DualPolynomialScale
-import number_theory.cubic_moment.estimates.DualTailTruncation
-import number_theory.cubic_moment.estimates.IdealEulerExclusion
+import NumberTheory.CubicMoment.Estimates.DualPolynomialScale
+import NumberTheory.CubicMoment.Estimates.DualTailTruncation
+import NumberTheory.CubicMoment.Estimates.IdealEulerExclusion
 
 namespace OAI
 

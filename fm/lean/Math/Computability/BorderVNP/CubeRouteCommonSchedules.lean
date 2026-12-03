@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteCanonicalWriters
-import computability.border_vnp.CubeRoutePackedExteriorLayouts
+import Computability.BorderVNP.CubeRouteCanonicalWriters
+import Computability.BorderVNP.CubeRoutePackedExteriorLayouts
 
 /-! # Common native writer receipts at the actual joint public return -/
 

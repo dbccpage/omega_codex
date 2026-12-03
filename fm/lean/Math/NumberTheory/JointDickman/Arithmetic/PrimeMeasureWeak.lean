@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeMeasureSupport
+import NumberTheory.JointDickman.Arithmetic.PrimeMeasureSupport
 import Mathlib.MeasureTheory.Measure.Portmanteau
 
 namespace OAI

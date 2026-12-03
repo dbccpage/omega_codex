@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismRefinedResolution
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagonalCech
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechRefinedReindex
-import number_theory.padic_hodge.geometric_comparison.functor.IsoMiddleCancellation
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCechReferenceRefinement
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismRefinedResolution
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechRefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.Functor.IsoMiddleCancellation
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCechReferenceRefinement
 
 /-! # Morphism Diagonal Refinement -/
 

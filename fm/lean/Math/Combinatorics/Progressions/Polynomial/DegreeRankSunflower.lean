@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.LieTreeMultidegree
-import combinatorics.progressions.linear.FurstenbergWeissProjection
-import combinatorics.progressions.polynomial.ExtendedPolynomialValues
+import Combinatorics.Progressions.Estimates.LieTreeMultidegree
+import Combinatorics.Progressions.Linear.FurstenbergWeissProjection
+import Combinatorics.Progressions.Polynomial.ExtendedPolynomialValues
 
 namespace OAI
 

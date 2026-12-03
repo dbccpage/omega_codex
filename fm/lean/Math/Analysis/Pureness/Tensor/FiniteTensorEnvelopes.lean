@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialTensorMaps
-import analysis.pureness.operators.FiniteHilbertFrames
+import Analysis.Pureness.Tensor.SpatialTensorMaps
+import Analysis.Pureness.Operators.FiniteHilbertFrames
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

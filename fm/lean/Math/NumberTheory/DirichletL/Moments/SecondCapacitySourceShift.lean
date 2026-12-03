@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondNonexceptionalScalar
-import number_theory.dirichlet_l.moments.SecondPhysicalLedger
-import number_theory.dirichlet_l.moments.FirstSourceConductorCaps
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalScalar
+import NumberTheory.DirichletL.Moments.SecondPhysicalLedger
+import NumberTheory.DirichletL.Moments.FirstSourceConductorCaps
 
 namespace OAI
 

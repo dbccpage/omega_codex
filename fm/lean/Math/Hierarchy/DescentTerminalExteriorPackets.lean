@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPublicRead
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentTerminalPublicRead
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # Aligned common-home rows of short original exterior stack words -/

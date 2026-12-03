@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SignedDiagonalFilling
+import Geometry.SurfaceImmersion.Geometry.SignedDiagonalFilling
 
 namespace OAI
 

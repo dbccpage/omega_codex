@@ -1,6 +1,6 @@
-import computability.unique_games.foundations.SamplingLemmas
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

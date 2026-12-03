@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.GaussianRepresentation
+import MeasureTheory.Falconer.Fourier.GaussianRepresentation
 import Mathlib.MeasureTheory.Function.JacobianOneDim
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 

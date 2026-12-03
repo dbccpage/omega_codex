@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.CurrentLayerBudget
+import Combinatorics.Progressions.Dynamics.CurrentLayerBudget
 
 namespace OAI
 

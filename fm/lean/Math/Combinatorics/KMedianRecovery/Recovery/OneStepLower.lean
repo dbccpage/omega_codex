@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.BlindUpdate
-import combinatorics.k_median_recovery.encoding.PrecisionBits
+import Combinatorics.KMedianRecovery.Recovery.BlindUpdate
+import Combinatorics.KMedianRecovery.Encoding.PrecisionBits
 
 namespace OAI
 

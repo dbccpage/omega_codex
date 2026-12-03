@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Bundle
-import algebraic_geometry.divisors.line_bundles.cartier.IdealPullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Bundle
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealPullbackIso
 
 /-! # Equiv -/
 

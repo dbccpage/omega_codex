@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealSquareDifferenceTest
-import geometry.nodal_sets.spectral.SphereEigenDifferentiatedEquation
+import Geometry.NodalSets.Elliptic.RealSquareDifferenceTest
+import Geometry.NodalSets.Spectral.SphereEigenDifferentiatedEquation
 
 namespace OAI
 

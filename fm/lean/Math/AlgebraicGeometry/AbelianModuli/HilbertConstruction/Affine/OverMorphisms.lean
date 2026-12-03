@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverChartPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverChartPoints
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 
 /-! # Over Morphisms -/

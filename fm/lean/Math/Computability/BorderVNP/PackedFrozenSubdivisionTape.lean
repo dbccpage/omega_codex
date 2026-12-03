@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSubdivisionGateFrozen
-import computability.border_vnp.PackedFrozenNineWords
-import computability.border_vnp.PackedFrozenTapeRekey
+import Computability.BorderVNP.PackedSubdivisionGateFrozen
+import Computability.BorderVNP.PackedFrozenNineWords
+import Computability.BorderVNP.PackedFrozenTapeRekey
 
 /-! # Exact immutable record block for physical cable subdivision -/
 

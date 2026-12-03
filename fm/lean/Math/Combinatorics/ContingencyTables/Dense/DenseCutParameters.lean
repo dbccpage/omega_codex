@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseScales
+import Combinatorics.ContingencyTables.Dense.DenseScales
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

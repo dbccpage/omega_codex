@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.FixedJoinSpectrum
-import analysis.biholder_transport.coordinates.NormalLowerTaylorBound
-import analysis.biholder_transport.linear_algebra.ContactDifferential
-import analysis.biholder_transport.contact.LocalCEMS
-import analysis.biholder_transport.volume.ExponentialJacobian
-import analysis.biholder_transport.regularity.PullbackDet
+import Analysis.BiholderTransport.LinearAlgebra.FixedJoinSpectrum
+import Analysis.BiholderTransport.Coordinates.NormalLowerTaylorBound
+import Analysis.BiholderTransport.LinearAlgebra.ContactDifferential
+import Analysis.BiholderTransport.Contact.LocalCEMS
+import Analysis.BiholderTransport.Volume.ExponentialJacobian
+import Analysis.BiholderTransport.Regularity.PullbackDet
 
 namespace OAI
 

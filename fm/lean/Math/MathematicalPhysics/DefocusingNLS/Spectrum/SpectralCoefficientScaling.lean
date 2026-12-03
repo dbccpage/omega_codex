@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialEquation
 
 namespace OAI
 

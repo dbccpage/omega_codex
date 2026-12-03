@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingNodeGuards
+import NumberTheory.Ostmann.Arithmetic.MovingNodeGuards
 
 namespace OAI
 

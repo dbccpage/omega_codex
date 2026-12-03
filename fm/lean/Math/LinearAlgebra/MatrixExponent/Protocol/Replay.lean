@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.protocol.Focus
-import linear_algebra.matrix_exponent.protocol.Alignment
-import linear_algebra.matrix_exponent.routing.control.Rig
+import LinearAlgebra.MatrixExponent.Protocol.Focus
+import LinearAlgebra.MatrixExponent.Protocol.Alignment
+import LinearAlgebra.MatrixExponent.Routing.Control.Rig
 
 /-!
 # Local enumeration of terminal supplies

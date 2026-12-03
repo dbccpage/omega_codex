@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicFamilyDescent
-import representation_theory.theta.kernel.IntrinsicSmooth
+import RepresentationTheory.Theta.Kernel.IntrinsicFamilyDescent
+import RepresentationTheory.Theta.Kernel.IntrinsicSmooth
 
 /-! # Intrinsic Level Smooth Top -/
 

@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.PackedParameters
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridProduct
-import linear_algebra.finite_fourier.JetOpenAssembly
-import linear_algebra.finite_fourier.at_two_cost.AtTwoCost
+import LinearAlgebra.FiniteFourier.PackedParameters
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridProduct
+import LinearAlgebra.FiniteFourier.JetOpenAssembly
+import LinearAlgebra.FiniteFourier.AtTwoCost.AtTwoCost
 
 /-! # The volume and linear work of the split products in a protected list -/
 

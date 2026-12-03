@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.CentralizerPolynomials
-import number_theory.arithmetic_groups.lattices.DifferentialHullGroup
+import NumberTheory.Quaternion.Arithmetic.CentralizerPolynomials
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullGroup
 
 /-! # Hull Centralizer -/
 

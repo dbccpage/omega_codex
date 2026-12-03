@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.VectorDbar
-import algebraic_geometry.comparison.betti.AntilinearCoefficientMap
+import AlgebraicGeometry.Comparison.Betti.VectorDbar
+import AlgebraicGeometry.Comparison.Betti.AntilinearCoefficientMap
 
 /-! # Vector Antiholomorphic Derivative -/
 

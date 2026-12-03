@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.CollisionCancellation
+import Combinatorics.HoneycombCorridor.CollisionCancellation
 
 namespace OAI
 

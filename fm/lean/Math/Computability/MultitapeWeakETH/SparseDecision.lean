@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.VariableSetup
-import computability.multitape_weak_eth.EncodedDecision
+import Computability.MultitapeWeakETH.VariableSetup
+import Computability.MultitapeWeakETH.EncodedDecision
 
 /-! # From exact sparse counts to a single variable-count deterministic decision machine -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.FinitePiLaw
-import combinatorics.uniform_k_server.FirstHit
+import Combinatorics.UniformKServer.FinitePiLaw
+import Combinatorics.UniformKServer.FirstHit
 
 namespace OAI
 

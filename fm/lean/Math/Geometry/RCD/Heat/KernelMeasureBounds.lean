@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ActualHeatMass
-import geometry.rcd.coordinates.SymmetricDomination
+import Geometry.RCD.Heat.ActualHeatMass
+import Geometry.RCD.Coordinates.SymmetricDomination
 import Mathlib.MeasureTheory.Measure.OpenPos
 import Mathlib.MeasureTheory.Integral.Prod
 

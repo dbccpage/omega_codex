@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.quadratic_sieve.AnnularRecursion
-import number_theory.dirichlet_l.eisenstein.ConstantTermSupport
+import NumberTheory.DirichletL.QuadraticSieve.AnnularRecursion
+import NumberTheory.DirichletL.Eisenstein.ConstantTermSupport
 
 namespace OAI
 

@@ -1,15 +1,15 @@
-import linear_algebra.matrix_exponent.rectangle.Weights
+import LinearAlgebra.MatrixExponent.Rectangle.Weights
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.LinearAlgebra.Matrix.Rank
-import linear_algebra.matrix_exponent.rectangle.FiniteModel
+import LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.BigOperators
-import linear_algebra.matrix_exponent.rectangle.sparse.Model
-import linear_algebra.tensor_spectrum.TagWords
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Model
+import LinearAlgebra.TensorSpectrum.TagWords
 import Mathlib.Algebra.BigOperators.Field
-import linear_algebra.tensor_spectrum.TagEntropy
-import linear_algebra.matrix_exponent.rectangle.Mask
+import LinearAlgebra.TensorSpectrum.TagEntropy
+import LinearAlgebra.MatrixExponent.Rectangle.Mask
 
 section
 /-! # Decompositions of weighted rectangular products -/

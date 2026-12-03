@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.Tower
-import algebraic_geometry.crystalline.cohomology.pd.InverseLimitUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.Tower
+import AlgebraicGeometry.Crystalline.Cohomology.PD.InverseLimitUniversal
 
 /-! # Tower Diagram -/
 

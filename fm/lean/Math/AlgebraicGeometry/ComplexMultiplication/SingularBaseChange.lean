@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ChainFunctor
-import algebraic_topology.singular.CohomologyTo
+import AlgebraicGeometry.ComplexMultiplication.ChainFunctor
+import AlgebraicTopology.Singular.CohomologyTo
 import Mathlib.Algebra.Category.ModuleCat.Descent
 import Mathlib.LinearAlgebra.Complex.Module
 

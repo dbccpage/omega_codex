@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootBruhatPhase
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootWeylL2
-import number_theory.cubic_moment.theta.CubicThetaInversionSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootBruhatPhase
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootWeylL2
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionSmooth
 
 namespace OAI
 

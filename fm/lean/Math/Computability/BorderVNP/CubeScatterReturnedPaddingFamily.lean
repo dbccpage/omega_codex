@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterReturnedPadding
-import computability.border_vnp.DiagonalExternalFragmentWidthAgreement
+import Computability.BorderVNP.CubeScatterReturnedPadding
+import Computability.BorderVNP.DiagonalExternalFragmentWidthAgreement
 
 /-! # Common native padding widths and the observed physical endpoint banks -/
 

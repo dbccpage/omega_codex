@@ -1,5 +1,5 @@
-import probability.lattice_passage.LocalSelection
-import probability.lattice_passage.LocalizationMean
+import Probability.LatticePassage.LocalSelection
+import Probability.LatticePassage.LocalizationMean
 
 namespace OAI
 

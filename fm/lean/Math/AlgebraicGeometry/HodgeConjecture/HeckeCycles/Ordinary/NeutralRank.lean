@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionSchemeRank
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.GroupRank
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.TorsionCounts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionSchemeRank
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.GroupRank
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.TorsionCounts
 
 /-! # Neutral Rank -/
 

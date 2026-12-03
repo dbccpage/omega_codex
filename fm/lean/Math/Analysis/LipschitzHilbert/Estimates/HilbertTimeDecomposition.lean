@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.estimates.SharpTimeSplit
-import analysis.lipschitz_hilbert.estimates.HilbertArbitraryEndpoint
-import analysis.lipschitz_hilbert.estimates.VeryShortHilbertError
-import analysis.lipschitz_hilbert.estimates.LongHilbertPairing
-import analysis.lipschitz_hilbert.estimates.HorizontalHilbertPairing
+import Analysis.LipschitzHilbert.Estimates.SharpTimeSplit
+import Analysis.LipschitzHilbert.Estimates.HilbertArbitraryEndpoint
+import Analysis.LipschitzHilbert.Estimates.VeryShortHilbertError
+import Analysis.LipschitzHilbert.Estimates.LongHilbertPairing
+import Analysis.LipschitzHilbert.Estimates.HorizontalHilbertPairing
 
 namespace OAI
 

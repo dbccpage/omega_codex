@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.BooleanLabels
-import combinatorics.hadwiger_counterexample.FlatLevelShifts
+import Combinatorics.HadwigerCounterexample.BooleanLabels
+import Combinatorics.HadwigerCounterexample.FlatLevelShifts
 
 namespace OAI
 

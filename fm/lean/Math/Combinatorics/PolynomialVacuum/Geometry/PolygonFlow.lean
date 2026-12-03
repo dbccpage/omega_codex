@@ -1,1 +1,1 @@
-import combinatorics.honeycomb_corridor.Contours
+import Combinatorics.HoneycombCorridor.Contours

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.JoinCurve
-import geometry.weak_hessian.transport.JoinControl
+import Geometry.WeakHessian.LocalBounds.JoinCurve
+import Geometry.WeakHessian.Transport.JoinControl
 
 namespace OAI
 

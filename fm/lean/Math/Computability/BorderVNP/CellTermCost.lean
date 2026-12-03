@@ -1,4 +1,4 @@
-import computability.border_vnp.CellBooleanBytecode
+import Computability.BorderVNP.CellBooleanBytecode
 import Mathlib.Tactic.Linarith
 
 /-! # Costs of Boolean tests in a private cell program

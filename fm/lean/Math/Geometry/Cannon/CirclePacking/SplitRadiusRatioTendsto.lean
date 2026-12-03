@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.flows.DyadicBin
+import Geometry.Cannon.Flows.DyadicBin
 
 namespace OAI
 

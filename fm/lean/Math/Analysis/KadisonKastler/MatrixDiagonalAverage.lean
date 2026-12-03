@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixCornerConjugation
+import Analysis.KadisonKastler.MatrixCornerConjugation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.ModuleBarTensorExt
-import algebra.auslander_reiten.bar.ModuleBarNativeTwist
-import algebra.auslander_reiten.ext.ExtKunnethMap
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorExt
+import Algebra.AuslanderReiten.Bar.ModuleBarNativeTwist
+import Algebra.AuslanderReiten.Ext.ExtKunnethMap
 
 namespace OAI
 

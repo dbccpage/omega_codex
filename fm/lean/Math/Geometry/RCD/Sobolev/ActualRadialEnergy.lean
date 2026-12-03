@@ -1,8 +1,8 @@
-import geometry.rcd.harmonic.ActualRadialPairing
-import geometry.rcd.sobolev.RadialInteriorEnergy
-import geometry.rcd.sobolev.PoissonAffineTransfer
-import geometry.rcd.sobolev.RadialEnergyUnits
-import geometry.rcd.coordinates.DyadicRadialFits
+import Geometry.RCD.Harmonic.ActualRadialPairing
+import Geometry.RCD.Sobolev.RadialInteriorEnergy
+import Geometry.RCD.Sobolev.PoissonAffineTransfer
+import Geometry.RCD.Sobolev.RadialEnergyUnits
+import Geometry.RCD.Coordinates.DyadicRadialFits
 
 namespace OAI
 

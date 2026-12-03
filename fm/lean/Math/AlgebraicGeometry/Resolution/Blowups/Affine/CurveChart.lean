@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.affine.OpenDimension
-import algebraic_geometry.resolution.blowups.GeneratedBlowupCover
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenDimension
+import AlgebraicGeometry.Resolution.Blowups.GeneratedBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Curve Chart -/

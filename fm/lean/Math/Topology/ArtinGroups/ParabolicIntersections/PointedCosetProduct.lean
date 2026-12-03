@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedCosetExteriorCap
-import topology.artin_groups.harmonic.CartanCommutingZero
+import Topology.ArtinGroups.ParabolicIntersections.PointedCosetExteriorCap
+import Topology.ArtinGroups.Harmonic.CartanCommutingZero
 
 namespace OAI
 

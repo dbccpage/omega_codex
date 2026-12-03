@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMPrivateLogRun
+import Computability.VPVNP.RAMPrivateLogRun
 
 /-!
 # Single-pass metered private call execution

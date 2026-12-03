@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.CutMatrixDiagonalization
-import analysis.jiang_su.central_sequences.NormUltrapowerPositive
+import Analysis.PureInfiniteness.CutMatrixDiagonalization
+import Analysis.JiangSu.CentralSequences.NormUltrapowerPositive
 
 namespace OAI
 

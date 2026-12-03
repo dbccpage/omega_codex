@@ -1,4 +1,4 @@
-import group_theory.kervaire.Suppression
+import GroupTheory.Kervaire.Suppression
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.UniformScaledJet
-import geometry.taming_compatibility.charts.CriticalLocalJet
-import geometry.taming_compatibility.differential_forms.ParameterScaledJet
+import Geometry.TamingCompatibility.DifferentialForms.UniformScaledJet
+import Geometry.TamingCompatibility.Charts.CriticalLocalJet
+import Geometry.TamingCompatibility.DifferentialForms.ParameterScaledJet
 
 namespace OAI
 

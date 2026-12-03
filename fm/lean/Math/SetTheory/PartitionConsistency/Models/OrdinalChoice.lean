@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.models.ClassFibers
-import set_theory.partition_consistency.forcing.ChoiceFailure
+import SetTheory.PartitionConsistency.Models.ClassFibers
+import SetTheory.PartitionConsistency.Forcing.ChoiceFailure
 
 namespace OAI
 

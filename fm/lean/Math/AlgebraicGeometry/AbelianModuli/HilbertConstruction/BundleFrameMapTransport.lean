@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.PowerFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapPullbackCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.PowerFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapPullbackCongruence
 
 /-! # Bundle Frame Map Transport -/
 

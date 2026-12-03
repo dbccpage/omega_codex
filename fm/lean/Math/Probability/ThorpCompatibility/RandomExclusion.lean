@@ -1,7 +1,7 @@
 import Mathlib
-import probability.thorp_compatibility.LogEstimates
-import probability.thorp_compatibility.EntropyBounds
-import probability.thorp_compatibility.RankAverages
+import Probability.ThorpCompatibility.LogEstimates
+import Probability.ThorpCompatibility.EntropyBounds
+import Probability.ThorpCompatibility.RankAverages
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.jacobsthal.partitions.BoundedOrderIntervals
+import NumberTheory.Jacobsthal.Partitions.BoundedOrderIntervals
 
 namespace OAI
 

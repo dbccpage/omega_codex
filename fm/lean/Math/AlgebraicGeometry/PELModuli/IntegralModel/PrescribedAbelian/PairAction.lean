@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairActionComparison
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionFromPullbackMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairActionComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionFromPullbackMaps
 
 /-! # Pair Action -/
 

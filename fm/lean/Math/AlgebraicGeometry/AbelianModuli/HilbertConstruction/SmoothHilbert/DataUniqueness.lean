@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.Coordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.SaturatedGeneratingQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.Coordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SaturatedGeneratingQuotient
 
 /-! # Data Uniqueness -/
 

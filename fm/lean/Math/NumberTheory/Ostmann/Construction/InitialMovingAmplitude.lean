@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingKernel
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitude
+import NumberTheory.Ostmann.Construction.InitialMovingKernel
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitude
 
 namespace OAI
 

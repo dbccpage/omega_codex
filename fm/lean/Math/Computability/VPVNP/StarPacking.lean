@@ -1,4 +1,4 @@
-import computability.vpvnp.StarTensor
+import Computability.VPVNP.StarTensor
 
 /-!
 # Packing tensors into a dyadic star

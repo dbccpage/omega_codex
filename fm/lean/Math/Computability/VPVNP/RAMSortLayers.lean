@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMSortNetwork
-import computability.vpvnp.RAMSortRouting
+import Computability.VPVNP.RAMSortNetwork
+import Computability.VPVNP.RAMSortRouting
 
 /-!
 # Addressed layers of the bitonic sorting network

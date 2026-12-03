@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.TestNormMeasurable
-import measure_theory.falconer.measures.BoundedDualDensity
+import MeasureTheory.Falconer.Measures.TestNormMeasurable
+import MeasureTheory.Falconer.Measures.BoundedDualDensity
 
 namespace OAI
 

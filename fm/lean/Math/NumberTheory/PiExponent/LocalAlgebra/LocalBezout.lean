@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.AffineLocalRegularBezout
-import number_theory.pi_exponent.local_algebra.RegularParameterSelection
+import NumberTheory.PiExponent.LocalAlgebra.AffineLocalRegularBezout
+import NumberTheory.PiExponent.LocalAlgebra.RegularParameterSelection
 
 namespace OAI
 

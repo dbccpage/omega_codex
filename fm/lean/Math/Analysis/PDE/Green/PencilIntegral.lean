@@ -1,5 +1,5 @@
-import analysis.pde.green.PencilBoundary
-import linear_algebra.moore.Variation
+import Analysis.PDE.Green.PencilBoundary
+import LinearAlgebra.Moore.Variation
 import Mathlib.MeasureTheory.Integral.Prod
 
 /-! Integrating the genuine second Green identity along a determinant pencil. -/

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.DyadicBochnerMass
-import geometry.rcd.metric.DyadicMassReindex
+import Geometry.RCD.Sobolev.DyadicBochnerMass
+import Geometry.RCD.Metric.DyadicMassReindex
 
 namespace OAI
 

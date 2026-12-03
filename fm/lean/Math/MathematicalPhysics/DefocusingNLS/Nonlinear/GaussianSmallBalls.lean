@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.nonlinear.GaussianBlocks
-import mathematical_physics.defocusing_nls.nonlinear.GaussianMoments
-import mathematical_physics.defocusing_nls.nonlinear.GaussianSupport
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianBlocks
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianMoments
+import MathematicalPhysics.DefocusingNLS.Nonlinear.GaussianSupport
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

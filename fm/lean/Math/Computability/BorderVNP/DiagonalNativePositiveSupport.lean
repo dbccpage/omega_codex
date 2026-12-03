@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPhysicalPinStart
-import computability.border_vnp.DiagonalNativeProfileReject
-import computability.border_vnp.DiagonalNativePreparedRoute
+import Computability.BorderVNP.DiagonalPhysicalPinStart
+import Computability.BorderVNP.DiagonalNativeProfileReject
+import Computability.BorderVNP.DiagonalNativePreparedRoute
 
 /-! # Joint reachability of the complete pre-call stage on the signed exterior -/
 

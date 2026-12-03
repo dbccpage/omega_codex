@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.PreservedMainPrefixHistoryFormulas
+import SetTheory.PartitionPrinciple.Definability.PreservedMainPrefixHistoryFormulas
 
 namespace OAI
 

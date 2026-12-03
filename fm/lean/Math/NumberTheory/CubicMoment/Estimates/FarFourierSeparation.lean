@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FarHeightIntegration
-import number_theory.cubic_moment.estimates.HeightMeanSquare
+import NumberTheory.CubicMoment.Estimates.FarHeightIntegration
+import NumberTheory.CubicMoment.Estimates.HeightMeanSquare
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.BlockReduction
-import analysis.hyperbolic_cones.ScalingAlgebra
+import Analysis.HyperbolicCones.BlockReduction
+import Analysis.HyperbolicCones.ScalingAlgebra
 
 namespace OAI
 

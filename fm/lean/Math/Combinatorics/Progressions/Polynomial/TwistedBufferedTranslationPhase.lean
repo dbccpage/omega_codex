@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.BufferedIntegerLift
-import combinatorics.progressions.lattices.WeightedTranslationResidueLattice
+import Combinatorics.Progressions.Lattices.BufferedIntegerLift
+import Combinatorics.Progressions.Lattices.WeightedTranslationResidueLattice
 
 namespace OAI
 

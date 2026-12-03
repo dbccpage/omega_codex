@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.couplings.ConditionalCrossingAvoidance
+import Analysis.IrrationalRotation.Couplings.ConditionalCrossingAvoidance
 
 namespace OAI
 

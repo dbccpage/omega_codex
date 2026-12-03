@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.BoundedLocallyFiniteKernel
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedLocallyFiniteKernel
 import Mathlib.Algebra.Group.Subgroup.Pointwise
 import Mathlib.Order.Preorder.Finite
 

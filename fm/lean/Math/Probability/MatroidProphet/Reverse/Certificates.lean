@@ -1,4 +1,4 @@
-import probability.matroid_prophet.reverse.Iteration
+import Probability.MatroidProphet.Reverse.Iteration
 
 namespace OAI
 

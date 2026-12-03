@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.HNTorusFactor
-import combinatorics.chromatic.witness.WitnessTransport
+import Combinatorics.Chromatic.Walls.HNTorusFactor
+import Combinatorics.Chromatic.Witness.WitnessTransport
 
 namespace OAI
 

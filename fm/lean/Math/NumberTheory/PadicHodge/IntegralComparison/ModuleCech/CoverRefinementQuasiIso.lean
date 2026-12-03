@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.CoverRefinement
-import number_theory.padic_hodge.integral_comparison.cech.CoverRefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.CoverRefinementQuasiIso
 
 /-! # Cover Refinement Quasi Iso -/
 

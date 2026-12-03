@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Torsion
-import geometry.complex_torus.BettiLattice
-import algebraic_topology.de_rham.comparison.ProjectiveMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Torsion
+import Geometry.ComplexTorus.BettiLattice
+import AlgebraicTopology.DeRham.Comparison.ProjectiveMaps
 
 /-! # Maps -/
 

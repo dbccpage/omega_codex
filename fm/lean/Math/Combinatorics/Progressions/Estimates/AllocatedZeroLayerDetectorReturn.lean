@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ScalarReferenceNativeDetectionCoordinateEquiv
-import combinatorics.progressions.probability.AllocatedEmptyLayerLaw
+import Combinatorics.Progressions.Geometry.ScalarReferenceNativeDetectionCoordinateEquiv
+import Combinatorics.Progressions.Probability.AllocatedEmptyLayerLaw
 
 namespace OAI
 

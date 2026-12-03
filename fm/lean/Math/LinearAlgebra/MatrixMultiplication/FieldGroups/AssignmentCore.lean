@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_groups.OrbitData
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitData
 
 namespace OAI
 

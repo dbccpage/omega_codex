@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FunctionCovariance
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TraceTestHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CovarianceTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Projection
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FunctionCovariance
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TraceTestHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CovarianceTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Projection
 
 /-! # Trace Covariance -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.WidePoissonRecurrence
-import number_theory.cubic_moment.estimates.AllFrequencyOuterSieve
-import number_theory.cubic_moment.estimates.FullPrimeMellin
+import NumberTheory.CubicMoment.Estimates.WidePoissonRecurrence
+import NumberTheory.CubicMoment.Estimates.AllFrequencyOuterSieve
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellin
 
 namespace OAI
 

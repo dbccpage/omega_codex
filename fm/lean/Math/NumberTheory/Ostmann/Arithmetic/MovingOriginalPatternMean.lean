@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPrimeSquareBudget
-import number_theory.ostmann.arithmetic.MovingOriginalPatternSum
-import number_theory.ostmann.arithmetic.MovingPatternArithmeticComparison
-import number_theory.ostmann.arithmetic.MovingSampleMap
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeSquareBudget
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalPatternSum
+import NumberTheory.Ostmann.Arithmetic.MovingPatternArithmeticComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSampleMap
 
 namespace OAI
 

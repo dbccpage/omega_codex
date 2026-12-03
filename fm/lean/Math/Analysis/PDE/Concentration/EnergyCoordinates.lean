@@ -1,5 +1,5 @@
-import analysis.pde.concentration.cylinder.Estimate
-import analysis.pde.concentration.ActualEnergy
+import Analysis.PDE.Concentration.Cylinder.Estimate
+import Analysis.PDE.Concentration.ActualEnergy
 
 namespace OAI.Analysis.PDE.Concentration
 

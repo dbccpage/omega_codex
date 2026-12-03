@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.ProductDefect
-import algebraic_geometry.picard.poincare_bundle.ProperProductUnitNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.ProductDefect
+import AlgebraicGeometry.Picard.PoincareBundle.ProperProductUnitNaturality
 
 /-! # Defect Parameters -/
 

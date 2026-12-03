@@ -1,8 +1,8 @@
-import number_theory.arithmetic_groups.lattices.MatrixKANUniqueness
-import number_theory.arithmetic_groups.lattices.OrthogonalOperatorMatrices
-import number_theory.arithmetic_groups.lattices.split.ExponentialMatrixChamber
-import number_theory.arithmetic_groups.lattices.OrderedTriangularCompatibility
-import number_theory.arithmetic_groups.lattices.WeightedGlobalIwasawa
+import NumberTheory.ArithmeticGroups.Lattices.MatrixKANUniqueness
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalOperatorMatrices
+import NumberTheory.ArithmeticGroups.Lattices.Split.ExponentialMatrixChamber
+import NumberTheory.ArithmeticGroups.Lattices.OrderedTriangularCompatibility
+import NumberTheory.ArithmeticGroups.Lattices.WeightedGlobalIwasawa
 
 /-! # Intrinsic Matrix KAN Bounds -/
 

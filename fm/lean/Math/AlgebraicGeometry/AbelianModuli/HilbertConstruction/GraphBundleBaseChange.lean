@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.AdditionBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.TensorBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.AdditionBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Graph Bundle Base Change -/
 

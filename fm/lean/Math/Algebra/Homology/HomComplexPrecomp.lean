@@ -15,8 +15,8 @@ limitations under the License.
 This file has been modified.
 -/
 import Mathlib.Algebra.Homology.DerivedCategory.KInjective
-import algebra.homology.HomComplexSingle
-import algebra.homology.Notation
+import Algebra.Homology.HomComplexSingle
+import Algebra.Homology.Notation
 
 /-! # Hom Complex Precomp -/
 

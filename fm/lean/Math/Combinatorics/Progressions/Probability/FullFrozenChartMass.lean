@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CertifiedFullChartFrozenTerminal
-import combinatorics.progressions.polynomial.NormalizedFrozenPolynomialMass
+import Combinatorics.Progressions.Geometry.CertifiedFullChartFrozenTerminal
+import Combinatorics.Progressions.Polynomial.NormalizedFrozenPolynomialMass
 
 namespace OAI
 

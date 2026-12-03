@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.boundary.Fields
-import analysis.pde.dirichlet.uniform.Taylor
+import Analysis.PDE.Dirichlet.Boundary.Fields
+import Analysis.PDE.Dirichlet.Uniform.Taylor
 
 open Set Metric
 open scoped Topology

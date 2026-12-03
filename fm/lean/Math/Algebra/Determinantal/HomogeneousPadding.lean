@@ -1,4 +1,4 @@
-import algebra.determinantal.AffineSelectors
+import Algebra.Determinantal.AffineSelectors
 
 namespace OAI
 

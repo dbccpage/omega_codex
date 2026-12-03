@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.TwoNormalProjection
-import measure_theory.falconer.geometry.TripleGridRounding
+import MeasureTheory.Falconer.Geometry.TwoNormalProjection
+import MeasureTheory.Falconer.Geometry.TripleGridRounding
 
 namespace OAI
 

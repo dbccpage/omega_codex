@@ -1,7 +1,7 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
-import algebraic_geometry.complex_points.analytic.SmoothAffineMaps
-import algebraic_geometry.complex_points.analytic.ClosedImmersionPointTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.ClosedImmersionPointTopology
 import Mathlib.Analysis.Calculus.FDeriv.Comp
 import Mathlib.Analysis.Calculus.FDeriv.Congr
 import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars

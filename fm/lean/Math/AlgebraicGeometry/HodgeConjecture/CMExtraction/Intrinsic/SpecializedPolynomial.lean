@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.Polynomial
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AbsorbedOperators
-import algebraic_geometry.hodge_conjecture.cm_extraction.SpecializedPolynomialPredicate
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.Polynomial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AbsorbedOperators
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SpecializedPolynomialPredicate
 
 /-! # Specialized Polynomial -/
 

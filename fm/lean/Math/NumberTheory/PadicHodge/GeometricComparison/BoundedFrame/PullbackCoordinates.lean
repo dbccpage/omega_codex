@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackSheafNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.ResolutionFunctor
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameGeometricMap
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackSheafNaturality
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.ResolutionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameGeometricMap
 
 /-! # Pullback Coordinates -/
 

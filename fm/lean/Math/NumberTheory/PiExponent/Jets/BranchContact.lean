@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.jets.FormalBranchOrderRational
+import NumberTheory.PiExponent.Jets.FormalBranchOrderRational
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FourierTransport
-import representation_theory.weil.local.NormalizedFresnel
+import RepresentationTheory.Weil.AdelicSplitting.FourierTransport
+import RepresentationTheory.Weil.Local.NormalizedFresnel
 
 /-! # Fresnel Field Transport -/
 

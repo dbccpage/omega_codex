@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.Supported
-import number_theory.padic_hodge.integral_comparison.affine_principal.Products
-import number_theory.padic_hodge.integral_comparison.FlasqueOrderedRows
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Supported
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Products
+import NumberTheory.PadicHodge.IntegralComparison.FlasqueOrderedRows
 
 /-! # Supported Rows -/
 

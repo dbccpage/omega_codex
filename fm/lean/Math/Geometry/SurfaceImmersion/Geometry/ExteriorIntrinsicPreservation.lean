@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.ExteriorBoundaryPreservation
-import geometry.surface_immersion.geometry.ExteriorClosureControl
-import geometry.surface_immersion.primitive.IntrinsicExteriorCrossings
-import geometry.surface_immersion.primitive.BoundaryJetCrossings
+import Geometry.SurfaceImmersion.Geometry.ExteriorBoundaryPreservation
+import Geometry.SurfaceImmersion.Geometry.ExteriorClosureControl
+import Geometry.SurfaceImmersion.Primitive.IntrinsicExteriorCrossings
+import Geometry.SurfaceImmersion.Primitive.BoundaryJetCrossings
 
 namespace OAI
 

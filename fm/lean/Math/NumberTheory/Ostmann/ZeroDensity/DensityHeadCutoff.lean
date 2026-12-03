@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityFiniteSquareMean
-import number_theory.ostmann.zero_density.DensityShiftedDivisorEnergy
+import NumberTheory.Ostmann.ZeroDensity.DensityFiniteSquareMean
+import NumberTheory.Ostmann.ZeroDensity.DensityShiftedDivisorEnergy
 
 namespace OAI
 

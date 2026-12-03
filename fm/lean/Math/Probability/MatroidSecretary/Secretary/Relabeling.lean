@@ -1,7 +1,7 @@
-import probability.matroid_secretary.labels.RelabelingProbability
-import probability.matroid_secretary.secretary.Final
-import probability.matroid_secretary.secretary.Execution
-import probability.matroid_secretary.secretary.SeedModel
+import Probability.MatroidSecretary.Labels.RelabelingProbability
+import Probability.MatroidSecretary.Secretary.Final
+import Probability.MatroidSecretary.Secretary.Execution
+import Probability.MatroidSecretary.Secretary.SeedModel
 
 namespace OAI
 

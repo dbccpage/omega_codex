@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.LineBundleClasses
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleClasses
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 
 /-! # Sheaf Maps -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.modular.GraphModular
+import Probability.CriticalPercolation.Modular.GraphModular
 
 namespace OAI
 

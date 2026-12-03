@@ -1,5 +1,5 @@
-import probability.sle.geometry.RestartGreenKernel
-import probability.sle.gauge.DenseRadiusGap
+import Probability.SLE.Geometry.RestartGreenKernel
+import Probability.SLE.Gauge.DenseRadiusGap
 
 namespace OAI
 

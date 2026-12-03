@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.walk.UpperKernel
-import probability.ballisticity.estimates.LocalStoppedSplice
-import probability.ballisticity.estimates.BoundedAnchorAverage
+import Probability.Ballisticity.Walk.UpperKernel
+import Probability.Ballisticity.Estimates.LocalStoppedSplice
+import Probability.Ballisticity.Estimates.BoundedAnchorAverage
 
 namespace OAI
 

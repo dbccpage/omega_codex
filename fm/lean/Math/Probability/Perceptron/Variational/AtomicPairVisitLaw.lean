@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.TiltedVisitKernelLaw
+import Probability.Perceptron.Variational.TiltedVisitKernelLaw
 
 namespace OAI
 

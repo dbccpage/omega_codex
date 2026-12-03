@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.FrameCompactBounds
-import geometry.prescribed_potential.FrameSecondCalculus
-import geometry.prescribed_potential.MatrixFrameNormalization
-import geometry.prescribed_potential.ScalarFrameCalculus
+import Geometry.PrescribedPotential.FrameCompactBounds
+import Geometry.PrescribedPotential.FrameSecondCalculus
+import Geometry.PrescribedPotential.MatrixFrameNormalization
+import Geometry.PrescribedPotential.ScalarFrameCalculus
 
 namespace OAI
 

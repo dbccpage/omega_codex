@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SigmaBoundedUniversal
+import Computability.DegreeRigidity.Syntax.SigmaBoundedUniversal
 
 namespace OAI
 

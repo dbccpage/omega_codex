@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataOrdinaryDensityForest
-import analysis.lipschitz_hilbert.packets.SourceAssignedPacketSum
-import analysis.lipschitz_hilbert.packets.PacketDataTopEstimate
-import analysis.lipschitz_hilbert.packets.PacketDataSizeOnePacket
+import Analysis.LipschitzHilbert.Packets.PacketDataOrdinaryDensityForest
+import Analysis.LipschitzHilbert.Packets.SourceAssignedPacketSum
+import Analysis.LipschitzHilbert.Packets.PacketDataTopEstimate
+import Analysis.LipschitzHilbert.Packets.PacketDataSizeOnePacket
 
 namespace OAI
 

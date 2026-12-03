@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialInnerCoreLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialInnerCoreLimit
 import Mathlib.Topology.MetricSpace.UniformConvergence
 
 namespace OAI

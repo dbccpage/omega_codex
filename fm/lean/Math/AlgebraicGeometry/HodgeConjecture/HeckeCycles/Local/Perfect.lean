@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Reduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RingCommutators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Reduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RingCommutators
 
 /-! # Perfect -/
 

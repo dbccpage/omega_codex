@@ -1,4 +1,4 @@
-import probability.spanning_forest.PosteriorDrift
+import Probability.SpanningForest.PosteriorDrift
 
 namespace OAI
 

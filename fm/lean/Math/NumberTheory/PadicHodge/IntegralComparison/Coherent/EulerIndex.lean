@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.coherent.KTheory
-import algebraic_geometry.sheaf_cohomology.projective.EulerRange
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.KTheory
+import AlgebraicGeometry.SheafCohomology.Projective.EulerRange
 
 /-! # Euler Index -/
 

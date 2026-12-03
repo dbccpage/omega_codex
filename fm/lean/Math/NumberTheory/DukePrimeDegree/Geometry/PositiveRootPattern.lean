@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ExtremalRootFlow
+import NumberTheory.DukePrimeDegree.Dynamics.ExtremalRootFlow
 import Mathlib.Topology.Algebra.Group.Subgroup
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ReferenceAnalysis
-import analysis.lipschitz_hilbert.estimates.SelfEnergy
+import Analysis.LipschitzHilbert.Estimates.ReferenceAnalysis
+import Analysis.LipschitzHilbert.Estimates.SelfEnergy
 
 namespace OAI
 

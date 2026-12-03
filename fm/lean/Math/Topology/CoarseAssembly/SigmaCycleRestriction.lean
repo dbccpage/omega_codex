@@ -1,6 +1,6 @@
-import topology.coarse_assembly.BlockSumDecomposition
-import topology.coarse_assembly.SigmaCycle
-import topology.coarse_assembly.CircleCoefficient
+import Topology.CoarseAssembly.BlockSumDecomposition
+import Topology.CoarseAssembly.SigmaCycle
+import Topology.CoarseAssembly.CircleCoefficient
 
 namespace OAI
 

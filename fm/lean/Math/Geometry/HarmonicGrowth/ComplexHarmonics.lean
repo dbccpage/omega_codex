@@ -1,4 +1,4 @@
-import geometry.harmonic_growth.LieGeneration
+import Geometry.HarmonicGrowth.LieGeneration
 
 namespace OAI
 

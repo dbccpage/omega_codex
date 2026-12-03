@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.CreationBoundaryTaylor
+import RepresentationTheory.VertexAlgebra.CreationBoundaryTaylor
 
 namespace OAI
 

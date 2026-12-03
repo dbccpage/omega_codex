@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.NSpinTensorFrozenFluctuation
-import probability.invariant_ising.spectral.SpectralDiagonalPerturbation
-import probability.invariant_ising.core.BoundedObservableMinimum
+import Probability.InvariantIsing.Arrays.NSpinTensorFrozenFluctuation
+import Probability.InvariantIsing.Spectral.SpectralDiagonalPerturbation
+import Probability.InvariantIsing.Core.BoundedObservableMinimum
 
 namespace OAI
 

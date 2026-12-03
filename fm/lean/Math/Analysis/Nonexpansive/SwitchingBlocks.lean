@@ -1,5 +1,5 @@
-import analysis.nonexpansive.SwitchingStates
-import analysis.nonexpansive.OrderedTreeIntervals
+import Analysis.Nonexpansive.SwitchingStates
+import Analysis.Nonexpansive.OrderedTreeIntervals
 
 namespace OAI
 

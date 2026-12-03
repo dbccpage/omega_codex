@@ -1,5 +1,5 @@
-import analysis.weak_infiniteness.NonunitalSchwarz
-import analysis.nuclearity.CompletedConjugation
+import Analysis.WeakInfiniteness.NonunitalSchwarz
+import Analysis.Nuclearity.CompletedConjugation
 
 namespace OAI
 

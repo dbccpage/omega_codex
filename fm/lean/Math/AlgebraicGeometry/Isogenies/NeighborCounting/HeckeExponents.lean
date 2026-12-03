@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ElementaryModules
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ElementaryModules
 
 /-! # Hecke Exponents -/
 

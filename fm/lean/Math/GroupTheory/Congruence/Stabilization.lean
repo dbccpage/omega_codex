@@ -1,6 +1,6 @@
-import group_theory.congruence.Basic
-import group_theory.congruence.Elementary
-import group_theory.congruence.Transfer
+import GroupTheory.Congruence.Basic
+import GroupTheory.Congruence.Elementary
+import GroupTheory.Congruence.Transfer
 
 namespace OAI
 

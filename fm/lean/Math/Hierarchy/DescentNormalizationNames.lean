@@ -1,4 +1,4 @@
-import hierarchy.DescentNormalize
+import Hierarchy.DescentNormalize
 
 namespace OAI
 /-! # The number of physical renamings on a measured normalization path -/

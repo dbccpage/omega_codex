@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticAdjacentSquare
-import probability.invariant_ising.magnetic.MagneticTerminalCongruence
+import Probability.InvariantIsing.Magnetic.MagneticAdjacentSquare
+import Probability.InvariantIsing.Magnetic.MagneticTerminalCongruence
 
 namespace OAI
 

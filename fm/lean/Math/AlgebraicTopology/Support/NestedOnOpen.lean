@@ -3,10 +3,10 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.NestedLocalization
-import algebraic_topology.support.FlasqueSections
-import algebraic_topology.support.SectionRestrictionIs
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.NestedLocalization
+import AlgebraicTopology.Support.FlasqueSections
+import AlgebraicTopology.Support.SectionRestrictionIs
 
 /-! # Nested On Open -/
 

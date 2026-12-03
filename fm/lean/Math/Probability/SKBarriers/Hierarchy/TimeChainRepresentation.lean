@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarGeneralTerminal
-import probability.sk_barriers.hierarchy.TimeChainSplit
+import Probability.SKBarriers.Scalar.ScalarGeneralTerminal
+import Probability.SKBarriers.Hierarchy.TimeChainSplit
 
 namespace OAI
 

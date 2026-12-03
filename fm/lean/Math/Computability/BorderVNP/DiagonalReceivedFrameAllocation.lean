@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReceivedReportLayoutCast
-import computability.border_vnp.CubeRouteDataLayouts
+import Computability.BorderVNP.DiagonalReceivedReportLayoutCast
+import Computability.BorderVNP.CubeRouteDataLayouts
 
 /-! # The physical cell allocation after reading the installed frame register -/
 

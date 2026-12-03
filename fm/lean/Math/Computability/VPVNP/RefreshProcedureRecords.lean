@@ -1,6 +1,6 @@
-import computability.vpvnp.RefreshHistory
-import computability.vpvnp.RefreshProcedure
-import computability.vpvnp.CompressionProcedureHistory
+import Computability.VPVNP.RefreshHistory
+import Computability.VPVNP.RefreshProcedure
+import Computability.VPVNP.CompressionProcedureHistory
 
 /-!
 # Uniform record bounds for the scheduled expander refresh

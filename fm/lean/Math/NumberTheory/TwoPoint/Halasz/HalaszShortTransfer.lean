@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTypicalRemoval
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalRemoval
 
 namespace OAI
 

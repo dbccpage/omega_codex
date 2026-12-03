@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkScheduledRun
-import computability.vpvnp.CompressorShrinkOutputRate
-import computability.vpvnp.CompressorShrinkGeometryRate
-import computability.vpvnp.CompressorGroupCost
+import Computability.VPVNP.CompressorShrinkScheduledRun
+import Computability.VPVNP.CompressorShrinkOutputRate
+import Computability.VPVNP.CompressorShrinkGeometryRate
+import Computability.VPVNP.CompressorGroupCost
 
 /-! # The per-position rate of a complete scheduled shrinking pass
 

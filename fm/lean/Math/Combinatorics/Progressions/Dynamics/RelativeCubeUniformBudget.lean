@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.RelativeModerateFourierAxis
+import Combinatorics.Progressions.Fourier.RelativeModerateFourierAxis
 
 namespace OAI
 

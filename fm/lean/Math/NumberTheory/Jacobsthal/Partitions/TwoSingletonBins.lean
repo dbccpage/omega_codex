@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.SubsetPrimeBoxMass
-import number_theory.jacobsthal.sieve.ActualCofactorCellData
+import NumberTheory.Jacobsthal.Primes.SubsetPrimeBoxMass
+import NumberTheory.Jacobsthal.Sieve.ActualCofactorCellData
 
 namespace OAI
 

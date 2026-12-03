@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.SphericalBaseProfileRadius
+import Geometry.SmoothYau.Smoothness.SphericalBaseProfileRadius
 
 namespace OAI
 

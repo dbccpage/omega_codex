@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.NuclearPotential
+import Analysis.CoulombRadii.Propagation.NuclearPotential
 
 namespace OAI
 

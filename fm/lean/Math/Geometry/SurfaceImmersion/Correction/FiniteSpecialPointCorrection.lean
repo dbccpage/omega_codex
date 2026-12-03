@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SpecialPointCorrection
+import Geometry.SurfaceImmersion.Correction.SpecialPointCorrection
 
 namespace OAI
 

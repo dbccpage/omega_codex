@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.DirectionChartSampling
-import analysis.lipschitz_hilbert.estimates.PlaneSlopeLipschitz
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Geometry.DirectionChartSampling
+import Analysis.LipschitzHilbert.Estimates.PlaneSlopeLipschitz
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 
 namespace OAI
 

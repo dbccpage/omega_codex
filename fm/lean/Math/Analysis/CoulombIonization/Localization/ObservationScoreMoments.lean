@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.QuantumRawLaw
+import Analysis.CoulombIonization.Localization.QuantumRawLaw
 
 namespace OAI
 

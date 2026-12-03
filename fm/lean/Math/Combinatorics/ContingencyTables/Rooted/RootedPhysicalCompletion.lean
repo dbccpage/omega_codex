@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedAffine
-import combinatorics.contingency_tables.rooted.ForestPhysicalCompletion
+import Combinatorics.ContingencyTables.Rooted.RootedAffine
+import Combinatorics.ContingencyTables.Rooted.ForestPhysicalCompletion
 
 namespace OAI
 

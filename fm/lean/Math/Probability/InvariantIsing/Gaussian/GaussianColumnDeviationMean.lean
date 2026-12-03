@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianColumnDeviation
+import Probability.InvariantIsing.Gaussian.GaussianColumnDeviation
 
 namespace OAI
 

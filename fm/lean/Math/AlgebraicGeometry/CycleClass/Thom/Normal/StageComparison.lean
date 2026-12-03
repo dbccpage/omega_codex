@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.local.SupportEquality
-import algebraic_geometry.cycle_class.thom.local.CompactStage
-import algebraic_geometry.cycle_class.thom.regular.NormalComparison
-import algebraic_geometry.hodge_conjecture.degree_two.OpenExtensionComposition
+import AlgebraicGeometry.CycleClass.Thom.Local.SupportEquality
+import AlgebraicGeometry.CycleClass.Thom.Local.CompactStage
+import AlgebraicGeometry.CycleClass.Thom.Regular.NormalComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenExtensionComposition
 
 /-! # Stage Comparison -/
 

@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Phases
+import Combinatorics.ThinTrees.Phases
 
 namespace OAI
 

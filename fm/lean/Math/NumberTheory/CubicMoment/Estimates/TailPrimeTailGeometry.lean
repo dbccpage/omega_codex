@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TailPrimeGeometry
+import NumberTheory.CubicMoment.Estimates.TailPrimeGeometry
 
 namespace OAI
 

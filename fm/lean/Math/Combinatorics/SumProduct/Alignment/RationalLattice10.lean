@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sum_product.alignment.CubeLocal09
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.CubeLocal09
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.ChainRepresentatives
+import Algebra.Finitistic.Localization.ChainRepresentatives
 
 namespace OAI
 

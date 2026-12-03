@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.FrameLevel
-import representation_theory.theta.geometric.intrinsic_frame.CentralIdentification
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.FrameLevel
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.CentralIdentification
 
 /-! # Level Transport -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.angular.AngularPolynomialHeightCoreBlock
-import number_theory.cubic_moment.estimates.NoncubeCutoffMass
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Angular.AngularPolynomialHeightCoreBlock
+import NumberTheory.CubicMoment.Estimates.NoncubeCutoffMass
 
 namespace OAI
 

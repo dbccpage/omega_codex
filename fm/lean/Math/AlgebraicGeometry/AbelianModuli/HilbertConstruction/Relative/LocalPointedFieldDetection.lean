@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.GraphLocalPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.IntrinsicBoundedPointedDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.GraphLocalPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.IntrinsicBoundedPointedDetection
 
 /-! # Local Pointed Field Detection -/
 

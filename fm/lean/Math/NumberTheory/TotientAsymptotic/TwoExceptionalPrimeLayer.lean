@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.RestrictedPrimeLayer
+import NumberTheory.TotientAsymptotic.RestrictedPrimeLayer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.FixedProjectionErrorLemmas
-import computability.perfect_completeness.foundations.SourcePhysicalSourceSwapLemmas
-import computability.perfect_completeness.reduction.FixedCallBudgetLemmas
+import Computability.PerfectCompleteness.Decoding.FixedProjectionErrorLemmas
+import Computability.PerfectCompleteness.Foundations.SourcePhysicalSourceSwapLemmas
+import Computability.PerfectCompleteness.Reduction.FixedCallBudgetLemmas
 
 namespace OAI
 

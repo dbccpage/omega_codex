@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.AlgebraicResidueTensor
-import ring_theory.multiplicity.ArbitraryCoefficientField
-import ring_theory.multiplicity.CompleteResidueExtension
+import RingTheory.Multiplicity.AlgebraicResidueTensor
+import RingTheory.Multiplicity.ArbitraryCoefficientField
+import RingTheory.Multiplicity.CompleteResidueExtension
 
 namespace OAI
 

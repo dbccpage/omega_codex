@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairDualZeroRecovery
-import algebraic_geometry.pel_moduli.integral_model.prescribed.PoincareGluingIso
-import algebraic_geometry.pel_moduli.integral_model.scalar_poincare.DualZeroGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairDualZeroRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.PoincareGluingIso
+import AlgebraicGeometry.PELModuli.IntegralModel.ScalarPoincare.DualZeroGluing
 
 /-! # Pair Dual Zero Gluing -/
 

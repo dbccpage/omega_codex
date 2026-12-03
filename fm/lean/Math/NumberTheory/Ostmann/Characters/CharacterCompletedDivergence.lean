@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterGammaGrowthSequence
-import number_theory.ostmann.characters.CharacterRightLogDerivativeBound
+import NumberTheory.Ostmann.ZeroDensity.CharacterGammaGrowthSequence
+import NumberTheory.Ostmann.Characters.CharacterRightLogDerivativeBound
 
 namespace OAI
 

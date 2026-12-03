@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.finite_fourier.NilpotentChains
+import LinearAlgebra.FiniteFourier.NilpotentChains
 
 /-! # Finite-state transfer matrices and rank perturbations -/
 

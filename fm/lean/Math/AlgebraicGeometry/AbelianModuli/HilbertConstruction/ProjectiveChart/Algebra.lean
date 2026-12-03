@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Evaluation
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Projective
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Evaluation
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Projective
 
 /-! # Algebra -/
 

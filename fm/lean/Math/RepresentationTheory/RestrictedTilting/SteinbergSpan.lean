@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.StableRestriction
-import representation_theory.restricted_tilting.RepProducts
+import RepresentationTheory.RestrictedTilting.StableRestriction
+import RepresentationTheory.RestrictedTilting.RepProducts
 
 namespace OAI
 

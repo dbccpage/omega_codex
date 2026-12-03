@@ -1,5 +1,5 @@
-import geometry.einstein_four.HessianTraceEquation
-import geometry.einstein_four.MatrixSlotCubic
+import Geometry.EinsteinFour.HessianTraceEquation
+import Geometry.EinsteinFour.MatrixSlotCubic
 
 namespace OAI
 

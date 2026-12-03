@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.NonpositiveProjectiveResolution
-import number_theory.padic_hodge.integral_comparison.RegularSequenceKoszul
-import number_theory.padic_hodge.integral_comparison.projective_resolution.Hom
+import NumberTheory.PadicHodge.IntegralComparison.NonpositiveProjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.RegularSequenceKoszul
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveResolution.Hom
 import Mathlib.Algebra.Category.ModuleCat.Projective
 
 /-! # Projective Resolution -/

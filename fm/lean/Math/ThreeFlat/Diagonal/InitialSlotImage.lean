@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorWordEncoding
-import three_flat.diagonal.SlotImage
+import ThreeFlat.Diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.SlotImage
 
 namespace OAI
 /-! # Six physical fields of the cyclic straight/flip cursor -/

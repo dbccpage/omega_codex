@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileClamp
-import probability.sk_barriers.parisi.QuantileVariation
+import Probability.SKBarriers.Parisi.QuantileClamp
+import Probability.SKBarriers.Parisi.QuantileVariation
 
 namespace OAI
 

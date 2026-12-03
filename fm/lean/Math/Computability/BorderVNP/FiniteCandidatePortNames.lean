@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedNamedPortHeaders
 
 /-! # Original private incidence rows in the finite candidate's flattened terminal -/
 

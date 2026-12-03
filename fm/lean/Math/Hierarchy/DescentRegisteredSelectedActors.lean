@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredSelectedIngress
-import hierarchy.DescentReachedOwnerEvidence
-import hierarchy.DescentMaterialActorPadding
+import Hierarchy.DescentRegisteredSelectedIngress
+import Hierarchy.DescentReachedOwnerEvidence
+import Hierarchy.DescentMaterialActorPadding
 
 namespace OAI
 /-! # The accepted donor board counts every paid actor at its measured normalized address -/

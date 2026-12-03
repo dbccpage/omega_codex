@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.LinePullbackKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineEqualityBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.LinePullbackKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineEqualityBaseChange
 
 /-! # Character Equality Open -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalHeaderEmit
+import Hierarchy.DescentTerminalHeaderEmit
 
 namespace OAI
 /-! # Actual bounded scatter from the original draft and a later preserved snapshot -/

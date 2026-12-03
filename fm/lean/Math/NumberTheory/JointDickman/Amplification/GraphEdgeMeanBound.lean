@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.GraphEdgePeriod
+import NumberTheory.JointDickman.Amplification.GraphEdgePeriod
 
 namespace OAI
 

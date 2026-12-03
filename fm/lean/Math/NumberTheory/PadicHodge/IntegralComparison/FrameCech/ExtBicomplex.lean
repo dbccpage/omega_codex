@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Bicomplex
-import number_theory.padic_hodge.integral_comparison.frame_cech.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Bicomplex
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.CoefficientNaturality
 
 /-! # Ext Bicomplex -/
 

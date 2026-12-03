@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.MetricCoords
-import geometry.taming_compatibility.charts.FiniteCharts
-import geometry.taming_compatibility.differential_forms.MetricDensity
+import Geometry.TamingCompatibility.DifferentialForms.MetricCoords
+import Geometry.TamingCompatibility.Charts.FiniteCharts
+import Geometry.TamingCompatibility.DifferentialForms.MetricDensity
 
 namespace OAI
 

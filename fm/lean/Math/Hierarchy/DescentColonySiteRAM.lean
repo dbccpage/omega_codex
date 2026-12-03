@@ -1,6 +1,6 @@
-import hierarchy.DescentColonyNativeBatch
-import hierarchy.DescentColonyPermutationRAM
-import hierarchy.DescentColonyPhysicalCensus
+import Hierarchy.DescentColonyNativeBatch
+import Hierarchy.DescentColonyPermutationRAM
+import Hierarchy.DescentColonyPhysicalCensus
 
 namespace OAI
 /-! # Pulling all site loads through a candidate multiplier and finding its census -/

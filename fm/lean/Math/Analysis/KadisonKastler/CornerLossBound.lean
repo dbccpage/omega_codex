@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CornerProjectionRefinement
+import Analysis.KadisonKastler.CornerProjectionRefinement
 
 namespace OAI
 

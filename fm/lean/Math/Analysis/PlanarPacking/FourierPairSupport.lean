@@ -1,4 +1,4 @@
-import analysis.planar_packing.Entire
+import Analysis.PlanarPacking.Entire
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 import Mathlib.MeasureTheory.Integral.Prod
 

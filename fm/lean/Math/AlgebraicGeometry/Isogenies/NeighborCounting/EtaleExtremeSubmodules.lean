@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.EtaleLineInclusion
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.EtaleLineInclusion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
 
 /-! # Etale Extreme Submodules -/
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedCommonCoarsePartition
-import combinatorics.progressions.estimates.AllocatedGenuineCoverFromRaw
-import combinatorics.progressions.estimates.PreparedUniformEarlyRadiusWithCutoff
-import combinatorics.progressions.polynomial.AllocatedCommonCoarseLogPolynomial
+import Combinatorics.Progressions.Estimates.AllocatedCommonCoarsePartition
+import Combinatorics.Progressions.Estimates.AllocatedGenuineCoverFromRaw
+import Combinatorics.Progressions.Estimates.PreparedUniformEarlyRadiusWithCutoff
+import Combinatorics.Progressions.Polynomial.AllocatedCommonCoarseLogPolynomial
 
 namespace OAI
 

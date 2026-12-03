@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ProjectedReal
-import probability.sk_gap.localization.Bilinear
+import Probability.SKGap.Localization.ProjectedReal
+import Probability.SKGap.Localization.Bilinear
 
 namespace OAI
 

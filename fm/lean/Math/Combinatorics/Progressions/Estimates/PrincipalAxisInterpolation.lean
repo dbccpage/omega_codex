@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerAxisPrincipalLaw
-import combinatorics.progressions.lattices.PrincipalIntegerInterpolation
+import Combinatorics.Progressions.Lattices.IntegerAxisPrincipalLaw
+import Combinatorics.Progressions.Lattices.PrincipalIntegerInterpolation
 
 namespace OAI
 

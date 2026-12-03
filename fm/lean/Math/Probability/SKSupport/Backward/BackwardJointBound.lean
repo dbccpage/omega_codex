@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.DerivVarianceHeatCurve
+import Probability.SKSupport.Foundations.DerivVarianceHeatCurve
 
 namespace OAI
 

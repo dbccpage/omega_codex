@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.UniversalFamilyRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackLevelCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.FamilyHomGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.UniversalFamilyRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackLevelCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.FamilyHomGluing
 
 /-! # Open Descent -/
 

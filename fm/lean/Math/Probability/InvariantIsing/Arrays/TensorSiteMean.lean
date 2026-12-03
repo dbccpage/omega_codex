@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorSiteComparison
+import Probability.InvariantIsing.Arrays.TensorSiteComparison
 
 namespace OAI
 

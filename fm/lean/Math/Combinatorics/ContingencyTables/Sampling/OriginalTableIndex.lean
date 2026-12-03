@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.OriginalTableBox
-import combinatorics.contingency_tables.dense.GridIndexProgram
+import Combinatorics.ContingencyTables.Sampling.OriginalTableBox
+import Combinatorics.ContingencyTables.Dense.GridIndexProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.BaseChangeSupport
-import algebraic_geometry.intersection_theory.projection_formula.IsolatedSupportCover
-import algebraic_geometry.intersection_theory.projection_formula.GeometricSupportLocalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BaseChangeSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IsolatedSupportCover
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricSupportLocalization
 
 /-! # Cover Isolation -/
 

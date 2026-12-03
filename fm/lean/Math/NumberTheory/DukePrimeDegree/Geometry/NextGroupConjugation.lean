@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NextGroupCoordinates
+import NumberTheory.DukePrimeDegree.Geometry.NextGroupCoordinates
 
 namespace OAI
 

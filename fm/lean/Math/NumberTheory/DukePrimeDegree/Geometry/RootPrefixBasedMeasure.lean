@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixRegularKernel
-import number_theory.duke_prime_degree.geometry.RemainingRebase
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixRegularKernel
+import NumberTheory.DukePrimeDegree.Geometry.RemainingRebase
 
 namespace OAI
 

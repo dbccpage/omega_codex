@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceDetLayout
-import optimization.linear_programming.compression.ServiceTableAddress
+import Optimization.LinearProgramming.Compression.ServiceDetLayout
+import Optimization.LinearProgramming.Compression.ServiceTableAddress
 
 namespace OAI
 namespace Optimization

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorHomDifferential
-import algebra.auslander_reiten.tensor.ExternalTensorCubicChain
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomDifferential
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCubicChain
 
 namespace OAI
 

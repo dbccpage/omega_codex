@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.SmoothPrimeComparison
-import number_theory.ostmann.arithmetic.MovingSmoothPolynomials
+import NumberTheory.Ostmann.Arithmetic.SmoothPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.MovingSmoothPolynomials
 
 namespace OAI
 

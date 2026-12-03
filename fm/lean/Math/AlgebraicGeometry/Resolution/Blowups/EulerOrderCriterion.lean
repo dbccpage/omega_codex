@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.DifferentialCoefficientOrder
-import algebraic_geometry.resolution.blowups.DifferentialIdealTransform
+import AlgebraicGeometry.Resolution.Blowups.DifferentialCoefficientOrder
+import AlgebraicGeometry.Resolution.Blowups.DifferentialIdealTransform
 
 /-! # Euler Order Criterion -/
 

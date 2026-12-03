@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.AtTwoPrimeBlockBasis
-import linear_algebra.finite_fourier.AtTwoPrimePeriods
-import linear_algebra.finite_fourier.deformation.AtTwoPrimePresentation
-import linear_algebra.finite_fourier.PrimeAxisEigenspace
-import linear_algebra.finite_fourier.deformation.ConvolutionPrimeQuadratic
+import LinearAlgebra.FiniteFourier.AtTwoPrimeBlockBasis
+import LinearAlgebra.FiniteFourier.AtTwoPrimePeriods
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimePresentation
+import LinearAlgebra.FiniteFourier.PrimeAxisEigenspace
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionPrimeQuadratic
 
 /-! # The nonscalar prime-axis factor over the odd-denominator coefficients
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketSolverBounds
-import optimization.linear_programming.price_game.MarketPotentialsCost
+import Optimization.LinearProgramming.PriceGame.MarketSolverBounds
+import Optimization.LinearProgramming.PriceGame.MarketPotentialsCost
 
 /-! # Polynomial-size intermediates for the finite market solver
 

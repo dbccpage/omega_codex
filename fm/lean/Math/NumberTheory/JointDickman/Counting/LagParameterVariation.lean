@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.EndpointParameterVariation
+import NumberTheory.JointDickman.Amplification.EndpointParameterVariation
 
 namespace OAI
 

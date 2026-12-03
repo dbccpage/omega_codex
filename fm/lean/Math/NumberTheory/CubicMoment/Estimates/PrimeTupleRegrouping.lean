@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.StructuredConvolution
+import NumberTheory.CubicMoment.Estimates.StructuredConvolution
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockMatrixUnits
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockMatrixUnits
 
 /-! # Matrix Elimination -/
 

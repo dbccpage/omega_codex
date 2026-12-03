@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.KernelJetExtendedControl
+import Combinatorics.Progressions.Linear.KernelJetExtendedControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.FiniteSpatialShell
+import MeasureTheory.Falconer.Shells.FiniteSpatialShell
 
 namespace OAI
 

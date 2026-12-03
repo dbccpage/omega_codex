@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.RestrictedDiagrams
+import Combinatorics.StripMass.RestrictedDiagrams
 
 namespace OAI
 

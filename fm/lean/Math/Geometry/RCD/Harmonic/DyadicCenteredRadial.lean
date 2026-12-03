@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.CanonicalCenteredFits
+import Geometry.RCD.Coordinates.CanonicalCenteredFits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSiteEpochs
-import computability.border_vnp.ShortenEpochRoundExecutionRecords
+import Computability.BorderVNP.PackedSiteEpochs
+import Computability.BorderVNP.ShortenEpochRoundExecutionRecords
 
 /-! # Retained records of each selected outer profile history
 

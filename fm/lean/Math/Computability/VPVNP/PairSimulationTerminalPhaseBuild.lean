@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalDeterministic
+import Computability.VPVNP.PairSimulationTerminalDeterministic
 
 /-!
 # Constructing the five terminal phases from native worker runs

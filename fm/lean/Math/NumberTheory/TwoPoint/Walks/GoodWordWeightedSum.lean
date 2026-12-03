@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.GoodColumnSum
-import number_theory.two_point.bounds.PaddingWordSum
+import NumberTheory.TwoPoint.Bounds.GoodColumnSum
+import NumberTheory.TwoPoint.Bounds.PaddingWordSum
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.GridReuseNetwork
-import hierarchy.GridReuseMixed
-import hierarchy.GridReuseRescale
-import hierarchy.GridPriceReindex
-import hierarchy.GridReuseScale
-import hierarchy.PointwiseCollapse
+import Hierarchy.GridReuseNetwork
+import Hierarchy.GridReuseMixed
+import Hierarchy.GridReuseRescale
+import Hierarchy.GridPriceReindex
+import Hierarchy.GridReuseScale
+import Hierarchy.PointwiseCollapse
 
 namespace OAI
 /-! # Grid reuse with separate pins and shared catalyst junctions -/

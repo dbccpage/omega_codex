@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.disjoint.FactorBlowupIso
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealCancellation
-import algebraic_geometry.resolution.blowups.disjoint.CenterPermissibility
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorBlowupIso
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealCancellation
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.CenterPermissibility
 
 /-! # Factor Controlled Transform -/
 

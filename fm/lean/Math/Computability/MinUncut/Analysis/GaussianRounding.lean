@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussianDensityError
-import computability.min_uncut.estimates.ConditionalRounding
+import Computability.MinUncut.Analysis.GaussianDensityError
+import Computability.MinUncut.Estimates.ConditionalRounding
 
 namespace OAI
 

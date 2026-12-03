@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularSelectedMass
-import geometry.rcd.coordinates.RegularCutoffDerivatives
-import geometry.rcd.coordinates.PatchAssembly
+import Geometry.RCD.Coordinates.RegularSelectedMass
+import Geometry.RCD.Coordinates.RegularCutoffDerivatives
+import Geometry.RCD.Coordinates.PatchAssembly
 
 namespace OAI
 

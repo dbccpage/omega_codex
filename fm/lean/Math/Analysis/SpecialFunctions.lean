@@ -1,1 +1,1 @@
-import analysis.special_functions.conjugate_exponent.Basic
+import Analysis.SpecialFunctions.ConjugateExponent.Basic

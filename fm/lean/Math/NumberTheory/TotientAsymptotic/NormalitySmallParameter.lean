@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PublishedNormality
+import NumberTheory.TotientAsymptotic.PublishedNormality
 
 namespace OAI
 

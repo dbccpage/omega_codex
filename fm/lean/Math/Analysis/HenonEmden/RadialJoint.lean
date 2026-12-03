@@ -1,4 +1,4 @@
-import analysis.henon_emden.RadialGradient
+import Analysis.HenonEmden.RadialGradient
 
 namespace OAI
 

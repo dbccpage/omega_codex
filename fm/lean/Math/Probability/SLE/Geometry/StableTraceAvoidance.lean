@@ -1,6 +1,6 @@
-import probability.sle.loewner.RealBoundaryTraceAvoidance
-import probability.sle.loewner.LoewnerCompactDriverNeighborhood
-import probability.sle.loewner.LoewnerTraceHeight
+import Probability.SLE.Loewner.RealBoundaryTraceAvoidance
+import Probability.SLE.Loewner.LoewnerCompactDriverNeighborhood
+import Probability.SLE.Loewner.LoewnerTraceHeight
 
 namespace OAI
 

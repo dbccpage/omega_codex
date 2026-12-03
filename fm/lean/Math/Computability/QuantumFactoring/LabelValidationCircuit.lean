@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.OrderCandidateLaw
-import computability.quantum_factoring.RetrospectiveCircuit
+import Computability.QuantumFactoring.OrderCandidateLaw
+import Computability.QuantumFactoring.RetrospectiveCircuit
 
 namespace OAI
 

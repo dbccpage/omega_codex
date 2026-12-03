@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PointedLocalEquiv
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PointedLocalEquiv
 
 /-! # Pointed Squares -/
 

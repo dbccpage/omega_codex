@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.SmallCochainCechComparison
+import AlgebraicTopology.Cohomology.Singular.SmallCochainCechComparison
 import Mathlib.Algebra.Exact.Basic
 
 /-! # Small Cochain Cech Exact -/

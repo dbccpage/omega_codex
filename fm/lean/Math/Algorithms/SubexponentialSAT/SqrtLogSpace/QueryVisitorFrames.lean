@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryExecution
-import algorithms.subexponential_sat.sqrt_log_space.FactorArithmeticFrames
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumAssembly
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorArithmeticFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumAssembly
 
 /-! Static register frames for the concrete tuple visitor. The frame follows
 from the actual instructions and embeddings, including the ambient overlay.

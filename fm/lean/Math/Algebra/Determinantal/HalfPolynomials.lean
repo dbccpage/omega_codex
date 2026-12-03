@@ -1,4 +1,4 @@
-import algebra.determinantal.FilteredPlane
+import Algebra.Determinantal.FilteredPlane
 
 namespace OAI
 

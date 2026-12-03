@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AdditiveFourier
-import number_theory.ostmann.characters.AffineCoefficients
+import NumberTheory.Ostmann.Characters.AdditiveFourier
+import NumberTheory.Ostmann.Characters.AffineCoefficients
 
 namespace OAI
 

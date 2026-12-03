@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.ostmann.zero_density.FiniteDecay
+import NumberTheory.Ostmann.ZeroDensity.FiniteDecay
 
 namespace OAI
 

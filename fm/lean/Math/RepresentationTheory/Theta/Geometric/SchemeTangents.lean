@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.RegularTangent
-import representation_theory.theta.geometric.TangentNeighborhoods
-import representation_theory.theta.geometric.TangentSourcesBased
+import RepresentationTheory.Theta.Geometric.RegularTangent
+import RepresentationTheory.Theta.Geometric.TangentNeighborhoods
+import RepresentationTheory.Theta.Geometric.TangentSourcesBased
 
 /-! # Scheme Tangents -/
 

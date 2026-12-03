@@ -1,4 +1,4 @@
-import hierarchy.ProbePotential
+import Hierarchy.ProbePotential
 
 namespace OAI
 /-! # Exact integer reserve slices and the finite mesh purchase account -/

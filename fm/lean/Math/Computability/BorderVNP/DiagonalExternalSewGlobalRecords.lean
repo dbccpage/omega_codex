@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExternalSewPhysicalVolume
+import Computability.BorderVNP.DiagonalExternalSewPhysicalVolume
 
 /-! # Total number of live exterior cable descriptors
 

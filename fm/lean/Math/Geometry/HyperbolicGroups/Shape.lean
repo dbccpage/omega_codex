@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.Coincidence
-import geometry.hyperbolic_groups.Occurrence
+import Geometry.HyperbolicGroups.Coincidence
+import Geometry.HyperbolicGroups.Occurrence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HeightOne
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierModel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HeightOne
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierModel
 
 /-! # Finite Torsion -/
 

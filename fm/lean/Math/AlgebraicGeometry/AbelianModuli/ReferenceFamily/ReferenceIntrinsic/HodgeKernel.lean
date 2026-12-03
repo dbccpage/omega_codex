@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MarkedAction
-import algebraic_geometry.abelian_moduli.reference_family.reference.ComplexCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MarkedAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ComplexCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodProjection
 
 /-! # Hodge Kernel -/
 

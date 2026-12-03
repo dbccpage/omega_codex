@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGroupCovariance
-import probability.invariant_ising.cavity.CavityHaarRank
+import Probability.InvariantIsing.Cavity.CavityGroupCovariance
+import Probability.InvariantIsing.Cavity.CavityHaarRank
 
 namespace OAI
 

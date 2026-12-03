@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeTable
-import computability.integer_multiplication.strip.Narrow
-import computability.integer_multiplication.loom.Fare
+import Computability.NearSquareRoot.InterchangeTable
+import Computability.IntegerMultiplication.Strip.Narrow
+import Computability.IntegerMultiplication.Loom.Fare
 
 /-!
 # Seeding constant rows of packed symbols

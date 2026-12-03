@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.FormsFunctor
-import algebraic_geometry.crystalline.cohomology.affine.Cech
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.FormsFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Cech
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
 
 /-! # Cech -/
 

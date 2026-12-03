@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileRightContact
-import measure_theory.falconer.fourier.ProfileDerivativePoint
+import MeasureTheory.Falconer.Recursion.ProfileRightContact
+import MeasureTheory.Falconer.Fourier.ProfileDerivativePoint
 
 namespace OAI
 

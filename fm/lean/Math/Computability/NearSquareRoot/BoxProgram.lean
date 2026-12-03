@@ -1,7 +1,7 @@
-import computability.near_square_root.BoxScanTask
-import computability.near_square_root.BoxParameterTask
-import computability.near_square_root.BoxCoprimeTest
-import computability.near_square_root.PhaseProgramRelease
+import Computability.NearSquareRoot.BoxScanTask
+import Computability.NearSquareRoot.BoxParameterTask
+import Computability.NearSquareRoot.BoxCoprimeTest
+import Computability.NearSquareRoot.PhaseProgramRelease
 
 /-! # Fixed polynomial-time program producing the densely occupied coprime box
 

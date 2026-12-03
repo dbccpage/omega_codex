@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingEstimates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingEstimates
 
 namespace OAI
 

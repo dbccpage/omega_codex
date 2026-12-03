@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.QuadraticDoublePoints
-import geometry.surface_immersion.whitney.CrosscapKernelLine
+import Geometry.SurfaceImmersion.Whitney.QuadraticDoublePoints
+import Geometry.SurfaceImmersion.Whitney.CrosscapKernelLine
 
 namespace OAI
 

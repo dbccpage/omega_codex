@@ -1,6 +1,6 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.estimates.FiniteMarkedFreezingCellBound
-import combinatorics.progressions.sampling.NativeMarkedFreezingSliceScore
+import Combinatorics.Progressions.Estimates.FiniteMarkedFreezingCellBound
+import Combinatorics.Progressions.Sampling.NativeMarkedFreezingSliceScore
 
 namespace OAI
 

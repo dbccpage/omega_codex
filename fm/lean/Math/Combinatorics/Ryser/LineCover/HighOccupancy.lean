@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.HighSamples
-import combinatorics.ryser.line_cover.DisjointPairs
+import Combinatorics.Ryser.LineCover.HighSamples
+import Combinatorics.Ryser.LineCover.DisjointPairs
 
 namespace OAI
 

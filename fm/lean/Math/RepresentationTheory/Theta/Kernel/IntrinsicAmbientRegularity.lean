@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicGlobalLattice
-import representation_theory.theta.Definitions
+import RepresentationTheory.Theta.Kernel.IntrinsicGlobalLattice
+import RepresentationTheory.Theta.Definitions
 
 /-! # Intrinsic Ambient Regularity -/
 

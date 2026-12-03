@@ -1,6 +1,6 @@
-import hierarchy.ProbeStockQuotes
-import hierarchy.ProtocolRAMPurchaseDensity
-import hierarchy.ProbePayloadStrip
+import Hierarchy.ProbeStockQuotes
+import Hierarchy.ProtocolRAMPurchaseDensity
+import Hierarchy.ProbePayloadStrip
 
 namespace OAI
 /-! # The same motion energy on the typed commodity plane and on the actual CT scan -/

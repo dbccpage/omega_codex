@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.FieldExtension
+import LinearAlgebra.MatrixExponent.FieldExtension
 import Mathlib.Algebra.Algebra.ZMod
 import Mathlib.Algebra.Field.ZMod
 

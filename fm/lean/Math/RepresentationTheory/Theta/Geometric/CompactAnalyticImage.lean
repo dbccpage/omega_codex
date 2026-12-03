@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CompactInjectiveLinearImage
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeNormalization
+import RepresentationTheory.Theta.Geometric.CompactInjectiveLinearImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeNormalization
 
 /-! # Compact Analytic Image -/
 

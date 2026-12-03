@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedResolvent
-import geometry.prescribed_potential.ComplexKernel
-import geometry.prescribed_potential.GlobalSmooth
+import Geometry.PrescribedPotential.CompletedResolvent
+import Geometry.PrescribedPotential.ComplexKernel
+import Geometry.PrescribedPotential.GlobalSmooth
 
 namespace OAI
 

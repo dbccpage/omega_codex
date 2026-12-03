@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.SubgroupBarResolution
+import GroupTheory.PolycyclicRecognition.Finiteness.SubgroupBarResolution
 import Mathlib.GroupTheory.GroupAction.ConjAct
 
 namespace OAI

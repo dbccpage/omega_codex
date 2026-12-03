@@ -1,9 +1,9 @@
-import computability.unique_games.pcp.CleanupLemmas
-import computability.unique_games.pcp.CompareLoop
-import computability.unique_games.pcp.EmitRows
-import computability.unique_games.pcp.InputLemmas
-import computability.unique_games.pcp.RuntimeModel
-import computability.unique_games.pcp.Setup
+import Computability.UniqueGames.PCP.CleanupLemmas
+import Computability.UniqueGames.PCP.CompareLoop
+import Computability.UniqueGames.PCP.EmitRows
+import Computability.UniqueGames.PCP.InputLemmas
+import Computability.UniqueGames.PCP.RuntimeModel
+import Computability.UniqueGames.PCP.Setup
 
 namespace OAI
 

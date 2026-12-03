@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaKernelFirstBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaKernelFirstBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.KernelPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.KernelPairing
 
 /-! # Pairing Values -/
 

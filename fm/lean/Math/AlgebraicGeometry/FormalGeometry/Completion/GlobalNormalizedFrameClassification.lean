@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameMonomorphism
-import algebraic_geometry.formal_geometry.completion.rigidified.FrameUniversal
-import algebraic_geometry.formal_geometry.completion.MonomorphismLocalLifts
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameMonomorphism
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.FrameUniversal
+import AlgebraicGeometry.FormalGeometry.Completion.MonomorphismLocalLifts
 
 /-! # Global Normalized Frame Classification -/
 

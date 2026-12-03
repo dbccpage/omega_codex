@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.PoweringPlanBudget
-import computability.max_cut.pcp.PoweringRowHeaderSemantics
+import Computability.MaxCut.Games.PoweringPlanBudget
+import Computability.MaxCut.PCP.PoweringRowHeaderSemantics
 
 namespace OAI
 

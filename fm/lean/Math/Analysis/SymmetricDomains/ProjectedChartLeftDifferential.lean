@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ChartLeftDensityJacobian
+import Analysis.SymmetricDomains.ChartLeftDensityJacobian
 
 namespace OAI
 

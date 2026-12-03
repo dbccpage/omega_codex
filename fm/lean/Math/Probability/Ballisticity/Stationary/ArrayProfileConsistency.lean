@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.estimates.LocalRadiusOrder
-import probability.ballisticity.crossings.BadCrossingLaw
-import probability.ballisticity.estimates.AllOffsetConsistency
-import probability.ballisticity.stationary.BadArraySampling
+import Probability.Ballisticity.Estimates.LocalRadiusOrder
+import Probability.Ballisticity.Crossings.BadCrossingLaw
+import Probability.Ballisticity.Estimates.AllOffsetConsistency
+import Probability.Ballisticity.Stationary.BadArraySampling
 
 namespace OAI
 

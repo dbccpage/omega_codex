@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.IntegerFourRows
+import Analysis.LaughlinGap.IntegerFourRows
 
 namespace OAI
 

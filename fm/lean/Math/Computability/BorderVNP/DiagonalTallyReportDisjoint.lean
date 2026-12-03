@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportRanges
+import Computability.BorderVNP.DiagonalTallyReportRanges
 
 /-! # Separation of chronological writes into the four bundle streams and cell banks -/
 

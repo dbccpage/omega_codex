@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FiniteTypeCoefficientBase
+import ArithmeticGeometry.Models.SpreadingOut.FiniteTypeCoefficientBase
 import Mathlib.RingTheory.DedekindDomain.Dvr
 
 /-! # Dedekind Coefficient -/

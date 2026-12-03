@@ -1,5 +1,5 @@
-import analysis.normed.function.sobolev.reflection.Measure
-import analysis.normed.function.sobolev.HalfspaceTest
+import Analysis.Normed.Function.Sobolev.Reflection.Measure
+import Analysis.Normed.Function.Sobolev.HalfspaceTest
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

@@ -1,6 +1,6 @@
-import analysis.modular_theory.CornerGNSRange
-import analysis.modular_theory.CornerRightVectors
-import analysis.operator_algebra.GNSHomIntertwining
+import Analysis.ModularTheory.CornerGNSRange
+import Analysis.ModularTheory.CornerRightVectors
+import Analysis.OperatorAlgebra.GNSHomIntertwining
 
 namespace OAI
 

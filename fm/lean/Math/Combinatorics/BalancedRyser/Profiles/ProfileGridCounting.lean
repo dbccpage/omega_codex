@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Measure.Prod
-import combinatorics.balanced_ryser.incidence.ProfileEmpiricalIncidence
-import combinatorics.balanced_ryser.profiles.ProfileGridProducts
+import Combinatorics.BalancedRyser.Incidence.ProfileEmpiricalIncidence
+import Combinatorics.BalancedRyser.Profiles.ProfileGridProducts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.operator_algebra.FinitePredualConjugation
-import analysis.tracial_splitting.Hypertraces
+import Analysis.OperatorAlgebra.FinitePredualConjugation
+import Analysis.TracialSplitting.Hypertraces
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaExponential
-import number_theory.cubic_moment.estimates.ThetaMellinSplit
+import NumberTheory.CubicMoment.Theta.CubicThetaExponential
+import NumberTheory.CubicMoment.Estimates.ThetaMellinSplit
 
 namespace OAI
 

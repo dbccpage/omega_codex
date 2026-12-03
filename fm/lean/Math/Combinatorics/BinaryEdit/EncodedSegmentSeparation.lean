@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.CodeAdditive
-import combinatorics.binary_edit.UnequalSegments
-import combinatorics.binary_edit.EncodingIndex
+import Combinatorics.BinaryEdit.CodeAdditive
+import Combinatorics.BinaryEdit.UnequalSegments
+import Combinatorics.BinaryEdit.EncodingIndex
 
 namespace OAI
 

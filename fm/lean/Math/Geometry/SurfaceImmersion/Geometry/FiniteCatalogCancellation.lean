@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialFixedCancellation
+import Geometry.SurfaceImmersion.Correction.PolynomialFixedCancellation
 
 namespace OAI
 

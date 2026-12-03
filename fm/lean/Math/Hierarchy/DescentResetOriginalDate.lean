@@ -1,4 +1,4 @@
-import hierarchy.DescentResetOriginalBooks
+import Hierarchy.DescentResetOriginalBooks
 
 namespace OAI
 /-! # One fixed execution publishing the public original chronology on an arbitrary memory -/

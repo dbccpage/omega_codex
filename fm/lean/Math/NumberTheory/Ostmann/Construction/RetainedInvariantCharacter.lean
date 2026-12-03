@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RetainedCharacterGraph
+import NumberTheory.Ostmann.Construction.RetainedCharacterGraph
 
 namespace OAI
 

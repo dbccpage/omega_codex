@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.family.CentralNormalizer
-import algebraic_geometry.abelian_moduli.reference_family.Datum
+import RepresentationTheory.Theta.Geometric.Family.CentralNormalizer
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
 
 /-! # Ball Signs -/
 

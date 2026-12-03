@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeCanonicalBoot
+import Computability.BorderVNP.DiagonalNativeCanonicalBoot
 
 /-! # Rejection of every positive signed path on an invalid encoded profile -/
 

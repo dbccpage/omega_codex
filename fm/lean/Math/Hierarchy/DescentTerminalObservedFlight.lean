@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalFullPins
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentExteriorAppendedWords
+import Hierarchy.DescentTerminalFullPins
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorAppendedWords
 
 namespace OAI
 /-! # Observations of the whole guest procedure on a finite binary input -/

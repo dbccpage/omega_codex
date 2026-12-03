@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorGysinProjection
-import algebraic_geometry.cycle_class.thom.normalization_affine.GraphClasses
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorGysinProjection
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.GraphClasses
 
 /-! # Graph Projection -/
 

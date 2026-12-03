@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.MarkedPartitionNumerator
+import Probability.IsingPerceptron.MarkedPartitionNumerator
 
 namespace OAI
 

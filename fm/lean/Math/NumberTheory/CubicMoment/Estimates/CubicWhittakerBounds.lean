@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.CubicBesselPowerDecay
-import number_theory.cubic_moment.estimates.CubicBesselContinuity
-import number_theory.cubic_moment.estimates.CubicWhittakerMellin
+import NumberTheory.CubicMoment.Estimates.CubicBesselPowerDecay
+import NumberTheory.CubicMoment.Estimates.CubicBesselContinuity
+import NumberTheory.CubicMoment.Estimates.CubicWhittakerMellin
 
 namespace OAI
 

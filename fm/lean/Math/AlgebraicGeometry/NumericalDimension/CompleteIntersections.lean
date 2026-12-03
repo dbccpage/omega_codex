@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.HyperplaneDimension
+import AlgebraicGeometry.NumericalDimension.HyperplaneDimension
 
 namespace OAI
 

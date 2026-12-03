@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaInvertedRows
-import number_theory.cubic_moment.theta.CubicThetaTranslatedCuspStrip
-import number_theory.cubic_moment.theta.CubicThetaAutomorphicSections
+import NumberTheory.CubicMoment.Theta.CubicThetaInvertedRows
+import NumberTheory.CubicMoment.Theta.CubicThetaTranslatedCuspStrip
+import NumberTheory.CubicMoment.Theta.CubicThetaAutomorphicSections
 
 namespace OAI
 

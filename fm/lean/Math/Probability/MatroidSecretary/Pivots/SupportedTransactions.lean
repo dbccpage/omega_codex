@@ -1,5 +1,5 @@
-import probability.matroid_secretary.pivots.SupportedQueryModel
-import probability.matroid_secretary.pivots.MarkedTransactions
+import Probability.MatroidSecretary.Pivots.SupportedQueryModel
+import Probability.MatroidSecretary.Pivots.MarkedTransactions
 
 namespace OAI
 

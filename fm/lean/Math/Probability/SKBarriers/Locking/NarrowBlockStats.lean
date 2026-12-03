@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowTimeBlocks
-import probability.sk_barriers.locking.NarrowBlockPenalty
-import probability.sk_barriers.scalar.NegativePenalty
-import probability.sk_barriers.locking.FourBlockTent
+import Probability.SKBarriers.Locking.NarrowTimeBlocks
+import Probability.SKBarriers.Locking.NarrowBlockPenalty
+import Probability.SKBarriers.Scalar.NegativePenalty
+import Probability.SKBarriers.Locking.FourBlockTent
 
 namespace OAI
 

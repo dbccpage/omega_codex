@@ -1,11 +1,11 @@
 import Mathlib
-import probability.sk_gap.localization.FixedTimeQuenched
-import probability.sk_gap.entropy.DisorderWeightedMean
-import probability.sk_gap.brownian.GibbsContinuity
-import probability.sk_gap.posterior.ChannelTranslation
-import probability.sk_gap.brownian.ContinuousPosteriorMass
-import probability.sk_gap.gaussian.GaussianMarginal
-import probability.sk_gap.posterior.QuenchedPosterior
+import Probability.SKGap.Localization.FixedTimeQuenched
+import Probability.SKGap.Entropy.DisorderWeightedMean
+import Probability.SKGap.Brownian.GibbsContinuity
+import Probability.SKGap.Posterior.ChannelTranslation
+import Probability.SKGap.Brownian.ContinuousPosteriorMass
+import Probability.SKGap.Gaussian.GaussianMarginal
+import Probability.SKGap.Posterior.QuenchedPosterior
 
 namespace OAI
 

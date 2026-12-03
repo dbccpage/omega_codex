@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DetectedTranslationMajorBase
+import Combinatorics.Progressions.Estimates.DetectedTranslationMajorBase
 
 namespace OAI
 

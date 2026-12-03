@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ImageAdjointNaturality
-import algebraic_geometry.comparison.betti.acyclic.Functor
+import AlgebraicGeometry.Comparison.Betti.ImageAdjointNaturality
+import AlgebraicGeometry.Comparison.Betti.Acyclic.Functor
 
 /-! # Flasque Derived -/
 

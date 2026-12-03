@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBAmplitude
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSquareRoot
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBAmplitude
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSquareRoot
 
 namespace OAI
 

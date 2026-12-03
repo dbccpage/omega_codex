@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tensor.TensorStableSpanning
-import analysis.kadison_similarity.free_product.WordLevelRepeatedOperators
-import analysis.kadison_similarity.tracial.TracialMatrixTower
+import Analysis.KadisonSimilarity.Tensor.TensorStableSpanning
+import Analysis.KadisonSimilarity.FreeProduct.WordLevelRepeatedOperators
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
 
 namespace OAI
 

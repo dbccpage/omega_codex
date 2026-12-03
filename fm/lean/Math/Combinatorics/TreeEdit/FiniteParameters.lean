@@ -1,7 +1,7 @@
-import combinatorics.tree_edit.FinitePrimes
-import combinatorics.tree_edit.FiniteSpectrum
-import combinatorics.tree_edit.DistortionTransfer
-import combinatorics.tree_edit.RandomCode
+import Combinatorics.TreeEdit.FinitePrimes
+import Combinatorics.TreeEdit.FiniteSpectrum
+import Combinatorics.TreeEdit.DistortionTransfer
+import Combinatorics.TreeEdit.RandomCode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.TotalVariation
+import Computability.MinUncut.Games.TotalVariation
 
 namespace OAI
 

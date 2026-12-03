@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import number_theory.ostmann.supply.PrimeSubsetMass
-import number_theory.ostmann.arithmetic.BulkProductMixtures
+import NumberTheory.Ostmann.Supply.PrimeSubsetMass
+import NumberTheory.Ostmann.Arithmetic.BulkProductMixtures
 
 namespace OAI
 

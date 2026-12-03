@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpIncidencePlanForward
-import algorithms.subexponential_sat.SubexpPlanAlphabetEmit
-import algorithms.subexponential_sat.BankRoutines
-import algorithms.subexponential_sat.SubexpVertexIndexProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpIncidencePlanForward
+import Algorithms.SubexponentialSAT.SubexpPlanAlphabetEmit
+import Algorithms.SubexponentialSAT.BankRoutines
+import Algorithms.SubexponentialSAT.SubexpVertexIndexProgram
 
 namespace OAI.Algorithms
 

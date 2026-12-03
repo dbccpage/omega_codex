@@ -1,4 +1,4 @@
-import analysis.mass_action.CutDecomposition
+import Analysis.MassAction.CutDecomposition
 
 namespace OAI
 

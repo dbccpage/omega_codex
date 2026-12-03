@@ -1,4 +1,4 @@
-import analysis.mahler.ConvexTransfer
+import Analysis.Mahler.ConvexTransfer
 
 namespace OAI
 

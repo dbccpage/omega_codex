@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.VerticalLevelCurve
-import analysis.circle_domains.transfer.LevelChartJacobian
-import analysis.circle_domains.sobolev.CoareaInput
+import Analysis.CircleDomains.Topology.VerticalLevelCurve
+import Analysis.CircleDomains.Transfer.LevelChartJacobian
+import Analysis.CircleDomains.Sobolev.CoareaInput
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Measure.Prod
 

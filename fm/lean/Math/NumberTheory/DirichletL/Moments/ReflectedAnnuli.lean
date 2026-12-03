@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ComparisonReflection
-import number_theory.dirichlet_l.moments.SectorLocalization
+import NumberTheory.DirichletL.Moments.ComparisonReflection
+import NumberTheory.DirichletL.Moments.SectorLocalization
 
 namespace OAI
 

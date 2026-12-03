@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Group.MinMax
-import number_theory.jacobsthal.estimates.SourceCandidateFreezing
-import number_theory.jacobsthal.probability.ArrivalKernelGeometry
+import NumberTheory.Jacobsthal.Estimates.SourceCandidateFreezing
+import NumberTheory.Jacobsthal.Probability.ArrivalKernelGeometry
 
 namespace OAI
 

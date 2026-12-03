@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalScanLink
+import ThreeFlat.RAM.PhysicalScanLink
 
 namespace OAI
 /-! # A callable scan whose interval is loaded from the current stage header -/

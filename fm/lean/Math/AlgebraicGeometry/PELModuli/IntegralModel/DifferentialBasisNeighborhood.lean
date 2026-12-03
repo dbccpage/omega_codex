@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.SmoothEtaleDifferentials
+import AlgebraicGeometry.PELModuli.IntegralModel.SmoothEtaleDifferentials
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree
 
 /-! # Differential Basis Neighborhood -/

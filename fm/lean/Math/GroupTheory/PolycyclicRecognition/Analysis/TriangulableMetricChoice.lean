@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.TriangulableLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.TriangulableLieModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.PrincipalHeightBound
+import NumberTheory.Ostmann.Dirichlet.PrincipalHeightBound
 
 namespace OAI
 

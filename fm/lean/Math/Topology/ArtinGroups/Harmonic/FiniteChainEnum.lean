@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightMap
+import Topology.ArtinGroups.Realizations.WeightMap
 
 namespace OAI
 

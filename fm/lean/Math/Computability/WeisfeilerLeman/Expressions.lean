@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Arithmetic
+import Computability.WeisfeilerLeman.Arithmetic
 
 namespace OAI
 

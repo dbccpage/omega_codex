@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeOuterReserves
-import computability.near_square_root.InterchangeBQuestPack
+import Computability.NearSquareRoot.InterchangeOuterReserves
+import Computability.NearSquareRoot.InterchangeBQuestPack
 
 /-! # Bounded execution of the smaller-row phase
 

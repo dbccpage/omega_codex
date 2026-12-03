@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrimeBounds
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Representatives
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PairedCompletion
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrimeBounds
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Representatives
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PairedCompletion
 
 /-! # Hecke Model -/
 

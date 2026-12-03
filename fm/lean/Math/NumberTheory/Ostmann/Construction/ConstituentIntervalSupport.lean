@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.AtomIntervalRanges
-import number_theory.ostmann.construction.ConstituentPriorBounds
+import NumberTheory.Ostmann.Arithmetic.AtomIntervalRanges
+import NumberTheory.Ostmann.Construction.ConstituentPriorBounds
 
 namespace OAI
 

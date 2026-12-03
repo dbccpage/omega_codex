@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.witt.ReferenceCechHomology
+import NumberTheory.PadicHodge.IntegralComparison.Witt.ReferenceCechHomology
 
 /-! # Reference Cech Composite -/
 

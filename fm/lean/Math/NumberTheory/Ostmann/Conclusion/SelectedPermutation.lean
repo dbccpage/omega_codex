@@ -1,7 +1,7 @@
-import number_theory.ostmann.conclusion.ActualCovariance
-import number_theory.ostmann.conclusion.BulkPositionPermutation
-import number_theory.ostmann.construction.DecompositionAmplitude
-import number_theory.ostmann.construction.InitialSourceChoice
+import NumberTheory.Ostmann.Conclusion.ActualCovariance
+import NumberTheory.Ostmann.Conclusion.BulkPositionPermutation
+import NumberTheory.Ostmann.Construction.DecompositionAmplitude
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
 
 namespace OAI
 

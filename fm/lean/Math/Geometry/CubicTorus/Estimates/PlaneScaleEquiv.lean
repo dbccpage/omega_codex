@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.curvature.CmcStretch
+import Geometry.CubicTorus.Curvature.CmcStretch
 
 namespace OAI
 

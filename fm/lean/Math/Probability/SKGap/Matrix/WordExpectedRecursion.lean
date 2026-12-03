@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.WordLoopLeading
-import probability.sk_gap.localization.MarkedErrorRate
+import Probability.SKGap.Matrix.WordLoopLeading
+import Probability.SKGap.Localization.MarkedErrorRate
 
 namespace OAI
 

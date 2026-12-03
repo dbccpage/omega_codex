@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.FrameCotangent
-import geometry.nodal_sets.elliptic.WeightedLift
+import Geometry.NodalSets.Charts.FrameCotangent
+import Geometry.NodalSets.Elliptic.WeightedLift
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometrySchema
-import computability.border_vnp.PackedHistogramQueries
-import computability.border_vnp.PackedLookup
+import Computability.BorderVNP.CellPacketGeometrySchema
+import Computability.BorderVNP.PackedHistogramQueries
+import Computability.BorderVNP.PackedLookup
 
 /-! # Computing the two dynamic list counts and the live sparse geometry words
 

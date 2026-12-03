@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MaskParameters
-import analysis.lipschitz_hilbert.estimates.TopWeightIntegral
+import Analysis.LipschitzHilbert.Estimates.MaskParameters
+import Analysis.LipschitzHilbert.Estimates.TopWeightIntegral
 
 namespace OAI
 

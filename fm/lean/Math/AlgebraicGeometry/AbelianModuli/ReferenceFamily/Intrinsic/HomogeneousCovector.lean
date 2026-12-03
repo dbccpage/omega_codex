@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomogeneousInvariantRepresentative
-import representation_theory.theta.geometric.HermitianAntiholomorphicCovectors
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomogeneousInvariantRepresentative
+import RepresentationTheory.Theta.Geometric.HermitianAntiholomorphicCovectors
 
 /-! # Homogeneous Covector -/
 

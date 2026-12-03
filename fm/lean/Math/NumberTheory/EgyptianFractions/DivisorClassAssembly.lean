@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DivisorClasses
-import number_theory.egyptian_fractions.DivisorMomentFinalBudget
+import NumberTheory.EgyptianFractions.DivisorClasses
+import NumberTheory.EgyptianFractions.DivisorMomentFinalBudget
 
 namespace OAI
 noncomputable section

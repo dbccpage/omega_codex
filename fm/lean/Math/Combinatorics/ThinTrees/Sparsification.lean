@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.SparsifyGeometry
+import Combinatorics.ThinTrees.SparsifyGeometry
 
 namespace OAI
 

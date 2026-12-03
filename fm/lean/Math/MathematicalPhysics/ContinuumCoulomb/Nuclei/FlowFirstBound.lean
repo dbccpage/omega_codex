@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.FlowJacobianVariation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.FlowJacobianVariation
 
 namespace OAI
 

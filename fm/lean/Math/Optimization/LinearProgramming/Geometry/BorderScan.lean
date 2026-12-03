@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.BorderBatchCode
-import optimization.linear_programming.geometry.BorderScanLoop
+import Optimization.LinearProgramming.Geometry.BorderBatchCode
+import Optimization.LinearProgramming.Geometry.BorderScanLoop
 
 /-! The actual rational triple materializer for one prefix of a signed-minor family. -/
 namespace OAI

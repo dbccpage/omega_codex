@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.CompactQuadratic
-import analysis.biholder_transport.regularity.NormMinMax
+import Analysis.BiholderTransport.LinearAlgebra.CompactQuadratic
+import Analysis.BiholderTransport.Regularity.NormMinMax
 
 namespace OAI
 

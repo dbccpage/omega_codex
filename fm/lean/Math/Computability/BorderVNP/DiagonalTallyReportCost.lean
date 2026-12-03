@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportCellPrefix
+import Computability.BorderVNP.DiagonalTallyReportCellPrefix
 
 /-! # Charging the native report preparation to its physical sparse input -/
 

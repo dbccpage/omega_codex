@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.PointedDiagramTransport
-import algebraic_geometry.pel_moduli.integral_model.WordGeneration
-import algebraic_geometry.pel_moduli.integral_model.projective.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedDiagramTransport
+import AlgebraicGeometry.PELModuli.IntegralModel.WordGeneration
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.CoefficientModels
 
 /-! # Generating -/
 

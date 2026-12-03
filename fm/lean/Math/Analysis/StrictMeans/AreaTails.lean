@@ -1,4 +1,4 @@
-import analysis.strict_means.ImageBounds
+import Analysis.StrictMeans.ImageBounds
 
 namespace OAI
 

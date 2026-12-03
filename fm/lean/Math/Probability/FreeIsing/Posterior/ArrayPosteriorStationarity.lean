@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.ArrayObservation
-import probability.free_ising.conditioning.Naturality
-import probability.free_ising.factors.CoordinateNaturality
-import probability.free_ising.posterior.PlantedStationarity
+import Probability.FreeIsing.Brownian.ArrayObservation
+import Probability.FreeIsing.Conditioning.Naturality
+import Probability.FreeIsing.Factors.CoordinateNaturality
+import Probability.FreeIsing.Posterior.PlantedStationarity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic_frame.UnitGluing
-import representation_theory.theta.geometric.TwistFramesOnSubopens
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.UnitGluing
+import RepresentationTheory.Theta.Geometric.TwistFramesOnSubopens
 
 /-! # Translated Hyperplane Gluing -/
 

@@ -1,7 +1,7 @@
-import analysis.factor_generation.CyclicPredual
-import analysis.factor_generation.FunctionalLimits
-import analysis.factor_generation.MatrixExpectation
-import analysis.factor_generation.PredualOrder
+import Analysis.FactorGeneration.CyclicPredual
+import Analysis.FactorGeneration.FunctionalLimits
+import Analysis.FactorGeneration.MatrixExpectation
+import Analysis.FactorGeneration.PredualOrder
 
 namespace OAI
 

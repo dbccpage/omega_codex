@@ -1,6 +1,6 @@
-import probability.signed_sweeps.PositiveRootTensor
-import probability.signed_sweeps.WordDensity
-import probability.signed_sweeps.WordBlocks
+import Probability.SignedSweeps.PositiveRootTensor
+import Probability.SignedSweeps.WordDensity
+import Probability.SignedSweeps.WordBlocks
 
 namespace OAI
 

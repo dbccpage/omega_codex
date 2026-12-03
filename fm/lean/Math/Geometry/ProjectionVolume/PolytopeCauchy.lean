@@ -1,6 +1,6 @@
-import geometry.projection_volume.PolytopeFront
-import geometry.projection_volume.Brightness
-import geometry.projection_volume.ProjectionReconstruction
+import Geometry.ProjectionVolume.PolytopeFront
+import Geometry.ProjectionVolume.Brightness
+import Geometry.ProjectionVolume.ProjectionReconstruction
 
 namespace OAI
 

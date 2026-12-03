@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.AmpleTensor
-import algebraic_geometry.picard.homomorphisms.SchemePullback
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleTensor
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Graph Polarization Powers -/

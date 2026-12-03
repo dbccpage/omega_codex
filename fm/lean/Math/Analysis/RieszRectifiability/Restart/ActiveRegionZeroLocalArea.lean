@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionZeroSetArea
-import analysis.riesz_rectifiability.restart.ActiveLevelLocalMass
+import Analysis.RieszRectifiability.Restart.ActiveRegionZeroSetArea
+import Analysis.RieszRectifiability.Restart.ActiveLevelLocalMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedLeafOrder
-import hierarchy.DescentTerminalPublicRelative
+import Hierarchy.DescentNamedLeafOrder
+import Hierarchy.DescentTerminalPublicRelative
 
 namespace OAI
 /-! # The actual row address of a public operand in the selected host's directory -/

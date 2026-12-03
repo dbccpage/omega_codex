@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ScalarPotentialFunctions
+import AlgebraicGeometry.DivisorClass.Chern.ScalarPotentialFunctions
 
 /-! # Potential -/
 

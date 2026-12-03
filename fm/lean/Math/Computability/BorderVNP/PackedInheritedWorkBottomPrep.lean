@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkBottom
-import computability.border_vnp.PackedInheritedWorkPrepFrame
+import Computability.BorderVNP.PackedInheritedWorkBottom
+import Computability.BorderVNP.PackedInheritedWorkPrepFrame
 
 /-! # Initial work and extent from the grouped seed's emitted endpoints -/
 

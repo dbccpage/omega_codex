@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.ChartBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.ChartBaseChange
 
 /-! # Overlap Base Change -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.GenericZeroLift
-import algebraic_geometry.picard.theta_construction.PointClosureLocalTest
-import representation_theory.theta.geometric.SpecLocalRings
+import AlgebraicGeometry.Picard.ThetaConstruction.GenericZeroLift
+import AlgebraicGeometry.Picard.ThetaConstruction.PointClosureLocalTest
+import RepresentationTheory.Theta.Geometric.SpecLocalRings
 
 /-! # Relative Specialization -/
 

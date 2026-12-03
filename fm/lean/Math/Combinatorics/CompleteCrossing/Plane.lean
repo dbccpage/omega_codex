@@ -1,8 +1,8 @@
-import combinatorics.complete_crossing.Drawing
-import combinatorics.crossing.ClosedPolygonIntersection
-import combinatorics.crossing.IntervalSegmentStrict
-import combinatorics.crossing.OrderedAffineSubdivision
-import combinatorics.crossing.PolygonalArcInjective
+import Combinatorics.CompleteCrossing.Drawing
+import Combinatorics.Crossing.ClosedPolygonIntersection
+import Combinatorics.Crossing.IntervalSegmentStrict
+import Combinatorics.Crossing.OrderedAffineSubdivision
+import Combinatorics.Crossing.PolygonalArcInjective
 import Mathlib.Topology.Homeomorph.Lemmas
 import Mathlib.Topology.Order.IntermediateValue
 

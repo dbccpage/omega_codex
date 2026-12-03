@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SectionWeightedBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.SectionWeightedBoxes
 
 namespace OAI
 

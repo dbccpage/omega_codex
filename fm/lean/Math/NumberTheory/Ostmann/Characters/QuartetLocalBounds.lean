@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuartetTestSymmetries
+import NumberTheory.Ostmann.Characters.QuartetTestSymmetries
 
 namespace OAI
 

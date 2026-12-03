@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.PrincipalEulerCorrection
+import NumberTheory.Jacobsthal.Sieve.PrincipalEulerCorrection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PaddingDeletionComparison
+import NumberTheory.TwoPoint.Bounds.PaddingDeletionComparison
 
 namespace OAI
 

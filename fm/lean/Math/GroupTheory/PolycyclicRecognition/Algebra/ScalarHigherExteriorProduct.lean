@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ScalarAlternatingExtension
-import group_theory.polycyclic_recognition.algebra.TupleBarExteriorProduct
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarAlternatingExtension
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarExteriorProduct
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoveredInducedCorrelationFamily
+import Combinatorics.Progressions.Estimates.CoveredInducedCorrelationFamily
 
 namespace OAI
 

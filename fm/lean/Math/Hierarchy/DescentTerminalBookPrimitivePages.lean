@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookMeasured
-import hierarchy.DescentTerminalPrimitivePublicPair
+import Hierarchy.DescentTerminalBookMeasured
+import Hierarchy.DescentTerminalPrimitivePublicPair
 
 namespace OAI
 /-! # Connecting the original scalar and actor frames to the six geometry printers -/

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingParameterVariation
-import number_theory.joint_dickman.counting.CountingPeriodicModel
-import number_theory.joint_dickman.probability.CutNormParameter
+import NumberTheory.JointDickman.Counting.CountingParameterVariation
+import NumberTheory.JointDickman.Counting.CountingPeriodicModel
+import NumberTheory.JointDickman.Probability.CutNormParameter
 
 namespace OAI
 

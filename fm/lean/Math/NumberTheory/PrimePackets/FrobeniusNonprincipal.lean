@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.FrobeniusSplitting
-import number_theory.prime_packets.SplitEuler
+import NumberTheory.PrimePackets.FrobeniusSplitting
+import NumberTheory.PrimePackets.SplitEuler
 
 namespace OAI
 

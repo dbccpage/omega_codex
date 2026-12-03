@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularNumeratorCharacter
-import number_theory.cubic_moment.estimates.PublishedAngularKummerPrime
+import NumberTheory.CubicMoment.Angular.AngularNumeratorCharacter
+import NumberTheory.CubicMoment.Estimates.PublishedAngularKummerPrime
 
 namespace OAI
 

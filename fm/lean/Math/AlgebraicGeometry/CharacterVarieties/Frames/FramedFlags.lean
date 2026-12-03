@@ -1,6 +1,6 @@
-import algebraic_geometry.character_varieties.frames.Mirror
-import algebraic_geometry.character_varieties.frames.NamedSeams
-import algebraic_geometry.character_varieties.foundation.BandCut
+import AlgebraicGeometry.CharacterVarieties.Frames.Mirror
+import AlgebraicGeometry.CharacterVarieties.Frames.NamedSeams
+import AlgebraicGeometry.CharacterVarieties.Foundation.BandCut
 
 namespace OAI
 

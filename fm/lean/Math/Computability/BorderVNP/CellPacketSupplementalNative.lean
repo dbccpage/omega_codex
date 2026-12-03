@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketLoad
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.CellPacketLoad
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-! # Inserting records whose count is decoded from the private site sidecars -/
 

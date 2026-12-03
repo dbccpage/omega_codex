@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicSharpLogPowerLogarithmic
-import number_theory.ordinary_correlations.absolute_defect.FrozenBandBound
-import number_theory.ordinary_correlations.absolute_defect.SharpLogGate
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicSharpLogPowerLogarithmic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FrozenBandBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpLogGate
 
 namespace OAI
 

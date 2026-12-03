@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.PackingRounds
-import analysis.jiang_su.comparison.PrecisePackingRound
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.PackingRounds
+import Analysis.JiangSu.Comparison.PrecisePackingRound
 
 namespace OAI
 

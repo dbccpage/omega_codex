@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.GcdCircuit
-import computability.quantum_factoring.FactorSplitting
+import Computability.QuantumFactoring.GcdCircuit
+import Computability.QuantumFactoring.FactorSplitting
 
 namespace OAI
 

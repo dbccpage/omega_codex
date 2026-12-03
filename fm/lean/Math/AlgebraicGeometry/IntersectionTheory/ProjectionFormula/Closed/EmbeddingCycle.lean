@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PushforwardComposition
-import algebraic_geometry.intersection_theory.projection_formula.closed.SupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PushforwardComposition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.SupportDimension
 
 /-! # Embedding Cycle -/
 

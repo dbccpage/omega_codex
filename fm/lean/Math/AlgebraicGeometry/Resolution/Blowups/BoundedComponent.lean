@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.surface.LogarithmicFiniteFamily
+import AlgebraicGeometry.Resolution.Blowups.Surface.LogarithmicFiniteFamily
 
 /-! # Bounded Component -/
 

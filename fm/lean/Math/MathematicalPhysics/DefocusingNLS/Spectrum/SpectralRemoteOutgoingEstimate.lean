@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteIncomingBootstrap
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteEndpoint
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteIncomingBootstrap
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteEndpoint
 
 namespace OAI
 

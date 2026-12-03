@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ComplexInteriorEnergy
+import Analysis.RieszRectifiability.Kernel.ComplexInteriorEnergy
 
 namespace OAI
 

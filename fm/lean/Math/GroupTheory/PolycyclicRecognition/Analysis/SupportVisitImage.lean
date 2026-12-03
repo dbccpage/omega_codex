@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportVisitPaths
+import GroupTheory.PolycyclicRecognition.Analysis.SupportVisitPaths
 
 namespace OAI
 

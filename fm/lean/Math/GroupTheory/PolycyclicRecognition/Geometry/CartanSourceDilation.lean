@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanNormalizedNeighborStep
-import group_theory.polycyclic_recognition.geometry.ExponentialAutomorphismTopology
-import group_theory.polycyclic_recognition.geometry.CartanHeightRays
-import group_theory.polycyclic_recognition.geometry.CartanMeasuredConeHaar
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNormalizedNeighborStep
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialAutomorphismTopology
+import GroupTheory.PolycyclicRecognition.Geometry.CartanHeightRays
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasuredConeHaar
 
 namespace OAI
 

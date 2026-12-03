@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedCanonicalMixing
-import probability.sle.gauge.CanonicalPrescribedUpper
+import Probability.SLE.Gauge.PrescribedCanonicalMixing
+import Probability.SLE.Gauge.CanonicalPrescribedUpper
 
 namespace OAI
 

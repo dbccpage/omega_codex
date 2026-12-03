@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.ZariskiCommutator
-import number_theory.arithmetic_groups.lattices.finite.Solvable
+import NumberTheory.ArithmeticGroups.Lattices.ZariskiCommutator
+import NumberTheory.ArithmeticGroups.Lattices.Finite.Solvable
 
 /-! # Rational Geometric Equiv -/
 

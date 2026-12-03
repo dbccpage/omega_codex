@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.PolygonHomologyAction
-import group_theory.simple_amenable.configurations.AlternatingStability
+import GroupTheory.SimpleAmenable.Homology.PolygonHomologyAction
+import GroupTheory.SimpleAmenable.Configurations.AlternatingStability
 
 namespace OAI
 

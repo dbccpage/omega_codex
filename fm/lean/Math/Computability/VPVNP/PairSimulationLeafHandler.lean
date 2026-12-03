@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafNativeCount
-import computability.vpvnp.PairSimulationStackScratch
+import Computability.VPVNP.PairSimulationLeafNativeCount
+import Computability.VPVNP.PairSimulationStackScratch
 
 /-!
 # The cursor-leaf handler inside the descriptor traversal

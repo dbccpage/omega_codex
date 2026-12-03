@@ -1,4 +1,4 @@
-import probability.sle.geometry.ClosedComplexUnion
+import Probability.SLE.Geometry.ClosedComplexUnion
 
 namespace OAI
 

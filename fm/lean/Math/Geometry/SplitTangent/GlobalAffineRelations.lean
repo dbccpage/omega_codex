@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.ProjectiveLinearCoordinates
-import geometry.split_tangent.GlobalLeafRelations
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.ProjectiveLinearCoordinates
+import Geometry.SplitTangent.GlobalLeafRelations
 
 namespace OAI
 

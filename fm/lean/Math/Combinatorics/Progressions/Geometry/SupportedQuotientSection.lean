@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.BaseChangeCoordinateProjection
-import combinatorics.progressions.linear.BasisGradedCoordinateBasis
-import combinatorics.progressions.linear.SortedBasisTriangular
+import Combinatorics.Progressions.Linear.BaseChangeCoordinateProjection
+import Combinatorics.Progressions.Linear.BasisGradedCoordinateBasis
+import Combinatorics.Progressions.Linear.SortedBasisTriangular
 
 namespace OAI
 

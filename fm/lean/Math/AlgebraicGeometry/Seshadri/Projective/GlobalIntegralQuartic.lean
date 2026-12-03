@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.IntegralIdealExtension
-import algebraic_geometry.seshadri.geometry.EtaleRegularPair
-import algebraic_geometry.seshadri.projective.SurfaceQuartic
+import AlgebraicGeometry.Seshadri.Cohomology.IntegralIdealExtension
+import AlgebraicGeometry.Seshadri.Geometry.EtaleRegularPair
+import AlgebraicGeometry.Seshadri.Projective.SurfaceQuartic
 
 namespace OAI
 

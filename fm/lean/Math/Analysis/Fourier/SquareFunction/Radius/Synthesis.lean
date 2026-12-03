@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.CountableSquare
+import Analysis.Fourier.SquareFunction.CountableSquare
 
 /-! Infinite synthesis in the mixed radius/dyadic-scale square norm. The
 argument only needs almost-everywhere convergence of finite partial sums. -/

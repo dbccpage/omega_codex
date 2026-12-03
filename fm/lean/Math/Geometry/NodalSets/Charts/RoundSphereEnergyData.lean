@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.MatrixMetricPullback
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.coefficients.RoundCoefficientJets
-import geometry.nodal_sets.elliptic.IntrinsicRoundPerturbation
+import Geometry.NodalSets.Charts.MatrixMetricPullback
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Coefficients.RoundCoefficientJets
+import Geometry.NodalSets.Elliptic.IntrinsicRoundPerturbation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIGoodPoint
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedForcingEnergy
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalOscillatoryBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIGoodPoint
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedForcingEnergy
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalOscillatoryBound
 
 namespace OAI
 

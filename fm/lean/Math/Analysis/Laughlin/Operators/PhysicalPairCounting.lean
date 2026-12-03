@@ -1,4 +1,4 @@
-import analysis.laughlin.tensor.PairContraction
+import Analysis.Laughlin.Tensor.PairContraction
 
 namespace OAI
 

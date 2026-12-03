@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.LocalMaximumHessian
-import analysis.affine_bernstein.PositiveMatrixTraceBound
+import Analysis.AffineBernstein.LocalMaximumHessian
+import Analysis.AffineBernstein.PositiveMatrixTraceBound
 
 namespace OAI
 

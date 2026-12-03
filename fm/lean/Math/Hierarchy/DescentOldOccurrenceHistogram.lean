@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMSiteCounts
-import hierarchy.ProtocolRAMEndpointPrefix
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.DescentOccurrenceCount
+import Hierarchy.ProtocolRAMSiteCounts
+import Hierarchy.ProtocolRAMEndpointPrefix
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentOccurrenceCount
 
 namespace OAI
 /-! # A measured occurrence histogram and its inclusive final prefix word -/

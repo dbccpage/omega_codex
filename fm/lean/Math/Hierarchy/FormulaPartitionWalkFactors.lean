@@ -1,4 +1,4 @@
-import hierarchy.FormulaPartitionMarkedFactors
+import Hierarchy.FormulaPartitionMarkedFactors
 
 namespace OAI
 /-! # Grouped tensor factors of a single balanced formula walk -/

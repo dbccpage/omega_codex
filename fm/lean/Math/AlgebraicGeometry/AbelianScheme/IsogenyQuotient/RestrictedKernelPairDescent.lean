@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.PairDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.PairDescent
 
 /-! # Restricted Kernel Pair Descent -/
 

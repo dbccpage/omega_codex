@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireFundedDate
-import hierarchy.ProbeFixedEarnedCross
+import Hierarchy.TaggedWireFundedDate
+import Hierarchy.ProbeFixedEarnedCross
 
 namespace OAI
 /-! # Original placement words agree in different accepted continuations -/

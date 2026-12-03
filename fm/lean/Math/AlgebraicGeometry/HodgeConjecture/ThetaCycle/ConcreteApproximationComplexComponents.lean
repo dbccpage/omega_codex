@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationIntrinsicArithmetic
-import algebraic_geometry.hodge_conjecture.theta_cycle.MultiplicityArithmeticTransport
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntertwiningBasis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationIntrinsicArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MultiplicityArithmeticTransport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntertwiningBasis
 
 /-! # Concrete Approximation Complex Components -/
 

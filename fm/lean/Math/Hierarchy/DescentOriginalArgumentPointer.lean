@@ -1,11 +1,11 @@
-import hierarchy.DescentNodeLocalEnumeration
-import hierarchy.DescentArchiveWorldShape
-import hierarchy.DescentBundleTerminal
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentReached
-import hierarchy.DescentDatedVenueSources
-import hierarchy.DescentTerminalPortChart
-import hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentNodeLocalEnumeration
+import Hierarchy.DescentArchiveWorldShape
+import Hierarchy.DescentBundleTerminal
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentReached
+import Hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentTerminalPortChart
+import Hierarchy.DescentLocalPrivateNames
 
 namespace OAI
 /-! # Pointer names of original arguments before reading a physical row -/

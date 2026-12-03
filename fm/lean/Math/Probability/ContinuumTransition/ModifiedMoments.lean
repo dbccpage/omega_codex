@@ -1,4 +1,4 @@
-import probability.continuum_transition.ModifiedFinite
+import Probability.ContinuumTransition.ModifiedFinite
 
 namespace OAI
 

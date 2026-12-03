@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassOuterCorrection
-import computability.near_square_root.KernelBinaryQueryRational
+import Computability.NearSquareRoot.KernelPassOuterCorrection
+import Computability.NearSquareRoot.KernelBinaryQueryRational
 
 /-! # Correct normalized binary transforms on the entire batch
 

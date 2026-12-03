@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ImageAdjointNaturality
-import algebraic_geometry.comparison.betti.godement.AdditiveImage
-import algebraic_geometry.comparison.betti.ExtensionCoherence
+import AlgebraicGeometry.Comparison.Betti.ImageAdjointNaturality
+import AlgebraicGeometry.Comparison.Betti.Godement.AdditiveImage
+import AlgebraicGeometry.Comparison.Betti.ExtensionCoherence
 
 /-! # Image Extension Square -/
 

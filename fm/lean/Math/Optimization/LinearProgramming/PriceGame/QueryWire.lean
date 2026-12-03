@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Basic
-import optimization.linear_programming.price_game.StatesCost
+import Optimization.LinearProgramming.RAM.Basic
+import Optimization.LinearProgramming.PriceGame.StatesCost
 import Mathlib.Tactic
 
 /-! A concrete self-delimiting binary serialization of designated price queries. The

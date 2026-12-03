@@ -1,4 +1,4 @@
-import geometry.einstein_four.HeatDriftTransportAlgebra
+import Geometry.EinsteinFour.HeatDriftTransportAlgebra
 
 namespace OAI
 

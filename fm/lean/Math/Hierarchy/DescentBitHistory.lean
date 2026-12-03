@@ -1,5 +1,5 @@
 import Mathlib.Data.List.GetD
-import hierarchy.DescentHistoryLanes
+import Hierarchy.DescentHistoryLanes
 
 namespace OAI
 /-! # Bit-addressed local histories for bundles with changing word boundaries -/

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.ScalarLocalizationApproximation
-import analysis.kadison_similarity.representation.VectorL2Multiplication
-import analysis.kadison_similarity.representation.L2Localization
+import Analysis.KadisonSimilarity.Representation.ScalarLocalizationApproximation
+import Analysis.KadisonSimilarity.Representation.VectorL2Multiplication
+import Analysis.KadisonSimilarity.Representation.L2Localization
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Analysis.SpecificLimits.Basic

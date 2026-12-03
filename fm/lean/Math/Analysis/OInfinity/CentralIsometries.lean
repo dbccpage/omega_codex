@@ -1,4 +1,4 @@
-import analysis.o_infinity.BergTent
+import Analysis.OInfinity.BergTent
 
 namespace OAI
 

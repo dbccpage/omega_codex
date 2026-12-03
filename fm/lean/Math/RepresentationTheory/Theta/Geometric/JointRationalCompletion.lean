@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.JointLocalLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalCompletion
+import RepresentationTheory.Theta.Geometric.JointLocalLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalCompletion
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Joint Rational Completion -/

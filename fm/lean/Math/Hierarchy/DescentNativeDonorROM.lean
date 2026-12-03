@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorTrimCode
-import hierarchy.DescentPackedDonorEncoding
-import hierarchy.DescentSixPartyGadget
-import hierarchy.DescentSixPartySeed
+import Hierarchy.DescentDonorTrimCode
+import Hierarchy.DescentPackedDonorEncoding
+import Hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentSixPartySeed
 
 namespace OAI
 /-! # The fixed lookup on an encoded ordinary donor -/

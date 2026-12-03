@@ -1,7 +1,7 @@
-import number_theory.two_point_correlations.HalaszDoubleEstimate
-import number_theory.two_point_correlations.HalaszDoubleMean
-import number_theory.two_point_correlations.HalaszNumericalErrors
-import number_theory.two_point_correlations.HalaszSmoothBounds
+import NumberTheory.TwoPointCorrelations.HalaszDoubleEstimate
+import NumberTheory.TwoPointCorrelations.HalaszDoubleMean
+import NumberTheory.TwoPointCorrelations.HalaszNumericalErrors
+import NumberTheory.TwoPointCorrelations.HalaszSmoothBounds
 
 namespace OAI
 

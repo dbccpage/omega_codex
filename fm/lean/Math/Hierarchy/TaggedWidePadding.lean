@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceWordOrder
-import three_flat.diagonal.TraceFormulaPacket
-import three_flat.diagonal.TraceLocalNetwork
-import three_flat.routing.TypedWiring
+import ThreeFlat.Diagonal.TraceWordOrder
+import ThreeFlat.Diagonal.TraceFormulaPacket
+import ThreeFlat.Diagonal.TraceLocalNetwork
+import ThreeFlat.Routing.TypedWiring
 
 namespace OAI
 /-! # Canonical zeros for unused ordinary site and stack payload bits -/

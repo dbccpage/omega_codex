@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.TestSmoothing
-import analysis.pde.green.LocalExtension
+import Analysis.PDE.Weak.Boundary.TestSmoothing
+import Analysis.PDE.Green.LocalExtension
 
 /-! A compactly supported C¹ test can be used in a distributional identity
 initially known only for smooth compactly supported tests. -/

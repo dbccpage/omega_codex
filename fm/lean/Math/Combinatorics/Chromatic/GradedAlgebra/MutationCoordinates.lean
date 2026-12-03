@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.QuantumTorusChartCompletion
+import Combinatorics.Chromatic.Walls.QuantumTorusChartCompletion
 
 namespace OAI
 

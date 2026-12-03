@@ -1,4 +1,4 @@
-import probability.fk_maps.MarkedSpines
+import Probability.FKMaps.MarkedSpines
 
 namespace OAI
 

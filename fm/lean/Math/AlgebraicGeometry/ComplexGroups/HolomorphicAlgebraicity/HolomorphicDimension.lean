@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.MaximalRank
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.MaximalRank
 import Mathlib.Topology.MetricSpace.HausdorffDimension
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional

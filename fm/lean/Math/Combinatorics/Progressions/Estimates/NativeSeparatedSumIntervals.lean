@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeMixedSeparatedFamily
-import combinatorics.progressions.geometry.CubeSignalCoordinates
+import Combinatorics.Progressions.Estimates.NativeMixedSeparatedFamily
+import Combinatorics.Progressions.Geometry.CubeSignalCoordinates
 
 namespace OAI
 

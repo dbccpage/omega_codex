@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.KoszulMap
-import number_theory.padic_hodge.integral_comparison.koszul_point.HomCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_point.Fraction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.KoszulMap
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.HomCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Fraction
 
 /-! # Fraction -/
 

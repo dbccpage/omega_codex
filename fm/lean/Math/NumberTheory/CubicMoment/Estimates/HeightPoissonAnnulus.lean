@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.HeightRadialForm
-import number_theory.cubic_moment.estimates.FinitePoissonRadial
-import number_theory.cubic_moment.estimates.HeightMeanSquare
+import NumberTheory.CubicMoment.Estimates.HeightRadialForm
+import NumberTheory.CubicMoment.Estimates.FinitePoissonRadial
+import NumberTheory.CubicMoment.Estimates.HeightMeanSquare
 
 namespace OAI
 

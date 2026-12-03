@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.VertexBall
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.graph_geometry.FiniteAdjacent
-import probability.critical_percolation.graph_geometry.FiniteInduced
-import probability.critical_percolation.modular.FiniteClusterTransport
+import Probability.CriticalPercolation.GraphGeometry.VertexBall
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.GraphGeometry.FiniteAdjacent
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
+import Probability.CriticalPercolation.Modular.FiniteClusterTransport
 
 namespace OAI
 

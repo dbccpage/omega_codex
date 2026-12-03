@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LinearCombinationNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointwiseGeneratingPower
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LinearCombinationNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointwiseGeneratingPower
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
 
 /-! # Section Span Descent -/

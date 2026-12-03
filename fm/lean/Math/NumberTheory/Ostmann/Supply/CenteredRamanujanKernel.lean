@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.KernelCoordinateIdentity
+import NumberTheory.Ostmann.Quadratic.KernelCoordinateIdentity
 
 namespace OAI
 

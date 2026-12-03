@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.StateExtension
+import Analysis.TracialSplitting.StateExtension
 
 namespace OAI
 

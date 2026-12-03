@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.LocalCertificate
-import analysis.coulomb_transport.StationaryMap
+import Analysis.CoulombTransport.LocalCertificate
+import Analysis.CoulombTransport.StationaryMap
 
 namespace OAI
 

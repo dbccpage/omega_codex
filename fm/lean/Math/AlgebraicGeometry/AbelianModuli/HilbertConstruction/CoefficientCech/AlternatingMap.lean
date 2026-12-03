@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.InjectiveDifferential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.InjectiveDifferential
 
 /-! # Alternating Map -/
 

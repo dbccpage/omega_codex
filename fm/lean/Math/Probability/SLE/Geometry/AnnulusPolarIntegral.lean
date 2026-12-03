@@ -1,5 +1,5 @@
-import probability.sle.AngularLaws
-import probability.sle.geometry.PolarLaplacianFlux
+import Probability.SLE.AngularLaws
+import Probability.SLE.Geometry.PolarLaplacianFlux
 
 namespace OAI
 

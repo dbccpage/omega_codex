@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.SupportBundleContext
-import optimization.linear_programming.ram.FrameFirstHeader
-import optimization.linear_programming.ram.FrameHeaders
+import Optimization.LinearProgramming.Recovery.SupportBundleContext
+import Optimization.LinearProgramming.RAM.FrameFirstHeader
+import Optimization.LinearProgramming.RAM.FrameHeaders
 
 /-! Select the opposite block in place after the first marked-subspace decision.
 In the primal branch it is the second packed matrix, and in the dual branch it is the

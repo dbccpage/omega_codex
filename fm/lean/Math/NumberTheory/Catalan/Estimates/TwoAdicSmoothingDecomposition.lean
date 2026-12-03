@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.NumberTheory.Padics.PadicNumbers
 import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Tactic.LinearCombination
-import number_theory.catalan.analysis.ContactSeries
+import NumberTheory.Catalan.Analysis.ContactSeries
 
 namespace OAI
 

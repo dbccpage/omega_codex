@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCommonTauBound
-import number_theory.cubic_moment.theta.CubicThetaCoreCoordinates
-import number_theory.cubic_moment.theta.CubicThetaVoronoiScale
+import NumberTheory.CubicMoment.Theta.CubicThetaCommonTauBound
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaVoronoiScale
 
 namespace OAI
 

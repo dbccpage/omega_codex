@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ScalarDensityZoom
+import MeasureTheory.Falconer.Measures.ScalarDensityZoom
 
 namespace OAI
 

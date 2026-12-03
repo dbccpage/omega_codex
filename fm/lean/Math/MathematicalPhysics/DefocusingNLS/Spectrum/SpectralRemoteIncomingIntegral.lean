@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteIntegratingFactor
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteIntegratingFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfRotate
+import Analysis.CoulombIonization.ThomasFermi.TfRotate
 
 namespace OAI
 

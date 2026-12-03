@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFirstTest
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFirstTest
 
 namespace OAI
 

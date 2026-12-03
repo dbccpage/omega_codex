@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterTimed
-import computability.near_square_root.ScheduleInterpreterClockPulse
+import Computability.NearSquareRoot.ScheduleInterpreterTimed
+import Computability.NearSquareRoot.ScheduleInterpreterClockPulse
 
 /-!
 # A fenced interpreter trial including its physical budget clock

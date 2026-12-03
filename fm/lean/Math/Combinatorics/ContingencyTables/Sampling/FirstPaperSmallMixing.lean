@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperSmallChain
-import combinatorics.contingency_tables.sampling.PhysicalMassBound
+import Combinatorics.ContingencyTables.Sampling.FirstPaperSmallChain
+import Combinatorics.ContingencyTables.Sampling.PhysicalMassBound
 
 namespace OAI
 

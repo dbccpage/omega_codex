@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarCDFLimit
-import probability.sk_barriers.replicas.PairFactor
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
+import Probability.SKBarriers.Replicas.PairFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.FiniteProductX
-import number_theory.dirichlet_l.hecke.ReciprocalGrowth
+import NumberTheory.DirichletL.Detector.FiniteProductX
+import NumberTheory.DirichletL.Hecke.ReciprocalGrowth
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 
 namespace OAI

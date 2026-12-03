@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedHeaderLayout
-import hierarchy.DescentSeedSourceExtent
-import hierarchy.DescentSeedNativeStartup
-import hierarchy.DescentSeedNodeChart
+import Hierarchy.DescentSeedHeaderLayout
+import Hierarchy.DescentSeedSourceExtent
+import Hierarchy.DescentSeedNativeStartup
+import Hierarchy.DescentSeedNodeChart
 
 namespace OAI
 /-! # The counted header and the role source lie inside the named startup layout -/

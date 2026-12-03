@@ -1,5 +1,5 @@
-import hierarchy.TaggedPassState
-import hierarchy.TaggedWideOrder
+import Hierarchy.TaggedPassState
+import Hierarchy.TaggedWideOrder
 
 namespace OAI
 /-! # Homogeneous packed inputs and record preservation for the wide sort -/

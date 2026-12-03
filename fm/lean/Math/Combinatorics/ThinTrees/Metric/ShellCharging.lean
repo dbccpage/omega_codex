@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.FaceQueryRealization
-import combinatorics.thin_trees.metric.Profiles
+import Analysis.MatrixSigning.Realization.FaceQueryRealization
+import Combinatorics.ThinTrees.Metric.Profiles
 
 namespace OAI
 

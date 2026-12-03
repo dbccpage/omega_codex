@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CoefficientLimits
-import number_theory.padic_hodge.geometric_comparison.CoefficientLimitCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CoefficientLimits
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientLimitCoordinates
 
 /-! # Coefficient Limit -/
 

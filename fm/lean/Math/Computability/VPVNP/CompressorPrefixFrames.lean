@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorExecutionTrace
-import computability.vpvnp.CompressorSourceBankFrame
+import Computability.VPVNP.CompressorExecutionTrace
+import Computability.VPVNP.CompressorSourceBankFrame
 
 /-! # Low-memory frames for arbitrary finite native prefixes
 

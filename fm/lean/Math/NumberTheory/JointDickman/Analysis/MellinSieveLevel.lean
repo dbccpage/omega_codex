@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinSieveBudget
+import NumberTheory.JointDickman.Analysis.MellinSieveBudget
 
 namespace OAI
 

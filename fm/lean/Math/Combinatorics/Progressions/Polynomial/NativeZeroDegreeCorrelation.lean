@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeResidualMultiplier
-import combinatorics.progressions.geometry.NativeCoordinateFiber
+import Combinatorics.Progressions.Estimates.NativeResidualMultiplier
+import Combinatorics.Progressions.Geometry.NativeCoordinateFiber
 
 namespace OAI
 

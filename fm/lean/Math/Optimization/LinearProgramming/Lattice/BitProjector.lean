@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitProjectorProcedures
-import optimization.linear_programming.lattice.BitProjectorSize
+import Optimization.LinearProgramming.Lattice.BitProjectorProcedures
+import Optimization.LinearProgramming.Lattice.BitProjectorSize
 
 /-! Uniform bit-stack deployment and its agreement with the orthogonal projector. -/
 

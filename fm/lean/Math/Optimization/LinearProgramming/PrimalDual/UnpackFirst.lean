@@ -1,7 +1,7 @@
-import optimization.linear_programming.primal_dual.BridgeLayout
-import optimization.linear_programming.primal_dual.Gather
-import optimization.linear_programming.primal_dual.PassesRAM
-import optimization.linear_programming.primal_dual.Layout
+import Optimization.LinearProgramming.PrimalDual.BridgeLayout
+import Optimization.LinearProgramming.PrimalDual.Gather
+import Optimization.LinearProgramming.PrimalDual.PassesRAM
+import Optimization.LinearProgramming.PrimalDual.Layout
 
 /-! Unpack the optimizer input and the first feasible point from the actual isolated
 RAM return. The saved input ends immediately before the copied base point. -/

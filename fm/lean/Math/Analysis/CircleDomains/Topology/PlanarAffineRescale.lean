@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Group.Integral
 

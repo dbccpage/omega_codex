@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedEuler
-import mathematical_physics.continuum_coulomb.programs.ManufacturedVelocityProgram
-import mathematical_physics.continuum_coulomb.programs.EulerProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedEuler
+import MathematicalPhysics.ContinuumCoulomb.Programs.ManufacturedVelocityProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.EulerProgram
 
 namespace OAI
 

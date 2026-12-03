@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameFunctor
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.ResolutionFunctor
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyQuasi
-import algebraic_geometry.comparison.betti.TotalExists
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameFunctor
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.ResolutionFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyQuasi
+import AlgebraicGeometry.Comparison.Betti.TotalExists
 
 /-! # Padic Resolution Diagram -/
 

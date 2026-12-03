@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PositiveBlockKernelEquiv
-import number_theory.arithmetic_groups.lattices.ComplementaryUnipotentProduct
+import NumberTheory.ArithmeticGroups.Lattices.PositiveBlockKernelEquiv
+import NumberTheory.ArithmeticGroups.Lattices.ComplementaryUnipotentProduct
 
 /-! # Unipotent Triple Product -/
 

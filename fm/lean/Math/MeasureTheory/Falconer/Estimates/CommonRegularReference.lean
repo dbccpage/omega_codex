@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.CommonNormalizedProjections
-import measure_theory.falconer.graphs.GraphScalarRegularity
+import MeasureTheory.Falconer.Geometry.CommonNormalizedProjections
+import MeasureTheory.Falconer.Graphs.GraphScalarRegularity
 
 namespace OAI
 

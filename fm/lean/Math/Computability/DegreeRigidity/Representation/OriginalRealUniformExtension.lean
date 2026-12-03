@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.OriginalRealUniformDefinition
-import computability.degree_rigidity.effective.UniformCohenDefinitionExtension
+import Computability.DegreeRigidity.Representation.OriginalRealUniformDefinition
+import Computability.DegreeRigidity.Effective.UniformCohenDefinitionExtension
 
 namespace OAI
 

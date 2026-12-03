@@ -1,5 +1,5 @@
-import computability.border_vnp.CellAddressEvaluator
-import computability.rational_hitting.UnaryArithmetic
+import Computability.BorderVNP.CellAddressEvaluator
+import Computability.RationalHitting.UnaryArithmetic
 import Mathlib.Data.Nat.Bitwise
 
 /-! # Reading an indexed bit from a binary word in polynomial time

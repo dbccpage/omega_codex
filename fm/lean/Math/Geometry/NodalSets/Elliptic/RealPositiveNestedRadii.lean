@@ -1,6 +1,6 @@
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
-import geometry.nodal_sets.elliptic.RealFinitePositiveBounds
+import Geometry.NodalSets.Elliptic.RealFinitePositiveBounds
 
 namespace OAI
 

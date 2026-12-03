@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Token
+import Computability.IntegerMultiplication.Port.Token
 
 namespace OAI
 namespace Computability

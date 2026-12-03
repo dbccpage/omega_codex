@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.TensorIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.Augmentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.TensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.Augmentation
 
 /-! # Tensor Section Normalization -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawCompiler
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedLabelEnergy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawCompiler
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedLabelEnergy
 
 namespace OAI
 

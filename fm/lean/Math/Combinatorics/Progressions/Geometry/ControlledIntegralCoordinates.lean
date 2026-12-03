@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ImageRepresentatives
-import combinatorics.progressions.linear.RealOrderedBasisProduct
-import combinatorics.progressions.sampling.IntegralGridBudget
+import Combinatorics.Progressions.Estimates.ImageRepresentatives
+import Combinatorics.Progressions.Linear.RealOrderedBasisProduct
+import Combinatorics.Progressions.Sampling.IntegralGridBudget
 
 namespace OAI
 

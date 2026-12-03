@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialPhaseSupport
-import geometry.immersion.closed_surface.QuadraticSupport
+import Geometry.SurfaceImmersion.Correction.PolynomialPhaseSupport
+import Geometry.Immersion.ClosedSurface.QuadraticSupport
 
 namespace OAI
 

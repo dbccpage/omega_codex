@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorForceSupport
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarProcessorMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorForceSupport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarProcessorMain
 
 namespace OAI
 

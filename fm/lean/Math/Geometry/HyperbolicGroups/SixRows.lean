@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FiberLaw
-import geometry.hyperbolic_groups.SixCounts
+import Geometry.HyperbolicGroups.FiberLaw
+import Geometry.HyperbolicGroups.SixCounts
 
 namespace OAI
 

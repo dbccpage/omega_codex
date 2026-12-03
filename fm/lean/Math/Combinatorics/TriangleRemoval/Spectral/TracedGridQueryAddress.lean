@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.asymptotics.FreshLogExposeLabeled
-import combinatorics.triangle_removal.spectral.FreshLogCheckNone2
+import Combinatorics.TriangleRemoval.Asymptotics.FreshLogExposeLabeled
+import Combinatorics.TriangleRemoval.Spectral.FreshLogCheckNone2
 
 namespace OAI
 

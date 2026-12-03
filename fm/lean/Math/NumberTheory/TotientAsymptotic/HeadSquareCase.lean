@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.HeadSquareGeometry
-import number_theory.totient_asymptotic.PrimeSquareMass
+import NumberTheory.TotientAsymptotic.HeadSquareGeometry
+import NumberTheory.TotientAsymptotic.PrimeSquareMass
 
 namespace OAI
 

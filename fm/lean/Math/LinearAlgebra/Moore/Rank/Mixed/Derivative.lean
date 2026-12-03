@@ -1,4 +1,4 @@
-import linear_algebra.moore.rank.mixed.Continuity
+import LinearAlgebra.Moore.Rank.Mixed.Continuity
 
 noncomputable section
 

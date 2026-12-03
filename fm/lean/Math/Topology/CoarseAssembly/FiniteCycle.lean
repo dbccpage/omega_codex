@@ -1,4 +1,4 @@
-import topology.coarse_assembly.CycleCompactPerturbation
+import Topology.CoarseAssembly.CycleCompactPerturbation
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
 
 namespace OAI

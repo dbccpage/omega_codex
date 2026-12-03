@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.WeightInclusionFactors
-import algebraic_geometry.comparison.betti.projective.NegativeMonomialResidue
+import AlgebraicGeometry.Comparison.Betti.Laurent.WeightInclusionFactors
+import AlgebraicGeometry.Comparison.Betti.Projective.NegativeMonomialResidue
 
 /-! # Negative Weight Residue -/
 

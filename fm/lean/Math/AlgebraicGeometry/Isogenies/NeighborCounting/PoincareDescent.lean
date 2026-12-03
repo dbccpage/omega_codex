@@ -1,8 +1,8 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareFamilyCompatibility
-import algebraic_geometry.isogenies.neighbor_counting.ProductTestFactors
-import algebraic_geometry.isogenies.neighbor_counting.PullHomCommonFactor
-import algebraic_geometry.isogenies.neighbor_counting.PoincareAffineCover
-import algebraic_geometry.isogenies.neighbor_counting.LineHomDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareFamilyCompatibility
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProductTestFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.PullHomCommonFactor
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareAffineCover
+import AlgebraicGeometry.Isogenies.NeighborCounting.LineHomDescent
 
 /-! # Poincare Descent -/
 

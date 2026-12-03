@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELQuotientDetermination
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexPELRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenyExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELQuotientDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexPELRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenyExt
 
 /-! # Complex Isogeny Determination -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.AugmentedRegularJet
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkRegular
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AugmentedRegularJet
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkRegular
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
 
 /-! # Point Algebra -/
 

@@ -1,4 +1,4 @@
-import probability.sle.stochastic.IndependentPlanarIncrements
+import Probability.SLE.Stochastic.IndependentPlanarIncrements
 
 namespace OAI
 

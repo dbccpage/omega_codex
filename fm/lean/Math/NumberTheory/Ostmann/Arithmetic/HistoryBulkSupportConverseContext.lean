@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSkeleton
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSkeleton
 
 namespace OAI
 

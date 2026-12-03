@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CanonicalAffineCost
+import NumberTheory.JointDickman.Amplification.CanonicalAffineCost
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearHessianCommutator
-import geometry.prescribed_potential.RegularityCoordinates
-import geometry.prescribed_potential.NonlinearRemainder
-import geometry.prescribed_potential.PotentialDensity
+import Geometry.PrescribedPotential.NonlinearHessianCommutator
+import Geometry.PrescribedPotential.RegularityCoordinates
+import Geometry.PrescribedPotential.NonlinearRemainder
+import Geometry.PrescribedPotential.PotentialDensity
 
 namespace OAI
 

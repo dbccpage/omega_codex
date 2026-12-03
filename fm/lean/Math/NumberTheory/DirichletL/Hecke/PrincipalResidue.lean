@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.RayFamily
+import NumberTheory.DirichletL.Hecke.RayFamily
 
 namespace OAI
 

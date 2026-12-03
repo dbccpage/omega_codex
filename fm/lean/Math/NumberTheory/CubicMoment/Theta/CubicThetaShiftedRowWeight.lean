@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedCuspPeriodicity
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedCuspPeriodicity
 
 namespace OAI
 

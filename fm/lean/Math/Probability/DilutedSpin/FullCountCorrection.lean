@@ -1,4 +1,4 @@
-import probability.diluted_spin.JointRootParam
+import Probability.DilutedSpin.JointRootParam
 
 namespace OAI
 

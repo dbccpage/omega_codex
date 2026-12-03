@@ -1,8 +1,8 @@
-import three_flat.ram.HistoryBucketPack
-import three_flat.diagonal.BucketFamilies
-import three_flat.ram.BucketScanROM
-import three_flat.ram.PhysicalExactRun
-import hierarchy.TaggedShorterCheapCPU
+import ThreeFlat.RAM.HistoryBucketPack
+import ThreeFlat.Diagonal.BucketFamilies
+import ThreeFlat.RAM.BucketScanROM
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.TaggedShorterCheapCPU
 import Mathlib.Tactic.FinCases
 
 namespace OAI

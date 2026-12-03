@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.Theta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.Theta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparison
 
 /-! # Theta Named -/
 

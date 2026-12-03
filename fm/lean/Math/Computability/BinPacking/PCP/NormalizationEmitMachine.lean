@@ -7,8 +7,8 @@ import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.computation.MachineCanonicalOutput
-import computability.bin_packing.pcp.OccurrenceGame
+import Computability.BinPacking.Computation.MachineCanonicalOutput
+import Computability.BinPacking.PCP.OccurrenceGame
 
 namespace OAI
 

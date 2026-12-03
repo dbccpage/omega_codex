@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.supported.PrincipalDivisor
-import algebraic_geometry.divisor_class.chern.SupportedDivisorSum
+import AlgebraicGeometry.CycleClass.Thom.Supported.PrincipalDivisor
+import AlgebraicGeometry.DivisorClass.Chern.SupportedDivisorSum
 
 /-! # Divisor Isolation -/
 

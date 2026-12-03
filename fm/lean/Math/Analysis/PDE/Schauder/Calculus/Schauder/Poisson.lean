@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PotentialHessian
+import Analysis.PDE.Schauder.Calculus.Schauder.PotentialHessian
 
 /-! The Newtonian potential genuinely solves the Poisson equation. -/
 

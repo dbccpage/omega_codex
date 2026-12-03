@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCenteredJointSource
+import Combinatorics.Progressions.Estimates.AllocatedCenteredJointSource
 
 namespace OAI
 

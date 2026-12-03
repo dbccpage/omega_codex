@@ -1,8 +1,8 @@
-import geometry.nodal_sets.charts.GlobalSphereEquation
-import geometry.nodal_sets.coefficients.SphereCoefficientAtlasInclusionLemmas
-import geometry.nodal_sets.hausdorff.SphereFiniteNormNodalTransfer
-import geometry.nodal_sets.persistence.LiteralNodalUniformPersistence
-import geometry.nodal_sets.persistence.SphereSimpleOrientedPersistence
+import Geometry.NodalSets.Charts.GlobalSphereEquation
+import Geometry.NodalSets.Coefficients.SphereCoefficientAtlasInclusionLemmas
+import Geometry.NodalSets.Hausdorff.SphereFiniteNormNodalTransfer
+import Geometry.NodalSets.Persistence.LiteralNodalUniformPersistence
+import Geometry.NodalSets.Persistence.SphereSimpleOrientedPersistence
 
 namespace OAI
 

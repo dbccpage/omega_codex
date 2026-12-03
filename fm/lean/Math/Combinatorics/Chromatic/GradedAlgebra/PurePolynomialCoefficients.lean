@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.PureActualCoefficients
+import Combinatorics.Chromatic.Walls.PureActualCoefficients
 
 namespace OAI
 

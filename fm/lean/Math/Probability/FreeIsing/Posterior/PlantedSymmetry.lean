@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.FreeLawSymmetry
-import probability.free_ising.factors.Transport
-import probability.free_ising.spins.Kernel
+import Probability.FreeIsing.Estimates.FreeLawSymmetry
+import Probability.FreeIsing.Factors.Transport
+import Probability.FreeIsing.Spins.Kernel
 
 namespace OAI
 

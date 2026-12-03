@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.Reindex
-import algebraic_geometry.resolution.blowups.boundary.IntersectionCenters
-import algebraic_geometry.resolution.blowups.mixed_boundary.PartialLabelTransform
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterComposition
-import algebraic_geometry.resolution.blowups.boundary.ChartEtaleBaseChange
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
-import algebraic_geometry.resolution.blowups.coefficient.Component
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.Reindex
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntersectionCenters
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.PartialLabelTransform
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterComposition
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ChartEtaleBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.Component
 
 /-! # Boundary Center -/
 

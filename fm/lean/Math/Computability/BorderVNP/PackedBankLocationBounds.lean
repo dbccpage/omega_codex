@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankPipeline
+import Computability.BorderVNP.PackedBankPipeline
 
 /-! # Bounds on every installed physical address
 

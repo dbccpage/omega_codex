@@ -1,6 +1,6 @@
-import mathematical_physics.rapid_forcing.Model
-import mathematical_physics.alternating_flow.Model
-import analysis.periodic_lattice.Basic
+import MathematicalPhysics.RapidForcing.Model
+import MathematicalPhysics.AlternatingFlow.Model
+import Analysis.PeriodicLattice.Basic
 
 namespace OAI
 

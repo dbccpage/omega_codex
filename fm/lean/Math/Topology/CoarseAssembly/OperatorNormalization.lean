@@ -1,4 +1,4 @@
-import topology.coarse_assembly.InvolutiveNormalization
+import Topology.CoarseAssembly.InvolutiveNormalization
 
 namespace OAI
 

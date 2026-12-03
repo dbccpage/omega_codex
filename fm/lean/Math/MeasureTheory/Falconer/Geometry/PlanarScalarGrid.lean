@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarSumCells
-import measure_theory.falconer.graphs.GraphBallCover
+import MeasureTheory.Falconer.Estimates.ScalarSumCells
+import MeasureTheory.Falconer.Graphs.GraphBallCover
 
 namespace OAI
 

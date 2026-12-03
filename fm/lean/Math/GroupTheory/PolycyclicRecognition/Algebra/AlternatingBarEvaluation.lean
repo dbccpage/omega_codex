@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AlternatingBarCycles
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingBarCycles
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.ProperCompactSupportPullback
-import algebraic_topology.duality.poincare.CompactSupportDualCohomology
-import algebraic_geometry.cycle_class.geometric.ComplexFundamentalNaturality
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.ProperCompactSupportPullback
+import AlgebraicTopology.Duality.Poincare.CompactSupportDualCohomology
+import AlgebraicGeometry.CycleClass.Geometric.ComplexFundamentalNaturality
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Complex Cap Diffeomorphism -/
 

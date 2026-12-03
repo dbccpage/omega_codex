@@ -1,12 +1,12 @@
 import Mathlib
-import analysis.bounded_hochschild.CocycleNormalParts
-import analysis.bounded_hochschild.FactorFinitePaths
-import analysis.bounded_hochschild.FreeWords
-import analysis.bounded_hochschild.MatrixDisplacement
-import analysis.bounded_hochschild.UnitaryLifts
-import analysis.tracial_cohomology.HilbertNormalParts
-import analysis.tracial_cohomology.DominatedFactorization
-import analysis.tracial_cohomology.BidualApproximation
+import Analysis.BoundedHochschild.CocycleNormalParts
+import Analysis.BoundedHochschild.FactorFinitePaths
+import Analysis.BoundedHochschild.FreeWords
+import Analysis.BoundedHochschild.MatrixDisplacement
+import Analysis.BoundedHochschild.UnitaryLifts
+import Analysis.TracialCohomology.HilbertNormalParts
+import Analysis.TracialCohomology.DominatedFactorization
+import Analysis.TracialCohomology.BidualApproximation
 
 namespace OAI
 

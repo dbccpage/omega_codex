@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.ConcreteFreeCoordinateMap
+import Algebra.AuslanderReiten.Evaluation.ConcreteFreeCoordinateMap
 
 namespace OAI
 

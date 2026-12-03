@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.CompactResidualMultiplier
-import geometry.nodal_sets.coefficients.IntrinsicTotalResidual
+import Geometry.NodalSets.Coefficients.CompactResidualMultiplier
+import Geometry.NodalSets.Coefficients.IntrinsicTotalResidual
 
 namespace OAI
 

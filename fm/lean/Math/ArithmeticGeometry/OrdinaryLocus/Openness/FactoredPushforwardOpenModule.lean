@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FiniteFlatChartModule
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenModuleTower
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteFlatChartModule
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenModuleTower
 
 /-! # Factored Pushforward Open Module -/
 

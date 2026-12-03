@@ -1,4 +1,4 @@
-import number_theory.power_free.CurveAlternatives
+import NumberTheory.PowerFree.CurveAlternatives
 
 namespace OAI
 

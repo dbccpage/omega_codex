@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedReportWriter
-import computability.border_vnp.DiagonalTallyRAMTrace
+import Computability.BorderVNP.PackedReportWriter
+import Computability.BorderVNP.DiagonalTallyRAMTrace
 
 /-! # Exact execution of the supplemental report-row writer -/
 

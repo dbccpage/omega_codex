@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkOriginalHeaders
-import hierarchy.DescentResetStemCompactRack
-import hierarchy.DescentResetWindowEmittedSources
+import Hierarchy.DescentResetTrunkOriginalHeaders
+import Hierarchy.DescentResetStemCompactRack
+import Hierarchy.DescentResetWindowEmittedSources
 
 namespace OAI
 /-! # Identify the native dense reset rack with the actual common hosts -/

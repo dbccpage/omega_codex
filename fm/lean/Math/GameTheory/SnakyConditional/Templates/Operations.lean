@@ -1,4 +1,4 @@
-import game_theory.snaky_conditional.semantics.Foundation
+import GameTheory.SnakyConditional.Semantics.Foundation
 
 namespace OAI
 

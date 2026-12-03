@@ -1,7 +1,7 @@
-import probability.spanning_forest.CylinderLimitMeasure
-import probability.spanning_forest.BinaryWeakConvergence
-import probability.spanning_forest.FiniteUSTMeasure
-import probability.spanning_forest.FUSFLawUnique
+import Probability.SpanningForest.CylinderLimitMeasure
+import Probability.SpanningForest.BinaryWeakConvergence
+import Probability.SpanningForest.FiniteUSTMeasure
+import Probability.SpanningForest.FUSFLawUnique
 
 namespace OAI
 

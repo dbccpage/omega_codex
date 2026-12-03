@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkDiagramFrequencyAverageBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkDiagramFrequencyAverageBasic
 
 namespace OAI
 

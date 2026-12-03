@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExternalFactorCechTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.ExternalAllCohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExternalFactorCechTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.ExternalAllCohomologyNaturality
 
 /-! # External All Cech Tensor -/
 

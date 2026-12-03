@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.CyclicKeys
-import computability.near_square_root.SynchronizedBitAddress
-import computability.vpvnp.LiveHeaderBits
+import Computability.MultitapeWeakETH.CyclicKeys
+import Computability.NearSquareRoot.SynchronizedBitAddress
+import Computability.VPVNP.LiveHeaderBits
 
 /-! # Preparing signed wire endpoints and their address fields -/
 

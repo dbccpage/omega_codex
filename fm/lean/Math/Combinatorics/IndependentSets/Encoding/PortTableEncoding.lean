@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PortTables
-import combinatorics.independent_sets.expansion.PoweringLabels
+import Combinatorics.IndependentSets.Expansion.PortTables
+import Combinatorics.IndependentSets.Expansion.PoweringLabels
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.TypeComponent
-import topology.artin_groups.harmonic.CartanCommutingZero
+import Topology.ArtinGroups.Harmonic.TypeComponent
+import Topology.ArtinGroups.Harmonic.CartanCommutingZero
 
 namespace OAI
 

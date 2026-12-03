@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveScaling
+import Analysis.LienardCycles.PositiveScaling
 
 namespace OAI
 

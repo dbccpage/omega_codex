@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.CoherentCohomology
-import algebraic_geometry.quotients.finite_descent.ProjectiveCechFlat
-import algebraic_geometry.quotients.finite_descent.BoundedProjectiveComplex
-import algebraic_geometry.quotients.finite_descent.CechModelBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.CoherentCohomology
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveCechFlat
+import AlgebraicGeometry.Quotients.FiniteDescent.BoundedProjectiveComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelBaseChange
 
 /-! # Flat Cech -/
 

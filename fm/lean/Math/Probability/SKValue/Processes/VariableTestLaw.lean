@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.ResponseContraction
-import probability.sk_value.gaussian.UniformError
-import probability.sk_value.equations.UniformPolynomial
+import Probability.SKValue.Equations.ResponseContraction
+import Probability.SKValue.Gaussian.UniformError
+import Probability.SKValue.Equations.UniformPolynomial
 
 namespace OAI
 

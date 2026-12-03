@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedPolynomialExact
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalResolutionExact
-import algebraic_geometry.sheaf_cohomology.CechFinrankComparison
+import AlgebraicGeometry.SheafCohomology.Projective.GradedPolynomialExact
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalResolutionExact
+import AlgebraicGeometry.SheafCohomology.CechFinrankComparison
 
 /-! # Complex Minimal Resolution -/
 

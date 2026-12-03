@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.SmallSingularQuasiIso
+import AlgebraicGeometry.CycleClass.Geometric.SmallSingularQuasiIso
 
 /-! # Binary Small Union -/
 

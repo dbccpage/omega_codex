@@ -1,5 +1,5 @@
-import analysis.modular_theory.NormalWeightTotality
-import analysis.modular_theory.TraceNormalConjugation
+import Analysis.ModularTheory.NormalWeightTotality
+import Analysis.ModularTheory.TraceNormalConjugation
 
 namespace OAI
 

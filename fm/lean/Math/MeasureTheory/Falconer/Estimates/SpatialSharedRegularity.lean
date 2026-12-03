@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.SpatialSharedShell
+import MeasureTheory.Falconer.Shells.SpatialSharedShell
 
 namespace OAI
 

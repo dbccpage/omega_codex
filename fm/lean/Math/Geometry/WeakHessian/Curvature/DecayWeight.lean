@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatMassWeighted
-import geometry.weak_hessian.geodesics.CdLogMidpointBall
-import geometry.weak_hessian.local_bounds.DistDecayCover
+import Geometry.WeakHessian.HeatFlow.CheegerHeatMassWeighted
+import Geometry.WeakHessian.Geodesics.CdLogMidpointBall
+import Geometry.WeakHessian.LocalBounds.DistDecayCover
 
 namespace OAI
 

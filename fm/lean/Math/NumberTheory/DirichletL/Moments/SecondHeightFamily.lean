@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondChildProfile
+import NumberTheory.DirichletL.Moments.SecondChildProfile
 
 namespace OAI
 

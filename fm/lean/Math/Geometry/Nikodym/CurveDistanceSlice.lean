@@ -1,4 +1,4 @@
-import geometry.nikodym.CompactCurveDistance
+import Geometry.Nikodym.CompactCurveDistance
 
 open Set Metric
 noncomputable section

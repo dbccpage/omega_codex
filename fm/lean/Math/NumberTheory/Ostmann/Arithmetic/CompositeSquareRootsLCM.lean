@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CompositeSquareRoots
+import NumberTheory.Ostmann.Arithmetic.CompositeSquareRoots
 
 namespace OAI
 

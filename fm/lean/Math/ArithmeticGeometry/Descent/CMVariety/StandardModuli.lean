@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.ModuliObjects
-import arithmetic_geometry.descent.cm_variety.AbelianFiber
+import ArithmeticGeometry.Descent.CMVariety.ModuliObjects
+import ArithmeticGeometry.Descent.CMVariety.AbelianFiber
 import Mathlib.CategoryTheory.Subfunctor.Basic
 
 /-! # Standard Moduli -/

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TransitionEqualization
-import computability.quantum_factoring.RetrospectiveCircuit
-import computability.quantum_factoring.DivisorData
+import Computability.QuantumFactoring.TransitionEqualization
+import Computability.QuantumFactoring.RetrospectiveCircuit
+import Computability.QuantumFactoring.DivisorData
 
 namespace OAI
 

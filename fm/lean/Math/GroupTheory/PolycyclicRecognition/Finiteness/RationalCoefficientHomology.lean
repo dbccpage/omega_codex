@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RationalModuleFunctor
-import group_theory.polycyclic_recognition.finiteness.FiniteIntegralHomology
-import group_theory.polycyclic_recognition.finiteness.NoetherianResolutionHomology
+import GroupTheory.PolycyclicRecognition.Algebra.RationalModuleFunctor
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIntegralHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.NoetherianResolutionHomology
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 namespace OAI

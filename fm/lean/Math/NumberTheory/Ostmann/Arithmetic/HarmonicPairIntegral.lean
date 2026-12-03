@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.GiantDensitySum
+import NumberTheory.Ostmann.ZeroDensity.GiantDensitySum
 
 namespace OAI
 

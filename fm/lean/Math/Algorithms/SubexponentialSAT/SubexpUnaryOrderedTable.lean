@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLEFactorSystem
-import algorithms.subexponential_sat.SubexpLeafTables
-import algorithms.subexponential_sat.SubexpUnaryFactorTable
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLEFactorSystem
+import Algorithms.SubexponentialSAT.SubexpLeafTables
+import Algorithms.SubexponentialSAT.SubexpUnaryFactorTable
 
 namespace OAI.Algorithms
 

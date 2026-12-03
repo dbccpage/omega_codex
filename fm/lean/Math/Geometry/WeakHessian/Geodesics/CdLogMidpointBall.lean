@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.DecayTimesNatTwo
+import Geometry.WeakHessian.LocalBounds.DecayTimesNatTwo
 
 namespace OAI
 

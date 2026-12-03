@@ -1,4 +1,4 @@
-import probability.continuum_transition.CanonicalIntegral
+import Probability.ContinuumTransition.CanonicalIntegral
 
 namespace OAI
 

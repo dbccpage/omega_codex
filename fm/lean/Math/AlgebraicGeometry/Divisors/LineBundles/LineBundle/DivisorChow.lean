@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.Divisor
-import algebraic_geometry.divisors.line_bundles.integral.PrincipalChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PrincipalChow
 
 /-! # Divisor Chow -/
 

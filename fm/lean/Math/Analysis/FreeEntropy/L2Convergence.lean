@@ -1,4 +1,4 @@
-import analysis.free_entropy.RandomHeatMoments
+import Analysis.FreeEntropy.RandomHeatMoments
 
 namespace OAI
 

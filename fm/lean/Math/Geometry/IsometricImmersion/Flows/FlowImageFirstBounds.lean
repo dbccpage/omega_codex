@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowLowBounds
+import Geometry.IsometricImmersion.Flows.FlowLowBounds
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 namespace OAI

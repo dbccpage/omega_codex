@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechModelBaseChange
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelBaseChange
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
 
 /-! # Fiber Vanishing -/
 

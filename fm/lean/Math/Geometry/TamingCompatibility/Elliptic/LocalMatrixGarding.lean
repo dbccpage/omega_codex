@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.MatrixGarding
-import geometry.taming_compatibility.charts.CoefficientCutoff
+import Geometry.TamingCompatibility.Elliptic.MatrixGarding
+import Geometry.TamingCompatibility.Charts.CoefficientCutoff
 
 namespace OAI
 

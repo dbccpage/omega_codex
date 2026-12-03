@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.family.ChartOpenImage
+import RepresentationTheory.Theta.Geometric.Family.ChartOpenImage
 
 /-! # Fixed Family Base Coordinates -/
 

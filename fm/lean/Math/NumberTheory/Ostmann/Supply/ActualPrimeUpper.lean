@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.BoundaryCoverage
-import number_theory.ostmann.supply.CoverageMargin
-import number_theory.ostmann.zero_density.SupplyPrimeScales
+import NumberTheory.Ostmann.Supply.BoundaryCoverage
+import NumberTheory.Ostmann.Supply.CoverageMargin
+import NumberTheory.Ostmann.ZeroDensity.SupplyPrimeScales
 
 namespace OAI
 

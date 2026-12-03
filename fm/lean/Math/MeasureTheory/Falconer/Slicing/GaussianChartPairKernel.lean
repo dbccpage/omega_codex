@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianChartPairAverage
-import measure_theory.falconer.angular.GnomonicPairGram
+import MeasureTheory.Falconer.Slicing.GaussianChartPairAverage
+import MeasureTheory.Falconer.Angular.GnomonicPairGram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.cech.AssemblyTotalMap
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCoefficientCech
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameDiagonal
+import NumberTheory.PadicHodge.IntegralComparison.Cech.AssemblyTotalMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCoefficientCech
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameDiagonal
 
 /-! # Morphism Coefficient Map Data -/
 

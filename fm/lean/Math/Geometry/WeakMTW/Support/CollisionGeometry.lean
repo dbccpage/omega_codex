@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.variations.ActionBranch
+import Geometry.WeakMTW.Variations.ActionBranch
 
 namespace OAI
 

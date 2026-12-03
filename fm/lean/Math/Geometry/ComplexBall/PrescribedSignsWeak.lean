@@ -1,5 +1,5 @@
-import geometry.complex_ball.PrescribedSignsB
-import number_theory.approximation.Weak
+import Geometry.ComplexBall.PrescribedSignsB
+import NumberTheory.Approximation.Weak
 
 /-! # Prescribed Signs Weak -/
 

@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.MappedWeightCurves
-import number_theory.quaternion.arithmetic.PolynomialGaloisNorm
-import number_theory.arithmetic_groups.lattices.ConjugatedWeightCoordinates
-import number_theory.arithmetic_groups.lattices.BaseChange
+import NumberTheory.Quaternion.Arithmetic.MappedWeightCurves
+import NumberTheory.Quaternion.Arithmetic.PolynomialGaloisNorm
+import NumberTheory.ArithmeticGroups.Lattices.ConjugatedWeightCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.BaseChange
 
 /-! # Integral Weight Points -/
 

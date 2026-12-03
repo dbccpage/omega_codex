@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.SmallRealization
-import geometry.immersion.closed_surface.PhaseDecomposition
-import geometry.immersion.closed_surface.AtlasDenominators
+import Geometry.Immersion.ClosedSurface.SmallRealization
+import Geometry.Immersion.ClosedSurface.PhaseDecomposition
+import Geometry.Immersion.ClosedSurface.AtlasDenominators
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeStripFormat
+import Hierarchy.ProbeStripFormat
 
 namespace OAI
 /-! # Election and alphabet at a real strip before its private histogram is read -/

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.VarianceProduct
+import Computability.VertexCover.Analysis.VarianceProduct
 
 namespace OAI
 

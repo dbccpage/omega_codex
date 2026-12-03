@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpScopeCountSetup
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramBinaryFrame
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpScopeCountSetup
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramBinaryFrame
 
 namespace OAI.Algorithms
 

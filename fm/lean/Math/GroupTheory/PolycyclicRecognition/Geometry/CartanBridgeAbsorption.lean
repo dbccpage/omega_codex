@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanSmallHeight
-import group_theory.polycyclic_recognition.geometry.CartanConeIdeal
-import group_theory.polycyclic_recognition.geometry.SequenceWeightedSectionError
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSmallHeight
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConeIdeal
+import GroupTheory.PolycyclicRecognition.Geometry.SequenceWeightedSectionError
 
 namespace OAI
 

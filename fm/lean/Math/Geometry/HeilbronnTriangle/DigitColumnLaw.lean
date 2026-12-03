@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.ConditionalSamples
-import geometry.heilbronn_triangle.ConditionalMatrix
+import Geometry.HeilbronnTriangle.ConditionalSamples
+import Geometry.HeilbronnTriangle.ConditionalMatrix
 
 namespace OAI
 

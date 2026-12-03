@@ -1,6 +1,6 @@
 import Mathlib
-import probability.coordinate_sweeps.Conditioning
-import representation_theory.signed_tensor.Blocks
+import Probability.CoordinateSweeps.Conditioning
+import RepresentationTheory.SignedTensor.Blocks
 
 namespace OAI
 

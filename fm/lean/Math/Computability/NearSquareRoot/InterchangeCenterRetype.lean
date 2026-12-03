@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeCenterBody
+import Computability.NearSquareRoot.InterchangeCenterBody
 
 /-!
 # Restricting the center program to admissible requests

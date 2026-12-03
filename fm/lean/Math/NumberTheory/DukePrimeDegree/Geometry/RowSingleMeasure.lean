@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RowSingleBox
+import NumberTheory.DukePrimeDegree.Geometry.RowSingleBox
 
 namespace OAI
 

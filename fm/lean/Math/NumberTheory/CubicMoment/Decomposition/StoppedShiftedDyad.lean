@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppedDyadRestriction
+import NumberTheory.CubicMoment.Decomposition.StoppedDyadRestriction
 
 namespace OAI
 

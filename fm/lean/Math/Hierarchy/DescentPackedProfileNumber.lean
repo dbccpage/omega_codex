@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalProfileCodes
+import Hierarchy.DescentTerminalProfileCodes
 
 namespace OAI
 namespace Hierarchy.DescentPacking.PackedMatch.LayoutSum

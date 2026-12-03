@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.ThresholdMixing
+import MathematicalPhysics.CriticalSK.ThresholdMixing
 
 namespace OAI
 

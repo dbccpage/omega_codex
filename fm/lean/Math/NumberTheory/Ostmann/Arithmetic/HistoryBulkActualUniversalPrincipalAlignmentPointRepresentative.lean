@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalReference
-import number_theory.ostmann.arithmetic.HistoryBulkActualRootReferenceFamilyData
-import number_theory.ostmann.arithmetic.HistoryCompensationRepresentativePatternsDecoded
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualRootReferenceFamilyData
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationRepresentativePatternsDecoded
 
 namespace OAI
 

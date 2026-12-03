@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ObservableDistance
+import GroupTheory.SimpleAmenable.PolygonGeometry.ObservableDistance
 
 namespace OAI
 

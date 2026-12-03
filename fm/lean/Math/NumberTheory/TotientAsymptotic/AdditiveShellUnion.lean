@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.AdditiveShell
-import number_theory.totient_asymptotic.AdditiveCost
+import NumberTheory.TotientAsymptotic.AdditiveShell
+import NumberTheory.TotientAsymptotic.AdditiveCost
 
 namespace OAI
 

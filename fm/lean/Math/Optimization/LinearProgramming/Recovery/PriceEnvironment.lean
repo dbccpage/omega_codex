@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.PriceMatrices
-import optimization.linear_programming.native_price.PacketRAM
-import optimization.linear_programming.bit_ram.IndexScript
+import Optimization.LinearProgramming.Recovery.PriceMatrices
+import Optimization.LinearProgramming.NativePrice.PacketRAM
+import Optimization.LinearProgramming.BitRAM.IndexScript
 
 /-! Persistent matrix buffers of a single marked subspace problem. Every new price
 request rebuilds the public geometric header from the entries proved to survive the

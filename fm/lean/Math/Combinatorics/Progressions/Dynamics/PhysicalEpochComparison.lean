@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.RetainedAffineResidueEpoch
-import combinatorics.progressions.linear.EpochEventRank
-import combinatorics.progressions.polynomial.ResidueDegreeZero
+import Combinatorics.Progressions.Lattices.RetainedAffineResidueEpoch
+import Combinatorics.Progressions.Linear.EpochEventRank
+import Combinatorics.Progressions.Polynomial.ResidueDegreeZero
 
 namespace OAI
 

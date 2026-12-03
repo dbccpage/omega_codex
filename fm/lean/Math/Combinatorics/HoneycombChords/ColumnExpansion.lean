@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.ChordMass
+import Combinatorics.HoneycombChords.ChordMass
 
 namespace OAI
 

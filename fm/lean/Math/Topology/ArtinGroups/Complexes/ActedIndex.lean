@@ -1,10 +1,10 @@
 import Mathlib
-import topology.artin_groups.quivers.TestPlacement
-import topology.artin_groups.complexes.Reindex
-import topology.artin_groups.cancellation.BlockPivot
-import topology.artin_groups.complexes.CoconePlacement
-import topology.artin_groups.cancellation.ReducedDifferential
-import topology.artin_groups.complexes.Identity
+import Topology.ArtinGroups.Quivers.TestPlacement
+import Topology.ArtinGroups.Complexes.Reindex
+import Topology.ArtinGroups.Cancellation.BlockPivot
+import Topology.ArtinGroups.Complexes.CoconePlacement
+import Topology.ArtinGroups.Cancellation.ReducedDifferential
+import Topology.ArtinGroups.Complexes.Identity
 
 namespace OAI
 

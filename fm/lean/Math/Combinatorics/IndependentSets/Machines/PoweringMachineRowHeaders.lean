@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringPlanBudget
-import combinatorics.independent_sets.machines.PoweringMachineTapes
+import Combinatorics.IndependentSets.Expansion.PoweringPlanBudget
+import Combinatorics.IndependentSets.Machines.PoweringMachineTapes
 
 namespace OAI
 

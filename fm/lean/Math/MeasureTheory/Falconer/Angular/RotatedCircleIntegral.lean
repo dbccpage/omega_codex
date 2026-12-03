@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.FullCircleDecomposition
+import MeasureTheory.Falconer.Angular.FullCircleDecomposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.SumTestEquiv
-import topology.artin_groups.complexes.DownClosed
+import Topology.ArtinGroups.Complexes.SumTestEquiv
+import Topology.ArtinGroups.Complexes.DownClosed
 
 namespace OAI
 

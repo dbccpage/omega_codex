@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.SignedStationaryRadial
+import MeasureTheory.Falconer.Angular.SignedStationaryRadial
 
 namespace OAI
 

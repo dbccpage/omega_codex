@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.CornerRanks
+import Analysis.Pureness.Divisibility.CornerRanks
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
 
 namespace OAI

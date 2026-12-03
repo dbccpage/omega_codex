@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereSimplicityEnergy
+import Geometry.NodalSets.Charts.SphereSimplicityEnergy
 
 namespace OAI
 

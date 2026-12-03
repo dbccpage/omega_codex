@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.foulkes_sixth.ColorOrbits
-import representation_theory.foulkes_sixth.HomogeneousPlethysm
+import RepresentationTheory.FoulkesSixth.ColorOrbits
+import RepresentationTheory.FoulkesSixth.HomogeneousPlethysm
 
 namespace OAI
 

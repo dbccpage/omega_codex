@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryMouthMeasured
+import Hierarchy.DescentOrdinaryMouthMeasured
 
 namespace OAI
 /-! Recover the exact mouth printed at an authentic one-based source ordinal, including

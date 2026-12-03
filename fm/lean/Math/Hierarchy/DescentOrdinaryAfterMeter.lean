@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateCalendarAny
+import Hierarchy.DescentPrivateCalendarAny
 
 namespace OAI
 /-! # Preserving the chosen donor while publishing the next ordinary state -/

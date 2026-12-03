@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLogDetPotential
-import probability.invariant_ising.cavity.CavityFieldResidual
+import Probability.InvariantIsing.Cavity.CavityLogDetPotential
+import Probability.InvariantIsing.Cavity.CavityFieldResidual
 
 namespace OAI
 

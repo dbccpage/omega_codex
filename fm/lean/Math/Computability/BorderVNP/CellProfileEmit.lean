@@ -1,6 +1,6 @@
-import computability.border_vnp.CellProfileEmitRows
-import computability.border_vnp.CellEmitLists
-import computability.border_vnp.CellRecordGuards
+import Computability.BorderVNP.CellProfileEmitRows
+import Computability.BorderVNP.CellEmitLists
+import Computability.BorderVNP.CellRecordGuards
 
 /-! # Complete native profile-record descriptor emission
 

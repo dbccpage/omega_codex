@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.TraceTrain
+import Combinatorics.PolynomialVacuum.Algebra.TraceTrain
 
 namespace OAI
 

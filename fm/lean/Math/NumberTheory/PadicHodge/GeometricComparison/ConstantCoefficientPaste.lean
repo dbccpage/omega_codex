@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.SheafExtension
+import NumberTheory.PadicHodge.GeometricComparison.SheafExtension
 
 /-! # Constant Coefficient Paste -/
 

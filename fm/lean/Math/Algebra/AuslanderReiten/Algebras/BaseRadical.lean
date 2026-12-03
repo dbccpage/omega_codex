@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.BaseAlgebra
-import algebra.auslander_reiten.algebras.Radical
+import Algebra.AuslanderReiten.Algebras.BaseAlgebra
+import Algebra.AuslanderReiten.Algebras.Radical
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 namespace OAI

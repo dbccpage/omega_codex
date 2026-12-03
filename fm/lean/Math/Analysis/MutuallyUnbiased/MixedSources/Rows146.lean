@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_data.Sources
-import analysis.mutually_unbiased.mixed_sources.Arithmetic146
+import Analysis.MutuallyUnbiased.MixedData.Sources
+import Analysis.MutuallyUnbiased.MixedSources.Arithmetic146
 
 namespace OAI
 

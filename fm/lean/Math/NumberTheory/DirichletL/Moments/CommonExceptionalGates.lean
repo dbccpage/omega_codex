@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.CommonLinearSource
-import number_theory.dirichlet_l.moments.FixedRowMask
+import NumberTheory.DirichletL.Moments.CommonLinearSource
+import NumberTheory.DirichletL.Moments.FixedRowMask
 
 namespace OAI
 

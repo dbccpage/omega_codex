@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.MatrixUnits
+import Algebra.OddKaplansky.MatrixUnits
 
 namespace OAI
 

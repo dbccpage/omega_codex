@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCouplingEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCouplingEstimate
 import Mathlib.Topology.Order.Compact
 import Mathlib.Topology.Order.Lattice
 

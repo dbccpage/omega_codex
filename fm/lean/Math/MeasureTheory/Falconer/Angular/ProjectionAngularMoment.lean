@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.SurfacePotential
-import measure_theory.falconer.geometry.NormalSeparation
+import MeasureTheory.Falconer.Recursion.SurfacePotential
+import MeasureTheory.Falconer.Geometry.NormalSeparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedVisitTail
-import computability.border_vnp.DiagonalSourceChosenReturn
+import Computability.BorderVNP.DiagonalReturnedVisitTail
+import Computability.BorderVNP.DiagonalSourceChosenReturn
 
 namespace OAI
 namespace Computability

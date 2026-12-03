@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCRTOuterFinish
-import algorithms.subexponential_sat.SubexpCRTOuterCofactorView
-import algorithms.subexponential_sat.SubexpCRTOuterNeg
-import algorithms.subexponential_sat.SubexpCRTOuterHorner
-import algorithms.subexponential_sat.SubexpCRTOuterAccumulate
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCRTOuterFinish
+import Algorithms.SubexponentialSAT.SubexpCRTOuterCofactorView
+import Algorithms.SubexponentialSAT.SubexpCRTOuterNeg
+import Algorithms.SubexponentialSAT.SubexpCRTOuterHorner
+import Algorithms.SubexponentialSAT.SubexpCRTOuterAccumulate
 
 namespace OAI.Algorithms
 

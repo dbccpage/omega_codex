@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.RoundOuterCore
-import analysis.circle_domains.transfer.RealEndCorrespondence
+import Analysis.CircleDomains.Transfer.RoundOuterCore
+import Analysis.CircleDomains.Transfer.RealEndCorrespondence
 
 namespace OAI
 

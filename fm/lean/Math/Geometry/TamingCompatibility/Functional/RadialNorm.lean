@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.AntiDdcBound
+import Geometry.TamingCompatibility.DifferentialForms.AntiDdcBound
 
 namespace OAI
 

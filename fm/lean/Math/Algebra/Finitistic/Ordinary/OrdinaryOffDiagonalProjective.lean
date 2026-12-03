@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryOffDiagonalMaps
-import algebra.finitistic.ordinary.OrdinaryProductOpposite
+import Algebra.Finitistic.Ordinary.OrdinaryOffDiagonalMaps
+import Algebra.Finitistic.Ordinary.OrdinaryProductOpposite
 
 namespace OAI
 noncomputable section

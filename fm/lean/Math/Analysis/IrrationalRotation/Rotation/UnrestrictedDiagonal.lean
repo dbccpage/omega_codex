@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.UnrestrictedDiagonal
-import analysis.irrational_rotation.rotation.DiagonalContinuity
+import Analysis.IrrationalRotation.Model.UnrestrictedDiagonal
+import Analysis.IrrationalRotation.Rotation.DiagonalContinuity
 
 namespace OAI
 

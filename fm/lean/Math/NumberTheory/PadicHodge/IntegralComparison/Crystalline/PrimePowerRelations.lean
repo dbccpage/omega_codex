@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.RelationLift
-import algebraic_geometry.crystalline.cohomology.pd.Truncation
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.RelationLift
+import AlgebraicGeometry.Crystalline.Cohomology.PD.Truncation
 
 /-! # Prime Power Relations -/
 

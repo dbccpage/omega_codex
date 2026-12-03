@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.PolynomialAction
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialAction
 
 /-! # Zariski -/
 

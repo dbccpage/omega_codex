@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.angular.AngularBinKernel
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.angular.CoordNormBound2
-import measure_theory.falconer_completion.sphere.ScalarCapPartition
+import MeasureTheory.Falconer.Angular.AngularBinKernel
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Angular.CoordNormBound2
+import MeasureTheory.FalconerCompletion.Sphere.ScalarCapPartition
 
 namespace OAI
 

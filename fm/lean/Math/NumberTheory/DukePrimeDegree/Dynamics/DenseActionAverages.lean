@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.FiniteKoopmanAverages
-import number_theory.duke_prime_degree.geometry.DenseDiagonalGenerators
-import number_theory.duke_prime_degree.dynamics.L2ToL1Averages
+import NumberTheory.DukePrimeDegree.Dynamics.FiniteKoopmanAverages
+import NumberTheory.DukePrimeDegree.Geometry.DenseDiagonalGenerators
+import NumberTheory.DukePrimeDegree.Dynamics.L2ToL1Averages
 import Mathlib.MeasureTheory.Function.LpSpace.DomAct.Continuous
 
 namespace OAI

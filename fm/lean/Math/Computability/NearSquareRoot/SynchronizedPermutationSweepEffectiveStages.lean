@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepBatches
-import computability.near_square_root.SynchronizedPermutationSweepEffective
+import Computability.NearSquareRoot.SynchronizedPermutationSweepBatches
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffective
 
 /-! # Effective register programs for a sequence of address permutations -/
 

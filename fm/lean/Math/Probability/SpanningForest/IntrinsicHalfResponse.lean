@@ -1,5 +1,5 @@
-import probability.spanning_forest.TotalTreeResponse
-import probability.spanning_forest.CodedMarginal
+import Probability.SpanningForest.TotalTreeResponse
+import Probability.SpanningForest.CodedMarginal
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.TraceCompactArchive
-import hierarchy.TraceReceiverAge
-import hierarchy.TraceReceiverTemplateMount
-import hierarchy.TraceReceiverSelector
-import hierarchy.GridStructuralHeader
-import hierarchy.TraceSeedVisit
+import Hierarchy.TraceCompactArchive
+import Hierarchy.TraceReceiverAge
+import Hierarchy.TraceReceiverTemplateMount
+import Hierarchy.TraceReceiverSelector
+import Hierarchy.GridStructuralHeader
+import Hierarchy.TraceSeedVisit
 
 namespace OAI
 /-! # Initializing the selected history visitor on the actual compact tick pin tape -/

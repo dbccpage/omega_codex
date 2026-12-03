@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.UnusedOffsetIncidence
-import combinatorics.balanced_ryser.local.LocalConditionFibers
+import Combinatorics.BalancedRyser.Incidence.UnusedOffsetIncidence
+import Combinatorics.BalancedRyser.Local.LocalConditionFibers
 
 namespace OAI
 

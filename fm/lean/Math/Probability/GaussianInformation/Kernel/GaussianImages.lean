@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.ReplicaMoments
+import Probability.GaussianInformation.Kernel.ReplicaMoments
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

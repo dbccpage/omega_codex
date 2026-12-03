@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.SinglePhysicalDisk
-import analysis.circle_domains.topology.SphereNeighborhoods
-import analysis.circle_domains.topology.SphereLevels
-import analysis.circle_domains.topology.TerminalDisks
+import Analysis.CircleDomains.Topology.SinglePhysicalDisk
+import Analysis.CircleDomains.Topology.SphereNeighborhoods
+import Analysis.CircleDomains.Topology.SphereLevels
+import Analysis.CircleDomains.Topology.TerminalDisks
 
 namespace OAI
 

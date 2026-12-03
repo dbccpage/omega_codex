@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.BoxGluing
+import Geometry.KahlerSplitting.BoxGluing
 
 namespace OAI
 

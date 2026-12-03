@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalFactorProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.Sl
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalFactorProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.Sl
 
 /-! # Factor Theta -/
 

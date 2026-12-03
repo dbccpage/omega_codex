@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.deformation.Operator
-import analysis.pde.schauder.calculus.MooreFieldDerivative
+import Analysis.PDE.Schauder.Calculus.Deformation.Operator
+import Analysis.PDE.Schauder.Calculus.MooreFieldDerivative
 
 open Set
 open scoped ContDiff Matrix.Norms.Elementwise

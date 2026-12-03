@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProperResidueChow
-import algebraic_geometry.divisors.line_bundles.line_bundle.ProjectiveMoving
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProperResidueChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ProjectiveMoving
 
 /-! # Normal Principal Chow -/
 

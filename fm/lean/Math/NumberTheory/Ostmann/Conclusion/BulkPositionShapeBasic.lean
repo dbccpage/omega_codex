@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import number_theory.ostmann.conclusion.BulkPermutation
+import NumberTheory.Ostmann.Conclusion.BulkPermutation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_parameters.Weights
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Weights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.geometry.MarkedCornerBounds
+import Probability.SLE.Geometry.MarkedCornerBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.SmoothMooreExistence
-import analysis.pde.dirichlet.periodic.SmoothMooreJet
+import Analysis.PDE.Dirichlet.SmoothMooreExistence
+import Analysis.PDE.Dirichlet.Periodic.SmoothMooreJet
 
 open Set Module
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

@@ -1,10 +1,10 @@
-import number_theory.dirichlet_l.energy.NaturalLowPhysical
-import number_theory.dirichlet_l.energy.PositiveLowSourceControlled
-import number_theory.dirichlet_l.energy.BandMonotonicity
-import number_theory.dirichlet_l.energy.StageMonotonicity
-import number_theory.dirichlet_l.energy.PositiveBalancedAdmission
-import number_theory.dirichlet_l.energy.PositiveLowBandSource
-import number_theory.dirichlet_l.energy.FirstSourceParameters
+import NumberTheory.DirichletL.Energy.NaturalLowPhysical
+import NumberTheory.DirichletL.Energy.PositiveLowSourceControlled
+import NumberTheory.DirichletL.Energy.BandMonotonicity
+import NumberTheory.DirichletL.Energy.StageMonotonicity
+import NumberTheory.DirichletL.Energy.PositiveBalancedAdmission
+import NumberTheory.DirichletL.Energy.PositiveLowBandSource
+import NumberTheory.DirichletL.Energy.FirstSourceParameters
 
 namespace OAI
 

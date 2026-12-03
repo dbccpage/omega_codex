@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodSquares
-import algebraic_geometry.abelian_moduli.reference_family.LatticePeriodEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProductCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodSquares
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticePeriodEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProductCohomology
 
 /-! # Naturality -/
 

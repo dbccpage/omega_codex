@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialBoundaryCoefficientContinuity
-import mathematical_physics.defocusing_nls.profile.ProfileProductMatching
+import MathematicalPhysics.DefocusingNLS.Profile.RadialBoundaryCoefficientContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileProductMatching
 
 namespace OAI
 

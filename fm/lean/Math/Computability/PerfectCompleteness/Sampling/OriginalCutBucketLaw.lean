@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.OriginalOwnBucketSplit
-import computability.perfect_completeness.decoding.OriginalCutCollision
+import Computability.PerfectCompleteness.Construction.OriginalOwnBucketSplit
+import Computability.PerfectCompleteness.Decoding.OriginalCutCollision
 
 namespace OAI
 

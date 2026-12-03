@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.arithmetic.LatticeBasis
+import NumberTheory.DukePrimeDegree.Arithmetic.LatticeBasis
 import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 import Mathlib.RingTheory.Discriminant
 

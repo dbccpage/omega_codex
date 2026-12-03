@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.LearningPackedTests
+import Optimization.LinearProgramming.PriceGame.LearningPackedTests
 
 /-! # Normalization of packed historical probe fields
 

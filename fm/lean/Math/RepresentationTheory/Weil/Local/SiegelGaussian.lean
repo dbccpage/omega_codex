@@ -1,4 +1,4 @@
-import representation_theory.weil.local.RealOscillator
+import RepresentationTheory.Weil.Local.RealOscillator
 
 /-! # Siegel Gaussian -/
 

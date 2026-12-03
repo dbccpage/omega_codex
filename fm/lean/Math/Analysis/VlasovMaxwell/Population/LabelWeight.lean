@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ActualLabelCutoffCost
+import Analysis.VlasovMaxwell.Geometry.ActualLabelCutoffCost
 
 namespace OAI
 

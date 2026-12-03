@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.FiniteTargetFieldDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterLevelPointComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.PullbackMapEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.FiniteTargetFieldDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterLevelPointComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.PullbackMapEquality
 
 /-! # Finite Target Field Detection -/
 

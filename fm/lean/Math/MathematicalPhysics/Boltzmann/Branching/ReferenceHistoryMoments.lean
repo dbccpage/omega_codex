@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.ReferenceBranchingHistories
-import mathematical_physics.boltzmann.branching.ReferenceFlightLaws
+import MathematicalPhysics.Boltzmann.Branching.ReferenceBranchingHistories
+import MathematicalPhysics.Boltzmann.Branching.ReferenceFlightLaws
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

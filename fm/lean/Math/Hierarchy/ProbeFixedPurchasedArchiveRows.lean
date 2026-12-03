@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureWords
-import hierarchy.ProbeRetainedLive
-import hierarchy.ProbeStripDirectory
+import Hierarchy.ProbeFixedFailureWords
+import Hierarchy.ProbeRetainedLive
+import Hierarchy.ProbeStripDirectory
 
 namespace OAI
 /-! # Immutable path and retained-flag reads across an actual purchased-mode row -/

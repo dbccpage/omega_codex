@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.ArithmeticEncoding
-import optimization.linear_programming.oracle_spec.BitStackDeployment
+import Optimization.LinearProgramming.OracleSpec.ArithmeticEncoding
+import Optimization.LinearProgramming.OracleSpec.BitStackDeployment
 
 namespace OAI
 namespace Optimization

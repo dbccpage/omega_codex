@@ -1,4 +1,4 @@
-import computability.scheduling.DynamicProgram
+import Computability.Scheduling.DynamicProgram
 
 namespace OAI
 

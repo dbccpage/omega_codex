@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.OrderedHolePayment
+import Analysis.CircleDomains.Modulus.OrderedHolePayment
 
 namespace OAI
 

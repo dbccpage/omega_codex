@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPAngularMass
+import Probability.InvariantIsing.Gaussian.MPAngularMass
 
 namespace OAI
 

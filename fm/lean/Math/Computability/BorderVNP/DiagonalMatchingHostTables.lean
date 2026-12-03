@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointPublishedHostTables
-import computability.border_vnp.RoutingISASignedPrepOwned
+import Computability.BorderVNP.DiagonalJointPublishedHostTables
+import Computability.BorderVNP.RoutingISASignedPrepOwned
 
 /-! # Joint host rows from the actual matching signed writer histories -/
 

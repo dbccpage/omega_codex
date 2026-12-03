@@ -1,4 +1,4 @@
-import computability.fourier_circuit.CircuitCost
+import Computability.FourierCircuit.CircuitCost
 
 namespace OAI
 

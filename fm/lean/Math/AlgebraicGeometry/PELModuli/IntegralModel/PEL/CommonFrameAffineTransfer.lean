@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.CommonFrameProjection
-import algebraic_geometry.pel_moduli.integral_model.integral_pel.PELFrameGeometry
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleCoverBaseChange
-import algebraic_geometry.pel_moduli.integral_model.QuotientBaseChangeAffine
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.CommonFrameProjection
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPEL.PELFrameGeometry
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleCoverBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.QuotientBaseChangeAffine
 
 /-! # Common Frame Affine Transfer -/
 

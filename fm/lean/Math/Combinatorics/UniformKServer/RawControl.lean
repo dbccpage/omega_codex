@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochControl
-import combinatorics.uniform_k_server.RawFilter
-import combinatorics.uniform_k_server.RawRowSelect
-import combinatorics.uniform_k_server.RawFallback
+import Combinatorics.UniformKServer.EpochControl
+import Combinatorics.UniformKServer.RawFilter
+import Combinatorics.UniformKServer.RawRowSelect
+import Combinatorics.UniformKServer.RawFallback
 
 namespace OAI
 

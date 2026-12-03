@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PositiveWordProbability
+import NumberTheory.TwoPoint.Bounds.PositiveWordProbability
 
 namespace OAI
 

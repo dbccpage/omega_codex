@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.GramProbabilities
+import Combinatorics.HadwigerCounterexample.GramProbabilities
 
 namespace OAI
 

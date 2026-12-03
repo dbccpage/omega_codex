@@ -1,8 +1,8 @@
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.ExpanderTables
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.ExpanderTables
 
 namespace OAI
 

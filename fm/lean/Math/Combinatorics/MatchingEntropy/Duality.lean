@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Optimizer
+import Combinatorics.MatchingEntropy.Optimizer
 
 namespace OAI
 

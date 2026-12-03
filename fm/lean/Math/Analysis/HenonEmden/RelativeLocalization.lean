@@ -1,4 +1,4 @@
-import analysis.henon_emden.RelativePressure
+import Analysis.HenonEmden.RelativePressure
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.SobolevSubdifferential
-import geometry.weak_hessian.local_bounds.QuadraticPotentials
-import geometry.weak_hessian.sobolev.QuadraticGradient
+import Geometry.WeakHessian.Sobolev.SobolevSubdifferential
+import Geometry.WeakHessian.LocalBounds.QuadraticPotentials
+import Geometry.WeakHessian.Sobolev.QuadraticGradient
 
 namespace OAI
 

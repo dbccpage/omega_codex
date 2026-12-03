@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.Conformal
-import geometry.cannon.conformal.Sphere
+import Analysis.CircleDomains.Uniformization.Conformal
+import Geometry.Cannon.Conformal.Sphere
 
 namespace OAI
 

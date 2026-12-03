@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateCompositePivotSupportFamilyCore
-import number_theory.ostmann.characters.TemplateOneSidedCancellationFrequencySupport
-import number_theory.ostmann.characters.TemplateOneSidedLeafProfilesGuards
+import NumberTheory.Ostmann.Characters.TemplateCompositePivotSupportFamilyCore
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationFrequencySupport
+import NumberTheory.Ostmann.Characters.TemplateOneSidedLeafProfilesGuards
 
 namespace OAI
 

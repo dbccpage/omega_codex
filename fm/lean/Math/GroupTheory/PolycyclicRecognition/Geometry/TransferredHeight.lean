@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.HeightHomomorphism
-import group_theory.polycyclic_recognition.algebra.TransferredAction
+import GroupTheory.PolycyclicRecognition.Geometry.HeightHomomorphism
+import GroupTheory.PolycyclicRecognition.Algebra.TransferredAction
 
 namespace OAI
 

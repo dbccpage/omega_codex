@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.SmallCoefficientRing
-import group_theory.polycyclic_recognition.algebra.RepCofiber
+import GroupTheory.PolycyclicRecognition.Finiteness.SmallCoefficientRing
+import GroupTheory.PolycyclicRecognition.Algebra.RepCofiber
 
 namespace OAI
 

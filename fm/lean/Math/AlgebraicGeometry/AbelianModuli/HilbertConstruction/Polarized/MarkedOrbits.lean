@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.ProjectivePointOrbitReflection
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.CoordinateOrbits
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GlobalSectionExt
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.LevelFrameParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.ProjectivePointOrbitReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.CoordinateOrbits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GlobalSectionExt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.LevelFrameParameter
 
 /-! # Marked Orbits -/
 

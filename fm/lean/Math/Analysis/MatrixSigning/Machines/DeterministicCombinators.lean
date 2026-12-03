@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.matrix_signing.machines.Sequential
-import analysis.matrix_signing.machines.FixedLoop
-import analysis.matrix_signing.machines.FixedBranch
-import analysis.matrix_signing.machines.FixedStackPortLift
-import analysis.matrix_signing.machines.EntryPoint
-import analysis.matrix_signing.machines.Deterministic
+import Analysis.MatrixSigning.Machines.Sequential
+import Analysis.MatrixSigning.Machines.FixedLoop
+import Analysis.MatrixSigning.Machines.FixedBranch
+import Analysis.MatrixSigning.Machines.FixedStackPortLift
+import Analysis.MatrixSigning.Machines.EntryPoint
+import Analysis.MatrixSigning.Machines.Deterministic
 
 namespace OAI
 

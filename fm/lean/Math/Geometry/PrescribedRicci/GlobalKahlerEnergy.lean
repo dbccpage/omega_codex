@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.KahlerGradientEnergy
-import geometry.prescribed_ricci.KahlerIntegration
-import geometry.prescribed_potential.GlobalOperator
-import geometry.prescribed_potential.SmoothPotentialDifference
+import Geometry.PrescribedRicci.KahlerGradientEnergy
+import Geometry.PrescribedRicci.KahlerIntegration
+import Geometry.PrescribedPotential.GlobalOperator
+import Geometry.PrescribedPotential.SmoothPotentialDifference
 
 namespace OAI
 

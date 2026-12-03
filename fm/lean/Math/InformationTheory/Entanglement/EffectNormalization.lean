@@ -1,4 +1,4 @@
-import information_theory.entanglement.TraceNorm
+import InformationTheory.Entanglement.TraceNorm
 
 namespace OAI
 

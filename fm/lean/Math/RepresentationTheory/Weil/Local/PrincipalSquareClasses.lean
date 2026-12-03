@@ -1,5 +1,5 @@
-import representation_theory.weil.local.SquareBall
-import representation_theory.weil.local.QuadraticNormSubgroup
+import RepresentationTheory.Weil.Local.SquareBall
+import RepresentationTheory.Weil.Local.QuadraticNormSubgroup
 import Mathlib.Analysis.Normed.Field.UnitBall
 
 /-! # Principal Square Classes -/

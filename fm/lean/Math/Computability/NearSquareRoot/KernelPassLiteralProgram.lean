@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPassComputableEncode
-import computability.near_square_root.ScheduleGeneratorCode
-import computability.near_square_root.ScheduleGeneratorExecution
+import Computability.NearSquareRoot.KernelPassComputableEncode
+import Computability.NearSquareRoot.ScheduleGeneratorCode
+import Computability.NearSquareRoot.ScheduleGeneratorExecution
 
 /-! # Generating the literal finite instruction list on tapes
 

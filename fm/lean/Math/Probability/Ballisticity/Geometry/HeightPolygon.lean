@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.geometry.HeightIncrement
-import probability.ballisticity.estimates.GridLinear
+import Probability.Ballisticity.Geometry.HeightIncrement
+import Probability.Ballisticity.Estimates.GridLinear
 
 namespace OAI
 

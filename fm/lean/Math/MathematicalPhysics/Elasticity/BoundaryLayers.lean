@@ -1,4 +1,4 @@
-import mathematical_physics.elasticity.BoundarySymbols
+import MathematicalPhysics.Elasticity.BoundarySymbols
 
 namespace OAI
 

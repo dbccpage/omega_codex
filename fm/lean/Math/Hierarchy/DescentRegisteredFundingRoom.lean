@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedFundingInvoice
-import hierarchy.DescentResetIngressReachedKeys
+import Hierarchy.DescentSelectedFundingInvoice
+import Hierarchy.DescentResetIngressReachedKeys
 
 namespace OAI
 /-! Native lookup exponents for the funding phase at the two genuine dated pitches. -/

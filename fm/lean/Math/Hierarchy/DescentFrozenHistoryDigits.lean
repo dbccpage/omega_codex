@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorSpine
-import hierarchy.DescentExteriorCoordinates
+import Hierarchy.DescentExteriorSpine
+import Hierarchy.DescentExteriorCoordinates
 
 namespace OAI
 /-! # Fixed bit positions for replaying the chosen history over a frozen address -/

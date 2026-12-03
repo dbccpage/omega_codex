@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.MovingResidualForcing
-import combinatorics.triangle_removal.tracking.PrefixEdgeResidualBounds
+import Combinatorics.TriangleRemoval.Stability.MovingResidualForcing
+import Combinatorics.TriangleRemoval.Tracking.PrefixEdgeResidualBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.component.ChoiceBounds
-import algebraic_geometry.resolution.blowups.coefficient.BoundOverlap
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBounds
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.BoundOverlap
 
 /-! # Choice Bound Naturality -/
 

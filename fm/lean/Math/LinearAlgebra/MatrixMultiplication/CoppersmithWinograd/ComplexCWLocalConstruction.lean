@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialLocalConstruction
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCWOriginalWords
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialLocalConstruction
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCWOriginalWords
 
 namespace OAI
 

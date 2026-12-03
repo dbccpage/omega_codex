@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteEndpoint
-import computability.border_vnp.TeamLocalClockStartupExact
+import Computability.BorderVNP.TeamSiteEndpoint
+import Computability.BorderVNP.TeamLocalClockStartupExact
 
 /-!
 # Exact physical endpoint bounds and record-buffer preservation

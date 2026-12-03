@@ -1,8 +1,8 @@
-import geometry.rcd.heat.LogarithmicEnergyIdentity
-import geometry.rcd.heat.LocalLogarithmicFluxBound
-import geometry.rcd.sobolev.LocalProbabilityEnergy
-import geometry.rcd.heat.OsmoticNoiseRate
-import geometry.rcd.heat.ScaledLiYauRemainder
+import Geometry.RCD.Heat.LogarithmicEnergyIdentity
+import Geometry.RCD.Heat.LocalLogarithmicFluxBound
+import Geometry.RCD.Sobolev.LocalProbabilityEnergy
+import Geometry.RCD.Heat.OsmoticNoiseRate
+import Geometry.RCD.Heat.ScaledLiYauRemainder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.classification.AlgebraicDescent
-import probability.critical_percolation.graph_geometry.FiniteKernelDescent
+import Probability.CriticalPercolation.Classification.AlgebraicDescent
+import Probability.CriticalPercolation.GraphGeometry.FiniteKernelDescent
 
 namespace OAI
 

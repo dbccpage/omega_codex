@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.Candidates
-import combinatorics.balanced_ryser.candidates.ConstituentMultiplicity
-import combinatorics.balanced_ryser.probability.LogTail
-import combinatorics.balanced_ryser.probability.ProbabilityPerturbation
+import Combinatorics.BalancedRyser.Candidates.Candidates
+import Combinatorics.BalancedRyser.Candidates.ConstituentMultiplicity
+import Combinatorics.BalancedRyser.Probability.LogTail
+import Combinatorics.BalancedRyser.Probability.ProbabilityPerturbation
 
 namespace OAI
 

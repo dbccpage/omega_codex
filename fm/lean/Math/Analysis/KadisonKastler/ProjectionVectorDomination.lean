@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CornerStateWeights
-import analysis.factor_generation.SpectralStates
+import Analysis.KadisonKastler.CornerStateWeights
+import Analysis.FactorGeneration.SpectralStates
 
 namespace OAI
 

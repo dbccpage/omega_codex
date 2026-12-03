@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.FiniteCentralDecomposition
-import analysis.bounded_hochschild.TraceFreeComparison
+import Analysis.BoundedHochschild.FiniteCentralDecomposition
+import Analysis.BoundedHochschild.TraceFreeComparison
 
 namespace OAI
 

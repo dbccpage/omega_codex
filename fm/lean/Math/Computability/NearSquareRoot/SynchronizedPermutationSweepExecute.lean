@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationUniversalNative
-import computability.near_square_root.PrecisionDigitCloth
+import Computability.NearSquareRoot.SynchronizedPermutationUniversalNative
+import Computability.NearSquareRoot.PrecisionDigitCloth
 
 /-! # One fixed bounded program for all Fourier batch descriptors and record arrays -/
 

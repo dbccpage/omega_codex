@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryResultRoom
-import hierarchy.DescentRegisteredOrdinaryVenueRoom
+import Hierarchy.DescentOrdinaryResultRoom
+import Hierarchy.DescentRegisteredOrdinaryVenueRoom
 
 namespace OAI
 /-! # The registered ordinary result fits at its published upper address -/

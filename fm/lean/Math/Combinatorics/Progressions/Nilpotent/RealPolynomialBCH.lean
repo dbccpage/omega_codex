@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ConjugationCoordinates
-import combinatorics.progressions.polynomial.PolynomialSmooth
+import Combinatorics.Progressions.Geometry.ConjugationCoordinates
+import Combinatorics.Progressions.Polynomial.PolynomialSmooth
 
 namespace OAI
 

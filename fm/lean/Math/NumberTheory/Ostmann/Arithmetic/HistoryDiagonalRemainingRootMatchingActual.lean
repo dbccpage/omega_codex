@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingAssigned
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingBulk
-import number_theory.ostmann.arithmetic.HistoryDiagonalRemainingRootMatchingValues
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingAssigned
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingBulk
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalRemainingRootMatchingValues
 
 namespace OAI
 

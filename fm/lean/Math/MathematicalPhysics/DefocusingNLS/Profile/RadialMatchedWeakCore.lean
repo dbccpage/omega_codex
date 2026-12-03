@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFluxSmoothness
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakCoefficients
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCoreBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFluxSmoothness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakCoefficients
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCoreBoundary
 
 namespace OAI
 

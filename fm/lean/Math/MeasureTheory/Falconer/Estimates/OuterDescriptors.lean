@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.PolicyGraphAt
+import MeasureTheory.Falconer.Graphs.PolicyGraphAt
 
 namespace OAI
 

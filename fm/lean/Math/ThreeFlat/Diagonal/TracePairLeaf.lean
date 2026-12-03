@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceEndpointSlice
-import three_flat.diagonal.TraceBucketImage
-import three_flat.diagonal.TraceBucketInitial
+import ThreeFlat.Diagonal.TraceEndpointSlice
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.Diagonal.TraceBucketInitial
 
 namespace OAI
 /-! # Initial history atoms with exactly two external bits per true endpoint coordinate -/

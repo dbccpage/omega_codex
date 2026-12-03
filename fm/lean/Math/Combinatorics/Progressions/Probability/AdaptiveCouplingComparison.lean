@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.InitialShellFiniteSum
-import combinatorics.progressions.estimates.ScaledConditionedComparison
-import combinatorics.progressions.geometry.CoordinateLeafCount
+import Combinatorics.Progressions.Estimates.InitialShellFiniteSum
+import Combinatorics.Progressions.Estimates.ScaledConditionedComparison
+import Combinatorics.Progressions.Geometry.CoordinateLeafCount
 
 namespace OAI
 

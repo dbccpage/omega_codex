@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedOriginalPrice
-import hierarchy.ProbeFixedEventCosts
-import hierarchy.ProbeFixedFinalFeeWord
-import hierarchy.ProbePaidAddress
+import Hierarchy.ProbeFixedOriginalPrice
+import Hierarchy.ProbeFixedEventCosts
+import Hierarchy.ProbeFixedFinalFeeWord
+import Hierarchy.ProbePaidAddress
 
 namespace OAI
 /-! # The measured direct and mate tolls on the actual original dated bill -/

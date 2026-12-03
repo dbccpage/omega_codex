@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ControlledComparisonModel
-import combinatorics.progressions.linear.BoundedSpanningPadding
-import combinatorics.progressions.linear.MultiaffineTripleLayerBasis
+import Combinatorics.Progressions.Estimates.ControlledComparisonModel
+import Combinatorics.Progressions.Linear.BoundedSpanningPadding
+import Combinatorics.Progressions.Linear.MultiaffineTripleLayerBasis
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SchwartzBandEnergy
+import Analysis.LipschitzHilbert.Fourier.SchwartzBandEnergy
 
 namespace OAI
 

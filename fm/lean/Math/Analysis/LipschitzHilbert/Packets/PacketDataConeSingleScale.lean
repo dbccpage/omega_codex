@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceProperties
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceCross
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedSum
-import analysis.lipschitz_hilbert.trees.SourcePhysicalSingleScale
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceProperties
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceCross
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedSum
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalSingleScale
 
 namespace OAI
 

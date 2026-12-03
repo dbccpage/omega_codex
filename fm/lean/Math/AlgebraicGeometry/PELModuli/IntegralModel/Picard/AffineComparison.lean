@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductOpenCover
-import algebraic_geometry.isogenies.neighbor_counting.OverFiniteFppfCover
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductOpenCover
+import AlgebraicGeometry.Isogenies.NeighborCounting.OverFiniteFppfCover
 
 /-! # Affine Comparison -/
 

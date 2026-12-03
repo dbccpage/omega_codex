@@ -1,4 +1,4 @@
-import computability.vpvnp.SpectralTangentRay
+import Computability.VPVNP.SpectralTangentRay
 
 /-! # Opposite rays in the spectral tangent space
 

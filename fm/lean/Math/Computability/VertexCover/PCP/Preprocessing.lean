@@ -1,8 +1,8 @@
 import Mathlib
-import computability.vertex_cover.pcp.VertexPadding
-import computability.vertex_cover.pcp.LazyConstraint
-import computability.vertex_cover.pcp.Regularization
-import computability.vertex_cover.pcp.LazySpectral
+import Computability.VertexCover.PCP.VertexPadding
+import Computability.VertexCover.PCP.LazyConstraint
+import Computability.VertexCover.PCP.Regularization
+import Computability.VertexCover.PCP.LazySpectral
 
 namespace OAI
 

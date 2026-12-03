@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.ProfileTailError
-import mathematical_physics.defocusing_nls.profile.ProfileQuotientContinuity
-import mathematical_physics.defocusing_nls.profile.ProfileZeroCriterion
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileTailError
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileQuotientContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileZeroCriterion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.RegularThomSection
-import algebraic_geometry.complex_multiplication.SectionOnOpenUnit
-import algebraic_geometry.cycle_class.geometric.Span
+import AlgebraicGeometry.ComplexMultiplication.Reference.RegularThomSection
+import AlgebraicGeometry.ComplexMultiplication.SectionOnOpenUnit
+import AlgebraicGeometry.CycleClass.Geometric.Span
 
 /-! # Supported Cycle Relative Class -/
 

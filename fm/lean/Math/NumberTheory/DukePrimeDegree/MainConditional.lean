@@ -1,5 +1,5 @@
-import number_theory.prime_packets.ZetaDerivatives
-import number_theory.duke_prime_degree.geometry.Convergence
+import NumberTheory.PrimePackets.ZetaDerivatives
+import NumberTheory.DukePrimeDegree.Geometry.Convergence
 
 namespace OAI
 

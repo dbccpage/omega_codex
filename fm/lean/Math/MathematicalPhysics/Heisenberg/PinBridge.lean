@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CutColors
+import MathematicalPhysics.Heisenberg.CutColors
 
 namespace OAI
 

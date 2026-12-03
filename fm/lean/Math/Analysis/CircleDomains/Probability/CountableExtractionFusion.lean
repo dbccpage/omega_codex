@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.PositiveCodeLawFusion
-import analysis.circle_domains.selection.CountableSetPresentation
-import analysis.circle_domains.probability.CountableLawRestriction
-import analysis.circle_domains.selection.CountableHitTests
+import Analysis.CircleDomains.Probability.PositiveCodeLawFusion
+import Analysis.CircleDomains.Selection.CountableSetPresentation
+import Analysis.CircleDomains.Probability.CountableLawRestriction
+import Analysis.CircleDomains.Selection.CountableHitTests
 
 namespace OAI
 

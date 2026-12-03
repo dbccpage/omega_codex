@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.HermitianGaussianDiscriminant
+import RepresentationTheory.Weil.UnitarySplitting.HermitianGaussianDiscriminant
 
 /-! # Hermitian Norm Forms -/
 

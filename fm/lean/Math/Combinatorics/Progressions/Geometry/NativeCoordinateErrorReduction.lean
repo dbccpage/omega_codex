@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeLocalPivotVerticalPartners
-import combinatorics.progressions.nilpotent.CoordinateNiltestSplitting
+import Combinatorics.Progressions.Estimates.NativeLocalPivotVerticalPartners
+import Combinatorics.Progressions.Nilpotent.CoordinateNiltestSplitting
 
 namespace OAI
 

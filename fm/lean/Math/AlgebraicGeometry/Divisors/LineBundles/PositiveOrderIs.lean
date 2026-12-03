@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.normal.LocalValuation
-import algebraic_geometry.divisors.line_bundles.BirationalValuationOf
+import AlgebraicGeometry.Divisors.LineBundles.Normal.LocalValuation
+import AlgebraicGeometry.Divisors.LineBundles.BirationalValuationOf
 
 /-! # Positive Order Is -/
 

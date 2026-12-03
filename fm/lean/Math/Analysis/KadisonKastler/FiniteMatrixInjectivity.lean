@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TypeIInjectivity
-import analysis.factor_generation.MatrixAlgebras
+import Analysis.KadisonKastler.TypeIInjectivity
+import Analysis.FactorGeneration.MatrixAlgebras
 
 namespace OAI
 

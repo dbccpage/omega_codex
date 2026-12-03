@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ProtectionLoss
+import Probability.Ballisticity.Estimates.ProtectionLoss
 
 namespace OAI
 

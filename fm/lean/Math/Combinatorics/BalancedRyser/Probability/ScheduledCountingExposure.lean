@@ -1,10 +1,10 @@
 import Mathlib.Order.RelClasses
-import combinatorics.balanced_ryser.deletion.DeletionCountingExposure
-import combinatorics.balanced_ryser.deletion.UniformDeletionEnumeration
-import combinatorics.balanced_ryser.probability.ExposureInterleaving
-import combinatorics.balanced_ryser.probability.ExposureScheduleOrder
-import combinatorics.balanced_ryser.profiles.MarkedExposureNumerics
-import combinatorics.balanced_ryser.profiles.StrictOrderMarkedExposure
+import Combinatorics.BalancedRyser.Deletion.DeletionCountingExposure
+import Combinatorics.BalancedRyser.Deletion.UniformDeletionEnumeration
+import Combinatorics.BalancedRyser.Probability.ExposureInterleaving
+import Combinatorics.BalancedRyser.Probability.ExposureScheduleOrder
+import Combinatorics.BalancedRyser.Profiles.MarkedExposureNumerics
+import Combinatorics.BalancedRyser.Profiles.StrictOrderMarkedExposure
 
 namespace OAI
 

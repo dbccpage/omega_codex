@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAScheduleClockProducedHeader
+import Computability.BorderVNP.RoutingISAScheduleClockProducedHeader
 
 /-! # The private preparation source of the native owned-row producer
 

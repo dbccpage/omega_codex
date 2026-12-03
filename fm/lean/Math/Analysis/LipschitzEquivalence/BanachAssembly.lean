@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.SlotBudget
+import Analysis.LipschitzEquivalence.SlotBudget
 
 namespace OAI
 

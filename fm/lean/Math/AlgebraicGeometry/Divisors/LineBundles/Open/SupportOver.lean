@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.open.SupportRestriction
-import algebraic_geometry.divisors.line_bundles.open.RegularStratum
-import algebraic_geometry.divisors.line_bundles.scheme.SupportedCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.Open.SupportRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Open.RegularStratum
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportedCycleClass
 
 /-! # Support Over -/
 

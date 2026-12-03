@@ -1,7 +1,7 @@
-import number_theory.two_point.walks.ProhibitedTraceTerms
-import number_theory.two_point.walks.ProhibitedSingletonCatalog
-import number_theory.two_point.bounds.BoundedWitnessDecay
-import number_theory.two_point.walks.WitnessRecordBudget
+import NumberTheory.TwoPoint.Walks.ProhibitedTraceTerms
+import NumberTheory.TwoPoint.Walks.ProhibitedSingletonCatalog
+import NumberTheory.TwoPoint.Bounds.BoundedWitnessDecay
+import NumberTheory.TwoPoint.Walks.WitnessRecordBudget
 
 namespace OAI
 

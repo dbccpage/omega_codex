@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyRealization
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyRealization
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 import Mathlib.Geometry.Manifold.Algebra.LieGroup
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortField
+import Computability.VPVNP.RAMTapeSortField
 
 /-! # Returning stack routines for sorting, selecting and validating two complete records -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldProjectionLoss
+import Probability.InvariantIsing.Fields.FieldProjectionLoss
 
 namespace OAI
 

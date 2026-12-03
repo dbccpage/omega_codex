@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPortScale
-import hierarchy.ProtocolRAMScan
+import Hierarchy.ProtocolRAMPortScale
+import Hierarchy.ProtocolRAMScan
 
 namespace OAI
 /-! # A native row-base column for immutable endpoint port wiring -/

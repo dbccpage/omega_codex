@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchGridExtension
-import computability.vpvnp.SliceGeometry
-import computability.vpvnp.EffectiveNullstellensatz
+import Computability.BorderVNP.BranchGridExtension
+import Computability.VPVNP.SliceGeometry
+import Computability.VPVNP.EffectiveNullstellensatz
 
 /-! # Small-field hyperplanes cutting a fiber over its algebraic closure
 

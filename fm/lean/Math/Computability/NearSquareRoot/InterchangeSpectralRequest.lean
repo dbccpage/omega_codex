@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeCalls
-import computability.near_square_root.InterchangeSpectralMask
+import Computability.NearSquareRoot.InterchangeCalls
+import Computability.NearSquareRoot.InterchangeSpectralMask
 
 /-!
 # The recursive request of a spectral coordinate pass

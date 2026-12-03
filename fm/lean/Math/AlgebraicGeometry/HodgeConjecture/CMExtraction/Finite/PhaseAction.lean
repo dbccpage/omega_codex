@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.HeisenbergLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.HeisenbergLattice
 
 /-! # Phase Action -/
 

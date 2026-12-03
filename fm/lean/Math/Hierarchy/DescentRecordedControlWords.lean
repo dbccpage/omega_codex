@@ -1,7 +1,7 @@
-import hierarchy.DescentResetControlPortRead
-import hierarchy.DescentResetVenueActorRead
-import hierarchy.DescentResetNewActorDirectory
-import hierarchy.DescentRecordedActorDirectoryAfterRoots
+import Hierarchy.DescentResetControlPortRead
+import Hierarchy.DescentResetVenueActorRead
+import Hierarchy.DescentResetNewActorDirectory
+import Hierarchy.DescentRecordedActorDirectoryAfterRoots
 
 namespace OAI
 /-! # The public operand registers on the reset's attained successor actors -/

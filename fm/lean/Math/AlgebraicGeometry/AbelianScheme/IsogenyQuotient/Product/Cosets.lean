@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Hecke
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Hecke
 import Mathlib.GroupTheory.Coset.Basic
 
 /-! # Cosets -/

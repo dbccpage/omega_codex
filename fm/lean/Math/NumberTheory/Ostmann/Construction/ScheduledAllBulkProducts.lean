@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledTreeBulkCoordinates
+import NumberTheory.Ostmann.Construction.ScheduledTreeBulkCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.affine_cancellation.RelativeClearing
-import algebra.affine_cancellation.PolynomialSlice
-import algebra.affine_cancellation.TorsorInverse
+import Algebra.AffineCancellation.RelativeClearing
+import Algebra.AffineCancellation.PolynomialSlice
+import Algebra.AffineCancellation.TorsorInverse
 
 namespace OAI
 

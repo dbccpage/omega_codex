@@ -1,4 +1,4 @@
-import geometry.translative_covering.NormalizedCaps
+import Geometry.TranslativeCovering.NormalizedCaps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseFiniteness
-import algebraic_geometry.sheaf_cohomology.cech.ZeroSurjective
+import AlgebraicGeometry.SheafCohomology.Projective.BaseFiniteness
+import AlgebraicGeometry.SheafCohomology.Cech.ZeroSurjective
 
 /-! # Base Cech All Degrees -/
 

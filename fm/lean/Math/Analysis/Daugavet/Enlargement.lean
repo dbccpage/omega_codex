@@ -1,4 +1,4 @@
-import analysis.daugavet.Joining
+import Analysis.Daugavet.Joining
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.BlockOperators
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.BlockOperators
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 

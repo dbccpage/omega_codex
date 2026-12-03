@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.procedure.Likelihood
+import Analysis.FourierLLogL.Procedure.Likelihood
 /-! # Expected starts, entropy and attempt counts -/
 
 open Function Set Filter

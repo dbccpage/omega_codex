@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.abelian.CechClasses
-import algebraic_geometry.divisor_class.chern.singular.CechDescent
-import algebraic_geometry.divisor_class.chern.rational.BettiSheafComparison
-import algebraic_topology.cohomology.singular.OpenSheafComparison
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechClasses
+import AlgebraicGeometry.DivisorClass.Chern.Singular.CechDescent
+import AlgebraicGeometry.DivisorClass.Chern.Rational.BettiSheafComparison
+import AlgebraicTopology.Cohomology.Singular.OpenSheafComparison
 
 /-! # Cech Sheafification -/
 

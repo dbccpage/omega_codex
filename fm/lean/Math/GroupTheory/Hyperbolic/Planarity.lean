@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.PermutationCycles
+import GroupTheory.Hyperbolic.PermutationCycles
 
 namespace OAI
 

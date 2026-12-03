@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.PropagationArithmetic
-import group_theory.simple_amenable.polygon_geometry.TangentChartTemplates
-import group_theory.simple_amenable.homology.ChartControlChain
+import GroupTheory.SimpleAmenable.Arithmetic.PropagationArithmetic
+import GroupTheory.SimpleAmenable.PolygonGeometry.TangentChartTemplates
+import GroupTheory.SimpleAmenable.Homology.ChartControlChain
 
 namespace OAI
 

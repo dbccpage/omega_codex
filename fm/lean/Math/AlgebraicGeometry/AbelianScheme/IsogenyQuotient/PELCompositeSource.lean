@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELSourceIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELSourceIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELBaseChange
 
 /-! # PEL Composite Source -/
 

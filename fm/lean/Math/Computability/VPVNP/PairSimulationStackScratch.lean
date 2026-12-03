@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationStackFootprint
-import computability.vpvnp.PairSimulationDFSDecode
+import Computability.VPVNP.PairSimulationStackFootprint
+import Computability.VPVNP.PairSimulationDFSDecode
 
 /-!
 # A stack leaf inside the private DFS workspace

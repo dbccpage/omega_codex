@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.ProfileCorrection
-import computability.max_cut.games.Pinsker
+import Computability.MaxCut.PCP.ProfileCorrection
+import Computability.MaxCut.Games.Pinsker
 
 namespace OAI
 

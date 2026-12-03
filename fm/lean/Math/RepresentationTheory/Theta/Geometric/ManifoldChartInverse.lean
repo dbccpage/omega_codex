@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.finite.DimensionalHolomorphicInverse
+import RepresentationTheory.Theta.Geometric.Finite.DimensionalHolomorphicInverse
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Manifold Chart Inverse -/

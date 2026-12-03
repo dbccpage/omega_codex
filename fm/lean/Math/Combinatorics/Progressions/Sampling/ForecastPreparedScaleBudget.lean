@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedCanonicalSourceExistence
-import combinatorics.progressions.geometry.PreparedEarlySpatialWidth
-import combinatorics.progressions.linear.RankPreparationProjectedAxisBudget
-import combinatorics.progressions.sampling.ForecastJointScaleNormalization
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalSourceExistence
+import Combinatorics.Progressions.Geometry.PreparedEarlySpatialWidth
+import Combinatorics.Progressions.Linear.RankPreparationProjectedAxisBudget
+import Combinatorics.Progressions.Sampling.ForecastJointScaleNormalization
 
 namespace OAI
 

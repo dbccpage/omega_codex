@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexSecondPageFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexSecondPageFiniteness
 
 namespace OAI
 

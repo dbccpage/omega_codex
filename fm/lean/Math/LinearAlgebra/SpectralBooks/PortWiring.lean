@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PortNetwork
-import linear_algebra.spectral_books.Crossing
+import LinearAlgebra.SpectralBooks.PortNetwork
+import LinearAlgebra.SpectralBooks.Crossing
 
 /-!
 # Contracting the wiring tensor against vertex tables

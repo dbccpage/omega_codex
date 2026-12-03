@@ -1,7 +1,7 @@
 import Mathlib
-import algebra.frobenius_obstruction.Obstruction
-import algebra.algebraic_obstruction.LocalOrigin
-import algebra.algebraic_obstruction.TaylorTarget
+import Algebra.FrobeniusObstruction.Obstruction
+import Algebra.AlgebraicObstruction.LocalOrigin
+import Algebra.AlgebraicObstruction.TaylorTarget
 
 namespace OAI
 

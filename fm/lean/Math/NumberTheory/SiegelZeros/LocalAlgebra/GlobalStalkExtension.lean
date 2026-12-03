@@ -1,9 +1,9 @@
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.RingTheory.LocalProperties.IntegrallyClosed
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
-import number_theory.siegel_zeros.estimates.GlobalConstants
-import number_theory.siegel_zeros.intersection.NormalIntersection
-import number_theory.siegel_zeros.structure.CanonicalDivisorScalars
+import NumberTheory.SiegelZeros.Estimates.GlobalConstants
+import NumberTheory.SiegelZeros.Intersection.NormalIntersection
+import NumberTheory.SiegelZeros.Structure.CanonicalDivisorScalars
 
 namespace OAI
 

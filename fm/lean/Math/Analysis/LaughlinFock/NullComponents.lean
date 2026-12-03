@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.ThreeSpectrum
+import Analysis.LaughlinFock.ThreeSpectrum
 
 namespace OAI
 

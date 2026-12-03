@@ -1,7 +1,7 @@
-import combinatorics.discrete_convexity.CoveringSampledFamilies
-import combinatorics.discrete_convexity.CoveringResidualProbability
-import combinatorics.discrete_convexity.CoveringResidualTuples
-import combinatorics.discrete_convexity.CoveringNumericalBounds
+import Combinatorics.DiscreteConvexity.CoveringSampledFamilies
+import Combinatorics.DiscreteConvexity.CoveringResidualProbability
+import Combinatorics.DiscreteConvexity.CoveringResidualTuples
+import Combinatorics.DiscreteConvexity.CoveringNumericalBounds
 
 namespace OAI
 

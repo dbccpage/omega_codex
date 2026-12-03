@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.MixingBounds
+import Probability.ThorpShuffle.MixingBounds
 
 namespace OAI
 

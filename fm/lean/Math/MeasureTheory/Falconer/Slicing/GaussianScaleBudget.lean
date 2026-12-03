@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.SliceBudget
+import MeasureTheory.Falconer.Slicing.SliceBudget
 
 namespace OAI
 

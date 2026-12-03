@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSampleCoordinates
-import number_theory.ostmann.arithmetic.MovingScalarWindows
-import number_theory.ostmann.arithmetic.InternalPatternWeight
+import NumberTheory.Ostmann.Arithmetic.MovingSampleCoordinates
+import NumberTheory.Ostmann.Arithmetic.MovingScalarWindows
+import NumberTheory.Ostmann.Arithmetic.InternalPatternWeight
 
 namespace OAI
 

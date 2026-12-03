@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_gap.matrix.ClosedErrorTrace
-import probability.sk_gap.localization.StartedGraph
-import probability.sk_gap.stability.LocalImplicitNode
-import probability.sk_gap.stability.ImplicitTraceControl
-import probability.sk_gap.matrix.StartedNodeTrace
+import Probability.SKGap.Matrix.ClosedErrorTrace
+import Probability.SKGap.Localization.StartedGraph
+import Probability.SKGap.Stability.LocalImplicitNode
+import Probability.SKGap.Stability.ImplicitTraceControl
+import Probability.SKGap.Matrix.StartedNodeTrace
 
 namespace OAI
 

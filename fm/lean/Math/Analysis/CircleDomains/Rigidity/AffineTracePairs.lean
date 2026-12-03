@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.ExactTraceFamily
+import Analysis.CircleDomains.Rigidity.ExactTraceFamily
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.MeasureTheory.Group.Measure
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ThreeInputsMain
-import measure_theory.falconer.estimates.QuadraticDischarge
+import MeasureTheory.Falconer.Estimates.ThreeInputsMain
+import MeasureTheory.Falconer.Estimates.QuadraticDischarge
 
 namespace OAI
 

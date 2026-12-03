@@ -1,4 +1,4 @@
-import computability.depth_three.TapeDecodeBlock
+import Computability.DepthThree.TapeDecodeBlock
 
 namespace OAI
 

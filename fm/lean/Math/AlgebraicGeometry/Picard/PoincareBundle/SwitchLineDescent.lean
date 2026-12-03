@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SwitchCoalgebra
-import algebraic_geometry.picard.poincare_bundle.geometric.AffineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.SwitchCoalgebra
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.AffineDescent
 
 /-! # Switch Line Descent -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RelativeTracialFixedPoint
+import Analysis.KadisonKastler.RelativeTracialFixedPoint
 
 namespace OAI
 

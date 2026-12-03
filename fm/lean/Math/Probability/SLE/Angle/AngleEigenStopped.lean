@@ -1,6 +1,6 @@
-import probability.sle.angle.AngleHarmonicStopped
-import probability.sle.angle.AngleEigenBounds
-import probability.sle.AngularPowerDynkin
+import Probability.SLE.Angle.AngleHarmonicStopped
+import Probability.SLE.Angle.AngleEigenBounds
+import Probability.SLE.AngularPowerDynkin
 
 namespace OAI
 

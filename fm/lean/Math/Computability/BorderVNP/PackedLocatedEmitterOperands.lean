@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedLocatedFrozenEmission
+import Computability.BorderVNP.PackedLocatedFrozenEmission
 
 /-! # Recovering every static operand of the located complete signed emission -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitState
-import optimization.linear_programming.price_game.ControlRatListSum
-import optimization.linear_programming.price_game.LearningGenerationCost
+import Optimization.LinearProgramming.Lattice.BitState
+import Optimization.LinearProgramming.PriceGame.ControlRatListSum
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
 
 /-! Signed row arithmetic and uniform matrix construction on the explicit bit-stack machine. -/
 namespace OAI

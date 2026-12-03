@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMStaticSlabs
-import three_flat.ram.WordSegment
+import Hierarchy.ProtocolRAMStaticSlabs
+import ThreeFlat.RAM.WordSegment
 
 namespace OAI
 /-! # Initial advice installers that access the incoming tape only at the output address -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspRowMajorant
-import number_theory.cubic_moment.theta.CubicThetaIncomingRows
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspRowMajorant
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingRows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedPeriodLaw
-import number_theory.joint_dickman.amplification.BoundedBoxCoarse
+import NumberTheory.JointDickman.Amplification.WeightedPeriodLaw
+import NumberTheory.JointDickman.Amplification.BoundedBoxCoarse
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.criticality.ActualGrowth
-import probability.critical_percolation.criticality.GrowthProcess
-import probability.critical_percolation.gluing.StoredPrediction
-import probability.critical_percolation.graph_geometry.MarkConnectivity
+import Probability.CriticalPercolation.Criticality.ActualGrowth
+import Probability.CriticalPercolation.Criticality.GrowthProcess
+import Probability.CriticalPercolation.Gluing.StoredPrediction
+import Probability.CriticalPercolation.GraphGeometry.MarkConnectivity
 
 namespace OAI
 

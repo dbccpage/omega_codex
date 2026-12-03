@@ -1,4 +1,4 @@
-import hierarchy.DescentFallbackShapeTable
+import Hierarchy.DescentFallbackShapeTable
 
 namespace OAI
 /-! # Word width for the sparse dyadic endpoint names used by the actor classifier -/

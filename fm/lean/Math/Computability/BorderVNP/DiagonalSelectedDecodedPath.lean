@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedSignedTerms
-import computability.border_vnp.DiagonalAssignedNativeCompletion
+import Computability.BorderVNP.DiagonalSelectedSignedTerms
+import Computability.BorderVNP.DiagonalAssignedNativeCompletion
 
 /-! # The canonical assigned term and native row of the selected signed core -/
 

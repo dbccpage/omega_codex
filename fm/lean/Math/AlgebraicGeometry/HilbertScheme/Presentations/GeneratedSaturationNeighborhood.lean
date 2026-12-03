@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.saturation.PrimeDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.PrimeDescent
 
 /-! # Generated Saturation Neighborhood -/
 

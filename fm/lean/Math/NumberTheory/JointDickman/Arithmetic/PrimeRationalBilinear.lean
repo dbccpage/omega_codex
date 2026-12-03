@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeBilinearReduction
-import number_theory.joint_dickman.probability.WeightedRationalKernel
+import NumberTheory.JointDickman.Arithmetic.PrimeBilinearReduction
+import NumberTheory.JointDickman.Probability.WeightedRationalKernel
 
 namespace OAI
 

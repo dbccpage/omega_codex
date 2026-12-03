@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.IntegralRepresentationMap
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralRepresentationMap
 import Mathlib.RepresentationTheory.Subrepresentation
 
 namespace OAI

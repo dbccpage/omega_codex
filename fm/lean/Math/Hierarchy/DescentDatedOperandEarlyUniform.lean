@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandOriginUniform
-import hierarchy.DescentOrdinaryStaticCore
-import hierarchy.DescentDatedOperandOriginalHeads
+import Hierarchy.DescentDatedOperandOriginUniform
+import Hierarchy.DescentOrdinaryStaticCore
+import Hierarchy.DescentDatedOperandOriginalHeads
 
 namespace OAI
 /-! Public addresses of the original donor, path, rank, and two compact-node header programs. -/

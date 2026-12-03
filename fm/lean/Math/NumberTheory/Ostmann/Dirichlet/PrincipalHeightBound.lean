@@ -5,10 +5,10 @@ import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.Complex.Schwarz
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.PrimitiveTransfer
-import number_theory.ostmann.dirichlet.GrowthIntegral
-import number_theory.ostmann.dirichlet.LogDerivativeRight
-import number_theory.ostmann.dirichlet.ZetaLogDerivative
+import NumberTheory.Jacobsthal.Estimates.PrimitiveTransfer
+import NumberTheory.Ostmann.Dirichlet.GrowthIntegral
+import NumberTheory.Ostmann.Dirichlet.LogDerivativeRight
+import NumberTheory.Ostmann.Dirichlet.ZetaLogDerivative
 
 namespace OAI
 

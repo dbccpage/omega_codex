@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedPublishedMeanRows
-import computability.border_vnp.DiagonalPinnedDeclarationImage
-import computability.border_vnp.CubeRouteCanonicalSchedule
+import Computability.BorderVNP.DiagonalSignedPublishedMeanRows
+import Computability.BorderVNP.DiagonalPinnedDeclarationImage
+import Computability.BorderVNP.CubeRouteCanonicalSchedule
 
 /-! # Actual group weights of the published signed network and canonical packet -/
 

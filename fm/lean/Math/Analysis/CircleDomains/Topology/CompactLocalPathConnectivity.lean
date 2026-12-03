@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactLocalPaths
+import Analysis.CircleDomains.Topology.CompactLocalPaths
 import Mathlib.Topology.Connected.LocallyPathConnected
 import Mathlib.Topology.MetricSpace.Kuratowski
 

@@ -1,4 +1,4 @@
-import analysis.pureness.comparison.Fullness
+import Analysis.Pureness.Comparison.Fullness
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 namespace OAI

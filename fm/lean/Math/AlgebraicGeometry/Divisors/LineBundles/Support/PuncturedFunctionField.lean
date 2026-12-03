@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.support.PuncturedGenericPoint
-import algebraic_geometry.divisors.line_bundles.deformation.Dimension
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.Support.PuncturedGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Dimension
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
 
 /-! # Punctured Function Field -/
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.ExchangeDifference
+import Combinatorics.PolynomialVacuum.Algebra.ExchangeDifference
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCompensationErrorSelected
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanApproximation
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCompensationErrorSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanApproximation
 
 namespace OAI
 

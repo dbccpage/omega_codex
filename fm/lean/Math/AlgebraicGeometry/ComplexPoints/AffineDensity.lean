@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.OpenIntegralMap
+import AlgebraicGeometry.ComplexPoints.OpenIntegralMap
 import Mathlib.RingTheory.NoetherNormalization
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import Mathlib.RingTheory.Polynomial.RationalRoot

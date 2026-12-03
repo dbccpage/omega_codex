@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatJointLogLimit
-import geometry.rcd.metric.NegativeLogDensityMass
+import Geometry.RCD.Heat.CompactHeatJointLogLimit
+import Geometry.RCD.Metric.NegativeLogDensityMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ExactOptimum
-import combinatorics.uniform_k_server.FiniteFlow
+import Combinatorics.UniformKServer.ExactOptimum
+import Combinatorics.UniformKServer.FiniteFlow
 
 namespace OAI
 

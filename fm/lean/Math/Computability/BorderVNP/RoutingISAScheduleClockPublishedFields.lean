@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISAScheduleClockProducedInput
-import computability.border_vnp.RoutingISAScheduleClockReportWords
-import computability.border_vnp.CellPacketGeometryPublishedCell
-import computability.border_vnp.FragmentRowsSparseReadback
+import Computability.BorderVNP.RoutingISAScheduleClockProducedInput
+import Computability.BorderVNP.RoutingISAScheduleClockReportWords
+import Computability.BorderVNP.CellPacketGeometryPublishedCell
+import Computability.BorderVNP.FragmentRowsSparseReadback
 
 /-! # The geometry and signed-report words at each owned merge row
 

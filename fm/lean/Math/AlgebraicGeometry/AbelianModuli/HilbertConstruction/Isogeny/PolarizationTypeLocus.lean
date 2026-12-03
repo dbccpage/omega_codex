@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.TypeKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
-import algebraic_geometry.picard.homomorphisms.KernelBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.TypeKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.KernelBaseChange
 
 /-! # Polarization Type Locus -/
 

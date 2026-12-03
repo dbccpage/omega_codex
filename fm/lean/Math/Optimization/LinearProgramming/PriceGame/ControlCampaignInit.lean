@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlCampaignTransition
-import optimization.linear_programming.price_game.CampaignRounds
-import optimization.linear_programming.price_game.OracleTrialCount
+import Optimization.LinearProgramming.PriceGame.ControlCampaignTransition
+import Optimization.LinearProgramming.PriceGame.CampaignRounds
+import Optimization.LinearProgramming.PriceGame.OracleTrialCount
 
 /-! # Cold start from the input tape, including the number of trials -/
 namespace OAI

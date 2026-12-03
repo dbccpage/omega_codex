@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SelectedPrimeCanonical
-import number_theory.cubic_moment.decomposition.StoppedSelectedRow
+import NumberTheory.CubicMoment.Estimates.SelectedPrimeCanonical
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedRow
 
 namespace OAI
 

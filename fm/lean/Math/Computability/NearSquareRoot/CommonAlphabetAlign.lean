@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetFold
-import computability.near_square_root.ScheduleInterpreterReset
+import Computability.NearSquareRoot.CommonAlphabetFold
+import Computability.NearSquareRoot.ScheduleInterpreterReset
 import Mathlib.Tactic.DeriveFintype
 
 /-! # Following the absolute distance of a head with one physical tape -/

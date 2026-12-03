@@ -1,8 +1,8 @@
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentOriginalPaddedNodes
-import hierarchy.DescentResetSignedAll
-import hierarchy.DescentResetCandidateMeta
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentOriginalPaddedNodes
+import Hierarchy.DescentResetSignedAll
+import Hierarchy.DescentResetCandidateMeta
 
 namespace OAI
 /-! # The signed candidate lookup for an occupied original argument slot -/

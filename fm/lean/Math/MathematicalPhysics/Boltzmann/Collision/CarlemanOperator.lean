@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.PlaneChart
-import mathematical_physics.boltzmann.approximation.ColoredDifferenceAlgebra
-import mathematical_physics.boltzmann.collision.WeightAlgebra
+import MathematicalPhysics.Boltzmann.Branching.PlaneChart
+import MathematicalPhysics.Boltzmann.Approximation.ColoredDifferenceAlgebra
+import MathematicalPhysics.Boltzmann.Collision.WeightAlgebra
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.OpenSectionsRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.CechTupleComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardModuleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.OpenSectionsRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.CechTupleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardModuleComparison
 
 /-! # External Section Cech Linearity -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineProfileTranslationL1
+import Combinatorics.Progressions.Lattices.AffineProfileTranslationL1
 
 namespace OAI
 

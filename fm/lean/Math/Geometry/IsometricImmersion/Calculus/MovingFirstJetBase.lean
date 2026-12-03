@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.energy.MovingIntervalSourceL2
-import geometry.isometric_immersion.calculus.CoordinateJetBounds
+import Geometry.IsometricImmersion.Energy.MovingIntervalSourceL2
+import Geometry.IsometricImmersion.Calculus.CoordinateJetBounds
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinWeightedStein
+import Probability.SKBarriers.SpinGlass.SpinWeightedStein
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale_line.RefinementPullback
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RefinementPullback
 
 /-! # Open Base Change -/
 

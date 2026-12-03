@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionIsomorphismCriteria
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionIsomorphismCriteria
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Completeness Pullback Composition -/
 

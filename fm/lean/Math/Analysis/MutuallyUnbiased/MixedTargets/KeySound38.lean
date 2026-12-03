@@ -1,10 +1,10 @@
-import analysis.mutually_unbiased.mixed_targets.Keys38
-import analysis.mutually_unbiased.mixed_semantics.Canonical46
-import analysis.mutually_unbiased.mixed_semantics.Canonical49
-import analysis.mutually_unbiased.mixed_semantics.Canonical51
-import analysis.mutually_unbiased.mixed_semantics.Canonical54
-import analysis.mutually_unbiased.mixed_semantics.Canonical58
-import analysis.mutually_unbiased.mixed_semantics.Canonical317
+import Analysis.MutuallyUnbiased.MixedTargets.Keys38
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical46
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical49
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical51
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical54
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical58
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical317
 
 namespace OAI
 

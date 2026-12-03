@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularCoreOperators
+import Analysis.KadisonKastler.RegularCoreOperators
 
 namespace OAI
 

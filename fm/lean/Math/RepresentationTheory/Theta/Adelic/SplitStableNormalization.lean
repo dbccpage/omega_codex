@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.GeneralSplitLift
-import representation_theory.theta.adelic.GeneralSplitOpenCell
-import representation_theory.theta.adelic.LeviWeakNormalization
+import RepresentationTheory.Theta.Adelic.GeneralSplitLift
+import RepresentationTheory.Theta.Adelic.GeneralSplitOpenCell
+import RepresentationTheory.Theta.Adelic.LeviWeakNormalization
 
 /-! # Split Stable Normalization -/
 

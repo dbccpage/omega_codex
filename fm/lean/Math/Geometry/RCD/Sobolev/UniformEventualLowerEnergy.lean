@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.UniformLowerEnergyFromSequence
+import Geometry.RCD.Sobolev.UniformLowerEnergyFromSequence
 
 namespace OAI
 

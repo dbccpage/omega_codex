@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.RegularLinearForm
+import AlgebraicGeometry.HilbertScheme.Presentations.RegularLinearForm
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-! # Changes -/

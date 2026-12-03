@@ -1,4 +1,4 @@
-import analysis.pure_infiniteness.UltrapowerCopyBounds
+import Analysis.PureInfiniteness.UltrapowerCopyBounds
 
 namespace OAI
 

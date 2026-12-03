@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RestrictedComparisonLaws
+import Combinatorics.HadwigerCounterexample.RestrictedComparisonLaws
 
 namespace OAI
 

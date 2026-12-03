@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.PhaseRestoration
+import Geometry.Perimeter.Regularity.PhaseRestoration
 
 namespace OAI
 

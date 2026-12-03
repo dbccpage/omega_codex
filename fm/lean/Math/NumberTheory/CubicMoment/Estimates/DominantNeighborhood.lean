@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DominantFirstFactor
-import number_theory.cubic_moment.estimates.DominantBalancedFactor
+import NumberTheory.CubicMoment.Estimates.DominantFirstFactor
+import NumberTheory.CubicMoment.Estimates.DominantBalancedFactor
 
 namespace OAI
 

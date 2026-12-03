@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.EarlierLinkSubtypeIso
-import topology.artin_groups.harmonic.PositiveUpperBoundaryRestriction
+import Topology.ArtinGroups.Harmonic.EarlierLinkSubtypeIso
+import Topology.ArtinGroups.Harmonic.PositiveUpperBoundaryRestriction
 
 namespace OAI
 

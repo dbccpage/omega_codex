@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.diagonal.Local
-import algebraic_geometry.cycle_class.thom.diagonal.VectorCoefficient
-import algebraic_geometry.cycle_class.thom.ProjectiveDimensionBound
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.Local
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.VectorCoefficient
+import AlgebraicGeometry.CycleClass.Thom.ProjectiveDimensionBound
 
 /-! # Serre Class Formula -/
 

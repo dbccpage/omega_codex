@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.PartnerFullSampling
+import Computability.DirectedFeedback.Games.PartnerFullSampling
 
 namespace OAI
 

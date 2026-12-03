@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.UniformPhaseChartSolver
-import geometry.surface_immersion.geometry.RealJetPrefixBounds
-import geometry.surface_immersion.geometry.LowJetCompactRange
-import geometry.surface_immersion.atlas.PhaseChartBounds
+import Geometry.SurfaceImmersion.Atlas.UniformPhaseChartSolver
+import Geometry.SurfaceImmersion.Geometry.RealJetPrefixBounds
+import Geometry.SurfaceImmersion.Geometry.LowJetCompactRange
+import Geometry.SurfaceImmersion.Atlas.PhaseChartBounds
 
 namespace OAI
 

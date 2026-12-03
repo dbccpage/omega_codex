@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UnitProductOrbitFamily
-import combinatorics.progressions.nilpotent.RankInvariantNiltestBudget
+import Combinatorics.Progressions.Estimates.UnitProductOrbitFamily
+import Combinatorics.Progressions.Nilpotent.RankInvariantNiltestBudget
 
 namespace OAI
 

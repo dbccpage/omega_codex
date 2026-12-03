@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticPopulationCoupling
+import Probability.InvariantIsing.Magnetic.MagneticPopulationCoupling
 
 namespace OAI
 

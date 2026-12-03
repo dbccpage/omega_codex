@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.functor.ResolutionTotal
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
+import NumberTheory.PadicHodge.GeometricComparison.Functor.ResolutionTotal
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
 
 /-! # Resolution Pullback Total -/
 

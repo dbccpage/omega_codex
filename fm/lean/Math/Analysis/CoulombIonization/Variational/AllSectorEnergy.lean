@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.GlobalDensityConstant
+import Analysis.CoulombIonization.Fermionic.GlobalDensityConstant
 
 namespace OAI
 

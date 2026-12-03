@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleCutoffFillings
-import analysis.circle_domains.modulus.TerminalOscillation
+import Analysis.CircleDomains.Topology.CircleCutoffFillings
+import Analysis.CircleDomains.Modulus.TerminalOscillation
 
 namespace OAI
 

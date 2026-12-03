@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.ProjectedCutChoices
-import computability.perfect_completeness.foundations.SlotProjectedExperiment
+import Computability.PerfectCompleteness.Foundations.ProjectedCutChoices
+import Computability.PerfectCompleteness.Foundations.SlotProjectedExperiment
 
 namespace OAI
 

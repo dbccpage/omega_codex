@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.SymmetricControlPrefix
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorization
+import AlgebraicGeometry.Resolution.Blowups.Etale.SymmetricControlPrefix
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorization
 
 /-! # Symmetric Prefix Iso Transport -/
 

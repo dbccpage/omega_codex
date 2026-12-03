@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ForestCode
+import NumberTheory.TwoPoint.Walks.ForestCode
 
 namespace OAI
 

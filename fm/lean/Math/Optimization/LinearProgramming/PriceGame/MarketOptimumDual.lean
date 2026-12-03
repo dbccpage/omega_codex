@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.Market
-import optimization.linear_programming.price_game.MarketOptimum
+import Optimization.LinearProgramming.PriceGame.Market
+import Optimization.LinearProgramming.PriceGame.MarketOptimum
 
 /-! Residual potentials certify maximum-weight integral transshipments. -/
 

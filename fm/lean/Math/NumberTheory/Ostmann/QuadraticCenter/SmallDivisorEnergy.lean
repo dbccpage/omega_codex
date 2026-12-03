@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.SmallPositiveQuadratic
-import number_theory.ostmann.quadratic_center.PositiveDivisorEnergy
-import number_theory.ostmann.characters.SquarefreeCoefficientBudget
+import NumberTheory.Ostmann.QuadraticCenter.SmallPositiveQuadratic
+import NumberTheory.Ostmann.QuadraticCenter.PositiveDivisorEnergy
+import NumberTheory.Ostmann.Characters.SquarefreeCoefficientBudget
 
 namespace OAI
 

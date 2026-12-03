@@ -1,4 +1,4 @@
-import number_theory.single_fold.DescentMap
+import NumberTheory.SingleFold.DescentMap
 
 namespace OAI
 

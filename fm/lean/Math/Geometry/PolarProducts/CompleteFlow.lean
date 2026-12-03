@@ -1,4 +1,4 @@
-import geometry.polar_products.LocalODE
+import Geometry.PolarProducts.LocalODE
 
 namespace OAI
 

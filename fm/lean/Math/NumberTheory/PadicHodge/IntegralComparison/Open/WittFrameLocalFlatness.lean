@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.open.SmoothWittFrameProduct
-import number_theory.padic_hodge.integral_comparison.crystalline.ProductLocalization
-import number_theory.padic_hodge.integral_comparison.crystalline.ProductFlatnessTransport
-import number_theory.padic_hodge.integral_comparison.crystalline.ProjectionNeighborhoods
+import NumberTheory.PadicHodge.IntegralComparison.Open.SmoothWittFrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ProductLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ProductFlatnessTransport
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ProjectionNeighborhoods
 
 /-! # Witt Frame Local Flatness -/
 

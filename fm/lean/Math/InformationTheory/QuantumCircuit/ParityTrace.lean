@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Ancilla
+import InformationTheory.QuantumCircuit.Ancilla
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.PairChartCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ChartLoci
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.IdealMatching
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.PairChartCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ChartLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.IdealMatching
 
 /-! # Incidence Gluing -/
 

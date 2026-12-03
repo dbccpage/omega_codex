@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.brown_measure.Atomic
+import Analysis.BrownMeasure.Atomic
 
 namespace OAI
 

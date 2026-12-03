@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.HighRowsWeights
-import number_theory.dirichlet_l.detector.HighRowsRecurrence
-import number_theory.dirichlet_l.detector.LocalSeries
+import NumberTheory.DirichletL.Detector.HighRowsWeights
+import NumberTheory.DirichletL.Detector.HighRowsRecurrence
+import NumberTheory.DirichletL.Detector.LocalSeries
 
 namespace OAI
 

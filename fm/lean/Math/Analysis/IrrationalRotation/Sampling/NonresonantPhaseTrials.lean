@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.StrictPhaseTrials
+import Analysis.IrrationalRotation.Sampling.StrictPhaseTrials
 
 namespace OAI
 

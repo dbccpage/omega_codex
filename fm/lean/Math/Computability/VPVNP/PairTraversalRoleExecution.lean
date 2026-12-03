@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalRoles
-import computability.vpvnp.PairTraversalBuildExecution
+import Computability.VPVNP.PairTraversalRoles
+import Computability.VPVNP.PairTraversalBuildExecution
 
 /-!
 # Native role directory for the selected history

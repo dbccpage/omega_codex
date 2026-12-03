@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GaussianRadial
+import Analysis.TriangularHilbert.GaussianRadial
 
 namespace OAI
 

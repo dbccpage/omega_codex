@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RestrictedPositions
-import representation_theory.theta.adelic.CompactSupport
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RestrictedPositions
+import RepresentationTheory.Theta.Adelic.CompactSupport
 
 /-! # Adelic Local Factorization -/
 

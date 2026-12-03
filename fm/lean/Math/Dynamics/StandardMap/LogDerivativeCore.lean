@@ -1,4 +1,4 @@
-import dynamics.standard_map.GraphDerivativeUpgrade
+import Dynamics.StandardMap.GraphDerivativeUpgrade
 
 namespace OAI
 

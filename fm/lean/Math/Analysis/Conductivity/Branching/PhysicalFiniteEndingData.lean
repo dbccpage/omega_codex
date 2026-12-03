@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalAttachedGreen
-import analysis.conductivity.branching.PhysicalRankTransport
+import Analysis.Conductivity.Flux.PhysicalAttachedGreen
+import Analysis.Conductivity.Branching.PhysicalRankTransport
 
 namespace OAI
 

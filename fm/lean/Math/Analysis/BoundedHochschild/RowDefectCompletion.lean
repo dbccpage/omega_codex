@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.RepresentedAveragingAlgebra
-import analysis.bounded_hochschild.SubnormalizedOperatorRows
+import Analysis.BoundedHochschild.RepresentedAveragingAlgebra
+import Analysis.BoundedHochschild.SubnormalizedOperatorRows
 
 namespace OAI
 

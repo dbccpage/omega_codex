@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.ComplexManifoldCap
-import algebraic_topology.duality.poincare.EuclideanCompactCohomology
-import algebraic_geometry.cycle_class.geometric.ContractibleModel
-import algebraic_topology.duality.poincare.CapAugmentation
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldCap
+import AlgebraicTopology.Duality.Poincare.EuclideanCompactCohomology
+import AlgebraicGeometry.CycleClass.Geometric.ContractibleModel
+import AlgebraicTopology.Duality.Poincare.CapAugmentation
 
 /-! # Euclidean -/
 

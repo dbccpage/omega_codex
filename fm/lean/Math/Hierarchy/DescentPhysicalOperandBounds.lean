@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalOperandSelection
-import hierarchy.DescentRetainedTargetPlacementRead
-import hierarchy.DescentResetRetainedPlacementRead
+import Hierarchy.DescentPhysicalOperandSelection
+import Hierarchy.DescentRetainedTargetPlacementRead
+import Hierarchy.DescentResetRetainedPlacementRead
 
 namespace OAI
 /-! Bounds of the operand expressions used by the true and malformed reset programs. -/

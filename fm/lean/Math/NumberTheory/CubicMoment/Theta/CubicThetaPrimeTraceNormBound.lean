@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeEnergyDomainNorm
-import number_theory.cubic_moment.theta.CubicThetaPrimeTraceLinear
-import number_theory.cubic_moment.theta.CubicThetaPrimeSheetIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeEnergyDomainNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTraceLinear
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeSheetIntegral
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import hierarchy.DescentContactOutputShape
-import hierarchy.DescentContactLateMass
-import hierarchy.DescentContactDonorMarkers
-import hierarchy.DescentResetSignedHaloLate
-import hierarchy.DescentContactMarkerShape
-import hierarchy.DescentContactWidthPage
-import hierarchy.DescentContactCoordinateJoint
-import hierarchy.DescentResetDonorBook
+import Hierarchy.DescentContactOutputShape
+import Hierarchy.DescentContactLateMass
+import Hierarchy.DescentContactDonorMarkers
+import Hierarchy.DescentResetSignedHaloLate
+import Hierarchy.DescentContactMarkerShape
+import Hierarchy.DescentContactWidthPage
+import Hierarchy.DescentContactCoordinateJoint
+import Hierarchy.DescentResetDonorBook
 
 namespace OAI
 /-! # Four numerical outputs for each directed reset socket -/

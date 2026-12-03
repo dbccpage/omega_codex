@@ -1,5 +1,5 @@
-import three_flat.routing.SwitchPins
-import three_flat.bit_network.PinMap
+import ThreeFlat.Routing.SwitchPins
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Zero padding the payload width of a tagged permutation switch -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Trace
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedNormSection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormSectionLineIsomorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Trace
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedNormSection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormSectionLineIsomorphism
 
 /-! # Framed Trace Section -/
 

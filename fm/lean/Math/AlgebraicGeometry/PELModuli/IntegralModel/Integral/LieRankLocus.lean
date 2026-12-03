@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.SimultaneousCharacterLieLocus
-import algebraic_geometry.pel_moduli.integral_model.integral.LieCharacterComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.SimultaneousCharacterLieLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.LieCharacterComparison
 
 /-! # Lie Rank Locus -/
 

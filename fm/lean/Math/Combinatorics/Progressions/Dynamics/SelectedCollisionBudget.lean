@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.TranslatedSelectedDensityCap
+import Combinatorics.Progressions.Probability.TranslatedSelectedDensityCap
 
 namespace OAI
 

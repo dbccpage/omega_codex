@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_ratio.gaussian.ExponentialEvents
-import probability.sk_ratio.gaussian.EmpiricalIntervals
-import probability.sk_ratio.variational.ScalarMoments
-import probability.sk_ratio.quantization.BinParameters
+import Probability.SKRatio.Gaussian.ExponentialEvents
+import Probability.SKRatio.Gaussian.EmpiricalIntervals
+import Probability.SKRatio.Variational.ScalarMoments
+import Probability.SKRatio.Quantization.BinParameters
 
 namespace OAI
 

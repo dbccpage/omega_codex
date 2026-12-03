@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedArchiveHeaders
-import hierarchy.DescentSeedArchiveSpans
-import hierarchy.DescentSeedArchivePrimitive
+import Hierarchy.DescentSeedArchiveHeaders
+import Hierarchy.DescentSeedArchiveSpans
+import Hierarchy.DescentSeedArchivePrimitive
 
 namespace OAI
 /-! # Complete original archive on the first emitted register -/

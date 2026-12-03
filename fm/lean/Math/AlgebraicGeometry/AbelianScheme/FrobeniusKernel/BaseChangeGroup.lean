@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.KernelBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RepresentedGroups
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.KernelBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RepresentedGroups
 
 /-! # Base Change Group -/
 

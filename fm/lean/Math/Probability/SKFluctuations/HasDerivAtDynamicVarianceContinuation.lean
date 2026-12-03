@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.WeightedFeatureTraceTelescope
+import Probability.SKFluctuations.WeightedFeatureTraceTelescope
 
 namespace OAI
 

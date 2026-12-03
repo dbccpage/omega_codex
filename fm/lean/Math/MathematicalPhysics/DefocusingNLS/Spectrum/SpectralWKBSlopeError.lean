@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPhaseOrder
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSquareRootJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPhaseOrder
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSquareRootJet
 
 namespace OAI
 

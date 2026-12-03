@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelISAPassImage
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.RoutingISATableState
+import Computability.BorderVNP.CubeLabelISAPassImage
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISATableState
 
 /-! # Scoring and committing a label by traversing the physical bin directory -/
 

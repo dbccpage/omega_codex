@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.AffineSlabCluster
-import measure_theory.falconer.angular.AngularTubes
+import MeasureTheory.Falconer.Radial.AffineSlabCluster
+import MeasureTheory.Falconer.Angular.AngularTubes
 
 namespace OAI
 

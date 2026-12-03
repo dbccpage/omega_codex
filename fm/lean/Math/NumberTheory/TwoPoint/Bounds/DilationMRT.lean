@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.SmoothWindowSum
-import number_theory.two_point.bounds.QualitativeShortSums
-import number_theory.two_point.bounds.RescaledPrefixSums
+import NumberTheory.TwoPoint.Bounds.SmoothWindowSum
+import NumberTheory.TwoPoint.Bounds.QualitativeShortSums
+import NumberTheory.TwoPoint.Bounds.RescaledPrefixSums
 
 namespace OAI
 

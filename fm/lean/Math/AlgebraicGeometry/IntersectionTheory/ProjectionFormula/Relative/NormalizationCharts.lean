@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.NormalizationFields
-import algebraic_geometry.intersection_theory.projection_formula.integral.Height
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.NormalizationFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.Height
 
 /-! # Normalization Charts -/
 

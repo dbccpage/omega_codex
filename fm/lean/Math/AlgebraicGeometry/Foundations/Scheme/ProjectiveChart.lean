@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.PolynomialToProjectiveChart
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinateCover
+import AlgebraicGeometry.Foundations.Scheme.PolynomialToProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinateCover
 import Mathlib.AlgebraicGeometry.AffineSpace
 
 /-! # Projective Chart -/

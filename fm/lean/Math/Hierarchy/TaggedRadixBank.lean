@@ -1,7 +1,7 @@
-import hierarchy.TaggedRadixOutput
-import hierarchy.TaggedRadixSockets
-import hierarchy.TaggedRadixSeal
-import hierarchy.CatalystSubstitutionFamily
+import Hierarchy.TaggedRadixOutput
+import Hierarchy.TaggedRadixSockets
+import Hierarchy.TaggedRadixSeal
+import Hierarchy.CatalystSubstitutionFamily
 
 namespace OAI
 /-! # Appended banks of exact gates and the physical installation interface -/

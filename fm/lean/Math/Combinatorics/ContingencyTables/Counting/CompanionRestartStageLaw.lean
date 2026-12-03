@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionRestartStageProgram
-import combinatorics.contingency_tables.counting.CompanionRepeatedReturnLaw
+import Combinatorics.ContingencyTables.Counting.CompanionRestartStageProgram
+import Combinatorics.ContingencyTables.Counting.CompanionRepeatedReturnLaw
 
 namespace OAI
 

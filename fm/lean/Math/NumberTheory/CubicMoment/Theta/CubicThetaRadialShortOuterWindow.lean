@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortOuterWindow
-import number_theory.cubic_moment.theta.CubicThetaRadialProductWindow
+import NumberTheory.CubicMoment.Estimates.ShortOuterWindow
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialProductWindow
 
 namespace OAI
 

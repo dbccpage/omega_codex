@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
-import hierarchy.DescentTerminalHeaderEmit
-import hierarchy.DescentTerminalRouteSources
-import hierarchy.DescentTerminalScalarLiterals
+import Hierarchy.DescentTerminalHeaderEmit
+import Hierarchy.DescentTerminalRouteSources
+import Hierarchy.DescentTerminalScalarLiterals
 
 namespace OAI
 /-! # The twelve physical bank operands of each of the two terminal header scans -/

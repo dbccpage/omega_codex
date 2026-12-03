@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateCompositePivotSupportSampled
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSurvivingExpressionsBasic
+import NumberTheory.Ostmann.Characters.TemplateCompositePivotSupportSampled
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSurvivingExpressionsBasic
 
 namespace OAI
 

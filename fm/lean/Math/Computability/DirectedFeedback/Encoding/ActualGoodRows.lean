@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.AffineWitnessNormalization
+import Computability.DirectedFeedback.Games.AffineWitnessNormalization
 
 namespace OAI
 

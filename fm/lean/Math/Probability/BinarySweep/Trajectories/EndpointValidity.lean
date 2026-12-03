@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.trajectories.EndpointEvents
+import Probability.BinarySweep.Trajectories.EndpointEvents
 
 namespace OAI
 

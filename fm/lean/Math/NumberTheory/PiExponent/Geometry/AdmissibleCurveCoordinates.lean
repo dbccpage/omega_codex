@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.AdmissibleCurveImage
-import number_theory.pi_exponent.geometry.CurveImageAffineChart
+import NumberTheory.PiExponent.Geometry.AdmissibleCurveImage
+import NumberTheory.PiExponent.Geometry.CurveImageAffineChart
 
 namespace OAI
 

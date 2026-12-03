@@ -1,5 +1,5 @@
-import hierarchy.DescentDenseHostTape
-import hierarchy.DescentHostMaskCore
+import Hierarchy.DescentDenseHostTape
+import Hierarchy.DescentHostMaskCore
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ResetInput

@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.derivation.CyclicGraphEmbedding
-import analysis.kadison_similarity.derivation.TracialCornerCyclicity
-import analysis.factor_generation.HilbertLimits
+import Analysis.KadisonSimilarity.Derivation.CyclicGraphEmbedding
+import Analysis.KadisonSimilarity.Derivation.TracialCornerCyclicity
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

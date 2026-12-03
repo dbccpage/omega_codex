@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileScalarOverlap
+import Probability.SKBarriers.Parisi.QuantileScalarOverlap
 
 namespace OAI
 

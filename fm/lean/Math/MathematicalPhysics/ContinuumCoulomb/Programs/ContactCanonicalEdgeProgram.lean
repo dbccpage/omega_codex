@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactCanonicalEdge
-import mathematical_physics.continuum_coulomb.programs.ContactHeightProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactCanonicalEdge
+import MathematicalPhysics.ContinuumCoulomb.Programs.ContactHeightProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicMultiplicityOperator
-import representation_theory.theta.kernel.TopFixedLevelTransport
+import RepresentationTheory.Theta.Kernel.IntrinsicMultiplicityOperator
+import RepresentationTheory.Theta.Kernel.TopFixedLevelTransport
 
 /-! # Linear Operator Fixed Level -/
 

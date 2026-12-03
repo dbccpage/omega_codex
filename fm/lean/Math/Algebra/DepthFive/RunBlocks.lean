@@ -1,4 +1,4 @@
-import algebra.depth_five.WordRuns
+import Algebra.DepthFive.WordRuns
 
 namespace OAI
 

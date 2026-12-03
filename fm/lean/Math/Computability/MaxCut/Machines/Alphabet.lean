@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.machines.MachinePaddedExpanderFamilyBounds
-import computability.max_cut.machines.MachineCloudSelect
-import computability.max_cut.pcp.PreprocessingInternalRows
+import Computability.MaxCut.Machines.MachinePaddedExpanderFamilyBounds
+import Computability.MaxCut.Machines.MachineCloudSelect
+import Computability.MaxCut.PCP.PreprocessingInternalRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.BoundaryExtension
+import Geometry.KahlerSplitting.BoundaryExtension
 
 namespace OAI
 

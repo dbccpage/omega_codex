@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TierClamp
+import Combinatorics.MatchingCount.Sampling.TierClamp
 
 namespace OAI
 

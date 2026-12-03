@@ -1,4 +1,4 @@
-import probability.sle.geometry.HolomorphicExitLimit
+import Probability.SLE.Geometry.HolomorphicExitLimit
 
 namespace OAI
 

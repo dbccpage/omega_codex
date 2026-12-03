@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.EffectiveDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidHomEpiDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfullyFlatTensorEpi
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.EffectiveDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidHomEpiDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfullyFlatTensorEpi
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Kernel Factorization -/

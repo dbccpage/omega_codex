@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.RoundedGraphCounts
+import MeasureTheory.Falconer.Graphs.RoundedGraphCounts
 
 namespace OAI
 

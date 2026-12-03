@@ -1,7 +1,7 @@
-import computability.border_vnp.ResidueFourierEntry
-import computability.border_vnp.ResidueIndexScale
-import computability.vpvnp.JointScalarCore
-import computability.vpvnp.LogBounds
+import Computability.BorderVNP.ResidueFourierEntry
+import Computability.BorderVNP.ResidueIndexScale
+import Computability.VPVNP.JointScalarCore
+import Computability.VPVNP.LogBounds
 
 /-! # Preprocessing the variable Laurent monomial indices in §10.2
 

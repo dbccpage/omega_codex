@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PointedInnerNeighborhood
-import geometry.rcd.metric.FiniteMetricValues
+import Geometry.RCD.Metric.PointedInnerNeighborhood
+import Geometry.RCD.Metric.FiniteMetricValues
 
 namespace OAI
 

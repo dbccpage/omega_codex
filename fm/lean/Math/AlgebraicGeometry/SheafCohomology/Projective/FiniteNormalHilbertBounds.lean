@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteNormalRankBounds
-import algebraic_geometry.sheaf_cohomology.projective.CompositePushforwardSections
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteNormalRankBounds
+import AlgebraicGeometry.SheafCohomology.Projective.CompositePushforwardSections
 
 /-! # Finite Normal Hilbert Bounds -/
 

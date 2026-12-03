@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicHomogeneousCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicFamilyNaturality
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicHomogeneousCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicFamilyNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Homogeneous Coordinate Base Change -/
 

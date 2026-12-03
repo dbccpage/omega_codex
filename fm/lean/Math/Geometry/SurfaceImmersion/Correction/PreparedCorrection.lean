@@ -1,8 +1,8 @@
-import geometry.surface_immersion.geometry.UniformRadiusInputStep
-import geometry.surface_immersion.correction.CorrectionBudgetThresholds
-import geometry.surface_immersion.correction.ExplicitCorrectionBudgetThreshold
-import geometry.surface_immersion.geometry.InputSize
-import geometry.surface_immersion.correction.CorrectionGeometry
+import Geometry.SurfaceImmersion.Geometry.UniformRadiusInputStep
+import Geometry.SurfaceImmersion.Correction.CorrectionBudgetThresholds
+import Geometry.SurfaceImmersion.Correction.ExplicitCorrectionBudgetThreshold
+import Geometry.SurfaceImmersion.Geometry.InputSize
+import Geometry.SurfaceImmersion.Correction.CorrectionGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.AbelianCoefficientComparison
+import ArithmeticGeometry.Descent.CMVariety.AbelianCoefficientComparison
 
 /-! # Coefficient Endomorphism Comparison -/
 

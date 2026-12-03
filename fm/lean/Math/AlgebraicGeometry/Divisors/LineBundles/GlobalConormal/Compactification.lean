@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.CompactificationDiagram
-import algebraic_geometry.divisors.line_bundles.relative.GluedMap
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.CompactificationDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Relative.GluedMap
 
 /-! # Compactification -/
 

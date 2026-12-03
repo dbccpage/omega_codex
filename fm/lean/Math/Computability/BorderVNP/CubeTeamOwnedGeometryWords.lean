@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeLabelResources
-import computability.border_vnp.TransmissionDataKeys
+import Computability.BorderVNP.CubeLabelResources
+import Computability.BorderVNP.TransmissionDataKeys
 
 /-! # Word room for the real intercell traffic and the checked group thresholds -/
 

@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.operators.HyperinvariantProjection
-import analysis.irrational_rotation.analysis.UnitaryTransport
-import analysis.irrational_rotation.operators.CommutantAlgebra
-import analysis.irrational_rotation.spectral.QuasinilpotentNonscalar
-import analysis.irrational_rotation.model.Analytic
-import analysis.irrational_rotation.operators.HilbertModelSize
+import Analysis.IrrationalRotation.Operators.HyperinvariantProjection
+import Analysis.IrrationalRotation.Analysis.UnitaryTransport
+import Analysis.IrrationalRotation.Operators.CommutantAlgebra
+import Analysis.IrrationalRotation.Spectral.QuasinilpotentNonscalar
+import Analysis.IrrationalRotation.Model.Analytic
+import Analysis.IrrationalRotation.Operators.HilbertModelSize
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

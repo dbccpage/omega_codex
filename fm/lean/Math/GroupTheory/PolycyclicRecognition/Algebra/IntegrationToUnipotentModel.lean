@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialCoordinateIntegration
-import group_theory.polycyclic_recognition.geometry.FaithfulRepresentationBCH
-import group_theory.polycyclic_recognition.algebra.FiniteProductGlobalChart
-import group_theory.polycyclic_recognition.geometry.ExponentialSmoothHom
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialCoordinateIntegration
+import GroupTheory.PolycyclicRecognition.Geometry.FaithfulRepresentationBCH
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteProductGlobalChart
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSmoothHom
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryBandGuardWork
-import combinatorics.edit_approximation.probability.FiniteBitPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryBandGuardWork
+import Combinatorics.EditApproximation.Probability.FiniteBitPolynomial
 
 namespace OAI
 

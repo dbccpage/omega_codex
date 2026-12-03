@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableScalarReturn
-import optimization.linear_programming.compression.ProxyOffsetMachine
+import Optimization.LinearProgramming.RAM.CallableScalarReturn
+import Optimization.LinearProgramming.Compression.ProxyOffsetMachine
 
 namespace OAI
 namespace Optimization

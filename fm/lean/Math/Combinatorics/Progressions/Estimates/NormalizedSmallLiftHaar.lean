@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ProjectedLatticeSheetCover
-import combinatorics.progressions.lattices.StandardLatticeCoordinates
+import Combinatorics.Progressions.Lattices.ProjectedLatticeSheetCover
+import Combinatorics.Progressions.Lattices.StandardLatticeCoordinates
 
 namespace OAI
 

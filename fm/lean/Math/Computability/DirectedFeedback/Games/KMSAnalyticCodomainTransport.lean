@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.KMSKernelFiberDefs
-import computability.directed_feedback.games.KMSAnalyticHyperplaneExtensions
+import Computability.DirectedFeedback.Games.KMSKernelFiberDefs
+import Computability.DirectedFeedback.Games.KMSAnalyticHyperplaneExtensions
 
 namespace OAI
 

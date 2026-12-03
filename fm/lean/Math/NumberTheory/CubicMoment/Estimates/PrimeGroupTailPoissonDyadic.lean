@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailPoissonAnnulus
-import number_theory.cubic_moment.estimates.HeightPoissonDyadic
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailPoissonAnnulus
+import NumberTheory.CubicMoment.Estimates.HeightPoissonDyadic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.CoarseData
-import combinatorics.uniform_k_server.SyntheticCore
+import Combinatorics.UniformKServer.CoarseData
+import Combinatorics.UniformKServer.SyntheticCore
 
 namespace OAI
 

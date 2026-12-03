@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.AffineTargetNilLift
+import NumberTheory.PadicHodge.IntegralComparison.Etale.AffineTargetNilLift
 
 /-! # Affine Open Nil Lift -/
 

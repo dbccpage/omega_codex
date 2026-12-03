@@ -2,9 +2,9 @@ import Mathlib.Algebra.CharP.Two
 import Mathlib.Algebra.Group.AddChar
 import Mathlib.LinearAlgebra.TensorProduct.Finiteness
 import Mathlib.Logic.Equiv.Prod
-import computability.perfect_completeness.foundations.QuarterBalanceLemmas
-import computability.perfect_completeness.repetition.CleanConditioning
-import computability.perfect_completeness.sampling.BucketSampler
+import Computability.PerfectCompleteness.Foundations.QuarterBalanceLemmas
+import Computability.PerfectCompleteness.Repetition.CleanConditioning
+import Computability.PerfectCompleteness.Sampling.BucketSampler
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.LocalAdjunction
-import number_theory.padic_hodge.integral_comparison.affine.AdjunctionFrameEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Affine.AdjunctionFrameEvaluation
 
 /-! # Frame Adjunction Evaluation -/
 

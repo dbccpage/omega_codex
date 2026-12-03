@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.BareNe
-import algebraic_geometry.hodge_conjecture.cm_extraction.Commutators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.BareNe
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Commutators
 
 /-! # Special Linear Oscillator Lift -/
 

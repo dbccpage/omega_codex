@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.EuclideanBasic
-import geometry.periodic_tiling.MarkedTile
+import Geometry.PeriodicTiling.EuclideanBasic
+import Geometry.PeriodicTiling.MarkedTile
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 import Mathlib.LinearAlgebra.Determinant
 

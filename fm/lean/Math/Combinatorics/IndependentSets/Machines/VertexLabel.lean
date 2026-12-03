@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.Label
+import Combinatorics.IndependentSets.Machines.Label
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeDigits
-import linear_algebra.finite_fourier.PrimeQueryTuple
+import LinearAlgebra.FiniteFourier.PrimeDigits
+import LinearAlgebra.FiniteFourier.PrimeQueryTuple
 
 /-! # Packing the charged common kernel into ordinary Fourier digits
 

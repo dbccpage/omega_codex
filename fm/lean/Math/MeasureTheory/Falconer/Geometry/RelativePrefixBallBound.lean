@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.FinitePrefixBallBound
-import measure_theory.falconer.estimates.LocalPacketRegularity
+import MeasureTheory.Falconer.Geometry.FinitePrefixBallBound
+import MeasureTheory.Falconer.Estimates.LocalPacketRegularity
 
 namespace OAI
 

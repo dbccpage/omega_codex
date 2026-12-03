@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingNetwork
+import Computability.BorderVNP.CrossingNetwork
 
 namespace OAI
 /-! # Constructing native tensor tables from coefficients supported on actual local ports -/

@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.ReflectionApproximation
+import InformationTheory.QuantumCircuit.ReflectionApproximation
 
 namespace OAI
 

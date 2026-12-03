@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.OpenGapIntegration
-import analysis.circle_domains.topology.FiniteIntervalSplitting
+import Analysis.CircleDomains.Topology.OpenGapIntegration
+import Analysis.CircleDomains.Topology.FiniteIntervalSplitting
 
 namespace OAI
 

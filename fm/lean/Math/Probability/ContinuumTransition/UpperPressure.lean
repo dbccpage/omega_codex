@@ -1,4 +1,4 @@
-import probability.continuum_transition.KacBounds
+import Probability.ContinuumTransition.KacBounds
 
 namespace OAI
 

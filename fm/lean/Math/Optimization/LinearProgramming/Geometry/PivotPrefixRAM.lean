@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.PivotPrefixSemantics
+import Optimization.LinearProgramming.Geometry.PivotPrefixSemantics
 
 /-! Composition of every adaptive query, signed rounding pass, and persistent pivot row. -/
 namespace OAI

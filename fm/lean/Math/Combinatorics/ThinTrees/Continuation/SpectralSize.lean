@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.ConeRepresentation
+import Combinatorics.ThinTrees.Metric.ConeRepresentation
 
 namespace OAI
 

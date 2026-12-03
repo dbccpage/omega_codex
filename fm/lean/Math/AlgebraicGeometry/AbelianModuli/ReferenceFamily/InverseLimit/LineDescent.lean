@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.CocycleDescent
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.LineRecovery
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.FrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.CocycleDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.LineRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.FrameCover
 
 /-! # Line Descent -/
 

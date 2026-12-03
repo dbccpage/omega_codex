@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.ExtKunneth
+import Algebra.AuslanderReiten.Ext.ExtKunneth
 import Mathlib.LinearAlgebra.Pi
 
 namespace OAI

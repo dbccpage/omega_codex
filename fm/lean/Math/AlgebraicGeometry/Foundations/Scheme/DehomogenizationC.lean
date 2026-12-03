@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinatesIn
-import algebraic_geometry.foundations.scheme.ProjectiveZeroLocus
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinatesIn
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveZeroLocus
 
 /-! # Dehomogenization C -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentFreshRoleMeasuredFields
-import hierarchy.DescentBundleSchedule
-import hierarchy.DescentLocalArchiveOrder
+import Hierarchy.DescentFreshRoleMeasuredFields
+import Hierarchy.DescentBundleSchedule
+import Hierarchy.DescentLocalArchiveOrder
 
 namespace OAI
 /-! # Actual immutable slice fields through selected nodes, the true ordinary quotient, and normalization -/

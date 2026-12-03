@@ -1,5 +1,5 @@
-import analysis.pde.schauder.dirichlet.HalfspaceLowerInterpolation
-import analysis.pde.schauder.calculus.boundary.HolderExtension
+import Analysis.PDE.Schauder.Dirichlet.HalfspaceLowerInterpolation
+import Analysis.PDE.Schauder.Calculus.Boundary.HolderExtension
 
 open Set InnerProductSpace
 noncomputable section

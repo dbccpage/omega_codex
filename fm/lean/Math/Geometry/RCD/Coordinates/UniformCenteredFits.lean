@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.UniformCanonicalCenters
-import geometry.rcd.coordinates.CanonicalCenteredFits
+import Geometry.RCD.Harmonic.UniformCanonicalCenters
+import Geometry.RCD.Coordinates.CanonicalCenteredFits
 
 namespace OAI
 

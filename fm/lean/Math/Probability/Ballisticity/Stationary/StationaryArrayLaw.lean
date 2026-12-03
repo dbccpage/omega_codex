@@ -1,10 +1,10 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayProfileConsistency
-import probability.ballisticity.estimates.SurvivalLimit
-import probability.ballisticity.walk.ArrayCostGrowth
-import probability.ballisticity.estimates.AllIndexMarks
-import probability.ballisticity.stationary.BadFiniteArray
-import probability.ballisticity.stationary.BadArrayElliptic
+import Probability.Ballisticity.Stationary.ArrayProfileConsistency
+import Probability.Ballisticity.Estimates.SurvivalLimit
+import Probability.Ballisticity.Walk.ArrayCostGrowth
+import Probability.Ballisticity.Estimates.AllIndexMarks
+import Probability.Ballisticity.Stationary.BadFiniteArray
+import Probability.Ballisticity.Stationary.BadArrayElliptic
 
 namespace OAI
 

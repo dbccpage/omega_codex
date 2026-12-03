@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.CauchyPolynomialParameterJets
-import algebraic_geometry.comparison.betti.holomorphic.ParameterJets
-import algebraic_geometry.comparison.betti.SeparatedHolomorphicFamilies
+import AlgebraicGeometry.Comparison.Betti.CauchyPolynomialParameterJets
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ParameterJets
+import AlgebraicGeometry.Comparison.Betti.SeparatedHolomorphicFamilies
 
 /-! # Operator Parameter Jets -/
 

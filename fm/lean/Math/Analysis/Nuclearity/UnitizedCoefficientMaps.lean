@@ -1,5 +1,5 @@
-import analysis.nuclearity.UnitizedAbelianClosure
-import analysis.pure_infiniteness.ApproximatelyInnerCP
+import Analysis.Nuclearity.UnitizedAbelianClosure
+import Analysis.PureInfiniteness.ApproximatelyInnerCP
 
 namespace OAI
 

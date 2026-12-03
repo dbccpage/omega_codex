@@ -1,4 +1,4 @@
-import geometry.polar_products.Nonsqueezing
+import Geometry.PolarProducts.Nonsqueezing
 
 namespace OAI
 

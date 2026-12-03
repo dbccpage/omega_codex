@@ -1,5 +1,5 @@
-import computability.vpvnp.BitSlotIndex
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.BitSlotIndex
+import Computability.VPVNP.RAMProgram
 
 /-!
 # Binary tag arithmetic on the private RAM

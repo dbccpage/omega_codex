@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Contexts
-import combinatorics.independent_sets.fourier.GameDecoder
-import combinatorics.independent_sets.machines.Tape
-import combinatorics.independent_sets.repetition.Reindexing
+import Combinatorics.IndependentSets.Fourier.Contexts
+import Combinatorics.IndependentSets.Fourier.GameDecoder
+import Combinatorics.IndependentSets.Machines.Tape
+import Combinatorics.IndependentSets.Repetition.Reindexing
 
 namespace OAI
 

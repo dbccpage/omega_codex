@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.FourierPairFlux
+import Analysis.Conductivity.Fourier.FourierPairFlux
 
 namespace OAI
 

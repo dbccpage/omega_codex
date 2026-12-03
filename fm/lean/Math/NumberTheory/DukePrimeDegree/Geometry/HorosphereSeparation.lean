@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.RootOrbitSeparation
-import number_theory.duke_prime_degree.dynamics.ShearingHorosphere
+import NumberTheory.DukePrimeDegree.Dynamics.RootOrbitSeparation
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingHorosphere
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import computability.vpvnp.PairRefreshOriginLevel
-import computability.vpvnp.PairRefreshSelectedLevelMemory
-import computability.vpvnp.PairVertexRoleNativeRefresh
-import computability.vpvnp.PairVertexRatedRoles
-import computability.vpvnp.PairVirtualRefreshRoom
-import computability.vpvnp.PairSelectedRefreshRows
-import computability.vpvnp.PairVertexSelectedClock
+import Computability.VPVNP.PairRefreshOriginLevel
+import Computability.VPVNP.PairRefreshSelectedLevelMemory
+import Computability.VPVNP.PairVertexRoleNativeRefresh
+import Computability.VPVNP.PairVertexRatedRoles
+import Computability.VPVNP.PairVirtualRefreshRoom
+import Computability.VPVNP.PairSelectedRefreshRows
+import Computability.VPVNP.PairVertexSelectedClock
 
 /-! # The complete refresh role of the physical virtual-pair program -/
 

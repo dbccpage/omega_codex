@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.CoefficientAmbientBudget
-import combinatorics.progressions.geometry.GeometricRetainedCommonCover
-import combinatorics.progressions.lattices.MaskedIntegerPeriodization
-import combinatorics.progressions.probability.AllocatedJointAmbientDensity
+import Combinatorics.Progressions.Dynamics.CoefficientAmbientBudget
+import Combinatorics.Progressions.Geometry.GeometricRetainedCommonCover
+import Combinatorics.Progressions.Lattices.MaskedIntegerPeriodization
+import Combinatorics.Progressions.Probability.AllocatedJointAmbientDensity
 
 namespace OAI
 

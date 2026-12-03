@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PeriodicIsometricAction
+import Combinatorics.Progressions.Estimates.PeriodicIsometricAction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.coarse.CoarseEstimator
+import Combinatorics.EditApproximation.Coarse.CoarseEstimator
 
 namespace OAI
 

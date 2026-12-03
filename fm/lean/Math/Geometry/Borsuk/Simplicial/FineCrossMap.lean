@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.simplicial.CrossEmbedding
-import geometry.borsuk.simplicial.Refinement
-import geometry.borsuk.simplicial.MaxIndex
+import Geometry.Borsuk.Simplicial.CrossEmbedding
+import Geometry.Borsuk.Simplicial.Refinement
+import Geometry.Borsuk.Simplicial.MaxIndex
 
 namespace OAI
 

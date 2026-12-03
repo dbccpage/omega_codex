@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LargeMultiplicityExponent
-import number_theory.joint_dickman.amplification.MultiplicityParameters
+import NumberTheory.JointDickman.Amplification.LargeMultiplicityExponent
+import NumberTheory.JointDickman.Amplification.MultiplicityParameters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshDemandChoice
+import ThreeFlat.Diagonal.RefreshDemandChoice
 
 namespace OAI
 /-! # Word bounds for native scoring and canonical tile selection -/

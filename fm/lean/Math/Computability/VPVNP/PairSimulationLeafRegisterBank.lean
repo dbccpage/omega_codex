@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafFill
-import computability.vpvnp.PairSimulationLeafFieldCode
+import Computability.VPVNP.PairSimulationLeafFill
+import Computability.VPVNP.PairSimulationLeafFieldCode
 
 /-! # Register wiring between the virtual validator's operand staging and scalar fill loop -/
 

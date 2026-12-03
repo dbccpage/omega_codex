@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TupleFrequencyCutoff
-import number_theory.ostmann.construction.RepeatedTuplePoisson
+import NumberTheory.Ostmann.Construction.TupleFrequencyCutoff
+import NumberTheory.Ostmann.Construction.RepeatedTuplePoisson
 
 namespace OAI
 

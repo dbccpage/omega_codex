@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartTestFlux
-import geometry.nodal_sets.charts.SphereChartWeakDivergence
-import geometry.nodal_sets.spectral.SphereResolventDistribution
+import Geometry.NodalSets.Charts.SphereChartTestFlux
+import Geometry.NodalSets.Charts.SphereChartWeakDivergence
+import Geometry.NodalSets.Spectral.SphereResolventDistribution
 
 namespace OAI
 

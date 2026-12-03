@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedRadix
-import computability.near_square_root.SynchronizedPrimitive
+import Computability.NearSquareRoot.SynchronizedRadix
+import Computability.NearSquareRoot.SynchronizedPrimitive
 import Mathlib.LinearAlgebra.Matrix.Reindex
 import Mathlib.Data.Matrix.PEquiv
 

@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.ArrayCrossIsometry
+import Probability.FreeIsing.Brownian.ArrayCrossIsometry
 
 namespace OAI
 

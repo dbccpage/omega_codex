@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.NormalPowerDifferentialIdeal
-import algebraic_geometry.resolution.blowups.global.HypersurfaceNormalCover
-import algebraic_geometry.resolution.blowups.global.CarrierAuxiliaryCoefficients
-import algebraic_geometry.resolution.blowups.global.SmoothPrincipalCriterion
+import AlgebraicGeometry.Resolution.Blowups.NormalPowerDifferentialIdeal
+import AlgebraicGeometry.Resolution.Blowups.Global.HypersurfaceNormalCover
+import AlgebraicGeometry.Resolution.Blowups.Global.CarrierAuxiliaryCoefficients
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothPrincipalCriterion
 
 /-! # Normal Power Auxiliary -/
 

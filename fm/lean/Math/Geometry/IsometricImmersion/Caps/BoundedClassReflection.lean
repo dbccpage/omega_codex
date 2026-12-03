@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.PulseReflection
-import geometry.isometric_immersion.immersions.BoundedHeightClasses
-import geometry.isometric_immersion.metrics.MetricPatchOpen
+import Geometry.IsometricImmersion.Caps.PulseReflection
+import Geometry.IsometricImmersion.Immersions.BoundedHeightClasses
+import Geometry.IsometricImmersion.Metrics.MetricPatchOpen
 
 namespace OAI
 

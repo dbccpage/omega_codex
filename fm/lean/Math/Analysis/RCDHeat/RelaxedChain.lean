@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.WeightedCutoff
+import Analysis.RCDHeat.WeightedCutoff
 
 namespace OAI
 

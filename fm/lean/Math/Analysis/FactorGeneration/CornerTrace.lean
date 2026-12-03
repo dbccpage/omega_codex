@@ -1,7 +1,7 @@
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
-import analysis.factor_generation.ProjectionLimits
-import analysis.factor_generation.TracialInclusion
+import Analysis.FactorGeneration.ProjectionLimits
+import Analysis.FactorGeneration.TracialInclusion
 
 namespace OAI
 

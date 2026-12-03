@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTranslatedInternalSeparation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTranslatedInternalSeparation
 
 namespace OAI
 

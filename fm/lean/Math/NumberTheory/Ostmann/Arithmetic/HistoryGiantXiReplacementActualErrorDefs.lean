@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantGridCellBoundsBudget
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantGridCellBoundsBudget
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualDefs
 
 namespace OAI
 

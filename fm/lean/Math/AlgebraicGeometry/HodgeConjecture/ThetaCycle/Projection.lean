@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.LinePeriods
-import algebraic_geometry.hodge_conjecture.hecke_cycles.theta.Weil
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.LinePeriods
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Theta.Weil
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 
 /-! # Projection -/
 

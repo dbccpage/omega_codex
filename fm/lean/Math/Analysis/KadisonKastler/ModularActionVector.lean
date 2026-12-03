@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularAlgebraAutomorphism
-import analysis.kadison_kastler.RegularCoreIntersection
+import Analysis.KadisonKastler.ModularAlgebraAutomorphism
+import Analysis.KadisonKastler.RegularCoreIntersection
 
 namespace OAI
 

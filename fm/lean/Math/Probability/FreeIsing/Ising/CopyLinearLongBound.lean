@@ -1,5 +1,5 @@
-import probability.free_ising.ising.CopyResponseRowPaths
-import probability.free_ising.ising.RootDoubleExponential
+import Probability.FreeIsing.Ising.CopyResponseRowPaths
+import Probability.FreeIsing.Ising.RootDoubleExponential
 
 namespace OAI
 

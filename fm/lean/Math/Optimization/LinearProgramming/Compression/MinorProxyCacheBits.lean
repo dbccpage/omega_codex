@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.MinorProxyCache
-import optimization.linear_programming.compression.ProxyCachedBound
+import Optimization.LinearProgramming.Compression.MinorProxyCache
+import Optimization.LinearProgramming.Compression.ProxyCachedBound
 
 /-! A stable rational bit budget for the whole batched cache, independent of the number of calls. -/
 namespace OAI

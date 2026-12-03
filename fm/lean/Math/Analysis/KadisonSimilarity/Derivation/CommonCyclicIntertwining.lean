@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.CommonCyclicEmbedding
-import analysis.kadison_similarity.representation.L2ScalarIntertwining
+import Analysis.KadisonSimilarity.Derivation.CommonCyclicEmbedding
+import Analysis.KadisonSimilarity.Representation.L2ScalarIntertwining
 
 namespace OAI
 

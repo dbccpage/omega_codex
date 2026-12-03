@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.line.SymmetryFibers
-import algebraic_geometry.picard.poincare_bundle.FiberPullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Line.SymmetryFibers
+import AlgebraicGeometry.Picard.PoincareBundle.FiberPullbackComposition
 
 /-! # Fixed Fiber Point Symmetry -/
 

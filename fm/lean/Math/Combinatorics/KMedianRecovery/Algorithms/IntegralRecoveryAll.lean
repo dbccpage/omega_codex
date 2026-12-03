@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.MetricAnchor
-import combinatorics.k_median_recovery.algorithms.IntegralRecoverySelection
+import Combinatorics.KMedianRecovery.Geometry.MetricAnchor
+import Combinatorics.KMedianRecovery.Algorithms.IntegralRecoverySelection
 
 namespace OAI
 

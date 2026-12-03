@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.CenterIncidence
-import algebraic_geometry.resolution.blowups.boundary.TransverseRegularity
-import algebraic_geometry.resolution.blowups.mixed.CenterDividedMembership
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterIncidence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TransverseRegularity
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterDividedMembership
 
 /-! # Center Transverse Colon -/
 

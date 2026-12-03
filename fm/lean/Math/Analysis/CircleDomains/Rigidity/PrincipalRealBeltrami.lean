@@ -1,7 +1,7 @@
-import analysis.circle_domains.rigidity.ConductivityAlgebra
-import analysis.circle_domains.rigidity.ConductivityCoefficient
-import analysis.circle_domains.sobolev.SmoothPlaneSobolev
-import analysis.circle_domains.topology.PhysicalPlaneCoordinates
+import Analysis.CircleDomains.Rigidity.ConductivityAlgebra
+import Analysis.CircleDomains.Rigidity.ConductivityCoefficient
+import Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
+import Analysis.CircleDomains.Topology.PhysicalPlaneCoordinates
 
 namespace OAI
 

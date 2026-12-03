@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateSupportRemovalHeightTemplateBasic
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalHeightTemplateBasic
 
 namespace OAI
 

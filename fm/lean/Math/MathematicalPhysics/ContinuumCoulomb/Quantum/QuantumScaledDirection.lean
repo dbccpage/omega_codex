@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumScaledEdge
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumScaledEdge
 
 namespace OAI
 

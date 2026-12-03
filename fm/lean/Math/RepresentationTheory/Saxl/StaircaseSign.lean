@@ -1,4 +1,4 @@
-import representation_theory.saxl.RepeatedProjection
+import RepresentationTheory.Saxl.RepeatedProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.PrincipalPullback
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.PrincipalPullback
 
 /-! # Covers -/
 

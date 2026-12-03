@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverInstalledScalars
+import Hierarchy.TraceReceiverInstalledScalars
 
 namespace OAI
 /-! # The selected terminal half rows inside the independently registered receiver journal -/

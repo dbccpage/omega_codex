@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Model
 
 /-! # Parameters of the finite border-rank inequality -/
 

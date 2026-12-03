@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.EventualPolynomial
+import AlgebraicGeometry.SheafCohomology.Projective.EventualPolynomial
 import Mathlib.Algebra.Polynomial.Roots
 
 /-! # Eventual Polynomial -/

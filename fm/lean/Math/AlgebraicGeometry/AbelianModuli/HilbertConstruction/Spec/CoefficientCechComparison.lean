@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.TensorCoefficientChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineCechTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.TensorCoefficientChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineCechTensorIsomorphism
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Coefficient Cech Comparison -/

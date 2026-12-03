@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.FiniteGenerators
+import RingTheory.BassTrace.FiniteGenerators
 
 namespace OAI
 

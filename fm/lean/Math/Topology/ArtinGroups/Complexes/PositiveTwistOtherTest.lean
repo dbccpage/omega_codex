@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.complexes.TestComplexVertexDifferential
-import topology.artin_groups.complexes.TwistNewTestIndex
-import topology.artin_groups.complexes.BottomScalarCycleInjective
-import topology.artin_groups.complexes.BottomSocleZeroTest
-import topology.artin_groups.complexes.PositiveTwistLowerBound
+import Topology.ArtinGroups.Complexes.TestComplexVertexDifferential
+import Topology.ArtinGroups.Complexes.TwistNewTestIndex
+import Topology.ArtinGroups.Complexes.BottomScalarCycleInjective
+import Topology.ArtinGroups.Complexes.BottomSocleZeroTest
+import Topology.ArtinGroups.Complexes.PositiveTwistLowerBound
 
 namespace OAI
 

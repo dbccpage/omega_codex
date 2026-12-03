@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMClock
+import Computability.VPVNP.RAMClock
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Nat.Sqrt
 import Mathlib.Tactic.Linarith

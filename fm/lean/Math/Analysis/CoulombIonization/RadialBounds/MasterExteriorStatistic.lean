@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ShellTelescoping
+import Analysis.CoulombIonization.RadialBounds.ShellTelescoping
 
 namespace OAI
 

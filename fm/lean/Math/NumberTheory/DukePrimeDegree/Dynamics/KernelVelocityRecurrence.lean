@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.MatrixCoordinateFrames
-import number_theory.duke_prime_degree.dynamics.VelocityTransportRank
-import number_theory.duke_prime_degree.dynamics.FrameSubspaceRecurrence
+import NumberTheory.DukePrimeDegree.Geometry.MatrixCoordinateFrames
+import NumberTheory.DukePrimeDegree.Dynamics.VelocityTransportRank
+import NumberTheory.DukePrimeDegree.Dynamics.FrameSubspaceRecurrence
 
 namespace OAI
 

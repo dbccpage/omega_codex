@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireInstalledRows
-import hierarchy.ProtocolRAMRepairCommodity
-import hierarchy.ProbeStripOccupancy
-import hierarchy.TaggedWireGoodsDistinct
+import Hierarchy.TaggedWireInstalledRows
+import Hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.ProbeStripOccupancy
+import Hierarchy.TaggedWireGoodsDistinct
 
 namespace OAI
 /-! Actual endpoint graphs behind the retained and paid portions of the installed row order. -/

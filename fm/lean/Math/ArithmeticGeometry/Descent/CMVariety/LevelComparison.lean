@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.FamilyTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
+import ArithmeticGeometry.Descent.CMVariety.FamilyTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
 
 /-! # Level Comparison -/
 

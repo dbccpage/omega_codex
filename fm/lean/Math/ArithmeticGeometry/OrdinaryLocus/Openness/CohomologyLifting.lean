@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.FreeSheafSections
-import arithmetic_geometry.ordinary_locus.openness.ExtOneLifting
+import ArithmeticGeometry.OrdinaryLocus.Openness.FreeSheafSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ExtOneLifting
 
 /-! # Cohomology Lifting -/
 

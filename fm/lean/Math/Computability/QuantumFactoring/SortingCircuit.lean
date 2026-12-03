@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TensorPreparation
-import computability.quantum_factoring.SortedWords
+import Computability.QuantumFactoring.TensorPreparation
+import Computability.QuantumFactoring.SortedWords
 
 namespace OAI
 

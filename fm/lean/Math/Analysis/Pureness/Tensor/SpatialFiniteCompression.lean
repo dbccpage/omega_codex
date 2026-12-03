@@ -1,6 +1,6 @@
-import analysis.pureness.tensor.SpatialTensorMaps
-import analysis.pureness.operators.FiniteHilbertFrames
-import analysis.pureness.comparison.SpatialFiniteMatrices
+import Analysis.Pureness.Tensor.SpatialTensorMaps
+import Analysis.Pureness.Operators.FiniteHilbertFrames
+import Analysis.Pureness.Comparison.SpatialFiniteMatrices
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.integral.SchemeImage
+import AlgebraicGeometry.Resolution.Blowups.Integral.SchemeImage
 
 /-! # Scheme Image Closed Composition -/
 

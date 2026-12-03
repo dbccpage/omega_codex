@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.torus.TorusCone
-import representation_theory.theta.geometric.torus.TorusFiniteConeFibers
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
-import geometry.complex_torus.riemann_projectivity.AnalyticIrreducibilityEq
-import representation_theory.theta.geometric.torus.TorusRegularCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusCone
+import RepresentationTheory.Theta.Geometric.Torus.TorusFiniteConeFibers
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticIrreducibilityEq
+import RepresentationTheory.Theta.Geometric.Torus.TorusRegularCone
 import Mathlib.Analysis.Normed.Module.Connected
 
 /-! # Torus Cone Surjectivity -/

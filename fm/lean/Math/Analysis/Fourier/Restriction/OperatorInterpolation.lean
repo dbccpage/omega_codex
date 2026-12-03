@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Markov
-import analysis.fourier.restriction.Truncation
+import Analysis.Fourier.Restriction.Markov
+import Analysis.Fourier.Restriction.Truncation
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.conclusions.JacobsthalSurvivorScale
-import number_theory.jacobsthal.conclusions.JacobsthalTerminalScales
-import number_theory.jacobsthal.sieve.ClosedEulerIndividualUpper
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalSurvivorScale
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalTerminalScales
+import NumberTheory.Jacobsthal.Sieve.ClosedEulerIndividualUpper
 
 namespace OAI
 

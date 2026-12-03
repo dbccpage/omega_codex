@@ -1,14 +1,14 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.SequenceLift
-import algebraic_geometry.resolution.blowups.global.ContainedBoundaryComponent
-import algebraic_geometry.resolution.blowups.global_boundary.Labels
-import algebraic_geometry.resolution.blowups.boundary.IntegralStepCountTransport
-import algebraic_geometry.resolution.blowups.global_coefficient.EmbeddingIso
-import algebraic_geometry.resolution.blowups.global_boundary.AtlasIsoTransport
-import algebraic_geometry.resolution.blowups.global.CarrierCenterAtlasLift
-import algebraic_geometry.resolution.blowups.global_coefficient.Upper
-import algebraic_geometry.resolution.blowups.global.RetractedCoefficientCoverTransform
-import algebraic_geometry.resolution.blowups.global_coefficient.Terminal
-import algebraic_geometry.resolution.blowups.global.SequenceHypersurface
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.SequenceLift
+import AlgebraicGeometry.Resolution.Blowups.Global.ContainedBoundaryComponent
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Labels
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntegralStepCountTransport
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.EmbeddingIso
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.AtlasIsoTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.CarrierCenterAtlasLift
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Upper
+import AlgebraicGeometry.Resolution.Blowups.Global.RetractedCoefficientCoverTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Terminal
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceHypersurface
 
 /-! # Boundary Coefficient Sequence Lift -/
 

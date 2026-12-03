@@ -1,4 +1,4 @@
-import analysis.free_entropy.VectorSeries
+import Analysis.FreeEntropy.VectorSeries
 
 namespace OAI
 

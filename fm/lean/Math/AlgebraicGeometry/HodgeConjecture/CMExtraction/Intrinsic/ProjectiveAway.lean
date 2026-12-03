@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayPELMatrix
-import algebraic_geometry.hodge_conjecture.cm_extraction.pel.ChosenProjectiveDepth
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PELLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.UnitaryAwayDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayPELMatrix
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PEL.ChosenProjectiveDepth
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PELLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.UnitaryAwayDensity
 
 /-! # Projective Away -/
 

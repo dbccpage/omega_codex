@@ -1,5 +1,5 @@
-import hierarchy.DescentOrderedResetRows
-import hierarchy.DescentResetTrunks
+import Hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentResetTrunks
 
 namespace OAI
 /-! # Boundary splice with the actual inherited cable order at both source and hub -/

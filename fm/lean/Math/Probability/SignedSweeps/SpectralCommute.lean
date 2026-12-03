@@ -1,4 +1,4 @@
-import probability.signed_sweeps.SupportInverse
+import Probability.SignedSweeps.SupportInverse
 
 namespace OAI
 

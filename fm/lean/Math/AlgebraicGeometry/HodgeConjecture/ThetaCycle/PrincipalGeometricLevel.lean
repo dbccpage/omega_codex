@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalLevel
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicFixedCovariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalLevel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicFixedCovariance
 
 /-! # Principal Geometric Level -/
 

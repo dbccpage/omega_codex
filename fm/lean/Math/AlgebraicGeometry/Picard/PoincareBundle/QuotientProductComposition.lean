@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.QuotientTransverseProduct
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientTransverseProduct
 
 /-! # Quotient Product Composition -/
 

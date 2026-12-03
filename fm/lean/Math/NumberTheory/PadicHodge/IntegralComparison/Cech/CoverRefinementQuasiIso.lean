@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.CoverRefinementCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.DegreeZeroIsomorphism
+import NumberTheory.PadicHodge.IntegralComparison.Cech.CoverRefinementCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.DegreeZeroIsomorphism
 
 /-! # Cover Refinement Quasi Iso -/
 

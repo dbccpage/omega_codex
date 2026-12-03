@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.DeterminantJet
-import geometry.prescribed_ricci.JetRemainderBound
-import geometry.prescribed_ricci.UniformSchwartz
+import Geometry.PrescribedRicci.DeterminantJet
+import Geometry.PrescribedRicci.JetRemainderBound
+import Geometry.PrescribedRicci.UniformSchwartz
 
 namespace OAI
 

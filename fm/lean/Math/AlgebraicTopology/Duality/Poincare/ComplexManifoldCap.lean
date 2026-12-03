@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.SupportCapNaturality
-import algebraic_geometry.cycle_class.geometric.ComplexCompactFundamental
+import AlgebraicTopology.Duality.Poincare.SupportCapNaturality
+import AlgebraicGeometry.CycleClass.Geometric.ComplexCompactFundamental
 
 /-! # Complex Manifold Cap -/
 

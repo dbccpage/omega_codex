@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.ProductOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.UnitFrames
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupParameterUnitLaw
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineEndRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberBilinearRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FramedProductLaws
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.ProductOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.UnitFrames
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupParameterUnitLaw
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineEndRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberBilinearRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FramedProductLaws
 
 /-! # Group Unit Laws -/
 

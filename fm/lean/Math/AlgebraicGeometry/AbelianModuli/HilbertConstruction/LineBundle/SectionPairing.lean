@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.FramePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReciprocalPairingNondegeneracy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.FramePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReciprocalPairingNondegeneracy
 
 /-! # Section Pairing -/
 

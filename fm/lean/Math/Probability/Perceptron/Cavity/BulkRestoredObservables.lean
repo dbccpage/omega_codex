@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.BulkFreshRestore
-import probability.perceptron.interpolation.GaussianReplicaFubini
-import probability.perceptron.interpolation.RestorationReplicaBlocks
+import Probability.Perceptron.Cavity.BulkFreshRestore
+import Probability.Perceptron.Interpolation.GaussianReplicaFubini
+import Probability.Perceptron.Interpolation.RestorationReplicaBlocks
 
 namespace OAI
 

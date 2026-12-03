@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.MatrixFibre
-import geometry.borsuk.projectors.NegativeQuadratic
+import Geometry.Borsuk.MatrixGeometry.MatrixFibre
+import Geometry.Borsuk.Projectors.NegativeQuadratic
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.AggregateCostBounds
+import Combinatorics.HadwigerCounterexample.AggregateCostBounds
 
 namespace OAI
 

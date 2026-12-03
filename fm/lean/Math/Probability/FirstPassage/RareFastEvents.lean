@@ -1,5 +1,5 @@
-import probability.first_passage.CrossingTrialGeometry
-import probability.first_passage.TiltedRegions
+import Probability.FirstPassage.CrossingTrialGeometry
+import Probability.FirstPassage.TiltedRegions
 
 namespace OAI
 

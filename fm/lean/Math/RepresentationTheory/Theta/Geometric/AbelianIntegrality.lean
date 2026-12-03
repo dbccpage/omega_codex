@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.AbelianScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ReducedFibers
+import RepresentationTheory.Theta.Geometric.AbelianScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ReducedFibers
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Abelian Integrality -/

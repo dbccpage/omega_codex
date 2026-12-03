@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryPartyCatalogueData
-import three_flat.ram.HistoryBatchTape
-import three_flat.ram.HistoryCompactorCounts
+import ThreeFlat.RAM.HistoryPartyCatalogueData
+import ThreeFlat.RAM.HistoryBatchTape
+import ThreeFlat.RAM.HistoryCompactorCounts
 
 namespace OAI
 /-! # Native construction of both regular batch headers at a selected party -/

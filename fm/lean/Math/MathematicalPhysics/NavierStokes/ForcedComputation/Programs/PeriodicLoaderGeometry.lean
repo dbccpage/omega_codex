@@ -1,8 +1,8 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FreshBranches
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderLoader
-import mathematical_physics.navier_stokes.forced_computation.programs.Subprogram
-import mathematical_physics.navier_stokes.forced_computation.programs.SmallTranslation
-import mathematical_physics.navier_stokes.forced_computation.programs.HeightShift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FreshBranches
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Subprogram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SmallTranslation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.HeightShift
 
 namespace OAI
 

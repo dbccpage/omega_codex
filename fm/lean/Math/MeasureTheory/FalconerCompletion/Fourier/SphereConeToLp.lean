@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.ConeJacobianMatrix
-import measure_theory.falconer_completion.sphere.SphereChartScale
+import MeasureTheory.FalconerCompletion.Estimates.ConeJacobianMatrix
+import MeasureTheory.FalconerCompletion.Sphere.SphereChartScale
 
 namespace OAI
 

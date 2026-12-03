@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStars
+import Computability.NearSquareRoot.InterchangeROMStars
 
 /-! # Full-volume reserve calls on the ordinary exposed request rows -/
 

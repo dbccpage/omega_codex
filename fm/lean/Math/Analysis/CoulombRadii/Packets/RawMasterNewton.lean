@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_radii.packets.OriginalPotentialTower
-import analysis.coulomb_radii.packets.MasterNewton
-import analysis.coulomb_radii.variational.PhysicalDensityWeighted
+import Analysis.CoulombRadii.Packets.OriginalPotentialTower
+import Analysis.CoulombRadii.Packets.MasterNewton
+import Analysis.CoulombRadii.Variational.PhysicalDensityWeighted
 
 namespace OAI
 

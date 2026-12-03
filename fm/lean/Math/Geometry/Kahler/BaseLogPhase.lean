@@ -1,4 +1,4 @@
-import geometry.kahler.BaseLogApproximation
+import Geometry.Kahler.BaseLogApproximation
 
 namespace OAI
 

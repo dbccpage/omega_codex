@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorIncidentProbe
-import three_flat.diagonal.CompressorIncidentOrdinals
+import ThreeFlat.Diagonal.CompressorIncidentProbe
+import ThreeFlat.Diagonal.CompressorIncidentOrdinals
 import Mathlib.Data.List.Nodup
 
 namespace OAI

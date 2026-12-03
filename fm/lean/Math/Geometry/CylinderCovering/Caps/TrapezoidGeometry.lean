@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.caps.TrapezoidGeometryDefinitions
-import geometry.cylinder_covering.caps.FiniteShape
-import geometry.cylinder_covering.caps.Geometry
-import geometry.cylinder_covering.caps.FiniteTheorem
+import Geometry.CylinderCovering.Caps.TrapezoidGeometryDefinitions
+import Geometry.CylinderCovering.Caps.FiniteShape
+import Geometry.CylinderCovering.Caps.Geometry
+import Geometry.CylinderCovering.Caps.FiniteTheorem
 
 namespace OAI
 

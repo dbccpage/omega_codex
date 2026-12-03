@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowDegreeOpen
-import algebraic_geometry.divisors.line_bundles.TopDimensionChow
-import algebraic_geometry.divisors.line_bundles.free.InfinityDegreeAllRanks
-import algebraic_geometry.divisors.line_bundles.affine_bundle.Localization
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowDegreeOpen
+import AlgebraicGeometry.Divisors.LineBundles.TopDimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityDegreeAllRanks
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.Localization
 
 /-! # Projective Chart Top Degree -/
 

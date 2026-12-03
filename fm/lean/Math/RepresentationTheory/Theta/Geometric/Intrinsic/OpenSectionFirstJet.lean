@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.intrinsic.MapFirstJet
-import representation_theory.theta.geometric.dual.OpenSectionValues
-import representation_theory.theta.geometric.OpenRegularFunctionHolomorphic
-import representation_theory.theta.geometric.ScalarFirstJetLocality
+import RepresentationTheory.Theta.Geometric.Intrinsic.MapFirstJet
+import RepresentationTheory.Theta.Geometric.Dual.OpenSectionValues
+import RepresentationTheory.Theta.Geometric.OpenRegularFunctionHolomorphic
+import RepresentationTheory.Theta.Geometric.ScalarFirstJetLocality
 
 /-! # Open Section First Jet -/
 

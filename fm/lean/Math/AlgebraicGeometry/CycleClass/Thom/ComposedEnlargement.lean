@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.Composed
-import algebraic_geometry.cycle_class.thom.intersection.Gysin
-import algebraic_geometry.cycle_class.thom.immersion.GlobalSourceNaturality
+import AlgebraicGeometry.CycleClass.Thom.Composed
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Gysin
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GlobalSourceNaturality
 
 /-! # Composed Enlargement -/
 

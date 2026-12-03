@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisFit
+import Analysis.LienardCycles.AxisFit
 
 namespace OAI
 

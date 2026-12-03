@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RootFiberReferenceCovariance
-import number_theory.duke_prime_degree.geometry.ConjugationReference
-import number_theory.duke_prime_degree.geometry.PrefixFactorIdentification
+import NumberTheory.DukePrimeDegree.Geometry.RootFiberReferenceCovariance
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationReference
+import NumberTheory.DukePrimeDegree.Geometry.PrefixFactorIdentification
 
 namespace OAI
 

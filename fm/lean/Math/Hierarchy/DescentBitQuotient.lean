@@ -1,5 +1,5 @@
-import hierarchy.DescentLocalBitHistory
-import hierarchy.DescentBitHistoryCombine
+import Hierarchy.DescentLocalBitHistory
+import Hierarchy.DescentBitHistoryCombine
 
 namespace OAI
 /-! # Hidden bit coordinates and surviving bit coordinates in an actual site quotient -/

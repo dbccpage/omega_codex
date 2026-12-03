@@ -1,5 +1,5 @@
-import hierarchy.CorrectionProducts
-import hierarchy.WireProductPrice
+import Hierarchy.CorrectionProducts
+import Hierarchy.WireProductPrice
 
 namespace OAI
 /-! # Independent placed factors with different port sets -/

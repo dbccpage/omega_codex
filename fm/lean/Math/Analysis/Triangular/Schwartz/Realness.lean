@@ -1,4 +1,4 @@
-import analysis.triangular.schwartz.Regularity
+import Analysis.Triangular.Schwartz.Regularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.AnnularLittlewoodPaley
-import analysis.fourier.square_function.DilationNorm
+import Analysis.Fourier.BochnerRiesz.AnnularLittlewoodPaley
+import Analysis.Fourier.SquareFunction.DilationNorm
 
 open OAI.Analysis.Fourier.Wave
 

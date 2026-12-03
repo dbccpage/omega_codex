@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowSlotPolynomial
-import number_theory.dirichlet_l.detector.CanonicalSlots
+import NumberTheory.DirichletL.Detector.LowSlotPolynomial
+import NumberTheory.DirichletL.Detector.CanonicalSlots
 
 namespace OAI
 

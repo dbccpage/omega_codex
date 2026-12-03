@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.EntropySeries
+import InformationTheory.BooleanNoise.EntropySeries
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 
 namespace OAI

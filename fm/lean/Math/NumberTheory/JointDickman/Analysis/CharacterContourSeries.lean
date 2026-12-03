@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.analysis.SquarefreeCharacterFactorization
-import number_theory.joint_dickman.analysis.CharacterRectangleLog
-import number_theory.joint_dickman.analysis.AnalyticLogUniqueness
-import number_theory.joint_dickman.arithmetic.SquarefreeEulerBound
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterFactorization
+import NumberTheory.JointDickman.Analysis.CharacterRectangleLog
+import NumberTheory.JointDickman.Analysis.AnalyticLogUniqueness
+import NumberTheory.JointDickman.Arithmetic.SquarefreeEulerBound
 
 namespace OAI
 

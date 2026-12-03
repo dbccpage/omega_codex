@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ProjectiveLevel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralScalar
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedOpenFactors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlaceExclusion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QadicIntegral
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeBounds
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ProjectiveLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralScalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedOpenFactors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlaceExclusion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QadicIntegral
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeBounds
 
 /-! # Projective Spherical Bound -/
 

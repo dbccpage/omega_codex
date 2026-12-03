@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenPublicationOperands
-import computability.border_vnp.DiagonalJointPublishedPinWriter
-import computability.border_vnp.DiagonalSelectedRawWriterRoom
-import computability.border_vnp.PackedNativeDemandPlacement
+import Computability.BorderVNP.DiagonalFrozenPublicationOperands
+import Computability.BorderVNP.DiagonalJointPublishedPinWriter
+import Computability.BorderVNP.DiagonalSelectedRawWriterRoom
+import Computability.BorderVNP.PackedNativeDemandPlacement
 
 /-! # Admitting a returned pin of the deployed signed reader -/
 

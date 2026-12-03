@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.LengthEncode
-import combinatorics.k_median_recovery.machines.LengthQuery
+import Combinatorics.KMedianRecovery.Encoding.LengthEncode
+import Combinatorics.KMedianRecovery.Machines.LengthQuery
 
 namespace OAI
 

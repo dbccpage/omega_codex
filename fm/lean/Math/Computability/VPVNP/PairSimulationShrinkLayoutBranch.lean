@@ -1,4 +1,4 @@
-import computability.vpvnp.PairNodeChildLoop
+import Computability.VPVNP.PairNodeChildLoop
 
 /-!
 # Selecting the resident shrinking layout

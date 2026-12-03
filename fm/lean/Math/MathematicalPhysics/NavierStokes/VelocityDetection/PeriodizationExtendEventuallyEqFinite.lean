@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.SpatialSlices
-import mathematical_physics.navier_stokes.velocity_detection.Periodization
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialSlices
+import MathematicalPhysics.NavierStokes.VelocityDetection.Periodization
 
 namespace OAI
 

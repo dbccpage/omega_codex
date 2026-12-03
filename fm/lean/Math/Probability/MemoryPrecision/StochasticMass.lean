@@ -1,7 +1,7 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.CubeContinuation
-import probability.memory_precision.StochasticContinuation
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.CubeContinuation
+import Probability.MemoryPrecision.StochasticContinuation
 
 namespace OAI
 

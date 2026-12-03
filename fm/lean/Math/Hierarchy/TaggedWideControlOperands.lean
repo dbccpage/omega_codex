@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedAddresses
-import hierarchy.TaggedWidePrefixNative
-import hierarchy.TaggedWideOverlapNative
+import Hierarchy.TaggedWideDatedAddresses
+import Hierarchy.TaggedWidePrefixNative
+import Hierarchy.TaggedWideOverlapNative
 
 namespace OAI
 /-! # Native fields compiled for a dated role and its signed overlap -/

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.PDLiftIndependence
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDLiftIndependence
 
 /-! # PD Logarithmic Boundary -/
 

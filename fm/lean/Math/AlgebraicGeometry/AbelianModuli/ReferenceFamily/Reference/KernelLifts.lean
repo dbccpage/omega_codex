@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyKernel
-import representation_theory.theta.geometric.AbelianDifferenceBundle
-import representation_theory.theta.geometric.AlgebraicTranslation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyKernel
+import RepresentationTheory.Theta.Geometric.AbelianDifferenceBundle
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
 
 /-! # Kernel Lifts -/
 

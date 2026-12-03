@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.ActualCanonical
-import computability.directed_feedback.analysis.Deletion
+import Computability.DirectedFeedback.Games.ActualCanonical
+import Computability.DirectedFeedback.Analysis.Deletion
 
 namespace OAI
 

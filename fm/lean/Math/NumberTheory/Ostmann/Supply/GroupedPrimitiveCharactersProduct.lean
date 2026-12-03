@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.GroupedCharactersSupport
-import number_theory.ostmann.supply.GroupedPrimitiveCharactersLift
+import NumberTheory.Ostmann.Supply.GroupedCharactersSupport
+import NumberTheory.Ostmann.Supply.GroupedPrimitiveCharactersLift
 
 namespace OAI
 

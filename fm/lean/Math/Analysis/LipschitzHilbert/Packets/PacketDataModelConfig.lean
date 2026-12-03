@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataOrdinaryRemovalStep
-import analysis.lipschitz_hilbert.trees.SourceModelThresholdScale
+import Analysis.LipschitzHilbert.Packets.PacketDataOrdinaryRemovalStep
+import Analysis.LipschitzHilbert.Trees.SourceModelThresholdScale
 
 namespace OAI
 

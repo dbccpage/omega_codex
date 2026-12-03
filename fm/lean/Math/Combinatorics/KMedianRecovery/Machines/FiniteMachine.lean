@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FinishPhase
-import combinatorics.k_median_recovery.recovery.FiniteContext
-import combinatorics.k_median_recovery.encoding.LabelLookup
+import Combinatorics.KMedianRecovery.Recovery.FinishPhase
+import Combinatorics.KMedianRecovery.Recovery.FiniteContext
+import Combinatorics.KMedianRecovery.Encoding.LabelLookup
 
 namespace OAI
 

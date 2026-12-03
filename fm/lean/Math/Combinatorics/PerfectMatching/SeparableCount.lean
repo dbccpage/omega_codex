@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.EntropyUpper
+import Combinatorics.PerfectMatching.EntropyUpper
 
 namespace OAI
 

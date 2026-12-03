@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CirclePartitionEnergy
-import analysis.circle_domains.selection.LocalLiftBands
+import Analysis.CircleDomains.Sobolev.CirclePartitionEnergy
+import Analysis.CircleDomains.Selection.LocalLiftBands
 
 namespace OAI
 

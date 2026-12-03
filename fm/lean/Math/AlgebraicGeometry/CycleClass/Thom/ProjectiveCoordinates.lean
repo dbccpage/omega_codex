@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.ClosedPoints
-import algebraic_geometry.foundations.scheme.ProjectiveVectorScale
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinateCover
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorScale
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinateCover
 
 /-! # Projective Coordinates -/
 

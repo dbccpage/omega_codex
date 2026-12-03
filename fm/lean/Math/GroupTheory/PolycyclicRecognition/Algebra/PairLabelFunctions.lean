@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.PairMeanControl
+import GroupTheory.PolycyclicRecognition.Analysis.PairMeanControl
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 
 namespace OAI

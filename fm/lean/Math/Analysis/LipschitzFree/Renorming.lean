@@ -1,7 +1,7 @@
-import analysis.lipschitz_free.RenormingModel
-import analysis.lipschitz_free.Coefficients
-import analysis.lipschitz_free.BlockBAP
-import analysis.lipschitz_free.WedgeApproximation
+import Analysis.LipschitzFree.RenormingModel
+import Analysis.LipschitzFree.Coefficients
+import Analysis.LipschitzFree.BlockBAP
+import Analysis.LipschitzFree.WedgeApproximation
 
 namespace OAI
 

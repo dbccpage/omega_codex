@@ -1,4 +1,4 @@
-import three_flat.diagonal.NavigationArchiveDirectory
+import ThreeFlat.Diagonal.NavigationArchiveDirectory
 
 namespace OAI
 /-! # The addresses of the trace verifier's mounted sector -/

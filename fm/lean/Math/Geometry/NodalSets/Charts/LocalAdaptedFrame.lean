@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.AdaptedNormalChart
-import geometry.nodal_sets.charts.ContinuousAdaptedFrame
+import Geometry.NodalSets.Charts.AdaptedNormalChart
+import Geometry.NodalSets.Charts.ContinuousAdaptedFrame
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FastHorizontalFactorization
+import Combinatorics.Progressions.Estimates.FastHorizontalFactorization
 
 namespace OAI
 

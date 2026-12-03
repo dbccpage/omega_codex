@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Recursion
+import Combinatorics.ListHadwiger.Recursion
 
 namespace OAI
 

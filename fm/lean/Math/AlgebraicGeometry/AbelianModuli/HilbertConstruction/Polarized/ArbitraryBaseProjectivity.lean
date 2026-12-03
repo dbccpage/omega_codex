@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProperFiberAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.ResidueFiberAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.PullbackAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FiberProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProperFiberAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.ResidueFiberAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.PullbackAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FiberProjectivity
 
 /-! # Arbitrary Base Projectivity -/
 

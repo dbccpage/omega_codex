@@ -1,6 +1,6 @@
-import three_flat.diagonal.TracePublicMemoryControls
-import three_flat.diagonal.TraceStaticMemoryInput
-import three_flat.diagonal.TraceUniformMemoryCircuit
+import ThreeFlat.Diagonal.TracePublicMemoryControls
+import ThreeFlat.Diagonal.TraceStaticMemoryInput
+import ThreeFlat.Diagonal.TraceUniformMemoryCircuit
 
 namespace OAI
 /-! # A common gate table for all physical memory rows -/

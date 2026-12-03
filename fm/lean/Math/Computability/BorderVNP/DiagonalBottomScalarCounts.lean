@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSewnTape
-import computability.border_vnp.PackedGridWitnessIDs
+import Computability.BorderVNP.DiagonalSewnTape
+import Computability.BorderVNP.PackedGridWitnessIDs
 
 /-! # No replacement scalar occurrences in the actual private bottom checker -/
 

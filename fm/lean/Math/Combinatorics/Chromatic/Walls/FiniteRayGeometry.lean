@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteSignCharts
+import Combinatorics.Chromatic.Walls.FiniteSignCharts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeTupleTranslation
+import NumberTheory.Ostmann.Construction.PrimeTupleTranslation
 
 namespace OAI
 

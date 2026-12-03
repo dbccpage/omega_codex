@@ -1,8 +1,8 @@
-import representation_theory.theta.kernel.Schwartz
-import representation_theory.theta.Factorization
-import analysis.theta.GaussianConvergence
-import analysis.schwartz.TensorDecomposition
-import representation_theory.theta.AdelicTopology
+import RepresentationTheory.Theta.Kernel.Schwartz
+import RepresentationTheory.Theta.Factorization
+import Analysis.Theta.GaussianConvergence
+import Analysis.Schwartz.TensorDecomposition
+import RepresentationTheory.Theta.AdelicTopology
 
 /-! # Intrinsic Analysis -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Native column-major scans of the subdivision rows -/

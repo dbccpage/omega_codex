@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourcePairRemainder
+import NumberTheory.Jacobsthal.Estimates.SourcePairRemainder
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedModularRankRationalDecay
-import combinatorics.progressions.polynomial.AllocatedSeparatedCongruencePolynomial
+import Combinatorics.Progressions.Linear.AllocatedModularRankRationalDecay
+import Combinatorics.Progressions.Polynomial.AllocatedSeparatedCongruencePolynomial
 
 namespace OAI
 

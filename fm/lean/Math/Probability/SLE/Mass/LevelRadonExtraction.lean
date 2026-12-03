@@ -1,6 +1,6 @@
-import probability.sle.mass.HalfPlaneLevelMeasures
-import probability.sle.mass.RadonTestFamily
-import probability.sle.mass.L2MeanConvergence
+import Probability.SLE.Mass.HalfPlaneLevelMeasures
+import Probability.SLE.Mass.RadonTestFamily
+import Probability.SLE.Mass.L2MeanConvergence
 
 namespace OAI
 

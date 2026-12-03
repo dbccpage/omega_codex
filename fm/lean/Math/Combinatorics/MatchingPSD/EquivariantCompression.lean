@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.SpectralContraction
+import Combinatorics.MatchingPSD.SpectralContraction
 
 namespace OAI
 

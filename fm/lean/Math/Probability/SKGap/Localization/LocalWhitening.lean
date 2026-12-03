@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.TAPVectorTaylor
-import probability.sk_gap.matrix.MatrixWhitening
+import Probability.SKGap.Localization.TAPVectorTaylor
+import Probability.SKGap.Matrix.MatrixWhitening
 
 namespace OAI
 

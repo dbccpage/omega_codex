@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.GlobalPartialAlignment
-import combinatorics.balanced_ryser.local.ReuseTargetSum
+import Combinatorics.BalancedRyser.Local.GlobalPartialAlignment
+import Combinatorics.BalancedRyser.Local.ReuseTargetSum
 
 namespace OAI
 

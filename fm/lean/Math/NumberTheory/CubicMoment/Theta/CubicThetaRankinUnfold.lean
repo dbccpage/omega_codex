@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarSeedPairing
-import number_theory.cubic_moment.theta.CubicThetaPositiveUnfold
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarSeedPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveUnfold
 
 namespace OAI
 

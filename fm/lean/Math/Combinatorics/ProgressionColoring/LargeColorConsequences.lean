@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.LargeColorGrowth
-import combinatorics.progression_coloring.GrowthConsequences
+import Combinatorics.ProgressionColoring.LargeColorGrowth
+import Combinatorics.ProgressionColoring.GrowthConsequences
 
 namespace OAI
 

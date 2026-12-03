@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CofactorPrimePairMass
+import NumberTheory.TotientAsymptotic.CofactorPrimePairMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.KernelBounds
+import Dynamics.TriangleBilliards.KernelBounds
 
 namespace OAI
 

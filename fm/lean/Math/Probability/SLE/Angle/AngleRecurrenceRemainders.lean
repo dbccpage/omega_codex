@@ -1,4 +1,4 @@
-import probability.sle.angle.AngleRecurrenceCoefficients
+import Probability.SLE.Angle.AngleRecurrenceCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PairedFrequencyProbability
-import number_theory.ostmann.characters.TemplateAdaptedResidues
+import NumberTheory.Ostmann.Characters.PairedFrequencyProbability
+import NumberTheory.Ostmann.Characters.TemplateAdaptedResidues
 
 namespace OAI
 

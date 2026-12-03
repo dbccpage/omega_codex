@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterLineBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterFamilyBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
-import algebraic_geometry.picard.homomorphisms.UnbundledDualBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterLineBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterFamilyBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualBaseChange
 
 /-! # Character Picard Base Change -/
 

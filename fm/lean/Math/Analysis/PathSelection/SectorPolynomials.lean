@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.CoefficientFields
-import analysis.path_selection.PuiseuxInverses
+import Analysis.PathSelection.CoefficientFields
+import Analysis.PathSelection.PuiseuxInverses
 
 namespace OAI
 

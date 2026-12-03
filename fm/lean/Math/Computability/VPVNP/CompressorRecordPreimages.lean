@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordTable
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.CompressorRecordTable
+import Computability.VPVNP.RAMChain
 
 /-!
 # Scanning the placement array into local preimage lists

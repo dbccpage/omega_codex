@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochAlpha
-import combinatorics.uniform_k_server.AlphaEmpty
-import combinatorics.uniform_k_server.SideReferenceSchedule
+import Combinatorics.UniformKServer.EpochAlpha
+import Combinatorics.UniformKServer.AlphaEmpty
+import Combinatorics.UniformKServer.SideReferenceSchedule
 
 namespace OAI
 

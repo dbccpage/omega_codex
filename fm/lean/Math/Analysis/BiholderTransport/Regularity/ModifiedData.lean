@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ActualParameter
+import Analysis.BiholderTransport.Regularity.ActualParameter
 
 namespace OAI
 

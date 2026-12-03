@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparseStates
+import Combinatorics.ParityLifts.SparseStates
 
 namespace OAI
 

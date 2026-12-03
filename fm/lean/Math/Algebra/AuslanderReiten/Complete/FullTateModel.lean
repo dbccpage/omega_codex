@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.hom_complex.FullHomSourceDuality
-import algebra.auslander_reiten.hom_complex.FullHomProductLinear
+import Algebra.AuslanderReiten.HomComplex.FullHomSourceDuality
+import Algebra.AuslanderReiten.HomComplex.FullHomProductLinear
 
 namespace OAI
 

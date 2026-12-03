@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.global.SpecialFiber
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecialFiber
 
 /-! # Affine Map -/
 

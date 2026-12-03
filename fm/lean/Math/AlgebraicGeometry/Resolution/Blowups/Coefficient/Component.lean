@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.coefficient.ComponentNaturality
-import algebraic_geometry.resolution.blowups.DifferentialSaturationComponents
-import algebraic_geometry.resolution.blowups.IdempotentQuotientPermissibility
-import algebraic_geometry.resolution.blowups.locally.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.smooth.AlgebraReduced
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentNaturality
+import AlgebraicGeometry.Resolution.Blowups.DifferentialSaturationComponents
+import AlgebraicGeometry.Resolution.Blowups.IdempotentQuotientPermissibility
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AlgebraReduced
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Component -/

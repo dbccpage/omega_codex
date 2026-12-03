@@ -1,8 +1,8 @@
-import analysis.circle_domains.uniformization.HeightTestLimit
-import analysis.circle_domains.sobolev.WeakPairEnergy
-import analysis.circle_domains.modulus.WeightedScalarTests
-import analysis.circle_domains.sobolev.CutoffEnergyAlgebra
-import analysis.circle_domains.topology.PlanarPairCalculus
+import Analysis.CircleDomains.Uniformization.HeightTestLimit
+import Analysis.CircleDomains.Sobolev.WeakPairEnergy
+import Analysis.CircleDomains.Modulus.WeightedScalarTests
+import Analysis.CircleDomains.Sobolev.CutoffEnergyAlgebra
+import Analysis.CircleDomains.Topology.PlanarPairCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeInputRouteVerified
-import computability.border_vnp.TeamTapeSortingLanes
+import Computability.BorderVNP.TeamTapeInputRouteVerified
+import Computability.BorderVNP.TeamTapeSortingLanes
 
 /-! # Validating the occupied physical sorter banks selected by the router
 

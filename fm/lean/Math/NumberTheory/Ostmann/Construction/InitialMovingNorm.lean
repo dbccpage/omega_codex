@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingTemplateProduct
-import number_theory.ostmann.arithmetic.MovingTemplateLogDiagonal
+import NumberTheory.Ostmann.Construction.InitialMovingTemplateProduct
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogDiagonal
 
 namespace OAI
 

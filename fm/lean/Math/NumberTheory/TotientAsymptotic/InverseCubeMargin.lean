@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.StrictCube
+import NumberTheory.TotientAsymptotic.StrictCube
 
 namespace OAI
 

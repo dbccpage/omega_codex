@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicGaussianTransport
-import representation_theory.weil.local.RealFourierFamily
+import RepresentationTheory.Theta.Kernel.IntrinsicGaussianTransport
+import RepresentationTheory.Weil.Local.RealFourierFamily
 
 /-! # Intrinsic Oscillator Gaussian -/
 

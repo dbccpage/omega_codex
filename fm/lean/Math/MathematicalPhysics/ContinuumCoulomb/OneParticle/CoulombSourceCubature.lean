@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.CompactCoulombSmooth
-import mathematical_physics.continuum_coulomb.one_particle.CubeIntegral
-import mathematical_physics.continuum_coulomb.one_particle.CoulombFarCell
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CompactCoulombSmooth
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CubeIntegral
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombFarCell
 
 namespace OAI
 

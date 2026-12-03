@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.FrobeniusFixedLifts
+import NumberTheory.PadicHodge.PeriodInvariants.FrobeniusFixedLifts
 
 /-! # Finite Field Lift -/
 

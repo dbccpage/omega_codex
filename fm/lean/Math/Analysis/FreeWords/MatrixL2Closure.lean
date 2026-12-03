@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.MatrixAverageTrace
-import analysis.free_words.MatrixL2Definitions
+import Analysis.FreeWords.MatrixAverageTrace
+import Analysis.FreeWords.MatrixL2Definitions
 
 namespace OAI
 

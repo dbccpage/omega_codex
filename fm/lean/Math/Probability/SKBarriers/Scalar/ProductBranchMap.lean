@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.ProductMerge
+import Probability.SKBarriers.Replicas.ProductMerge
 
 namespace OAI
 

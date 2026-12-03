@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryGroupSamples
-import combinatorics.edit_approximation.queries.QuerySharedGeometry
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryGroupSamples
+import Combinatorics.EditApproximation.Queries.QuerySharedGeometry
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

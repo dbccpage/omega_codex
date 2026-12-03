@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.LogSeriesTermBound
+import Probability.ParisiFinite.LogSeriesTermBound
 
 namespace OAI
 

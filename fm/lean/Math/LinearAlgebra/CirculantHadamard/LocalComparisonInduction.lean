@@ -1,6 +1,6 @@
-import linear_algebra.circulant_hadamard.CyclicProjection
-import linear_algebra.circulant_hadamard.CyclicScalarDivision
-import linear_algebra.circulant_hadamard.ResidueOneAssociation
+import LinearAlgebra.CirculantHadamard.CyclicProjection
+import LinearAlgebra.CirculantHadamard.CyclicScalarDivision
+import LinearAlgebra.CirculantHadamard.ResidueOneAssociation
 import Mathlib.Algebra.Prime.Defs
 
 namespace OAI

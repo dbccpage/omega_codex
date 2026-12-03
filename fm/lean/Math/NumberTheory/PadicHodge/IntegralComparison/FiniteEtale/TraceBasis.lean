@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.FreeNeighborhood
-import number_theory.padic_hodge.integral_comparison.affine_open.EtaleCoordinates
-import algebraic_geometry.crystalline.cohomology.base.SmoothProperStandardBasis
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FreeNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.EtaleCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmoothProperStandardBasis
 
 /-! # Trace Basis -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PhysicalSingleSiteCommonCover
-import combinatorics.progressions.lattices.OriginalKernelResidueRetained
+import Combinatorics.Progressions.Estimates.PhysicalSingleSiteCommonCover
+import Combinatorics.Progressions.Lattices.OriginalKernelResidueRetained
 
 namespace OAI
 

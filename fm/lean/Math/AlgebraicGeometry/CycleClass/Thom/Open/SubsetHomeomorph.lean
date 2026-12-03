@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
 
 /-! # Subset Homeomorph -/
 

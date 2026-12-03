@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankEpochFactors
-import computability.border_vnp.PackedBankInnerPublicCaps
-import computability.border_vnp.PackedBankPublicHistory
+import Computability.BorderVNP.PackedBankEpochFactors
+import Computability.BorderVNP.PackedBankInnerPublicCaps
+import Computability.BorderVNP.PackedBankPublicHistory
 
 /-! # A single tile budget for all attained inner nodes of the outer history -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CenteredBudget
-import number_theory.ostmann.supply.TensorModeEnergy
+import NumberTheory.Ostmann.Supply.CenteredBudget
+import NumberTheory.Ostmann.Supply.TensorModeEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleShiftTotal
-import algebra.finitistic.localization.SignedCochainShift
+import Algebra.Finitistic.Bimodule.BimoduleShiftTotal
+import Algebra.Finitistic.Localization.SignedCochainShift
 
 namespace OAI
 noncomputable section

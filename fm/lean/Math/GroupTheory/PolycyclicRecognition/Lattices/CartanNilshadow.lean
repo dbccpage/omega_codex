@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanJordanDecomposition
+import GroupTheory.PolycyclicRecognition.Geometry.CartanJordanDecomposition
 import Mathlib.Algebra.Lie.SemiDirect
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_corridor.CorridorTransfer
+import Combinatorics.HoneycombCorridor.CorridorTransfer
 
 namespace OAI
 

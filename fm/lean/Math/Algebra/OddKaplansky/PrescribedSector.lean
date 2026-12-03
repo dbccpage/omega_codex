@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrderedRectangles
+import Algebra.OddKaplansky.OrderedRectangles
 
 namespace OAI
 

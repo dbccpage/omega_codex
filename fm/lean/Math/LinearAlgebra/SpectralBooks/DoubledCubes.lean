@@ -1,6 +1,6 @@
-import geometry.hyperbolic_groups.MetricProduct
-import linear_algebra.spectral_books.CubeGrid
-import linear_algebra.spectral_books.BookComparison
+import Geometry.HyperbolicGroups.MetricProduct
+import LinearAlgebra.SpectralBooks.CubeGrid
+import LinearAlgebra.SpectralBooks.BookComparison
 
 /-! # The two doubled cubes in the pointed metric ultralimit
 

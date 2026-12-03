@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.endomorphism.Action
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.Action
 
 /-! # Group Law Cohomology -/
 

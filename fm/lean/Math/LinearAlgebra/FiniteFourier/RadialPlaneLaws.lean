@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.CharacterSaturation
-import linear_algebra.finite_fourier.TangentPlane
-import linear_algebra.spectral_books.GridCubeExtension
+import LinearAlgebra.FiniteFourier.CharacterSaturation
+import LinearAlgebra.FiniteFourier.TangentPlane
+import LinearAlgebra.SpectralBooks.GridCubeExtension
 
 /-! # Geometric laws of the homogeneous spectral plane
 

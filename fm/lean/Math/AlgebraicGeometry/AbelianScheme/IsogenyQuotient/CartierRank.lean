@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_duality.PolarizedTorsion
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Cartier Rank -/

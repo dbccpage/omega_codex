@@ -1,4 +1,4 @@
-import hierarchy.DescentResetAllTaggedBooks
+import Hierarchy.DescentResetAllTaggedBooks
 
 namespace OAI
 /-! # Tagged physical reset books in the next calendar register -/

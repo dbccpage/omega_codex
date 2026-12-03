@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralNullBoundaryCover
+import Probability.InvariantIsing.Spectral.SpectralNullBoundaryCover
 
 namespace OAI
 

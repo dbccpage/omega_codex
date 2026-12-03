@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCountertermProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumFieldSample
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCountertermProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFieldSample
 
 namespace OAI
 

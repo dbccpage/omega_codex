@@ -1,5 +1,5 @@
-import hierarchy.DescentContactMaskShape
-import hierarchy.DescentContactDonorFrontRate
+import Hierarchy.DescentContactMaskShape
+import Hierarchy.DescentContactDonorFrontRate
 
 namespace OAI
 /-! # Address rate for the original positive contact mass held after the trunk date -/

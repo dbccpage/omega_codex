@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.Derivative
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoEnergy
+import RepresentationTheory.Theta.Geometric.Period.Derivative
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoEnergy
 
 /-! # Period Closed -/
 

@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ReflectionLaw
+import Combinatorics.SquareDifference.ReflectionLaw
 
 namespace OAI
 

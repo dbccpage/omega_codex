@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarFullBallIntegerGain
+import Geometry.EinsteinFour.ScalarFullBallIntegerGain
 
 namespace OAI
 

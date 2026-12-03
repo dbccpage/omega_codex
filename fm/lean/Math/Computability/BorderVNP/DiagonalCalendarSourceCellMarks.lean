@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarTaskRoom
-import computability.border_vnp.DiagonalPrefixFinishCalibration
-import computability.border_vnp.PackedNativeReportMarkBounds
-import computability.border_vnp.PackedRetainedReportUse
-import computability.border_vnp.PackedSeedLiteralMatrix
+import Computability.BorderVNP.DiagonalCalendarTaskRoom
+import Computability.BorderVNP.DiagonalPrefixFinishCalibration
+import Computability.BorderVNP.PackedNativeReportMarkBounds
+import Computability.BorderVNP.PackedRetainedReportUse
+import Computability.BorderVNP.PackedSeedLiteralMatrix
 
 /-! # Original marked report operands on the selected calendar's word size -/
 

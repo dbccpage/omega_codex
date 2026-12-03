@@ -1,7 +1,7 @@
-import computability.near_square_root.CommonAlphabetPublicNumbering
-import computability.near_square_root.ScheduleGeneratorSequenceRows
-import computability.near_square_root.ScheduleStagingSerialize
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.CommonAlphabetPublicNumbering
+import Computability.NearSquareRoot.ScheduleGeneratorSequenceRows
+import Computability.NearSquareRoot.ScheduleStagingSerialize
+import Computability.NearSquareRoot.KernelComputableAddress
 
 /-! # State addresses of the two-tape staged operand serializer -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteEnergySections
-import number_theory.cubic_moment.theta.CubicThetaCuspStripMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteEnergySections
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspStripMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspPrimeSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspPrimeSupport
 
 namespace OAI
 

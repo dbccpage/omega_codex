@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.NormalizedTwistUniformAmbientBudget
-import combinatorics.progressions.lattices.NormalizedResidueSpatialHaarBudget
+import Combinatorics.Progressions.Dynamics.NormalizedTwistUniformAmbientBudget
+import Combinatorics.Progressions.Lattices.NormalizedResidueSpatialHaarBudget
 
 namespace OAI
 

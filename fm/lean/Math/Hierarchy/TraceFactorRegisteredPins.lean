@@ -1,5 +1,5 @@
-import hierarchy.TraceRegisteredPinFloor
-import hierarchy.TraceNativeAdmittedWork
+import Hierarchy.TraceRegisteredPinFloor
+import Hierarchy.TraceNativeAdmittedWork
 
 namespace OAI
 /-! # The actual receiver's terminal pin allocation

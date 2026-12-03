@@ -1,4 +1,4 @@
-import analysis.naimark.Homogeneity
+import Analysis.Naimark.Homogeneity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RootFlow
+import GroupTheory.PolycyclicRecognition.Geometry.RootFlow
 import Mathlib.LinearAlgebra.Eigenspace.Zero
 
 namespace OAI

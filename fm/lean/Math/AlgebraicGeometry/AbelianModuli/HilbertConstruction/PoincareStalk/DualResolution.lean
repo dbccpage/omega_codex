@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AugmentedDualProjectiveResolution
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.FieldSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.RegularParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.MinimalRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AugmentedDualProjectiveResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.RegularParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.MinimalRank
 
 /-! # Dual Resolution -/
 

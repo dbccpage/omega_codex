@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.Levels
+import Analysis.Laughlin.FourBody.Levels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLineRescale
-import analysis.lipschitz_hilbert.trees.SourceReferencePolynomialTail
+import Analysis.LipschitzHilbert.Trees.SourceLineRescale
+import Analysis.LipschitzHilbert.Trees.SourceReferencePolynomialTail
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.CoverRadiusLevels
-import probability.sle.gauge.CoverGrid
+import Probability.SLE.Gauge.CoverRadiusLevels
+import Probability.SLE.Gauge.CoverGrid
 
 namespace OAI
 

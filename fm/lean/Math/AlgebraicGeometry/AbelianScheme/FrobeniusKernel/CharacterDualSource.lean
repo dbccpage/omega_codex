@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterPicardSource
-import algebraic_geometry.picard.homomorphisms.UnbundledDualPullback
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardHomomorphism
-import algebraic_geometry.abelian_scheme.cartier_duality.RepresentationMorphisms
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterPicardSource
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualPullback
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardHomomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RepresentationMorphisms
 
 /-! # Character Dual Source -/
 

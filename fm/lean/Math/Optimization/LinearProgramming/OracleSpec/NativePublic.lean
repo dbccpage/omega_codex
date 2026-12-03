@@ -1,10 +1,10 @@
-import optimization.linear_programming.compression.MinorNative
-import optimization.linear_programming.compression.ProxyFuel
-import optimization.linear_programming.oracle_spec.Companion
-import optimization.linear_programming.compression.PublicPolicy
-import optimization.linear_programming.compression.ServiceBound
-import optimization.linear_programming.oracle_spec.IndexOrder
-import optimization.linear_programming.oracle_spec.UnitService
+import Optimization.LinearProgramming.Compression.MinorNative
+import Optimization.LinearProgramming.Compression.ProxyFuel
+import Optimization.LinearProgramming.OracleSpec.Companion
+import Optimization.LinearProgramming.Compression.PublicPolicy
+import Optimization.LinearProgramming.Compression.ServiceBound
+import Optimization.LinearProgramming.OracleSpec.IndexOrder
+import Optimization.LinearProgramming.OracleSpec.UnitService
 
 /-! On-demand minor response correctness on the exact public request type. The service below
 executes the two native lattice reductions and uses the dimension-only proxy cutoff. -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseUniformTests
-import number_theory.dirichlet_l.hecke.DetectorInverseFiberCount
+import NumberTheory.DirichletL.Dictionary.InverseUniformTests
+import NumberTheory.DirichletL.Hecke.DetectorInverseFiberCount
 
 namespace OAI
 

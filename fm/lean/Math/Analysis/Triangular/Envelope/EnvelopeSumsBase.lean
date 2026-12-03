@@ -1,4 +1,4 @@
-import analysis.triangular.envelope.EnvelopeBoxes
+import Analysis.Triangular.Envelope.EnvelopeBoxes
 
 namespace OAI
 

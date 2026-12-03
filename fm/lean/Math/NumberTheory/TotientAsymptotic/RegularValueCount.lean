@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ExceptionalValueCount
-import number_theory.totient_asymptotic.HeavyOmegaTail
-import number_theory.totient_asymptotic.SquarePreimageCount
+import NumberTheory.TotientAsymptotic.ExceptionalValueCount
+import NumberTheory.TotientAsymptotic.HeavyOmegaTail
+import NumberTheory.TotientAsymptotic.SquarePreimageCount
 
 namespace OAI
 

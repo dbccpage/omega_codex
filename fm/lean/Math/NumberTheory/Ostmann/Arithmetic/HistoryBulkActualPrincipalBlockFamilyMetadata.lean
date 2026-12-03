@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyReference
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationReferencePlain
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceSourceBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationReferencePlain
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceSourceBoundsBasic
 
 namespace OAI
 

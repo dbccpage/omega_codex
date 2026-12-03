@@ -1,4 +1,4 @@
-import analysis.mahler.ConvexGeometry
+import Analysis.Mahler.ConvexGeometry
 
 namespace OAI
 

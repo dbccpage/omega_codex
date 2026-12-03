@@ -1,9 +1,9 @@
-import computability.unique_games.decoding.AnswerBridge
-import computability.unique_games.decoding.Experiment
-import computability.unique_games.decoding.IncidenceGap
-import computability.unique_games.decoding.NativeExperiment
-import computability.unique_games.repetition.TensorAlgebraLemmas
-import computability.unique_games.soundness.ActualCanonicalPullbackLemmas
+import Computability.UniqueGames.Decoding.AnswerBridge
+import Computability.UniqueGames.Decoding.Experiment
+import Computability.UniqueGames.Decoding.IncidenceGap
+import Computability.UniqueGames.Decoding.NativeExperiment
+import Computability.UniqueGames.Repetition.TensorAlgebraLemmas
+import Computability.UniqueGames.Soundness.ActualCanonicalPullbackLemmas
 
 namespace OAI
 

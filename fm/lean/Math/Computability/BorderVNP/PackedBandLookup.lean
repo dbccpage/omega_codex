@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBandCircuit
-import computability.border_vnp.ShortenPublicPopulation
+import Computability.BorderVNP.PackedBandCircuit
+import Computability.BorderVNP.ShortenPublicPopulation
 
 /-! # Computing and scattering the band boundaries to the live cables
 

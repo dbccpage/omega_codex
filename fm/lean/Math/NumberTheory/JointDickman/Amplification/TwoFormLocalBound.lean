@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.AffineLocalFactors
-import number_theory.joint_dickman.arithmetic.FormIntervalSieve
-import number_theory.joint_dickman.arithmetic.ThreeFormSieve
+import NumberTheory.JointDickman.Amplification.AffineLocalFactors
+import NumberTheory.JointDickman.Arithmetic.FormIntervalSieve
+import NumberTheory.JointDickman.Arithmetic.ThreeFormSieve
 
 namespace OAI
 

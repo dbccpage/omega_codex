@@ -1,9 +1,9 @@
-import combinatorics.progressions.estimates.DisjointPowersetSum
-import combinatorics.progressions.estimates.FiniteHypergraphAbstract
-import combinatorics.progressions.estimates.IndependentProductMeans
-import combinatorics.progressions.estimates.PinnedSectionMeans
-import combinatorics.progressions.estimates.ProductMarginalAtomError
-import combinatorics.progressions.estimates.SubsetAlternatingInversion
+import Combinatorics.Progressions.Estimates.DisjointPowersetSum
+import Combinatorics.Progressions.Estimates.FiniteHypergraphAbstract
+import Combinatorics.Progressions.Estimates.IndependentProductMeans
+import Combinatorics.Progressions.Estimates.PinnedSectionMeans
+import Combinatorics.Progressions.Estimates.ProductMarginalAtomError
+import Combinatorics.Progressions.Estimates.SubsetAlternatingInversion
 
 namespace OAI
 

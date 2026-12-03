@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.BoxNonneg
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BoxNonneg
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.nodal.NodalGlobalLength
-import algebraic_geometry.seshadri.sheaves.CartierRestriction
+import AlgebraicGeometry.Seshadri.Nodal.NodalGlobalLength
+import AlgebraicGeometry.Seshadri.Sheaves.CartierRestriction
 
 namespace OAI
 

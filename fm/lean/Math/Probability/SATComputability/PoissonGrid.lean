@@ -1,6 +1,6 @@
-import probability.sat_computability.PoissonCountProducts
-import probability.sat_computability.RestoredProcessMoment
-import probability.sat_computability.PoissonMaskCounts
+import Probability.SATComputability.PoissonCountProducts
+import Probability.SATComputability.RestoredProcessMoment
+import Probability.SATComputability.PoissonMaskCounts
 
 namespace OAI
 

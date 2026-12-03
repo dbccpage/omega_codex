@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ResolutionProjectionExt
-import number_theory.padic_hodge.integral_comparison.crystalline.InverseTransitionCoordinates
-import number_theory.padic_hodge.integral_comparison.ProductHomologyKernel
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ResolutionProjectionExt
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.InverseTransitionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProductHomologyKernel
 
 /-! # Restriction Joint Kernel -/
 

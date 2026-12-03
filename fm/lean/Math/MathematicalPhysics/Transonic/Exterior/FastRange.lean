@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.Range
+import MathematicalPhysics.Transonic.Exterior.Range
 
 namespace OAI
 

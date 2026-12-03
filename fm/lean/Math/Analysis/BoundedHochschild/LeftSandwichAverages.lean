@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CompletelyBoundedArithmetic
-import analysis.bounded_hochschild.RightAveragingOrbit
+import Analysis.BoundedHochschild.CompletelyBoundedArithmetic
+import Analysis.BoundedHochschild.RightAveragingOrbit
 
 namespace OAI
 

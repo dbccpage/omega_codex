@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ComplexTriangularPolynomial
-import group_theory.polycyclic_recognition.geometry.TriangularPrimary
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexTriangularPolynomial
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularPrimary
 
 namespace OAI
 

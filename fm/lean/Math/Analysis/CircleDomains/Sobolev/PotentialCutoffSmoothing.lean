@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PotentialSobolevWitness
-import analysis.circle_domains.sobolev.CompactSobolevCutoff
+import Analysis.CircleDomains.Sobolev.PotentialSobolevWitness
+import Analysis.CircleDomains.Sobolev.CompactSobolevCutoff
 
 namespace OAI
 

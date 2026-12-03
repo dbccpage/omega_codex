@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ActualDistanceRecursionBound
-import measure_theory.falconer.estimates.SourceStateTerminal
+import MeasureTheory.Falconer.Recursion.ActualDistanceRecursionBound
+import MeasureTheory.Falconer.Estimates.SourceStateTerminal
 
 namespace OAI
 

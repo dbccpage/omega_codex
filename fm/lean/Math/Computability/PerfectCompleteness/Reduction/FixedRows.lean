@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.AscendingBranchingLemmas
-import computability.perfect_completeness.foundations.SourceOddListsLemmas
-import computability.perfect_completeness.machines.PreprocessingMachineLemmas
-import computability.perfect_completeness.reduction.CompletionLemmas
+import Computability.PerfectCompleteness.Construction.AscendingBranchingLemmas
+import Computability.PerfectCompleteness.Foundations.SourceOddListsLemmas
+import Computability.PerfectCompleteness.Machines.PreprocessingMachineLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionLemmas
 
 namespace OAI
 

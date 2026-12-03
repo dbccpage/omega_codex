@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.AffineDescent
-import algebraic_geometry.formal_geometry.completion.affine.SheafDescent
-import algebraic_geometry.formal_geometry.completion.pro_etale.DescentComparison
-import algebraic_geometry.formal_geometry.completion.CorepresentableEffectiveDescent
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.AffineDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.SheafDescent
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.DescentComparison
+import AlgebraicGeometry.FormalGeometry.Completion.CorepresentableEffectiveDescent
 
 /-! # Affine Representation -/
 

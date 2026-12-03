@@ -1,5 +1,5 @@
-import analysis.periodic_lattice.Planar
-import analysis.periodic_lattice.Trajectories
+import Analysis.PeriodicLattice.Planar
+import Analysis.PeriodicLattice.Trajectories
 
 namespace OAI
 

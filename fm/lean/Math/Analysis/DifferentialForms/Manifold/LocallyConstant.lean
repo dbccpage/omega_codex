@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.SectionCoordinates
-import algebraic_topology.de_rham.comparison.LocallyConstantZeroForms
+import Analysis.DifferentialForms.Manifold.SectionCoordinates
+import AlgebraicTopology.DeRham.Comparison.LocallyConstantZeroForms
 
 /-! # Locally Constant -/
 

@@ -1,4 +1,4 @@
-import representation_theory.saxl.StaircaseTensor
+import RepresentationTheory.Saxl.StaircaseTensor
 
 namespace OAI
 

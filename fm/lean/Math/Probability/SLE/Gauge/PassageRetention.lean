@@ -1,6 +1,6 @@
-import probability.sle.geometry.CountableInteriorIntervals
-import probability.sle.geometry.ActualStoppedTubeSupport
-import probability.sle.geometry.FirstHeightBounded
+import Probability.SLE.Geometry.CountableInteriorIntervals
+import Probability.SLE.Geometry.ActualStoppedTubeSupport
+import Probability.SLE.Geometry.FirstHeightBounded
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenSuppliedRoom
-import computability.border_vnp.DiagonalFrozenSignedScalarNumbers
-import computability.border_vnp.DiagonalSignedReceivedScale
-import computability.border_vnp.DiagonalCubePublicationRoom
+import Computability.BorderVNP.DiagonalFrozenSuppliedRoom
+import Computability.BorderVNP.DiagonalFrozenSignedScalarNumbers
+import Computability.BorderVNP.DiagonalSignedReceivedScale
+import Computability.BorderVNP.DiagonalCubePublicationRoom
 
 /-! # Physical report interval bounds at the chosen frozen task -/
 

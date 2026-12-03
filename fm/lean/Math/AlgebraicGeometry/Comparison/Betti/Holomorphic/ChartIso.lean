@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.ChartMaps
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicPullback
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartMaps
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicPullback
 
 /-! # Chart Iso -/
 

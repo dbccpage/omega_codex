@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PatchIncrement
-import linear_algebra.spectral_books.WidthPartition
+import LinearAlgebra.SpectralBooks.PatchIncrement
+import LinearAlgebra.SpectralBooks.WidthPartition
 
 /-!
 # Local comparison at a site of a convex Euclidean patch

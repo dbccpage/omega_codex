@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Functor
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Basic
 import Mathlib.CategoryTheory.Limits.Preserves.Lattice
 

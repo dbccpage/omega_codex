@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.FreeGroupRadialKernel
-import analysis.pureness.tensor.SpatialSymbolMultiplier
+import Analysis.Pureness.GroupAlgebra.FreeGroupRadialKernel
+import Analysis.Pureness.Tensor.SpatialSymbolMultiplier
 
 namespace OAI
 noncomputable section

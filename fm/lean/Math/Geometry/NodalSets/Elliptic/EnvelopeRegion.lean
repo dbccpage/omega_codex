@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Topology.MetricSpace.Thickening
-import geometry.nodal_sets.elliptic.CoordinateNorm
+import Geometry.NodalSets.Elliptic.CoordinateNorm
 
 namespace OAI
 

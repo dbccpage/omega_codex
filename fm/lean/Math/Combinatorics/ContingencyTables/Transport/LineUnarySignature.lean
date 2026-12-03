@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.LaminarSignature
+import Combinatorics.ContingencyTables.Transport.LaminarSignature
 
 namespace OAI
 

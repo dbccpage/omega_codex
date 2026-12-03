@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.NormalMeasureCoordinatePermutation
+import Geometry.CubicTorus.Regularity.NormalMeasureCoordinatePermutation
 
 namespace OAI
 

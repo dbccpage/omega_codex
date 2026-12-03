@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityHaarJointUniform
-import probability.invariant_ising.cavity.CavityGroupCovariancePositive
-import probability.ising_perceptron.NormalizedRestrictionPi
+import Probability.InvariantIsing.Cavity.CavityHaarJointUniform
+import Probability.InvariantIsing.Cavity.CavityGroupCovariancePositive
+import Probability.IsingPerceptron.NormalizedRestrictionPi
 
 namespace OAI
 

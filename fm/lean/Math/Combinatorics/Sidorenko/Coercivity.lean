@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Planted
+import Combinatorics.Sidorenko.Planted
 
 namespace OAI
 

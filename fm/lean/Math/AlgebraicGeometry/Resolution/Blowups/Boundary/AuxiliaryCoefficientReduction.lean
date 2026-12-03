@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.boundary.AuxiliaryIdeal
-import algebraic_geometry.resolution.blowups.coordinate.HypersurfaceDimension
-import algebraic_geometry.resolution.blowups.etale.WeightedHypersurfaceOrder
-import algebraic_geometry.resolution.blowups.WeightedCoefficientCenterLift
+import AlgebraicGeometry.Resolution.Blowups.Boundary.AuxiliaryIdeal
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.HypersurfaceDimension
+import AlgebraicGeometry.Resolution.Blowups.Etale.WeightedHypersurfaceOrder
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientCenterLift
 
 /-! # Auxiliary Coefficient Reduction -/
 

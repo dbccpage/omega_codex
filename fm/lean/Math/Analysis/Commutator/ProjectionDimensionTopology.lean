@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.CountableProjectionJoin
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.DyadicDimensionComparison
-import analysis.commutator.FactorCorner
-import analysis.commutator.ProjectionStrong
+import Analysis.Commutator.CountableProjectionJoin
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.DyadicDimensionComparison
+import Analysis.Commutator.FactorCorner
+import Analysis.Commutator.ProjectionStrong
 
 namespace OAI
 

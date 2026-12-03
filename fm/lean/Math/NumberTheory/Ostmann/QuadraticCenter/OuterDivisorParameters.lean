@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.OuterFrequencyCutoff
-import number_theory.ostmann.construction.PrimeProductTranslations
+import NumberTheory.Ostmann.QuadraticCenter.OuterFrequencyCutoff
+import NumberTheory.Ostmann.Construction.PrimeProductTranslations
 
 namespace OAI
 

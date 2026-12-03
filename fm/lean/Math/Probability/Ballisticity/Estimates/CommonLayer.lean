@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.VisibleFailure
-import probability.ballisticity.estimates.SingleCoverWord
+import Probability.Ballisticity.Estimates.VisibleFailure
+import Probability.Ballisticity.Estimates.SingleCoverWord
 
 namespace OAI
 

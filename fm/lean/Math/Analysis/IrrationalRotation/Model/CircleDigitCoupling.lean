@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.OneCoordinateCoupling
-import analysis.irrational_rotation.model.FiniteKernelMixture
-import analysis.irrational_rotation.model.UniformQuantization
+import Analysis.IrrationalRotation.Model.OneCoordinateCoupling
+import Analysis.IrrationalRotation.Model.FiniteKernelMixture
+import Analysis.IrrationalRotation.Model.UniformQuantization
 
 namespace OAI
 

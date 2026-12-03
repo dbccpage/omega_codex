@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshLanes
+import Hierarchy.DescentPackedWalshLanes
 import Mathlib.Tactic
 
 namespace OAI

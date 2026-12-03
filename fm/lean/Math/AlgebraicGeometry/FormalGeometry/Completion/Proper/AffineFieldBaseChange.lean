@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.proper.FlatSections
-import algebraic_geometry.formal_geometry.completion.FractionBaseChangeDomain
-import algebraic_geometry.formal_geometry.completion.proper.DomainFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FlatSections
+import AlgebraicGeometry.FormalGeometry.Completion.FractionBaseChangeDomain
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.DomainFunctions
 import Mathlib.Algebra.Category.Ring.Constructions
 
 /-! # Affine Field Base Change -/

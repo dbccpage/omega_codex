@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.UnitRowSelection
+import Combinatorics.Chromatic.QuantumTorus.UnitRowSelection
 
 namespace OAI
 

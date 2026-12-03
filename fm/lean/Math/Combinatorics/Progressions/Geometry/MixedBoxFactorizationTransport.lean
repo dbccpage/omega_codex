@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.MixedBoxPolynomial
+import Combinatorics.Progressions.Polynomial.MixedBoxPolynomial
 
 namespace OAI
 

@@ -1,1 +1,1 @@
-import algebra.finite_tensor.TensorApproximation
+import Algebra.FiniteTensor.TensorApproximation

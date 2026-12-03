@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.PointFamily
-import algebraic_geometry.divisors.line_bundles.ComplexAffinePointCoordinate
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.PointFamily
+import AlgebraicGeometry.Divisors.LineBundles.ComplexAffinePointCoordinate
 
 /-! # Constant Sections -/
 

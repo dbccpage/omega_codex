@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiApproximation
+import Geometry.EinsteinFour.JacobiApproximation
 import Mathlib.Analysis.InnerProductSpace.Basic
 
 namespace OAI

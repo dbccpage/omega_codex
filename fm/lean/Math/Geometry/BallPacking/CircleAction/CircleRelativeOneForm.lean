@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.relative_jets.EmbeddingAdaptedNeighborhood
+import Geometry.BallPacking.RelativeJets.EmbeddingAdaptedNeighborhood
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialSliceRecovery
-import analysis.kadison_kastler.ProductMatrixStages
+import Analysis.KadisonKastler.SpatialSliceRecovery
+import Analysis.KadisonKastler.ProductMatrixStages
 
 namespace OAI
 

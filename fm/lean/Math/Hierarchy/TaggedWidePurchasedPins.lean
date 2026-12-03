@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePurchasedPinVolumes
-import hierarchy.TaggedWidePurchasedReadout
+import Hierarchy.TaggedWidePurchasedPinVolumes
+import Hierarchy.TaggedWidePurchasedReadout
 
 namespace OAI
 /-! # Socket fees of the attached native compactor hardware -/

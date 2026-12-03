@@ -1,5 +1,5 @@
-import analysis.markov_type.JConvexityBasic
-import analysis.markov_type.TriangularBasic
+import Analysis.MarkovType.JConvexityBasic
+import Analysis.MarkovType.TriangularBasic
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Linarith

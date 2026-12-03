@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Restriction
-import geometry.cat0_fillings.charts.DomainRestriction
+import Geometry.CAT0Fillings.Currents.Restriction
+import Geometry.CAT0Fillings.Charts.DomainRestriction
 
 namespace OAI
 

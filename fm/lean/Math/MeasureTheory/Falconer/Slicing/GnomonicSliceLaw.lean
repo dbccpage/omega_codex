@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.GnomonicLaw
-import measure_theory.falconer.slicing.GaussianCloseMass
+import MeasureTheory.Falconer.Angular.GnomonicLaw
+import MeasureTheory.Falconer.Slicing.GaussianCloseMass
 
 namespace OAI
 

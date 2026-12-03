@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.StepSchwartz
+import MathematicalPhysics.RapidForcing.StepSchwartz
 
 namespace OAI
 

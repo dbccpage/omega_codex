@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistLifts
-import algebraic_geometry.crystalline.cohomology.InverseTwist
-import algebraic_geometry.crystalline.cohomology.big_crystalline.RelativeForms
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistLifts
+import AlgebraicGeometry.Crystalline.Cohomology.InverseTwist
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.RelativeForms
 
 /-! # Twist Relative Forms -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredRelayLookup
-import hierarchy.DescentStemCoordinateObserved
-import hierarchy.DescentResetPeerOldSelfWord
+import Hierarchy.DescentMeasuredRelayLookup
+import Hierarchy.DescentStemCoordinateObserved
+import Hierarchy.DescentResetPeerOldSelfWord
 
 namespace OAI
 /-! # The chronological digits of an old grain at its actual fallback relay -/

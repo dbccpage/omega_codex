@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.FractionalCutIntegral
+import NumberTheory.JointDickman.Analysis.FractionalCutIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

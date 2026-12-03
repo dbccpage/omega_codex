@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalSectorRetention
-import hierarchy.DescentResetOriginalPosted
+import Hierarchy.DescentOriginalSectorRetention
+import Hierarchy.DescentResetOriginalPosted
 
 namespace OAI
 /-! Native donor selection and all four original-word formatter fields on the same public slot. -/

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RootProductShear
+import NumberTheory.DukePrimeDegree.Geometry.RootProductShear
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.intersection.BezoutBoundary
+import NumberTheory.SiegelZeros.Intersection.BezoutBoundary
 
 namespace OAI
 

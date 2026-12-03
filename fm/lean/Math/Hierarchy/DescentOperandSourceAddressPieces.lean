@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandPages
-import hierarchy.DescentDatedOverlapAperture
-import hierarchy.DescentOrdinaryHeadRetileLayout
-import hierarchy.DescentOperandReadShape
+import Hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentOrdinaryHeadRetileLayout
+import Hierarchy.DescentOperandReadShape
 import Mathlib.Data.Nat.Log
 
 namespace OAI

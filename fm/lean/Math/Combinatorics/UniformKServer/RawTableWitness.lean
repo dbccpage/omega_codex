@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawSound
-import combinatorics.uniform_k_server.RawCompleteness
+import Combinatorics.UniformKServer.RawSound
+import Combinatorics.UniformKServer.RawCompleteness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskedRAM
-import hierarchy.DescentTerminalMaskedReached
+import Hierarchy.DescentTerminalMaskedRAM
+import Hierarchy.DescentTerminalMaskedReached
 
 namespace OAI
 /-! # From the original reached group/block occupancy and authentic operand digits to the output page -/

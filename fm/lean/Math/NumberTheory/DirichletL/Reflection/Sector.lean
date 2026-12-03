@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Split
+import NumberTheory.DirichletL.Reflection.Split
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReciprocalFramePairingValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.SectionContraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReciprocalFramePairingValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.SectionContraction
 
 /-! # Reciprocal Pairing Nondegeneracy -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.TreeOrder
-import combinatorics.ramsey_five.geometry.FiniteTreeFailure
+import Combinatorics.RamseyFive.Trees.TreeOrder
+import Combinatorics.RamseyFive.Geometry.FiniteTreeFailure
 
 namespace OAI
 

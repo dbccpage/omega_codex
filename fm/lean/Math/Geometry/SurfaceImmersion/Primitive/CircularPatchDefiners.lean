@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularPhaseDefiningFamily
-import geometry.surface_immersion.geometry.FiniteBoundaryLocalDefiners
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseDefiningFamily
+import Geometry.SurfaceImmersion.Geometry.FiniteBoundaryLocalDefiners
 
 namespace OAI
 

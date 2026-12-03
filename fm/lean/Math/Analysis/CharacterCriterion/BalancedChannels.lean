@@ -1,4 +1,4 @@
-import analysis.character_criterion.MultiplicativeChannels
+import Analysis.CharacterCriterion.MultiplicativeChannels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.joint_extraction.Canonicalization
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWCoarseIndices
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Canonicalization
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWCoarseIndices
 
 namespace OAI
 

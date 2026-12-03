@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ReducedClosedIs
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedClosedIs
 
 /-! # Integral Image Reduced -/
 

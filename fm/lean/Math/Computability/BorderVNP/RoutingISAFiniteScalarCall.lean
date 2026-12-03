@@ -1,8 +1,8 @@
-import computability.border_vnp.RoutingISACompactWriteBurst
-import computability.border_vnp.RoutingISACallInversion
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.RoutingISATableEvents
-import computability.border_vnp.RoutingISAOrdinaryCost
+import Computability.BorderVNP.RoutingISACompactWriteBurst
+import Computability.BorderVNP.RoutingISACallInversion
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISAOrdinaryCost
 
 /-! # A native second call on the checked finite-field subtotal suffix
 

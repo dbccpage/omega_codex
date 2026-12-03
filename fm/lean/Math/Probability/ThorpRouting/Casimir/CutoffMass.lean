@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.SandwichShuffle
+import Probability.ThorpRouting.Casimir.SandwichShuffle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedListTensor
+import LinearAlgebra.FiniteFourier.BatchedListTensor
 
 /-! # Pairing two triangle lists at the center of the rectangle -/
 

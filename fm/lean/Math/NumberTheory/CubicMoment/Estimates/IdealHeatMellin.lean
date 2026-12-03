@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealHeatTheta
-import number_theory.cubic_moment.estimates.IdealThetaMellin
+import NumberTheory.CubicMoment.Estimates.IdealHeatTheta
+import NumberTheory.CubicMoment.Estimates.IdealThetaMellin
 
 namespace OAI
 

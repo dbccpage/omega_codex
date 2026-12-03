@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.ManifoldSmooth
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmooth
+import AlgebraicTopology.Cohomology.Singular.Functor
 import Mathlib.Geometry.Manifold.ContMDiff.Basic
 
 /-! # Manifold Smooth Functor -/

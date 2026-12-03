@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.FinalParameters
-import computability.max_cut.games.FiniteFieldChoice
+import Computability.MaxCut.Games.FinalParameters
+import Computability.MaxCut.Games.FiniteFieldChoice
 
 namespace OAI
 

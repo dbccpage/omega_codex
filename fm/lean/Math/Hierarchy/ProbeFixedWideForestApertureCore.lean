@@ -1,14 +1,14 @@
-import hierarchy.ProbeFixedForestBandwidth
-import hierarchy.ProbeFixedWidePaidRows
-import hierarchy.ProbeFixedModeLifetimes
-import hierarchy.ProbeFixedForestTariffs
-import hierarchy.ProbeFixedForestCommitted
-import hierarchy.ProbeFixedWideForestBase
-import hierarchy.ProbeFixedWidePurchasedRows
-import hierarchy.ProbeFixedPaidPortData
-import hierarchy.ProbeFixedWideBroadcastBits
-import hierarchy.ProbeFixedWideStockRun
-import hierarchy.ProtocolRAMCatalystStripDates
+import Hierarchy.ProbeFixedForestBandwidth
+import Hierarchy.ProbeFixedWidePaidRows
+import Hierarchy.ProbeFixedModeLifetimes
+import Hierarchy.ProbeFixedForestTariffs
+import Hierarchy.ProbeFixedForestCommitted
+import Hierarchy.ProbeFixedWideForestBase
+import Hierarchy.ProbeFixedWidePurchasedRows
+import Hierarchy.ProbeFixedPaidPortData
+import Hierarchy.ProbeFixedWideBroadcastBits
+import Hierarchy.ProbeFixedWideStockRun
+import Hierarchy.ProtocolRAMCatalystStripDates
 
 namespace OAI
 /-! # Uniform per-reporter forest bandwidth on both original settlement memories -/

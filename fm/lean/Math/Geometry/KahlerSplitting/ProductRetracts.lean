@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.SwapSplitting
+import Geometry.KahlerSplitting.SwapSplitting
 
 namespace OAI
 

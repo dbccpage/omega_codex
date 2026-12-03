@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.QuotientComplex
+import GroupTheory.FiniteType.QuotientComplex
 
 namespace OAI
 

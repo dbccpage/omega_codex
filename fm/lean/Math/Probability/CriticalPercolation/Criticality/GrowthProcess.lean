@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.criticality.RestrictedSeed
-import probability.critical_percolation.exploration.DecisionHistory
-import probability.critical_percolation.exploration.GrowthHistoryGeometry
-import probability.critical_percolation.gluing.PinnedTest
+import Probability.CriticalPercolation.Criticality.RestrictedSeed
+import Probability.CriticalPercolation.Exploration.DecisionHistory
+import Probability.CriticalPercolation.Exploration.GrowthHistoryGeometry
+import Probability.CriticalPercolation.Gluing.PinnedTest
 
 namespace OAI
 

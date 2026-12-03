@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.RegularSupersolutionC1Test
+import Geometry.Perimeter.Regularity.RegularSupersolutionC1Test
 
 namespace OAI
 

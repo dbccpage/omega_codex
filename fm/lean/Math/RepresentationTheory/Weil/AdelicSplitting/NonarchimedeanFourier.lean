@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FourierCompactDomain
-import representation_theory.weil.adelic_splitting.FourierIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.FourierCompactDomain
+import RepresentationTheory.Weil.AdelicSplitting.FourierIntertwiner
 
 /-! # Nonarchimedean Fourier -/
 

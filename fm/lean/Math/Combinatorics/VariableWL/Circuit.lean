@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.SubcubicGame
+import Combinatorics.VariableWL.SubcubicGame
 
 namespace OAI
 

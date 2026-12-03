@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.curvature.NormalCurvatureScalar
+import Geometry.CubicTorus.Curvature.NormalCurvatureScalar
 
 namespace OAI
 

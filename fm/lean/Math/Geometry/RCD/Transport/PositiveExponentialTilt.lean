@@ -1,4 +1,4 @@
-import geometry.rcd.heat.BoundedExponentialIntegral
+import Geometry.RCD.Heat.BoundedExponentialIntegral
 
 namespace OAI
 

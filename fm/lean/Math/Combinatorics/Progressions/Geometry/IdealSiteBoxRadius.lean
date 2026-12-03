@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalActiveIdealSite
+import Combinatorics.Progressions.Estimates.PhysicalActiveIdealSite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionCensoring
-import combinatorics.balanced_ryser.selection.SelectionHistoryInvariant
+import Combinatorics.BalancedRyser.Selection.SelectionCensoring
+import Combinatorics.BalancedRyser.Selection.SelectionHistoryInvariant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.GeometricTail
-import analysis.pde.elliptic.TailMoment
+import Analysis.PDE.Elliptic.GeometricTail
+import Analysis.PDE.Elliptic.TailMoment
 
 open Set BoxIntegral _root_.MeasureTheory
 open scoped ENNReal

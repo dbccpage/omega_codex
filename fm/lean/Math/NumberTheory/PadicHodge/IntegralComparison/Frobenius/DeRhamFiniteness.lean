@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamComplex
-import number_theory.padic_hodge.integral_comparison.finite.ScalarRestriction
-import number_theory.padic_hodge.integral_comparison.DifferentialFormFiniteness
-import number_theory.padic_hodge.integral_comparison.independent.HomologyFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamComplex
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ScalarRestriction
+import NumberTheory.PadicHodge.IntegralComparison.DifferentialFormFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.Independent.HomologyFiniteness
 
 /-! # De Rham Finiteness -/
 

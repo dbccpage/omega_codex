@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.middle.Features
+import Geometry.Convex.GeneralMahler.Middle.Features
 
 namespace OAI
 /-! A posteriori approximation of functional via actual f bounded derivatives. -/

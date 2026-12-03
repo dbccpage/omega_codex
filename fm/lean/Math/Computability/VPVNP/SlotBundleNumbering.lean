@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotDemandKernel
-import computability.vpvnp.SlotIdentifierOrder
+import Computability.VPVNP.SlotDemandKernel
+import Computability.VPVNP.SlotIdentifierOrder
 import Mathlib.Data.Finset.Sort
 
 /-!

@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageRankUpdate
-import hierarchy.ProbeStageFastField
-import hierarchy.ProbeStageFallback
+import Hierarchy.ProbeStageRankUpdate
+import Hierarchy.ProbeStageFastField
+import Hierarchy.ProbeStageFallback
 
 namespace OAI
 /-! # The physical color-and-rank procedure for one chronological tile -/

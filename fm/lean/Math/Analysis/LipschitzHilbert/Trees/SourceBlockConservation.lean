@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceNodeRatio
-import analysis.lipschitz_hilbert.phase.AngularConservation
+import Analysis.LipschitzHilbert.Trees.SourceNodeRatio
+import Analysis.LipschitzHilbert.Phase.AngularConservation
 
 namespace OAI
 

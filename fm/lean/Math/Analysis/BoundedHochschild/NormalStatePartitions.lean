@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CentralProjectionPartitions
-import analysis.bounded_hochschild.FiniteTraceCover
+import Analysis.BoundedHochschild.CentralProjectionPartitions
+import Analysis.BoundedHochschild.FiniteTraceCover
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.FacePotential
-import analysis.matrix_signing.potential.LightPoint
-import analysis.matrix_signing.potential.Potential
+import Analysis.MatrixSigning.Potential.FacePotential
+import Analysis.MatrixSigning.Potential.LightPoint
+import Analysis.MatrixSigning.Potential.Potential
 
 namespace OAI
 

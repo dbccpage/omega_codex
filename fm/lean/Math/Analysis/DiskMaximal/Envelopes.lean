@@ -1,4 +1,4 @@
-import analysis.disk_maximal.Packing
+import Analysis.DiskMaximal.Packing
 
 namespace OAI
 

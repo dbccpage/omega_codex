@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.TorusC1Boundary
+import Geometry.CubicTorus.Regularity.TorusC1Boundary
 
 namespace OAI
 

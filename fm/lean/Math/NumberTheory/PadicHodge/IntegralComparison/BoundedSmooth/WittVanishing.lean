@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittCohomology
-import number_theory.padic_hodge.integral_comparison.free.RelativeFormBasis
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Free.RelativeFormBasis
 
 /-! # Witt Vanishing -/
 

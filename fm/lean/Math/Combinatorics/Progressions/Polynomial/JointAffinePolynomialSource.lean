@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.JointAffineBooleanTolerance
+import Combinatorics.Progressions.Lattices.JointAffineBooleanTolerance
 
 namespace OAI
 

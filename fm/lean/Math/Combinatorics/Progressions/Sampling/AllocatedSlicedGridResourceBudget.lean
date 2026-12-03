@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.ForecastSlicedEarlyUnrestrictedPolynomialBudget
+import Combinatorics.Progressions.Polynomial.ForecastSlicedEarlyUnrestrictedPolynomialBudget
 
 namespace OAI
 

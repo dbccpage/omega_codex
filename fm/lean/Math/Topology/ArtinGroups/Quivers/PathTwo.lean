@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.ExtendLayer
-import topology.artin_groups.quivers.CoefficientMatrix
+import Topology.ArtinGroups.Complexes.ExtendLayer
+import Topology.ArtinGroups.Quivers.CoefficientMatrix
 
 namespace OAI
 

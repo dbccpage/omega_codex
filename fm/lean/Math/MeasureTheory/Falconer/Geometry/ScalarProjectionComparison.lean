@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarCollisionKernel
+import MeasureTheory.Falconer.Estimates.ScalarCollisionKernel
 
 namespace OAI
 

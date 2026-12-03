@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.ParameterDifferentials
-import number_theory.padic_hodge.integral_comparison.finite_etale.FiberSectionSupport
-import number_theory.padic_hodge.integral_comparison.finite_etale.FiberSectionNeighborhood
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceBasis
-import number_theory.padic_hodge.integral_comparison.finite.SectionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ParameterDifferentials
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FiberSectionSupport
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FiberSectionNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceBasis
+import NumberTheory.PadicHodge.IntegralComparison.Finite.SectionEvaluation
 
 /-! # Point Parameter Kernel -/
 

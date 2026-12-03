@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowGramHeight
-import number_theory.dirichlet_l.detector.GramResidue
+import NumberTheory.DirichletL.Detector.LowGramHeight
+import NumberTheory.DirichletL.Detector.GramResidue
 
 namespace OAI
 

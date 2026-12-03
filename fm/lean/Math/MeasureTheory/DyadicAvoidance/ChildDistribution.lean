@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.OrderedRouting
+import MeasureTheory.DyadicAvoidance.OrderedRouting
 
 namespace OAI
 

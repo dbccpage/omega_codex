@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedCandidateSite
-import computability.border_vnp.DiagonalSignedSharedCubeReadback
+import Computability.BorderVNP.DiagonalSignedCandidateSite
+import Computability.BorderVNP.DiagonalSignedSharedCubeReadback
 
 /-! # The field operands at a candidate's actual returned writer -/
 

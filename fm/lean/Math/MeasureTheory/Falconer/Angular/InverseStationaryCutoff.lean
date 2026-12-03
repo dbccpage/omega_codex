@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.InverseStationaryOperators
-import measure_theory.falconer.angular.StationaryJetLocality
+import MeasureTheory.Falconer.Angular.InverseStationaryOperators
+import MeasureTheory.Falconer.Angular.StationaryJetLocality
 
 namespace OAI
 

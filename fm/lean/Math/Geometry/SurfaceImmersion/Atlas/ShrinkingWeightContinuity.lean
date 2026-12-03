@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.ShrinkingCircularWeight
+import Geometry.SurfaceImmersion.Primitive.ShrinkingCircularWeight
 
 namespace OAI
 

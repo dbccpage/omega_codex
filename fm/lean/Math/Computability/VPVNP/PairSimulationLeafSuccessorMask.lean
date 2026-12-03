@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorRouting
-import computability.vpvnp.RAMProgram
+import Computability.VPVNP.CursorRouting
+import Computability.VPVNP.RAMProgram
 
 /-!
 # Low-bit masks in the native successor selector

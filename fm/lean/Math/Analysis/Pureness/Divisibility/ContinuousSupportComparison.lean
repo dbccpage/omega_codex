@@ -1,4 +1,4 @@
-import analysis.pureness.operators.ContinuousPositiveEmbedding
+import Analysis.Pureness.Operators.ContinuousPositiveEmbedding
 
 namespace OAI
 noncomputable section

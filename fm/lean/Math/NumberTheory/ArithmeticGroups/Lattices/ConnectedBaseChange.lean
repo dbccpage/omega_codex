@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.CoordinateQuotientBaseChange
-import number_theory.arithmetic_groups.lattices.TensorDomainSpecialization
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateQuotientBaseChange
+import NumberTheory.ArithmeticGroups.Lattices.TensorDomainSpecialization
 
 /-! # Connected Base Change -/
 

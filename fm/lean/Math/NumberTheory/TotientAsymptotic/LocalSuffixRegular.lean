@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.PPTRegularWitness
-import number_theory.totient_asymptotic.PPTRelativeHead
-import number_theory.totient_asymptotic.LocalPrimeRoughness
-import number_theory.totient_asymptotic.LocalSuffixRegularCount
+import NumberTheory.TotientAsymptotic.PPTRegularWitness
+import NumberTheory.TotientAsymptotic.PPTRelativeHead
+import NumberTheory.TotientAsymptotic.LocalPrimeRoughness
+import NumberTheory.TotientAsymptotic.LocalSuffixRegularCount
 
 namespace OAI
 

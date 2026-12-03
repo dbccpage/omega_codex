@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.WeightedHausdorffImage
-import analysis.circle_domains.topology.SphereChartSmallSets
-import analysis.circle_domains.probability.GlobalSphericalDensity
+import Analysis.CircleDomains.Modulus.WeightedHausdorffImage
+import Analysis.CircleDomains.Topology.SphereChartSmallSets
+import Analysis.CircleDomains.Probability.GlobalSphericalDensity
 
 namespace OAI
 

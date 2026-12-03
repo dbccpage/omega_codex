@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.MatrixCalculus
-import algebraic_geometry.complex_multiplication.CMSiegelMatrix
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MatrixCalculus
+import AlgebraicGeometry.ComplexMultiplication.CMSiegelMatrix
 
 /-! # Block Period -/
 

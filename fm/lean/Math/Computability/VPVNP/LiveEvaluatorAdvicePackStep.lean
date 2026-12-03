@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedCounterCallPaths
-import computability.vpvnp.PrimedInputRAMOnce
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedCounterCallPaths
+import Computability.VPVNP.PrimedInputRAMOnce
 import Mathlib.Data.ZMod.Defs
 
 /-!

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.QuadraticMetricError
+import Geometry.RCD.Coordinates.QuadraticMetricError
 
 namespace OAI
 

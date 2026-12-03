@@ -1,4 +1,4 @@
-import probability.free_ising.trees.RestrictedCutCardinality
+import Probability.FreeIsing.Trees.RestrictedCutCardinality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.DescentCohomology
-import algebraic_geometry.divisor_class.chern.singular.DescentRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.DescentCohomology
+import AlgebraicGeometry.DivisorClass.Chern.Singular.DescentRefinement
 
 /-! # Integral Sheaf Lattice -/
 

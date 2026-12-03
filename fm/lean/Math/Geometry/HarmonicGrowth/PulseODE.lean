@@ -1,5 +1,5 @@
-import geometry.harmonic_growth.ScalarODE
-import geometry.harmonic_growth.Taylor
+import Geometry.HarmonicGrowth.ScalarODE
+import Geometry.HarmonicGrowth.Taylor
 
 namespace OAI
 

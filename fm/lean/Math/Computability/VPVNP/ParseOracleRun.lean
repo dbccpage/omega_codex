@@ -1,5 +1,5 @@
-import computability.vpvnp.ParseOracleCircuit
-import computability.vpvnp.UniversalCountQuery
+import Computability.VPVNP.ParseOracleCircuit
+import Computability.VPVNP.UniversalCountQuery
 
 /-!
 # Deterministic stack execution of the grammar coefficient query

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.PrincipalPrimes
-import algebraic_geometry.intersection_theory.projection_formula.local.SurfaceReciprocity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.PrincipalPrimes
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SurfaceReciprocity
 
 /-! # Canonical Surface Reciprocity -/
 

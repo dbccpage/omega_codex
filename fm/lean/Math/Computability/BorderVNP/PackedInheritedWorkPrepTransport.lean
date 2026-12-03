@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkBoundary
-import computability.border_vnp.PackedHistoryNormalizedCompilation
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedInheritedWorkBoundary
+import Computability.BorderVNP.PackedHistoryNormalizedCompilation
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Reading installed subdivision work at the compiled epoch's named leaves -/
 

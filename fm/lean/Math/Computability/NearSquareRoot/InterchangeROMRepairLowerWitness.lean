@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMRepair
-import computability.near_square_root.InterchangeROMRepairLower
-import computability.near_square_root.InterchangeROMRepairFinite
-import computability.near_square_root.InterchangeSpectralComponents
+import Computability.NearSquareRoot.InterchangeROMRepair
+import Computability.NearSquareRoot.InterchangeROMRepairLower
+import Computability.NearSquareRoot.InterchangeROMRepairFinite
+import Computability.NearSquareRoot.InterchangeSpectralComponents
 
 /-! # A witness for the executable binary pencil certificate -/
 

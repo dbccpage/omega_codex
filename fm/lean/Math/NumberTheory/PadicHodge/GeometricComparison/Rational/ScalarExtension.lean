@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.rational.Denominators
-import number_theory.padic_hodge.geometric_comparison.rational.Kernel
-import number_theory.padic_hodge.geometric_comparison.rational.CohomologyLinearity
-import number_theory.padic_hodge.geometric_comparison.ContinuousDenominators
+import NumberTheory.PadicHodge.GeometricComparison.Rational.Denominators
+import NumberTheory.PadicHodge.GeometricComparison.Rational.Kernel
+import NumberTheory.PadicHodge.GeometricComparison.Rational.CohomologyLinearity
+import NumberTheory.PadicHodge.GeometricComparison.ContinuousDenominators
 
 /-! # Scalar Extension -/
 

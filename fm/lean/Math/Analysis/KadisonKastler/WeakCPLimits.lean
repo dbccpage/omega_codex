@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.Algebra
-import analysis.kadison_kastler.RectangularHilbert
-import analysis.kadison_kastler.CompletelyPositive
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.Algebra
+import Analysis.KadisonKastler.RectangularHilbert
+import Analysis.KadisonKastler.CompletelyPositive
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

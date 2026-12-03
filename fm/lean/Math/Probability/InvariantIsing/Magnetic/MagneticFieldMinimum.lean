@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFieldLowerBound
+import Probability.InvariantIsing.Magnetic.MagneticFieldLowerBound
 
 namespace OAI
 

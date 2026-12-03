@@ -1,5 +1,5 @@
-import computability.border_vnp.CellMoveWord
-import computability.quantum_factoring.BitStackProcedures
+import Computability.BorderVNP.CellMoveWord
+import Computability.QuantumFactoring.BitStackProcedures
 
 /-! # Calling a finite Boolean-stack procedure inside a private cell
 

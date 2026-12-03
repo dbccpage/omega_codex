@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshPositionIndex
-import computability.near_square_root.PhysicalWalshGatherProgram
-import computability.near_square_root.PrecisionDigitCloth
+import Computability.NearSquareRoot.PhysicalWalshPositionIndex
+import Computability.NearSquareRoot.PhysicalWalshGatherProgram
+import Computability.NearSquareRoot.PrecisionDigitCloth
 
 /-! # Ordered fixed-point records in the native position permuter
 

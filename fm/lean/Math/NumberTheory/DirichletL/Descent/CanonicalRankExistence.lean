@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalRankExistenceInduction
-import number_theory.dirichlet_l.inversion.CanonicalReferenceThreshold
+import NumberTheory.DirichletL.Descent.CanonicalRankExistenceInduction
+import NumberTheory.DirichletL.Inversion.CanonicalReferenceThreshold
 
 namespace OAI
 

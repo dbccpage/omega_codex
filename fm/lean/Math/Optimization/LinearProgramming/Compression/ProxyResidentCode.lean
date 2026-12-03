@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallHeader
-import optimization.linear_programming.compression.ServiceAddressPlan
-import optimization.linear_programming.compression.ServiceSlotMoves
+import Optimization.LinearProgramming.RAM.CallHeader
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
+import Optimization.LinearProgramming.Compression.ServiceSlotMoves
 
 /-! Fixed native instructions for installing the ordinary numerical cache in its
 nested resident lanes. This executable definition is independent of the query proof. -/

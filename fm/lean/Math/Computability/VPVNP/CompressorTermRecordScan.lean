@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorTermRecord
+import Computability.VPVNP.CompressorTermRecord
 
 /-!
 # Ordered native term-record scans for a compressor pass

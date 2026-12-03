@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingDeletionIdentity
-import number_theory.two_point.bounds.DegreeDeletionSum
+import NumberTheory.TwoPoint.Bounds.PaddingDeletionIdentity
+import NumberTheory.TwoPoint.Bounds.DegreeDeletionSum
 
 namespace OAI
 

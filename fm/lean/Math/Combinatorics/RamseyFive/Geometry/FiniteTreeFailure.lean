@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TreeFailure
-import combinatorics.ramsey_five.entropy.ReadyFailure
+import Combinatorics.RamseyFive.Geometry.TreeFailure
+import Combinatorics.RamseyFive.Entropy.ReadyFailure
 
 namespace OAI
 

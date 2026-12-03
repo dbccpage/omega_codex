@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafDescent
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafDescent
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Restricted Sheaf Injection -/

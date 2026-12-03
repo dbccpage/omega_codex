@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.CoordinateCompleteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionFrameCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.CoordinateCompleteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionFrameCriterion
 
 /-! # Section Completeness -/
 

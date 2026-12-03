@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CompactKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CompactKernels
 
 /-! # Ordinary Block Geometry -/
 

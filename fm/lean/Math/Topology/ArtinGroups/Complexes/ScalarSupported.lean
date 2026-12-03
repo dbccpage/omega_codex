@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.quivers.Reduction
-import topology.artin_groups.harmonic.Level
-import topology.artin_groups.quivers.CornerScalar
+import Topology.ArtinGroups.Quivers.Reduction
+import Topology.ArtinGroups.Harmonic.Level
+import Topology.ArtinGroups.Quivers.CornerScalar
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.coordinate_sweeps.TrajectoryMoment
-import combinatorics.graphs.Coverage
-import representation_theory.placement.Occurrence
+import Probability.CoordinateSweeps.TrajectoryMoment
+import Combinatorics.Graphs.Coverage
+import RepresentationTheory.Placement.Occurrence
 
 namespace OAI
 

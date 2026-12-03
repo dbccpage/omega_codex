@@ -1,7 +1,7 @@
-import computability.border_vnp.TransmissionSiteOperands
-import computability.border_vnp.TransmissionJointPacket
-import computability.border_vnp.TransmissionPinsComplete
-import computability.border_vnp.TransmissionPinsIdentity
+import Computability.BorderVNP.TransmissionSiteOperands
+import Computability.BorderVNP.TransmissionJointPacket
+import Computability.BorderVNP.TransmissionPinsComplete
+import Computability.BorderVNP.TransmissionPinsIdentity
 
 /-! # A contiguous physical allocation for the signed processor startup
 

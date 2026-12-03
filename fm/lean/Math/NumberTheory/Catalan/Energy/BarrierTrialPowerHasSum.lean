@@ -2,7 +2,7 @@ import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Data.List.GetD
 import Mathlib.Topology.Algebra.InfiniteSum.Basic
-import number_theory.catalan.first_barrier.BarrierCaseOneDescartesX0
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneDescartesX0
 
 namespace OAI
 

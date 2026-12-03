@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemReindexed
-import hierarchy.DescentResetStemIncidence
+import Hierarchy.DescentResetStemReindexed
+import Hierarchy.DescentResetStemIncidence
 
 namespace OAI
 /-! # One native execution from physical host IDs and old signed fields to issued stem metadata -/

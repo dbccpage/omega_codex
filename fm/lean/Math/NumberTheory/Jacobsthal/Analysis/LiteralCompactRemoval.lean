@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.SourceNodeCoordinates
-import number_theory.jacobsthal.primes.LiteralUniformPrimeTail
+import NumberTheory.Jacobsthal.Partitions.SourceNodeCoordinates
+import NumberTheory.Jacobsthal.Primes.LiteralUniformPrimeTail
 
 namespace OAI
 

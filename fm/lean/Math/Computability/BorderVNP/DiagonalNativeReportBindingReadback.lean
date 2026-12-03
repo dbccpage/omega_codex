@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeReportBindings
-import computability.border_vnp.RoutingISASignedPrepReportAllocation
-import computability.border_vnp.CellPacketSupplementalMemory
+import Computability.BorderVNP.DiagonalNativeReportBindings
+import Computability.BorderVNP.RoutingISASignedPrepReportAllocation
+import Computability.BorderVNP.CellPacketSupplementalMemory
 
 /-! # Returned report words for the native supplemental cell splice
 

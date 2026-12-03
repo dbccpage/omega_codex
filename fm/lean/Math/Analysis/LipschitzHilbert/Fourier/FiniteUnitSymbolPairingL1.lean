@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.UnitConvolutionWeightL1
-import analysis.lipschitz_hilbert.fourier.UnitSymbolPairingL1
+import Analysis.LipschitzHilbert.Fourier.UnitConvolutionWeightL1
+import Analysis.LipschitzHilbert.Fourier.UnitSymbolPairingL1
 
 namespace OAI
 

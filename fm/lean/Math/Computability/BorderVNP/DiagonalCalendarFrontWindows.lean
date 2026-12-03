@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenRouting
-import computability.border_vnp.DiagonalLocatedTableFront
+import Computability.BorderVNP.DiagonalCalendarFrozenRouting
+import Computability.BorderVNP.DiagonalLocatedTableFront
 
 /-! # The true route windows of the calendar’s selected deployed table -/
 

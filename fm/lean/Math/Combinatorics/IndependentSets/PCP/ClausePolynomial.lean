@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.GapFormula
+import Combinatorics.IndependentSets.Encoding.GapFormula
 
 namespace OAI
 

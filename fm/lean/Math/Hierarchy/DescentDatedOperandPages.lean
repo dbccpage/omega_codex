@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedTerrainSibling
-import hierarchy.DescentDatedOriginProgram
-import hierarchy.DescentSignedRoleScans
-import hierarchy.DescentActorRechunk
-import hierarchy.DescentDatedOverlapAperture
-import hierarchy.DescentOverlapBooks
+import Hierarchy.DescentDatedTerrainSibling
+import Hierarchy.DescentDatedOriginProgram
+import Hierarchy.DescentSignedRoleScans
+import Hierarchy.DescentActorRechunk
+import Hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentOverlapBooks
 
 namespace OAI
 /-! # Original operand fields computed at the donor, before the change of lane count

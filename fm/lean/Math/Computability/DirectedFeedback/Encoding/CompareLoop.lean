@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.encoding.Lookup
+import Computability.DirectedFeedback.Encoding.Lookup
 
 namespace OAI
 

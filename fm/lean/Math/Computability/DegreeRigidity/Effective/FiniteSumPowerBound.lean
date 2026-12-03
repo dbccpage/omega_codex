@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RecursiveSumBound
-import computability.degree_rigidity.ordinal_codes.TrimmedPaddedSum
+import Computability.DegreeRigidity.SetModels.RecursiveSumBound
+import Computability.DegreeRigidity.OrdinalCodes.TrimmedPaddedSum
 
 namespace OAI
 

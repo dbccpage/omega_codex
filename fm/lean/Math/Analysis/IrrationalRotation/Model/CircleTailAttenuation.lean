@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CircleCoupling
-import analysis.irrational_rotation.model.ParameterCircleWeights
+import Analysis.IrrationalRotation.Model.CircleCoupling
+import Analysis.IrrationalRotation.Model.ParameterCircleWeights
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projection.NormalPair
-import algebraic_geometry.divisors.line_bundles.normal.PairPullbackClass
-import algebraic_geometry.cycle_class.thom.product.NormalDifferentiable
+import AlgebraicGeometry.Divisors.LineBundles.Projection.NormalPair
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PairPullbackClass
+import AlgebraicGeometry.CycleClass.Thom.Product.NormalDifferentiable
 
 /-! # Normal Class -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.PrincipalOpen
-import algebraic_geometry.divisors.line_bundles.projective.ScalarOpen
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.PrincipalOpen
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ScalarOpen
 
 /-! # Projective Pullback -/
 

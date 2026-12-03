@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.HighRankActualDecay
-import number_theory.two_point.bounds.WeightedTupleDesignation
+import NumberTheory.TwoPoint.Walks.HighRankActualDecay
+import NumberTheory.TwoPoint.Bounds.WeightedTupleDesignation
 
 namespace OAI
 

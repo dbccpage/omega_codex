@@ -1,6 +1,6 @@
-import geometry.rcd.metric.EuclideanBallDensityLaw
-import geometry.rcd.sobolev.TranslatedMeanDerivative
-import geometry.rcd.sobolev.EuclideanEnergyRatios
+import Geometry.RCD.Metric.EuclideanBallDensityLaw
+import Geometry.RCD.Sobolev.TranslatedMeanDerivative
+import Geometry.RCD.Sobolev.EuclideanEnergyRatios
 
 namespace OAI
 

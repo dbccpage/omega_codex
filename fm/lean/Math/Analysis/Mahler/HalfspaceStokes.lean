@@ -1,4 +1,4 @@
-import analysis.mahler.FormLocalization
+import Analysis.Mahler.FormLocalization
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

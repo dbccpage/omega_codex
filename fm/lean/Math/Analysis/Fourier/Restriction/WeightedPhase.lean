@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Basic
+import Analysis.Fourier.Restriction.Basic
 
 open _root_.MeasureTheory Set Filter
 noncomputable section

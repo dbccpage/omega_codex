@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.RootSimilarityMeasures
-import measure_theory.falconer.shells.NormalizedOuterShell
+import MeasureTheory.Falconer.Measures.RootSimilarityMeasures
+import MeasureTheory.Falconer.Shells.NormalizedOuterShell
 
 namespace OAI
 

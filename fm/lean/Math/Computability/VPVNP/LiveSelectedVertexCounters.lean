@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveCompressedPairVertexAssembly
-import computability.vpvnp.LiveVertexJobDeposits
+import Computability.VPVNP.LiveCompressedPairVertexAssembly
+import Computability.VPVNP.LiveVertexJobDeposits
 
 /-! # Deposits of the actual selected terminal branch on its input counters -/
 

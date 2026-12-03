@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.CurveCoareaInput
-import analysis.circle_domains.sobolev.LipschitzFiberIntegralBound
-import analysis.circle_domains.probability.BorelFiberCounts
+import Analysis.CircleDomains.Sobolev.CurveCoareaInput
+import Analysis.CircleDomains.Sobolev.LipschitzFiberIntegralBound
+import Analysis.CircleDomains.Probability.BorelFiberCounts
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.bar.ExternalBarTotalFree
-import algebra.auslander_reiten.bar.ExternalBarCyclicCoordinate
-import algebra.auslander_reiten.bar.ConcreteNativeBar
-import algebra.auslander_reiten.evaluation.TensorBeta
+import Algebra.AuslanderReiten.Bar.ExternalBarTotalFree
+import Algebra.AuslanderReiten.Bar.ExternalBarCyclicCoordinate
+import Algebra.AuslanderReiten.Bar.ConcreteNativeBar
+import Algebra.AuslanderReiten.Evaluation.TensorBeta
 
 namespace OAI
 

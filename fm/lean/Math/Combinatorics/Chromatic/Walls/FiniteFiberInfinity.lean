@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutationLaurentTransport
+import Combinatorics.Chromatic.GradedAlgebra.MutationLaurentTransport
 
 namespace OAI
 

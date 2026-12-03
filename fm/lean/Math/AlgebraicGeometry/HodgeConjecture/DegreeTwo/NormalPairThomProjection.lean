@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PairSupportedCupIso
-import algebraic_geometry.hodge_conjecture.degree_two.SupportCupAssociativity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairSupportedCupIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportCupAssociativity
 
 /-! # Normal Pair Thom Projection -/
 

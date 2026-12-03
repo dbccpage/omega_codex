@@ -1,11 +1,11 @@
-import number_theory.joint_dickman.analysis.CharacterDistanceDivergence
-import number_theory.joint_dickman.ConditionalMain
-import number_theory.joint_dickman.arithmetic.MertensDischarge
-import number_theory.joint_dickman.probability.FiniteMcDiarmidDischarge
-import number_theory.joint_dickman.arithmetic.FiniteBinDistributionDischarge
-import number_theory.joint_dickman.arithmetic.BrunUpperSieve
-import number_theory.joint_dickman.arithmetic.SquarefreeSelbergDelange
-import number_theory.joint_dickman.analysis.SquarefreeCharacterDischarge
+import NumberTheory.JointDickman.Analysis.CharacterDistanceDivergence
+import NumberTheory.JointDickman.ConditionalMain
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Probability.FiniteMcDiarmidDischarge
+import NumberTheory.JointDickman.Arithmetic.FiniteBinDistributionDischarge
+import NumberTheory.JointDickman.Arithmetic.BrunUpperSieve
+import NumberTheory.JointDickman.Arithmetic.SquarefreeSelbergDelange
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterDischarge
 
 namespace OAI
 

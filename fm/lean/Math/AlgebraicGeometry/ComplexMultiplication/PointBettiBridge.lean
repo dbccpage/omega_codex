@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.PointTopologyEquality
-import algebraic_geometry.complex_multiplication.SingularCochainBridge
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.ComplexMultiplication.PointTopologyEquality
+import AlgebraicGeometry.ComplexMultiplication.SingularCochainBridge
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Point Betti Bridge -/
 

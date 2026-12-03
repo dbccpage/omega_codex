@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionZeroLabel
-import topology.artin_groups.harmonic.SignedLetter
-import topology.artin_groups.complexes.LevelArrayMinimalApply
+import Topology.ArtinGroups.Harmonic.FusionZeroLabel
+import Topology.ArtinGroups.Harmonic.SignedLetter
+import Topology.ArtinGroups.Complexes.LevelArrayMinimalApply
 
 namespace OAI
 

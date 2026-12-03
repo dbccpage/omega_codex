@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.FullHeightRealExclusion
+import NumberTheory.Ostmann.ZeroDensity.FullHeightRealExclusion
 
 namespace OAI
 

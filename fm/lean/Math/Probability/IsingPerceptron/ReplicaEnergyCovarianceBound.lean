@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ising_perceptron.ChildLabel
-import probability.ising_perceptron.ConvexDerivativeFluctuation
+import Probability.IsingPerceptron.ChildLabel
+import Probability.IsingPerceptron.ConvexDerivativeFluctuation
 
 namespace OAI
 

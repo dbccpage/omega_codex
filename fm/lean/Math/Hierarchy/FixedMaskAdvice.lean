@@ -1,5 +1,5 @@
-import hierarchy.FixedMaskAdviceCounting
-import hierarchy.FixedMaskAdviceBound
+import Hierarchy.FixedMaskAdviceCounting
+import Hierarchy.FixedMaskAdviceBound
 
 namespace OAI
 /-! # Fixed mask advice with a linear number of probes -/

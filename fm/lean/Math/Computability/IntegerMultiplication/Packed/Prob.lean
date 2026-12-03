@@ -1,5 +1,5 @@
-import computability.integer_multiplication.packed.Off
-import computability.integer_multiplication.fix.Palace
+import Computability.IntegerMultiplication.Packed.Off
+import Computability.IntegerMultiplication.Fix.Palace
 
 namespace OAI
 namespace Computability

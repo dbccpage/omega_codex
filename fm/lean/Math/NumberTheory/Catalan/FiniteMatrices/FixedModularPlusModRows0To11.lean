@@ -1,4 +1,4 @@
-import number_theory.catalan.polynomial.FixedBaseCertificateTransfer
+import NumberTheory.Catalan.Polynomial.FixedBaseCertificateTransfer
 
 namespace OAI
 

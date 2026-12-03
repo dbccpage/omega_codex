@@ -1,13 +1,13 @@
 import Mathlib
-import probability.lattice_surface.coercivity.BadClusters
-import probability.lattice_surface.coercivity.FilledHull
-import probability.lattice_surface.coercivity.GridClosedLabels
-import probability.lattice_surface.coercivity.HoleGeometry
-import probability.lattice_surface.coercivity.HoleIncident
-import probability.lattice_surface.coercivity.HoleStar
-import probability.lattice_surface.coercivity.HullMore
-import probability.lattice_surface.coercivity.HullRims
-import probability.lattice_surface.coercivity.OuterHulls
+import Probability.LatticeSurface.Coercivity.BadClusters
+import Probability.LatticeSurface.Coercivity.FilledHull
+import Probability.LatticeSurface.Coercivity.GridClosedLabels
+import Probability.LatticeSurface.Coercivity.HoleGeometry
+import Probability.LatticeSurface.Coercivity.HoleIncident
+import Probability.LatticeSurface.Coercivity.HoleStar
+import Probability.LatticeSurface.Coercivity.HullMore
+import Probability.LatticeSurface.Coercivity.HullRims
+import Probability.LatticeSurface.Coercivity.OuterHulls
 
 namespace OAI
 

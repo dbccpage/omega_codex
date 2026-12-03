@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationMoments
-import combinatorics.k_median.probability.NegativeStars
+import Combinatorics.KMedian.Preparation.PreparationMoments
+import Combinatorics.KMedian.Probability.NegativeStars
 
 namespace OAI
 

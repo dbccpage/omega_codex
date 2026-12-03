@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterInfinity
-import algebraic_geometry.intersection_theory.projection_formula.affine.ParameterComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterInfinity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ParameterComparison
 
 /-! # Parameter Fiber -/
 

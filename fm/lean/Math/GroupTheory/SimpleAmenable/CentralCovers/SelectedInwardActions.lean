@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConcurrentGeometry
-import group_theory.simple_amenable.polygon_geometry.InactiveNeighborhoodActions
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentGeometry
+import GroupTheory.SimpleAmenable.PolygonGeometry.InactiveNeighborhoodActions
 
 namespace OAI
 

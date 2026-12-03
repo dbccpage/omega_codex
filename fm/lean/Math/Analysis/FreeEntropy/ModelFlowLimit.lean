@@ -1,4 +1,4 @@
-import analysis.free_entropy.FatouFlow
+import Analysis.FreeEntropy.FatouFlow
 
 namespace OAI
 

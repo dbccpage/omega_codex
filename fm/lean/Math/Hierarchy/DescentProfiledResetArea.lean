@@ -1,6 +1,6 @@
-import hierarchy.DescentProfiledPositionBudget
-import hierarchy.DescentScheduledAreaPoints
-import hierarchy.DescentUniformPriorPadding
+import Hierarchy.DescentProfiledPositionBudget
+import Hierarchy.DescentScheduledAreaPoints
+import Hierarchy.DescentUniformPriorPadding
 
 namespace OAI
 /-! # A common coordinate system for all the offered reset dates -/

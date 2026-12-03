@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedFree
+import AlgebraicGeometry.SheafCohomology.Projective.GradedFree
 
 /-! # Graded Minimal Syzygy -/
 

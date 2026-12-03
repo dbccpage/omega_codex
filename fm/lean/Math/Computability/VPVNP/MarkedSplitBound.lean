@@ -1,4 +1,4 @@
-import computability.vpvnp.MarkedSplitIdentity
+import Computability.VPVNP.MarkedSplitIdentity
 
 /-!
 # Cost of the two orders of a marked-index operator

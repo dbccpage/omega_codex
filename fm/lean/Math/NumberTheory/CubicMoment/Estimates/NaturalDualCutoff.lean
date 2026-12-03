@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MixedSmoothMoment
+import NumberTheory.CubicMoment.Estimates.MixedSmoothMoment
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

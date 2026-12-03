@@ -1,5 +1,5 @@
-import analysis.planar_packing.BasisQuadrature
-import analysis.planar_packing.BasisIntervals
+import Analysis.PlanarPacking.BasisQuadrature
+import Analysis.PlanarPacking.BasisIntervals
 
 namespace OAI
 

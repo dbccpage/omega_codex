@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedInputCharge
-import hierarchy.DescentInputWordRate
+import Hierarchy.DescentNamedInputCharge
+import Hierarchy.DescentInputWordRate
 
 namespace OAI
 /-! # Funded real prior-pad and printed-role phases of the registered 12-step operand entry -/

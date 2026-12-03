@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonExperimentAssembly
+import Probability.SLE.Gauge.RibbonExperimentAssembly
 
 namespace OAI
 

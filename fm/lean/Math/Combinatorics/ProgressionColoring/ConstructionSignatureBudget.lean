@@ -1,8 +1,8 @@
-import combinatorics.progression_coloring.ConstructionModel
-import combinatorics.progression_coloring.OuterModelChoice
-import combinatorics.progression_coloring.CyclicSignatures
-import combinatorics.progression_coloring.AffineEntropyNat
-import combinatorics.progression_coloring.UniformBudget
+import Combinatorics.ProgressionColoring.ConstructionModel
+import Combinatorics.ProgressionColoring.OuterModelChoice
+import Combinatorics.ProgressionColoring.CyclicSignatures
+import Combinatorics.ProgressionColoring.AffineEntropyNat
+import Combinatorics.ProgressionColoring.UniformBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.modular_theory.CrossedProduct
-import analysis.modular_recovery.StrongIntegrals
+import Analysis.ModularTheory.CrossedProduct
+import Analysis.ModularRecovery.StrongIntegrals
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousCompMeasurePreserving
 
 namespace OAI

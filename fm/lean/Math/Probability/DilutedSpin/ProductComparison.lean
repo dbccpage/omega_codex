@@ -1,4 +1,4 @@
-import probability.diluted_spin.InsertionPoint
+import Probability.DilutedSpin.InsertionPoint
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchRootCost
-import linear_algebra.spectral_books.port_graph.PlanarPatchWiring
-import linear_algebra.spectral_books.chord_graph.ChordPeeling
-import linear_algebra.spectral_books.chord_graph.BoundedPatchReplacementWiring
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchRootCost
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchWiring
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordPeeling
+import LinearAlgebra.SpectralBooks.ChordGraph.BoundedPatchReplacementWiring
 
 /-! # An ordered tensor tree for a noncrossing wiring
 

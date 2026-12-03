@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PoissonAutomorphy
-import representation_theory.theta.PoissonAutomorphyGaussianParabolic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PoissonAutomorphy
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianParabolic
 
 /-! # Established Poisson Automorphy -/
 

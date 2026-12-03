@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileFiltered
-import number_theory.dirichlet_l.descent.FirstHeightBudget
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileFiltered
+import NumberTheory.DirichletL.Descent.FirstHeightBudget
 
 namespace OAI
 

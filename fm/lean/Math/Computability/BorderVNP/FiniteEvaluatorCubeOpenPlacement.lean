@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenBoot
-import computability.border_vnp.FiniteEvaluatorCubeOpenSort
-import computability.border_vnp.CubeRoutePreparedEntry
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenBoot
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSort
+import Computability.BorderVNP.CubeRoutePreparedEntry
 
 /-! # Original bundle slots at the actual pre-writer native directory return
 

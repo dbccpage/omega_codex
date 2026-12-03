@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CrossingTargetLinear
+import Geometry.SurfaceImmersion.Primitive.CrossingTargetLinear
 
 namespace OAI
 

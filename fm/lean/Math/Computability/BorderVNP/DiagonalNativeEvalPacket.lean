@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeBudgetValue
-import computability.border_vnp.TransmissionJointPacket
+import Computability.BorderVNP.DiagonalNativeBudgetValue
+import Computability.BorderVNP.TransmissionJointPacket
 
 /-! # The evaluation tag on the genuine joint-packet processor header
 

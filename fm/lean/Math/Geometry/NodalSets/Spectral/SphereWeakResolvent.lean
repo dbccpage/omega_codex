@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.Adjoint
-import geometry.nodal_sets.charts.SphereEnergyL2Compact
-import geometry.nodal_sets.charts.SphereSmoothL2Density
+import Geometry.NodalSets.Charts.SphereEnergyL2Compact
+import Geometry.NodalSets.Charts.SphereSmoothL2Density
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.FiniteObstruction
+import Algebra.FiniteTensor.FiniteObstruction
 
 namespace OAI
 

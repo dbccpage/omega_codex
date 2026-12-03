@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.EnergyStates
+import LinearAlgebra.SpectralBooks.EnergyStates
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # Passing from tilted state counts to the energy asymptotic

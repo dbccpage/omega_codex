@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.VerticalDecompositionBudget
-import combinatorics.progressions.estimates.SquareRationalModel
-import combinatorics.progressions.estimates.UniformCommutingCircleDecomposition
-import combinatorics.progressions.fourier.RationalFrequencyHeight
-import combinatorics.progressions.fourier.VerticalFrequencyIdentification
-import combinatorics.progressions.linear.RealifiedCentralBasisAction
+import Combinatorics.Progressions.Dynamics.VerticalDecompositionBudget
+import Combinatorics.Progressions.Estimates.SquareRationalModel
+import Combinatorics.Progressions.Estimates.UniformCommutingCircleDecomposition
+import Combinatorics.Progressions.Fourier.RationalFrequencyHeight
+import Combinatorics.Progressions.Fourier.VerticalFrequencyIdentification
+import Combinatorics.Progressions.Linear.RealifiedCentralBasisAction
 
 namespace OAI
 

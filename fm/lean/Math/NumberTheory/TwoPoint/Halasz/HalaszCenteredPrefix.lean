@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPhaseTranslation
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseTranslation
 import Mathlib.Analysis.SpecialFunctions.Log.Monotone
 
 namespace OAI

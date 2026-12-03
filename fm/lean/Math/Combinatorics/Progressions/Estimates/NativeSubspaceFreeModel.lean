@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoveredQuotientCorrelation
+import Combinatorics.Progressions.Estimates.CoveredQuotientCorrelation
 
 namespace OAI
 

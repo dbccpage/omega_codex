@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FixedCircuitExclusion
+import Analysis.CircleDomains.Selection.FixedCircuitExclusion
 
 namespace OAI
 

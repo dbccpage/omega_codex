@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsContinuity
-import number_theory.ostmann.arithmetic.HistoryBulkGiantCorrectedBoundsSource
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsContinuity
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantCorrectedBoundsSource
 
 namespace OAI
 

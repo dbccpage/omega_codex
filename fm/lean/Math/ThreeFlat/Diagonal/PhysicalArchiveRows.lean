@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalArchiveRowFields
-import three_flat.diagonal.PhysicalChargeArray
-import three_flat.ram.NavigationNodeFields
+import ThreeFlat.Diagonal.PhysicalArchiveRowFields
+import ThreeFlat.Diagonal.PhysicalChargeArray
+import ThreeFlat.RAM.NavigationNodeFields
 
 namespace OAI
 /-! # Typed owner ordinals and accumulated charges in the physical archive -/

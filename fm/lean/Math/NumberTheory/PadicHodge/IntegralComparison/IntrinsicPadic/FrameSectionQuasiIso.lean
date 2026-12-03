@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.GlobalSectionQuasiIso
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedSourceQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.GlobalSectionQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedSourceQuasiIso
 
 /-! # Frame Section Quasi Iso -/
 

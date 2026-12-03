@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.borsuk.support.BalancedChart
-import geometry.borsuk.local_parity.RegularBase
-import geometry.borsuk.matrix_geometry.BlockLine
-import geometry.borsuk.local_parity.RegularPatch
+import Geometry.Borsuk.Support.BalancedChart
+import Geometry.Borsuk.LocalParity.RegularBase
+import Geometry.Borsuk.MatrixGeometry.BlockLine
+import Geometry.Borsuk.LocalParity.RegularPatch
 
 namespace OAI
 

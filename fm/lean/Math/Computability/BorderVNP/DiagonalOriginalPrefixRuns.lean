@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidatePrefixFinish
+import Computability.BorderVNP.DiagonalCandidatePrefixFinish
 
 /-! # Native prefix runs on the original source, with its actual report tapes -/
 

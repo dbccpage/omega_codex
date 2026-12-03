@@ -1,5 +1,5 @@
-import probability.free_ising.ising.InnovationLaw
-import probability.free_ising.trees.InnovationPathMap
+import Probability.FreeIsing.Ising.InnovationLaw
+import Probability.FreeIsing.Trees.InnovationPathMap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.Averaging
-import analysis.laughlin_fock.LadderCalculus
+import Analysis.LaughlinFock.Averaging
+import Analysis.LaughlinFock.LadderCalculus
 
 namespace OAI
 

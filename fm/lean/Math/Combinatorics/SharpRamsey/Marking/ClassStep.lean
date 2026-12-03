@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.ReciprocalStep
-import combinatorics.sharp_ramsey.marking.HighRankStep
+import Combinatorics.SharpRamsey.Reciprocal.ReciprocalStep
+import Combinatorics.SharpRamsey.Marking.HighRankStep
 
 namespace OAI
 

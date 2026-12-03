@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiMidpointCompression
-import geometry.rcd.transport.HyperbolicDistortion
+import Geometry.RCD.Transport.RenyiMidpointCompression
+import Geometry.RCD.Transport.HyperbolicDistortion
 
 namespace OAI
 

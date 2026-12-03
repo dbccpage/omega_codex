@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAdmittedEquatedReportCut
+import Computability.BorderVNP.DiagonalAdmittedEquatedReportCut
 
 /-! # Reading the original physical rows after reindexing the source -/
 

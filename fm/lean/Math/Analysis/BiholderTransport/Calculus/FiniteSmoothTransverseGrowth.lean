@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.FinitePositiveWeight
-import analysis.biholder_transport.regularity.ContDiffSecondOrder
+import Analysis.BiholderTransport.LinearAlgebra.FinitePositiveWeight
+import Analysis.BiholderTransport.Regularity.ContDiffSecondOrder
 
 namespace OAI
 

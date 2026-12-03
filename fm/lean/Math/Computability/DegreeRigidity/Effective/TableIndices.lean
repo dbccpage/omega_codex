@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.CommonIdealSearch
+import Computability.DegreeRigidity.Representation.CommonIdealSearch
 
 namespace OAI
 

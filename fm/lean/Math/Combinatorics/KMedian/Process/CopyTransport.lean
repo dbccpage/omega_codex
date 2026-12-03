@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.CopyState
+import Combinatorics.KMedian.Process.CopyState
 
 namespace OAI
 

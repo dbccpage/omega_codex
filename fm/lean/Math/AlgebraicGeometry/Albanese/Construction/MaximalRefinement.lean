@@ -1,6 +1,6 @@
-import algebraic_geometry.albanese.construction.RefinementBound
-import algebraic_geometry.albanese.construction.EtaleMono
-import algebraic_geometry.albanese.construction.FiberInjective
+import AlgebraicGeometry.Albanese.Construction.RefinementBound
+import AlgebraicGeometry.Albanese.Construction.EtaleMono
+import AlgebraicGeometry.Albanese.Construction.FiberInjective
 import Mathlib.Data.Nat.Find
 
 /-! # Maximal Refinement -/

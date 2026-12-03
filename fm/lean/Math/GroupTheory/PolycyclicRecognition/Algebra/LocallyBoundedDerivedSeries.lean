@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.FinitelyGeneratedLift
+import GroupTheory.PolycyclicRecognition.Algebra.FinitelyGeneratedLift
 import Mathlib.GroupTheory.Solvable
 
 namespace OAI

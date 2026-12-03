@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.LatticeAutomorphismUnipotent
-import group_theory.polycyclic_recognition.algebra.PolynomialModelHom
-import group_theory.polycyclic_recognition.geometry.UnipotentLieFlow
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeAutomorphismUnipotent
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelHom
+import GroupTheory.PolycyclicRecognition.Geometry.UnipotentLieFlow
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiMetricC1
-import geometry.prescribed_ricci.CalabiTensorBounds
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedRicci.CalabiMetricC1
+import Geometry.PrescribedRicci.CalabiTensorBounds
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

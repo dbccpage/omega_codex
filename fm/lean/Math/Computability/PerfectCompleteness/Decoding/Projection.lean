@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Fintype.Fin
-import computability.perfect_completeness.reduction.Target
+import Computability.PerfectCompleteness.Reduction.Target
 
 namespace OAI
 

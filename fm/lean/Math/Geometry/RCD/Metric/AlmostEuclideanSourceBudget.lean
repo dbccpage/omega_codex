@@ -1,4 +1,4 @@
-import geometry.rcd.metric.DistanceSourceBudget
+import Geometry.RCD.Metric.DistanceSourceBudget
 
 namespace OAI
 

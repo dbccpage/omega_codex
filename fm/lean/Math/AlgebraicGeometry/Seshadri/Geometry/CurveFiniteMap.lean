@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.CurveFinite
+import AlgebraicGeometry.Seshadri.Geometry.CurveFinite
 
 namespace OAI
 

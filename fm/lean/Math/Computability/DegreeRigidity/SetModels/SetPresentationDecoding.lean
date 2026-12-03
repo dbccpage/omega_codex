@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SigmaSyntax
+import Computability.DegreeRigidity.Syntax.SigmaSyntax
 
 namespace OAI
 

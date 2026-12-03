@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.PlantedStationarity
-import probability.free_ising.posterior.Symmetry
+import Probability.FreeIsing.Posterior.PlantedStationarity
+import Probability.FreeIsing.Posterior.Symmetry
 
 namespace OAI
 

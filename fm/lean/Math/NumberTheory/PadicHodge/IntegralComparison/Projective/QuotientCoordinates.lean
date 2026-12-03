@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.LocalAdjunction
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidue
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidue
 
 /-! # Quotient Coordinates -/
 

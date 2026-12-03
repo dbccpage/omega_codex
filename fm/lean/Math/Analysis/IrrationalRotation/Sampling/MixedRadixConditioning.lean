@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ConditionalObservationTransport
-import analysis.irrational_rotation.sampling.MixedRadixHaarLaw
+import Analysis.IrrationalRotation.Couplings.ConditionalObservationTransport
+import Analysis.IrrationalRotation.Sampling.MixedRadixHaarLaw
 
 namespace OAI
 

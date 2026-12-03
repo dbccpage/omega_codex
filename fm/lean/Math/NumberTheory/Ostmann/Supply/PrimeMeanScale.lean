@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.TruncationMargins
+import NumberTheory.Ostmann.Supply.TruncationMargins
 
 namespace OAI
 

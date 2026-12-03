@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.EqualTraceRefinement
-import analysis.commutator.FiniteFactorMatrices
-import analysis.commutator.SpectralStep
+import Analysis.Commutator.EqualTraceRefinement
+import Analysis.Commutator.FiniteFactorMatrices
+import Analysis.Commutator.SpectralStep
 
 namespace OAI
 

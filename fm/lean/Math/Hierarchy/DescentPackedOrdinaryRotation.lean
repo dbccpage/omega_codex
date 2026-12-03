@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedOrdinaryLayout
-import hierarchy.DescentExteriorRotationWord
+import Hierarchy.DescentPackedOrdinaryLayout
+import Hierarchy.DescentExteriorRotationWord
 
 namespace OAI
 /-! # Store the selected ordinary exterior rotation beside the common layout bit -/

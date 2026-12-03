@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.FractionField
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
-import arithmetic_geometry.models.spreading_out.CoefficientSmoothness
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.FractionField
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
+import ArithmeticGeometry.Models.SpreadingOut.CoefficientSmoothness
 
 /-! # Smooth Models -/
 

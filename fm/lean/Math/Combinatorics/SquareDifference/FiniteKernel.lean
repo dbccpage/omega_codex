@@ -1,4 +1,4 @@
-import combinatorics.square_difference.RationalApproximation
+import Combinatorics.SquareDifference.RationalApproximation
 
 namespace OAI
 

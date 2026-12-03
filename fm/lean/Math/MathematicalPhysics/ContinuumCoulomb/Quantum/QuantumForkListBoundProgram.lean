@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListOutputBounds
-import mathematical_physics.continuum_coulomb.quantum.QuantumCoefficientPrograms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListOutputBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCoefficientPrograms
 
 namespace OAI
 

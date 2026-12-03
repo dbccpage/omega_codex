@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.VariableCompletion
+import Analysis.RecursivePotentials.VariableCompletion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.PrincipalSmoothing
-import number_theory.ostmann.zero_density.RemainderDecay
-import number_theory.ostmann.zero_density.SupplyPrimeScales
+import NumberTheory.Ostmann.ZeroDensity.PrincipalSmoothing
+import NumberTheory.Ostmann.ZeroDensity.RemainderDecay
+import NumberTheory.Ostmann.ZeroDensity.SupplyPrimeScales
 
 namespace OAI
 

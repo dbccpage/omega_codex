@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeResponseRootPosterior
-import probability.free_ising.gibbs.CovarianceEnergy
+import Probability.FreeIsing.Gaussian.TreeResponseRootPosterior
+import Probability.FreeIsing.Gibbs.CovarianceEnergy
 
 namespace OAI
 

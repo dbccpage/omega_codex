@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerJointRAM
-import hierarchy.DescentClosedHaloCount
+import Hierarchy.DescentResetPeerJointRAM
+import Hierarchy.DescentClosedHaloCount
 
 namespace OAI
 /-! Original scalar readback, including nonresident and absent peer rows. -/

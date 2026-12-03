@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.WeightedSpectrum
+import Combinatorics.PerfectMatching.WeightedSpectrum
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeContextSemantics
-import algorithms.subexponential_sat.SubexpNodePhaseReady
-import algorithms.subexponential_sat.SubexpNodeJobsMomentEvidence
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeContextSemantics
+import Algorithms.SubexponentialSAT.SubexpNodePhaseReady
+import Algorithms.SubexponentialSAT.SubexpNodeJobsMomentEvidence
 
 namespace OAI.Algorithms
 

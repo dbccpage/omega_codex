@@ -1,7 +1,7 @@
-import hierarchy.DescentPaidSweepHeldBill
-import hierarchy.DescentPaidSweepHeldRepacked
-import hierarchy.DescentPaidSweepPrice
-import hierarchy.DescentReachedCountRepackTariff
+import Hierarchy.DescentPaidSweepHeldBill
+import Hierarchy.DescentPaidSweepHeldRepacked
+import Hierarchy.DescentPaidSweepPrice
+import Hierarchy.DescentReachedCountRepackTariff
 
 namespace OAI
 /-! # Price of the held-field publication at the public clipped group pitch -/

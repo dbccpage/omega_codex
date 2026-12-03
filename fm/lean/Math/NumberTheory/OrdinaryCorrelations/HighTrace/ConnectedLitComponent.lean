@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.Directed
-import number_theory.ordinary_correlations.high_trace.FreePieceWeight
-import number_theory.ordinary_correlations.high_trace.ShapeFromGrows
+import NumberTheory.OrdinaryCorrelations.HighTrace.Directed
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreePieceWeight
+import NumberTheory.OrdinaryCorrelations.HighTrace.ShapeFromGrows
 
 namespace OAI
 

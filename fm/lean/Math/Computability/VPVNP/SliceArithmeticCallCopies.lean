@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Copying the input stacks of an arithmetic call

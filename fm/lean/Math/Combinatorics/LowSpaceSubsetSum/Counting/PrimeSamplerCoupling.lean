@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.FiniteProductSamplerCoupling
-import combinatorics.low_space_subset_sum.counting.NestedPrimes
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteProductSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Counting.NestedPrimes
 
 namespace OAI
 

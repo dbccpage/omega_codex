@@ -1,4 +1,4 @@
-import analysis.pde.energy.Comparison
+import Analysis.PDE.Energy.Comparison
 
 /-! The sharp upper half of the rank-extension energy comparison.  It holds
 for every positive semidefinite background, regardless of its rank. -/

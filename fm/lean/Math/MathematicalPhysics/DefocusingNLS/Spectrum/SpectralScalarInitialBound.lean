@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarTransferKernel
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarTransferKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphSectionFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphSectionFactorization
 
 /-! # Even Graph Section Factorization -/
 

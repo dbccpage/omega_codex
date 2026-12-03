@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Cap
-import combinatorics.k_median_recovery.geometry.MetricCost
+import Combinatorics.KMedianRecovery.Recovery.Cap
+import Combinatorics.KMedianRecovery.Geometry.MetricCost
 
 namespace OAI
 

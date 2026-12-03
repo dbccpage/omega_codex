@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Causality below the largest readable address of native scan passes -/

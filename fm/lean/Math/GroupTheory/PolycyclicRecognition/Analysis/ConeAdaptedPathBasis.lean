@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConeSectionBasis
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.ConeSectionBasis
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
 
 namespace OAI
 

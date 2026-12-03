@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.StationarityEnergy
+import Analysis.BernoulliCone.StationarityEnergy
 
 namespace OAI
 

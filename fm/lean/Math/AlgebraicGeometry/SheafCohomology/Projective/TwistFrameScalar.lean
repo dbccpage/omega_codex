@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PowerFrameScalar
+import AlgebraicGeometry.SheafCohomology.Projective.PowerFrameScalar
 
 /-! # Twist Frame Scalar -/
 

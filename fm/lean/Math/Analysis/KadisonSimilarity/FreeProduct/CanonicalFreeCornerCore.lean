@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.LocalFreeCornerInputs
-import analysis.kadison_similarity.representation.CanonicalGeneratedOperators
-import analysis.kadison_similarity.free_product.SmallFreeCornerTransport
+import Analysis.KadisonSimilarity.FreeProduct.LocalFreeCornerInputs
+import Analysis.KadisonSimilarity.Representation.CanonicalGeneratedOperators
+import Analysis.KadisonSimilarity.FreeProduct.SmallFreeCornerTransport
 
 namespace OAI
 

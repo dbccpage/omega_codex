@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticExtensionSemialgebraicAlgebraic
-import analysis.symmetric_domains.MeromorphicGermDetZero
+import Analysis.SymmetricDomains.AnalyticExtensionSemialgebraicAlgebraic
+import Analysis.SymmetricDomains.MeromorphicGermDetZero
 
 namespace OAI
 

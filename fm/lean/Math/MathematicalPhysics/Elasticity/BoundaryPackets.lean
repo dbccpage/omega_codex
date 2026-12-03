@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.Variational
-import mathematical_physics.elasticity.BoundaryParametrix
+import MathematicalPhysics.Elasticity.Variational
+import MathematicalPhysics.Elasticity.BoundaryParametrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeCacheProgram
-import computability.vpvnp.PairNativeFlowPrefix
+import Computability.VPVNP.PairNativeCacheProgram
+import Computability.VPVNP.PairNativeFlowPrefix
 
 /-! # Executing the native 38-word private cache initializer
 

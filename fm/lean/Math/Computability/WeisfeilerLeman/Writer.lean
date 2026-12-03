@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.GraphFormula
+import Computability.WeisfeilerLeman.GraphFormula
 
 namespace OAI
 

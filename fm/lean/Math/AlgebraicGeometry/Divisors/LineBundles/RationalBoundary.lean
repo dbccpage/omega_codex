@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.principal.Boundary
-import algebraic_geometry.divisors.line_bundles.Ord
-import algebraic_geometry.divisor_class.chern.AnalyticTransitions
-import algebraic_geometry.complex_points.analytic.OpenImmersion
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.Divisors.LineBundles.Principal.Boundary
+import AlgebraicGeometry.Divisors.LineBundles.Ord
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticTransitions
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Rational Boundary -/
 

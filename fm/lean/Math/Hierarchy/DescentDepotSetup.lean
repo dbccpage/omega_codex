@@ -1,5 +1,5 @@
-import hierarchy.DescentDepotStaticProgram
-import hierarchy.DescentMaskedLookupBook
+import Hierarchy.DescentDepotStaticProgram
+import Hierarchy.DescentMaskedLookupBook
 
 namespace OAI
 /-! # All public bytes needed by the ordinary donor stage from a single native program -/

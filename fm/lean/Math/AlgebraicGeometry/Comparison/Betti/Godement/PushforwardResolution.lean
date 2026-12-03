@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.godement.PushforwardUnit
-import algebraic_geometry.comparison.betti.godement.Resolution
-import algebraic_geometry.comparison.betti.RelativeResolutionMap
+import AlgebraicGeometry.Comparison.Betti.Godement.PushforwardUnit
+import AlgebraicGeometry.Comparison.Betti.Godement.Resolution
+import AlgebraicGeometry.Comparison.Betti.RelativeResolutionMap
 
 /-! # Pushforward Resolution -/
 

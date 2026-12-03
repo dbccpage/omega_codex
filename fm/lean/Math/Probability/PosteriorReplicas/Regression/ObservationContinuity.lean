@@ -1,4 +1,4 @@
-import probability.posterior_replicas.regression.ProjectionBlocks
+import Probability.PosteriorReplicas.Regression.ProjectionBlocks
 
 namespace OAI
 

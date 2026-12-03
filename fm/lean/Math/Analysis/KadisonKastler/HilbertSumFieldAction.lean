@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertSumCorners
-import analysis.kadison_kastler.DirectIntegralConjugacy
+import Analysis.KadisonKastler.HilbertSumCorners
+import Analysis.KadisonKastler.DirectIntegralConjugacy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorProductMixedBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorProductMixedBasic
 
 namespace OAI
 

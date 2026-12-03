@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.SortedBasisTriangular
-import combinatorics.progressions.sampling.DerivativeGridPoints
+import Combinatorics.Progressions.Linear.SortedBasisTriangular
+import Combinatorics.Progressions.Sampling.DerivativeGridPoints
 
 namespace OAI
 

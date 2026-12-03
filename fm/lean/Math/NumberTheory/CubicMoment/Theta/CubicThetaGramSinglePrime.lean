@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaSymbolKloostermanSymmetry
-import number_theory.cubic_moment.theta.CubicThetaPrimeGauss
+import NumberTheory.CubicMoment.Theta.CubicThetaSymbolKloostermanSymmetry
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeGauss
 
 namespace OAI
 

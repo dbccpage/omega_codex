@@ -1,4 +1,4 @@
-import computability.vpvnp.TallyConstants
+import Computability.VPVNP.TallyConstants
 import Mathlib.Tactic.DeriveFintype
 
 /-! # Preparing the private fuel and choice bound on a finite stack machine

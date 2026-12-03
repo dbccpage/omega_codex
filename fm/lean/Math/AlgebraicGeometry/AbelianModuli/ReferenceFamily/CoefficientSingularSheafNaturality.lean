@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientSingularSheafResolution
-import algebraic_geometry.abelian_moduli.reference_family.SingularPeriodCoefficients
-import algebraic_geometry.divisor_class.chern.intrinsic.AugmentationNaturality
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientComparisonDiagrams
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientSingularSheafResolution
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularPeriodCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.AugmentationNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientComparisonDiagrams
 
 /-! # Coefficient Singular Sheaf Naturality -/
 

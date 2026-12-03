@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.DifferenceAmplitudeWord
-import group_theory.polycyclic_recognition.algebra.AlternatingPolynomialCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.DifferenceAmplitudeWord
+import GroupTheory.PolycyclicRecognition.Algebra.AlternatingPolynomialCoordinates
 
 namespace OAI
 

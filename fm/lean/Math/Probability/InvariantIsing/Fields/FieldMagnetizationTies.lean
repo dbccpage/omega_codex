@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldMagnetizationFiber
+import Probability.InvariantIsing.Fields.FieldMagnetizationFiber
 
 namespace OAI
 

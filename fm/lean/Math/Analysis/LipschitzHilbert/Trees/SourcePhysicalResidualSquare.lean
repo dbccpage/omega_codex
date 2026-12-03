@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledCrossIdentity
+import Analysis.LipschitzHilbert.Trees.SourceLabeledCrossIdentity
 
 namespace OAI
 

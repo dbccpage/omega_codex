@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FinitePartialDraw
+import Combinatorics.ContingencyTables.Transport.FinitePartialDraw
 
 namespace OAI
 

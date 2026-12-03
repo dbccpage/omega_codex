@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Iff
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Iff
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 

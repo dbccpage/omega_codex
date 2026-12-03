@@ -1,9 +1,9 @@
-import computability.near_square_root.InterchangeROMUniform
-import computability.near_square_root.SelectedCRTProcedure
-import computability.near_square_root.SelectedKernelPermutation
-import computability.near_square_root.SelectedWalshProcedure
-import computability.near_square_root.UniformWorstCase
-import computability.integer_multiplication.Main
+import Computability.NearSquareRoot.InterchangeROMUniform
+import Computability.NearSquareRoot.SelectedCRTProcedure
+import Computability.NearSquareRoot.SelectedKernelPermutation
+import Computability.NearSquareRoot.SelectedWalshProcedure
+import Computability.NearSquareRoot.UniformWorstCase
+import Computability.IntegerMultiplication.Main
 
 /-! # Uniform integer multiplication with near-square-root logarithmic overhead
 

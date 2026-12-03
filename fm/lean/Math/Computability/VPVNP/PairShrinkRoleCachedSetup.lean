@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleStages
-import computability.vpvnp.PairShrinkRoleHandoff
+import Computability.VPVNP.PairShrinkRoleStages
+import Computability.VPVNP.PairShrinkRoleHandoff
 
 /-!
 # Caching the hidden-field address during a shrinking visit

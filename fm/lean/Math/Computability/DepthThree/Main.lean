@@ -1,5 +1,5 @@
-import computability.depth_three.MachineLanguage
-import computability.depth_three.LanguageLowerBound
+import Computability.DepthThree.MachineLanguage
+import Computability.DepthThree.LanguageLowerBound
 
 namespace OAI
 

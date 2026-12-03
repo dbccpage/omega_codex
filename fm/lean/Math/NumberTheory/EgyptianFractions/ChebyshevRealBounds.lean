@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.ChebyshevLowerSharp
+import NumberTheory.EgyptianFractions.ChebyshevLowerSharp
 
 namespace OAI
 noncomputable section

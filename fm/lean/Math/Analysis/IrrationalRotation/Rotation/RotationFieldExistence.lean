@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.RotationFields
-import analysis.irrational_rotation.analysis.ScalarMultiplierFields
+import Analysis.IrrationalRotation.Rotation.RotationFields
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplierFields
 
 namespace OAI
 

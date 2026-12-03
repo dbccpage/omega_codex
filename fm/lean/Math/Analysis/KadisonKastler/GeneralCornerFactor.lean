@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.FactorCornerCentralProjection
-import analysis.kadison_kastler.CornerFactorStructure
-import analysis.kadison_kastler.CenterAlgebra
+import Analysis.KadisonKastler.FactorCornerCentralProjection
+import Analysis.KadisonKastler.CornerFactorStructure
+import Analysis.KadisonKastler.CenterAlgebra
 
 namespace OAI
 

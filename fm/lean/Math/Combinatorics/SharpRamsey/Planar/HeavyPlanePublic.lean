@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.DescriptionHeaders
-import combinatorics.sharp_ramsey.planar.HeavyPlaneCover
-import combinatorics.sharp_ramsey.parameters.HeavyPlaneScales
+import Combinatorics.SharpRamsey.Learning.DescriptionHeaders
+import Combinatorics.SharpRamsey.Planar.HeavyPlaneCover
+import Combinatorics.SharpRamsey.Parameters.HeavyPlaneScales
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Vanishing
+import Analysis.DiamondDistortion.Vanishing
 
 namespace OAI
 

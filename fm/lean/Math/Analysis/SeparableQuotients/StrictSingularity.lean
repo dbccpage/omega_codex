@@ -1,4 +1,4 @@
-import analysis.separable_quotients.BranchPaths
+import Analysis.SeparableQuotients.BranchPaths
 
 namespace OAI
 

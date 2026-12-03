@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSimplexLp
+import Analysis.LipschitzHilbert.Trees.SourceSimplexLp
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

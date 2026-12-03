@@ -1,4 +1,4 @@
-import probability.free_ising.gaussian.SideSignalLoss
+import Probability.FreeIsing.Gaussian.SideSignalLoss
 
 namespace OAI
 

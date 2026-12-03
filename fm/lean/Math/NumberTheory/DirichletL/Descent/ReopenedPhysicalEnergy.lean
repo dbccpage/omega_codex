@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ReopenedPhysicalSplit
+import NumberTheory.DirichletL.Descent.ReopenedPhysicalSplit
 
 namespace OAI
 

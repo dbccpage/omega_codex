@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.DistinctLargestWitness
+import NumberTheory.TotientAsymptotic.DistinctLargestWitness
 
 namespace OAI
 

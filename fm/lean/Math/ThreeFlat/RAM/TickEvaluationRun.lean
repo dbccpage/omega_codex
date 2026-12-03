@@ -1,6 +1,6 @@
-import three_flat.ram.TickWeightedBank
-import three_flat.ram.TickStageSpec
-import three_flat.ram.TickFuel
+import ThreeFlat.RAM.TickWeightedBank
+import ThreeFlat.RAM.TickStageSpec
+import ThreeFlat.RAM.TickFuel
 
 namespace OAI
 /-! # Continuing a selected-cell replay into its weighted comparison slot -/

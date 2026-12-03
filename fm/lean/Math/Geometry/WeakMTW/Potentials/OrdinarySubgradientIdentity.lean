@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.OrdinarySubgradientCapture
-import geometry.weak_mtw.coordinates.CostNormalGradient
+import Geometry.WeakMTW.Potentials.OrdinarySubgradientCapture
+import Geometry.WeakMTW.Coordinates.CostNormalGradient
 
 namespace OAI
 

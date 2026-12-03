@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.GoodPencilDirections
-import measure_theory.falconer.estimates.ScalarResolution
+import MeasureTheory.Falconer.Incidence.GoodPencilDirections
+import MeasureTheory.Falconer.Estimates.ScalarResolution
 
 namespace OAI
 

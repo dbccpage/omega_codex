@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.BoundedGibbsDerivative
+import Probability.Perceptron.Variational.BoundedGibbsDerivative
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.EmbeddingPowerSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.PowerTensorRelation
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.PullbackSectionBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.EmbeddingPowerSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.PowerTensorRelation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.PullbackSectionBound
 
 /-! # Difference Section Bound -/
 

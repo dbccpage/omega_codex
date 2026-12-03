@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OrderedExtraction
-import combinatorics.ramsey_five.entropy.WindowReadiness
-import combinatorics.ramsey_five.entropy.IndependentSampling
+import Combinatorics.RamseyFive.Entropy.OrderedExtraction
+import Combinatorics.RamseyFive.Entropy.WindowReadiness
+import Combinatorics.RamseyFive.Entropy.IndependentSampling
 
 namespace OAI
 

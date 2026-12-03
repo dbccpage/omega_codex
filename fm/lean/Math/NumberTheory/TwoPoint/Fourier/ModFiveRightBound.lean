@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.ModFivePerronShift
-import number_theory.two_point.fourier.ModFiveSmoothedPsi
+import NumberTheory.TwoPoint.Fourier.ModFivePerronShift
+import NumberTheory.TwoPoint.Fourier.ModFiveSmoothedPsi
 
 namespace OAI
 

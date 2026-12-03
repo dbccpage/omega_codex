@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhysicalSparse
-import analysis.hard_sphere.conditioning.ReferenceResample
-import analysis.hard_sphere.conditioning.ExtraReference
+import Analysis.HardSphere.Bridges.PhysicalSparse
+import Analysis.HardSphere.Conditioning.ReferenceResample
+import Analysis.HardSphere.Conditioning.ExtraReference
 
 namespace OAI
 

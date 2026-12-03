@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.modeled.UniformCarrierAtlasProgram
-import algebraic_geometry.resolution.blowups.OrderCoverProgramGluing
-import algebraic_geometry.resolution.blowups.finite.UniformCoefficientCarrierPrograms
-import algebraic_geometry.resolution.blowups.open.CompatibilityOrderComplement
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformCarrierAtlasProgram
+import AlgebraicGeometry.Resolution.Blowups.OrderCoverProgramGluing
+import AlgebraicGeometry.Resolution.Blowups.Finite.UniformCoefficientCarrierPrograms
+import AlgebraicGeometry.Resolution.Blowups.Open.CompatibilityOrderComplement
 
 /-! # Uniform Carrier Atlas Programs -/
 

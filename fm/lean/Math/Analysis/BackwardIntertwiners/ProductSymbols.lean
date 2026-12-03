@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.AtomicAlgebras
+import Analysis.BackwardIntertwiners.AtomicAlgebras
 
 namespace OAI
 

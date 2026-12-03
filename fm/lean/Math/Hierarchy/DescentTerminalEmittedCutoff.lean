@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEmitterFrames
-import hierarchy.DescentTerminalFixedHeaders
+import Hierarchy.DescentTerminalEmitterFrames
+import Hierarchy.DescentTerminalFixedHeaders
 
 namespace OAI
 /-! # The printed quotient and tail are the actual bit length of all selected cables -/

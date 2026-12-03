@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.HomologyExhaustionInjectivity
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyExhaustionInjectivity
 
 namespace OAI
 

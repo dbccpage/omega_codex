@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalPeriodNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.NumberFieldAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalPeriodNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.NumberFieldAction
 
 /-! # Complex Period Action -/
 

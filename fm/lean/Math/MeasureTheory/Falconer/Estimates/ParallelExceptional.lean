@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularMeanAssembly
-import measure_theory.falconer.angular.AngularUniformAbsorption
-import measure_theory.falconer.estimates.ActualRegularizedClasses
+import MeasureTheory.Falconer.Angular.AngularMeanAssembly
+import MeasureTheory.Falconer.Angular.AngularUniformAbsorption
+import MeasureTheory.Falconer.Estimates.ActualRegularizedClasses
 
 namespace OAI
 

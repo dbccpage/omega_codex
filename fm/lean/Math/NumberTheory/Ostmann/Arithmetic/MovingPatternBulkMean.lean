@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternBulkFubini
-import number_theory.ostmann.arithmetic.MovingPatternFlagBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkFubini
+import NumberTheory.Ostmann.Arithmetic.MovingPatternFlagBound
 
 namespace OAI
 

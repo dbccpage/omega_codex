@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.AnchoredFixedOrderStep
-import geometry.surface_immersion.geometry.ExactInputRecurrence
-import geometry.surface_immersion.geometry.InputSize
+import Geometry.SurfaceImmersion.Geometry.AnchoredFixedOrderStep
+import Geometry.SurfaceImmersion.Geometry.ExactInputRecurrence
+import Geometry.SurfaceImmersion.Geometry.InputSize
 
 namespace OAI
 

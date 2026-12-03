@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SelectedAnchorNaturalEnergy
-import number_theory.ostmann.characters.CharacterNonbulkBudget
-import number_theory.ostmann.characters.CharacterDiagonalBudget
+import NumberTheory.Ostmann.Construction.SelectedAnchorNaturalEnergy
+import NumberTheory.Ostmann.Characters.CharacterNonbulkBudget
+import NumberTheory.Ostmann.Characters.CharacterDiagonalBudget
 
 namespace OAI
 

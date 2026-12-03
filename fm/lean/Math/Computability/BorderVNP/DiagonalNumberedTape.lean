@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSewnTape
-import computability.border_vnp.DiagonalAssignedRows
+import Computability.BorderVNP.DiagonalSewnTape
+import Computability.BorderVNP.DiagonalAssignedRows
 
 /-! # Complete numbered parse-row expansion on the actual physical tape -/
 

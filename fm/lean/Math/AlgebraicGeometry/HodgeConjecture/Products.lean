@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.PresentationBridge
-import algebraic_geometry.albanese.construction.SegreClosed
-import algebraic_geometry.intersection_theory.projection_formula.ProductDimension
-import algebraic_geometry.foundations.scheme.StandardSmoothDimension
+import AlgebraicGeometry.HodgeConjecture.PresentationBridge
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductDimension
+import AlgebraicGeometry.Foundations.Scheme.StandardSmoothDimension
 
 /-! # Products -/
 

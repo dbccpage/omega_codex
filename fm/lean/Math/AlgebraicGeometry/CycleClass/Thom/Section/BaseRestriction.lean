@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.affine.SectionFunction
-import algebraic_geometry.cycle_class.thom.scheme.SectionEvaluation
+import AlgebraicGeometry.CycleClass.Thom.Affine.SectionFunction
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionEvaluation
 
 /-! # Base Restriction -/
 

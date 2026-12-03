@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PrimeProgression
+import NumberTheory.Ostmann.Arithmetic.PrimeProgression
 
 namespace OAI
 

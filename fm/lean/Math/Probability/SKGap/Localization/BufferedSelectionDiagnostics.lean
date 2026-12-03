@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.LocalWeakBase
-import probability.sk_gap.localization.BufferedFlip
+import Probability.SKGap.Localization.LocalWeakBase
+import Probability.SKGap.Localization.BufferedFlip
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.regularity.RightRegularity
-import probability.sk_support.regularity.TimeFields
+import Probability.SKSupport.Regularity.RightRegularity
+import Probability.SKSupport.Regularity.TimeFields
 
 namespace OAI
 

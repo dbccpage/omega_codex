@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.EnergyCutoffLaplacian
-import algebraic_geometry.divisor_class.chern.holomorphic.OuterCutoffNeighborhood
-import algebraic_geometry.divisor_class.chern.holomorphic.OuterTestRepresentation
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.EnergyCutoffLaplacian
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OuterCutoffNeighborhood
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OuterTestRepresentation
 
 /-! # Localized Green Schwartz -/
 

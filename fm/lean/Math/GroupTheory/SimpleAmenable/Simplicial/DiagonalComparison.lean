@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.EZNatural
-import group_theory.simple_amenable.homology.TotalComparison
+import GroupTheory.SimpleAmenable.Simplicial.EZNatural
+import GroupTheory.SimpleAmenable.Homology.TotalComparison
 
 namespace OAI
 

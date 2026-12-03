@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.cartesian.StatementDefinitions
-import geometry.cylinder_covering.cartesian.Domain
+import Geometry.CylinderCovering.Cartesian.StatementDefinitions
+import Geometry.CylinderCovering.Cartesian.Domain
 
 namespace OAI
 

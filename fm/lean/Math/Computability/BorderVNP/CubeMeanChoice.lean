@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeCableChoice
+import Computability.BorderVNP.CubeCableChoice
 
 /-! # Balancing by the increments of conditional bin means
 

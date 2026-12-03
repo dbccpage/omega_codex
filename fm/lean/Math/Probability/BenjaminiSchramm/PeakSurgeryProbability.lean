@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakFiniteEnergy
-import probability.unimodular_percolation.deformation.Derivatives
+import Probability.BenjaminiSchramm.PeakFiniteEnergy
+import Probability.UnimodularPercolation.Deformation.Derivatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.VertexTensorEvaluation
-import algebra.finitistic.localization.TensorEvaluationComparison
+import Algebra.Finitistic.Rectification.VertexTensorEvaluation
+import Algebra.Finitistic.Localization.TensorEvaluationComparison
 
 namespace OAI
 noncomputable section

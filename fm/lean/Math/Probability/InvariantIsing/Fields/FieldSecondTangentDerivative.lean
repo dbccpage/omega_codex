@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSecondMeanDerivative
-import probability.invariant_ising.fields.FieldRawTangent
+import Probability.InvariantIsing.Fields.FieldSecondMeanDerivative
+import Probability.InvariantIsing.Fields.FieldRawTangent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PointedTransportMarginals
-import geometry.rcd.metric.EuclideanPairCompactness
-import geometry.rcd.transport.PointedPlanCost
+import Geometry.RCD.Transport.PointedTransportMarginals
+import Geometry.RCD.Metric.EuclideanPairCompactness
+import Geometry.RCD.Transport.PointedPlanCost
 
 namespace OAI
 

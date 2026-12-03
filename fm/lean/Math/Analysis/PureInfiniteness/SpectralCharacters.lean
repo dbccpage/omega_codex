@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.SpectralProductCFC
-import analysis.pure_infiniteness.JointSpectralEstimates
+import Analysis.PureInfiniteness.SpectralProductCFC
+import Analysis.PureInfiniteness.JointSpectralEstimates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BoundaryBoundedTransport
+import Analysis.KadisonKastler.BoundaryBoundedTransport
 
 namespace OAI
 

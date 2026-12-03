@@ -1,5 +1,5 @@
-import probability.switch_chain.PairFiberConnectivity
-import probability.switch_chain.SpectralFromSquare
+import Probability.SwitchChain.PairFiberConnectivity
+import Probability.SwitchChain.SpectralFromSquare
 
 namespace OAI
 

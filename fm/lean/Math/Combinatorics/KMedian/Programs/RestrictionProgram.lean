@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.reduction.SparsifyEnumeration
-import combinatorics.k_median.programs.BoundedEnumerationProgram
-import combinatorics.k_median.programs.InstanceDataProgram
+import Combinatorics.KMedian.Reduction.SparsifyEnumeration
+import Combinatorics.KMedian.Programs.BoundedEnumerationProgram
+import Combinatorics.KMedian.Programs.InstanceDataProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.perfect_completeness.machines.OwnInputReferenceLemmas
-import computability.perfect_completeness.sampling.UniformLatentSupportLemmas
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.PerfectCompleteness.Machines.OwnInputReferenceLemmas
+import Computability.PerfectCompleteness.Sampling.UniformLatentSupportLemmas
 
 namespace OAI
 

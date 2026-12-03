@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.PrincipalCoefficientOrder
+import RepresentationTheory.Theta.Adelic.PrincipalCoefficientOrder
 
 /-! # Coefficient Order Finite -/
 

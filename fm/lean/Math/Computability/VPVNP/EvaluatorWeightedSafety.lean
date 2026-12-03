@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorWeightedStep
-import computability.vpvnp.EvaluatorProgramRawSafety
-import computability.vpvnp.SpaceRunMonotone
+import Computability.VPVNP.EvaluatorWeightedStep
+import Computability.VPVNP.EvaluatorProgramRawSafety
+import Computability.VPVNP.SpaceRunMonotone
 
 /-!
 # Independent time and space bounds for a weighted matrix step

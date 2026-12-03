@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.finite.DisjointCenterSequence
-import algebraic_geometry.resolution.blowups.global.DisjointFactorBoundaryAtlas
-import algebraic_geometry.resolution.blowups.smooth.ComponentBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Finite.DisjointCenterSequence
+import AlgebraicGeometry.Resolution.Blowups.Global.DisjointFactorBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ComponentBoundaryAtlas
 
 /-! # Sequence Compatibility -/
 

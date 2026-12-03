@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldFiniteShiftData
+import Probability.InvariantIsing.Fields.FieldFiniteShiftData
 
 namespace OAI
 

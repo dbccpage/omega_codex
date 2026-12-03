@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyTraceIntegral
-import probability.sk_barriers.hierarchy.BlockAxis
+import Probability.SKBarriers.Hierarchy.HierarchyTraceIntegral
+import Probability.SKBarriers.Hierarchy.BlockAxis
 
 namespace OAI
 

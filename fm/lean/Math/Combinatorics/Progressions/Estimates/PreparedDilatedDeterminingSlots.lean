@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.DeterminingMatrixDilation
-import combinatorics.progressions.linear.PreparedDeterminingMatrixBudget
+import Combinatorics.Progressions.Linear.DeterminingMatrixDilation
+import Combinatorics.Progressions.Linear.PreparedDeterminingMatrixBudget
 
 namespace OAI
 

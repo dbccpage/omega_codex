@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarRawSmallNull
-import geometry.relativity.cks.CollarRawFamily
+import Geometry.Relativity.CKS.CollarRawSmallNull
+import Geometry.Relativity.CKS.CollarRawFamily
 
 namespace OAI
 

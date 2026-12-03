@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTNestedQuotients
-import number_theory.two_point.short_intervals.MRTWorkingOuterScale
+import NumberTheory.TwoPoint.ShortIntervals.MRTNestedQuotients
+import NumberTheory.TwoPoint.ShortIntervals.MRTWorkingOuterScale
 
 namespace OAI
 

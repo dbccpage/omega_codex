@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickFields
+import LinearAlgebra.SpectralBooks.Fermion.WickFields
 
 /-! # Exchange of blocks in a normal-ordered fermion word
 

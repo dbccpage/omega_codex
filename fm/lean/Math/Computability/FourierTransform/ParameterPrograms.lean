@@ -1,4 +1,4 @@
-import computability.fourier_transform.WorkBounds
+import Computability.FourierTransform.WorkBounds
 
 namespace OAI
 

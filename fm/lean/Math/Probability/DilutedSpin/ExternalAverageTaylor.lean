@@ -1,5 +1,5 @@
-import probability.diluted_spin.ExternalRoot
-import probability.diluted_spin.PatternComparison
+import Probability.DilutedSpin.ExternalRoot
+import Probability.DilutedSpin.PatternComparison
 
 namespace OAI
 

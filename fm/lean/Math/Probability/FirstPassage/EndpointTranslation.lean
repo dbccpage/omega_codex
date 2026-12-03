@@ -1,4 +1,4 @@
-import probability.first_passage.EndpointRecords
+import Probability.FirstPassage.EndpointRecords
 
 namespace OAI
 

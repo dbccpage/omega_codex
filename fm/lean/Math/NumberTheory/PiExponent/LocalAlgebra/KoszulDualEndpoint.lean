@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.local_algebra.KoszulDualCone
+import NumberTheory.PiExponent.LocalAlgebra.KoszulDualCone
 
 namespace OAI
 

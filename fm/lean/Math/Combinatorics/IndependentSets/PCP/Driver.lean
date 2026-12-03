@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Setup
-import combinatorics.independent_sets.pcp.ReadRelation
-import combinatorics.independent_sets.pcp.Lookup
-import combinatorics.independent_sets.pcp.CompareLoop
-import combinatorics.independent_sets.pcp.EmitRows
-import combinatorics.independent_sets.pcp.Cleanup
+import Combinatorics.IndependentSets.PCP.Setup
+import Combinatorics.IndependentSets.PCP.ReadRelation
+import Combinatorics.IndependentSets.PCP.Lookup
+import Combinatorics.IndependentSets.PCP.CompareLoop
+import Combinatorics.IndependentSets.PCP.EmitRows
+import Combinatorics.IndependentSets.PCP.Cleanup
 
 namespace OAI
 

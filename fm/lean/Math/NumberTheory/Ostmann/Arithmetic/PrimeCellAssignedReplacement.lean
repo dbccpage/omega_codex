@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.AssignedPrimeCellReplacement
-import number_theory.ostmann.arithmetic.PrimeCellGridIdentities
+import NumberTheory.Ostmann.Arithmetic.AssignedPrimeCellReplacement
+import NumberTheory.Ostmann.Arithmetic.PrimeCellGridIdentities
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepDispatch
-import computability.near_square_root.InterchangeROMAddressAffineEstimate
+import Computability.NearSquareRoot.SynchronizedPermutationSweepDispatch
+import Computability.NearSquareRoot.InterchangeROMAddressAffineEstimate
 
 /-! # Size of each compiled header in the live Fourier permutation directory -/
 

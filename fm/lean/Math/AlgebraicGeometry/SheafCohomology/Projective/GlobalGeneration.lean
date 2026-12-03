@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteGlobalGenerators
-import algebraic_geometry.sheaf_cohomology.projective.PositiveTwistSectionGenerators
-import algebraic_geometry.sheaf_cohomology.projective.FixedNegativeQuotient
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftIso
-import algebraic_geometry.sheaf_cohomology.projective.PositiveTwistEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteGlobalGenerators
+import AlgebraicGeometry.SheafCohomology.Projective.PositiveTwistSectionGenerators
+import AlgebraicGeometry.SheafCohomology.Projective.FixedNegativeQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftIso
+import AlgebraicGeometry.SheafCohomology.Projective.PositiveTwistEquivalence
 
 /-! # Global Generation -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateProfile
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPulse
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateProfile
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPulse
 
 namespace OAI
 

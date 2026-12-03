@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HarmonicSeparatedRadii
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicSeparatedRadii
 
 namespace OAI
 

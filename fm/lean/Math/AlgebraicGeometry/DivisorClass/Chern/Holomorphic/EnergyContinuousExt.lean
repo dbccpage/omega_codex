@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.OneEnergy
-import algebraic_geometry.divisor_class.chern.BaseCutoffGlobal
-import algebraic_geometry.divisor_class.chern.EnergyCoercivity
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.OneEnergy
+import AlgebraicGeometry.DivisorClass.Chern.BaseCutoffGlobal
+import AlgebraicGeometry.DivisorClass.Chern.EnergyCoercivity
 
 /-! # Energy Continuous Ext -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.subgroup.TranslationDefect
+import AlgebraicGeometry.Picard.PoincareBundle.Subgroup.TranslationDefect
 
 /-! # Product Defect -/
 

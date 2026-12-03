@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLReduction
-import optimization.linear_programming.lattice.LLLIndependence
+import Optimization.LinearProgramming.Lattice.LLLReduction
+import Optimization.LinearProgramming.Lattice.LLLIndependence
 import HexMatrixMathlib.Gram
 import HexGramSchmidtMathlib.Basic
 import HexLLLMathlib.ShortVector

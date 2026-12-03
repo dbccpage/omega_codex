@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.AdaptedEtaleFrame
+import AlgebraicGeometry.Resolution.Blowups.AdaptedEtaleFrame
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Jacobian Derivation Frame -/

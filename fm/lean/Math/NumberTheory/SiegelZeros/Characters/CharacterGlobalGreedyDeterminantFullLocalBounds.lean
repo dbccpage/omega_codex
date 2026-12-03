@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.determinants.NormSqReal
+import NumberTheory.SiegelZeros.Determinants.NormSqReal
 
 namespace OAI
 

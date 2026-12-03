@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FixedSpatialKernelSliceDensity
-import combinatorics.progressions.probability.FixedSpatialDensityBudget
+import Combinatorics.Progressions.Linear.FixedSpatialKernelSliceDensity
+import Combinatorics.Progressions.Probability.FixedSpatialDensityBudget
 
 namespace OAI
 

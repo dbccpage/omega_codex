@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.balanced.WittLevelResolution
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechNaturality
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
-import number_theory.padic_hodge.integral_comparison.lifted.HomologyTransport
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.WittLevelResolution
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.HomologyTransport
 
 /-! # Witt Cech Level -/
 

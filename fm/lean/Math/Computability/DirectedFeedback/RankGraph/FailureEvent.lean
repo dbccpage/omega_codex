@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.Bias
+import Computability.DirectedFeedback.RankGraph.Bias
 
 namespace OAI
 

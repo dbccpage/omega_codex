@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreeBlockTensor
-import analysis.commutator.TensorCompletion
+import Analysis.Commutator.FreeBlockTensor
+import Analysis.Commutator.TensorCompletion
 
 namespace OAI
 

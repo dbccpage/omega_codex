@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.FreeAbelianDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.FreeAbelianDuality
 import Mathlib.LinearAlgebra.Dimension.Finite
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
 

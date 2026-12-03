@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine.BranchFactorization
-import algebraic_geometry.divisors.line_bundles.geometric.FactoredResidue
+import AlgebraicGeometry.Divisors.LineBundles.Affine.BranchFactorization
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.FactoredResidue
 
 /-! # Factored Residue -/
 

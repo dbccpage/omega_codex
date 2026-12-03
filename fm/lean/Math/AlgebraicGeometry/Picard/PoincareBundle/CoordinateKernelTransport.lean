@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.CoordinateTransverseTranslations
-import algebraic_geometry.picard.poincare_bundle.biextension.KernelRectangle
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateTransverseTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.KernelRectangle
 
 /-! # Coordinate Kernel Transport -/
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PriorityL2Error
-import analysis.circle_domains.topology.PriorityCutoffSelection
-import analysis.circle_domains.sobolev.IndicatorL2Energy
+import Analysis.CircleDomains.Sobolev.PriorityL2Error
+import Analysis.CircleDomains.Topology.PriorityCutoffSelection
+import Analysis.CircleDomains.Sobolev.IndicatorL2Energy
 
 namespace OAI
 

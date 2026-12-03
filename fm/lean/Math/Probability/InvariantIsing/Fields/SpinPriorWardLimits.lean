@@ -1,7 +1,7 @@
-import probability.invariant_ising.fields.SpinPriorArrayWard
-import probability.invariant_ising.fields.SpinPriorArrayDiagonalWard
-import probability.invariant_ising.fields.SpinPriorGeometricLimit
-import probability.invariant_ising.spectral.SpectralPerturbedBlocks
+import Probability.InvariantIsing.Fields.SpinPriorArrayWard
+import Probability.InvariantIsing.Fields.SpinPriorArrayDiagonalWard
+import Probability.InvariantIsing.Fields.SpinPriorGeometricLimit
+import Probability.InvariantIsing.Spectral.SpectralPerturbedBlocks
 
 namespace OAI
 

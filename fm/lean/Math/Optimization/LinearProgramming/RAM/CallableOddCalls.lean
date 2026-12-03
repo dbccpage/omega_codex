@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableInvoke
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.RAM.CallableInvoke
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 /-! Native return tags can be delivered into an ordinary logical caller register while
 leaving all its other logical registers in the persistent odd bank. -/

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LocalSubgroup
+import NumberTheory.Quaternion.Arithmetic.LocalSubgroup
 
 /-! # Embedded Group Openness -/
 

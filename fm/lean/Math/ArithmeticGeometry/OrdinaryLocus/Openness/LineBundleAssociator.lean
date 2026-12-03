@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorSheafificationCharts
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorSheafificationCharts
 
 /-! # Line Bundle Associator -/
 

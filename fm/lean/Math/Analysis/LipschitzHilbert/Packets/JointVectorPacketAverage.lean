@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.JointLatticeAverage
+import Analysis.LipschitzHilbert.Estimates.JointLatticeAverage
 
 namespace OAI
 

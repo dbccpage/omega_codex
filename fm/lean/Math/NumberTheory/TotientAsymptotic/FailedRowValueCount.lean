@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FailedRowPrefix
-import number_theory.totient_asymptotic.StrictCofactorSplit
-import number_theory.totient_asymptotic.PrimeProductValueMass
+import NumberTheory.TotientAsymptotic.FailedRowPrefix
+import NumberTheory.TotientAsymptotic.StrictCofactorSplit
+import NumberTheory.TotientAsymptotic.PrimeProductValueMass
 
 namespace OAI
 

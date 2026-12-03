@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTriangleZero
+import NumberTheory.TwoPoint.Halasz.HalaszTriangleZero
 import Mathlib.Analysis.Fourier.PoissonSummation
 
 namespace OAI

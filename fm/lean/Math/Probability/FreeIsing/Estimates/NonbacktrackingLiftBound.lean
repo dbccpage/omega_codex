@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.LiftGram
-import probability.free_ising.estimates.NonbacktrackingAssembly
-import probability.free_ising.spectral.StablePowerTransport
+import Probability.FreeIsing.Estimates.LiftGram
+import Probability.FreeIsing.Estimates.NonbacktrackingAssembly
+import Probability.FreeIsing.Spectral.StablePowerTransport
 
 namespace OAI
 

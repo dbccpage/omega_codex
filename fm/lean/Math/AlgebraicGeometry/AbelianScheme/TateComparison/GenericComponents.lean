@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeEndPoints
-import algebraic_geometry.pel_moduli.integral_model.Coproduct
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeEndPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.Coproduct
 
 /-! # Generic Components -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternDiagonalMaskedShell
-import number_theory.ostmann.construction.HarmonicFamilyBounds
-import number_theory.ostmann.arithmetic.MovingFrequencyModelRange
+import NumberTheory.Ostmann.Arithmetic.MovingPatternDiagonalMaskedShell
+import NumberTheory.Ostmann.Construction.HarmonicFamilyBounds
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyModelRange
 
 namespace OAI
 

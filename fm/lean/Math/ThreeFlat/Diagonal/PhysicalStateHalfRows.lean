@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalArchiveRows
-import three_flat.diagonal.CompressorHalfValues
+import ThreeFlat.Diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.CompressorHalfValues
 
 namespace OAI
 /-! # Half-edge rows attached to numbered physical sites -/

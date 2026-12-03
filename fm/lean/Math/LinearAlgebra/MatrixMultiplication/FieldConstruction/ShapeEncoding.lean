@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.StageCLaw
-import linear_algebra.matrix_multiplication.joint_extraction.Population
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.StageCLaw
+import LinearAlgebra.MatrixMultiplication.JointExtraction.Population
 import Mathlib.Data.List.Nodup
 
 namespace OAI

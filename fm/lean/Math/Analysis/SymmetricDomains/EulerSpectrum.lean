@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.ModelRotationWeight
-import analysis.symmetric_domains.InnerExp
-import analysis.symmetric_domains.Geometry
+import Analysis.SymmetricDomains.ModelRotationWeight
+import Analysis.SymmetricDomains.InnerExp
+import Analysis.SymmetricDomains.Geometry
 
 namespace OAI
 

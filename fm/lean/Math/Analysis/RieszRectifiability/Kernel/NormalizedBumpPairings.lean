@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LocalizedRieszPairingBounds
-import analysis.riesz_rectifiability.nets.ScaledBallBumps
+import Analysis.RieszRectifiability.Kernel.LocalizedRieszPairingBounds
+import Analysis.RieszRectifiability.Nets.ScaledBallBumps
 
 namespace OAI
 

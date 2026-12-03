@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SourceRepresentatives
-import measure_theory.falconer.estimates.RegularizationPairMask
+import MeasureTheory.Falconer.Estimates.SourceRepresentatives
+import MeasureTheory.Falconer.Estimates.RegularizationPairMask
 
 namespace OAI
 

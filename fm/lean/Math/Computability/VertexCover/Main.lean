@@ -1,9 +1,9 @@
 import Mathlib
-import computability.vertex_cover.machines.SimpleLC
-import computability.vertex_cover.machines.PowerLC
-import computability.vertex_cover.machines.GraphOutput
-import computability.vertex_cover.machines.FinalCNFCorrect
-import computability.vertex_cover.machines.Approximation
+import Computability.VertexCover.Machines.SimpleLC
+import Computability.VertexCover.Machines.PowerLC
+import Computability.VertexCover.Machines.GraphOutput
+import Computability.VertexCover.Machines.FinalCNFCorrect
+import Computability.VertexCover.Machines.Approximation
 
 namespace OAI
 

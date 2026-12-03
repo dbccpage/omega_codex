@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.poisson.GaussianMoments
+import NumberTheory.DirichletL.Poisson.GaussianMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.gaussian.Quadratic
+import Probability.SphericalField.Gaussian.Quadratic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.Clipping
-import combinatorics.planar_l1.Gluing
+import Combinatorics.PlanarL1.Clipping
+import Combinatorics.PlanarL1.Gluing
 
 namespace OAI
 

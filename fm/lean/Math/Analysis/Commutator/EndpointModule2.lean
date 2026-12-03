@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.EndpointModule
+import Analysis.Commutator.EndpointModule
 
 namespace OAI
 

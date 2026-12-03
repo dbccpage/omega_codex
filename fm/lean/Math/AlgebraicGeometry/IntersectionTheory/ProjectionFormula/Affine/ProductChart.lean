@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.SpecScalarSections
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpecScalarSections
 import Mathlib.AlgebraicGeometry.Morphisms.OpenImmersion
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 

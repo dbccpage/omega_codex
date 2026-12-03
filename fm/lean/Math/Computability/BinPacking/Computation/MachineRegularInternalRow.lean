@@ -1,6 +1,6 @@
-import computability.bin_packing.computation.MachineCloudSelect
-import computability.bin_packing.computation.MachineVertexPadding
-import computability.bin_packing.computation.PoweringGlobalEnumeration
+import Computability.BinPacking.Computation.MachineCloudSelect
+import Computability.BinPacking.Computation.MachineVertexPadding
+import Computability.BinPacking.Computation.PoweringGlobalEnumeration
 
 namespace OAI
 

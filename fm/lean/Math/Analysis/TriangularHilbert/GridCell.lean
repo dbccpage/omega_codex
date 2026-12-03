@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.HardScalar
+import Analysis.TriangularHilbert.HardScalar
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.FaceWalk
-import geometry.hyperbolic_groups.FrozenWalk
-import geometry.hyperbolic_groups.FullWalkNormal
-import geometry.hyperbolic_groups.WalkRadial
+import Geometry.HyperbolicGroups.FaceWalk
+import Geometry.HyperbolicGroups.FrozenWalk
+import Geometry.HyperbolicGroups.FullWalkNormal
+import Geometry.HyperbolicGroups.WalkRadial
 
 namespace OAI
 

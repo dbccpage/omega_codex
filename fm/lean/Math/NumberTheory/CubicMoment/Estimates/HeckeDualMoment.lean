@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealDualDyads
-import number_theory.cubic_moment.estimates.HeckeMajorant
+import NumberTheory.CubicMoment.Estimates.IdealDualDyads
+import NumberTheory.CubicMoment.Estimates.HeckeMajorant
 
 namespace OAI
 

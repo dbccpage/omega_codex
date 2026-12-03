@@ -1,8 +1,8 @@
-import measure_theory.falconer.recursion.ParentProfileBounds
-import measure_theory.falconer.incidence.NormalProfileIncidence
-import measure_theory.falconer.geometry.EndpointMidscaleCover
-import measure_theory.falconer.geometry.FullChartRegularGain
-import measure_theory.falconer.geometry.QuarterCoarseCover
+import MeasureTheory.Falconer.Recursion.ParentProfileBounds
+import MeasureTheory.Falconer.Incidence.NormalProfileIncidence
+import MeasureTheory.Falconer.Geometry.EndpointMidscaleCover
+import MeasureTheory.Falconer.Geometry.FullChartRegularGain
+import MeasureTheory.Falconer.Geometry.QuarterCoarseCover
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicSchwartz
-import representation_theory.weil.adelic_splitting.PositionBasis
+import RepresentationTheory.Theta.Kernel.IntrinsicSchwartz
+import RepresentationTheory.Weil.AdelicSplitting.PositionBasis
 
 /-! # Intrinsic Integer Support -/
 

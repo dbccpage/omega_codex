@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicEndpointSemantics
-import computability.border_vnp.PackedDenseNames
+import Computability.BorderVNP.ShortenPublicEndpointSemantics
+import Computability.BorderVNP.PackedDenseNames
 
 /-!
 # Reading the sparse endpoint table in the densely numbered physical layout

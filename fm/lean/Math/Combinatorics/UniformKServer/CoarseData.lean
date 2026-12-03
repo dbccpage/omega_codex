@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RankData
-import combinatorics.uniform_k_server.AllocationSchedule
+import Combinatorics.UniformKServer.RankData
+import Combinatorics.UniformKServer.AllocationSchedule
 
 namespace OAI
 

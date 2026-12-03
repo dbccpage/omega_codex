@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.OverIsoNaturality
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceMorphismSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.OverIsoNaturality
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceMorphismSpecialization
 
 /-! # Generic Cartesian Comparison -/
 

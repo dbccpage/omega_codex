@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cascade.WeightedCDF
-import probability.perceptron.variational.FieldRounding
-import probability.perceptron.variational.UniformQuantileCells
+import Probability.Perceptron.Cascade.WeightedCDF
+import Probability.Perceptron.Variational.FieldRounding
+import Probability.Perceptron.Variational.UniformQuantileCells
 
 namespace OAI
 

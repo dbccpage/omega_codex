@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.KernelScaling
+import NumberTheory.PrimePackets.KernelScaling
 
 namespace OAI
 

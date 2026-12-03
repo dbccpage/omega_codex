@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.UnfoldedCartanSymm
-import topology.artin_groups.complexes.ColorSupport
-import topology.artin_groups.complexes.ColorReduction
-import topology.artin_groups.complexes.ScalarKernel
+import Topology.ArtinGroups.Complexes.UnfoldedCartanSymm
+import Topology.ArtinGroups.Complexes.ColorSupport
+import Topology.ArtinGroups.Complexes.ColorReduction
+import Topology.ArtinGroups.Complexes.ScalarKernel
 
 namespace OAI
 

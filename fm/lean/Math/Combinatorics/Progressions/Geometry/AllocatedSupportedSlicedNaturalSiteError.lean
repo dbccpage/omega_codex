@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedClippedFullGridGlobal
+import Combinatorics.Progressions.Sampling.AllocatedClippedFullGridGlobal
 
 namespace OAI
 

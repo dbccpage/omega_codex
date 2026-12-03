@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateLabelBridge
-import combinatorics.balanced_ryser.candidates.CandidatePairCounts
-import combinatorics.balanced_ryser.candidates.CandidatePairPatternModel
-import combinatorics.balanced_ryser.candidates.CandidateRootFibers
+import Combinatorics.BalancedRyser.Candidates.CandidateLabelBridge
+import Combinatorics.BalancedRyser.Candidates.CandidatePairCounts
+import Combinatorics.BalancedRyser.Candidates.CandidatePairPatternModel
+import Combinatorics.BalancedRyser.Candidates.CandidateRootFibers
 
 namespace OAI
 

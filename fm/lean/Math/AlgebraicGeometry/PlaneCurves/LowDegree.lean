@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Polynomial.Eval.Defs
 import Mathlib.RingTheory.Ideal.Quotient.Defs
 import Mathlib.RingTheory.Ideal.Span
-import algebraic_geometry.plane_curves.HomogeneousFamilies
-import algebraic_geometry.plane_curves.TorusConfigurations
+import AlgebraicGeometry.PlaneCurves.HomogeneousFamilies
+import AlgebraicGeometry.PlaneCurves.TorusConfigurations
 
 namespace OAI
 

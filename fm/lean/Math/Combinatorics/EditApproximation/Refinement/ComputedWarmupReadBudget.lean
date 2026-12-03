@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.WarmupReadWork
-import combinatorics.edit_approximation.refinement.ComputedRefinementReadBudget
+import Combinatorics.EditApproximation.Geometry.WarmupReadWork
+import Combinatorics.EditApproximation.Refinement.ComputedRefinementReadBudget
 
 namespace OAI
 

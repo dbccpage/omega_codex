@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMColorBatch
-import computability.near_square_root.InterchangeROMAddressLanes
-import computability.near_square_root.InterchangeCalls
+import Computability.NearSquareRoot.InterchangeROMColorBatch
+import Computability.NearSquareRoot.InterchangeROMAddressLanes
+import Computability.NearSquareRoot.InterchangeCalls
 
 /-! # Stable class routing for a variable-radix leaf interchange -/
 

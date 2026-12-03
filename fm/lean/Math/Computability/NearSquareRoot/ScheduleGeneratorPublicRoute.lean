@@ -1,5 +1,5 @@
-import computability.near_square_root.CommonAlphabetIOPipelineRoute
-import computability.near_square_root.ScheduleGeneratorNumberedTable
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineRoute
+import Computability.NearSquareRoot.ScheduleGeneratorNumberedTable
 
 /-! # Effective transition rows under a fixed physical tape route
 

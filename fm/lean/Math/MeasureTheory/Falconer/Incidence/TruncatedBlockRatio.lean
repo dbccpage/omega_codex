@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PlanarPrefixTruncation
-import measure_theory.falconer.recursion.LocalProfileRegularity
+import MeasureTheory.Falconer.Estimates.PlanarPrefixTruncation
+import MeasureTheory.Falconer.Recursion.LocalProfileRegularity
 
 namespace OAI
 

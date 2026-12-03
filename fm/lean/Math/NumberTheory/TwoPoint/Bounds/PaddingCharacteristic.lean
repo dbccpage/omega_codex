@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SieveProducts
+import NumberTheory.TwoPoint.Bounds.SieveProducts
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.models.QuotientTransport
+import SetTheory.PartitionConsistency.Models.QuotientTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedWholeProfileEnvelope
+import Combinatorics.Progressions.Estimates.AllocatedWholeProfileEnvelope
 
 namespace OAI
 

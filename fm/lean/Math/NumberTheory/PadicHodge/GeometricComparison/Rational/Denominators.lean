@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionCompactCover
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionDescent
-import number_theory.padic_hodge.geometric_comparison.rational.CoefficientExactness
-import number_theory.padic_hodge.geometric_comparison.ProEtaleIs
-import number_theory.padic_hodge.geometric_comparison.SheafCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionCompactCover
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionDescent
+import NumberTheory.PadicHodge.GeometricComparison.Rational.CoefficientExactness
+import NumberTheory.PadicHodge.GeometricComparison.ProEtaleIs
+import NumberTheory.PadicHodge.GeometricComparison.SheafCohomology
 
 /-! # Denominators -/
 

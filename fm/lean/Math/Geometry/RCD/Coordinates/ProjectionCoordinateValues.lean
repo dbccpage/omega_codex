@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ProjectionResidualValues
-import geometry.rcd.harmonic.MetricQuadraticError
+import Geometry.RCD.Harmonic.ProjectionResidualValues
+import Geometry.RCD.Harmonic.MetricQuadraticError
 
 namespace OAI
 

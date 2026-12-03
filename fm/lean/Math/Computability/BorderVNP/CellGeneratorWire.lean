@@ -1,6 +1,6 @@
-import computability.border_vnp.CellBranchDispatch
-import computability.border_vnp.CellLoopDispatch
-import computability.border_vnp.CellGeneratorDepth
+import Computability.BorderVNP.CellBranchDispatch
+import Computability.BorderVNP.CellLoopDispatch
+import Computability.BorderVNP.CellGeneratorDepth
 
 /-! # Compact private serialization and dynamic charges of sparse command generators
 

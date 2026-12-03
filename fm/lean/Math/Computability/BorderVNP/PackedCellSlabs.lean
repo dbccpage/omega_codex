@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCells
+import Computability.BorderVNP.PackedCells
 
 /-! # Compact bit intervals in sparse public row order
 

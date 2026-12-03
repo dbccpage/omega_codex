@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.rectangle.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Model
 
 /-! # Weighted products and the size of their support -/
 

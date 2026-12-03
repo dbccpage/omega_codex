@@ -1,4 +1,4 @@
-import probability.matroid_prophet.pivots.Interleavings
+import Probability.MatroidProphet.Pivots.Interleavings
 import Mathlib.Data.Fintype.Fin
 
 namespace OAI

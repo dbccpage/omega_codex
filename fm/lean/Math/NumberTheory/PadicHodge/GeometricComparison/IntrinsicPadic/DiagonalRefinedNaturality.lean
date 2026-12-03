@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.DiagonalRefinement
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionHomotopy
-import number_theory.padic_hodge.geometric_comparison.section.CochainPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.DiagonalRefinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.Section.CochainPullback
 
 /-! # Diagonal Refined Naturality -/
 

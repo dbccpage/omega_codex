@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.SparseTrace
+import Analysis.LaughlinFock.SparseTrace
 
 namespace OAI
 

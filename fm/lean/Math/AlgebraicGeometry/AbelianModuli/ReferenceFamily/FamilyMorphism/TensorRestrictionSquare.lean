@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_morphism.TensorCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.DerivationPresheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyMorphism.TensorCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.DerivationPresheaf
 
 /-! # Tensor Restriction Square -/
 

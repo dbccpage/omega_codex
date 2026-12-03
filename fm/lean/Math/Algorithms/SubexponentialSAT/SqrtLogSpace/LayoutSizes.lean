@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.LayoutSource
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramMagnitudeOffset
-import algorithms.subexponential_sat.sqrt_log.LayoutRankSignature
+import Algorithms.SubexponentialSAT.SqrtLogSpace.LayoutSource
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramMagnitudeOffset
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutRankSignature
 import Mathlib.Data.Nat.Size
 
 /-! Retained full integer rows have polynomial binary length. Bounds on these

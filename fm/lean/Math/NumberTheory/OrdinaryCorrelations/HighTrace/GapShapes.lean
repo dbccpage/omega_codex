@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.EdgeInjective
-import number_theory.ordinary_correlations.high_trace.Edges
+import NumberTheory.OrdinaryCorrelations.HighTrace.EdgeInjective
+import NumberTheory.OrdinaryCorrelations.HighTrace.Edges
 
 namespace OAI
 

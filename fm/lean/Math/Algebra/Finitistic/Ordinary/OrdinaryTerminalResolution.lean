@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryChainResolution
+import Algebra.Finitistic.Ordinary.OrdinaryChainResolution
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.Law
-import probability.parisi_finite.Time
+import Probability.ParisiFinite.Law
+import Probability.ParisiFinite.Time
 
 namespace OAI
 

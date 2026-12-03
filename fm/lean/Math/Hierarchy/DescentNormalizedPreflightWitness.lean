@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedEarnedPreflightRates
-import hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentNamedEarnedPreflightRates
+import Hierarchy.DescentChosenExteriorHeadWidths
 
 namespace OAI
 /-! # A reached terminal itinerary from the original total selector route -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Evaluation
-import algebraic_geometry.formal_geometry.completion.CoefficientLimit
+import AlgebraicGeometry.AbelianScheme.TateComparison.Evaluation
+import AlgebraicGeometry.FormalGeometry.Completion.CoefficientLimit
 
 /-! # Tate Compatible Characters -/
 

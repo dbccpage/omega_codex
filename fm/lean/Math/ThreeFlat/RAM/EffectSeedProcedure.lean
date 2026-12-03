@@ -1,6 +1,6 @@
-import three_flat.ram.EffectScatterAdvance
-import three_flat.ram.EffectImage
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.EffectScatterAdvance
+import ThreeFlat.RAM.EffectImage
+import ThreeFlat.RAM.PhysicalInputPhases
 
 namespace OAI
 /-! # Native packing and sparse scatter of public address/value seed words -/

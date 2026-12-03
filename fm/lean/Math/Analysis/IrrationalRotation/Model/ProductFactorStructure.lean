@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Model.OperatorProperties
 
 namespace OAI
 

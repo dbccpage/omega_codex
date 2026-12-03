@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.NormalizedMetricTent
-import group_theory.polycyclic_recognition.algebra.ControlledReiterCocycles
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedMetricTent
+import GroupTheory.PolycyclicRecognition.Algebra.ControlledReiterCocycles
 
 namespace OAI
 

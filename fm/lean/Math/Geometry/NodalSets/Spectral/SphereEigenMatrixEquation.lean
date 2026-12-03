@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealWeightedElliptic
-import geometry.nodal_sets.spectral.SphereEigenClassicalEquation
+import Geometry.NodalSets.Elliptic.RealWeightedElliptic
+import Geometry.NodalSets.Spectral.SphereEigenClassicalEquation
 
 namespace OAI
 

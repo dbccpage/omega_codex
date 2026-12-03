@@ -1,5 +1,5 @@
-import analysis.laughlin.polynomial.AntisymmetricCoordinates
-import analysis.laughlin.spin.GenericOrthogonality
+import Analysis.Laughlin.Polynomial.AntisymmetricCoordinates
+import Analysis.Laughlin.Spin.GenericOrthogonality
 
 namespace OAI
 

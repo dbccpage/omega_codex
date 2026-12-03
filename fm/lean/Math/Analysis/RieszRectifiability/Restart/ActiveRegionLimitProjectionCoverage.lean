@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitCharts
-import analysis.riesz_rectifiability.surfaces.ContinuousPerturbedBallCoverage
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitCharts
+import Analysis.RieszRectifiability.Surfaces.ContinuousPerturbedBallCoverage
 
 namespace OAI
 

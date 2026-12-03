@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.ProjectiveHyperplanePowers
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.ProjectiveHyperplanePowers
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Intrinsic Projective Powers -/
 

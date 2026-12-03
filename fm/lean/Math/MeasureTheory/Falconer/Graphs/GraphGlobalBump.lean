@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.GraphGlobalChart
+import MeasureTheory.Falconer.Graphs.GraphGlobalChart
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.PolynomialShiftedRegularSequence
-import algebraic_geometry.cycle_class.thom.tensor.ProductRightBaseChange
-import algebraic_geometry.cycle_class.thom.tensor.BalanceIdeal
+import AlgebraicGeometry.CycleClass.Thom.PolynomialShiftedRegularSequence
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductRightBaseChange
+import AlgebraicGeometry.CycleClass.Thom.Tensor.BalanceIdeal
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 
 /-! # Polynomial Tensor Regular Sequence -/

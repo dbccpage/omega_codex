@@ -1,4 +1,4 @@
-import analysis.numerical_range.DomainBound
+import Analysis.NumericalRange.DomainBound
 
 namespace OAI
 

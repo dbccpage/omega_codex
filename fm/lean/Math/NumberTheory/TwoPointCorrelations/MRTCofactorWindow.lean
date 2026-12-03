@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTWeightedPrefix
-import number_theory.two_point_correlations.MRTCoarseFactorization
+import NumberTheory.TwoPointCorrelations.MRTWeightedPrefix
+import NumberTheory.TwoPointCorrelations.MRTCoarseFactorization
 
 namespace OAI
 

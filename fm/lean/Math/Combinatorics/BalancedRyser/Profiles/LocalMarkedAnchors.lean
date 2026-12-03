@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalCoverMarking
-import combinatorics.balanced_ryser.local.LocalParentMap
+import Combinatorics.BalancedRyser.Local.LocalCoverMarking
+import Combinatorics.BalancedRyser.Local.LocalParentMap
 
 namespace OAI
 

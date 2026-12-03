@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.AnalyticInverseImage
-import algebraic_geometry.complex_multiplication.HomFunctorMap
-import algebraic_geometry.cohomology.GlobalSections
+import AlgebraicGeometry.ComplexMultiplication.Reference.AnalyticInverseImage
+import AlgebraicGeometry.ComplexMultiplication.HomFunctorMap
+import AlgebraicGeometry.Cohomology.GlobalSections
 
 /-! # Hom Pullback -/
 

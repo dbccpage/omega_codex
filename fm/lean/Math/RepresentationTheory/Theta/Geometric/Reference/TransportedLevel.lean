@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.TransportedFieldMarking
-import representation_theory.theta.geometric.reference_universal.LevelExponential
-import representation_theory.theta.geometric.relative.RationalExponential
+import RepresentationTheory.Theta.Geometric.Reference.TransportedFieldMarking
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.LevelExponential
+import RepresentationTheory.Theta.Geometric.Relative.RationalExponential
 
 /-! # Transported Level -/
 

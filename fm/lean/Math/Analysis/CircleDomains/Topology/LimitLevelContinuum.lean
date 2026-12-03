@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.NestedCompactContinua
+import Analysis.CircleDomains.Topology.NestedCompactContinua
 import Mathlib.Topology.UniformSpace.UniformConvergence
 import Mathlib.Topology.MetricSpace.Basic
 import Mathlib.Topology.MetricSpace.UniformConvergence

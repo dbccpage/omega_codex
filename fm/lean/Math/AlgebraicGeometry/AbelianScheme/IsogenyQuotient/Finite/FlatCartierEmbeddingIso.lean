@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 
 /-! # Flat Cartier Embedding Iso -/

@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.RandomOrbitAlmostSure
-import probability.invariant_ising.pressure.GeneralSpectralPressure
+import Probability.InvariantIsing.Pressure.RandomOrbitAlmostSure
+import Probability.InvariantIsing.Pressure.GeneralSpectralPressure
 
 namespace OAI
 

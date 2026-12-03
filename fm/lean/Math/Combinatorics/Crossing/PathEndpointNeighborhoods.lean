@@ -1,4 +1,4 @@
-import combinatorics.crossing.PathSubarc
+import Combinatorics.Crossing.PathSubarc
 import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.DescentRankPortMounted
-import hierarchy.DescentPhysicalBeforeRankPorts
-import hierarchy.DescentPhysicalResetActorOutput
+import Hierarchy.DescentRankPortMounted
+import Hierarchy.DescentPhysicalBeforeRankPorts
+import Hierarchy.DescentPhysicalResetActorOutput
 
 namespace OAI
 /-! # Read the reset rank ports from the same memory as the whole physical date -/

@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.FunctionalTransforms
-import combinatorics.honeycomb_chords.OrderedDeterminants
+import Combinatorics.HoneycombChords.FunctionalTransforms
+import Combinatorics.HoneycombChords.OrderedDeterminants
 
 namespace OAI
 

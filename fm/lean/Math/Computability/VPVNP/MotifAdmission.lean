@@ -1,4 +1,4 @@
-import computability.vpvnp.MotifWidths
+import Computability.VPVNP.MotifWidths
 import Mathlib.Data.Nat.Sqrt
 import Mathlib.Data.Nat.Size
 

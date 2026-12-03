@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.BlockMatching
+import Combinatorics.FiniteCircle.BlockMatching
 
 namespace OAI
 

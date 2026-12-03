@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ExteriorShiftIntegrality
-import group_theory.polycyclic_recognition.algebra.PolynomialOrbitExterior
+import GroupTheory.PolycyclicRecognition.Analysis.ExteriorShiftIntegrality
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialOrbitExterior
 
 namespace OAI
 

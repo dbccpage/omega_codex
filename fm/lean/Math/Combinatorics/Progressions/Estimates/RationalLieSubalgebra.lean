@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Quotient.Basic
-import combinatorics.progressions.geometry.LieStructureTransport
-import combinatorics.progressions.nilpotent.BCHNonlinearRemainder
+import Combinatorics.Progressions.Geometry.LieStructureTransport
+import Combinatorics.Progressions.Nilpotent.BCHNonlinearRemainder
 
 namespace OAI
 

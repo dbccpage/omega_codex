@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RandomRootSieve
-import number_theory.joint_dickman.amplification.RootSelection
+import NumberTheory.JointDickman.Arithmetic.RandomRootSieve
+import NumberTheory.JointDickman.Amplification.RootSelection
 
 namespace OAI
 

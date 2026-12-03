@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PrincipalValue
+import Analysis.PDE.Schauder.Calculus.Schauder.PrincipalValue
 
 /-! The actual Newtonian convolution and its classical derivatives for smooth compact data. -/
 

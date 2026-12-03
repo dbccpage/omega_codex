@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.MovingPrimeIndependence
+import NumberTheory.JointDickman.Arithmetic.MovingPrimeIndependence
 
 namespace OAI
 

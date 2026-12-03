@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.RetainedMean
+import InformationTheory.QuantumCircuit.RetainedMean
 
 namespace OAI
 

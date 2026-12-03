@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeBoundedInputPrimitive
-import geometry.taming_compatibility.hodge.HodgeInputDuhamel
+import Geometry.TamingCompatibility.Hodge.HodgeBoundedInputPrimitive
+import Geometry.TamingCompatibility.Hodge.HodgeInputDuhamel
 
 namespace OAI
 

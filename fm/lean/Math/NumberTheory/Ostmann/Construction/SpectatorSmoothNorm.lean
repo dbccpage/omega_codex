@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SpectatorProductNorm
+import NumberTheory.Ostmann.Construction.SpectatorProductNorm
 
 namespace OAI
 

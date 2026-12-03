@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityRateLimits
-import probability.diluted_spin.PerturbedEnergyMean
-import probability.diluted_spin.RootProductLaw
+import Probability.DilutedSpin.CavityRateLimits
+import Probability.DilutedSpin.PerturbedEnergyMean
+import Probability.DilutedSpin.RootProductLaw
 
 namespace OAI
 

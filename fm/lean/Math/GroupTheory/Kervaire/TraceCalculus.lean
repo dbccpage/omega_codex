@@ -1,4 +1,4 @@
-import group_theory.kervaire.ScalarPhase
+import GroupTheory.Kervaire.ScalarPhase
 
 namespace OAI
 

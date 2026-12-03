@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkWrapped
-import computability.border_vnp.PackedFrozenSelectedPre
-import computability.border_vnp.PackedFrozenPrepImage
-import computability.border_vnp.PackedFrozenTapePreTransport
+import Computability.BorderVNP.PackedInheritedWorkWrapped
+import Computability.BorderVNP.PackedFrozenSelectedPre
+import Computability.BorderVNP.PackedFrozenPrepImage
+import Computability.BorderVNP.PackedFrozenTapePreTransport
 
 /-! # Exact sparse program image on every selected physical epoch input -/
 

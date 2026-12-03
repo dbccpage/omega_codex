@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPreChart
+import ThreeFlat.Diagonal.CompressorPreChart
 
 namespace OAI
 /-! # Linear-order materialization of the old AB/CD demand pair for every physical motif -/

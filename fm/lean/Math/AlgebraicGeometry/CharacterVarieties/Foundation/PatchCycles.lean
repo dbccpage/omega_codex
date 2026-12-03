@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.ComplementaryPatches
+import AlgebraicGeometry.CharacterVarieties.Foundation.ComplementaryPatches
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualCorrectedPrincipalBlockFamilyError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualCorrectedPrincipalBlockFamilyError
 
 namespace OAI
 

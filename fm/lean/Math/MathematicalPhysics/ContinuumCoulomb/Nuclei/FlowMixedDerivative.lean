@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.PublishedFlowInput
+import MathematicalPhysics.ContinuumCoulomb.Reduction.PublishedFlowInput
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.coordinates.TensorTailMap
-import algebra.auslander_reiten.tensor.ExternalTensorResolution
-import algebra.auslander_reiten.resolutions.ResolutionCokernel
-import algebra.auslander_reiten.bar.TwistedBarTensorRegular
-import algebra.auslander_reiten.cones.TwoConeBaseRestriction
+import Algebra.AuslanderReiten.Coordinates.TensorTailMap
+import Algebra.AuslanderReiten.Tensor.ExternalTensorResolution
+import Algebra.AuslanderReiten.Resolutions.ResolutionCokernel
+import Algebra.AuslanderReiten.Bar.TwistedBarTensorRegular
+import Algebra.AuslanderReiten.Cones.TwoConeBaseRestriction
 
 namespace OAI
 

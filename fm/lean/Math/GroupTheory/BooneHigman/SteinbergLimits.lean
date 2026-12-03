@@ -1,5 +1,5 @@
-import group_theory.boone_higman.Corners
-import group_theory.boone_higman.MappingTori
+import GroupTheory.BooneHigman.Corners
+import GroupTheory.BooneHigman.MappingTori
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.QuantitativeCover
+import Analysis.Fourier.Restriction.QuantitativeCover
 
 noncomputable section
 namespace OAI.Analysis.Fourier.Restriction

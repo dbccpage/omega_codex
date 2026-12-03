@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricMeasureFinite
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricMeasureFinite
 import Mathlib.MeasureTheory.Measure.OpenPos
 
 /-! # Chart Measure -/

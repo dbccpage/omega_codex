@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.WeightedGeneratorFamily
-import algebraic_geometry.resolution.blowups.relative.CoefficientBaseChange
+import AlgebraicGeometry.Resolution.Blowups.WeightedGeneratorFamily
+import AlgebraicGeometry.Resolution.Blowups.Relative.CoefficientBaseChange
 
 /-! # Weighted Family Naturality -/
 

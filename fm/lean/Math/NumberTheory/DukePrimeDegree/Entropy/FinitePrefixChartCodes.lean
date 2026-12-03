@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.FiniteTransverseCode
+import NumberTheory.DukePrimeDegree.Geometry.FiniteTransverseCode
 
 namespace OAI
 

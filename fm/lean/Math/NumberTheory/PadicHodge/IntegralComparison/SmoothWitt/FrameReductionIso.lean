@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ReductionCharacterization
-import number_theory.padic_hodge.integral_comparison.PrimePowerTransitionKernel
-import number_theory.padic_hodge.integral_comparison.smooth_witt.FrameTransition
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ReductionCharacterization
+import NumberTheory.PadicHodge.IntegralComparison.PrimePowerTransitionKernel
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.FrameTransition
 
 /-! # Frame Reduction Iso -/
 

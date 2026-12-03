@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMFieldLoop
-import hierarchy.ProtocolRAMEmit
-import hierarchy.TaggedShorterCheapCPU
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.ProtocolRAMFieldLoop
+import Hierarchy.ProtocolRAMEmit
+import Hierarchy.TaggedShorterCheapCPU
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Cheap-opcode emission from the padded accepted board -/

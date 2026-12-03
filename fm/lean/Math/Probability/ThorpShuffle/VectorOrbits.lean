@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.SymmetricFamilies
+import Probability.ThorpShuffle.SymmetricFamilies
 
 namespace OAI
 

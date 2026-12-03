@@ -1,4 +1,4 @@
-import probability.signed_sweeps.BaseCases
+import Probability.SignedSweeps.BaseCases
 
 namespace OAI
 

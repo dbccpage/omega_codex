@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselLogIntegral
+import NumberTheory.CubicMoment.Estimates.CubicBesselLogIntegral
 
 namespace OAI
 

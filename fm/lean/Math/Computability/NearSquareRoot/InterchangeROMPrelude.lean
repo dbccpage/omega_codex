@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMFrontPrepare
-import computability.near_square_root.InterchangeROMFrontBranch
-import computability.near_square_root.InterchangeROMDriver
+import Computability.NearSquareRoot.InterchangeROMFrontPrepare
+import Computability.NearSquareRoot.InterchangeROMFrontBranch
+import Computability.NearSquareRoot.InterchangeROMDriver
 
 /-! # A fixed physical prelude for every interchange template -/
 

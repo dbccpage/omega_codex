@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingRealCells
-import number_theory.ostmann.arithmetic.MovingIntegerCells
-import number_theory.ostmann.arithmetic.CommonRootMesh
+import NumberTheory.Ostmann.Arithmetic.MovingRealCells
+import NumberTheory.Ostmann.Arithmetic.MovingIntegerCells
+import NumberTheory.Ostmann.Arithmetic.CommonRootMesh
 
 namespace OAI
 

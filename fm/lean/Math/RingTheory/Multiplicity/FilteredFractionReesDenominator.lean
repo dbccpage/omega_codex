@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RestrictedPolynomialImageCechComparisonHomology
+import RingTheory.Multiplicity.RestrictedPolynomialImageCechComparisonHomology
 
 namespace OAI
 

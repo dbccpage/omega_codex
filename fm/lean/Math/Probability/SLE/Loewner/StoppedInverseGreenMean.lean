@@ -1,6 +1,6 @@
-import probability.sle.mass.StoppedInverseMass
-import probability.sle.geometry.RestartHalfPlaneGreen
-import probability.sle.loewner.FreshCapacityWitness
+import Probability.SLE.Mass.StoppedInverseMass
+import Probability.SLE.Geometry.RestartHalfPlaneGreen
+import Probability.SLE.Loewner.FreshCapacityWitness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.WordChartTranslations
-import group_theory.polycyclic_recognition.geometry.WordChartHeight
-import group_theory.polycyclic_recognition.analysis.WordChartSmallProducts
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartTranslations
+import GroupTheory.PolycyclicRecognition.Geometry.WordChartHeight
+import GroupTheory.PolycyclicRecognition.Analysis.WordChartSmallProducts
 
 namespace OAI
 

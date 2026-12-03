@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.SignedWitness
-import linear_algebra.spectral_books.BorderCharacteristic
+import LinearAlgebra.SpectralBooks.SignedWitness
+import LinearAlgebra.SpectralBooks.BorderCharacteristic
 
 /-! # The circuit-size bound throughout one characteristic
 

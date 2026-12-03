@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ShortForward
-import analysis.biholder_transport.convexity.ParametricShortLowerEnvelope
-import analysis.biholder_transport.contact.CoordinateScalarSupport
+import Analysis.BiholderTransport.Regularity.ShortForward
+import Analysis.BiholderTransport.Convexity.ParametricShortLowerEnvelope
+import Analysis.BiholderTransport.Contact.CoordinateScalarSupport
 
 namespace OAI
 

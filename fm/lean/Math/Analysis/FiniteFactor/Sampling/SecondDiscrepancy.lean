@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.SecondLevelAE
+import Analysis.FiniteFactor.Sampling.SecondLevelAE
 
 namespace OAI
 

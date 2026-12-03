@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.StepOneSplittingBudget
-import combinatorics.progressions.linear.StepOneGradedKernel
+import Combinatorics.Progressions.Dynamics.StepOneSplittingBudget
+import Combinatorics.Progressions.Linear.StepOneGradedKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.PrincipalExteriorGerm
-import analysis.circle_domains.topology.LimitSphereExtension
-import analysis.circle_domains.selection.ExteriorDecay
+import Analysis.CircleDomains.Selection.PrincipalExteriorGerm
+import Analysis.CircleDomains.Topology.LimitSphereExtension
+import Analysis.CircleDomains.Selection.ExteriorDecay
 
 namespace OAI
 

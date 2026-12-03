@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.SharedGroupInputBudget
-import combinatorics.edit_approximation.geometry.LocalGroupBudget
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.SharedGroupInputBudget
+import Combinatorics.EditApproximation.Geometry.LocalGroupBudget
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

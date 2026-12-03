@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.DivisorGraphParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.PolarizationTypeLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.TranslationDivisorPolarization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.DivisorGraphParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.PolarizationTypeLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.TranslationDivisorPolarization
 
 /-! # Polarization Parameter -/
 

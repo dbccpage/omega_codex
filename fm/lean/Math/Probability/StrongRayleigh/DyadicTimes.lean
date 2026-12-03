@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.BrownianKolmogorov
+import Probability.StrongRayleigh.BrownianKolmogorov
 
 namespace OAI
 

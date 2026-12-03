@@ -1,1 +1,1 @@
-import combinatorics.honeycomb_corridor.EulerRank
+import Combinatorics.HoneycombCorridor.EulerRank

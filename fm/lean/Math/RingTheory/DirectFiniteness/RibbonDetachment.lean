@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.RibbonRestriction
+import RingTheory.DirectFiniteness.RibbonRestriction
 
 namespace OAI
 

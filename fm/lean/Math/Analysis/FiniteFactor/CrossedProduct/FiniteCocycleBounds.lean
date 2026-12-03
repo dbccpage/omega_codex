@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.StageOperator
-import analysis.finite_factor.crossed_product.ConvolutionCocycle
+import Analysis.FiniteFactor.CrossedProduct.StageOperator
+import Analysis.FiniteFactor.CrossedProduct.ConvolutionCocycle
 
 namespace OAI
 

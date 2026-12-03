@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.RelativeChainD
-import algebraic_geometry.cycle_class.geometric.DualComplexNaturality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainD
+import AlgebraicGeometry.CycleClass.Geometric.DualComplexNaturality
 
 /-! # Relative Universal Coefficient Naturality -/
 

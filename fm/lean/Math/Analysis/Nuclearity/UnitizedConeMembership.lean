@@ -1,5 +1,5 @@
-import analysis.nuclearity.UnitizedCoefficientConvexity
-import analysis.nuclearity.UnitizedCoefficientMaps
+import Analysis.Nuclearity.UnitizedCoefficientConvexity
+import Analysis.Nuclearity.UnitizedCoefficientMaps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ReversedTags
-import analysis.circle_domains.topology.AffineBoundaryTolls
+import Analysis.CircleDomains.Selection.ReversedTags
+import Analysis.CircleDomains.Topology.AffineBoundaryTolls
 
 namespace OAI
 

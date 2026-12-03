@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.FunctionsMapRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.FunctionsMapRigidity
 
 /-! # Functions From Affine Factorization -/
 

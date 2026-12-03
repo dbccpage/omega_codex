@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideHeaderWires
-import hierarchy.ProbeFixedWideHostPins
-import hierarchy.ProbeFixedBroadcastCap
-import hierarchy.ProbeFixedFundedHeader
-import hierarchy.TaggedWideInputInverse
+import Hierarchy.TaggedWideHeaderWires
+import Hierarchy.ProbeFixedWideHostPins
+import Hierarchy.ProbeFixedBroadcastCap
+import Hierarchy.ProbeFixedFundedHeader
+import Hierarchy.TaggedWideInputInverse
 
 namespace OAI
 /-! # The physical input of both native programs, including the inverse permutation pass -/

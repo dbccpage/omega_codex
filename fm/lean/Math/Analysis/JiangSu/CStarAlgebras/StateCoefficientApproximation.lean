@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nuclearity.NuclearNormApproximation
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nuclearity.NuclearNormApproximation
 
 namespace OAI
 

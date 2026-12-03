@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.common.BundleGraphPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.TensorAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Common.BundleGraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.TensorAmpleness
 
 /-! # External Square Embedding -/
 

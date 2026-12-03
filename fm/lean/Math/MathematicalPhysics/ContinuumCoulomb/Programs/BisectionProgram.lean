@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.BisectionRegisters
-import computability.quantum_factoring.BitStackProcedures
+import MathematicalPhysics.ContinuumCoulomb.Programs.BisectionRegisters
+import Computability.QuantumFactoring.BitStackProcedures
 
 namespace OAI
 

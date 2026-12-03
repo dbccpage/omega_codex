@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTTableStageSlots
-import computability.near_square_root.CRTTablePrefixProgram
-import computability.near_square_root.CRTTableBenesQuery
+import Computability.NearSquareRoot.CRTTableStageSlots
+import Computability.NearSquareRoot.CRTTablePrefixProgram
+import Computability.NearSquareRoot.CRTTableBenesQuery
 
 /-! # Physical generation of complete batch headers for CRT switch layers -/
 

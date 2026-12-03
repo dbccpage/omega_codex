@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.Model
-import combinatorics.matching_count.sampling.AssignmentEquiv
+import Combinatorics.MatchingCount.Model
+import Combinatorics.MatchingCount.Sampling.AssignmentEquiv
 
 namespace OAI
 

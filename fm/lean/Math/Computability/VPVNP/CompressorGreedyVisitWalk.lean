@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorGreedyPrepareProgress
-import computability.vpvnp.CompressorGreedyReadProgress
-import computability.vpvnp.CompressorGreedyLevelPlan
-import computability.vpvnp.CompressorRecordsShrinkGreedy
-import computability.vpvnp.CompressorSourceOnline
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorGreedyPrepareProgress
+import Computability.VPVNP.CompressorGreedyReadProgress
+import Computability.VPVNP.CompressorGreedyLevelPlan
+import Computability.VPVNP.CompressorRecordsShrinkGreedy
+import Computability.VPVNP.CompressorSourceOnline
+import Computability.VPVNP.CompressorSourceWalk
 
 /-!
 # Six consecutive native visits that compute the shrinking directory

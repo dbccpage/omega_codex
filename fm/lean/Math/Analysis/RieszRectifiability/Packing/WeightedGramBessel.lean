@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.FiniteWeightedSchur
-import analysis.riesz_rectifiability.kernel.L2Pairings
+import Analysis.RieszRectifiability.Packing.FiniteWeightedSchur
+import Analysis.RieszRectifiability.Kernel.L2Pairings
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.ScalarApproximation
+import NumberTheory.Quaternion.Arithmetic.ScalarApproximation
 
 /-! # Finite Scalar Density -/
 

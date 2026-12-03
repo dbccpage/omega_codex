@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.HotRatioCollisionTrace
-import mathematical_physics.boltzmann.branching.WeightedHotRegularity
-import mathematical_physics.boltzmann.branching.ZeroProfileParameters
-import mathematical_physics.boltzmann.jets.JetFamilyBounds
+import MathematicalPhysics.Boltzmann.Branching.HotRatioCollisionTrace
+import MathematicalPhysics.Boltzmann.Branching.WeightedHotRegularity
+import MathematicalPhysics.Boltzmann.Branching.ZeroProfileParameters
+import MathematicalPhysics.Boltzmann.Jets.JetFamilyBounds
 
 namespace OAI
 

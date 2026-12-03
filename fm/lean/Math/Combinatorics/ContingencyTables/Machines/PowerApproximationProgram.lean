@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.RoundedPowerProgram
+import Combinatorics.ContingencyTables.Machines.RoundedPowerProgram
 
 namespace OAI
 

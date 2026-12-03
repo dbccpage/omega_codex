@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldSpinLinear
-import probability.invariant_ising.fields.FieldScalarLogCoshSecond
+import Probability.InvariantIsing.Fields.FieldSpinLinear
+import Probability.InvariantIsing.Fields.FieldScalarLogCoshSecond
 
 namespace OAI
 

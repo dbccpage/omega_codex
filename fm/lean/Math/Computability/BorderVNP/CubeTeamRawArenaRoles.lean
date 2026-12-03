@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeTeamRawArenaSides
+import Computability.BorderVNP.CubeTeamRawArenaSides
 
 /-! # Native returning roles preserve the raw scan's actual source and cursors -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.vertex_algebra.CoefficientDifferentiated
-import representation_theory.vertex_algebra.RegularizerFactorAdd
+import RepresentationTheory.VertexAlgebra.CoefficientDifferentiated
+import RepresentationTheory.VertexAlgebra.RegularizerFactorAdd
 
 namespace OAI
 

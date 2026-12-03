@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.veronese.ProjectiveComap
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomogeneousLocalRingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Veronese.ProjectiveComap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomogeneousLocalRingMap
 
 /-! # Structure Sheaf Map -/
 

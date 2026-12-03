@@ -1,4 +1,4 @@
-import probability.trace_reconstruction.Ranks
+import Probability.TraceReconstruction.Ranks
 
 namespace OAI
 

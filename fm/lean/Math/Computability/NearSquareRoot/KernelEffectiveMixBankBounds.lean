@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelEffectiveMixBankPacket
+import Computability.NearSquareRoot.KernelEffectiveMixBankPacket
 
 /-! # Live storage and timing for a generated bank mix
 

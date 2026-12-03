@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseMeasured
-import hierarchy.ProtocolRAMPurchaseSignedAllocation
-import hierarchy.ProbeStagePublicGroups
+import Hierarchy.ProtocolRAMPurchaseMeasured
+import Hierarchy.ProtocolRAMPurchaseSignedAllocation
+import Hierarchy.ProbeStagePublicGroups
 
 namespace OAI
 /-! # The occupied-bank interface of the actual subdivision program

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalEmittedPrefixOwner
-import computability.border_vnp.DiagonalNativeInputAt
+import Computability.BorderVNP.DiagonalEmittedPrefixOwner
+import Computability.BorderVNP.DiagonalNativeInputAt
 
 /-! # Acquire the selected sparse input and its owner table from the same patch -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.LocalMountains
-import analysis.biholder_transport.coordinates.ChartGradientMap
-import analysis.biholder_transport.regularity.SecondFderivAdd
+import Analysis.BiholderTransport.LinearAlgebra.LocalMountains
+import Analysis.BiholderTransport.Coordinates.ChartGradientMap
+import Analysis.BiholderTransport.Regularity.SecondFderivAdd
 
 namespace OAI
 

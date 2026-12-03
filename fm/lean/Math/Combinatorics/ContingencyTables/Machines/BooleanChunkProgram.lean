@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseWordProgram
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetSceneRead
-import hierarchy.DescentResetTrunkProjectedHeaders
-import hierarchy.DescentResetTrunkScalarBanks
+import Hierarchy.DescentPhysicalResetSceneRead
+import Hierarchy.DescentResetTrunkProjectedHeaders
+import Hierarchy.DescentResetTrunkScalarBanks
 
 namespace OAI
 /-! # Broadcast headers and descriptors on the completed physical reset treatment -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.CotangentEvaluation
+import AlgebraicGeometry.ComplexMultiplication.Reference.CotangentEvaluation
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! # Chart Evaluation Analytic -/

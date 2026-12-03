@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedActivation
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedPlanarOrbit
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedActivation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedPlanarOrbit
 
 namespace OAI
 

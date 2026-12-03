@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BinaryMixingBounds
+import Combinatorics.HadwigerCounterexample.BinaryMixingBounds
 
 namespace OAI
 

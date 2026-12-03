@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.FormulaLanes
+import Computability.MultitapeWeakETH.FormulaLanes
 
 /-! # Realization of the formula count on a state of the iterated compressor -/
 

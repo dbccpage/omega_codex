@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryCompilerRows
-import computability.border_vnp.PackedHistoryFlatPrivateSites
+import Computability.BorderVNP.PackedHistoryCompilerRows
+import Computability.BorderVNP.PackedHistoryFlatPrivateSites
 
 /-! # Compiler bounds of the flattened private programs returned by an epoch -/
 

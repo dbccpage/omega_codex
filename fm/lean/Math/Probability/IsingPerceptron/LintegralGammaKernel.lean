@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ising_perceptron.LabeledSampling
-import probability.ising_perceptron.MapWithDensityEquiv
+import Probability.IsingPerceptron.LabeledSampling
+import Probability.IsingPerceptron.MapWithDensityEquiv
 
 namespace OAI
 

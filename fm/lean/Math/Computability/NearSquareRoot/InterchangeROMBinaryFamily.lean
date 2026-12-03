@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMBinaryInterface
-import computability.near_square_root.PhysicalWalshAgendaOps
-import computability.near_square_root.PhysicalWalshCompileBank
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.InterchangeROMBinaryInterface
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Compiling the native binary rectangular program
 

@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.RootedTemplateEdgesCard
-import combinatorics.triangle_removal.process.RelativeNoiseExit
-import combinatorics.triangle_removal.tracking.CodegreeVertexCount
-import combinatorics.triangle_removal.tracking.CodegreeNoiseRadius
-import combinatorics.triangle_removal.tracking.PrefixEdgeRadius
+import Combinatorics.TriangleRemoval.Tracking.RootedTemplateEdgesCard
+import Combinatorics.TriangleRemoval.Process.RelativeNoiseExit
+import Combinatorics.TriangleRemoval.Tracking.CodegreeVertexCount
+import Combinatorics.TriangleRemoval.Tracking.CodegreeNoiseRadius
+import Combinatorics.TriangleRemoval.Tracking.PrefixEdgeRadius
 
 namespace OAI
 

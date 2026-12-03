@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedBranchEvents
-import hierarchy.DescentOrdinarySlotDegree
+import Hierarchy.DescentDatedBranchEvents
+import Hierarchy.DescentOrdinarySlotDegree
 
 namespace OAI
 /-! The degree belongs to the reached object named by the cut. Its index starts

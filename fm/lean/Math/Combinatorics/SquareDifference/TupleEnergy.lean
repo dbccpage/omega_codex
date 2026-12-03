@@ -1,4 +1,4 @@
-import combinatorics.square_difference.MatrixBounds
+import Combinatorics.SquareDifference.MatrixBounds
 
 namespace OAI
 

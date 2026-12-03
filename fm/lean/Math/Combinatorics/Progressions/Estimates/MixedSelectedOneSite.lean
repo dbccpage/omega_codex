@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.SelectedResidueCenterMix
-import combinatorics.progressions.probability.TranslatedSelectedOneSiteLaw
+import Combinatorics.Progressions.Lattices.SelectedResidueCenterMix
+import Combinatorics.Progressions.Probability.TranslatedSelectedOneSiteLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPencilDyadicMix
-import computability.near_square_root.KernelPassFrequency
+import Computability.NearSquareRoot.KernelPencilDyadicMix
+import Computability.NearSquareRoot.KernelPassFrequency
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 /-! # Spectral action of both compressed check banks in dyadic coordinates -/

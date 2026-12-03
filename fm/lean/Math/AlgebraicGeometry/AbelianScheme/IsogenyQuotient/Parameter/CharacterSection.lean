@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SliceKernelPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicativeUnitEquiv
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SliceKernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicativeUnitEquiv
 
 /-! # Character Section -/
 

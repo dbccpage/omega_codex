@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.DistinguishedComplementMass
-import number_theory.cubic_moment.decomposition.DistinguishedPrimeZero
+import NumberTheory.CubicMoment.Decomposition.DistinguishedComplementMass
+import NumberTheory.CubicMoment.Decomposition.DistinguishedPrimeZero
 
 namespace OAI
 

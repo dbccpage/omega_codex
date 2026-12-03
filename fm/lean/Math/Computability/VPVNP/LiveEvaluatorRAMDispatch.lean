@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.LiveEvaluatorRAM
-import computability.vpvnp.VerifierMachineSimulation
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.LiveEvaluatorRAM
+import Computability.VPVNP.VerifierMachineSimulation
 
 /-!
 # The evaluator's fixed row dispatch in a live group

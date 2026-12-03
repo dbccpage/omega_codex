@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.brown_measure.PurePoint
-import analysis.brown_measure.Weight
+import Analysis.BrownMeasure.PurePoint
+import Analysis.BrownMeasure.Weight
 
 namespace OAI
 

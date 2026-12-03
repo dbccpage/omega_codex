@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedGridSpectrumSize
-import combinatorics.progressions.fourier.AllocatedResidueSpectrum
+import Combinatorics.Progressions.Fourier.AllocatedGridSpectrumSize
+import Combinatorics.Progressions.Fourier.AllocatedResidueSpectrum
 
 namespace OAI
 

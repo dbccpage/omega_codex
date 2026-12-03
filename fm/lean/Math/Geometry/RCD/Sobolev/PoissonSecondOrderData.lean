@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.PoissonBilinearMeasure
-import geometry.rcd.sobolev.LocalPoissonHessianPairing
+import Geometry.RCD.Coordinates.PoissonBilinearMeasure
+import Geometry.RCD.Sobolev.LocalPoissonHessianPairing
 
 namespace OAI
 

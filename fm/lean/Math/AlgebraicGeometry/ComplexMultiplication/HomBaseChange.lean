@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.WeightOne
-import algebraic_geometry.complex_multiplication.ScalarDescent
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
+import AlgebraicGeometry.ComplexMultiplication.ScalarDescent
 import Mathlib.LinearAlgebra.Contraction
 
 /-! # Hom Base Change -/

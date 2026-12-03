@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.InverseTwistDifferential
-import topology.artin_groups.complexes.HomSpace
+import Topology.ArtinGroups.Complexes.InverseTwistDifferential
+import Topology.ArtinGroups.Complexes.HomSpace
 
 namespace OAI
 

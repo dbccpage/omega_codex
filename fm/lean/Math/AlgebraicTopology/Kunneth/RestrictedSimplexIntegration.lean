@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.SimplexFormPullback
-import algebraic_topology.de_rham.comparison.SimplexIntegrationCochain
+import AlgebraicTopology.Kunneth.SimplexFormPullback
+import AlgebraicTopology.DeRham.Comparison.SimplexIntegrationCochain
 
 /-! # Restricted Simplex Integration -/
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticParameterFormula
+import Computability.DegreeRigidity.Computability.ArithmeticParameterFormula
 
 namespace OAI
 

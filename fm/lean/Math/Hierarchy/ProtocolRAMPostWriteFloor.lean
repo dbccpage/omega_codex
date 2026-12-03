@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseStage
+import Hierarchy.ProtocolRAMPurchaseStage
 
 namespace OAI
 /-! # The first possible write of each reported purchase field -/

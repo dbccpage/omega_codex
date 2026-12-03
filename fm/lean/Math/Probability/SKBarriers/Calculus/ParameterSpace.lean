@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.calculus.MarginalPotential
+import Probability.SKBarriers.Calculus.MarginalPotential
 
 namespace OAI
 

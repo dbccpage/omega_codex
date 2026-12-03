@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.CompactThomCup
-import algebraic_geometry.hodge_conjecture.degree_two.SourceThomOpen
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.CompactThomCup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceThomOpen
 
 /-! # Compact Thom Restriction -/
 

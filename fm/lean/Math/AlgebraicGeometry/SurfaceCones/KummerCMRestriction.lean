@@ -3,8 +3,8 @@ Portions of this file have been adapted from an external source.
 The source copyright header and license information are preserved below.
 -/
 
-import algebraic_geometry.surface_cones.ModuleDepth
-import algebraic_geometry.surface_cones.AffineModelRank
+import AlgebraicGeometry.SurfaceCones.ModuleDepth
+import AlgebraicGeometry.SurfaceCones.AffineModelRank
 
 namespace OAI
 

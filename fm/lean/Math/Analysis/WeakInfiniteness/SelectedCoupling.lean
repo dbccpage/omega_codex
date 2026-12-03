@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.FiniteSelection
-import analysis.weak_infiniteness.UniverseCoupling
+import Analysis.WeakInfiniteness.FiniteSelection
+import Analysis.WeakInfiniteness.UniverseCoupling
 
 namespace OAI
 

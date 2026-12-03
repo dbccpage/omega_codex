@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardSheaf
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardSheaf
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
 
 /-! # Cartier Sheaf Point -/
 

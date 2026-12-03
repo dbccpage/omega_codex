@@ -1,6 +1,6 @@
-import measure_theory.falconer.recursion.ParentDiscardedForm
-import measure_theory.falconer.graphs.ParentRetainedEnergy
-import measure_theory.falconer.estimates.ProfileMassError
+import MeasureTheory.Falconer.Recursion.ParentDiscardedForm
+import MeasureTheory.Falconer.Graphs.ParentRetainedEnergy
+import MeasureTheory.Falconer.Estimates.ProfileMassError
 
 namespace OAI
 

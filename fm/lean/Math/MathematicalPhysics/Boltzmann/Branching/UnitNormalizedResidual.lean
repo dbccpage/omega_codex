@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.MassNormalizedCollisionLimits
-import mathematical_physics.boltzmann.branching.InMeasureDifference
+import MathematicalPhysics.Boltzmann.Approximation.MassNormalizedCollisionLimits
+import MathematicalPhysics.Boltzmann.Branching.InMeasureDifference
 
 namespace OAI
 

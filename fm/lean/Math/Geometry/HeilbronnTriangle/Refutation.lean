@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.Definitions
-import geometry.heilbronn_triangle.PowerGap
+import Geometry.HeilbronnTriangle.Definitions
+import Geometry.HeilbronnTriangle.PowerGap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialModelHom
-import group_theory.polycyclic_recognition.algebra.PolynomialModelWords
-import group_theory.polycyclic_recognition.algebra.BasisPolynomialMaps
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelHom
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelWords
+import GroupTheory.PolycyclicRecognition.Algebra.BasisPolynomialMaps
 
 namespace OAI
 

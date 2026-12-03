@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.SmallBalls
+import Probability.GaussianInformation.Kernel.SmallBalls
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

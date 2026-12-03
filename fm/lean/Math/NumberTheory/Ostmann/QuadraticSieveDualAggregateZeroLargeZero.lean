@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDualAggregateZeroLargePartition
+import NumberTheory.Ostmann.QuadraticSieveDualAggregateZeroLargePartition
 
 namespace OAI
 

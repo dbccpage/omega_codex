@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicCenters
-import measure_theory.falconer.estimates.EnergySplitting
+import MeasureTheory.Falconer.Estimates.DyadicCenters
+import MeasureTheory.Falconer.Estimates.EnergySplitting
 
 namespace OAI
 

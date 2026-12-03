@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorSupportedWitness
-import number_theory.dirichlet_l.hecke.DetectorRowCountEndpoint
+import NumberTheory.DirichletL.Hecke.DetectorSupportedWitness
+import NumberTheory.DirichletL.Hecke.DetectorRowCountEndpoint
 
 namespace OAI
 

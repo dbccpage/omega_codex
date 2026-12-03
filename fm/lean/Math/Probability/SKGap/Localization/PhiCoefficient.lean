@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.PhiBounds
+import Probability.SKGap.Localization.PhiBounds
 
 namespace OAI
 

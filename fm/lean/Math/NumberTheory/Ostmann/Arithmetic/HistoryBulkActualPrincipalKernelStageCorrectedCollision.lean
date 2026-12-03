@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CorrectedKernelCollision
+import NumberTheory.Ostmann.Arithmetic.CorrectedKernelCollision
 
 namespace OAI
 

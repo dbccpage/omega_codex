@@ -1,8 +1,8 @@
-import analysis.pureness.tensor.SpatialGroupPolynomialMap
-import analysis.pureness.tensor.SpatialGroupMatrixSlices
-import analysis.pureness.tensor.SpatialSliceCompression
-import analysis.pureness.tensor.SpatialSchurNorm
-import analysis.pureness.group_algebra.SubgroupCosetKernel
+import Analysis.Pureness.Tensor.SpatialGroupPolynomialMap
+import Analysis.Pureness.Tensor.SpatialGroupMatrixSlices
+import Analysis.Pureness.Tensor.SpatialSliceCompression
+import Analysis.Pureness.Tensor.SpatialSchurNorm
+import Analysis.Pureness.GroupAlgebra.SubgroupCosetKernel
 
 namespace OAI
 noncomputable section

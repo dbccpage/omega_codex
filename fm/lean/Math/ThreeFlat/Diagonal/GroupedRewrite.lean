@@ -1,5 +1,5 @@
-import three_flat.diagonal.GroupedPortKernel
-import three_flat.diagonal.HistoryContraction
+import ThreeFlat.Diagonal.GroupedPortKernel
+import ThreeFlat.Diagonal.HistoryContraction
 
 namespace OAI
 /-! # A physical history step produced by simultaneous port motif substitution

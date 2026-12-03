@@ -1,4 +1,4 @@
-import analysis.lp_dimension.DyadicInterpolation
+import Analysis.LpDimension.DyadicInterpolation
 
 namespace OAI
 

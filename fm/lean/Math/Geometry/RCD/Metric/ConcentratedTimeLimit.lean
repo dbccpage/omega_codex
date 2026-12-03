@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ConcentratingProbability
-import geometry.rcd.harmonic.RadialTimeCapacity
+import Geometry.RCD.Metric.ConcentratingProbability
+import Geometry.RCD.Harmonic.RadialTimeCapacity
 
 namespace OAI
 

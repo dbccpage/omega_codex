@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CRTPhase
-import number_theory.ostmann.quadratic_center.TranslatedPoisson
+import NumberTheory.Ostmann.QuadraticCenter.CRTPhase
+import NumberTheory.Ostmann.QuadraticCenter.TranslatedPoisson
 
 namespace OAI
 

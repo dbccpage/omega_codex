@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineLookupDiscard
-import combinatorics.independent_sets.machines.AmbientRelation
+import Combinatorics.IndependentSets.Machines.MachineLookupDiscard
+import Combinatorics.IndependentSets.Machines.AmbientRelation
 
 namespace OAI
 

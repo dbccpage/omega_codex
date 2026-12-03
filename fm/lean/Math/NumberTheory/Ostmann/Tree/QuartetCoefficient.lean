@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetFamilyPullback
-import number_theory.ostmann.tree.QuartetMellinPullback
+import NumberTheory.Ostmann.Tree.QuartetFamilyPullback
+import NumberTheory.Ostmann.Tree.QuartetMellinPullback
 
 namespace OAI
 

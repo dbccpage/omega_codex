@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryScaleGrid
-import combinatorics.edit_approximation.binary.BinaryAffineGuard
+import Combinatorics.EditApproximation.Binary.BinaryScaleGrid
+import Combinatorics.EditApproximation.Binary.BinaryAffineGuard
 
 namespace OAI
 

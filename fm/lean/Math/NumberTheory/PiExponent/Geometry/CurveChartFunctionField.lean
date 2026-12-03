@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.AffineFunctionFieldCompatibility
+import NumberTheory.PiExponent.Ampleness.AffineFunctionFieldCompatibility
 
 namespace OAI
 

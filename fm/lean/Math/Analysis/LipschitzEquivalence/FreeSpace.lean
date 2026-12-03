@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.Model
+import Analysis.LipschitzEquivalence.Model
 
 namespace OAI
 

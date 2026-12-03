@@ -1,5 +1,5 @@
-import computability.vpvnp.ShrinkLocalMaps
-import computability.vpvnp.ShrinkSupplyLocal
+import Computability.VPVNP.ShrinkLocalMaps
+import Computability.VPVNP.ShrinkSupplyLocal
 
 /-!
 # Regrouping all six-party matrices at the sites of the shrinking step

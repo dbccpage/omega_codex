@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FiniteCoefficient
+import NumberTheory.TotientAsymptotic.FiniteCoefficient
 
 namespace OAI
 

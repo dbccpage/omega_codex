@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicResidualFamily
-import representation_theory.theta.kernel.IntrinsicResidualShearDifference
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualFamily
+import RepresentationTheory.Theta.Kernel.IntrinsicResidualShearDifference
 
 /-! # Intrinsic Residual Multiplier -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.UnitConvolutionWeight
+import Analysis.LipschitzHilbert.Fourier.UnitConvolutionWeight
 
 namespace OAI
 

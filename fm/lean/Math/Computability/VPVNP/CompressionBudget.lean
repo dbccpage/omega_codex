@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMClock
-import computability.vpvnp.Compression
-import computability.vpvnp.CompressionParameters
+import Computability.VPVNP.RAMClock
+import Computability.VPVNP.Compression
+import Computability.VPVNP.CompressionParameters
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.Asymptotics.Defs
 

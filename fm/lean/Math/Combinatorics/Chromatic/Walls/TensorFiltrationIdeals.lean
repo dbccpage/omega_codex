@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.RationalTensorDetection
+import Combinatorics.Chromatic.Walls.RationalTensorDetection
 
 namespace OAI
 

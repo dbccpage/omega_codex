@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.KernelTorsion
-import algebraic_geometry.picard.homomorphisms.GroupDescent
+import AlgebraicGeometry.Picard.Homomorphisms.KernelTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.GroupDescent
 
 /-! # Verschiebung -/
 

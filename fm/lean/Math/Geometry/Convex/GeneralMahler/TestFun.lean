@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.MillsLog
+import Geometry.Convex.GeneralMahler.MillsLog
 
 namespace OAI
 /-! Real test functions, all orders of polynomial growth used in the proof. -/

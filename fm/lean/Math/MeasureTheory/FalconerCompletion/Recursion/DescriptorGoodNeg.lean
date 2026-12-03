@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.TensorCapTsupportCoord
-import measure_theory.falconer_completion.recursion.NominalRadius
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.TensorCapTsupportCoord
+import MeasureTheory.FalconerCompletion.Recursion.NominalRadius
 
 namespace OAI
 

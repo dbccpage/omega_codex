@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationInlinePrefix
-import computability.vpvnp.PairVertexImage
+import Computability.VPVNP.PairSimulationInlinePrefix
+import Computability.VPVNP.PairVertexImage
 
 /-!
 # Installing a lowered native table in the final-vertex image

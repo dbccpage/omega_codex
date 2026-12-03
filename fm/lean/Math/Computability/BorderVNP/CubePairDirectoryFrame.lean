@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePairDirectoryModel
-import computability.border_vnp.RoutingISATableSetup
+import Computability.BorderVNP.CubePairDirectoryModel
+import Computability.BorderVNP.RoutingISATableSetup
 
 /-! # Loading the native label-pair directory configuration from the real frame -/
 

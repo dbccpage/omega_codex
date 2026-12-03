@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.ParameterAuxiliaryChoice
-import number_theory.ostmann.quadratic_center.SelectedCommonCenter
+import NumberTheory.Ostmann.QuadraticCenter.ParameterAuxiliaryChoice
+import NumberTheory.Ostmann.QuadraticCenter.SelectedCommonCenter
 
 namespace OAI
 

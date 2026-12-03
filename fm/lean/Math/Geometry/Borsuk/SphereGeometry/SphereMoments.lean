@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.sphere_geometry.SphereMeasure
+import Geometry.Borsuk.SphereGeometry.SphereMeasure
 
 namespace OAI
 

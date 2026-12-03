@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactOperators
-import representation_theory.theta.kernel.IntrinsicUnitaryBasis
-import representation_theory.theta.kernel.IntrinsicUnitaryFieldEquiv
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactOperators
+import RepresentationTheory.Theta.Kernel.IntrinsicUnitaryBasis
+import RepresentationTheory.Theta.Kernel.IntrinsicUnitaryFieldEquiv
 
 /-! # Intrinsic Compact Operator Recovery -/
 

@@ -1,7 +1,7 @@
-import algebraic_topology.products.CapBoundary
-import algebraic_topology.duality.poincare.Manifold
-import algebraic_topology.cohomology.singular.UniversalCoefficient
-import algebraic_topology.singular.Cohomology
+import AlgebraicTopology.Products.CapBoundary
+import AlgebraicTopology.Duality.Poincare.Manifold
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
+import AlgebraicTopology.Singular.Cohomology
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-! # CM Compact Manifold -/

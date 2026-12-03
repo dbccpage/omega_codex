@@ -1,7 +1,7 @@
-import hierarchy.DescentPrimaryTokenCoordinates
-import hierarchy.DescentRegisterArchiveValues
-import hierarchy.DescentResetRecordedPrimary
-import hierarchy.DescentPhysicalOperandMenu
+import Hierarchy.DescentPrimaryTokenCoordinates
+import Hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentResetRecordedPrimary
+import Hierarchy.DescentPhysicalOperandMenu
 
 namespace OAI
 /-! Compact receiver, original root and node coordinates of a registered retained argument. -/

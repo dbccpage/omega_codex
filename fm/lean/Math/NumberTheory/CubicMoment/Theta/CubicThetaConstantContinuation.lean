@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaConstantDirichlet
+import NumberTheory.CubicMoment.Theta.CubicThetaConstantDirichlet
 
 namespace OAI
 

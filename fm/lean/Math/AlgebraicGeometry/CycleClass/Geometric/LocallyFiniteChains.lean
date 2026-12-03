@@ -1,4 +1,4 @@
-import geometry.foundations.ConvexStdSimplexMetric
+import Geometry.Foundations.ConvexStdSimplexMetric
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 import Mathlib.Topology.LocallyFinite
 import Mathlib.Algebra.BigOperators.Finprod

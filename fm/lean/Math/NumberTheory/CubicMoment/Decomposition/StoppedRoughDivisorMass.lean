@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedDivisorPartition
-import number_theory.cubic_moment.decomposition.StoppedSmallDivisorMass
-import number_theory.cubic_moment.decomposition.StoppedLargeDivisorPower
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorPartition
+import NumberTheory.CubicMoment.Decomposition.StoppedSmallDivisorMass
+import NumberTheory.CubicMoment.Decomposition.StoppedLargeDivisorPower
 
 namespace OAI
 

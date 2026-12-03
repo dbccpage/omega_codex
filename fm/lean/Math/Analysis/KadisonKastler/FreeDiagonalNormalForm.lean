@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FreeDiagonalWords
+import Analysis.KadisonKastler.FreeDiagonalWords
 
 namespace OAI
 

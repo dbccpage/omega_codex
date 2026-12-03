@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.locally.PrincipalColonFactorization
-import algebraic_geometry.resolution.blowups.ClosedTransformMap
-import algebraic_geometry.resolution.blowups.global_controlled.Principality
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalColonFactorization
+import AlgebraicGeometry.Resolution.Blowups.ClosedTransformMap
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Principality
 
 /-! # Transform -/
 

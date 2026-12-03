@@ -1,6 +1,6 @@
-import analysis.cotype.ProjectionResolvent
-import analysis.cotype.TimedShiftScalars
-import analysis.cotype.PowerGapScaling
+import Analysis.Cotype.ProjectionResolvent
+import Analysis.Cotype.TimedShiftScalars
+import Analysis.Cotype.PowerGapScaling
 
 namespace OAI
 

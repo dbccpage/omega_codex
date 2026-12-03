@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesBasic
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorBasic
 
 namespace OAI
 

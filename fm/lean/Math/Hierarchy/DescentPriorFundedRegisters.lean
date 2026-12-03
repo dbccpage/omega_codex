@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalFundedRoom
+import Hierarchy.DescentPhysicalFundedRoom
 
 namespace OAI
 /-! # Access to original warm registers before the funded setup begins -/

@@ -1,5 +1,5 @@
-import probability.lattice_passage.CenteredConcentration
-import probability.lattice_passage.CenteredLocalization
+import Probability.LatticePassage.CenteredConcentration
+import Probability.LatticePassage.CenteredLocalization
 
 namespace OAI
 

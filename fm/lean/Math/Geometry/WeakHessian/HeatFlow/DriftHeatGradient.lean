@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatBE
-import geometry.weak_hessian.curvature.GammaCurvatureLowerBound
-import geometry.weak_hessian.heat_flow.WeightedHeatGammaContinuity
-import geometry.weak_hessian.local_bounds.ExponentialODE
+import Geometry.WeakHessian.HeatFlow.WeightedHeatBE
+import Geometry.WeakHessian.Curvature.GammaCurvatureLowerBound
+import Geometry.WeakHessian.HeatFlow.WeightedHeatGammaContinuity
+import Geometry.WeakHessian.LocalBounds.ExponentialODE
 
 namespace OAI
 

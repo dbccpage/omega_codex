@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.DenseLinearOperator
+import Analysis.KadisonSimilarity.Representation.DenseLinearOperator
 import Mathlib.MeasureTheory.Measure.Restrict
 import Mathlib.Topology.Sequences
 

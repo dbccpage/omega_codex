@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotHistoryMachine
-import analysis.matrix_signing.machines.SchurTableCorrectness
+import Analysis.MatrixSigning.Matrices.PivotHistoryMachine
+import Analysis.MatrixSigning.Machines.SchurTableCorrectness
 
 namespace OAI
 

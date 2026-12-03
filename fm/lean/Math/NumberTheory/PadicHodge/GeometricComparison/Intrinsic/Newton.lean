@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.NewtonEquality
-import number_theory.padic_hodge.geometric_comparison.intrinsic.WeilPolynomial
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.NewtonEquality
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.WeilPolynomial
 
 /-! # Newton -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RelativeLocalPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.FieldPullbackEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RelativeLocalPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.FieldPullbackEquality
 
 /-! # Graph Local Polynomial -/
 

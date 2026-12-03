@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HeatBochnerIdentitySource
-import geometry.rcd.sobolev.BochnerCutoffFlux
-import geometry.rcd.sobolev.HarmonicCutoffMassBound
+import Geometry.RCD.Heat.HeatBochnerIdentitySource
+import Geometry.RCD.Sobolev.BochnerCutoffFlux
+import Geometry.RCD.Sobolev.HarmonicCutoffMassBound
 
 namespace OAI
 

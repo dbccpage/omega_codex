@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech.DiagramAugmentationProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.DiagramAugmentationProduct
 
 /-! # Diagram Augmentation Graded Product -/
 

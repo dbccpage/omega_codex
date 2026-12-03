@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeGluedFiber
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeGluedOpen
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductIsoExistence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeGluedFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeGluedOpen
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductIsoExistence
 
 /-! # Chart Gauge Global Product -/
 

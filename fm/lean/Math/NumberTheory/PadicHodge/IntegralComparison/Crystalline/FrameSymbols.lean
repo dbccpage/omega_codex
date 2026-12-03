@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameComplexFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameComplexFunctor
 
 /-! # Frame Symbols -/
 

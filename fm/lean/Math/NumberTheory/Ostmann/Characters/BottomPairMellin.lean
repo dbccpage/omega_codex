@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.MellinParseval
-import number_theory.ostmann.preliminaries.Autocorrelation
-import number_theory.ostmann.tree.BottomPairCoordinates
+import NumberTheory.Ostmann.Characters.MellinParseval
+import NumberTheory.Ostmann.Preliminaries.Autocorrelation
+import NumberTheory.Ostmann.Tree.BottomPairCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundStageOneNameLifting
-import set_theory.partition_principle.geometry.GroundMainFinalRefinementSystem
+import SetTheory.PartitionPrinciple.Forcing.GroundStageOneNameLifting
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalRefinementSystem
 
 namespace OAI
 

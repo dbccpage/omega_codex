@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.CechFaces
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.CechFaces
 
 /-! # Cech Complex -/
 

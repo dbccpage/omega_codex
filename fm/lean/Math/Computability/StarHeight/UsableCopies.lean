@@ -1,4 +1,4 @@
-import computability.star_height.OriginBounds
+import Computability.StarHeight.OriginBounds
 
 namespace OAI
 

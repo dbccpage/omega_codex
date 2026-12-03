@@ -1,4 +1,4 @@
-import probability.thorp_routing.TraceModel
+import Probability.ThorpRouting.TraceModel
 
 namespace OAI
 

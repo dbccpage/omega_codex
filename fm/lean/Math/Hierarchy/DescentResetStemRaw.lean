@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Scalar stem descriptors in row-major storage before broadcast -/

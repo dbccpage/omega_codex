@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.AlternatingOrderedSpan
-import number_theory.padic_hodge.integral_comparison.DifferentialFormFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.AlternatingOrderedSpan
+import NumberTheory.PadicHodge.IntegralComparison.DifferentialFormFiniteness
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 /-! # Exact Differential Basis -/

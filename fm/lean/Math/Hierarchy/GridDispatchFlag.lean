@@ -1,7 +1,7 @@
-import hierarchy.GridHonestController
-import hierarchy.GridProgrammed
-import hierarchy.GridNativeEvaluator
-import three_flat.ram.AdmissionPost
+import Hierarchy.GridHonestController
+import Hierarchy.GridProgrammed
+import Hierarchy.GridNativeEvaluator
+import ThreeFlat.RAM.AdmissionPost
 
 namespace OAI
 /-! # The full selector and the physical image of the typed controller

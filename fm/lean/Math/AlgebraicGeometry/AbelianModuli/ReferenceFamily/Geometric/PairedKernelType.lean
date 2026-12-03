@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.PairedTorsionKernels
-import algebraic_geometry.abelian_moduli.reference_family.geometric.PairingCharacters
-import algebraic_geometry.abelian_moduli.reference_family.finite.EtaleKernelModels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.PairedTorsionKernels
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.PairingCharacters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.EtaleKernelModels
 
 /-! # Paired Kernel Type -/
 

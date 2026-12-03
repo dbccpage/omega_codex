@@ -1,4 +1,4 @@
-import geometry.hirsch.Iteration
+import Geometry.Hirsch.Iteration
 
 noncomputable section
 

@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.SourceRankLimit
+import Analysis.Pureness.Divisibility.SourceRankLimit
 
 namespace OAI
 namespace CuntzPureness

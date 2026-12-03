@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CorrespondencePullback
+import NumberTheory.DirichletL.Eisenstein.CorrespondencePullback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.JointBooleanStability
-import combinatorics.progressions.lattices.AffineCubeMinorGoodMass
+import Combinatorics.Progressions.Estimates.JointBooleanStability
+import Combinatorics.Progressions.Lattices.AffineCubeMinorGoodMass
 
 namespace OAI
 

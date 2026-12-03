@@ -1,4 +1,4 @@
-import probability.sat_computability.RelaxedCandidates
+import Probability.SATComputability.RelaxedCandidates
 
 namespace OAI
 

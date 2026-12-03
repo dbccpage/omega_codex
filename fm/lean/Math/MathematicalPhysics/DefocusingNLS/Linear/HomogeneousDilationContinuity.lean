@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDilation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDilation
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LipschitzMappedArclength
+import Analysis.CircleDomains.Sobolev.LipschitzMappedArclength
 
 namespace OAI
 

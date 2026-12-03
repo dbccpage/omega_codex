@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.ComplexWeakL2Diagonal
-import mathematical_physics.boltzmann.branching.InverseFourierL2
-import mathematical_physics.boltzmann.collision.VelocityAverageDifference
-import mathematical_physics.boltzmann.compactness.UniformIntegrableCoordinates
+import MathematicalPhysics.Boltzmann.Branching.ComplexWeakL2Diagonal
+import MathematicalPhysics.Boltzmann.Branching.InverseFourierL2
+import MathematicalPhysics.Boltzmann.Collision.VelocityAverageDifference
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrableCoordinates
 
 namespace OAI
 

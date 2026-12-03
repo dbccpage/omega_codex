@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.coxeter.Parabolic
-import topology.artin_groups.coxeter.AltList
-import topology.artin_groups.geometry.TrigPhaseSqPrimitive
+import Topology.ArtinGroups.Coxeter.Parabolic
+import Topology.ArtinGroups.Coxeter.AltList
+import Topology.ArtinGroups.Geometry.TrigPhaseSqPrimitive
 
 namespace OAI
 

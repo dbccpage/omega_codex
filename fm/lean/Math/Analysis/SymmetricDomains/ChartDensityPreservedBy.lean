@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.ChartDensityMeasureLeft
-import analysis.symmetric_domains.LocalHaarEqualMass
+import Analysis.SymmetricDomains.ChartDensityMeasureLeft
+import Analysis.SymmetricDomains.LocalHaarEqualMass
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.localized.DegreePowerFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Localized.DegreePowerFrames
 
 /-! # Negative Power Frames -/
 

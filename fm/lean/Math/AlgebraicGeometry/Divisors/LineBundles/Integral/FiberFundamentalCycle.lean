@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.FiberFundamentalCycle
-import algebraic_geometry.divisors.line_bundles.integral.FiberGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.FiberFundamentalCycle
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberGenericPoint
 
 /-! # Fiber Fundamental Cycle -/
 

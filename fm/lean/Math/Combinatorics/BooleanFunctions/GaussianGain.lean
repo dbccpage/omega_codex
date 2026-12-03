@@ -1,5 +1,5 @@
-import combinatorics.boolean_functions.SmoothGaussian
-import combinatorics.boolean_functions.SmoothSelector
+import Combinatorics.BooleanFunctions.SmoothGaussian
+import Combinatorics.BooleanFunctions.SmoothSelector
 
 namespace OAI
 

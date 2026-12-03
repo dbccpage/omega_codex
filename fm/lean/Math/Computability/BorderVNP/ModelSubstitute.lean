@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.CircuitSize
 
 /-!
 # Shared circuit substitution

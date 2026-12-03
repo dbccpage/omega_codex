@@ -1,5 +1,5 @@
-import probability.diluted_spin.MatrixEnergy
-import probability.diluted_spin.Polarization
+import Probability.DilutedSpin.MatrixEnergy
+import Probability.DilutedSpin.Polarization
 
 namespace OAI
 

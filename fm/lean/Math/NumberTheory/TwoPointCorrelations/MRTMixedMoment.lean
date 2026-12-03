@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTMixedCoefficients
-import number_theory.two_point_correlations.MRTWeightedTail
+import NumberTheory.TwoPointCorrelations.MRTMixedCoefficients
+import NumberTheory.TwoPointCorrelations.MRTWeightedTail
 
 namespace OAI
 

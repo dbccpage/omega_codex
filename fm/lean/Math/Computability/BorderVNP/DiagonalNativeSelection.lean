@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeUnit
-import computability.border_vnp.TeamContractionPaths
+import Computability.BorderVNP.DiagonalNativeUnit
+import Computability.BorderVNP.TeamContractionPaths
 
 /-! # The signed path value of the native evaluator selector
 

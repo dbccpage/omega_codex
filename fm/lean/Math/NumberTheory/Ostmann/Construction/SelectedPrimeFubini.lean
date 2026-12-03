@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Set
-import number_theory.ostmann.construction.FiniteCoordinatePrior
-import number_theory.ostmann.construction.FiniteEnumeration
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.FiniteCoordinatePrior
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

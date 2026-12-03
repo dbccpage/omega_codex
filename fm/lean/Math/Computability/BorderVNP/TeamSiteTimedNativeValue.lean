@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamNativeNonzeroCongr
-import computability.border_vnp.TeamSiteTimedReplay
-import computability.border_vnp.TeamSiteEvents
-import computability.border_vnp.TeamSiteConsistencyPaths
+import Computability.BorderVNP.TeamNativeNonzeroCongr
+import Computability.BorderVNP.TeamSiteTimedReplay
+import Computability.BorderVNP.TeamSiteEvents
+import Computability.BorderVNP.TeamSiteConsistencyPaths
 
 /-! # Equality of the metered and original signed RAM values on every initialized header -/
 

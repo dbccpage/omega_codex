@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.HilbertTimeDecomposition
+import Analysis.LipschitzHilbert.Estimates.HilbertTimeDecomposition
 
 namespace OAI
 

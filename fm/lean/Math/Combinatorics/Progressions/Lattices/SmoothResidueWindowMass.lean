@@ -1,8 +1,8 @@
 import Mathlib.Probability.ProbabilityMassFunction.Integrals
-import combinatorics.progressions.estimates.ComplexNormalizationError
-import combinatorics.progressions.estimates.LowWeightFibers
-import combinatorics.progressions.lattices.SelectedResidueApproximation
-import combinatorics.progressions.probability.PMFPointMassMixture
+import Combinatorics.Progressions.Estimates.ComplexNormalizationError
+import Combinatorics.Progressions.Estimates.LowWeightFibers
+import Combinatorics.Progressions.Lattices.SelectedResidueApproximation
+import Combinatorics.Progressions.Probability.PMFPointMassMixture
 
 namespace OAI
 

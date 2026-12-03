@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.FiberFlatCriterion
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberFlatCriterion
 
 /-! # Residue Cycles Nakayama -/
 

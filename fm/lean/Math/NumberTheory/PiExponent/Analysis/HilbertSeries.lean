@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.PowerSeries.Basic
 import Mathlib.Tactic.NormNum
-import number_theory.pi_exponent.local_algebra.RegularHilbertStep
+import NumberTheory.PiExponent.LocalAlgebra.RegularHilbertStep
 
 namespace OAI
 

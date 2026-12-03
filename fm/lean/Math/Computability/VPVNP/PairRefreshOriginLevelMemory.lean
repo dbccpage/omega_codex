@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshSelectedParser
-import computability.vpvnp.PairRefreshHookGuard
+import Computability.VPVNP.PairRefreshSelectedParser
+import Computability.VPVNP.PairRefreshHookGuard
 
 /-! # Resident data for a selected refresh level -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.Image
-import algebraic_geometry.comparison.betti.AdjunctionComplexUniqueness
+import AlgebraicGeometry.Comparison.Betti.Open.Image
+import AlgebraicGeometry.Comparison.Betti.AdjunctionComplexUniqueness
 
 /-! # Sheafification Complex -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.FilteredSymbolMapCoordinates
-import combinatorics.progressions.polynomial.RealCoordinatePolynomialSymbol
+import Combinatorics.Progressions.Geometry.FilteredSymbolMapCoordinates
+import Combinatorics.Progressions.Polynomial.RealCoordinatePolynomialSymbol
 
 namespace OAI
 

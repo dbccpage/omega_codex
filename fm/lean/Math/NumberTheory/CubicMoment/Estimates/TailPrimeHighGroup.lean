@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTailHighProduct
-import number_theory.cubic_moment.estimates.TailPrimeHeckeGroup
+import NumberTheory.CubicMoment.Estimates.PrimeTailHighProduct
+import NumberTheory.CubicMoment.Estimates.TailPrimeHeckeGroup
 
 namespace OAI
 

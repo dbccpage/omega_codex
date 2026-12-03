@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralGroupMass
-import probability.invariant_ising.pressure.GibbsSecant
+import Probability.InvariantIsing.Spectral.SpectralGroupMass
+import Probability.InvariantIsing.Pressure.GibbsSecant
 
 namespace OAI
 

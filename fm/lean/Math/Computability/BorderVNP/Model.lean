@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.CircuitSize
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.Nullstellensatz

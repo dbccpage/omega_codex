@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.CopyOrthogonality
-import analysis.laughlin.pair.CoupledBasis
+import Analysis.Laughlin.FourBody.CopyOrthogonality
+import Analysis.Laughlin.Pair.CoupledBasis
 
 namespace OAI
 

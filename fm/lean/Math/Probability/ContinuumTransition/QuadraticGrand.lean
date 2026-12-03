@@ -1,4 +1,4 @@
-import probability.continuum_transition.LaplaceEventual
+import Probability.ContinuumTransition.LaplaceEventual
 
 namespace OAI
 

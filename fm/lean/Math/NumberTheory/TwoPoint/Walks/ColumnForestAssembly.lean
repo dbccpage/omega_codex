@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.RegularFamilyNames
-import number_theory.two_point.walks.ColumnPieceMembership
-import number_theory.two_point.walks.CanonicalColumnEncoding
-import number_theory.two_point.walks.ColumnPatternRecovery
+import NumberTheory.TwoPoint.Bounds.RegularFamilyNames
+import NumberTheory.TwoPoint.Walks.ColumnPieceMembership
+import NumberTheory.TwoPoint.Walks.CanonicalColumnEncoding
+import NumberTheory.TwoPoint.Walks.ColumnPatternRecovery
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.StrongInfiniteness
+import Analysis.WeakInfiniteness.StrongInfiniteness
 
 namespace OAI
 

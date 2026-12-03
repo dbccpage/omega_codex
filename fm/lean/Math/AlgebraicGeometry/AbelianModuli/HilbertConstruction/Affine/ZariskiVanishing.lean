@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ZariskiDegreeOneVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeIsomorphismCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.InjectiveSyzygySections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ZariskiDegreeOneVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeIsomorphismCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.InjectiveSyzygySections
 
 /-! # Zariski Vanishing -/
 

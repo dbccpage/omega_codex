@@ -1,4 +1,4 @@
-import geometry.pinned_distances.MinPotentials
+import Geometry.PinnedDistances.MinPotentials
 
 namespace OAI
 

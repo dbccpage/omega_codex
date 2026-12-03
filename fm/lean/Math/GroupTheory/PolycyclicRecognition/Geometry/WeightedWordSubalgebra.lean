@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.TruncatedPrimitiveCoefficients
+import GroupTheory.PolycyclicRecognition.Algebra.TruncatedPrimitiveCoefficients
 import Mathlib.Algebra.Algebra.Subalgebra.Basic
 
 namespace OAI

@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.AverageMajorant
-import mathematical_physics.boltzmann.branching.ChartPointLift
-import mathematical_physics.boltzmann.branching.HotQuadraticGain
-import mathematical_physics.boltzmann.branching.NonnegativeGainCongruence
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.AverageMajorant
+import MathematicalPhysics.Boltzmann.Branching.ChartPointLift
+import MathematicalPhysics.Boltzmann.Branching.HotQuadraticGain
+import MathematicalPhysics.Boltzmann.Branching.NonnegativeGainCongruence
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
 import Mathlib.MeasureTheory.Function.L1Space.Integrable
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.Probability.Kernel.Composition.MapComap

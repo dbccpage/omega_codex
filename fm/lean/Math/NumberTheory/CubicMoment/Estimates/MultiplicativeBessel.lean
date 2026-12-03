@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GramOperator
+import NumberTheory.CubicMoment.Estimates.GramOperator
 import Mathlib.NumberTheory.MulChar.Duality
 
 namespace OAI

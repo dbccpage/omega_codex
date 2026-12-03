@@ -1,11 +1,11 @@
-import probability.free_ising.cavity.BaseMoments
-import probability.free_ising.estimates.ArtanhTaylor
-import probability.free_ising.estimates.WeightedPrimitiveApproximation
-import probability.free_ising.martingales.BoundedMartingaleVariation
-import probability.free_ising.martingales.QuadraticVariation
-import probability.free_ising.martingales.TaylorRemainder
-import probability.free_ising.martingales.TransformL2
-import probability.free_ising.stochastic.CompensatorVariation
+import Probability.FreeIsing.Cavity.BaseMoments
+import Probability.FreeIsing.Estimates.ArtanhTaylor
+import Probability.FreeIsing.Estimates.WeightedPrimitiveApproximation
+import Probability.FreeIsing.Martingales.BoundedMartingaleVariation
+import Probability.FreeIsing.Martingales.QuadraticVariation
+import Probability.FreeIsing.Martingales.TaylorRemainder
+import Probability.FreeIsing.Martingales.TransformL2
+import Probability.FreeIsing.Stochastic.CompensatorVariation
 
 namespace OAI
 

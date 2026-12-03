@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.fourier.AffineFourierField
-import analysis.conductivity.flux.FlatBackgroundTensor
-import analysis.conductivity.fourier.TorusLeadingRealMode
-import analysis.conductivity.fourier.TorusSmoothModeJet
+import Analysis.Conductivity.Fourier.AffineFourierField
+import Analysis.Conductivity.Flux.FlatBackgroundTensor
+import Analysis.Conductivity.Fourier.TorusLeadingRealMode
+import Analysis.Conductivity.Fourier.TorusSmoothModeJet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.PeakHalfspaceTransport
-import probability.benjamini_schramm.CriticalNormalizedCrossing
-import probability.benjamini_schramm.NormalizedExponentComparison
+import Probability.BenjaminiSchramm.PeakHalfspaceTransport
+import Probability.BenjaminiSchramm.CriticalNormalizedCrossing
+import Probability.BenjaminiSchramm.NormalizedExponentComparison
 
 namespace OAI
 

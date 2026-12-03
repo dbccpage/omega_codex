@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPositiveCoreFrozenDirectory
-import computability.border_vnp.DiagonalSameReportVisits
-import computability.border_vnp.PackedBottomReportBundle
+import Computability.BorderVNP.DiagonalPositiveCoreFrozenDirectory
+import Computability.BorderVNP.DiagonalSameReportVisits
+import Computability.BorderVNP.PackedBottomReportBundle
 
 /-! # Native report preparation on the returned bundle bank and digit function -/
 

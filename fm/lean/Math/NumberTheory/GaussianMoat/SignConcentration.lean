@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.SignedArithmetic
+import NumberTheory.GaussianMoat.SignedArithmetic
 
 namespace OAI
 

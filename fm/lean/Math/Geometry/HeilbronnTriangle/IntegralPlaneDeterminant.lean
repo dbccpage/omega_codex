@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.LatticeSplit
-import geometry.heilbronn_triangle.PlaneCovolume
+import Geometry.HeilbronnTriangle.LatticeSplit
+import Geometry.HeilbronnTriangle.PlaneCovolume
 
 namespace OAI
 

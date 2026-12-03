@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.IncomingDisplacement
-import combinatorics.chromatic.walls.PlanarRayOrder
+import Combinatorics.Chromatic.Walls.IncomingDisplacement
+import Combinatorics.Chromatic.Walls.PlanarRayOrder
 
 namespace OAI
 

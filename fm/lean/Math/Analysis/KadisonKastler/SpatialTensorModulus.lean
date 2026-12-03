@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpatialTensorDescent
+import Analysis.KadisonKastler.SpatialTensorDescent
 
 namespace OAI
 

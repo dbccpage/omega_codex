@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.GraphAmplitudeRepresentative
-import measure_theory.falconer.graphs.GraphParentDiameter
-import measure_theory.falconer.graphs.GraphNonedgeErrorScale
+import MeasureTheory.Falconer.Graphs.GraphAmplitudeRepresentative
+import MeasureTheory.Falconer.Graphs.GraphParentDiameter
+import MeasureTheory.Falconer.Graphs.GraphNonedgeErrorScale
 
 namespace OAI
 

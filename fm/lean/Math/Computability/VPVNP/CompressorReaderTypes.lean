@@ -1,5 +1,5 @@
-import computability.vpvnp.MacaulayOrdinary
-import computability.vpvnp.RankCoordinateSelectedAdvice
+import Computability.VPVNP.MacaulayOrdinary
+import Computability.VPVNP.RankCoordinateSelectedAdvice
 
 /-! # Fixed ports of the advised compressor-coordinate reader
 

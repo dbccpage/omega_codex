@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalCollapseCounting
-import computability.degree_rigidity.representation.CountableGroundGeneric
+import Computability.DegreeRigidity.SetModels.InternalCollapseCounting
+import Computability.DegreeRigidity.Representation.CountableGroundGeneric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.UnaryQueryComparison
-import combinatorics.hadwiger_counterexample.EmpiricalInformation
+import Combinatorics.HadwigerCounterexample.UnaryQueryComparison
+import Combinatorics.HadwigerCounterexample.EmpiricalInformation
 
 namespace OAI
 

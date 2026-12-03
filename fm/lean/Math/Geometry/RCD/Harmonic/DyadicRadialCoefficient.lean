@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.DyadicAffineCoefficient
-import geometry.rcd.coordinates.NormalizedRadialCandidate
-import geometry.rcd.harmonic.CenteredAffineDifference
-import geometry.rcd.harmonic.DyadicRadialTargets
+import Geometry.RCD.Harmonic.DyadicAffineCoefficient
+import Geometry.RCD.Coordinates.NormalizedRadialCandidate
+import Geometry.RCD.Harmonic.CenteredAffineDifference
+import Geometry.RCD.Harmonic.DyadicRadialTargets
 
 namespace OAI
 

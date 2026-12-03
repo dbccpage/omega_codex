@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarSeparatedTree
+import MeasureTheory.Falconer.Estimates.ScalarSeparatedTree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PrincipalHomeomorphBounds
-import geometry.cannon.topology.CenteredHomeomorph
+import Analysis.CircleDomains.Topology.PrincipalHomeomorphBounds
+import Geometry.Cannon.Topology.CenteredHomeomorph
 
 namespace OAI
 

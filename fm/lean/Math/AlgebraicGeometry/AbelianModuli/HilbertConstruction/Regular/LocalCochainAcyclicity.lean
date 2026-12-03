@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Ideal.Quotient.Noetherian
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.FieldSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.ParameterQuotient
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.CohomologyRegularity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.FieldSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.ParameterQuotient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.CohomologyRegularity
 
 /-! # Local Cochain Acyclicity -/
 

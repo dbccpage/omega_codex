@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBookArgumentScale
-import hierarchy.DescentSelectorWordScale
-import hierarchy.DescentFundedOriginChoice
+import Hierarchy.DescentOrdinaryBookArgumentScale
+import Hierarchy.DescentSelectorWordScale
+import Hierarchy.DescentFundedOriginChoice
 
 namespace OAI
 /-! # Width chosen jointly for the original argument program and all five published selectors -/

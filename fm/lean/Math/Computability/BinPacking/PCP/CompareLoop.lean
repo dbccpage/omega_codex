@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.pcp.RoundTableGap
+import Computability.BinPacking.PCP.RoundTableGap
 
 namespace OAI
 

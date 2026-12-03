@@ -1,11 +1,11 @@
 import Mathlib
-import measure_theory.falconer.estimates.ActualOuterMasks
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.PolicyDescriptors
-import measure_theory.falconer_completion.angular.AssemblyEndpointNormLe
-import measure_theory.falconer_completion.angular.TwoProfileOuterAngularBound
-import measure_theory.falconer_completion.graphs.AssemblyPairMass
-import measure_theory.falconer_completion.recursion.AssemblyListsCard
+import MeasureTheory.Falconer.Estimates.ActualOuterMasks
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
+import MeasureTheory.FalconerCompletion.Angular.AssemblyEndpointNormLe
+import MeasureTheory.FalconerCompletion.Angular.TwoProfileOuterAngularBound
+import MeasureTheory.FalconerCompletion.Graphs.AssemblyPairMass
+import MeasureTheory.FalconerCompletion.Recursion.AssemblyListsCard
 
 namespace OAI
 

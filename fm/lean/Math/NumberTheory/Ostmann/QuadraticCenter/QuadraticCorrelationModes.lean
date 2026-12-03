@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.CenteredQuadraticSum
-import number_theory.ostmann.quadratic_center.LocalCorrelation
-import number_theory.ostmann.quadratic_center.QuadraticCorrelationExpansion
+import NumberTheory.Ostmann.QuadraticCenter.CenteredQuadraticSum
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelation
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticCorrelationExpansion
 
 namespace OAI
 

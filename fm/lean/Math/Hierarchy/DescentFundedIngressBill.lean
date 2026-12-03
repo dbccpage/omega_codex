@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedIngressTariff
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentFundedIngressTariff
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # Cost of the actual six operations that recover and clip the previous venue -/

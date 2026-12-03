@@ -1,11 +1,11 @@
-import geometry.cylinder_covering.rational.LogarithmicStatementDefinitions
-import geometry.cylinder_covering.rational.UncenteredLogarithmic
-import geometry.cylinder_covering.rational.DictionaryBridge
-import geometry.cylinder_covering.rational.DictionaryExpansion
-import geometry.cylinder_covering.rational.Coverage
-import geometry.cylinder_covering.rational.Schedules
-import geometry.cylinder_covering.rational.Normalization
-import geometry.cylinder_covering.ruled.Similarity
+import Geometry.CylinderCovering.Rational.LogarithmicStatementDefinitions
+import Geometry.CylinderCovering.Rational.UncenteredLogarithmic
+import Geometry.CylinderCovering.Rational.DictionaryBridge
+import Geometry.CylinderCovering.Rational.DictionaryExpansion
+import Geometry.CylinderCovering.Rational.Coverage
+import Geometry.CylinderCovering.Rational.Schedules
+import Geometry.CylinderCovering.Rational.Normalization
+import Geometry.CylinderCovering.Ruled.Similarity
 
 namespace OAI
 

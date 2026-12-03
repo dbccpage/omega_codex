@@ -1,10 +1,10 @@
-import hierarchy.DescentSeedNativeHardware
-import hierarchy.DescentSeedWideFlagProgram
-import hierarchy.DescentSeedNodeChart
-import hierarchy.DescentDatedNodeMetadataSeed
-import hierarchy.DescentPrivateHeaderCheap
-import hierarchy.ProtocolRAMSumScoresCheap
-import hierarchy.DescentAtomSchedule
+import Hierarchy.DescentSeedNativeHardware
+import Hierarchy.DescentSeedWideFlagProgram
+import Hierarchy.DescentSeedNodeChart
+import Hierarchy.DescentDatedNodeMetadataSeed
+import Hierarchy.DescentPrivateHeaderCheap
+import Hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.DescentAtomSchedule
 
 namespace OAI
 /-! # The original ballot validator with a short dictionary and a wide address word -/

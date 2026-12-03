@@ -1,4 +1,4 @@
-import probability.sle.geometry.CompactPlanarGaussian
+import Probability.SLE.Geometry.CompactPlanarGaussian
 
 namespace OAI
 

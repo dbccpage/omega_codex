@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.InverseWeylBins
-import number_theory.ostmann.quadratic_center.InverseWeylBlockSpacing
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylBins
+import NumberTheory.Ostmann.QuadraticCenter.InverseWeylBlockSpacing
 
 namespace OAI
 

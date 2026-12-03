@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projective.CoordinateSectionMap
-import algebraic_geometry.divisors.line_bundles.graded.PrincipalChartKernel
-import algebraic_geometry.divisors.line_bundles.projective.ClosedImmersion
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CoordinateSectionMap
+import AlgebraicGeometry.Divisors.LineBundles.Graded.PrincipalChartKernel
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ClosedImmersion
 
 /-! # Principal Section Kernel -/
 

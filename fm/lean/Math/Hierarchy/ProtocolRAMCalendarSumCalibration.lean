@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMAttemptThresholds
+import Hierarchy.ProtocolRAMAttemptThresholds
 
 namespace OAI
 /-! # Rounded words, threshold slack and the true sum of a native price check -/

@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalBoxWalsh
+import Computability.NearSquareRoot.PhysicalBoxWalsh
 
 /-! # Fixed ticket and data frames for the selected Walsh command -/
 

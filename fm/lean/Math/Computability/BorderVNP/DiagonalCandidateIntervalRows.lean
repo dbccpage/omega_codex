@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedPublishedIntervalRows
-import computability.border_vnp.DiagonalSignedCandidateSite
-import computability.border_vnp.DiagonalSignedCommonPlacement
-import computability.border_vnp.DiagonalPublishedSlottedReadback
+import Computability.BorderVNP.DiagonalSignedPublishedIntervalRows
+import Computability.BorderVNP.DiagonalSignedCandidateSite
+import Computability.BorderVNP.DiagonalSignedCommonPlacement
+import Computability.BorderVNP.DiagonalPublishedSlottedReadback
 
 /-! # The physical interval pass of a returned signed candidate -/
 

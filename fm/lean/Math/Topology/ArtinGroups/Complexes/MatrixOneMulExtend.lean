@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.RestrictLayer
-import topology.artin_groups.quivers.PathTwo
+import Topology.ArtinGroups.Complexes.RestrictLayer
+import Topology.ArtinGroups.Quivers.PathTwo
 
 namespace OAI
 

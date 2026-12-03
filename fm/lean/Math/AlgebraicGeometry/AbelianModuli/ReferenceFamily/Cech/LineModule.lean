@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.ExtensionCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.cech.CofaceCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ExtensionCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.CofaceCoordinates
 
 /-! # Line Module -/
 

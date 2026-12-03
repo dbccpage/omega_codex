@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.sparse_saving.PriorPaths
+import Probability.ThorpRouting.SparseSaving.PriorPaths
 
 namespace OAI
 

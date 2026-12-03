@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.PolarApproximation
+import Analysis.BoundedHochschild.PolarApproximation
 
 namespace OAI
 

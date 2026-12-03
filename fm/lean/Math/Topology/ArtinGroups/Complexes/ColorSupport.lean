@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.WordInverseModel
-import topology.artin_groups.complexes.Shift
+import Topology.ArtinGroups.Complexes.WordInverseModel
+import Topology.ArtinGroups.Complexes.Shift
 
 namespace OAI
 

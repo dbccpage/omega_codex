@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.RealificationSPD
+import Analysis.MatrixSigning.Machines.RealificationSPD
 
 namespace OAI
 

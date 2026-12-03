@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ShrinkingJetCutoff
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
+import Geometry.SurfaceImmersion.Atlas.ShrinkingJetCutoff
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
 
 namespace OAI
 

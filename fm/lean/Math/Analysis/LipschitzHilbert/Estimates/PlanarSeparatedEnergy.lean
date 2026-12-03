@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSliceFourierSupport
-import analysis.lipschitz_hilbert.fourier.BandOrthogonality
+import Analysis.LipschitzHilbert.Fourier.PlanarSliceFourierSupport
+import Analysis.LipschitzHilbert.Fourier.BandOrthogonality
 
 namespace OAI
 

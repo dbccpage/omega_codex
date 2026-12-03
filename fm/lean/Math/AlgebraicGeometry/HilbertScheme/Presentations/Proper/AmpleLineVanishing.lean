@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.AmpleAllPowersVanishing
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.AmpleAllPowersVanishing
 
 /-! # Ample Line Vanishing -/
 

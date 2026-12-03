@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RelativePointSubgroups
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricBlockSubgroups
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotientFibers
+import AlgebraicGeometry.AbelianScheme.TateComparison.RelativePointSubgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricBlockSubgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotientFibers
 
 /-! # Geometric Kernel Choices -/
 

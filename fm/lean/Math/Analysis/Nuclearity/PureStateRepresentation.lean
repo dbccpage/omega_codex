@@ -1,6 +1,6 @@
-import analysis.weak_infiniteness.FaithfulRepresentation
-import analysis.jiang_su.excision.PureStateNorming
-import analysis.jiang_su.c_star_algebras.StateCoefficientApproximation
+import Analysis.WeakInfiniteness.FaithfulRepresentation
+import Analysis.JiangSu.Excision.PureStateNorming
+import Analysis.JiangSu.CStarAlgebras.StateCoefficientApproximation
 
 namespace OAI
 

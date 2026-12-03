@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkSelectedReadback
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorSourceScanned
+import Computability.VPVNP.CompressorShrinkSelectedReadback
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorSourceScanned
 
 /-! # Installing the four selected shrinking scans in the global block -/
 

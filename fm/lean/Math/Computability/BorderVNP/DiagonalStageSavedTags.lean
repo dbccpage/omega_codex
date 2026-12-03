@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalStageTagModels
-import computability.border_vnp.PackedHistoryPrivateReplayModels
-import computability.border_vnp.DiagonalSpecializedFlatReplay
+import Computability.BorderVNP.DiagonalStageTagModels
+import Computability.BorderVNP.PackedHistoryPrivateReplayModels
+import Computability.BorderVNP.DiagonalSpecializedFlatReplay
 
 /-! # The pointwise tagged fibers after a normalized stage's actual dense save -/
 

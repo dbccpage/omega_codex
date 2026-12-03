@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.AdjointCoordinateContinuous
+import Probability.LogConcave.Sampling.AdjointCoordinateContinuous
 
 namespace OAI
 

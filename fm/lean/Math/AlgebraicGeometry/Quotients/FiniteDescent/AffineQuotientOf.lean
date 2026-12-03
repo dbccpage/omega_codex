@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AffineGroupoidIs
-import algebraic_geometry.quotients.finite_descent.Quotient
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineGroupoidIs
+import AlgebraicGeometry.Quotients.FiniteDescent.Quotient
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 import Mathlib.AlgebraicGeometry.Limits
 

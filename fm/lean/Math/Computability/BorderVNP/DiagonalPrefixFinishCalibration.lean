@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedBundleBankRoom
-import computability.border_vnp.DiagonalFrozenSignedTask
-import computability.border_vnp.DiagonalTallyGadgetReadback
-import computability.border_vnp.FragmentRowsSparsePatch
+import Computability.BorderVNP.DiagonalSignedBundleBankRoom
+import Computability.BorderVNP.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalTallyGadgetReadback
+import Computability.BorderVNP.FragmentRowsSparsePatch
 
 /-! # The physical directories and word sizes used after the signed calls -/
 

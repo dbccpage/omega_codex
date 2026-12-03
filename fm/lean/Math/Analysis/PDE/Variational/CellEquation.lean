@@ -1,5 +1,5 @@
-import analysis.pde.variational.CellIsometry
-import analysis.pde.variational.LocalEquation
+import Analysis.PDE.Variational.CellIsometry
+import Analysis.PDE.Variational.LocalEquation
 
 open Set _root_.MeasureTheory
 noncomputable section

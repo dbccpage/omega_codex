@@ -1,9 +1,9 @@
-import hierarchy.DescentRegisterPrefixClaim
-import hierarchy.DescentArchiveRegisterFlag
-import hierarchy.DescentOriginalArgumentPointer
-import hierarchy.DescentChronologicalBundle
-import hierarchy.DescentArchivePalette
-import hierarchy.DescentReachedLocalNodes
+import Hierarchy.DescentRegisterPrefixClaim
+import Hierarchy.DescentArchiveRegisterFlag
+import Hierarchy.DescentOriginalArgumentPointer
+import Hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentArchivePalette
+import Hierarchy.DescentReachedLocalNodes
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.RegisterTimeline

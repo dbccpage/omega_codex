@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.polarized.Torsion
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.Torsion
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! # Complex Cover -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservationGeometricCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.MorphismRestrictedPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservationGeometricCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.MorphismRestrictedPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseChange
 
 /-! # Pullback Preservation Criterion -/
 

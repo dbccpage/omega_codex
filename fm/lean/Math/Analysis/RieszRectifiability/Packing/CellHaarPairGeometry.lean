@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.CellHaarFunctions
-import analysis.riesz_rectifiability.nets.NestedCellIndicators
+import Analysis.RieszRectifiability.Packing.CellHaarFunctions
+import Analysis.RieszRectifiability.Nets.NestedCellIndicators
 
 namespace OAI
 

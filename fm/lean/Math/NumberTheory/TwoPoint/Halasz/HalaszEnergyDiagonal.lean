@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszFinitePhase
+import NumberTheory.TwoPoint.Halasz.HalaszFinitePhase
 
 namespace OAI
 

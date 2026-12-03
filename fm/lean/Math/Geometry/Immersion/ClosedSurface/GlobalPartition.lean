@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.MetricPatches
-import geometry.immersion.closed_surface.CompactPartition
+import Geometry.Immersion.ClosedSurface.MetricPatches
+import Geometry.Immersion.ClosedSurface.CompactPartition
 
 namespace OAI
 

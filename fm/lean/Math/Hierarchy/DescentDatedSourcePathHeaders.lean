@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSourcePathDirectory
-import hierarchy.DescentDatedPriorHeaderReceipt
+import Hierarchy.DescentDatedSourcePathDirectory
+import Hierarchy.DescentDatedPriorHeaderReceipt
 
 namespace OAI
 /-! # Original prior-header input to the per-host source-path directory -/

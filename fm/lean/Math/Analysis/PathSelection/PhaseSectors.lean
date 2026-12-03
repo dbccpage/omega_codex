@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.PuiseuxInverses
-import analysis.path_selection.SectorLimits
+import Analysis.PathSelection.PuiseuxInverses
+import Analysis.PathSelection.SectorLimits
 
 namespace OAI
 

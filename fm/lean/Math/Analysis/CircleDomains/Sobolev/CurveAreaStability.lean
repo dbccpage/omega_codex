@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothImageArea
+import Analysis.CircleDomains.Sobolev.SmoothImageArea
 
 namespace OAI
 

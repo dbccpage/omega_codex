@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.PrincipalJoinedResidues
-import combinatorics.progressions.sampling.JointFrozenSamplerLaw
-import combinatorics.progressions.sampling.SpatialGridVolume
+import Combinatorics.Progressions.Lattices.PrincipalJoinedResidues
+import Combinatorics.Progressions.Sampling.JointFrozenSamplerLaw
+import Combinatorics.Progressions.Sampling.SpatialGridVolume
 
 namespace OAI
 

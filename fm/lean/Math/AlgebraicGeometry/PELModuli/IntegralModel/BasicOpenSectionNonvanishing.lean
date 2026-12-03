@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.BasicOpenSectionLifts
-import algebraic_geometry.pel_moduli.integral_model.scalar.SectionNonvanishing
+import AlgebraicGeometry.PELModuli.IntegralModel.BasicOpenSectionLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.SectionNonvanishing
 
 /-! # Basic Open Section Nonvanishing -/
 

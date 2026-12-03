@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeCoreDirectory
-import computability.border_vnp.DiagonalPositiveHeaderSyntax
-import computability.border_vnp.CubePhysicalDeclarationWords
+import Computability.BorderVNP.DiagonalNativeCoreDirectory
+import Computability.BorderVNP.DiagonalPositiveHeaderSyntax
+import Computability.BorderVNP.CubePhysicalDeclarationWords
 
 /-! # The actual profile and cube declaration of a jointly prepared row -/
 

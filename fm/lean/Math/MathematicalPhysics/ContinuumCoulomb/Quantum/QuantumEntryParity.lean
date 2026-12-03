@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliSplit
-import mathematical_physics.continuum_coulomb.quantum.QubitPhaseLocal
-import mathematical_physics.continuum_coulomb.quantum.QuantumThirdCounterterm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliSplit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitPhaseLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumThirdCounterterm
 
 namespace OAI
 

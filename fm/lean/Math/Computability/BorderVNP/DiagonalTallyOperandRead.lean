@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyOperandWriter
-import computability.border_vnp.DiagonalTallyCellReports
-import computability.border_vnp.DiagonalTallyPacketEvidence
+import Computability.BorderVNP.DiagonalTallyOperandWriter
+import Computability.BorderVNP.DiagonalTallyCellReports
+import Computability.BorderVNP.DiagonalTallyPacketEvidence
 
 /-! # Reading physically relocated cell report operands -/
 

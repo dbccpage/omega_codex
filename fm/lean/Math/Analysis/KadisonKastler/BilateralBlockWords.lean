@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BilateralCoordinateSigma
+import Analysis.KadisonKastler.BilateralCoordinateSigma
 
 namespace OAI
 

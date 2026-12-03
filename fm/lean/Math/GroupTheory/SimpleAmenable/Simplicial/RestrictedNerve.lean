@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.DiagonalComparison
+import GroupTheory.SimpleAmenable.Simplicial.DiagonalComparison
 
 namespace OAI
 

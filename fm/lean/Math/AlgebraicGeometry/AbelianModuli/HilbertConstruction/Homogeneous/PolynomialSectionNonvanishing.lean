@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.SectionHomogeneousFractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.FunctionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.RingSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.SectionHomogeneousFractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.FunctionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.RingSectionBasis
 
 /-! # Polynomial Section Nonvanishing -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterReturnedOwnedDirectory
-import computability.border_vnp.FiniteEvaluatorCubeBanksAllocation
-import computability.border_vnp.CubeRouteWriterReadback
+import Computability.BorderVNP.CubeScatterReturnedOwnedDirectory
+import Computability.BorderVNP.FiniteEvaluatorCubeBanksAllocation
+import Computability.BorderVNP.CubeRouteWriterReadback
 
 /-! # Genuine field-deck contents and allocated lookup pointers at the owned entry -/
 

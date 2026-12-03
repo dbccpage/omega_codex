@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.ChargedCorrectionSum
-import number_theory.ordinary_correlations.high_trace.SubtreeUnionWeightNonneg
+import NumberTheory.OrdinaryCorrelations.HighTrace.ChargedCorrectionSum
+import NumberTheory.OrdinaryCorrelations.HighTrace.SubtreeUnionWeightNonneg
 
 namespace OAI
 

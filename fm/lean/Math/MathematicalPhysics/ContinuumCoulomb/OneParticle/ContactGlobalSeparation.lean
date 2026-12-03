@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactGlobal
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactGlobal
 
 namespace OAI
 

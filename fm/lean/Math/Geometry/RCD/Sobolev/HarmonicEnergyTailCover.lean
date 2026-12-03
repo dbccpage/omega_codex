@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.HarmonicEnergyTailBound
-import geometry.rcd.metric.RescaledBallVolume
-import geometry.rcd.sobolev.SobolevLevelChain
+import Geometry.RCD.Sobolev.HarmonicEnergyTailBound
+import Geometry.RCD.Metric.RescaledBallVolume
+import Geometry.RCD.Sobolev.SobolevLevelChain
 
 namespace OAI
 

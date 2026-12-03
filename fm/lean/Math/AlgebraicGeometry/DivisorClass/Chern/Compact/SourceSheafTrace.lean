@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.supported.SourcePullback
-import algebraic_topology.de_rham.comparison.GeometricCycleTrace
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SourcePullback
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTrace
 
 /-! # Source Sheaf Trace -/
 

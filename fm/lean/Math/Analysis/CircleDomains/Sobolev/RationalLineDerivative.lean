@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RationalAbsoluteContinuity
-import analysis.circle_domains.sobolev.LineLIntegralDerivativeBound
+import Analysis.CircleDomains.Sobolev.RationalAbsoluteContinuity
+import Analysis.CircleDomains.Sobolev.LineLIntegralDerivativeBound
 
 namespace OAI
 

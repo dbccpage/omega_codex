@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSelectedEpochNodeFrames
-import computability.border_vnp.PackedCellAddressCircuit
+import Computability.BorderVNP.PackedSelectedEpochNodeFrames
+import Computability.BorderVNP.PackedCellAddressCircuit
 
 /-! # Size and address width of one selected private-width scan -/
 

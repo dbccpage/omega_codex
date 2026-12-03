@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedArenaRate
-import computability.border_vnp.RoutingISACubeSelectedRoom
+import Computability.BorderVNP.RoutingISASignedArenaRate
+import Computability.BorderVNP.RoutingISACubeSelectedRoom
 
 /-! # A single physical word for all selected signed-stage memory addresses -/
 

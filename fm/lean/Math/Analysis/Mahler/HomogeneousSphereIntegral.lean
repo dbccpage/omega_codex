@@ -1,5 +1,5 @@
-import analysis.mahler.SphereDensityRestriction
-import analysis.mahler.FluxVariation
+import Analysis.Mahler.SphereDensityRestriction
+import Analysis.Mahler.FluxVariation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralForbiddenMomentum
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoupledBoundaryZero
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleStateNonzero
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForbiddenMomentum
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoupledBoundaryZero
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleStateNonzero
 
 namespace OAI
 

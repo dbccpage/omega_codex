@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPaletteCode
-import hierarchy.DescentInstalledRotorHeader
+import Hierarchy.DescentResetPaletteCode
+import Hierarchy.DescentInstalledRotorHeader
 
 namespace OAI
 /-! # Physical endpoint fields of both reset device families in the absolute sparse parent archive -/

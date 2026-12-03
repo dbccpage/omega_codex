@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowContinuumTrial
-import probability.sk_barriers.locking.NarrowNegativeCoefficient
-import probability.sk_barriers.locking.NarrowScaledRemainder
-import probability.sk_barriers.locking.TripleNegativeCoefficient
+import Probability.SKBarriers.Locking.NarrowContinuumTrial
+import Probability.SKBarriers.Locking.NarrowNegativeCoefficient
+import Probability.SKBarriers.Locking.NarrowScaledRemainder
+import Probability.SKBarriers.Locking.TripleNegativeCoefficient
 
 namespace OAI
 

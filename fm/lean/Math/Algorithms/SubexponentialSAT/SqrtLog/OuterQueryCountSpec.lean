@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterQueryCountFormula
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteSpecTarget
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterQueryCountFormula
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteSpecTarget
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedSpec
 
 namespace OAI.Algorithms
 

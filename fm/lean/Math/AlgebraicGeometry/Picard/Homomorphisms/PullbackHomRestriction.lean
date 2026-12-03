@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.HomImageRestriction
-import algebraic_geometry.picard.homomorphisms.RestrictedHomTransport
-import algebraic_geometry.picard.homomorphisms.PullbackHomGluing
+import AlgebraicGeometry.Picard.Homomorphisms.HomImageRestriction
+import AlgebraicGeometry.Picard.Homomorphisms.RestrictedHomTransport
+import AlgebraicGeometry.Picard.Homomorphisms.PullbackHomGluing
 
 /-! # Pullback Hom Restriction -/
 

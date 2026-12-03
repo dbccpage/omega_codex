@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.UniformBoxResidueMass
-import combinatorics.progressions.sampling.RationalForecastGridTail
+import Combinatorics.Progressions.Lattices.UniformBoxResidueMass
+import Combinatorics.Progressions.Sampling.RationalForecastGridTail
 
 namespace OAI
 

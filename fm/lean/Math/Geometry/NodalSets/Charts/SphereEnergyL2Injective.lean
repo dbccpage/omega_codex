@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereSmoothGreenBound
-import geometry.nodal_sets.spectral.SphereWeakResolvent
+import Geometry.NodalSets.Charts.SphereSmoothGreenBound
+import Geometry.NodalSets.Spectral.SphereWeakResolvent
 
 namespace OAI
 

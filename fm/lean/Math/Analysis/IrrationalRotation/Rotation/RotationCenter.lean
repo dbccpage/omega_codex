@@ -1,11 +1,11 @@
-import analysis.irrational_rotation.rotation.RotationFieldRepresentation
-import analysis.irrational_rotation.rotation.RotationAlgebra
-import analysis.irrational_rotation.rotation.RotationHilbert
-import analysis.irrational_rotation.rotation.WeightedShiftCentrality
-import analysis.irrational_rotation.operators.RepresentedFieldCommutation
-import analysis.irrational_rotation.analysis.FieldKoopmanGenerated
-import analysis.irrational_rotation.analysis.ScalarFieldLift
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Rotation.RotationFieldRepresentation
+import Analysis.IrrationalRotation.Rotation.RotationAlgebra
+import Analysis.IrrationalRotation.Rotation.RotationHilbert
+import Analysis.IrrationalRotation.Rotation.WeightedShiftCentrality
+import Analysis.IrrationalRotation.Operators.RepresentedFieldCommutation
+import Analysis.IrrationalRotation.Analysis.FieldKoopmanGenerated
+import Analysis.IrrationalRotation.Analysis.ScalarFieldLift
+import Analysis.IrrationalRotation.Model.OperatorProperties
 
 namespace OAI
 

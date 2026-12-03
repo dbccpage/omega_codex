@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterBaseChange
 
 /-! # Small Characters -/
 

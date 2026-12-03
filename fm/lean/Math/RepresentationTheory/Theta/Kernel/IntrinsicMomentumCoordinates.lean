@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicLocalPositionBlocks
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalPositionBlocks
 
 /-! # Intrinsic Momentum Coordinates -/
 

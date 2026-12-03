@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMAddressLanes
-import computability.near_square_root.InterchangeROMAffineLag
-import computability.near_square_root.InterchangeROMColorLabels
+import Computability.NearSquareRoot.InterchangeROMAddressLanes
+import Computability.NearSquareRoot.InterchangeROMAffineLag
+import Computability.NearSquareRoot.InterchangeROMColorLabels
 
 /-! # Stable masked rows for the two native affine instructions
 

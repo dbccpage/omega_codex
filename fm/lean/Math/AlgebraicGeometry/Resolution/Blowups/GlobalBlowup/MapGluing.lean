@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_blowup.Data
-import algebraic_geometry.resolution.blowups.SupportedBlowupSmoothGluing
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Data
+import AlgebraicGeometry.Resolution.Blowups.SupportedBlowupSmoothGluing
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Map Gluing -/

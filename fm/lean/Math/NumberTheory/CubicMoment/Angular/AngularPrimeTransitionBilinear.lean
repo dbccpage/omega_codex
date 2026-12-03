@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeTransitionDensity
-import number_theory.cubic_moment.estimates.PrimeTransitionScale
+import NumberTheory.CubicMoment.Angular.AngularPrimeTransitionDensity
+import NumberTheory.CubicMoment.Estimates.PrimeTransitionScale
 
 namespace OAI
 

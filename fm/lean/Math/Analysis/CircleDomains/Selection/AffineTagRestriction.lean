@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.AffinePathTime
-import analysis.circle_domains.selection.NarrowedTagRules
+import Analysis.CircleDomains.Topology.AffinePathTime
+import Analysis.CircleDomains.Selection.NarrowedTagRules
 
 namespace OAI
 

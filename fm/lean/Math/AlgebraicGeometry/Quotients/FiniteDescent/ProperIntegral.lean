@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Proper Integral -/

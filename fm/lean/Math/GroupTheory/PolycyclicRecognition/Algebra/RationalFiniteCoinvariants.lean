@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RationalRepresentationFunctor
+import GroupTheory.PolycyclicRecognition.Algebra.RationalRepresentationFunctor
 import Mathlib.RepresentationTheory.Coinvariants
 
 namespace OAI

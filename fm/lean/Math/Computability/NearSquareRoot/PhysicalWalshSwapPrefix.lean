@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshNodeRouteIO
-import computability.near_square_root.PhysicalWalshPadding
+import Computability.NearSquareRoot.PhysicalWalshNodeRouteIO
+import Computability.NearSquareRoot.PhysicalWalshPadding
 
 /-! # Extending a Walsh lane to a dyadic prefix
 

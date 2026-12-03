@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientSource
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedComponents
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsTransport
 
 /-! # Quotient Comparison -/
 

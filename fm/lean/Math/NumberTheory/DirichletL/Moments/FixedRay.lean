@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SupportedCorrelation
-import number_theory.dirichlet_l.moments.Primary
-import number_theory.dirichlet_l.hecke.RowClosure
+import NumberTheory.DirichletL.Moments.SupportedCorrelation
+import NumberTheory.DirichletL.Moments.Primary
+import NumberTheory.DirichletL.Hecke.RowClosure
 
 namespace OAI
 

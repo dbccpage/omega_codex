@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.analysis.CompactTestMeasurable
-import number_theory.jacobsthal.probability.SubMarkovFlagPowers
+import NumberTheory.Jacobsthal.Analysis.CompactTestMeasurable
+import NumberTheory.Jacobsthal.Probability.SubMarkovFlagPowers
 
 namespace OAI
 

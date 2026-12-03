@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSuccessorControl
-import computability.vpvnp.RAMTapeSuccessorFields
-import computability.vpvnp.RAMTapeSuccessorRecord
+import Computability.VPVNP.RAMTapeSuccessorControl
+import Computability.VPVNP.RAMTapeSuccessorFields
+import Computability.VPVNP.RAMTapeSuccessorRecord
 
 /-!
 # Executing one successor field check on the incident stack

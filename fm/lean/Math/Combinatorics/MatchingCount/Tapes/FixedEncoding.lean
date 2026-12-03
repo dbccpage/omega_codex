@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.tapes.FixedAlphabetCompiler
+import Combinatorics.MatchingCount.Tapes.FixedAlphabetCompiler
 
 namespace OAI
 

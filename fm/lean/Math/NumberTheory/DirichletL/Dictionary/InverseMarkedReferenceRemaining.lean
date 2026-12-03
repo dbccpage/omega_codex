@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedReferenceOverlap
-import number_theory.dirichlet_l.inversion.InitialExcludedFourier
+import NumberTheory.DirichletL.Dictionary.InverseMarkedReferenceOverlap
+import NumberTheory.DirichletL.Inversion.InitialExcludedFourier
 
 namespace OAI
 

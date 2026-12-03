@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.linear.ChangeCover
-import algebraic_geometry.hilbert_scheme.presentations.linear.ChangeQuotient
-import algebraic_geometry.hilbert_scheme.presentations.cech.ModuleIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.ChangeCover
+import AlgebraicGeometry.HilbertScheme.Presentations.Linear.ChangeQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.ModuleIsomorphism
 
 /-! # Change Cech Exactness -/
 

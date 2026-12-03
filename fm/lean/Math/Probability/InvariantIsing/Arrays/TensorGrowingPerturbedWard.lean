@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorGrowingWard
-import probability.invariant_ising.arrays.TensorGrowingDiagonalWard
-import probability.invariant_ising.spectral.SpectralPerturbedBlocks
+import Probability.InvariantIsing.Arrays.TensorGrowingWard
+import Probability.InvariantIsing.Arrays.TensorGrowingDiagonalWard
+import Probability.InvariantIsing.Spectral.SpectralPerturbedBlocks
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ProperlyInfinite
+import Analysis.Commutator.ProperlyInfinite
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.section.MorphismNeighborhoods
-import algebraic_geometry.divisors.line_bundles.section.OpenRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.MorphismNeighborhoods
+import AlgebraicGeometry.Divisors.LineBundles.Section.OpenRestriction
 
 /-! # Action Charts -/
 

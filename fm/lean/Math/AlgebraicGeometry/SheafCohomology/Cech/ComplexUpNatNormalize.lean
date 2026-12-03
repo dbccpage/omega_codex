@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatElimination
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatElimination
 
 /-! # Complex Up Nat Normalize -/
 

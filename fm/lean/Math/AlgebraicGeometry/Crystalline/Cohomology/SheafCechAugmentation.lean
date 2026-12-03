@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.SheafCech
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.SheafCech
 
 /-! # Sheaf Cech Augmentation -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.TransformedDensity
-import geometry.nodal_sets.coefficients.CommonCoefficientExtension
+import Geometry.NodalSets.Charts.TransformedDensity
+import Geometry.NodalSets.Coefficients.CommonCoefficientExtension
 
 namespace OAI
 

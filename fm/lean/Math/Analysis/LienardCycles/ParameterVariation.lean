@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.FixedWidthFamilies
+import Analysis.LienardCycles.FixedWidthFamilies
 
 namespace OAI
 

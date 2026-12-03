@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.DiagonalBlockCommutant
-import analysis.commutator.NormalBiprodGNS
-import analysis.commutator.OrthogonalLinkFamily
-import analysis.commutator.RepresentedFactorTransport
-import analysis.commutator.TracialConjugation
+import Analysis.Commutator.DiagonalBlockCommutant
+import Analysis.Commutator.NormalBiprodGNS
+import Analysis.Commutator.OrthogonalLinkFamily
+import Analysis.Commutator.RepresentedFactorTransport
+import Analysis.Commutator.TracialConjugation
 
 namespace OAI
 

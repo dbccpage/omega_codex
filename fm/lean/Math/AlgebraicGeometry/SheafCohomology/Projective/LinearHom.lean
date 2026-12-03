@@ -4,7 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.Dual
+import AlgebraicGeometry.SheafCohomology.Projective.Dual
 
 /-! # Linear Hom -/
 

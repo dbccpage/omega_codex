@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.CommonGramRemainder
-import number_theory.cubic_moment.estimates.CoprimeOuterComplete
-import number_theory.cubic_moment.transform.MetaplecticTotient
+import NumberTheory.CubicMoment.Estimates.CommonGramRemainder
+import NumberTheory.CubicMoment.Estimates.CoprimeOuterComplete
+import NumberTheory.CubicMoment.Transform.MetaplecticTotient
 
 namespace OAI
 

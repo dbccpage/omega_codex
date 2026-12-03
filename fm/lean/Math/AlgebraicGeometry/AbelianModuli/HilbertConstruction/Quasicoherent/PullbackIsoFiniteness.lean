@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.RestrictionFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.RestrictionFiniteType
 
 /-! # Pullback Iso Finiteness -/
 

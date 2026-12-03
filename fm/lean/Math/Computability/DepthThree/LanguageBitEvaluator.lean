@@ -1,5 +1,5 @@
-import computability.depth_three.LanguageBitArithmetic
-import computability.depth_three.Language
+import Computability.DepthThree.LanguageBitArithmetic
+import Computability.DepthThree.Language
 import Mathlib.Tactic.Ring
 
 namespace OAI

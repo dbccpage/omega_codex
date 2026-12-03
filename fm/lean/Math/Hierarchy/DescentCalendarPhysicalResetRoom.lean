@@ -1,7 +1,7 @@
-import hierarchy.DescentPhysicalVenuePredecessor
-import hierarchy.DescentNamedPriorVenueRoom
-import hierarchy.DescentNamedRoleRooms
-import hierarchy.DescentNamedResetAtlas
+import Hierarchy.DescentPhysicalVenuePredecessor
+import Hierarchy.DescentNamedPriorVenueRoom
+import Hierarchy.DescentNamedRoleRooms
+import Hierarchy.DescentNamedResetAtlas
 
 namespace OAI
 /-! # Complete resource proof for the terminal stages of the public reset date -/

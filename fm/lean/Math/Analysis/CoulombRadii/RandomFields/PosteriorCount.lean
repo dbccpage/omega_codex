@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservedUnordered
+import Analysis.CoulombRadii.RandomFields.ObservedUnordered
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.SigmaFamilyKernel
+import NumberTheory.Jacobsthal.Probability.SigmaFamilyKernel
 
 namespace OAI
 

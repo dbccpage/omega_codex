@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ising_perceptron.CountableMonomialGG
-import probability.ising_perceptron.PartitionPowLe
+import Probability.IsingPerceptron.CountableMonomialGG
+import Probability.IsingPerceptron.PartitionPowLe
 
 namespace OAI
 

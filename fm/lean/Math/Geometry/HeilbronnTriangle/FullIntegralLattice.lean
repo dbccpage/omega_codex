@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.FixedDetLattice
-import geometry.heilbronn_triangle.IntegralAmbientLattice
+import Geometry.HeilbronnTriangle.FixedDetLattice
+import Geometry.HeilbronnTriangle.IntegralAmbientLattice
 
 namespace OAI
 

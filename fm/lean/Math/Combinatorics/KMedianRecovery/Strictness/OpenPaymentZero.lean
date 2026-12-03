@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.ClippedBid
-import combinatorics.k_median_recovery.strictness.BaselineDual
+import Combinatorics.KMedianRecovery.Strictness.ClippedBid
+import Combinatorics.KMedianRecovery.Strictness.BaselineDual
 
 namespace OAI
 

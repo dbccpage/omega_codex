@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingFullSupportedTransformTransfer
-import number_theory.ostmann.arithmetic.MovingTemplateWeightedSupport
-import number_theory.ostmann.arithmetic.MovingFullTransformTransfer
-import number_theory.ostmann.arithmetic.MovingOneGiant
+import NumberTheory.Ostmann.Arithmetic.MovingFullSupportedTransformTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateWeightedSupport
+import NumberTheory.Ostmann.Arithmetic.MovingFullTransformTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingOneGiant
 
 namespace OAI
 

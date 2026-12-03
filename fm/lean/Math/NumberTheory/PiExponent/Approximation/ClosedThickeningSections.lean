@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.AffineThickeningCriterion
-import number_theory.pi_exponent.approximation.FullSupportNilpotence
-import number_theory.pi_exponent.cohomology.FiniteCoverCohomology
-import number_theory.pi_exponent.local_algebra.IdealModule
+import NumberTheory.PiExponent.Approximation.AffineThickeningCriterion
+import NumberTheory.PiExponent.Approximation.FullSupportNilpotence
+import NumberTheory.PiExponent.Cohomology.FiniteCoverCohomology
+import NumberTheory.PiExponent.LocalAlgebra.IdealModule
 
 namespace OAI
 

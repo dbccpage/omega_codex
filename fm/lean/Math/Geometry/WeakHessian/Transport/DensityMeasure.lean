@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.BoundedHopfLpPairing
-import geometry.weak_hessian.transport.ProbabilityTightMarginals
+import Geometry.WeakHessian.Transport.BoundedHopfLpPairing
+import Geometry.WeakHessian.Transport.ProbabilityTightMarginals
 
 namespace OAI
 

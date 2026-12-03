@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.Algebra
-import analysis.factor_generation.MatrixAlgebras
-import analysis.kadison_kastler.MatrixAveraging
+import Analysis.KadisonKastler.Algebra
+import Analysis.FactorGeneration.MatrixAlgebras
+import Analysis.KadisonKastler.MatrixAveraging
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningAiryProjection
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningProjectionIdentity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningAiryProjection
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningProjectionIdentity
 
 namespace OAI
 

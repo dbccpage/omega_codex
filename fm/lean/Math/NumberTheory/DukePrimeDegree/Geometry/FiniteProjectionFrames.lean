@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.EuclideanVelocityProjection
+import NumberTheory.DukePrimeDegree.Dynamics.EuclideanVelocityProjection
 import Mathlib.Analysis.InnerProductSpace.GramMatrix
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 import Mathlib.Data.Finset.Max

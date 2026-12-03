@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialLocalAmplitude
-import geometry.surface_immersion.correction.ChartedMeanData
+import Geometry.SurfaceImmersion.Correction.PolynomialLocalAmplitude
+import Geometry.SurfaceImmersion.Correction.ChartedMeanData
 
 namespace OAI
 

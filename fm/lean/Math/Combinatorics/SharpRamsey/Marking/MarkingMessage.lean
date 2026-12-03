@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.LevelLosses
+import Combinatorics.SharpRamsey.Reciprocal.LevelLosses
 
 namespace OAI
 

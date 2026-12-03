@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.WeightedSliceDegree
-import number_theory.pi_exponent.jets.JetGeometry
-import number_theory.pi_exponent.polynomials.AuxiliaryPolynomial
+import NumberTheory.PiExponent.Approximation.WeightedSliceDegree
+import NumberTheory.PiExponent.Jets.JetGeometry
+import NumberTheory.PiExponent.Polynomials.AuxiliaryPolynomial
 
 namespace OAI
 

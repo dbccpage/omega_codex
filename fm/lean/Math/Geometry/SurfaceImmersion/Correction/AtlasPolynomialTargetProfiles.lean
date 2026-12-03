@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasPolynomialQuadraticBounds
-import geometry.surface_immersion.atlas.AtlasPhaseChartBounds
-import geometry.surface_immersion.primitive.AtlasJetProfiles
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialQuadraticBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseChartBounds
+import Geometry.SurfaceImmersion.Primitive.AtlasJetProfiles
 
 namespace OAI
 

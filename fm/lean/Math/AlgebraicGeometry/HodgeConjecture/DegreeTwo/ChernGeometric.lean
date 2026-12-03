@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ThomGeometricComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ConcreteDivisorNeighborhood
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomGeometricComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ConcreteDivisorNeighborhood
 
 /-! # Chern Geometric -/
 

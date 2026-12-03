@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.Raw
+import LinearAlgebra.SpectralBooks.SiteTensor.Raw
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-! # Matrix flattenings of finite-party coefficient tensors -/

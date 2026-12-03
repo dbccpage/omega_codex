@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.infinitesimal.Neighborhoods
-import algebraic_geometry.formal_geometry.completion.QuotientPushout
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.Neighborhoods
+import AlgebraicGeometry.FormalGeometry.Completion.QuotientPushout
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Infinitesimal Sections -/

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialConjugacyTransport
-import analysis.kadison_kastler.RepresentationCommutantInclusion
-import analysis.kadison_kastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.SpatialConjugacyTransport
+import Analysis.KadisonKastler.RepresentationCommutantInclusion
+import Analysis.KadisonKastler.PublishedCentralDecomposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.PoissonBounds
+import NumberTheory.CubicGram.PoissonBounds
 
 namespace OAI
 

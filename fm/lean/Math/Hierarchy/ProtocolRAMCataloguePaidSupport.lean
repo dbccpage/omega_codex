@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogueEdgeID
-import hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCatalogueEdgeID
+import Hierarchy.ProtocolRAMCalendarPaidSlices
 
 namespace OAI
 /-! # Positive installed widths refer to a committed original acquisition -/

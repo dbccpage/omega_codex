@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalDeclaration
+import Computability.BorderVNP.CubePhysicalDeclaration
 
 /-! # Fixed binary words for the physical length declaration
 

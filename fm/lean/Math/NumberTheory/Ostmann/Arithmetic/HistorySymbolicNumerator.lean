@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySymbolicScope
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicScope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.entropy.BinaryParents
+import Probability.CriticalPercolation.Entropy.BinaryParents
 
 namespace OAI
 

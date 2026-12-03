@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.MultiplierWeightedBudget
+import NumberTheory.Ostmann.Supply.MultiplierWeightedBudget
 
 namespace OAI
 

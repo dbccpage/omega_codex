@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.NormalDerivative
+import Geometry.IsometricImmersion.Calculus.NormalDerivative
 import Mathlib.Analysis.Calculus.MeanValue
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv

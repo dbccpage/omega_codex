@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CurrentLayerPreservation
+import Combinatorics.Progressions.Estimates.CurrentLayerPreservation
 
 namespace OAI
 

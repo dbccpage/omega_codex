@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.LeafNormalization
+import NumberTheory.PrimePackets.LeafNormalization
 
 namespace OAI
 

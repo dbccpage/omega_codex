@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.SupportHomogeneity
-import analysis.affine_bernstein.RadialAdjugate
+import Analysis.AffineBernstein.SupportHomogeneity
+import Analysis.AffineBernstein.RadialAdjugate
 
 namespace OAI
 

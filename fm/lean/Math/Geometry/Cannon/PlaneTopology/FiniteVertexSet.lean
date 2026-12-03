@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.TameEdgeIncidenceLocal
-import geometry.cannon.planar_graphs.ClosureRegionInside
+import Geometry.Cannon.PlaneTopology.TameEdgeIncidenceLocal
+import Geometry.Cannon.PlanarGraphs.ClosureRegionInside
 
 namespace OAI
 

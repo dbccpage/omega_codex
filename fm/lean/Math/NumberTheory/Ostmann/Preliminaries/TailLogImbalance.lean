@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.CollisionLogImbalance
-import number_theory.ostmann.preliminaries.StableSummandTails
+import NumberTheory.Ostmann.Supply.CollisionLogImbalance
+import NumberTheory.Ostmann.Preliminaries.StableSummandTails
 
 namespace OAI
 

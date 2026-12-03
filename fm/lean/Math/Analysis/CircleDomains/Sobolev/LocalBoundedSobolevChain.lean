@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.BoundedSobolevChain
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Sobolev.BoundedSobolevChain
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
 
 namespace OAI
 

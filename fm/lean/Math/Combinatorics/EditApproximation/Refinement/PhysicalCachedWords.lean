@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryPowerStorage
-import combinatorics.edit_approximation.refinement.PhysicalLocalDenominator
+import Combinatorics.EditApproximation.Binary.BinaryPowerStorage
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalDenominator
 
 namespace OAI
 

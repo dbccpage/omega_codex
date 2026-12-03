@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAExternalSeedModel
-import computability.border_vnp.RoutingISAChecked
+import Computability.BorderVNP.RoutingISAExternalSeedModel
+import Computability.BorderVNP.RoutingISAChecked
 
 /-! # Checked reverse-addressed boundary word reads -/
 

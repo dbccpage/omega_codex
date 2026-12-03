@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpWordLift
-import algorithms.subexponential_sat.SubexpSymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpWordLift
+import Algorithms.SubexponentialSAT.SubexpSymbolicCost
 
 namespace OAI.Algorithms
 

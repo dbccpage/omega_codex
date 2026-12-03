@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.GroupIrreducibleOf
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupIrreducibleOf
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Abelian Geometric -/

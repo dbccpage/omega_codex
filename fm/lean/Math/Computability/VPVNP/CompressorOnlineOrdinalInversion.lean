@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorOnlineWorkerSegment
-import computability.vpvnp.CompressorRecordsOrdinalRun
+import Computability.VPVNP.CompressorOnlineWorkerSegment
+import Computability.VPVNP.CompressorRecordsOrdinalRun
 
 /-! # Recovering exactly the scheduled number of data-worker calls
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.DirichletMoments
+import Analysis.FreeWords.DirichletMoments
 
 namespace OAI
 

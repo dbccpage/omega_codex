@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.soundness.ConditionalLocality
+import Computability.UniqueGames.Soundness.ConditionalLocality
 
 namespace OAI
 

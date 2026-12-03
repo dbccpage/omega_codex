@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.MultivariableGermFlatness
+import AlgebraicGeometry.Comparison.Betti.MultivariableGermFlatness
 import Mathlib.RingTheory.Unramified.Finite
 
 /-! # Unramified Germ Flatness -/

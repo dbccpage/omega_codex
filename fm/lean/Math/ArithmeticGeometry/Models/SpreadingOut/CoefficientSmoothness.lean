@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.GenericSmoothness
-import arithmetic_geometry.models.spreading_out.ClosedImmersion
+import ArithmeticGeometry.Models.SpreadingOut.GenericSmoothness
+import ArithmeticGeometry.Models.SpreadingOut.ClosedImmersion
 
 /-! # Coefficient Smoothness -/
 

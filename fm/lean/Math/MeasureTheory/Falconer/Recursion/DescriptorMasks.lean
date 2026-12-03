@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SpatialAnchorMasks
-import measure_theory.falconer.recursion.PolicyDescriptors
+import MeasureTheory.Falconer.Estimates.SpatialAnchorMasks
+import MeasureTheory.Falconer.Recursion.PolicyDescriptors
 
 namespace OAI
 

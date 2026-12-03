@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cones.ConeExactness
-import algebra.auslander_reiten.complete.CompleteComparison
-import algebra.auslander_reiten.Basic
+import Algebra.AuslanderReiten.Cones.ConeExactness
+import Algebra.AuslanderReiten.Complete.CompleteComparison
+import Algebra.AuslanderReiten.Basic
 import Mathlib.RingTheory.Finiteness.Prod
 
 namespace OAI

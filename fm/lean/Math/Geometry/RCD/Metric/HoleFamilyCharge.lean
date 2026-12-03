@@ -1,5 +1,5 @@
-import geometry.rcd.metric.HoleBallSelection
-import geometry.rcd.metric.HoleMassCharge
+import Geometry.RCD.Metric.HoleBallSelection
+import Geometry.RCD.Metric.HoleMassCharge
 
 namespace OAI
 

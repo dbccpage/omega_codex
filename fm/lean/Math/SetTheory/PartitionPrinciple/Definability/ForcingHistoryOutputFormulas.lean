@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundForcingHistorySuccessors
+import SetTheory.PartitionPrinciple.Forcing.GroundForcingHistorySuccessors
 
 namespace OAI
 

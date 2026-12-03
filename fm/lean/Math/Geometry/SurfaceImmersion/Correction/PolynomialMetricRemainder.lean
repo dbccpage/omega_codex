@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialGeometry
-import geometry.surface_immersion.primitive.LocalPeriodicMetricRemainder
+import Geometry.SurfaceImmersion.Correction.PolynomialGeometry
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicMetricRemainder
 
 namespace OAI
 

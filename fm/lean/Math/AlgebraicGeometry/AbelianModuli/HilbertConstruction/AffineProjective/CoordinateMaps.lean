@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.Rescaling
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Naturality
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffinePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.Rescaling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Naturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffinePoints
 
 /-! # Coordinate Maps -/
 

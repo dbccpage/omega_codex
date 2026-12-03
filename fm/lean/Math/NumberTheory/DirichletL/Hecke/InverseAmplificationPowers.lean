@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationBudget
+import NumberTheory.DirichletL.Hecke.InverseAmplificationBudget
 
 namespace OAI
 

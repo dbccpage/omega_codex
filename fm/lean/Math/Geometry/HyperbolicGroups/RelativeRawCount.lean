@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualRawCount
-import geometry.hyperbolic_groups.RelativeTriangleTransport
-import geometry.hyperbolic_groups.RelativeContact
-import geometry.hyperbolic_groups.RelativePayment
-import geometry.hyperbolic_groups.RelativeFaceSide
+import Geometry.HyperbolicGroups.ActualRawCount
+import Geometry.HyperbolicGroups.RelativeTriangleTransport
+import Geometry.HyperbolicGroups.RelativeContact
+import Geometry.HyperbolicGroups.RelativePayment
+import Geometry.HyperbolicGroups.RelativeFaceSide
 
 namespace OAI
 

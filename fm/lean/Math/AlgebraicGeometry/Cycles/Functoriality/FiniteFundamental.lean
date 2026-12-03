@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.OpenFundamental
-import algebraic_geometry.cycle_class.geometric.ComplexFundamentalNaturality
+import AlgebraicGeometry.CycleClass.Geometric.OpenFundamental
+import AlgebraicGeometry.CycleClass.Geometric.ComplexFundamentalNaturality
 
 /-! # Finite Fundamental -/
 

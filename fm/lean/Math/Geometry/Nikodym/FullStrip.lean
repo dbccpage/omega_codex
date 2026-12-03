@@ -1,4 +1,4 @@
-import geometry.nikodym.StripMeasurability
+import Geometry.Nikodym.StripMeasurability
 import Mathlib.MeasureTheory.Group.LIntegral
 
 open OAI.Analysis.Fourier.Wave

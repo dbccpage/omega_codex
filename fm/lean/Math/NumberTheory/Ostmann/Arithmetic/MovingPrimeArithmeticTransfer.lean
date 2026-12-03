@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeRowTransfer
-import number_theory.ostmann.construction.OriginalPivotTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeRowTransfer
+import NumberTheory.Ostmann.Construction.OriginalPivotTransfer
 
 namespace OAI
 

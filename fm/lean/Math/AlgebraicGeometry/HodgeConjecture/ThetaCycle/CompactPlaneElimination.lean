@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SplitUnitaryPlane
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SplitUnitaryPlane
 
 /-! # Compact Plane Elimination -/
 

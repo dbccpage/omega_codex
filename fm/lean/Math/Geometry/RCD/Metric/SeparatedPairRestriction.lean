@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MeasurablePairSeparation
+import Geometry.RCD.Metric.MeasurablePairSeparation
 
 namespace OAI
 

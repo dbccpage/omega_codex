@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialWordRanges
+import NumberTheory.Ostmann.Construction.InitialWordRanges
 
 namespace OAI
 

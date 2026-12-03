@@ -1,4 +1,4 @@
-import combinatorics.crossing.VertexTruncationGeometry
+import Combinatorics.Crossing.VertexTruncationGeometry
 
 namespace OAI
 

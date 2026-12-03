@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondBlockAggregate
-import number_theory.dirichlet_l.moments.SecondActiveCount
-import number_theory.dirichlet_l.moments.DyadicCount
+import NumberTheory.DirichletL.Moments.SecondBlockAggregate
+import NumberTheory.DirichletL.Moments.SecondActiveCount
+import NumberTheory.DirichletL.Moments.DyadicCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.SourceAllMoments
-import analysis.kadison_similarity.tracial.ConstantMomentLimit
+import Analysis.KadisonSimilarity.Tracial.SourceAllMoments
+import Analysis.KadisonSimilarity.Tracial.ConstantMomentLimit
 
 namespace OAI
 

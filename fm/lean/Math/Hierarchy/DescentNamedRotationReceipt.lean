@@ -1,4 +1,4 @@
-import hierarchy.DescentNamedVenueActorDirectory
+import Hierarchy.DescentNamedVenueActorDirectory
 
 namespace OAI
 /-! # The measured rotation for the named reset at the signed ingress checkpoint -/

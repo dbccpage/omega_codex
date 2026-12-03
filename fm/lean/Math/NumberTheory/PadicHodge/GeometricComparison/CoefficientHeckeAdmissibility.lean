@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeProjection
-import number_theory.padic_hodge.geometric_comparison.HeckeSummandStability
+import NumberTheory.PadicHodge.GeometricComparison.HeckeProjection
+import NumberTheory.PadicHodge.GeometricComparison.HeckeSummandStability
 
 /-! # Coefficient Hecke Admissibility -/
 

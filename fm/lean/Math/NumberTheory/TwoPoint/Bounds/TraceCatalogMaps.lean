@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TupleWordPrimeSupport
-import number_theory.two_point.walks.ManyUnlitNumericalWords
+import NumberTheory.TwoPoint.Walks.TupleWordPrimeSupport
+import NumberTheory.TwoPoint.Walks.ManyUnlitNumericalWords
 
 namespace OAI
 

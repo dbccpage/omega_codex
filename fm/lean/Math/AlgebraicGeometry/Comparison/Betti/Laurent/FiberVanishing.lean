@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.ParametricLaurentSplitting
-import algebraic_geometry.comparison.betti.laurent.ProjectionNaturality
-import algebraic_geometry.comparison.betti.holomorphic.FunctionPure
-import algebraic_geometry.comparison.betti.ContractionCauchyPrimitive
-import algebraic_geometry.comparison.betti.PolynomialHolomorphicSections
+import AlgebraicGeometry.Comparison.Betti.ParametricLaurentSplitting
+import AlgebraicGeometry.Comparison.Betti.Laurent.ProjectionNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FunctionPure
+import AlgebraicGeometry.Comparison.Betti.ContractionCauchyPrimitive
+import AlgebraicGeometry.Comparison.Betti.PolynomialHolomorphicSections
 
 /-! # Fiber Vanishing -/
 

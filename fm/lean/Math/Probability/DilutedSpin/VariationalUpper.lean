@@ -1,5 +1,5 @@
-import probability.diluted_spin.DenseUpper
-import probability.diluted_spin.MixedPatterns
+import Probability.DilutedSpin.DenseUpper
+import Probability.DilutedSpin.MixedPatterns
 
 namespace OAI
 

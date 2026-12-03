@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OperatorWeightMatrix
-import number_theory.arithmetic_groups.lattices.FilteredOperatorProjection
+import NumberTheory.ArithmeticGroups.Lattices.OperatorWeightMatrix
+import NumberTheory.ArithmeticGroups.Lattices.FilteredOperatorProjection
 
 /-! # Commuting Filtered Units -/
 

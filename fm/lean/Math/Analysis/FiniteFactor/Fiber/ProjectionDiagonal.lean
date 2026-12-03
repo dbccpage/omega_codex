@@ -1,5 +1,5 @@
-import analysis.finite_factor.fiber.Shift
-import analysis.finite_factor.crossed_product.FieldAlgebra
+import Analysis.FiniteFactor.Fiber.Shift
+import Analysis.FiniteFactor.CrossedProduct.FieldAlgebra
 
 namespace OAI
 

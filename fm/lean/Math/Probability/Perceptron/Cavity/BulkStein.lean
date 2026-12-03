@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.variational.FieldDerivative
-import probability.perceptron.variational.IntegratedConvex
-import probability.perceptron.cavity.BulkCoupling
-import probability.perceptron.pressure.SphericalPatternDirection
+import Probability.Perceptron.Variational.FieldDerivative
+import Probability.Perceptron.Variational.IntegratedConvex
+import Probability.Perceptron.Cavity.BulkCoupling
+import Probability.Perceptron.Pressure.SphericalPatternDirection
 
 namespace OAI
 

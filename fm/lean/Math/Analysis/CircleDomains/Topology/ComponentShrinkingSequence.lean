@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.RecursiveComponentShrink
-import analysis.circle_domains.topology.FiniteComponentProjection
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Topology.RecursiveComponentShrink
+import Analysis.CircleDomains.Topology.FiniteComponentProjection
+import Analysis.CircleDomains.Topology.SphereLevels
 
 namespace OAI
 

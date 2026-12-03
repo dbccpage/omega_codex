@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.FamilyDimensionOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.HilbertParameterGeometry
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.UniversalProperty
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.FamilyDimensionOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.HilbertParameterGeometry
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.UniversalProperty
 
 /-! # Parameters -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentSortedRoster
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentSortedRoster
 import Mathlib.Data.Finset.Sort
 import Mathlib.Order.Interval.Finset.Fin
 

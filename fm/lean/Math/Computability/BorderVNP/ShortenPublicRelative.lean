@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenProfileCatalog
-import computability.border_vnp.CoverPackRowFrame
+import Computability.BorderVNP.ShortenProfileCatalog
+import Computability.BorderVNP.CoverPackRowFrame
 
 /-!
 # Finite relative site table for one shortening motion

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.JordanFillLimits
-import analysis.circle_domains.topology.MarkedDiskLimits
-import analysis.circle_domains.transfer.SourceTargetEnds
+import Analysis.CircleDomains.Topology.JordanFillLimits
+import Analysis.CircleDomains.Topology.MarkedDiskLimits
+import Analysis.CircleDomains.Transfer.SourceTargetEnds
 
 namespace OAI
 

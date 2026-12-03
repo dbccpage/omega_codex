@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.SieveSmoothing
+import NumberTheory.GaussianMoat.SieveSmoothing
 
 namespace OAI
 

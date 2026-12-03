@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarDateRow
-import hierarchy.ProbeFixedWideSpillDates
+import Hierarchy.TaggedWideCalendarDateRow
+import Hierarchy.ProbeFixedWideSpillDates
 
 namespace OAI
 /-! # The selected signed circuit on a corrected native attempt page -/

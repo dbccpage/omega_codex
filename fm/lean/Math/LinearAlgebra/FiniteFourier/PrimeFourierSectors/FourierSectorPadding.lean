@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.prime_fourier_sectors.FourierSectorGenerators
+import LinearAlgebra.FiniteFourier.PrimeFourierSectors.FourierSectorGenerators
 
 /-! # Extending a Fourier-sector decomposition by idle coordinates -/
 

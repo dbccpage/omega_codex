@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.ConditionalPrimeBins
-import number_theory.jacobsthal.sieve.ExponentialMesh
+import NumberTheory.Jacobsthal.Primes.ConditionalPrimeBins
+import NumberTheory.Jacobsthal.Sieve.ExponentialMesh
 
 namespace OAI
 

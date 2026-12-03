@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RemainingRows
-import number_theory.ostmann.construction.SourcePositive
+import NumberTheory.Ostmann.Construction.RemainingRows
+import NumberTheory.Ostmann.Construction.SourcePositive
 
 namespace OAI
 

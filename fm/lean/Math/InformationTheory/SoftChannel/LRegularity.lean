@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.LRegularity
-import information_theory.soft_channel.JensenGaps
+import InformationTheory.BooleanNoise.LRegularity
+import InformationTheory.SoftChannel.JensenGaps
 
 namespace OAI
 

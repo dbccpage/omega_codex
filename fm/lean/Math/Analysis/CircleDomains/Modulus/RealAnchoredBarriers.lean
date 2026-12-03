@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RealSourceBarriers
+import Analysis.CircleDomains.Modulus.RealSourceBarriers
 
 namespace OAI
 

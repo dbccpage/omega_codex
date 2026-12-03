@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCompensationErrorAverage
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanApproximation
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanCompensation
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCompensationErrorAverage
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanApproximation
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanCompensation
 
 namespace OAI
 

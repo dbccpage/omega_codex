@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.compactness.PairPatchIdentity
-import mathematical_physics.boltzmann.branching.VaryingBoundedMultiplier
-import mathematical_physics.boltzmann.compactness.StrongPairMoment
+import MathematicalPhysics.Boltzmann.Compactness.PairPatchIdentity
+import MathematicalPhysics.Boltzmann.Branching.VaryingBoundedMultiplier
+import MathematicalPhysics.Boltzmann.Compactness.StrongPairMoment
 
 namespace OAI
 

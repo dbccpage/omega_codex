@@ -1,4 +1,4 @@
-import geometry.nikodym.TubeMeasurability
+import Geometry.Nikodym.TubeMeasurability
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

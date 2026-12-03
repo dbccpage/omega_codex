@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.triangle_removal.process.BornEdges
-import combinatorics.triangle_removal.queries.RecordedCallForest
-import combinatorics.triangle_removal.process.EdgeMatching
-import combinatorics.triangle_removal.embeddings.PathBirthIndex
+import Combinatorics.TriangleRemoval.Process.BornEdges
+import Combinatorics.TriangleRemoval.Queries.RecordedCallForest
+import Combinatorics.TriangleRemoval.Process.EdgeMatching
+import Combinatorics.TriangleRemoval.Embeddings.PathBirthIndex
 
 namespace OAI
 

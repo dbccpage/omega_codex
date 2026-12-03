@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementPlainDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementPlainPrincipal
-import number_theory.ostmann.conclusion.ActualComparisonSpectator
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementPlainDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementPlainPrincipal
+import NumberTheory.Ostmann.Conclusion.ActualComparisonSpectator
 
 namespace OAI
 

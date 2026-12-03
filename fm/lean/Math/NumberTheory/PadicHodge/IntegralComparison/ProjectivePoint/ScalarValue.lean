@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarCoordinates
 
 /-! # Scalar Value -/
 

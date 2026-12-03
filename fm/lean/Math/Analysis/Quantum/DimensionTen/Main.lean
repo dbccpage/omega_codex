@@ -1,6 +1,6 @@
-import analysis.quantum.dimension_ten.ExteriorEvaluation
-import analysis.quantum.dimension_ten.FamilyGeometry
-import analysis.quantum.dimension_ten.TwentyDirections
+import Analysis.Quantum.DimensionTen.ExteriorEvaluation
+import Analysis.Quantum.DimensionTen.FamilyGeometry
+import Analysis.Quantum.DimensionTen.TwentyDirections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSubdivisionGateActive
+import Computability.BorderVNP.PackedSubdivisionGateActive
 
 /-! # Actual ownership and nine physical scalar fields of each live subdivision command -/
 

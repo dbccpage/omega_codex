@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityTelescoping
+import Probability.InvariantIsing.Cavity.CavityTelescoping
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.crossing.DrawingSpokePorts
-import combinatorics.crossing.RowCrossingCount
+import Combinatorics.Crossing.DrawingSpokePorts
+import Combinatorics.Crossing.RowCrossingCount
 
 namespace OAI
 

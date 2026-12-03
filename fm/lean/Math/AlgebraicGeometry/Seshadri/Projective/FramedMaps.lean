@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.PowerExtension
-import algebraic_geometry.seshadri.projective.ClosedEmbedding
+import AlgebraicGeometry.Seshadri.Sheaves.PowerExtension
+import AlgebraicGeometry.Seshadri.Projective.ClosedEmbedding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.SchauderAbsorption
-import analysis.normed.function.holder.C2HolderNorm
+import Analysis.PDE.Dirichlet.Periodic.SchauderAbsorption
+import Analysis.Normed.Function.Holder.C2HolderNorm
 
 open Set Metric Module
 open scoped BoundedContinuousFunction

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.LineComposition
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterEqualityRestriction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.LineComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterEqualityRestriction
 
 /-! # Family Character Equality Open -/
 

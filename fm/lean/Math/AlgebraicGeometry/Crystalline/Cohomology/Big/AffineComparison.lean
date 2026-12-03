@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicSections
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameSectionComparison
-import algebraic_geometry.crystalline.cohomology.affine.Comparison
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicSections
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameSectionComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Comparison
 
 /-! # Affine Comparison -/
 

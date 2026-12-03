@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelMonomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.QuasiProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelMonomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.QuasiProjectivity
 
 /-! # Graph Power Chart Maps -/
 

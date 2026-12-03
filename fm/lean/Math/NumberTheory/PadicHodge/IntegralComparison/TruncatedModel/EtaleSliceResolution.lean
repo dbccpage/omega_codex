@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.Resolution
-import number_theory.padic_hodge.integral_comparison.truncated.AffineModelFrame
-import algebraic_geometry.crystalline.cohomology.base.EtaleSubchartCoordinates
-import number_theory.padic_hodge.geometric_comparison.FrameSliceQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.AffineModelFrame
+import AlgebraicGeometry.Crystalline.Cohomology.Base.EtaleSubchartCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.FrameSliceQuasiIso
 
 /-! # Etale Slice Resolution -/
 

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.TangentCone
+import NumberTheory.Quaternion.Arithmetic.TangentCone
 import Mathlib.Algebra.Ring.GeomSum
 
 /-! # Tangent Powers -/

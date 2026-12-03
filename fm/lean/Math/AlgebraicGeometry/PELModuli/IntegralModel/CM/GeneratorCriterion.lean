@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.TorsionDivision
+import AlgebraicGeometry.PELModuli.IntegralModel.TorsionDivision
 
 /-! # Generator Criterion -/
 

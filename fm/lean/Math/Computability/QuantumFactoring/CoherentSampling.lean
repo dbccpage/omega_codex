@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PackedEncoding
+import Computability.QuantumFactoring.PackedEncoding
 
 namespace OAI
 

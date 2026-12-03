@@ -1,6 +1,6 @@
-import information_theory.boolean_noise.Attainment
-import information_theory.boolean_noise.CubeVariance
-import information_theory.soft_channel.Joining
+import InformationTheory.BooleanNoise.Attainment
+import InformationTheory.BooleanNoise.CubeVariance
+import InformationTheory.SoftChannel.Joining
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowIsomorphismDegree
-import algebraic_geometry.divisors.line_bundles.projective_chow.Filtration
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowIsomorphismDegree
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.Filtration
 
 /-! # Chow Isomorphism Inverse -/
 

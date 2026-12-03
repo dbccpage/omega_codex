@@ -1,6 +1,6 @@
-import probability.free_ising.posterior.FiniteIsingFilteringRepresentation
-import probability.free_ising.posterior.PlantedArrayCrossEnergy
-import probability.free_ising.stochastic.FiniteIsingBrownianHistory
+import Probability.FreeIsing.Posterior.FiniteIsingFilteringRepresentation
+import Probability.FreeIsing.Posterior.PlantedArrayCrossEnergy
+import Probability.FreeIsing.Stochastic.FiniteIsingBrownianHistory
 
 namespace OAI
 

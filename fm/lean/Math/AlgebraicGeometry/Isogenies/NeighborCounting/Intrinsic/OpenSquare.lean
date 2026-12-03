@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.OpenPullbackCoherence
+import AlgebraicGeometry.Isogenies.NeighborCounting.OpenPullbackCoherence
 
 /-! # Open Square -/
 

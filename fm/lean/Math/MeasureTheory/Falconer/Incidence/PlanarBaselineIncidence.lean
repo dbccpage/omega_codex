@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.CommonTubePower
-import measure_theory.falconer.recursion.FiniteCountingPotential
-import measure_theory.falconer.estimates.TubeSecondMoment
+import MeasureTheory.Falconer.Estimates.CommonTubePower
+import MeasureTheory.Falconer.Recursion.FiniteCountingPotential
+import MeasureTheory.Falconer.Estimates.TubeSecondMoment
 
 namespace OAI
 

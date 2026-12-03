@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMTurnChart
+import Hierarchy.ProtocolRAMTurnChart
 
 namespace OAI
 /-! # Exact costs of the fixed seven field gather and of the chronological site walk -/

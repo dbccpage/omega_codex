@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactPatchFields
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactPatchFields
 
 /-! # Restricted Patch Fields -/
 

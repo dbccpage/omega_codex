@@ -1,4 +1,4 @@
-import combinatorics.crossing.TwoTriangleUnisolvence
+import Combinatorics.Crossing.TwoTriangleUnisolvence
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.UltrapowerTraceBalls
+import Analysis.KadisonSimilarity.Tracial.UltrapowerTraceBalls
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneFrameDeterminant
-import algebraic_geometry.hodge_conjecture.cm_extraction.RootRatio
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FrameRoot
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RootRatio
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FrameRoot
 
 /-! # One Half Frame -/
 

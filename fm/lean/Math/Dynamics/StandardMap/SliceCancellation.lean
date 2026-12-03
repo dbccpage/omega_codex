@@ -1,4 +1,4 @@
-import dynamics.standard_map.PatternCount
+import Dynamics.StandardMap.PatternCount
 
 namespace OAI
 

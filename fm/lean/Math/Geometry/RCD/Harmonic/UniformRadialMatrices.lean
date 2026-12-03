@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.UniformRadialEnergy
-import geometry.rcd.harmonic.UniformRadialCoefficient
-import geometry.rcd.harmonic.DyadicRadialMatrices
+import Geometry.RCD.Sobolev.UniformRadialEnergy
+import Geometry.RCD.Harmonic.UniformRadialCoefficient
+import Geometry.RCD.Harmonic.DyadicRadialMatrices
 
 namespace OAI
 

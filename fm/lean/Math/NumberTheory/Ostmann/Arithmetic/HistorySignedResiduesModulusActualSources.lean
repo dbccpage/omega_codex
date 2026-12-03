@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightScaleNumerics
-import number_theory.ostmann.construction.SourceRangeSeparation
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightScaleNumerics
+import NumberTheory.Ostmann.Construction.SourceRangeSeparation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.QuantitativePolarPath
-import analysis.kadison_kastler.NormalizerDefect
+import Analysis.KadisonKastler.QuantitativePolarPath
+import Analysis.KadisonKastler.NormalizerDefect
 
 namespace OAI
 

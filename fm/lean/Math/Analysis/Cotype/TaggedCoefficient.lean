@@ -1,4 +1,4 @@
-import analysis.cotype.GrowthCoefficient
+import Analysis.Cotype.GrowthCoefficient
 
 namespace OAI
 

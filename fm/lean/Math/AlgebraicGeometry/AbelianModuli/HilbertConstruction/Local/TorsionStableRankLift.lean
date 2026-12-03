@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.PolynomialMatrixCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TorsionEvaluationRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.CokernelRelabeling
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BasisCoordinateFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.PolynomialMatrixCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TorsionEvaluationRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.CokernelRelabeling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BasisCoordinateFrames
 
 /-! # Torsion Stable Rank Lift -/
 

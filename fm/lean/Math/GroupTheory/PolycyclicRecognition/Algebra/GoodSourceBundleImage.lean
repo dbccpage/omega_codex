@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SuccessfulBundleStates
+import GroupTheory.PolycyclicRecognition.Algebra.SuccessfulBundleStates
 
 namespace OAI
 

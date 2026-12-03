@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.LocalPhaseData
-import geometry.immersion.closed_surface.LengthMargins
-import geometry.immersion.closed_surface.SmoothCoordinates
+import Geometry.Immersion.ClosedSurface.LocalPhaseData
+import Geometry.Immersion.ClosedSurface.LengthMargins
+import Geometry.Immersion.ClosedSurface.SmoothCoordinates
 
 namespace OAI
 

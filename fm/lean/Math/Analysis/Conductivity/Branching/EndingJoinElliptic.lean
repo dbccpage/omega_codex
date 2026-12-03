@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.EndingJoinCutoff
+import Analysis.Conductivity.Walls.EndingJoinCutoff
 
 namespace OAI
 

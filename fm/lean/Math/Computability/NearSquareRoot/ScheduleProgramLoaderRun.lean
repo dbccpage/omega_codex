@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleProgramLoader
-import computability.near_square_root.ScheduleProgramLoadSpace
+import Computability.NearSquareRoot.ScheduleProgramLoader
+import Computability.NearSquareRoot.ScheduleProgramLoadSpace
 
 /-! # Distinct cells across table installation and interpretation -/
 

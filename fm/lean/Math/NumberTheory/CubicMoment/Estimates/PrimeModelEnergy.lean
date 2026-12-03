@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeSharpCutoff
+import NumberTheory.CubicMoment.Estimates.PrimeSharpCutoff
 import Mathlib.Analysis.SumIntegralComparisons
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 

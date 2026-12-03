@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.SubchartCechContraction
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.AugmentationNaturality
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.BaseChangeAugmentation
-import number_theory.padic_hodge.geometric_comparison.semilattice.CechConeFactorization
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.SubchartCechContraction
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.AugmentationNaturality
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.BaseChangeAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.CechConeFactorization
 
 /-! # Subchart Cech Augmentation -/
 

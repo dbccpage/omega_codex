@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionDiskLift
+import Analysis.RieszRectifiability.Projections.ProjectionDiskLift
 
 namespace OAI
 

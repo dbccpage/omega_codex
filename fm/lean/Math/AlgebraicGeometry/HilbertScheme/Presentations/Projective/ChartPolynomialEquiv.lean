@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Algebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Algebra
 
 /-! # Chart Polynomial Equiv -/
 

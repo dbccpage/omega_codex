@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighQuerySpace
-import algorithms.subexponential_sat.sqrt_log_space.CopySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQuerySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CopySpace
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSelectionSpace
 open BitProgram StructuredCalls StackRoutines

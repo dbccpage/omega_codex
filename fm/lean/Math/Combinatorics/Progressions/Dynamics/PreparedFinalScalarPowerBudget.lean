@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.PreparedDeterminingMatrixBudget
-import combinatorics.progressions.linear.RecoveredKernelScalarBudget
+import Combinatorics.Progressions.Linear.PreparedDeterminingMatrixBudget
+import Combinatorics.Progressions.Linear.RecoveredKernelScalarBudget
 
 namespace OAI
 

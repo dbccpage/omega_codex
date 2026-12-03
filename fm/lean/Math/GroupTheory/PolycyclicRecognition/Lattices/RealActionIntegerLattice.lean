@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.IntegerTimeLattice
-import group_theory.polycyclic_recognition.lattices.SemidirectUniformLattice
+import GroupTheory.PolycyclicRecognition.Lattices.IntegerTimeLattice
+import GroupTheory.PolycyclicRecognition.Lattices.SemidirectUniformLattice
 
 namespace OAI
 

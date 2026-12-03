@@ -1,5 +1,5 @@
-import algebra.depth_five.PairingWeights
-import algebra.depth_five.ScheduleWeightBridge
+import Algebra.DepthFive.PairingWeights
+import Algebra.DepthFive.ScheduleWeightBridge
 
 namespace OAI
 

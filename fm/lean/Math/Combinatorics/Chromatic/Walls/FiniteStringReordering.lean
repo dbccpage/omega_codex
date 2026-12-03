@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNHilbert
-import combinatorics.chromatic.shuffle.PrimitiveStringBounds
-import combinatorics.chromatic.shuffle.PackOrbitBasis
+import Combinatorics.Chromatic.Shuffle.HNHilbert
+import Combinatorics.Chromatic.Shuffle.PrimitiveStringBounds
+import Combinatorics.Chromatic.Shuffle.PackOrbitBasis
 
 namespace OAI
 

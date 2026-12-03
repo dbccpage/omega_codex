@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.Lattice
-import number_theory.arithmetic_groups.lattices.AnisotropicCompactness
-import number_theory.arithmetic_groups.lattices.compact.CompactPlaceArithmetic
+import NumberTheory.ArithmeticGroups.Lattices.Lattice
+import NumberTheory.ArithmeticGroups.Lattices.AnisotropicCompactness
+import NumberTheory.ArithmeticGroups.Lattices.Compact.CompactPlaceArithmetic
 
 /-! # Arithmetic Lattice Compactness -/
 

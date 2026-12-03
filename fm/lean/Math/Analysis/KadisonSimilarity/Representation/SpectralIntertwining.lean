@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.derivation.CyclicSpectralIsometry
-import analysis.kadison_similarity.representation.SpectralDensityIsometry
-import analysis.kadison_similarity.representation.ContinuousL2Multiplication
+import Analysis.KadisonSimilarity.Derivation.CyclicSpectralIsometry
+import Analysis.KadisonSimilarity.Representation.SpectralDensityIsometry
+import Analysis.KadisonSimilarity.Representation.ContinuousL2Multiplication
 
 namespace OAI
 

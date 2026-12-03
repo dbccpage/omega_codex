@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.RootPopulations
-import number_theory.ostmann.quadratic_center.RootContradiction
+import NumberTheory.Ostmann.Quadratic.RootPopulations
+import NumberTheory.Ostmann.QuadraticCenter.RootContradiction
 
 namespace OAI
 

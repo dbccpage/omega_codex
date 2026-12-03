@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.GodementDerived
-import algebraic_geometry.comparison.betti.ImageExtensionSquare
+import AlgebraicGeometry.Comparison.Betti.Projective.GodementDerived
+import AlgebraicGeometry.Comparison.Betti.ImageExtensionSquare
 
 /-! # Reference Godement Augmentation Int -/
 

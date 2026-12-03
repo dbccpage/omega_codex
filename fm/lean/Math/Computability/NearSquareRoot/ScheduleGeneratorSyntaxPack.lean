@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPackOutput
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackOutput
 
 /-! # Packed numerical transition rows for the structured-program compiler -/
 

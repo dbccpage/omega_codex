@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.VoltageEdges
-import geometry.hyperbolic_groups.EdgeCoordinates
+import Geometry.HyperbolicGroups.VoltageEdges
+import Geometry.HyperbolicGroups.EdgeCoordinates
 
 namespace OAI
 

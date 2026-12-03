@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.PaidRemoval
-import number_theory.dirichlet_l.moments.AllocatedRayDictionary
+import NumberTheory.DirichletL.Energy.PaidRemoval
+import NumberTheory.DirichletL.Moments.AllocatedRayDictionary
 
 namespace OAI
 

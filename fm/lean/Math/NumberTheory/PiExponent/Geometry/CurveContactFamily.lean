@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.PlaceCenteredBranch
-import number_theory.pi_exponent.local_algebra.FibreContact
+import NumberTheory.PiExponent.Geometry.PlaceCenteredBranch
+import NumberTheory.PiExponent.LocalAlgebra.FibreContact
 
 namespace OAI
 

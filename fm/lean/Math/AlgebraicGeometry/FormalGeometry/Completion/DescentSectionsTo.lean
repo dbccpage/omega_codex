@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.CorepresentableDescent
+import AlgebraicGeometry.FormalGeometry.Completion.CorepresentableDescent
 
 /-! # Descent Sections To -/
 

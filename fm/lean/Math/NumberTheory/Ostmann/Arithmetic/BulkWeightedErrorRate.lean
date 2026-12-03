@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkWeightedCost
+import NumberTheory.Ostmann.Arithmetic.BulkWeightedCost
 
 namespace OAI
 

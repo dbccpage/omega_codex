@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataActualReferenceEvents
-import analysis.lipschitz_hilbert.packets.PacketDataSelectedSum
-import analysis.lipschitz_hilbert.trees.SourceReferenceWindowBudget
+import Analysis.LipschitzHilbert.Packets.PacketDataActualReferenceEvents
+import Analysis.LipschitzHilbert.Packets.PacketDataSelectedSum
+import Analysis.LipschitzHilbert.Trees.SourceReferenceWindowBudget
 
 namespace OAI
 

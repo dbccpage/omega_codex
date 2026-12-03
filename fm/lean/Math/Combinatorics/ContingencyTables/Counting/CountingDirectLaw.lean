@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingDirectSemantics
-import combinatorics.contingency_tables.transport.FiniteObservableReindex
-import combinatorics.contingency_tables.transport.FinitePaddedAverage
+import Combinatorics.ContingencyTables.Counting.CountingDirectSemantics
+import Combinatorics.ContingencyTables.Transport.FiniteObservableReindex
+import Combinatorics.ContingencyTables.Transport.FinitePaddedAverage
 
 namespace OAI
 

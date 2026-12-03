@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.BaseCapturedLaw
-import combinatorics.ramsey_five.geometry.DimensionFourLowTraining
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.BaseCapturedLaw
+import Combinatorics.RamseyFive.Geometry.DimensionFourLowTraining
 
 namespace OAI
 

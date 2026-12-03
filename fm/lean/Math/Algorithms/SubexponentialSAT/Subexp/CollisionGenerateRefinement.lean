@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.CollisionGenerateProgram
-import algorithms.subexponential_sat.SubexpTupleRefinement
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.CollisionGenerateProgram
+import Algorithms.SubexponentialSAT.SubexpTupleRefinement
 
 namespace OAI.Algorithms
 

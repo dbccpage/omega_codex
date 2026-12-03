@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.ComponentDiagram
-import algebraic_geometry.pel_moduli.cm_points.SpreadActions
-import algebraic_geometry.pel_moduli.cm_points.SpreadScalarFactorization
-import algebraic_geometry.foundations.scheme.ProjectiveTransport
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentDiagram
+import AlgebraicGeometry.PELModuli.CMPoints.SpreadActions
+import AlgebraicGeometry.PELModuli.CMPoints.SpreadScalarFactorization
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveTransport
 
 /-! # Spread Data -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.smooth.CoordinateBlowup
-import algebraic_geometry.resolution.blowups.smooth.SubsetCoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CoordinateBlowup
+import AlgebraicGeometry.Resolution.Blowups.Smooth.SubsetCoordinateBlowup
 
 /-! # Blowup Base Change -/
 

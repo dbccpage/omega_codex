@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTupleDecomposition
-import number_theory.cubic_moment.transform.MetaplecticAuxiliary
+import NumberTheory.CubicMoment.Estimates.PrimeTupleDecomposition
+import NumberTheory.CubicMoment.Transform.MetaplecticAuxiliary
 
 namespace OAI
 

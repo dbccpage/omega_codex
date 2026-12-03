@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.LineBundleCoherent
-import number_theory.pi_exponent.local_algebra.GlobalInvertibleIdeal
-import number_theory.pi_exponent.local_algebra.IdealPowerAnnihilator
-import number_theory.pi_exponent.local_algebra.SectionImageIdeal
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
+import NumberTheory.PiExponent.LocalAlgebra.GlobalInvertibleIdeal
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerAnnihilator
+import NumberTheory.PiExponent.LocalAlgebra.SectionImageIdeal
 
 namespace OAI
 

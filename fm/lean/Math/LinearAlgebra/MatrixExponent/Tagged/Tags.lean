@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.Network
+import LinearAlgebra.MatrixExponent.Network
 
 section
 /-! # Independent flags on a binary tree of records -/

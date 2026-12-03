@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativePowersStormer
-import analysis.kadison_kastler.UnitaryStateDefect
+import Analysis.KadisonKastler.RelativePowersStormer
+import Analysis.KadisonKastler.UnitaryStateDefect
 
 namespace OAI
 

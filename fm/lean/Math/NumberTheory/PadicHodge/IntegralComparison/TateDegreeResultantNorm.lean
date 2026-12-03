@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.TatePolynomialDeterminant
-import number_theory.padic_hodge.integral_comparison.geometric.DegreeResultant
-import number_theory.padic_hodge.integral_comparison.finite_etale.TateDegree
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.TatePolynomialDeterminant
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.DegreeResultant
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TateDegree
 
 /-! # Tate Degree Resultant Norm -/
 

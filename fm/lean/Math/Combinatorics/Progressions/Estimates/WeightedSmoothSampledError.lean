@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CoordinateFiberPatch
+import Combinatorics.Progressions.Geometry.CoordinateFiberPatch
 
 namespace OAI
 

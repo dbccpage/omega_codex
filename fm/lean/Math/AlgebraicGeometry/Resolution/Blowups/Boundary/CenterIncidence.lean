@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.FlatQuotientRegularity
-import algebraic_geometry.resolution.blowups.modeled.MixedBoundaryFamily
-import algebraic_geometry.resolution.blowups.TransformRegularElements
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterCharts
+import AlgebraicGeometry.Resolution.Blowups.FlatQuotientRegularity
+import AlgebraicGeometry.Resolution.Blowups.Modeled.MixedBoundaryFamily
+import AlgebraicGeometry.Resolution.Blowups.TransformRegularElements
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterCharts
 
 /-! # Center Incidence -/
 

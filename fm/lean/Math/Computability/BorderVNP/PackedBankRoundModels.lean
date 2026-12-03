@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankRoundSites
-import computability.border_vnp.PackedInheritedProfileValue
-import computability.border_vnp.PackedInheritedRowNames
+import Computability.BorderVNP.PackedBankRoundSites
+import Computability.BorderVNP.PackedInheritedProfileValue
+import Computability.BorderVNP.PackedInheritedRowNames
 
 /-! # Exact local contraction for every installed site of a combining round
 

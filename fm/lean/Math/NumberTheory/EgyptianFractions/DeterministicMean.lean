@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DeterministicReciprocal
-import number_theory.egyptian_fractions.FourierSecondMoment
+import NumberTheory.EgyptianFractions.DeterministicReciprocal
+import NumberTheory.EgyptianFractions.FourierSecondMoment
 
 namespace OAI
 noncomputable section

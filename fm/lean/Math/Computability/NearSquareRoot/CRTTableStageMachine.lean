@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableStageStream
-import computability.near_square_root.CRTTableSetup
+import Computability.NearSquareRoot.CRTTableStageStream
+import Computability.NearSquareRoot.CRTTableSetup
 
 /-! # The finite physical machine which produces the whole CRT stage program -/
 

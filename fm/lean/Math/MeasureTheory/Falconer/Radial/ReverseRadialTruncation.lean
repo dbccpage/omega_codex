@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.ReverseRadialMass
+import MeasureTheory.Falconer.Radial.ReverseRadialMass
 
 namespace OAI
 

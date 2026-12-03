@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.LocalDeterminantGain
-import geometry.prescribed_ricci.SchwartzHessianWords
-import geometry.prescribed_ricci.SobolevCommutatorBound
-import geometry.prescribed_ricci.UniformSchwartz
+import Geometry.PrescribedRicci.LocalDeterminantGain
+import Geometry.PrescribedRicci.SchwartzHessianWords
+import Geometry.PrescribedRicci.SobolevCommutatorBound
+import Geometry.PrescribedRicci.UniformSchwartz
 
 namespace OAI
 

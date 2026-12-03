@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.LineBundleLocalGenerators
+import AlgebraicGeometry.SheafCohomology.LineBundleLocalGenerators
 
 /-! # Finite Presentation -/
 

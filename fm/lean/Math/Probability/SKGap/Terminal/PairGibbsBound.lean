@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.PairConditioning
+import Probability.SKGap.Terminal.PairConditioning
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.metric.PositiveCoreAELimit
-import geometry.rcd.sobolev.IntervalEnergyWeightLimit
-import geometry.rcd.sobolev.BoundedWeightIntegralLimit
+import Geometry.RCD.Metric.PositiveCoreAELimit
+import Geometry.RCD.Sobolev.IntervalEnergyWeightLimit
+import Geometry.RCD.Sobolev.BoundedWeightIntegralLimit
 
 namespace OAI
 

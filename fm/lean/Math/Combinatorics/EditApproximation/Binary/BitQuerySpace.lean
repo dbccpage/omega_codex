@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BitQuery
+import Combinatorics.EditApproximation.Binary.BitQuery
 
 namespace OAI
 

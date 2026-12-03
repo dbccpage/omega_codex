@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.integral.Polynomial
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Polynomial
 
 /-! # Bounded Monomial Basis -/
 

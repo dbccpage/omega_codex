@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ShiftBoundaryScalarMaps
+import Analysis.KadisonKastler.ShiftBoundaryScalarMaps
 
 namespace OAI
 

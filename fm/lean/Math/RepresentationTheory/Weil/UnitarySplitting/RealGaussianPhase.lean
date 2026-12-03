@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.DiagonalNormGaussian
-import representation_theory.weil.unitary_splitting.ArchimedeanQuadraticCharacter
+import RepresentationTheory.Weil.UnitarySplitting.DiagonalNormGaussian
+import RepresentationTheory.Weil.UnitarySplitting.ArchimedeanQuadraticCharacter
 
 /-! # Real Gaussian Phase -/
 

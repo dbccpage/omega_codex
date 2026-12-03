@@ -1,4 +1,4 @@
-import hierarchy.DescentUniformPublishedRegisters
+import Hierarchy.DescentUniformPublishedRegisters
 
 namespace OAI
 /-! # Paid widths and dimensions of the returned node, role, and argument fields -/

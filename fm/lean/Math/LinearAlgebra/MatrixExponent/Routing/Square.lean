@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.routing.Dual
-import linear_algebra.matrix_exponent.valued.Shared
+import LinearAlgebra.MatrixExponent.Routing.Dual
+import LinearAlgebra.MatrixExponent.Valued.Shared
 
 /-! # Stable sorting under a strict square saving -/
 

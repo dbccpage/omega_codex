@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.TruncationGoodSet
-import probability.sk_gap.matrix.GOERegression
-import probability.sk_gap.matrix.GOEBilinearCov
+import Probability.SKGap.Localization.TruncationGoodSet
+import Probability.SKGap.Matrix.GOERegression
+import Probability.SKGap.Matrix.GOEBilinearCov
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.GibbsBridge
+import Probability.ContinuumTransition.GibbsBridge
 
 namespace OAI
 

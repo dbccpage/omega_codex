@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughConvolution
+import NumberTheory.JointDickman.Arithmetic.RoughConvolution
 import Mathlib.Analysis.SpecialFunctions.Gamma.Basic
 import Mathlib.NumberTheory.Harmonic.EulerMascheroni
 import Mathlib.Topology.Algebra.InfiniteSum.Basic

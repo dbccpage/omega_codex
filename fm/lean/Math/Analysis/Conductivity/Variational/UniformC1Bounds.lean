@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.CompactBoxDivergence
-import analysis.conductivity.flux.FiberDivergenceC1
+import Analysis.Conductivity.Flux.CompactBoxDivergence
+import Analysis.Conductivity.Flux.FiberDivergenceC1
 
 namespace OAI
 

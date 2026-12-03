@@ -1,5 +1,5 @@
-import topology.eilenberg_ganea.Seed
-import topology.eilenberg_ganea.SmallHolonomy
+import Topology.EilenbergGanea.Seed
+import Topology.EilenbergGanea.SmallHolonomy
 
 namespace OAI
 

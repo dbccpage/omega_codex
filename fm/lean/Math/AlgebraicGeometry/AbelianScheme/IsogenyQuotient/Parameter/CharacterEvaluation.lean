@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterSection
-import algebraic_geometry.abelian_scheme.cartier_duality.Evaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterSection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.Evaluation
 
 /-! # Character Evaluation -/
 

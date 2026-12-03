@@ -1,4 +1,4 @@
-import hierarchy.DescentRecordedCanvasPreparation
+import Hierarchy.DescentRecordedCanvasPreparation
 
 namespace OAI
 /-! # The measured GL solver executes on the exact preceding census and signed rows -/

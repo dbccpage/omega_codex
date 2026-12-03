@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFrame
-import number_theory.padic_hodge.integral_comparison.crystalline.AmbientIsomorphism
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFrame
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.AmbientIsomorphism
 
 /-! # Principal Small Iso -/
 

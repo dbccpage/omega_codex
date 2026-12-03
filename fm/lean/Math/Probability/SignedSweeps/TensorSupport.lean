@@ -1,5 +1,5 @@
-import probability.signed_sweeps.SpectralCommute
-import probability.signed_sweeps.TensorDensity
+import Probability.SignedSweeps.SpectralCommute
+import Probability.SignedSweeps.TensorDensity
 
 namespace OAI
 

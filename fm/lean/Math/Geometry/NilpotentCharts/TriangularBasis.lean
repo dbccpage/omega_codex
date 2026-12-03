@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nilpotent_charts.LatticeAxes
+import Geometry.NilpotentCharts.LatticeAxes
 
 namespace OAI
 

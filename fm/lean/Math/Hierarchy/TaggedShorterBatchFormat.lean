@@ -1,5 +1,5 @@
-import hierarchy.CorrectionFrame
-import hierarchy.TaggedData
+import Hierarchy.CorrectionFrame
+import Hierarchy.TaggedData
 
 namespace OAI
 /-! # Numbering the single amplified product at each shorter type -/

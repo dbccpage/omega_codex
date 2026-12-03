@@ -1,5 +1,5 @@
-import probability.lattice_passage.FiniteResampling
-import probability.lattice_passage.ExponentialIncrement
+import Probability.LatticePassage.FiniteResampling
+import Probability.LatticePassage.ExponentialIncrement
 
 namespace OAI
 

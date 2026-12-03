@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyGeneration
-import algebraic_geometry.hilbert_scheme.presentations.EventualSaturatedEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyGeneration
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualSaturatedEquality
 
 /-! # Family Reconstruction -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionPinsStep
+import Computability.BorderVNP.TransmissionPinsStep
 import Mathlib.Data.List.OfFn
 
 /-! # Native pin preparation through the full physical array

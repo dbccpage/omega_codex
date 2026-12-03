@@ -1,9 +1,9 @@
-import hierarchy.TaggedWireFundedCounterDigits
-import hierarchy.ProbeFixedPaidFit
-import hierarchy.ProbeFixedPaidArchiveWord
-import hierarchy.ProbeFixedEarnedBirthFlag
-import hierarchy.ProbeFixedTerminalMask
-import hierarchy.TaggedWireFundedAttemptLedger
+import Hierarchy.TaggedWireFundedCounterDigits
+import Hierarchy.ProbeFixedPaidFit
+import Hierarchy.ProbeFixedPaidArchiveWord
+import Hierarchy.ProbeFixedEarnedBirthFlag
+import Hierarchy.ProbeFixedTerminalMask
+import Hierarchy.TaggedWireFundedAttemptLedger
 
 namespace OAI
 /-! # The actually elected strip compiler, credit words and original header at a funded event -/

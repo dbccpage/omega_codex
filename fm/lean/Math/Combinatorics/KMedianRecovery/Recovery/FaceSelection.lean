@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.CoordinateRow
-import combinatorics.k_median_recovery.recovery.BoundedDecision
+import Combinatorics.KMedianRecovery.Recovery.CoordinateRow
+import Combinatorics.KMedianRecovery.Recovery.BoundedDecision
 
 namespace OAI
 

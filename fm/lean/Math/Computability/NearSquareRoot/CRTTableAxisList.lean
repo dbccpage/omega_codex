@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Slice
+import Computability.IntegerMultiplication.Code.Slice
 import Mathlib.Data.Finset.Image
 import Mathlib.Data.List.OfFn
 

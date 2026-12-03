@@ -1,8 +1,8 @@
-import computability.near_square_root.PhysicalWalshCompileParameters
-import computability.near_square_root.PhysicalWalshCompileChildRun
-import computability.near_square_root.PhysicalWalshCompileBank
-import computability.near_square_root.PhysicalWalshNodeRouteIO
-import computability.near_square_root.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.PhysicalWalshCompileParameters
+import Computability.NearSquareRoot.PhysicalWalshCompileChildRun
+import Computability.NearSquareRoot.PhysicalWalshCompileBank
+import Computability.NearSquareRoot.PhysicalWalshNodeRouteIO
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
 
 /-! # Calling a named flat XOR command on one row of a routed node packet -/
 

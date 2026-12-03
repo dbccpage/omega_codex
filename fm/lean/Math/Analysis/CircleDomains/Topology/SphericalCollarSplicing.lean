@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CollarDustAvoidance
-import analysis.circle_domains.sobolev.SphericalAreaLocalization
+import Analysis.CircleDomains.Topology.CollarDustAvoidance
+import Analysis.CircleDomains.Sobolev.SphericalAreaLocalization
 
 namespace OAI
 

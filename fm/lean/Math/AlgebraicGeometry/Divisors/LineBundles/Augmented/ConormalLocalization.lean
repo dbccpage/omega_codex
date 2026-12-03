@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.augmented.ConormalRestriction
-import algebraic_geometry.divisors.line_bundles.augmented.ModuleLocalization
-import algebraic_geometry.divisors.line_bundles.conormal.QuotientLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ConormalRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.ModuleLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.QuotientLocalization
 
 /-! # Conormal Localization -/
 

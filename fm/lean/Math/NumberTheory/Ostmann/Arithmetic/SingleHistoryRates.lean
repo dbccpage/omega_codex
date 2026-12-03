@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HarmonicHistorySupport
-import number_theory.ostmann.arithmetic.FrequencyBudgetRates
-import number_theory.ostmann.arithmetic.LeafFrequencyBudget
+import NumberTheory.Ostmann.Arithmetic.HarmonicHistorySupport
+import NumberTheory.Ostmann.Arithmetic.FrequencyBudgetRates
+import NumberTheory.Ostmann.Arithmetic.LeafFrequencyBudget
 
 namespace OAI
 

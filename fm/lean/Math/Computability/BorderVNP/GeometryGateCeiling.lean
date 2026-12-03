@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPhysicalGeometryComponents
-import computability.border_vnp.GeometryTableReservation
+import Computability.BorderVNP.DiagonalPhysicalGeometryComponents
+import Computability.BorderVNP.GeometryTableReservation
 
 /-! # A length-only gate ceiling for self-addressed geometry output
 

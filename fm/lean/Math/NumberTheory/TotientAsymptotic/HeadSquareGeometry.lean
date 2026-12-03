@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FullWitnessWeight
-import number_theory.totient_asymptotic.NormalRemainderLayer
+import NumberTheory.TotientAsymptotic.FullWitnessWeight
+import NumberTheory.TotientAsymptotic.NormalRemainderLayer
 
 namespace OAI
 

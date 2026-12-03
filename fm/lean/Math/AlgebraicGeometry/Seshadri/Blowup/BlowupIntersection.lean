@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.IntersectionBilinear
-import algebraic_geometry.seshadri.blowup.EventualExceptionalAmple
-import algebraic_geometry.seshadri.blowup.BlowupIntersectionGrowth
+import AlgebraicGeometry.Seshadri.Intersection.IntersectionBilinear
+import AlgebraicGeometry.Seshadri.Blowup.EventualExceptionalAmple
+import AlgebraicGeometry.Seshadri.Blowup.BlowupIntersectionGrowth
 
 namespace OAI
 

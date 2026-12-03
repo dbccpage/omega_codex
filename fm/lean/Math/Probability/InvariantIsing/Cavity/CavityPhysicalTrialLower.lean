@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCompressionCappedLog
-import probability.invariant_ising.cavity.CavityRandomPressureIncrement
-import probability.invariant_ising.cavity.CavityFiniteTrialLower
+import Probability.InvariantIsing.Cavity.CavityCompressionCappedLog
+import Probability.InvariantIsing.Cavity.CavityRandomPressureIncrement
+import Probability.InvariantIsing.Cavity.CavityFiniteTrialLower
 
 namespace OAI
 

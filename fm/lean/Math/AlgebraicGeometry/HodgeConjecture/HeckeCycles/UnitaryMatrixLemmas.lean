@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.TensorSpace
+import RepresentationTheory.Weil.AdelicSplitting.TensorSpace
 
 /-! # Unitary Matrix Lemmas -/
 

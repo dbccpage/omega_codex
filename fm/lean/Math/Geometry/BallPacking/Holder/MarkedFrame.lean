@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.holder.MarkedJets
+import Geometry.BallPacking.Holder.MarkedJets
 
 namespace OAI
 

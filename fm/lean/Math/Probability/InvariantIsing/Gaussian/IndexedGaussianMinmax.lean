@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianMinmaxComparison
-import probability.invariant_ising.core.FiniteMinmaxBasic
-import probability.invariant_ising.gaussian.IndexedGaussianIntegrability
+import Probability.InvariantIsing.Gaussian.GaussianMinmaxComparison
+import Probability.InvariantIsing.Core.FiniteMinmaxBasic
+import Probability.InvariantIsing.Gaussian.IndexedGaussianIntegrability
 
 namespace OAI
 

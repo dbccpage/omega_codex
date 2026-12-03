@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialIdealSheaf
-import algebraic_geometry.resolution.blowups.global_blowup.Data
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialIdealSheaf
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Data
 import Mathlib.AlgebraicGeometry.Morphisms.IsIso
 
 /-! # Affine Center -/

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.StrictSlackShell
-import number_theory.totient_asymptotic.PerturbationEnclosure
-import number_theory.totient_asymptotic.SimplexCube
+import NumberTheory.TotientAsymptotic.StrictSlackShell
+import NumberTheory.TotientAsymptotic.PerturbationEnclosure
+import NumberTheory.TotientAsymptotic.SimplexCube
 
 namespace OAI
 

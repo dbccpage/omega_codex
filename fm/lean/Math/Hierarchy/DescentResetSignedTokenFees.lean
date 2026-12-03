@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSignedTokens
-import hierarchy.DescentVenueSlabTariff
+import Hierarchy.DescentResetSignedTokens
+import Hierarchy.DescentVenueSlabTariff
 
 namespace OAI
 /-! Physical work for the signed-page retile, one shared token table and one

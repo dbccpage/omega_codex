@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CollarSmallNullBounded
-import geometry.relativity.cks.CollarAngularNorm
+import Geometry.Relativity.CKS.CollarSmallNullBounded
+import Geometry.Relativity.CKS.CollarAngularNorm
 
 namespace OAI
 

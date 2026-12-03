@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalPairChainRule
+import Analysis.CircleDomains.Sobolev.LocalPairChainRule
 
 namespace OAI
 

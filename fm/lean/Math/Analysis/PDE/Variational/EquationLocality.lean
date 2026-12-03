@@ -1,5 +1,5 @@
-import analysis.pde.variational.TestDecomposition
-import analysis.pde.variational.LocalizedEquation
+import Analysis.PDE.Variational.TestDecomposition
+import Analysis.PDE.Variational.LocalizedEquation
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff

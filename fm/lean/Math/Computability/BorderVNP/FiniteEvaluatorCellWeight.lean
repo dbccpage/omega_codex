@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorSigned
-import computability.border_vnp.RoutingISAFiniteScalarPhysical
-import computability.border_vnp.DiagonalNativeSiteMacro
-import computability.border_vnp.RoutingISATypedNativeValue
+import Computability.BorderVNP.FiniteEvaluatorSigned
+import Computability.BorderVNP.RoutingISAFiniteScalarPhysical
+import Computability.BorderVNP.DiagonalNativeSiteMacro
+import Computability.BorderVNP.RoutingISATypedNativeValue
 
 /-! # Actual signed-cell and field-scalar weights in the emitted team program -/
 

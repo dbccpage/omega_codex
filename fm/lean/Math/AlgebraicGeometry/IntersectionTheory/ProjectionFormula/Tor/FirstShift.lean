@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.tor.ExactSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.ExactSequence
 
 /-! # First Shift -/
 

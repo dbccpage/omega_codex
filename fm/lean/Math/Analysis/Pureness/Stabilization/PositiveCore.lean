@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.MatrixParityClasses
+import Analysis.Pureness.Stabilization.MatrixParityClasses
 
 namespace OAI
 noncomputable section

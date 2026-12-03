@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.paths.ActualPrefixClearance
-import number_theory.jacobsthal.probability.RepeatedWordEvents
+import NumberTheory.Jacobsthal.Paths.ActualPrefixClearance
+import NumberTheory.Jacobsthal.Probability.RepeatedWordEvents
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.RelativeAmpleness
+import AlgebraicGeometry.NumericalDimension.RelativeAmpleness
 
 namespace OAI
 

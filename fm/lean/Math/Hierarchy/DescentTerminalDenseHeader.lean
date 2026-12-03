@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalAppendixNumbers
-import hierarchy.DescentTerminalDenseCableFetch
+import Hierarchy.DescentTerminalAppendixNumbers
+import Hierarchy.DescentTerminalDenseCableFetch
 
 namespace OAI
 /-! # Shared header table for the actual clipped lengths in one terminal port row -/

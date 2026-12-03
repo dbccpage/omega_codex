@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.EuclideanCompactSupport
-import algebraic_topology.duality.poincare.CompactBallExhaustion
-import algebraic_topology.duality.poincare.CompactSupportColimit
-import algebraic_topology.duality.poincare.CompactSupportBallColimit
-import algebraic_topology.duality.poincare.RelativeUniversalCoefficient
+import AlgebraicGeometry.CycleClass.Geometric.EuclideanCompactSupport
+import AlgebraicTopology.Duality.Poincare.CompactBallExhaustion
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
+import AlgebraicTopology.Duality.Poincare.CompactSupportBallColimit
+import AlgebraicTopology.Duality.Poincare.RelativeUniversalCoefficient
 import Mathlib.Algebra.Module.Equiv.Basic
 
 /-! # Euclidean Compact Cohomology -/

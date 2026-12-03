@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ContinuousFlowDistortion
-import group_theory.polycyclic_recognition.geometry.NilpotentExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ContinuousFlowDistortion
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentExponential
 import Mathlib.Analysis.SpecialFunctions.Exponential
 
 namespace OAI

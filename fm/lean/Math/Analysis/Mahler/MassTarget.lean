@@ -1,4 +1,4 @@
-import analysis.mahler.MatrixHessian
+import Analysis.Mahler.MatrixHessian
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic

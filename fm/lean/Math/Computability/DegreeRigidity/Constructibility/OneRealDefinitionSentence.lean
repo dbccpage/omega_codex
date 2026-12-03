@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.OwnStageSourceTheory
-import computability.degree_rigidity.syntax.SetSatisfactionBounded
+import Computability.DegreeRigidity.Representation.OwnStageSourceTheory
+import Computability.DegreeRigidity.Syntax.SetSatisfactionBounded
 
 namespace OAI
 

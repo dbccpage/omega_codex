@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.PrimeDyadicEuler
+import NumberTheory.DirichletL.Hecke.PrimeDyadicEuler
 
 namespace OAI
 

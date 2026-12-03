@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridRoutedFactors
-import computability.border_vnp.ParseBooleanPhysical
+import Computability.BorderVNP.PackedGridRoutedFactors
+import Computability.BorderVNP.ParseBooleanPhysical
 
 /-! # Initial sparse factors for prewired Boolean verifiers
 

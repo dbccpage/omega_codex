@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.TreeResponseSource
-import probability.free_ising.gaussian.VarianceLower
-import probability.free_ising.trees.ResponseFieldBound
+import Probability.FreeIsing.Gaussian.TreeResponseSource
+import Probability.FreeIsing.Gaussian.VarianceLower
+import Probability.FreeIsing.Trees.ResponseFieldBound
 
 namespace OAI
 

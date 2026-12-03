@@ -1,4 +1,4 @@
-import analysis.pde.concentration.Annulus
+import Analysis.PDE.Concentration.Annulus
 
 namespace OAI.Analysis.PDE.Concentration
 

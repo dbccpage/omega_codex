@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReceivedReportLayoutCast
-import computability.border_vnp.DiagonalSourceReturnedInputs
+import Computability.BorderVNP.DiagonalReceivedReportLayoutCast
+import Computability.BorderVNP.DiagonalSourceReturnedInputs
 
 /-! # Restoring original report assignments at the actual processor frame -/
 

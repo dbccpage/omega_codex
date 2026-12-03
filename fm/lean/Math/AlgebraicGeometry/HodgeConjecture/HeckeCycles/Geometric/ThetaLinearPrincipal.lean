@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LinearUnitaryRepresentative
-import representation_theory.theta.geometric.PrincipalFiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LinearUnitaryRepresentative
+import RepresentationTheory.Theta.Geometric.PrincipalFiniteCoordinates
 
 /-! # Theta Linear Principal -/
 

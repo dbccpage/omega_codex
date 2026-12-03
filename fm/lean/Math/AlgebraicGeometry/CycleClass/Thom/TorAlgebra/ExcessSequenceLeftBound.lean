@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.LeftBoundEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LeftBoundEuler
 import Mathlib.RingTheory.Regular.RegularSequence
 
 /-! # Excess Sequence Left Bound -/

@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.CutIntegralBounds
-import combinatorics.hadwiger_counterexample.ReferenceProductTests
+import Combinatorics.HadwigerCounterexample.CutIntegralBounds
+import Combinatorics.HadwigerCounterexample.ReferenceProductTests
 
 namespace OAI
 

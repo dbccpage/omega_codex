@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderOperator
+import Analysis.Normed.Function.Holder.C2HolderOperator
 
 noncomputable section
 open Set

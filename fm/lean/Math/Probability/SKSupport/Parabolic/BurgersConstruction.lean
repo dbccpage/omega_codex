@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.control.CoefficientApprox
-import probability.sk_support.parabolic.AffineEvolution
+import Probability.SKSupport.Control.CoefficientApprox
+import Probability.SKSupport.Parabolic.AffineEvolution
 
 namespace OAI
 

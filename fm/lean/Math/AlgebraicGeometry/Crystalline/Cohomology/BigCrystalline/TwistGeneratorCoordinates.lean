@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistSheafTransport
-import algebraic_geometry.crystalline.cohomology.SheafificationMap
-import algebraic_geometry.crystalline.cohomology.module.ScalarSquareEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistSheafTransport
+import AlgebraicGeometry.Crystalline.Cohomology.SheafificationMap
+import AlgebraicGeometry.Crystalline.Cohomology.Module.ScalarSquareEvaluation
 
 /-! # Twist Generator Coordinates -/
 

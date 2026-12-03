@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.Cover
-import algebraic_geometry.cycle_class.thom.open.HolomorphicEmbeddingRestriction
-import algebraic_geometry.cycle_class.thom.EtaleLocalGraph
-import algebraic_geometry.cycle_class.thom.affine.SchemeGraphAnalytic
-import algebraic_geometry.cycle_class.thom.proper_image.AnalyticRestriction
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.Cover
+import AlgebraicGeometry.CycleClass.Thom.Open.HolomorphicEmbeddingRestriction
+import AlgebraicGeometry.CycleClass.Thom.EtaleLocalGraph
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeGraphAnalytic
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AnalyticRestriction
 
 /-! # Open Chart -/
 

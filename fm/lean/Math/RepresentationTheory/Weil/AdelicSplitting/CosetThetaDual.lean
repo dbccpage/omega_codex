@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.MixedIntegerBasis
-import representation_theory.weil.adelic_splitting.LatticeDualCoordinates
-import representation_theory.weil.adelic_splitting.FiniteAnnihilator
-import representation_theory.weil.adelic_splitting.ThetaTest
+import RepresentationTheory.Weil.AdelicSplitting.MixedIntegerBasis
+import RepresentationTheory.Weil.AdelicSplitting.LatticeDualCoordinates
+import RepresentationTheory.Weil.AdelicSplitting.FiniteAnnihilator
+import RepresentationTheory.Weil.AdelicSplitting.ThetaTest
 
 /-! # Coset Theta Dual -/
 

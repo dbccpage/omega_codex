@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.BoundedMonomialBasis
-import number_theory.arithmetic_groups.lattices.ExteriorRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.BoundedMonomialBasis
+import NumberTheory.ArithmeticGroups.Lattices.ExteriorRepresentation
 
 /-! # Exterior Coordinates -/
 

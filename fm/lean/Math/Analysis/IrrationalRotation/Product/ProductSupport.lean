@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CocycleSupport
-import analysis.irrational_rotation.rotation.CircleRepresentative
+import Analysis.IrrationalRotation.Rotation.CocycleSupport
+import Analysis.IrrationalRotation.Rotation.CircleRepresentative
 
 namespace OAI
 

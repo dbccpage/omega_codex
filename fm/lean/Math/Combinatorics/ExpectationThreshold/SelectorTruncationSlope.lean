@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.SelectorTruncationDefinitions
+import Combinatorics.ExpectationThreshold.SelectorTruncationDefinitions
 import Mathlib.Data.Finset.Max
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith

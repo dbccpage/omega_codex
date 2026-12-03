@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.AssignedDeletion
-import combinatorics.ramsey.cycle_clique.construction.OutsidePathRules
-import combinatorics.ramsey.cycle_clique.construction.RawEmbedding
+import Combinatorics.Ramsey.CycleClique.Construction.AssignedDeletion
+import Combinatorics.Ramsey.CycleClique.Construction.OutsidePathRules
+import Combinatorics.Ramsey.CycleClique.Construction.RawEmbedding
 
 namespace OAI
 

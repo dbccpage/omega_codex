@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.eisenstein.RamifiedGaussSeries
-import number_theory.dirichlet_l.reciprocity.KubotaCharacter
+import NumberTheory.DirichletL.Eisenstein.RamifiedGaussSeries
+import NumberTheory.DirichletL.Reciprocity.KubotaCharacter
 
 namespace OAI
 

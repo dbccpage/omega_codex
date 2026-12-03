@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FramedDescentMorphisms
+import AlgebraicGeometry.Picard.Homomorphisms.FramedDescentMorphisms
 
 /-! # Framed Descent Iso -/
 

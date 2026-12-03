@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.TransverseCoordinateEnergy
+import Geometry.RCD.Coordinates.TransverseCoordinateEnergy
 
 namespace OAI
 

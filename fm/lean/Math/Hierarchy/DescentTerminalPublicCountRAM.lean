@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalWidthRowsRAM
+import Hierarchy.DescentTerminalWidthRowsRAM
 
 namespace OAI
 /-! # Rescaling the frozen-cohort census into the true public p-grain count -/

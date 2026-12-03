@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.IndexedFace
-import geometry.hyperbolic_groups.WalkCell
+import Geometry.HyperbolicGroups.IndexedFace
+import Geometry.HyperbolicGroups.WalkCell
 
 namespace OAI
 

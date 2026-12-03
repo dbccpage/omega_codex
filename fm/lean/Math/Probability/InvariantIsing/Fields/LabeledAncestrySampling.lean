@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.LabeledScaledAncestry
+import Probability.InvariantIsing.Fields.LabeledScaledAncestry
 
 namespace OAI
 

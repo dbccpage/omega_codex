@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.MetricJetMargins
-import geometry.surface_immersion.correction.AtlasMetricLocalModel
-import geometry.surface_immersion.atlas.MetricAtlasReference
-import geometry.surface_immersion.atlas.UniformMetricPhaseGeometry
+import Geometry.SurfaceImmersion.Geometry.MetricJetMargins
+import Geometry.SurfaceImmersion.Correction.AtlasMetricLocalModel
+import Geometry.SurfaceImmersion.Atlas.MetricAtlasReference
+import Geometry.SurfaceImmersion.Atlas.UniformMetricPhaseGeometry
 
 namespace OAI
 

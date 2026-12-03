@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ScalarRestrictionSquare
-import number_theory.padic_hodge.integral_comparison.PowerScalarLocalization
-import number_theory.padic_hodge.integral_comparison.frobenius.FormMaps
-import number_theory.padic_hodge.integral_comparison.etale.FormScalarExtension
+import NumberTheory.PadicHodge.IntegralComparison.ScalarRestrictionSquare
+import NumberTheory.PadicHodge.IntegralComparison.PowerScalarLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.FormMaps
+import NumberTheory.PadicHodge.IntegralComparison.Etale.FormScalarExtension
 
 /-! # Form Localization -/
 

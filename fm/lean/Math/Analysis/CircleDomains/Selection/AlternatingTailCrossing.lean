@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.DiskCrossingInput
-import analysis.circle_domains.topology.LastEntryContinua
+import Analysis.CircleDomains.Topology.DiskCrossingInput
+import Analysis.CircleDomains.Topology.LastEntryContinua
 
 namespace OAI
 

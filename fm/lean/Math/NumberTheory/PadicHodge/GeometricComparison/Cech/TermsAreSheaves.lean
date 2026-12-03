@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.cech.IntersectionSheaf
+import NumberTheory.PadicHodge.GeometricComparison.Cech.IntersectionSheaf
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # Terms Are Sheaves -/

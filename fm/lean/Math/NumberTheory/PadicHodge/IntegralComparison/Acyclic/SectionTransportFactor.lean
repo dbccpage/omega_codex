@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.TransportNaturality
-import number_theory.padic_hodge.integral_comparison.ext.ExtPullbackComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.TransportNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ExtPullbackComparison
 
 /-! # Section Transport Factor -/
 

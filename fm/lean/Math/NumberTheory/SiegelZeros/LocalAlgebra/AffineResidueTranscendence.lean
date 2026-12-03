@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-import number_theory.siegel_zeros.intersection.AffineTranscendenceDimension
+import NumberTheory.SiegelZeros.Intersection.AffineTranscendenceDimension
 
 namespace OAI
 

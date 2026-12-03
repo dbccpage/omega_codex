@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorPostFrame
-import three_flat.diagonal.CompressorStageWork
-import three_flat.diagonal.ShrinkCursorLayout
+import ThreeFlat.Diagonal.CompressorPostFrame
+import ThreeFlat.Diagonal.CompressorStageWork
+import ThreeFlat.Diagonal.ShrinkCursorLayout
 
 namespace OAI
 /-! # Frames and elapsed time of the chronological shrinking-stage scans -/

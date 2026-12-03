@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackSchur
+import Computability.VPVNP.RankQueryStackSchur
 import Mathlib.Data.Fin.VecNotation
 
 /-!

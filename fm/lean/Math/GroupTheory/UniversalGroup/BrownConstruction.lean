@@ -1,4 +1,4 @@
-import group_theory.universal_group.TowerCoverings
+import GroupTheory.UniversalGroup.TowerCoverings
 
 namespace OAI
 

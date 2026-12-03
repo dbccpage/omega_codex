@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.poisson.QuadraticProfiles
+import NumberTheory.DirichletL.Poisson.QuadraticProfiles
 
 namespace OAI
 

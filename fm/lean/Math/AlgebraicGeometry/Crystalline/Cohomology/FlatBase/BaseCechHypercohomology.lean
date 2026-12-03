@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.flat_base.CechHypercohomology
-import algebraic_geometry.crystalline.cohomology.cech.SectionTotal
-import algebraic_geometry.crystalline.cohomology.base.ProperDeRhamCechFiniteness
+import AlgebraicGeometry.Crystalline.Cohomology.FlatBase.CechHypercohomology
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.SectionTotal
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperDeRhamCechFiniteness
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 
 /-! # Base Cech Hypercohomology -/

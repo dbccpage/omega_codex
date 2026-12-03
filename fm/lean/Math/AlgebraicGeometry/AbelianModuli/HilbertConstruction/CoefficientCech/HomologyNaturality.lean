@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.HomologyForget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.HomologyForget
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 

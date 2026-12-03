@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitProjectionCoverage
-import analysis.riesz_rectifiability.flatness.ContractedDirectionTube
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitProjectionCoverage
+import Analysis.RieszRectifiability.Flatness.ContractedDirectionTube
 
 namespace OAI
 

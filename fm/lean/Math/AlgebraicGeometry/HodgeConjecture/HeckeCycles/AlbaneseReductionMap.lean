@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseMapCompatibility
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionComparisonModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseMapCompatibility
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionComparisonModel
 
 /-! # Albanese Reduction Map -/
 

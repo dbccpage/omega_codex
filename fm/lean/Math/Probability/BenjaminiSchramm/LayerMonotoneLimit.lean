@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SlabCountBasic
+import Probability.BenjaminiSchramm.SlabCountBasic
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 namespace OAI

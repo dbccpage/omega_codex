@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Algebra
+import ArithmeticGeometry.Models.Algebra
 import Mathlib.Algebra.Category.Ring.FilteredColimits
 import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.CategoryTheory.Limits.Types.Filtered

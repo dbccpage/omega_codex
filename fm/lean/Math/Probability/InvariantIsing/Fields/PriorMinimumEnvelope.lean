@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.PriorTensorMinimum
-import probability.invariant_ising.arrays.TensorMinimumPenalty
+import Probability.InvariantIsing.Fields.PriorTensorMinimum
+import Probability.InvariantIsing.Arrays.TensorMinimumPenalty
 
 namespace OAI
 

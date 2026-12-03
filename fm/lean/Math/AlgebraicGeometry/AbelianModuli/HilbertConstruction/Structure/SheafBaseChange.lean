@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.PushforwardMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeModule
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.PushforwardMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeModule
 
 /-! # Sheaf Base Change -/
 

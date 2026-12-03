@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaResidueKernelPairing
-import number_theory.cubic_moment.theta.CubicThetaResidueNormalization
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueKernelPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueNormalization
 
 namespace OAI
 

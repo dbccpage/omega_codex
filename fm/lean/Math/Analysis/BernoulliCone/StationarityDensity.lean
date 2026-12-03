@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HalfspaceDensity
+import Analysis.BernoulliCone.HalfspaceDensity
 
 namespace OAI
 

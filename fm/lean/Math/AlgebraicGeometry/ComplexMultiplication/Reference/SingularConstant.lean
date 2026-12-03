@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.SingularSmoothRestriction
-import algebraic_geometry.complex_multiplication.reference_smooth.Augmentation
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularSmoothRestriction
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Augmentation
 
 /-! # Singular Constant -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.Site
+import AlgebraicGeometry.Crystalline.Cohomology.Site
 import Mathlib.Algebra.Algebra.Equiv
 
 /-! # Isomorphisms -/

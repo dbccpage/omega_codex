@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.PacketPermReindex
-import topology.artin_groups.functors.SeedEquiv
+import Topology.ArtinGroups.Complexes.PacketPermReindex
+import Topology.ArtinGroups.Functors.SeedEquiv
 
 namespace OAI
 

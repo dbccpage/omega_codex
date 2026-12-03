@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.MixedEulerAlgebra
+import NumberTheory.PiExponent.Cohomology.MixedEulerAlgebra
 
 namespace OAI
 

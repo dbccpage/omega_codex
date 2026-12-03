@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafComparison
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafComparison
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 
 /-! # Character Torsion Comparison -/
 

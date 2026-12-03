@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnitaryGround
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalJoin
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorNorm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnitaryGround
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalJoin
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ReferenceActiveWeil
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProjectedCommutingRemainder
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ReferenceActiveWeil
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProjectedCommutingRemainder
 
 /-! # Rational Factor Projection -/
 

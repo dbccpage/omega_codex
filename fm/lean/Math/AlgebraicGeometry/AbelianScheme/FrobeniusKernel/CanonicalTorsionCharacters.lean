@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalDualTorsionFunctor
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierRepresentativeCharacters
-import algebraic_geometry.pel_moduli.cm_points.DualityPairing
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalDualTorsionFunctor
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierRepresentativeCharacters
+import AlgebraicGeometry.PELModuli.CMPoints.DualityPairing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterBaseChange
 
 /-! # Canonical Torsion Characters -/
 

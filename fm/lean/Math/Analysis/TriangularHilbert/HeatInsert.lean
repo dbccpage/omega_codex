@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.NormBounds
+import Analysis.TriangularHilbert.NormBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RelativeTraceAveraging
-import analysis.kadison_kastler.EqualWeightAverages
-import analysis.kadison_kastler.FiniteAveraging
+import Analysis.KadisonKastler.RelativeTraceAveraging
+import Analysis.KadisonKastler.EqualWeightAverages
+import Analysis.KadisonKastler.FiniteAveraging
 
 namespace OAI
 

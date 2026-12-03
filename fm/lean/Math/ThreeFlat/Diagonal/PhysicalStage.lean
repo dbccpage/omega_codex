@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorShapeCharts
-import three_flat.diagonal.HistogramRegister
+import ThreeFlat.Diagonal.CompressorShapeCharts
+import ThreeFlat.Diagonal.HistogramRegister
 
 namespace OAI
 /-! # Chronological states and composition of regular, binary-lane compression stages -/

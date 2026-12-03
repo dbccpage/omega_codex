@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.AbsoluteContinuity
-import probability.free_ising.estimates.Osgood
+import Probability.FreeIsing.Estimates.AbsoluteContinuity
+import Probability.FreeIsing.Estimates.Osgood
 
 namespace OAI
 

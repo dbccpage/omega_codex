@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.PullbackEllipticity
+import Analysis.PDE.Elliptic.Boundary.PullbackEllipticity
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 noncomputable section

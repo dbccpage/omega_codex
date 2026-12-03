@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.SurfaceCompactCoordinateMap
-import geometry.surface_immersion.correction.CompactSurfaceSmoothExtension
-import geometry.surface_immersion.whitney.ArcTimeChartPartition
+import Geometry.SurfaceImmersion.Atlas.SurfaceCompactCoordinateMap
+import Geometry.SurfaceImmersion.Correction.CompactSurfaceSmoothExtension
+import Geometry.SurfaceImmersion.Whitney.ArcTimeChartPartition
 
 namespace OAI
 

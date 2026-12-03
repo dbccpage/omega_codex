@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMOpcodeExecutionLayout
+import Computability.VPVNP.PrimedInputRAMOpcodeExecutionLayout
 
 /-!
 # The physical input assembler for the two primed groups

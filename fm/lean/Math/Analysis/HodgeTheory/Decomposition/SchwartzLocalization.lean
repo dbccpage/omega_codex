@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.RealMultiplier
-import analysis.hodge_theory.decomposition.ChartLocalization
-import analysis.hodge_theory.decomposition.SupportedSchwartz
-import analysis.hodge_theory.decomposition.SchwartzCoordinates
+import Analysis.HodgeTheory.Decomposition.RealMultiplier
+import Analysis.HodgeTheory.Decomposition.ChartLocalization
+import Analysis.HodgeTheory.Decomposition.SupportedSchwartz
+import Analysis.HodgeTheory.Decomposition.SchwartzCoordinates
 
 /-! # Schwartz Localization -/
 

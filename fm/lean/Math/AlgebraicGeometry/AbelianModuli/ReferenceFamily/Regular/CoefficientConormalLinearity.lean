@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.CoefficientDetection
-import algebraic_geometry.abelian_moduli.reference_family.complex.CoefficientCharacters
-import algebraic_geometry.abelian_moduli.reference_family.complex.ConormalOperations
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartConormalNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.CoefficientDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.CoefficientCharacters
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.ConormalOperations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartConormalNaturality
 
 /-! # Coefficient Conormal Linearity -/
 

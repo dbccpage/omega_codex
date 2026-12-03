@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PreparedModularGeneralCenteredLaw
+import Combinatorics.Progressions.Probability.PreparedModularGeneralCenteredLaw
 
 namespace OAI
 

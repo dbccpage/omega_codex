@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapDriver
+import Computability.VPVNP.PairSimulationMapDriver
 
 /-!
 # Dispatching a resident map by its demand grid and party

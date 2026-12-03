@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTelescope
-import hierarchy.TaggedNativeRouting
+import Hierarchy.TaggedWireTelescope
+import Hierarchy.TaggedNativeRouting
 
 namespace OAI
 /-! # The scheduled terminal tensors on the protocol's original physical ports -/

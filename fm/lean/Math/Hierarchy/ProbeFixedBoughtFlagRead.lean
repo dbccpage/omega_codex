@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedPaidPortData
-import hierarchy.ProbeFixedPurchaseEntry
-import hierarchy.ProtocolRAMBoughtTerminal
+import Hierarchy.ProbeFixedPaidPortData
+import Hierarchy.ProbeFixedPurchaseEntry
+import Hierarchy.ProtocolRAMBoughtTerminal
 
 namespace OAI
 /-! # The chronological purchase decision words at the signed checkout -/

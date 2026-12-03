@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactSchwartzApproximation
+import Analysis.RieszRectifiability.Limits.CompactSchwartzApproximation
 
 namespace OAI
 

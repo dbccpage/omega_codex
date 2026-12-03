@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalEdge
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalEdge
 
 /-! # Bicomplex Coefficient Edge -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricChartMeasure
-import algebraic_geometry.complex_multiplication.hodge_comparison.MeasureGluing
-import topology.euclidean.FiniteChartCover
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricChartMeasure
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MeasureGluing
+import Topology.Euclidean.FiniteChartCover
 
 /-! # Global Metric Measure -/
 

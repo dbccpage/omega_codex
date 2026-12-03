@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.AmplificationPartition
-import analysis.kadison_kastler.PhaseQuotient
-import analysis.kadison_kastler.ConcreteCoefficientLimits
-import analysis.kadison_kastler.MatrixLiftBounds
+import Analysis.KadisonKastler.AmplificationPartition
+import Analysis.KadisonKastler.PhaseQuotient
+import Analysis.KadisonKastler.ConcreteCoefficientLimits
+import Analysis.KadisonKastler.MatrixLiftBounds
 
 namespace OAI
 

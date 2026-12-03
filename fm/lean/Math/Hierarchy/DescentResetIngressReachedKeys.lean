@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedCanvasCopy
-import hierarchy.DescentNextStagePitch
-import hierarchy.DescentFundedCalendar
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentResetIngressWork
+import Hierarchy.DescentPackedCanvasCopy
+import Hierarchy.DescentNextStagePitch
+import Hierarchy.DescentFundedCalendar
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentResetIngressWork
 
 namespace OAI
 /-! # The original funded and signed shelves pay for the full reached reset ingress -/

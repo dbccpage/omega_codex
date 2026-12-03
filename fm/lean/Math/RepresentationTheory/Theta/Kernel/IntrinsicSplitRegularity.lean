@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicSplitFactorization
-import representation_theory.theta.kernel.IntrinsicOneSmooth
-import representation_theory.theta.kernel.IntrinsicSmooth
+import RepresentationTheory.Theta.Kernel.IntrinsicSplitFactorization
+import RepresentationTheory.Theta.Kernel.IntrinsicOneSmooth
+import RepresentationTheory.Theta.Kernel.IntrinsicSmooth
 
 /-! # Intrinsic Split Regularity -/
 

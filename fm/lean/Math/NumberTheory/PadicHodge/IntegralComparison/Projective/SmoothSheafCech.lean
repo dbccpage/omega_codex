@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.HolomorphicSmoothCech
-import algebraic_geometry.comparison.betti.holomorphic.SheafFactorization
-import algebraic_geometry.comparison.betti.godement.AdditiveImage
+import NumberTheory.PadicHodge.IntegralComparison.HolomorphicSmoothCech
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafFactorization
+import AlgebraicGeometry.Comparison.Betti.Godement.AdditiveImage
 
 /-! # Smooth Sheaf Cech -/
 

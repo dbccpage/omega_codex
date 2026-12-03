@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.classification.FiniteClassificationObstruction
-import probability.critical_percolation.nilpotent.FiniteKernelNilpotent
+import Probability.CriticalPercolation.Classification.FiniteClassificationObstruction
+import Probability.CriticalPercolation.Nilpotent.FiniteKernelNilpotent
 
 namespace OAI
 

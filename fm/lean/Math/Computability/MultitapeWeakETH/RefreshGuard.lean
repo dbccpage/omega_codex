@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.RefreshDiagonal
+import Computability.MultitapeWeakETH.RefreshDiagonal
 
 /-! # Correctness of the refresh guard for the two independently stored halves -/
 

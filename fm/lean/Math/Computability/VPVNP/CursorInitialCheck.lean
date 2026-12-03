@@ -1,5 +1,5 @@
-import computability.vpvnp.CursorRouteChecker
-import computability.vpvnp.CursorFieldOffsets
+import Computability.VPVNP.CursorRouteChecker
+import Computability.VPVNP.CursorFieldOffsets
 
 /-!
 # Executing an initial cursor vertex

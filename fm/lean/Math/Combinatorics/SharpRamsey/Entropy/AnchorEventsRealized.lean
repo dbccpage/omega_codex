@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.WitnessList
+import Combinatorics.SharpRamsey.Entropy.WitnessList
 
 namespace OAI
 

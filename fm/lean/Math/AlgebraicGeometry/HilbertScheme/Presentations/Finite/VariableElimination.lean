@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.WeightedRename
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedRename
 
 /-! # Variable Elimination -/
 

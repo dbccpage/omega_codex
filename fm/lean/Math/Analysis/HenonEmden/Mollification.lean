@@ -1,4 +1,4 @@
-import analysis.henon_emden.WeakOrigin
+import Analysis.HenonEmden.WeakOrigin
 
 namespace OAI
 

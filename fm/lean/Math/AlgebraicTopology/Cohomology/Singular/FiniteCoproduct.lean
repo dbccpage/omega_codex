@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.IndexedProduct
-import algebraic_topology.cohomology.singular.ContinuousFormulas
-import algebraic_topology.cohomology.singular.RationalComplex
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.IndexedProduct
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
+import AlgebraicTopology.Cohomology.Singular.RationalComplex
 import Mathlib.Topology.Connected.Clopen
 import Mathlib.Topology.Category.TopCat.Limits.Products
 

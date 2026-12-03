@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseBoundaryCurve
-import geometry.surface_immersion.atlas.PhaseTransitionCocycle
+import Geometry.SurfaceImmersion.Atlas.PhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Atlas.PhaseTransitionCocycle
 
 namespace OAI
 

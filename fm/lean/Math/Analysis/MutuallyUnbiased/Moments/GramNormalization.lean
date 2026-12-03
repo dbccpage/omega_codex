@@ -1,6 +1,6 @@
 import Mathlib.Data.List.Sort
 import Mathlib.Data.List.FinRange
-import analysis.mutually_unbiased.certificate.AuxiliaryInterpretation
+import Analysis.MutuallyUnbiased.Certificate.AuxiliaryInterpretation
 
 namespace OAI
 

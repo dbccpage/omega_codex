@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.ConvexFluctuation
+import Probability.IsingPerceptron.ConvexFluctuation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseMetricRead
-import geometry.surface_immersion.geometry.PureRadialGauss
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRead
+import Geometry.SurfaceImmersion.Geometry.PureRadialGauss
 
 namespace OAI
 

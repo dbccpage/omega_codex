@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.FrameIntegral
-import algebraic_geometry.divisor_class.chern.projective.Curvature
-import algebraic_geometry.divisor_class.chern.line.RoughAnti
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.FrameIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Projective.Curvature
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughAnti
 
 /-! # Bochner -/
 

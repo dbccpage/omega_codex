@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.MainDigitLaw
-import geometry.heilbronn_triangle.MainDigitObstruction
-import geometry.heilbronn_triangle.MainOrbitObstruction
-import geometry.heilbronn_triangle.IntegerPointLawTriples
+import Geometry.HeilbronnTriangle.MainDigitLaw
+import Geometry.HeilbronnTriangle.MainDigitObstruction
+import Geometry.HeilbronnTriangle.MainOrbitObstruction
+import Geometry.HeilbronnTriangle.IntegerPointLawTriples
 
 namespace OAI
 

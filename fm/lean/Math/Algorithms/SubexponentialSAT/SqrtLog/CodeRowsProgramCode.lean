@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramShift
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramCompare
-import algorithms.subexponential_sat.sqrt_log.RowSelectionProgramSelectFrame
-import algorithms.subexponential_sat.ArithmeticCalls
-import algorithms.subexponential_sat.UnaryForPrograms
-import algorithms.subexponential_sat.SubexpDenseLiteralPadding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramShift
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramCompare
+import Algorithms.SubexponentialSAT.SqrtLog.RowSelectionProgramSelectFrame
+import Algorithms.SubexponentialSAT.ArithmeticCalls
+import Algorithms.SubexponentialSAT.UnaryForPrograms
+import Algorithms.SubexponentialSAT.SubexpDenseLiteralPadding
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.SignedPaths
+import Computability.BorderVNP.SignedPaths
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.Field.Defs
 

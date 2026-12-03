@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.OrderLocusPreservation
-import algebraic_geometry.resolution.blowups.global.Sequence
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderLocusPreservation
+import AlgebraicGeometry.Resolution.Blowups.Global.Sequence
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
 
 /-! # Sequence Order Complement -/
 

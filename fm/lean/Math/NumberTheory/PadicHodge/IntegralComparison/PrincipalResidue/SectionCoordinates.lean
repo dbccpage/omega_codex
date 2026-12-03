@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.SurvivorSection
-import number_theory.padic_hodge.integral_comparison.affine.OrientedPurityTransport
-import number_theory.padic_hodge.integral_comparison.affine.LineFrameNormalization
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.SurvivorSection
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrientedPurityTransport
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LineFrameNormalization
 
 /-! # Section Coordinates -/
 

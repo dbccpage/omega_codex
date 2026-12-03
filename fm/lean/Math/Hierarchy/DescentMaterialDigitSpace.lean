@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorLaneNumbers
-import hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentDonorLaneNumbers
+import Hierarchy.DescentPublicDegreeNumbers
 
 namespace OAI
 /-! # The authentic old donor register holds the full signed field alphabet -/

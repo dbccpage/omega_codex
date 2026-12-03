@@ -1,6 +1,6 @@
-import probability.sle.mass.RadonTestDetermines
-import probability.sle.mass.RadonTestLimitProperties
-import probability.sle.mass.RationalTraceMassProgressiveVersion
+import Probability.SLE.Mass.RadonTestDetermines
+import Probability.SLE.Mass.RadonTestLimitProperties
+import Probability.SLE.Mass.RationalTraceMassProgressiveVersion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.KernelPassMixValue
-import computability.near_square_root.KernelPassMixError
-import computability.near_square_root.PrecisionDiagonal
+import Computability.NearSquareRoot.KernelPassMixValue
+import Computability.NearSquareRoot.KernelPassMixError
+import Computability.NearSquareRoot.PrecisionDiagonal
 
 /-! # Euclidean accuracy and gain of a pointwise row mix
 

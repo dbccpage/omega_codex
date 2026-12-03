@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFundedLocalRoom
-import hierarchy.TaggedWideSpillFloors
-import hierarchy.TaggedWideFullSpace
+import Hierarchy.TaggedWideFundedLocalRoom
+import Hierarchy.TaggedWideSpillFloors
+import Hierarchy.TaggedWideFullSpace
 
 namespace OAI
 /-! # Room for the corrected spill sweep on the installed paid parent gate -/

@@ -1,4 +1,4 @@
-import analysis.rotation_weights.LaurentCoefficients
+import Analysis.RotationWeights.LaurentCoefficients
 
 namespace OAI
 

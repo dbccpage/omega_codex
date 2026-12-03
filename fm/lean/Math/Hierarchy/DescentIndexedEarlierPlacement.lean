@@ -1,6 +1,6 @@
-import hierarchy.DescentEarlierRootPlacement
-import hierarchy.DescentNamedRootReindex
-import hierarchy.DescentResetPeerGoodInputs
+import Hierarchy.DescentEarlierRootPlacement
+import Hierarchy.DescentNamedRootReindex
+import Hierarchy.DescentResetPeerGoodInputs
 
 namespace OAI
 /-! # Transporting the completed root reads along the jointly reindexed receiver -/

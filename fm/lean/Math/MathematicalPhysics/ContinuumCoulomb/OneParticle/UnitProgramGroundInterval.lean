@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.ProgramGroundIdentity
+import MathematicalPhysics.ContinuumCoulomb.Programs.ProgramGroundIdentity
 
 namespace OAI
 

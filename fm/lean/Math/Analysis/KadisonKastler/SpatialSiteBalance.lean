@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularSiteEigen
-import analysis.kadison_kastler.SpatialProductState
+import Analysis.KadisonKastler.ModularSiteEigen
+import Analysis.KadisonKastler.SpatialProductState
 
 namespace OAI
 

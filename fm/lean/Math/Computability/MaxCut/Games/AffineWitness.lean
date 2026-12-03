@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.RowErasure
+import Computability.MaxCut.Games.RowErasure
 
 namespace OAI
 

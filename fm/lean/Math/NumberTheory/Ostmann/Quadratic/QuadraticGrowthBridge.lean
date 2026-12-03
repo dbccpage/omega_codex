@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticFullRows
-import number_theory.ostmann.quadratic.QuadraticDyadicCount
-import number_theory.ostmann.quadratic.QuadraticSieveGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticFullRows
+import NumberTheory.Ostmann.Quadratic.QuadraticDyadicCount
+import NumberTheory.Ostmann.Quadratic.QuadraticSieveGrowth
 
 namespace OAI
 

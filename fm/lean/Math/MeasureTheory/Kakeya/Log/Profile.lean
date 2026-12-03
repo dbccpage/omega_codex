@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.sharpness.PhaseIntegral
+import Analysis.Fourier.LocalSmoothing.Sharpness.PhaseIntegral
 import Mathlib.MeasureTheory.Group.Integral
 
 open _root_.MeasureTheory Set

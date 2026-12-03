@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Width
-import linear_algebra.spectral_books.GaussianTies
+import LinearAlgebra.SpectralBooks.Width
+import LinearAlgebra.SpectralBooks.GaussianTies
 
 /-! # Splitting mean width over the maximizing sites
 

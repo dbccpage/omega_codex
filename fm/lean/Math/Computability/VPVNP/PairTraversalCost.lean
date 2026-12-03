@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationDFS
+import Computability.VPVNP.PairSimulationDFS
 
 /-!
 # Native depth-first visits of an ordered placement tree

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.CompactWordCost
-import group_theory.polycyclic_recognition.analysis.CompactGeneratingBalls
-import group_theory.polycyclic_recognition.geometry.LieModelMetric
+import GroupTheory.PolycyclicRecognition.Analysis.CompactWordCost
+import GroupTheory.PolycyclicRecognition.Analysis.CompactGeneratingBalls
+import GroupTheory.PolycyclicRecognition.Geometry.LieModelMetric
 
 namespace OAI
 

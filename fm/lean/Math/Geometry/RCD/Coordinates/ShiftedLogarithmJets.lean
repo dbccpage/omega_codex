@@ -1,4 +1,4 @@
-import geometry.rcd.heat.LocalSmoothLogarithmC3
+import Geometry.RCD.Heat.LocalSmoothLogarithmC3
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.MobiusAnomaly
-import representation_theory.vertex_algebra.GraphCovariance
+import RepresentationTheory.VertexAlgebra.MobiusAnomaly
+import RepresentationTheory.VertexAlgebra.GraphCovariance
 
 namespace OAI
 

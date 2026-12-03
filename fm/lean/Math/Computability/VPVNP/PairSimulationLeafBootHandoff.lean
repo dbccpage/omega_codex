@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationRoutePrepare
-import computability.vpvnp.PairSimulationLeafBootRows
+import Computability.VPVNP.PairSimulationRoutePrepare
+import Computability.VPVNP.PairSimulationLeafBootRows
 
 /-!
 # Passing the decoded leaf and its private-arena pointers to the verifier

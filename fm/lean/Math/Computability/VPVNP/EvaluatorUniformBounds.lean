@@ -1,4 +1,4 @@
-import computability.vpvnp.EvaluatorLiteralResources
+import Computability.VPVNP.EvaluatorLiteralResources
 
 /-!
 # Length-uniform bounds for the fixed evaluator table

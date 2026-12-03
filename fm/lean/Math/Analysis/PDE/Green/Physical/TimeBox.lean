@@ -1,4 +1,4 @@
-import analysis.pde.green.physical.LocalizedCutoff
+import Analysis.PDE.Green.Physical.LocalizedCutoff
 
 /-! A finite time box and one spatial period, in the source's actual physical
 coordinates. Its spatial fibers lie in the uniform cutoff box. -/

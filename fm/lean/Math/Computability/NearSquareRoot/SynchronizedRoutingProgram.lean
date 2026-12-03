@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedRoutingTable
-import computability.near_square_root.PhaseProgramRelease
-import computability.integer_multiplication.code.Iter
+import Computability.NearSquareRoot.SynchronizedRoutingTable
+import Computability.NearSquareRoot.PhaseProgramRelease
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Polynomial tape programs for both local pair routing tables -/
 

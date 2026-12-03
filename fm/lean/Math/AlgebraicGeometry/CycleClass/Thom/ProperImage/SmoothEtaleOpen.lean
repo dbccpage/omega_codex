@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.GenericEtale
-import algebraic_geometry.cycle_class.geometric.SmoothStratum
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.GenericEtale
+import AlgebraicGeometry.CycleClass.Geometric.SmoothStratum
 
 /-! # Smooth Etale Open -/
 

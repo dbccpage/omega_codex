@@ -1,7 +1,7 @@
-import probability.critical_percolation.product_measure.ProductEmbedding
-import probability.critical_percolation.product_measure.ProductConditioning
-import probability.critical_percolation.product_measure.MonotoneBernoulli
-import probability.unimodular_percolation.kernel.Sprinkling
+import Probability.CriticalPercolation.ProductMeasure.ProductEmbedding
+import Probability.CriticalPercolation.ProductMeasure.ProductConditioning
+import Probability.CriticalPercolation.ProductMeasure.MonotoneBernoulli
+import Probability.UnimodularPercolation.Kernel.Sprinkling
 
 namespace OAI
 

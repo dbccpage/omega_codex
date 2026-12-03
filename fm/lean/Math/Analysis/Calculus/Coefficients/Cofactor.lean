@@ -1,6 +1,6 @@
-import analysis.calculus.coefficients.FourSlots
-import analysis.calculus.coefficients.Composition
-import analysis.pde.dirichlet.moore.Matrix
+import Analysis.Calculus.Coefficients.FourSlots
+import Analysis.Calculus.Coefficients.Composition
+import Analysis.PDE.Dirichlet.Moore.Matrix
 
 open Set Filter Module Metric
 open scoped Topology ContDiff Matrix.Norms.Elementwise

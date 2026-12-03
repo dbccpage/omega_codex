@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.CommonStage
-import algebraic_geometry.pel_moduli.integral_model.coefficient.FiniteEquations
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.CommonStage
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.FiniteEquations
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
 
 /-! # Isomorphisms -/
 

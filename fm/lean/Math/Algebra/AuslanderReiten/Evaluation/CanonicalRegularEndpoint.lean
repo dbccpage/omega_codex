@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.NativeBarAugmentation
+import Algebra.AuslanderReiten.Bar.NativeBarAugmentation
 
 namespace OAI
 

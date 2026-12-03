@@ -1,4 +1,4 @@
-import optimization.linear_programming.oracle_spec.NativePublic
+import Optimization.LinearProgramming.OracleSpec.NativePublic
 
 /-! In dimension zero each true minor has zero logarithm. The general determinant request
 service therefore cannot restart there, and the very same native transition serves every dimension. -/

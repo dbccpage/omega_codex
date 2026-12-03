@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.InvariantMorphismExt
-import algebraic_geometry.picard.poincare_bundle.recovered.OrdinaryDatum
-import algebraic_geometry.picard.poincare_bundle.ordinary.LineDescentUniqueness
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.InvariantMorphismExt
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OrdinaryDatum
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.LineDescentUniqueness
 
 /-! # Pullback Faithful -/
 

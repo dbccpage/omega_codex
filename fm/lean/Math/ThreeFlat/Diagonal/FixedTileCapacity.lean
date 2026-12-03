@@ -1,4 +1,4 @@
-import three_flat.diagonal.FixedMotifTile
+import ThreeFlat.Diagonal.FixedMotifTile
 
 namespace OAI
 /-! # Nonempty selectors and a uniform bit bound for a fixed base tile -/

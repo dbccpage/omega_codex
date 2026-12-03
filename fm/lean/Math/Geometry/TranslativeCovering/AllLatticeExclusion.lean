@@ -1,4 +1,4 @@
-import geometry.translative_covering.BodySelection
+import Geometry.TranslativeCovering.BodySelection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.WholePriorityPhysical
-import number_theory.dirichlet_l.descent.SecondDeletedModeEnergy
+import NumberTheory.DirichletL.Descent.WholePriorityPhysical
+import NumberTheory.DirichletL.Descent.SecondDeletedModeEnergy
 
 namespace OAI
 

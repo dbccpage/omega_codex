@@ -1,4 +1,4 @@
-import computability.fourier_transform.Goal
+import Computability.FourierTransform.Goal
 
 namespace OAI
 

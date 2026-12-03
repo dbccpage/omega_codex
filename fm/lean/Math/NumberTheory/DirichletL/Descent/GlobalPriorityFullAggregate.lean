@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.GlobalPriorityFullBranches
+import NumberTheory.DirichletL.Descent.GlobalPriorityFullBranches
 
 namespace OAI
 

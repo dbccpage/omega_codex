@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.CopyLabelLimit
-import linear_algebra.spectral_books.SpectrumExtension
-import linear_algebra.spectral_books.CopyLabelOutput
-import linear_algebra.spectral_books.FinitePlacementDiameter
+import LinearAlgebra.SpectralBooks.CopyLabelLimit
+import LinearAlgebra.SpectralBooks.SpectrumExtension
+import LinearAlgebra.SpectralBooks.CopyLabelOutput
+import LinearAlgebra.SpectralBooks.FinitePlacementDiameter
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # The copying inequality over arbitrary ground fields

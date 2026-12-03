@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalBranchScale
+import Computability.BorderVNP.DiagonalBranchScale
 
 /-! # A common numerical bound for the inputs to the residue reader
 

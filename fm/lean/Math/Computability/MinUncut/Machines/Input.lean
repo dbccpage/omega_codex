@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.PoweringOpinionTables
+import Computability.MinUncut.PCP.PoweringOpinionTables
 
 namespace OAI
 

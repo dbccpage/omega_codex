@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.MovingMarkedWindow
+import NumberTheory.Jacobsthal.Probability.MovingMarkedWindow
 
 namespace OAI
 

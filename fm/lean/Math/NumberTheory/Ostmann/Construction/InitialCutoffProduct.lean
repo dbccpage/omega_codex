@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialLogSumScale
-import number_theory.ostmann.construction.HalfPrimeInitialAmplitude
-import number_theory.ostmann.construction.WordProductWindow
+import NumberTheory.Ostmann.Construction.InitialLogSumScale
+import NumberTheory.Ostmann.Construction.HalfPrimeInitialAmplitude
+import NumberTheory.Ostmann.Construction.WordProductWindow
 
 namespace OAI
 

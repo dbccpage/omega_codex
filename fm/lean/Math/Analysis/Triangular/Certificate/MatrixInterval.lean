@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.WaveIntervals
-import analysis.triangular.auxiliary.MatrixNorm
+import Analysis.Triangular.Certificate.WaveIntervals
+import Analysis.Triangular.Auxiliary.MatrixNorm
 
 namespace OAI
 

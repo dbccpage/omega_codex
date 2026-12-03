@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularLargeTupleRestrictedSmoothed
-import number_theory.cubic_moment.estimates.TripleKernelScale
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleRestrictedSmoothed
+import NumberTheory.CubicMoment.Estimates.TripleKernelScale
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Layers
+import Geometry.Hirsch.Layers
 
 noncomputable section
 

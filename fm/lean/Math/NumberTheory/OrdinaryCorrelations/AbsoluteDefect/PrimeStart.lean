@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.absolute_defect.OneBounded
-import number_theory.ordinary_correlations.absolute_defect.PrimeWindow
-import number_theory.ordinary_correlations.absolute_defect.PrimeLogReciprocalBound
-import number_theory.ordinary_correlations.absolute_defect.AllPrimeInterval
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.OneBounded
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeWindow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeLogReciprocalBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AllPrimeInterval
 
 namespace OAI
 

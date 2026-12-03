@@ -1,8 +1,8 @@
-import computability.border_vnp.ResidueEntryFieldProgram
-import computability.border_vnp.ResiduePackedGuess
-import computability.quantum_factoring.ArithmeticPredicates
-import computability.quantum_factoring.WordResize
-import computability.quantum_factoring.BooleanFold
+import Computability.BorderVNP.ResidueEntryFieldProgram
+import Computability.BorderVNP.ResiduePackedGuess
+import Computability.QuantumFactoring.ArithmeticPredicates
+import Computability.QuantumFactoring.WordResize
+import Computability.QuantumFactoring.BooleanFold
 
 /-! # Validity and threshold circuits for the packed residue-entry guesses
 

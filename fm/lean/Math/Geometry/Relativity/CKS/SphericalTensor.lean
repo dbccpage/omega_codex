@@ -1,5 +1,5 @@
-import geometry.relativity.cks.HeatGenerated
-import geometry.relativity.cks.SphericalLaplacian
+import Geometry.Relativity.CKS.HeatGenerated
+import Geometry.Relativity.CKS.SphericalLaplacian
 
 namespace OAI
 

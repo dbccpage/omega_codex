@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CharacterContinuity
-import analysis.kadison_kastler.FrequencyCovariance
-import analysis.kadison_kastler.RegularCoreIntersection
+import Analysis.KadisonKastler.CharacterContinuity
+import Analysis.KadisonKastler.FrequencyCovariance
+import Analysis.KadisonKastler.RegularCoreIntersection
 
 namespace OAI
 

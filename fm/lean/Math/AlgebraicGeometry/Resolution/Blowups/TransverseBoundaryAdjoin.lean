@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.FixedNormalBoundaryOpen
-import algebraic_geometry.resolution.blowups.boundary_model.AdjoinCoordinate
-import algebraic_geometry.resolution.blowups.boundary_model.EquationCongruence
-import algebraic_geometry.resolution.blowups.boundary.OpenChartComposition
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.FixedNormalBoundaryOpen
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.AdjoinCoordinate
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.EquationCongruence
+import AlgebraicGeometry.Resolution.Blowups.Boundary.OpenChartComposition
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
 
 /-! # Transverse Boundary Adjoin -/
 

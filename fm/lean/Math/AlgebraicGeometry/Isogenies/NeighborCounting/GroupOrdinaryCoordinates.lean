@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ConstructedOrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.ConstructedOrdinaryCoordinates
 
 /-! # Group Ordinary Coordinates -/
 

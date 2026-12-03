@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.UniformTaylorDenominator
+import Geometry.IsometricImmersion.Taylor.UniformTaylorDenominator
 import Mathlib.Analysis.Calculus.Taylor
 
 namespace OAI

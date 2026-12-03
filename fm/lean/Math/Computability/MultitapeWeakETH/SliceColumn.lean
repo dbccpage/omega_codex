@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SliceLookup
-import computability.multitape_weak_eth.TerminalProgram
+import Computability.MultitapeWeakETH.SliceLookup
+import Computability.MultitapeWeakETH.TerminalProgram
 
 /-! # Evaluating the recorded slice frames of one shrinking column -/
 

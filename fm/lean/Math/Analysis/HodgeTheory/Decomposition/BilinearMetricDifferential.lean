@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.BilinearFormMetricSmooth
-import analysis.hodge_theory.decomposition.MetricPullbackCurve
+import Analysis.HodgeTheory.Decomposition.BilinearFormMetricSmooth
+import Analysis.HodgeTheory.Decomposition.MetricPullbackCurve
 
 /-! # Bilinear Metric Differential -/
 

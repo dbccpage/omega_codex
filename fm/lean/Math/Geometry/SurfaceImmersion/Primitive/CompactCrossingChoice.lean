@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LongitudinalNormalChoice
-import geometry.surface_immersion.primitive.CompactTurnDichotomy
+import Geometry.SurfaceImmersion.Geometry.LongitudinalNormalChoice
+import Geometry.SurfaceImmersion.Primitive.CompactTurnDichotomy
 
 namespace OAI
 

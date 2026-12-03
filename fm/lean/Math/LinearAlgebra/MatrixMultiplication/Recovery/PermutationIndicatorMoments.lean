@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.entropy.FiniteAverage
+import LinearAlgebra.MatrixMultiplication.Entropy.FiniteAverage
 import Mathlib.GroupTheory.Perm.Finite
 import Mathlib.Algebra.Group.Units.Equiv
 import Mathlib.Data.Fintype.EquivFin

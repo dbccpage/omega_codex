@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.CechIndexing
-import ring_theory.multiplicity.ReducedRootCohomology
-import ring_theory.multiplicity.RootFibreCech
+import RingTheory.Multiplicity.CechIndexing
+import RingTheory.Multiplicity.ReducedRootCohomology
+import RingTheory.Multiplicity.RootFibreCech
 
 namespace OAI
 

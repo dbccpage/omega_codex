@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SurfaceCircularSmooth
-import geometry.surface_immersion.whitney.ZeroAmplitudeCollar
+import Geometry.SurfaceImmersion.Correction.SurfaceCircularSmooth
+import Geometry.SurfaceImmersion.Whitney.ZeroAmplitudeCollar
 
 namespace OAI
 

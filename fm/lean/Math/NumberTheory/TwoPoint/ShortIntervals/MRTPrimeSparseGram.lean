@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTSparseRows
-import number_theory.two_point.halasz.HalaszPrimeWindows
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseRows
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeWindows
 import Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt
 
 namespace OAI

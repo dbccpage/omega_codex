@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.IncidenceSmoothness
+import AlgebraicGeometry.NumericalDimension.IncidenceSmoothness
 
 namespace OAI
 

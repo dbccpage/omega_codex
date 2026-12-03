@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.SectionOpens
-import algebraic_geometry.seshadri.geometry.ProperGlobalField
+import AlgebraicGeometry.Seshadri.Sheaves.SectionOpens
+import AlgebraicGeometry.Seshadri.Geometry.ProperGlobalField
 
 namespace OAI
 

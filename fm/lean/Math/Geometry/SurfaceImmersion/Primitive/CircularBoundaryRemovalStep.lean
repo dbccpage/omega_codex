@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.CircularBoundaryMetricStep
-import geometry.surface_immersion.geometry.FiniteBoundaryRemoval
-import geometry.surface_immersion.primitive.PreparedCircularDirections
+import Geometry.SurfaceImmersion.Primitive.CircularBoundaryMetricStep
+import Geometry.SurfaceImmersion.Geometry.FiniteBoundaryRemoval
+import Geometry.SurfaceImmersion.Primitive.PreparedCircularDirections
 
 namespace OAI
 

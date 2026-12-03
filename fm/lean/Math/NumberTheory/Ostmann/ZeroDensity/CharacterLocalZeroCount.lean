@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.JensenFormula
-import number_theory.ostmann.characters.CharacterMellinBound
+import NumberTheory.Ostmann.Characters.CharacterMellinBound
 
 namespace OAI
 

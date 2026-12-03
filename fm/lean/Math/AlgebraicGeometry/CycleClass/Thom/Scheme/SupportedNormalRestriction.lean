@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Module
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Module
 
 /-! # Supported Normal Restriction -/
 

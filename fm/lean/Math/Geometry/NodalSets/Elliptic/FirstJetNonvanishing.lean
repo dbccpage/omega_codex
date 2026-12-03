@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.LocalFirstJetNonvanishing
+import Geometry.NodalSets.Elliptic.LocalFirstJetNonvanishing
 
 namespace OAI
 

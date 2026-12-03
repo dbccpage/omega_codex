@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.CrystallineFrame
-import number_theory.padic_hodge.integral_comparison.pd.FormsBaseQuotient
-import number_theory.padic_hodge.integral_comparison.crystalline.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Finite.CrystallineFrame
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsBaseQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.DeRham
 
 /-! # Frame Forms -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstWholeAssembly
-import number_theory.dirichlet_l.moments.ReflectedChild
+import NumberTheory.DirichletL.Moments.FirstWholeAssembly
+import NumberTheory.DirichletL.Moments.ReflectedChild
 
 namespace OAI
 

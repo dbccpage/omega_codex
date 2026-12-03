@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveHighRow
-import computability.near_square_root.PhysicalWalshXorRowEnds
+import Computability.NearSquareRoot.CRTControlledEffectiveHighRow
+import Computability.NearSquareRoot.PhysicalWalshXorRowEnds
 
 /-! # Reading adopted full-array addresses in the named high-row packet
 

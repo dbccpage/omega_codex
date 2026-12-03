@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.FourSpatialPairMeasure
+import MeasureTheory.Falconer.Measures.FourSpatialPairMeasure
 
 namespace OAI
 

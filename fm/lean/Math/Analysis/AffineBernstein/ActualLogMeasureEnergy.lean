@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualLogEnergy
-import analysis.affine_bernstein.TubeSumIntegral
+import Analysis.AffineBernstein.ActualLogEnergy
+import Analysis.AffineBernstein.TubeSumIntegral
 
 namespace OAI
 

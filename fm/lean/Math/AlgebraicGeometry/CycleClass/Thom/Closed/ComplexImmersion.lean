@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.Degree
-import algebraic_geometry.complex_points.analytic.NormalCoordinatesDifferentiable
-import algebraic_geometry.cycle_class.geometric.NormalSupportGerm
+import AlgebraicGeometry.CycleClass.Thom.Degree
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalCoordinatesDifferentiable
+import AlgebraicGeometry.CycleClass.Geometric.NormalSupportGerm
 
 /-! # Complex Immersion -/
 

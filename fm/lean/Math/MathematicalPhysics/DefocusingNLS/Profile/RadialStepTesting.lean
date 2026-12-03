@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialPrimitiveTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPrimitiveTesting
 
 namespace OAI
 

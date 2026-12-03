@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.WeightedCandidateProduct
-import number_theory.joint_dickman.amplification.CandidateMeanBridge
+import NumberTheory.JointDickman.Amplification.WeightedCandidateProduct
+import NumberTheory.JointDickman.Amplification.CandidateMeanBridge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianErrorSources
+import Geometry.TamingCompatibility.DifferentialForms.HermitianErrorSources
 
 namespace OAI
 

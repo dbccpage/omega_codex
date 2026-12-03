@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRowRadius
-import number_theory.cubic_moment.theta.CubicThetaRowPoisson
-import number_theory.cubic_moment.theta.CubicThetaLaplaceSum
+import NumberTheory.CubicMoment.Theta.CubicThetaRowRadius
+import NumberTheory.CubicMoment.Theta.CubicThetaRowPoisson
+import NumberTheory.CubicMoment.Theta.CubicThetaLaplaceSum
 
 namespace OAI
 

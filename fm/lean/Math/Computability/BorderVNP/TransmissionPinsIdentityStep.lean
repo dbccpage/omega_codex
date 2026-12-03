@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPinsRead
-import computability.border_vnp.TransmissionStraight
+import Computability.BorderVNP.TransmissionPinsRead
+import Computability.BorderVNP.TransmissionStraight
 
 /-! # The native one-bit equality test on the identity branch -/
 

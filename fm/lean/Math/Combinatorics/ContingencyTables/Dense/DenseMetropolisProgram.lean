@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseFlatExponentProgram
-import combinatorics.contingency_tables.machines.DyadicWordProgram
+import Combinatorics.ContingencyTables.Dense.DenseFlatExponentProgram
+import Combinatorics.ContingencyTables.Machines.DyadicWordProgram
 
 namespace OAI
 

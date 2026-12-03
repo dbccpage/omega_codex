@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOperandCoordinates
+import Hierarchy.DescentDatedOperandCoordinates
 
 namespace OAI
 /-! # The eight current columns of an ordinary operand occurrence at its selected source sockets -/

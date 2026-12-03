@@ -1,6 +1,6 @@
-import analysis.calculus.current.fiber.Time
-import analysis.calculus.current.Cutoff
-import analysis.calculus.quaternion.CurrentIntegral
+import Analysis.Calculus.Current.Fiber.Time
+import Analysis.Calculus.Current.Cutoff
+import Analysis.Calculus.Quaternion.CurrentIntegral
 
 /-! The cutoff, spatially averaged, strictly positive regularized current. -/
 

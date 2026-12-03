@@ -1,6 +1,6 @@
-import hierarchy.GridTickAddresses
-import hierarchy.FactorSchedule
-import hierarchy.LinePassages
+import Hierarchy.GridTickAddresses
+import Hierarchy.FactorSchedule
+import Hierarchy.LinePassages
 
 namespace OAI
 /-! # The unique touched cell and the reserved passages of each scheduled rail -/

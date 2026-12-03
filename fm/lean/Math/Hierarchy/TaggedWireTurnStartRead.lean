@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnData
-import hierarchy.ProtocolRAMTurnRead
+import Hierarchy.TaggedWireTurnData
+import Hierarchy.ProtocolRAMTurnRead
 
 namespace OAI
 /-! # Exact prefix and end-of-word reads at each side of an emitted physical turn -/

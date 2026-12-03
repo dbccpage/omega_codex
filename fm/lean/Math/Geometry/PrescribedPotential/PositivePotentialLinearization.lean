@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.NormalizedPoisson
-import geometry.prescribed_potential.PotentialDensity
-import geometry.prescribed_potential.SmoothPotentialDifference
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedPotential.NormalizedPoisson
+import Geometry.PrescribedPotential.PotentialDensity
+import Geometry.PrescribedPotential.SmoothPotentialDifference
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

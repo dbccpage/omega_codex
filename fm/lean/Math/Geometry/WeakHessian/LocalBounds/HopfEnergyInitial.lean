@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.HopfEnergyLower
+import Geometry.WeakHessian.LocalBounds.HopfEnergyLower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.CurveParameter
-import algebraic_geometry.intersection_theory.projection_formula.polynomial.Place
-import algebraic_geometry.intersection_theory.projection_formula.affine.NormFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveParameter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Polynomial.Place
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.NormFields
 import Mathlib.RingTheory.DedekindDomain.IntegralClosure
 
 /-! # Branches -/

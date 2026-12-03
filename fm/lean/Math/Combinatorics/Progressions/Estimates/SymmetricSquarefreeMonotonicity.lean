@@ -1,7 +1,7 @@
 import Mathlib.Logic.Equiv.Fin.Basic
-import combinatorics.progressions.estimates.NativeDilationObservable
-import combinatorics.progressions.estimates.NormalizedComparisonOrbit
-import combinatorics.progressions.estimates.PrescribedInvariantUnit
+import Combinatorics.Progressions.Estimates.NativeDilationObservable
+import Combinatorics.Progressions.Estimates.NormalizedComparisonOrbit
+import Combinatorics.Progressions.Estimates.PrescribedInvariantUnit
 
 namespace OAI
 

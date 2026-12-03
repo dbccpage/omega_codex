@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.FullPrimeSlice
-import number_theory.cubic_moment.estimates.SieveMobius
+import NumberTheory.CubicMoment.Estimates.FullPrimeSlice
+import NumberTheory.CubicMoment.Estimates.SieveMobius
 
 namespace OAI
 

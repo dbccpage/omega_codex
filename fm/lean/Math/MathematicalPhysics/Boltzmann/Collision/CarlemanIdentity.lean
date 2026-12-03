@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.branching.NormalOutgoingSymmetry
-import mathematical_physics.boltzmann.branching.RedundantParameterSupport
-import mathematical_physics.boltzmann.branching.RedundantPlaneIntegral
-import mathematical_physics.boltzmann.collision.CarlemanNormalCoordinates
-import mathematical_physics.boltzmann.collision.CarlemanOperator
-import mathematical_physics.boltzmann.collision.SheetIntervals
-import mathematical_physics.boltzmann.collision.VelocityFourierMultiplier
+import MathematicalPhysics.Boltzmann.Branching.NormalOutgoingSymmetry
+import MathematicalPhysics.Boltzmann.Branching.RedundantParameterSupport
+import MathematicalPhysics.Boltzmann.Branching.RedundantPlaneIntegral
+import MathematicalPhysics.Boltzmann.Collision.CarlemanNormalCoordinates
+import MathematicalPhysics.Boltzmann.Collision.CarlemanOperator
+import MathematicalPhysics.Boltzmann.Collision.SheetIntervals
+import MathematicalPhysics.Boltzmann.Collision.VelocityFourierMultiplier
 
 namespace OAI
 

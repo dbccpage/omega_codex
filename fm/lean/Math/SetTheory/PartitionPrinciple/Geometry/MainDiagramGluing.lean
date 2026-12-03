@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.MainOrdinalSteps
+import SetTheory.PartitionPrinciple.Transfinite.MainOrdinalSteps
 
 namespace OAI
 

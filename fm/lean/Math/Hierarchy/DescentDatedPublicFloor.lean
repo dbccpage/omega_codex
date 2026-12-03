@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedAddressBook
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedAddressBook
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Fixed sparse date addresses for every execution of a width-indexed program -/

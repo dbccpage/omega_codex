@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.diffusion.MixedDrift
-import probability.sk_support.diffusion.DiffusionStability
+import Probability.SKSupport.Diffusion.MixedDrift
+import Probability.SKSupport.Diffusion.DiffusionStability
 
 namespace OAI
 

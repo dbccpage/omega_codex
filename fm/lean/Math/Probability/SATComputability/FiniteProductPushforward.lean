@@ -1,4 +1,4 @@
-import probability.sat_computability.FinitePushforward
+import Probability.SATComputability.FinitePushforward
 import Mathlib.MeasureTheory.Integral.Pi
 
 namespace OAI

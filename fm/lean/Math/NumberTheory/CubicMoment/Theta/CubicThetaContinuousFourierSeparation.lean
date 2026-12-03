@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCellFourierSeparation
-import number_theory.cubic_moment.theta.CubicThetaHorizontalDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaCellFourierSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalDomain
 
 namespace OAI
 

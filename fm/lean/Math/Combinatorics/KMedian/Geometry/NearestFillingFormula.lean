@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.optimization.LPMinimumSelection
+import Combinatorics.KMedian.Optimization.LPMinimumSelection
 
 namespace OAI
 

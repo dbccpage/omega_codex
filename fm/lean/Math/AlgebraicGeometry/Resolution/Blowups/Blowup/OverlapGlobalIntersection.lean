@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.blowup.ChartOverlap
+import AlgebraicGeometry.Resolution.Blowups.Blowup.ChartOverlap
 
 /-! # Overlap Global Intersection -/
 

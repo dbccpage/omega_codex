@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HeadCompletion
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompletionTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HeadCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompletionTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
 
 /-! # Completion Tensor -/
 

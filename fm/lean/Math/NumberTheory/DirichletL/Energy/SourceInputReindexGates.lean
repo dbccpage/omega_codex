@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.SourceInputReindex
-import number_theory.dirichlet_l.moments.AllocatedRayDictionary
-import number_theory.dirichlet_l.moments.FirstSecondInputGates
-import number_theory.dirichlet_l.moments.FirstAnnularActiveInput
-import number_theory.dirichlet_l.moments.FirstChildProfileControl
+import NumberTheory.DirichletL.Moments.SourceInputReindex
+import NumberTheory.DirichletL.Moments.AllocatedRayDictionary
+import NumberTheory.DirichletL.Moments.FirstSecondInputGates
+import NumberTheory.DirichletL.Moments.FirstAnnularActiveInput
+import NumberTheory.DirichletL.Moments.FirstChildProfileControl
 
 namespace OAI
 

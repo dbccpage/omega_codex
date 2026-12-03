@@ -1,5 +1,5 @@
-import analysis.cotype.OddPatternBounds
-import analysis.cotype.ProjectionCoefficients
+import Analysis.Cotype.OddPatternBounds
+import Analysis.Cotype.ProjectionCoefficients
 
 namespace OAI
 

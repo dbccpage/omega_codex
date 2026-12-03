@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConstructedFiniteAmplification
-import analysis.kadison_kastler.PairedFactor
+import Analysis.KadisonKastler.ConstructedFiniteAmplification
+import Analysis.KadisonKastler.PairedFactor
 
 namespace OAI
 

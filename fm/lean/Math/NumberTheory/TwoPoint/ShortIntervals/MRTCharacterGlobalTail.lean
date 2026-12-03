@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCharacterGlobalBound
-import number_theory.two_point.short_intervals.MRTCharacterLogDerivative
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterGlobalBound
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterLogDerivative
 
 namespace OAI
 

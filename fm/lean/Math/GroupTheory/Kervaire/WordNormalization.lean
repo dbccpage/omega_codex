@@ -1,4 +1,4 @@
-import group_theory.kervaire.Annulus
+import GroupTheory.Kervaire.Annulus
 
 namespace OAI
 

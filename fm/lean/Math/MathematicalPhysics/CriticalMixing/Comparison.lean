@@ -1,5 +1,5 @@
-import mathematical_physics.critical_sk.Main
-import probability.sk_gap.Main
+import MathematicalPhysics.CriticalSK.Main
+import Probability.SKGap.Main
 
 namespace OAI
 

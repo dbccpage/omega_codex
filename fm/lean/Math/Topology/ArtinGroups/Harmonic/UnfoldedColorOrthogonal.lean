@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.UnfoldedHom
-import topology.artin_groups.geometry.RootRowOrthogonalWord
+import Topology.ArtinGroups.Harmonic.UnfoldedHom
+import Topology.ArtinGroups.Geometry.RootRowOrthogonalWord
 
 namespace OAI
 

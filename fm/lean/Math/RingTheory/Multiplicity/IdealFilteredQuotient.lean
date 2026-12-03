@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ModuleComplexQuotient
-import ring_theory.multiplicity.TensorQuotientCommutation
+import RingTheory.Multiplicity.ModuleComplexQuotient
+import RingTheory.Multiplicity.TensorQuotientCommutation
 
 namespace OAI
 

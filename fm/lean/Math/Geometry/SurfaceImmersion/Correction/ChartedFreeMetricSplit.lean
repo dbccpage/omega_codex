@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.ChartedFreeFamily
-import geometry.surface_immersion.correction.ChartedMeanFamilyData
-import geometry.surface_immersion.correction.FreeForcedIncrementIdentity
+import Geometry.SurfaceImmersion.Correction.ChartedFreeFamily
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamilyData
+import Geometry.SurfaceImmersion.Correction.FreeForcedIncrementIdentity
 
 namespace OAI
 

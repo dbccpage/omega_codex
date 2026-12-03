@@ -1,5 +1,5 @@
-import computability.vpvnp.GrassmannFourPoint
-import computability.vpvnp.GrassmannMeanBounds
+import Computability.VPVNP.GrassmannFourPoint
+import Computability.VPVNP.GrassmannMeanBounds
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Topology.Order.Compact
 

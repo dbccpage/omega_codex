@@ -1,5 +1,5 @@
-import analysis.mahler.EuclideanSpecialMap
-import analysis.mahler.SpecialMassBridge
+import Analysis.Mahler.EuclideanSpecialMap
+import Analysis.Mahler.SpecialMassBridge
 
 namespace OAI
 

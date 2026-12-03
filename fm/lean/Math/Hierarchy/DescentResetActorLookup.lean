@@ -1,4 +1,4 @@
-import hierarchy.DescentResetActorRaster
+import Hierarchy.DescentResetActorRaster
 
 namespace OAI
 /-! # One original base or terminal lookup for each relative reset actor address -/

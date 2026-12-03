@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.HomologyPresheaf
-import number_theory.padic_hodge.integral_comparison.smooth_proper.FrobeniusHomology
-import number_theory.padic_hodge.integral_comparison.DeRhamSheafificationUnit
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomologyPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.FrobeniusHomology
+import NumberTheory.PadicHodge.IntegralComparison.DeRhamSheafificationUnit
 
 /-! # Homology Presheaf -/
 

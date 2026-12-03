@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.GoodSplittingSet
-import geometry.rcd.metric.PointedCompactness
-import geometry.rcd.coordinates.MeasuredCoordinates
-import geometry.rcd.coordinates.MeasuredRescalingFromCoordinates
-import geometry.rcd.coordinates.InitialHarmonicCoordinates
-import geometry.rcd.coordinates.InitialSplittingConstruction
+import Geometry.RCD.Coordinates.GoodSplittingSet
+import Geometry.RCD.Metric.PointedCompactness
+import Geometry.RCD.Coordinates.MeasuredCoordinates
+import Geometry.RCD.Coordinates.MeasuredRescalingFromCoordinates
+import Geometry.RCD.Coordinates.InitialHarmonicCoordinates
+import Geometry.RCD.Coordinates.InitialSplittingConstruction
 
 namespace OAI
 

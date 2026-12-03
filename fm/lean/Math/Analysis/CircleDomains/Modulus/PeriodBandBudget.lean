@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.PeriodBandGraph
-import analysis.circle_domains.topology.FreeBandNeighborhoods
-import analysis.circle_domains.rigidity.TraceBandLevel
-import analysis.circle_domains.topology.SphereLevels
+import Analysis.CircleDomains.Selection.PeriodBandGraph
+import Analysis.CircleDomains.Topology.FreeBandNeighborhoods
+import Analysis.CircleDomains.Rigidity.TraceBandLevel
+import Analysis.CircleDomains.Topology.SphereLevels
 
 namespace OAI
 

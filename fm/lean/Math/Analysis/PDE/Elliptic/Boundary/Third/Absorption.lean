@@ -1,7 +1,7 @@
-import analysis.pde.elliptic.boundary.SubtractedChartHolder
-import analysis.pde.elliptic.boundary.third.Coverage
-import analysis.pde.elliptic.calculus.boundary.ThirdReturn
-import analysis.pde.elliptic.calculus.boundary.RemainderJets
+import Analysis.PDE.Elliptic.Boundary.SubtractedChartHolder
+import Analysis.PDE.Elliptic.Boundary.Third.Coverage
+import Analysis.PDE.Elliptic.Calculus.Boundary.ThirdReturn
+import Analysis.PDE.Elliptic.Calculus.Boundary.RemainderJets
 
 /-! Returning the nonlinear boundary estimate to physical coordinates.
 The physical radius is fixed before the absorption parameter, and every

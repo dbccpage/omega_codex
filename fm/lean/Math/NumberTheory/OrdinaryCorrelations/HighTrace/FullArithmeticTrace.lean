@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.AffineResidueEquiv
-import number_theory.ordinary_correlations.high_trace.FreeSplit
-import number_theory.ordinary_correlations.high_trace.NumericalLine
-import number_theory.ordinary_correlations.high_trace.SourceFullTraceRaw
+import NumberTheory.OrdinaryCorrelations.HighTrace.AffineResidueEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeSplit
+import NumberTheory.OrdinaryCorrelations.HighTrace.NumericalLine
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceFullTraceRaw
 
 namespace OAI
 

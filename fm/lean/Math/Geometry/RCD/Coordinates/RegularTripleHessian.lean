@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularCoreMixedFullBall
+import Geometry.RCD.Coordinates.RegularCoreMixedFullBall
 
 namespace OAI
 

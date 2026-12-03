@@ -1,4 +1,4 @@
-import analysis.triangular.signs.SineGridDefs
+import Analysis.Triangular.Signs.SineGridDefs
 
 namespace OAI
 

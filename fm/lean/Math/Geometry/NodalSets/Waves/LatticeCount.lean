@@ -1,5 +1,5 @@
 import Mathlib.SetTheory.Cardinal.Finite
-import geometry.nodal_sets.waves.LatticeGeometry
+import Geometry.NodalSets.Waves.LatticeGeometry
 
 namespace OAI
 

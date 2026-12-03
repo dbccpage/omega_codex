@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointRadiusStatus
-import probability.sle.multipoint.MultipointSuccess
+import Probability.SLE.Multipoint.MultipointRadiusStatus
+import Probability.SLE.Multipoint.MultipointSuccess
 
 namespace OAI
 

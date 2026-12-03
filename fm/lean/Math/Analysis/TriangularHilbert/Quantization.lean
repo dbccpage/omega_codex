@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GridCell
+import Analysis.TriangularHilbert.GridCell
 
 namespace OAI
 

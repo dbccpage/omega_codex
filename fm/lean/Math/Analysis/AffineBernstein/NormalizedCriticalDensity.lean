@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ABPCriticalDensity
-import analysis.affine_bernstein.NormalizedLogVariance
+import Analysis.AffineBernstein.ABPCriticalDensity
+import Analysis.AffineBernstein.NormalizedLogVariance
 
 namespace OAI
 

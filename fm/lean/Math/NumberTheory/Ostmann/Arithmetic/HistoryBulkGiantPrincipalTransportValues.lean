@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkGiantPrincipalTransportModulus
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkGiantPrincipalTransportModulus
 
 namespace OAI
 

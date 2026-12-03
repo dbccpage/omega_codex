@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.SplitGroup
-import number_theory.quaternion.arithmetic.LocalModel
-import number_theory.quaternion.arithmetic.AlmostAllNorm
-import number_theory.quaternion.arithmetic.AdditiveGenerationTransport
+import NumberTheory.Quaternion.Arithmetic.SplitGroup
+import NumberTheory.Quaternion.Arithmetic.LocalModel
+import NumberTheory.Quaternion.Arithmetic.AlmostAllNorm
+import NumberTheory.Quaternion.Arithmetic.AdditiveGenerationTransport
 
 /-! # Local Generation -/
 

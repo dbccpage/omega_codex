@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.Path
-import topology.artin_groups.harmonic.LeftSector
+import Topology.ArtinGroups.Quivers.Path
+import Topology.ArtinGroups.Harmonic.LeftSector
 
 namespace OAI
 

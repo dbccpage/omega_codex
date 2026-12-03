@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkBranch
-import computability.vpvnp.CompressorSelectedTermWorker
+import Computability.VPVNP.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorSelectedTermWorker
 
 /-!
 # The selector input at the actual shrinking branch

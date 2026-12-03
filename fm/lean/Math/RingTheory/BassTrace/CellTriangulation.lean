@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.FiniteCells
+import RingTheory.BassTrace.FiniteCells
 
 namespace OAI
 

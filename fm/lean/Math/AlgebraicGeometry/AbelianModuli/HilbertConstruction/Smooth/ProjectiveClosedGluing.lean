@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.DiagramGlobalRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ClosedDiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.DiagramGlobalRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ClosedDiagramGluing
 
 /-! # Projective Closed Gluing -/
 

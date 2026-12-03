@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleCovectors
-import analysis.circle_domains.sobolev.PlanarEnergyChange
+import Analysis.CircleDomains.Topology.CircleCovectors
+import Analysis.CircleDomains.Sobolev.PlanarEnergyChange
 
 namespace OAI
 

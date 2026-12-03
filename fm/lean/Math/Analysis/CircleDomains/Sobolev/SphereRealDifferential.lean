@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CircleChainRule
-import analysis.circle_domains.sobolev.MetricChartEnergy
+import Analysis.CircleDomains.Topology.CircleChainRule
+import Analysis.CircleDomains.Sobolev.MetricChartEnergy
 
 namespace OAI
 

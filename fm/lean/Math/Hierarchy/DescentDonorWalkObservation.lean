@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloRankProgram
+import Hierarchy.DescentHaloRankProgram
 
 namespace OAI
 /-! # The two observations made at the terminus of one physical walk -/

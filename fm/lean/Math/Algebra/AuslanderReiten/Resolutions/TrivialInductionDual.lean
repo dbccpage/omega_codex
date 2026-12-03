@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.TrivialInductionQuotient
-import algebra.auslander_reiten.duality.DualTensorComplex
+import Algebra.AuslanderReiten.Resolutions.TrivialInductionQuotient
+import Algebra.AuslanderReiten.Duality.DualTensorComplex
 
 namespace OAI
 

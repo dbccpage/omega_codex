@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_parameters.Compatibility
-import linear_algebra.matrix_multiplication.field_parameters.Traversal
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Compatibility
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Traversal
 
 namespace OAI
 

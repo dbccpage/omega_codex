@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteGuardColumns
-import computability.border_vnp.CubeTeamOwnedGroupImage
-import computability.border_vnp.CubeISALocalRowGroupPrefix
+import Computability.BorderVNP.CubeRouteGuardColumns
+import Computability.BorderVNP.CubeTeamOwnedGroupImage
+import Computability.BorderVNP.CubeISALocalRowGroupPrefix
 
 /-! # Binding the native group-budget guard to the real compacted source rows -/
 

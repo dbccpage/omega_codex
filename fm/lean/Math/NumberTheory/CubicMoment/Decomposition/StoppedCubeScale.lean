@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubeErrorPowers
+import NumberTheory.CubicMoment.Estimates.CubeErrorPowers
 
 namespace OAI
 

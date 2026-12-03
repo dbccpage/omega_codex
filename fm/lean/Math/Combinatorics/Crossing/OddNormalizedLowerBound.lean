@@ -1,5 +1,5 @@
-import combinatorics.crossing.VertexOrderDetector
-import combinatorics.crossing.IndexedMatrixRankSum
+import Combinatorics.Crossing.VertexOrderDetector
+import Combinatorics.Crossing.IndexedMatrixRankSum
 
 namespace OAI
 

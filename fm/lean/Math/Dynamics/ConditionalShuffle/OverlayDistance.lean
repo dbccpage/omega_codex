@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.OverlayGauge
+import Dynamics.ConditionalShuffle.OverlayGauge
 
 namespace OAI
 

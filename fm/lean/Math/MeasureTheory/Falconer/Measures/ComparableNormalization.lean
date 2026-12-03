@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ComparableProfileFactor
-import measure_theory.falconer.fourier.GoodSupportedKernelMajorant
+import MeasureTheory.Falconer.Estimates.ComparableProfileFactor
+import MeasureTheory.Falconer.Fourier.GoodSupportedKernelMajorant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.GeometricHistogramErrors
-import number_theory.joint_dickman.amplification.LogFrequencyBounds
+import NumberTheory.JointDickman.Probability.GeometricHistogramErrors
+import NumberTheory.JointDickman.Amplification.LogFrequencyBounds
 
 namespace OAI
 

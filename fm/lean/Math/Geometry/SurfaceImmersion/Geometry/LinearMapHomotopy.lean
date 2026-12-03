@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RulingDirectionJet
+import Geometry.SurfaceImmersion.Whitney.RulingDirectionJet
 
 namespace OAI
 

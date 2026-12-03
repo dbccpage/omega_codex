@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.SectionSheafification
-import algebraic_topology.cohomology.singular.ManifoldSmoothSections
-import algebraic_topology.cohomology.singular.SmoothSheafResolution
-import algebraic_topology.cohomology.singular.LocallyZeroCochains
+import AlgebraicGeometry.Comparison.Betti.SectionSheafification
+import AlgebraicTopology.Cohomology.Singular.ManifoldSmoothSections
+import AlgebraicTopology.Cohomology.Singular.SmoothSheafResolution
+import AlgebraicTopology.Cohomology.Singular.LocallyZeroCochains
 
 /-! # Global Sheafification -/
 

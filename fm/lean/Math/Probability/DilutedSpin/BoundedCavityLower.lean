@@ -1,5 +1,5 @@
-import probability.diluted_spin.IncrementErrorLimit
-import probability.diluted_spin.UpperTrial
+import Probability.DilutedSpin.IncrementErrorLimit
+import Probability.DilutedSpin.UpperTrial
 
 namespace OAI
 

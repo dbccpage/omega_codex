@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedReturnPopulation
-import hierarchy.DescentOrdinarySharedLedger
+import Hierarchy.DescentSignedReturnPopulation
+import Hierarchy.DescentOrdinarySharedLedger
 
 namespace OAI
 /-! # Uniform price of the signed prefix's shared literal tables -/

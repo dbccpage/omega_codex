@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.TemplateAmplitudePriorDefs
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourceBins
-import number_theory.ostmann.characters.TemplateSupportRemovalHeightSize
-import number_theory.ostmann.characters.TemplateSupportRemovalHeightTemplate
+import NumberTheory.Ostmann.Characters.TemplateAmplitudePriorDefs
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourceBins
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalHeightSize
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalHeightTemplate
 
 namespace OAI
 

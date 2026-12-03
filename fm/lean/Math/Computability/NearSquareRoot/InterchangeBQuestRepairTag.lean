@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeBQuestRepairBank
-import computability.near_square_root.InterchangeRepairChecks
-import computability.near_square_root.InterchangeRepairRunComponents
-import computability.near_square_root.InterchangeSpectralFibre
+import Computability.NearSquareRoot.InterchangeBQuestRepairBank
+import Computability.NearSquareRoot.InterchangeRepairChecks
+import Computability.NearSquareRoot.InterchangeRepairRunComponents
+import Computability.NearSquareRoot.InterchangeSpectralFibre
 
 /-!
 # Bounded execution of the grouped Hermite lookup

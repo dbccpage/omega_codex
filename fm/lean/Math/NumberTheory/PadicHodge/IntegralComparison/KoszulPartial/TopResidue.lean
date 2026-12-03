@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.Fractions
-import number_theory.padic_hodge.integral_comparison.koszul.CechTopResidue
-import number_theory.padic_hodge.integral_comparison.SplitExteriorAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.Fractions
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.CechTopResidue
+import NumberTheory.PadicHodge.IntegralComparison.SplitExteriorAdjunction
 
 /-! # Top Residue -/
 

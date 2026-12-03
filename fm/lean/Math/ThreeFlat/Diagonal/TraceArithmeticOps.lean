@@ -1,5 +1,5 @@
-import computability.quantum_factoring.BitArithmeticDivision
-import three_flat.diagonal.TraceWordTests
+import Computability.QuantumFactoring.BitArithmeticDivision
+import ThreeFlat.Diagonal.TraceWordTests
 
 namespace OAI
 /-! # Arithmetic circuits for two register operands -/

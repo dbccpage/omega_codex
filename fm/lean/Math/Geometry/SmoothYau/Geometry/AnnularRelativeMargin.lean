@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ChartGradientProjectionSmooth
+import Geometry.SmoothYau.Smoothness.ChartGradientProjectionSmooth
 
 namespace OAI
 

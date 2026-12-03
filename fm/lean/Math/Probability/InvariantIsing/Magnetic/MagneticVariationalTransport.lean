@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticCouplingField
-import probability.invariant_ising.magnetic.MagneticGroupInterior
+import Probability.InvariantIsing.Magnetic.MagneticCouplingField
+import Probability.InvariantIsing.Magnetic.MagneticGroupInterior
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireRoleTableROM
-import hierarchy.TaggedWireRoleRoomShape
-import hierarchy.TaggedWireOriginalTableData
-import hierarchy.TaggedWireRoleProgramCore
-import hierarchy.TaggedWireRoleRoomCore
+import Hierarchy.TaggedWireRoleTableROM
+import Hierarchy.TaggedWireRoleRoomShape
+import Hierarchy.TaggedWireOriginalTableData
+import Hierarchy.TaggedWireRoleProgramCore
+import Hierarchy.TaggedWireRoleRoomCore
 
 namespace OAI
 /-! # The terminal signed-turn directory on the original public role and row orders -/

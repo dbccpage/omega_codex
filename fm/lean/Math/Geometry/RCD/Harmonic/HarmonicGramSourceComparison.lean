@@ -1,5 +1,5 @@
-import geometry.rcd.heat.SourceComparisonIdentity
-import geometry.rcd.heat.HarmonicBochnerHeat
+import Geometry.RCD.Heat.SourceComparisonIdentity
+import Geometry.RCD.Heat.HarmonicBochnerHeat
 
 namespace OAI
 

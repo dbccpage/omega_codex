@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.Bochner
-import algebraic_geometry.divisor_class.chern.MixedCurvatureNorm
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.Bochner
+import AlgebraicGeometry.DivisorClass.Chern.MixedCurvatureNorm
 
 /-! # Bochner Curvature -/
 

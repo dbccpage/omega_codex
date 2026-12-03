@@ -1,5 +1,5 @@
-import analysis.laughlin.exterior.FourConjugation
-import analysis.laughlin.pair.FactorLimit
+import Analysis.Laughlin.Exterior.FourConjugation
+import Analysis.Laughlin.Pair.FactorLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTrunkWorld
-import hierarchy.DescentResetQuantum
-import hierarchy.DescentIntegralSiteLoad
-import hierarchy.DescentSubstitutionDegree
+import Hierarchy.DescentTrunkWorld
+import Hierarchy.DescentResetQuantum
+import Hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentSubstitutionDegree
 
 namespace OAI
 /-! # Actual endpoint loads at the three kinds of sites after a physical reset -/

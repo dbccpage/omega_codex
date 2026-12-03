@@ -1,9 +1,9 @@
-import combinatorics.complete_crossing.RadialTracks
-import combinatorics.crossing.DiskSegments
-import combinatorics.crossing.FiniteScaledRadius
-import combinatorics.crossing.RoundCircleChords
-import combinatorics.crossing.RoundDiskChords
-import combinatorics.crossing.SegmentTraversalReversal
+import Combinatorics.CompleteCrossing.RadialTracks
+import Combinatorics.Crossing.DiskSegments
+import Combinatorics.Crossing.FiniteScaledRadius
+import Combinatorics.Crossing.RoundCircleChords
+import Combinatorics.Crossing.RoundDiskChords
+import Combinatorics.Crossing.SegmentTraversalReversal
 
 namespace OAI
 

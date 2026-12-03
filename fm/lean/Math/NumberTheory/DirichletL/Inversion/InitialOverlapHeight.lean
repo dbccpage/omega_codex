@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialOverlapInputFourier
-import number_theory.dirichlet_l.descent.CommonMeasure
-import number_theory.dirichlet_l.descent.DescentHeight
+import NumberTheory.DirichletL.Inversion.InitialOverlapInputFourier
+import NumberTheory.DirichletL.Descent.CommonMeasure
+import NumberTheory.DirichletL.Descent.DescentHeight
 
 namespace OAI
 

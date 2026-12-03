@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelRowL2
-import geometry.rcd.heat.GaussianUpperEnvelope
+import Geometry.RCD.Heat.KernelRowL2
+import Geometry.RCD.Heat.GaussianUpperEnvelope
 
 namespace OAI
 

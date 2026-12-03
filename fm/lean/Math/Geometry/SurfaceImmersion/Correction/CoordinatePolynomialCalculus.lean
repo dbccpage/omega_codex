@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinateTaylorIdentity
-import geometry.surface_immersion.correction.PolynomialPerturbationCalculus
+import Geometry.SurfaceImmersion.Atlas.CoordinateTaylorIdentity
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationCalculus
 import Mathlib.Analysis.Calculus.Deriv.Prod
 
 namespace OAI

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformGeneration
-import group_theory.polycyclic_recognition.analysis.PolynomialBoxAbsorption
-import group_theory.polycyclic_recognition.algebra.WordExponentBounds
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformGeneration
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialBoxAbsorption
+import GroupTheory.PolycyclicRecognition.Algebra.WordExponentBounds
 
 namespace OAI
 

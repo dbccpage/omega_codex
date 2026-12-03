@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideCalendarFirst
-import hierarchy.TaggedWideOriginalPins
-import hierarchy.TaggedWideHistoryUnit
+import Hierarchy.TaggedWideCalendarFirst
+import Hierarchy.TaggedWideOriginalPins
+import Hierarchy.TaggedWideHistoryUnit
 
 namespace OAI
 /-! # All first-date equality cells on their authentic external and history pins -/

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalPositiveScale
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalPositiveScale
 
 namespace OAI
 

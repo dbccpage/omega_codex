@@ -1,4 +1,4 @@
-import analysis.laughlin.tensor.FockEnergy
+import Analysis.Laughlin.Tensor.FockEnergy
 
 namespace OAI
 

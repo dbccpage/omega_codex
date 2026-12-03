@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalTensorGradeProduct
+import Combinatorics.Chromatic.Shuffle.GlobalTensorGradeProduct
 
 namespace OAI
 

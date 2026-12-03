@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSupportPrimes
-import number_theory.ostmann.characters.DiagonalEstimateUnitHistory
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoin
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportPrimes
+import NumberTheory.Ostmann.Characters.DiagonalEstimateUnitHistory
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoin
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.DyadicKernelShells
+import NumberTheory.Ostmann.QuadraticCenter.DyadicKernelShells
 
 namespace OAI
 

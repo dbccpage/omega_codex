@@ -1,4 +1,4 @@
-import analysis.ancient_flat.kernel.FourierDecay
+import Analysis.AncientFlat.Kernel.FourierDecay
 
 namespace OAI
 noncomputable section

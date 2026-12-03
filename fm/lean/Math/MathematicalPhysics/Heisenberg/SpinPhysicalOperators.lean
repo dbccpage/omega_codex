@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinTensorRepresentation
+import MathematicalPhysics.Heisenberg.SpinTensorRepresentation
 
 namespace OAI
 

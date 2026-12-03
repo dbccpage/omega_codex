@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.IdealGradedLengthPiece
-import ring_theory.multiplicity.MinimalReduction
+import RingTheory.Multiplicity.IdealGradedLengthPiece
+import RingTheory.Multiplicity.MinimalReduction
 
 namespace OAI
 

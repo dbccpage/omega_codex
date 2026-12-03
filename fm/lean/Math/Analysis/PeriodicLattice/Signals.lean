@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.Machines
+import Analysis.PeriodicLattice.Machines
 
 namespace OAI
 

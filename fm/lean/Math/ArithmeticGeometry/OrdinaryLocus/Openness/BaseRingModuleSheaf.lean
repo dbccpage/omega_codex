@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.RelativeModuleSheaf
-import arithmetic_geometry.ordinary_locus.openness.SchemeAbelianCohomology
-import arithmetic_geometry.ordinary_locus.openness.OpenCechHomologyIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.RelativeModuleSheaf
+import ArithmeticGeometry.OrdinaryLocus.Openness.SchemeAbelianCohomology
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechHomologyIso
 
 /-! # Base Ring Module Sheaf -/
 

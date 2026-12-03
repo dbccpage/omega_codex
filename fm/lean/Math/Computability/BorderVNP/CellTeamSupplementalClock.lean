@@ -1,6 +1,6 @@
-import computability.border_vnp.CellTeamPreparedUnits
-import computability.border_vnp.CellPacketSupplementalProducerRows
-import computability.border_vnp.RoutingISATypedHistoryBounds
+import Computability.BorderVNP.CellTeamPreparedUnits
+import Computability.BorderVNP.CellPacketSupplementalProducerRows
+import Computability.BorderVNP.RoutingISATypedHistoryBounds
 
 /-! # Native clock of the complete owned supplemental task preparation and calls -/
 

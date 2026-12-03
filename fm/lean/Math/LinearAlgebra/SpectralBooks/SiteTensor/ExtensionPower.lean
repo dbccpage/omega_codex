@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
 
 /-! # Powers of placed diagonals
 

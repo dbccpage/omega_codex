@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.LeviOperators
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.Substitution
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.LeviOperators
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.Substitution
 
 /-! # Levi Comparison -/
 

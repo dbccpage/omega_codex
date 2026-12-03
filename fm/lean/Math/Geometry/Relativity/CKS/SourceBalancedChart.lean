@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SourceExteriorDefinitions
-import geometry.relativity.cks.SchwarzschildCKSAlgebra
-import geometry.relativity.cks.SourceBalancedPatches
+import Geometry.Relativity.CKS.SourceExteriorDefinitions
+import Geometry.Relativity.CKS.SchwarzschildCKSAlgebra
+import Geometry.Relativity.CKS.SourceBalancedPatches
 
 namespace OAI
 

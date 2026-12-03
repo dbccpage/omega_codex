@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.convexity.GlobalDefinitions
+import Geometry.CylinderCovering.Convexity.GlobalDefinitions
 
 namespace OAI
 

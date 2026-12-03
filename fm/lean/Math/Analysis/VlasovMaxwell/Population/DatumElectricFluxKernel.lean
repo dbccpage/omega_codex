@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.ElectricBoundaryField
+import Analysis.VlasovMaxwell.Maxwell.ElectricBoundaryField
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.LocalTest
-import representation_theory.weil.unitary_splitting.Heisenberg
+import RepresentationTheory.Weil.UnitarySplitting.LocalTest
+import RepresentationTheory.Weil.UnitarySplitting.Heisenberg
 
 /-! # Ultra Multiplier -/
 

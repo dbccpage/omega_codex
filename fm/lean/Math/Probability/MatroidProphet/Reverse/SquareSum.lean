@@ -1,4 +1,4 @@
-import probability.matroid_prophet.reverse.BirthSafety
+import Probability.MatroidProphet.Reverse.BirthSafety
 
 namespace OAI
 

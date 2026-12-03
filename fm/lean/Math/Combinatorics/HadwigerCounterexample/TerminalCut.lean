@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.EntropyContainers
+import Combinatorics.HadwigerCounterexample.EntropyContainers
 
 namespace OAI
 

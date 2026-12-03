@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalExactRun
-import hierarchy.GridPinNativeNatural
-import hierarchy.GridPinLiteralImage
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.GridPinNativeNatural
+import Hierarchy.GridPinLiteralImage
 
 namespace OAI
 /-! # Native execution of the captured-bit and labelled endpoint scatters -/

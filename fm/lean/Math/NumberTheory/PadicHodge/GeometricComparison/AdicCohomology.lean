@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.finite.PowerTorsion
+import NumberTheory.PadicHodge.GeometricComparison.Finite.PowerTorsion
 import Mathlib.RingTheory.AdicCompletion.Basic
 
 /-! # Adic Cohomology -/

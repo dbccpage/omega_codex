@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SelectedMixedMeanExclusion
-import analysis.circle_domains.selection.SizedMeanExclusion
+import Analysis.CircleDomains.Selection.SelectedMixedMeanExclusion
+import Analysis.CircleDomains.Selection.SizedMeanExclusion
 
 namespace OAI
 

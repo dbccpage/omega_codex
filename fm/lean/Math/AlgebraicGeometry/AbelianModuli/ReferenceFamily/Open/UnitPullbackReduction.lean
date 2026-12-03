@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.UnitCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FunctionsBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.UnitCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FunctionsBaseChange
 
 /-! # Unit Pullback Reduction -/
 

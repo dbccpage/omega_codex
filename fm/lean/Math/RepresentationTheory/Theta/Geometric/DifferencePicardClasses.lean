@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ParameterizedPicardClass
-import representation_theory.theta.geometric.DescendedDifferenceAxis
+import RepresentationTheory.Theta.Geometric.ParameterizedPicardClass
+import RepresentationTheory.Theta.Geometric.DescendedDifferenceAxis
 
 /-! # Difference Picard Classes -/
 

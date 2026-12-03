@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.rectangle.verification.Lower
-import linear_algebra.matrix_exponent.integral.UpperBound
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Lower
+import LinearAlgebra.MatrixExponent.Integral.UpperBound
 
 /-!
 # Public randomness sufficient for matrix verification

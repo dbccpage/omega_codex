@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.FiniteAtoms
-import geometry.cat0_fillings.charts.Atoms
+import Geometry.CAT0Fillings.Currents.FiniteAtoms
+import Geometry.CAT0Fillings.Charts.Atoms
 
 namespace OAI
 

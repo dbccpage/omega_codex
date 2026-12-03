@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.SmoothUnitEvaluation
-import geometry.taming_compatibility.heat_flow.HodgeResolventStar
-import geometry.taming_compatibility.hodge.HodgeLocalSmooth
+import Geometry.TamingCompatibility.DifferentialForms.SmoothUnitEvaluation
+import Geometry.TamingCompatibility.HeatFlow.HodgeResolventStar
+import Geometry.TamingCompatibility.Hodge.HodgeLocalSmooth
 
 namespace OAI
 

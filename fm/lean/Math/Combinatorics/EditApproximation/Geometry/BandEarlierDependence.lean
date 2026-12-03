@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.UnskippedBands
-import combinatorics.edit_approximation.geometry.WideEarlierInputs
+import Combinatorics.EditApproximation.Geometry.UnskippedBands
+import Combinatorics.EditApproximation.Geometry.WideEarlierInputs
 
 namespace OAI
 

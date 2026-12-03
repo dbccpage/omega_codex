@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RationalPowerHeight
+import Combinatorics.Progressions.Estimates.RationalPowerHeight
 
 namespace OAI
 

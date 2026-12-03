@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.FiniteLinearShear
+import NumberTheory.DukePrimeDegree.Geometry.FiniteLinearShear
 
 namespace OAI
 

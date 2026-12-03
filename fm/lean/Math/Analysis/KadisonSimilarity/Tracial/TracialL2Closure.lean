@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.TracialBaseGeometry
+import Analysis.KadisonSimilarity.Tracial.TracialBaseGeometry
 import Mathlib.Topology.Algebra.StarSubalgebra
-import analysis.kadison_similarity.tracial.GeneratedGNSModels
+import Analysis.KadisonSimilarity.Tracial.GeneratedGNSModels
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.StringRootClosure
-import combinatorics.chromatic.shuffle.HNZeroFactor
+import Combinatorics.Chromatic.Walls.StringRootClosure
+import Combinatorics.Chromatic.Shuffle.HNZeroFactor
 
 namespace OAI
 

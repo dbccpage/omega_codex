@@ -1,7 +1,7 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.gray.DirectedGlobeUniversal
-import category_theory.thomason.simplicial.LoopDimensionShift
-import category_theory.thomason.strict.StrictCompositeListReplacement
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Gray.DirectedGlobeUniversal
+import CategoryTheory.Thomason.Simplicial.LoopDimensionShift
+import CategoryTheory.Thomason.Strict.StrictCompositeListReplacement
 import Mathlib.AlgebraicTopology.SimplexCategory.Basic
 import Mathlib.CategoryTheory.Iso
 import Mathlib.CategoryTheory.Limits.Types.Filtered

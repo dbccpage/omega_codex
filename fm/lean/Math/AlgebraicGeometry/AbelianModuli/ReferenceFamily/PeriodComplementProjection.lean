@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.IntrinsicPeriodHodgeStructure
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicPeriodHodgeStructure
 
 /-! # Period Complement Projection -/
 

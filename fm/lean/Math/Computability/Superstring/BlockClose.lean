@@ -1,4 +1,4 @@
-import computability.superstring.LocalCode
+import Computability.Superstring.LocalCode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedModuleMk
-import algebraic_geometry.sheaf_cohomology.projective.GradedCokernelDegree
+import AlgebraicGeometry.SheafCohomology.Projective.GradedModuleMk
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCokernelDegree
 
 /-! # Graded Quotient Degree Map -/
 

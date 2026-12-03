@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ActiveNonbulkCount
-import number_theory.ostmann.construction.ScheduledTreeBulkCoordinates
+import NumberTheory.Ostmann.Construction.ActiveNonbulkCount
+import NumberTheory.Ostmann.Construction.ScheduledTreeBulkCoordinates
 
 namespace OAI
 

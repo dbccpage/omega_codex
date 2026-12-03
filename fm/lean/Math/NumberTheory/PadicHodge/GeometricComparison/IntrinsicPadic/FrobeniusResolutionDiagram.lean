@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameFrobeniusSheaf
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameFrobeniusSheaf
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicResolutionDiagram
 
 /-! # Frobenius Resolution Diagram -/
 

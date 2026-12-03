@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ControlledCoefficientPathSelection
-import geometry.rcd.harmonic.FirstOrderUniformAffineMean
+import Geometry.RCD.Harmonic.ControlledCoefficientPathSelection
+import Geometry.RCD.Harmonic.FirstOrderUniformAffineMean
 
 namespace OAI
 

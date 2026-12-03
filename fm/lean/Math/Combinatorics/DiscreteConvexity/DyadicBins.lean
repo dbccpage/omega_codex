@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.Basic
+import Combinatorics.DiscreteConvexity.Basic
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Tactic.NormNum

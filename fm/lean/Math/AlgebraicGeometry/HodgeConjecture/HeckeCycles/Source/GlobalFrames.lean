@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RealCoefficients
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalFrame
-import representation_theory.weil.adelic_splitting.Assembly
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RealCoefficients
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalFrame
+import RepresentationTheory.Weil.AdelicSplitting.Assembly
 
 /-! # Global Frames -/
 

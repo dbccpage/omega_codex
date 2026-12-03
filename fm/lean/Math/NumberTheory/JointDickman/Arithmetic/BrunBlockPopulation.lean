@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.BrunBlocks
+import NumberTheory.JointDickman.Arithmetic.BrunBlocks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenGroundPoset
-import computability.degree_rigidity.representation.CountableGroundGeneric
-import computability.degree_rigidity.representation.AutomorphismName
+import Computability.DegreeRigidity.CohenForcing.CohenGroundPoset
+import Computability.DegreeRigidity.Representation.CountableGroundGeneric
+import Computability.DegreeRigidity.Representation.AutomorphismName
 
 namespace OAI
 

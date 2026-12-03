@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelAutomatonSeries
+import Computability.NearSquareRoot.KernelAutomatonSeries
 import Mathlib.Data.Matrix.Block
 import Mathlib.Logic.Equiv.Fin.Basic
 

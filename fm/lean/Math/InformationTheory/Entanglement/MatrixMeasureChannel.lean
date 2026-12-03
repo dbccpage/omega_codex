@@ -1,6 +1,6 @@
-import information_theory.entanglement.FiniteRecovery
-import information_theory.entanglement.FactorizedLawGap
-import information_theory.entanglement.ChoiTransfer
+import InformationTheory.Entanglement.FiniteRecovery
+import InformationTheory.Entanglement.FactorizedLawGap
+import InformationTheory.Entanglement.ChoiTransfer
 
 namespace OAI
 

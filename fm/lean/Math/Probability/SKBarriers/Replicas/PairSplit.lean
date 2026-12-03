@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSplit
-import probability.sk_barriers.replicas.PairRecursion
+import Probability.SKBarriers.Scalar.ScalarSplit
+import Probability.SKBarriers.Replicas.PairRecursion
 
 namespace OAI
 

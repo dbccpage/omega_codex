@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordSeedMaskExecution
-import combinatorics.low_space_subset_sum.separators.ComputedSeparatorFamilies
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedMaskExecution
+import Combinatorics.LowSpaceSubsetSum.Separators.ComputedSeparatorFamilies
 
 namespace OAI
 

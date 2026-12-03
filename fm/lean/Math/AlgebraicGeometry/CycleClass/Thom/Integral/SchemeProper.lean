@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.SchemeIntegralProper
-import algebraic_geometry.cycle_class.thom.proper.MapOpenCover
-import algebraic_geometry.cycle_class.thom.proper_image.AnalyticRestriction
+import AlgebraicGeometry.CycleClass.Thom.Affine.SchemeIntegralProper
+import AlgebraicGeometry.CycleClass.Thom.Proper.MapOpenCover
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AnalyticRestriction
 
 /-! # Scheme Proper -/
 

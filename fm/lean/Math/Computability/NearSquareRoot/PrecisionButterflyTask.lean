@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionButterflyArray
-import computability.near_square_root.PrecisionGridTask
+import Computability.NearSquareRoot.PrecisionButterflyArray
+import Computability.NearSquareRoot.PrecisionGridTask
 
 /-! # The fixed-tape odd-bit butterfly with the charged short-word multiplier -/
 

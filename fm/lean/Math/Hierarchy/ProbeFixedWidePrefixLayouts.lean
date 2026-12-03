@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideRoleStart
-import hierarchy.ProbeFixedTerminalStock
-import hierarchy.TaggedWideAddressShape
-import hierarchy.TaggedWireRoleRoomShape
-import hierarchy.ProtocolRAMCalendarPrefixLayout
+import Hierarchy.ProbeFixedWideRoleStart
+import Hierarchy.ProbeFixedTerminalStock
+import Hierarchy.TaggedWideAddressShape
+import Hierarchy.TaggedWireRoleRoomShape
+import Hierarchy.ProtocolRAMCalendarPrefixLayout
 
 namespace OAI
 /-! # Addresses of the dated width and reserve banks for the fixed calendar -/

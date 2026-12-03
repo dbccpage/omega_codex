@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.ConductivityFlux
-import analysis.circle_domains.sobolev.LocalSobolevJacobianReplacement
-import analysis.circle_domains.sobolev.SmoothImageArea
+import Analysis.CircleDomains.Rigidity.ConductivityFlux
+import Analysis.CircleDomains.Sobolev.LocalSobolevJacobianReplacement
+import Analysis.CircleDomains.Sobolev.SmoothImageArea
 
 namespace OAI
 

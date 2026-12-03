@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkCell
-import geometry.hyperbolic_groups.BoundaryList
-import geometry.hyperbolic_groups.ProtectedNormal
+import Geometry.HyperbolicGroups.WalkCell
+import Geometry.HyperbolicGroups.BoundaryList
+import Geometry.HyperbolicGroups.ProtectedNormal
 
 namespace OAI
 

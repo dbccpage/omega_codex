@@ -1,4 +1,4 @@
-import probability.directional_walk.Columns
+import Probability.DirectionalWalk.Columns
 
 namespace OAI
 

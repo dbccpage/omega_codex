@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineDiagramModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineDiagramModel
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Diagram Faithfulness -/

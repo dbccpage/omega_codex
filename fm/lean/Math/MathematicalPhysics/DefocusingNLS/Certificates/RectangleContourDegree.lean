@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.RectangleFiniteFactor
+import MathematicalPhysics.DefocusingNLS.Certificates.RectangleFiniteFactor
 
 namespace OAI
 

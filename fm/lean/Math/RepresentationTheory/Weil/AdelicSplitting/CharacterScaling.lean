@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.DeterminantMeasure
-import representation_theory.weil.adelic_splitting.TensorFourier
+import RepresentationTheory.Weil.AdelicSplitting.DeterminantMeasure
+import RepresentationTheory.Weil.AdelicSplitting.TensorFourier
 
 /-! # Character Scaling -/
 

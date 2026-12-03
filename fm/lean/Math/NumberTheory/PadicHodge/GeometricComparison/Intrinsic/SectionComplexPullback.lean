@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.SectionCochainAdjoint
-import number_theory.padic_hodge.geometric_comparison.LinearExact
-import number_theory.padic_hodge.geometric_comparison.LinearCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.SectionCochainAdjoint
+import NumberTheory.PadicHodge.GeometricComparison.LinearExact
+import NumberTheory.PadicHodge.GeometricComparison.LinearCoefficient
 
 /-! # Section Complex Pullback -/
 

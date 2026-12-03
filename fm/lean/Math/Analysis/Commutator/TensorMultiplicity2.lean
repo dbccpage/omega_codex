@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TensorMultiplicity
+import Analysis.Commutator.TensorMultiplicity
 
 namespace OAI
 

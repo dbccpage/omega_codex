@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.estimates.CodeIteration
-import computability.min_uncut.search.PolynomialArithmetic
+import Computability.MinUncut.Estimates.CodeIteration
+import Computability.MinUncut.Search.PolynomialArithmetic
 
 namespace OAI
 

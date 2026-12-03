@@ -1,11 +1,11 @@
-import analysis.irrational_rotation.model.ParameterCircleOperator
-import analysis.irrational_rotation.model.CompactTransfer
-import analysis.irrational_rotation.rotation.ParameterCircleCocycle
-import analysis.irrational_rotation.rotation.WeightedOrbitInvariance
-import analysis.irrational_rotation.rotation.RotationCenter
-import analysis.irrational_rotation.rotation.RotationMeasurable
-import analysis.irrational_rotation.analysis.RepresentedFieldInvariance
-import analysis.irrational_rotation.rotation.UnrestrictedDiagonal
+import Analysis.IrrationalRotation.Model.ParameterCircleOperator
+import Analysis.IrrationalRotation.Model.CompactTransfer
+import Analysis.IrrationalRotation.Rotation.ParameterCircleCocycle
+import Analysis.IrrationalRotation.Rotation.WeightedOrbitInvariance
+import Analysis.IrrationalRotation.Rotation.RotationCenter
+import Analysis.IrrationalRotation.Rotation.RotationMeasurable
+import Analysis.IrrationalRotation.Analysis.RepresentedFieldInvariance
+import Analysis.IrrationalRotation.Rotation.UnrestrictedDiagonal
 
 namespace OAI
 

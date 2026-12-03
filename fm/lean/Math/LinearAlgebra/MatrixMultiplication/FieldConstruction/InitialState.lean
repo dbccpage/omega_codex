@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialHistories
-import linear_algebra.matrix_multiplication.field_history.Tensors
-import linear_algebra.matrix_multiplication.joint_extraction.CanonicalInitial
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialHistories
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Tensors
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CanonicalInitial
 
 namespace OAI
 

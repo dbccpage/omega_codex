@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeStarCompile
+import Computability.NearSquareRoot.InterchangeStarCompile
 
 /-!
 # Compiling a family of address changes with different active slots

@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageResult
-import three_flat.ram.HistorySelectedInterior
+import ThreeFlat.RAM.HistoryStageResult
+import ThreeFlat.RAM.HistorySelectedInterior
 
 namespace OAI
 /-! # Memory preserved by the selected physical stage at its fixed node index -/

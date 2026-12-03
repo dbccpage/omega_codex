@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.ZeroFormFunctions
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.Open.ZeroFormFunctions
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 

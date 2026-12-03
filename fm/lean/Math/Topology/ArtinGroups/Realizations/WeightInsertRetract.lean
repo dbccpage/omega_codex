@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightEarlierLower
-import topology.artin_groups.realizations.WeightRetractionPiece
+import Topology.ArtinGroups.Realizations.WeightEarlierLower
+import Topology.ArtinGroups.Realizations.WeightRetractionPiece
 
 namespace OAI
 

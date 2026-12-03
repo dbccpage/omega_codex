@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.BandProduct
-import combinatorics.polynomial_vacuum.pairing.StackExpansion
+import Combinatorics.PolynomialVacuum.Cylinder.BandProduct
+import Combinatorics.PolynomialVacuum.Pairing.StackExpansion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Statement
+import Combinatorics.PlanarL1.Statement
 
 namespace OAI
 

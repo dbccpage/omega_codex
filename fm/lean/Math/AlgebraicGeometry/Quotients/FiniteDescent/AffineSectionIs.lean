@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.AffinePullback
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.Quotients.FiniteDescent.AffinePullback
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Affine Section Is -/
 

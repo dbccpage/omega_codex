@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementOldMap
-import linear_algebra.spectral_books.port_graph.PlanarNumberedRotation
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldMap
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarNumberedRotation
 
 /-! # Darts of a glued ribbon graph
 

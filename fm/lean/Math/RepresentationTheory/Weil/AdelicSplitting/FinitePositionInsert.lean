@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.RestrictedTestFamilies
+import RepresentationTheory.Weil.AdelicSplitting.RestrictedTestFamilies
 
 /-! # Finite Position Insert -/
 

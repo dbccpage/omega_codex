@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.JointMaskedAssignment
-import linear_algebra.matrix_fields.entropy.JointMaskedRates
+import LinearAlgebra.MatrixFields.Construction.JointMaskedAssignment
+import LinearAlgebra.MatrixFields.Entropy.JointMaskedRates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.EventLoad
+import RingTheory.DirectFiniteness.EventLoad
 
 namespace OAI
 

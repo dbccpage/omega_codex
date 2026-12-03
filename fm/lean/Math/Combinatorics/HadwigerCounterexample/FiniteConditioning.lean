@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ProductLaws
+import Combinatorics.HadwigerCounterexample.ProductLaws
 import Mathlib.Tactic.FieldSimp
 
 namespace OAI

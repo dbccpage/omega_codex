@@ -1,4 +1,4 @@
-import analysis.pureness.states.FiniteRegularizationAddition
+import Analysis.Pureness.States.FiniteRegularizationAddition
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.TableIndices
+import Computability.DegreeRigidity.Effective.TableIndices
 
 namespace OAI
 

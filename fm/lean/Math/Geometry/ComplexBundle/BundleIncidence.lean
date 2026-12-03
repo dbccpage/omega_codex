@@ -1,5 +1,5 @@
-import geometry.complex_bundle.Evaluation
-import geometry.complex_bundle.OpenIncidence
+import Geometry.ComplexBundle.Evaluation
+import Geometry.ComplexBundle.OpenIncidence
 
 namespace OAI
 

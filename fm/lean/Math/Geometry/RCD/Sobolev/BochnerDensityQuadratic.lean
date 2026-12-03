@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalBochnerDensityProduct
-import geometry.rcd.sobolev.BochnerQuadraticBound
+import Geometry.RCD.Sobolev.LocalBochnerDensityProduct
+import Geometry.RCD.Sobolev.BochnerQuadraticBound
 
 namespace OAI
 

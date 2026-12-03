@@ -1,12 +1,12 @@
-import arithmetic_geometry.descent.cm_variety.FamilyChartData
-import arithmetic_geometry.descent.cm_variety.ChartPeriodBases
-import arithmetic_geometry.descent.cm_variety.IntrinsicPeriods
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicHolomorphicLocalPeriods
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicChartPeriodBases
-import arithmetic_geometry.descent.cm_variety.IntrinsicFiberCompactness
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
-import arithmetic_geometry.descent.cm_variety.PeriodBases
-import arithmetic_geometry.descent.cm_variety.ClosedIdentitySection
+import ArithmeticGeometry.Descent.CMVariety.FamilyChartData
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodBases
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicHolomorphicLocalPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicChartPeriodBases
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFiberCompactness
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
+import ArithmeticGeometry.Descent.CMVariety.PeriodBases
+import ArithmeticGeometry.Descent.CMVariety.ClosedIdentitySection
 
 /-! # Intrinsic Holomorphic Periods -/
 

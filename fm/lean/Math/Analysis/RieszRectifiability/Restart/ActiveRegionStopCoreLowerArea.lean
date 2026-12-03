@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveLocalLowerArea
-import analysis.riesz_rectifiability.restart.ActiveRegionStopCoreStabilization
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveLocalLowerArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionStopCoreStabilization
 
 namespace OAI
 

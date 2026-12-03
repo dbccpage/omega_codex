@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.OperatorSystemMatrices
-import analysis.bounded_hochschild.CompletelyPositiveCompression
+import Analysis.BoundedHochschild.OperatorSystemMatrices
+import Analysis.BoundedHochschild.CompletelyPositiveCompression
 
 namespace OAI
 

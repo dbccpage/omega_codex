@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.FisherLimit
+import Analysis.RCDHeat.FisherLimit
 
 namespace OAI
 

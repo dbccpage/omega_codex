@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.FrameCompletion
+import Analysis.PDE.Elliptic.FrameCompletion
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

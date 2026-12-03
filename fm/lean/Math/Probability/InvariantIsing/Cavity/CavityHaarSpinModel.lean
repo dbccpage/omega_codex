@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarPriorMoment
-import probability.invariant_ising.cavity.CavitySampledBlocks
+import Probability.InvariantIsing.Cavity.CavityHaarPriorMoment
+import Probability.InvariantIsing.Cavity.CavitySampledBlocks
 
 namespace OAI
 

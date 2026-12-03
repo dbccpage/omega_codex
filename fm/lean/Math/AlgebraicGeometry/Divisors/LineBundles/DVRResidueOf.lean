@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.DVRUnit
+import AlgebraicGeometry.Divisors.LineBundles.DVRUnit
 import Mathlib.RingTheory.LocalRing.ResidueField.Defs
 
 /-! # DVR Residue Of -/

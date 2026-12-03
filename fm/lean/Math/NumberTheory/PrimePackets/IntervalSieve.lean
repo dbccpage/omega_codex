@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.PowerfulIdeals
+import NumberTheory.PrimePackets.PowerfulIdeals
 
 namespace OAI
 

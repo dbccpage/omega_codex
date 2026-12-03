@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.DescentPrivateHeader
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentPrivateHeader
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Fixed public instructions, exact clock and instruction bill for all dates -/

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CornerCuntzFamily
+import Analysis.KadisonKastler.CornerCuntzFamily
 
 namespace OAI
 

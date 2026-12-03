@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MeasuredTransportData
-import geometry.rcd.metric.PointedMeasureValues
+import Geometry.RCD.Transport.MeasuredTransportData
+import Geometry.RCD.Metric.PointedMeasureValues
 
 namespace OAI
 

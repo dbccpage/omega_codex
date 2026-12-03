@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityReplicaLogTilt
+import Probability.InvariantIsing.Cavity.CavityReplicaLogTilt
 
 namespace OAI
 

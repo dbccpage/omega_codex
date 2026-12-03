@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeQueryInputBounds
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryCorrect
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamSpaceBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeQueryInputBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryCorrect
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamSpaceBudgets
 
 /-! Polynomial space for the actual complete marked and accepted queries.
 The input cap is the same immutable leaf bound used by preparation. The

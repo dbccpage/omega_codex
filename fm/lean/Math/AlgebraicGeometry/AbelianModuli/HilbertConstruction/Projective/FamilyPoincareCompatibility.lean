@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PoincareComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.DualComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PoincareComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.DualComparison
 
 /-! # Family Poincare Compatibility -/
 

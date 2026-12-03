@@ -1,4 +1,4 @@
-import geometry.complex_bundle.DirectSum
+import Geometry.ComplexBundle.DirectSum
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Topology.VectorBundle.Constructions
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.PowerClasses
-import algebraic_geometry.picard.poincare_bundle.product.Homomorphism
-import algebraic_geometry.picard.poincare_bundle.DualMaps
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.PowerClasses
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Homomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.DualMaps
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Scalar Classes -/
 

@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.k_median.amplification.FlexibleBound
-import combinatorics.k_median.amplification.FlexibleComplete
-import combinatorics.k_median.amplification.PowerTable
-import combinatorics.k_median.machines.AlphabetSpec
-import combinatorics.k_median.machines.RelabelTables
-import combinatorics.k_median.machines.TablePromises
+import Combinatorics.KMedian.Amplification.FlexibleBound
+import Combinatorics.KMedian.Amplification.FlexibleComplete
+import Combinatorics.KMedian.Amplification.PowerTable
+import Combinatorics.KMedian.Machines.AlphabetSpec
+import Combinatorics.KMedian.Machines.RelabelTables
+import Combinatorics.KMedian.Machines.TablePromises
 
 namespace OAI
 

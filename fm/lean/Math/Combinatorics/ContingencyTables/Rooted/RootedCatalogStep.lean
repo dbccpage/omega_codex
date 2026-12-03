@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedCatalogGrid
-import combinatorics.contingency_tables.rooted.RootedOracleFiniteStep
+import Combinatorics.ContingencyTables.Rooted.RootedCatalogGrid
+import Combinatorics.ContingencyTables.Rooted.RootedOracleFiniteStep
 
 namespace OAI
 

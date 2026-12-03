@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstMarkedColumns
-import number_theory.dirichlet_l.descent.FirstPhysicalCommon
+import NumberTheory.DirichletL.Descent.FirstMarkedColumns
+import NumberTheory.DirichletL.Descent.FirstPhysicalCommon
 
 namespace OAI
 

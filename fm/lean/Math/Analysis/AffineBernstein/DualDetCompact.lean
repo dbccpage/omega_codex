@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NormalizedDet
-import analysis.affine_bernstein.DualDetPhase
+import Analysis.AffineBernstein.NormalizedDet
+import Analysis.AffineBernstein.DualDetPhase
 
 namespace OAI
 

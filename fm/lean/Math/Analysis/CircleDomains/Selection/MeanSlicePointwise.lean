@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PlanarSliceIntegrals
-import analysis.circle_domains.sobolev.CompactIntegralComparison
+import Analysis.CircleDomains.Sobolev.PlanarSliceIntegrals
+import Analysis.CircleDomains.Sobolev.CompactIntegralComparison
 
 namespace OAI
 

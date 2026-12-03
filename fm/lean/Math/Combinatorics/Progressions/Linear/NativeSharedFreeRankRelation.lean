@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeSharedFreeFamily
+import Combinatorics.Progressions.Estimates.NativeSharedFreeFamily
 
 namespace OAI
 

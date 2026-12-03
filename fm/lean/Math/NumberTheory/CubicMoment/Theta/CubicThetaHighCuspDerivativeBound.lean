@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHighCuspRows
-import number_theory.cubic_moment.theta.CubicThetaCuspLatticeWeight
+import NumberTheory.CubicMoment.Theta.CubicThetaHighCuspRows
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspLatticeWeight
 
 namespace OAI
 

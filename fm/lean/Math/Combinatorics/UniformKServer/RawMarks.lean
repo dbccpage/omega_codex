@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.PrimitiveRules
-import combinatorics.uniform_k_server.Fallback
-import combinatorics.uniform_k_server.RawTyped
+import Combinatorics.UniformKServer.PrimitiveRules
+import Combinatorics.UniformKServer.Fallback
+import Combinatorics.UniformKServer.RawTyped
 
 namespace OAI
 

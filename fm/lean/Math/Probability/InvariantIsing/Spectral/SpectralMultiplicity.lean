@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralPermutation
-import probability.invariant_ising.spectral.SpectralCountAlignment
+import Probability.InvariantIsing.Spectral.SpectralPermutation
+import Probability.InvariantIsing.Spectral.SpectralCountAlignment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothParameterIntegral
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.SurfaceImmersion.Correction.SmoothParameterIntegral
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 
 namespace OAI
 

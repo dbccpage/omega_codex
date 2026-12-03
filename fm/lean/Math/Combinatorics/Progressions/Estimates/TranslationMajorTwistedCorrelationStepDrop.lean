@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.TranslationMajorCorrelationBudget
-import combinatorics.progressions.estimates.QuadraticPairStepDrop
-import combinatorics.progressions.estimates.ReducedTranslationMajorTwistedVerticalSelection
+import Combinatorics.Progressions.Dynamics.TranslationMajorCorrelationBudget
+import Combinatorics.Progressions.Estimates.QuadraticPairStepDrop
+import Combinatorics.Progressions.Estimates.ReducedTranslationMajorTwistedVerticalSelection
 
 namespace OAI
 

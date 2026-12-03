@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.WindowRectangles
+import GroupTheory.SimpleAmenable.PolygonGeometry.WindowRectangles
 
 namespace OAI
 

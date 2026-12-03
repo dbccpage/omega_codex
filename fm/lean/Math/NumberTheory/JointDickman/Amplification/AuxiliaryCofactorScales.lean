@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AuxiliaryRangeScales
+import NumberTheory.JointDickman.Amplification.AuxiliaryRangeScales
 
 namespace OAI
 

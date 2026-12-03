@@ -1,5 +1,5 @@
-import probability.gamma_passage.WitnessBorelCantelli
-import probability.gamma_passage.SpatialWitnessProbability
+import Probability.GammaPassage.WitnessBorelCantelli
+import Probability.GammaPassage.SpatialWitnessProbability
 
 namespace OAI
 

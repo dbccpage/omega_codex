@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.PolynomialEnclosure
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialEnclosure
 
 namespace OAI
 

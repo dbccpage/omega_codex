@@ -1,4 +1,4 @@
-import geometry.hirsch.Mean
+import Geometry.Hirsch.Mean
 
 noncomputable section
 

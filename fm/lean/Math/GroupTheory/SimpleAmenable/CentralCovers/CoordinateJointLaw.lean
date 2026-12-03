@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.GrowthAxisUniform
-import group_theory.simple_amenable.central_covers.StarProjection
-import group_theory.simple_amenable.polygon_geometry.CoordinateProductPatterns
+import GroupTheory.SimpleAmenable.CentralCovers.GrowthAxisUniform
+import GroupTheory.SimpleAmenable.CentralCovers.StarProjection
+import GroupTheory.SimpleAmenable.PolygonGeometry.CoordinateProductPatterns
 
 namespace OAI
 

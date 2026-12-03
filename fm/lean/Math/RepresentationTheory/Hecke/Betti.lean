@@ -1,8 +1,8 @@
-import representation_theory.hecke.Rational
-import algebraic_geometry.abelian_scheme.central_action.Interface
-import representation_theory.theta.geometric.TateComparison
-import representation_theory.theta.geometric.ComponentVarieties
-import algebraic_topology.kunneth.ProjectiveFinitenessLe
+import RepresentationTheory.Hecke.Rational
+import AlgebraicGeometry.AbelianScheme.CentralAction.Interface
+import RepresentationTheory.Theta.Geometric.TateComparison
+import RepresentationTheory.Theta.Geometric.ComponentVarieties
+import AlgebraicTopology.Kunneth.ProjectiveFinitenessLe
 
 /-! # Betti -/
 

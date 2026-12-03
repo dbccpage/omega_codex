@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.RAMRecords
-import computability.vpvnp.LiveHeaderRuns
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.RAMRecords
+import Computability.VPVNP.LiveHeaderRuns
 
 /-!
 # Native scatter of dense exponent bits into the initial evaluator tape

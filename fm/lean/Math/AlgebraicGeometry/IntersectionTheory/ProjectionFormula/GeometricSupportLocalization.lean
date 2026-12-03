@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.SupportTor
-import algebraic_geometry.intersection_theory.projection_formula.local.IsomorphismTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.IsomorphismTor
 
 /-! # Geometric Support Localization -/
 

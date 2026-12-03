@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.ModelPrincipal
-import geometry.isometric_immersion.energy.DirectedFarNegative
+import Geometry.IsometricImmersion.Darboux.ModelPrincipal
+import Geometry.IsometricImmersion.Energy.DirectedFarNegative
 
 namespace OAI
 

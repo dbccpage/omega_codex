@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.GlobalGraphPowerParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationSectionRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PowerEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.GlobalGraphPowerParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationSectionRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PowerEmbeddingCoverage
 
 /-! # Point Recovery From Embedding -/
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.WeakIsometricFixedPoint
+import Analysis.BoundedHochschild.WeakIsometricFixedPoint
 import Mathlib.GroupTheory.FreeGroup.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.nikodym.SmoothMetric
+import Geometry.Nikodym.SmoothMetric
 import Mathlib.Analysis.CStarAlgebra.Matrix
 
 open Set _root_.MeasureTheory Filter

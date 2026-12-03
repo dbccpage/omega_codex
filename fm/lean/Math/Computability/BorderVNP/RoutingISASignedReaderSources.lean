@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISASignedReaderArena
-import computability.border_vnp.TransmissionJointHeaderBoot
-import computability.border_vnp.TransmissionPinIndex
-import computability.border_vnp.TransmissionPinsReplay
+import Computability.BorderVNP.RoutingISASignedReaderArena
+import Computability.BorderVNP.TransmissionJointHeaderBoot
+import Computability.BorderVNP.TransmissionPinIndex
+import Computability.BorderVNP.TransmissionPinsReplay
 
 /-! # The residue-reader controls and both bit indices on physical startup paths -/
 

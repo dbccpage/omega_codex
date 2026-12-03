@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Open
-import algebraic_geometry.cycle_class.thom.PrimeDivisorCoveringTrace
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Open
+import AlgebraicGeometry.CycleClass.Thom.PrimeDivisorCoveringTrace
 
 /-! # Analytic -/
 

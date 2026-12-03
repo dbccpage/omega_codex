@@ -1,4 +1,4 @@
-import probability.switch_chain.FixedBlockPartitions
+import Probability.SwitchChain.FixedBlockPartitions
 
 namespace OAI
 

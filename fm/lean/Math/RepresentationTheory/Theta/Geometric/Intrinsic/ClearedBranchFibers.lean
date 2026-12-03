@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.intrinsic.CorrespondenceCovering
-import representation_theory.theta.geometric.cleared.BranchFibers
+import RepresentationTheory.Theta.Geometric.Intrinsic.CorrespondenceCovering
+import RepresentationTheory.Theta.Geometric.Cleared.BranchFibers
 
 /-! # Cleared Branch Fibers -/
 

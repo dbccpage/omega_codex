@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanDominatedGeneratorChain
-import group_theory.polycyclic_recognition.analysis.RescaledTranslatedChains
-import group_theory.polycyclic_recognition.algebra.BoundedPrefixEnvelope
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDominatedGeneratorChain
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledTranslatedChains
+import GroupTheory.PolycyclicRecognition.Algebra.BoundedPrefixEnvelope
 
 namespace OAI
 

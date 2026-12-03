@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularBochnerMeasure
+import Geometry.RCD.Coordinates.RegularBochnerMeasure
 
 namespace OAI
 

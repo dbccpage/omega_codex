@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCorrectionParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionParameters
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.ProvidedSplits
+import Computability.QuantumFactoring.ProvidedSplits
 
 namespace OAI
 

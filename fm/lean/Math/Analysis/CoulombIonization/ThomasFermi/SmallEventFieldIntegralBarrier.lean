@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.OwnProbabilityFieldCapBarrier
-import analysis.coulomb_ionization.radial_bounds.TinyProbabilityFloorBarrier
+import Analysis.CoulombIonization.FieldAnalysis.OwnProbabilityFieldCapBarrier
+import Analysis.CoulombIonization.RadialBounds.TinyProbabilityFloorBarrier
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CoefficientForm
-import analysis.commutator.TensorActions
-import analysis.commutator.TensorPermutations2
+import Analysis.Commutator.CoefficientForm
+import Analysis.Commutator.TensorActions
+import Analysis.Commutator.TensorPermutations2
 
 namespace OAI
 

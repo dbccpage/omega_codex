@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.small.CrystallineSeparatedProduct
-import number_theory.padic_hodge.integral_comparison.small.CrystallineEqualizer
-import number_theory.padic_hodge.integral_comparison.crystalline.Map
-import number_theory.padic_hodge.integral_comparison.FilteredOrEmptyKan
+import NumberTheory.PadicHodge.IntegralComparison.Small.CrystallineSeparatedProduct
+import NumberTheory.PadicHodge.IntegralComparison.Small.CrystallineEqualizer
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Map
+import NumberTheory.PadicHodge.IntegralComparison.FilteredOrEmptyKan
 
 /-! # Separated Crystalline Extension -/
 

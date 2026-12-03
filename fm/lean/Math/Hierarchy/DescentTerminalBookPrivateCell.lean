@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBookExteriorCount
+import Hierarchy.DescentTerminalBookExteriorCount
 
 namespace OAI
 /-! # A resident cable grain has exactly one physical input coordinate -/

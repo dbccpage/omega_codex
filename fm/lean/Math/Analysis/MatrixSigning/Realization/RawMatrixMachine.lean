@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.InputHeaderPrimitives
-import analysis.matrix_signing.realization.RawRationalArrayMachine
+import Analysis.MatrixSigning.Machines.InputHeaderPrimitives
+import Analysis.MatrixSigning.Realization.RawRationalArrayMachine
 
 namespace OAI
 

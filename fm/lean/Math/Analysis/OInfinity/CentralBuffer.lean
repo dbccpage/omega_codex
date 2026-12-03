@@ -1,6 +1,6 @@
-import analysis.o_infinity.CentralIsometries
-import analysis.o_infinity.MixedTower
-import analysis.jiang_su.central_sequences.NormUltrapowerMaps
+import Analysis.OInfinity.CentralIsometries
+import Analysis.OInfinity.MixedTower
+import Analysis.JiangSu.CentralSequences.NormUltrapowerMaps
 
 namespace OAI
 

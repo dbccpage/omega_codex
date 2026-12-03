@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSourceSequence
-import computability.vpvnp.CompressorRecordsLevelFields
+import Computability.VPVNP.CompressorSourceSequence
+import Computability.VPVNP.CompressorRecordsLevelFields
 
 /-!
 # The level header seen by a repeated online recipe

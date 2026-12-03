@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.SecondFrozenSupported
-import number_theory.dirichlet_l.moments.SecondNonexceptionalPhysical
-import number_theory.dirichlet_l.moments.SecondSupportedChildren
-import number_theory.dirichlet_l.moments.SecondPhysicalCost
-import number_theory.dirichlet_l.moments.ExceptionalAmplitudePair
+import NumberTheory.DirichletL.Moments.SecondFrozenSupported
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalPhysical
+import NumberTheory.DirichletL.Moments.SecondSupportedChildren
+import NumberTheory.DirichletL.Moments.SecondPhysicalCost
+import NumberTheory.DirichletL.Moments.ExceptionalAmplitudePair
 
 namespace OAI
 

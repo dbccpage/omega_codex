@@ -1,6 +1,6 @@
-import probability.gamma_passage.SquareLoops
-import probability.gamma_passage.OrientedCompactness
-import probability.gamma_passage.OrientedSelection
+import Probability.GammaPassage.SquareLoops
+import Probability.GammaPassage.OrientedCompactness
+import Probability.GammaPassage.OrientedSelection
 
 namespace OAI
 

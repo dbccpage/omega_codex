@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.DivisorGrowth
+import NumberTheory.Ostmann.Arithmetic.DivisorGrowth
 
 namespace OAI
 

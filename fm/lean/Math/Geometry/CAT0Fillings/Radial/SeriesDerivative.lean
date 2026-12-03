@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Scalar
-import geometry.cat0_fillings.radial.MeasurableBound
-import geometry.cat0_fillings.radial.Integrability
-import geometry.cat0_fillings.radial.NormalizedDerivative
+import Geometry.CAT0Fillings.Charts.Scalar
+import Geometry.CAT0Fillings.Radial.MeasurableBound
+import Geometry.CAT0Fillings.Radial.Integrability
+import Geometry.CAT0Fillings.Radial.NormalizedDerivative
 
 namespace OAI
 

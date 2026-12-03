@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.LiouvilleDivisorExtraction
-import number_theory.two_point.bounds.NearbyCutoffs
+import NumberTheory.TwoPoint.Bounds.LiouvilleDivisorExtraction
+import NumberTheory.TwoPoint.Bounds.NearbyCutoffs
 import Mathlib.Algebra.Order.Floor.Semifield
 
 namespace OAI

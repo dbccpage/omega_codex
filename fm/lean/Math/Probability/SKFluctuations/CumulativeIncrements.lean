@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockTestAbsLeMul
+import Probability.SKFluctuations.ClockTestAbsLeMul
 
 namespace OAI
 

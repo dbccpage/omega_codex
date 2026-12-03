@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.coupling.CoarseConditionalBudget
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Coupling.CoarseConditionalBudget
 
 namespace OAI
 

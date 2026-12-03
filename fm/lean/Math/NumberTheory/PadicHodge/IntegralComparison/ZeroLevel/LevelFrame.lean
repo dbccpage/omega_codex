@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.zero_level.SmoothLift
-import number_theory.padic_hodge.integral_comparison.zero.IdealPDMap
+import NumberTheory.PadicHodge.IntegralComparison.ZeroLevel.SmoothLift
+import NumberTheory.PadicHodge.IntegralComparison.Zero.IdealPDMap
 
 /-! # Level Frame -/
 

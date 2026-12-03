@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.integral_fillings.charts.DomainRestriction
-import geometry.integral_fillings.currents.Composition
-import geometry.integral_fillings.slicing.Profiles
-import geometry.integral_fillings.slicing.StripMass
+import Geometry.IntegralFillings.Charts.DomainRestriction
+import Geometry.IntegralFillings.Currents.Composition
+import Geometry.IntegralFillings.Slicing.Profiles
+import Geometry.IntegralFillings.Slicing.StripMass
 
 namespace OAI
 

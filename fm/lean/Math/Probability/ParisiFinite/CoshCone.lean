@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ParisiFiniteTransport
+import Probability.ParisiFinite.ParisiFiniteTransport
 
 namespace OAI
 

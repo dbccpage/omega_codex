@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.StrongOperatorConvergence
-import analysis.irrational_rotation.rotation.FieldDiagonal
+import Analysis.IrrationalRotation.Operators.StrongOperatorConvergence
+import Analysis.IrrationalRotation.Rotation.FieldDiagonal
 import Mathlib.MeasureTheory.Function.UniformIntegrable
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 

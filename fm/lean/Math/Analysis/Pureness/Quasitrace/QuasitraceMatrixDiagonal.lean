@@ -1,7 +1,7 @@
-import analysis.pureness.quasitrace.PositiveQuasitrace
-import analysis.pureness.quasitrace.QuasitracePullback
-import analysis.pureness.cuntz.MatrixSimplicity
-import analysis.pureness.stabilization.MatrixEntries
+import Analysis.Pureness.Quasitrace.PositiveQuasitrace
+import Analysis.Pureness.Quasitrace.QuasitracePullback
+import Analysis.Pureness.Cuntz.MatrixSimplicity
+import Analysis.Pureness.Stabilization.MatrixEntries
 
 namespace OAI
 noncomputable section

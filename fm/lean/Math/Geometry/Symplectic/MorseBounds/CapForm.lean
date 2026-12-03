@@ -1,4 +1,4 @@
-import geometry.symplectic.morse_bounds.ProductForm
+import Geometry.Symplectic.MorseBounds.ProductForm
 
 namespace OAI
 

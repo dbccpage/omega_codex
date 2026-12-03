@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.Fibers
+import NumberTheory.DirichletL.Descent.Fibers
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

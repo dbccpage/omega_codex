@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CauchyKernel
-import analysis.differential_forms.manifold.ComplexDerivativeParts
+import AlgebraicGeometry.DivisorClass.Chern.CauchyKernel
+import Analysis.DifferentialForms.Manifold.ComplexDerivativeParts
 import Mathlib.MeasureTheory.Integral.CircleIntegral
 
 /-! # Cauchy Polar Calculus -/

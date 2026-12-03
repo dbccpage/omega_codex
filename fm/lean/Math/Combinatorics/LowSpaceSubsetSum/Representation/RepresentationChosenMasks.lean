@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationChosenLeaves
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationChosenLeaves
 
 namespace OAI
 

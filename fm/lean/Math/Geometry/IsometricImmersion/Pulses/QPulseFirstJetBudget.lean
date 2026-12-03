@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.comparison.ShearFirstJetComparison
+import Geometry.IsometricImmersion.Comparison.ShearFirstJetComparison
 
 namespace OAI
 

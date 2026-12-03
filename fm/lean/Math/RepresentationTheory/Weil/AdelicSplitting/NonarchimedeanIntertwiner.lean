@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.DeterminantMeasure
-import representation_theory.weil.local.Generators
-import representation_theory.weil.adelic_splitting.FourierTools
+import RepresentationTheory.Weil.AdelicSplitting.DeterminantMeasure
+import RepresentationTheory.Weil.Local.Generators
+import RepresentationTheory.Weil.AdelicSplitting.FourierTools
 
 /-! # Nonarchimedean Intertwiner -/
 

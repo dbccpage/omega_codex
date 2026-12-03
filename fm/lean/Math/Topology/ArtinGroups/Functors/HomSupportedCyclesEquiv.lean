@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.LeftHomIndex
-import topology.artin_groups.diagrams.SupportedKernel
+import Topology.ArtinGroups.Functors.LeftHomIndex
+import Topology.ArtinGroups.Diagrams.SupportedKernel
 
 namespace OAI
 

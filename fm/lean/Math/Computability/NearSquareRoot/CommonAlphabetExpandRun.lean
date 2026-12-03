@@ -1,4 +1,4 @@
-import computability.near_square_root.CommonAlphabetExpand
+import Computability.NearSquareRoot.CommonAlphabetExpand
 
 /-! # Exact run and return-to-origin theorem for stream expansion -/
 

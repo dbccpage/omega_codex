@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.gaussian.GaussianEvents
-import probability.sk_ratio.gaussian.Planted
-import probability.sk_ratio.matrices.GaussianSquareMatrix
+import Probability.SKRatio.Gaussian.GaussianEvents
+import Probability.SKRatio.Gaussian.Planted
+import Probability.SKRatio.Matrices.GaussianSquareMatrix
 
 namespace OAI
 

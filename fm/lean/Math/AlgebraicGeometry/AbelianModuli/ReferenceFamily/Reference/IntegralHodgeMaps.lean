@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.HodgeScalarIsogenies
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.HodgeScalarIsogenies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralAction
 
 /-! # Integral Hodge Maps -/
 

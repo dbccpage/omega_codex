@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.RandomProductWidePool
+import NumberTheory.EgyptianFractions.RandomProductWidePool

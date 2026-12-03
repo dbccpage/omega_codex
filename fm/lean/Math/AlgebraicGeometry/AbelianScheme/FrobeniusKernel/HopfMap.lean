@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

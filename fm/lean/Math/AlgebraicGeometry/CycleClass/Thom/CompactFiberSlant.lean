@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.CompactPointIntegration
-import algebraic_geometry.cycle_class.thom.relative.SlantCup
+import AlgebraicGeometry.CycleClass.Thom.CompactPointIntegration
+import AlgebraicGeometry.CycleClass.Thom.Relative.SlantCup
 
 /-! # Compact Fiber Slant -/
 

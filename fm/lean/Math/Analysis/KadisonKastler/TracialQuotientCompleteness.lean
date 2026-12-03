@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TracialDiagonalLimit
-import analysis.kadison_kastler.FaithfulTraceGNS
+import Analysis.KadisonKastler.TracialDiagonalLimit
+import Analysis.KadisonKastler.FaithfulTraceGNS
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

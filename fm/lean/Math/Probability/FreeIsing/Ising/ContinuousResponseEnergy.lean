@@ -1,6 +1,6 @@
-import probability.free_ising.energy.TimeRowEnergyHasSum
-import probability.free_ising.ising.ContinuousRootResponse
-import probability.free_ising.ising.CopyEnergyIntegrability
+import Probability.FreeIsing.Energy.TimeRowEnergyHasSum
+import Probability.FreeIsing.Ising.ContinuousRootResponse
+import Probability.FreeIsing.Ising.CopyEnergyIntegrability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineFiberFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineFiberFlatness
 import Mathlib.CategoryTheory.MorphismProperty.Limits
 
 /-! # Relative Base Change -/

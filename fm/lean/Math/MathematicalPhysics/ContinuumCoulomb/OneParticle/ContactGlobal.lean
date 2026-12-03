@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactMediatorLinks
-import mathematical_physics.continuum_coulomb.one_particle.ContactSourceGrid
-import mathematical_physics.continuum_coulomb.reduction.SourceMatrix
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactMediatorLinks
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactSourceGrid
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceMatrix
 
 namespace OAI
 

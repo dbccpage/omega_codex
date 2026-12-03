@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.DualPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedGroupRigidity
+import AlgebraicGeometry.Picard.Homomorphisms.DualPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedGroupRigidity
 
 /-! # Dual Family Morphism -/
 

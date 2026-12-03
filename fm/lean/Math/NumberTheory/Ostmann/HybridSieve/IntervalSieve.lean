@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.ShiftedSieve
+import NumberTheory.Ostmann.HybridSieve.ShiftedSieve
 
 namespace OAI
 

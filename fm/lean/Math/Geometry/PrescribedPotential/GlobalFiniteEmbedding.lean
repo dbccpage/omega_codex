@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.FiniteSobolevEmbedding
-import geometry.prescribed_potential.GlobalPartition
-import geometry.prescribed_potential.GlobalStrongEmbedding
-import geometry.prescribed_potential.KaehlerClosedDerivatives
+import Geometry.PrescribedPotential.FiniteSobolevEmbedding
+import Geometry.PrescribedPotential.GlobalPartition
+import Geometry.PrescribedPotential.GlobalStrongEmbedding
+import Geometry.PrescribedPotential.KaehlerClosedDerivatives
 
 namespace OAI
 

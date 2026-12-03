@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteBlockCompression
-import analysis.kadison_kastler.WeakCPLimits
+import Analysis.KadisonKastler.FiniteBlockCompression
+import Analysis.KadisonKastler.WeakCPLimits
 
 namespace OAI
 

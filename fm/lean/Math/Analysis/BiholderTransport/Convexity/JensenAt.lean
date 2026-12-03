@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.convexity.SimultaneousC11Jensen
-import analysis.biholder_transport.linear_algebra.C11HessianLimits
-import analysis.biholder_transport.convexity.JensenPackage
+import Analysis.BiholderTransport.Convexity.SimultaneousC11Jensen
+import Analysis.BiholderTransport.LinearAlgebra.C11HessianLimits
+import Analysis.BiholderTransport.Convexity.JensenPackage
 
 namespace OAI
 

@@ -1,15 +1,15 @@
-import linear_algebra.matrix_exponent.assembly.reset.Move
-import linear_algebra.matrix_exponent.assembly.history.Length
-import linear_algebra.matrix_exponent.assembly.reset.ports.Correspondence
-import linear_algebra.matrix_exponent.assembly.history.Checks
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.assembly.reset.child.Headers
-import linear_algebra.matrix_exponent.assembly.history.BoardPush
-import linear_algebra.matrix_exponent.processor.Labels
-import linear_algebra.matrix_exponent.assembly.attachment.Apply
-import linear_algebra.matrix_exponent.assembly.reset.child.Described
-import linear_algebra.matrix_exponent.assembly.reset.ports.Eval
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Move
+import LinearAlgebra.MatrixExponent.Assembly.History.Length
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
+import LinearAlgebra.MatrixExponent.Assembly.History.Checks
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Headers
+import LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+import LinearAlgebra.MatrixExponent.Processor.Labels
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Described
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
 
 /-! # Passing the budget for old labels through a reset -/
 

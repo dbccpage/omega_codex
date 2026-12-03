@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.triple_total.RowCoordinates
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Total
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.RowCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Total
 
 /-! # Double Cech Regrouping -/
 

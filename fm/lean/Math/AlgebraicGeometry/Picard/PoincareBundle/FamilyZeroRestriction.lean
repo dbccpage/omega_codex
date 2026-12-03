@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 
 /-! # Family Zero Restriction -/
 

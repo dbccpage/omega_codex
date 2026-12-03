@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeatFactor
-import number_theory.cubic_moment.estimates.ResidueHarmonicTransform
+import NumberTheory.CubicMoment.Angular.AngularHeatFactor
+import NumberTheory.CubicMoment.Estimates.ResidueHarmonicTransform
 
 namespace OAI
 

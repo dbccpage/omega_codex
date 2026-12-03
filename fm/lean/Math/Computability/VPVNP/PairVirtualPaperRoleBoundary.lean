@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVirtualDescriptorHistory
-import computability.vpvnp.PairVirtualPaperPreparedInput
-import computability.vpvnp.PairVirtualEventualChecks
-import computability.vpvnp.PairVertexRatedBoundarySelection
-import computability.vpvnp.LiveCompressedPairOnlineWord
+import Computability.VPVNP.PairVirtualDescriptorHistory
+import Computability.VPVNP.PairVirtualPaperPreparedInput
+import Computability.VPVNP.PairVirtualEventualChecks
+import Computability.VPVNP.PairVertexRatedBoundarySelection
+import Computability.VPVNP.LiveCompressedPairOnlineWord
 
 /-! # Role checks at the terminal boundary of a physical pair -/
 

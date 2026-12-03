@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshWidthWriter
+import ThreeFlat.Diagonal.RefreshWidthWriter
 
 namespace OAI
 /-! # Semantics of the refresh width ROM on the physical array -/

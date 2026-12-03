@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CupUnit
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CupRefinement
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.GeometricCup
-import number_theory.padic_hodge.integral_comparison.cosimplicial.ExteriorNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CupUnit
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CupRefinement
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.GeometricCup
+import NumberTheory.PadicHodge.IntegralComparison.Cosimplicial.ExteriorNaturality
 
 /-! # Unit Naturality -/
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.CursorValidatorContraction
+import Computability.VPVNP.CursorValidatorContraction
 import Mathlib.Data.List.FinRange
 
 /-!

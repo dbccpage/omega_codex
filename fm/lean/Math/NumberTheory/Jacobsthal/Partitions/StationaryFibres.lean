@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.ResidueFibres
+import NumberTheory.Jacobsthal.Sieve.ResidueFibres
 
 namespace OAI
 

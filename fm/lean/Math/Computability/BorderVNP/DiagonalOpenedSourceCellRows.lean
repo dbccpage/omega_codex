@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReplayReportStages
-import computability.border_vnp.DiagonalSignedCandidateOwnedReports
-import computability.border_vnp.DiagonalReturnedOriginalHostOnPrefix
+import Computability.BorderVNP.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalSignedCandidateOwnedReports
+import Computability.BorderVNP.DiagonalReturnedOriginalHostOnPrefix
 
 /-! # The reached source's ordered report rows before argument initialization -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.CPSchwarz
-import analysis.weak_infiniteness.MatrixTensorExact
+import Analysis.WeakInfiniteness.CPSchwarz
+import Analysis.WeakInfiniteness.MatrixTensorExact
 
 namespace OAI
 

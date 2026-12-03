@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.IntegralHomologyCoefficients
-import algebraic_topology.products.CapCompatibility
+import AlgebraicTopology.Duality.Poincare.IntegralHomologyCoefficients
+import AlgebraicTopology.Products.CapCompatibility
 
 /-! # Mixed Cap Homology -/
 

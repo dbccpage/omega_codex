@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.LocalBandIntervalPayment
-import analysis.circle_domains.modulus.WeightedPhysicalChart
-import analysis.circle_domains.modulus.PhysicalTagPayment
+import Analysis.CircleDomains.Modulus.LocalBandIntervalPayment
+import Analysis.CircleDomains.Modulus.WeightedPhysicalChart
+import Analysis.CircleDomains.Modulus.PhysicalTagPayment
 
 namespace OAI
 

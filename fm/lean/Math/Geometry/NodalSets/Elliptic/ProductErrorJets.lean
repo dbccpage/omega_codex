@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.LocalJetAlgebra
+import Geometry.NodalSets.Elliptic.LocalJetAlgebra
 
 namespace OAI
 

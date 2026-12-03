@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeRectangles
-import computability.near_square_root.InterchangeFarOuter
+import Computability.NearSquareRoot.InterchangeRectangles
+import Computability.NearSquareRoot.InterchangeFarOuter
 import Mathlib.InformationTheory.Hamming
 
 /-!

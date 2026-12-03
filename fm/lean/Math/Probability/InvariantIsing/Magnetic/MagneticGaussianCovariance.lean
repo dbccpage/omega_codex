@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.MagneticGaussianMoments
-import probability.invariant_ising.magnetic.MagneticContinuationTime
-import probability.invariant_ising.fields.FieldSecondCovariance
+import Probability.InvariantIsing.Magnetic.MagneticGaussianMoments
+import Probability.InvariantIsing.Magnetic.MagneticContinuationTime
+import Probability.InvariantIsing.Fields.FieldSecondCovariance
 
 namespace OAI
 

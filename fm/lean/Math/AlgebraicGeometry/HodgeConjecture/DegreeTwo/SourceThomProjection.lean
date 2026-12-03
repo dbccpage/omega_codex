@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedCupTransport
-import algebraic_geometry.hodge_conjecture.degree_two.SourceSupportedThomIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedCupTransport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SourceSupportedThomIso
 
 /-! # Source Thom Projection -/
 

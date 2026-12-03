@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingOutputRoutes
-import mathematical_physics.continuum_coulomb.quantum.QuantumMergeEdges
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteEnumeration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingOutputRoutes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMergeEdges
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteEnumeration
 
 namespace OAI
 

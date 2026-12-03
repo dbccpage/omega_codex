@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ScaledCompactFactorGradient
-import geometry.rcd.sobolev.ContinuousLocalGradientBound
+import Geometry.RCD.Sobolev.ScaledCompactFactorGradient
+import Geometry.RCD.Sobolev.ContinuousLocalGradientBound
 
 namespace OAI
 

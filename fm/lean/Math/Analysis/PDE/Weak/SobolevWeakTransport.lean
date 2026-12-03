@@ -1,4 +1,4 @@
-import analysis.pde.weak.SobolevWeakCompactTest
+import Analysis.PDE.Weak.SobolevWeakCompactTest
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 open Set _root_.MeasureTheory Filter InnerProductSpace

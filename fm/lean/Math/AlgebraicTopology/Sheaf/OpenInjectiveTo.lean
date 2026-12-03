@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_topology.sheaf.OpenInjectiveResolution
-import algebraic_topology.sheaf.FlasqueExtendNat
-import category_theory.concrete_category.Notation
+import AlgebraicTopology.Sheaf.OpenInjectiveResolution
+import AlgebraicTopology.Sheaf.FlasqueExtendNat
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Open Injective To -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedProfiledAdmission
-import hierarchy.DescentRegisteredOrdinaryProtection
+import Hierarchy.DescentNamedProfiledAdmission
+import Hierarchy.DescentRegisteredOrdinaryProtection
 
 namespace OAI
 /-! # Native all-input execution of the fixed date program on the original ballot chart -/

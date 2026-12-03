@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.CayleySampling
+import Computability.MinUncut.PCP.CayleySampling
 
 namespace OAI
 

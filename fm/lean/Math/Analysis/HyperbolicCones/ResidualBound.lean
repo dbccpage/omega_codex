@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.ResidualOrder
-import analysis.hyperbolic_cones.PencilOrder
+import Analysis.HyperbolicCones.ResidualOrder
+import Analysis.HyperbolicCones.PencilOrder
 
 namespace OAI
 

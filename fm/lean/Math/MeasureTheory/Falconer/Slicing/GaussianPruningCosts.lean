@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianLabelCost
+import MeasureTheory.Falconer.Slicing.GaussianLabelCost
 
 namespace OAI
 

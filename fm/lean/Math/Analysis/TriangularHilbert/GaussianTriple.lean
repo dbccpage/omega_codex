@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MassPlane
+import Analysis.TriangularHilbert.MassPlane
 
 namespace OAI
 

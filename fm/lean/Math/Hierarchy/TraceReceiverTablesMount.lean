@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverLeafOperands
-import hierarchy.TraceReceiverLibraryMount
-import hierarchy.TraceReceiverSeedInstalled
+import Hierarchy.TraceReceiverLeafOperands
+import Hierarchy.TraceReceiverLibraryMount
+import Hierarchy.TraceReceiverSeedInstalled
 
 namespace OAI
 /-! # The authentic verifier mask and positive stage library of one local receiver -/

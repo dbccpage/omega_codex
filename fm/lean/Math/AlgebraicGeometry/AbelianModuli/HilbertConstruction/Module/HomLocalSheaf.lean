@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomBaseChange
 import Mathlib.CategoryTheory.Sites.Over
 import Mathlib.CategoryTheory.Sites.Sheaf
 

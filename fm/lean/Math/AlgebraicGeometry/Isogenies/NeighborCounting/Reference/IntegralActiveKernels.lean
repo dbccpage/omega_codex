@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.CoordinateSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.CoordinateSubspaces
 
 /-! # Integral Active Kernels -/
 

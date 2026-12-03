@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveWordLowerBound
-import topology.artin_groups.complexes.PlacedProjective
+import Topology.ArtinGroups.Complexes.PositiveWordLowerBound
+import Topology.ArtinGroups.Complexes.PlacedProjective
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.FrozenArithmeticNorm
-import number_theory.ostmann.arithmetic.MovingLeafAmplitude
-import number_theory.ostmann.arithmetic.FrequencyModelModulus
-import number_theory.ostmann.characters.FourierWindowDecay
+import NumberTheory.Ostmann.Arithmetic.FrozenArithmeticNorm
+import NumberTheory.Ostmann.Arithmetic.MovingLeafAmplitude
+import NumberTheory.Ostmann.Arithmetic.FrequencyModelModulus
+import NumberTheory.Ostmann.Characters.FourierWindowDecay
 
 namespace OAI
 

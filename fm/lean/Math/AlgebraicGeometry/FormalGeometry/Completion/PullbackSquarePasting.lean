@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.PullbackEqualityComparisons
-import algebraic_geometry.quotients.finite_descent.PullbackSectionCongr
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackEqualityComparisons
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionCongr
 
 /-! # Pullback Square Pasting -/
 

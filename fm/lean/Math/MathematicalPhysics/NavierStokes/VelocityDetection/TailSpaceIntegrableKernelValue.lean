@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceNormValueLe
-import mathematical_physics.navier_stokes.velocity_detection.HeatKernelsNormalEqKernel
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceNormValueLe
+import MathematicalPhysics.NavierStokes.VelocityDetection.HeatKernelsNormalEqKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.CutGroupedProjectionLemmas
-import computability.perfect_completeness.foundations.WholeArrayInteriorExteriorLemmas
+import Computability.PerfectCompleteness.Decoding.CutGroupedProjectionLemmas
+import Computability.PerfectCompleteness.Foundations.WholeArrayInteriorExteriorLemmas
 
 namespace OAI
 

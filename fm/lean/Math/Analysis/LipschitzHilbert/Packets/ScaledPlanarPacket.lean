@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSchwartzDecay
+import Analysis.LipschitzHilbert.Fourier.PlanarSchwartzDecay
 
 namespace OAI
 

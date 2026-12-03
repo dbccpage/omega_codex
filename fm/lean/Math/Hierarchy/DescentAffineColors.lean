@@ -1,6 +1,6 @@
-import hierarchy.DescentPackingColors
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentFirstMinimumRAM
+import Hierarchy.DescentPackingColors
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentFirstMinimumRAM
 
 namespace OAI
 /-! # The first minimizing affine sign computed from the integer colony loads -/

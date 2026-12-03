@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.BooleanAffineInput
-import combinatorics.progressions.polynomial.PolynomialParameterContinuity
+import Combinatorics.Progressions.Lattices.BooleanAffineInput
+import Combinatorics.Progressions.Polynomial.PolynomialParameterContinuity
 
 namespace OAI
 

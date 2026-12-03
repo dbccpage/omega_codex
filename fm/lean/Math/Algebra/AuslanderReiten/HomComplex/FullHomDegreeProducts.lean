@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.hom_complex.FullHomProductLinear
-import algebra.auslander_reiten.complete.TateKoszul
-import algebra.auslander_reiten.resolutions.ResolutionProductCompatibility
+import Algebra.AuslanderReiten.HomComplex.FullHomProductLinear
+import Algebra.AuslanderReiten.Complete.TateKoszul
+import Algebra.AuslanderReiten.Resolutions.ResolutionProductCompatibility
 
 namespace OAI
 

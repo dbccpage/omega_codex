@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.VolterraMajorant
+import Analysis.VlasovMaxwell.Retarded.VolterraMajorant
 
 namespace OAI
 

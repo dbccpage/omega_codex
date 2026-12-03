@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PolarizationParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NormalizedFamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PolarizationParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NormalizedFamilyTransport
 
 /-! # Polarization Overlap Criterion -/
 

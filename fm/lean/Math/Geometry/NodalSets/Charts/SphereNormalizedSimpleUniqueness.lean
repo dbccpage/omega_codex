@@ -1,4 +1,4 @@
-import geometry.nodal_sets.persistence.SphereFiniteNormSimplePersistence
+import Geometry.NodalSets.Persistence.SphereFiniteNormSimplePersistence
 
 namespace OAI
 

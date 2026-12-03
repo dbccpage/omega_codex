@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineTransducer
-import computability.directed_feedback.encoding.FormulaEncoding
+import Computability.DirectedFeedback.Machines.MachineTransducer
+import Computability.DirectedFeedback.Encoding.FormulaEncoding
 
 namespace OAI
 

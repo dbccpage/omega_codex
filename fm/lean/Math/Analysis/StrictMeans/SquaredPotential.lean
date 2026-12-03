@@ -1,4 +1,4 @@
-import analysis.strict_means.IndexGeometry
+import Analysis.StrictMeans.IndexGeometry
 
 namespace OAI
 

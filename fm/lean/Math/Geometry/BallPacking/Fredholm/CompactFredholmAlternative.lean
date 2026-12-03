@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.compactness.JetCauchy
-import geometry.ball_packing.fredholm.FiniteExtensions
+import Geometry.BallPacking.Compactness.JetCauchy
+import Geometry.BallPacking.Fredholm.FiniteExtensions
 
 namespace OAI
 

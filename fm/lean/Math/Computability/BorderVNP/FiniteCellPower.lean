@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteOutputProduct
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.FiniteOutputProduct
+import Computability.BorderVNP.CellSparseSemantics
 
 /-! # Field powers from checked cell multiplicities
 

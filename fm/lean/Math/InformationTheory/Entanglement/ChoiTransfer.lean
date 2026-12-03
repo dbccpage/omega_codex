@@ -1,4 +1,4 @@
-import information_theory.entanglement.TensorTools
+import InformationTheory.Entanglement.TensorTools
 
 namespace OAI
 

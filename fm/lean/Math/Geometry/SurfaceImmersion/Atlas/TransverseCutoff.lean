@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.TransverseSmallFunction
-import geometry.surface_immersion.geometry.AxisFlatBounds
+import Geometry.SurfaceImmersion.Geometry.TransverseSmallFunction
+import Geometry.SurfaceImmersion.Geometry.AxisFlatBounds
 
 namespace OAI
 

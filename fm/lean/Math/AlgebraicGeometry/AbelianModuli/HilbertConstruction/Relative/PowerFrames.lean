@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.ProductPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.ProductPullbacks
 
 /-! # Power Frames -/
 

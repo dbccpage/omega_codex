@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.modular.TiltedTransportENNReal
+import Probability.CriticalPercolation.Modular.TiltedTransportENNReal
 
 namespace OAI
 

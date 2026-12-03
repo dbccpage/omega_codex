@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryRawTests
+import Hierarchy.DescentOrdinaryRawTests
 
 namespace OAI
 /-! # Literal native readers of both endpoint flags and the parent multiplicity -/

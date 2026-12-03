@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalGenericFilter
+import Computability.DegreeRigidity.SetModels.InternalGenericFilter
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.moore.Corank
+import LinearAlgebra.Moore.Corank
 
 /-! Rank-one affine dependence in arbitrary quaternionic directions. -/
 

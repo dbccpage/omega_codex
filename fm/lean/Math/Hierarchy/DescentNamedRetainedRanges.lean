@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedRangeHistory
-import hierarchy.DescentNamedTerminalSliceLayout
+import Hierarchy.DescentReachedRangeHistory
+import Hierarchy.DescentNamedTerminalSliceLayout
 
 namespace OAI
 /-! # Decode retained rotor components at the named terminal choice -/

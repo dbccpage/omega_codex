@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionAlternation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionAlternation
 
 /-! # Pairing Canonical Value -/
 

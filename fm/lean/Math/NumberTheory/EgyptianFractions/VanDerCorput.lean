@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.FourierSecondMoment
+import NumberTheory.EgyptianFractions.FourierSecondMoment
 
 namespace OAI
 open scoped BigOperators

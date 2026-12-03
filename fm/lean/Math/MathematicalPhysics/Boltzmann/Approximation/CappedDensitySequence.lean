@@ -1,11 +1,11 @@
-import mathematical_physics.boltzmann.approximation.CapMomentBound
-import mathematical_physics.boltzmann.branching.CommonMomentEnvelope
-import mathematical_physics.boltzmann.branching.DensityCompactness
-import mathematical_physics.boltzmann.branching.TimeSliceIntegration
-import mathematical_physics.boltzmann.jets.AnnularCollisionIntegrability
-import mathematical_physics.boltzmann.jets.JetFiniteCap
-import mathematical_physics.boltzmann.jets.JetFamilyBounds
-import mathematical_physics.boltzmann.jets.TorusTailRegions
+import MathematicalPhysics.Boltzmann.Approximation.CapMomentBound
+import MathematicalPhysics.Boltzmann.Branching.CommonMomentEnvelope
+import MathematicalPhysics.Boltzmann.Branching.DensityCompactness
+import MathematicalPhysics.Boltzmann.Branching.TimeSliceIntegration
+import MathematicalPhysics.Boltzmann.Jets.AnnularCollisionIntegrability
+import MathematicalPhysics.Boltzmann.Jets.JetFiniteCap
+import MathematicalPhysics.Boltzmann.Jets.JetFamilyBounds
+import MathematicalPhysics.Boltzmann.Jets.TorusTailRegions
 
 namespace OAI
 

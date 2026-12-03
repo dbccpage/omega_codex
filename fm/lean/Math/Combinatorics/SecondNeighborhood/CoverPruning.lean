@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.AugmentedGraph
-import combinatorics.second_neighborhood.MatchingCover
+import Combinatorics.SecondNeighborhood.AugmentedGraph
+import Combinatorics.SecondNeighborhood.MatchingCover
 import Mathlib.Data.Finset.Sum
 
 namespace OAI

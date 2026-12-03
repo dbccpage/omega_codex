@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveLinkedEvaluatorImages
+import Computability.VPVNP.LiveLinkedEvaluatorImages
 
 /-!
 # Exact tail counts from the linked first and last routers

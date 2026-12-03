@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticPrefixComparison
+import Probability.InvariantIsing.Magnetic.MagneticPrefixComparison
 
 namespace OAI
 

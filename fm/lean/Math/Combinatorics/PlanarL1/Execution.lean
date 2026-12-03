@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Probability
+import Combinatorics.PlanarL1.Probability
 
 namespace OAI
 

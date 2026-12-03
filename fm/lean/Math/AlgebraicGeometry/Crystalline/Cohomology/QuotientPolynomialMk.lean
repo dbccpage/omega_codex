@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.QuotientPolynomialEq
-import algebraic_geometry.crystalline.cohomology.polynomial.Poincare
+import AlgebraicGeometry.Crystalline.Cohomology.QuotientPolynomialEq
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.Poincare
 
 /-! # Quotient Polynomial Mk -/
 

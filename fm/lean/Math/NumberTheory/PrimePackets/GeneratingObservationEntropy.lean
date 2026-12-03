@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ConditionalProbabilityExpectation
+import NumberTheory.PrimePackets.ConditionalProbabilityExpectation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.PhaseAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.BoundedScalar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.PhaseAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.BoundedScalar
 
 /-! # Lattice Control -/
 

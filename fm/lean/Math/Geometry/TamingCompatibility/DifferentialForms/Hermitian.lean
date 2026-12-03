@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianCorrectedLower
-import geometry.taming_compatibility.functional.HermitianCutoffDualBounds
+import Geometry.TamingCompatibility.DifferentialForms.HermitianCorrectedLower
+import Geometry.TamingCompatibility.Functional.HermitianCutoffDualBounds
 
 namespace OAI
 

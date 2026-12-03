@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.SmoothHarmonicModelCompactness
-import geometry.rcd.harmonic.HomogeneousAffineImprovement
+import Geometry.RCD.Harmonic.SmoothHarmonicModelCompactness
+import Geometry.RCD.Harmonic.HomogeneousAffineImprovement
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.radial.SqrtRealizationDefinitions
-import geometry.cylinder_covering.radial.SqrtCap
-import geometry.cylinder_covering.radial.FinitePair
-import geometry.cylinder_covering.radial.PairedSweep
-import geometry.cylinder_covering.radial.CapCoverage
+import Geometry.CylinderCovering.Radial.SqrtRealizationDefinitions
+import Geometry.CylinderCovering.Radial.SqrtCap
+import Geometry.CylinderCovering.Radial.FinitePair
+import Geometry.CylinderCovering.Radial.PairedSweep
+import Geometry.CylinderCovering.Radial.CapCoverage
 
 namespace OAI
 

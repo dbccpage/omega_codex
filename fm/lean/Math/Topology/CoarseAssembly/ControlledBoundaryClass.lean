@@ -1,6 +1,6 @@
-import topology.coarse_assembly.CayleyBoundary
-import topology.coarse_assembly.RelativeUnitary
-import topology.coarse_assembly.UnitalStructureAlgebra
+import Topology.CoarseAssembly.CayleyBoundary
+import Topology.CoarseAssembly.RelativeUnitary
+import Topology.CoarseAssembly.UnitalStructureAlgebra
 
 namespace OAI
 

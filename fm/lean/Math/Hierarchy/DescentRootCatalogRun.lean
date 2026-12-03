@@ -1,5 +1,5 @@
-import hierarchy.DescentResetShelfRuns
-import hierarchy.DescentRootPageCode
+import Hierarchy.DescentResetShelfRuns
+import Hierarchy.DescentRootPageCode
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Algebra.BigOperators.Fin
 

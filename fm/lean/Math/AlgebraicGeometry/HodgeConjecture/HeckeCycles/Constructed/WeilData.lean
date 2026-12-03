@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.AdelicCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.Fourier
-import algebraic_geometry.hodge_conjecture.hecke_cycles.rational.Linear
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.CoverNormalization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.AdelicCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.Fourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Rational.Linear
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.CoverNormalization
 
 /-! # Weil Data -/
 

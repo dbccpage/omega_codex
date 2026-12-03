@@ -1,4 +1,4 @@
-import probability.directional_walk.Avoidance
+import Probability.DirectionalWalk.Avoidance
 
 namespace OAI
 

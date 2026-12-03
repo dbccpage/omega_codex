@@ -1,5 +1,5 @@
-import analysis.laughlin.three_body.FockHaar
-import analysis.laughlin.three_body.NullSectors
+import Analysis.Laughlin.ThreeBody.FockHaar
+import Analysis.Laughlin.ThreeBody.NullSectors
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.MacaulayReadBlocks
-import computability.vpvnp.MacaulayPairEntries
-import computability.vpvnp.AffinePinCoefficient
-import computability.vpvnp.RankCoordinateSliceMinors
+import Computability.VPVNP.MacaulayReadBlocks
+import Computability.VPVNP.MacaulayPairEntries
+import Computability.VPVNP.AffinePinCoefficient
+import Computability.VPVNP.RankCoordinateSliceMinors
 
 /-! # Coefficients of the actual matrix requested by the rank machine
 

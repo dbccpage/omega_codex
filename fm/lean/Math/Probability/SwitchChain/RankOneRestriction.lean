@@ -1,4 +1,4 @@
-import probability.switch_chain.RankOneCentering
+import Probability.SwitchChain.RankOneCentering
 
 namespace OAI
 

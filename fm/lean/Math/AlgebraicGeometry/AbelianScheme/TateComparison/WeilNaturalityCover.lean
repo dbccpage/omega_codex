@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.WeilCoverRefinement
-import algebraic_geometry.abelian_scheme.tate_comparison.CartierEvaluationSquare
+import AlgebraicGeometry.AbelianScheme.TateComparison.WeilCoverRefinement
+import AlgebraicGeometry.AbelianScheme.TateComparison.CartierEvaluationSquare
 
 /-! # Weil Naturality Cover -/
 

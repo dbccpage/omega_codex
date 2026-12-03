@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedArmProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumWalkSupport
-import computability.quantum_factoring.BitStackListMapWith
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedArmProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWalkSupport
+import Computability.QuantumFactoring.BitStackListMapWith
 
 namespace OAI
 

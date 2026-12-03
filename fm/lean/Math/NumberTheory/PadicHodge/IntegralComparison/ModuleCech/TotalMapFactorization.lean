@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.TotalMapCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.TotalMapCoordinates
 
 /-! # Total Map Factorization -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSourceUnits
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseSpectatorDivisors
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationBasic
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorCRTResidue
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSourceUnits
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseSpectatorDivisors
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorCRTResidue
 
 namespace OAI
 

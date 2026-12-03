@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpFieldCacheControl
-import algorithms.subexponential_sat.SubexpCRTCofactorLoop
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpFieldCacheControl
+import Algorithms.SubexponentialSAT.SubexpCRTCofactorLoop
 
 namespace OAI.Algorithms
 

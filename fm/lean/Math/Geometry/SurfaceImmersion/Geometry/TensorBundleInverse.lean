@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.TensorSmoothing
+import Geometry.SurfaceImmersion.Correction.TensorSmoothing
 import Mathlib.Geometry.Manifold.VectorBundle.Hom
 
 namespace OAI

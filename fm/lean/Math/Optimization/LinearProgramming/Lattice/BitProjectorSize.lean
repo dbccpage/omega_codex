@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitProjectorData
-import optimization.linear_programming.lattice.ProjectionGram
-import optimization.linear_programming.price_game.ControlEncodingBounds
+import Optimization.LinearProgramming.Lattice.BitProjectorData
+import Optimization.LinearProgramming.Lattice.ProjectionGram
+import Optimization.LinearProgramming.PriceGame.ControlEncodingBounds
 
 /-! A polynomially clocked Boolean-stack projector for independent integer directions. -/
 

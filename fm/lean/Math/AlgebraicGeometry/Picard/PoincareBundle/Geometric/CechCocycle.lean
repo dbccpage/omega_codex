@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.GluingPullback
-import algebraic_geometry.picard.poincare_bundle.cech.TripleGluing
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.GluingPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.TripleGluing
 
 /-! # Cech Cocycle -/
 

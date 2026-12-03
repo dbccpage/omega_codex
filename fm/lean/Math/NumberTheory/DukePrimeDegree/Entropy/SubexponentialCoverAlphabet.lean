@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.TemperedOrbitWindows
-import number_theory.duke_prime_degree.entropy.ControlledCoverFuture
+import NumberTheory.DukePrimeDegree.Dynamics.TemperedOrbitWindows
+import NumberTheory.DukePrimeDegree.Entropy.ControlledCoverFuture
 
 namespace OAI
 

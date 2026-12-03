@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.C2HolderHermitian
-import analysis.pde.dirichlet.Coercivity
-import analysis.pde.dirichlet.NormalBounded
+import Analysis.PDE.Dirichlet.C2HolderHermitian
+import Analysis.PDE.Dirichlet.Coercivity
+import Analysis.PDE.Dirichlet.NormalBounded
 import Mathlib.Topology.Maps.Proper.Basic
 
 open Set Metric

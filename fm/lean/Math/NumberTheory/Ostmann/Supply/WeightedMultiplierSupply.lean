@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.MultiplierRatioProduct
+import NumberTheory.Ostmann.Supply.MultiplierRatioProduct
 
 namespace OAI
 

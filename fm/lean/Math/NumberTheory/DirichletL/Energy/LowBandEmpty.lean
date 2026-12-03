@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.ReferenceLowEmpty
+import NumberTheory.DirichletL.Energy.ReferenceLowEmpty
 
 namespace OAI
 

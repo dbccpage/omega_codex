@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedPanelMeaning
-import hierarchy.DescentSeedSignedPlane
-import hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentSeedPanelMeaning
+import Hierarchy.DescentSeedSignedPlane
+import Hierarchy.DescentDatedVenueSources
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.graded.ModuleRestriction
-import algebraic_geometry.hilbert_scheme.presentations.LaurentDegree
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ModuleRestriction
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentDegree
 
 /-! # Fraction Degrees -/
 

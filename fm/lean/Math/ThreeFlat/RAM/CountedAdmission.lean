@@ -1,5 +1,5 @@
-import three_flat.ram.CountedProcedure
-import three_flat.ram.TickProcedureContracts
+import ThreeFlat.RAM.CountedProcedure
+import ThreeFlat.RAM.TickProcedureContracts
 
 namespace OAI
 /-! # Admission of every actual record in a counted native procedure -/

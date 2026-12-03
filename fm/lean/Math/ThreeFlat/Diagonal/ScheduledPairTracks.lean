@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryPhaseTracks
-import three_flat.diagonal.PackedChunkTransfer
+import ThreeFlat.Diagonal.HistoryPhaseTracks
+import ThreeFlat.Diagonal.PackedChunkTransfer
 
 namespace OAI
 /-! # Opening a pair proposal, scanning, multiplying site weights, and clearing -/

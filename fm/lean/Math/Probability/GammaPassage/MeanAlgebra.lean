@@ -1,5 +1,5 @@
-import probability.gamma_passage.MeanLimit
-import probability.first_passage.Reversal
+import Probability.GammaPassage.MeanLimit
+import Probability.FirstPassage.Reversal
 
 namespace OAI
 

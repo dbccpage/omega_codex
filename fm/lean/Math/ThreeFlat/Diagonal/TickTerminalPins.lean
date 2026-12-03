@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalTerminalSource
-import three_flat.diagonal.TickPackedEndpoint
-import three_flat.diagonal.PhysicalProgramAssembly
-import three_flat.ram.HistoryTerminalWire
+import ThreeFlat.Diagonal.PhysicalTerminalSource
+import ThreeFlat.Diagonal.TickPackedEndpoint
+import ThreeFlat.Diagonal.PhysicalProgramAssembly
+import ThreeFlat.RAM.HistoryTerminalWire
 
 namespace OAI
 /-! # Installed pin addresses of every actual terminal word forest -/

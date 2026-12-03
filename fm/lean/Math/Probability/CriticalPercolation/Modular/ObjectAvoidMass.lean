@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.clusters.ClusterObject
-import probability.critical_percolation.graph_geometry.ObjectKernel
-import probability.critical_percolation.product_measure.Associated
-import probability.critical_percolation.product_measure.AvgDiv
+import Probability.CriticalPercolation.Clusters.ClusterObject
+import Probability.CriticalPercolation.GraphGeometry.ObjectKernel
+import Probability.CriticalPercolation.ProductMeasure.Associated
+import Probability.CriticalPercolation.ProductMeasure.AvgDiv
 
 namespace OAI
 

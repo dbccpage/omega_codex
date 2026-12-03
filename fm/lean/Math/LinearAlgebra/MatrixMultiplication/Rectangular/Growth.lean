@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.arithmetic.Padding
-import linear_algebra.matrix_multiplication.complex_arithmetic.Growth
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Padding
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Growth
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 namespace OAI

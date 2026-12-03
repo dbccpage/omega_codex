@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISANatural
-import computability.border_vnp.RoutingISATable
+import Computability.BorderVNP.RoutingISANatural
+import Computability.BorderVNP.RoutingISATable
 
 /-! # Straight-line natural semantics for the scheduling table
 

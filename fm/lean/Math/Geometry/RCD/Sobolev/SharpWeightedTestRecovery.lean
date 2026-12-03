@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeightedRecoveryConvergence
+import Geometry.RCD.Sobolev.WeightedRecoveryConvergence
 
 namespace OAI
 

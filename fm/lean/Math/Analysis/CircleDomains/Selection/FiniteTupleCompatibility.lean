@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.TorusProjection
-import analysis.circle_domains.modulus.LevelIncidence
+import Analysis.CircleDomains.Selection.TorusProjection
+import Analysis.CircleDomains.Modulus.LevelIncidence
 
 namespace OAI
 

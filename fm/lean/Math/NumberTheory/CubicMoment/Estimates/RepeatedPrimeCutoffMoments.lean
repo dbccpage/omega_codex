@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.RepeatedPrimeCutoffEnergy
-import number_theory.cubic_moment.estimates.PrimaryConvolutionEnergy
-import number_theory.cubic_moment.estimates.PrimarySparseMoment
-import number_theory.cubic_moment.estimates.FirstShapeErrorMoment
+import NumberTheory.CubicMoment.Estimates.RepeatedPrimeCutoffEnergy
+import NumberTheory.CubicMoment.Estimates.PrimaryConvolutionEnergy
+import NumberTheory.CubicMoment.Estimates.PrimarySparseMoment
+import NumberTheory.CubicMoment.Estimates.FirstShapeErrorMoment
 
 namespace OAI
 

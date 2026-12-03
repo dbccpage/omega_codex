@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryBucketEmitter
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.RAM.HistoryBucketEmitter
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # Bottom-up aggregation of compact work and pair counts

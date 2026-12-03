@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.GaussianMellin
+import NumberTheory.CubicMoment.Estimates.GaussianMellin
 
 namespace OAI
 

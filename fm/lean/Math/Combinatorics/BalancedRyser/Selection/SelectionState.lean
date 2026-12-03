@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.selection.SelectionProcessLaw
+import Combinatorics.BalancedRyser.Selection.SelectionProcessLaw
 
 namespace OAI
 

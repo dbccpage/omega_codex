@@ -1,5 +1,5 @@
-import probability.sle.geometry.BoundarySeparationRectangle
-import probability.sle.loewner.InitialInverseTimeContinuity
+import Probability.SLE.Geometry.BoundarySeparationRectangle
+import Probability.SLE.Loewner.InitialInverseTimeContinuity
 
 namespace OAI
 

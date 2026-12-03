@@ -1,4 +1,4 @@
-import combinatorics.matching_entropy.Contraction
+import Combinatorics.MatchingEntropy.Contraction
 
 namespace OAI
 

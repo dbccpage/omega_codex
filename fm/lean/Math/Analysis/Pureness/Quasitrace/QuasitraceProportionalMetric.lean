@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientFunctor
-import analysis.pureness.quasitrace.PositiveQuasitraceScaling
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientFunctor
+import Analysis.Pureness.Quasitrace.PositiveQuasitraceScaling
 
 namespace OAI
 noncomputable section

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ClosedProjectiveIdealGenerators
+import AlgebraicGeometry.Resolution.Blowups.ClosedProjectiveIdealGenerators
 
 /-! # Projective Section Overlap -/
 

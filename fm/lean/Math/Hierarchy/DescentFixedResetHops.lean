@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorStaticHops
-import hierarchy.DescentFixedResetGeometry
+import Hierarchy.DescentExteriorStaticHops
+import Hierarchy.DescentFixedResetGeometry
 
 namespace OAI
 /-! # The issued reset uses the original public pitch and every original trunk lookup -/

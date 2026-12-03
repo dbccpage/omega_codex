@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NormalQuotientDimension
-import algebraic_geometry.resolution.blowups.smooth.DifferentialHypersurface
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientDimension
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialHypersurface
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Dual Pair Quotient Dimension -/

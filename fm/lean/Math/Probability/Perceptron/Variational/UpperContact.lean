@@ -1,11 +1,11 @@
 import Mathlib
-import probability.perceptron.control.FreshControl
-import probability.perceptron.control.ContactControl
-import probability.perceptron.variational.ContactDensity
-import probability.perceptron.cascade.Poissonization
-import probability.perceptron.variational.Field
-import probability.perceptron.variational.BoundaryEstimate
-import probability.perceptron.cavity.FreshDensity
+import Probability.Perceptron.Control.FreshControl
+import Probability.Perceptron.Control.ContactControl
+import Probability.Perceptron.Variational.ContactDensity
+import Probability.Perceptron.Cascade.Poissonization
+import Probability.Perceptron.Variational.Field
+import Probability.Perceptron.Variational.BoundaryEstimate
+import Probability.Perceptron.Cavity.FreshDensity
 
 namespace OAI
 

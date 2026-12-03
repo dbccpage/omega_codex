@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalBalancedEquiv
+import Algebra.AuslanderReiten.Tensor.ExternalBalancedEquiv
 
 namespace OAI
 

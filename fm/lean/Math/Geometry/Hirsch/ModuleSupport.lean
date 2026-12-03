@@ -1,4 +1,4 @@
-import geometry.hirsch.ModuleVertex
+import Geometry.Hirsch.ModuleVertex
 
 noncomputable section
 

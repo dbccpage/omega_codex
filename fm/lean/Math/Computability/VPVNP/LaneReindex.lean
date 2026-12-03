@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefreshActualStep
-import computability.vpvnp.NetworkHalfIso
+import Computability.VPVNP.DegreeRefreshActualStep
+import Computability.VPVNP.NetworkHalfIso
 
 /-!
 # Relabeling the binary lanes of a wire network

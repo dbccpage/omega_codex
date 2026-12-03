@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_boundary.IntersectionCanonical
-import algebraic_geometry.resolution.blowups.boundary.IntegralSequenceReplacement
-import algebraic_geometry.resolution.blowups.integral.CenterSequenceReplacement
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.IntersectionCanonical
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntegralSequenceReplacement
+import AlgebraicGeometry.Resolution.Blowups.Integral.CenterSequenceReplacement
 
 /-! # Compatible Monomial Sequence -/
 

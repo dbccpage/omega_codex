@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.taylor.TaylorCauchyData
-import geometry.isometric_immersion.darboux.QSameStripMargins
-import geometry.isometric_immersion.calculus.ShearHeightJets
+import Geometry.IsometricImmersion.Taylor.TaylorCauchyData
+import Geometry.IsometricImmersion.Darboux.QSameStripMargins
+import Geometry.IsometricImmersion.Calculus.ShearHeightJets
 
 namespace OAI
 

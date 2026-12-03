@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cascade.IndexedMarkedPoisson
+import Probability.Perceptron.Cascade.IndexedMarkedPoisson
 
 namespace OAI
 

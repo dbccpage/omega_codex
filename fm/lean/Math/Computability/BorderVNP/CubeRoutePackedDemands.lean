@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteCommonDemands
-import computability.border_vnp.PackedRoutingPlaced
+import Computability.BorderVNP.CubeRouteCommonDemands
+import Computability.BorderVNP.PackedRoutingPlaced
 
 /-! # One ordered compacted demand list from the actual private and live geometry on every team -/
 

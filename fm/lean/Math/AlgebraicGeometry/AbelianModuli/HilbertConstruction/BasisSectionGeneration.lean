@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleSectionIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionValueAdditive
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.LinearCombinationNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleSectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionValueAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.LinearCombinationNonvanishing
 import Mathlib.LinearAlgebra.Dimension.Free
 
 /-! # Basis Section Generation -/

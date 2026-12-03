@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RegularPiecePeriodicParametrization
-import analysis.circle_domains.topology.RegularJordanLevelComponent
-import analysis.circle_domains.topology.RegularJordanParametrization
+import Analysis.CircleDomains.Selection.RegularPiecePeriodicParametrization
+import Analysis.CircleDomains.Topology.RegularJordanLevelComponent
+import Analysis.CircleDomains.Topology.RegularJordanParametrization
 
 namespace OAI
 

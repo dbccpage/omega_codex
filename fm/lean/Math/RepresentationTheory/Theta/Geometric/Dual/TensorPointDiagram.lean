@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.dual.TensorEvaluation
+import RepresentationTheory.Theta.Geometric.Dual.TensorEvaluation
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Tensor Point Diagram -/

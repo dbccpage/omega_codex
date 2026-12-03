@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystArchiveMasterAll
-import hierarchy.ProtocolRAMCoreCatalogueBoot
+import Hierarchy.ProtocolRAMCatalystArchiveMasterAll
+import Hierarchy.ProtocolRAMCoreCatalogueBoot
 
 namespace OAI
 /-! # All ten original catalogue columns after the charged CT boot -/

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCommutantDiagonal
-import analysis.kadison_kastler.RegularCoreHilbertSum
+import Analysis.KadisonKastler.RegularCommutantDiagonal
+import Analysis.KadisonKastler.RegularCoreHilbertSum
 
 namespace OAI
 

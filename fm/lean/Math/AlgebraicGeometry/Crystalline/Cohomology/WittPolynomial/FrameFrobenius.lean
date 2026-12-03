@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.EnvelopeFrobenius
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamSemilinearMap
-import algebraic_geometry.crystalline.cohomology.pd.PDDeRham
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.EnvelopeFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamSemilinearMap
+import AlgebraicGeometry.Crystalline.Cohomology.PD.PDDeRham
 
 /-! # Frame Frobenius -/
 

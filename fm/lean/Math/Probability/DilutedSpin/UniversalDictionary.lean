@@ -1,6 +1,6 @@
-import probability.diluted_spin.ActualTreeSelector
-import probability.diluted_spin.ConcreteAnalyticSelection
-import probability.diluted_spin.CountableFullSupport
+import Probability.DilutedSpin.ActualTreeSelector
+import Probability.DilutedSpin.ConcreteAnalyticSelection
+import Probability.DilutedSpin.CountableFullSupport
 
 namespace OAI
 

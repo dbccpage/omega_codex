@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.PassesRAM
-import optimization.linear_programming.primal_dual.Raw
+import Optimization.LinearProgramming.PrimalDual.PassesRAM
+import Optimization.LinearProgramming.PrimalDual.Raw
 
 /-! Physical output decoder for infeasible and finite-optimum branches. -/
 namespace OAI

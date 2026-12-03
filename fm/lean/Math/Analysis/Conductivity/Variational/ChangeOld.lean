@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.CompactSplitSubpatch
+import Analysis.Conductivity.Geometry.CompactSplitSubpatch
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalSpan
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalSpan
 
 namespace OAI
 

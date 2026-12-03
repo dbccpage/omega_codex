@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.Cellular
+import Algebra.OddKaplansky.Cellular
 
 namespace OAI
 

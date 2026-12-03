@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeightPolynomialIntegral
+import NumberTheory.CubicMoment.Estimates.HeightPolynomialIntegral
 
 namespace OAI
 

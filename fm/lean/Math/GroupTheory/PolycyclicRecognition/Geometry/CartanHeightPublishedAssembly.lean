@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.UniformCartanPublishedCharts
-import group_theory.polycyclic_recognition.algebra.NilpotentPublishedInputs
-import group_theory.polycyclic_recognition.algebra.IntrinsicIdealNormality
+import GroupTheory.PolycyclicRecognition.Geometry.UniformCartanPublishedCharts
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPublishedInputs
+import GroupTheory.PolycyclicRecognition.Algebra.IntrinsicIdealNormality
 
 namespace OAI
 

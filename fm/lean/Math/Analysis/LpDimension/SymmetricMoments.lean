@@ -1,4 +1,4 @@
-import analysis.lp_dimension.BelowTwo
+import Analysis.LpDimension.BelowTwo
 
 namespace OAI
 

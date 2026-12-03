@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.bubble.Moments
+import Geometry.CAT0Fillings.Bubble.Moments
 
 namespace OAI
 

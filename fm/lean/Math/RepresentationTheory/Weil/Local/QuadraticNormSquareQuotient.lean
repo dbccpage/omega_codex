@@ -1,5 +1,5 @@
-import representation_theory.weil.local.QuadraticHilbert
-import representation_theory.weil.local.SquareIndexTools
+import RepresentationTheory.Weil.Local.QuadraticHilbert
+import RepresentationTheory.Weil.Local.SquareIndexTools
 
 /-! # Quadratic Norm Square Quotient -/
 

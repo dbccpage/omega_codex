@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.CharacterFrameRecovery
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.FamilyLineTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.CharacterPicardValue
-import algebraic_geometry.picard.homomorphisms.ProperGroupFunctions
-import algebraic_geometry.picard.homomorphisms.KernelGeometry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.CharacterFrameRecovery
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.FamilyLineTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.CharacterPicardValue
+import AlgebraicGeometry.Picard.Homomorphisms.ProperGroupFunctions
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGeometry
 
 /-! # Parameter Character Recovery -/
 

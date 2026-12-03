@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.DiskAxes
+import Geometry.KahlerSplitting.DiskAxes
 
 namespace OAI
 

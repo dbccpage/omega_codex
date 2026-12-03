@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.CDF
+import Geometry.Convex.GeneralMahler.CDF
 
 namespace OAI
 /-! Explicit exponential tail and ball estimates for standard Gaussian.

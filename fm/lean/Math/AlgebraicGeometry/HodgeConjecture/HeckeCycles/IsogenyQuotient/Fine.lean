@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.isogeny_quotient.PEL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IntrinsicFineTargetData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELUniversalFunctions
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotient
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IsogenyQuotient.PEL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IntrinsicFineTargetData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELUniversalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotient
 
 /-! # Fine -/
 

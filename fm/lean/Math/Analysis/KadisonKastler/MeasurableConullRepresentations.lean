@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MeasurableHilbertCoordinates
+import Analysis.KadisonKastler.MeasurableHilbertCoordinates
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable

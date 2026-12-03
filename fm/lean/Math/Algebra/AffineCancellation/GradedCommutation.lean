@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.GradedLND
+import Algebra.AffineCancellation.GradedLND
 
 namespace OAI
 

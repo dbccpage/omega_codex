@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlCampaignData
-import optimization.linear_programming.price_game.ControlCampaignPower
-import optimization.linear_programming.price_game.ControlRatListSum
-import optimization.linear_programming.price_game.LearningGenerationCost
+import Optimization.LinearProgramming.PriceGame.ControlCampaignData
+import Optimization.LinearProgramming.PriceGame.ControlCampaignPower
+import Optimization.LinearProgramming.PriceGame.ControlRatListSum
+import Optimization.LinearProgramming.PriceGame.LearningGenerationCost
 
 /-! # Physical weight-array updates for the outer campaign
 

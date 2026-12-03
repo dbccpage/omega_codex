@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarPositiveLimit
-import analysis.kadison_kastler.ScalarCesaroCommutation
+import Analysis.KadisonKastler.ScalarPositiveLimit
+import Analysis.KadisonKastler.ScalarCesaroCommutation
 
 namespace OAI
 

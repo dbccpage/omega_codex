@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CrossingProfiles
-import analysis.conductivity.fourier.ModeConnector
+import Analysis.Conductivity.Variational.CrossingProfiles
+import Analysis.Conductivity.Fourier.ModeConnector
 
 namespace OAI
 

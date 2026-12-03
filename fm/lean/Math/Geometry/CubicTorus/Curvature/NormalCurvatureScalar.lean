@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.SurfaceJet
+import Geometry.CubicTorus.Estimates.SurfaceJet
 
 namespace OAI
 

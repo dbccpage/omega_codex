@@ -1,4 +1,4 @@
-import analysis.separable_quotients.ColorDecomposition
+import Analysis.SeparableQuotients.ColorDecomposition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedElectedPartyCircuit
-import hierarchy.TaggedWideCalendarPartyRead
-import hierarchy.TaggedWideSpillFieldRoom
+import Hierarchy.ProbeFixedElectedPartyCircuit
+import Hierarchy.TaggedWideCalendarPartyRead
+import Hierarchy.TaggedWideSpillFieldRoom
 
 namespace OAI
 /-! # Native value of an actually selected signed party in the complete menu -/

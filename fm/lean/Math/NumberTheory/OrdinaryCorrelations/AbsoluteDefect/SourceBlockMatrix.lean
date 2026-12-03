@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.high_trace.BetaZ
-import number_theory.ordinary_correlations.high_trace.PrimeSystem
-import number_theory.ordinary_correlations.high_trace.SourceSystem
-import number_theory.ordinary_correlations.high_trace.FreeResidues
-import number_theory.ordinary_correlations.absolute_defect.DivisorPrimeFactor
-import number_theory.ordinary_correlations.absolute_defect.WeightedMatrixBilinear
-import number_theory.ordinary_correlations.absolute_defect.NormPowLeGramTrace
+import NumberTheory.OrdinaryCorrelations.HighTrace.BetaZ
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceSystem
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeResidues
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DivisorPrimeFactor
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightedMatrixBilinear
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NormPowLeGramTrace
 
 namespace OAI
 

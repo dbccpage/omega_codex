@@ -1,5 +1,5 @@
-import algebra.formula_hitting.Program
-import algebra.formula_hitting.ProgramCost
+import Algebra.FormulaHitting.Program
+import Algebra.FormulaHitting.ProgramCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.divided.PolynomialUniversal
-import algebraic_geometry.crystalline.cohomology.polynomial.Poincare
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.PolynomialUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.Poincare
 
 /-! # Polynomial Reduction -/
 

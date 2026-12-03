@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CornerBridgeEmbedding
-import geometry.surface_immersion.geometry.FinitePointNeighborhoods
+import Geometry.SurfaceImmersion.Whitney.CornerBridgeEmbedding
+import Geometry.SurfaceImmersion.Geometry.FinitePointNeighborhoods
 
 namespace OAI
 

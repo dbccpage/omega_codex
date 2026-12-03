@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceIssueRows
-import three_flat.diagonal.TracePairRead
+import ThreeFlat.Diagonal.TraceIssueRows
+import ThreeFlat.Diagonal.TracePairRead
 
 namespace OAI
 /-! # Physical two-row checker for all fixed native opcodes -/

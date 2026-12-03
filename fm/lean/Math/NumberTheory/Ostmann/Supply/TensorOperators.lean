@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.BivariateTruncation
+import NumberTheory.Ostmann.Supply.BivariateTruncation
 
 namespace OAI
 

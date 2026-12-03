@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.module.SectionPullbackComposition
-import algebraic_geometry.divisors.line_bundles.module.OpenPullbackSections
-import algebraic_geometry.divisors.line_bundles.module.SectionHom
+import AlgebraicGeometry.Divisors.LineBundles.Module.SectionPullbackComposition
+import AlgebraicGeometry.Divisors.LineBundles.Module.OpenPullbackSections
+import AlgebraicGeometry.Divisors.LineBundles.Module.SectionHom
 
 /-! # Open Section Pullback -/
 

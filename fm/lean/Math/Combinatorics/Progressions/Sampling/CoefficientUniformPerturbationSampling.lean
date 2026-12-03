@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CoefficientCoverSampleTower
-import combinatorics.progressions.estimates.CoefficientPairCover
-import combinatorics.progressions.estimates.ComplexSampledSquarePerturbation
+import Combinatorics.Progressions.Estimates.CoefficientCoverSampleTower
+import Combinatorics.Progressions.Estimates.CoefficientPairCover
+import Combinatorics.Progressions.Estimates.ComplexSampledSquarePerturbation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexCartanJordan
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexCartanJordan
 import Mathlib.LinearAlgebra.Lagrange
 import Mathlib.LinearAlgebra.Eigenspace.Minpoly
 import Mathlib.RingTheory.Adjoin.Polynomial.Basic

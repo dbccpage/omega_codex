@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.MorphismOrdinaryCechTotal
-import number_theory.padic_hodge.integral_comparison.affine.CoverOrdinaryCech
-import algebraic_geometry.crystalline.cohomology.base.IntrinsicCechCoordinatePullback
+import NumberTheory.PadicHodge.IntegralComparison.Affine.MorphismOrdinaryCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoverOrdinaryCech
+import AlgebraicGeometry.Crystalline.Cohomology.Base.IntrinsicCechCoordinatePullback
 
 /-! # Morphism Intrinsic Cech Total -/
 

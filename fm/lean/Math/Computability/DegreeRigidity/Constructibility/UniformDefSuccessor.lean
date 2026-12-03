@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.DefSystemCertificate
-import computability.degree_rigidity.syntax.SigmaParameterized
+import Computability.DegreeRigidity.Constructibility.DefSystemCertificate
+import Computability.DegreeRigidity.Syntax.SigmaParameterized
 
 namespace OAI
 

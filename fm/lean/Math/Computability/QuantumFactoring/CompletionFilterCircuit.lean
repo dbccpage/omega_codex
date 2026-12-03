@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.DyadicCompletion
-import computability.quantum_factoring.RetentionCircuit
+import Computability.QuantumFactoring.DyadicCompletion
+import Computability.QuantumFactoring.RetentionCircuit
 
 namespace OAI
 

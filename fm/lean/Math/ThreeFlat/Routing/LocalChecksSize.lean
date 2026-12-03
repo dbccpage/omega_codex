@@ -1,4 +1,4 @@
-import three_flat.routing.LocalChecks
+import ThreeFlat.Routing.LocalChecks
 
 namespace OAI
 namespace ThreeFlat.Routing.LocalChecks

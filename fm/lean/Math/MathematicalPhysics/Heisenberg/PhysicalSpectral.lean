@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SymmetrizedSurface
+import MathematicalPhysics.Heisenberg.SymmetrizedSurface
 
 namespace OAI
 

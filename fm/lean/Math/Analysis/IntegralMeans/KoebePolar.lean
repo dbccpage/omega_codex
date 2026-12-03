@@ -1,4 +1,4 @@
-import analysis.integral_means.KoebeCone
+import Analysis.IntegralMeans.KoebeCone
 import Mathlib.Analysis.SpecialFunctions.PolarCoord
 
 namespace OAI

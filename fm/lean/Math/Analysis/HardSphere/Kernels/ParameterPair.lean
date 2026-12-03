@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.kernels.ParameterSuccess
+import Analysis.HardSphere.Kernels.ParameterSuccess
 
 namespace OAI
 

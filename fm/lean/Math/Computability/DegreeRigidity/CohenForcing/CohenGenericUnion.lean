@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenGroundGeneric
-import computability.degree_rigidity.set_models.InternalCollapseCounting
+import Computability.DegreeRigidity.CohenForcing.CohenGroundGeneric
+import Computability.DegreeRigidity.SetModels.InternalCollapseCounting
 
 namespace OAI
 

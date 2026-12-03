@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.ProductModelsAs
-import algebraic_topology.kunneth.TensorHomologyD
+import AlgebraicTopology.Kunneth.ProductModelsAs
+import AlgebraicTopology.Kunneth.TensorHomologyD
 
 /-! # Comparison Low -/
 

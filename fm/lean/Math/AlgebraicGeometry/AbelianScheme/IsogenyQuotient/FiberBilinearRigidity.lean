@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BilinearRigidity
-import algebraic_geometry.picard.poincare_bundle.FiberBilinearComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BilinearRigidity
+import AlgebraicGeometry.Picard.PoincareBundle.FiberBilinearComposition
 
 /-! # Fiber Bilinear Rigidity -/
 

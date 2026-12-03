@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.StateCentralSequenceAlgebra
+import Analysis.KadisonKastler.StateCentralSequenceAlgebra
 
 namespace OAI
 

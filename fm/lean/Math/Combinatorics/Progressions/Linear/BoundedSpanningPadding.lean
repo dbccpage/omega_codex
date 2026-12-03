@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BoundedSubmoduleIntersection
+import Combinatorics.Progressions.Estimates.BoundedSubmoduleIntersection
 
 namespace OAI
 

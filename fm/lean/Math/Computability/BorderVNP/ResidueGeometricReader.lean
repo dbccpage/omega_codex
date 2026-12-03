@@ -1,6 +1,6 @@
-import computability.border_vnp.ResidueAdviceCircuit
-import computability.border_vnp.ResidueGeometricBranch
-import computability.border_vnp.ResidueEntryScalarReader
+import Computability.BorderVNP.ResidueAdviceCircuit
+import Computability.BorderVNP.ResidueGeometricBranch
+import Computability.BorderVNP.ResidueEntryScalarReader
 
 /-!
 # The branch pin and entry reader for the signed universal table

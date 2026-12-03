@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpectralCoefficientBound
-import analysis.kadison_kastler.ProjectionModuleMaps
+import Analysis.KadisonKastler.SpectralCoefficientBound
+import Analysis.KadisonKastler.ProjectionModuleMaps
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.PairedProfileProgram
-import combinatorics.contingency_tables.counting.CompanionComputedInitial
-import combinatorics.contingency_tables.counting.CompanionWeightOracle
+import Combinatorics.ContingencyTables.Machines.PairedProfileProgram
+import Combinatorics.ContingencyTables.Counting.CompanionComputedInitial
+import Combinatorics.ContingencyTables.Counting.CompanionWeightOracle
 
 namespace OAI
 

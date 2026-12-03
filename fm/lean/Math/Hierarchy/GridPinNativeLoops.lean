@@ -1,4 +1,4 @@
-import hierarchy.FactorBucketPass
+import Hierarchy.FactorBucketPass
 
 namespace OAI
 /-! # Fixed native loops for publishing original factor input pin addresses -/

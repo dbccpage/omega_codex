@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.EmbeddedWordStructure
-import analysis.kadison_similarity.free_product.TracialWordActions
-import analysis.kadison_similarity.free_product.TracialAutomorphismWords
+import Analysis.KadisonSimilarity.FreeProduct.EmbeddedWordStructure
+import Analysis.KadisonSimilarity.FreeProduct.TracialWordActions
+import Analysis.KadisonSimilarity.FreeProduct.TracialAutomorphismWords
 
 namespace OAI
 

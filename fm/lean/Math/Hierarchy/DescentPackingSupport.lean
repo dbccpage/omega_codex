@@ -1,4 +1,4 @@
-import hierarchy.DescentMatchedColorMass
+import Hierarchy.DescentMatchedColorMass
 
 namespace OAI
 /-! # Whole-item packing loses capacity only at occupied thick destinations -/

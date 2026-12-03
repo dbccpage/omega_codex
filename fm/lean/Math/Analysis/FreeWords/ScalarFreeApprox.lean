@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.MixedScaling
-import analysis.free_words.MixedToPatching
-import analysis.free_words.PatchingSmall
+import Analysis.FreeWords.MixedScaling
+import Analysis.FreeWords.MixedToPatching
+import Analysis.FreeWords.PatchingSmall
 
 namespace OAI
 

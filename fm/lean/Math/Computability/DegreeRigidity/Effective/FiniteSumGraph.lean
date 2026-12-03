@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.TrimmedSumGraph
+import Computability.DegreeRigidity.OrdinalCodes.TrimmedSumGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.clique_free.DisjointCross
+import Combinatorics.CliqueFree.DisjointCross
 
 namespace OAI
 

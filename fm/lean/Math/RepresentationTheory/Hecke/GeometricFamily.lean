@@ -1,5 +1,5 @@
-import representation_theory.hecke.GeometricParameters
-import representation_theory.hecke.IntrinsicDatum
+import RepresentationTheory.Hecke.GeometricParameters
+import RepresentationTheory.Hecke.IntrinsicDatum
 
 /-! # Geometric Family -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.ExtendedAcyclicCocycles
-import algebraic_geometry.comparison.betti.filtered.FormExtVanishing
-import algebraic_geometry.comparison.betti.GlobalFilteredSections
-import algebraic_geometry.comparison.betti.filtered.SmoothComplex
+import AlgebraicGeometry.Comparison.Betti.ExtendedAcyclicCocycles
+import AlgebraicGeometry.Comparison.Betti.Filtered.FormExtVanishing
+import AlgebraicGeometry.Comparison.Betti.GlobalFilteredSections
+import AlgebraicGeometry.Comparison.Betti.Filtered.SmoothComplex
 
 /-! # Derived Representatives -/
 

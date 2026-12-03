@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.InjectiveRelativeOpenNaturality
-import algebraic_geometry.complex_multiplication.reference.SupportedCycleSmoothSection
-import algebraic_geometry.cycle_class.geometric.Span
+import AlgebraicGeometry.ComplexMultiplication.InjectiveRelativeOpenNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.SupportedCycleSmoothSection
+import AlgebraicGeometry.CycleClass.Geometric.Span
 
 /-! # Supported Cycle -/
 

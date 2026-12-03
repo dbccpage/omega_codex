@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.NormalQuotientOpenFrame
-import algebraic_geometry.resolution.blowups.mixed_boundary.CenterComposition
-import algebraic_geometry.resolution.blowups.coordinate.FamilyIdeal
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientOpenFrame
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.CenterComposition
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.FamilyIdeal
 
 /-! # Dual Frame -/
 

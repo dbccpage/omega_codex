@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.AdelicLocalFactorization
-import algebraic_geometry.hodge_conjecture.theta_cycle.RationalSchwartzCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.AdelicLocalFactorization
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RationalSchwartzCoordinates
 
 /-! # Rational Schwartz Tensor -/
 

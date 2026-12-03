@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.MultiplicationCoordinateMap
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationCoordinateMap
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Frames From Neutral -/
 

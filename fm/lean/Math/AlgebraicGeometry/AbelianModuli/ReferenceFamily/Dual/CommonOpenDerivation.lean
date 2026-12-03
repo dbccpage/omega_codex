@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.CommonOpenFiber
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.CommonTransitions
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.TransitionDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.CommonOpenFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.CommonTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.TransitionDerivation
 
 /-! # Common Open Derivation -/
 

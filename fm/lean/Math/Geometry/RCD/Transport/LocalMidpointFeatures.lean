@@ -1,5 +1,5 @@
-import geometry.rcd.transport.LocalQuadraticMidpointGeometry
-import geometry.rcd.harmonic.QuadraticDistanceFeature
+import Geometry.RCD.Transport.LocalQuadraticMidpointGeometry
+import Geometry.RCD.Harmonic.QuadraticDistanceFeature
 
 namespace OAI
 

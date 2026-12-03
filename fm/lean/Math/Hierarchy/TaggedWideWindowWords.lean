@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideWindowProgramLayout
-import hierarchy.TaggedWideFrozenSeries
+import Hierarchy.TaggedWideWindowProgramLayout
+import Hierarchy.TaggedWideFrozenSeries
 
 namespace OAI
 /-! # Reading the public instruction tables for the actual per-type windows -/

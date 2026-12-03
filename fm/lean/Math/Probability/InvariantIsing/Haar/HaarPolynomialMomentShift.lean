@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarExponentialMomentBound
+import Probability.InvariantIsing.Haar.HaarExponentialMomentBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteCentralAveraging
+import Analysis.KadisonKastler.FiniteCentralAveraging
 
 namespace OAI
 

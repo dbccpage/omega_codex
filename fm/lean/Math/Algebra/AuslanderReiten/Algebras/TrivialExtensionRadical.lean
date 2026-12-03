@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.algebras.TrivialExtension
-import algebra.auslander_reiten.algebras.BaseRadical
+import Algebra.AuslanderReiten.Algebras.TrivialExtension
+import Algebra.AuslanderReiten.Algebras.BaseRadical
 
 namespace OAI
 

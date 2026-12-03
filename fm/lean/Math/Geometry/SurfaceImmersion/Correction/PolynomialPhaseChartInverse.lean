@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialInverseChartJets
-import geometry.surface_immersion.atlas.WeightedInverseJacobian
+import Geometry.SurfaceImmersion.Correction.PolynomialInverseChartJets
+import Geometry.SurfaceImmersion.Atlas.WeightedInverseJacobian
 
 namespace OAI
 

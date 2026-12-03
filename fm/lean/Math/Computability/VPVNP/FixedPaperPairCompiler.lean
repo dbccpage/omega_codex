@@ -1,5 +1,5 @@
-import computability.vpvnp.FixedPaperDescriptorPasses
-import computability.vpvnp.FixedPaperActualRows
+import Computability.VPVNP.FixedPaperDescriptorPasses
+import Computability.VPVNP.FixedPaperActualRows
 
 /-! # The complete fixed native compressed-pair compiler
 

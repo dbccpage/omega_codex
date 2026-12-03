@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.counting.Model
+import Combinatorics.LowSpaceSubsetSum.Counting.Model
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Powerset
 

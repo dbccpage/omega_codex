@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafSuccessorCode
+import Computability.VPVNP.PairSimulationLeafSuccessorCode
 
 /-!
 # Testing the endpoints of successor fields

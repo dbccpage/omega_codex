@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.CyclicModel
-import combinatorics.progression_coloring.TernarySign
+import Combinatorics.ProgressionColoring.CyclicModel
+import Combinatorics.ProgressionColoring.TernarySign
 import Mathlib.Algebra.Order.Floor.Semiring
 import Mathlib.Data.Int.Interval
 

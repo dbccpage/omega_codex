@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TargetCaps
-import combinatorics.ramsey_five.geometry.TreeFailure
-import combinatorics.ramsey_five.trees.TreeObservationRelations
+import Combinatorics.RamseyFive.Geometry.TargetCaps
+import Combinatorics.RamseyFive.Geometry.TreeFailure
+import Combinatorics.RamseyFive.Trees.TreeObservationRelations
 
 namespace OAI
 

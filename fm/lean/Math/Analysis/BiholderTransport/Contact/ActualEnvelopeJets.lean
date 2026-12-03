@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.contact.CoordinateScalarSupport
+import Analysis.BiholderTransport.Contact.CoordinateScalarSupport
 
 namespace OAI
 

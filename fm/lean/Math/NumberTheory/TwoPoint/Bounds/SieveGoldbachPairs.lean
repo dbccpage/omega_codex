@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SieveGoldbachDenominator
+import NumberTheory.TwoPoint.Bounds.SieveGoldbachDenominator
 
 namespace OAI
 

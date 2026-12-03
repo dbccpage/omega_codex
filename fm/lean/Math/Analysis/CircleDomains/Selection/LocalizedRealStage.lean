@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.LocalizedTerminalPayment
-import analysis.circle_domains.transfer.TransportedRealLocalization
+import Analysis.CircleDomains.Modulus.LocalizedTerminalPayment
+import Analysis.CircleDomains.Transfer.TransportedRealLocalization
 
 namespace OAI
 

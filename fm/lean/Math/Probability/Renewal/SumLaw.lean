@@ -1,5 +1,5 @@
-import probability.renewal.Laplace
-import probability.renewal.Fourier
+import Probability.Renewal.Laplace
+import Probability.Renewal.Fourier
 
 namespace OAI
 

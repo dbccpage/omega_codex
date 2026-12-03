@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.OpenImmersion
-import arithmetic_geometry.models.BaseChange
-import arithmetic_geometry.models.ModelFiniteness
+import ArithmeticGeometry.Models.OpenImmersion
+import ArithmeticGeometry.Models.BaseChange
+import ArithmeticGeometry.Models.ModelFiniteness
 
 /-! # Open Immersion Stages -/
 

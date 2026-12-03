@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CenteredWitnessCatalog
-import number_theory.two_point.bounds.SingletonWordEnvelope
+import NumberTheory.TwoPoint.Bounds.CenteredWitnessCatalog
+import NumberTheory.TwoPoint.Bounds.SingletonWordEnvelope
 
 namespace OAI
 

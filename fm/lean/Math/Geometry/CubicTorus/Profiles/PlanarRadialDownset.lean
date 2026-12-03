@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.AxialSectionCorner
+import Geometry.CubicTorus.Reflection.AxialSectionCorner
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenAdaptiveInputs
-import computability.border_vnp.ShortenPlacedMeasurements
+import Computability.BorderVNP.ShortenAdaptiveInputs
+import Computability.BorderVNP.ShortenPlacedMeasurements
 
 /-!
 # Physical adaptive trees and their measured predecessor coordinates

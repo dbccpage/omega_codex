@@ -1,7 +1,7 @@
-import hierarchy.FactorPinIntervals
-import three_flat.diagonal.PhysicalTerminalSource
-import three_flat.diagonal.PhysicalWordAssembly
-import three_flat.diagonal.HistoryPackedSources
+import Hierarchy.FactorPinIntervals
+import ThreeFlat.Diagonal.PhysicalTerminalSource
+import ThreeFlat.Diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.HistoryPackedSources
 
 namespace OAI
 /-! # Physical source addresses for a receiver's selected terminal trees

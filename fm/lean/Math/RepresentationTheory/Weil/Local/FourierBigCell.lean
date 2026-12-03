@@ -1,5 +1,5 @@
-import representation_theory.weil.local.PolynomialMatrixAvoidance
-import representation_theory.weil.local.NonarchimedeanCover
+import RepresentationTheory.Weil.Local.PolynomialMatrixAvoidance
+import RepresentationTheory.Weil.Local.NonarchimedeanCover
 
 /-! # Fourier Big Cell -/
 

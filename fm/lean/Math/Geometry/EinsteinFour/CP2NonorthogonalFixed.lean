@@ -1,4 +1,4 @@
-import geometry.einstein_four.CP2UnitGeometry
+import Geometry.EinsteinFour.CP2UnitGeometry
 
 namespace OAI
 

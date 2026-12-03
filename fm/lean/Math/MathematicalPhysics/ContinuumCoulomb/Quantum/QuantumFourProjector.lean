@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourPositive
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourPositive
 
 namespace OAI
 

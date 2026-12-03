@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SequenceCellProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceCellProfiles
 
 namespace OAI
 

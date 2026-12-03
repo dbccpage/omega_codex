@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.velocity_detection.PathBounds
-import mathematical_physics.navier_stokes.velocity_detection.StageCounts
-import mathematical_physics.navier_stokes.velocity_detection.SpatialSlices
-import mathematical_physics.navier_stokes.velocity_detection.FiniteAddresses
+import MathematicalPhysics.NavierStokes.VelocityDetection.PathBounds
+import MathematicalPhysics.NavierStokes.VelocityDetection.StageCounts
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialSlices
+import MathematicalPhysics.NavierStokes.VelocityDetection.FiniteAddresses
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.Cochains
+import Analysis.BoundedHochschild.Cochains
 
 namespace OAI
 

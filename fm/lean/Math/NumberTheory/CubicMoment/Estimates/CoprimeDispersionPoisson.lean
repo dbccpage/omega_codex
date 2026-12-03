@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NoncubePoissonIdentity
+import NumberTheory.CubicMoment.Estimates.NoncubePoissonIdentity
 
 namespace OAI
 

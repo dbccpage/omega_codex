@@ -1,5 +1,5 @@
-import combinatorics.crossing.ShiftedRadialPieces
-import combinatorics.crossing.MovingDiskClearance
+import Combinatorics.Crossing.ShiftedRadialPieces
+import Combinatorics.Crossing.MovingDiskClearance
 
 namespace OAI
 

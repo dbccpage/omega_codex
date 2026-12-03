@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GenericCoding
-import computability.degree_rigidity.representation.BorelGeneric
+import Computability.DegreeRigidity.Representation.GenericCoding
+import Computability.DegreeRigidity.Representation.BorelGeneric
 
 namespace OAI
 

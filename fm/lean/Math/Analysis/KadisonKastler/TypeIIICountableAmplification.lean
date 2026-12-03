@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FullCopyHilbertSum
-import analysis.kadison_kastler.TypeIIICyclicSeparating
+import Analysis.KadisonKastler.FullCopyHilbertSum
+import Analysis.KadisonKastler.TypeIIICyclicSeparating
 
 namespace OAI
 

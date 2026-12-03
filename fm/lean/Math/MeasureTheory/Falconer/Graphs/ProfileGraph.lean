@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileNear
-import measure_theory.falconer.graphs.ProfileGraphDegree
+import MeasureTheory.Falconer.Recursion.ProfileNear
+import MeasureTheory.Falconer.Graphs.ProfileGraphDegree
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CutoffEnergyIntegral
-import analysis.riesz_rectifiability.kernel.LipschitzTests
+import Analysis.RieszRectifiability.Kernel.CutoffEnergyIntegral
+import Analysis.RieszRectifiability.Kernel.LipschitzTests
 
 namespace OAI
 

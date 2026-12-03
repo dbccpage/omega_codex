@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.CenterComparison
-import algebraic_geometry.resolution.blowups.etale.CoordinateCopy
-import algebraic_geometry.resolution.blowups.etale.TransverseDirection
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Etale.CoordinateCopy
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseDirection
 
 /-! # Two Equation Unit Comparison -/
 

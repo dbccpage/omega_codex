@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.TensorFrames
+import AlgebraicGeometry.Seshadri.Sheaves.TensorFrames
 
 namespace OAI
 

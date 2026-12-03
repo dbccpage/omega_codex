@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.FreeCechDuality
+import AlgebraicGeometry.Crystalline.Cohomology.FreeCechDuality
 
 /-! # Free Cech Dual Naturality -/
 

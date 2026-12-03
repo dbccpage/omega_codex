@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.NormalizedSharedRestrict
-import probability.ballisticity.walk.RegularPath
+import Probability.Ballisticity.Estimates.NormalizedSharedRestrict
+import Probability.Ballisticity.Walk.RegularPath
 
 namespace OAI
 

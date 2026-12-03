@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenSheafInjectives
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenSheafInjectives
 
 /-! # Open Sheaf Exact -/
 

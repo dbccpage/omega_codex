@@ -1,5 +1,5 @@
-import computability.vpvnp.SlotPacking
-import computability.vpvnp.SlotTags
+import Computability.VPVNP.SlotPacking
+import Computability.VPVNP.SlotTags
 
 /-!
 # Separation of the three bases in each shrinking motif

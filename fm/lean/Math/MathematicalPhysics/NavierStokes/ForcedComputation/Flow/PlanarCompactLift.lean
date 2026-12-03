@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.TriangularFluid
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactPlanarFlow
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TriangularFluid
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactPlanarFlow
 
 namespace OAI
 

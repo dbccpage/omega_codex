@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPurchasedOrdinaryBooks
-import hierarchy.DescentOrdinaryBarePlan
+import Hierarchy.DescentNamedPurchasedOrdinaryBooks
+import Hierarchy.DescentOrdinaryBarePlan
 
 namespace OAI
 /-! # The input operand plan of an issued ordinary date -/

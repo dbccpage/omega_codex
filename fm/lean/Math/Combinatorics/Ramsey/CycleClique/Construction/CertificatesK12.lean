@@ -1,3 +1,3 @@
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK12Part000
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK12Part001
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK12Part002
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK12Part000
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK12Part001
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK12Part002

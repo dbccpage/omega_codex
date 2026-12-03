@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Norm
-import number_theory.ostmann.quadratic_sieve.OddJacobiMoment
+import NumberTheory.Ostmann.QuadraticSieve.OddJacobiMoment
 
 namespace OAI
 

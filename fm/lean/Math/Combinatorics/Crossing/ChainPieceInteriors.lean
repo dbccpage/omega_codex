@@ -1,6 +1,6 @@
-import combinatorics.crossing.MinimumChainVertexPieces
-import combinatorics.crossing.OpenSegmentEndpoints
-import combinatorics.crossing.DrawingRangeCrossings
+import Combinatorics.Crossing.MinimumChainVertexPieces
+import Combinatorics.Crossing.OpenSegmentEndpoints
+import Combinatorics.Crossing.DrawingRangeCrossings
 
 namespace OAI
 

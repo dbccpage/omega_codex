@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.TorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionPairing
 
 /-! # Torsion Pairing Apply -/
 

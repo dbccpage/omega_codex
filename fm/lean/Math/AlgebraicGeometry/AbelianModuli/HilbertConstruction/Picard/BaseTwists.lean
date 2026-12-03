@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.BaseBundleTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Picard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.BaseBundleTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Picard
 
 /-! # Base Twists -/
 

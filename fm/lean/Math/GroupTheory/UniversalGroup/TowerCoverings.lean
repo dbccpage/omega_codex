@@ -1,4 +1,4 @@
-import group_theory.universal_group.TopologicalTowers
+import GroupTheory.UniversalGroup.TopologicalTowers
 
 namespace OAI
 

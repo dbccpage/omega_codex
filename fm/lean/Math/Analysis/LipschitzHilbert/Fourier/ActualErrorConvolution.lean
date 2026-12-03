@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ErrorSourceBridge
-import analysis.lipschitz_hilbert.fourier.PlanarPositiveConvolution
+import Analysis.LipschitzHilbert.Estimates.ErrorSourceBridge
+import Analysis.LipschitzHilbert.Fourier.PlanarPositiveConvolution
 
 namespace OAI
 

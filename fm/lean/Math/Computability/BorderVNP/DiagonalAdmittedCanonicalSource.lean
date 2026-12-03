@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAdmittedSourceIssuance
-import computability.border_vnp.DiagonalUniformSourceOwnedAt
+import Computability.BorderVNP.DiagonalAdmittedSourceIssuance
+import Computability.BorderVNP.DiagonalUniformSourceOwnedAt
 
 /-! # The registered native ownership return on a uniform source family -/
 

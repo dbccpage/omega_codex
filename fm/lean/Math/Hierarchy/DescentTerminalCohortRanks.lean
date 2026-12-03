@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCohortNumbering
-import hierarchy.DescentTerminalCohortFiber
+import Hierarchy.DescentTerminalCohortNumbering
+import Hierarchy.DescentTerminalCohortFiber
 
 namespace OAI
 /-! # The true frozen-cohort rank is consecutive within every surviving venue -/

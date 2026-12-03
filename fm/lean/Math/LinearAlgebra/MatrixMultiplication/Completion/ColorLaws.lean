@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.completion.ProductLaws
-import linear_algebra.matrix_multiplication.completion.Conditioning
-import linear_algebra.matrix_multiplication.completion.Labels
+import LinearAlgebra.MatrixMultiplication.Completion.ProductLaws
+import LinearAlgebra.MatrixMultiplication.Completion.Conditioning
+import LinearAlgebra.MatrixMultiplication.Completion.Labels
 
 namespace OAI
 

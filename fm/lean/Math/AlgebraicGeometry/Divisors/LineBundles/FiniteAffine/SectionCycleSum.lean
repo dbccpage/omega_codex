@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.IntersectionProjectionSum
-import algebraic_geometry.divisors.line_bundles.finite.GraphSectionCup
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.IntersectionProjectionSum
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GraphSectionCup
 
 /-! # Section Cycle Sum -/
 

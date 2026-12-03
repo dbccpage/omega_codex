@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.Ring.Nat
-import computability.integer_multiplication.code.List
-import computability.integer_multiplication.code.Repeat
+import Computability.IntegerMultiplication.Code.List
+import Computability.IntegerMultiplication.Code.Repeat
 
 namespace OAI
 namespace Computability

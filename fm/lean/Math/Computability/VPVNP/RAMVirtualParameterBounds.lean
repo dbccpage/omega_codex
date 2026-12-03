@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMParameters
+import Computability.VPVNP.RAMParameters
 
 /-!
 # Integer operands for the virtual site count

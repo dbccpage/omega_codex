@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawCertificate
-import combinatorics.uniform_k_server.RawExpansion
+import Combinatorics.UniformKServer.RawCertificate
+import Combinatorics.UniformKServer.RawExpansion
 
 namespace OAI
 

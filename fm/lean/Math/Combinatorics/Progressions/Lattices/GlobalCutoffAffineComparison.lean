@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.InitialMaskedAffineComparisonAtDegree
+import Combinatorics.Progressions.Polynomial.InitialMaskedAffineComparisonAtDegree
 
 namespace OAI
 

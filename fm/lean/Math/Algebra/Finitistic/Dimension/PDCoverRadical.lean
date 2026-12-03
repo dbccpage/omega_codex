@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDCovers
+import Algebra.Finitistic.Dimension.PDCovers
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.RingTheory.Artinian.Instances
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalSamplingGeometry
-import analysis.lipschitz_hilbert.fourier.VerticalSecantEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalSamplingGeometry
+import Analysis.LipschitzHilbert.Fourier.VerticalSecantEnergy
 
 namespace OAI
 

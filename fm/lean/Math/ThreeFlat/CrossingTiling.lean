@@ -1,5 +1,5 @@
-import three_flat.CatalyticCrossing
-import three_flat.CrossingTilePowers
+import ThreeFlat.CatalyticCrossing
+import ThreeFlat.CrossingTilePowers
 
 namespace OAI
 /-! # Tiling all sufficiently large catalytic crossings

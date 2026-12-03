@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBTerminalError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBTerminalError
 
 namespace OAI
 

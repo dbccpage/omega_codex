@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoveredInducedCorrelationFamily
-import combinatorics.progressions.geometry.NativeCorrelationCoordinates
+import Combinatorics.Progressions.Estimates.CoveredInducedCorrelationFamily
+import Combinatorics.Progressions.Geometry.NativeCorrelationCoordinates
 
 namespace OAI
 

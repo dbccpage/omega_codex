@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairSmoothXi
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportPairMaps
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportScalar
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSmoothXi
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportPairMaps
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportScalar
 
 namespace OAI
 

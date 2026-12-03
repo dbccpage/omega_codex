@@ -1,9 +1,9 @@
-import category_theory.thomason.simplicial.KanRealizedEdgeComposition
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.simplicial.RealizationTopology
-import category_theory.thomason.simplicial.SingularCounitSurjectivity
-import category_theory.thomason.simplicial.SubdivisionFaceImages
-import category_theory.thomason.simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Simplicial.KanRealizedEdgeComposition
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Simplicial.RealizationTopology
+import CategoryTheory.Thomason.Simplicial.SingularCounitSurjectivity
+import CategoryTheory.Thomason.Simplicial.SubdivisionFaceImages
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
 import Mathlib.AlgebraicTopology.SimplicialSet.Horn
 
 namespace OAI

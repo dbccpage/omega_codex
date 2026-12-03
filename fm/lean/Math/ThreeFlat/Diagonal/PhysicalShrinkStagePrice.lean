@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryPhysicalStages
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.HistoryPhysicalStages
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # The installed source chart preserves the selected shrink stage's work -/

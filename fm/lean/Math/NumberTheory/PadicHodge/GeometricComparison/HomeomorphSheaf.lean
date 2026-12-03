@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
 import Mathlib.Topology.Sheaves.SheafCondition.Sites
 import Mathlib.Topology.Sheaves.Flasque
 

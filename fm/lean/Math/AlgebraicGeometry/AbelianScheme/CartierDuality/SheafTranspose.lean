@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafEvaluation
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafEvaluation
 import Mathlib.CategoryTheory.Adjunction.Limits
 
 /-! # Sheaf Transpose -/

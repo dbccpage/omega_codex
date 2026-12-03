@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Functor
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCechFunctor
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Functor
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCechFunctor
 
 /-! # Cech Coordinates -/
 

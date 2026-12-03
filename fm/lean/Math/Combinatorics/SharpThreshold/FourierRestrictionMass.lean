@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.FourierRestriction
-import combinatorics.sharp_threshold.FourierSupportSplit
+import Combinatorics.SharpThreshold.FourierRestriction
+import Combinatorics.SharpThreshold.FourierSupportSplit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Unramified.LocalRing
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceFlatBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceFlatBaseChange
 
 /-! # Etale Local Regular Sequences -/
 

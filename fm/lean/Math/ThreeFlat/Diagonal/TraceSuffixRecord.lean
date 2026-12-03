@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSuffixPins
-import three_flat.ram.HistoryCompiledRows
+import ThreeFlat.Diagonal.TraceSuffixPins
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # The original table IDs are retained by public pin specialization -/

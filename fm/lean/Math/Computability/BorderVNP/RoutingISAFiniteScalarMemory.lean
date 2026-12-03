@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAFiniteScalarPhysical
-import computability.border_vnp.RoutingISATypedTaskAllocation
+import Computability.BorderVNP.RoutingISAFiniteScalarPhysical
+import Computability.BorderVNP.RoutingISATypedTaskAllocation
 
 /-! # Live scalar suffixes after signed packet construction
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSymmetry
-import probability.sk_barriers.parisi.CDFChainAverage
-import probability.sk_barriers.parisi.CDFOverlap
+import Probability.SKBarriers.Scalar.ScalarSymmetry
+import Probability.SKBarriers.Parisi.CDFChainAverage
+import Probability.SKBarriers.Parisi.CDFOverlap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.InfinityLaurentFinite
-import combinatorics.chromatic.graded_algebra.PurePolynomialCoefficients
+import Combinatorics.Chromatic.Shuffle.InfinityLaurentFinite
+import Combinatorics.Chromatic.GradedAlgebra.PurePolynomialCoefficients
 
 namespace OAI
 

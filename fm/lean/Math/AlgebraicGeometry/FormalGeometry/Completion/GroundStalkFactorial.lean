@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.SmoothStalk
-import algebraic_geometry.quotients.finite_descent.Factorial
-import algebraic_geometry.formal_geometry.completion.geometric.MapFaithful
+import AlgebraicGeometry.Quotients.FiniteDescent.SmoothStalk
+import AlgebraicGeometry.Quotients.FiniteDescent.Factorial
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.MapFaithful
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Ground Stalk Factorial -/

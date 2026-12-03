@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.DegreeIdealRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.DegreeIdealRelations
 
 /-! # Generation Ideal Criterion -/
 

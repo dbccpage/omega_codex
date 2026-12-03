@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.TwoProfileGraph
-import measure_theory.falconer.graphs.ProfileGraphError
+import MeasureTheory.Falconer.Graphs.TwoProfileGraph
+import MeasureTheory.Falconer.Graphs.ProfileGraphError
 
 namespace OAI
 

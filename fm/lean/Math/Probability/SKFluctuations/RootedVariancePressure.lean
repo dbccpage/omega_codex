@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.HasDerivAtDynamicVarianceContinuation
+import Probability.SKFluctuations.HasDerivAtDynamicVarianceContinuation
 
 namespace OAI
 

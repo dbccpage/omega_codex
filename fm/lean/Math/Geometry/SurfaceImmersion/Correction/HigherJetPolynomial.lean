@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.HigherJetMonomial
+import Geometry.SurfaceImmersion.Geometry.HigherJetMonomial
 
 namespace OAI
 

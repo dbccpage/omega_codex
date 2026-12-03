@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.ContinuousWeightOperatorBridge
-import analysis.irrational_rotation.rotation.RotationProjectionTransport
+import Analysis.IrrationalRotation.Rotation.ContinuousWeightOperatorBridge
+import Analysis.IrrationalRotation.Rotation.RotationProjectionTransport
 
 namespace OAI
 

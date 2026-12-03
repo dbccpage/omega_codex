@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.PrimaryMatrix
-import probability.sk_gap.matrix.Trace
-import probability.sk_gap.matrix.CorrectionTrace
+import Probability.SKGap.Matrix.PrimaryMatrix
+import Probability.SKGap.Matrix.Trace
+import Probability.SKGap.Matrix.CorrectionTrace
 
 namespace OAI
 

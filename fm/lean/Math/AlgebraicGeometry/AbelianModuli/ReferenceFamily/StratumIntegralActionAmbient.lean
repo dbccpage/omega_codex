@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.BoundedIntegralActionScheme
-import algebraic_geometry.pel_moduli.integral_model.relative.CMStratumGraphBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BoundedIntegralActionScheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.CMStratumGraphBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 
 /-! # Stratum Integral Action Ambient -/
 

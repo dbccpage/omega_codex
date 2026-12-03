@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteRowAverages
+import Analysis.KadisonKastler.FiniteRowAverages
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

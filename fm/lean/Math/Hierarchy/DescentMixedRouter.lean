@@ -1,5 +1,5 @@
-import hierarchy.DescentGoodRouter
-import hierarchy.DescentFixedExceptionalRouter
+import Hierarchy.DescentGoodRouter
+import Hierarchy.DescentFixedExceptionalRouter
 
 namespace OAI
 /-! # A complete physical reset with good-base rotors and exceptional contact trees -/

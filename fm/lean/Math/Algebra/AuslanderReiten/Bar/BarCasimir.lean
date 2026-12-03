@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.BarSuffix
+import Algebra.AuslanderReiten.Bar.BarSuffix
 
 namespace OAI
 

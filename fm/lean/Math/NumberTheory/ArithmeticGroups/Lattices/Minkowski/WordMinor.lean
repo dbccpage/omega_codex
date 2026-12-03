@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.CyclicInvariantMinor
-import number_theory.arithmetic_groups.lattices.WordMinorNaturality
-import number_theory.arithmetic_groups.lattices.archimedean.LieMem
+import NumberTheory.ArithmeticGroups.Lattices.CyclicInvariantMinor
+import NumberTheory.ArithmeticGroups.Lattices.WordMinorNaturality
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.LieMem
 
 /-! # Word Minor -/
 

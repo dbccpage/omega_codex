@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarOriginalFieldGeometry
-import computability.border_vnp.DiagonalCalendarRegisteredSiteOperator
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
-import computability.border_vnp.DiagonalCalendarCommonFrame
-import computability.border_vnp.DiagonalHostHeaderAtFrameTerm
-import computability.border_vnp.DiagonalHostPublicationAtSiteTerm
+import Computability.BorderVNP.DiagonalCalendarOriginalFieldGeometry
+import Computability.BorderVNP.DiagonalCalendarRegisteredSiteOperator
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.DiagonalHostHeaderAtFrameTerm
+import Computability.BorderVNP.DiagonalHostPublicationAtSiteTerm
 
 /-! # Private layout capacity and routing header on the original report family -/
 

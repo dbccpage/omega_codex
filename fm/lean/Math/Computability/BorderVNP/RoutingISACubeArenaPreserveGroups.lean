@@ -1,8 +1,8 @@
-import computability.border_vnp.RoutingISACubeArenaPreserve
-import computability.border_vnp.CubeScatterPaddingMetadata
-import computability.border_vnp.LabelIndexChooserSpace
-import computability.border_vnp.CubeLabelPassFit
-import computability.border_vnp.CubeGroupWeightCheckedSchedule
+import Computability.BorderVNP.RoutingISACubeArenaPreserve
+import Computability.BorderVNP.CubeScatterPaddingMetadata
+import Computability.BorderVNP.LabelIndexChooserSpace
+import Computability.BorderVNP.CubeLabelPassFit
+import Computability.BorderVNP.CubeGroupWeightCheckedSchedule
 
 /-! # Public words surviving the complete native grouping schedule -/
 

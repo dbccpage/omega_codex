@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.Decomposition
-import analysis.pde.schauder.calculus.schauder.Bilinear
+import Analysis.PDE.Schauder.Calculus.Schauder.Decomposition
+import Analysis.PDE.Schauder.Calculus.Schauder.Bilinear
 
 /-! A global Hessian bound for compactly supported Newtonian data, uniform under mollification. -/
 

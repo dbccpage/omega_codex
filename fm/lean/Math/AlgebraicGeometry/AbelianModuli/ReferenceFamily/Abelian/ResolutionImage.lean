@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.CoefficientPullback
-import algebraic_geometry.comparison.betti.complex.Adjunction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.CoefficientPullback
+import AlgebraicGeometry.Comparison.Betti.Complex.Adjunction
 
 /-! # Resolution Image -/
 

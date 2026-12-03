@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinStability
-import probability.sk_ratio.variational.ScalarHilbert
+import Probability.SKRatio.Quantization.BinStability
+import Probability.SKRatio.Variational.ScalarHilbert
 
 namespace OAI
 

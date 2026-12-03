@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.AdmissibleBlowupMargin
-import number_theory.pi_exponent.ampleness.BlowupAmpleTwist
+import NumberTheory.PiExponent.Ampleness.AdmissibleBlowupMargin
+import NumberTheory.PiExponent.Ampleness.BlowupAmpleTwist
 
 namespace OAI
 

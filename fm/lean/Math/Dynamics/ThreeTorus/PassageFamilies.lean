@@ -1,5 +1,5 @@
-import dynamics.three_torus.Geometry
-import dynamics.three_torus.RetainedPackets
+import Dynamics.ThreeTorus.Geometry
+import Dynamics.ThreeTorus.RetainedPackets
 
 namespace OAI
 

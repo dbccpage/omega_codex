@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.SmoothAbelianTupleSpread
-import arithmetic_geometry.descent.cm_variety.PresentedTupleComparison
-import arithmetic_geometry.descent.cm_variety.PulledBackPresentations
+import ArithmeticGeometry.Descent.CMVariety.SmoothAbelianTupleSpread
+import ArithmeticGeometry.Descent.CMVariety.PresentedTupleComparison
+import ArithmeticGeometry.Descent.CMVariety.PulledBackPresentations
 
 /-! # Smooth Abelian Fiber -/
 

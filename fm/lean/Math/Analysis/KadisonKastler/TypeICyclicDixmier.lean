@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TypeICyclicGeneration
-import analysis.kadison_kastler.HilbertMatrixGeneration
-import analysis.kadison_kastler.MatrixFactorDixmier
+import Analysis.KadisonKastler.TypeICyclicGeneration
+import Analysis.KadisonKastler.HilbertMatrixGeneration
+import Analysis.KadisonKastler.MatrixFactorDixmier
 
 namespace OAI
 

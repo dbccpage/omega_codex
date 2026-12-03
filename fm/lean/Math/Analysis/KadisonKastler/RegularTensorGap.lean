@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularCoreBasis
-import analysis.kadison_kastler.RegularCoreGap
-import analysis.kadison_kastler.CanonicalAmplificationGap
+import Analysis.KadisonKastler.RegularCoreBasis
+import Analysis.KadisonKastler.RegularCoreGap
+import Analysis.KadisonKastler.CanonicalAmplificationGap
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantSourceBoundsPair
-import number_theory.ostmann.arithmetic.HistoryGiantSourceBoundsSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantSourceBoundsPair
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantSourceBoundsSelected
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.ruled.Retention
-import geometry.cylinder_covering.nilpotent.RetainedArea
+import Geometry.CylinderCovering.Ruled.Retention
+import Geometry.CylinderCovering.Nilpotent.RetainedArea
 
 namespace OAI
 

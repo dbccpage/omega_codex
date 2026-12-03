@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleDirectoryISA
-import computability.border_vnp.PackedBundleGroups
+import Computability.BorderVNP.PackedBundleDirectoryISA
+import Computability.BorderVNP.PackedBundleGroups
 
 /-! # The marker-free six-word bundle table and the two-word cell ranges -/
 

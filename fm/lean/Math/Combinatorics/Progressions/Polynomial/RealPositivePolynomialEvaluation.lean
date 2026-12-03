@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.Dimension.Constructions
-import combinatorics.progressions.estimates.PolarizedCoefficientPermutation
-import combinatorics.progressions.nilpotent.VectorPolynomialSupportBracket
-import combinatorics.progressions.polynomial.PolynomialDownsetQuotients
-import combinatorics.progressions.polynomial.RealGradedSymbolPolynomial
+import Combinatorics.Progressions.Estimates.PolarizedCoefficientPermutation
+import Combinatorics.Progressions.Nilpotent.VectorPolynomialSupportBracket
+import Combinatorics.Progressions.Polynomial.PolynomialDownsetQuotients
+import Combinatorics.Progressions.Polynomial.RealGradedSymbolPolynomial
 
 namespace OAI
 

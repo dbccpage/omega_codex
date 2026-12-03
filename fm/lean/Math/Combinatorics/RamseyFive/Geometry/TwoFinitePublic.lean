@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ReversedBasePublic
-import combinatorics.ramsey_five.entropy.IndependentLaw
+import Combinatorics.RamseyFive.Geometry.ReversedBasePublic
+import Combinatorics.RamseyFive.Entropy.IndependentLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.ReopenedOriginalRow
+import NumberTheory.DirichletL.Descent.ReopenedOriginalRow
 
 namespace OAI
 

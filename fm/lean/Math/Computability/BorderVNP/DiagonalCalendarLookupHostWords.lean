@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarArgumentRoom
-import computability.border_vnp.DiagonalCalendarIssuedReportGeometry
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.DiagonalCalendarArgumentRoom
+import Computability.BorderVNP.DiagonalCalendarIssuedReportGeometry
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
 
 /-! # Word widths of the host on the selected frozen calendar -/
 

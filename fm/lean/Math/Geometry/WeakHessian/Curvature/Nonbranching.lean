@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.LocalGradientParallelogramCheeger
-import geometry.weak_hessian.transport.VariationQuotient
+import Geometry.WeakHessian.Entropy.LocalGradientParallelogramCheeger
+import Geometry.WeakHessian.Transport.VariationQuotient
 
 namespace OAI
 

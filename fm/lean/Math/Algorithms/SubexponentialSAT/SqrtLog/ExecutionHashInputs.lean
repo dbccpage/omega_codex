@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ExecutionHashAlphabet
-import algorithms.subexponential_sat.CounterConversions
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionHashAlphabet
+import Algorithms.SubexponentialSAT.CounterConversions
 
 namespace OAI.Algorithms
 

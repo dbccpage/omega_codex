@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Interface
-import algebraic_geometry.abelian_scheme.central_action.CentralRepresentatives
-import algebraic_geometry.abelian_scheme.central_action.Arithmetic
+import AlgebraicGeometry.AbelianScheme.TateComparison.Interface
+import AlgebraicGeometry.AbelianScheme.CentralAction.CentralRepresentatives
+import AlgebraicGeometry.AbelianScheme.CentralAction.Arithmetic
 
 /-! # Interface -/
 

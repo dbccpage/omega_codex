@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingCoefficient
-import number_theory.ostmann.construction.InitialCutoffProduct
+import NumberTheory.Ostmann.Construction.InitialMovingCoefficient
+import NumberTheory.Ostmann.Construction.InitialCutoffProduct
 
 namespace OAI
 

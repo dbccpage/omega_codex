@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinarySizeStopping
+import Analysis.LipschitzHilbert.Trees.SourceOrdinarySizeStopping
 
 namespace OAI
 

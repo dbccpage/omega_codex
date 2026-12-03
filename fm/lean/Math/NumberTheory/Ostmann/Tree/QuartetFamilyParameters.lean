@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.QuartetFactorRatios
-import number_theory.ostmann.tree.QuartetFamily
+import NumberTheory.Ostmann.Tree.QuartetFactorRatios
+import NumberTheory.Ostmann.Tree.QuartetFamily
 
 namespace OAI
 

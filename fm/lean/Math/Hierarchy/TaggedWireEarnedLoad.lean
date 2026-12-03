@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.TaggedWireStripLoads
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.TaggedWireStripLoads
 
 namespace OAI
 /-! # The catalogued multiplicity of each edge in the very same physical routing -/

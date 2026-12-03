@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.ScalarSheaf
-import algebraic_geometry.sheaf_cohomology.cech.TopCatRestrict
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ScalarSheaf
+import AlgebraicGeometry.SheafCohomology.Cech.TopCatRestrict
 
 /-! # Open Restriction -/
 

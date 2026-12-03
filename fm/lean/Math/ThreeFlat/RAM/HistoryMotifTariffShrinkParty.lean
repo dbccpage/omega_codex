@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryMotifTariffCosts
+import ThreeFlat.RAM.HistoryMotifTariffCosts
 
 namespace OAI
 /-! # Physical captures for selected shrink parties -/

@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.RegularizedPotential
+import MeasureTheory.Falconer.Recursion.RegularizedPotential
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

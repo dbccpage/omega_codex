@@ -1,4 +1,4 @@
-import computability.mean_payoff.SizeBounds
+import Computability.MeanPayoff.SizeBounds
 
 namespace OAI
 

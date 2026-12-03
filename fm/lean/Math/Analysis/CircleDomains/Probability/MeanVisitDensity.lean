@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.CostSummands
-import analysis.circle_domains.probability.CodeLawMeasures
+import Analysis.CircleDomains.Modulus.CostSummands
+import Analysis.CircleDomains.Probability.CodeLawMeasures
 
 namespace OAI
 

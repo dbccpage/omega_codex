@@ -1,4 +1,4 @@
-import algebra.finitistic.selected.SelectedCohomologyAssembly
+import Algebra.Finitistic.Selected.SelectedCohomologyAssembly
 
 namespace OAI
 noncomputable section

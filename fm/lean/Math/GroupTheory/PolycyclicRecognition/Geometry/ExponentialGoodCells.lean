@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalExponentialMeasure
-import group_theory.polycyclic_recognition.analysis.TranslatedBoxMass
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalExponentialMeasure
+import GroupTheory.PolycyclicRecognition.Analysis.TranslatedBoxMass
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
 
 namespace OAI
 

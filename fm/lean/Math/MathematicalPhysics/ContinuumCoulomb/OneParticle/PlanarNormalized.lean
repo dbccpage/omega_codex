@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarResolventEquation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarResolventEquation
 
 namespace OAI
 

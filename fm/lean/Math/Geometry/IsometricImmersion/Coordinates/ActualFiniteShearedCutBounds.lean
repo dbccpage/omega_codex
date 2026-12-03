@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.ActualFiniteLowerCutBounds
-import geometry.isometric_immersion.calculus.ShearHeightJets
-import geometry.isometric_immersion.darboux.QInitialEnergy
+import Geometry.IsometricImmersion.Caps.ActualFiniteLowerCutBounds
+import Geometry.IsometricImmersion.Calculus.ShearHeightJets
+import Geometry.IsometricImmersion.Darboux.QInitialEnergy
 
 namespace OAI
 

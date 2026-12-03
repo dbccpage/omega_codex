@@ -1,4 +1,4 @@
-import analysis.modular_recovery.Commutant
+import Analysis.ModularRecovery.Commutant
 
 namespace OAI
 

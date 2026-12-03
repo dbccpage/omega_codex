@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.sphere_metric.ThreeFormulaNormedSpace
-import geometry.smooth_yau.sphere_metric.ThreeRobustProfileNormedSpace
+import Geometry.SmoothYau.SphereMetric.ThreeFormulaNormedSpace
+import Geometry.SmoothYau.SphereMetric.ThreeRobustProfileNormedSpace
 
 namespace OAI
 

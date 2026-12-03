@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.SplitSupportedBounds
+import Geometry.SurfaceImmersion.Geometry.SplitSupportedBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.Training
+import Combinatorics.RamseyFive.Decoding.Training
 
 namespace OAI
 

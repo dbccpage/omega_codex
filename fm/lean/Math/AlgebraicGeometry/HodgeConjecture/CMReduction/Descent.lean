@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.EmbeddingCoefficientField
-import algebraic_geometry.complex_multiplication.ClassDescent
-import algebraic_geometry.complex_multiplication.CMKnownResults
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingCoefficientField
+import AlgebraicGeometry.ComplexMultiplication.ClassDescent
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
 
 /-! # Descent -/
 

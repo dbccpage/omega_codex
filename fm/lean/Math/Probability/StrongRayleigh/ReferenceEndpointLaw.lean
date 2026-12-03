@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.ReferenceObservation
-import probability.strong_rayleigh.MarginalBase
+import Probability.StrongRayleigh.ReferenceObservation
+import Probability.StrongRayleigh.MarginalBase
 
 namespace OAI
 

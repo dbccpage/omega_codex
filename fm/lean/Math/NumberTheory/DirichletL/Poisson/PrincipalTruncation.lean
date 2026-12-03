@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.PrimitiveRows
+import NumberTheory.DirichletL.Eisenstein.PrimitiveRows
 
 namespace OAI
 

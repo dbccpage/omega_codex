@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalAffineCutoff
+import Geometry.RCD.Sobolev.LocalAffineCutoff
 
 namespace OAI
 

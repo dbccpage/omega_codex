@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.PhysicalIntegral
-import number_theory.dirichlet_l.reflection.SumMeasure
+import NumberTheory.DirichletL.Reflection.PhysicalIntegral
+import NumberTheory.DirichletL.Reflection.SumMeasure
 
 namespace OAI
 

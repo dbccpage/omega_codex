@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainInvariant
-import algorithms.subexponential_sat.SubexpMainController
-import algorithms.subexponential_sat.SubexpMainLayoutProgram
-import algorithms.subexponential_sat.SubexpMainMoments
-import algorithms.subexponential_sat.SubexpMainCRT
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainInvariant
+import Algorithms.SubexponentialSAT.SubexpMainController
+import Algorithms.SubexponentialSAT.SubexpMainLayoutProgram
+import Algorithms.SubexponentialSAT.SubexpMainMoments
+import Algorithms.SubexponentialSAT.SubexpMainCRT
 
 namespace OAI.Algorithms
 

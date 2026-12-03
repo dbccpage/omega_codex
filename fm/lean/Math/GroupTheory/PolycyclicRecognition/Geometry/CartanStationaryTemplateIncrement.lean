@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanErgodicTemplateIncrement
-import group_theory.polycyclic_recognition.analysis.ErgodicMixtureLimits
-import group_theory.polycyclic_recognition.analysis.PairErgodic
+import GroupTheory.PolycyclicRecognition.Geometry.CartanErgodicTemplateIncrement
+import GroupTheory.PolycyclicRecognition.Analysis.ErgodicMixtureLimits
+import GroupTheory.PolycyclicRecognition.Analysis.PairErgodic
 import Mathlib.MeasureTheory.Measure.RegularityCompacts
 
 namespace OAI

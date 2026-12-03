@@ -1,4 +1,4 @@
-import computability.integer_multiplication.hook.Pulse
+import Computability.IntegerMultiplication.Hook.Pulse
 
 namespace OAI
 namespace Computability

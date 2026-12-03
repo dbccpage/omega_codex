@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.encoding.WirePrimitives
-import analysis.matrix_signing.optimization.SignedFloorInterface
-import analysis.matrix_signing.machines.SignedFloorSize
+import Analysis.MatrixSigning.Encoding.WirePrimitives
+import Analysis.MatrixSigning.Optimization.SignedFloorInterface
+import Analysis.MatrixSigning.Machines.SignedFloorSize
 
 namespace OAI
 

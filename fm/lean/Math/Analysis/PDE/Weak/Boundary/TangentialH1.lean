@@ -1,6 +1,6 @@
-import analysis.pde.weak.boundary.TangentialH1Cutoff
-import analysis.pde.weak.boundary.TangentialH2
-import analysis.pde.weak.elliptic.SmoothGradient
+import Analysis.PDE.Weak.Boundary.TangentialH1Cutoff
+import Analysis.PDE.Weak.Boundary.TangentialH2
+import Analysis.PDE.Weak.Elliptic.SmoothGradient
 
 /-! Tangential derivatives remain in the genuine zero-boundary H¹
 completion.  This is the boundary input for differentiating the equation

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.FiniteSamplingComparison
-import number_theory.joint_dickman.amplification.ParameterEstimates
+import NumberTheory.JointDickman.Counting.FiniteSamplingComparison
+import NumberTheory.JointDickman.Amplification.ParameterEstimates
 
 namespace OAI
 

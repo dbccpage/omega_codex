@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.Epi
+import AlgebraicGeometry.Quotients.FiniteDescent.Epi
 
 /-! # Abelian Quotient -/
 

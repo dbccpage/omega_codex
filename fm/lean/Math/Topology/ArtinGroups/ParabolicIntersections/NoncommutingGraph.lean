@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.DynamicsDefinitions
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsDefinitions
 import Mathlib.Combinatorics.SimpleGraph.Acyclic
 
 namespace OAI

@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapFunctionField
-import algebraic_geometry.hilbert_scheme.presentations.projective.OverlapExponents
-import algebraic_geometry.hilbert_scheme.presentations.RationalTransitionExponentComparison
-import algebraic_geometry.hilbert_scheme.presentations.RationalPowerDenominators
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapFunctionField
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.OverlapExponents
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalTransitionExponentComparison
+import AlgebraicGeometry.HilbertScheme.Presentations.RationalPowerDenominators
 
 /-! # Overlap Rational Monomials -/
 

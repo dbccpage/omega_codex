@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SubsolutionInterpolation
-import geometry.rcd.metric.DyadicInteriorBalls
+import Geometry.RCD.Sobolev.SubsolutionInterpolation
+import Geometry.RCD.Metric.DyadicInteriorBalls
 
 namespace OAI
 

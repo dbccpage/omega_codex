@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.integral.ProductOpenAnalytic
-import algebraic_geometry.cycle_class.thom.integral.ProductModels
-import algebraic_geometry.cycle_class.thom.regular.Product
-import algebraic_geometry.cycle_class.thom.CommutingSquare
-import algebraic_geometry.cycle_class.thom.OpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductOpenAnalytic
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductModels
+import AlgebraicGeometry.CycleClass.Thom.Regular.Product
+import AlgebraicGeometry.CycleClass.Thom.CommutingSquare
+import AlgebraicGeometry.CycleClass.Thom.OpenNaturality
 
 /-! # Product Open -/
 

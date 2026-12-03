@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.AuxiliaryRepairMass
-import combinatorics.contingency_tables.sampling.FirstPaperContextBox
-import combinatorics.contingency_tables.transport.IntegerTransportCoefficient
+import Combinatorics.ContingencyTables.Transport.AuxiliaryRepairMass
+import Combinatorics.ContingencyTables.Sampling.FirstPaperContextBox
+import Combinatorics.ContingencyTables.Transport.IntegerTransportCoefficient
 
 namespace OAI
 

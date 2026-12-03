@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.FiniteRadialTestEnergy
-import measure_theory.falconer.measures.ExtendedDensityNorm
+import MeasureTheory.Falconer.Radial.FiniteRadialTestEnergy
+import MeasureTheory.Falconer.Measures.ExtendedDensityNorm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundMainPrefixLimitActionLaws
-import set_theory.partition_principle.geometry.GroundTaskBearingRectangles
+import SetTheory.PartitionPrinciple.Forcing.GroundMainPrefixLimitActionLaws
+import SetTheory.PartitionPrinciple.Geometry.GroundTaskBearingRectangles
 
 namespace OAI
 

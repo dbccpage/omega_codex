@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.UniqueTrace
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.UniqueTrace
 
 namespace OAI
 

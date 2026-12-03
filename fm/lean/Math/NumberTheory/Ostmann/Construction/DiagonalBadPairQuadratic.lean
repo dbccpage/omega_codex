@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DiagonalBadPairInverse
+import NumberTheory.Ostmann.Construction.DiagonalBadPairInverse
 
 namespace OAI
 

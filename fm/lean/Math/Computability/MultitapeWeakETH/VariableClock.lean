@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.SparseClock
-import computability.multitape_weak_eth.SearchWidth
-import computability.integer_multiplication.code.CodePolyBasic
+import Computability.MultitapeWeakETH.SparseClock
+import Computability.MultitapeWeakETH.SearchWidth
+import Computability.IntegerMultiplication.Code.CodePolyBasic
 
 /-! # Charging the traversal and the sparse searches to the original variable count -/
 

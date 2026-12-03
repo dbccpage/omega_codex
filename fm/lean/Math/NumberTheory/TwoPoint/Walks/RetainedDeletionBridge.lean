@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.RetainedNumericalPrefix
-import number_theory.two_point.bounds.SourceDeletionTerms
-import number_theory.two_point.bounds.DivisorEndpointSymmetry
+import NumberTheory.TwoPoint.Walks.RetainedNumericalPrefix
+import NumberTheory.TwoPoint.Bounds.SourceDeletionTerms
+import NumberTheory.TwoPoint.Bounds.DivisorEndpointSymmetry
 
 namespace OAI
 

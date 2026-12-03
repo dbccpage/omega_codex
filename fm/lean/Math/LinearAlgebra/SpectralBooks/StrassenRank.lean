@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.GroundFieldComparison
-import linear_algebra.spectral_books.CutSpectrum
-import linear_algebra.spectral_books.PowerThreshold
-import linear_algebra.spectral_books.RankLimit
+import LinearAlgebra.SpectralBooks.GroundFieldComparison
+import LinearAlgebra.SpectralBooks.CutSpectrum
+import LinearAlgebra.SpectralBooks.PowerThreshold
+import LinearAlgebra.SpectralBooks.RankLimit
 
 namespace OAI
 /-!

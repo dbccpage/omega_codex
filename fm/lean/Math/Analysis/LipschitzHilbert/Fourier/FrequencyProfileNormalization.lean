@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.FrequencyKernelTranslations
-import analysis.lipschitz_hilbert.estimates.UniformTranslatedProfileBounds
+import Analysis.LipschitzHilbert.Fourier.FrequencyKernelTranslations
+import Analysis.LipschitzHilbert.Estimates.UniformTranslatedProfileBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SequentialLaw
-import combinatorics.ramsey_five.entropy.FinitePiLaw
+import Combinatorics.RamseyFive.Entropy.SequentialLaw
+import Combinatorics.RamseyFive.Entropy.FinitePiLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketAugmentPath
-import optimization.linear_programming.price_game.MarketDenominator
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.PriceGame.MarketAugmentPath
+import Optimization.LinearProgramming.PriceGame.MarketDenominator
+import Optimization.LinearProgramming.RAM.Basic
 import Mathlib.Data.Rat.Lemmas
 import Mathlib.Data.Int.Order.Lemmas
 

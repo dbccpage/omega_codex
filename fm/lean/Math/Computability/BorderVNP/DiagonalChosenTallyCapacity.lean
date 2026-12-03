@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAssignedPowerBounds
-import computability.border_vnp.DiagonalJointPacketOccurrences
+import Computability.BorderVNP.DiagonalAssignedPowerBounds
+import Computability.BorderVNP.DiagonalJointPacketOccurrences
 
 /-! # All numerical inputs of the native residue reader on the selected schedule -/
 

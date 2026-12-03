@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPrimitiveWords
+import Hierarchy.DescentOrdinaryPrimitiveWords
 
 namespace OAI
 /-! # Primitive scalar codes at the authentic batched reset -/

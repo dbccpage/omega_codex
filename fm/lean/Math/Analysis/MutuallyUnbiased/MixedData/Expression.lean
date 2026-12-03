@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.mixed_data.Sources
-import analysis.mutually_unbiased.mixed_data.Targets
+import Analysis.MutuallyUnbiased.MixedData.Sources
+import Analysis.MutuallyUnbiased.MixedData.Targets
 
 namespace OAI
 

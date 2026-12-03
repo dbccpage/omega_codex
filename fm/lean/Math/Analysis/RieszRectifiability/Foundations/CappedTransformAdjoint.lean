@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CappedPairingSymmetrization
+import Analysis.RieszRectifiability.Kernel.CappedPairingSymmetrization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenSignedPacketGeometry
-import computability.border_vnp.PackedFrozenSignedEmitter
-import computability.border_vnp.CellPacketGeometryOriginalDelivery
+import Computability.BorderVNP.PackedFrozenSignedPacketGeometry
+import Computability.BorderVNP.PackedFrozenSignedEmitter
+import Computability.BorderVNP.CellPacketGeometryOriginalDelivery
 
 /-! # Original delivery keys in the signed native packet's real cells -/
 

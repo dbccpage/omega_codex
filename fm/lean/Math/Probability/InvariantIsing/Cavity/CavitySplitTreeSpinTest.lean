@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySplitSpinTest
-import probability.invariant_ising.cavity.CavityTreeFullRegular
-import probability.invariant_ising.cavity.CavityUniformTreeLimit
+import Probability.InvariantIsing.Cavity.CavitySplitSpinTest
+import Probability.InvariantIsing.Cavity.CavityTreeFullRegular
+import Probability.InvariantIsing.Cavity.CavityUniformTreeLimit
 
 namespace OAI
 

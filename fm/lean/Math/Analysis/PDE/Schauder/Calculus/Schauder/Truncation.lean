@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Cutoff
+import Analysis.PDE.Schauder.Calculus.Schauder.Cutoff
 
 /-! Globally smooth, even far-field Newtonian kernels and their odd derivatives. -/
 

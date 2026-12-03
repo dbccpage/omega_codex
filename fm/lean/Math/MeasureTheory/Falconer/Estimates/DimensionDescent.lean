@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ChargedPlane
+import MeasureTheory.Falconer.Estimates.ChargedPlane
 
 namespace OAI
 

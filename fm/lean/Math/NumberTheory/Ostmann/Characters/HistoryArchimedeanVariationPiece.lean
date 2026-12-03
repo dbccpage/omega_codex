@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.HistoryArchimedeanVariationChain
-import number_theory.ostmann.characters.HistoryArchimedeanVariationWindow
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationChain
+import NumberTheory.Ostmann.Characters.HistoryArchimedeanVariationWindow
 
 namespace OAI
 

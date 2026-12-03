@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.AllocatedOriginalCommonResources
-import combinatorics.progressions.estimates.AllocatedUniformCommonCover
-import combinatorics.progressions.probability.FullScalarCubeWindowLaw
+import Combinatorics.Progressions.Estimates.AllocatedOriginalCommonResources
+import Combinatorics.Progressions.Estimates.AllocatedUniformCommonCover
+import Combinatorics.Progressions.Probability.FullScalarCubeWindowLaw
 
 namespace OAI
 

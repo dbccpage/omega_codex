@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexRatedSelection
-import computability.vpvnp.PairVirtualRootPayload
+import Computability.VPVNP.PairVertexRatedSelection
+import Computability.VPVNP.PairVirtualRootPayload
 
 /-! # Shared wire choices and physical memory of the rated branch -/
 

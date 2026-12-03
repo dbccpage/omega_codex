@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.ExtensionLaw
+import Combinatorics.IndependentSets.Reduction.ExtensionLaw
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.analysis.InterpolationPotential
-import probability.log_concave.sampling.ConditionalSlotEmbedding
-import probability.log_concave.jet_estimates.PolyC1
+import Probability.LogConcave.Analysis.InterpolationPotential
+import Probability.LogConcave.Sampling.ConditionalSlotEmbedding
+import Probability.LogConcave.JetEstimates.PolyC1
 
 namespace OAI
 

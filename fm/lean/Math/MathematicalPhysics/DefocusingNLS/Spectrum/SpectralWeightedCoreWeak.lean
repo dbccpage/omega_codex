@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicCoreInverse
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeakSubsequence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicCoreInverse
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeakSubsequence
 
 namespace OAI
 

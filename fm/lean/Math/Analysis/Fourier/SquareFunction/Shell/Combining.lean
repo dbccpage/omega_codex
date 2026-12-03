@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.shell.Projection
+import Analysis.Fourier.SquareFunction.Shell.Projection
 
 open OAI.Analysis.Fourier.Wave
 

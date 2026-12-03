@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ProxyRangeSafetySteps
+import Optimization.LinearProgramming.Compression.ProxyRangeSafetySteps
 
 /-! All-register correctness of the capped upward/downward binary logarithm
 range computation. The first power above the input may be squared once; its

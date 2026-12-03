@@ -1,6 +1,6 @@
-import probability.sle.angle.AngleEigenMoment
-import probability.sle.angle.AngleMomentUniqueness
-import probability.sle.angle.AngleSpectralLaw
+import Probability.SLE.Angle.AngleEigenMoment
+import Probability.SLE.Angle.AngleMomentUniqueness
+import Probability.SLE.Angle.AngleSpectralLaw
 
 namespace OAI
 

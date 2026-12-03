@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.GaussianMoments
+import MathematicalPhysics.CriticalSK.GaussianMoments
 
 namespace OAI
 

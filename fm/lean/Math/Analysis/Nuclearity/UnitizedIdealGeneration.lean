@@ -1,6 +1,6 @@
-import analysis.nuclearity.IdealInIdeal
-import analysis.nuclearity.UnitizedTensorElementary
-import analysis.nuclearity.ElementaryGeneratedIdeal
+import Analysis.Nuclearity.IdealInIdeal
+import Analysis.Nuclearity.UnitizedTensorElementary
+import Analysis.Nuclearity.ElementaryGeneratedIdeal
 
 namespace OAI
 

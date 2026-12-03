@@ -1,5 +1,5 @@
-import analysis.markov_type.CoefficientBlockGain
-import analysis.markov_type.TriangularQuotient
+import Analysis.MarkovType.CoefficientBlockGain
+import Analysis.MarkovType.TriangularQuotient
 
 namespace OAI
 

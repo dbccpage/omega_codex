@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.PermSwitch
+import Geometry.HyperbolicGroups.PermSwitch
 
 namespace OAI
 

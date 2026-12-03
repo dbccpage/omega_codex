@@ -1,5 +1,5 @@
-import geometry.einstein_four.WeylNormal
-import geometry.einstein_four.FrameCurvature
+import Geometry.EinsteinFour.WeylNormal
+import Geometry.EinsteinFour.FrameCurvature
 
 namespace OAI
 

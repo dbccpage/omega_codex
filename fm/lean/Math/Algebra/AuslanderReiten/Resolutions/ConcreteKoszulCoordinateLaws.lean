@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.resolutions.ConcreteKoszulRow
-import algebra.auslander_reiten.resolutions.ConcreteKoszulColumn
-import algebra.auslander_reiten.cones.ConcreteTwoConeCoordinates
+import Algebra.AuslanderReiten.Resolutions.ConcreteKoszulRow
+import Algebra.AuslanderReiten.Resolutions.ConcreteKoszulColumn
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeCoordinates
 
 namespace OAI
 

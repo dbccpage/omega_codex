@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverHeckeCorrespondence
-import computability.border_vnp.CoverFrameCompactness
+import Computability.BorderVNP.CoverHeckeCorrespondence
+import Computability.BorderVNP.CoverFrameCompactness
 import Mathlib.Topology.Algebra.Group.Quotient
 
 /-!

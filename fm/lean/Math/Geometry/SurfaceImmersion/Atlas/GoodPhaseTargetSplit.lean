@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GoodPhaseCover
-import geometry.surface_immersion.geometry.SplitSupportedTarget
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseCover
+import Geometry.SurfaceImmersion.Geometry.SplitSupportedTarget
 
 namespace OAI
 

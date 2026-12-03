@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ScaleTransfer
+import Combinatorics.SquareDifference.ScaleTransfer
 
 namespace OAI
 

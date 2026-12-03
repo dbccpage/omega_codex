@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianPatternRotation
-import probability.invariant_ising.cavity.CavityQuadraticCompression
-import probability.invariant_ising.pressure.RandomOrbitLaw
+import Probability.InvariantIsing.Gaussian.GaussianPatternRotation
+import Probability.InvariantIsing.Cavity.CavityQuadraticCompression
+import Probability.InvariantIsing.Pressure.RandomOrbitLaw
 
 namespace OAI
 

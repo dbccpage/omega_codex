@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ClassTwoExteriorBracket
-import group_theory.polycyclic_recognition.algebra.ScalarExteriorSurjection
+import GroupTheory.PolycyclicRecognition.Algebra.ClassTwoExteriorBracket
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarExteriorSurjection
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 namespace OAI

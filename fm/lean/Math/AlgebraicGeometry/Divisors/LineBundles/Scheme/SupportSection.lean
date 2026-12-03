@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportSectionCup
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.SectionGerm
-import algebraic_geometry.divisors.line_bundles.RegularDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportSectionCup
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.SectionGerm
+import AlgebraicGeometry.Divisors.LineBundles.RegularDivisor
 
 /-! # Support Section -/
 

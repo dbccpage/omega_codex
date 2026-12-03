@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.EnergyLocality
-import analysis.hodge_theory.decomposition.ChartEnergy
-import analysis.hodge_theory.decomposition.SchwartzLocalization
-import analysis.hodge_theory.decomposition.ChartCoefficientFaithful
+import Analysis.HodgeTheory.Decomposition.EnergyLocality
+import Analysis.HodgeTheory.Decomposition.ChartEnergy
+import Analysis.HodgeTheory.Decomposition.SchwartzLocalization
+import Analysis.HodgeTheory.Decomposition.ChartCoefficientFaithful
 
 /-! # Smooth Energy Localization -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedFixedKernelCover
-import combinatorics.progressions.linear.AnisotropicGoodKernelComparison
+import Combinatorics.Progressions.Linear.AllocatedFixedKernelCover
+import Combinatorics.Progressions.Linear.AnisotropicGoodKernelComparison
 
 namespace OAI
 

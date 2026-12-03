@@ -1,4 +1,4 @@
-import geometry.relativity.cks.SphereConeChart
+import Geometry.Relativity.CKS.SphereConeChart
 
 namespace OAI
 

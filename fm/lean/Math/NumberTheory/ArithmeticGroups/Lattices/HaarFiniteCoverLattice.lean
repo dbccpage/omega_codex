@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.compact.QuotientLattice
+import NumberTheory.ArithmeticGroups.Lattices.Compact.QuotientLattice
 
 /-! # Haar Finite Cover Lattice -/
 

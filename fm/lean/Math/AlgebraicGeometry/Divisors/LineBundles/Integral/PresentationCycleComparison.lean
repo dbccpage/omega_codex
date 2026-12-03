@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.PresentationCanonicalGenerator
+import AlgebraicGeometry.Divisors.LineBundles.PresentationCanonicalGenerator
 
 /-! # Presentation Cycle Comparison -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.DivergenceMap
+import Combinatorics.SharpRamsey.Exposure.DivergenceMap
 
 namespace OAI
 

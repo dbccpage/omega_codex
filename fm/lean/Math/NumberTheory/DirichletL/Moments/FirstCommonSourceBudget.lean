@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceAllocatedInput
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceAllocationControl
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceAllocatedInput
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceAllocationControl
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeightedPairing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeightedPairing
 
 namespace OAI
 

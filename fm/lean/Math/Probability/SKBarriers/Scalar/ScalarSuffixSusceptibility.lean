@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarCDFLimit
-import probability.sk_barriers.scalar.ScalarSplit
-import probability.sk_barriers.scalar.ScalarSusceptibilitySum
-import probability.sk_barriers.scalar.ScalarHierarchyAverageAlgebra
+import Probability.SKBarriers.Scalar.ScalarCDFLimit
+import Probability.SKBarriers.Scalar.ScalarSplit
+import Probability.SKBarriers.Scalar.ScalarSusceptibilitySum
+import Probability.SKBarriers.Scalar.ScalarHierarchyAverageAlgebra
 
 namespace OAI
 

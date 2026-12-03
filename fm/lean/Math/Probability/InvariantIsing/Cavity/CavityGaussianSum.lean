@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianAffineImage
+import Probability.InvariantIsing.Cavity.CavityGaussianAffineImage
 import Mathlib.Probability.Independence.CharacteristicFunction
 
 namespace OAI

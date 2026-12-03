@@ -1,4 +1,4 @@
-import geometry.rcd.heat.DiscreteGaussianComparison
+import Geometry.RCD.Heat.DiscreteGaussianComparison
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 
 namespace OAI

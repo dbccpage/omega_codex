@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideHost
-import hierarchy.TaggedWideStack
-import hierarchy.TaggedShorterBatchHost
+import Hierarchy.TaggedWideHost
+import Hierarchy.TaggedWideStack
+import Hierarchy.TaggedShorterBatchHost
 
 namespace OAI
 /-! # Installing the finite menu's physical compactors at the shared host pins -/

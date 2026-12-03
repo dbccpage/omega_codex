@@ -1,5 +1,5 @@
-import hierarchy.DescentMatchedPanelTags
-import hierarchy.DescentNamedPublicActor
+import Hierarchy.DescentMatchedPanelTags
+import Hierarchy.DescentNamedPublicActor
 
 namespace OAI
 /-! # Operand panels on the original board selected by the calendar -/

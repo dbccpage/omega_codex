@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.TestDensity
-import analysis.pde.weak.elliptic.Product
+import Analysis.PDE.Weak.Boundary.TestDensity
+import Analysis.PDE.Weak.Elliptic.Product
 
 /-! Mixed distributional derivatives recover the normal derivatives of
 the tangential components of an H¹ gradient. -/

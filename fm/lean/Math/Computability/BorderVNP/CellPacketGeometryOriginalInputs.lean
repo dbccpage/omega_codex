@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryOriginalRoster
+import Computability.BorderVNP.CellPacketGeometryOriginalRoster
 
 /-! # Inputs for the original private-box directory of a packed history -/
 

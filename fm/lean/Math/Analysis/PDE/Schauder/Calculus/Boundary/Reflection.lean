@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Compact
+import Analysis.PDE.Schauder.Calculus.Schauder.Compact
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 /-! Reflection and the zero-trace Hölder extension at a flat boundary. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientSpecLimit
-import algebraic_geometry.abelian_moduli.reference_family.LimitBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientSpecLimit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LimitBaseChange
 
 /-! # Coefficient Limit -/
 

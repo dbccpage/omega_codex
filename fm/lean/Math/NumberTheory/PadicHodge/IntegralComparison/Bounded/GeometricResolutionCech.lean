@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainMixedNaturality
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainCoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.presentation.GeometricRefinement
-import number_theory.padic_hodge.integral_comparison.bounded_frame.ResolutionCohomology
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallinePullback
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainMixedNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainCoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.GeometricRefinement
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallinePullback
 
 /-! # Geometric Resolution Cech -/
 

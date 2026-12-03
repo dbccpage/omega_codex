@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateRootCount
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceMean
-import combinatorics.balanced_ryser.probability.PatternMomentModel
-import combinatorics.balanced_ryser.probability.RootPatternModel
+import Combinatorics.BalancedRyser.Candidates.CandidateRootCount
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceMean
+import Combinatorics.BalancedRyser.Probability.PatternMomentModel
+import Combinatorics.BalancedRyser.Probability.RootPatternModel
 
 namespace OAI
 

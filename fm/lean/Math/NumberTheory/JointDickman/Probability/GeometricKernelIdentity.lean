@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.GeometricCoarseKernel
+import NumberTheory.JointDickman.Probability.GeometricCoarseKernel
 
 namespace OAI
 

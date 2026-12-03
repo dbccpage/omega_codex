@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteFamilyComposition
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationSubunit
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteFamilyComposition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationSubunit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialEquation
 
 namespace OAI
 

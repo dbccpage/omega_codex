@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.RestrictionProjective
-import algebra.auslander_reiten.complete.CompleteShiftDual
+import Algebra.AuslanderReiten.Homology.RestrictionProjective
+import Algebra.AuslanderReiten.Complete.CompleteShiftDual
 
 namespace OAI
 

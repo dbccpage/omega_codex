@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenPhysicalEpoch
-import computability.border_vnp.ShortenEpochRoundHistory
-import computability.border_vnp.ShortenEpochRoundCatalog
-import computability.border_vnp.ShortenEpochRoundPlacedInitial
+import Computability.BorderVNP.ShortenPhysicalEpoch
+import Computability.BorderVNP.ShortenEpochRoundHistory
+import Computability.BorderVNP.ShortenEpochRoundCatalog
+import Computability.BorderVNP.ShortenEpochRoundPlacedInitial
 
 /-!
 # Closing the one-epoch site estimate on actual physical histories

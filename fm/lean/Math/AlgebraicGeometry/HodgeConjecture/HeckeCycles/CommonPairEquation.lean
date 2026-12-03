@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.PairEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonWittEvaluation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.PairEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonWittEvaluation
 
 /-! # Common Pair Equation -/
 

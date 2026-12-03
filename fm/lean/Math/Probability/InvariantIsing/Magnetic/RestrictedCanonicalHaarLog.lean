@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCanonicalHaarLog
-import probability.invariant_ising.magnetic.RestrictedHaarLogObservable
-import probability.invariant_ising.magnetic.RestrictedRotationProbability
+import Probability.InvariantIsing.Cavity.CavityCanonicalHaarLog
+import Probability.InvariantIsing.Magnetic.RestrictedHaarLogObservable
+import Probability.InvariantIsing.Magnetic.RestrictedRotationProbability
 
 namespace OAI
 

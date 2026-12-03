@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.cocycles.SourceCocycleNaturality
-import algebra.auslander_reiten.stable.StableExtPrecomp
-import algebra.auslander_reiten.hom_complex.PositiveFullHomExt
+import Algebra.AuslanderReiten.Cocycles.SourceCocycleNaturality
+import Algebra.AuslanderReiten.Stable.StableExtPrecomp
+import Algebra.AuslanderReiten.HomComplex.PositiveFullHomExt
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ParametricIntegralAt
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AnalyticElimination
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.MaximalRank
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ParametricIntegralAt
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AnalyticElimination
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.MaximalRank
 import Mathlib.LinearAlgebra.Determinant
 
 /-! # Jacobian -/

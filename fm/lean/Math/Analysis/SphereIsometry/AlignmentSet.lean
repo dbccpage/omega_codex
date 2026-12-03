@@ -1,5 +1,5 @@
-import analysis.sphere_isometry.ExtremalPropagation
-import analysis.sphere_isometry.InvariantConvexSet
+import Analysis.SphereIsometry.ExtremalPropagation
+import Analysis.SphereIsometry.InvariantConvexSet
 
 namespace OAI
 

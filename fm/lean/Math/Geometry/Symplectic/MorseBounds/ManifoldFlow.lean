@@ -1,5 +1,5 @@
-import geometry.symplectic.morse_bounds.SmoothODE
-import geometry.symplectic.morse_bounds.Dynamics
+import Geometry.Symplectic.MorseBounds.SmoothODE
+import Geometry.Symplectic.MorseBounds.Dynamics
 
 namespace OAI
 

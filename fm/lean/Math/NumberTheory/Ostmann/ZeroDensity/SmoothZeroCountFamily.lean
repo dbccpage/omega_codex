@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SmoothExplicitFormulaCore
-import number_theory.ostmann.zero_density.PrimitiveCharacterCard
+import NumberTheory.Ostmann.ZeroDensity.SmoothExplicitFormulaCore
+import NumberTheory.Ostmann.ZeroDensity.PrimitiveCharacterCard
 
 namespace OAI
 

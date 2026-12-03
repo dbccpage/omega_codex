@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.finite.Colength
-import algebraic_geometry.cycle_class.thom.SemilocalLength
-import algebraic_geometry.cycle_class.thom.finite.Normalization
+import AlgebraicGeometry.CycleClass.Thom.Finite.Colength
+import AlgebraicGeometry.CycleClass.Thom.SemilocalLength
+import AlgebraicGeometry.CycleClass.Thom.Finite.Normalization
 
 /-! # Local -/
 

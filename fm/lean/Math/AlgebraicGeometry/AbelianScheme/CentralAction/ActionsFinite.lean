@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.AlbaneseFinite
-import algebraic_geometry.abelian_scheme.central_action.FiniteOrderAlgebra
+import AlgebraicGeometry.AbelianScheme.CentralAction.AlbaneseFinite
+import AlgebraicGeometry.AbelianScheme.CentralAction.FiniteOrderAlgebra
 
 /-! # Actions Finite -/
 

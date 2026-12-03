@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.recorder_boxes.Branches
+import Geometry.RecorderBoxes.Branches
 
 namespace OAI
 

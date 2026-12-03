@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Polynomial.Homogenize
-import analysis.laughlin.pair.AffinePolynomial
+import Analysis.Laughlin.Pair.AffinePolynomial
 
 namespace OAI
 

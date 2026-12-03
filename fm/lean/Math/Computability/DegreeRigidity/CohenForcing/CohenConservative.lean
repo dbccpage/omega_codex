@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenRun
-import computability.degree_rigidity.set_models.ConservativeExtension
+import Computability.DegreeRigidity.CohenForcing.CohenRun
+import Computability.DegreeRigidity.SetModels.ConservativeExtension
 
 namespace OAI
 

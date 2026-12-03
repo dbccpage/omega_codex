@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitProbeTags
+import Optimization.LinearProgramming.Lattice.BitProbeTags
 
 /-! The literal transition between maximum-coordinate queries. -/
 namespace OAI

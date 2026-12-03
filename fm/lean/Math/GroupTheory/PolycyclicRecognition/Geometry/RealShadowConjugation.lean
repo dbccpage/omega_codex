@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.RealShadowCartan
-import group_theory.polycyclic_recognition.geometry.ConjugationFlow
-import group_theory.polycyclic_recognition.geometry.RealNormedLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.RealShadowCartan
+import GroupTheory.PolycyclicRecognition.Geometry.ConjugationFlow
+import GroupTheory.PolycyclicRecognition.Geometry.RealNormedLieAlgebra
 
 namespace OAI
 

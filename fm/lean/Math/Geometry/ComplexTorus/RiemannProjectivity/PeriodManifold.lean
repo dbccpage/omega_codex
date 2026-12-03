@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ManifoldProjective
-import geometry.complex_torus.riemann_projectivity.SmoothProjectiveModel
+import Geometry.ComplexTorus.RiemannProjectivity.ManifoldProjective
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothProjectiveModel
 
 /-! # Period Manifold -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.LaplaceTail
+import NumberTheory.JointDickman.Analysis.LaplaceTail
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

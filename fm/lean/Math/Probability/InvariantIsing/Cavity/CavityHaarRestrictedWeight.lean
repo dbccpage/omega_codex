@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarSpinModel
-import probability.invariant_ising.cavity.CavityRestrictedFactor
+import Probability.InvariantIsing.Cavity.CavityHaarSpinModel
+import Probability.InvariantIsing.Cavity.CavityRestrictedFactor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseNormalNeighborhood
-import geometry.surface_immersion.geometry.PreferredNormalDiskGluing
-import geometry.surface_immersion.atlas.ImmersedAtlasNormal
+import Geometry.SurfaceImmersion.Atlas.PhaseNormalNeighborhood
+import Geometry.SurfaceImmersion.Geometry.PreferredNormalDiskGluing
+import Geometry.SurfaceImmersion.Atlas.ImmersedAtlasNormal
 
 namespace OAI
 

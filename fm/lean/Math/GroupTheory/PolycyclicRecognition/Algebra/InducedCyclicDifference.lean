@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.InducedTranslationAugmentation
-import group_theory.polycyclic_recognition.finiteness.CyclicExtensionFiniteness
-import group_theory.polycyclic_recognition.finiteness.InducedCohomologyDifference
+import GroupTheory.PolycyclicRecognition.Finiteness.InducedTranslationAugmentation
+import GroupTheory.PolycyclicRecognition.Finiteness.CyclicExtensionFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.InducedCohomologyDifference
 
 namespace OAI
 

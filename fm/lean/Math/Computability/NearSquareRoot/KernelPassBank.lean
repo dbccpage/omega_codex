@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPass
+import Computability.NearSquareRoot.KernelPass
 import Mathlib.Algebra.BigOperators.Fin
 
 /-! # Exact execution of finite stream row banks

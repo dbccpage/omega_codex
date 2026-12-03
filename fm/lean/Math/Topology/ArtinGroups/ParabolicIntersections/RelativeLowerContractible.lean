@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.RelativeEligibleBlocks
-import topology.artin_groups.parabolic_intersections.RelativeNullBlockData
-import topology.artin_groups.parabolic_intersections.PointedSpecialResidue
+import Topology.ArtinGroups.ParabolicIntersections.RelativeEligibleBlocks
+import Topology.ArtinGroups.ParabolicIntersections.RelativeNullBlockData
+import Topology.ArtinGroups.ParabolicIntersections.PointedSpecialResidue
 
 namespace OAI
 

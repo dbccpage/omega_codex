@@ -1,5 +1,5 @@
-import computability.border_vnp.ModelGateExtension
-import computability.vpvnp.CircuitSize
+import Computability.BorderVNP.ModelGateExtension
+import Computability.VPVNP.CircuitSize
 import Mathlib.Data.Nat.Size
 
 /-! # Shared arithmetic gates for powers with an input exponent

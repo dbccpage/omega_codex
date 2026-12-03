@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PacketWord
-import topology.artin_groups.harmonic.ArtinAction
+import Topology.ArtinGroups.Harmonic.PacketWord
+import Topology.ArtinGroups.Harmonic.ArtinAction
 
 namespace OAI
 

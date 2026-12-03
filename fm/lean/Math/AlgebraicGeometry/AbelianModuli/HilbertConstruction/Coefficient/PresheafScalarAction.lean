@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheafFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarRingAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheafFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarRingAction
 import Mathlib.CategoryTheory.Linear.FunctorCategory
 
 /-! # Presheaf Scalar Action -/

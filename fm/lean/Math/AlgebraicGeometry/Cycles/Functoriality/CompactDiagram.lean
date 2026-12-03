@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.CycleOpenProjection
+import AlgebraicGeometry.Cycles.Functoriality.CycleOpenProjection
 
 /-! # Compact Diagram -/
 

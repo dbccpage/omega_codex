@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.SphericalLongest
+import Topology.ArtinGroups.Harmonic.SphericalLongest
 
 namespace OAI
 

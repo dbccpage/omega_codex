@@ -1,7 +1,7 @@
-import analysis.triangular.construction.FiniteSystem
-import analysis.triangular.construction.FiniteAssembly
-import analysis.triangular.construction.FiniteTargetBridge
-import analysis.triangular.construction.TailInterpolation
+import Analysis.Triangular.Construction.FiniteSystem
+import Analysis.Triangular.Construction.FiniteAssembly
+import Analysis.Triangular.Construction.FiniteTargetBridge
+import Analysis.Triangular.Construction.TailInterpolation
 
 namespace OAI
 

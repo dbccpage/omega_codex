@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.TensorOverBaseProjectives
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.TensorOverBaseProjectives
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Restriction Projectives -/

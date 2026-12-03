@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCharacterGlobalZeros
-import number_theory.two_point.short_intervals.MRTCharacterStripBound
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterGlobalZeros
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterStripBound
 
 namespace OAI
 

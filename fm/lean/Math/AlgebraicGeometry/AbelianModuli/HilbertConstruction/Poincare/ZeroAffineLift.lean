@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AffineZeroPoint
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AffineZeroPoint
 
 /-! # Zero Affine Lift -/
 

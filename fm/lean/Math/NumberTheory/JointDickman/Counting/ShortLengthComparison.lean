@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinShortComparison
+import NumberTheory.JointDickman.Analysis.MellinShortComparison
 
 namespace OAI
 

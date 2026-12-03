@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.NeighborhoodPullback
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleReduced
-import algebraic_geometry.pel_moduli.integral_model.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.NeighborhoodPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleReduced
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
 
 /-! # Etale Cover Base Change -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.product.ChartRetractionRestriction
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductRetractionConormal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.ChartRetractionRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductRetractionConormal
 
 /-! # Chart Group Retraction Restriction -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryNativePlaces
-import computability.border_vnp.CellPacketGeometryTerminalFeeds
-import computability.border_vnp.CellPacketGeometrySignedReports
+import Computability.BorderVNP.CellPacketGeometryNativePlaces
+import Computability.BorderVNP.CellPacketGeometryTerminalFeeds
+import Computability.BorderVNP.CellPacketGeometrySignedReports
 
 /-! # The actual ordered signed descriptor operand at every packet placement -/
 

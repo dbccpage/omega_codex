@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.FilteredReesDerivation
-import algebraic_geometry.stable_coordinate.FiltrationDerivationShift
-import algebraic_geometry.stable_coordinate.CoordinateDerivation
+import AlgebraicGeometry.StableCoordinate.FilteredReesDerivation
+import AlgebraicGeometry.StableCoordinate.FiltrationDerivationShift
+import AlgebraicGeometry.StableCoordinate.CoordinateDerivation
 
 namespace OAI
 

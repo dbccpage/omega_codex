@@ -1,13 +1,13 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedResolvent
-import geometry.prescribed_potential.QuantitativeResolvent
-import geometry.prescribed_ricci.CurvatureCompactBounds
-import geometry.prescribed_ricci.KahlerL2Comparison
-import geometry.prescribed_ricci.MatrixComponentBounds
-import geometry.prescribed_ricci.MongeAmpereC0
-import geometry.prescribed_ricci.UniformMetricBounds
-import geometry.prescribed_potential.RealSmoothOperator
-import geometry.prescribed_potential.VolumePath
+import Geometry.PrescribedPotential.CompletedResolvent
+import Geometry.PrescribedPotential.QuantitativeResolvent
+import Geometry.PrescribedRicci.CurvatureCompactBounds
+import Geometry.PrescribedRicci.KahlerL2Comparison
+import Geometry.PrescribedRicci.MatrixComponentBounds
+import Geometry.PrescribedRicci.MongeAmpereC0
+import Geometry.PrescribedRicci.UniformMetricBounds
+import Geometry.PrescribedPotential.RealSmoothOperator
+import Geometry.PrescribedPotential.VolumePath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.CoefficientPolynomials
-import algebraic_geometry.comparison.betti.HomogeneousPolynomialScaling
+import AlgebraicGeometry.Comparison.Betti.Laurent.CoefficientPolynomials
+import AlgebraicGeometry.Comparison.Betti.HomogeneousPolynomialScaling
 
 /-! # Normalized Homogeneous Polynomials -/
 

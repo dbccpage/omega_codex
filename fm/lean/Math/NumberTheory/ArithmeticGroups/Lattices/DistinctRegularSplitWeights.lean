@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.KillingSplit
+import NumberTheory.ArithmeticGroups.Lattices.KillingSplit
 
 /-! # Distinct Regular Split Weights -/
 

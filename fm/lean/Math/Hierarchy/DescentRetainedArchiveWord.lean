@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPrimitiveAtHome
-import hierarchy.DescentRetainedCompactHost
+import Hierarchy.DescentCalendarPrimitiveAtHome
+import Hierarchy.DescentRetainedCompactHost
 
 namespace OAI
 /-! # All occupied and padded rows of the reset’s retained archive -/

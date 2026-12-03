@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ReflectedAnnuli
-import number_theory.dirichlet_l.moments.ReflectionDeletion
+import NumberTheory.DirichletL.Moments.ReflectedAnnuli
+import NumberTheory.DirichletL.Moments.ReflectionDeletion
 
 namespace OAI
 

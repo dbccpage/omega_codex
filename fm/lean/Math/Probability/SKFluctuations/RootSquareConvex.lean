@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarIntervalStrictArea
+import Probability.SKFluctuations.ScalarIntervalStrictArea
 
 namespace OAI
 

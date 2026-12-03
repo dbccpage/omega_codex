@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.GraphFillingDisks
-import analysis.circle_domains.transfer.GridCoordinateFilling
-import analysis.circle_domains.sobolev.SmoothMeanPhysicalBranches
+import Analysis.CircleDomains.Topology.GraphFillingDisks
+import Analysis.CircleDomains.Transfer.GridCoordinateFilling
+import Analysis.CircleDomains.Sobolev.SmoothMeanPhysicalBranches
 
 namespace OAI
 

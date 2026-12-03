@@ -1,6 +1,6 @@
-import computability.depth_three.TapeRouting
-import computability.depth_three.TapeUnary
-import computability.depth_three.TapeCopy
+import Computability.DepthThree.TapeRouting
+import Computability.DepthThree.TapeUnary
+import Computability.DepthThree.TapeCopy
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

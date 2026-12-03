@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.QuadraticCrosscapNormalForm
-import geometry.surface_immersion.whitney.SurfaceQuadraticDoubleChart
+import Geometry.SurfaceImmersion.Whitney.QuadraticCrosscapNormalForm
+import Geometry.SurfaceImmersion.Whitney.SurfaceQuadraticDoubleChart
 
 namespace OAI
 

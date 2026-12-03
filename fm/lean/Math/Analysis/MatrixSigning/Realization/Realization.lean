@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.FoldRoutine
-import analysis.matrix_signing.encoding.WirePrimitives
+import Analysis.MatrixSigning.Realization.FoldRoutine
+import Analysis.MatrixSigning.Encoding.WirePrimitives
 
 namespace OAI
 

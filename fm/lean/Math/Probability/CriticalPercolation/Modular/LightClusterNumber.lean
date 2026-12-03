@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.clusters.GraphErgodicity
-import probability.critical_percolation.criticality.InvariantFiniteSets
-import probability.critical_percolation.modular.ClusterDiscrepancy
-import probability.critical_percolation.modular.ModularSuperlevels
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Clusters.GraphErgodicity
+import Probability.CriticalPercolation.Criticality.InvariantFiniteSets
+import Probability.CriticalPercolation.Modular.ClusterDiscrepancy
+import Probability.CriticalPercolation.Modular.ModularSuperlevels
 
 namespace OAI
 

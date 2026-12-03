@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedWorkInner
-import computability.border_vnp.PackedInheritedWorkSelectedFrames
-import computability.border_vnp.PackedInheritedWorkOuterPorts
+import Computability.BorderVNP.PackedInheritedWorkInner
+import Computability.BorderVNP.PackedInheritedWorkSelectedFrames
+import Computability.BorderVNP.PackedInheritedWorkOuterPorts
 
 /-! # The physical width compiler for the entire selected processor schedule -/
 

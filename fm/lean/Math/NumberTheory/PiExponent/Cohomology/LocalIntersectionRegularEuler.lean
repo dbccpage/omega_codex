@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.cohomology.LocalIntersectionEulerFiltration
-import number_theory.pi_exponent.local_algebra.LocalIntersectionDimensionOne
-import number_theory.pi_exponent.local_algebra.ParameterKilledFiniteLength
+import NumberTheory.PiExponent.Cohomology.LocalIntersectionEulerFiltration
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionDimensionOne
+import NumberTheory.PiExponent.LocalAlgebra.ParameterKilledFiniteLength
 
 namespace OAI
 

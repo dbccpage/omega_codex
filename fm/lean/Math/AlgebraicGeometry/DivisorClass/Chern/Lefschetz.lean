@@ -1,20 +1,20 @@
-import algebraic_geometry.divisor_class.chern.Line
-import algebraic_geometry.divisor_class.chern.ComponentProjectiveSpan
-import algebraic_geometry.betti.ProjectivePresentationCohomology
-import algebraic_geometry.divisor_class.chern.Iso
-import algebraic_geometry.divisor_class.chern.Component
-import algebraic_geometry.divisor_class.chern.WindingComparison
-import algebraic_geometry.divisor_class.chern.ConcreteResidue
-import algebraic_geometry.divisor_class.chern.SupportModel
-import algebraic_geometry.divisor_class.chern.SupportedDivisorSum
-import algebraic_geometry.divisor_class.chern.intrinsic.DivisorModel
-import algebraic_geometry.divisor_class.chern.ComponentThomComparison
-import algebraic_geometry.divisor_class.chern.positive.WindingNormalization
-import algebraic_geometry.divisor_class.chern.CircleEquatorOrientation
-import algebraic_geometry.divisor_class.chern.NormalGeometricTrace
-import algebraic_geometry.divisor_class.chern.OrientationCondition
-import algebraic_geometry.divisor_class.chern.NormalizedComparison
-import algebraic_geometry.divisor_class.chern.LocalProductCoefficientOne
+import AlgebraicGeometry.DivisorClass.Chern.Line
+import AlgebraicGeometry.DivisorClass.Chern.ComponentProjectiveSpan
+import AlgebraicGeometry.Betti.ProjectivePresentationCohomology
+import AlgebraicGeometry.DivisorClass.Chern.Iso
+import AlgebraicGeometry.DivisorClass.Chern.Component
+import AlgebraicGeometry.DivisorClass.Chern.WindingComparison
+import AlgebraicGeometry.DivisorClass.Chern.ConcreteResidue
+import AlgebraicGeometry.DivisorClass.Chern.SupportModel
+import AlgebraicGeometry.DivisorClass.Chern.SupportedDivisorSum
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.DivisorModel
+import AlgebraicGeometry.DivisorClass.Chern.ComponentThomComparison
+import AlgebraicGeometry.DivisorClass.Chern.Positive.WindingNormalization
+import AlgebraicGeometry.DivisorClass.Chern.CircleEquatorOrientation
+import AlgebraicGeometry.DivisorClass.Chern.NormalGeometricTrace
+import AlgebraicGeometry.DivisorClass.Chern.OrientationCondition
+import AlgebraicGeometry.DivisorClass.Chern.NormalizedComparison
+import AlgebraicGeometry.DivisorClass.Chern.LocalProductCoefficientOne
 
 /-! # Lefschetz -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompileXorSwap
-import computability.near_square_root.PhysicalWalshAgendaOps
-import computability.near_square_root.PhysicalWalshElementaryPrefix
+import Computability.NearSquareRoot.PhysicalWalshCompileXorSwap
+import Computability.NearSquareRoot.PhysicalWalshAgendaOps
+import Computability.NearSquareRoot.PhysicalWalshElementaryPrefix
 
 /-! # Charging a named compact-agenda prelude and its elementary bit passes -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldScalarOrder
-import probability.invariant_ising.fields.FieldScalarOverlap
-import probability.invariant_ising.fields.FieldEvenTransition
+import Probability.InvariantIsing.Fields.FieldScalarOrder
+import Probability.InvariantIsing.Fields.FieldScalarOverlap
+import Probability.InvariantIsing.Fields.FieldEvenTransition
 
 namespace OAI
 

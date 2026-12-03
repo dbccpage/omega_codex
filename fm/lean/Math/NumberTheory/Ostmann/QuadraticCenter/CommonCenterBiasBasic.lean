@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CommonCenterBiasJacobi
-import number_theory.ostmann.quadratic_center.KernelCharacterTransferBasic
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterBiasJacobi
+import NumberTheory.Ostmann.QuadraticCenter.KernelCharacterTransferBasic
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystStripDateEntry
-import hierarchy.ProtocolRAMCatalystStripLedgerReads
-import hierarchy.ProtocolRAMCatalystStripOwners
-import hierarchy.ProtocolRAMCatalystDateLive
+import Hierarchy.ProtocolRAMCatalystStripDateEntry
+import Hierarchy.ProtocolRAMCatalystStripLedgerReads
+import Hierarchy.ProtocolRAMCatalystStripOwners
+import Hierarchy.ProtocolRAMCatalystDateLive
 
 namespace OAI
 /-! # Signed catalyst rows issued by the actual payload attempt -/

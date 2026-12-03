@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedInversePieceCurve
-import analysis.circle_domains.sobolev.ComplexCoareaJacobian
+import Analysis.CircleDomains.Modulus.WeightedInversePieceCurve
+import Analysis.CircleDomains.Sobolev.ComplexCoareaJacobian
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.IsomorphicCenterPowerRoot
-import algebraic_geometry.resolution.blowups.WeightedGeneratorFamily
+import AlgebraicGeometry.Resolution.Blowups.IsomorphicCenterPowerRoot
+import AlgebraicGeometry.Resolution.Blowups.WeightedGeneratorFamily
 
 /-! # Coefficient Permissibility -/
 

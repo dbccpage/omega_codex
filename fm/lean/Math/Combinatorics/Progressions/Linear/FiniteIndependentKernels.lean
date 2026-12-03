@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ShiftedProductCoordinateLaw
+import Combinatorics.Progressions.Probability.ShiftedProductCoordinateLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticErrorPower
+import NumberTheory.Ostmann.Quadratic.QuadraticErrorPower
 
 namespace OAI
 

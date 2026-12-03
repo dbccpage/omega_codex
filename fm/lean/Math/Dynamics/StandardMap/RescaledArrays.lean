@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayAffinity
+import Dynamics.StandardMap.ArrayAffinity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularHeckeCharacter
+import NumberTheory.CubicMoment.Angular.AngularHeckeCharacter
 
 namespace OAI
 

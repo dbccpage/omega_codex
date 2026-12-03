@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.coefficients.IntrinsicCoefficientNeighborhood
-import geometry.nodal_sets.elliptic.SmallRoundPerturbation
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Coefficients.IntrinsicCoefficientNeighborhood
+import Geometry.NodalSets.Elliptic.SmallRoundPerturbation
 
 namespace OAI
 

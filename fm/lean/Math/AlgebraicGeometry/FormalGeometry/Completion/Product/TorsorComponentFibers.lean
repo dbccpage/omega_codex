@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.EtaleProductCoverConnected
-import algebraic_geometry.formal_geometry.completion.product.TorsorIntegralComponent
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.EtaleProductCoverConnected
+import AlgebraicGeometry.FormalGeometry.Completion.Product.TorsorIntegralComponent
 
 /-! # Torsor Component Fibers -/
 

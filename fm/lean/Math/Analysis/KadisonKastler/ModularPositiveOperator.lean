@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaAdjointCoordinates
+import Analysis.KadisonKastler.TomitaAdjointCoordinates
 
 namespace OAI
 

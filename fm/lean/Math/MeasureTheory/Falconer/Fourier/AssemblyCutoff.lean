@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SourceAssemblyParameters
+import MeasureTheory.Falconer.Estimates.SourceAssemblyParameters
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 
 namespace OAI

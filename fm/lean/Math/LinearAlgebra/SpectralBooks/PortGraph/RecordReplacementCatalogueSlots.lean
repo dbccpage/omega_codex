@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementCatalogue
-import linear_algebra.spectral_books.port_graph.ReplacementForwardMap
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementCatalogue
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementForwardMap
 
 /-! # Agreement of the forward and local port tests on the record catalogue -/
 

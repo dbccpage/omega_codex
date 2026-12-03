@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.port_graph.RootedMap
-import linear_algebra.spectral_books.planar_patch.PlanarCanonicalPartition
-import linear_algebra.spectral_books.planar_patch.PlanarFaceTotals
-import linear_algebra.spectral_books.planar_cert_size.PlanarLabelFields
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMap
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarCanonicalPartition
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarFaceTotals
+import LinearAlgebra.SpectralBooks.PlanarCertSize.PlanarLabelFields
 
 /-! # Canonical records for rooted, numbered maps
 

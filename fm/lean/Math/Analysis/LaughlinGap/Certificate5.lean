@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_gap.CachedIntegerRows
-import analysis.laughlin_gap.FourTables
-import analysis.laughlin_gap.SumTable5
+import Analysis.LaughlinGap.CachedIntegerRows
+import Analysis.LaughlinGap.FourTables
+import Analysis.LaughlinGap.SumTable5
 
 namespace OAI
 

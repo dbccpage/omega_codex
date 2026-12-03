@@ -1,4 +1,4 @@
-import probability.signed_sweeps.RowSymmetry
+import Probability.SignedSweeps.RowSymmetry
 
 namespace OAI
 

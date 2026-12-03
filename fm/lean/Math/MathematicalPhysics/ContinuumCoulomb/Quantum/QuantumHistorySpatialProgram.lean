@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryRawCells
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialInputTape
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryRawCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialInputTape
 
 namespace OAI
 

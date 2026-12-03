@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.Cartan
+import Topology.ArtinGroups.Geometry.Cartan
 
 namespace OAI
 

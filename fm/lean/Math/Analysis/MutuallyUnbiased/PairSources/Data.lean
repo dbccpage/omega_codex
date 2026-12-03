@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.certificate.Interpretation
-import analysis.mutually_unbiased.pair_semantics.Coordinates
-import analysis.mutually_unbiased.pair_data.Data
+import Analysis.MutuallyUnbiased.Certificate.Interpretation
+import Analysis.MutuallyUnbiased.PairSemantics.Coordinates
+import Analysis.MutuallyUnbiased.PairData.Data
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.SeparatedDescent
-import arithmetic_geometry.models.General
+import ArithmeticGeometry.Models.SpreadingOut.SeparatedDescent
+import ArithmeticGeometry.Models.General
 
 /-! # Separated -/
 

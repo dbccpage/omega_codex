@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.sqrt_log_space.CommandStackFrames
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.sqrt_log.LeafProgramIncidence
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyLiteral
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyTable
-import algorithms.subexponential_sat.sqrt_log_space.QueryIncidenceCommand
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandStackFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramIncidence
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyLiteral
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyTable
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryIncidenceCommand
 
 /-! The actual selected-factor table runs over ambient variable IDs. Each low
 payload is specialized immediately before its framed table entry is retained.

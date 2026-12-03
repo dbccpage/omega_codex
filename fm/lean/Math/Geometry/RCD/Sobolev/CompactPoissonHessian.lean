@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.CompactMixedEnergy
-import geometry.rcd.sobolev.SobolevCompactSupport
-import geometry.rcd.coordinates.RegularDirichletCore
-import geometry.rcd.sobolev.WeakRadialCancellation
+import Geometry.RCD.Sobolev.CompactMixedEnergy
+import Geometry.RCD.Sobolev.SobolevCompactSupport
+import Geometry.RCD.Coordinates.RegularDirichletCore
+import Geometry.RCD.Sobolev.WeakRadialCancellation
 
 namespace OAI
 

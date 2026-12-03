@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
-import combinatorics.progressions.estimates.AnchoredCoefficientHaarApproximation
-import combinatorics.progressions.lattices.SmoothResidueWindowMass
+import Combinatorics.Progressions.Estimates.AnchoredCoefficientHaarApproximation
+import Combinatorics.Progressions.Lattices.SmoothResidueWindowMass
 
 namespace OAI
 

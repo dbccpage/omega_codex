@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CoefficientResidualCharacter
+import Combinatorics.Progressions.Fourier.CoefficientResidualCharacter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalFixedSlices
-import hierarchy.DescentScheduledResetAtPorts
-import hierarchy.DescentTerminalResetDatedFields
+import Hierarchy.DescentTerminalFixedSlices
+import Hierarchy.DescentScheduledResetAtPorts
+import Hierarchy.DescentTerminalResetDatedFields
 
 namespace OAI
 /-! The terminal field reader at the last cursor. Old-host padding, the presence pass,

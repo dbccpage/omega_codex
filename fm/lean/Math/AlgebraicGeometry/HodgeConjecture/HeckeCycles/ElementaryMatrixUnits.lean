@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.MatrixPivot
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.MatrixPivot
 import Mathlib.LinearAlgebra.Matrix.Transvection
 
 /-! # Elementary Matrix Units -/

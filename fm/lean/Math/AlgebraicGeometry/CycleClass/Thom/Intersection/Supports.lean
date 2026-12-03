@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Supports -/
 

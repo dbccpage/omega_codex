@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankBoxMerged
-import computability.border_vnp.PackedInheritedStaging
+import Computability.BorderVNP.PackedBankBoxMerged
+import Computability.BorderVNP.PackedInheritedStaging
 
 /-! # Persistent private state of a newly inserted paid term
 

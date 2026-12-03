@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.SectionTensorInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberKernelTensorInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberSectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.SectionTensorInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberKernelTensorInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberSectionBaseChange
 
 /-! # Fiber Section Isomorphism -/
 

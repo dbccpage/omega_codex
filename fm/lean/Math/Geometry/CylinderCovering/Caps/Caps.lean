@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.caps.CapsDefinitions
-import geometry.cylinder_covering.radial.CapCoverage
+import Geometry.CylinderCovering.Caps.CapsDefinitions
+import Geometry.CylinderCovering.Radial.CapCoverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalRetainedReturn
-import computability.border_vnp.PackedFrozenSelectedSchemas
+import Computability.BorderVNP.PackedTerminalRetainedReturn
+import Computability.BorderVNP.PackedFrozenSelectedSchemas
 
 /-! # Zero-gate terminal geometry, private extent and chronology on the actual augmented history -/
 

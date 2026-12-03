@@ -1,5 +1,5 @@
-import hierarchy.ABPFirstCutRank
-import computability.border_vnp.Model
+import Hierarchy.ABPFirstCutRank
+import Computability.BorderVNP.Model
 
 namespace OAI
 /-! # Splitting the slots of a cut into their individual tensor legs

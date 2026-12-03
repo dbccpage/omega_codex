@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.LongPeriodBlocks
+import Combinatorics.ProgressionColoring.LongPeriodBlocks
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

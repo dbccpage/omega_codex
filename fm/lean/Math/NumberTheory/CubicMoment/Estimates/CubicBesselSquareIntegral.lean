@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubicBesselSquareHeat
+import NumberTheory.CubicMoment.Estimates.CubicBesselSquareHeat
 
 namespace OAI
 

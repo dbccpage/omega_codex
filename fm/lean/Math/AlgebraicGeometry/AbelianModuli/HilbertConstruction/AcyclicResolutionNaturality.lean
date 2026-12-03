@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AugmentedComplexZeroComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.ResolutionNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AugmentedComplexZeroComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.ResolutionNaturality
 
 /-! # Acyclic Resolution Naturality -/
 

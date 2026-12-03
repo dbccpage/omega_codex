@@ -1,5 +1,5 @@
-import hierarchy.DescentPreviousOperandLimit
-import hierarchy.DescentResetRegisterBank
+import Hierarchy.DescentPreviousOperandLimit
+import Hierarchy.DescentResetRegisterBank
 
 namespace OAI
 /-! # The full rounded extent of the reset operand register -/

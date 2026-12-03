@@ -1,6 +1,6 @@
-import probability.free_ising.posterior.FusionSup
-import probability.free_ising.posterior.SelectedPosteriorField
-import probability.free_ising.trees.RootComponentAttenuation
+import Probability.FreeIsing.Posterior.FusionSup
+import Probability.FreeIsing.Posterior.SelectedPosteriorField
+import Probability.FreeIsing.Trees.RootComponentAttenuation
 
 namespace OAI
 

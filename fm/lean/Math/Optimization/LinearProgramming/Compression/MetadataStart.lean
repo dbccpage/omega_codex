@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MetadataPacket
+import Optimization.LinearProgramming.Compression.MetadataPacket
 
 /-! Prepare the public scalar-wire cursor and append a Boolean stored in an address register. -/
 namespace OAI

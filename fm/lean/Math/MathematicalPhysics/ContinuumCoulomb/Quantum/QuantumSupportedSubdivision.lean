@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionEnvelope
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionEnvelope
 
 namespace OAI
 

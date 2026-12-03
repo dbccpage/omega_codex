@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarModeDerivatives
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarModeDerivatives
 
 namespace OAI
 

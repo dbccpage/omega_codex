@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Piece
-import analysis.fourier_l_log_l.thermal.GridFreq
+import Analysis.FourierLLogL.Thermal.Piece
+import Analysis.FourierLLogL.Thermal.GridFreq
 
 /-! # Extracting the biased spectrum -/
 open Function Set Filter

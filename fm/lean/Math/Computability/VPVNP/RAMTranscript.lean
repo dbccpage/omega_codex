@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMMemoryMessages
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.RAMMemoryMessages
+import Computability.VPVNP.RAMSuccessor
 
 /-!
 # Parsimonious distributed RAM transcripts

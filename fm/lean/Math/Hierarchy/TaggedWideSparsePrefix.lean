@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidePrefixNative
+import Hierarchy.TaggedWidePrefixNative
 
 namespace OAI
 /-! # Original sparse paid, goods and reserve keys in the native prefix scan -/

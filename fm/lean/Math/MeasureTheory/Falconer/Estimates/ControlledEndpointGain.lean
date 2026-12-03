@@ -1,9 +1,9 @@
-import measure_theory.falconer.slicing.DyadicSliceCosts
-import measure_theory.falconer.slicing.GaussianEndpointExclusion
-import measure_theory.falconer.slicing.EndpointSliceCosts
-import measure_theory.falconer.slicing.GaussianRowDimension
-import measure_theory.falconer.slicing.SliceCoordinates
-import measure_theory.falconer.slicing.TransverseFrame
+import MeasureTheory.Falconer.Slicing.DyadicSliceCosts
+import MeasureTheory.Falconer.Slicing.GaussianEndpointExclusion
+import MeasureTheory.Falconer.Slicing.EndpointSliceCosts
+import MeasureTheory.Falconer.Slicing.GaussianRowDimension
+import MeasureTheory.Falconer.Slicing.SliceCoordinates
+import MeasureTheory.Falconer.Slicing.TransverseFrame
 
 namespace OAI
 

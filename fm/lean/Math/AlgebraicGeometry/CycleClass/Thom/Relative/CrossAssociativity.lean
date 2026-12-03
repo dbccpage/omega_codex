@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.TripleCross
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossProduct
+import AlgebraicGeometry.CycleClass.Thom.Relative.TripleCross
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossProduct
 
 /-! # Cross Associativity -/
 

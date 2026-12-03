@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedHeaderFloorNumbers
-import hierarchy.DescentPackedEpochShelves
+import Hierarchy.DescentSeedHeaderFloorNumbers
+import Hierarchy.DescentPackedEpochShelves
 
 namespace OAI
 /-! # A concrete output layout for all packed verdicts and their final bit -/

@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.ChartEquiv
-import algebraic_topology.de_rham.comparison.LocalPoincare
+import Analysis.DifferentialForms.Manifold.ChartEquiv
+import AlgebraicTopology.DeRham.Comparison.LocalPoincare
 
 /-! # Local Poincare -/
 

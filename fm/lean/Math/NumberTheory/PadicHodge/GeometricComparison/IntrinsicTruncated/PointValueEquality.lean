@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedPointValues
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedChartExistence
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.FiniteResidueChoice
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedPointValues
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedChartExistence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.FiniteResidueChoice
 
 /-! # Point Value Equality -/
 

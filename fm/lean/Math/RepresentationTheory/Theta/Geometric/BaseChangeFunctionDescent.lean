@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.affine.BaseChangeCoordinates
+import RepresentationTheory.Theta.Geometric.Affine.BaseChangeCoordinates
 
 /-! # Base Change Function Descent -/
 

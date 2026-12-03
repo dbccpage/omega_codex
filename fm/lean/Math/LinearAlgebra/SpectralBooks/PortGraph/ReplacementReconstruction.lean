@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.ReplacementAssembly
-import linear_algebra.spectral_books.port_graph.ReplacementDecoder
-import linear_algebra.spectral_books.port_graph.RootedMapRelabel
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementAssembly
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecoder
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
 
 /-! # The reconstructed assembly of a passing decorated map
 

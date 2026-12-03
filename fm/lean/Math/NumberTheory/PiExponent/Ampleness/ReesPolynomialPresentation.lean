@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.ReesPushdown
-import number_theory.pi_exponent.polynomials.GradedSerre
+import NumberTheory.PiExponent.Ampleness.ReesPushdown
+import NumberTheory.PiExponent.Polynomials.GradedSerre
 
 namespace OAI
 

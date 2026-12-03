@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedBlockSpinEvaluation
-import probability.invariant_ising.cavity.CavityRootedTestMean
+import Probability.InvariantIsing.Magnetic.RestrictedBlockSpinEvaluation
+import Probability.InvariantIsing.Cavity.CavityRootedTestMean
 
 namespace OAI
 

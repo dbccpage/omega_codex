@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.InvariantDualTensor
+import NumberTheory.ArithmeticGroups.Lattices.InvariantDualTensor
 import Mathlib.Algebra.Lie.Cochain
 
 /-! # Killing Cocycle Contraction -/

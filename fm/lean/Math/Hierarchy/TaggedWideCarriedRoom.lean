@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePeerRoom
-import hierarchy.TaggedWidePassiveRows
+import Hierarchy.TaggedWidePeerRoom
+import Hierarchy.TaggedWidePassiveRows
 
 namespace OAI
 /-! # Bounded ends and low portions of occupied physical role slots -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.MertensShortBlockMass
+import NumberTheory.Ostmann.Preliminaries.MertensShortBlockMass
 
 namespace OAI
 

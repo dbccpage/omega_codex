@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.FundamentalBlockEstimate
-import number_theory.jacobsthal.sieve.RealCoprimeResidueCount
+import NumberTheory.Jacobsthal.Estimates.FundamentalBlockEstimate
+import NumberTheory.Jacobsthal.Sieve.RealCoprimeResidueCount
 
 namespace OAI
 

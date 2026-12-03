@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PosLower
+import Analysis.MatrixSigning.Matrices.PosLower
 
 namespace OAI
 

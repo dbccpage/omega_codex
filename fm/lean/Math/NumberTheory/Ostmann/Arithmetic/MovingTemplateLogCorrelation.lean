@@ -1,9 +1,9 @@
-import number_theory.ostmann.arithmetic.MovingOriginalLogCoefficientPair
-import number_theory.ostmann.arithmetic.MovingWeightedMatchedCorrelation
-import number_theory.ostmann.arithmetic.MovingTemplateCoefficient
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
-import number_theory.ostmann.arithmetic.MovingOriginalBulkAction
-import number_theory.ostmann.characters.MixedExternalStatistic
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalLogCoefficientPair
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedMatchedCorrelation
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateCoefficient
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalBulkAction
+import NumberTheory.Ostmann.Characters.MixedExternalStatistic
 
 namespace OAI
 

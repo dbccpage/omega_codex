@@ -1,5 +1,5 @@
-import analysis.c_star_algebra.pure_infiniteness.Diagonalization
-import analysis.c_star_algebra.pure_infiniteness.MatrixEntries
+import Analysis.CStarAlgebra.PureInfiniteness.Diagonalization
+import Analysis.CStarAlgebra.PureInfiniteness.MatrixEntries
 
 namespace OAI
 

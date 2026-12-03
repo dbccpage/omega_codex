@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFiveAbelBounds
+import NumberTheory.TwoPoint.Fourier.ModFiveAbelBounds
 import Mathlib.Analysis.MellinTransform
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Convex.Topology

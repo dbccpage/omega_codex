@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.BaseChange
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.Augmentation
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.BaseChange
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.Augmentation
 
 /-! # Base Change Augmentation -/
 

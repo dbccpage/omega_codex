@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.LogFieldHolder
-import analysis.pde.elliptic.boundary.chart.Expansion
-import analysis.pde.elliptic.boundary.FieldRemainder
+import Analysis.PDE.Elliptic.Boundary.LogFieldHolder
+import Analysis.PDE.Elliptic.Boundary.Chart.Expansion
+import Analysis.PDE.Elliptic.Boundary.FieldRemainder
 
 /-! Boundary Hölder estimate with the prescribed background explicitly subtracted. -/
 

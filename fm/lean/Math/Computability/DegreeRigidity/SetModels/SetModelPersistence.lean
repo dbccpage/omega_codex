@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.SetModelGraphImage
-import computability.degree_rigidity.set_models.SetDegreeDecoding
-import computability.degree_rigidity.set_models.SetModelOmegaJump
+import Computability.DegreeRigidity.SetModels.SetModelGraphImage
+import Computability.DegreeRigidity.SetModels.SetDegreeDecoding
+import Computability.DegreeRigidity.SetModels.SetModelOmegaJump
 
 namespace OAI
 

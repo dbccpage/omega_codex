@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.ReferenceProductErrors
+import NumberTheory.Jacobsthal.Estimates.ReferenceProductErrors
 
 namespace OAI
 

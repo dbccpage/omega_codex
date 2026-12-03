@@ -1,5 +1,5 @@
-import computability.vpvnp.PairedEvaluatorContradiction
-import computability.vpvnp.LivePhysicalContractionRealized
+import Computability.VPVNP.PairedEvaluatorContradiction
+import Computability.VPVNP.LivePhysicalContractionRealized
 
 /-!
 # The per-length diagonal for a fixed joint model

@@ -1,4 +1,4 @@
-import analysis.nodal_length.StoppedTrees
+import Analysis.NodalLength.StoppedTrees
 
 namespace OAI
 

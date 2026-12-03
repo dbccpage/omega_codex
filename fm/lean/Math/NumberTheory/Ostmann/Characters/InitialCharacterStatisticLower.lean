@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterRepeatedTuplesBound
-import number_theory.ostmann.characters.InitialCharacterStatisticExpansion
-import number_theory.ostmann.characters.InitialCharacterStatisticProperties
+import NumberTheory.Ostmann.Characters.CharacterRepeatedTuplesBound
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticExpansion
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticProperties
 
 namespace OAI
 

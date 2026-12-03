@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.SortedImages
+import Dynamics.ConditionalShuffle.SortedImages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FactorizationCyclicSpace
+import Analysis.KadisonKastler.FactorizationCyclicSpace
 
 namespace OAI
 

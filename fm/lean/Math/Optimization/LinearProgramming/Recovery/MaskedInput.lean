@@ -1,9 +1,9 @@
-import optimization.linear_programming.recovery.MaskedLayout
-import optimization.linear_programming.ram.FrameHeaders
-import optimization.linear_programming.primal_dual.CopyRAM
-import optimization.linear_programming.geometry.UniformTable
-import optimization.linear_programming.geometry.GramEncoding
-import optimization.linear_programming.bit_ram.IndexScript
+import Optimization.LinearProgramming.Recovery.MaskedLayout
+import Optimization.LinearProgramming.RAM.FrameHeaders
+import Optimization.LinearProgramming.PrimalDual.CopyRAM
+import Optimization.LinearProgramming.Geometry.UniformTable
+import Optimization.LinearProgramming.Geometry.GramEncoding
+import Optimization.LinearProgramming.BitRAM.IndexScript
 
 /-! The reentrant subspace call reads a row-major opposite basis followed by n support
 flags. The first copy protects every raw entry, including scalar zero, before the

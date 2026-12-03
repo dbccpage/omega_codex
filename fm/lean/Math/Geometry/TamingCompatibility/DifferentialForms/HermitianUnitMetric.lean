@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.CompactUniformBound
-import geometry.taming_compatibility.differential_forms.HermitianFarSmooth
-import geometry.taming_compatibility.functional.CompactPositiveBilinear
+import Geometry.TamingCompatibility.Functional.CompactUniformBound
+import Geometry.TamingCompatibility.DifferentialForms.HermitianFarSmooth
+import Geometry.TamingCompatibility.Functional.CompactPositiveBilinear
 
 namespace OAI
 

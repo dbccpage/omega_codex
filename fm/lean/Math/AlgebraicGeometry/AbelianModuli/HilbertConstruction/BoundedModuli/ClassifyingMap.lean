@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.IsomorphismFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.PointFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.YonedaPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.IsomorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.PointFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.YonedaPoints
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 
 /-! # Classifying Map -/

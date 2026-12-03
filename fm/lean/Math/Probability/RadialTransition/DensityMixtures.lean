@@ -1,4 +1,4 @@
-import probability.radial_transition.CanonicalLimit
+import Probability.RadialTransition.CanonicalLimit
 
 namespace OAI
 

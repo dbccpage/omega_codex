@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family_tangent.GlobalProduct
-import algebraic_geometry.abelian_moduli.reference_family.product.IsoReidentifiedFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FamilyTangent.GlobalProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Product.IsoReidentifiedFiber
 
 /-! # Normalized Product -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryHomeomorphism
-import group_theory.polycyclic_recognition.geometry.CartanRayBoundaryComparison
-import group_theory.polycyclic_recognition.geometry.CartanBoundaryRetainedRay
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryHomeomorphism
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayBoundaryComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundaryRetainedRay
 
 namespace OAI
 

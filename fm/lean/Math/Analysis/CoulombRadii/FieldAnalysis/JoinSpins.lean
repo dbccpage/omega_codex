@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.BlockIndex
+import Analysis.CoulombRadii.FieldAnalysis.BlockIndex
 
 namespace OAI
 

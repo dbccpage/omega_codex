@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.UpperGradientTendstoNorm
+import Geometry.WeakHessian.Sobolev.UpperGradientTendstoNorm
 
 namespace OAI
 

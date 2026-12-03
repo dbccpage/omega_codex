@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentConjugationCoordinates
-import group_theory.polycyclic_recognition.geometry.ExponentialCoarseMetric
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentConjugationCoordinates
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialCoarseMetric
 
 namespace OAI
 

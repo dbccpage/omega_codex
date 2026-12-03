@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.BagConstruction
+import Combinatorics.ThinTrees.BagConstruction
 
 namespace OAI
 

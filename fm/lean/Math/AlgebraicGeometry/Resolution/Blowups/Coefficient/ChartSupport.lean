@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.FamilyCharts
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.FamilyCharts
 
 /-! # Chart Support -/
 

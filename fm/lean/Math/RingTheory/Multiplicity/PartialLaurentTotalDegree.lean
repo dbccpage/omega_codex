@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechTorsionOf
+import RingTheory.Multiplicity.LechTorsionOf
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.NormOneAddLeExp
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NormOneAddLeExp
 
 namespace OAI
 

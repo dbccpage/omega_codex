@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceCondition
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ImmersionFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ConditionRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceCondition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ImmersionFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ConditionRepresentation
 
 /-! # Incidence Universality -/
 

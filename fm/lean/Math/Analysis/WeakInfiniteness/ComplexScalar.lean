@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.ScalarHereditary
+import Analysis.WeakInfiniteness.ScalarHereditary
 
 namespace OAI
 

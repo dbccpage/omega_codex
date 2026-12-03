@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSuffixPins
-import three_flat.diagonal.TraceSourceFibers
+import ThreeFlat.Diagonal.TraceSuffixPins
+import ThreeFlat.Diagonal.TraceSourceFibers
 
 namespace OAI
 /-! # Each true trace leaf has an even prefix of independent endpoint bits -/

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.RealFieldLocalSplitting
-import representation_theory.theta.adelic.NonsplitLocalSplitting
+import RepresentationTheory.Theta.Adelic.RealFieldLocalSplitting
+import RepresentationTheory.Theta.Adelic.NonsplitLocalSplitting
 
 /-! # All Nonsplit Local Splitting -/
 

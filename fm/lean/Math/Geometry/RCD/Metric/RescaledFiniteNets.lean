@@ -1,5 +1,5 @@
-import geometry.rcd.metric.RescaledBallVolume
-import geometry.rcd.coordinates.Proper
+import Geometry.RCD.Metric.RescaledBallVolume
+import Geometry.RCD.Coordinates.Proper
 
 namespace OAI
 

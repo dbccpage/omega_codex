@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.SecondInterval
+import Analysis.FiniteFactor.Sampling.SecondInterval
 
 namespace OAI
 

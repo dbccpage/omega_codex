@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenPrefixHull
-import computability.degree_rigidity.cohen_forcing.CohenColumnPrefixGeneric
-import computability.degree_rigidity.set_models.InternalInverseIso
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixHull
+import Computability.DegreeRigidity.CohenForcing.CohenColumnPrefixGeneric
+import Computability.DegreeRigidity.SetModels.InternalInverseIso
 
 namespace OAI
 

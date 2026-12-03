@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.TopZero
+import AlgebraicGeometry.SheafCohomology.Cech.TopZero
 
 /-! # Zero Surjective -/
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.TraceOrder
+import Geometry.Convex.GeneralMahler.TraceOrder
 
 namespace OAI
 /-! Normalized log determinant; derivative and simple growth estimates. -/

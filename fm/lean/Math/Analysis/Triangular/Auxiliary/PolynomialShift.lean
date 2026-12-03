@@ -1,4 +1,4 @@
-import analysis.triangular.Basic
+import Analysis.Triangular.Basic
 
 namespace OAI
 

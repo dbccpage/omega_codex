@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedRootRow
-import hierarchy.DescentFallbackRootSocket
+import Hierarchy.DescentObservedRootRow
+import Hierarchy.DescentFallbackRootSocket
 
 namespace OAI
 /-! # Authentic measured rows of the root socket on the reached reset date -/

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarPricedBallot
+import Hierarchy.ProtocolRAMCalendarPricedBallot
 
 namespace OAI
 /-! # A priced histogram reads the same code, size and counters as the original admission pass -/

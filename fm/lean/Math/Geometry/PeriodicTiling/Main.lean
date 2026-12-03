@@ -1,1 +1,1 @@
-import geometry.periodic_tiling.Counterexample
+import Geometry.PeriodicTiling.Counterexample

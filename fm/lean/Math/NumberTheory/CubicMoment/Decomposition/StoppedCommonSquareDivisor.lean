@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedRoughCommonSum
-import number_theory.cubic_moment.decomposition.StoppedCommonScale
+import NumberTheory.CubicMoment.Decomposition.StoppedRoughCommonSum
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonScale
 
 namespace OAI
 

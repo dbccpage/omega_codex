@@ -3,7 +3,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import computability.bin_packing.trees.CompletionGeometry
+import Computability.BinPacking.Trees.CompletionGeometry
 
 namespace OAI
 

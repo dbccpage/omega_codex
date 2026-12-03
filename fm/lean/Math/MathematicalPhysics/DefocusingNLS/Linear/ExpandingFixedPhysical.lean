@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalPath
-import mathematical_physics.defocusing_nls.linear.ExpandingSobolevNonlinearity
-import mathematical_physics.defocusing_nls.linear.ExpandingBlowupObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalPath
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSobolevNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBlowupObservation
 
 namespace OAI
 

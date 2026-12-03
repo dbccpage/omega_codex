@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.ModFivePerronSeries
-import number_theory.two_point.fourier.ModFivePositivity
+import NumberTheory.TwoPoint.Fourier.ModFivePerronSeries
+import NumberTheory.TwoPoint.Fourier.ModFivePositivity
 
 namespace OAI
 

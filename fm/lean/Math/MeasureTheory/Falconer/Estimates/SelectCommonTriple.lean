@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.CommonTripleIncidence
+import MeasureTheory.Falconer.Incidence.CommonTripleIncidence
 
 namespace OAI
 

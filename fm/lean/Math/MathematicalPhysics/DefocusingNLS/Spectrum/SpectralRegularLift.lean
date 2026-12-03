@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularResolvent
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularAverageOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularResolvent
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularAverageOperator
 
 namespace OAI
 

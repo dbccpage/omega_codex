@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.ProjectionDescription
+import Combinatorics.SharpRamsey.Geometry.ProjectionDescription
 
 namespace OAI
 

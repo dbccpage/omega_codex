@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.DiagonalCovariance
-import probability.invariant_ising.arrays.PerturbationMeasurability
+import Probability.InvariantIsing.Arrays.DiagonalCovariance
+import Probability.InvariantIsing.Arrays.PerturbationMeasurability
 
 namespace OAI
 

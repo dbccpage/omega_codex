@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientRootProjection
-import analysis.pureness.divisibility.HereditaryApproximateUnit
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientRootProjection
+import Analysis.Pureness.Divisibility.HereditaryApproximateUnit
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SymmetricSpace
-import combinatorics.chromatic.graded_algebra.DegreeSet
+import Combinatorics.Chromatic.Shuffle.SymmetricSpace
+import Combinatorics.Chromatic.GradedAlgebra.DegreeSet
 
 namespace OAI
 

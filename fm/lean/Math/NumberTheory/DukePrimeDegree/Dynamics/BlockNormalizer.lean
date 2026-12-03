@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.BlockOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.BlockOrbit
 import Mathlib.Topology.Connected.TotallyDisconnected
 import Mathlib.Topology.Algebra.Group.Subgroup
 

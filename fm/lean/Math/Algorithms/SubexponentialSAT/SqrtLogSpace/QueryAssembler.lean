@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleVisitor
-import algorithms.subexponential_sat.sqrt_log_space.FactorEnvironment
-import algorithms.subexponential_sat.SubexpSetupStorageCost
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeGuard
-import algorithms.subexponential_sat.sqrt_log_space.RingNodeCaches
-import algorithms.subexponential_sat.sqrt_log_space.NodeAppendSpace
-import algorithms.subexponential_sat.sqrt_log_space.FactorProductSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleVisitor
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorEnvironment
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeGuard
+import Algorithms.SubexponentialSAT.SqrtLogSpace.RingNodeCaches
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NodeAppendSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorProductSpace
 
 /-! Physical assembly of the streamed query. Arithmetic caches are installed
 from retained produced words by paid finite commands. These local theorems do

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Sigma
-import computability.perfect_completeness.decoding.HierarchicalDecoderTables
+import Computability.PerfectCompleteness.Decoding.HierarchicalDecoderTables
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedProjectedReferenceData
+import Combinatorics.Progressions.Estimates.AllocatedProjectedReferenceData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DetectorRowCountCrossing
+import NumberTheory.DirichletL.Hecke.DetectorRowCountCrossing
 
 namespace OAI
 

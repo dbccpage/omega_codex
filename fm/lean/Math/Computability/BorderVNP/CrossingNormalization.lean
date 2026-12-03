@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingProfiles
-import computability.border_vnp.CrossingProfileSize
+import Computability.BorderVNP.CrossingProfiles
+import Computability.BorderVNP.CrossingProfileSize
 
 /-!
 # Normalizing the existence of a shortening

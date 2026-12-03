@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBoughtMaxMetric
-import hierarchy.ProtocolRAMBoughtCataloguePricedFrame
-import hierarchy.ProtocolRAMCoreCatalogueLocated
+import Hierarchy.ProtocolRAMBoughtMaxMetric
+import Hierarchy.ProtocolRAMBoughtCataloguePricedFrame
+import Hierarchy.ProtocolRAMCoreCatalogueLocated
 
 namespace OAI
 /-! # Actual core geography of the joint catalogue readback -/

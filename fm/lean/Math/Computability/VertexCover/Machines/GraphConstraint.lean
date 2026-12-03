@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.machines.GraphFrame
+import Computability.VertexCover.Machines.GraphFrame
 
 namespace OAI
 

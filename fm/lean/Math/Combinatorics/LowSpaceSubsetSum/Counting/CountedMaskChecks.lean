@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.StoredEntry
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredEntry
 
 namespace OAI
 

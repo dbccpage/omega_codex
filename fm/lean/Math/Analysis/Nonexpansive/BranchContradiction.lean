@@ -1,7 +1,7 @@
-import analysis.nonexpansive.DenseDifferences
-import analysis.nonexpansive.FeasibleBranch
-import analysis.nonexpansive.FunctionalVanishing
-import analysis.nonexpansive.WeakBranchIntersection
+import Analysis.Nonexpansive.DenseDifferences
+import Analysis.Nonexpansive.FeasibleBranch
+import Analysis.Nonexpansive.FunctionalVanishing
+import Analysis.Nonexpansive.WeakBranchIntersection
 import Mathlib.Analysis.Normed.Group.Continuity
 import Mathlib.Tactic.Linarith
 

@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Static word-width bounds for physical pin and guard descriptors

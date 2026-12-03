@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.JetCompactness
+import Analysis.PDE.Dirichlet.JetCompactness
 
 open Set Metric Filter
 open scoped Topology

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.RoundCotangentTensor
-import geometry.nodal_sets.charts.SmoothBundleInverse
-import geometry.nodal_sets.elliptic.IntrinsicAmbientSmooth
+import Geometry.NodalSets.Charts.RoundCotangentTensor
+import Geometry.NodalSets.Charts.SmoothBundleInverse
+import Geometry.NodalSets.Elliptic.IntrinsicAmbientSmooth
 
 namespace OAI
 

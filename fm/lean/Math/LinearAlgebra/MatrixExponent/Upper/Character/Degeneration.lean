@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_exponent.upper.tensor.Powers
-import linear_algebra.matrix_exponent.upper.SeparationInterpolation
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixExponent.Upper.Tensor.Powers
+import LinearAlgebra.MatrixExponent.Upper.SeparationInterpolation
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Algebra.Order.Ring.Pow
 import Mathlib.Tactic.FieldSimp

@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.PriceOrdinary
-import linear_algebra.spectral_books.ConcreteSpectrum
-import linear_algebra.spectral_books.site_tensor.Diagonal
-import linear_algebra.spectral_books.TrivialSlotsAdd
-import linear_algebra.spectral_books.PartialDiagonal
-import linear_algebra.spectral_books.SubadditiveSpectralBound
+import LinearAlgebra.SpectralBooks.PriceOrdinary
+import LinearAlgebra.SpectralBooks.ConcreteSpectrum
+import LinearAlgebra.SpectralBooks.SiteTensor.Diagonal
+import LinearAlgebra.SpectralBooks.TrivialSlotsAdd
+import LinearAlgebra.SpectralBooks.PartialDiagonal
+import LinearAlgebra.SpectralBooks.SubadditiveSpectralBound
 
 /-! # Ordinary sums priced by the diagonal of their support
 

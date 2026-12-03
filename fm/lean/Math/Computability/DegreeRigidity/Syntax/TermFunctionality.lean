@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.TermEvaluationGraph
+import Computability.DegreeRigidity.Syntax.TermEvaluationGraph
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.puncture.GramJensen
+import Combinatorics.PolynomialVacuum.Puncture.GramJensen
 
 namespace OAI
 

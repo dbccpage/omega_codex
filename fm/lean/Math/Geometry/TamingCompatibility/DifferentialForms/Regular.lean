@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalMap
-import geometry.taming_compatibility.differential_forms.WeightedLower
-import geometry.taming_compatibility.elliptic.OperatorCalculus
+import Geometry.TamingCompatibility.Functional.NormalMap
+import Geometry.TamingCompatibility.DifferentialForms.WeightedLower
+import Geometry.TamingCompatibility.Elliptic.OperatorCalculus
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.NormedAlgebraModel
+import NumberTheory.Quaternion.Arithmetic.NormedAlgebraModel
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
 

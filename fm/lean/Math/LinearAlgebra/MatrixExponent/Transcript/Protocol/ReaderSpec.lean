@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.transcript.protocol.HistorySpec
-import linear_algebra.matrix_exponent.transcript.protocol.IndexSpec
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.HistorySpec
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.IndexSpec
 
 
 /-! # The ordered RAM image and the original bit sources -/

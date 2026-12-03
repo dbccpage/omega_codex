@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.BranchCounts
-import measure_theory.falconer.recursion.BranchValidity
+import MeasureTheory.Falconer.Recursion.BranchCounts
+import MeasureTheory.Falconer.Recursion.BranchValidity
 
 namespace OAI
 

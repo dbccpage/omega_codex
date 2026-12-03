@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalListSlots
-import computability.quantum_factoring.CompletedSplit
+import Computability.QuantumFactoring.PhysicalListSlots
+import Computability.QuantumFactoring.CompletedSplit
 
 namespace OAI
 

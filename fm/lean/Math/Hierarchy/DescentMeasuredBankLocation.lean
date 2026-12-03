@@ -1,6 +1,6 @@
-import hierarchy.DescentResetOriginRangeShape
-import hierarchy.DescentPrivateLocalRoster
-import hierarchy.DescentResetPeerOldSelfWord
+import Hierarchy.DescentResetOriginRangeShape
+import Hierarchy.DescentPrivateLocalRoster
+import Hierarchy.DescentResetPeerOldSelfWord
 
 namespace OAI
 /-! # The old host and remixed root of any newly installed operation -/

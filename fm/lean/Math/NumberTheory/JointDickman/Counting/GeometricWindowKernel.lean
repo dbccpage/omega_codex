@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.GeometricHistogramErrors
-import number_theory.joint_dickman.amplification.LogMassBilinear
+import NumberTheory.JointDickman.Probability.GeometricHistogramErrors
+import NumberTheory.JointDickman.Amplification.LogMassBilinear
 
 namespace OAI
 

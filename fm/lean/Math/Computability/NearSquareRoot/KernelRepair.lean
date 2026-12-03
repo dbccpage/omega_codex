@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeFixedRepair
+import LinearAlgebra.FiniteFourier.PrimeFixedRepair
 
 /-! # A fixed Hermite repair table indexed by query signs
 

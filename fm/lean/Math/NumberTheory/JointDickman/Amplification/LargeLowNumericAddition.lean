@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.arithmetic.NumericSieveError
-import number_theory.joint_dickman.amplification.LowNumericAdditionBound
-import number_theory.joint_dickman.amplification.LargeNumericAddition
-import number_theory.joint_dickman.amplification.NumericRankinExponent
+import NumberTheory.JointDickman.Arithmetic.NumericSieveError
+import NumberTheory.JointDickman.Amplification.LowNumericAdditionBound
+import NumberTheory.JointDickman.Amplification.LargeNumericAddition
+import NumberTheory.JointDickman.Amplification.NumericRankinExponent
 
 namespace OAI
 

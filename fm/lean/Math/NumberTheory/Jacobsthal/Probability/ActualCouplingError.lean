@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.AllLabelDiscrepancy
+import NumberTheory.Jacobsthal.Partitions.AllLabelDiscrepancy
 
 namespace OAI
 

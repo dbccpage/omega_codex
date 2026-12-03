@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.regularity.EuclideanUpper
-import analysis.biholder_transport.linear_algebra.DiagonalCostConvexity
-import analysis.biholder_transport.coordinates.ShortLocalMinimum
-import analysis.biholder_transport.contact.SmoothSupportSemibound
-import analysis.biholder_transport.linear_algebra.EnvelopeKernelHessian
+import Analysis.BiholderTransport.Regularity.EuclideanUpper
+import Analysis.BiholderTransport.LinearAlgebra.DiagonalCostConvexity
+import Analysis.BiholderTransport.Coordinates.ShortLocalMinimum
+import Analysis.BiholderTransport.Contact.SmoothSupportSemibound
+import Analysis.BiholderTransport.LinearAlgebra.EnvelopeKernelHessian
 
 namespace OAI
 

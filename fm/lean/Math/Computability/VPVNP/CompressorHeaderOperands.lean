@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBlockInitialPackets
+import Computability.VPVNP.CompressorBlockInitialPackets
 
 /-!
 # Planner reads for the initial and substep header visits

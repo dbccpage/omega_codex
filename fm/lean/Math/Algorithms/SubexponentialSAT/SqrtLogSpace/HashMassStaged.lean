@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMassAdapter
-import algorithms.subexponential_sat.sqrt_log_space.HashTrialStage
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramStorage
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashTrialStage
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramStorage
 
 /-! Paid physical source assembly precedes all marked queries. The candidate
 is prepended to a copied history stream; neither retained word is changed.

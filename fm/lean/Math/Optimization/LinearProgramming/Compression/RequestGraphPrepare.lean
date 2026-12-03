@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestGraphScreen
-import optimization.linear_programming.compression.RequestNative
-import optimization.linear_programming.lattice.BitRationalNative
+import Optimization.LinearProgramming.Compression.RequestGraphScreen
+import Optimization.LinearProgramming.Compression.RequestNative
+import Optimization.LinearProgramming.Lattice.BitRationalNative
 
 /-! Build the graph of the rounded vector, physically reduce the entire rational
 table, and retain the first eligible integer vector. -/

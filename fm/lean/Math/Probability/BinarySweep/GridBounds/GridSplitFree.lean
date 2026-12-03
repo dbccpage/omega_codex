@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.LinearEvenMoment
-import probability.binary_sweep.conditional.ConditionalAverage
-import probability.binary_sweep.grid_bounds.GridSplitSweep
+import Probability.BinarySweep.FiniteLaws.LinearEvenMoment
+import Probability.BinarySweep.Conditional.ConditionalAverage
+import Probability.BinarySweep.GridBounds.GridSplitSweep
 
 namespace OAI
 

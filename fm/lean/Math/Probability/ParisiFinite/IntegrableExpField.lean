@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.RestrictCode
-import probability.parisi_finite.ScalarPhase
+import Probability.ParisiFinite.RestrictCode
+import Probability.ParisiFinite.ScalarPhase
 
 namespace OAI
 

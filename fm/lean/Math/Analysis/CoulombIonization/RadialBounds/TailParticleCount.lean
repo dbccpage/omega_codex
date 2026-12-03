@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CutExpectedOut
+import Analysis.CoulombIonization.Variational.CutExpectedOut
 
 namespace OAI
 

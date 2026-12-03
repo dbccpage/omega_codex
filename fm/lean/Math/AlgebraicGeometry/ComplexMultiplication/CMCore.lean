@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.CMAbelianVariety
-import algebraic_geometry.complex_multiplication.Decomposition
-import algebraic_geometry.betti.GeometricClasses
-import algebraic_topology.de_rham.comparison.RationalHodgeClasses
+import AlgebraicGeometry.ComplexMultiplication.CMAbelianVariety
+import AlgebraicGeometry.ComplexMultiplication.Decomposition
+import AlgebraicGeometry.Betti.GeometricClasses
+import AlgebraicTopology.DeRham.Comparison.RationalHodgeClasses
 import Mathlib.RingTheory.TensorProduct.Basic
 
 /-! # CM Core -/

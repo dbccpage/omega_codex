@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamPrivateFragment
-import computability.border_vnp.TeamRAM
+import Computability.BorderVNP.TeamPrivateFragment
+import Computability.BorderVNP.TeamRAM
 
 /-!
 # Private tape calls in the signed team RAM

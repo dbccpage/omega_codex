@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeHeisenberg
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.Schrodinger
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeHeisenberg
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.Schrodinger
 
 /-! # Prime Quadratic -/
 

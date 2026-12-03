@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.GeometricPathLemmas
-import computability.perfect_completeness.reduction.CompletionAlphabetLemmas
-import computability.perfect_completeness.sampling.WholeArraySampler
+import Computability.PerfectCompleteness.Foundations.GeometricPathLemmas
+import Computability.PerfectCompleteness.Reduction.CompletionAlphabetLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArraySampler
 
 namespace OAI
 

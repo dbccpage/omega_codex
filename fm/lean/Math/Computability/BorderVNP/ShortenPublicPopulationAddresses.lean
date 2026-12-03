@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicPopulationNamed
+import Computability.BorderVNP.ShortenPublicPopulationNamed
 
 /-! # Numeric moved-bin words at stable old cable names
 

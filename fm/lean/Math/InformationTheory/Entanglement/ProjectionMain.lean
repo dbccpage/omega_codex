@@ -1,6 +1,6 @@
-import information_theory.entanglement.ProjectionStats
-import information_theory.entanglement.CorrelationBound
-import information_theory.entanglement.SparseSeparable
+import InformationTheory.Entanglement.ProjectionStats
+import InformationTheory.Entanglement.CorrelationBound
+import InformationTheory.Entanglement.SparseSeparable
 
 namespace OAI
 

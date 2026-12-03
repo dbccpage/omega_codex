@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.VaryingBoundedMultiplier
-import mathematical_physics.boltzmann.collision.CollisionSources
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Branching.VaryingBoundedMultiplier
+import MathematicalPhysics.Boltzmann.Collision.CollisionSources
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
 
 namespace OAI
 

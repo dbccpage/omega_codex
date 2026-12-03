@@ -1,5 +1,5 @@
-import hierarchy.DescentImage
-import hierarchy.DescentPackedPhaseLayout
+import Hierarchy.DescentImage
+import Hierarchy.DescentPackedPhaseLayout
 
 namespace OAI
 /-! # Placing every future ordinary ROM in the original memory image -/

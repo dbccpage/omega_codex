@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeDFSIntegration
-import algorithms.subexponential_sat.sqrt_log_space.NativeJointOutput
-import algorithms.subexponential_sat.sqrt_log_space.NativeEntrySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeDFSIntegration
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeJointOutput
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeEntrySpace
 
 /-! The fixed outer instruction sequence composes actual parameter setup,
 disjoint counting DFS, and full-word positivity. The existing concrete-leaf

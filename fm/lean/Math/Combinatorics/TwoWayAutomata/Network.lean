@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.Diagram
+import Combinatorics.TwoWayAutomata.Diagram
 
 namespace OAI
 

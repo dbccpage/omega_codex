@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderSparseLayout
-import computability.vpvnp.LiveHeaderCopyDispatch
+import Computability.VPVNP.LiveHeaderSparseLayout
+import Computability.VPVNP.LiveHeaderCopyDispatch
 
 /-!
 # Constructing the auxiliary header descriptors on the live RAM

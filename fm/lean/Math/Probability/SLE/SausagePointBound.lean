@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.OccupationBound
-import probability.sle.StripKernels
+import Probability.SLE.OccupationBound
+import Probability.SLE.StripKernels
 
 namespace OAI
 

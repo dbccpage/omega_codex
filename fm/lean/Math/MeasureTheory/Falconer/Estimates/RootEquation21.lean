@@ -1,7 +1,7 @@
-import measure_theory.falconer.graphs.RootParentEnergy
-import measure_theory.falconer.fourier.RootUniformFourier
-import measure_theory.falconer.shells.HighShellErrorPower
-import measure_theory.falconer.shells.ShellApproximationError
+import MeasureTheory.Falconer.Graphs.RootParentEnergy
+import MeasureTheory.Falconer.Fourier.RootUniformFourier
+import MeasureTheory.Falconer.Shells.HighShellErrorPower
+import MeasureTheory.Falconer.Shells.ShellApproximationError
 
 namespace OAI
 

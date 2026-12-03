@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticRadialSelected
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialSelected
 
 namespace OAI
 

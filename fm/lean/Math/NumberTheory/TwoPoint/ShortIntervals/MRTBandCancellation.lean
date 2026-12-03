@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTEulerProducts
+import NumberTheory.TwoPoint.ShortIntervals.MRTEulerProducts
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 

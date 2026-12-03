@@ -1,6 +1,6 @@
-import combinatorics.progression_coloring.ConstructionModel
-import combinatorics.progression_coloring.OuterWordTests
-import combinatorics.progression_coloring.LongPeriodColoring
+import Combinatorics.ProgressionColoring.ConstructionModel
+import Combinatorics.ProgressionColoring.OuterWordTests
+import Combinatorics.ProgressionColoring.LongPeriodColoring
 
 namespace OAI
 

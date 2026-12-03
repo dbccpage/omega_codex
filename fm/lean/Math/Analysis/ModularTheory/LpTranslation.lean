@@ -1,4 +1,4 @@
-import analysis.modular_theory.LpRepresentation
+import Analysis.ModularTheory.LpRepresentation
 import Mathlib.MeasureTheory.Group.Measure
 
 namespace OAI

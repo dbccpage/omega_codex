@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionImageReturns
-import computability.border_vnp.TransmissionLastWrite
+import Computability.BorderVNP.TransmissionImageReturns
+import Computability.BorderVNP.TransmissionLastWrite
 
 /-! # The values seen by the cells after transmission
 

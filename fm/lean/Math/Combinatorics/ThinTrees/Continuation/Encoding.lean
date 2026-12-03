@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.Domain
-import combinatorics.thin_trees.metric.ConeRepresentation
+import Combinatorics.ThinTrees.Continuation.Domain
+import Combinatorics.ThinTrees.Metric.ConeRepresentation
 
 namespace OAI
 

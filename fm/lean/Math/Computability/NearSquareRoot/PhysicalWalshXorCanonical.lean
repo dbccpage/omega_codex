@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshXorRowData
-import computability.near_square_root.CRTPositionOpcodeCall
-import computability.near_square_root.CRTPositionProgramRowTransport
-import computability.near_square_root.CRTControlledPrefixClock
+import Computability.NearSquareRoot.PhysicalWalshXorRowData
+import Computability.NearSquareRoot.CRTPositionOpcodeCall
+import Computability.NearSquareRoot.CRTPositionProgramRowTransport
+import Computability.NearSquareRoot.CRTControlledPrefixClock
 
 /-! # Canonical opcode commands on the actual XOR payload series
 

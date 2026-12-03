@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCanonicalRobinJoint
-import mathematical_physics.defocusing_nls.profile.RadialShootingCanonicalValueDet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCanonicalRobinJoint
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingCanonicalValueDet
 
 namespace OAI
 

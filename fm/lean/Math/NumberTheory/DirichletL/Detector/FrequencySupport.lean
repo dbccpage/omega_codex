@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CalibrationCRT
-import number_theory.dirichlet_l.detector.PhysicalPoisson
+import NumberTheory.DirichletL.Detector.CalibrationCRT
+import NumberTheory.DirichletL.Detector.PhysicalPoisson
 
 namespace OAI
 

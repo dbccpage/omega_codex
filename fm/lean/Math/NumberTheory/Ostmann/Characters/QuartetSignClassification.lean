@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.QuartetMovingAction
+import NumberTheory.Ostmann.Characters.QuartetMovingAction
 
 namespace OAI
 

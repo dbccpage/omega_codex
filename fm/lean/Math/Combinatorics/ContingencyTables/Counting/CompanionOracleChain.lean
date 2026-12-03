@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionOracleCut
-import combinatorics.contingency_tables.dense.GridCutFlow
-import combinatorics.contingency_tables.dense.GridMetropolis
+import Combinatorics.ContingencyTables.Counting.CompanionOracleCut
+import Combinatorics.ContingencyTables.Dense.GridCutFlow
+import Combinatorics.ContingencyTables.Dense.GridMetropolis
 
 namespace OAI
 

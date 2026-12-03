@@ -1,5 +1,5 @@
-import computability.near_square_root.WalshPieces
-import computability.near_square_root.WalshPadding
+import Computability.NearSquareRoot.WalshPieces
+import Computability.NearSquareRoot.WalshPadding
 import Mathlib.Tactic.Linarith
 
 /-!

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.convexity.MaximumJensenFamily
-import analysis.biholder_transport.regularity.MaximumSample
-import analysis.biholder_transport.regularity.MaximumReindex
+import Analysis.BiholderTransport.Convexity.MaximumJensenFamily
+import Analysis.BiholderTransport.Regularity.MaximumSample
+import Analysis.BiholderTransport.Regularity.MaximumReindex
 
 namespace OAI
 

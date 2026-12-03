@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightedLocal
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightedLocal
 
 namespace OAI
 

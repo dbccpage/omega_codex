@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveLinkedEvaluatorHandoff
-import computability.vpvnp.LiveConfigGatherRun
+import Computability.VPVNP.LiveLinkedEvaluatorHandoff
+import Computability.VPVNP.LiveConfigGatherRun
 
 /-!
 # The two evaluator configuration gathers in the complete live group

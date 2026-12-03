@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.MixedKernelExhaustion
-import algebraic_geometry.picard.homomorphisms.Verschiebung
-import algebraic_geometry.picard.homomorphisms.Etale
+import AlgebraicGeometry.Isogenies.NeighborCounting.MixedKernelExhaustion
+import AlgebraicGeometry.Picard.Homomorphisms.Verschiebung
+import AlgebraicGeometry.Picard.Homomorphisms.Etale
 
 /-! # Frobenius Kernel Exhaustion -/
 

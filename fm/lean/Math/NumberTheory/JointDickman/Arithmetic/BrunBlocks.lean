@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.BrunFinitePopulation
+import NumberTheory.JointDickman.Arithmetic.BrunFinitePopulation
 
 namespace OAI
 

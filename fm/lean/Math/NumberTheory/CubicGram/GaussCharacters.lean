@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.ResidueCharacters
+import NumberTheory.CubicGram.ResidueCharacters
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.StripOrigin
-import probability.critical_percolation.graph_geometry.EllipseExit
-import probability.critical_percolation.graph_geometry.EllipseSeparation
-import probability.critical_percolation.graph_geometry.EllipseSeed
-import probability.critical_percolation.gluing.EllipseMoves
-import probability.critical_percolation.product_measure.EllipseProbability
+import Probability.CriticalPercolation.GraphGeometry.StripOrigin
+import Probability.CriticalPercolation.GraphGeometry.EllipseExit
+import Probability.CriticalPercolation.GraphGeometry.EllipseSeparation
+import Probability.CriticalPercolation.GraphGeometry.EllipseSeed
+import Probability.CriticalPercolation.Gluing.EllipseMoves
+import Probability.CriticalPercolation.ProductMeasure.EllipseProbability
 
 namespace OAI
 

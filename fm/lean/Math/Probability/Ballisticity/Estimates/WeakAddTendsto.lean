@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.DominatedTranslationBounded
-import probability.ballisticity.walk.GaussianPathFiniteLawSingleton
+import Probability.Ballisticity.Estimates.DominatedTranslationBounded
+import Probability.Ballisticity.Walk.GaussianPathFiniteLawSingleton
 
 namespace OAI
 

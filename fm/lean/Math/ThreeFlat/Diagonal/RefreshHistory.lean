@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshWireShapes
-import three_flat.diagonal.SlotRefinement
+import ThreeFlat.Diagonal.RefreshWireShapes
+import ThreeFlat.Diagonal.SlotRefinement
 
 namespace OAI
 /-! # A refresh step of an adaptive physical contraction history -/

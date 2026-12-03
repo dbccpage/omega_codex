@@ -1,5 +1,5 @@
-import hierarchy.DescentContactRankRequests
-import hierarchy.DescentContactMaskRanks
+import Hierarchy.DescentContactRankRequests
+import Hierarchy.DescentContactMaskRanks
 
 namespace OAI
 /-! True source, destination, and receiver ranks of the four observed original contact operands. -/

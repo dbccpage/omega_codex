@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.FiberHermitian
-import algebraic_geometry.abelian_moduli.reference_family.normalized.HodgeLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.FiberHermitian
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.HodgeLine
 
 /-! # Fiber Ball Point -/
 

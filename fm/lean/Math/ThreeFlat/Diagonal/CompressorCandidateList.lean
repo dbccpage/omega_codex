@@ -1,7 +1,7 @@
-import three_flat.diagonal.CompressorWordEncoding
-import three_flat.diagonal.CompressorLocalSlots
-import three_flat.diagonal.CompressorRankCorrect
-import three_flat.diagonal.CompressorNativeGraph
+import ThreeFlat.Diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.CompressorLocalSlots
+import ThreeFlat.Diagonal.CompressorRankCorrect
+import ThreeFlat.Diagonal.CompressorNativeGraph
 
 namespace OAI
 /-! # The bounded list underlying native source and target slot election -/

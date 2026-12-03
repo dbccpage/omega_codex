@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.GammaDetectorExpansion
-import number_theory.dirichlet_l.hecke.DetectorBudget
+import NumberTheory.DirichletL.GammaDetectorExpansion
+import NumberTheory.DirichletL.Hecke.DetectorBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AcyclicSheafResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AcyclicSheafResolution
 
 /-! # Acyclic Resolution Dimension Shift -/
 

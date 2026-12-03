@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.RowOrder
+import Probability.GaussianReplacement.RowOrder
 
 namespace OAI
 

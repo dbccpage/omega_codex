@@ -1,4 +1,4 @@
-import algebra.drinfeld.Hexagon
+import Algebra.Drinfeld.Hexagon
 
 namespace OAI
 

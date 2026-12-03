@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.HilbertAdditivity
-import algebraic_geometry.formal_geometry.completion.HilbertTwist
-import algebraic_geometry.formal_geometry.completion.PolynomialDifference
-import algebraic_geometry.sheaf_cohomology.projective.CoherentQuotientFiniteType
+import AlgebraicGeometry.FormalGeometry.Completion.HilbertAdditivity
+import AlgebraicGeometry.FormalGeometry.Completion.HilbertTwist
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialDifference
+import AlgebraicGeometry.SheafCohomology.Projective.CoherentQuotientFiniteType
 
 /-! # Hilbert Cokernel -/
 

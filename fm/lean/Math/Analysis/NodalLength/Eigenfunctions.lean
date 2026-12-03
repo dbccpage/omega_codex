@@ -1,4 +1,4 @@
-import analysis.nodal_length.GlobalProfiles
+import Analysis.NodalLength.GlobalProfiles
 
 namespace OAI
 

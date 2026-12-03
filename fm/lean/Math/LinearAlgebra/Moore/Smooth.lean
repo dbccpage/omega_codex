@@ -1,4 +1,4 @@
-import linear_algebra.moore.Cofactor
+import LinearAlgebra.Moore.Cofactor
 
 /-! Smoothness of the signed determinant, its differential, and its cofactor,
 including at singular matrices. -/

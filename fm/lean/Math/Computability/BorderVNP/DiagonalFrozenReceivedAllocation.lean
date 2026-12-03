@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalActualSourceCellAllocation
-import computability.border_vnp.DiagonalSelectedReportBounds
-import computability.border_vnp.DiagonalSelectedReportMarkRoom
-import computability.border_vnp.DiagonalReceivedFrameAllocation
+import Computability.BorderVNP.DiagonalActualSourceCellAllocation
+import Computability.BorderVNP.DiagonalSelectedReportBounds
+import Computability.BorderVNP.DiagonalSelectedReportMarkRoom
+import Computability.BorderVNP.DiagonalReceivedFrameAllocation
 
 /-! # Allocating the frozen signed report cells at the actual prefix frame -/
 

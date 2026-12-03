@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.quivers.SmulMul
-import topology.artin_groups.geometry.CoordinateExtension
-import topology.artin_groups.geometry.RootNonnegAscent
-import topology.artin_groups.coxeter.RestrictedMatrix
+import Topology.ArtinGroups.Quivers.SmulMul
+import Topology.ArtinGroups.Geometry.CoordinateExtension
+import Topology.ArtinGroups.Geometry.RootNonnegAscent
+import Topology.ArtinGroups.Coxeter.RestrictedMatrix
 
 namespace OAI
 

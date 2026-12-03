@@ -1,8 +1,8 @@
-import number_theory.egyptian_fractions.MarkerOccurrence
-import number_theory.egyptian_fractions.MarkerCoverage
-import number_theory.egyptian_fractions.ExactPadding
-import number_theory.egyptian_fractions.DenominatorBound
-import number_theory.egyptian_fractions.MissingSemantics
+import NumberTheory.EgyptianFractions.MarkerOccurrence
+import NumberTheory.EgyptianFractions.MarkerCoverage
+import NumberTheory.EgyptianFractions.ExactPadding
+import NumberTheory.EgyptianFractions.DenominatorBound
+import NumberTheory.EgyptianFractions.MissingSemantics
 
 namespace OAI
 noncomputable section

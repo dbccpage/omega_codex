@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LocalizedKernelSquare
-import algebraic_geometry.quotients.finite_descent.OpenCechDegreeZero
+import AlgebraicGeometry.PELModuli.IntegralModel.LocalizedKernelSquare
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenCechDegreeZero
 import Mathlib.RingTheory.TensorProduct.IsBaseChangePi
 
 /-! # Sheaf Sections Localization -/

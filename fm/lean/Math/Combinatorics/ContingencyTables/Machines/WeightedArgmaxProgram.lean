@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.FirstSuccessProgram
+import Combinatorics.ContingencyTables.Machines.FirstSuccessProgram
 import Mathlib.Data.List.MinMax
 
 namespace OAI

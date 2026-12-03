@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.boundary.CoefficientDifferentialLocus
-import algebraic_geometry.resolution.blowups.boundary.CoefficientCoordinateChart
-import algebraic_geometry.resolution.blowups.boundary_model.AdjoinCoordinate
-import algebraic_geometry.resolution.blowups.global.LogarithmicLe
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoefficientDifferentialLocus
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoefficientCoordinateChart
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.AdjoinCoordinate
+import AlgebraicGeometry.Resolution.Blowups.Global.LogarithmicLe
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
 
 /-! # Modeled Normal Chart -/
 

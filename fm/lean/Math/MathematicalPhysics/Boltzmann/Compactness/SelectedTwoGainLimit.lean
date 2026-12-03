@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.MainCoreScaleWindow
-import mathematical_physics.boltzmann.branching.RetainedAxialDecay
-import mathematical_physics.boltzmann.branching.TwoCoreLimit
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.MainCoreScaleWindow
+import MathematicalPhysics.Boltzmann.Branching.RetainedAxialDecay
+import MathematicalPhysics.Boltzmann.Branching.TwoCoreLimit
 
 namespace OAI
 

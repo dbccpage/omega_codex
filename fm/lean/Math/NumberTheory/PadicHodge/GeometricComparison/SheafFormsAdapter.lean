@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.forms.Adapter
-import algebraic_geometry.comparison.betti.algebraic.Sheaves
-import algebraic_geometry.comparison.betti.complex.Transpose
+import NumberTheory.PadicHodge.GeometricComparison.Forms.Adapter
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Sheaves
+import AlgebraicGeometry.Comparison.Betti.Complex.Transpose
 
 /-! # Sheaf Forms Adapter -/
 

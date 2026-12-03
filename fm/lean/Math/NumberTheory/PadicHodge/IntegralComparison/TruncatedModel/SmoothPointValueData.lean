@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectivePointSourceRecovery
-import number_theory.padic_hodge.integral_comparison.truncated_model.IntrinsicCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.TransportedPrincipalFraction
-import number_theory.padic_hodge.integral_comparison.projective.FormFraction
-import number_theory.padic_hodge.integral_comparison.projective.ParameterOpenEtale
-import number_theory.padic_hodge.integral_comparison.truncated_model.SerreGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectivePointSourceRecovery
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IntrinsicCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.TransportedPrincipalFraction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.FormFraction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ParameterOpenEtale
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SerreGlobal
 
 /-! # Smooth Point Value Data -/
 

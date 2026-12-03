@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ConditionalKernelAlmostEverywhere
+import GroupTheory.PolycyclicRecognition.Algebra.ConditionalKernelAlmostEverywhere
 
 namespace OAI
 

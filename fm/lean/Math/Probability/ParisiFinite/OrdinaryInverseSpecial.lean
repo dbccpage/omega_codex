@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.InsertionFromForward
+import Probability.ParisiFinite.InsertionFromForward
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.CircleTests
-import measure_theory.falconer.radial.RadialShellMeasure
+import MeasureTheory.Falconer.Angular.CircleTests
+import MeasureTheory.Falconer.Radial.RadialShellMeasure
 
 namespace OAI
 

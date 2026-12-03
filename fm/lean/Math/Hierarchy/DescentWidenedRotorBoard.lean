@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorInstalledColumn
+import Hierarchy.DescentRotorInstalledColumn
 
 namespace OAI
 /-! # Widening the true rotor packet to the instruction word -/

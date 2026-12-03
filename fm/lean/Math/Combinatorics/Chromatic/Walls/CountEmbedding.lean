@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.StringStrip
+import Combinatorics.Chromatic.Walls.StringStrip
 
 namespace OAI
 

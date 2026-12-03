@@ -1,4 +1,4 @@
-import computability.border_vnp.CellProfileAuxRow
+import Computability.BorderVNP.CellProfileAuxRow
 
 /-! # Multiplicity-one validation of sparse public wiring records
 

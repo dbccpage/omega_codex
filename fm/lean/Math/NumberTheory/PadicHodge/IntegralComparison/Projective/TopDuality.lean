@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.TopTracePairing
-import number_theory.padic_hodge.integral_comparison.projective.NegativePresentation
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TopTracePairing
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativePresentation
 
 /-! # Top Duality -/
 

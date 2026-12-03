@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothPlaneSobolev
-import analysis.circle_domains.rigidity.AffineTracePairs
+import Analysis.CircleDomains.Sobolev.SmoothPlaneSobolev
+import Analysis.CircleDomains.Rigidity.AffineTracePairs
 
 namespace OAI
 

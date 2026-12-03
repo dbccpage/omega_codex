@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.DyadicCoefficientsPacking
-import linear_algebra.finite_fourier.JetOpenAssemblyBasis
+import LinearAlgebra.FiniteFourier.DyadicCoefficientsPacking
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyBasis
 
 /-! # Ordered power coordinates for dyadic-list packing and jet circuits -/
 

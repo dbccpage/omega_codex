@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedActualProfileControl
+import Combinatorics.Progressions.Estimates.AllocatedActualProfileControl
 
 namespace OAI
 

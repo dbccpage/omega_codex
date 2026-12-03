@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.FilledRegion
+import Analysis.HardSphere.Geometry.FilledRegion
 
 namespace OAI
 

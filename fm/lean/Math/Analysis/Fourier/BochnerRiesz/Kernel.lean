@@ -1,7 +1,7 @@
-import analysis.fourier.wave_packets.Uniform
+import Analysis.Fourier.WavePackets.Uniform
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
-import analysis.fourier.local_smoothing.Definitions
+import Analysis.Fourier.LocalSmoothing.Definitions
 
 open OAI.Analysis.Fourier.Wave
 

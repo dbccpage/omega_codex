@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CoarseCountingRows
-import number_theory.joint_dickman.arithmetic.CoarseResidueSmoothingDischarge
+import NumberTheory.JointDickman.Counting.CoarseCountingRows
+import NumberTheory.JointDickman.Arithmetic.CoarseResidueSmoothingDischarge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.SignedPerm
-import topology.artin_groups.complexes.GeneratorArrayZeroCap
+import Topology.ArtinGroups.Functors.SignedPerm
+import Topology.ArtinGroups.Complexes.GeneratorArrayZeroCap
 
 namespace OAI
 

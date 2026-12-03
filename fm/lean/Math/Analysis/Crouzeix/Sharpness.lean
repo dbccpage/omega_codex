@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.RationalEvaluation
+import Analysis.Crouzeix.RationalEvaluation
 
 namespace OAI
 

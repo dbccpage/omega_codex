@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.HomogeneousFamilyConstruction
-import algebraic_geometry.hilbert_scheme.presentations.affine.OverCoordinateBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.projective.SaturationBaseChangeEquality
-import algebraic_geometry.hilbert_scheme.presentations.local.FlatPolynomialConstancy
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.HomogeneousFamilyConstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.OverCoordinateBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SaturationBaseChangeEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FlatPolynomialConstancy
 
 /-! # Intrinsic Family Base Change -/
 

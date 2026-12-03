@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.SlabOriginProgram
-import mathematical_physics.continuum_coulomb.programs.GaussianFrequencyProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.SlabOriginProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.GaussianFrequencyProgram
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalRetainedCut
+import Probability.SKFluctuations.PhysicalRetainedCut
 
 namespace OAI
 

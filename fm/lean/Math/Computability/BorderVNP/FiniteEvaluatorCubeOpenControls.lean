@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenLayouts
-import computability.border_vnp.PackedRoutingHeaders
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenLayouts
+import Computability.BorderVNP.PackedRoutingHeaders
 
 /-! # Reading the two marked sort banks and the signed controls after host scatter
 

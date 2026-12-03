@@ -1,6 +1,6 @@
-import hierarchy.GridPinPublisher
-import hierarchy.GridPinBankRoom
-import hierarchy.GridPinPrefixFrames
+import Hierarchy.GridPinPublisher
+import Hierarchy.GridPinBankRoom
+import Hierarchy.GridPinPrefixFrames
 
 namespace OAI
 /-! # The absolute native pin computed at the physically scheduled occurrence -/

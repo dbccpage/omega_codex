@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedReportOwner
-import computability.border_vnp.DiagonalNativeSeedPathUse
-import computability.border_vnp.CubePhysicalChronologicalUseRead
+import Computability.BorderVNP.DiagonalEnrichedReportOwner
+import Computability.BorderVNP.DiagonalNativeSeedPathUse
+import Computability.BorderVNP.CubePhysicalChronologicalUseRead
 
 /-! # Numbered native operand reports on the exterior-sewn public history -/
 

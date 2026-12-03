@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.ModuleTensor
-import algebraic_geometry.quotients.finite_descent.TensorProducts
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorProducts
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Tensor Extension Quasi -/

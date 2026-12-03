@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.Gram
+import Combinatorics.PolynomialVacuum.Algebra.Gram
 
 namespace OAI
 

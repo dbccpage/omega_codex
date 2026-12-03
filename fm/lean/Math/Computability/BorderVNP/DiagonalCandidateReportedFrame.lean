@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalFrozenPaddingControls
-import computability.border_vnp.DiagonalSignedReportFragmentHeader
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalSignedReportFragmentHeader
 
 /-! # Fragment inputs preserved by the genuine owned and report returns -/
 

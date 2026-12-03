@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.TaylorRemainderBound
+import Geometry.IsometricImmersion.Taylor.TaylorRemainderBound
 
 namespace OAI
 

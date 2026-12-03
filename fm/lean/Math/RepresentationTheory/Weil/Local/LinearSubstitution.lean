@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FourierTools
+import RepresentationTheory.Weil.Local.FourierTools
 
 /-! # Linear Substitution -/
 

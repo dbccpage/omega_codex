@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTFrequencyCover
-import number_theory.two_point_correlations.MRTRealPrimeBins
+import NumberTheory.TwoPointCorrelations.MRTFrequencyCover
+import NumberTheory.TwoPointCorrelations.MRTRealPrimeBins
 
 namespace OAI
 

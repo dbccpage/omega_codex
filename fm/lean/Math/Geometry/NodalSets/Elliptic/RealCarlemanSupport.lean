@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.ExponentialIntegralSeparation
-import geometry.nodal_sets.elliptic.RealEllipticLocalityLemmas
-import geometry.nodal_sets.elliptic.RealLocalCarleman
+import Geometry.NodalSets.Elliptic.ExponentialIntegralSeparation
+import Geometry.NodalSets.Elliptic.RealEllipticLocalityLemmas
+import Geometry.NodalSets.Elliptic.RealLocalCarleman
 
 namespace OAI
 

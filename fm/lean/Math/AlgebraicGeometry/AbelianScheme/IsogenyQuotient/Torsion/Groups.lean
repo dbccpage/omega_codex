@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Unit
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
-import algebraic_geometry.picard.poincare_bundle.Epi
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Unit
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
+import AlgebraicGeometry.Picard.PoincareBundle.Epi
 
 /-! # Groups -/
 

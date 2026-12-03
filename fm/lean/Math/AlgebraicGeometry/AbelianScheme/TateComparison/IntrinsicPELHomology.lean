@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicPELMaps
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomologyNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicPELMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomologyNaturality
 
 /-! # Intrinsic PEL Homology -/
 

@@ -1,7 +1,7 @@
-import combinatorics.ramsey.cycle_clique.construction.OptimalRepresentatives
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeSuccessor
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeExtraNeighbor
-import combinatorics.ramsey.cycle_clique.construction.PathDetour
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalRepresentatives
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeSuccessor
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeExtraNeighbor
+import Combinatorics.Ramsey.CycleClique.Construction.PathDetour
 
 namespace OAI
 

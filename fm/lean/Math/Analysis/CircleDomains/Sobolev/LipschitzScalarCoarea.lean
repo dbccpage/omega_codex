@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.ScalarRegularCoarea
-import analysis.circle_domains.sobolev.DifferentiableCriticalFibers
-import analysis.circle_domains.sobolev.LipschitzNullFibers
+import Analysis.CircleDomains.Sobolev.ScalarRegularCoarea
+import Analysis.CircleDomains.Sobolev.DifferentiableCriticalFibers
+import Analysis.CircleDomains.Sobolev.LipschitzNullFibers
 
 namespace OAI
 

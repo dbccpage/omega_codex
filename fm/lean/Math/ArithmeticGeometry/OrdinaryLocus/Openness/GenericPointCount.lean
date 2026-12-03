@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GeometricPointCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.GeometricPointCount
 import Mathlib.AlgebraicGeometry.FunctionField
 
 /-! # Generic Point Count -/

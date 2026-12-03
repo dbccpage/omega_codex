@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalParametrixEquation
+import Geometry.PrescribedPotential.GlobalParametrixEquation
 
 namespace OAI
 

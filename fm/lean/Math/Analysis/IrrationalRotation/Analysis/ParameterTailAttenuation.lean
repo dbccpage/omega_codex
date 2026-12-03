@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.CircleConditionalAttenuation
-import analysis.irrational_rotation.analysis.TailScaleCover
+import Analysis.IrrationalRotation.Couplings.CircleConditionalAttenuation
+import Analysis.IrrationalRotation.Analysis.TailScaleCover
 
 namespace OAI
 

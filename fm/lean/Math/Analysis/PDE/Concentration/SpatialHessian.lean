@@ -1,6 +1,6 @@
-import analysis.pde.concentration.physical.Determinant
-import analysis.pde.concentration.CovarianceLocal
-import analysis.pde.green.physical.CellGeometry
+import Analysis.PDE.Concentration.Physical.Determinant
+import Analysis.PDE.Concentration.CovarianceLocal
+import Analysis.PDE.Green.Physical.CellGeometry
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

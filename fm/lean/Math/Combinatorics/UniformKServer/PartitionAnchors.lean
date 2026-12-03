@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionGeometry
+import Combinatorics.UniformKServer.PartitionGeometry
 
 namespace OAI
 

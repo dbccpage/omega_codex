@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceFiltrationExpansion
-import algebraic_geometry.divisors.line_bundles.LocalizedEquationLength
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceFiltrationExpansion
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedEquationLength
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
 
 /-! # Surface Intersection Formula -/

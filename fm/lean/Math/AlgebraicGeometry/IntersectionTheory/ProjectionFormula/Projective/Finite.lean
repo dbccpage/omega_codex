@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ProjectionRestriction
-import algebraic_geometry.foundations.scheme.ProjectiveCoordinateCover
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ProjectionRestriction
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveCoordinateCover
 
 /-! # Finite -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.IntStrong
+import Analysis.TriangularHilbert.IntStrong
 
 namespace OAI
 

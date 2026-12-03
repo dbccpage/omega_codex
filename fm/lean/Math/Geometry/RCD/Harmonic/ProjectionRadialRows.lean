@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.LinearRadialFits
-import geometry.rcd.coordinates.FramedPointValues
-import geometry.rcd.harmonic.RadialLinearRepresentatives
+import Geometry.RCD.Coordinates.LinearRadialFits
+import Geometry.RCD.Coordinates.FramedPointValues
+import Geometry.RCD.Harmonic.RadialLinearRepresentatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.GuardedNetwork
-import three_flat.ram.ContractionMemory
+import ThreeFlat.Diagonal.GuardedNetwork
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Individual source and coefficient words in the repeated guarded network -/

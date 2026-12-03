@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalNativeInputAt
+import Computability.BorderVNP.DiagonalNativeInputAt
 
 /-! # The funded roster on the actual sparse argument visits -/
 

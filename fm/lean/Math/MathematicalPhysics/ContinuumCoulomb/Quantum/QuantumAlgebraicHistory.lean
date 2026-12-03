@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFixedPauli
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFixedPauli
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Algebra.MvPolynomial.Rename
-import combinatorics.progressions.estimates.WeightedLoweringGroup
+import Combinatorics.Progressions.Estimates.WeightedLoweringGroup
 
 namespace OAI
 

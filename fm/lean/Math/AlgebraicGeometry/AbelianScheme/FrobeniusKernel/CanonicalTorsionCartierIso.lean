@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationIso
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationCovers
-import algebraic_geometry.abelian_moduli.hilbert_construction.PolarizationData
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationCovers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PolarizationData
 
 /-! # Canonical Torsion Cartier Iso -/
 

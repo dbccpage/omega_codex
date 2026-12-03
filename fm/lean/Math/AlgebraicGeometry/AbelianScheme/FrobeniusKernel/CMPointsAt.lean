@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsDuality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryFrobenius
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsBlockRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsDuality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryFrobenius
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsBlockRepresentation
 
 /-! # CM Points At -/
 

@@ -1,9 +1,9 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.CharacterGlobalGreedyDeterminantMasterBounds
-import number_theory.siegel_zeros.selection.GlobalWeightSortedJetEquiv
-import number_theory.siegel_zeros.structure.NotEventuallyMaster
-import number_theory.siegel_zeros.structure.QuadraticEigencharacter
+import NumberTheory.SiegelZeros.Characters.CharacterGlobalGreedyDeterminantMasterBounds
+import NumberTheory.SiegelZeros.Selection.GlobalWeightSortedJetEquiv
+import NumberTheory.SiegelZeros.Structure.NotEventuallyMaster
+import NumberTheory.SiegelZeros.Structure.QuadraticEigencharacter
 
 namespace OAI
 

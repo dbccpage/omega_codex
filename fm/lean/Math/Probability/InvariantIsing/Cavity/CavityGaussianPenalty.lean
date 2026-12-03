@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianPenaltyAlgebra
+import Probability.InvariantIsing.Cavity.CavityGaussianPenaltyAlgebra
 
 namespace OAI
 

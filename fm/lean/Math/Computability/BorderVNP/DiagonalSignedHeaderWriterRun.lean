@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedCommonPlacement
-import computability.border_vnp.DiagonalPinnedDeclarationImage
-import computability.border_vnp.RoutingISASignedAdmittedWriters
+import Computability.BorderVNP.DiagonalSignedCommonPlacement
+import Computability.BorderVNP.DiagonalPinnedDeclarationImage
+import Computability.BorderVNP.RoutingISASignedAdmittedWriters
 
 /-! # Running the signed writer from the common geometric eligibility test -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.RationalTree
-import number_theory.ostmann.characters.TreeLeafProducts
+import NumberTheory.Ostmann.Tree.RationalTree
+import NumberTheory.Ostmann.Characters.TreeLeafProducts
 
 namespace OAI
 

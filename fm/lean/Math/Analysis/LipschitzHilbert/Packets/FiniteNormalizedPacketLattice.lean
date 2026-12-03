@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.FinitePacketSites
-import analysis.lipschitz_hilbert.packets.NormalizedPacketKernelForm
-import analysis.lipschitz_hilbert.packets.PacketDataLatticeSites
+import Analysis.LipschitzHilbert.Packets.FinitePacketSites
+import Analysis.LipschitzHilbert.Packets.NormalizedPacketKernelForm
+import Analysis.LipschitzHilbert.Packets.PacketDataLatticeSites
 
 namespace OAI
 

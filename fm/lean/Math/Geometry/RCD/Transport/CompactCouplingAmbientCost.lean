@@ -1,5 +1,5 @@
-import geometry.rcd.transport.CompactCouplingLift
-import analysis.rcd_heat.Foundations
+import Geometry.RCD.Transport.CompactCouplingLift
+import Analysis.RCDHeat.Foundations
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

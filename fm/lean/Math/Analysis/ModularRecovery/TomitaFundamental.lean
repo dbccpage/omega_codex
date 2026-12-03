@@ -1,4 +1,4 @@
-import analysis.modular_recovery.PolarCutoff
+import Analysis.ModularRecovery.PolarCutoff
 
 namespace OAI
 

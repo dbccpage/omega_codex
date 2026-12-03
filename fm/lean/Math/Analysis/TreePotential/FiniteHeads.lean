@@ -1,4 +1,4 @@
-import analysis.tree_potential.TreeTests
+import Analysis.TreePotential.TreeTests
 
 namespace OAI
 

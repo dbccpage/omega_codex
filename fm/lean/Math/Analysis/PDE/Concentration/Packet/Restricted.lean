@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.EnergyBounds
-import analysis.pde.concentration.WaveIntegral
+import Analysis.PDE.Concentration.Packet.EnergyBounds
+import Analysis.PDE.Concentration.WaveIntegral
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

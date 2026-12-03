@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FockSiteOneBody
-import mathematical_physics.continuum_coulomb.many_body.HubbardEnergyLower
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockSiteOneBody
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardEnergyLower
 
 namespace OAI
 

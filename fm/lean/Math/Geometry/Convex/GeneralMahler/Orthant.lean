@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Transform
+import Geometry.Convex.GeneralMahler.Transform
 
 namespace OAI
 /-! Full-dimensional simplicial cones, coordinates and Laplace integrals. -/

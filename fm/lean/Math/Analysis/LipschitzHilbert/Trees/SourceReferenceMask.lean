@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.SincMaskSpectrum
-import analysis.lipschitz_hilbert.fourier.SincMaskSchwartz
+import Analysis.LipschitzHilbert.Fourier.SincMaskSpectrum
+import Analysis.LipschitzHilbert.Fourier.SincMaskSchwartz
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 namespace OAI

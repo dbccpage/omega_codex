@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.ComplexAnalyticValue
-import linear_algebra.matrix_multiplication.rectangular.ComplexASI
+import LinearAlgebra.MatrixMultiplication.Entropy.ComplexAnalyticValue
+import LinearAlgebra.MatrixMultiplication.Rectangular.ComplexASI
 
 namespace OAI
 

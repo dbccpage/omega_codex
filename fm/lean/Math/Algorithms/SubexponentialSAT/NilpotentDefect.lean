@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.WeightedSupport
-import algorithms.subexponential_sat.LiftRing
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.WeightedSupport
+import Algorithms.SubexponentialSAT.LiftRing
 
 namespace OAI.Algorithms
 

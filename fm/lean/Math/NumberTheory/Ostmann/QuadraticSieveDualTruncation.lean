@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveDoublePoisson
-import number_theory.ostmann.QuadraticSieveDualReindexTail
+import NumberTheory.Ostmann.QuadraticSieveDoublePoisson
+import NumberTheory.Ostmann.QuadraticSieveDualReindexTail
 
 namespace OAI
 

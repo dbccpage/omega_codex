@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedQuasiFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedQuasiFinite
 
 /-! # Finite Reduction -/
 

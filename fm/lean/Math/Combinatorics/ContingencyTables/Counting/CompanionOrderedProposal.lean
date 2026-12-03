@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionNeighborProgram
+import Combinatorics.ContingencyTables.Counting.CompanionNeighborProgram
 
 namespace OAI
 

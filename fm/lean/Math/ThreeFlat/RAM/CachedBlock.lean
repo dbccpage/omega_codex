@@ -1,5 +1,5 @@
-import three_flat.ram.ContinuationLink
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.RAM.ContinuationLink
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Reading immutable operands from a disjoint cached register bank -/

@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverPreparation
-import hierarchy.TraceReceiverIssuedCommands
+import Hierarchy.TraceReceiverPreparation
+import Hierarchy.TraceReceiverIssuedCommands
 
 namespace OAI
 /-! # The actual interval header used by the seven-column terminal writer -/

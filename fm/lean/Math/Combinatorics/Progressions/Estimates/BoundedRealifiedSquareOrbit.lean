@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RealifiedSquareCoordinates
+import Combinatorics.Progressions.Geometry.RealifiedSquareCoordinates
 
 namespace OAI
 

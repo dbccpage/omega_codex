@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankPublicNodes
-import computability.border_vnp.PackedBankSortedCell
-import computability.border_vnp.PackedInheritedFields
+import Computability.BorderVNP.PackedBankPublicNodes
+import Computability.BorderVNP.PackedBankSortedCell
+import Computability.BorderVNP.PackedInheritedFields
 
 /-! # Public geometry load of the true final sorted site packet
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalResetBanks
+import Hierarchy.DescentTerminalResetBanks
 
 namespace OAI
 /-! # The final seven physical reset fields read the mounted query, old operand and selected candidate -/

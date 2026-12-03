@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingNodeDivisibility
-import number_theory.ostmann.construction.ScheduledNodeFrequencies
-import number_theory.ostmann.construction.CompensatedAdaptiveCoefficients
+import NumberTheory.Ostmann.Arithmetic.MovingNodeDivisibility
+import NumberTheory.Ostmann.Construction.ScheduledNodeFrequencies
+import NumberTheory.Ostmann.Construction.CompensatedAdaptiveCoefficients
 
 namespace OAI
 

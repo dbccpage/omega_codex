@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.GraphPowerSaturatedRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionConfigurationFamilyRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PowerEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.GraphPowerSaturatedRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionConfigurationFamilyRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PowerEmbeddingCoverage
 
 /-! # Graph Power Point Recovery -/
 

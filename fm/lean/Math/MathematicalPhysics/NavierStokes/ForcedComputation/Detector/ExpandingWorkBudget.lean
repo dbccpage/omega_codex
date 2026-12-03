@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateCount
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingDetectorScales
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateCount
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingDetectorScales
 
 namespace OAI
 

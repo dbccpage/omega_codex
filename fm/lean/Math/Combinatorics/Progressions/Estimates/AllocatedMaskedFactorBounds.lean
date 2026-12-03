@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedMaskedChartProduct
+import Combinatorics.Progressions.Geometry.AllocatedMaskedChartProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.CleanPhysicalDecoderLaw
-import computability.perfect_completeness.decoding.ProjectedRawDecoderLaw
-import computability.perfect_completeness.foundations.WholeArrayRawAssembly
+import Computability.PerfectCompleteness.Decoding.CleanPhysicalDecoderLaw
+import Computability.PerfectCompleteness.Decoding.ProjectedRawDecoderLaw
+import Computability.PerfectCompleteness.Foundations.WholeArrayRawAssembly
 
 namespace OAI
 

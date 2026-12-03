@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityOrientedFamily
-import probability.invariant_ising.spectral.SpectralComparison
+import Probability.InvariantIsing.Cavity.CavityOrientedFamily
+import Probability.InvariantIsing.Spectral.SpectralComparison
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Representation
+import Combinatorics.ThinTrees.Representation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.local.GlobalPartialAlignment
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.LowReuseOrder
-import combinatorics.balanced_ryser.probability.FiniteUniformFibers
+import Combinatorics.BalancedRyser.Local.GlobalPartialAlignment
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.LowReuseOrder
+import Combinatorics.BalancedRyser.Probability.FiniteUniformFibers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.LearningPool
+import Optimization.LinearProgramming.PriceGame.LearningPool
 
 /-! # Number of mistaken representative changes across actual skeletons -/
 

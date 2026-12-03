@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.GradedPolynomialLaurent
+import NumberTheory.PiExponent.Cohomology.GradedPolynomialLaurent
 
 namespace OAI
 

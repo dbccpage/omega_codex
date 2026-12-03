@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.CenteredMulLogDeriv
-import geometry.weak_hessian.measure.IntegrableExpBounded
+import Geometry.WeakHessian.Entropy.CenteredMulLogDeriv
+import Geometry.WeakHessian.Measure.IntegrableExpBounded
 
 namespace OAI
 

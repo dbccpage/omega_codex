@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalogueAlignment
-import hierarchy.TaggedWidePrivateOrdinals
+import Hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.TaggedWidePrivateOrdinals
 
 namespace OAI
 /-! # The native terminal pruning geometry and its fixed public positive ordinals -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ResolutionFirstCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.SheafResolution
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.GroupProductCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ResolutionFirstCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.SheafResolution
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.GroupProductCoordinates
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Products
 
 /-! # First Cohomology -/

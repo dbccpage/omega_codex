@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.FiniteAverage
+import Analysis.DiamondDistortion.FiniteAverage
 
 namespace OAI
 

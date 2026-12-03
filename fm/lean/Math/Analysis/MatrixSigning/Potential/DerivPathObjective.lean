@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.CoarseBudget
-import analysis.matrix_signing.potential.NegativeWeight
-import analysis.matrix_signing.matrices.DerivInvHPath
+import Analysis.MatrixSigning.Potential.CoarseBudget
+import Analysis.MatrixSigning.Potential.NegativeWeight
+import Analysis.MatrixSigning.Matrices.DerivInvHPath
 
 namespace OAI
 

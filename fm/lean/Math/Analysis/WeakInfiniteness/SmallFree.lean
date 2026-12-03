@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ReducedOperators
-import analysis.weak_infiniteness.SmallCStar
+import Analysis.WeakInfiniteness.ReducedOperators
+import Analysis.WeakInfiniteness.SmallCStar
 
 namespace OAI
 

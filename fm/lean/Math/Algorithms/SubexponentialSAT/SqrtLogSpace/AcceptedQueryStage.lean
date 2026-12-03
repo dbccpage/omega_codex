@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashMassStaged
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassStaged
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
 
 /-! The accepted query physically receives the saved history, without a trial
 candidate prefix. All routing, scratch reset and source reclamation are paid

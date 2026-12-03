@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CentralParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CentralParameters
 
 /-! # Normalized Central -/
 

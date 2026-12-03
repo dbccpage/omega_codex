@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.JetOpenAssemblyScale
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyScale
 
 /-! # Matrix actions on arrays of jets in operand coordinates -/
 

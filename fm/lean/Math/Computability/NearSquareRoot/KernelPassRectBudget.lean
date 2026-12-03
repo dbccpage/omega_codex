@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassRectPencil
+import Computability.NearSquareRoot.KernelPassRectPencil
 
 /-! # Bounding the child calls by incidences of the rectangle family -/
 

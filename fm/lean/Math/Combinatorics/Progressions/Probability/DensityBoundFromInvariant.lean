@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ZeroBasedExtremalSet
-import combinatorics.progressions.results.Statements
+import Combinatorics.Progressions.Estimates.ZeroBasedExtremalSet
+import Combinatorics.Progressions.Results.Statements
 
 namespace OAI
 

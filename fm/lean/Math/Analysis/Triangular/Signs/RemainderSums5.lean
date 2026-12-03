@@ -1,4 +1,4 @@
-import analysis.triangular.signs.RemainderData5
+import Analysis.Triangular.Signs.RemainderData5
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.GenericProjectionParameter
+import Geometry.SurfaceImmersion.Geometry.GenericProjectionParameter
 
 namespace OAI
 

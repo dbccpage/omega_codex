@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CupScalarCompatibility
-import combinatorics.polynomial_vacuum.algebra.NaturalUnitary
+import Combinatorics.PolynomialVacuum.Algebra.CupScalarCompatibility
+import Combinatorics.PolynomialVacuum.Algebra.NaturalUnitary
 
 namespace OAI
 

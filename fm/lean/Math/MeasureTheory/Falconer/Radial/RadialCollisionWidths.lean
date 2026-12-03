@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialCollisionMass
-import measure_theory.falconer.recursion.FrostmanProfiles
+import MeasureTheory.Falconer.Radial.RadialCollisionMass
+import MeasureTheory.Falconer.Recursion.FrostmanProfiles
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log.MomentsBuckets
-import algorithms.subexponential_sat.sqrt_log.LayoutSignatureBound
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedMatrixNatural
-import algorithms.subexponential_sat.sqrt_log.ResidualEmbeddingBranch
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramSourceConfiguration
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsBuckets
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutSignatureBound
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedMatrixNatural
+import Algorithms.SubexponentialSAT.SqrtLog.ResidualEmbeddingBranch
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramSourceConfiguration
 
 /-! Exact full-integer head labels and fixed-high cancellation, extracted
 unchanged from HeadSourceLocality. All raw rows and original coordinate IDs

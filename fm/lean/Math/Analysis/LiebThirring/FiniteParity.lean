@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.FlagGeometry
+import Analysis.LiebThirring.FlagGeometry
 
 namespace OAI
 

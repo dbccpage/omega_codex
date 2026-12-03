@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeBlockWords2
+import Analysis.Commutator.FreeBlockWords2
 
 namespace OAI
 

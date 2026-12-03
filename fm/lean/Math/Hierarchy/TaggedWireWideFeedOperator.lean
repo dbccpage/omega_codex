@@ -1,11 +1,11 @@
-import hierarchy.ProtocolRAMDateSpillDirectory
-import hierarchy.ProbeFixedWirePaidEnds
-import hierarchy.TaggedWireFeedPaidLoad
-import hierarchy.TaggedWireWideGoodsChange
-import hierarchy.TaggedWireFeedRebase
-import hierarchy.TaggedWirePhysicalTerm
-import hierarchy.ProbeFixedWirePaidChronology
-import hierarchy.ProbeFixedWireUsedAt
+import Hierarchy.ProtocolRAMDateSpillDirectory
+import Hierarchy.ProbeFixedWirePaidEnds
+import Hierarchy.TaggedWireFeedPaidLoad
+import Hierarchy.TaggedWireWideGoodsChange
+import Hierarchy.TaggedWireFeedRebase
+import Hierarchy.TaggedWirePhysicalTerm
+import Hierarchy.ProbeFixedWirePaidChronology
+import Hierarchy.ProbeFixedWireUsedAt
 
 namespace OAI
 /-! # Genuine deterministic site matrix at an original outer or reserve feed -/

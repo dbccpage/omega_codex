@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PartitionPlateaus
+import Analysis.CircleDomains.Sobolev.PartitionPlateaus
 
 namespace OAI
 

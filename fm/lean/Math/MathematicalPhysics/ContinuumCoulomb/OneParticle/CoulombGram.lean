@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.Model
-import analysis.coulomb_radii.field_analysis.CoulombTest
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Model
+import Analysis.CoulombRadii.FieldAnalysis.CoulombTest
 
 namespace OAI
 

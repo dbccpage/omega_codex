@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondSharpPuncture
+import NumberTheory.DirichletL.Descent.SecondSharpPuncture
 
 namespace OAI
 

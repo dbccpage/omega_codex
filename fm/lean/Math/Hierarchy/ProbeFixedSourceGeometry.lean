@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedOriginalSockets
-import hierarchy.ProbeFixedCatalystBirth
-import hierarchy.ProtocolRAMJoinedCatalogueFits
+import Hierarchy.ProbeFixedOriginalSockets
+import Hierarchy.ProbeFixedCatalystBirth
+import Hierarchy.ProtocolRAMJoinedCatalogueFits
 
 namespace OAI
 /-! # Terminal geometry operands from the original dated outer archives -/

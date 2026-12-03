@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Phase
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FilledPEL
-import algebraic_geometry.hodge_conjecture.cm_extraction.BlockFamilyMatrices
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Phase
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FilledPEL
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.BlockFamilyMatrices
 
 /-! # Filled Phase -/
 

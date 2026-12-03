@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshNodeSwap
+import Computability.NearSquareRoot.PhysicalWalshNodeSwap
 
 /-! # The named rectangle command on compact Walsh packets -/
 

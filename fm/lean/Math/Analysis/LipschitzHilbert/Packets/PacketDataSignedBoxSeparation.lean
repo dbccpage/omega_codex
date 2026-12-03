@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.PacketDataSelectionAngularGeometry
+import Analysis.LipschitzHilbert.Phase.PacketDataSelectionAngularGeometry
 
 namespace OAI
 

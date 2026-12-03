@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.GeneratorMatrix
-import number_theory.padic_hodge.integral_comparison.exterior.PowerVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.GeneratorMatrix
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.PowerVanishing
 
 /-! # Top Boundary -/
 

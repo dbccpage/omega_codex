@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochParameters
-import combinatorics.uniform_k_server.HeldRelative
+import Combinatorics.UniformKServer.EpochParameters
+import Combinatorics.UniformKServer.HeldRelative
 
 namespace OAI
 

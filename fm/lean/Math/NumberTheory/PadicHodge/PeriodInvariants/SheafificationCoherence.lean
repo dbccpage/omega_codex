@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.ConstantRestrictionCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.ConstantRestrictionCoherence
 
 /-! # Sheafification Coherence -/
 

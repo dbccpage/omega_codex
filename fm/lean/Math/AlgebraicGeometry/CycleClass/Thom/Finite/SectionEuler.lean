@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.PrincipalStepEuler
-import algebraic_geometry.cycle_class.thom.finite.SectionStepCoefficients
+import AlgebraicGeometry.CycleClass.Thom.PrincipalStepEuler
+import AlgebraicGeometry.CycleClass.Thom.Finite.SectionStepCoefficients
 
 /-! # Section Euler -/
 

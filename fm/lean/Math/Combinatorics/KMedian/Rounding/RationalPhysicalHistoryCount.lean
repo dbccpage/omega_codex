@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.rounding.RationalPhysicalCount
-import combinatorics.k_median.sparse.SparseBoundedCount
+import Combinatorics.KMedian.Rounding.RationalPhysicalCount
+import Combinatorics.KMedian.Sparse.SparseBoundedCount
 
 namespace OAI
 

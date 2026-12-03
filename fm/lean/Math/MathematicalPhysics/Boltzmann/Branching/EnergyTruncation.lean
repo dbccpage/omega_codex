@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveRestrictedChain
-import mathematical_physics.boltzmann.branching.Moments
+import MathematicalPhysics.Boltzmann.Approximation.PositiveRestrictedChain
+import MathematicalPhysics.Boltzmann.Branching.Moments
 
 namespace OAI
 

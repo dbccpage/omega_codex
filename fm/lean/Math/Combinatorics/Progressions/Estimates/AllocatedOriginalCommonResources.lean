@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.AllocatedCoarseContinuousBudget
-import combinatorics.progressions.dynamics.PreparedModularGeneralNativeBudget
-import combinatorics.progressions.geometry.AllocatedOriginalCoarseBoxSource
-import combinatorics.progressions.probability.AllocatedRefinedCoefficientMass
+import Combinatorics.Progressions.Dynamics.AllocatedCoarseContinuousBudget
+import Combinatorics.Progressions.Dynamics.PreparedModularGeneralNativeBudget
+import Combinatorics.Progressions.Geometry.AllocatedOriginalCoarseBoxSource
+import Combinatorics.Progressions.Probability.AllocatedRefinedCoefficientMass
 
 namespace OAI
 

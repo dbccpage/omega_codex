@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartFrameCoefficient
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartFrameCoefficient
 
 /-! # Projective Chart Polynomial Map -/
 

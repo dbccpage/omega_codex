@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledBenesRun
+import Computability.NearSquareRoot.CRTControlledBenesRun
 
 /-! # Charged switch-bit lookup in the emitted Beneš tables
 

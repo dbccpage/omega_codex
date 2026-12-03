@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import geometry.nodal_sets.elliptic.RealMatrixEnergy
+import Geometry.NodalSets.Elliptic.RealMatrixEnergy
 
 namespace OAI
 

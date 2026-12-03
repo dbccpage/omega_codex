@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.MinkowskiCoordinatesPosition
-import representation_theory.theta.adelic.ArchimedeanTraceCoordinates
-import representation_theory.theta.adelic.CotangentCoordinates
+import RepresentationTheory.Theta.Adelic.MinkowskiCoordinatesPosition
+import RepresentationTheory.Theta.Adelic.ArchimedeanTraceCoordinates
+import RepresentationTheory.Theta.Adelic.CotangentCoordinates
 
 /-! # Momentum Coordinates -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularWideLogDenominator
-import number_theory.cubic_moment.angular.AngularCommonCoordinateExponents
-import number_theory.cubic_moment.angular.AngularNormalizedCoordinateMoments
+import NumberTheory.CubicMoment.Angular.AngularWideLogDenominator
+import NumberTheory.CubicMoment.Angular.AngularCommonCoordinateExponents
+import NumberTheory.CubicMoment.Angular.AngularNormalizedCoordinateMoments
 
 namespace OAI
 

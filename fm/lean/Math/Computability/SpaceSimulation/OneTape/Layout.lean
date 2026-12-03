@@ -1,5 +1,5 @@
-import computability.space_simulation.one_tape.Single
-import computability.space_simulation.register.Digits
+import Computability.SpaceSimulation.OneTape.Single
+import Computability.SpaceSimulation.Register.Digits
 
 namespace OAI
 

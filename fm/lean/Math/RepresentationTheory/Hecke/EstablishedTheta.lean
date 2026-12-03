@@ -1,8 +1,8 @@
-import representation_theory.hecke.SphericalAction
-import representation_theory.theta.geometric.Theorem
-import representation_theory.hecke.radial_dilation.AnalyticDilation
-import representation_theory.weil.local.Formulas
-import representation_theory.theta.PoissonAutomorphyGaussianParabolic
+import RepresentationTheory.Hecke.SphericalAction
+import RepresentationTheory.Theta.Geometric.Theorem
+import RepresentationTheory.Hecke.RadialDilation.AnalyticDilation
+import RepresentationTheory.Weil.Local.Formulas
+import RepresentationTheory.Theta.PoissonAutomorphyGaussianParabolic
 
 /-! # Established Theta -/
 

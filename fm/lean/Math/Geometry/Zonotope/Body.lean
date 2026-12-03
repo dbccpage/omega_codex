@@ -1,4 +1,4 @@
-import geometry.zonotope.Support
+import Geometry.Zonotope.Support
 import Mathlib.Analysis.Convex.Topology
 import Mathlib.Tactic.Ring
 

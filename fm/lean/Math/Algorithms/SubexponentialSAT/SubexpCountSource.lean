@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCountExecution
-import algorithms.subexponential_sat.SubexpTaylorExecution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCountExecution
+import Algorithms.SubexponentialSAT.SubexpTaylorExecution
 
 namespace OAI.Algorithms
 

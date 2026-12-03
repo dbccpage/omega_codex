@@ -1,6 +1,6 @@
-import computability.border_vnp.BranchJacobianDegree
-import computability.border_vnp.ResidueJetJacobian
-import computability.border_vnp.ResidueBox
+import Computability.BorderVNP.BranchJacobianDegree
+import Computability.BorderVNP.ResidueJetJacobian
+import Computability.BorderVNP.ResidueBox
 
 /-!
 # Polynomial presentation of a box differential

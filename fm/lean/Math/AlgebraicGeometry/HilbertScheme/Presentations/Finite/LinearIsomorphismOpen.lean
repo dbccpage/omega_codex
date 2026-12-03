@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.KernelDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.KernelDetection
 import Mathlib.RingTheory.Support
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 

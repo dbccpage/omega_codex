@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaMassEuler
-import number_theory.cubic_moment.theta.CubicThetaConstantModeResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaMassEuler
+import NumberTheory.CubicMoment.Theta.CubicThetaConstantModeResidue
 
 namespace OAI
 

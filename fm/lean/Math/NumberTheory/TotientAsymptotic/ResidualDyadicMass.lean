@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FiniteDyadicHarmonic
+import NumberTheory.TotientAsymptotic.FiniteDyadicHarmonic
 
 namespace OAI
 

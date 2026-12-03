@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedUniformPurchaseField
-import hierarchy.ProbeFixedPaidOperandWork
+import Hierarchy.ProbeFixedUniformPurchaseField
+import Hierarchy.ProbeFixedPaidOperandWork
 
 namespace OAI
 /-! # Instruction work of both dated link headers on the actual wide chart -/

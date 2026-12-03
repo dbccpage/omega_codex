@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealGlobalJetEmbedding
+import Geometry.NodalSets.Elliptic.RealGlobalJetEmbedding
 
 namespace OAI
 

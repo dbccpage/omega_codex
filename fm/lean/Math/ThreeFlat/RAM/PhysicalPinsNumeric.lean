@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalPinsNat
-import three_flat.diagonal.ApproximateAddress
-import three_flat.diagonal.AlignedChunks
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.Diagonal.ApproximateAddress
+import ThreeFlat.Diagonal.AlignedChunks
 
 namespace OAI
 /-! # Evaluation of the physical source-address expressions -/

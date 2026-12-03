@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.ModuleForgetCocycleClasses
-import algebraic_geometry.abelian_moduli.reference_family.IntegerSheafAugmentation
-import algebraic_geometry.abelian_moduli.reference_family.IntegralSheafCoefficients
-import algebraic_geometry.divisor_class.chern.rational.ComplexSheafMap
-import algebraic_geometry.divisor_class.chern.abelian.SingularAugmentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ModuleForgetCocycleClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegerSheafAugmentation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegralSheafCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexSheafMap
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SingularAugmentation
 
 /-! # Rational Integer Sheaf Comparison -/
 

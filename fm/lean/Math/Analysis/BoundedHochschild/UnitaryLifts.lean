@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.ExponentialLifts
-import analysis.bounded_hochschild.SpectralProjections
+import Analysis.BoundedHochschild.ExponentialLifts
+import Analysis.BoundedHochschild.SpectralProjections
 
 namespace OAI
 

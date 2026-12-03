@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCubeDeclarationRoom
-import computability.border_vnp.PackedTerminalShape
+import Computability.BorderVNP.DiagonalCubeDeclarationRoom
+import Computability.BorderVNP.PackedTerminalShape
 
 /-! # Scaled operands of the selected cube's native memory allocation -/
 

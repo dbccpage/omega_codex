@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Pair
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Pair
 
 /-! # Action Maps -/
 

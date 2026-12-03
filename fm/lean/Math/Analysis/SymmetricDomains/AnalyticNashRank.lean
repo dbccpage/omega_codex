@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AlgebraicIndependentNashPartials
+import Analysis.SymmetricDomains.AlgebraicIndependentNashPartials
 
 namespace OAI
 

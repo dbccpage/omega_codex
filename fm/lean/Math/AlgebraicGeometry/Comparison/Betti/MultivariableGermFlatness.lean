@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.MultivariableGermFactorization
-import algebraic_geometry.comparison.betti.holomorphic.CoordinateFlatness
-import algebraic_geometry.comparison.betti.PolynomialFlatBaseChange
+import AlgebraicGeometry.Comparison.Betti.MultivariableGermFactorization
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.CoordinateFlatness
+import AlgebraicGeometry.Comparison.Betti.PolynomialFlatBaseChange
 
 /-! # Multivariable Germ Flatness -/
 

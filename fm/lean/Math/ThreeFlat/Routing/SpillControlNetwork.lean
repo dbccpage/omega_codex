@@ -1,6 +1,6 @@
-import three_flat.routing.SpillGreedy
-import three_flat.routing.SpillPrimaryMask
-import three_flat.routing.SpillReserveSelect
+import ThreeFlat.Routing.SpillGreedy
+import ThreeFlat.Routing.SpillPrimaryMask
+import ThreeFlat.Routing.SpillReserveSelect
 
 namespace OAI
 /-! # The control-network shape of a two-pass sparse packing bank -/

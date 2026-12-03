@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalTagProgramRead
-import computability.border_vnp.DiagonalProfileGuardTags
-import computability.border_vnp.DiagonalProfilePaidTags
-import computability.border_vnp.DiagonalSpecializedDenseStep
+import Computability.BorderVNP.DiagonalTagProgramRead
+import Computability.BorderVNP.DiagonalProfileGuardTags
+import Computability.BorderVNP.DiagonalProfilePaidTags
+import Computability.BorderVNP.DiagonalSpecializedDenseStep
 
 /-! # Pointwise tags of the actual newly installed private programs at a dense stage -/
 

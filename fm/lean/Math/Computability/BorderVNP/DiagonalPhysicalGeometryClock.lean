@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCubePublicationRoom
-import computability.border_vnp.PackedReconstructionClock
+import Computability.BorderVNP.DiagonalCubePublicationRoom
+import Computability.BorderVNP.PackedReconstructionClock
 
 /-! # Native geometry and delivery clocks at the actual selected processor word
 

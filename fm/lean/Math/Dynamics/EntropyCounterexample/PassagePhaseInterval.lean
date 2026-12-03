@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.PassagePhase
+import Dynamics.EntropyCounterexample.PassagePhase
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedDecodedPath
+import Computability.BorderVNP.DiagonalSelectedDecodedPath
 
 /-! # Original polynomial columns of the canonical frozen term -/
 

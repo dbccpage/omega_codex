@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.Picard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.Picard
 
 /-! # Data -/
 

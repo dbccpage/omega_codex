@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateTotalCountActual
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSurvivingExpressionsSource
-import number_theory.ostmann.characters.TemplateOneSidedSupportSurvivingOrigins
+import NumberTheory.Ostmann.Characters.DiagonalEstimateTotalCountActual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSurvivingExpressionsSource
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportSurvivingOrigins
 
 namespace OAI
 

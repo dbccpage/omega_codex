@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.deletion.DeletionDomination
-import combinatorics.balanced_ryser.deletion.DeletionLawNormalization
-import combinatorics.balanced_ryser.deletion.DeletionMassBound
-import combinatorics.balanced_ryser.deletion.ExponentialDomination
+import Combinatorics.BalancedRyser.Deletion.DeletionDomination
+import Combinatorics.BalancedRyser.Deletion.DeletionLawNormalization
+import Combinatorics.BalancedRyser.Deletion.DeletionMassBound
+import Combinatorics.BalancedRyser.Deletion.ExponentialDomination
 
 namespace OAI
 

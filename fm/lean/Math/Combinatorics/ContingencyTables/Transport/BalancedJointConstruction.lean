@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.BalancedCompletionMass
+import Combinatorics.ContingencyTables.Transport.BalancedCompletionMass
 
 namespace OAI
 

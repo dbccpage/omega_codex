@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.scalar_limits.ConnectedLimit
+import Geometry.Cannon.ScalarLimits.ConnectedLimit
 
 namespace OAI
 

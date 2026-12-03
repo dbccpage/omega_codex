@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechBaseChangeFactors
-import algebraic_geometry.quotients.finite_descent.OrderedCechSquare
+import AlgebraicGeometry.Quotients.FiniteDescent.CechBaseChangeFactors
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechSquare
 
 /-! # Cech Global Pullback Zero -/
 

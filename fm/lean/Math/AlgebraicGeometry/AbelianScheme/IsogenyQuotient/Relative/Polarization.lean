@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplication
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BaseChangePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BaseChangePoints
 
 /-! # Polarization -/
 

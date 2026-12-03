@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.FrequencyShell
+import NumberTheory.DirichletL.CubicSieve.FrequencyShell
 
 namespace OAI
 

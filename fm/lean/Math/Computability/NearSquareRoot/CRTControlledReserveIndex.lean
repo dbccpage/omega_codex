@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledReservePrepare
+import Computability.NearSquareRoot.CRTControlledReservePrepare
 
 /-! # Addressing the four-stage descriptor list on a shared header -/
 

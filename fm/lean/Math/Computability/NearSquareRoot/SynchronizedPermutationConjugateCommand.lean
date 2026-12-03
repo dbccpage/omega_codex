@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveRetain
-import computability.near_square_root.CRTPositionRouter
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveRetain
+import Computability.NearSquareRoot.CRTPositionRouter
 
 /-! # One emitted command for the three calls of a conjugated batch -/
 

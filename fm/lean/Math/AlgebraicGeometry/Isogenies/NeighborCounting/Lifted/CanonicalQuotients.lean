@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralCanonicalNeighbors
-import algebraic_geometry.isogenies.neighbor_counting.Lifts
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralCanonicalNeighbors
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifts
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
 
 /-! # Canonical Quotients -/
 

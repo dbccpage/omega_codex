@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.PolynomialGrowth
+import Probability.LogConcave.Sampling.PolynomialGrowth
 
 namespace OAI
 

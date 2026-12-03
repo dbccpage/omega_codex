@@ -1,5 +1,5 @@
-import three_flat.routing.SpillCompactionCore
-import three_flat.routing.SpillStageCost
+import ThreeFlat.Routing.SpillCompactionCore
+import ThreeFlat.Routing.SpillStageCost
 
 namespace OAI
 /-! # The complete repeated-halving sparse compactor

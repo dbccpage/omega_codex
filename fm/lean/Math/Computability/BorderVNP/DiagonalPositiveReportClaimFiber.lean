@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveOwnedReports
-import computability.border_vnp.DiagonalPositiveFinishReports
+import Computability.BorderVNP.DiagonalPositiveOwnedReports
+import Computability.BorderVNP.DiagonalPositiveFinishReports
 
 /-! # The simultaneous report and subtotal fiber on all unscreened native assignments -/
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SyntheticSliceComparison
+import Combinatorics.HadwigerCounterexample.SyntheticSliceComparison
 
 namespace OAI
 

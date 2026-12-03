@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.NonzeroPersistence
-import algebraic_geometry.resolution.blowups.global.SequenceHypersurface
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.NonzeroPersistence
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceHypersurface
 
 /-! # Sequence Coefficient Persistence -/
 

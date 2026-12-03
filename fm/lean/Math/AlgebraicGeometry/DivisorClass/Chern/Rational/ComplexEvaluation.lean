@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.rational.ComplexCochains
-import algebraic_geometry.divisor_class.chern.RestrictionCochainEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexCochains
+import AlgebraicGeometry.DivisorClass.Chern.RestrictionCochainEvaluation
 
 /-! # Complex Evaluation -/
 

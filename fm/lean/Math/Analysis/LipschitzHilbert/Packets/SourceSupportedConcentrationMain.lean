@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedLabeledGeometry
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationMain
-import analysis.lipschitz_hilbert.packets.SourceSupportedConcentrationMainSlots
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationActive
+import Analysis.LipschitzHilbert.Packets.SourceSupportedLabeledGeometry
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationMain
+import Analysis.LipschitzHilbert.Packets.SourceSupportedConcentrationMainSlots
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationActive
 
 namespace OAI
 

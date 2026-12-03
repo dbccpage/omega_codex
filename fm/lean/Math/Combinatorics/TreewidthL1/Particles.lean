@@ -1,4 +1,4 @@
-import combinatorics.treewidth_l1.Cuts
+import Combinatorics.TreewidthL1.Cuts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FiniteResidueComparison
+import NumberTheory.TwoPoint.Bounds.FiniteResidueComparison
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SummandPolynomial
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SummandPolynomial
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Summand Operators -/
 

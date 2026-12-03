@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_intersection.PolynomialRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.PolynomialRankStalkPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableIntersection.PolynomialRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.PolynomialRankStalkPoints
 
 /-! # Scheme Rank -/
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SubgroupShapiro
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupShapiro
 
 namespace OAI
 

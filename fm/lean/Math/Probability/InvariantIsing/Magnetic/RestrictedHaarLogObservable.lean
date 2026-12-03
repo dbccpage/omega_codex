@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityHaarLogObservable
-import probability.invariant_ising.magnetic.RestrictedSpinPrior
+import Probability.InvariantIsing.Cavity.CavityHaarLogObservable
+import Probability.InvariantIsing.Magnetic.RestrictedSpinPrior
 
 namespace OAI
 

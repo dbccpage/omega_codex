@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedStaging
+import Computability.BorderVNP.PackedInheritedStaging
 
 /-! # Guard and observation semantics of final site relocation
 

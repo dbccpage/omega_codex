@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed.DualScalarGroupOperations
-import algebraic_geometry.pel_moduli.integral_model.prescribed.DualZeroDescent
-import algebraic_geometry.pel_moduli.integral_model.prescribed.DualInverseDescent
-import algebraic_geometry.pel_moduli.integral_model.prescribed.DualMultiplicationDescent
-import algebraic_geometry.pel_moduli.integral_model.cartesian.GroupPair
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.DualScalarGroupOperations
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.DualZeroDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.DualInverseDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.DualMultiplicationDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.GroupPair
 
 /-! # Dual Group Descent -/
 

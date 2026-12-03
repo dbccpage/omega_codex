@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GenericIdentity
-import computability.degree_rigidity.representation.GenericRepresentation
+import Computability.DegreeRigidity.Representation.GenericIdentity
+import Computability.DegreeRigidity.Representation.GenericRepresentation
 
 namespace OAI
 

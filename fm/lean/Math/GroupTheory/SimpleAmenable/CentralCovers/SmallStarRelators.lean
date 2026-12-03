@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.central_covers.TemplateFormalRelators
+import GroupTheory.SimpleAmenable.CentralCovers.TemplateFormalRelators
 
 namespace OAI
 

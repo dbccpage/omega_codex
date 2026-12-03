@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryXBlockComparison
-import algebra.finitistic.ordinary.OrdinaryBlockDerived
-import algebra.finitistic.ordinary.OrdinaryShiftDerivedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryXBlockComparison
+import Algebra.Finitistic.Ordinary.OrdinaryBlockDerived
+import Algebra.Finitistic.Ordinary.OrdinaryShiftDerivedTensor
 
 namespace OAI
 noncomputable section

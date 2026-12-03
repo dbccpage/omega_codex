@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.FormLin
+import Geometry.Convex.GeneralMahler.FormLin
 
 namespace OAI
 /-! Test/functional linearities. -/

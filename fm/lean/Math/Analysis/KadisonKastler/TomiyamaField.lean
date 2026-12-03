@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.TomiyamaDenseProjections
-import analysis.kadison_kastler.WeakFieldProjectionDensity
-import analysis.kadison_kastler.PublishedFieldTomiyama
+import Analysis.KadisonKastler.TomiyamaDenseProjections
+import Analysis.KadisonKastler.WeakFieldProjectionDensity
+import Analysis.KadisonKastler.PublishedFieldTomiyama
 
 namespace OAI
 

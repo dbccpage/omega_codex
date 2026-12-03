@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.NormalTubes
-import mathematical_physics.bfss.NormalCharts
+import MathematicalPhysics.BFSS.NormalTubes
+import MathematicalPhysics.BFSS.NormalCharts
 
 namespace OAI
 

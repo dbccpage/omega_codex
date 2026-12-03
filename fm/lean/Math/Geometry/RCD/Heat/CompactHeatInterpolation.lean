@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatBridge
-import geometry.rcd.heat.CompactHeatKernelScaling
+import Geometry.RCD.Heat.CompactHeatBridge
+import Geometry.RCD.Heat.CompactHeatKernelScaling
 
 namespace OAI
 

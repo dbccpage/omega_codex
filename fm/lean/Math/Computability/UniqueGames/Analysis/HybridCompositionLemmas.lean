@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.Isomorphisms
-import computability.unique_games.analysis.A13IndexLemmas
-import computability.unique_games.analysis.FiberEnergyLemmas
-import computability.unique_games.analysis.OperatorPartitions
-import computability.unique_games.analysis.RestrictionLemmas
-import computability.unique_games.analysis.RestrictionTransport
+import Computability.UniqueGames.Analysis.A13IndexLemmas
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.OperatorPartitions
+import Computability.UniqueGames.Analysis.RestrictionLemmas
+import Computability.UniqueGames.Analysis.RestrictionTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingOverlayTables
+import Combinatorics.IndependentSets.Expansion.PreprocessingOverlayTables
 
 namespace OAI
 

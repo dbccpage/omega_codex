@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.ScaleBudget
-import number_theory.ostmann.characters.DiagonalEstimatePivotHeightBasic
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWindowsActual
+import NumberTheory.Ostmann.Arithmetic.ScaleBudget
+import NumberTheory.Ostmann.Characters.DiagonalEstimatePivotHeightBasic
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWindowsActual
 
 namespace OAI
 

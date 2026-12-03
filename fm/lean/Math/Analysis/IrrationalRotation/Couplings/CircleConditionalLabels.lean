@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.CircleConditionalLabels
-import analysis.irrational_rotation.couplings.CircleConditionalProbabilities
+import Analysis.IrrationalRotation.Model.CircleConditionalLabels
+import Analysis.IrrationalRotation.Couplings.CircleConditionalProbabilities
 
 namespace OAI
 

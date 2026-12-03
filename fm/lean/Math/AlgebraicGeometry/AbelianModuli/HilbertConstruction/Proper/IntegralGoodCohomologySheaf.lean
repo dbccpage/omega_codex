@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.AmplePushforwardCohomologyFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.LineImageFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.AmplePushforwardCohomologyFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.LineImageFiniteType
 
 /-! # Integral Good Cohomology Sheaf -/
 

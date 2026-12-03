@@ -1,5 +1,5 @@
-import probability.diluted_spin.PhysicalPairConnection
-import probability.diluted_spin.ShapeMatrix
+import Probability.DilutedSpin.PhysicalPairConnection
+import Probability.DilutedSpin.ShapeMatrix
 
 namespace OAI
 

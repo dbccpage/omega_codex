@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantPriorProducer
-import number_theory.ostmann.supply.NonsparseSupply
+import NumberTheory.Ostmann.Construction.GiantPriorProducer
+import NumberTheory.Ostmann.Supply.NonsparseSupply
 
 namespace OAI
 

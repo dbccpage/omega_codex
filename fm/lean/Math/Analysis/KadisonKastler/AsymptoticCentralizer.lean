@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CentralDefectMultiplication
-import analysis.kadison_kastler.BoundedSequence
+import Analysis.KadisonKastler.CentralDefectMultiplication
+import Analysis.KadisonKastler.BoundedSequence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.JordanContours
+import Analysis.CircleDomains.Topology.JordanContours
 import Mathlib.Order.Preorder.Finite
 
 namespace OAI

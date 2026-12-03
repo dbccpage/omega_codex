@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.FiniteEtaleProperTrace
-import number_theory.padic_hodge.integral_comparison.intrinsic.ModuleTraceBijective
-import number_theory.padic_hodge.integral_comparison.module_cech.PositiveNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.FiniteEtaleProperTrace
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.ModuleTraceBijective
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PositiveNaturality
 
 /-! # Intrinsic Trace Bijective -/
 

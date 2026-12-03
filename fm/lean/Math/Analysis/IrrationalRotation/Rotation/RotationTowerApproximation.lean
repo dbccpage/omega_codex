@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.TowerApproximationBounds
-import analysis.irrational_rotation.rotation.RotationTrace
+import Analysis.IrrationalRotation.Analysis.TowerApproximationBounds
+import Analysis.IrrationalRotation.Rotation.RotationTrace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackBounds
+import Computability.VPVNP.RankQueryStackBounds
 
 /-!
 # Clocked stack computation of rectangular matrix rank

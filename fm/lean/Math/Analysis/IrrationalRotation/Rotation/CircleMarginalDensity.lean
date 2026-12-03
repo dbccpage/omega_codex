@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleQuantizedMarginals
-import analysis.irrational_rotation.couplings.ProductDensityLimit
+import Analysis.IrrationalRotation.Rotation.CircleQuantizedMarginals
+import Analysis.IrrationalRotation.Couplings.ProductDensityLimit
 
 namespace OAI
 

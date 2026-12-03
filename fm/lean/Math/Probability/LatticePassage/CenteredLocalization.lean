@@ -1,4 +1,4 @@
-import probability.lattice_passage.NaturalMoment
+import Probability.LatticePassage.NaturalMoment
 
 namespace OAI
 

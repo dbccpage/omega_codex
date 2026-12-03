@@ -1,4 +1,4 @@
-import three_flat.diagonal.ProgramDirectoryData
+import ThreeFlat.Diagonal.ProgramDirectoryData
 
 namespace OAI
 /-! # Directory length of a finite number of complete physical shrink–refresh blocks -/

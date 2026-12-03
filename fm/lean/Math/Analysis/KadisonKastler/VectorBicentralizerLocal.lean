@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.VectorBicentralizerTests
+import Analysis.KadisonKastler.VectorBicentralizerTests
 
 namespace OAI
 

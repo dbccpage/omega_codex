@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageCompactLevel
+import Hierarchy.ProbeStageCompactLevel
 
 namespace OAI
 /-! # A fixed-text, linear-clock native implementation of permutation subdivision

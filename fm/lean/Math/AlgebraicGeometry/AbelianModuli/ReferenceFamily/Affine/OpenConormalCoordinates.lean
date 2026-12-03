@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.ChartConormalRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.TensorProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ChartConormalRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.TensorProjectionNaturality
 
 /-! # Open Conormal Coordinates -/
 

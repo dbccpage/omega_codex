@@ -1,4 +1,4 @@
-import linear_algebra.tensor_spectrum.multiplicative.Character
+import LinearAlgebra.TensorSpectrum.Multiplicative.Character
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 
 /-!

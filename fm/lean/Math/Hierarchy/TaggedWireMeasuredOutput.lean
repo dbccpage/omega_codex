@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireMeasuredPaid
-import hierarchy.TaggedWireInstallShape
-import hierarchy.TaggedWireElectedTender
+import Hierarchy.TaggedWireMeasuredPaid
+import Hierarchy.TaggedWireInstallShape
+import Hierarchy.TaggedWireElectedTender
 
 namespace OAI
 /-! # Mixed output shape at a genuine row election and its archived physical writes -/

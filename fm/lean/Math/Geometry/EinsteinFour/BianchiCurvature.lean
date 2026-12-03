@@ -1,5 +1,5 @@
-import geometry.einstein_four.Bianchi
-import geometry.einstein_four.HessianAlgebra
+import Geometry.EinsteinFour.Bianchi
+import Geometry.EinsteinFour.HessianAlgebra
 
 namespace OAI
 

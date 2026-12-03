@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedColonyRun
-import computability.vpvnp.RAMSerialization
+import Hierarchy.DescentPackedColonyRun
+import Computability.VPVNP.RAMSerialization
 
 namespace OAI
 /-! # Concrete public ROMs and the packed bit tariff for one split trial -/

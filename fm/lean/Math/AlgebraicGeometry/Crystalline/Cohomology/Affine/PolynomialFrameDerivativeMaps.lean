@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialFrameForms
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeMapDerivatives
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialFrameForms
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeMapDerivatives
 
 /-! # Polynomial Frame Derivative Maps -/
 

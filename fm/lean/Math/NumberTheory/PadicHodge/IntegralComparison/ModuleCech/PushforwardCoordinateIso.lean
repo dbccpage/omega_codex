@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.PushforwardOrderedCoordinates
-import number_theory.padic_hodge.integral_comparison.module_cech.CohomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.PushforwardOrderedCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CohomologyNaturality
 
 /-! # Pushforward Coordinate Iso -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.PairIndex
+import Analysis.MatrixSigning.Potential.PairIndex
 
 namespace OAI
 

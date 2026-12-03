@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnitCoefficientSourceMarginal
+import Combinatorics.Progressions.Estimates.UnitCoefficientSourceMarginal
 
 namespace OAI
 

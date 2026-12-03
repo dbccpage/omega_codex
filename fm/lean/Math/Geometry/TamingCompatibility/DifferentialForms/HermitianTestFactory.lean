@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianOff
+import Geometry.TamingCompatibility.DifferentialForms.HermitianOff
 
 namespace OAI
 

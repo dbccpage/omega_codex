@@ -1,5 +1,5 @@
-import probability.free_ising.trees.InwardCutChannels
-import probability.free_ising.trees.InwardCutFields
+import Probability.FreeIsing.Trees.InwardCutChannels
+import Probability.FreeIsing.Trees.InwardCutFields
 
 namespace OAI
 

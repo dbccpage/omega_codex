@@ -1,6 +1,6 @@
-import probability.sle.geometry.SpatialPastKernels
-import probability.sle.mass.LevelRandomRadon
-import probability.sle.mass.SubSigmaRadonLimit
+import Probability.SLE.Geometry.SpatialPastKernels
+import Probability.SLE.Mass.LevelRandomRadon
+import Probability.SLE.Mass.SubSigmaRadonLimit
 
 namespace OAI
 

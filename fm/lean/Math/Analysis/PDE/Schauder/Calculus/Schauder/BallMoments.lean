@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.RadialFlux
+import Analysis.PDE.Schauder.Calculus.Schauder.RadialFlux
 
 /-! Radial quadratic moments on a ball. -/
 

@@ -1,9 +1,9 @@
-import three_flat.diagonal.TraceNodeBankBounds
-import three_flat.diagonal.TraceNodeCompactCode
-import hierarchy.TraceRetainedBounds
-import hierarchy.TraceRecordScale
-import three_flat.diagonal.PhysicalNodeDirectoryCap
-import three_flat.diagonal.PhysicalNodeChargeWork
+import ThreeFlat.Diagonal.TraceNodeBankBounds
+import ThreeFlat.Diagonal.TraceNodeCompactCode
+import Hierarchy.TraceRetainedBounds
+import Hierarchy.TraceRecordScale
+import ThreeFlat.Diagonal.PhysicalNodeDirectoryCap
+import ThreeFlat.Diagonal.PhysicalNodeChargeWork
 
 namespace OAI
 /-! # Actual stage count, charge and time at the trace width -/

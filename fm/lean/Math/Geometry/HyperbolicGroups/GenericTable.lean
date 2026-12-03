@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.Moment
+import Geometry.HyperbolicGroups.Moment
 
 namespace OAI
 

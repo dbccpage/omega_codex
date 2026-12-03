@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.Modification
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.Modification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveProducts
 
 /-! # Quasi Projective Chow Cover -/
 

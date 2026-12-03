@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialVelocityBounds
-import mathematical_physics.defocusing_nls.profile.RadialDirichletLinearity
-import mathematical_physics.defocusing_nls.profile.RadialVolterraCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVelocityBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDirichletLinearity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVolterraCalculus
 
 namespace OAI
 

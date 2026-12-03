@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestLearningIncidence
-import combinatorics.sharp_ramsey.learning.PreparedProposals
+import Combinatorics.SharpRamsey.Learning.TestLearningIncidence
+import Combinatorics.SharpRamsey.Learning.PreparedProposals
 
 namespace OAI
 

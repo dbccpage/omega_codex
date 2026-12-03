@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.HermitianPair
-import geometry.prescribed_ricci.LocalKahlerEnergy
-import geometry.prescribed_ricci.WirtingerScalar
+import Geometry.PrescribedRicci.HermitianPair
+import Geometry.PrescribedRicci.LocalKahlerEnergy
+import Geometry.PrescribedRicci.WirtingerScalar
 
 namespace OAI
 

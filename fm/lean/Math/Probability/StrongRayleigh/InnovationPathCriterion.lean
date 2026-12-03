@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.InnovationCharacteristicProcess
-import probability.strong_rayleigh.BrownianPathLaw
+import Probability.StrongRayleigh.InnovationCharacteristicProcess
+import Probability.StrongRayleigh.BrownianPathLaw
 
 namespace OAI
 

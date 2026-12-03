@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedExternalCandidateBufferedCoordinates
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateBufferedCoordinates
 
 namespace OAI
 

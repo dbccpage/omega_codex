@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.CentralQuasitraceCompression
-import analysis.pureness.quasitrace.AdditiveQuasitraceTrace
+import Analysis.Pureness.Quasitrace.CentralQuasitraceCompression
+import Analysis.Pureness.Quasitrace.AdditiveQuasitraceTrace
 
 namespace OAI
 noncomputable section

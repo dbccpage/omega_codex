@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedLiteral
-import computability.border_vnp.DiagonalNativeBootPinStart
-import computability.border_vnp.DiagonalNativeTimedArena
+import Computability.BorderVNP.DiagonalFrozenSignedLiteral
+import Computability.BorderVNP.DiagonalNativeBootPinStart
+import Computability.BorderVNP.DiagonalNativeTimedArena
 
 /-! # Measured operands at the chosen signed startup -/
 

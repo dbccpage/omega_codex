@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketGeometryStoredFits
-import computability.border_vnp.CellPacketGeometryHistoryLiteralFits
-import computability.border_vnp.CellPacketGeometryHistoryFinal
-import computability.border_vnp.CellPacketFields
+import Computability.BorderVNP.CellPacketGeometryStoredFits
+import Computability.BorderVNP.CellPacketGeometryHistoryLiteralFits
+import Computability.BorderVNP.CellPacketGeometryHistoryFinal
+import Computability.BorderVNP.CellPacketFields
 
 /-! # Native arithmetic fits on the real final rows and the skipped history pieces -/
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.ExternalCovariance
-import probability.diluted_spin.ExternalFreshLaw
+import Probability.DilutedSpin.ExternalCovariance
+import Probability.DilutedSpin.ExternalFreshLaw
 
 namespace OAI
 

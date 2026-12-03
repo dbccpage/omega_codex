@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.construction.MonoidBase
+import SetTheory.PartitionConsistency.Construction.MonoidBase
 
 namespace OAI
 

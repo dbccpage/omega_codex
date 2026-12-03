@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramCanonical
-import number_theory.dirichlet_l.CenteredExceptionalProfile
+import NumberTheory.DirichletL.Detector.GramCanonical
+import NumberTheory.DirichletL.CenteredExceptionalProfile
 
 namespace OAI
 

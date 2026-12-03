@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.NativeBarFreeEndpoint
+import Algebra.AuslanderReiten.Bar.NativeBarFreeEndpoint
 
 namespace OAI
 

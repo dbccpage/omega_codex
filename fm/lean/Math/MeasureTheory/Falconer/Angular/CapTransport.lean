@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.Availability
-import measure_theory.falconer.angular.ProjectedDirections
+import MeasureTheory.Falconer.Estimates.Availability
+import MeasureTheory.Falconer.Angular.ProjectedDirections
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

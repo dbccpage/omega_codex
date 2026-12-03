@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.InnovationEulerMemLp
+import Probability.ParisiFinite.InnovationEulerMemLp
 
 namespace OAI
 

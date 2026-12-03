@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.NativeChartPartition
-import combinatorics.progressions.nilpotent.IntegralCentralNiltest
+import Combinatorics.Progressions.Geometry.NativeChartPartition
+import Combinatorics.Progressions.Nilpotent.IntegralCentralNiltest
 
 namespace OAI
 

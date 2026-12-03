@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldGradient
-import probability.invariant_ising.magnetic.MagneticFieldHeightHessian
+import Probability.InvariantIsing.Magnetic.MagneticFieldGradient
+import Probability.InvariantIsing.Magnetic.MagneticFieldHeightHessian
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.selection.SelectableRecursiveMean
-import analysis.circle_domains.selection.ProtrusionMeanExclusion
-import analysis.circle_domains.transfer.AnchoredMeanSourceBound
-import analysis.circle_domains.selection.MeanExclusionCongruence
-import analysis.circle_domains.selection.SizedMeanExclusion
+import Analysis.CircleDomains.Selection.SelectableRecursiveMean
+import Analysis.CircleDomains.Selection.ProtrusionMeanExclusion
+import Analysis.CircleDomains.Transfer.AnchoredMeanSourceBound
+import Analysis.CircleDomains.Selection.MeanExclusionCongruence
+import Analysis.CircleDomains.Selection.SizedMeanExclusion
 
 namespace OAI
 

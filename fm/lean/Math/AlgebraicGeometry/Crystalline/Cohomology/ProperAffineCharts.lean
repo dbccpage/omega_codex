@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ProperAffineCover
-import algebraic_geometry.crystalline.cohomology.finite.AffineBound
-import algebraic_geometry.crystalline.cohomology.crystalline_open.Integral
+import NumberTheory.PadicHodge.IntegralComparison.ProperAffineCover
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.AffineBound
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineOpen.Integral
 
 /-! # Proper Affine Charts -/
 

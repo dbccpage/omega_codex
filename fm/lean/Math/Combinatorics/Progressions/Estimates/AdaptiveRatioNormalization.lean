@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AdaptiveCouplingComparison
+import Combinatorics.Progressions.Probability.AdaptiveCouplingComparison
 
 namespace OAI
 

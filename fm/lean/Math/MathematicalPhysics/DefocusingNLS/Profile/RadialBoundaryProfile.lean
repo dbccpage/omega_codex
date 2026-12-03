@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialBoundaryGap
-import mathematical_physics.defocusing_nls.profile.RadialBoundaryGeometry
+import MathematicalPhysics.DefocusingNLS.Profile.RadialBoundaryGap
+import MathematicalPhysics.DefocusingNLS.Profile.RadialBoundaryGeometry
 
 namespace OAI
 

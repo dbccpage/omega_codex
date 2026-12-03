@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseTape
-import hierarchy.ProtocolRAMPurchaseMarks
-import hierarchy.ProtocolRAMPurchaseOwnersCheap
+import Hierarchy.ProtocolRAMPurchaseTape
+import Hierarchy.ProtocolRAMPurchaseMarks
+import Hierarchy.ProtocolRAMPurchaseOwnersCheap
 
 namespace OAI
 /-! # Live sign and path inputs for the native purchase interpreter

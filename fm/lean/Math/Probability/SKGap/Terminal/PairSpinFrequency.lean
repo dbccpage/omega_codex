@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.DoublePlantLogNorm
+import Probability.SKGap.Matrix.DoublePlantLogNorm
 
 namespace OAI
 

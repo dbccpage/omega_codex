@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.SpherePerturbation
+import Dynamics.EntropyCounterexample.SpherePerturbation
 
 namespace OAI
 

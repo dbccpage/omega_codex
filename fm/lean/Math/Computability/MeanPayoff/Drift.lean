@@ -1,4 +1,4 @@
-import computability.mean_payoff.Deviation
+import Computability.MeanPayoff.Deviation
 
 namespace OAI
 

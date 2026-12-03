@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.AxialFlow
-import mathematical_physics.boltzmann.collision.SheetIntervals
+import MathematicalPhysics.Boltzmann.Collision.AxialFlow
+import MathematicalPhysics.Boltzmann.Collision.SheetIntervals
 
 namespace OAI
 

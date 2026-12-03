@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.StepDual
-import probability.perceptron.variational.Entropy
+import Probability.Perceptron.Variational.StepDual
+import Probability.Perceptron.Variational.Entropy
 
 namespace OAI
 

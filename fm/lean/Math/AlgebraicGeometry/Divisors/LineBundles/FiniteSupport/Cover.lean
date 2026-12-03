@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.finite.SupportGoodOpen
-import algebraic_geometry.cycle_class.thom.proper_image.RestrictionDegree
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicFiberDegree
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicEtale
+import AlgebraicGeometry.CycleClass.Thom.Finite.SupportGoodOpen
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.RestrictionDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicFiberDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicEtale
 
 /-! # Cover -/
 

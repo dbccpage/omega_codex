@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.MinorProxyInputsStep
+import Optimization.LinearProgramming.Compression.MinorProxyInputsStep
 
 /-! Clear the native proxy's scratch cells and restore the next positive argument.
 No previous numerator or partially evaluated logarithm can enlarge a later call's bit budget. -/

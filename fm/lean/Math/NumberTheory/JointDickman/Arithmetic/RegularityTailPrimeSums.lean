@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RegularityPrimeSums
+import NumberTheory.JointDickman.Arithmetic.RegularityPrimeSums
 
 namespace OAI
 

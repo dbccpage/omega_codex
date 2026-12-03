@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.Orthogonal
+import Probability.GaussianInformation.Inverse.Orthogonal
 
 namespace OAI
 open MeasureTheory Metric

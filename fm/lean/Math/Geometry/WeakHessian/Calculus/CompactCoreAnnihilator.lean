@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.CaccioppoliAlgebra
-import geometry.weak_hessian.calculus.CompactCoreEquation
-import geometry.weak_hessian.local_bounds.MetricPlateau
+import Geometry.WeakHessian.LocalBounds.CaccioppoliAlgebra
+import Geometry.WeakHessian.Calculus.CompactCoreEquation
+import Geometry.WeakHessian.LocalBounds.MetricPlateau
 
 namespace OAI
 

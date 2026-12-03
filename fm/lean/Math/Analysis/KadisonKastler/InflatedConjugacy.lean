@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InfiniteCornerInflation
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.InfiniteCornerInflation
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

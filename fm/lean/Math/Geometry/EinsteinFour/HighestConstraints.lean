@@ -1,4 +1,4 @@
-import geometry.einstein_four.HighestLinear
+import Geometry.EinsteinFour.HighestLinear
 
 namespace OAI
 

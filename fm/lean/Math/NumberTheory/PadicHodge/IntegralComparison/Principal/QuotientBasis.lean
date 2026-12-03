@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedParameterBasis
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionRestriction
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedParameterBasis
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionRestriction
 
 /-! # Quotient Basis -/
 

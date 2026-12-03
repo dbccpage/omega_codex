@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.IncidenceGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.PairChartPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.IncidenceGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.PairChartPullback
 
 /-! # Incidence Base Change -/
 

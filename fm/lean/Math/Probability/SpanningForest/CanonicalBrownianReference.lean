@@ -1,6 +1,6 @@
-import probability.spanning_forest.GlobalWiener
-import probability.spanning_forest.BrownianReference
-import probability.spanning_forest.BrownianCanonicalPosterior
+import Probability.SpanningForest.GlobalWiener
+import Probability.SpanningForest.BrownianReference
+import Probability.SpanningForest.BrownianCanonicalPosterior
 
 namespace OAI
 

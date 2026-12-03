@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedXiTransportScalar
-import number_theory.ostmann.construction.ActualHistoryPairXi
+import NumberTheory.Ostmann.Arithmetic.HistorySignedXiTransportScalar
+import NumberTheory.Ostmann.Construction.ActualHistoryPairXi
 
 namespace OAI
 

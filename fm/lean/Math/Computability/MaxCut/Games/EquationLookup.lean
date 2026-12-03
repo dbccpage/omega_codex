@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineSubroutine
-import computability.max_cut.encoding.Encoding2
+import Computability.MaxCut.Machines.MachineSubroutine
+import Computability.MaxCut.Encoding.Encoding2
 
 namespace OAI
 

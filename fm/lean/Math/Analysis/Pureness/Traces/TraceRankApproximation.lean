@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.IntegerCutApproximation
-import analysis.pureness.cuntz.MatrixRanks
+import Analysis.Pureness.Cuntz.IntegerCutApproximation
+import Analysis.Pureness.Cuntz.MatrixRanks
 
 namespace OAI
 namespace CuntzPureness

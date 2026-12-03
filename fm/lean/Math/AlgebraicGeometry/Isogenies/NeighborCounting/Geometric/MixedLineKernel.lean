@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.EtaleLineInclusion
-import algebraic_geometry.isogenies.neighbor_counting.ActiveMixedLineTransport
-import algebraic_geometry.isogenies.neighbor_counting.PulledOrdinaryFactorInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.EtaleLineInclusion
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActiveMixedLineTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.PulledOrdinaryFactorInclusion
 
 /-! # Mixed Line Kernel -/
 

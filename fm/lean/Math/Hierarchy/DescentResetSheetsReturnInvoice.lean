@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSheetLookupTariff
-import hierarchy.DescentPhysicalResetDateTariff
+import Hierarchy.DescentResetSheetLookupTariff
+import Hierarchy.DescentPhysicalResetDateTariff
 
 namespace OAI
 /-! Word and instruction invoices for the fixed return from the two original sheets through the node books. -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.GlobalOneNaturality
-import number_theory.padic_hodge.geometric_comparison.de_rham.Functor
-import number_theory.padic_hodge.geometric_comparison.finite.AffineMapRefinement
+import NumberTheory.PadicHodge.GeometricComparison.Integral.GlobalOneNaturality
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Functor
+import NumberTheory.PadicHodge.GeometricComparison.Finite.AffineMapRefinement
 
 /-! # Chosen Cover Naturality -/
 

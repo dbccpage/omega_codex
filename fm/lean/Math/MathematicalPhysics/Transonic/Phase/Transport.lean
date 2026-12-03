@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.MellinFlux
+import MathematicalPhysics.Transonic.Phase.MellinFlux
 
 namespace OAI
 

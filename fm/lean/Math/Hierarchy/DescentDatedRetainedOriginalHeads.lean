@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRetainedHeaderFrame
-import hierarchy.DescentDatedSignedSelectedBoard
+import Hierarchy.DescentDatedRetainedHeaderFrame
+import Hierarchy.DescentDatedSignedSelectedBoard
 
 namespace OAI
 /-! Complete input fields six and seven for the original dated operand at the physical header boundary. -/

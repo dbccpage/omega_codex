@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexOperator
-import geometry.prescribed_potential.CoreBounds
-import geometry.prescribed_potential.GlobalParametrix
-import geometry.prescribed_potential.ParameterSchwartz
-import geometry.prescribed_potential.ParametrixCommutator
+import Geometry.PrescribedPotential.ComplexOperator
+import Geometry.PrescribedPotential.CoreBounds
+import Geometry.PrescribedPotential.GlobalParametrix
+import Geometry.PrescribedPotential.ParameterSchwartz
+import Geometry.PrescribedPotential.ParametrixCommutator
 
 namespace OAI
 

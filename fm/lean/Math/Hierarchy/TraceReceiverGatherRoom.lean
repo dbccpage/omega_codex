@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverGridWindow
-import hierarchy.TraceReceiverMapHeader
-import hierarchy.TraceReceiverRootFrame
+import Hierarchy.TraceReceiverGridWindow
+import Hierarchy.TraceReceiverMapHeader
+import Hierarchy.TraceReceiverRootFrame
 
 namespace OAI
 /-! # Word and interval bounds of the actual terminal gather banks -/

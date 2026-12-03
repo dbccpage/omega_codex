@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.Rational
-import number_theory.padic_hodge.geometric_comparison.Completion
-import number_theory.padic_hodge.geometric_comparison.CharpolyIntertwiningCore
+import NumberTheory.PadicHodge.GeometricComparison.Rational
+import NumberTheory.PadicHodge.GeometricComparison.Completion
+import NumberTheory.PadicHodge.GeometricComparison.CharpolyIntertwiningCore
 import Mathlib.LinearAlgebra.Charpoly.BaseChange
 
 /-! # Polynomial Weights -/

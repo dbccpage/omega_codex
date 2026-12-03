@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialGoodCells
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialGoodCells
 
 namespace OAI
 

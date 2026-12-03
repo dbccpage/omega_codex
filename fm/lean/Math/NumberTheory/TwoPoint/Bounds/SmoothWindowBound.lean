@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.SmoothWindowSum
+import NumberTheory.TwoPoint.Bounds.SmoothWindowSum
 
 namespace OAI
 

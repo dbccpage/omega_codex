@@ -1,5 +1,5 @@
-import group_theory.congruence.Coinvariants
-import group_theory.congruence.Stabilization
+import GroupTheory.Congruence.Coinvariants
+import GroupTheory.Congruence.Stabilization
 
 namespace OAI
 

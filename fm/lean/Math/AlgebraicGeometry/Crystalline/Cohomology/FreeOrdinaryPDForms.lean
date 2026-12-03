@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.TorsionFreeDerivation
-import algebraic_geometry.crystalline.cohomology.OrdinaryFormDerivation
-import algebraic_geometry.crystalline.cohomology.pd.DeRham
+import AlgebraicGeometry.Crystalline.Cohomology.TorsionFreeDerivation
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryFormDerivation
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRham
 
 /-! # Free Ordinary PD Forms -/
 

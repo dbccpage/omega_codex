@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedPointFraction
-import number_theory.padic_hodge.integral_comparison.koszul.NormalHomCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedPointFraction
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.NormalHomCoordinates
 
 /-! # Refined Point Coordinates -/
 

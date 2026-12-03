@@ -1,5 +1,5 @@
-import hierarchy.ProbeStockCap
-import hierarchy.ProbeFeed
+import Hierarchy.ProbeStockCap
+import Hierarchy.ProbeFeed
 
 namespace OAI
 /-! # Exact integer stock caps in the outer price account -/

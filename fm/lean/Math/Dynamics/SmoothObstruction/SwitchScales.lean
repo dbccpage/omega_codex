@@ -1,6 +1,6 @@
-import dynamics.smooth_obstruction.ProductCoordinates
-import dynamics.smooth_obstruction.GridCells
-import dynamics.smooth_obstruction.ShortScales
+import Dynamics.SmoothObstruction.ProductCoordinates
+import Dynamics.SmoothObstruction.GridCells
+import Dynamics.SmoothObstruction.ShortScales
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativityOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativityTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AssociativityPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberBilinearRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativityOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativityTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AssociativityPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberBilinearRigidity
 
 /-! # Fiber Associativity -/
 

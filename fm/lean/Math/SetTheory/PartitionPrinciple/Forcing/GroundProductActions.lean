@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.CodedInjectiveCones
-import set_theory.partition_principle.definability.RawRenameFormulas
-import set_theory.partition_principle.definability.SeparationFulfillmentCodes
-import set_theory.partition_principle.geometry.DecodedGroundGroups
+import SetTheory.PartitionPrinciple.Definability.CodedInjectiveCones
+import SetTheory.PartitionPrinciple.Definability.RawRenameFormulas
+import SetTheory.PartitionPrinciple.Definability.SeparationFulfillmentCodes
+import SetTheory.PartitionPrinciple.Geometry.DecodedGroundGroups
 
 namespace OAI
 

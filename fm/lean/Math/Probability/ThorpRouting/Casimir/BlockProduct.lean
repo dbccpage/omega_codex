@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.AverageMap
+import Probability.ThorpRouting.Casimir.AverageMap
 
 namespace OAI
 

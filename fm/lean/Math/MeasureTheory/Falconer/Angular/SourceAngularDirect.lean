@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.ActualDirectGraph
+import MeasureTheory.Falconer.Graphs.ActualDirectGraph
 
 namespace OAI
 

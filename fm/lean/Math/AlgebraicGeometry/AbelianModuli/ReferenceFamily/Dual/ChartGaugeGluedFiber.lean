@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugeGluing
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.LocalTriangle
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReducedCoverHomExt
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.MapComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugeGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.LocalTriangle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReducedCoverHomExt
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.MapComparison
 
 /-! # Chart Gauge Glued Fiber -/
 

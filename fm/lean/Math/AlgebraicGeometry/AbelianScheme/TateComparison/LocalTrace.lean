@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BranchFibers
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.BranchFibers
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricExt
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Local Trace -/

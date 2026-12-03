@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.packets.NormalizedBandModulus
+import Analysis.CoulombRadii.Packets.NormalizedBandModulus
 
 namespace OAI
 

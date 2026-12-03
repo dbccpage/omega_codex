@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.spectral_theory.SectorBottomBridge
-import analysis.coulomb_radii.propagation.PropagationExpectedDeficit
+import Analysis.CoulombRadii.SpectralTheory.SectorBottomBridge
+import Analysis.CoulombRadii.Propagation.PropagationExpectedDeficit
 
 namespace OAI
 

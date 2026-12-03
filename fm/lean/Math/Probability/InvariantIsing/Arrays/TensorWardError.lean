@@ -1,6 +1,6 @@
-import probability.invariant_ising.core.MixedSpectralFeatures
-import probability.invariant_ising.arrays.TripleContractions
-import probability.invariant_ising.arrays.PerturbationWeights
+import Probability.InvariantIsing.Core.MixedSpectralFeatures
+import Probability.InvariantIsing.Arrays.TripleContractions
+import Probability.InvariantIsing.Arrays.PerturbationWeights
 
 namespace OAI
 

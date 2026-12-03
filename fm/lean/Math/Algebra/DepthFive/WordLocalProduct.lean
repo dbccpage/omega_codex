@@ -1,4 +1,4 @@
-import algebra.depth_five.IsolatedWeight
+import Algebra.DepthFive.IsolatedWeight
 
 namespace OAI
 

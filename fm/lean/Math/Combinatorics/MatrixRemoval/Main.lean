@@ -1,7 +1,7 @@
-import combinatorics.matrix_removal.CanonicalCopyBound
-import combinatorics.matrix_removal.OrderedRepairDistance
-import combinatorics.matrix_removal.SequenceAssembly
-import combinatorics.matrix_removal.Consequence
+import Combinatorics.MatrixRemoval.CanonicalCopyBound
+import Combinatorics.MatrixRemoval.OrderedRepairDistance
+import Combinatorics.MatrixRemoval.SequenceAssembly
+import Combinatorics.MatrixRemoval.Consequence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.FrequencyGridIntervals
+import Combinatorics.Progressions.Fourier.FrequencyGridIntervals
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.o_infinity.BinaryFragmentation
+import Analysis.OInfinity.BinaryFragmentation
 
 namespace OAI
 

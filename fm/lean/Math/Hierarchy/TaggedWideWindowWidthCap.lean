@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedSharpPaidRows
-import hierarchy.ProbeFixedWideReportedWidth
-import hierarchy.TaggedWideInstalledLayout
-import hierarchy.TaggedWireFundedReport
+import Hierarchy.ProbeFixedSharpPaidRows
+import Hierarchy.ProbeFixedWideReportedWidth
+import Hierarchy.TaggedWideInstalledLayout
+import Hierarchy.TaggedWireFundedReport
 
 namespace OAI
 /-! # Sharp original width of the rows printed in an installed window -/

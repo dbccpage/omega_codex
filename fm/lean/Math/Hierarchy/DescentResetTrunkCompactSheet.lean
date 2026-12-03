@@ -1,6 +1,6 @@
-import hierarchy.DescentResetTrunkSheet
-import hierarchy.DescentResetTrunkGather
-import hierarchy.DescentResetRankedCandidates
+import Hierarchy.DescentResetTrunkSheet
+import Hierarchy.DescentResetTrunkGather
+import Hierarchy.DescentResetRankedCandidates
 
 namespace OAI
 /-! # The final native tally on the original compact post-reset actor enumeration -/

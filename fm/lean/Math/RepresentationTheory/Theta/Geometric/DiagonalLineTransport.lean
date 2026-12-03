@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.BiextensionFormulaTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.BiextensionFormulaTransport
 
 /-! # Diagonal Line Transport -/
 

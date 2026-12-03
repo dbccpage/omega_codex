@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.OrdinaryBaseIso
-import number_theory.padic_hodge.integral_comparison.principal.FrameComplexSymbols
-import number_theory.padic_hodge.integral_comparison.pd.WeightedResidueFormula
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.OrdinaryBaseIso
+import NumberTheory.PadicHodge.IntegralComparison.Principal.FrameComplexSymbols
+import NumberTheory.PadicHodge.IntegralComparison.PD.WeightedResidueFormula
 
 /-! # Ordinary Symbols -/
 

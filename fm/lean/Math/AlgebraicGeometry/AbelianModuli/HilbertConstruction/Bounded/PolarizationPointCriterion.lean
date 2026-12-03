@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PolarizationEqualityParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismCompositionLaws
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PolarizationEqualityParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismCompositionLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismEquality
 
 /-! # Polarization Point Criterion -/
 

@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul
-import combinatorics.progressions.geometry.RiemannianLocalCoordinates
-import combinatorics.progressions.linear.BasisCoordinateBounds
-import combinatorics.progressions.nilpotent.BCHQuotientChart
+import Combinatorics.Progressions.Geometry.RiemannianLocalCoordinates
+import Combinatorics.Progressions.Linear.BasisCoordinateBounds
+import Combinatorics.Progressions.Nilpotent.BCHQuotientChart
 
 namespace OAI
 

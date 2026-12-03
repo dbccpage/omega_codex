@@ -1,4 +1,4 @@
-import probability.sle.geometry.RoundedConnector
+import Probability.SLE.Geometry.RoundedConnector
 
 namespace OAI
 

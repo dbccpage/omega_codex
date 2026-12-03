@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistoryAssembly
-import three_flat.diagonal.HistoryStageCharges
-import three_flat.diagonal.TickSlotForest
-import three_flat.bit_network.PinMap
+import ThreeFlat.Diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.TickSlotForest
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # The factor list consumed by a physical receiver slot -/

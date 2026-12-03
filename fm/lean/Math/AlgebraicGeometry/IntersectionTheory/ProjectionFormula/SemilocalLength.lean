@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalPID
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Length
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalPID
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Length
 import Mathlib.RingTheory.Ideal.Norm.RelNorm
 
 /-! # Semilocal Length -/

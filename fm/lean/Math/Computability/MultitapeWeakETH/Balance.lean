@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Terminals
+import Computability.MultitapeWeakETH.Terminals
 import Mathlib.Tactic.Linarith
 import Mathlib.Algebra.Order.BigOperators.Expect
 

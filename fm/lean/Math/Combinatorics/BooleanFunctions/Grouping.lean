@@ -1,5 +1,5 @@
-import combinatorics.boolean_functions.CellDegree
-import combinatorics.boolean_functions.Producer
+import Combinatorics.BooleanFunctions.CellDegree
+import Combinatorics.BooleanFunctions.Producer
 
 namespace OAI
 

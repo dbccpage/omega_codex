@@ -1,4 +1,4 @@
-import computability.integer_multiplication.adic.Drive
+import Computability.IntegerMultiplication.Adic.Drive
 
 namespace OAI
 namespace Computability

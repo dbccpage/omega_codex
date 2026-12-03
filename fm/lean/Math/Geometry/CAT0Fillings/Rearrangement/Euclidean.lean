@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.rearrangement.Distribution
-import geometry.cat0_fillings.rearrangement.Inverse
+import Geometry.CAT0Fillings.Rearrangement.Distribution
+import Geometry.CAT0Fillings.Rearrangement.Inverse
 
 namespace OAI
 

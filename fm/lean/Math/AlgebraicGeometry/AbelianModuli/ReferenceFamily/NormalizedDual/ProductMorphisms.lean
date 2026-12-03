@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.ProductGroupIso
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.MorphismReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.ProductGroupIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.MorphismReduction
 
 /-! # Product Morphisms -/
 

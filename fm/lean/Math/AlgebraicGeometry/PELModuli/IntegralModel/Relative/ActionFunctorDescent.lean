@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PELActionBaseChange
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionFunctorDescent
-import algebraic_geometry.pel_moduli.integral_model.open.BaseConditions
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PELActionBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionFunctorDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseConditions
 
 /-! # Action Functor Descent -/
 

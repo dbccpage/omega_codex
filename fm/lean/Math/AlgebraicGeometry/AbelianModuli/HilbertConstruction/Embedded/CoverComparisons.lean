@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.PullbackIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.PullbackIdentity
 import Mathlib.AlgebraicGeometry.Cover.Directed
 
 /-! # Cover Comparisons -/

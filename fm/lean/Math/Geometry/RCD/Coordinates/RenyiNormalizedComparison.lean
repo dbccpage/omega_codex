@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiHomogeneity
+import Geometry.RCD.Transport.RenyiHomogeneity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Cycle
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DivisorPrincipal
-import algebraic_geometry.intersection_theory.projection_formula.ChowPushforwardMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Cycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DivisorPrincipal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowPushforwardMap
 
 /-! # Cycle Maps -/
 

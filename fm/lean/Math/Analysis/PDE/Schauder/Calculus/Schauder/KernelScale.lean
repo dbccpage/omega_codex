@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.Singular
+import Analysis.PDE.Schauder.Calculus.Schauder.Singular
 
 /-! Homogeneity and smoothness of the actual Newtonian Hessian entries. -/
 

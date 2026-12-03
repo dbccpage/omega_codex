@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AdaptiveArrayFamily
-import number_theory.ostmann.quadratic_center.PoissonPhase
-import number_theory.ostmann.quadratic_center.RightJacobiBasic
+import NumberTheory.Ostmann.QuadraticCenter.AdaptiveArrayFamily
+import NumberTheory.Ostmann.QuadraticCenter.PoissonPhase
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiBasic
 
 namespace OAI
 

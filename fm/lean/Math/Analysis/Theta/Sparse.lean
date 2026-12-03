@@ -1,5 +1,5 @@
-import representation_theory.theta.Definitions
-import algebraic_geometry.complex_multiplication.SparseLatticeSums
+import RepresentationTheory.Theta.Definitions
+import AlgebraicGeometry.ComplexMultiplication.SparseLatticeSums
 
 /-! # Sparse -/
 

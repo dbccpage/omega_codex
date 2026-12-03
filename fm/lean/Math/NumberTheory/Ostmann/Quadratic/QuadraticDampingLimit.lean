@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import number_theory.ostmann.quadratic.QuadraticDampedFresnel
+import NumberTheory.Ostmann.Quadratic.QuadraticDampedFresnel
 
 namespace OAI
 

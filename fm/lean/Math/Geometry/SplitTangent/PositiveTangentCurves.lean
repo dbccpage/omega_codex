@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.split_tangent.BoxTransportBase
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.Basic
-import geometry.split_tangent.BoxFirstTransport
-import geometry.split_tangent.TangentRationalChains
-import geometry.split_tangent.RationalVariation
+import Geometry.SplitTangent.BoxTransportBase
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.BoxFirstTransport
+import Geometry.SplitTangent.TangentRationalChains
+import Geometry.SplitTangent.RationalVariation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.FlatPrices
-import linear_algebra.spectral_books.ConeFrame
-import three_flat.Scale
-import linear_algebra.spectral_books.SpectralMetricLimit
+import Hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.ConeFrame
+import ThreeFlat.Scale
+import LinearAlgebra.SpectralBooks.SpectralMetricLimit
 
 namespace OAI
 /-! # Uniform exclusion of cubes in every missing flat dimension -/

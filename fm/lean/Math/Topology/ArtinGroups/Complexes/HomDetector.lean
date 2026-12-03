@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.HomDimension
-import topology.artin_groups.harmonic.InjectiveFinrankOne
+import Topology.ArtinGroups.Complexes.HomDimension
+import Topology.ArtinGroups.Harmonic.InjectiveFinrankOne
 
 namespace OAI
 

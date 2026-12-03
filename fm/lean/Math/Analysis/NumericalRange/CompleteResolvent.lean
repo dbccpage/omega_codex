@@ -1,4 +1,4 @@
-import analysis.numerical_range.DiskCalculus
+import Analysis.NumericalRange.DiskCalculus
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.BooleanBinomial01
-import combinatorics.sum_product.alignment.RationalLattice03
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.BooleanBinomial01
+import Combinatorics.SumProduct.Alignment.RationalLattice03
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.ResidueCoordinates
+import Geometry.PeriodicTiling.ResidueCoordinates
 
 namespace OAI
 

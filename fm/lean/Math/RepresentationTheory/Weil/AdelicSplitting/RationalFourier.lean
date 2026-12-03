@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.UnramifiedAnnihilator
-import representation_theory.weil.adelic_splitting.SelfDualLattice
-import representation_theory.weil.adelic_splitting.ArchimedeanFourierCovers
-import representation_theory.weil.adelic_splitting.GraphReduction
+import RepresentationTheory.Weil.AdelicSplitting.UnramifiedAnnihilator
+import RepresentationTheory.Weil.AdelicSplitting.SelfDualLattice
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanFourierCovers
+import RepresentationTheory.Weil.AdelicSplitting.GraphReduction
 
 /-! # Rational Fourier -/
 

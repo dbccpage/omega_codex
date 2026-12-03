@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.UniformGroundNames
+import SetTheory.PartitionPrinciple.Forcing.UniformGroundNames
 
 namespace OAI
 

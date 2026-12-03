@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.QuadraticEncoding
+import Combinatorics.KMedian.PCP.QuadraticEncoding
 
 namespace OAI
 

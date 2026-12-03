@@ -1,4 +1,4 @@
-import dynamics.standard_map.EndpointCovariance
+import Dynamics.StandardMap.EndpointCovariance
 
 namespace OAI
 

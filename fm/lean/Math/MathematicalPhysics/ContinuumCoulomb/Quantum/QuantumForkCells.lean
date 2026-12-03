@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkState
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkState
 
 namespace OAI
 

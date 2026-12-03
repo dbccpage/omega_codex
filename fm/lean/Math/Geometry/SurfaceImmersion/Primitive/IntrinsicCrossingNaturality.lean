@@ -1,7 +1,7 @@
-import geometry.surface_immersion.primitive.CrossingPositivePairing
-import geometry.surface_immersion.primitive.LocalIntrinsicCrossing
-import geometry.immersion.closed_surface.SmoothCoordinates
-import geometry.surface_immersion.atlas.PhaseMetricRegularity
+import Geometry.SurfaceImmersion.Primitive.CrossingPositivePairing
+import Geometry.SurfaceImmersion.Primitive.LocalIntrinsicCrossing
+import Geometry.Immersion.ClosedSurface.SmoothCoordinates
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRegularity
 
 namespace OAI
 

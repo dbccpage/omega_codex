@@ -1,4 +1,4 @@
-import probability.sle.mass.MassCompensatorMesh
+import Probability.SLE.Mass.MassCompensatorMesh
 import Mathlib.Probability.Martingale.Centering
 import Mathlib.Probability.Martingale.OptionalStopping
 import Mathlib.Probability.CondVar

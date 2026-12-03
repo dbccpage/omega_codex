@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOrdinaryPrimitiveRate
+import Hierarchy.DescentDatedOrdinaryPrimitiveRate
 
 namespace OAI
 /-! A single address exponent for every physical primitive shape within the given numerical bounds. -/

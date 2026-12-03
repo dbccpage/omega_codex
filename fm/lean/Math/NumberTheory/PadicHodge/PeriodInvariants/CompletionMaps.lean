@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.Nontriviality
+import NumberTheory.PadicHodge.PeriodInvariants.Nontriviality
 
 /-! # Completion Maps -/
 

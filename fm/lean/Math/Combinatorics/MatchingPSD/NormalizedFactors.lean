@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.MatchingConversion
+import Combinatorics.MatchingPSD.MatchingConversion
 
 namespace OAI
 

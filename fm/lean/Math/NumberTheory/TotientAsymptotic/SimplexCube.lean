@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.SimplexScaling
-import number_theory.totient_asymptotic.CubeBoundary
-import number_theory.totient_asymptotic.MassMajorant
-import number_theory.totient_asymptotic.PrefixRelaxation
+import NumberTheory.TotientAsymptotic.SimplexScaling
+import NumberTheory.TotientAsymptotic.CubeBoundary
+import NumberTheory.TotientAsymptotic.MassMajorant
+import NumberTheory.TotientAsymptotic.PrefixRelaxation
 
 namespace OAI
 

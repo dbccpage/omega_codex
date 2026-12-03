@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.LocalizedCoefficientDensity
-import algebraic_geometry.abelian_moduli.reference_family.LocalizedCoefficientDenominators
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LocalizedCoefficientDensity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LocalizedCoefficientDenominators
 
 /-! # Embedded Localized Vectors -/
 

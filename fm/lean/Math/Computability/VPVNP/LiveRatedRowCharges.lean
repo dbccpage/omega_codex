@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexRatedSelection
-import computability.vpvnp.LiveTerminalWorkerTransport
+import Computability.VPVNP.PairVertexRatedSelection
+import Computability.VPVNP.LiveTerminalWorkerTransport
 
 /-! # Report bounds of rated rows on the packed terminal table -/
 

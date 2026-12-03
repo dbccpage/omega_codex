@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.CellLowerTestProgram
-import combinatorics.contingency_tables.machines.BinarySearchProgram
+import Combinatorics.ContingencyTables.Machines.CellLowerTestProgram
+import Combinatorics.ContingencyTables.Machines.BinarySearchProgram
 
 namespace OAI
 

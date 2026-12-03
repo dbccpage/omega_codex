@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.TensorFlux
+import Analysis.AffineBernstein.TensorFlux
 
 namespace OAI
 

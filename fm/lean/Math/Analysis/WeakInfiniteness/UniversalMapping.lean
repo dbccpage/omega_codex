@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.PolynomialCompression
-import analysis.weak_infiniteness.States
+import Analysis.WeakInfiniteness.PolynomialCompression
+import Analysis.WeakInfiniteness.States
 
 namespace OAI
 

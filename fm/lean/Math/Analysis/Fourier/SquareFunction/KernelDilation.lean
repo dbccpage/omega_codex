@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.CombiningConstants
-import analysis.fourier.bochner_riesz.VectorDilation
+import Analysis.Fourier.SquareFunction.CombiningConstants
+import Analysis.Fourier.BochnerRiesz.VectorDilation
 
 open OAI.Analysis.Fourier.Wave
 

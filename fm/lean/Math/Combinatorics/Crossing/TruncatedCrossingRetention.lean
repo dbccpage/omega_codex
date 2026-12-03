@@ -1,5 +1,5 @@
-import combinatorics.crossing.VertexDisksCrossingFree
-import combinatorics.crossing.TruncatedTraceDecomposition
+import Combinatorics.Crossing.VertexDisksCrossingFree
+import Combinatorics.Crossing.TruncatedTraceDecomposition
 
 namespace OAI
 

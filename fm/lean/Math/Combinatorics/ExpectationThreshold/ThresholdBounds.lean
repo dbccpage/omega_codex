@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.Basic
+import Combinatorics.ExpectationThreshold.Basic
 import Mathlib.Order.ConditionallyCompleteLattice.Basic
 
 namespace OAI

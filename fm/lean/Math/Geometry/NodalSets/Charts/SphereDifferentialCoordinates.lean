@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartTransition
-import geometry.nodal_sets.elliptic.IntrinsicRoundPerturbation
-import geometry.nodal_sets.elliptic.RoundCoordinateGradient
+import Geometry.NodalSets.Charts.SphereChartTransition
+import Geometry.NodalSets.Elliptic.IntrinsicRoundPerturbation
+import Geometry.NodalSets.Elliptic.RoundCoordinateGradient
 
 namespace OAI
 

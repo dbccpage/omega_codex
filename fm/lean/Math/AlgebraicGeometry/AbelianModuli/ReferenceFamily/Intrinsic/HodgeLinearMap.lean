@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PeriodComplementProjection
-import algebraic_geometry.abelian_moduli.reference_family.PeriodProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodComplementProjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodProjectionNaturality
 
 /-! # Hodge Linear Map -/
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.SchauderSpace
+import Analysis.AncientFlat.Regularity.SchauderSpace
 
 namespace OAI
 noncomputable section

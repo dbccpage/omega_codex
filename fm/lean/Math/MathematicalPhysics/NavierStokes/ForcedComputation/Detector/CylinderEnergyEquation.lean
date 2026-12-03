@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderEnergyDerivative
-import mathematical_physics.navier_stokes.forced_computation.detector.CylinderViscosity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderEnergyDerivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.CylinderViscosity
 
 namespace OAI
 

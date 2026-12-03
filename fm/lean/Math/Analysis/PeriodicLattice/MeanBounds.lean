@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.PeriodicInverse
+import Analysis.PeriodicLattice.PeriodicInverse
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseGoodBins
+import Combinatorics.ContingencyTables.Dense.DenseGoodBins
 
 namespace OAI
 

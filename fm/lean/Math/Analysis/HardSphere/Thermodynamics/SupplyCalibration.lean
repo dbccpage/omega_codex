@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.NumericalSupply
-import analysis.hard_sphere.bridges.TrialScalarBound
+import Analysis.HardSphere.Bridges.NumericalSupply
+import Analysis.HardSphere.Bridges.TrialScalarBound
 
 namespace OAI
 

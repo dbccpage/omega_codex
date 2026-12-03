@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coordinate.AtVariable
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.AtVariable
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.Polynomial.Quotient
 

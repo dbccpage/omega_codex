@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentSectionRemainder
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentSectionRemainder
 
 namespace OAI
 

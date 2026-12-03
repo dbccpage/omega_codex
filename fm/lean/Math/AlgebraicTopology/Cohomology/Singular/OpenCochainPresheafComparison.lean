@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.ChartOpenDiffeomorph
-import algebraic_topology.cohomology.singular.ChartSmoothComparison
-import algebraic_topology.cohomology.singular.SmoothStalkComparison
+import AlgebraicTopology.Cohomology.Singular.ChartOpenDiffeomorph
+import AlgebraicTopology.Cohomology.Singular.ChartSmoothComparison
+import AlgebraicTopology.Cohomology.Singular.SmoothStalkComparison
 
 /-! # Open Cochain Presheaf Comparison -/
 

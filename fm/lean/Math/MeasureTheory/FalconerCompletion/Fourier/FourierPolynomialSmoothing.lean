@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.fourier.FourierSubLeft
-import measure_theory.falconer_completion.fourier.PolynomialKernel
-import measure_theory.falconer_completion.sphere.SphereShift2
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Fourier.FourierSubLeft
+import MeasureTheory.FalconerCompletion.Fourier.PolynomialKernel
+import MeasureTheory.FalconerCompletion.Sphere.SphereShift2
 
 namespace OAI
 

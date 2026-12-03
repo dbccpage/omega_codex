@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.LeadingBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.MonicPolynomialQuotientFree
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.LeadingBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.MonicPolynomialQuotientFree
 
 /-! # Field Cover Transfer -/
 

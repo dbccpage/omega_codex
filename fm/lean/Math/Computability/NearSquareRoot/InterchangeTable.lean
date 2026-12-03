@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Rails
-import computability.integer_multiplication.code.Static
+import Computability.IntegerMultiplication.Strip.Rails
+import Computability.IntegerMultiplication.Code.Static
 
 /-!
 # Pointwise finite tables on separately stored streams

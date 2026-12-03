@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTerminalSinkSpace
-import hierarchy.ProtocolRAMCoreRouteMount
-import hierarchy.ProtocolRAMCatalystArchiveRun
+import Hierarchy.ProtocolRAMTerminalSinkSpace
+import Hierarchy.ProtocolRAMCoreRouteMount
+import Hierarchy.ProtocolRAMCatalystArchiveRun
 
 namespace OAI
 /-! # Mounting native walk directories in the terminal settlement sink -/

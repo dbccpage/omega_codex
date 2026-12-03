@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteStandardRange
+import Analysis.Commutator.FiniteStandardRange
 
 namespace OAI
 

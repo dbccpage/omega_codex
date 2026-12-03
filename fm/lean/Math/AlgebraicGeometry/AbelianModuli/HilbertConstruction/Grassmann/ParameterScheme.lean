@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.Sections
-import algebraic_geometry.hilbert_scheme.presentations.relative.GrassmannianProjectivity
-import algebraic_geometry.hilbert_scheme.presentations.affine.GrassmannianRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.Sections
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.GrassmannianProjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.GrassmannianRepresentation
 
 /-! # Parameter Scheme -/
 

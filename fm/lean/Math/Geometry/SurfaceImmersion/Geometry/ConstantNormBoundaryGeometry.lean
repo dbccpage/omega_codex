@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.SphericalMetricPhaseData
-import geometry.surface_immersion.geometry.RealMetricDerivatives
-import geometry.surface_immersion.geometry.NormalInterpolation
-import geometry.surface_immersion.primitive.VelocityCoordinateData
+import Geometry.SurfaceImmersion.Atlas.SphericalMetricPhaseData
+import Geometry.SurfaceImmersion.Geometry.RealMetricDerivatives
+import Geometry.SurfaceImmersion.Geometry.NormalInterpolation
+import Geometry.SurfaceImmersion.Primitive.VelocityCoordinateData
 
 namespace OAI
 

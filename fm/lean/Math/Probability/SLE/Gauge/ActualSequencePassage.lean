@@ -1,5 +1,5 @@
-import probability.sle.geometry.ActualGuideCompactness
-import probability.sle.gauge.SequencePassageSuccess
+import Probability.SLE.Geometry.ActualGuideCompactness
+import Probability.SLE.Gauge.SequencePassageSuccess
 
 namespace OAI
 

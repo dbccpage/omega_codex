@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.EquivalentNorms
+import Analysis.RecursivePotentials.EquivalentNorms
 
 namespace OAI
 

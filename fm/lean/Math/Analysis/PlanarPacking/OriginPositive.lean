@@ -1,8 +1,8 @@
-import analysis.planar_packing.OriginIdentity
-import analysis.planar_packing.SignCaps
-import analysis.planar_packing.certificate.HighMoments0_0
-import analysis.planar_packing.certificate.HighMoments0_4
-import analysis.planar_packing.BernsteinBoxes
+import Analysis.PlanarPacking.OriginIdentity
+import Analysis.PlanarPacking.SignCaps
+import Analysis.PlanarPacking.Certificate.HighMoments0_0
+import Analysis.PlanarPacking.Certificate.HighMoments0_4
+import Analysis.PlanarPacking.BernsteinBoxes
 
 namespace OAI
 

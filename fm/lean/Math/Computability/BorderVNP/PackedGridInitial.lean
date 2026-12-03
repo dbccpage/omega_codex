@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridPlacement
-import computability.border_vnp.PackedInitialLayout
-import computability.border_vnp.ParseFanoutBounds
+import Computability.BorderVNP.PackedGridPlacement
+import Computability.BorderVNP.PackedInitialLayout
+import Computability.BorderVNP.ParseFanoutBounds
 
 /-! # Ordered initial placement of the actual bit network
 

@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.MomentAsymptotics
+import NumberTheory.ShortEgyptian.MomentAsymptotics
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.UnrealizablePolynomialEmpty
-import algebraic_geometry.hilbert_scheme.presentations.EmptyIntrinsicFamilies
-import algebraic_geometry.hilbert_scheme.presentations.EmptyProjectiveParameter
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.PolynomialSubfunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.UnrealizablePolynomialEmpty
+import AlgebraicGeometry.HilbertScheme.Presentations.EmptyIntrinsicFamilies
+import AlgebraicGeometry.HilbertScheme.Presentations.EmptyProjectiveParameter
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.PolynomialSubfunctor
 import Mathlib.CategoryTheory.Limits.FunctorCategory.EpiMono
 
 /-! # Unrealizable Representation -/

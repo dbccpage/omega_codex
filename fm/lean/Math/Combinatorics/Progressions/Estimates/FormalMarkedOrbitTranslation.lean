@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.MarkedKernelProjectionScoreRestoration
+import Combinatorics.Progressions.Sampling.MarkedKernelProjectionScoreRestoration
 
 namespace OAI
 

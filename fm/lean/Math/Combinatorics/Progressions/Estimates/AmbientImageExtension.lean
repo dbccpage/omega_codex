@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.ImageCosetReconstruction
-import combinatorics.progressions.estimates.LipschitzExtensionAlongMap
-import combinatorics.progressions.estimates.LipschitzLocalLifts
-import combinatorics.progressions.geometry.RightCosetMetricMap
+import Combinatorics.Progressions.Estimates.ImageCosetReconstruction
+import Combinatorics.Progressions.Estimates.LipschitzExtensionAlongMap
+import Combinatorics.Progressions.Estimates.LipschitzLocalLifts
+import Combinatorics.Progressions.Geometry.RightCosetMetricMap
 
 namespace OAI
 

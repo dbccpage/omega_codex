@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.duality.CompletionLaws
-import linear_algebra.matrix_multiplication.duality.UniformUpdates
-import linear_algebra.matrix_multiplication.duality.UniformMixtures
-import linear_algebra.matrix_multiplication.completion.Partitions
+import LinearAlgebra.MatrixMultiplication.Duality.CompletionLaws
+import LinearAlgebra.MatrixMultiplication.Duality.UniformUpdates
+import LinearAlgebra.MatrixMultiplication.Duality.UniformMixtures
+import LinearAlgebra.MatrixMultiplication.Completion.Partitions
 
 namespace OAI
 

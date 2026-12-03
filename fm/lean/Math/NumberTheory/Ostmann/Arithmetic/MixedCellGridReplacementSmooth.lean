@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MixedCellGridReplacementDiscrete
+import NumberTheory.Ostmann.Arithmetic.MixedCellGridReplacementDiscrete
 
 namespace OAI
 

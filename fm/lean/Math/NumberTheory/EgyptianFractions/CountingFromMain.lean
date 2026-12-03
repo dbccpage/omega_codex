@@ -1,14 +1,14 @@
-import number_theory.egyptian_fractions.MarkedCleanup
-import number_theory.egyptian_fractions.LengthBasic
-import number_theory.egyptian_fractions.EgyptianExistence
-import number_theory.egyptian_fractions.DivisorCounting
-import number_theory.egyptian_fractions.CountingPadding
-import number_theory.egyptian_fractions.MarkerCoverage
-import number_theory.egyptian_fractions.DenominatorBound
-import number_theory.egyptian_fractions.FiniteBox
-import number_theory.egyptian_fractions.CountingUpper
-import number_theory.egyptian_fractions.OddPrimorial
-import number_theory.egyptian_fractions.CountingTransfer
+import NumberTheory.EgyptianFractions.MarkedCleanup
+import NumberTheory.EgyptianFractions.LengthBasic
+import NumberTheory.EgyptianFractions.EgyptianExistence
+import NumberTheory.EgyptianFractions.DivisorCounting
+import NumberTheory.EgyptianFractions.CountingPadding
+import NumberTheory.EgyptianFractions.MarkerCoverage
+import NumberTheory.EgyptianFractions.DenominatorBound
+import NumberTheory.EgyptianFractions.FiniteBox
+import NumberTheory.EgyptianFractions.CountingUpper
+import NumberTheory.EgyptianFractions.OddPrimorial
+import NumberTheory.EgyptianFractions.CountingTransfer
 
 namespace OAI
 noncomputable section

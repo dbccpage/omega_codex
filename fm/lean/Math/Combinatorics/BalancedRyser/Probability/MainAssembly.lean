@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.deletion.SelectedDeletionEventsLemmas
-import combinatorics.balanced_ryser.local.Local
-import combinatorics.balanced_ryser.local.LocalSelectedKernel
-import combinatorics.balanced_ryser.probability.PrimeConfigurationAssembly
-import combinatorics.balanced_ryser.probability.SelectedJointAssembly
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionEventsLemmas
+import Combinatorics.BalancedRyser.Local.Local
+import Combinatorics.BalancedRyser.Local.LocalSelectedKernel
+import Combinatorics.BalancedRyser.Probability.PrimeConfigurationAssembly
+import Combinatorics.BalancedRyser.Probability.SelectedJointAssembly
 
 namespace OAI
 

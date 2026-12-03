@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.MarkedPointNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PrescribedUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.TestMonomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.MarkedPointNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PrescribedUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.TestMonomorphism
 
 /-! # Level Monomorphism -/
 

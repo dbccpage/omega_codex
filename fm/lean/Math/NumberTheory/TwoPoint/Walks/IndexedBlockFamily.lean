@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.RegularSegmentCoding
-import number_theory.two_point.bounds.RunCoverage
+import NumberTheory.TwoPoint.Bounds.RegularSegmentCoding
+import NumberTheory.TwoPoint.Bounds.RunCoverage
 
 namespace OAI
 

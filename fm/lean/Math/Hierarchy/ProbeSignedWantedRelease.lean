@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideStripParties
-import hierarchy.TaggedWireChosenPackets
-import hierarchy.ProtocolRAMRowChoice
+import Hierarchy.TaggedWideStripParties
+import Hierarchy.TaggedWireChosenPackets
+import Hierarchy.ProtocolRAMRowChoice
 
 namespace OAI
 /-! # Native low endpoint of the inactive carry after an actual strip purchase -/

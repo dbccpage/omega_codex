@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCommonField
-import computability.border_vnp.BranchTableConstruction
+import Computability.BorderVNP.DiagonalCommonField
+import Computability.BorderVNP.BranchTableConstruction
 
 /-! # The arithmetic branch of the signed family in the common coefficient field -/
 

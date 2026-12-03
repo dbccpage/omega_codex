@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.LogarithmicSimplexScaling
-import number_theory.joint_dickman.arithmetic.OrderedSimplexIntegrable
-import number_theory.joint_dickman.arithmetic.LogarithmicMeasureIntegrable
+import NumberTheory.JointDickman.Arithmetic.LogarithmicSimplexScaling
+import NumberTheory.JointDickman.Arithmetic.OrderedSimplexIntegrable
+import NumberTheory.JointDickman.Arithmetic.LogarithmicMeasureIntegrable
 
 namespace OAI
 

@@ -1,1 +1,1 @@
-import mathematical_physics.navier_stokes.material.MaterialFlow
+import MathematicalPhysics.NavierStokes.Material.MaterialFlow

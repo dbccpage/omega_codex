@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.weak_mtw.variations.BrokenActionMinimum
-import geometry.weak_mtw.geodesics.FiberSmooth
-import geometry.weak_mtw.geodesics.ShortFan
-import geometry.weak_mtw.geodesics.GaussChartFan
-import geometry.weak_mtw.geodesics.FanEnergySmooth
-import geometry.weak_mtw.variations.MomentumSeparation
-import geometry.weak_mtw.geodesics.FlowVariationInjective
+import Geometry.WeakMTW.Variations.BrokenActionMinimum
+import Geometry.WeakMTW.Geodesics.FiberSmooth
+import Geometry.WeakMTW.Geodesics.ShortFan
+import Geometry.WeakMTW.Geodesics.GaussChartFan
+import Geometry.WeakMTW.Geodesics.FanEnergySmooth
+import Geometry.WeakMTW.Variations.MomentumSeparation
+import Geometry.WeakMTW.Geodesics.FlowVariationInjective
 
 namespace OAI
 

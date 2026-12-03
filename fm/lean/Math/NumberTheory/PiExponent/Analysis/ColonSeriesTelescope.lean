@@ -1,8 +1,8 @@
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-import number_theory.pi_exponent.local_algebra.ColonHilbertStep
-import number_theory.pi_exponent.polynomials.HomogeneousPrimeFactor
+import NumberTheory.PiExponent.LocalAlgebra.ColonHilbertStep
+import NumberTheory.PiExponent.Polynomials.HomogeneousPrimeFactor
 
 namespace OAI
 

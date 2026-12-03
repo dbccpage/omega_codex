@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialLogGeometry
+import NumberTheory.Ostmann.Construction.InitialLogGeometry
 
 namespace OAI
 

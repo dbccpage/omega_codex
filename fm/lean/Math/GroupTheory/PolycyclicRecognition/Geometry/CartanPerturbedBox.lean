@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
-import group_theory.polycyclic_recognition.algebra.RescaledBasisChange
-import group_theory.polycyclic_recognition.analysis.MixedWordBoxModel
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisChange
+import GroupTheory.PolycyclicRecognition.Analysis.MixedWordBoxModel
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

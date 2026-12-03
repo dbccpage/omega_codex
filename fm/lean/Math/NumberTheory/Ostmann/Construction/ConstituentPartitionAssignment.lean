@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentCopiedAssignment
-import number_theory.ostmann.construction.ConstituentPivotEnumeration
-import number_theory.ostmann.construction.InsertedAtomAssignment
+import NumberTheory.Ostmann.Construction.ConstituentCopiedAssignment
+import NumberTheory.Ostmann.Construction.ConstituentPivotEnumeration
+import NumberTheory.Ostmann.Construction.InsertedAtomAssignment
 
 namespace OAI
 

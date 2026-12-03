@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.complexity.TerminalWitnessCost
+import Analysis.MatrixSigning.Complexity.TerminalWitnessCost
 
 namespace OAI
 

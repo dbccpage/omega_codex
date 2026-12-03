@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.IteratedBaseChangeNaturality
+import AlgebraicGeometry.Isogenies.NeighborCounting.IteratedBaseChangeNaturality
 
 /-! # Inclusion Squares -/
 

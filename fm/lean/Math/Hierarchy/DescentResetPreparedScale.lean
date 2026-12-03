@@ -1,7 +1,7 @@
-import hierarchy.DescentScalarGrowth
-import hierarchy.DescentResetPreparedInvoice
-import hierarchy.DescentResetRootControlScale
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentScalarGrowth
+import Hierarchy.DescentResetPreparedInvoice
+import Hierarchy.DescentResetRootControlScale
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! A polynomial in the genuine public scalar root control pays every instruction per

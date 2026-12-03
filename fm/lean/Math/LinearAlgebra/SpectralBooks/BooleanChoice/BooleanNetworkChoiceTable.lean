@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.boolean_choice.BooleanTraceRules
-import linear_algebra.spectral_books.independent_set_graph.ChoiceTable
-import computability.quantum_factoring.BooleanNetworkFurther
+import LinearAlgebra.SpectralBooks.BooleanChoice.BooleanTraceRules
+import LinearAlgebra.SpectralBooks.IndependentSetGraph.ChoiceTable
+import Computability.QuantumFactoring.BooleanNetworkFurther
 
 /-! # A signed Boolean network as a finite choice table
 

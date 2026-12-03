@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalRowSourceMask
-import number_theory.dirichlet_l.moments.NonprincipalGate
+import NumberTheory.DirichletL.Moments.NaturalRowSourceMask
+import NumberTheory.DirichletL.Moments.NonprincipalGate
 
 namespace OAI
 

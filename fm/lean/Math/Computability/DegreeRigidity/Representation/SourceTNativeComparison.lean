@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.SourceTNativeAbsoluteness
-import computability.degree_rigidity.set_models.SetModelGraphPresentation
+import Computability.DegreeRigidity.Representation.SourceTNativeAbsoluteness
+import Computability.DegreeRigidity.SetModels.SetModelGraphPresentation
 
 namespace OAI
 

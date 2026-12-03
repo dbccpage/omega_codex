@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleStagingBank
-import computability.near_square_root.ScheduleStagingReset
-import computability.near_square_root.CommonAlphabetIOPipeline
+import Computability.NearSquareRoot.ScheduleStagingBank
+import Computability.NearSquareRoot.ScheduleStagingReset
+import Computability.NearSquareRoot.CommonAlphabetIOPipeline
 
 /-! # Wiring public digit ports to one controller register
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTailEnergyOperations
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialPairL2
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTailEnergyOperations
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialPairL2
 
 namespace OAI
 

@@ -1,10 +1,10 @@
 import Mathlib
-import probability.critical_percolation.clusters.ComponentSelf
-import probability.critical_percolation.clusters.ClusterObject
-import probability.critical_percolation.criticality.NestedLayerBlock
-import probability.critical_percolation.criticality.OpenRay
-import probability.critical_percolation.exploration.SliceExploration
-import probability.critical_percolation.modular.ModularClusterMass
+import Probability.CriticalPercolation.Clusters.ComponentSelf
+import Probability.CriticalPercolation.Clusters.ClusterObject
+import Probability.CriticalPercolation.Criticality.NestedLayerBlock
+import Probability.CriticalPercolation.Criticality.OpenRay
+import Probability.CriticalPercolation.Exploration.SliceExploration
+import Probability.CriticalPercolation.Modular.ModularClusterMass
 
 namespace OAI
 

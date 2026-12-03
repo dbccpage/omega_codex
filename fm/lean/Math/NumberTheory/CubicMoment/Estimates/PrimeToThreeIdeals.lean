@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealEulerExclusion
-import number_theory.cubic_moment.estimates.PrimePowerDivisors
+import NumberTheory.CubicMoment.Estimates.IdealEulerExclusion
+import NumberTheory.CubicMoment.Estimates.PrimePowerDivisors
 
 namespace OAI
 

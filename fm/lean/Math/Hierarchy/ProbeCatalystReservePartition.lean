@@ -1,4 +1,4 @@
-import hierarchy.ProbeCatalystReserveLanes
+import Hierarchy.ProbeCatalystReserveLanes
 
 namespace OAI
 /-! # Exact partition into withdrawn bits and untouched return wires -/

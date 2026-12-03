@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveRegion
-import topology.artin_groups.realizations.RestrictedLiftedCell
-import topology.artin_groups.realizations.FiniteWeightsCompact
+import Topology.ArtinGroups.Harmonic.PositiveRegion
+import Topology.ArtinGroups.Realizations.RestrictedLiftedCell
+import Topology.ArtinGroups.Realizations.FiniteWeightsCompact
 
 namespace OAI
 

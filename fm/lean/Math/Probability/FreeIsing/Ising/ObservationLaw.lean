@@ -1,4 +1,4 @@
-import probability.free_ising.ising.ObservationInnovation
+import Probability.FreeIsing.Ising.ObservationInnovation
 
 namespace OAI
 

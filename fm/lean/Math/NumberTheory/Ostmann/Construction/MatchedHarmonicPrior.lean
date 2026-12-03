@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PivotProductPrior
+import NumberTheory.Ostmann.Characters.PivotProductPrior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticIntegralCoefficients
-import representation_theory.weil.adelic_splitting.UnramifiedCharacter
+import RepresentationTheory.Theta.Adelic.QuadraticIntegralCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.UnramifiedCharacter
 
 /-! # Integral Quadratic Ideles -/
 

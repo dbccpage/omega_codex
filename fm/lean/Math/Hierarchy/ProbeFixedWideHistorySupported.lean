@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedHistorySupported
-import hierarchy.ProbeFixedTerminalMask
-import hierarchy.ProbeFixedWideCoreOnly
-import hierarchy.ProbeFixedWideFunded
+import Hierarchy.ProbeFixedHistorySupported
+import Hierarchy.ProbeFixedTerminalMask
+import Hierarchy.ProbeFixedWideCoreOnly
+import Hierarchy.ProbeFixedWideFunded
 
 namespace OAI
 /-! Genuine term, mate, tree and core support on both memories of the final native run. -/

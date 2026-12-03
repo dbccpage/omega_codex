@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.FourthIsometry
-import analysis.normed.function.holder.boundary.LowerJetHolder
+import Analysis.PDE.Schauder.Calculus.FourthIsometry
+import Analysis.Normed.Function.Holder.Boundary.LowerJetHolder
 
 noncomputable section
 open Set

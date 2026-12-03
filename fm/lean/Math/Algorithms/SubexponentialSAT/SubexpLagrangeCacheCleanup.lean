@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpLagrangeCacheContext
-import algorithms.subexponential_sat.SubexpSetupStorage
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpLagrangeCacheContext
+import Algorithms.SubexponentialSAT.SubexpSetupStorage
 
 namespace OAI.Algorithms
 

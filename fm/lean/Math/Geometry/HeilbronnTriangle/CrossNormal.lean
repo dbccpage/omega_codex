@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.PrimitiveNormal
+import Geometry.HeilbronnTriangle.PrimitiveNormal
 
 namespace OAI
 

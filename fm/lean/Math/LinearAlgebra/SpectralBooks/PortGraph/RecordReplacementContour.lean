@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecord
-import geometry.hyperbolic_groups.PairingForest
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecord
+import Geometry.HyperbolicGroups.PairingForest
 import Mathlib.GroupTheory.Perm.Fin
 
 /-! # The spanning-tree contour of a single numbered record

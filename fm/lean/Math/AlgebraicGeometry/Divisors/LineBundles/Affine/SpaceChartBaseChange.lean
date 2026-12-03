@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.SpaceProperties
-import algebraic_geometry.divisors.line_bundles.graph_normal.ConeProperties
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SpaceProperties
+import AlgebraicGeometry.Divisors.LineBundles.GraphNormal.ConeProperties
 
 /-! # Space Chart Base Change -/
 

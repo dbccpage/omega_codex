@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedResetBook
-import hierarchy.DescentDatedEventualAddress
+import Hierarchy.DescentDatedResetBook
+import Hierarchy.DescentDatedEventualAddress
 
 namespace OAI
 /-! # Uniform numerical extents of the primed reset and its signed routing -/

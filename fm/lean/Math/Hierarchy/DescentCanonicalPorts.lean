@@ -1,8 +1,8 @@
-import hierarchy.DescentRosterOrder
-import hierarchy.DescentBadBundles
-import hierarchy.DescentBaseReservations
-import hierarchy.DescentOutputSlots
-import hierarchy.DescentResetIntervalAddress
+import Hierarchy.DescentRosterOrder
+import Hierarchy.DescentBadBundles
+import Hierarchy.DescentBaseReservations
+import Hierarchy.DescentOutputSlots
+import Hierarchy.DescentResetIntervalAddress
 
 namespace OAI
 /-! # Block-independent physical row reservations for potential rotor contacts -/

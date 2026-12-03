@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.blowup.Complement
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
-import algebraic_geometry.resolution.blowups.integral.SchemeImage
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Complement
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.Integral.SchemeImage
 
 /-! # Disjoint Center -/
 

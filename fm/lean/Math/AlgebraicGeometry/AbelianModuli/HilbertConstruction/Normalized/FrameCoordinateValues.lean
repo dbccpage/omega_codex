@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantFrameNormalizationValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantFrameNormalizationValues
 
 /-! # Frame Coordinate Values -/
 

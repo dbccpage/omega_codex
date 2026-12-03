@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PacketCentering
-import measure_theory.falconer.incidence.PacketRowPencils
+import MeasureTheory.Falconer.Estimates.PacketCentering
+import MeasureTheory.Falconer.Incidence.PacketRowPencils
 
 namespace OAI
 

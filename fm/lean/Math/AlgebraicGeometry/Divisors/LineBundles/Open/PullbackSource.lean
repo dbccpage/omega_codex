@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.HolomorphicOpenImage
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
+import AlgebraicGeometry.Divisors.LineBundles.HolomorphicOpenImage
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
 
 /-! # Pullback Source -/
 

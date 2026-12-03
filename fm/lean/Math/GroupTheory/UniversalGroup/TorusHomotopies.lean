@@ -1,4 +1,4 @@
-import group_theory.universal_group.ControlledCells
+import GroupTheory.UniversalGroup.ControlledCells
 
 namespace OAI
 

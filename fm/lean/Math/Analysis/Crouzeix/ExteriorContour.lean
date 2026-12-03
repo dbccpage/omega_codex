@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.crouzeix.BoundaryKernel
-import analysis.crouzeix.CircleAnalytic
-import analysis.crouzeix.PolynomialApproximation
+import Analysis.Crouzeix.BoundaryKernel
+import Analysis.Crouzeix.CircleAnalytic
+import Analysis.Crouzeix.PolynomialApproximation
 
 namespace OAI
 

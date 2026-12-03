@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceSimplexLpOn
+import Analysis.LipschitzHilbert.Trees.SourceSimplexLpOn
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.IncidentTriangleThird
-import combinatorics.triangle_removal.process.ActivePairMembership
-import combinatorics.triangle_removal.tracking.PrefixHorizon
+import Combinatorics.TriangleRemoval.Process.IncidentTriangleThird
+import Combinatorics.TriangleRemoval.Process.ActivePairMembership
+import Combinatorics.TriangleRemoval.Tracking.PrefixHorizon
 
 namespace OAI
 

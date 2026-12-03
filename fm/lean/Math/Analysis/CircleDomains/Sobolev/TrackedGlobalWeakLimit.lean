@@ -1,9 +1,9 @@
-import analysis.circle_domains.uniformization.RecursiveLimitIdentity
-import analysis.circle_domains.rigidity.RemovableAreaZero
-import analysis.circle_domains.uniformization.ScalarModelInverseConvergence
-import analysis.circle_domains.sobolev.ScalarModelExactEnergy
-import analysis.circle_domains.selection.TrackedTestBounds
-import analysis.circle_domains.sobolev.BoundedEnergyWeakClosure
+import Analysis.CircleDomains.Uniformization.RecursiveLimitIdentity
+import Analysis.CircleDomains.Rigidity.RemovableAreaZero
+import Analysis.CircleDomains.Uniformization.ScalarModelInverseConvergence
+import Analysis.CircleDomains.Sobolev.ScalarModelExactEnergy
+import Analysis.CircleDomains.Selection.TrackedTestBounds
+import Analysis.CircleDomains.Sobolev.BoundedEnergyWeakClosure
 
 namespace OAI
 

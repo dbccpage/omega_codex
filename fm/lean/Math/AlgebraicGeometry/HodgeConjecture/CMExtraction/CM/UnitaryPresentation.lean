@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.QuadraticCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryMatrixEquiv
-import geometry.complex_ball.IntegralLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.QuadraticCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryMatrixEquiv
+import Geometry.ComplexBall.IntegralLattice
 
 /-! # Unitary Presentation -/
 

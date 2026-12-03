@@ -4,9 +4,9 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.games.FactorizationLemmas
-import computability.unique_games.repetition.AnalyticRateLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.Games.FactorizationLemmas
+import Computability.UniqueGames.Repetition.AnalyticRateLemmas
 
 namespace OAI
 

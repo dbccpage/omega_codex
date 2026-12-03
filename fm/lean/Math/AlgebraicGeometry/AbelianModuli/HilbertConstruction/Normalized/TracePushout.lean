@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.free.AlgebraTraceBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Free.AlgebraTraceBaseChange
 import Mathlib.Algebra.Category.Ring.Constructions
 
 /-! # Trace Pushout -/

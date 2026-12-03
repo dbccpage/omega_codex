@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ChartPushforward
-import geometry.nodal_sets.elliptic.LocalSpatialJet
+import Geometry.NodalSets.Charts.ChartPushforward
+import Geometry.NodalSets.Elliptic.LocalSpatialJet
 
 namespace OAI
 

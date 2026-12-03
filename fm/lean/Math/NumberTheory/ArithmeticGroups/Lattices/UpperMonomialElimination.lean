@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UpperPivotElimination
-import number_theory.arithmetic_groups.lattices.IsolatedPivotMatrices
+import NumberTheory.ArithmeticGroups.Lattices.UpperPivotElimination
+import NumberTheory.ArithmeticGroups.Lattices.IsolatedPivotMatrices
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Upper Monomial Elimination -/

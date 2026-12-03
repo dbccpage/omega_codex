@@ -1,5 +1,5 @@
-import computability.depth_three.SparseTestCodes
-import computability.depth_three.UniformSparseBounds
+import Computability.DepthThree.SparseTestCodes
+import Computability.DepthThree.UniformSparseBounds
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Positivity
 

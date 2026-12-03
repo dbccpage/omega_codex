@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SupportedCochainSorting
-import algebraic_geometry.comparison.betti.SupportedCochainContraction
+import AlgebraicGeometry.Comparison.Betti.SupportedCochainSorting
+import AlgebraicGeometry.Comparison.Betti.SupportedCochainContraction
 
 /-! # Support Cochain Vanishing -/
 

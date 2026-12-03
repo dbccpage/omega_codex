@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredPrimitiveCheckpoint
-import hierarchy.DescentPrimitiveDateLocalBounds
-import hierarchy.DescentNamedArgumentVolume
-import hierarchy.DescentSeedEpochRoom
+import Hierarchy.DescentRegisteredPrimitiveCheckpoint
+import Hierarchy.DescentPrimitiveDateLocalBounds
+import Hierarchy.DescentNamedArgumentVolume
+import Hierarchy.DescentSeedEpochRoom
 
 namespace OAI
 /-! The ordinary primitive fee on the original chosen date, with the same two physical population terms as the argument pages. -/

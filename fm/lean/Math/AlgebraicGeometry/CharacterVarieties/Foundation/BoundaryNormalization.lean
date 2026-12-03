@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.GaugeEquivalences
+import AlgebraicGeometry.CharacterVarieties.Foundation.GaugeEquivalences
 
 namespace OAI
 

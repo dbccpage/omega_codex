@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BicentralizerProjectionGap
-import analysis.kadison_kastler.RelativeUnitaryStateDefect
+import Analysis.KadisonKastler.BicentralizerProjectionGap
+import Analysis.KadisonKastler.RelativeUnitaryStateDefect
 
 namespace OAI
 

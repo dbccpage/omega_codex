@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridPassSpace
-import computability.integer_multiplication.code.List
+import Computability.NearSquareRoot.PrecisionGridPassSpace
+import Computability.IntegerMultiplication.Code.List
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-! # Peak space of framed record maps -/

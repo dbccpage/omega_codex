@@ -1,5 +1,5 @@
-import geometry.einstein_four.FrameRotation
-import geometry.einstein_four.WeylNormal
+import Geometry.EinsteinFour.FrameRotation
+import Geometry.EinsteinFour.WeylNormal
 
 namespace OAI
 

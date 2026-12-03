@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalPrimitiveGraph
+import Computability.DegreeRigidity.SetModels.InternalPrimitiveGraph
 
 namespace OAI
 

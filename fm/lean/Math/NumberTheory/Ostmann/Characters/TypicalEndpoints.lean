@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.ShellPrior
-import number_theory.ostmann.characters.SubsetTestStability
-import number_theory.ostmann.characters.TypicalSelection
+import NumberTheory.Ostmann.Characters.ShellPrior
+import NumberTheory.Ostmann.Characters.SubsetTestStability
+import NumberTheory.Ostmann.Characters.TypicalSelection
 
 namespace OAI
 

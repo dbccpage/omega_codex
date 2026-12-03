@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ProfilePoissonEntry
-import number_theory.cubic_gram.DyadicRecurrence
+import NumberTheory.CubicMoment.Estimates.ProfilePoissonEntry
+import NumberTheory.CubicGram.DyadicRecurrence
 
 namespace OAI
 noncomputable section

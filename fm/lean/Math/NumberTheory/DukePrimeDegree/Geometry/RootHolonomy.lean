@@ -1,8 +1,8 @@
-import number_theory.duke_prime_degree.dynamics.NeutralLeafFlow
-import number_theory.duke_prime_degree.dynamics.LusinFlowReturns
-import number_theory.duke_prime_degree.dynamics.RootOrbitRebase
-import number_theory.duke_prime_degree.geometry.CompactLimitData
-import number_theory.duke_prime_degree.dynamics.DiagonalFlowMaximal
+import NumberTheory.DukePrimeDegree.Dynamics.NeutralLeafFlow
+import NumberTheory.DukePrimeDegree.Dynamics.LusinFlowReturns
+import NumberTheory.DukePrimeDegree.Dynamics.RootOrbitRebase
+import NumberTheory.DukePrimeDegree.Geometry.CompactLimitData
+import NumberTheory.DukePrimeDegree.Dynamics.DiagonalFlowMaximal
 
 namespace OAI
 

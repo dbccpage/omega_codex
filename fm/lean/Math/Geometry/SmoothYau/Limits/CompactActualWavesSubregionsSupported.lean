@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.FiniteRegionsWaveSignExpectation
-import geometry.smooth_yau.estimates.UniformPolynomialSmallBall
-import geometry.smooth_yau.smoothness.CompactActualWavesSignJets
+import Geometry.SmoothYau.Estimates.FiniteRegionsWaveSignExpectation
+import Geometry.SmoothYau.Estimates.UniformPolynomialSmallBall
+import Geometry.SmoothYau.Smoothness.CompactActualWavesSignJets
 
 namespace OAI
 

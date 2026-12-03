@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.IntegrableTsumSummableNormIntegral
-import analysis.coulomb_radii.form_domain.L2WeightedDensitySetIntegral
+import Analysis.CoulombRadii.FieldAnalysis.IntegrableTsumSummableNormIntegral
+import Analysis.CoulombRadii.FormDomain.L2WeightedDensitySetIntegral
 
 namespace OAI
 

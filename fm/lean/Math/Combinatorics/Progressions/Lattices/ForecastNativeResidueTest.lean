@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.ForecastSpatialCharacterSplit
-import combinatorics.progressions.sampling.ForecastNativePullbackBudget
+import Combinatorics.Progressions.Fourier.ForecastSpatialCharacterSplit
+import Combinatorics.Progressions.Sampling.ForecastNativePullbackBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FiniteTailSpectators
-import number_theory.ostmann.construction.TailSieveMasks
-import number_theory.ostmann.arithmetic.MovingModulusAssembly
+import NumberTheory.Ostmann.Construction.FiniteTailSpectators
+import NumberTheory.Ostmann.Construction.TailSieveMasks
+import NumberTheory.Ostmann.Arithmetic.MovingModulusAssembly
 
 namespace OAI
 

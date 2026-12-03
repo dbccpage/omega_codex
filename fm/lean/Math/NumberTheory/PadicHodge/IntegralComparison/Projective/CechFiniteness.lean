@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.CoherentFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
+import NumberTheory.PadicHodge.IntegralComparison.Projective.CoherentFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
 
 /-! # Cech Finiteness -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentCompilerSlack
+import Hierarchy.DescentCompilerSlack
 import Mathlib.Data.Nat.Log
 
 namespace OAI

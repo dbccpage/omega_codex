@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalBalancedCore
+import Algebra.AuslanderReiten.Tensor.ExternalBalancedCore
 
 namespace OAI
 

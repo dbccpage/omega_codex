@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.albanese.Definitions
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GeometricSource
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.Albanese.Definitions
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GeometricSource
 
 /-! # Definitions -/
 

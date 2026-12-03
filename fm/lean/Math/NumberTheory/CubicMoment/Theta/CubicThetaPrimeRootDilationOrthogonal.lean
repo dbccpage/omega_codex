@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootDilationWeyl
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootIwahoriDomain
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootPairing
-import number_theory.cubic_moment.theta.CubicThetaPrimeDiagonal
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootDilationWeyl
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootIwahoriDomain
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeDiagonal
 
 namespace OAI
 

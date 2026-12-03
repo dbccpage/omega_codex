@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.CoordinateBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.CoordinateBaseChange
 
 /-! # Family Composition -/
 

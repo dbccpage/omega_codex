@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBundleRankLayout
+import Computability.VPVNP.CompressorBundleRankLayout
 
 /-!
 # Ranking all old ports from the completed bundle lists

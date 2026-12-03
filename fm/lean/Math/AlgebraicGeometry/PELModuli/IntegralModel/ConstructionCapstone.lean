@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.Mon
-import algebraic_geometry.pel_moduli.integral_model.Albanese
+import AlgebraicGeometry.Albanese.Construction.Mon
+import AlgebraicGeometry.PELModuli.IntegralModel.Albanese
 
 /-! # Construction Capstone -/
 

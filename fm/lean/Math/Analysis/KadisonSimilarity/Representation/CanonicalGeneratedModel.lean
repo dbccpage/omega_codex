@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialL2Closure
-import analysis.kadison_similarity.representation.GeneratedEmbeddings
+import Analysis.KadisonSimilarity.Tracial.TracialL2Closure
+import Analysis.KadisonSimilarity.Representation.GeneratedEmbeddings
 
 namespace OAI
 

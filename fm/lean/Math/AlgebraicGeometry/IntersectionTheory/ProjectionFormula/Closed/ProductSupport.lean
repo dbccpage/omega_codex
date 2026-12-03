@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.ProductSupportDimension
-import algebraic_geometry.intersection_theory.projection_formula.closed.SupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ProductSupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.SupportDimension
 
 /-! # Product Support -/
 

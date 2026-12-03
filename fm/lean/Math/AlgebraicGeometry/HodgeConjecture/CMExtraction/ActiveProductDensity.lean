@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveGeneration
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveGeneration
 import Mathlib.Topology.Algebra.Group.Basic
 
 /-! # Active Product Density -/

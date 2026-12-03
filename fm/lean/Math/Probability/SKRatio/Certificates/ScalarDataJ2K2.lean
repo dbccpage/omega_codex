@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.certificates.CertifiedBatches
-import probability.sk_ratio.certificates.CertifiedFunctionBounds
+import Probability.SKRatio.Certificates.CertifiedBatches
+import Probability.SKRatio.Certificates.CertifiedFunctionBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighCountSeed
-import algorithms.subexponential_sat.sqrt_log_space.HighFrontendSources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighCountSeed
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighFrontendSources
 
 /-! Exact current-query mask and attained counter semantics. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HighMarkedFrontend

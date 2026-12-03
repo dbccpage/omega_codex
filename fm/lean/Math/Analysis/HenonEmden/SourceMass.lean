@@ -1,4 +1,4 @@
-import analysis.henon_emden.NewtonPotential
+import Analysis.HenonEmden.NewtonPotential
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.RankEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.RankEuler
 
 /-! # Resolution Rank Balance -/
 

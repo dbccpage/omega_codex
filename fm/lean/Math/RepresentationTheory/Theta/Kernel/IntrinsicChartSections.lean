@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicParameterTensor
-import representation_theory.theta.kernel.IntrinsicSmooth
+import RepresentationTheory.Theta.Kernel.IntrinsicParameterTensor
+import RepresentationTheory.Theta.Kernel.IntrinsicSmooth
 
 /-! # Intrinsic Chart Sections -/
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TripleSieveDenominator
+import NumberTheory.TotientAsymptotic.TripleSieveDenominator
 
 namespace OAI
 

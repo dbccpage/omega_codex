@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSignedStack
+import Computability.BorderVNP.TeamSignedStack
 import Mathlib.Tactic.DeriveFintype
 
 /-!

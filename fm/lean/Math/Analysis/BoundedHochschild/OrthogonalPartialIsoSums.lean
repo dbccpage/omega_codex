@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.PartialIsometryChains
-import analysis.bounded_hochschild.OrthogonalProjectionSums
+import Analysis.BoundedHochschild.PartialIsometryChains
+import Analysis.BoundedHochschild.OrthogonalProjectionSums
 
 namespace OAI
 

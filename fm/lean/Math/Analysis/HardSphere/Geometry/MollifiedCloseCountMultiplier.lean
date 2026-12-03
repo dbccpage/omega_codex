@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.FlattenLinear
+import Analysis.HardSphere.Geometry.FlattenLinear
 
 namespace OAI
 

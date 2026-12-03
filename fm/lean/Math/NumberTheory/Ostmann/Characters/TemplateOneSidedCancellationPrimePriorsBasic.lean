@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.OneSidedScaleGapSum
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCompiled
-import number_theory.ostmann.characters.TemplateOneSidedNumericInputsAtoms
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinBoundedRows
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapSum
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCompiled
+import NumberTheory.Ostmann.Characters.TemplateOneSidedNumericInputsAtoms
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinBoundedRows
 
 namespace OAI
 

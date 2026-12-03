@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.WidthSchedule
-import number_theory.dirichlet_l.energy.Profiles
-import number_theory.dirichlet_l.moments.FirstSecondInputGates
+import NumberTheory.DirichletL.Energy.WidthSchedule
+import NumberTheory.DirichletL.Energy.Profiles
+import NumberTheory.DirichletL.Moments.FirstSecondInputGates
 
 namespace OAI
 

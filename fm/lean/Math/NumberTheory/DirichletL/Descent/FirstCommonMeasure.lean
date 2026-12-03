@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstPhysicalCommon
-import number_theory.dirichlet_l.descent.FirstFreshMeasure
+import NumberTheory.DirichletL.Descent.FirstPhysicalCommon
+import NumberTheory.DirichletL.Descent.FirstFreshMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCohortRoom
-import hierarchy.DescentPrivateMaskResources
+import Hierarchy.DescentTerminalCohortRoom
+import Hierarchy.DescentPrivateMaskResources
 
 namespace OAI
 /-! # Word, address and instruction bounds for the physical terminal multiplicity program -/

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.ErrorLimit
-import analysis.laughlin.four_body.SignedCoordinates
+import Analysis.Laughlin.FourBody.ErrorLimit
+import Analysis.Laughlin.FourBody.SignedCoordinates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LeastSquaredExcess
-import analysis.riesz_rectifiability.nets.BlowupRadiusGeometry
+import Analysis.RieszRectifiability.Kernel.LeastSquaredExcess
+import Analysis.RieszRectifiability.Nets.BlowupRadiusGeometry
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.Projection
-import algebraic_geometry.hodge_conjecture.cm_reduction.ComplexOperations
-import algebraic_geometry.hodge_conjecture.cm_reduction.OppositePairs
-import algebraic_geometry.complex_multiplication.hodge_comparison.RationalCupUnit
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Projection
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ComplexOperations
+import AlgebraicGeometry.HodgeConjecture.CMReduction.OppositePairs
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RationalCupUnit
 
 /-! # Integration Complex -/
 

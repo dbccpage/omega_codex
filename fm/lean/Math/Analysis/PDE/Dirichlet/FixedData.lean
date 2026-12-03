@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.Continuity
-import analysis.pde.dirichlet.RigidBounds
+import Analysis.PDE.Dirichlet.Continuity
+import Analysis.PDE.Dirichlet.RigidBounds
 
 open Set Filter
 open scoped Matrix ComplexOrder MatrixOrder Matrix.Norms.L2Operator Topology

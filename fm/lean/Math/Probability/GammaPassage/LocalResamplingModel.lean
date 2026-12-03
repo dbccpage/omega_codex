@@ -1,4 +1,4 @@
-import probability.gamma_passage.LocalTrailPassage
+import Probability.GammaPassage.LocalTrailPassage
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 
 namespace OAI

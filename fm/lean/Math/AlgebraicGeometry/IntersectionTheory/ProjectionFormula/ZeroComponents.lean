@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.Action
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Action
 
 /-! # Zero Components -/
 

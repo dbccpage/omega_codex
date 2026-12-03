@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFiniteModelSpinTest
-import probability.invariant_ising.magnetic.RestrictedFiniteDepthTest
-import probability.invariant_ising.fields.PriorLabeledDepthMean
+import Probability.InvariantIsing.Cavity.CavityFiniteModelSpinTest
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteDepthTest
+import Probability.InvariantIsing.Fields.PriorLabeledDepthMean
 
 namespace OAI
 

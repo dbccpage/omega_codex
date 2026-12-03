@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.RestrictedNoStopCoefficient
+import NumberTheory.CubicMoment.Estimates.RestrictedNoStopCoefficient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.self_similar.PairBands
+import MeasureTheory.SelfSimilar.PairBands
 
 namespace OAI
 

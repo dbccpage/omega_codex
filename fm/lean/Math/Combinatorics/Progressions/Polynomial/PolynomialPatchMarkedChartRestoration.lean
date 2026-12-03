@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeFrozenMarkedLocalMark
-import combinatorics.progressions.geometry.GlobalChartNativeFactorization
+import Combinatorics.Progressions.Estimates.NativeFrozenMarkedLocalMark
+import Combinatorics.Progressions.Geometry.GlobalChartNativeFactorization
 
 namespace OAI
 

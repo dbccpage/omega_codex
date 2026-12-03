@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.BoundedAdaptedBasis
-import combinatorics.progressions.nilpotent.BCHOuterGridChangeBasis
+import Combinatorics.Progressions.Linear.BoundedAdaptedBasis
+import Combinatorics.Progressions.Nilpotent.BCHOuterGridChangeBasis
 
 namespace OAI
 

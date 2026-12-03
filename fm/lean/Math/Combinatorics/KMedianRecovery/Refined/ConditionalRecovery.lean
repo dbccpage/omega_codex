@@ -1,6 +1,6 @@
-import combinatorics.k_median_recovery.refined.ThresholdInput
-import combinatorics.k_median_recovery.refined.CheckedInput
-import combinatorics.k_median_recovery.refined.Work
+import Combinatorics.KMedianRecovery.Refined.ThresholdInput
+import Combinatorics.KMedianRecovery.Refined.CheckedInput
+import Combinatorics.KMedianRecovery.Refined.Work
 
 namespace OAI
 

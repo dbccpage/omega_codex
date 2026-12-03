@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.QuotientProductComposition
-import algebraic_geometry.picard.poincare_bundle.product.PointNormalForm
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientProductComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Product.PointNormalForm
 
 /-! # Quotient Bilinear Equivariance -/
 

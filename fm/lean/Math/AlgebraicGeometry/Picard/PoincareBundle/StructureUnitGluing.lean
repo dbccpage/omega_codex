@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.StructureUnitComposition
-import algebraic_geometry.picard.poincare_bundle.cech.MateNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.StructureUnitComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.MateNormalization
 
 /-! # Structure Unit Gluing -/
 

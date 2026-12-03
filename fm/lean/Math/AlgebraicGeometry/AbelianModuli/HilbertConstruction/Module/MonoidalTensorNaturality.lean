@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MonoidalTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.MapSheafification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MonoidalTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.MapSheafification
 
 /-! # Monoidal Tensor Naturality -/
 

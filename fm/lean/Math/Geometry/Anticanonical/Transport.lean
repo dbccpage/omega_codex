@@ -1,4 +1,4 @@
-import geometry.anticanonical.CanonicalBundle
+import Geometry.Anticanonical.CanonicalBundle
 
 namespace OAI
 

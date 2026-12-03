@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.EligibleEnergy
+import NumberTheory.DirichletL.Moments.EligibleEnergy
 
 namespace OAI
 

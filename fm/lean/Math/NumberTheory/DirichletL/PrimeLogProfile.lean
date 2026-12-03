@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.CompactProfileFamily
+import NumberTheory.DirichletL.CompactProfileFamily
 
 namespace OAI
 

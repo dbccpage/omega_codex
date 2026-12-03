@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryFullTensorTerms
+import Algebra.Finitistic.Ordinary.OrdinaryFullTensorTerms
 import Mathlib.Algebra.Homology.Embedding.Restriction
 
 namespace OAI

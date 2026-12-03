@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealBooleanInterpolation
-import combinatorics.progressions.linear.MatrixSupInverse
+import Combinatorics.Progressions.Estimates.RealBooleanInterpolation
+import Combinatorics.Progressions.Linear.MatrixSupInverse
 
 namespace OAI
 

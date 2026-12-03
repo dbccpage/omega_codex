@@ -1,4 +1,4 @@
-import computability.wl_identification.DimensionDecider
+import Computability.WLIdentification.DimensionDecider
 
 namespace OAI
 

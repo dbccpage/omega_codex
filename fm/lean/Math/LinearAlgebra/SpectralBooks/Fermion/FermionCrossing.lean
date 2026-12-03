@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.fermion.FermionCutoff
-import linear_algebra.spectral_books.fermion.FermionTensor
-import linear_algebra.spectral_books.fermion.FermionScales
-import linear_algebra.spectral_books.fermion.PascalInverse
-import linear_algebra.spectral_books.shifted_crossing.ShortenLimits
+import LinearAlgebra.SpectralBooks.Fermion.FermionCutoff
+import LinearAlgebra.SpectralBooks.Fermion.FermionTensor
+import LinearAlgebra.SpectralBooks.Fermion.FermionScales
+import LinearAlgebra.SpectralBooks.Fermion.PascalInverse
+import LinearAlgebra.SpectralBooks.ShiftedCrossing.ShortenLimits
 
 /-! # From the integral field identity to the shifted crossing over every field -/
 

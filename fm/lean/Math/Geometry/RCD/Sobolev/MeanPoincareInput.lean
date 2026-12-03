@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicMeanValueInput
+import Geometry.RCD.Harmonic.HarmonicMeanValueInput
 
 namespace OAI
 

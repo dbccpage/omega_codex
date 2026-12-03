@@ -1,4 +1,4 @@
-import computability.integer_multiplication.fourier.Recover
+import Computability.IntegerMultiplication.Fourier.Recover
 
 namespace OAI
 namespace Computability

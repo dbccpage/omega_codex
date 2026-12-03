@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedCatalystCalendarUpper
-import hierarchy.ProtocolRAMCatalystTerminalUpper
+import Hierarchy.ProbeFixedCatalystCalendarUpper
+import Hierarchy.ProtocolRAMCatalystTerminalUpper
 
 namespace OAI
 /-! # Retention above the full native calendar and its terminal settlement -/

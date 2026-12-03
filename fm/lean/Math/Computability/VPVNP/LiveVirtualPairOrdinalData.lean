@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationNominationData
-import computability.vpvnp.LiveVirtualPairs
+import Computability.VPVNP.PairSimulationNominationData
+import Computability.VPVNP.LiveVirtualPairs
 
 /-! # The actual virtual pair witness as descriptor, arc and DFS streams -/
 

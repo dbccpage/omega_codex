@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.SmoothModerateBlockLaw
+import Combinatorics.Progressions.Probability.SmoothModerateBlockLaw
 
 namespace OAI
 

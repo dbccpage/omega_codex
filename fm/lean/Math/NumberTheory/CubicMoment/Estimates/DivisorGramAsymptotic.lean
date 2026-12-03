@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.DivisorPoissonSplit
-import number_theory.cubic_moment.estimates.FullPrimeSmallCoprime
-import number_theory.cubic_moment.estimates.CubeLogSaving
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonSplit
+import NumberTheory.CubicMoment.Estimates.FullPrimeSmallCoprime
+import NumberTheory.CubicMoment.Estimates.CubeLogSaving
 
 namespace OAI
 

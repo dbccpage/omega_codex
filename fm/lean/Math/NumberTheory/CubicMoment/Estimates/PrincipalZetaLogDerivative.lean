@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrincipalZetaPole
-import number_theory.cubic_moment.estimates.AnalyticLocalLogDerivative
+import NumberTheory.CubicMoment.Estimates.PrincipalZetaPole
+import NumberTheory.CubicMoment.Estimates.AnalyticLocalLogDerivative
 
 namespace OAI
 

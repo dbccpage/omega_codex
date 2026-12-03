@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.UpperDiagonalConjugation
+import NumberTheory.ArithmeticGroups.Lattices.UpperDiagonalConjugation
 
 /-! # Triangular Conjugates -/
 

@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalWarmup
-import combinatorics.edit_approximation.geometry.LocalInitialCones
-import combinatorics.edit_approximation.geometry.Leaves
-import combinatorics.edit_approximation.probability.Exact
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalWarmup
+import Combinatorics.EditApproximation.Geometry.LocalInitialCones
+import Combinatorics.EditApproximation.Geometry.Leaves
+import Combinatorics.EditApproximation.Probability.Exact
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,6 +1,6 @@
-import probability.signed_sweeps.SignedPair
-import probability.signed_sweeps.Imprimitivity
-import probability.signed_sweeps.HilbertFibers
+import Probability.SignedSweeps.SignedPair
+import Probability.SignedSweeps.Imprimitivity
+import Probability.SignedSweeps.HilbertFibers
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.stochastic.WienerResidualTube
+import Probability.SLE.Stochastic.WienerResidualTube
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CokernelCompletion
-import algebraic_geometry.abelian_moduli.hilbert_construction.KernelTransportEquiv
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompletionCokernelEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CokernelCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.KernelTransportEquiv
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompletionCokernelEq
 
 /-! # Completion Tensor -/
 

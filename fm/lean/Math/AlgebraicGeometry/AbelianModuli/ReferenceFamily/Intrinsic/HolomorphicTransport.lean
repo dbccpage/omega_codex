@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.CompatibleTransportRestriction
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MarkedTransport
+import RepresentationTheory.Theta.Geometric.CompatibleTransportRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MarkedTransport
 
 /-! # Holomorphic Transport -/
 

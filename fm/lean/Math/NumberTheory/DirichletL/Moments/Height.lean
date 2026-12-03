@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Twist
+import NumberTheory.DirichletL.Moments.Twist
 
 namespace OAI
 

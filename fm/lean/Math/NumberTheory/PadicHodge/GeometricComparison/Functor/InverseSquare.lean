@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ExtendedSection
+import NumberTheory.PadicHodge.GeometricComparison.ExtendedSection
 
 /-! # Inverse Square -/
 

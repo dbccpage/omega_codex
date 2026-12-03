@@ -1,4 +1,4 @@
-import computability.wl_identification.LinearExtensions
+import Computability.WLIdentification.LinearExtensions
 
 namespace OAI
 

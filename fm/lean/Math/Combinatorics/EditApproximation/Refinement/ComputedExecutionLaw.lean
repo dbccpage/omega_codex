@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseExecution
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseExecution
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

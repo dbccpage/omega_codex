@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.CriticalEntropy
+import Probability.GaussianReplacement.CriticalEntropy
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.PairTerminalVertexPackedStage
-import computability.vpvnp.PairTerminalSelectedHeaders
-import computability.vpvnp.PairTerminalVertexPackedGather
-import computability.vpvnp.PairTerminalPrefixLinked
-import computability.vpvnp.PairTraversalControllerTerminal
+import Computability.VPVNP.PairTerminalVertexPackedStage
+import Computability.VPVNP.PairTerminalSelectedHeaders
+import Computability.VPVNP.PairTerminalVertexPackedGather
+import Computability.VPVNP.PairTerminalPrefixLinked
+import Computability.VPVNP.PairTraversalControllerTerminal
 
 /-!
 # Terminal bootstrap fields at the native vertex handoff

@@ -1,6 +1,6 @@
-import probability.diluted_spin.ActualPrefix
-import probability.diluted_spin.SizeSpinRoot
-import probability.diluted_spin.UniformIndexCoupling
+import Probability.DilutedSpin.ActualPrefix
+import Probability.DilutedSpin.SizeSpinRoot
+import Probability.DilutedSpin.UniformIndexCoupling
 
 namespace OAI
 

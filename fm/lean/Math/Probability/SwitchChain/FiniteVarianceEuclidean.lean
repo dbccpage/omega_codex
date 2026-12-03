@@ -1,4 +1,4 @@
-import probability.switch_chain.FiniteVarianceDecomposition
+import Probability.SwitchChain.FiniteVarianceDecomposition
 
 namespace OAI
 

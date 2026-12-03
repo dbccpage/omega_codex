@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.OperatorConjugation
-import analysis.lipschitz_hilbert.fourier.LocalizedBandOperator
+import Analysis.LipschitzHilbert.Estimates.OperatorConjugation
+import Analysis.LipschitzHilbert.Fourier.LocalizedBandOperator
 
 namespace OAI
 

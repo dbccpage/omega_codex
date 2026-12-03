@@ -1,5 +1,5 @@
 import Mathlib.Geometry.Manifold.PartitionOfUnity
-import geometry.nodal_sets.elliptic.PositiveLocalExtension
+import Geometry.NodalSets.Elliptic.PositiveLocalExtension
 
 namespace OAI
 

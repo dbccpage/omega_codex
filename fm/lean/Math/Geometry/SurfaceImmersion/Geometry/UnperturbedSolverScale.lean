@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.PolynomialSolveData
-import geometry.surface_immersion.atlas.PhaseChartBounds
-import geometry.surface_immersion.correction.CompactMeanBudgets
+import Geometry.SurfaceImmersion.Correction.PolynomialSolveData
+import Geometry.SurfaceImmersion.Atlas.PhaseChartBounds
+import Geometry.SurfaceImmersion.Correction.CompactMeanBudgets
 
 namespace OAI
 

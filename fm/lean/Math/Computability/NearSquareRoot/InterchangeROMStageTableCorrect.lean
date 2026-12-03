@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMStageTable
-import computability.near_square_root.InterchangeROMRepairStage
+import Computability.NearSquareRoot.InterchangeROMStageTable
+import Computability.NearSquareRoot.InterchangeROMRepairStage
 
 /-! # Correctness of the natural rectangle-gate matrices -/
 

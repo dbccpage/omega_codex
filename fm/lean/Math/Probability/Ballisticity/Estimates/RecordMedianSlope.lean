@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.MedianAeConst
-import probability.ballisticity.geometry.NormHeightPolygon
+import Probability.Ballisticity.Estimates.MedianAeConst
+import Probability.Ballisticity.Geometry.NormHeightPolygon
 
 namespace OAI
 

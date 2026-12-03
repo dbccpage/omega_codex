@@ -1,4 +1,4 @@
-import geometry.polar_products.HolomorphicBalls
+import Geometry.PolarProducts.HolomorphicBalls
 
 namespace OAI
 

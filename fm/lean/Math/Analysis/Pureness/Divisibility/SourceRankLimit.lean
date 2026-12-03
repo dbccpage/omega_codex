@@ -1,4 +1,4 @@
-import analysis.pureness.cuntz.CuntzRankMonotone
+import Analysis.Pureness.Cuntz.CuntzRankMonotone
 
 namespace OAI
 namespace CuntzPureness

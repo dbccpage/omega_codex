@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualPartitions
-import combinatorics.uniform_k_server.PartitionCausal
-import combinatorics.uniform_k_server.PrefixTree
-import combinatorics.uniform_k_server.TreePosteriorRegions
+import Combinatorics.UniformKServer.ActualPartitions
+import Combinatorics.UniformKServer.PartitionCausal
+import Combinatorics.UniformKServer.PrefixTree
+import Combinatorics.UniformKServer.TreePosteriorRegions
 
 namespace OAI
 

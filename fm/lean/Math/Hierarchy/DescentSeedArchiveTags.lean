@@ -1,5 +1,5 @@
-import hierarchy.DescentDatePortTaggedRead
-import hierarchy.DescentSeedAllPointerRows
+import Hierarchy.DescentDatePortTaggedRead
+import Hierarchy.DescentSeedAllPointerRows
 
 namespace OAI
 /-! # The tag digits returned by the initial physical operand writer -/

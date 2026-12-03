@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.affine.SectionEvaluation
-import algebraic_geometry.crystalline.cohomology.big_polynomial.FrobeniusFormSquare
-import algebraic_geometry.crystalline.cohomology.big_crystalline.IntrinsicResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.SectionEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.BigPolynomial.FrobeniusFormSquare
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.IntrinsicResolution
 
 /-! # Intrinsic Form Evaluation -/
 

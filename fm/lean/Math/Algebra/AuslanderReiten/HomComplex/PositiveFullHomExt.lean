@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.SourceStableShift
-import algebra.auslander_reiten.stable.StableExtEquiv
+import Algebra.AuslanderReiten.Stable.SourceStableShift
+import Algebra.AuslanderReiten.Stable.StableExtEquiv
 
 namespace OAI
 

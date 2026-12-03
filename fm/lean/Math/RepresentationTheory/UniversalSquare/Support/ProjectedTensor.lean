@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.CoordinateLine
-import representation_theory.universal_square.support.DualTransfer
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.CoordinateLine
+import RepresentationTheory.UniversalSquare.Support.DualTransfer
 
 namespace OAI
 

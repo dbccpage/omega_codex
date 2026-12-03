@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.AlgebraicExtensionRank
+import LinearAlgebra.SpectralBooks.AlgebraicExtensionRank
 import Mathlib.RingTheory.Nullstellensatz
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.FieldTheory.PrimeField

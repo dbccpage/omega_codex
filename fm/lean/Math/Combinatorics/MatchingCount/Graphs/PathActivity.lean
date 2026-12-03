@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.FirstHoleSortedCons
-import combinatorics.matching_count.graphs.Vertex
+import Combinatorics.MatchingCount.Graphs.FirstHoleSortedCons
+import Combinatorics.MatchingCount.Graphs.Vertex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableStage
+import Computability.NearSquareRoot.CRTTableStage
 
 /-! # Bottom-up execution of all balanced CRT shears
 

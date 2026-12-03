@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMRowText
-import hierarchy.ProtocolRAMCalendarCost
+import Hierarchy.ProtocolRAMRowText
+import Hierarchy.ProtocolRAMCalendarCost
 
 namespace OAI
 /-! # ROM, registers and advice parameters of the chronological controller -/

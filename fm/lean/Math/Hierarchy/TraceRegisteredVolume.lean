@@ -1,4 +1,4 @@
-import hierarchy.TraceRegisteredPinFloor
+import Hierarchy.TraceRegisteredPinFloor
 
 namespace OAI
 /-! # Total and peak archived work of the registered physical run -/

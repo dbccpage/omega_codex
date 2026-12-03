@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageTablePhysical
+import Computability.NearSquareRoot.InterchangeROMStageTablePhysical
 
 /-! # Size of a rendered interchange bank on bounded-width packed records -/
 

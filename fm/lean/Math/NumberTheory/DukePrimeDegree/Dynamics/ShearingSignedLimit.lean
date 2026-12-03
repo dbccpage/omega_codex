@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingSignedCentralizer
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingSignedCentralizer
 
 namespace OAI
 

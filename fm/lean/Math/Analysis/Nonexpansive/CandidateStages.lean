@@ -1,6 +1,6 @@
-import analysis.nonexpansive.CandidateLevel
-import analysis.nonexpansive.FrontierTower
-import analysis.nonexpansive.TerminalSequence
+import Analysis.Nonexpansive.CandidateLevel
+import Analysis.Nonexpansive.FrontierTower
+import Analysis.Nonexpansive.TerminalSequence
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.AffineCenterBounds
-import geometry.rcd.sobolev.LocalAffineCutoff
-import geometry.rcd.coordinates.CovectorConstantRecovery
+import Geometry.RCD.Harmonic.AffineCenterBounds
+import Geometry.RCD.Sobolev.LocalAffineCutoff
+import Geometry.RCD.Coordinates.CovectorConstantRecovery
 
 namespace OAI
 

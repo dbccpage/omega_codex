@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteDiagonalCellTraceCopied
+import Computability.BorderVNP.FiniteDiagonalCellTraceCopied
 
 /-! # Exact cardinality of field-only checker traces
 

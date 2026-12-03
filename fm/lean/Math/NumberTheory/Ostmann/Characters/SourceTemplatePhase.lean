@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SourceTemplatePhaseCore
-import number_theory.ostmann.characters.SourceTemplateState
+import NumberTheory.Ostmann.Characters.SourceTemplatePhaseCore
+import NumberTheory.Ostmann.Characters.SourceTemplateState
 
 namespace OAI
 

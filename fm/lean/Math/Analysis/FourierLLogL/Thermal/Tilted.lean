@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Power
-import analysis.fourier_l_log_l.thermal.Product
+import Analysis.FourierLLogL.Thermal.Power
+import Analysis.FourierLLogL.Thermal.Product
 
 /-! # Bounding a characteristic-function power -/
 open Function Set Filter

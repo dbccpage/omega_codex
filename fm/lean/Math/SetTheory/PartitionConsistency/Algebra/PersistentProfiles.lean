@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.ProbePresentations
+import SetTheory.PartitionConsistency.Algebra.ProbePresentations
 
 namespace OAI
 

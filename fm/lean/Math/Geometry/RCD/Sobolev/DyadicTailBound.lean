@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.DyadicSupportCoercivity
-import geometry.rcd.sobolev.DirichletTail
-import geometry.rcd.metric.L2LevelMeasure
+import Geometry.RCD.Sobolev.DyadicSupportCoercivity
+import Geometry.RCD.Sobolev.DirichletTail
+import Geometry.RCD.Metric.L2LevelMeasure
 
 namespace OAI
 

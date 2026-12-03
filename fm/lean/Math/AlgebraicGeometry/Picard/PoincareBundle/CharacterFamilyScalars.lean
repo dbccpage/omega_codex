@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.CharacterFamilyFrames
-import algebraic_geometry.picard.poincare_bundle.recovered.IntrinsicScalars
-import algebraic_geometry.abelian_scheme.cartier_duality.FramedBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterFamilyFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.IntrinsicScalars
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FramedBaseChange
 
 /-! # Character Family Scalars -/
 

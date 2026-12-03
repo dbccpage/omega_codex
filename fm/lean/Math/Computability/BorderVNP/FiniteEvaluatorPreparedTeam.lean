@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorOwnedPublic
-import computability.border_vnp.FiniteEvaluatorCodecWitness
+import Computability.BorderVNP.FiniteEvaluatorOwnedPublic
+import Computability.BorderVNP.FiniteEvaluatorCodecWitness
 
 /-! # Checked public values after an actual physical task preparation
 

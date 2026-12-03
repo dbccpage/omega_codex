@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CandidateProperties
-import number_theory.totient_asymptotic.PPTTrivialFibers
+import NumberTheory.TotientAsymptotic.CandidateProperties
+import NumberTheory.TotientAsymptotic.PPTTrivialFibers
 
 namespace OAI
 

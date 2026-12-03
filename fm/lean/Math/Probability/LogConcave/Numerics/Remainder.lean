@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.SymmetricGradientDerivative
-import probability.log_concave.sampling.Primitive
+import Probability.LogConcave.Analysis.SymmetricGradientDerivative
+import Probability.LogConcave.Sampling.Primitive
 
 namespace OAI
 

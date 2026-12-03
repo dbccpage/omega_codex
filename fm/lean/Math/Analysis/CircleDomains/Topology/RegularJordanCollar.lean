@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteCircleGreen
-import analysis.circle_domains.modulus.WeightedCollarNeighborhoods
+import Analysis.CircleDomains.Topology.FiniteCircleGreen
+import Analysis.CircleDomains.Modulus.WeightedCollarNeighborhoods
 import Mathlib.Topology.UniformSpace.HeineCantor
 
 namespace OAI

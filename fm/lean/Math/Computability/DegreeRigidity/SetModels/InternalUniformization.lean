@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalChoice
+import Computability.DegreeRigidity.SetModels.InternalChoice
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelRepairSearch
-import linear_algebra.finite_fourier.PrimeCyclotomicPencil
+import Computability.NearSquareRoot.KernelRepairSearch
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicPencil
 
 /-! # Effective finite binary repair pencils
 

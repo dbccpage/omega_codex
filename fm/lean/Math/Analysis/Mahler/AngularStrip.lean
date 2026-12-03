@@ -1,4 +1,4 @@
-import analysis.mahler.AngularEndpoint
+import Analysis.Mahler.AngularEndpoint
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPairDirection
-import geometry.rcd.harmonic.DirectionSmallness
+import Geometry.RCD.Coordinates.RegularPairDirection
+import Geometry.RCD.Harmonic.DirectionSmallness
 
 namespace OAI
 

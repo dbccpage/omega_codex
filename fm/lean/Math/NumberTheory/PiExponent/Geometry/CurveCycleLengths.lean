@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveComponentCutLengths
-import number_theory.pi_exponent.geometry.CurveComponentIncidence
+import NumberTheory.PiExponent.Geometry.CurveComponentCutLengths
+import NumberTheory.PiExponent.Geometry.CurveComponentIncidence
 
 namespace OAI
 

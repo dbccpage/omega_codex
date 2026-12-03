@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.CheckCertificates
+import SetTheory.PartitionPrinciple.Geometry.CheckCertificates
 
 namespace OAI
 

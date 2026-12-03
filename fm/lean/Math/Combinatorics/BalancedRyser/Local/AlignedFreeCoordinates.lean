@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.AlignedListProbability
+import Combinatorics.BalancedRyser.Local.AlignedListProbability
 
 namespace OAI
 

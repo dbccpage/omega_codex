@@ -1,7 +1,7 @@
-import analysis.quantum.ppt_square.ExplicitMaps
-import analysis.quantum.ppt_square.PairResult
-import information_theory.entanglement.ChoiTransfer
-import information_theory.entanglement.SecretDefinitions
+import Analysis.Quantum.PPTSquare.ExplicitMaps
+import Analysis.Quantum.PPTSquare.PairResult
+import InformationTheory.Entanglement.ChoiTransfer
+import InformationTheory.Entanglement.SecretDefinitions
 
 namespace OAI
 

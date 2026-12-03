@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.FiniteCoupling
-import analysis.weak_infiniteness.UniverseSelfadjoint
+import Analysis.WeakInfiniteness.FiniteCoupling
+import Analysis.WeakInfiniteness.UniverseSelfadjoint
 
 namespace OAI
 

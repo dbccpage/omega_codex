@@ -1,4 +1,4 @@
-import dynamics.three_torus.PassageMass
+import Dynamics.ThreeTorus.PassageMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.conditional.Placement
-import probability.binary_sweep.finite_laws.AssignmentSign
+import Probability.BinarySweep.Conditional.Placement
+import Probability.BinarySweep.FiniteLaws.AssignmentSign
 
 namespace OAI
 

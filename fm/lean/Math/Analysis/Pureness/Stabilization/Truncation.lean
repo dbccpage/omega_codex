@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.AbsoluteComparison
+import Analysis.Pureness.Stabilization.AbsoluteComparison
 
 namespace OAI
 noncomputable section

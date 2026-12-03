@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWidePrefixLayouts
-import hierarchy.ProbeFixedCatalystStaticEnd
+import Hierarchy.ProbeFixedWidePrefixLayouts
+import Hierarchy.ProbeFixedCatalystStaticEnd
 
 namespace OAI
 /-! # The reserve archive used to replay the dated width prefix -/

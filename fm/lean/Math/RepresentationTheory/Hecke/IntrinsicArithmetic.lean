@@ -1,6 +1,6 @@
-import representation_theory.hecke.GaloisValuationCm
-import number_theory.padic_hodge.Valuation
-import representation_theory.hecke.GaloisValuationIntrinsic
+import RepresentationTheory.Hecke.GaloisValuationCm
+import NumberTheory.PadicHodge.Valuation
+import RepresentationTheory.Hecke.GaloisValuationIntrinsic
 
 /-! # Intrinsic Arithmetic -/
 

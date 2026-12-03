@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.SemilocalPID
-import algebraic_geometry.cycle_class.thom.normalization.Length
+import AlgebraicGeometry.CycleClass.Thom.SemilocalPID
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Length
 import Mathlib.RingTheory.Ideal.Norm.RelNorm
 
 /-! # Semilocal Length -/

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.machines.FiniteStore
-import combinatorics.matching_count.tapes.TreeBits
-import combinatorics.matching_count.arithmetic.BinaryNormalize
+import Combinatorics.MatchingCount.Machines.FiniteStore
+import Combinatorics.MatchingCount.Tapes.TreeBits
+import Combinatorics.MatchingCount.Arithmetic.BinaryNormalize
 
 namespace OAI
 

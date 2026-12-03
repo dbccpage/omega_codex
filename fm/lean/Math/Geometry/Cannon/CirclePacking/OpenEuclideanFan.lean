@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.circle_packing.Det
+import Geometry.Cannon.CirclePacking.Det
 
 namespace OAI
 

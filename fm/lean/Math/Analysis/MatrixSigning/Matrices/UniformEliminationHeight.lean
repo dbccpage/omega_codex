@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.UniformElimination
-import analysis.matrix_signing.matrices.EliminationCallBounds
+import Analysis.MatrixSigning.Matrices.UniformElimination
+import Analysis.MatrixSigning.Matrices.EliminationCallBounds
 
 namespace OAI
 

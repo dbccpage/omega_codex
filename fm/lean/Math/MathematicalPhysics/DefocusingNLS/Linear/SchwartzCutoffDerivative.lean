@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSampleDerivativeBound
-import mathematical_physics.defocusing_nls.nonlinear.CutoffSymbolSampling
-import mathematical_physics.defocusing_nls.profile.CartesianDirectionalCalculus
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSampleDerivativeBound
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffSymbolSampling
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianDirectionalCalculus
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 
 namespace OAI

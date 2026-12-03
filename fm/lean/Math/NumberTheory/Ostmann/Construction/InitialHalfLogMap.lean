@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialHalfLogSlots
+import NumberTheory.Ostmann.Construction.InitialHalfLogSlots
 
 namespace OAI
 

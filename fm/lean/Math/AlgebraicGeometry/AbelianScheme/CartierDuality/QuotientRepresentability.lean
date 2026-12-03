@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FppfEpimorphisms
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafKernels
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FppfEpimorphisms
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafKernels
 import Mathlib.CategoryTheory.Abelian.Exact
 
 /-! # Quotient Representability -/

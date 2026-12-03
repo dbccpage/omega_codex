@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Bits
-import combinatorics.independent_sets.expansion.PoweringWalks
+import Combinatorics.IndependentSets.Reduction.Bits
+import Combinatorics.IndependentSets.Expansion.PoweringWalks
 
 namespace OAI
 

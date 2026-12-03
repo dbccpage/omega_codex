@@ -1,4 +1,4 @@
-import geometry.relativity.cks.InducedSphereCalculus
+import Geometry.Relativity.CKS.InducedSphereCalculus
 
 namespace OAI
 

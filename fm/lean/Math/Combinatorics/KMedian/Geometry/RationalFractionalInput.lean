@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.optimization.ApproximateLPSelection
-import combinatorics.k_median.geometry.RationalSplitInput
+import Combinatorics.KMedian.Optimization.ApproximateLPSelection
+import Combinatorics.KMedian.Geometry.RationalSplitInput
 
 namespace OAI
 

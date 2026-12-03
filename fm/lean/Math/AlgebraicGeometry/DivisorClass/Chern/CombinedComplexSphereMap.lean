@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.rational.PositiveComplexSphere
-import algebraic_geometry.divisor_class.chern.complex.ProductRealCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Rational.PositiveComplexSphere
+import AlgebraicGeometry.DivisorClass.Chern.Complex.ProductRealCoordinates
 
 /-! # Combined Complex Sphere Map -/
 

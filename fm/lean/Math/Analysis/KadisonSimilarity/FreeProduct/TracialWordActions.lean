@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.TracialWordDensity
+import Analysis.KadisonSimilarity.FreeProduct.TracialWordDensity
 
 namespace OAI
 

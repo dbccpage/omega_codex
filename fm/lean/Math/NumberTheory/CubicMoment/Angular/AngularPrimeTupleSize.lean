@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularCoordinateWeightedTuple
-import number_theory.cubic_moment.estimates.PrimeTupleSize
+import NumberTheory.CubicMoment.Angular.AngularCoordinateWeightedTuple
+import NumberTheory.CubicMoment.Estimates.PrimeTupleSize
 
 namespace OAI
 

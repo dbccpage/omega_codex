@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingAnnulus
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingAnnulus
 
 namespace OAI
 

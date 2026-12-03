@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveSurfaceCharts
-import analysis.riesz_rectifiability.restart.ActiveSurfaceTransitionTools
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceCharts
+import Analysis.RieszRectifiability.Restart.ActiveSurfaceTransitionTools
 
 namespace OAI
 

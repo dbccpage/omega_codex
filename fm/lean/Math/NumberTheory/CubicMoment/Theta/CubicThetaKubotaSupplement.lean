@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaKubotaValue
-import number_theory.cubic_moment.estimates.CubicSupplementaryPeriodicityProof
+import NumberTheory.CubicMoment.Theta.CubicThetaKubotaValue
+import NumberTheory.CubicMoment.Estimates.CubicSupplementaryPeriodicityProof
 
 namespace OAI
 

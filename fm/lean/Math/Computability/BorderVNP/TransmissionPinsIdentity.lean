@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPinsIdentityStep
-import computability.border_vnp.TransmissionPinsEffects
+import Computability.BorderVNP.TransmissionPinsIdentityStep
+import Computability.BorderVNP.TransmissionPinsEffects
 
 /-! # Native identity check on all secondary pins of the designated team -/
 

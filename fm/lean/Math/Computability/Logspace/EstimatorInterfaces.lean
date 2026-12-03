@@ -1,6 +1,6 @@
-import computability.logspace.BoundedTours
-import computability.logspace.CatalyticComparison
-import computability.logspace.CompressionPrograms
+import Computability.Logspace.BoundedTours
+import Computability.Logspace.CatalyticComparison
+import Computability.Logspace.CompressionPrograms
 
 namespace OAI
 

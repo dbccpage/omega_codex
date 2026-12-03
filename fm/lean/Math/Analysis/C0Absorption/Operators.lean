@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Tags
+import Analysis.C0Absorption.Tags
 
 namespace OAI
 

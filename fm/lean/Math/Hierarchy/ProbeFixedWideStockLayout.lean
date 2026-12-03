@@ -1,8 +1,8 @@
-import hierarchy.ProbeFixedWideStockOrigin
-import hierarchy.ProbeFixedWideTestWordRoom
-import hierarchy.ProbeFixedStockPrefixFits
-import hierarchy.ProbeFixedPostprocessing
-import hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProbeFixedWideStockOrigin
+import Hierarchy.ProbeFixedWideTestWordRoom
+import Hierarchy.ProbeFixedStockPrefixFits
+import Hierarchy.ProbeFixedPostprocessing
+import Hierarchy.ProbeFixedWideSettlement
 
 namespace OAI
 /-! # Static trial layouts and actual starting pages of the signed calendar -/

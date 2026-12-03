@@ -1,9 +1,9 @@
-import number_theory.two_point.halasz.HalaszMixedEstimate
-import number_theory.two_point.halasz.HalaszMixedNumeric
-import number_theory.two_point.halasz.HalaszNumericalErrors
-import number_theory.two_point.halasz.HalaszSmoothBounds
-import number_theory.two_point.halasz.HalaszTypicalSmooth
-import number_theory.two_point.short_intervals.MRTTypicalOutside
+import NumberTheory.TwoPoint.Halasz.HalaszMixedEstimate
+import NumberTheory.TwoPoint.Halasz.HalaszMixedNumeric
+import NumberTheory.TwoPoint.Halasz.HalaszNumericalErrors
+import NumberTheory.TwoPoint.Halasz.HalaszSmoothBounds
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalSmooth
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalOutside
 
 namespace OAI
 

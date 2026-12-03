@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.Martingale
-import probability.free_ising.stochastic.SimpleIntegralIsometry
+import Probability.FreeIsing.Brownian.Martingale
+import Probability.FreeIsing.Stochastic.SimpleIntegralIsometry
 
 namespace OAI
 

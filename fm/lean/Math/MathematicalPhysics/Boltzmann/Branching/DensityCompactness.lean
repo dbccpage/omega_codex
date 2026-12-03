@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.CollisionWeakMarginals
-import mathematical_physics.boltzmann.jets.TorusTailRegions
+import MathematicalPhysics.Boltzmann.Collision.CollisionWeakMarginals
+import MathematicalPhysics.Boltzmann.Jets.TorusTailRegions
 
 namespace OAI
 

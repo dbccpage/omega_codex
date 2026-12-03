@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.backward.GaussianBackwardShapes
-import probability.sk_support.diffusion.PicardDiffusion
+import Probability.SKSupport.Backward.GaussianBackwardShapes
+import Probability.SKSupport.Diffusion.PicardDiffusion
 
 namespace OAI
 

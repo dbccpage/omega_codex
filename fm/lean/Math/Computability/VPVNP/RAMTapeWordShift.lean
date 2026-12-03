@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeWordShiftBorrow
-import computability.vpvnp.RAMTapeWordShiftMove
-import computability.vpvnp.RAMTapeWordShiftValue
+import Computability.VPVNP.RAMTapeWordShiftBorrow
+import Computability.VPVNP.RAMTapeWordShiftMove
+import Computability.VPVNP.RAMTapeWordShiftValue
 import Mathlib.Tactic.Linarith
 
 /-!

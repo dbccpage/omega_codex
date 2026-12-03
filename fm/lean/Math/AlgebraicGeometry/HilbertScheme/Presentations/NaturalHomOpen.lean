@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.NaturalGraphOpen
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.GraphTupleRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.GraphTupleRecovery
-import algebraic_geometry.hilbert_scheme.presentations.RepresentedIntersectionTransfer
+import AlgebraicGeometry.HilbertScheme.Presentations.NaturalGraphOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.GraphTupleRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.GraphTupleRecovery
+import AlgebraicGeometry.HilbertScheme.Presentations.RepresentedIntersectionTransfer
 
 /-! # Natural Hom Open -/
 

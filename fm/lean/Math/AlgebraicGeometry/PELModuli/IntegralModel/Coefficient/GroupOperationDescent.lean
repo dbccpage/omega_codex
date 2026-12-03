@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.GenericMorphisms
-import arithmetic_geometry.models.spreading_out.GroupBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.GenericMorphisms
+import ArithmeticGeometry.Models.SpreadingOut.GroupBaseChange
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Group Operation Descent -/

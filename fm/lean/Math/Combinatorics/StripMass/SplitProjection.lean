@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.VacuumClosure
+import Combinatorics.StripMass.VacuumClosure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.strict_means.HessianLocal
+import Analysis.StrictMeans.HessianLocal
 
 namespace OAI
 

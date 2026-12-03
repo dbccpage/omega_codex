@@ -1,5 +1,5 @@
-import computability.space_simulation.register.Output
-import computability.space_simulation.stack.FromTM
+import Computability.SpaceSimulation.Register.Output
+import Computability.SpaceSimulation.Stack.FromTM
 
 namespace OAI
 

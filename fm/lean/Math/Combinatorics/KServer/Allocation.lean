@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.Minimization
-import combinatorics.k_server.Simplex
+import Combinatorics.KServer.Minimization
+import Combinatorics.KServer.Simplex
 
 namespace OAI
 

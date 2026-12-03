@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteCountableComparison
+import Analysis.BoundedHochschild.FiniteCountableComparison
 
 namespace OAI
 

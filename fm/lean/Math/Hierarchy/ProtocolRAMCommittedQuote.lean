@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCommittedTape
-import hierarchy.ProtocolRAMLocalCharge
+import Hierarchy.ProtocolRAMCommittedTape
+import Hierarchy.ProtocolRAMLocalCharge
 
 namespace OAI
 /-! # Local committed prices from the actual packet histogram and audited RAM -/

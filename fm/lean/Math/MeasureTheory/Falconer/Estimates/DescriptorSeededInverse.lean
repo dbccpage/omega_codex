@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.InverseJetValues
+import MeasureTheory.Falconer.Fourier.InverseJetValues
 
 namespace OAI
 

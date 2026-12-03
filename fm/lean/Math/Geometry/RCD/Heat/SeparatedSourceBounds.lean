@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.SeparatedGaussianBound
-import geometry.rcd.heat.ShortAverageHeatBound
-import geometry.rcd.heat.LongAverageHeatBound
-import geometry.rcd.sobolev.CutoffErrorEstimates
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.SeparatedGaussianBound
+import Geometry.RCD.Heat.ShortAverageHeatBound
+import Geometry.RCD.Heat.LongAverageHeatBound
+import Geometry.RCD.Sobolev.CutoffErrorEstimates
 
 namespace OAI
 

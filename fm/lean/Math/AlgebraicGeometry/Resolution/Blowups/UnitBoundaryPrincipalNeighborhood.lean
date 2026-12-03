@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Unit Boundary Principal Neighborhood -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.SmoothStalkDomains
-import algebraic_geometry.formal_geometry.completion.SchemeDomainComponents
-import algebraic_geometry.formal_geometry.completion.DisjointNoetherianComponents
-import algebraic_geometry.formal_geometry.completion.proper.FiberComponents
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothStalkDomains
+import AlgebraicGeometry.FormalGeometry.Completion.SchemeDomainComponents
+import AlgebraicGeometry.FormalGeometry.Completion.DisjointNoetherianComponents
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.FiberComponents
 
 /-! # Smooth Integral Components -/
 

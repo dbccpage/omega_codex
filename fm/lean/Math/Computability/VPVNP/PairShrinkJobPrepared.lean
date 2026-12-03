@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkJobOperands
-import computability.vpvnp.PairShrinkCallABI
+import Computability.VPVNP.PairShrinkJobOperands
+import Computability.VPVNP.PairShrinkCallABI
 
 /-!
 # Starting the installed map writer after a concrete party gather

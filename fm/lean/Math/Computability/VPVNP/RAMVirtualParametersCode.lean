@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMVirtualCeilLog
-import computability.vpvnp.RAMVirtualParameterBounds
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.PrimedStackRAMNodeTable
+import Computability.VPVNP.RAMVirtualCeilLog
+import Computability.VPVNP.RAMVirtualParameterBounds
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.PrimedStackRAMNodeTable
 
 /-!
 # Computing the virtual site count on the private word RAM

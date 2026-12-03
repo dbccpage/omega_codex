@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.CoefficientLieConormal
-import algebraic_geometry.pel_moduli.integral_model.TangentPointCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.CoefficientLieConormal
+import AlgebraicGeometry.PELModuli.IntegralModel.TangentPointCoefficients
 
 /-! # Coefficient Lie Naturality -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.DiagonalOperatorField
+import Analysis.KadisonSimilarity.Representation.DiagonalOperatorField
 import Mathlib.MeasureTheory.Function.SimpleFuncDenseLp
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 

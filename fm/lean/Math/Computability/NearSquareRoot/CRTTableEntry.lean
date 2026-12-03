@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableMerge
+import Computability.NearSquareRoot.CRTTableMerge
 
 /-! # Reading a physical CRT table at the current target coordinate -/
 

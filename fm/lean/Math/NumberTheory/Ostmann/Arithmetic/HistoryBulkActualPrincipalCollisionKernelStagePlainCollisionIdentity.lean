@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionKernelStagePlainCollisionDefs
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalCollisionPlainDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionKernelStagePlainCollisionDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalCollisionPlainDefs
 
 namespace OAI
 

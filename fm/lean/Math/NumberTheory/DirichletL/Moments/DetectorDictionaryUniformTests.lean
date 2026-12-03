@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformHeight
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformHeight
 
 namespace OAI
 

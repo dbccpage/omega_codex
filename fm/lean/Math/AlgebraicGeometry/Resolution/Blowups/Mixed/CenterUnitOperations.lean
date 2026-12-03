@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.PartialLabelTransform
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.PartialLabelTransform
 
 /-! # Center Unit Operations -/
 

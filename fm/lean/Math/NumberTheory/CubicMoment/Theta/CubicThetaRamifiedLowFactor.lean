@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMiddleValue
-import number_theory.cubic_moment.theta.CubicThetaRamifiedLowContinuation
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMiddleValue
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedLowContinuation
 
 namespace OAI
 

@@ -7,7 +7,7 @@ import Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar
 import Mathlib.Data.Nat.Squarefree
 import Mathlib.Data.ZMod.QuotientRing
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.ExponentialSum
+import NumberTheory.Ostmann.ExponentialSum
 
 namespace OAI
 

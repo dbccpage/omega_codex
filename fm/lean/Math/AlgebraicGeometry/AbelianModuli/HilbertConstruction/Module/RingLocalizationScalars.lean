@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module.RingLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Module.RingLocalization
 
 /-! # Ring Localization Scalars -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentContactPreROMLayout
+import Hierarchy.DescentContactPreROMLayout
 
 namespace OAI
 /-! # Address bounds of the installed eight-field public contact page -/

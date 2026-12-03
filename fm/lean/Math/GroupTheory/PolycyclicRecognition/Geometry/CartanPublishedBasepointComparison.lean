@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPublishedProfileEstimates
-import group_theory.polycyclic_recognition.geometry.CartanMetricBasepointComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPublishedProfileEstimates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMetricBasepointComparison
 
 namespace OAI
 

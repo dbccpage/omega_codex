@@ -1,5 +1,5 @@
-import hierarchy.DescentRangeRegisterCore
-import hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentRangeRegisterCore
+import Hierarchy.DescentPackedNodeDigit
 
 namespace OAI
 /-! # The precise SIMD cell read by both a previous-operand lookup and the range archive -/

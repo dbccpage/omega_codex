@@ -1,4 +1,4 @@
-import hierarchy.ProbeCatalystDateTotal
+import Hierarchy.ProbeCatalystDateTotal
 
 namespace OAI
 /-! # The reserve used before and after one originally dated native withdrawal -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.geometric.CechInvariant
-import algebraic_geometry.picard.poincare_bundle.TildeExact
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.TildeExact
 
 /-! # Cech Invariant Quasi Coherent -/
 

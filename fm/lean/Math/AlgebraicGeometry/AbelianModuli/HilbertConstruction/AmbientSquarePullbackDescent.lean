@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AffineIsomorphismDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverPullbackProperties
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedSquareComparisonIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappedComparisonPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AffineIsomorphismDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverPullbackProperties
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedSquareComparisonIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappedComparisonPullback
 
 /-! # Ambient Square Pullback Descent -/
 

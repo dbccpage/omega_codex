@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorGridMass
-import number_theory.ostmann.arithmetic.HistorySelectedSourceAtomBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorGridMass
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedSourceAtomBounds
 
 namespace OAI
 

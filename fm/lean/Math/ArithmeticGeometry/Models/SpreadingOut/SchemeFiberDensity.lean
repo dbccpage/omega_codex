@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.AffineFiberDensity
-import arithmetic_geometry.models.spreading_out.FiniteAffineCover
+import ArithmeticGeometry.Models.SpreadingOut.AffineFiberDensity
+import ArithmeticGeometry.Models.SpreadingOut.FiniteAffineCover
 
 /-! # Scheme Fiber Density -/
 

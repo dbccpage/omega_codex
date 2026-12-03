@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ChargingColdRanges
-import optimization.linear_programming.price_game.ChargingColdOrder
-import optimization.linear_programming.price_game.ControlScalarMachine
-import optimization.linear_programming.price_game.ControlEncodingPad
+import Optimization.LinearProgramming.PriceGame.ChargingColdRanges
+import Optimization.LinearProgramming.PriceGame.ChargingColdOrder
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.ControlEncodingPad
 
 /-! # A uniform polynomial-bit machine for the complete cold-start skeleton roster -/
 namespace OAI

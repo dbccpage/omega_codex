@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.BranchSplitting
-import algebraic_geometry.abelian_scheme.tate_comparison.BranchBaseChange
-import representation_theory.theta.geometric.dual.NumberLifts
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodJetDifferentials
-import algebraic_geometry.abelian_scheme.torsion_quotient.SmoothLocal
+import AlgebraicGeometry.AbelianScheme.TateComparison.BranchSplitting
+import AlgebraicGeometry.AbelianScheme.TateComparison.BranchBaseChange
+import RepresentationTheory.Theta.Geometric.Dual.NumberLifts
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodJetDifferentials
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SmoothLocal
 import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 
 /-! # Branch Splitting -/

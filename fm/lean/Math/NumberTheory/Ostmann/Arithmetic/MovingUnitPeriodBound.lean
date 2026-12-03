@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSignedUnits
-import number_theory.ostmann.arithmetic.MovingSamplePeriod
+import NumberTheory.Ostmann.Arithmetic.MovingSignedUnits
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePeriod
 
 namespace OAI
 

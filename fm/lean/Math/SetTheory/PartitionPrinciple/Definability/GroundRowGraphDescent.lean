@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundMainFinalSeparatedActors
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalSeparatedActors
 
 namespace OAI
 

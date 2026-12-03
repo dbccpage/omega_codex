@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.LocalExpansion
+import NumberTheory.TwoPoint.Bounds.LocalExpansion
 
 namespace OAI
 

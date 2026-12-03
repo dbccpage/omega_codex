@@ -1,5 +1,5 @@
-import analysis.pde.variational.CellL2
-import analysis.pde.variational.Completion
+import Analysis.PDE.Variational.CellL2
+import Analysis.PDE.Variational.Completion
 
 open Set _root_.MeasureTheory
 open scoped ContDiff InnerProductSpace

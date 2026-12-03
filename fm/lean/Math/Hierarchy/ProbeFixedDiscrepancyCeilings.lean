@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedRowPages
+import Hierarchy.ProbeFixedRowPages
 
 namespace OAI
 /-! # Height-independent bounds on both tables of printed discrepancy scores -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryCRTIntegrationBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCRTIntegrationBasic
 
 namespace OAI
 

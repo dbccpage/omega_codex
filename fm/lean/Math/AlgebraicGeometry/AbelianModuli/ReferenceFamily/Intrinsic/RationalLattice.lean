@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalPeriods
 import Mathlib.RingTheory.Finiteness.Basic
 
 /-! # Rational Lattice -/

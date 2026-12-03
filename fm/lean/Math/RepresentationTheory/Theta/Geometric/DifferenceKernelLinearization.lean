@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.ProductKernelCoordinates
-import representation_theory.theta.geometric.KernelTransportComposition
-import algebraic_geometry.picard.poincare_bundle.PullbackFiberComposition
-import algebraic_geometry.picard.poincare_bundle.DescentReindexing
+import RepresentationTheory.Theta.Geometric.ProductKernelCoordinates
+import RepresentationTheory.Theta.Geometric.KernelTransportComposition
+import AlgebraicGeometry.Picard.PoincareBundle.PullbackFiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.DescentReindexing
 
 /-! # Difference Kernel Linearization -/
 

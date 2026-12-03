@@ -1,6 +1,6 @@
-import probability.sle.multipoint.MultipointActualProbability
-import probability.sle.multipoint.MultipointPhysicalHits
-import probability.sle.multipoint.MultipointBudgetMonotone
+import Probability.SLE.Multipoint.MultipointActualProbability
+import Probability.SLE.Multipoint.MultipointPhysicalHits
+import Probability.SLE.Multipoint.MultipointBudgetMonotone
 
 namespace OAI
 

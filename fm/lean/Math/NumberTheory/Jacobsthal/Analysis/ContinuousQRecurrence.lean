@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.GateIterates
+import NumberTheory.Jacobsthal.Estimates.GateIterates
 
 namespace OAI
 

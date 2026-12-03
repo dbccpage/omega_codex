@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalObservedFrameBuilders
-import computability.border_vnp.DiagonalPinnedOwnerReceipt
+import Computability.BorderVNP.DiagonalObservedFrameBuilders
+import Computability.BorderVNP.DiagonalPinnedOwnerReceipt
 
 /-! # A genuine physical selector and writer at each restored pinned prefix -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! # The permutation implemented by least-significant-key-first terminal sorting -/

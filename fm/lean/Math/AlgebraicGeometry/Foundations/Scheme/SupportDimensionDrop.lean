@@ -1,7 +1,7 @@
-import algebraic_geometry.foundations.scheme.AffineSectionFiniteType
-import algebraic_geometry.foundations.scheme.StrictTranscendenceDrop
-import algebraic_geometry.foundations.scheme.SupportDimension
-import algebraic_geometry.foundations.scheme.SupportAffineInclusion
+import AlgebraicGeometry.Foundations.Scheme.AffineSectionFiniteType
+import AlgebraicGeometry.Foundations.Scheme.StrictTranscendenceDrop
+import AlgebraicGeometry.Foundations.Scheme.SupportDimension
+import AlgebraicGeometry.Foundations.Scheme.SupportAffineInclusion
 
 /-! # Support Dimension Drop -/
 

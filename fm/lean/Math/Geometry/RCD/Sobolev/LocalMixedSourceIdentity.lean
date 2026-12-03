@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MeasureProductEnergy
-import geometry.rcd.sobolev.WeightedGammaL2Algebra
+import Geometry.RCD.Sobolev.MeasureProductEnergy
+import Geometry.RCD.Sobolev.WeightedGammaL2Algebra
 
 namespace OAI
 

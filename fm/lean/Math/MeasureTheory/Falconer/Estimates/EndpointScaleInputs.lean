@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.EndpointCoarsening
+import MeasureTheory.Falconer.Estimates.EndpointCoarsening
 
 namespace OAI
 

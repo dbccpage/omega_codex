@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.SmoothPolynomialFamilyImage
-import group_theory.polycyclic_recognition.analysis.SequencePolynomialImage
+import GroupTheory.PolycyclicRecognition.Geometry.SmoothPolynomialFamilyImage
+import GroupTheory.PolycyclicRecognition.Analysis.SequencePolynomialImage
 
 namespace OAI
 

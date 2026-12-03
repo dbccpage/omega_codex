@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.VectorDifferenceBounds
-import analysis.hodge_theory.decomposition.VectorEmbeddingRange
-import analysis.hodge_theory.decomposition.FiniteLp
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceProduct
+import Analysis.HodgeTheory.Decomposition.VectorDifferenceBounds
+import Analysis.HodgeTheory.Decomposition.VectorEmbeddingRange
+import Analysis.HodgeTheory.Decomposition.FiniteLp
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceProduct
 
 /-! # Vector Gradient -/
 

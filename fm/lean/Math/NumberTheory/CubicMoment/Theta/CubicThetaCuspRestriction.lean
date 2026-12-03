@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteCuspRestriction
-import number_theory.cubic_moment.theta.CubicThetaGlobalLocalRellich
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteCuspRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalLocalRellich
 
 namespace OAI
 

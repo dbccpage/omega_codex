@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ParameterUniqueness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ParameterUniqueness
 
 /-! # Projective Invariants -/
 

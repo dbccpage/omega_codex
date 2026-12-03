@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPrefixGenerator
-import computability.border_vnp.CellProfileCounts
-import computability.border_vnp.CellSparseTable
+import Computability.BorderVNP.CellPrefixGenerator
+import Computability.BorderVNP.CellProfileCounts
+import Computability.BorderVNP.CellSparseTable
 
 /-!
 # The compiled private profile checker

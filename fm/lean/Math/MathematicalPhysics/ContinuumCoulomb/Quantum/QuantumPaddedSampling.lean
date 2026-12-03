@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedHistory
-import mathematical_physics.continuum_coulomb.quantum.QuantumPaddedTableProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryXZBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedHistory
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPaddedTableProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryXZBounds
 
 namespace OAI
 

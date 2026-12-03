@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedCanonicalFront
-import hierarchy.DescentPhysicalResetSceneInputs
+import Hierarchy.DescentDatedCanonicalFront
+import Hierarchy.DescentPhysicalResetSceneInputs
 
 namespace OAI
 /-! # All fixed reset front expressions from the original physical source bank addresses -/

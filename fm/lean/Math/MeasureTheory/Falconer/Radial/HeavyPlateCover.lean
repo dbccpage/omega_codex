@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.HeavyPlateCells
+import MeasureTheory.Falconer.Radial.HeavyPlateCells
 
 namespace OAI
 

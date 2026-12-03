@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.product.PointNormalForm
+import AlgebraicGeometry.Picard.PoincareBundle.Product.PointNormalForm
 
 /-! # Neutral Point Normal Form -/
 

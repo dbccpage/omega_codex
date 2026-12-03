@@ -1,5 +1,5 @@
-import combinatorics.discrete_convexity.FourierProductKernel
-import combinatorics.discrete_convexity.FiniteParseval
+import Combinatorics.DiscreteConvexity.FourierProductKernel
+import Combinatorics.DiscreteConvexity.FiniteParseval
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
 

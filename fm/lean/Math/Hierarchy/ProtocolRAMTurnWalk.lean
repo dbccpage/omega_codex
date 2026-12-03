@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMIndexedWrite
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMIndexedWrite
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # A segmented native walk over the chronological terminal occurrences -/

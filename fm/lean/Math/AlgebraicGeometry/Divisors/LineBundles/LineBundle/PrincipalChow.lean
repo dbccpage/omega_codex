@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.NormalPrincipalChow
-import algebraic_geometry.divisors.line_bundles.line_bundle.FinitePointProjection
-import algebraic_geometry.divisors.line_bundles.NormalizationDivisorPushforward
-import algebraic_geometry.divisors.line_bundles.NormalizationResidue
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.NormalPrincipalChow
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FinitePointProjection
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationDivisorPushforward
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationResidue
 
 /-! # Principal Chow -/
 

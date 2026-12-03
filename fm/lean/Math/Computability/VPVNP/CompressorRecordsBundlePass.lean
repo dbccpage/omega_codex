@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBundleGraph
-import computability.vpvnp.CompressorRecordsBundleInputs
-import computability.vpvnp.CompressorSlotFrames
+import Computability.VPVNP.CompressorRecordsBundleGraph
+import Computability.VPVNP.CompressorRecordsBundleInputs
+import Computability.VPVNP.CompressorSlotFrames
 
 /-!
 # Native classification and list construction in a shrinking pass

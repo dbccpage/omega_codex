@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.CubicRescaledDefinitions
-import geometry.cylinder_covering.cubic.Contraction
-import geometry.cylinder_covering.angular.CubicCost
+import Geometry.CylinderCovering.Angular.CubicRescaledDefinitions
+import Geometry.CylinderCovering.Cubic.Contraction
+import Geometry.CylinderCovering.Angular.CubicCost
 
 namespace OAI
 

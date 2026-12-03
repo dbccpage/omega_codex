@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.BoundState
+import Analysis.LiebThirring.BoundState
 
 namespace OAI
 

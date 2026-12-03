@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenSuffix
-import computability.border_vnp.FiniteEvaluatorCubeHostDest
-import computability.border_vnp.FiniteEvaluatorPublicPhase
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSuffix
+import Computability.BorderVNP.FiniteEvaluatorCubeHostDest
+import Computability.BorderVNP.FiniteEvaluatorPublicPhase
 
 /-! # Opening the physical cube evaluator on the returned private word
 

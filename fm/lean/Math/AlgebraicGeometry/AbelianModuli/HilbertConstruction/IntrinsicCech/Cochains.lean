@@ -4,8 +4,8 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.GroupProductCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.FormalCoproductEvaluationAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.GroupProductCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FormalCoproductEvaluationAdditive
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
 import Mathlib.Topology.Sheaves.Abelian
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PhysicalSimpleArcPortion
-import analysis.circle_domains.probability.ArcImageMeasures
+import Analysis.CircleDomains.Topology.PhysicalSimpleArcPortion
+import Analysis.CircleDomains.Probability.ArcImageMeasures
 
 namespace OAI
 

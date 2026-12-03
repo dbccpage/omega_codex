@@ -1,7 +1,7 @@
-import analysis.circle_domains.selection.ProgressiveJumpSystems
-import analysis.circle_domains.selection.SymmetricJumpEdges
-import analysis.circle_domains.selection.SupportedJumpTolls
-import analysis.circle_domains.selection.ChainPotentialBands
+import Analysis.CircleDomains.Selection.ProgressiveJumpSystems
+import Analysis.CircleDomains.Selection.SymmetricJumpEdges
+import Analysis.CircleDomains.Selection.SupportedJumpTolls
+import Analysis.CircleDomains.Selection.ChainPotentialBands
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideDualControlRows
-import hierarchy.TaggedWideControlWires
+import Hierarchy.TaggedWideDualControlRows
+import Hierarchy.TaggedWideControlWires
 
 namespace OAI
 /-! # A parent tag and the two distinct native sorting transcripts -/

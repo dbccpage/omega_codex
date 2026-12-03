@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.VectorReadBounds
-import geometry.surface_immersion.atlas.SupportedAtlasDifferential
-import geometry.surface_immersion.geometry.ManifoldMetricCalculus
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Atlas.SupportedAtlasDifferential
+import Geometry.SurfaceImmersion.Geometry.ManifoldMetricCalculus
 
 namespace OAI
 

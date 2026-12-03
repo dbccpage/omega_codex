@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.MixedSequenceRetention
-import analysis.circle_domains.topology.PhysicalCollarCoordinates
+import Analysis.CircleDomains.Selection.MixedSequenceRetention
+import Analysis.CircleDomains.Topology.PhysicalCollarCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FourCornerViews
-import combinatorics.hadwiger_counterexample.ScriptGramCorrespondence
+import Combinatorics.HadwigerCounterexample.FourCornerViews
+import Combinatorics.HadwigerCounterexample.ScriptGramCorrespondence
 
 namespace OAI
 

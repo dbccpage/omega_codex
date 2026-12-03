@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularStateContributions
+import MeasureTheory.Falconer.Angular.AngularStateContributions
 
 namespace OAI
 

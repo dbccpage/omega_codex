@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.QuasicoherentKernels
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.RestrictionLimits
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.IsoImage
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.QuasicoherenceLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.QuasicoherentKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.RestrictionLimits
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.IsoImage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.QuasicoherenceLocality
 
 /-! # Kernels -/
 

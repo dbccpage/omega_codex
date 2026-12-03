@@ -1,7 +1,7 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentDyadicSpan
-import hierarchy.DescentPackedPorts
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentDyadicSpan
+import Hierarchy.DescentPackedPorts
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Reusing old host measurements at every compact reset shape -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactArcReduction
+import Analysis.CircleDomains.Topology.CompactArcReduction
 
 namespace OAI
 

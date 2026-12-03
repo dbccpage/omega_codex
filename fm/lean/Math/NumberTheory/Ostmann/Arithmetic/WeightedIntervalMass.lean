@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.IntervalDensityTree
+import NumberTheory.Ostmann.ZeroDensity.IntervalDensityTree
 
 namespace OAI
 

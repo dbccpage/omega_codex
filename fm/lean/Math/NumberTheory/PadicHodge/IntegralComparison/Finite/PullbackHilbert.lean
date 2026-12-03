@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.coherent.EulerHilbert
-import number_theory.padic_hodge.integral_comparison.coherent.PullbackEuler
-import number_theory.padic_hodge.integral_comparison.finite.PushforwardCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.EulerHilbert
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.PullbackEuler
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PushforwardCoherence
 
 /-! # Pullback Hilbert -/
 

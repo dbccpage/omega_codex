@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.GaussianShortComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.GaussianShortComplex
 
 /-! # Gaussian Incoming Complex -/
 

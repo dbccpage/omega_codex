@@ -1,4 +1,4 @@
-import analysis.signed_disk.PlanePotential1
+import Analysis.SignedDisk.PlanePotential1
 
 namespace OAI
 

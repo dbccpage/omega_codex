@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.FourierUltra
-import representation_theory.weil.unitary_splitting.FourierCovariance
+import RepresentationTheory.Weil.UnitarySplitting.FourierUltra
+import RepresentationTheory.Weil.UnitarySplitting.FourierCovariance
 
 /-! # Fourier Involution -/
 

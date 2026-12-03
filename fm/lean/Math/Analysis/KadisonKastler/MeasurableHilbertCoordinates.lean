@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionFrameCoordinates
+import Analysis.KadisonKastler.ProjectionFrameCoordinates
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable
 import Mathlib.Topology.Algebra.Module.Basic
 

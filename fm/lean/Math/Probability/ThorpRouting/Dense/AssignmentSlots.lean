@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.dense.RotationCharge
+import Probability.ThorpRouting.Dense.RotationCharge
 
 namespace OAI
 

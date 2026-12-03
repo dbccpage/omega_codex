@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RegularDiagonalCancellation
+import NumberTheory.Ostmann.Construction.RegularDiagonalCancellation
 
 namespace OAI
 

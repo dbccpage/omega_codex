@@ -1,6 +1,6 @@
-import hierarchy.DescentCutAcquiredNumerals
-import hierarchy.DescentAcquiredOriginSelection
-import hierarchy.DescentCutAcquiredSources
+import Hierarchy.DescentCutAcquiredNumerals
+import Hierarchy.DescentAcquiredOriginSelection
+import Hierarchy.DescentCutAcquiredSources
 
 namespace OAI
 /-! Readback of the physically recorded old/new ordinal from the chosen cut. -/

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MatrixTrace
-import analysis.kadison_kastler.HilbertMatrix
-import analysis.kadison_kastler.ConcreteTraceTransfer
+import Analysis.KadisonKastler.MatrixTrace
+import Analysis.KadisonKastler.HilbertMatrix
+import Analysis.KadisonKastler.ConcreteTraceTransfer
 
 namespace OAI
 

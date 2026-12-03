@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_gap.Certificate5
-import analysis.laughlin_gap.FastFourKeys
-import analysis.laughlin_gap.SumTable7
+import Analysis.LaughlinGap.Certificate5
+import Analysis.LaughlinGap.FastFourKeys
+import Analysis.LaughlinGap.SumTable7
 
 namespace OAI
 

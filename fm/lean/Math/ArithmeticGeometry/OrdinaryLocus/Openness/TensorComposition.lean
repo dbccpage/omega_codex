@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.TensorBifunctor
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorBifunctor
 
 /-! # Tensor Composition -/
 

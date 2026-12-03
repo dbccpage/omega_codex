@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
-import geometry.nodal_sets.elliptic.RealCompactMultiplierLemmas
+import Geometry.NodalSets.Elliptic.RealCompactMultiplierLemmas
 
 namespace OAI
 

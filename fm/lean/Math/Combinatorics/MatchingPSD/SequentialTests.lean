@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.SquareRootDisturbance
+import Combinatorics.MatchingPSD.SquareRootDisturbance
 
 namespace OAI
 

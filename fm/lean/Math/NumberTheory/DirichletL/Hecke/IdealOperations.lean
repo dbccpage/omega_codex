@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Operations
-import number_theory.dirichlet_l.hecke.IdealBridge
+import NumberTheory.DirichletL.Hecke.Operations
+import NumberTheory.DirichletL.Hecke.IdealBridge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.EffectLocation
+import ThreeFlat.RAM.EffectLocation
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.ZMod.Defs
 

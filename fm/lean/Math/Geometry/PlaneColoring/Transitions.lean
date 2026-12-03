@@ -1,4 +1,4 @@
-import analysis.plane_spectrum.CircleOperator
+import Analysis.PlaneSpectrum.CircleOperator
 
 namespace OAI
 

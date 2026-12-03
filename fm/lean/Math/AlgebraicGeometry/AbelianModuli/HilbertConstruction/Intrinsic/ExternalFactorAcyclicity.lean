@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardAcyclicCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic_cech.SheafComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FrameCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardAcyclicCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntrinsicCech.SheafComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FrameCover
 
 /-! # External Factor Acyclicity -/
 

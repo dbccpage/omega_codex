@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeStarCompile
-import computability.integer_multiplication.loom.Horizon
+import Computability.NearSquareRoot.InterchangeStarCompile
+import Computability.IntegerMultiplication.Loom.Horizon
 
 /-!
 # Physical address semantics of a compiled matrix

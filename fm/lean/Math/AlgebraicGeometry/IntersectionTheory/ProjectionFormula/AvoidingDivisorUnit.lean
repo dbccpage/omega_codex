@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.NormalDivisibility
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicDivisorRatio
-import algebraic_geometry.intersection_theory.projection_formula.CoheightOneCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalDivisibility
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicDivisorRatio
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoheightOneCodimension
 
 /-! # Avoiding Divisor Unit -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.PhysicalBoundaryBudget
+import Combinatorics.Progressions.Dynamics.PhysicalBoundaryBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.PackingLimit
+import Probability.ContinuumTransition.PackingLimit
 
 namespace OAI
 

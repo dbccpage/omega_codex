@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedExtent
-import computability.border_vnp.PackedInheritedWorkRouting
-import computability.border_vnp.PackedBankRoundSites
-import computability.border_vnp.PackedInheritedPaidEmit
+import Computability.BorderVNP.PackedInheritedExtent
+import Computability.BorderVNP.PackedInheritedWorkRouting
+import Computability.BorderVNP.PackedBankRoundSites
+import Computability.BorderVNP.PackedInheritedPaidEmit
 
 /-! # Arithmetic widths of the actual selected sewing step
 

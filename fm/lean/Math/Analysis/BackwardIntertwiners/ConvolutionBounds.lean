@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.ConvexEnvelope
+import Analysis.BackwardIntertwiners.ConvexEnvelope
 
 namespace OAI
 

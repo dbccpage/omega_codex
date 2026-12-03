@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.ProductTangentSpan
-import number_theory.quaternion.arithmetic.PrimeBlockDecomposition
+import NumberTheory.Quaternion.Arithmetic.ProductTangentSpan
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockDecomposition
 
 /-! # Local Product Tangent -/
 

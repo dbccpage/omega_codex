@@ -1,5 +1,5 @@
-import hierarchy.DescentFixedISAHistorySize
-import hierarchy.DescentTerminalChosenSort
+import Hierarchy.DescentFixedISAHistorySize
+import Hierarchy.DescentTerminalChosenSort
 
 namespace OAI
 /-! # The fixed interpreter's actual chosen sorting calls and the price of all their pins -/

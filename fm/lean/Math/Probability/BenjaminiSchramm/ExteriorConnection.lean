@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.KernelDeletionOperator
+import Probability.BenjaminiSchramm.KernelDeletionOperator
 
 namespace OAI
 

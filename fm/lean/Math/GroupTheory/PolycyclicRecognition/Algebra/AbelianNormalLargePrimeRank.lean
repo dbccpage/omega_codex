@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.algebra.AbelianNormalFiniteRank
-import group_theory.polycyclic_recognition.algebra.UniformMonoidAlgebraGenerators
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalFiniteRank
+import GroupTheory.PolycyclicRecognition.Algebra.UniformMonoidAlgebraGenerators
 import Mathlib.Data.Nat.Factorial.NatCast
 import Mathlib.Algebra.Field.ZMod
-import group_theory.polycyclic_recognition.analysis.FiniteIntegralTorsion
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIntegralTorsion
 import Mathlib.RingTheory.Finiteness.Cardinality
 
 namespace OAI

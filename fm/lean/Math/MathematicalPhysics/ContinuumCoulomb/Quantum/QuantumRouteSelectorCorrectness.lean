@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteSelectorProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingTableCorrectness
-import mathematical_physics.continuum_coulomb.quantum.QuantumRouteCandidates
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteSelectorProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingTableCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRouteCandidates
 
 namespace OAI
 

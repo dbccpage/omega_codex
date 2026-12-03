@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.ManifoldMatching
+import Dynamics.SmoothObstruction.ManifoldMatching
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.coefficients.CutoffResidualProductLemmas
+import Geometry.NodalSets.Coefficients.CutoffResidualProductLemmas
 
 namespace OAI
 

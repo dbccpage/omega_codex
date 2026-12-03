@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.HistoryShrink
+import Computability.MultitapeWeakETH.HistoryShrink
 
 /-! # Reading the private kernel choice of a selected shrinking site -/
 

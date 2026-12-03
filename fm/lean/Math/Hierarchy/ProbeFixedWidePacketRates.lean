@@ -1,7 +1,7 @@
-import hierarchy.TaggedWidePacketMenuCost
-import hierarchy.TaggedWidePacketWantedCost
-import hierarchy.ProbeFixedWidePacketFields
-import hierarchy.ProbeFixedPaidOperandWork
+import Hierarchy.TaggedWidePacketMenuCost
+import Hierarchy.TaggedWidePacketWantedCost
+import Hierarchy.ProbeFixedWidePacketFields
+import Hierarchy.ProbeFixedPaidOperandWork
 
 namespace OAI
 /-! # Fixed input costs of the real party, catalogue, earned histogram and saved selector -/

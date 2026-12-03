@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.FiniteIndexCoupling
-import probability.invariant_ising.spectral.MeasureMagneticTransport
+import Probability.InvariantIsing.Core.FiniteIndexCoupling
+import Probability.InvariantIsing.Spectral.MeasureMagneticTransport
 
 namespace OAI
 

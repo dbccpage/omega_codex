@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingFormulaNodes
+import NumberTheory.Ostmann.Arithmetic.MovingFormulaNodes
 
 namespace OAI
 

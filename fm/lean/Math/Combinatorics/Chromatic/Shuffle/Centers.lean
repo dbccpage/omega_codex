@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Regroup
+import Combinatorics.Chromatic.Shuffle.Regroup
 
 namespace OAI
 

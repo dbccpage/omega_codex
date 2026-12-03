@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPlacedRoute
-import computability.border_vnp.TransmissionReceivedFields
+import Computability.BorderVNP.TransmissionPlacedRoute
+import Computability.BorderVNP.TransmissionReceivedFields
 
 /-! # The initialized transfer bank and relay checks supplied by a complete route -/
 

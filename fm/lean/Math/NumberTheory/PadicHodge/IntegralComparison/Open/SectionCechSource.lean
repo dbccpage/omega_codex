@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.open.SectionCechNaturality
-import number_theory.padic_hodge.integral_comparison.presheaf.ConeQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionCechNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.ConeQuasiIso
 
 /-! # Section Cech Source -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_history.Tensors
-import linear_algebra.matrix_multiplication.field_history.ProducedBase
-import linear_algebra.matrix_multiplication.tensor.Subdivision
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Tensors
+import LinearAlgebra.MatrixMultiplication.FieldHistory.ProducedBase
+import LinearAlgebra.MatrixMultiplication.Tensor.Subdivision
 
 namespace OAI
 

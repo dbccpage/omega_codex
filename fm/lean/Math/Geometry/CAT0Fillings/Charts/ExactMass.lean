@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Extensions
-import geometry.cat0_fillings.differentiation.ScalarBound
-import geometry.cat0_fillings.differentiation.HilbertPartition
-import geometry.cat0_fillings.charts.HilbertMass
+import Geometry.CAT0Fillings.Charts.Extensions
+import Geometry.CAT0Fillings.Differentiation.ScalarBound
+import Geometry.CAT0Fillings.Differentiation.HilbertPartition
+import Geometry.CAT0Fillings.Charts.HilbertMass
 
 namespace OAI
 

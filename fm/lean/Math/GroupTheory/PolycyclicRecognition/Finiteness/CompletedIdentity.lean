@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedIdentityConnecting
-import group_theory.polycyclic_recognition.algebra.CoefficientConnectingNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedIdentityConnecting
+import GroupTheory.PolycyclicRecognition.Algebra.CoefficientConnectingNaturality
 
 namespace OAI
 

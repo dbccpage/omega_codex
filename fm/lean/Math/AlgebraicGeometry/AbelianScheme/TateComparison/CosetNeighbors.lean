@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConvolutionCoefficients
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConvolutionCoefficients
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 import Mathlib.Data.Finsupp.Multiset
 
 /-! # Coset Neighbors -/

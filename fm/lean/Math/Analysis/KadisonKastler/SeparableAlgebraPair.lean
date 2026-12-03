@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.UnitBallClosure
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.UnitBallClosure
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerWeakSubsolution
-import geometry.rcd.sobolev.PoissonHessianInput
+import Geometry.RCD.Sobolev.BochnerWeakSubsolution
+import Geometry.RCD.Sobolev.PoissonHessianInput
 
 namespace OAI
 

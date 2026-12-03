@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionPresheaf
-import number_theory.padic_hodge.geometric_comparison.intrinsic.PresheafScalarComplex
-import number_theory.padic_hodge.integral_comparison.module.SheafLinear
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionPresheaf
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.PresheafScalarComplex
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinear
 
 /-! # Reduction Complex -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryRational
-import combinatorics.k_median.compression.RationalOperationHeight
+import Combinatorics.KMedian.Binary.BinaryRational
+import Combinatorics.KMedian.Compression.RationalOperationHeight
 
 namespace OAI
 

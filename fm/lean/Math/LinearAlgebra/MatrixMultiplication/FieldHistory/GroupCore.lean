@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.GroupMasks
+import LinearAlgebra.MatrixMultiplication.FieldHistory.GroupMasks
 
 namespace OAI
 

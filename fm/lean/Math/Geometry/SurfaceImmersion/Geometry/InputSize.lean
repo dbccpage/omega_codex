@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CompactSectionBounds
-import geometry.surface_immersion.correction.CoupledSmoothing
+import Geometry.SurfaceImmersion.Geometry.CompactSectionBounds
+import Geometry.SurfaceImmersion.Correction.CoupledSmoothing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.duality.SymmetricHomology
+import Algebra.AuslanderReiten.Duality.SymmetricHomology
 
 namespace OAI
 

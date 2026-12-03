@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalOriginalObservedCandidateReports
-import computability.border_vnp.DiagonalReturnedSourceHostOnPrefix
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.DiagonalOriginalObservedCandidateReports
+import Computability.BorderVNP.DiagonalReturnedSourceHostOnPrefix
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
 
 /-! # Original host bytes of the registered candidate on its own true native return -/
 

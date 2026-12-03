@@ -1,4 +1,4 @@
-import number_theory.prime_packets.ErgodicDecomposition
+import NumberTheory.PrimePackets.ErgodicDecomposition
 import Mathlib.MeasureTheory.Measure.Support
 
 namespace OAI

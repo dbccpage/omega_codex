@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.AtlasTensorLocalBounds
-import geometry.surface_immersion.geometry.ScaledNonlinearBounds
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorLocalBounds
+import Geometry.SurfaceImmersion.Geometry.ScaledNonlinearBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.BoundedSequence
+import Analysis.KadisonKastler.BoundedSequence
 import Mathlib.Analysis.Normed.Lp.lpSpace
 
 namespace OAI

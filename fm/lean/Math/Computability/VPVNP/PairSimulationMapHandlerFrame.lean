@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapHandlerExact
-import computability.vpvnp.PairSimulationMapHandlerOperand
-import computability.vpvnp.PairShrinkRoleStages
+import Computability.VPVNP.PairSimulationMapHandlerExact
+import Computability.VPVNP.PairSimulationMapHandlerOperand
+import Computability.VPVNP.PairShrinkRoleStages
 
 /-!
 # The physical map handler preserves the DFS stack and role registers

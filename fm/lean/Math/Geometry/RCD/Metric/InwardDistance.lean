@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.RadialPowerTest
+import Geometry.RCD.Sobolev.RadialPowerTest
 
 namespace OAI
 

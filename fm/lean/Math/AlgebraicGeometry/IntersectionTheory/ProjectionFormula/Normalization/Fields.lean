@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Scheme
-import algebraic_geometry.intersection_theory.projection_formula.support.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Scheme
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.Fields
 
 /-! # Fields -/
 

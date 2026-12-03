@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PhysicalFlatAnnularAlternative
-import analysis.riesz_rectifiability.nets.CellAnnularWitnesses
+import Analysis.RieszRectifiability.Flatness.PhysicalFlatAnnularAlternative
+import Analysis.RieszRectifiability.Nets.CellAnnularWitnesses
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.FamilyEmbeddingIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.DiagramComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.FamilyEmbeddingIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.DiagramComparison
 
 /-! # Family Embedding Recovery -/
 

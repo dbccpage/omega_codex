@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledElementaryRun
-import computability.integer_multiplication.carry.Wide
+import Computability.NearSquareRoot.CRTControlledElementaryRun
+import Computability.IntegerMultiplication.Carry.Wide
 
 /-! # Physical dimension markers for a two-position gate -/
 

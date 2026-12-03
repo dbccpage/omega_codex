@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ProjectiveChartPolynomialMap
-import algebraic_geometry.sheaf_cohomology.projective.TwistedCoproductPolynomialSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectiveChartPolynomialMap
+import AlgebraicGeometry.SheafCohomology.Projective.TwistedCoproductPolynomialSections
 
 /-! # Negative Twist Polynomial Chart -/
 

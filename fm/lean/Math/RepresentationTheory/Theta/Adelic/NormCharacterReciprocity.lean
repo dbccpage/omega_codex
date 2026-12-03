@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.LocalNormGaussian
-import representation_theory.theta.adelic.RationalFourier
+import RepresentationTheory.Theta.Adelic.LocalNormGaussian
+import RepresentationTheory.Theta.Adelic.RationalFourier
 
 /-! # Norm Character Reciprocity -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TensorCechCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameIsoTransport
-import representation_theory.theta.geometric.intrinsic.IsoUnitPullback
-import representation_theory.theta.geometric.pullback.SquareFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TensorCechCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameIsoTransport
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoUnitPullback
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
 
 /-! # Frame Transition Coordinates -/
 

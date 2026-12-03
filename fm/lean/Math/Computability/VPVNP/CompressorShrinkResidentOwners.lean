@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorSlotOwnerAgreement
-import computability.vpvnp.ShrinkRoles
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorSlotOwnerAgreement
+import Computability.VPVNP.ShrinkRoles
 
 /-!
 # Native generation of the shrinking resident owner columns

@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.selection.SafeSpecification
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Selection.SafeSpecification
 
 namespace OAI
 

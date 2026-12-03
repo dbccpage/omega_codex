@@ -1,6 +1,6 @@
 import Mathlib.Topology.UniformSpace.UniformConvergence
-import geometry.nodal_sets.charts.SphereSmallChartPartition
-import geometry.nodal_sets.elliptic.PartialJetGerm
+import Geometry.NodalSets.Charts.SphereSmallChartPartition
+import Geometry.NodalSets.Elliptic.PartialJetGerm
 
 namespace OAI
 

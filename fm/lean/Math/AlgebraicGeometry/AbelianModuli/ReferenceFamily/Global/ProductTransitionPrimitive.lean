@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.ProductDifferenceCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGaugePrimitive
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.ProductDifferenceCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGaugePrimitive
 
 /-! # Product Transition Primitive -/
 

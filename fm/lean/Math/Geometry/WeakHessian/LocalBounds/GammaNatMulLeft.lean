@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.AddConst
-import geometry.weak_hessian.entropy.LocalGradientParallelogram
+import Geometry.WeakHessian.Sobolev.AddConst
+import Geometry.WeakHessian.Entropy.LocalGradientParallelogram
 
 namespace OAI
 

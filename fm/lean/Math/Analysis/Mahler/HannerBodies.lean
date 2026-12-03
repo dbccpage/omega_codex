@@ -1,4 +1,4 @@
-import analysis.mahler.MainTheorem
+import Analysis.Mahler.MainTheorem
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.WeightedQuadraticCollisions
-import number_theory.ostmann.characters.MellinParseval
+import NumberTheory.Ostmann.QuadraticCenter.WeightedQuadraticCollisions
+import NumberTheory.Ostmann.Characters.MellinParseval
 
 namespace OAI
 

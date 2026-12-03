@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionRestartDataLaw
+import Combinatorics.ContingencyTables.Counting.CompanionRestartDataLaw
 
 namespace OAI
 

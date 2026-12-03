@@ -1,4 +1,4 @@
-import probability.matroid_prophet.pivots.Completeness
+import Probability.MatroidProphet.Pivots.Completeness
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

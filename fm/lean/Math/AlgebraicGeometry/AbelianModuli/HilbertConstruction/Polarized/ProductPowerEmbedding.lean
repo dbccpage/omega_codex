@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.NoetherianAffineProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.TensorAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.GraphTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.NoetherianAffineProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.TensorAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.GraphTwisting
 
 /-! # Product Power Embedding -/
 

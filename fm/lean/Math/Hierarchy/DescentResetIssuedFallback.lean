@@ -1,5 +1,5 @@
-import hierarchy.DescentResetIssuedStencil
-import hierarchy.DescentFallbackCellLeaf
+import Hierarchy.DescentResetIssuedStencil
+import Hierarchy.DescentFallbackCellLeaf
 
 namespace OAI
 /-! # The honest low stencil issues the same signed terminal fields as the selected reset -/

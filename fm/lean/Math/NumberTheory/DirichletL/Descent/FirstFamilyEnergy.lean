@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstBlockEnergy
+import NumberTheory.DirichletL.Descent.FirstBlockEnergy
 
 namespace OAI
 

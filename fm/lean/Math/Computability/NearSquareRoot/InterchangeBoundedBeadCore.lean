@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBeadBreeze
-import computability.near_square_root.BoundedProgram
+import Computability.NearSquareRoot.InterchangeBeadBreeze
+import Computability.NearSquareRoot.BoundedProgram
 
 /-!
 # Charging the joint radix command to a bead regime

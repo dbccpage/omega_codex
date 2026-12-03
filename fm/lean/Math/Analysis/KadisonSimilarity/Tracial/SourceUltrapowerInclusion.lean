@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialUltrapowerHom
-import analysis.bounded_hochschild.UltrapowerMoments
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerHom
+import Analysis.BoundedHochschild.UltrapowerMoments
 
 namespace OAI
 

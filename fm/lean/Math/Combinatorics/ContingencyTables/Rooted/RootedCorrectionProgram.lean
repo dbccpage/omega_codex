@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.rooted.RootedPointPenaltyProgram
-import combinatorics.contingency_tables.rooted.RootedBinFramesProgram
-import combinatorics.contingency_tables.machines.BinPopulationProgram
-import combinatorics.contingency_tables.machines.CorrectionValueProgram
-import combinatorics.contingency_tables.rooted.RootedOracleWalkProgram
+import Combinatorics.ContingencyTables.Rooted.RootedPointPenaltyProgram
+import Combinatorics.ContingencyTables.Rooted.RootedBinFramesProgram
+import Combinatorics.ContingencyTables.Machines.BinPopulationProgram
+import Combinatorics.ContingencyTables.Machines.CorrectionValueProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleWalkProgram
 
 namespace OAI
 

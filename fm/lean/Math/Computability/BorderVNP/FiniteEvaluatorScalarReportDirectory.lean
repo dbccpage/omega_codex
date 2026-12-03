@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorControlReportMatrix
+import Computability.BorderVNP.FiniteEvaluatorControlReportMatrix
 
 /-! # Native finite matrices at the allocated owned cells -/
 

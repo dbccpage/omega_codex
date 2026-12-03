@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.NormalizedResidualOuter
-import geometry.rcd.harmonic.ScaledForcingCoefficient
+import Geometry.RCD.Coordinates.NormalizedResidualOuter
+import Geometry.RCD.Harmonic.ScaledForcingCoefficient
 
 namespace OAI
 

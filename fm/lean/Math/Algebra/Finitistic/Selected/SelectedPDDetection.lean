@@ -1,9 +1,9 @@
-import algebra.finitistic.dimension.PDResidueScalar
-import algebra.finitistic.selected.SelectedBarResolution
-import algebra.finitistic.selected.SelectedMinimalResolution
-import algebra.finitistic.dimension.PDBarDetection
-import algebra.finitistic.dimension.PDDerivedBarConsumer
-import algebra.finitistic.dimension.PDSquareZeroResidue
+import Algebra.Finitistic.Dimension.PDResidueScalar
+import Algebra.Finitistic.Selected.SelectedBarResolution
+import Algebra.Finitistic.Selected.SelectedMinimalResolution
+import Algebra.Finitistic.Dimension.PDBarDetection
+import Algebra.Finitistic.Dimension.PDDerivedBarConsumer
+import Algebra.Finitistic.Dimension.PDSquareZeroResidue
 
 namespace OAI
 noncomputable section

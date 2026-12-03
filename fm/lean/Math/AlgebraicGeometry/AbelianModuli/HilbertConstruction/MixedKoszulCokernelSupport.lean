@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MixedKoszulCokernelEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.Annihilator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MixedKoszulCokernelEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.Annihilator
 
 /-! # Mixed Koszul Cokernel Support -/
 

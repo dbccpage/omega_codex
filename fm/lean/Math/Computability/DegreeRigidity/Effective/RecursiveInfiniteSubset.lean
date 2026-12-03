@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.OracleEnumeration
+import Computability.DegreeRigidity.Computability.OracleEnumeration
 
 namespace OAI
 

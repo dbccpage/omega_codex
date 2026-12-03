@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshTraversalAction
-import computability.vpvnp.PairRefreshResidentExact
+import Computability.VPVNP.PairRefreshTraversalAction
+import Computability.VPVNP.PairRefreshResidentExact
 
 /-!
 # Exact execution of the chronological terminal refresh action

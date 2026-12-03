@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.FiniteEnumeration
-import computability.min_uncut.estimates.WeightedTestLaw
-import computability.min_uncut.encoding.QuestionEncoding
+import Computability.MinUncut.Search.FiniteEnumeration
+import Computability.MinUncut.Estimates.WeightedTestLaw
+import Computability.MinUncut.Encoding.QuestionEncoding
 
 namespace OAI
 

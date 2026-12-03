@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Module.ZLattice.Covolume
-import combinatorics.progressions.estimates.PrimitiveExtension
-import combinatorics.progressions.geometry.BoxCertificate
+import Combinatorics.Progressions.Estimates.PrimitiveExtension
+import Combinatorics.Progressions.Geometry.BoxCertificate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientCFC
-import analysis.pureness.traces.RootFunctoriality
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientCFC
+import Analysis.Pureness.Traces.RootFunctoriality
 
 namespace OAI
 noncomputable section

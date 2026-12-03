@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.character.TagFinite
-import linear_algebra.matrix_exponent.integral.upper.TagOptimized
-import linear_algebra.tensor_spectrum.TagEntropy
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.TagFinite
+import LinearAlgebra.MatrixExponent.Integral.Upper.TagOptimized
+import LinearAlgebra.TensorSpectrum.TagEntropy
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

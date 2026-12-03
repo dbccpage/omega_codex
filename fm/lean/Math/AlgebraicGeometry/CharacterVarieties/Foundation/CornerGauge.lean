@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.GeneratorGauge
+import AlgebraicGeometry.CharacterVarieties.Foundation.GeneratorGauge
 
 namespace OAI
 

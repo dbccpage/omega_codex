@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixEpsilon
+import Combinatorics.TriangleRemoval.Tracking.PrefixEpsilon
 
 namespace OAI
 

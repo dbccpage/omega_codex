@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedOriginalHeader
-import hierarchy.DescentNamedOriginalRootBanks
-import hierarchy.DescentCalendarCapturedRoots
-import hierarchy.DescentReindexedRootPageBank
+import Hierarchy.DescentNamedOriginalHeader
+import Hierarchy.DescentNamedOriginalRootBanks
+import Hierarchy.DescentCalendarCapturedRoots
+import Hierarchy.DescentReindexedRootPageBank
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

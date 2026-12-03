@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalIntrinsicPairing
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedIsogenyOrdinary
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalIntrinsicPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedIsogenyOrdinary
 
 /-! # Canonical -/
 

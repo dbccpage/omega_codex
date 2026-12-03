@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyOutput
-import combinatorics.edit_approximation.geometry.ChargedRandomMemo
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyOutput
+import Combinatorics.EditApproximation.Geometry.ChargedRandomMemo
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

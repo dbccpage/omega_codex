@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.PathBoxes
+import Geometry.KahlerSplitting.PathBoxes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.cotype.PowerGapInverse
+import Analysis.Cotype.PowerGapInverse
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.Ring

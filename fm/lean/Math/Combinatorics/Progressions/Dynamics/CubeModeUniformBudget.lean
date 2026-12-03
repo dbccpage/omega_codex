@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.AnchoredCubeResidueWidths
-import combinatorics.progressions.polynomial.ModeLogPolynomials
+import Combinatorics.Progressions.Lattices.AnchoredCubeResidueWidths
+import Combinatorics.Progressions.Polynomial.ModeLogPolynomials
 
 namespace OAI
 

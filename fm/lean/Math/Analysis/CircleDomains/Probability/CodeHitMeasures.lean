@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TaggedPointContacts
+import Analysis.CircleDomains.Selection.TaggedPointContacts
 
 namespace OAI
 

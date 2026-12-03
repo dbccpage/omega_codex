@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RealBandPhysicalPayment
+import Analysis.CircleDomains.Modulus.RealBandPhysicalPayment
 
 namespace OAI
 

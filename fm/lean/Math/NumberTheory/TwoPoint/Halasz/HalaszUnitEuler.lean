@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszUnitCorrection
-import number_theory.two_point.halasz.HalaszNearDiscrepancy
+import NumberTheory.TwoPoint.Halasz.HalaszUnitCorrection
+import NumberTheory.TwoPoint.Halasz.HalaszNearDiscrepancy
 import Mathlib.NumberTheory.EulerProduct.Basic
 
 namespace OAI

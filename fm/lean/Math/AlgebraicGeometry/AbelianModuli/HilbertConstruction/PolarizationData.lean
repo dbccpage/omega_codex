@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSheaf
 
 /-! # Polarization Data -/
 

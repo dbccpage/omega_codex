@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.CoupledDual
-import probability.perceptron.variational.UniformGrid
+import Probability.Perceptron.Variational.CoupledDual
+import Probability.Perceptron.Variational.UniformGrid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.TallyPrograms
-import computability.vpvnp.TallyConstantRoutines
+import Computability.VPVNP.TallyPrograms
+import Computability.VPVNP.TallyConstantRoutines
 
 /-! # Constant writes and clearing for packaged tally programs -/
 

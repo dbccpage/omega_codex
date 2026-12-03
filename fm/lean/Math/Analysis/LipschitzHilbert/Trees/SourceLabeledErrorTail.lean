@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledErrorFamily
-import analysis.lipschitz_hilbert.phase.SourceAngularErrorTail
+import Analysis.LipschitzHilbert.Trees.SourceLabeledErrorFamily
+import Analysis.LipschitzHilbert.Phase.SourceAngularErrorTail
 
 namespace OAI
 

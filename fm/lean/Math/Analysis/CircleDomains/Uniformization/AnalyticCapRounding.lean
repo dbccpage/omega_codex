@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.AnalyticCapShrink
-import analysis.circle_domains.sobolev.LocalSmoothExtension
+import Analysis.CircleDomains.Uniformization.AnalyticCapShrink
+import Analysis.CircleDomains.Sobolev.LocalSmoothExtension
 
 namespace OAI
 

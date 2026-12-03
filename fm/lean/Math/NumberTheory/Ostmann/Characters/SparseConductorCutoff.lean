@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SmoothMeanDecayRates
+import NumberTheory.Ostmann.Construction.SmoothMeanDecayRates
 
 namespace OAI
 

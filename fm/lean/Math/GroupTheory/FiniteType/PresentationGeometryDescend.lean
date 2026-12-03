@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.PresentationGeometry
-import group_theory.finite_type.PresentationVanKampen
+import GroupTheory.FiniteType.PresentationGeometry
+import GroupTheory.FiniteType.PresentationVanKampen
 
 namespace OAI
 

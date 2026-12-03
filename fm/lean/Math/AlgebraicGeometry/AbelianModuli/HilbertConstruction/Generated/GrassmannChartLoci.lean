@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GeneratedRankLoci
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.ChartRelations
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.DegreeAffineLifting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GeneratedRankLoci
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.ChartRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.DegreeAffineLifting
 
 /-! # Grassmann Chart Loci -/
 

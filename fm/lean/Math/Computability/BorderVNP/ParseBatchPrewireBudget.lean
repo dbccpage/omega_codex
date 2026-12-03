@@ -1,4 +1,4 @@
-import computability.border_vnp.ParseBatchPrewire
+import Computability.BorderVNP.ParseBatchPrewire
 
 /-! # Bit volume of the interior-wired physical verifier -/
 

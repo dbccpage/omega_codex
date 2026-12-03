@@ -1,5 +1,5 @@
-import probability.gamma_passage.LocalResamplingModel
-import probability.gamma_passage.ExponentialIncrement
+import Probability.GammaPassage.LocalResamplingModel
+import Probability.GammaPassage.ExponentialIncrement
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

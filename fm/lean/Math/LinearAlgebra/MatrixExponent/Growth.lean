@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.BlockRecursion
-import linear_algebra.matrix_exponent.rectangle.Bounds
+import LinearAlgebra.MatrixExponent.BlockRecursion
+import LinearAlgebra.MatrixExponent.Rectangle.Bounds
 import Mathlib.Data.Nat.Log
 
 /-!

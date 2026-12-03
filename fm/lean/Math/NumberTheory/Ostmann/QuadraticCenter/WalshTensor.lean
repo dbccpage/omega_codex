@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.WalshScalar
-import number_theory.ostmann.quadratic_center.WalshTensorMinkowski
-import number_theory.ostmann.quadratic_center.WalshTensorSplit
+import NumberTheory.Ostmann.QuadraticCenter.WalshScalar
+import NumberTheory.Ostmann.QuadraticCenter.WalshTensorMinkowski
+import NumberTheory.Ostmann.QuadraticCenter.WalshTensorSplit
 
 namespace OAI
 

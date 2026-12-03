@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.AxisReflection
+import Analysis.LienardCycles.AxisReflection
 
 namespace OAI
 

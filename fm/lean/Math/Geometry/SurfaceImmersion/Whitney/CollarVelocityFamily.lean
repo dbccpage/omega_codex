@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CollarVelocityVector
-import geometry.surface_immersion.geometry.FlatExtension
+import Geometry.SurfaceImmersion.Whitney.CollarVelocityVector
+import Geometry.SurfaceImmersion.Geometry.FlatExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.DoubleLocusChart
+import Geometry.SurfaceImmersion.Whitney.DoubleLocusChart
 
 namespace OAI
 

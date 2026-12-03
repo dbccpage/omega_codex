@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.GroundPoleLine
-import algebraic_geometry.quotients.finite_descent.PoleIdealEq
-import algebraic_geometry.quotients.finite_descent.ModuleRestrictionIs
+import AlgebraicGeometry.FormalGeometry.Completion.GroundPoleLine
+import AlgebraicGeometry.Quotients.FiniteDescent.PoleIdealEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleRestrictionIs
 
 /-! # Ground Pole Eq -/
 

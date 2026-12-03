@@ -1,5 +1,5 @@
-import analysis.laughlin.fock.OrbitIntegration
-import analysis.laughlin.four_body.UniformTransfer
+import Analysis.Laughlin.Fock.OrbitIntegration
+import Analysis.Laughlin.FourBody.UniformTransfer
 
 namespace OAI
 

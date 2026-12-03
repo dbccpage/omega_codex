@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.projection.SlicePoint
-import algebraic_geometry.cycle_class.thom.projection.SliceNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Projection.SlicePoint
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceNeighborhood
 
 /-! # Projection Slice Thom Point -/
 

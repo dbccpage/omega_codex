@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterSingleton
-import computability.border_vnp.CubeScatterStreams
-import computability.border_vnp.RoutingISAOrdinaryCost
+import Computability.BorderVNP.CubeScatterSingleton
+import Computability.BorderVNP.CubeScatterStreams
+import Computability.BorderVNP.RoutingISAOrdinaryCost
 
 /-! # Complete singleton callback and uniqueness of the physical guess trace -/
 

@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.WeakCayleyReconstruction
-import representation_theory.weil.adelic_splitting.WeakCayleyCoefficients
-import representation_theory.weil.adelic_splitting.NonarchimedeanFourier
-import representation_theory.weil.unitary_splitting.LocalTest
+import RepresentationTheory.Weil.AdelicSplitting.WeakCayleyReconstruction
+import RepresentationTheory.Weil.AdelicSplitting.WeakCayleyCoefficients
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanFourier
+import RepresentationTheory.Weil.UnitarySplitting.LocalTest
 
 /-! # Weak Cayley Bound -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Straight-line address instructions and the unary address encoding used at a
 callable fragment's ordinary entry. Every address instruction preserves the scalar bank. -/

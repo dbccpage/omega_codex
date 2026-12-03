@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.IntegralDimension
+import AlgebraicGeometry.SheafCohomology.Projective.IntegralDimension
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.RingTheory.NoetherNormalization
 import Mathlib.RingTheory.KrullDimension.Polynomial

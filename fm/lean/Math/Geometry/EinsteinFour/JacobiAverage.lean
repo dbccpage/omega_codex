@@ -1,5 +1,5 @@
-import geometry.einstein_four.ReferenceCompression
-import geometry.einstein_four.SineAverage
+import Geometry.EinsteinFour.ReferenceCompression
+import Geometry.EinsteinFour.SineAverage
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 
 namespace OAI

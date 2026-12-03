@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SimplicityEnergyDensity
-import geometry.nodal_sets.elliptic.CompactWeightedDivergenceIntegral
+import Geometry.NodalSets.Charts.SimplicityEnergyDensity
+import Geometry.NodalSets.Elliptic.CompactWeightedDivergenceIntegral
 
 namespace OAI
 

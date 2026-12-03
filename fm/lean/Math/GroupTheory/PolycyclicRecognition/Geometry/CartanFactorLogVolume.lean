@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanLogRegionVolume
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLogRegionVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.entropy.DensityConvergence
+import Geometry.WeakHessian.Entropy.DensityConvergence
 
 namespace OAI
 

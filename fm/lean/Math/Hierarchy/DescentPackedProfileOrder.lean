@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedInputNumber
-import hierarchy.DescentTerminalPairedOrders
+import Hierarchy.DescentPackedInputNumber
+import Hierarchy.DescentTerminalPairedOrders
 
 namespace OAI
 /-! # Rank every input profile by its actual pre-profile key, host, group and local unit -/

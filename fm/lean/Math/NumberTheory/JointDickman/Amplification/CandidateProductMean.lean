@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RegularizedProductWeight
-import number_theory.joint_dickman.probability.SubsetKernelProductLaw
+import NumberTheory.JointDickman.Amplification.RegularizedProductWeight
+import NumberTheory.JointDickman.Probability.SubsetKernelProductLaw
 
 namespace OAI
 

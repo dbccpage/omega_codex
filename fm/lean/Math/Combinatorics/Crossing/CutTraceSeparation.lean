@@ -1,4 +1,4 @@
-import combinatorics.crossing.CutVertexAvoidance
+import Combinatorics.Crossing.CutVertexAvoidance
 
 namespace OAI
 

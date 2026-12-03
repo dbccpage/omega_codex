@@ -1,4 +1,4 @@
-import topology.coarse_assembly.Definitions
+import Topology.CoarseAssembly.Definitions
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 
 namespace OAI

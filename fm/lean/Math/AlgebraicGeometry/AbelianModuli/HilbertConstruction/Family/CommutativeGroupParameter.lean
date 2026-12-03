@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.BaseChangeEquations
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProperEquationParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.BaseChangeEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProperEquationParameters
 
 /-! # Commutative Group Parameter -/
 

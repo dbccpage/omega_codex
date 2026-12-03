@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.InhomogeneousCircuit
+import Combinatorics.PolynomialVacuum.Algebra.InhomogeneousCircuit
 
 namespace OAI
 

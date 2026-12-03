@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochTangent
+import Computability.BorderVNP.ShortenEpochTangent
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-!

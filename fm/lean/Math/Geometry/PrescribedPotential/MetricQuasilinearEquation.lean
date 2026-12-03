@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiConnection
-import geometry.prescribed_potential.CalabiRicciContraction
+import Geometry.PrescribedPotential.CalabiConnection
+import Geometry.PrescribedPotential.CalabiRicciContraction
 
 namespace OAI
 

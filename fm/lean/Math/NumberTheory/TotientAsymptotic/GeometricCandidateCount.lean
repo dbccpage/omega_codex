@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.GeometricSuffixMass
-import number_theory.totient_asymptotic.CandidateUpperCount
-import number_theory.totient_asymptotic.LocalPrimeGrid
-import number_theory.totient_asymptotic.TailProductBounds
+import NumberTheory.TotientAsymptotic.GeometricSuffixMass
+import NumberTheory.TotientAsymptotic.CandidateUpperCount
+import NumberTheory.TotientAsymptotic.LocalPrimeGrid
+import NumberTheory.TotientAsymptotic.TailProductBounds
 
 namespace OAI
 

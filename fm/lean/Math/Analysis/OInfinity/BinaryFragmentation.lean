@@ -1,4 +1,4 @@
-import analysis.o_infinity.JointCycleIdentity
+import Analysis.OInfinity.JointCycleIdentity
 
 namespace OAI
 

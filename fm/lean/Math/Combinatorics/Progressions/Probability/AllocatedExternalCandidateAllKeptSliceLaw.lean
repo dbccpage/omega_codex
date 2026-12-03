@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateDenseSliceInput
-import combinatorics.progressions.estimates.PreparedRelativeFinalPower
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateDenseSliceInput
+import Combinatorics.Progressions.Estimates.PreparedRelativeFinalPower
 
 namespace OAI
 

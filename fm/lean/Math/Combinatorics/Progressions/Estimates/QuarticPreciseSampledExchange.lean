@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.MixedPairPartitionKernel
+import Combinatorics.Progressions.Linear.MixedPairPartitionKernel
 
 namespace OAI
 

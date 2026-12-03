@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ProjectedMass
+import NumberTheory.TotientAsymptotic.ProjectedMass
 
 namespace OAI
 

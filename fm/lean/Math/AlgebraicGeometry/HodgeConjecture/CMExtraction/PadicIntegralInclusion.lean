@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.theta.IntegralAdeles
-import algebraic_geometry.hodge_conjecture.cm_extraction.DenseIntegralSubrings
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Theta.IntegralAdeles
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DenseIntegralSubrings
 
 /-! # Padic Integral Inclusion -/
 

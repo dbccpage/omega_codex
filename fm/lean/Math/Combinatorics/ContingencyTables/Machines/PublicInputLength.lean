@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.AlgorithmStatements
+import Combinatorics.ContingencyTables.AlgorithmStatements
 import Mathlib.Data.Nat.Size
 
 namespace OAI

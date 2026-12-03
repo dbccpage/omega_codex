@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SignedTensorGradeProduct
-import combinatorics.chromatic.shuffle.UnitalTensorGradeInclusion
-import combinatorics.chromatic.walls.DirectSumBilinear
+import Combinatorics.Chromatic.Shuffle.SignedTensorGradeProduct
+import Combinatorics.Chromatic.Shuffle.UnitalTensorGradeInclusion
+import Combinatorics.Chromatic.Walls.DirectSumBilinear
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireCausalTape
-import hierarchy.ProtocolRAMCalendarMarketFrame
+import Hierarchy.TaggedWireCausalTape
+import Hierarchy.ProtocolRAMCalendarMarketFrame
 
 namespace OAI
 /-! # The original raw selector pages are read in increasing event order -/

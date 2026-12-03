@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteDyadicMartingale
-import analysis.markov_type.DyadicTree
+import Analysis.MarkovType.FiniteDyadicMartingale
+import Analysis.MarkovType.DyadicTree
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

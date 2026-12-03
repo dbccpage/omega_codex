@@ -1,4 +1,4 @@
-import combinatorics.clique_free.FiniteEntropy
+import Combinatorics.CliqueFree.FiniteEntropy
 
 namespace OAI
 

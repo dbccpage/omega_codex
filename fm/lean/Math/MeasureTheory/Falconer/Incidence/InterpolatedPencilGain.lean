@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.InterpolatedIncidence
-import measure_theory.falconer.geometry.ProjectionSampleBudget
+import MeasureTheory.Falconer.Incidence.InterpolatedIncidence
+import MeasureTheory.Falconer.Geometry.ProjectionSampleBudget
 
 namespace OAI
 

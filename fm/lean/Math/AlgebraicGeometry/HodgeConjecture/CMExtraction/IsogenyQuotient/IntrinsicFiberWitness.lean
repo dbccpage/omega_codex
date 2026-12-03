@@ -1,12 +1,12 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELUniversalFunctions
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PolarizationAdapter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.HeckeTargets
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsPerfectKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.MorphismKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Stability
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TotalParameters
-import algebraic_geometry.pel_moduli.integral_model.pel.Has
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELUniversalFunctions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PolarizationAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.HeckeTargets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsPerfectKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.MorphismKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Stability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TotalParameters
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Has
 
 /-! # Intrinsic Fiber Witness -/
 

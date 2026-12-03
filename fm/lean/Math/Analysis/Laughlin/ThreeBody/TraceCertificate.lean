@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.ErrorCertificate
-import analysis.laughlin.three_body.Radical
-import analysis.laughlin.three_body.TraceLimit
+import Analysis.Laughlin.FourBody.ErrorCertificate
+import Analysis.Laughlin.ThreeBody.Radical
+import Analysis.Laughlin.ThreeBody.TraceLimit
 
 namespace OAI
 

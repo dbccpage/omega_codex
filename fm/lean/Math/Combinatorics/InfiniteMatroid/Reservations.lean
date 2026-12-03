@@ -1,4 +1,4 @@
-import combinatorics.infinite_matroid.DensityIdeal
+import Combinatorics.InfiniteMatroid.DensityIdeal
 
 namespace OAI
 

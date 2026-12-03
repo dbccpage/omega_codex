@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsSchedule
+import Computability.VPVNP.CompressorRecordsSchedule
 
 /-!
 # Online controller for repeated descriptor phases

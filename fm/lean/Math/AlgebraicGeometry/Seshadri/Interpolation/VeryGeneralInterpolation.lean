@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.configurations.Configurations
-import algebraic_geometry.seshadri.jets.JetOpenConfigurations
-import algebraic_geometry.seshadri.geometry.EtaleAffineTest
+import AlgebraicGeometry.Seshadri.Configurations.Configurations
+import AlgebraicGeometry.Seshadri.Jets.JetOpenConfigurations
+import AlgebraicGeometry.Seshadri.Geometry.EtaleAffineTest
 
 namespace OAI
 

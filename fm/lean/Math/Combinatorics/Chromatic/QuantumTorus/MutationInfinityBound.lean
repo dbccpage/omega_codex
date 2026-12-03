@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutationDegreeBound
-import combinatorics.chromatic.walls.LaurentCompletion
+import Combinatorics.Chromatic.GradedAlgebra.MutationDegreeBound
+import Combinatorics.Chromatic.Walls.LaurentCompletion
 
 namespace OAI
 

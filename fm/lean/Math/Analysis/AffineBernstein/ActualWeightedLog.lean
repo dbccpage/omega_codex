@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.ActualTubeWeights
-import analysis.affine_bernstein.BaseLogIdentity
-import analysis.affine_bernstein.ActualWeightedBase
+import Analysis.AffineBernstein.ActualTubeWeights
+import Analysis.AffineBernstein.BaseLogIdentity
+import Analysis.AffineBernstein.ActualWeightedBase
 
 namespace OAI
 

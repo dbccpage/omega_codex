@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPointerGather
+import Hierarchy.DescentTerminalPointerGather
 
 namespace OAI
 /-! # The absolute preceding stage pages read by each terminal pointer pass -/

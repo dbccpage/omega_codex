@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryChartCover
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryChartCover
 
 namespace OAI
 

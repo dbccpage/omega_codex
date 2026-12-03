@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralTransform
-import algebraic_geometry.hodge_conjecture.cm_extraction.PadicIntegralHaar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralTransform
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PadicIntegralHaar
 
 /-! # Positive Minuscule Values -/
 

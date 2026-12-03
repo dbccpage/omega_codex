@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.LocalPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ClosedFamilyPullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.LocalPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ClosedFamilyPullbacks
 
 /-! # Relative Local Polynomial -/
 

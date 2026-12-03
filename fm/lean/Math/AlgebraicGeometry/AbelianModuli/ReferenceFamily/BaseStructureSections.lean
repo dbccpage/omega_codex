@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.SchemeModuleBaseBasic
-import algebraic_geometry.sheaf_cohomology.projective.Invertible
+import AlgebraicGeometry.SheafCohomology.Cech.SchemeModuleBaseBasic
+import AlgebraicGeometry.SheafCohomology.Projective.Invertible
 
 /-! # Base Structure Sections -/
 

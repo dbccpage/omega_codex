@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.FiniteKernels
-import combinatorics.ramsey_five.entropy.SubsetDeficit
+import Combinatorics.RamseyFive.Entropy.FiniteKernels
+import Combinatorics.RamseyFive.Entropy.SubsetDeficit
 
 namespace OAI
 

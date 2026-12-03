@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.frame.SchemeClassification
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SchemeClassification
 
 /-! # Scheme Naturality -/
 

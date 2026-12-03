@@ -1,5 +1,5 @@
-import analysis.mahler.ConformalInjectivity
-import analysis.mahler.AngularStrip
+import Analysis.Mahler.ConformalInjectivity
+import Analysis.Mahler.AngularStrip
 import Mathlib.Analysis.Complex.CauchyIntegral
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingFusionEnergy
-import computability.border_vnp.CrossingRate
+import Computability.BorderVNP.CrossingFusionEnergy
+import Computability.BorderVNP.CrossingRate
 
 /-!
 # The width of the fused cut

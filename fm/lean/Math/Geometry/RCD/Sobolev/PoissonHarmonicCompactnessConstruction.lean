@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialMixedLimit
-import geometry.rcd.sobolev.MeasuredSmoothTestLimits
+import Geometry.RCD.Harmonic.RadialMixedLimit
+import Geometry.RCD.Sobolev.MeasuredSmoothTestLimits
 
 namespace OAI
 

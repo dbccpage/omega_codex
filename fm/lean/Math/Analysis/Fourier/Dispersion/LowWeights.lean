@@ -1,4 +1,4 @@
-import analysis.fourier.dispersion.Kernel
+import Analysis.Fourier.Dispersion.Kernel
 
 open OAI.Analysis.Fourier.Wave
 

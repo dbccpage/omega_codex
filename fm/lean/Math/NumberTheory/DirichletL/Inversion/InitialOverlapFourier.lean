@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.DescentProfiles
-import number_theory.dirichlet_l.descent.Marks
+import NumberTheory.DirichletL.Descent.DescentProfiles
+import NumberTheory.DirichletL.Descent.Marks
 
 namespace OAI
 

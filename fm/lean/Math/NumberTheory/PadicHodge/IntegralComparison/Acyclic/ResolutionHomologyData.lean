@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ext.ZeroKernels
-import number_theory.padic_hodge.integral_comparison.ext.ZeroCokernel
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroKernels
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ZeroCokernel
 
 /-! # Resolution Homology Data -/
 

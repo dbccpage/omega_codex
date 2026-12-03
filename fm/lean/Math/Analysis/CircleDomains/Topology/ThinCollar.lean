@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ReciprocalGridSelection
-import analysis.circle_domains.topology.CollarExtension
+import Analysis.CircleDomains.Transfer.ReciprocalGridSelection
+import Analysis.CircleDomains.Topology.CollarExtension
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.MetricSpace.Thickening
 

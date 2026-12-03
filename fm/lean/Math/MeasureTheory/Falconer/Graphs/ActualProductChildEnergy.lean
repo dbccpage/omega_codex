@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.ActualProductGraphAssembly
-import measure_theory.falconer.graphs.ProductEnergyTransfer
+import MeasureTheory.Falconer.Graphs.ActualProductGraphAssembly
+import MeasureTheory.Falconer.Graphs.ProductEnergyTransfer
 
 namespace OAI
 

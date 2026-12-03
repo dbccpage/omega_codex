@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ProEtale
-import number_theory.padic_hodge.integral_comparison.Cohomology
-import number_theory.padic_hodge.integral_comparison.frobenius.Geometry
+import NumberTheory.PadicHodge.IntegralComparison.ProEtale
+import NumberTheory.PadicHodge.IntegralComparison.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Geometry
 
 /-! # Frobenius -/
 

@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.RealBilinearFourier
+import RepresentationTheory.Weil.UnitarySplitting.RealBilinearFourier
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-! # Real Linear Haar Integral -/

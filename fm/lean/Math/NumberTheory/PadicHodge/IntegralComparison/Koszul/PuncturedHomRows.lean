@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.PuncturedHomotopy
-import number_theory.padic_hodge.integral_comparison.cochain.HomAcyclicProducts
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.PuncturedHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomAcyclicProducts
 
 /-! # Punctured Hom Rows -/
 

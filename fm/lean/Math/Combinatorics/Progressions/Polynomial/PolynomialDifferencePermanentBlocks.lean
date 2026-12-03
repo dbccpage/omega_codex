@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ModularMultilinearAffineCost
+import Combinatorics.Progressions.Lattices.ModularMultilinearAffineCost
 
 namespace OAI
 

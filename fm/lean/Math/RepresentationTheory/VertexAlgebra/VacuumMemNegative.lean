@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.FiniteSums
+import RepresentationTheory.VertexAlgebra.FiniteSums
 
 namespace OAI
 

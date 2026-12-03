@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialHolder
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialHolder
 import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
 
 namespace OAI

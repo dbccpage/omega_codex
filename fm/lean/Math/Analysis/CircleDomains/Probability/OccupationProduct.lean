@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CodeLawMeasures
+import Analysis.CircleDomains.Probability.CodeLawMeasures
 import Mathlib.MeasureTheory.Measure.FiniteMeasure
 
 namespace OAI

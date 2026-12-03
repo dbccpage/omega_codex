@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentBaseOverload
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentBaseOverload
 
 namespace OAI
 /-! # Identifying the same layout estimator on block words and binary vectors -/

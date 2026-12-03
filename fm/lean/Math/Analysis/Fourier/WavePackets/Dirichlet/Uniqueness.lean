@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PeriodicDirichletAssembly
-import analysis.fourier.wave_packets.dirichlet.Barriers
+import Analysis.Fourier.WavePackets.PeriodicDirichletAssembly
+import Analysis.Fourier.WavePackets.Dirichlet.Barriers
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

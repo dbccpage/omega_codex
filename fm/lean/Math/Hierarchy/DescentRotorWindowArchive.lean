@@ -1,9 +1,9 @@
-import hierarchy.DescentRotorWindowSize
-import hierarchy.DescentRotorWindowTicketRead
-import hierarchy.DescentReservationHeader
-import hierarchy.DescentPackedRotorMatrix
-import hierarchy.DescentPackedReservationColumn
-import hierarchy.DescentFallbackPeriodRun
+import Hierarchy.DescentRotorWindowSize
+import Hierarchy.DescentRotorWindowTicketRead
+import Hierarchy.DescentReservationHeader
+import Hierarchy.DescentPackedRotorMatrix
+import Hierarchy.DescentPackedReservationColumn
+import Hierarchy.DescentFallbackPeriodRun
 
 namespace OAI
 /-! # One chronological gather of old signed words, inverse GL comparisons and shared host data -/

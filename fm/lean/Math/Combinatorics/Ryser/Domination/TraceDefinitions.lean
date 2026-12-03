@@ -1,4 +1,4 @@
-import combinatorics.ryser.domination.Basic
+import Combinatorics.Ryser.Domination.Basic
 
 namespace OAI
 

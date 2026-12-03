@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.BarycentricFlags
+import Analysis.SphereIsometry.BarycentricFlags
 
 namespace OAI
 

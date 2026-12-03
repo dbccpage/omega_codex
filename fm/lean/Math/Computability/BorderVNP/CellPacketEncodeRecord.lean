@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketEncodeInner
+import Computability.BorderVNP.CellPacketEncodeInner
 
 /-! # One physical source load and one complete generator record -/
 

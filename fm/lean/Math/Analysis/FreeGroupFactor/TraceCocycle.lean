@@ -1,4 +1,4 @@
-import analysis.free_group_factor.NCPolynomial
+import Analysis.FreeGroupFactor.NCPolynomial
 
 namespace OAI
 

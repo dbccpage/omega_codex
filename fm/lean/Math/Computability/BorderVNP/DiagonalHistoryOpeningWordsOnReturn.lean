@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarLookupOpeningWords
+import Computability.BorderVNP.DiagonalCalendarLookupOpeningWords
 
 /-! # The installed opening words at a rebanked site -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothZeroFactor
+import Geometry.SurfaceImmersion.Correction.SmoothZeroFactor
 
 namespace OAI
 

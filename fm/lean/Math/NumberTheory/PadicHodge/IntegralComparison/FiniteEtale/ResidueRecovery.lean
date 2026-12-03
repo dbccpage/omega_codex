@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.ResidueRecoveryData
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalSectionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ResidueRecoveryData
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalSectionCoordinates
 
 /-! # Residue Recovery -/
 

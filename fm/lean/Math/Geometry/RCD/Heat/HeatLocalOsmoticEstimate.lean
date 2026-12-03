@@ -1,7 +1,7 @@
-import geometry.rcd.heat.HeatLocalizedLiYau
-import geometry.rcd.heat.HeatProductSourceCancellation
-import geometry.rcd.heat.OsmoticEnergyAlgebra
-import geometry.rcd.heat.BoundedHeatSobolevData
+import Geometry.RCD.Heat.HeatLocalizedLiYau
+import Geometry.RCD.Heat.HeatProductSourceCancellation
+import Geometry.RCD.Heat.OsmoticEnergyAlgebra
+import Geometry.RCD.Heat.BoundedHeatSobolevData
 
 namespace OAI
 

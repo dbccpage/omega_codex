@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.ComplexHessian
-import geometry.prescribed_potential.CutoffHigher
-import geometry.prescribed_ricci.UniformSchwartz
+import Geometry.PrescribedPotential.ComplexHessian
+import Geometry.PrescribedPotential.CutoffHigher
+import Geometry.PrescribedRicci.UniformSchwartz
 
 namespace OAI
 

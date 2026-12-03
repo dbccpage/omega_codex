@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_overgroups.RingAssemblyTools
-import group_theory.simple_overgroups.SourceModel
+import GroupTheory.SimpleOvergroups.RingAssemblyTools
+import GroupTheory.SimpleOvergroups.SourceModel
 
 namespace OAI
 

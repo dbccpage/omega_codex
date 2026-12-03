@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.QuadraticCoeff
+import Probability.SKGap.Localization.QuadraticCoeff
 
 namespace OAI
 

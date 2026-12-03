@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.MillsLog
+import Geometry.Convex.GeneralMahler.MillsLog
 
 namespace OAI
 /-! §01 the primary profiles and their identities. -/

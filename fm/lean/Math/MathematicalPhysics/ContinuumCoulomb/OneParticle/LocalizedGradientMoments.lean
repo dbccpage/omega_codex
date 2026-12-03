@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarGradientMoments
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCoulombTranslation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarGradientMoments
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCoulombTranslation
 
 namespace OAI
 

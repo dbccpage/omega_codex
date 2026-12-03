@@ -1,6 +1,6 @@
-import computability.depth_three.TapeInitialization
-import computability.depth_three.TapeParametersBound
-import computability.depth_three.TapeInputGuard
+import Computability.DepthThree.TapeInitialization
+import Computability.DepthThree.TapeParametersBound
+import Computability.DepthThree.TapeInputGuard
 
 namespace OAI
 

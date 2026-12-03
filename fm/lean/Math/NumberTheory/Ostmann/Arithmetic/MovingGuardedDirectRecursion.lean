@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingDirectRecursion
+import NumberTheory.Ostmann.Arithmetic.MovingDirectRecursion
 
 namespace OAI
 

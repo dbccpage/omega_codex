@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NegativeRayDescent
+import GroupTheory.PolycyclicRecognition.Algebra.NegativeRayDescent
 import Mathlib.Algebra.Group.Submonoid.Membership
 
 namespace OAI

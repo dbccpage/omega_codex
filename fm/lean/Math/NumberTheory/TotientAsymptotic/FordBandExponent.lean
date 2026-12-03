@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.FordStateIteration
+import NumberTheory.TotientAsymptotic.FordStateIteration
 
 namespace OAI
 

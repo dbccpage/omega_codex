@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FarComparableSplit
+import MeasureTheory.Falconer.Estimates.FarComparableSplit
 
 namespace OAI
 

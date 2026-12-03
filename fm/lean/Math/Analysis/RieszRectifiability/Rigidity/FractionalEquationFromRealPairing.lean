@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.HeightEnergyPairingIdentity
-import analysis.riesz_rectifiability.kernel.ComplexPairingRealComponents
+import Analysis.RieszRectifiability.Kernel.HeightEnergyPairingIdentity
+import Analysis.RieszRectifiability.Kernel.ComplexPairingRealComponents
 
 namespace OAI
 

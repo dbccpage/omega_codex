@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.analysis.MaskHermite
+import Computability.MinUncut.Analysis.MaskHermite
 
 namespace OAI
 

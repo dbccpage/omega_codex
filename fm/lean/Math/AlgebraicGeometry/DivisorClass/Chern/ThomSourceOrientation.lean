@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ThomOrientationSheaf
-import algebraic_geometry.divisor_class.chern.rational.SheafZeroIso
-import algebraic_geometry.hodge_conjecture.degree_two.SingularSheafPullback
+import AlgebraicGeometry.DivisorClass.Chern.ThomOrientationSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SheafZeroIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingularSheafPullback
 
 /-! # Thom Source Orientation -/
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.MixedWordIdeal
-import group_theory.polycyclic_recognition.geometry.WeightSpaceWordSpan
-import group_theory.polycyclic_recognition.geometry.CartanWordModel
+import GroupTheory.PolycyclicRecognition.Algebra.MixedWordIdeal
+import GroupTheory.PolycyclicRecognition.Geometry.WeightSpaceWordSpan
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordModel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.Metric
+import Geometry.IsometricImmersion.Metric
 import Mathlib.Algebra.Order.Star.Real
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.FieldSimp

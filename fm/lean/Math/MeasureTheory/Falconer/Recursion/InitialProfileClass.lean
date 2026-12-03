@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.UniformProfileGain
+import MeasureTheory.Falconer.Recursion.UniformProfileGain
 
 namespace OAI
 

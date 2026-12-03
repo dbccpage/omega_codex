@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Product
+import Computability.IntegerMultiplication.Code.Product
 import Mathlib.Algebra.Order.BigOperators.Group.List
 
 namespace OAI

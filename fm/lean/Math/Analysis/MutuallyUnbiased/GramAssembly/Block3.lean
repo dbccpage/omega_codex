@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.gram_assembly.Block3Part22
-import analysis.mutually_unbiased.gram_assembly.FiniteSums
+import Analysis.MutuallyUnbiased.GramAssembly.Block3Part22
+import Analysis.MutuallyUnbiased.GramAssembly.FiniteSums
 
 namespace OAI
 

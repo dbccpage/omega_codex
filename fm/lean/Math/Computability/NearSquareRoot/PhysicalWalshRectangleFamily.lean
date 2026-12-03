@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshRectangleRouter
-import computability.near_square_root.ScheduleGeneratorStage
+import Computability.NearSquareRoot.PhysicalWalshRectangleRouter
+import Computability.NearSquareRoot.ScheduleGeneratorStage
 
 /-! # Jointly compiling the same supplied rectangle source at arbitrary position reserves -/
 

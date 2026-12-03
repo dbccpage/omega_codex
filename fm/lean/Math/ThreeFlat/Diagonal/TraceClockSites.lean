@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceAdjacent
+import ThreeFlat.Diagonal.TraceAdjacent
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Algebra.BigOperators.Fin
 

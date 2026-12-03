@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.NonzeroFiber
-import algebraic_geometry.stable_coordinate.IteratedQuotient
-import algebraic_geometry.stable_coordinate.QuotientTransport
+import AlgebraicGeometry.StableCoordinate.NonzeroFiber
+import AlgebraicGeometry.StableCoordinate.IteratedQuotient
+import AlgebraicGeometry.StableCoordinate.QuotientTransport
 
 namespace OAI
 

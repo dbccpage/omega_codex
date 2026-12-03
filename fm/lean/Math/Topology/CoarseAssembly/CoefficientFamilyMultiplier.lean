@@ -1,4 +1,4 @@
-import topology.coarse_assembly.FamilyEmbeddingIndependence
+import Topology.CoarseAssembly.FamilyEmbeddingIndependence
 
 namespace OAI
 

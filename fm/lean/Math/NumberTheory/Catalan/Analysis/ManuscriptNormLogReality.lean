@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import Mathlib.Tactic.Ring
-import number_theory.catalan.energy.BarrierFinitePotentialRat
+import NumberTheory.Catalan.Energy.BarrierFinitePotentialRat
 
 namespace OAI
 

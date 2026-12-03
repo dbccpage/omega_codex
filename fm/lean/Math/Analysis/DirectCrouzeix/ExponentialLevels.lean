@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.AnalyticCharts
+import Analysis.DirectCrouzeix.AnalyticCharts
 
 namespace OAI
 

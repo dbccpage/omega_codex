@@ -1,5 +1,5 @@
-import geometry.nikodym.chart.Radius
-import geometry.nikodym.chart.Measure
+import Geometry.Nikodym.Chart.Radius
+import Geometry.Nikodym.Chart.Measure
 
 open OAI.Analysis.Fourier.Wave
 

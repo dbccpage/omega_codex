@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationTerminalSplice
-import computability.vpvnp.PairSimulationFinalBitWorker
+import Computability.VPVNP.PairSimulationTerminalSplice
+import Computability.VPVNP.PairSimulationFinalBitWorker
 
 /-!
 # Native histories of the terminal shared-bit worker

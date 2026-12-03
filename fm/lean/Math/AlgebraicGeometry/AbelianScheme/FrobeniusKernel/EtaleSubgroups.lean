@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 
 /-! # Etale Subgroups -/

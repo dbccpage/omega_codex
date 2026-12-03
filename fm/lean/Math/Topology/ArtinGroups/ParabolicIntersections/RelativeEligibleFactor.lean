@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.RelativeEligibleWithin
-import topology.artin_groups.parabolic_intersections.PointedResidueAllowed
-import topology.artin_groups.realizations.DeligneRankBound
-import topology.artin_groups.harmonic.BinaryProductBoundary
+import Topology.ArtinGroups.ParabolicIntersections.RelativeEligibleWithin
+import Topology.ArtinGroups.ParabolicIntersections.PointedResidueAllowed
+import Topology.ArtinGroups.Realizations.DeligneRankBound
+import Topology.ArtinGroups.Harmonic.BinaryProductBoundary
 
 namespace OAI
 

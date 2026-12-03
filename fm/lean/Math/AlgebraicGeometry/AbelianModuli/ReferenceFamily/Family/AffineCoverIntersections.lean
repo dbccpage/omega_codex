@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.OpenDiagram
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.OpenDiagram
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Affine Cover Intersections -/

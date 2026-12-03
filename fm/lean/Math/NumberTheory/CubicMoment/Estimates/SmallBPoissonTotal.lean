@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmallBPoissonDyadic
-import number_theory.cubic_moment.estimates.SmallBUnboundedTail
-import number_theory.cubic_moment.estimates.SmallBPoissonScale
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonDyadic
+import NumberTheory.CubicMoment.Estimates.SmallBUnboundedTail
+import NumberTheory.CubicMoment.Estimates.SmallBPoissonScale
 
 namespace OAI
 

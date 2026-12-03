@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.CoefficientTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.CoefficientTopology
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Coefficient Vector Coordinates -/

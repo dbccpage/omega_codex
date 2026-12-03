@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReservedGeometryClock
-import computability.border_vnp.PackedFrozenNativePort
+import Computability.BorderVNP.DiagonalReservedGeometryClock
+import Computability.BorderVNP.PackedFrozenNativePort
 
 /-! # The physical word clock available to the selected public output frame -/
 

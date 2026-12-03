@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.OrbitInvariance
-import analysis.irrational_rotation.rotation.WeightedShiftPowers
+import Analysis.IrrationalRotation.Analysis.OrbitInvariance
+import Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

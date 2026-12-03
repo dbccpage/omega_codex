@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.modeled.BoundaryCoefficientNeighborhood
-import algebraic_geometry.resolution.blowups.boundary.CoefficientOpenComposition
-import algebraic_geometry.resolution.blowups.LocalBoundaryProperty
+import AlgebraicGeometry.Resolution.Blowups.Modeled.BoundaryCoefficientNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CoefficientOpenComposition
+import AlgebraicGeometry.Resolution.Blowups.LocalBoundaryProperty
 
 /-! # Local Boundary Coefficient Neighborhood -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.exterior.Continuation
+import MathematicalPhysics.Transonic.Exterior.Continuation
 
 namespace OAI
 

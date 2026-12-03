@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.ProjectiveTransport
+import Combinatorics.SharpRamsey.Geometry.ProjectiveTransport
 
 namespace OAI
 

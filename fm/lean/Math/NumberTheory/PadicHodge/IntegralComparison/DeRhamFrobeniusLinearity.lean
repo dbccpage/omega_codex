@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.FieldFrobenius
-import algebraic_geometry.crystalline.cohomology.DeRhamPresentationTo
+import NumberTheory.PadicHodge.IntegralComparison.Finite.FieldFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPresentationTo
 
 /-! # De Rham Frobenius Linearity -/
 

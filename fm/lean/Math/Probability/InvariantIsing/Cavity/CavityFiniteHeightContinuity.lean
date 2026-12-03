@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteCascadeBlock
-import probability.invariant_ising.spectral.SpectralDensityContinuity
+import Probability.InvariantIsing.Cavity.CavityFiniteCascadeBlock
+import Probability.InvariantIsing.Spectral.SpectralDensityContinuity
 
 namespace OAI
 

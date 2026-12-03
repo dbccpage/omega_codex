@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.metrics.PatchTensorRestriction
+import Geometry.IsometricImmersion.Metrics.PatchTensorRestriction
 
 namespace OAI
 

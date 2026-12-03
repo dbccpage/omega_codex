@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorCubeSeries
-import number_theory.cubic_moment.estimates.CubeUniformError
+import NumberTheory.CubicMoment.Estimates.DivisorCubeSeries
+import NumberTheory.CubicMoment.Estimates.CubeUniformError
 
 namespace OAI
 

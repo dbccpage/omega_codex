@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.PositiveDistancePoisson
-import geometry.rcd.coordinates.NormalizedPoissonEstimates
-import geometry.rcd.coordinates.NormalizedTorsion
+import Geometry.RCD.Sobolev.PositiveDistancePoisson
+import Geometry.RCD.Coordinates.NormalizedPoissonEstimates
+import Geometry.RCD.Coordinates.NormalizedTorsion
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityFreshReplacement
-import probability.perceptron.cavity.CavityNormalizedIncrement
-import probability.perceptron.cavity.CavityProductLaw
+import Probability.Perceptron.Cavity.CavityFreshReplacement
+import Probability.Perceptron.Cavity.CavityNormalizedIncrement
+import Probability.Perceptron.Cavity.CavityProductLaw
 
 namespace OAI
 

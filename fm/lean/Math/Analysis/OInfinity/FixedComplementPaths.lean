@@ -1,4 +1,4 @@
-import analysis.o_infinity.ShrinkPaths
+import Analysis.OInfinity.ShrinkPaths
 
 namespace OAI
 

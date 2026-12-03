@@ -1,7 +1,7 @@
-import three_flat.diagonal.CompressorBitOrigins
-import three_flat.diagonal.CompressorChildBits
-import three_flat.diagonal.CompressorResidentInput
-import three_flat.diagonal.CompressorOpsMap
+import ThreeFlat.Diagonal.CompressorBitOrigins
+import ThreeFlat.Diagonal.CompressorChildBits
+import ThreeFlat.Diagonal.CompressorResidentInput
+import ThreeFlat.Diagonal.CompressorOpsMap
 
 namespace OAI
 /-! # Physical source half of a bit on an arbitrary old shrinking-stage arc -/

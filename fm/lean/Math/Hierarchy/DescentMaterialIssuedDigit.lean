@@ -1,6 +1,6 @@
-import hierarchy.DescentSignedBitCeiling
-import hierarchy.DescentMaterialDigitSpace
-import hierarchy.DescentPhysicalSignedFormat
+import Hierarchy.DescentSignedBitCeiling
+import Hierarchy.DescentMaterialDigitSpace
+import Hierarchy.DescentPhysicalSignedFormat
 
 namespace OAI
 /-! # The signed group retile reads the true old donor pitch without an extra setup -/

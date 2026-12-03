@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.CohomologyEulerAdditivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.CohomologyBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.CohomologyEulerAdditivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.CohomologyBound
 
 /-! # Cohomology Euler Additivity -/
 

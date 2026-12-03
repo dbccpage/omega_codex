@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.SingletonPairs
-import representation_theory.universal_square.specht.FlagColumns
-import representation_theory.universal_square.specht.ZeroColumns
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.SingletonPairs
+import RepresentationTheory.UniversalSquare.Specht.FlagColumns
+import RepresentationTheory.UniversalSquare.Specht.ZeroColumns
 
 namespace OAI
 

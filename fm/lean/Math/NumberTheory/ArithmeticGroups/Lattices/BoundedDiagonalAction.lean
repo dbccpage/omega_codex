@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.IntegerWeightDerivation
-import number_theory.arithmetic_groups.lattices.BoundedNilpotentAction
-import number_theory.arithmetic_groups.lattices.BoundedMonomialBasis
-import number_theory.arithmetic_groups.lattices.EigenbasisSemisimple
+import NumberTheory.ArithmeticGroups.Lattices.IntegerWeightDerivation
+import NumberTheory.ArithmeticGroups.Lattices.BoundedNilpotentAction
+import NumberTheory.ArithmeticGroups.Lattices.BoundedMonomialBasis
+import NumberTheory.ArithmeticGroups.Lattices.EigenbasisSemisimple
 
 /-! # Bounded Diagonal Action -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.GraphPatchArea
+import Analysis.AffineBernstein.GraphPatchArea
 
 namespace OAI
 

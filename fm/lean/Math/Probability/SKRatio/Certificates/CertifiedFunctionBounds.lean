@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.certificates.CertifiedFunctions
+import Probability.SKRatio.Certificates.CertifiedFunctions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinSieveProfile
-import number_theory.two_point_correlations.MRTSampling
+import NumberTheory.JointDickman.Analysis.MellinSieveProfile
+import NumberTheory.TwoPointCorrelations.MRTSampling
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

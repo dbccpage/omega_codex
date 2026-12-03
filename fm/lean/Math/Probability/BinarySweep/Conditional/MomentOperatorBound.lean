@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.SchattenTriangle
-import probability.binary_sweep.finite_laws.HilbertMainCases
+import Probability.BinarySweep.MatrixBounds.SchattenTriangle
+import Probability.BinarySweep.FiniteLaws.HilbertMainCases
 
 namespace OAI
 

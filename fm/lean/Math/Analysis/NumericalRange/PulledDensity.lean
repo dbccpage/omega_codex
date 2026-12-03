@@ -1,4 +1,4 @@
-import analysis.numerical_range.BoundaryRepresentation
+import Analysis.NumericalRange.BoundaryRepresentation
 
 namespace OAI
 

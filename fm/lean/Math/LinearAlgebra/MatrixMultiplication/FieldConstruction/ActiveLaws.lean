@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_history.Counts
-import linear_algebra.matrix_multiplication.field_history.Priority
-import linear_algebra.matrix_multiplication.field_history.Bounds
-import linear_algebra.matrix_multiplication.joint_extraction.PopulationRates
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Counts
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Priority
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Bounds
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PopulationRates
 
 namespace OAI
 

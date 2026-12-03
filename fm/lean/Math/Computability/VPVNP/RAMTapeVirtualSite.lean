@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMProcessorCallInvariant
-import computability.vpvnp.RAMProcessorPrelude
-import computability.vpvnp.RAMTapeSuccessorCuts
-import computability.vpvnp.RAMTapeSiteRecordWords
-import computability.vpvnp.RAMTapeSuccessorParameters
+import Computability.VPVNP.RAMProcessorCallInvariant
+import Computability.VPVNP.RAMProcessorPrelude
+import Computability.VPVNP.RAMTapeSuccessorCuts
+import Computability.VPVNP.RAMTapeSiteRecordWords
+import Computability.VPVNP.RAMTapeSuccessorParameters
 
 /-!
 # Full-word inputs to the auxiliary site verifier

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.CoreFiltering
-import combinatorics.uniform_k_server.AlphaFiniteInput
-import combinatorics.uniform_k_server.SwitchTracker
+import Combinatorics.UniformKServer.CoreFiltering
+import Combinatorics.UniformKServer.AlphaFiniteInput
+import Combinatorics.UniformKServer.SwitchTracker
 
 namespace OAI
 

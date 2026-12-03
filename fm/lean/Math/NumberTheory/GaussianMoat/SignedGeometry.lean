@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.BooleanCube
+import NumberTheory.GaussianMoat.BooleanCube
 
 namespace OAI
 

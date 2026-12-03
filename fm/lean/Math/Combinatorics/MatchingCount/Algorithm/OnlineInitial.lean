@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.algorithm.OnlineLadderSchedule
-import combinatorics.matching_count.algorithm.OnlineSampleCount
-import combinatorics.matching_count.algorithm.OnlineAmplification
+import Combinatorics.MatchingCount.Algorithm.OnlineLadderSchedule
+import Combinatorics.MatchingCount.Algorithm.OnlineSampleCount
+import Combinatorics.MatchingCount.Algorithm.OnlineAmplification
 
 namespace OAI
 

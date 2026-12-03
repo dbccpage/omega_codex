@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondBlockRadicalHarmonicMass
-import number_theory.dirichlet_l.moments.FirstDiscardedEnergy
+import NumberTheory.DirichletL.Moments.SecondBlockRadicalHarmonicMass
+import NumberTheory.DirichletL.Moments.FirstDiscardedEnergy
 
 namespace OAI
 

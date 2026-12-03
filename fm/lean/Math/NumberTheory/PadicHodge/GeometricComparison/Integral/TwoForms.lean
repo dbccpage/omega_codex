@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FormsEquivalenceD
-import number_theory.padic_hodge.geometric_comparison.BilinearDiagonal
+import AlgebraicGeometry.Crystalline.Cohomology.FormsEquivalenceD
+import NumberTheory.PadicHodge.GeometricComparison.BilinearDiagonal
 
 /-! # Two Forms -/
 

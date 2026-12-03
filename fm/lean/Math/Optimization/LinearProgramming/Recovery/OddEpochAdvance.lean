@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.OddEpochStep
-import optimization.linear_programming.oracle_spec.CompilerProof
+import Optimization.LinearProgramming.Recovery.OddEpochStep
+import Optimization.LinearProgramming.OracleSpec.CompilerProof
 
 namespace OAI
 namespace Optimization

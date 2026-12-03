@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceStaticCost
-import three_flat.ram.CapacityBudget
-import three_flat.diagonal.TraceIncidence
+import ThreeFlat.Diagonal.TraceStaticCost
+import ThreeFlat.RAM.CapacityBudget
+import ThreeFlat.Diagonal.TraceIncidence
 
 namespace OAI
 /-! # An absolute layout exponent before choosing the diagonal speedup -/

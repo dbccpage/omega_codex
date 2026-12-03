@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TripleIndexCount
+import NumberTheory.CubicMoment.Estimates.TripleIndexCount
 
 namespace OAI
 

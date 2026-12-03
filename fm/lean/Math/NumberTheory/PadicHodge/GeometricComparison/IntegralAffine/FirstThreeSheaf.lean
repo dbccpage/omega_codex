@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCoordinateForms
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AffineFormsHomExt
-import number_theory.padic_hodge.geometric_comparison.LocalizingPresheafSheafification
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCoordinateForms
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AffineFormsHomExt
+import NumberTheory.PadicHodge.GeometricComparison.LocalizingPresheafSheafification
 
 /-! # First Three Sheaf -/
 

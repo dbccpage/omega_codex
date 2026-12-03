@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.DeterminantRigidity
-import algebraic_geometry.stable_coordinate.DeterminantGradedObstruction
+import AlgebraicGeometry.StableCoordinate.DeterminantRigidity
+import AlgebraicGeometry.StableCoordinate.DeterminantGradedObstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RankedTagTopology
-import analysis.circle_domains.selection.IndependentTagLevel
+import Analysis.CircleDomains.Topology.RankedTagTopology
+import Analysis.CircleDomains.Selection.IndependentTagLevel
 
 namespace OAI
 

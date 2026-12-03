@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalCommonSeed
-import combinatorics.edit_approximation.geometry.LocalTraceProgram
+import Combinatorics.EditApproximation.Geometry.LocalCommonSeed
+import Combinatorics.EditApproximation.Geometry.LocalTraceProgram
 
 namespace OAI
 

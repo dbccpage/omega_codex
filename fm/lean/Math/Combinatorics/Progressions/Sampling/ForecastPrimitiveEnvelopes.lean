@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CanonicalScalarSourceEnvelope
+import Combinatorics.Progressions.Estimates.CanonicalScalarSourceEnvelope
 
 namespace OAI
 

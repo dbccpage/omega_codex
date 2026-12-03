@@ -1,5 +1,5 @@
-import probability.free_ising.energy.NormalizedInfiniteTimeEnergy
-import probability.free_ising.gibbs.CovarianceIntrinsicEnergy
+import Probability.FreeIsing.Energy.NormalizedInfiniteTimeEnergy
+import Probability.FreeIsing.Gibbs.CovarianceIntrinsicEnergy
 
 namespace OAI
 

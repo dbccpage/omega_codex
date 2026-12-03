@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.ArchimedeanModel
-import representation_theory.theta.adelic.BallGroupComparison
-import algebraic_geometry.abelian_moduli.reference_family.principal.BallRealization
-import algebraic_geometry.abelian_moduli.reference_family.DefiniteUnitaryCompactness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.ArchimedeanModel
+import RepresentationTheory.Theta.Adelic.BallGroupComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Principal.BallRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DefiniteUnitaryCompactness
 
 /-! # Ball Action -/
 

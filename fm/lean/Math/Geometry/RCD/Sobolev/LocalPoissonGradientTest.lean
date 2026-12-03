@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.RegularCoreGradientProduct
-import geometry.rcd.coordinates.LocalPoissonRegularExtension
-import geometry.rcd.coordinates.LocalConstantRepresentative
-import geometry.rcd.metric.LocalDensitySource
-import geometry.rcd.sobolev.LocalPoissonDimensionalDensity
+import Geometry.RCD.Coordinates.RegularCoreGradientProduct
+import Geometry.RCD.Coordinates.LocalPoissonRegularExtension
+import Geometry.RCD.Coordinates.LocalConstantRepresentative
+import Geometry.RCD.Metric.LocalDensitySource
+import Geometry.RCD.Sobolev.LocalPoissonDimensionalDensity
 
 namespace OAI
 

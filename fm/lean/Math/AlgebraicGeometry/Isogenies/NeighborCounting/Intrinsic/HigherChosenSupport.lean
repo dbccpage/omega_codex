@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ChosenFamilyProperties
-import algebraic_geometry.isogenies.neighbor_counting.ProjectorLevels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ChosenFamilyProperties
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProjectorLevels
 
 /-! # Higher Chosen Support -/
 

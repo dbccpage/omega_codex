@@ -1,5 +1,5 @@
-import three_flat.ram.CountedProcedure
-import three_flat.ram.PhysicalProcedureSize
+import ThreeFlat.RAM.CountedProcedure
+import ThreeFlat.RAM.PhysicalProcedureSize
 
 namespace OAI
 /-! # Native hardware size of a counted navigation loop -/

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.OriginalChosen
-import number_theory.dirichlet_l.reflection.MarkedChosenDual
+import NumberTheory.DirichletL.Reflection.OriginalChosen
+import NumberTheory.DirichletL.Reflection.MarkedChosenDual
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PointedFiniteBlock
-import analysis.kadison_kastler.PointedWordMoments
-import analysis.kadison_kastler.MatrixProductStateSwap
+import Analysis.KadisonKastler.PointedFiniteBlock
+import Analysis.KadisonKastler.PointedWordMoments
+import Analysis.KadisonKastler.MatrixProductStateSwap
 
 namespace OAI
 

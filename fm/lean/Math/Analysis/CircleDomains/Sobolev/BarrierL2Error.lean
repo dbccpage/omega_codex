@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.BarrierDifferentialError
-import analysis.circle_domains.sobolev.L2ThreeTermBound
+import Analysis.CircleDomains.Sobolev.BarrierDifferentialError
+import Analysis.CircleDomains.Sobolev.L2ThreeTermBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularAmplitudeIdentity
-import analysis.lipschitz_hilbert.phase.AngularGraphMass
+import Analysis.LipschitzHilbert.Phase.AngularAmplitudeIdentity
+import Analysis.LipschitzHilbert.Phase.AngularGraphMass
 
 namespace OAI
 

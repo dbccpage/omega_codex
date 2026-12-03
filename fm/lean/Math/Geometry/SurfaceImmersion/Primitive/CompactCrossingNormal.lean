@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CompactCrossingChoice
-import geometry.surface_immersion.primitive.ActualFiniteCrossingNormal
+import Geometry.SurfaceImmersion.Primitive.CompactCrossingChoice
+import Geometry.SurfaceImmersion.Primitive.ActualFiniteCrossingNormal
 
 namespace OAI
 

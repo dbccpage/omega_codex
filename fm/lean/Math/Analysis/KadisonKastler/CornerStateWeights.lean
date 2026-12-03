@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TwoCornerStateNorm
+import Analysis.KadisonKastler.TwoCornerStateNorm
 
 namespace OAI
 

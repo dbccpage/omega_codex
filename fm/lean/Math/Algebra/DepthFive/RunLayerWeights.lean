@@ -1,5 +1,5 @@
-import algebra.depth_five.RunBlocks
-import algebra.depth_five.RunWeights
+import Algebra.DepthFive.RunBlocks
+import Algebra.DepthFive.RunWeights
 
 namespace OAI
 

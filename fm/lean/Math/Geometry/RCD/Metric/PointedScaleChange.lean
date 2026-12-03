@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

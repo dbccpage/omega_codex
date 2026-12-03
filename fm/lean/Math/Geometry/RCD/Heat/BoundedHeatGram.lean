@@ -1,7 +1,7 @@
-import geometry.rcd.heat.HeatGamma
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
-import geometry.rcd.sobolev.GammaL2Bound
-import geometry.rcd.heat.CanonicalKernelConstruction
+import Geometry.RCD.Heat.HeatGamma
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Sobolev.GammaL2Bound
+import Geometry.RCD.Heat.CanonicalKernelConstruction
 
 namespace OAI
 

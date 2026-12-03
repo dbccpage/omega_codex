@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkABTraceReplay
-import computability.vpvnp.CompressorShrinkABSlicePackets
-import computability.vpvnp.CompressorBlockCapacity
-import computability.vpvnp.CompressorScheduledSliceRates
+import Computability.VPVNP.CompressorShrinkABTraceReplay
+import Computability.VPVNP.CompressorShrinkABSlicePackets
+import Computability.VPVNP.CompressorBlockCapacity
+import Computability.VPVNP.CompressorScheduledSliceRates
 
 /-!
 # Complete AB packet group of the selected shrinking branch

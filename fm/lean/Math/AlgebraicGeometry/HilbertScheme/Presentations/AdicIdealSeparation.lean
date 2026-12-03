@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.CompatibleAdicIdeals
+import AlgebraicGeometry.HilbertScheme.Presentations.CompatibleAdicIdeals
 import Mathlib.RingTheory.AdicCompletion.Noetherian
 
 /-! # Adic Ideal Separation -/

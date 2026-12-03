@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.packing.ResetLocation
-import linear_algebra.matrix_exponent.packing.Suffix
-import linear_algebra.matrix_exponent.packing.Occupancy
-import linear_algebra.matrix_exponent.packing.Projection
-import linear_algebra.matrix_exponent.spectral.Path
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.packing.HostReset
+import LinearAlgebra.MatrixExponent.Packing.ResetLocation
+import LinearAlgebra.MatrixExponent.Packing.Suffix
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Projection
+import LinearAlgebra.MatrixExponent.Spectral.Path
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Packing.HostReset
 
 /-!
 # Packing and matching one dyadic group

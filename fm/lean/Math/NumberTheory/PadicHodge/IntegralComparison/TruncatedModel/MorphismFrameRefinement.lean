@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismFrameRefinementCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismPresheafNaturalityCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismFrameRefinementCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismPresheafNaturalityCoordinates
 
 /-! # Morphism Frame Refinement -/
 

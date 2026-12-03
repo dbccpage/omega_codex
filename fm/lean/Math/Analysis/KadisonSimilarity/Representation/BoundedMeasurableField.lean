@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.DiagonalMatrixNorm
+import Analysis.KadisonSimilarity.Derivation.DiagonalMatrixNorm
 
 namespace OAI
 

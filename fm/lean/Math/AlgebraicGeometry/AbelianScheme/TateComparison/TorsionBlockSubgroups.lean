@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitTorsionBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitTorsionBlocks
 
 /-! # Torsion Block Subgroups -/
 

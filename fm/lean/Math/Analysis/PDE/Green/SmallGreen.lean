@@ -1,5 +1,5 @@
-import analysis.pde.green.WeightedCoordinates
-import analysis.pde.green.EuclideanCell
+import Analysis.PDE.Green.WeightedCoordinates
+import Analysis.PDE.Green.EuclideanCell
 
 /-! The quantitative second Green identity on periodic cells. -/
 

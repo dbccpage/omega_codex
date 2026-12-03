@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.FluxSeam
+import Analysis.BernoulliCone.FluxSeam
 
 namespace OAI
 

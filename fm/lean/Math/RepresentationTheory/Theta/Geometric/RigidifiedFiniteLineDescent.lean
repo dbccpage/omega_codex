@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.GeneratedLineFiniteDescent
-import algebraic_geometry.formal_geometry.completion.product.LineNormalization
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductLine
+import RepresentationTheory.Theta.Geometric.GeneratedLineFiniteDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Product.LineNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductLine
 
 /-! # Rigidified Finite Line Descent -/
 

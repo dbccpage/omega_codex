@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FinalFactorialBudget
-import number_theory.ostmann.construction.FinalPermutationComparison
+import NumberTheory.Ostmann.Construction.FinalFactorialBudget
+import NumberTheory.Ostmann.Construction.FinalPermutationComparison
 
 namespace OAI
 

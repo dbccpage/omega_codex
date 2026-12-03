@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.TwistLineBundles
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.TwistLineBundles
 
 /-! # Zero Line Bundles -/
 

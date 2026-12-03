@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramBounds
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramArityBounds
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramFinalize
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramBinaryFrame
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramArityBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramFinalize
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramBinaryFrame
 
 namespace OAI.Algorithms
 

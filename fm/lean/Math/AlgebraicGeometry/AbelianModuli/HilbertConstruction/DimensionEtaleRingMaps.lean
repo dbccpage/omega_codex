@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EqualDimensionEtaleAlgebras
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EqualDimensionEtaleAlgebras
 import Mathlib.RingTheory.RingHom.Etale
 import Mathlib.RingTheory.RingHom.StandardSmooth
 

@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.ProducerFrontStage
-import computability.bin_packing.cook_levin.TransitionIteration
+import Computability.BinPacking.CookLevin.ProducerFrontStage
+import Computability.BinPacking.CookLevin.TransitionIteration
 
 namespace OAI
 

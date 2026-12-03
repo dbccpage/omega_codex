@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.LevySigmaSchemas
-import computability.degree_rigidity.set_models.ExtensionChoice
+import Computability.DegreeRigidity.Syntax.LevySigmaSchemas
+import Computability.DegreeRigidity.SetModels.ExtensionChoice
 
 namespace OAI
 

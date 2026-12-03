@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.FinitePolynomialPhases
-import geometry.surface_immersion.correction.PolynomialMeanCoefficient
+import Geometry.SurfaceImmersion.Correction.FinitePolynomialPhases
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanCoefficient
 
 namespace OAI
 

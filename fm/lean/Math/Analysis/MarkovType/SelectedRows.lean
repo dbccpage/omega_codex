@@ -1,6 +1,6 @@
-import analysis.markov_type.HomogeneousRows
-import analysis.markov_type.TriangularPrefix
-import analysis.markov_type.C00FiniteCoordinates
+import Analysis.MarkovType.HomogeneousRows
+import Analysis.MarkovType.TriangularPrefix
+import Analysis.MarkovType.C00FiniteCoordinates
 
 namespace OAI
 

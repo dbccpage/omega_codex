@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.RecognitionFromCanonicalAffine
-import group_theory.polycyclic_recognition.geometry.CartanBoundedHeightEndgame
+import GroupTheory.PolycyclicRecognition.Analysis.RecognitionFromCanonicalAffine
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundedHeightEndgame
 
 namespace OAI
 

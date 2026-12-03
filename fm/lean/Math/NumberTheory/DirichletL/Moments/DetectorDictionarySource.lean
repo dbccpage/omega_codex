@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.DetectorDictionaryFiber
-import number_theory.dirichlet_l.moments.DetectorDictionarySupport
-import number_theory.dirichlet_l.moments.DetectorDictionaryProfiles
+import NumberTheory.DirichletL.Moments.DetectorDictionaryFiber
+import NumberTheory.DirichletL.Moments.DetectorDictionarySupport
+import NumberTheory.DirichletL.Moments.DetectorDictionaryProfiles
 
 namespace OAI
 

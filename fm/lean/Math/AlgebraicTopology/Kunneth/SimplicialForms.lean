@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.SimplexFormMaps
+import AlgebraicTopology.Kunneth.SimplexFormMaps
 import Mathlib.AlgebraicTopology.AlternatingFaceMapComplex
 
 /-! # Simplicial Forms -/

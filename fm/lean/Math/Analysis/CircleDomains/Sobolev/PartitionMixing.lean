@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalSmoothPartition
+import Analysis.CircleDomains.Sobolev.LocalSmoothPartition
 import Mathlib.Analysis.Convex.Combination
 
 namespace OAI

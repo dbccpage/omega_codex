@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.VectorCoordinates
-import number_theory.padic_hodge.integral_comparison.resolution.CoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientResidueSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.VectorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Resolution.CoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientResidueSurvivor
 
 /-! # Residue Pullback -/
 

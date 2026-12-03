@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesMask
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorBounds
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorPeriodic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesMask
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorBounds
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorPeriodic
 
 namespace OAI
 

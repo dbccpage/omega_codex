@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveFrequencyAlgebra
-import analysis.kadison_kastler.RegularCoreActions
+import Analysis.KadisonKastler.PositiveFrequencyAlgebra
+import Analysis.KadisonKastler.RegularCoreActions
 
 namespace OAI
 

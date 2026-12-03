@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelAllDegreeVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangeTensorHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.CohomologyRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.BaseCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelAllDegreeVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangeTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.CohomologyRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.BaseCongruence
 
 /-! # Model Cohomology Linearity -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.holomorphic.FilteredTermSections
-import algebraic_geometry.comparison.betti.holomorphic.FilteredComplex
-import algebraic_geometry.comparison.betti.Brutal
-import algebraic_geometry.comparison.betti.filtered.LocalPoincare
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredTermSections
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FilteredComplex
+import AlgebraicGeometry.Comparison.Betti.Brutal
+import AlgebraicGeometry.Comparison.Betti.Filtered.LocalPoincare
 
 /-! # Boundary Sections -/
 

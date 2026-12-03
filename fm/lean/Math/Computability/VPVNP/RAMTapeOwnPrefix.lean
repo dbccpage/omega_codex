@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapePublicGeometry
-import computability.vpvnp.RAMTapeSiteRecordWords
-import computability.vpvnp.PrimedInputRAMOpcodeParameters
+import Computability.VPVNP.RAMTapePublicGeometry
+import Computability.VPVNP.RAMTapeSiteRecordWords
+import Computability.VPVNP.PrimedInputRAMOpcodeParameters
 
 /-!
 # Packing the processor's own parsed prefix

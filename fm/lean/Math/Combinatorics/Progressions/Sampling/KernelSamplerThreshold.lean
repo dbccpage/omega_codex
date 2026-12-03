@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.SelectedParameterBudget
+import Combinatorics.Progressions.Dynamics.SelectedParameterBudget
 
 namespace OAI
 

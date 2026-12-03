@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RipsMapCalculus
+import Topology.CoarseAssembly.RipsMapCalculus
 
 namespace OAI
 

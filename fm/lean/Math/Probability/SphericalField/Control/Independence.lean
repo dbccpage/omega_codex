@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.control.Filtration
+import Probability.SphericalField.Control.Filtration
 
 namespace OAI
 

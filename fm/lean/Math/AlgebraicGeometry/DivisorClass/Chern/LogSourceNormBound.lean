@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PointLogWeightAway
-import algebraic_geometry.divisor_class.chern.holomorphic.PotentialChartPair
+import AlgebraicGeometry.DivisorClass.Chern.PointLogWeightAway
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.PotentialChartPair
 
 /-! # Log Source Norm Bound -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryProgram
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleProgram
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryAdapter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryAdapter
 
 /-! The representative tuple is already a polynomial-length stack of escaped
 frames, deepest head first. These fixed commands copy that stack, extract one

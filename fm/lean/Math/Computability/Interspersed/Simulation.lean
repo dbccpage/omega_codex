@@ -1,5 +1,5 @@
 import Mathlib
-import computability.interspersed.Erasure
+import Computability.Interspersed.Erasure
 
 namespace OAI
 

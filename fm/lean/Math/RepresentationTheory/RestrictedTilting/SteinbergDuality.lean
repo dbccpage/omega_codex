@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.ExtensionSplitting
+import RepresentationTheory.RestrictedTilting.ExtensionSplitting
 
 namespace OAI
 

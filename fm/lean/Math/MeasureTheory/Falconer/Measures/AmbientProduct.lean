@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DescriptorAmbient
-import measure_theory.falconer.measures.DescriptorProduct
+import MeasureTheory.Falconer.Estimates.DescriptorAmbient
+import MeasureTheory.Falconer.Measures.DescriptorProduct
 
 namespace OAI
 

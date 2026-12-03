@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.TorsionLine
-import algebraic_geometry.quotients.finite_descent.TensorPullback
-import algebraic_geometry.quotients.finite_descent.SectionBase
-import algebraic_geometry.quotients.finite_descent.ReducedClosedIs
+import AlgebraicGeometry.Quotients.FiniteDescent.TorsionLine
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionBase
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedClosedIs
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 

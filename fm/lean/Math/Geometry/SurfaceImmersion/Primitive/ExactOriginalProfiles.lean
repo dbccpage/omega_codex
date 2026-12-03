@@ -1,9 +1,9 @@
-import geometry.surface_immersion.primitive.ExactPrimitiveProfiles
-import geometry.surface_immersion.primitive.AtlasLeadingProfileStability
-import geometry.surface_immersion.primitive.PrimitiveProfileStability
-import geometry.surface_immersion.geometry.ExactGeometricFastFamily
-import geometry.surface_immersion.primitive.PrimitiveMetric
-import geometry.surface_immersion.atlas.AtlasMetricJetMargins
+import Geometry.SurfaceImmersion.Primitive.ExactPrimitiveProfiles
+import Geometry.SurfaceImmersion.Primitive.AtlasLeadingProfileStability
+import Geometry.SurfaceImmersion.Primitive.PrimitiveProfileStability
+import Geometry.SurfaceImmersion.Geometry.ExactGeometricFastFamily
+import Geometry.SurfaceImmersion.Primitive.PrimitiveMetric
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetMargins
 
 namespace OAI
 

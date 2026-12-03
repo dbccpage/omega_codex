@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.SlowFluid
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.SlowFluid
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedTensorProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedTensorProjection
 
 namespace OAI
 

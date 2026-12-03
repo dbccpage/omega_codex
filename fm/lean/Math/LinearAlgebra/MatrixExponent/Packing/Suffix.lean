@@ -5,7 +5,7 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Option
-import linear_algebra.matrix_exponent.packing.Occupancy
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
@@ -13,7 +13,7 @@ import Mathlib.Data.Nat.Log
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Algebra.BigOperators.Fin
-import linear_algebra.matrix_exponent.packing.Reservations
+import LinearAlgebra.MatrixExponent.Packing.Reservations
 import Mathlib.Algebra.Module.Equiv.Defs
 import Mathlib.Algebra.Module.Pi
 

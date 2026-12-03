@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.RealLieJordanDecomposition
-import group_theory.polycyclic_recognition.algebra.RealSemisimpleCommutingLogarithm
-import group_theory.polycyclic_recognition.geometry.UnipotentLieFlow
-import group_theory.polycyclic_recognition.algebra.RealMatrixSquareLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.RealLieJordanDecomposition
+import GroupTheory.PolycyclicRecognition.Algebra.RealSemisimpleCommutingLogarithm
+import GroupTheory.PolycyclicRecognition.Geometry.UnipotentLieFlow
+import GroupTheory.PolycyclicRecognition.Algebra.RealMatrixSquareLogarithm
 
 namespace OAI
 

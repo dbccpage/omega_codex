@@ -1,5 +1,5 @@
-import computability.vpvnp.DegreeRefreshTopology
-import computability.vpvnp.WireTensor
+import Computability.VPVNP.DegreeRefreshTopology
+import Computability.VPVNP.WireTensor
 import Mathlib.Algebra.BigOperators.Fin
 
 /-!

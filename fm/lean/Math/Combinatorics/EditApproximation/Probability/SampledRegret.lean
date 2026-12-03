@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.ChildIncrements
-import combinatorics.edit_approximation.probability.ExactSampling
-import combinatorics.edit_approximation.probability.FiniteSampling
+import Combinatorics.EditApproximation.Geometry.ChildIncrements
+import Combinatorics.EditApproximation.Probability.ExactSampling
+import Combinatorics.EditApproximation.Probability.FiniteSampling
 
 namespace OAI
 

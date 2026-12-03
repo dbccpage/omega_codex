@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ConstantLaplacianBochnerInput
-import geometry.rcd.harmonic.LocalRadialDerivative
-import geometry.rcd.coordinates.NormalizedPairing
+import Geometry.RCD.Sobolev.ConstantLaplacianBochnerInput
+import Geometry.RCD.Harmonic.LocalRadialDerivative
+import Geometry.RCD.Coordinates.NormalizedPairing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.TailSampling
+import Probability.Ballisticity.Estimates.TailSampling
 
 namespace OAI
 

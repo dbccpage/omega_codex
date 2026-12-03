@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.OpenPullbackIs
-import algebraic_geometry.quotients.finite_descent.BaseOpen
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
+import AlgebraicGeometry.Quotients.FiniteDescent.OpenPullbackIs
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseOpen
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
 
 /-! # Open Pullback Id -/
 

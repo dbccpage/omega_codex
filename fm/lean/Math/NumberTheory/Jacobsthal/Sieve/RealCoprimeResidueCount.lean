@@ -1,8 +1,8 @@
 import Mathlib
 import Mathlib.Data.Int.CardIntervalMod
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.PositionDensities
-import number_theory.jacobsthal.sieve.MobiusCoprimeExpansion
+import NumberTheory.Jacobsthal.Estimates.PositionDensities
+import NumberTheory.Jacobsthal.Sieve.MobiusCoprimeExpansion
 
 namespace OAI
 

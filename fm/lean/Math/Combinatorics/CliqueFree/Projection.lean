@@ -1,4 +1,4 @@
-import combinatorics.clique_free.TriangleState
+import Combinatorics.CliqueFree.TriangleState
 
 namespace OAI
 

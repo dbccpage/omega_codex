@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.analysis.DyadicSpacing
-import number_theory.pi_exponent.analysis.FlintSine
-import number_theory.pi_exponent.Statement
+import NumberTheory.PiExponent.Analysis.DyadicSpacing
+import NumberTheory.PiExponent.Analysis.FlintSine
+import NumberTheory.PiExponent.Statement
 
 namespace OAI
 

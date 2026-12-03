@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPrimePowers
-import number_theory.two_point.halasz.HalaszLogMean
+import NumberTheory.TwoPoint.Halasz.HalaszPrimePowers
+import NumberTheory.TwoPoint.Halasz.HalaszLogMean
 
 namespace OAI
 

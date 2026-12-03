@@ -1,5 +1,5 @@
-import probability.sle.gauge.PassageSuccess
-import probability.sle.gauge.RetainedRegionMargins
+import Probability.SLE.Gauge.PassageSuccess
+import Probability.SLE.Gauge.RetainedRegionMargins
 
 namespace OAI
 

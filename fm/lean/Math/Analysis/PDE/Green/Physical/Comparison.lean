@@ -1,5 +1,5 @@
-import analysis.pde.green.physical.CellGeometry
-import analysis.pde.green.FiberComparison
+import Analysis.PDE.Green.Physical.CellGeometry
+import Analysis.PDE.Green.FiberComparison
 
 /-! The determinant-energy comparison on the source's actual moving physical
 fibers. The periodic box and regular defining function are constructed, not

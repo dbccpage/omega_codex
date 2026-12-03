@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.RandomEvaluation
-import probability.free_ising.martingales.StoppedMartingaleL2
-import probability.free_ising.stochastic.RandomStoppedSimpleIntegral
+import Probability.FreeIsing.Brownian.RandomEvaluation
+import Probability.FreeIsing.Martingales.StoppedMartingaleL2
+import Probability.FreeIsing.Stochastic.RandomStoppedSimpleIntegral
 
 namespace OAI
 

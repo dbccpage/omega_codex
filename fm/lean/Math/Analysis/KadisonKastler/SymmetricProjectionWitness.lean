@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.DominatedSymmetricWitness
-import analysis.kadison_kastler.NondominatedVectorWitness
+import Analysis.KadisonKastler.DominatedSymmetricWitness
+import Analysis.KadisonKastler.NondominatedVectorWitness
 
 namespace OAI
 

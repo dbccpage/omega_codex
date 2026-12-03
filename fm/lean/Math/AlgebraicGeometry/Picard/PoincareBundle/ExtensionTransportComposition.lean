@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.ExtensionTwist
-import algebraic_geometry.picard.poincare_bundle.ExtensionComposition
+import AlgebraicGeometry.Picard.PoincareBundle.ExtensionTwist
+import AlgebraicGeometry.Picard.PoincareBundle.ExtensionComposition
 
 /-! # Extension Transport Composition -/
 

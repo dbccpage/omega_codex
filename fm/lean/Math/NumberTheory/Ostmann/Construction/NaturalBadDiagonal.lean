@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.NaturalMatchingEnergy
-import number_theory.ostmann.construction.ScheduledBadDiagonalBound
-import number_theory.ostmann.construction.ScheduledRootIndex
+import NumberTheory.Ostmann.Arithmetic.NaturalMatchingEnergy
+import NumberTheory.Ostmann.Construction.ScheduledBadDiagonalBound
+import NumberTheory.Ostmann.Construction.ScheduledRootIndex
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SliceKernelPoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationKernelSheafComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.KernelOriginCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SliceKernelPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationKernelSheafComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.KernelOriginCoordinates
 
 /-! # Slice Torsion Coordinates -/
 

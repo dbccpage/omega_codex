@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerPropagation
-import combinatorics.contingency_tables.transport.RationalProducts
+import Combinatorics.ContingencyTables.Transport.IntegerPropagation
+import Combinatorics.ContingencyTables.Transport.RationalProducts
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.GalerkinBounds
+import Geometry.PolarProducts.GalerkinBounds
 
 namespace OAI
 

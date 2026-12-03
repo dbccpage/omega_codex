@@ -1,8 +1,8 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityLaw
-import combinatorics.contingency_tables.transport.FiniteRationalThreshold
-import combinatorics.contingency_tables.transport.FiniteLawMoments
-import combinatorics.contingency_tables.machines.FiniteWordDependent
-import combinatorics.contingency_tables.transport.RationalMapProducts
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityLaw
+import Combinatorics.ContingencyTables.Transport.FiniteRationalThreshold
+import Combinatorics.ContingencyTables.Transport.FiniteLawMoments
+import Combinatorics.ContingencyTables.Machines.FiniteWordDependent
+import Combinatorics.ContingencyTables.Transport.RationalMapProducts
 
 namespace OAI
 

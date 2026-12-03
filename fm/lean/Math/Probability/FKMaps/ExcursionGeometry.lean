@@ -1,4 +1,4 @@
-import probability.fk_maps.Model
+import Probability.FKMaps.Model
 
 namespace OAI
 

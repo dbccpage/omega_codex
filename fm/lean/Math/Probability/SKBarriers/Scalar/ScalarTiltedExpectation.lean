@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.TiltedTerminalLimit
+import Probability.SKBarriers.Scalar.TiltedTerminalLimit
 
 namespace OAI
 

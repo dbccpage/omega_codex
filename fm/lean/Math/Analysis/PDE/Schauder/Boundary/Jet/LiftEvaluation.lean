@@ -1,5 +1,5 @@
-import analysis.pde.schauder.boundary.jet.LiftCompact
-import analysis.normed.function.holder.C2HolderIsometry
+import Analysis.PDE.Schauder.Boundary.Jet.LiftCompact
+import Analysis.Normed.Function.Holder.C2HolderIsometry
 import Mathlib.Analysis.Normed.Operator.Banach
 
 noncomputable section

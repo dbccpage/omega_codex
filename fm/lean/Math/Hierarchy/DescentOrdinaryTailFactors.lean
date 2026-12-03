@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedNodeMetadataVolume
-import hierarchy.DescentOrdinaryFinalTariff
+import Hierarchy.DescentDatedNodeMetadataVolume
+import Hierarchy.DescentOrdinaryFinalTariff
 
 namespace OAI
 /-! # Polynomial coefficients of the two ordinary successor publications -/

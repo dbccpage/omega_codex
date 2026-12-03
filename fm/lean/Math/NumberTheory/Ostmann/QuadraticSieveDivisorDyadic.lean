@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveDivisorDyadicCover
-import number_theory.ostmann.QuadraticSieveDivisorDyadicGrowth
-import number_theory.ostmann.QuadraticSieveDivisorDyadicVanishing
+import NumberTheory.Ostmann.QuadraticSieveDivisorDyadicCover
+import NumberTheory.Ostmann.QuadraticSieveDivisorDyadicGrowth
+import NumberTheory.Ostmann.QuadraticSieveDivisorDyadicVanishing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.abelian.SingularAugmentation
-import algebraic_geometry.divisor_class.chern.singular.GammaAugmentation
-import algebraic_geometry.divisor_class.chern.cech.IntrinsicOperators
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.SingularAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.Singular.GammaAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.Cech.IntrinsicOperators
 
 /-! # Singular Boundary -/
 

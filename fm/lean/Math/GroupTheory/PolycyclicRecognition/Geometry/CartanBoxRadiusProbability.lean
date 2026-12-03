@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCellProbability
-import group_theory.polycyclic_recognition.geometry.ExponentialBoxRadiusVolume
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellProbability
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialBoxRadiusVolume
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionPairViews
-import computability.border_vnp.CubeScatterCommonPrepared
-import computability.border_vnp.CubeSharedRowsPhysical
+import Computability.BorderVNP.TransmissionPairViews
+import Computability.BorderVNP.CubeScatterCommonPrepared
+import Computability.BorderVNP.CubeSharedRowsPhysical
 
 /-! # Shared selector and crossing words in the returned transmission RAM
 

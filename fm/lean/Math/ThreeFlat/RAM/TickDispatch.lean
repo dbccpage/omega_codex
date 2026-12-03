@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickChronology
-import three_flat.ram.DeterministicBlock
+import ThreeFlat.Diagonal.TickChronology
+import ThreeFlat.RAM.DeterministicBlock
 
 namespace OAI
 /-! # Branching to the seven native tick continuations -/

@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.half.wave.AnnularKernel
+import Analysis.Fourier.WavePackets.Half.Wave.AnnularKernel
 
 open OAI.Analysis.Fourier.Wave
 

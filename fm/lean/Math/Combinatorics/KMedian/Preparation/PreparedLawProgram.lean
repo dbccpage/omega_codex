@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.programs.OuterLawProgram
-import combinatorics.k_median.preparation.PreparedKernelProgram
+import Combinatorics.KMedian.Programs.OuterLawProgram
+import Combinatorics.KMedian.Preparation.PreparedKernelProgram
 
 namespace OAI
 

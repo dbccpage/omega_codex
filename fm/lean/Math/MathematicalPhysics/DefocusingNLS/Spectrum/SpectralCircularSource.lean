@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularTail
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularTail
 
 namespace OAI
 

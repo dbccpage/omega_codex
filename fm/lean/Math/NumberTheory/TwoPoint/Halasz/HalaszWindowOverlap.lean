@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszTorusWindow
-import number_theory.two_point.halasz.HalaszOverlapSynthesis
+import NumberTheory.TwoPoint.Halasz.HalaszTorusWindow
+import NumberTheory.TwoPoint.Halasz.HalaszOverlapSynthesis
 
 namespace OAI
 

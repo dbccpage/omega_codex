@@ -1,7 +1,7 @@
-import computability.vpvnp.PairNativeFrameLeaf
-import computability.vpvnp.PairTerminalLayout
-import computability.vpvnp.PairTerminalPrefixLayout
-import computability.vpvnp.PairSimulationCounters
+import Computability.VPVNP.PairNativeFrameLeaf
+import Computability.VPVNP.PairTerminalLayout
+import Computability.VPVNP.PairTerminalPrefixLayout
+import Computability.VPVNP.PairSimulationCounters
 
 /-! # Geometry fields of the native terminal bootstrap and prefix scan
 

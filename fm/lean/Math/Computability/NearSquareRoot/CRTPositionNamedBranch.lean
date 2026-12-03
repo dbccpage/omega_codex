@@ -1,5 +1,5 @@
-import computability.near_square_root.NamedPackedRate
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.NamedPackedRate
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # A fixed binary decoder for named packed commands -/
 

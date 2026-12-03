@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.NumericalWitnessEvent
+import NumberTheory.TwoPoint.Bounds.NumericalWitnessEvent
 
 namespace OAI
 

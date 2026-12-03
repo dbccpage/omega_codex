@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.TensorChainQuotient
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.TensorChainQuotient
 
 /-! # Triple Quotient -/
 

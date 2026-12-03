@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexWitness
-import linear_algebra.matrix_multiplication.numerical.ComplexCertificates
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexWitness
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexCertificates
 
 namespace OAI
 

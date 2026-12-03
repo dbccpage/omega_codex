@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicScalarPairing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicScalarPairing
 
 namespace OAI
 

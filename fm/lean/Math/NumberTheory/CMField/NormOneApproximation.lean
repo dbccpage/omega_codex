@@ -4,7 +4,7 @@ import Mathlib.RingTheory.DedekindDomain.AdicValuation
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Norm
-import number_theory.class_group.Finiteness
+import NumberTheory.ClassGroup.Finiteness
 
 /-! # Norm One Approximation -/
 

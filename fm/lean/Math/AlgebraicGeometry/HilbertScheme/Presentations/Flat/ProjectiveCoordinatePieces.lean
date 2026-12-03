@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.ChartModule
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCharts
-import algebraic_geometry.hilbert_scheme.presentations.EventualDegreeFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.ChartModule
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualDegreeFlatness
 
 /-! # Projective Coordinate Pieces -/
 

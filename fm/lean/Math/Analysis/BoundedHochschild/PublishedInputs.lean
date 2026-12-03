@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CentralPrimitives
-import analysis.bounded_hochschild.Corners
+import Analysis.BoundedHochschild.CentralPrimitives
+import Analysis.BoundedHochschild.Corners
 
 namespace OAI
 

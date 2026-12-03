@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentRowsPass
-import computability.border_vnp.FragmentRowsStep
+import Computability.BorderVNP.FragmentRowsPass
+import Computability.BorderVNP.FragmentRowsStep
 
 /-! # The complete native sparse external fragment directory producer
 

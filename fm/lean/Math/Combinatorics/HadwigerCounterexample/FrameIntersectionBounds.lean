@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.TensorIntersections
-import combinatorics.hadwiger_counterexample.ConstructionScales
+import Combinatorics.HadwigerCounterexample.TensorIntersections
+import Combinatorics.HadwigerCounterexample.ConstructionScales
 
 namespace OAI
 

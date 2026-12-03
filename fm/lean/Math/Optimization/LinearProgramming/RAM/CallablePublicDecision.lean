@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableLPBoot
-import optimization.linear_programming.ram.CallableDecision
-import optimization.linear_programming.ram.CallableScopedRun
+import Optimization.LinearProgramming.RAM.CallableLPBoot
+import Optimization.LinearProgramming.RAM.CallableDecision
+import Optimization.LinearProgramming.RAM.CallableScopedRun
 
 /-! Ordinary two-dimensional input to a decision-running fragment. The bootstrap, relocatable body,
 final test, and data-dependent halt execute as one fixed native ROM. -/

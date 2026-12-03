@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CanonicalAuxiliaryArrays
-import number_theory.ostmann.quadratic_center.PrimeProductPositive
+import NumberTheory.Ostmann.QuadraticCenter.CanonicalAuxiliaryArrays
+import NumberTheory.Ostmann.QuadraticCenter.PrimeProductPositive
 
 namespace OAI
 

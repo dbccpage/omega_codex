@@ -1,8 +1,8 @@
-import hierarchy.TaggedRadixStaticNetwork
-import hierarchy.TaggedPassInputs
-import hierarchy.TaggedParallelStages
-import hierarchy.TaggedSortShell
-import hierarchy.TaggedAlignRows
+import Hierarchy.TaggedRadixStaticNetwork
+import Hierarchy.TaggedPassInputs
+import Hierarchy.TaggedParallelStages
+import Hierarchy.TaggedSortShell
+import Hierarchy.TaggedAlignRows
 
 namespace OAI
 /-! # Port-level layout of one packed digit pass

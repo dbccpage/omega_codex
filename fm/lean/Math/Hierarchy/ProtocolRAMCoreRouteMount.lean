@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMCoreRouteDirectory
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMCoreRouteDirectory
 
 namespace OAI
 /-! # The three fixed columns for the native route recipes -/

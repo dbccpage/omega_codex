@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalAlignmentMixedLive
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalAlignmentMixedZero
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalAlignmentMixedLive
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalAlignmentMixedZero
 
 namespace OAI
 

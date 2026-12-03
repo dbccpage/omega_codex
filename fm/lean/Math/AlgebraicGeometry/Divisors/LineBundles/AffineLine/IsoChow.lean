@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.ChowEquiv
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ChowEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
 import Mathlib.Tactic.IrreducibleDef
 
 /-! # Iso Chow -/

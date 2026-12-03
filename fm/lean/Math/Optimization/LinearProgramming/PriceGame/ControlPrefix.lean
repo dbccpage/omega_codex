@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.Computation
-import optimization.linear_programming.oracle_spec.PriceGame
+import Optimization.LinearProgramming.PriceGame.Computation
+import Optimization.LinearProgramming.OracleSpec.PriceGame
 
 /-! Stop a deterministic computation at its first unanswered query. The externally
 persisted continuation contains the public input and a finite tape of reply bits. -/

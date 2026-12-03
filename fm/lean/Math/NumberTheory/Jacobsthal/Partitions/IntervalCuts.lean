@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.Interval
-import number_theory.jacobsthal.harmonic.CharacterChord
+import NumberTheory.Jacobsthal.Harmonic.CharacterChord
 
 namespace OAI
 

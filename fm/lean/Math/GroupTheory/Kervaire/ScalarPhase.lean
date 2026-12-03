@@ -1,4 +1,4 @@
-import group_theory.kervaire.SpectralLogarithm
+import GroupTheory.Kervaire.SpectralLogarithm
 
 namespace OAI
 

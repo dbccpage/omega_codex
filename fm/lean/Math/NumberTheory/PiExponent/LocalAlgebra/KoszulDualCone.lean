@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Dual.Lemmas
-import number_theory.pi_exponent.local_algebra.RegularSequenceResolution
+import NumberTheory.PiExponent.LocalAlgebra.RegularSequenceResolution
 
 namespace OAI
 

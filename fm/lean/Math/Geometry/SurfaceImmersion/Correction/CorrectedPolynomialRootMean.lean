@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.CorrectedPolynomialMean
-import geometry.surface_immersion.correction.NormalizedPolynomialMean
-import geometry.surface_immersion.geometry.SupportedRootAmplitude
+import Geometry.SurfaceImmersion.Correction.CorrectedPolynomialMean
+import Geometry.SurfaceImmersion.Correction.NormalizedPolynomialMean
+import Geometry.SurfaceImmersion.Geometry.SupportedRootAmplitude
 
 namespace OAI
 

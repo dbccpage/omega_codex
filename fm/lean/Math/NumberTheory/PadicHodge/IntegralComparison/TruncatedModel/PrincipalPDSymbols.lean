@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalCoefficientComponent
-import number_theory.padic_hodge.integral_comparison.small.PDIntrinsicSymbols
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalCoefficientComponent
+import NumberTheory.PadicHodge.IntegralComparison.Small.PDIntrinsicSymbols
 
 /-! # Principal PD Symbols -/
 

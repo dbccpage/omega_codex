@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.AtomicSoundness
+import SetTheory.PartitionPrinciple.Geometry.AtomicSoundness
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.pRapid
-import geometry.convex.general_mahler.Cutoff
+import Geometry.Convex.GeneralMahler.pRapid
+import Geometry.Convex.GeneralMahler.Cutoff
 
 namespace OAI
 /-! Layer integrals and error estimates. -/

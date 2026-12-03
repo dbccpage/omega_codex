@@ -1,8 +1,8 @@
-import combinatorics.progressions.estimates.AllocatedShortDependence
-import combinatorics.progressions.polynomial.IntegerPolynomialAffineLaw
-import combinatorics.progressions.polynomial.MonomialCoefficientControl
-import combinatorics.progressions.probability.ContainedProgressionCubeLaw
-import combinatorics.progressions.probability.PrincipalMixedMassBound
+import Combinatorics.Progressions.Estimates.AllocatedShortDependence
+import Combinatorics.Progressions.Polynomial.IntegerPolynomialAffineLaw
+import Combinatorics.Progressions.Polynomial.MonomialCoefficientControl
+import Combinatorics.Progressions.Probability.ContainedProgressionCubeLaw
+import Combinatorics.Progressions.Probability.PrincipalMixedMassBound
 
 namespace OAI
 

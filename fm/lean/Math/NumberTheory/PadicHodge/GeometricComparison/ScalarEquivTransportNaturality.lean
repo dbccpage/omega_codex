@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.ScalarExtension
 
 /-! # Scalar Equiv Transport Naturality -/
 

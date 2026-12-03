@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.InverseTransferIdentity
+import GroupTheory.PolycyclicRecognition.Algebra.InverseTransferIdentity
 
 namespace OAI
 

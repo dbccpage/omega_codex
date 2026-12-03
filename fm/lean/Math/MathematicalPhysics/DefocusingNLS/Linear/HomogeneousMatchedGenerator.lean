@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedComplexDecomposition
-import mathematical_physics.defocusing_nls.linear.HomogeneousComplexStrongContinuity
-import mathematical_physics.defocusing_nls.linear.HomogeneousContourGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedComplexDecomposition
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousComplexStrongContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousContourGenerator
 
 namespace OAI
 

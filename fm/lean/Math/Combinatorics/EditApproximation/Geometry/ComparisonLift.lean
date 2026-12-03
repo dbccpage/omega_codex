@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.ComparisonPhysical
-import combinatorics.edit_approximation.geometry.ComparisonBounds
+import Combinatorics.EditApproximation.Geometry.ComparisonPhysical
+import Combinatorics.EditApproximation.Geometry.ComparisonBounds
 
 namespace OAI
 

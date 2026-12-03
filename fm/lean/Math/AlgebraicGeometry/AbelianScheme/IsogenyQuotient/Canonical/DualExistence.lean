@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardImage
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.PicardImageDualData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard.DualDimension
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardImage
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.PicardImageDualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Picard.DualDimension
 
 /-! # Dual Existence -/
 

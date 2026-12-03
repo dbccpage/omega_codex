@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PhysicalRowCoverCancellation
-import combinatorics.progressions.probability.AllocatedNormalizedCutoffMass
+import Combinatorics.Progressions.Estimates.PhysicalRowCoverCancellation
+import Combinatorics.Progressions.Probability.AllocatedNormalizedCutoffMass
 
 namespace OAI
 

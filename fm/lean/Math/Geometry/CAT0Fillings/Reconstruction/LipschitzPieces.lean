@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.bv.Oscillation
+import Geometry.CAT0Fillings.BV.Oscillation
 
 namespace OAI
 

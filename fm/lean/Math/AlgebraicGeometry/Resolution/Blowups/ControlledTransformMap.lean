@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ChartLift
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.ChartLift
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Controlled Transform Map -/
 

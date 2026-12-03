@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.CompactFormExtension
-import algebraic_topology.de_rham.comparison.RadialLocalization
-import algebraic_topology.de_rham.comparison.RadialSmoothPoincare
+import AlgebraicTopology.DeRham.Comparison.CompactFormExtension
+import AlgebraicTopology.DeRham.Comparison.RadialLocalization
+import AlgebraicTopology.DeRham.Comparison.RadialSmoothPoincare
 
 /-! # Radial Open Poincare -/
 

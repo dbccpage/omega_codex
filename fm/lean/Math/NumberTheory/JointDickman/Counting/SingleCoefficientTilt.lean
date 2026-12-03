@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SingleFormSieve
-import number_theory.joint_dickman.amplification.WeightedCountTail
+import NumberTheory.JointDickman.Arithmetic.SingleFormSieve
+import NumberTheory.JointDickman.Amplification.WeightedCountTail
 
 namespace OAI
 

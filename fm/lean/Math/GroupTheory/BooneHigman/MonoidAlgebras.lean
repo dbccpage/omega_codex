@@ -1,5 +1,5 @@
-import computability.finite_compiler.SelfReference
-import group_theory.boone_higman.Contracted
+import Computability.FiniteCompiler.SelfReference
+import GroupTheory.BooneHigman.Contracted
 
 namespace OAI
 

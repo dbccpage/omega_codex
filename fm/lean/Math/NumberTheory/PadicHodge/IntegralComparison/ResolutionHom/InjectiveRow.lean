@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.resolution_hom.Bicomplex
+import NumberTheory.PadicHodge.IntegralComparison.ResolutionHom.Bicomplex
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 
 /-! # Injective Row -/

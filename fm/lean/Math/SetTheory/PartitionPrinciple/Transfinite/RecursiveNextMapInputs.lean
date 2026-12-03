@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundBatchEmbeddingRecognition
-import set_theory.partition_principle.geometry.LiftedCompressionEmbeddings
+import SetTheory.PartitionPrinciple.Geometry.GroundBatchEmbeddingRecognition
+import SetTheory.PartitionPrinciple.Geometry.LiftedCompressionEmbeddings
 
 namespace OAI
 

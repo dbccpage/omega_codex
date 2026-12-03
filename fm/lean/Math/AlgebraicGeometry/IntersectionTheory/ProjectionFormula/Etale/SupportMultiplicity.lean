@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.SupportTor
-import algebraic_geometry.intersection_theory.projection_formula.support.ModuleSquare
-import algebraic_geometry.intersection_theory.projection_formula.smooth.PullbackModule
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.ModuleSquare
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.PullbackModule
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
 
 /-! # Support Multiplicity -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryGeometry
-import hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentRegisteredOrdinaryGeometry
+import Hierarchy.DescentProfiledOrdinaryOffer
 
 namespace OAI
 /-! Uniform exponential bounds for the actual source and recipient axes.

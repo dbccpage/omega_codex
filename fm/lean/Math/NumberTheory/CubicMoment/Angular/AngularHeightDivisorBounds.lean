@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularHeightCoefficient
-import number_theory.cubic_moment.estimates.CommonOuterLogSaving
-import number_theory.cubic_moment.estimates.LargeDivisorLogSaving
-import number_theory.cubic_moment.estimates.MellinSignedIntegration
+import NumberTheory.CubicMoment.Angular.AngularHeightCoefficient
+import NumberTheory.CubicMoment.Estimates.CommonOuterLogSaving
+import NumberTheory.CubicMoment.Estimates.LargeDivisorLogSaving
+import NumberTheory.CubicMoment.Estimates.MellinSignedIntegration
 
 namespace OAI
 

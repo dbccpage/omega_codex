@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JordanExteriors
-import analysis.circle_domains.modulus.GridIncidence
+import Analysis.CircleDomains.Topology.JordanExteriors
+import Analysis.CircleDomains.Modulus.GridIncidence
 import Mathlib.Topology.Covering.AddCircle
 import Mathlib.Topology.Homotopy.Lifting
 import Mathlib.Analysis.Convex.Contractible

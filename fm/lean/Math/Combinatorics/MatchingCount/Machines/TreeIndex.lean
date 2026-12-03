@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.complexity.TreeCostMeasure
-import combinatorics.matching_count.machines.TreeSum
+import Combinatorics.MatchingCount.Complexity.TreeCostMeasure
+import Combinatorics.MatchingCount.Machines.TreeSum
 
 namespace OAI
 

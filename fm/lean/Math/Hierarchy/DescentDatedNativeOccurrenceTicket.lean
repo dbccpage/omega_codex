@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedIssuedOccurrenceTicket
-import hierarchy.DescentDatedTicketNativeSelect
-import hierarchy.DescentDatedReturnedTicketKey
+import Hierarchy.DescentDatedIssuedOccurrenceTicket
+import Hierarchy.DescentDatedTicketNativeSelect
+import Hierarchy.DescentDatedReturnedTicketKey
 
 namespace OAI
 /-! # The actual native ticket pipeline on an issued original occurrence -/

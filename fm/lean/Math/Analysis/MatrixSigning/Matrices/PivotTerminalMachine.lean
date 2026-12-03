@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.PivotDecisionPorts
-import analysis.matrix_signing.matrices.PivotReplayLoop
-import analysis.matrix_signing.optimization.TerminalWitnessMachine
+import Analysis.MatrixSigning.Matrices.PivotDecisionPorts
+import Analysis.MatrixSigning.Matrices.PivotReplayLoop
+import Analysis.MatrixSigning.Optimization.TerminalWitnessMachine
 
 namespace OAI
 

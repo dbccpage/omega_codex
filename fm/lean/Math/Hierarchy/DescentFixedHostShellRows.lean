@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCalibratedShape
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentTerminalCalibratedShape
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # The exact public dimensions of the paid original host -/

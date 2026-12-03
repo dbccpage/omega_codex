@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCaseIComparisons
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedShellLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralForbiddenBoundaryExclusion
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCaseIComparisons
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedShellLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralForbiddenBoundaryExclusion
 
 namespace OAI
 

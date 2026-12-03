@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreePhysicalIdentification
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeColumnNormalization
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreePhysicalIdentification
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeColumnNormalization
 
 namespace OAI
 

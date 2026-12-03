@@ -1,6 +1,6 @@
-import computability.integer_multiplication.adic.Grow
-import computability.near_square_root.KernelSelectorDecode
-import computability.near_square_root.KernelSelectorTable
+import Computability.IntegerMultiplication.Adic.Grow
+import Computability.NearSquareRoot.KernelSelectorDecode
+import Computability.NearSquareRoot.KernelSelectorTable
 
 /-!
 # Streaming a binary kernel's selectors from the address width

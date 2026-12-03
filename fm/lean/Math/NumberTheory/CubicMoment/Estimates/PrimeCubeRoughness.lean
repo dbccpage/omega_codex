@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FullPrimeRoughDivisor
+import NumberTheory.CubicMoment.Estimates.FullPrimeRoughDivisor
 
 namespace OAI
 

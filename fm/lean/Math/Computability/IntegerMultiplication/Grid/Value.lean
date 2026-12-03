@@ -1,5 +1,5 @@
-import computability.integer_multiplication.grid.Bond
-import computability.integer_multiplication.axon.Tuple
+import Computability.IntegerMultiplication.Grid.Bond
+import Computability.IntegerMultiplication.Axon.Tuple
 
 namespace OAI
 namespace Computability

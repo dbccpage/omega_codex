@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualFragment
-import geometry.hyperbolic_groups.RelativeApexAggregate
-import geometry.hyperbolic_groups.RelativeLayers
-import geometry.hyperbolic_groups.RelativeRawAccount
+import Geometry.HyperbolicGroups.ActualFragment
+import Geometry.HyperbolicGroups.RelativeApexAggregate
+import Geometry.HyperbolicGroups.RelativeLayers
+import Geometry.HyperbolicGroups.RelativeRawAccount
 
 namespace OAI
 

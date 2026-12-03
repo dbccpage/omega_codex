@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparse
+import Computability.BorderVNP.CellSparse
 
 /-! # Semantics of a compact directory at a cell
 

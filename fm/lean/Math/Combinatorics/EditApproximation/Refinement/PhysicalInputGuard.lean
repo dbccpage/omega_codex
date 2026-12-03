@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.ParameterNumericalConstruction
-import combinatorics.edit_approximation.binary.BinaryAffineGuard
-import combinatorics.edit_approximation.refinement.PhysicalUniformAccuracy
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ParameterNumericalConstruction
+import Combinatorics.EditApproximation.Binary.BinaryAffineGuard
+import Combinatorics.EditApproximation.Refinement.PhysicalUniformAccuracy
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

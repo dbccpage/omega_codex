@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FarFourierSeparation
+import NumberTheory.CubicMoment.Estimates.FarFourierSeparation
 
 namespace OAI
 

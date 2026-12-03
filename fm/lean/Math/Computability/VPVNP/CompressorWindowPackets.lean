@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorWindowPrepared
-import computability.vpvnp.CompressorHeaderOperands
-import computability.vpvnp.CompressorSourceGroups
+import Computability.VPVNP.CompressorWindowPrepared
+import Computability.VPVNP.CompressorHeaderOperands
+import Computability.VPVNP.CompressorSourceGroups
 
 /-! # Checked chronological packets of an installed block window
 

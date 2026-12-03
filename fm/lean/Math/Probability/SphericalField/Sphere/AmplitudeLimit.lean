@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.entropy.StationaryExistence
-import probability.spherical_field.sphere.AmplitudeConvex
+import Probability.SphericalField.Entropy.StationaryExistence
+import Probability.SphericalField.Sphere.AmplitudeConvex
 
 namespace OAI
 

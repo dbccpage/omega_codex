@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.archimedean.Quotient
-import number_theory.quaternion.arithmetic.AdelicPolynomialInvariants
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.Quotient
+import NumberTheory.Quaternion.Arithmetic.AdelicPolynomialInvariants
 
 /-! # Minkowski Local Projections -/
 

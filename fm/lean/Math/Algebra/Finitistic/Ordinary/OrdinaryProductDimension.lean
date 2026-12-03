@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryProductProjective
+import Algebra.Finitistic.Ordinary.OrdinaryProductProjective
 import Mathlib.Algebra.Category.ModuleCat.ProjectiveDimension
 
 namespace OAI

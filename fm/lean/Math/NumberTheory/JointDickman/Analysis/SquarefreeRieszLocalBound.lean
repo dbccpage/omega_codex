@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszSingularFactor
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszSingularFactor
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

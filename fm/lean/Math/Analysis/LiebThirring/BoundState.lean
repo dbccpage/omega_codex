@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.ActionBounds
+import Analysis.LiebThirring.ActionBounds
 
 namespace OAI
 

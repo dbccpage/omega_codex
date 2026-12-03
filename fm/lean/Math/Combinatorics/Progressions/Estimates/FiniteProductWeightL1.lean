@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FiniteReciprocalTenthTail
-import combinatorics.progressions.probability.FiniteConditionedMass
+import Combinatorics.Progressions.Estimates.FiniteReciprocalTenthTail
+import Combinatorics.Progressions.Probability.FiniteConditionedMass
 
 namespace OAI
 

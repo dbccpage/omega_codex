@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.SourceEdgeClasses
+import NumberTheory.Jacobsthal.Estimates.SourceEdgeClasses
 
 namespace OAI
 

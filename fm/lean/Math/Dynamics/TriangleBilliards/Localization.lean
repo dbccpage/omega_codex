@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.SecondDerivatives
+import Dynamics.TriangleBilliards.SecondDerivatives
 
 namespace OAI
 

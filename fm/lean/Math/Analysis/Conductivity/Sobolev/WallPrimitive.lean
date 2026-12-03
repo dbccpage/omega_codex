@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.HadamardWall
+import Analysis.Conductivity.Walls.HadamardWall
 
 namespace OAI
 

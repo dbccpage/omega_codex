@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.proper.ChowFunctoriality
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowFunctoriality
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowBaseChange
 
 /-! # Chow Closed Square -/
 

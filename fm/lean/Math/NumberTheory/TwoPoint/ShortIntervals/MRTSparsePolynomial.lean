@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTSparseGram
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseGram
 
 namespace OAI
 

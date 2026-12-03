@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchKeyPins
-import computability.border_vnp.ParseBatchRawWord
+import Computability.BorderVNP.ParseBatchKeyPins
+import Computability.BorderVNP.ParseBatchRawWord
 
 /-! # Two simultaneous child reads per preorder row
 

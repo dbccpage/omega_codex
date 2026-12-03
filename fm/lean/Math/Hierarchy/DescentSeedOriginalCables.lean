@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedCableRanks
-import hierarchy.DescentSeedSignedStencil
-import hierarchy.DescentSeedCableMeaning
+import Hierarchy.DescentSeedCableRanks
+import Hierarchy.DescentSeedSignedStencil
+import Hierarchy.DescentSeedCableMeaning
 
 namespace OAI
 /-! Complete initial signed cable bank, including both occurrences of a loop and all ghost slots. -/

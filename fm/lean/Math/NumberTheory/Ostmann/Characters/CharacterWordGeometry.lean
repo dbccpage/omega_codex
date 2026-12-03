@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterWordIntervals
-import number_theory.ostmann.characters.CharacterDiagonalGap
+import NumberTheory.Ostmann.Characters.CharacterWordIntervals
+import NumberTheory.Ostmann.Characters.CharacterDiagonalGap
 
 namespace OAI
 

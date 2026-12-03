@@ -1,10 +1,10 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationTrialCells
-import combinatorics.low_space_subset_sum.compression.SampledCompressionCells
-import combinatorics.low_space_subset_sum.search.PreparedDecisionWork
-import combinatorics.low_space_subset_sum.storage.DecisionRepetitionCells
-import combinatorics.low_space_subset_sum.word.WordSeedHistory
-import combinatorics.low_space_subset_sum.word.WordSeedExecution
-import combinatorics.low_space_subset_sum.word.WordSamplingBounds
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTrialCells
+import Combinatorics.LowSpaceSubsetSum.Compression.SampledCompressionCells
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedDecisionWork
+import Combinatorics.LowSpaceSubsetSum.Storage.DecisionRepetitionCells
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedHistory
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedExecution
+import Combinatorics.LowSpaceSubsetSum.Word.WordSamplingBounds
 
 namespace OAI
 

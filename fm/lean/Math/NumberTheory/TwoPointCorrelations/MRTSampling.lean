@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTPrimeMoments
+import NumberTheory.TwoPointCorrelations.MRTPrimeMoments
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
 import Mathlib.Analysis.InnerProductSpace.Calculus
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv

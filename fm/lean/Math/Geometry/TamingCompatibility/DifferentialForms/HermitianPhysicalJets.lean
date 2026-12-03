@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianVariableProfiles
+import Geometry.TamingCompatibility.DifferentialForms.HermitianVariableProfiles
 
 namespace OAI
 

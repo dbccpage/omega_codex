@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.LocallyUniformLimit
-import algebraic_geometry.plane_curves.AnalyticFactorization
-import algebraic_geometry.plane_curves.CollisionBounds
+import AlgebraicGeometry.PlaneCurves.AnalyticFactorization
+import AlgebraicGeometry.PlaneCurves.CollisionBounds
 
 namespace OAI
 

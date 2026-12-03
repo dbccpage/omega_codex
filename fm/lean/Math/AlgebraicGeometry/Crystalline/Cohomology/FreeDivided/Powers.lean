@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.divided.AlgebraQuotientPowers
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AlgebraQuotientPowers
 import Mathlib.RingTheory.Localization.FractionRing
 
 /-! # Powers -/

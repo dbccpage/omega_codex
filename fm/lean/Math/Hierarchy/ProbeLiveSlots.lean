@@ -1,5 +1,5 @@
-import hierarchy.ProbeAdvisedPurchase
-import hierarchy.ProbeExcess
+import Hierarchy.ProbeAdvisedPurchase
+import Hierarchy.ProbeExcess
 import Mathlib.Data.List.Nodup
 
 namespace OAI

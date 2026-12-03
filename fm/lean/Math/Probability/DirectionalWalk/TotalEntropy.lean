@@ -1,4 +1,4 @@
-import probability.directional_walk.CountWindows
+import Probability.DirectionalWalk.CountWindows
 
 namespace OAI
 

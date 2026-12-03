@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionProgramNative
-import computability.near_square_root.CRTPositionProgramTableHeader
-import computability.near_square_root.CRTControlledDispatch
-import computability.near_square_root.CRTPositionOpcodeStage
+import Computability.NearSquareRoot.CRTPositionProgramNative
+import Computability.NearSquareRoot.CRTPositionProgramTableHeader
+import Computability.NearSquareRoot.CRTControlledDispatch
+import Computability.NearSquareRoot.CRTPositionOpcodeStage
 
 /-! # The uniform table regime for a flat position-permutation sweep -/
 

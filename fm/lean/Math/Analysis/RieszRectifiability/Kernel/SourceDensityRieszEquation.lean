@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SourcePlanarUnweightedEquation
-import analysis.riesz_rectifiability.foundations.CappedDensityEquation
+import Analysis.RieszRectifiability.Foundations.SourcePlanarUnweightedEquation
+import Analysis.RieszRectifiability.Foundations.CappedDensityEquation
 
 namespace OAI
 

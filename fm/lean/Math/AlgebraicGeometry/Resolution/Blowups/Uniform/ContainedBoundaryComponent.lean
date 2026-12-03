@@ -1,10 +1,10 @@
-import algebraic_geometry.resolution.blowups.uniform.PointedCenterRestriction
-import algebraic_geometry.resolution.blowups.uniform.CenterAtlasGluing
-import algebraic_geometry.resolution.blowups.ContainedBoundaryComponentCenter
-import algebraic_geometry.resolution.blowups.global.MixedCenterPointedRestriction
-import algebraic_geometry.resolution.blowups.global.MixedCenterCoordinateChart
-import algebraic_geometry.resolution.blowups.global.MixedCenterSupportCharts
-import algebraic_geometry.resolution.blowups.coefficient.ChartSupport
+import AlgebraicGeometry.Resolution.Blowups.Uniform.PointedCenterRestriction
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CenterAtlasGluing
+import AlgebraicGeometry.Resolution.Blowups.ContainedBoundaryComponentCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterPointedRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterCoordinateChart
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterSupportCharts
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ChartSupport
 
 /-! # Contained Boundary Component -/
 

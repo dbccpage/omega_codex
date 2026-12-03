@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.FamilyTransport
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.FamilyTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
 
 /-! # Poincare Product Zero -/
 

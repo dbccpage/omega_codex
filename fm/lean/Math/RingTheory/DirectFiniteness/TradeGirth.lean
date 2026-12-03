@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.IncidenceCycles
+import RingTheory.DirectFiniteness.IncidenceCycles
 
 namespace OAI
 

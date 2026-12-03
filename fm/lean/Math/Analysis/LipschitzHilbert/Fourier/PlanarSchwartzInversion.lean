@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePlanarPlancherel
-import analysis.lipschitz_hilbert.estimates.FrozenSlopeMultiplier
+import Analysis.LipschitzHilbert.Trees.SourcePlanarPlancherel
+import Analysis.LipschitzHilbert.Estimates.FrozenSlopeMultiplier
 
 namespace OAI
 

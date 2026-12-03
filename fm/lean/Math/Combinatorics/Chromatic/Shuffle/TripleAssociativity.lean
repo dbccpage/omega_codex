@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.CoproductIteration
-import combinatorics.chromatic.walls.FilteredTensorInsert
-import combinatorics.chromatic.shuffle.TensorPolynomialAssoc
-import combinatorics.chromatic.walls.TensorPolynomialLinear
+import Combinatorics.Chromatic.Shuffle.CoproductIteration
+import Combinatorics.Chromatic.Walls.FilteredTensorInsert
+import Combinatorics.Chromatic.Shuffle.TensorPolynomialAssoc
+import Combinatorics.Chromatic.Walls.TensorPolynomialLinear
 
 namespace OAI
 

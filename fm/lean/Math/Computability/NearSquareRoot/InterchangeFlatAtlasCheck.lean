@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeFlatAtlasTypes
-import computability.near_square_root.InterchangeOpcodeCodec
-import computability.near_square_root.InterchangeOpcodeCompute
+import Computability.NearSquareRoot.InterchangeFlatAtlasTypes
+import Computability.NearSquareRoot.InterchangeOpcodeCodec
+import Computability.NearSquareRoot.InterchangeOpcodeCompute
 
 /-! # Numerical tests for the stored rectangle diagrams -/
 

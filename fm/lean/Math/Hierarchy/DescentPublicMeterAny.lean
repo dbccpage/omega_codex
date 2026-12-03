@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMeterCode
-import hierarchy.DescentPackedCounterFrame
+import Hierarchy.DescentDatedMeterCode
+import Hierarchy.DescentPackedCounterFrame
 
 namespace OAI
 /-! # Public ordinary counter execution and memory frame before inspecting a ballot -/

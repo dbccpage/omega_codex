@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SelectedFarFamily
+import Analysis.LipschitzHilbert.Geometry.SelectedFarFamily
 
 namespace OAI
 

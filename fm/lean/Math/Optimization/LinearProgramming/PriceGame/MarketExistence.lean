@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.MarketGraph
-import optimization.linear_programming.price_game.MarketOptimum
-import optimization.linear_programming.price_game.MarketPotentials
-import optimization.linear_programming.price_game.MarketDenominator
+import Optimization.LinearProgramming.PriceGame.MarketGraph
+import Optimization.LinearProgramming.PriceGame.MarketOptimum
+import Optimization.LinearProgramming.PriceGame.MarketPotentials
+import Optimization.LinearProgramming.PriceGame.MarketDenominator
 
 /-! # Existence of rational balanced prices with prescribed denominators
 

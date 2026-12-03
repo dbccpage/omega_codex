@@ -1,6 +1,6 @@
-import hierarchy.DescentPrimitivePaletteToken
-import hierarchy.DescentResetPrimitiveWords
-import hierarchy.DescentIssuedRotorRoles
+import Hierarchy.DescentPrimitivePaletteToken
+import Hierarchy.DescentResetPrimitiveWords
+import Hierarchy.DescentIssuedRotorRoles
 
 namespace OAI
 /-! # One-based printed role words for the actual three reset branches -/

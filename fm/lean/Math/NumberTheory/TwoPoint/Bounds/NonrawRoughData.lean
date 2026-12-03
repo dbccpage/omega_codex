@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.CutoffDivisorTransfer
-import number_theory.two_point.walks.RetainedDivisorMass
-import number_theory.two_point.bounds.PrimeCountDilation
+import NumberTheory.TwoPoint.Bounds.CutoffDivisorTransfer
+import NumberTheory.TwoPoint.Walks.RetainedDivisorMass
+import NumberTheory.TwoPoint.Bounds.PrimeCountDilation
 
 namespace OAI
 

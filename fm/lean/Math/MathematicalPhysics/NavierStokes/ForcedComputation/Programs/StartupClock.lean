@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.navier_stokes.forced_computation.programs.Reparametrization
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Reparametrization
 
 namespace OAI
 

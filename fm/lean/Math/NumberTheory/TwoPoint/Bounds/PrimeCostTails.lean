@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MultiplicativePrimeProducts
+import NumberTheory.TwoPoint.Bounds.MultiplicativePrimeProducts
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 import Mathlib.Analysis.PSeries
 

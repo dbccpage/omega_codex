@@ -1,5 +1,5 @@
-import probability.spanning_forest.Definitions
-import probability.spanning_forest.BinaryLawUnique
+import Probability.SpanningForest.Definitions
+import Probability.SpanningForest.BinaryLawUnique
 
 namespace OAI
 

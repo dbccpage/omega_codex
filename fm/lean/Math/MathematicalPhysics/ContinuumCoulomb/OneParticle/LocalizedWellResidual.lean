@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedWellMatrix
-import mathematical_physics.continuum_coulomb.one_particle.PlanarSobolev
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedWellMatrix
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarSobolev
 
 namespace OAI
 

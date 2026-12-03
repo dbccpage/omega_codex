@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.FiniteTranslation
+import Combinatorics.PolynomialVacuum.Algebra.FiniteTranslation
 
 namespace OAI
 

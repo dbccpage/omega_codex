@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.product_measure.Distribution
-import probability.critical_percolation.modular.DensityModular
+import Probability.CriticalPercolation.ProductMeasure.Distribution
+import Probability.CriticalPercolation.Modular.DensityModular
 
 namespace OAI
 

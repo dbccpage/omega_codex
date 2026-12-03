@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpDenseLiteralPadding
-import algorithms.subexponential_sat.SubexpPolynomialServiceControl
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpDenseLiteralPadding
+import Algorithms.SubexponentialSAT.SubexpPolynomialServiceControl
 
 namespace OAI.Algorithms
 

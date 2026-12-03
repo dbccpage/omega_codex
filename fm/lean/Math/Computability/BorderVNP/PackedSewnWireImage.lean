@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnWireRoster
-import computability.border_vnp.PackedSewnFragmentProjection
+import Computability.BorderVNP.PackedSewnWireRoster
+import Computability.BorderVNP.PackedSewnFragmentProjection
 
 /-! # Exact physical cable intervals in the actual exterior-sewn directory -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.OriginalHighReflectionDeleted
-import number_theory.dirichlet_l.energy.ReferenceDeletionEnergy
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionDeleted
+import NumberTheory.DirichletL.Energy.ReferenceDeletionEnergy
 
 namespace OAI
 

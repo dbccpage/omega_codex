@@ -1,7 +1,7 @@
-import computability.vpvnp.PermanentDirect
-import computability.vpvnp.PermanentExteriorDegree
-import computability.vpvnp.PermanentRegroup
-import computability.vpvnp.PermanentRingWeight
+import Computability.VPVNP.PermanentDirect
+import Computability.VPVNP.PermanentExteriorDegree
+import Computability.VPVNP.PermanentRegroup
+import Computability.VPVNP.PermanentRingWeight
 
 /-!
 # Exterior columns after matching the two gadget ports

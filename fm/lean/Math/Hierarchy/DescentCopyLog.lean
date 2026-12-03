@@ -1,5 +1,5 @@
-import hierarchy.DescentCompilerIteration
-import hierarchy.DescentStackScale
+import Hierarchy.DescentCompilerIteration
+import Hierarchy.DescentStackScale
 
 namespace OAI
 /-! # The actual package chooses a quasipolynomial number of copies -/

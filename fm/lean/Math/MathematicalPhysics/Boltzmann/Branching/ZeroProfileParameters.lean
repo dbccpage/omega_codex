@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralTime
-import mathematical_physics.boltzmann.branching.DampedBranchingBlocks
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralTime
+import MathematicalPhysics.Boltzmann.Branching.DampedBranchingBlocks
 
 namespace OAI
 

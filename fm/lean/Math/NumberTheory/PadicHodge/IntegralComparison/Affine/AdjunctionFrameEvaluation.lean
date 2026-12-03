@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.AdjunctionEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Affine.AdjunctionEvaluation
 
 /-! # Adjunction Frame Evaluation -/
 

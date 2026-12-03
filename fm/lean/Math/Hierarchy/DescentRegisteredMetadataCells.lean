@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnedMetadataPaid
-import hierarchy.DescentRegisterArchiveFlagAfter
+import Hierarchy.DescentReturnedMetadataPaid
+import Hierarchy.DescentRegisterArchiveFlagAfter
 
 namespace OAI
 /-! The ordinary metadata rows at genuine named archive positions, including unpaid nodes. -/

@@ -1,4 +1,4 @@
-import analysis.nonexpansive.WeakCompactness
+import Analysis.Nonexpansive.WeakCompactness
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 import Mathlib.Tactic.Linarith
 

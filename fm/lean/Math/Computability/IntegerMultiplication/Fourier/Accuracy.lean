@@ -1,5 +1,5 @@
-import computability.integer_multiplication.fourier.RestoreTable
-import computability.integer_multiplication.fourier.NumericalBound
+import Computability.IntegerMultiplication.Fourier.RestoreTable
+import Computability.IntegerMultiplication.Fourier.NumericalBound
 
 namespace OAI
 namespace Computability

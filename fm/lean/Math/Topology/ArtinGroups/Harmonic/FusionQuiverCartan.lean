@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorVector
-import topology.artin_groups.harmonic.FusionVertex
-import topology.artin_groups.harmonic.FusionFold
+import Topology.ArtinGroups.Complexes.GeneratorVector
+import Topology.ArtinGroups.Harmonic.FusionVertex
+import Topology.ArtinGroups.Harmonic.FusionFold
 
 namespace OAI
 

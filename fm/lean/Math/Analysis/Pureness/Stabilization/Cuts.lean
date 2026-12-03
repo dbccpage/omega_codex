@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.Weights
+import Analysis.Pureness.Stabilization.Weights
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Isometric
 import Mathlib.Tactic.Linarith
 import Mathlib.Analysis.SpecificLimits.Basic

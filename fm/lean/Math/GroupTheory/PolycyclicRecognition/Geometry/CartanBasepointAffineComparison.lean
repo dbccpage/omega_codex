@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanBasepointProfileIdentity
-import group_theory.polycyclic_recognition.analysis.WordBallLeftShift
-import group_theory.polycyclic_recognition.analysis.DominatedAffineLabels
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBasepointProfileIdentity
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallLeftShift
+import GroupTheory.PolycyclicRecognition.Analysis.DominatedAffineLabels
 
 namespace OAI
 

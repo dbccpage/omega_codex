@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.PortSurgery
+import AlgebraicGeometry.CharacterVarieties.Cutting.PortSurgery
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundSerializedCompressionChronology
+import SetTheory.PartitionPrinciple.Transfinite.GroundSerializedCompressionChronology
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.GraphCutFamily
-import hierarchy.GraphWirePorts
+import Hierarchy.GraphCutFamily
+import Hierarchy.GraphWirePorts
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.normalization.Algorithm
+import Combinatorics.ThinTrees.Normalization.Algorithm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.WeightedFreeModules
-import algebraic_geometry.hilbert_scheme.presentations.graded.ModuleGenerators
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.SubmoduleGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedFreeModules
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.ModuleGenerators
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.SubmoduleGrading
 import Mathlib.RingTheory.Polynomial.Basic
 
 /-! # Free -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AtIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelScheme
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AtIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelScheme
 
 /-! # Translation Kernel Comparison -/
 

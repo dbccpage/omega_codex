@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
-import algebraic_geometry.picard.poincare_bundle.ordinary.DescentObjectIso
-import algebraic_geometry.picard.poincare_bundle.UnderlyingDescent
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.DescentObjectIso
+import AlgebraicGeometry.Picard.PoincareBundle.UnderlyingDescent
 
 /-! # First Biextension Descent -/
 

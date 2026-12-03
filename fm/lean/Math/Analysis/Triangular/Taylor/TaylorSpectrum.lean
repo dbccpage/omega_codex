@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.ParamA
-import analysis.triangular.taylor.Taylor
+import Analysis.Triangular.Certificate.ParamA
+import Analysis.Triangular.Taylor.Taylor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Correction
+import Analysis.C0Absorption.Correction
 
 namespace OAI
 

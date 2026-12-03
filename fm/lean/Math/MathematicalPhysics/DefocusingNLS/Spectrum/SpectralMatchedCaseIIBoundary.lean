@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIPositiveBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIIOutgoingRobin
-import mathematical_physics.defocusing_nls.spectrum.SpectralOutgoingRobinLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIPositiveBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIIOutgoingRobin
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralOutgoingRobinLimit
 
 namespace OAI
 

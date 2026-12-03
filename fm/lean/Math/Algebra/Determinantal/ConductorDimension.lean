@@ -1,4 +1,4 @@
-import algebra.determinantal.WildParameters
+import Algebra.Determinantal.WildParameters
 
 namespace OAI
 namespace PermanentBorder.CurveFamily

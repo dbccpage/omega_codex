@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.Fejer
+import Analysis.IrrationalRotation.Model.Fejer
 
 namespace OAI
 

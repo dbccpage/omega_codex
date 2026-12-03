@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SquarefreePolynomialPermutation
+import Combinatorics.Progressions.Polynomial.SquarefreePolynomialPermutation
 
 namespace OAI
 

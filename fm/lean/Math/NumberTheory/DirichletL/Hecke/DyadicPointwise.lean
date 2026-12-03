@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicBuffered
+import NumberTheory.DirichletL.Hecke.DyadicBuffered
 
 namespace OAI
 

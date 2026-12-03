@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.thermal.Bias
+import Analysis.FourierLLogL.Thermal.Bias
 
 /-! # Accounting for the side label -/
 open Function Set Filter

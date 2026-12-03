@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IntervalTransform
-import number_theory.cubic_moment.estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Estimates.IntervalTransform
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
 
 namespace OAI
 

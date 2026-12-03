@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.curve.CenterBlowup
-import algebraic_geometry.resolution.blowups.LocalizedIdealContainment
-import algebraic_geometry.resolution.blowups.smooth.DifferentialNaturality
-import algebraic_geometry.resolution.blowups.ZeroDimensionalHypersurfaceStep
+import AlgebraicGeometry.Resolution.Blowups.Curve.CenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.LocalizedIdealContainment
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialNaturality
+import AlgebraicGeometry.Resolution.Blowups.ZeroDimensionalHypersurfaceStep
 
 /-! # Intrinsic Step -/
 

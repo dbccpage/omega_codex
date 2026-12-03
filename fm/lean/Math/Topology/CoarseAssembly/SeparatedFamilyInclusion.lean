@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ComponentHilbertInclusion
-import topology.coarse_assembly.SeparatedFamilyBoundary
-import topology.coarse_assembly.SpatialBoundaryNaturality
+import Topology.CoarseAssembly.ComponentHilbertInclusion
+import Topology.CoarseAssembly.SeparatedFamilyBoundary
+import Topology.CoarseAssembly.SpatialBoundaryNaturality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CodimensionTwoRemoval
-import algebraic_geometry.divisor_class.chern.LocalEquations
+import AlgebraicGeometry.DivisorClass.Chern.CodimensionTwoRemoval
+import AlgebraicGeometry.DivisorClass.Chern.LocalEquations
 
 /-! # Codimension One Detection -/
 

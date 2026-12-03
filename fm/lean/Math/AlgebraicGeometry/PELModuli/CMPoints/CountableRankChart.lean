@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.FiniteRank
-import algebraic_geometry.pel_moduli.cm_points.UncountableBall
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteRank
+import AlgebraicGeometry.PELModuli.CMPoints.UncountableBall
 
 /-! # Countable Rank Chart -/
 

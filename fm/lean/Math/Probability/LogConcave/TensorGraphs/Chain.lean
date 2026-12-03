@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.PrimaryPositionTensor
-import probability.log_concave.tensor_graphs.ColoringSplit
+import Probability.LogConcave.TensorGraphs.PrimaryPositionTensor
+import Probability.LogConcave.TensorGraphs.ColoringSplit
 
 namespace OAI
 

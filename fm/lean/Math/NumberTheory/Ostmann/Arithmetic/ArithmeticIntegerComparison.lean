@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.IntegerPolynomialBounds
-import number_theory.ostmann.arithmetic.SymbolicLineComparison
+import NumberTheory.Ostmann.Characters.IntegerPolynomialBounds
+import NumberTheory.Ostmann.Arithmetic.SymbolicLineComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.deletion.SelectedDeletion
-import combinatorics.balanced_ryser.local.LocalKernel
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletion
+import Combinatorics.BalancedRyser.Local.LocalKernel
 
 namespace OAI
 

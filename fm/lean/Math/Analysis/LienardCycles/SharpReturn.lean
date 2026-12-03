@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.SharpFlow
+import Analysis.LienardCycles.SharpFlow
 
 namespace OAI
 

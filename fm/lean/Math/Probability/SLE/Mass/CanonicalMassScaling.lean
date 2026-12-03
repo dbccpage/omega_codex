@@ -1,5 +1,5 @@
-import probability.sle.mass.RawScaledMassMeans
-import probability.sle.mass.CanonicalMassPositiveReduction
+import Probability.SLE.Mass.RawScaledMassMeans
+import Probability.SLE.Mass.CanonicalMassPositiveReduction
 
 namespace OAI
 

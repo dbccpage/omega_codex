@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.BundleMinimizerCompactness
-import geometry.weak_mtw.variations.CostSplitting
+import Geometry.WeakMTW.Geodesics.BundleMinimizerCompactness
+import Geometry.WeakMTW.Variations.CostSplitting
 
 namespace OAI
 

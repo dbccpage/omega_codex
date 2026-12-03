@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticPlane
-import number_theory.cubic_moment.theta.CubicThetaLevelTransformation
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticPlane
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelTransformation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_fluctuations.Chain
-import probability.sk_fluctuations.MarkedAttachPreserves
+import Probability.SKFluctuations.Chain
+import Probability.SKFluctuations.MarkedAttachPreserves
 
 namespace OAI
 

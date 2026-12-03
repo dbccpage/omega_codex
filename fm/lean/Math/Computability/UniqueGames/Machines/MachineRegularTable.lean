@@ -1,12 +1,12 @@
-import computability.unique_games.machines.MachineAppendAt
-import computability.unique_games.machines.MachineCloudPrefix
-import computability.unique_games.machines.MachineProductGatherBoundsLemmas
-import computability.unique_games.machines.MachineRegularLift
-import computability.unique_games.machines.MachineRegularOriginalBody
-import computability.unique_games.machines.MachineRegularOwnerBody
-import computability.unique_games.machines.MachineUnaryAffineAt
-import computability.unique_games.pcp.PreprocessingRegularLoopWordsLemmas
-import computability.unique_games.pcp.PreprocessingTablesLemmas
+import Computability.UniqueGames.Machines.MachineAppendAt
+import Computability.UniqueGames.Machines.MachineCloudPrefix
+import Computability.UniqueGames.Machines.MachineProductGatherBoundsLemmas
+import Computability.UniqueGames.Machines.MachineRegularLift
+import Computability.UniqueGames.Machines.MachineRegularOriginalBody
+import Computability.UniqueGames.Machines.MachineRegularOwnerBody
+import Computability.UniqueGames.Machines.MachineUnaryAffineAt
+import Computability.UniqueGames.PCP.PreprocessingRegularLoopWordsLemmas
+import Computability.UniqueGames.PCP.PreprocessingTablesLemmas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.henon_emden.IntegratedPressure
+import Analysis.HenonEmden.IntegratedPressure
 
 namespace OAI
 

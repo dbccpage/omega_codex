@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.BinomialPolynomials
+import NumberTheory.Quaternion.Arithmetic.BinomialPolynomials
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Polynomial Matrix Curves -/

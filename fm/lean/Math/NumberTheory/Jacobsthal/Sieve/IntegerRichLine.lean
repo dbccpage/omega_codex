@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.RichLineHeights
+import NumberTheory.Jacobsthal.Estimates.RichLineHeights
 
 namespace OAI
 

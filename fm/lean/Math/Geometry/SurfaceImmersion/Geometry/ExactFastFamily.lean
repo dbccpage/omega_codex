@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.AnchoredPreparedCorrection
-import geometry.surface_immersion.geometry.RescaledReadBounds
-import geometry.surface_immersion.correction.PolynomialPreparedInitialization
-import geometry.surface_immersion.correction.InitialCorrectionStage
+import Geometry.SurfaceImmersion.Correction.AnchoredPreparedCorrection
+import Geometry.SurfaceImmersion.Geometry.RescaledReadBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialPreparedInitialization
+import Geometry.SurfaceImmersion.Correction.InitialCorrectionStage
 
 namespace OAI
 

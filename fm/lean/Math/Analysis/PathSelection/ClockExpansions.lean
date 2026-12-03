@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.ExponentSupports
-import analysis.path_selection.SectorLimits
+import Analysis.PathSelection.ExponentSupports
+import Analysis.PathSelection.SectorLimits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.field.DualScalar
-import algebraic_geometry.picard.poincare_bundle.field.DualGroupHom
-import algebraic_geometry.picard.poincare_bundle.ComplementaryIsogeny
-import algebraic_geometry.picard.poincare_bundle.EffectiveOverQuotient
+import AlgebraicGeometry.Picard.PoincareBundle.Field.DualScalar
+import AlgebraicGeometry.Picard.PoincareBundle.Field.DualGroupHom
+import AlgebraicGeometry.Picard.PoincareBundle.ComplementaryIsogeny
+import AlgebraicGeometry.Picard.PoincareBundle.EffectiveOverQuotient
 
 /-! # Dual Complement -/
 

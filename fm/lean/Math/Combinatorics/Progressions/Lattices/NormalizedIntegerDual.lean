@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.BooleanCubeCoordinateFrame
-import combinatorics.progressions.linear.RealKernelJetInverse
+import Combinatorics.Progressions.Linear.BooleanCubeCoordinateFrame
+import Combinatorics.Progressions.Linear.RealKernelJetInverse
 
 namespace OAI
 

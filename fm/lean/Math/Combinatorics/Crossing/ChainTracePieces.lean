@@ -1,5 +1,5 @@
-import combinatorics.crossing.ReducedPolygonalPresentation
-import combinatorics.crossing.GraphWalkTrace
+import Combinatorics.Crossing.ReducedPolygonalPresentation
+import Combinatorics.Crossing.GraphWalkTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalCircuit
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPruneAlgebra
+import LinearAlgebra.SpectralBooks.FormalCircuit
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPruneAlgebra
 import Mathlib.Tactic
 
 /-! # Formula sizes for contractions in a tree patch

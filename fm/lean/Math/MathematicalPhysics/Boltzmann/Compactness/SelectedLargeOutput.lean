@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.DilatedTwoCoreLimit
-import mathematical_physics.boltzmann.branching.TranslatedTwoCoreLimit
-import mathematical_physics.boltzmann.compactness.SelectedCoreSelection
+import MathematicalPhysics.Boltzmann.Branching.DilatedTwoCoreLimit
+import MathematicalPhysics.Boltzmann.Branching.TranslatedTwoCoreLimit
+import MathematicalPhysics.Boltzmann.Compactness.SelectedCoreSelection
 
 namespace OAI
 

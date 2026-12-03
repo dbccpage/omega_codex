@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.SequenceBasic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.SequenceBasic
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Basic
 

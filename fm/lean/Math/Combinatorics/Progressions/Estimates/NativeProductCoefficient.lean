@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.ControlledCoordinateLifts
-import combinatorics.progressions.linear.RankIntervalFactorization
+import Combinatorics.Progressions.Geometry.ControlledCoordinateLifts
+import Combinatorics.Progressions.Linear.RankIntervalFactorization
 
 namespace OAI
 

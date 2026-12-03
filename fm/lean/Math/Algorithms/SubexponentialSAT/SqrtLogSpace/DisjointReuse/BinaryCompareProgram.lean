@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.BinaryArithmetic
-import algorithms.subexponential_sat.StructuredCalls
+import Algorithms.SubexponentialSAT.BinaryArithmetic
+import Algorithms.SubexponentialSAT.StructuredCalls
 import Mathlib.Tactic.FinCases
 
 /-! Minimal actual binary comparison, extracted from SubexpGuardProgram.

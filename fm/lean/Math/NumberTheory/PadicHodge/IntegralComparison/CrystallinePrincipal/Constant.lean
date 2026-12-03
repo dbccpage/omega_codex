@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.Extension
-import number_theory.padic_hodge.integral_comparison.constant.SheafRestriction
-import number_theory.padic_hodge.integral_comparison.ext.Criterion
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.Extension
+import NumberTheory.PadicHodge.IntegralComparison.Constant.SheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Ext.Criterion
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Constant -/
 

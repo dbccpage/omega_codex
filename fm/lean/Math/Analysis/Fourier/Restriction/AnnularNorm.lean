@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.ShiftedAnnulus
-import analysis.fourier.restriction.NormPair
-import measure_theory.kakeya.Maximal
+import Analysis.Fourier.Restriction.ShiftedAnnulus
+import Analysis.Fourier.Restriction.NormPair
+import MeasureTheory.Kakeya.Maximal
 
 open OAI.Analysis.Fourier.Wave
 

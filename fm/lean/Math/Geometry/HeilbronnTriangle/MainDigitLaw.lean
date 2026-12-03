@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.MainResidueSystem
-import geometry.heilbronn_triangle.DigitColumnLaw
-import geometry.heilbronn_triangle.SmithDigitMoment
-import geometry.heilbronn_triangle.ParameterSequence
+import Geometry.HeilbronnTriangle.MainResidueSystem
+import Geometry.HeilbronnTriangle.DigitColumnLaw
+import Geometry.HeilbronnTriangle.SmithDigitMoment
+import Geometry.HeilbronnTriangle.ParameterSequence
 
 namespace OAI
 

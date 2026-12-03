@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.uniformization.AnnulusFamily
-import geometry.cannon.conformal.SpherePathConnected
-import geometry.cannon.modulus.ModulusSerialBound
+import Geometry.Cannon.Uniformization.AnnulusFamily
+import Geometry.Cannon.Conformal.SpherePathConnected
+import Geometry.Cannon.Modulus.ModulusSerialBound
 
 namespace OAI
 

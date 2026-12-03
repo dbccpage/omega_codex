@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialShootingCanonicalFixed
-import mathematical_physics.defocusing_nls.spectrum.SpectralMovingParameterLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreePhysicalIdentification
+import MathematicalPhysics.DefocusingNLS.Profile.RadialShootingCanonicalFixed
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMovingParameterLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreePhysicalIdentification
 
 namespace OAI
 

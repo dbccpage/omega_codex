@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.VelocityCoordinateData
-import geometry.immersion.closed_surface.SecondForms
+import Geometry.SurfaceImmersion.Primitive.VelocityCoordinateData
+import Geometry.Immersion.ClosedSurface.SecondForms
 
 namespace OAI
 

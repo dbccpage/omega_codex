@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteCellCopies
+import Computability.BorderVNP.FiniteCellCopies
 
 /-! # A unique joint field subtotal for every repeated site box
 

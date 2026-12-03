@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenSpectatorAverage
-import number_theory.ostmann.construction.SignedBulkGain
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorAverage
+import NumberTheory.Ostmann.Construction.SignedBulkGain
 
 namespace OAI
 

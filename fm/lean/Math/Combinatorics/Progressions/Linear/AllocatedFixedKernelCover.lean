@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SpatialChoiceEnvelope
-import combinatorics.progressions.probability.PositiveDensityNormalization
+import Combinatorics.Progressions.Geometry.SpatialChoiceEnvelope
+import Combinatorics.Progressions.Probability.PositiveDensityNormalization
 
 namespace OAI
 

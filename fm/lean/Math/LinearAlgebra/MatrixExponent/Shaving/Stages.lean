@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.shaving.FieldStage
+import LinearAlgebra.MatrixExponent.Shaving.FieldStage
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 
 /-! # Uniform compression stages with a prescribed label-length bound -/

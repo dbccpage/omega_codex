@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presheaf.TotalCup
-import number_theory.padic_hodge.integral_comparison.cech.PairingNaturality
-import number_theory.padic_hodge.integral_comparison.BicomplexPairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.TotalCup
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PairingNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BicomplexPairingNaturality
 
 /-! # Cech Product Naturality -/
 

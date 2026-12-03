@@ -1,5 +1,5 @@
-import hierarchy.PhysicalTracePlan
-import three_flat.diagonal.PhysicalTreeSize
+import Hierarchy.PhysicalTracePlan
+import ThreeFlat.Diagonal.PhysicalTreeSize
 
 namespace OAI
 /-! # The number of true terminal sites after recasting the cursor run -/

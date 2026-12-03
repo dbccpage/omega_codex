@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalPatch
-import geometry.taming_compatibility.functional.WeakNormalEquation
-import geometry.taming_compatibility.charts.ChartReconstruction
-import geometry.taming_compatibility.charts.ScalarChartLift
-import geometry.taming_compatibility.differential_forms.RadialCoefficientProfiles
+import Geometry.TamingCompatibility.Functional.NormalPatch
+import Geometry.TamingCompatibility.Functional.WeakNormalEquation
+import Geometry.TamingCompatibility.Charts.ChartReconstruction
+import Geometry.TamingCompatibility.Charts.ScalarChartLift
+import Geometry.TamingCompatibility.DifferentialForms.RadialCoefficientProfiles
 
 namespace OAI
 

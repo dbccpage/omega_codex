@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumDegreeReduction
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialExchange
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridNeighbors
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumDegreeReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialExchange
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridNeighbors
 
 namespace OAI
 

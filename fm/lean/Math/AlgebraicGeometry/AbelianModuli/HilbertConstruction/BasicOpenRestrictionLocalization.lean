@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasicOpenModuleRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.GlobalCoefficientLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasicOpenModuleRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.GlobalCoefficientLocalization
 
 /-! # Basic Open Restriction Localization -/
 

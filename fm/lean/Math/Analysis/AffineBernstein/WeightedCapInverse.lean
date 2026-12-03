@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.CapInverseBound
+import Analysis.AffineBernstein.CapInverseBound
 
 namespace OAI
 

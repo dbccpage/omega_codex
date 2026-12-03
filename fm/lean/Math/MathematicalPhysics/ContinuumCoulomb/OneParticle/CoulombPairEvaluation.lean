@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.CoulombEvaluationProgram
-import mathematical_physics.continuum_coulomb.one_particle.CoulombTargetLipschitz
-import mathematical_physics.continuum_coulomb.one_particle.RationalSquareRoot
-import mathematical_physics.continuum_coulomb.programs.PlanarForcingProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.CoulombEvaluationProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombTargetLipschitz
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSquareRoot
+import MathematicalPhysics.ContinuumCoulomb.Programs.PlanarForcingProgram
 
 namespace OAI
 

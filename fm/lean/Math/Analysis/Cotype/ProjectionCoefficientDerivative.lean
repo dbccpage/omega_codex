@@ -1,4 +1,4 @@
-import analysis.cotype.ProjectionSpectrum
+import Analysis.Cotype.ProjectionSpectrum
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Calculus.Deriv.Add
 

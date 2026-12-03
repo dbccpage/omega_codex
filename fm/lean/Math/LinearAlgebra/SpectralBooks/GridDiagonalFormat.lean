@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.BookDiagonalRaw
-import linear_algebra.spectral_books.BookGroupSupport
-import linear_algebra.spectral_books.DoublingSelection
-import linear_algebra.spectral_books.GridLabelSets
-import linear_algebra.spectral_books.WireSymmetry
+import LinearAlgebra.SpectralBooks.BookDiagonalRaw
+import LinearAlgebra.SpectralBooks.BookGroupSupport
+import LinearAlgebra.SpectralBooks.DoublingSelection
+import LinearAlgebra.SpectralBooks.GridLabelSets
+import LinearAlgebra.SpectralBooks.WireSymmetry
 
 /-! # The diagonal classes on the two grids used in doubling -/
 

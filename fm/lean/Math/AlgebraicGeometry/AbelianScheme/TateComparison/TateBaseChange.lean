@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldExtension
-import algebraic_geometry.abelian_scheme.tate_comparison.TateProducts
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldExtension
+import AlgebraicGeometry.AbelianScheme.TateComparison.TateProducts
 
 /-! # Tate Base Change -/
 

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.AdditivePositiveSupport
+import Analysis.BoundedHochschild.AdditivePositiveSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.toric.CubicRadialProbability
-import geometry.ball_packing.surface_area.QuadricEndResidueMass
+import Geometry.BallPacking.Toric.CubicRadialProbability
+import Geometry.BallPacking.SurfaceArea.QuadricEndResidueMass
 
 namespace OAI
 

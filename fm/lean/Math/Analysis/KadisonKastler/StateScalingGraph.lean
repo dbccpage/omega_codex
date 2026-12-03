@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateScalingAlgebra
-import analysis.kadison_kastler.TomitaCentralizerConjugation
+import Analysis.KadisonKastler.StateScalingAlgebra
+import Analysis.KadisonKastler.TomitaCentralizerConjugation
 
 namespace OAI
 

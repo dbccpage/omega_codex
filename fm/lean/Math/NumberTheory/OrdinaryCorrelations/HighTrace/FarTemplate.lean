@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.GoodGapTemplate
-import number_theory.ordinary_correlations.high_trace.Constant
-import number_theory.ordinary_correlations.high_trace.ZeroExpression
+import NumberTheory.OrdinaryCorrelations.HighTrace.GoodGapTemplate
+import NumberTheory.OrdinaryCorrelations.HighTrace.Constant
+import NumberTheory.OrdinaryCorrelations.HighTrace.ZeroExpression
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.Regular.RegularSequence
-import number_theory.pi_exponent.local_algebra.RegularHilbertStep
+import NumberTheory.PiExponent.LocalAlgebra.RegularHilbertStep
 
 namespace OAI
 

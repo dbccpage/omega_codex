@@ -1,5 +1,5 @@
-import combinatorics.matrix_removal.Host
-import combinatorics.matrix_removal.SampledPath
+import Combinatorics.MatrixRemoval.Host
+import Combinatorics.MatrixRemoval.SampledPath
 
 namespace OAI
 

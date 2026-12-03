@@ -1,5 +1,5 @@
-import analysis.ancient_flat.kernel.AdjointBounds
-import analysis.ancient_flat.kernel.AdjointPairContinuity
+import Analysis.AncientFlat.Kernel.AdjointBounds
+import Analysis.AncientFlat.Kernel.AdjointPairContinuity
 
 namespace OAI
 noncomputable section

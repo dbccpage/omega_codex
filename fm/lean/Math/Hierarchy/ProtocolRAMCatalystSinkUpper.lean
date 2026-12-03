@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarSettlement
+import Hierarchy.ProtocolRAMCalendarSettlement
 
 namespace OAI
 /-! # The physical terminal sink retains every higher private word -/

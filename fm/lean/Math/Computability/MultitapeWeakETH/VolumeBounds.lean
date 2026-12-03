@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.VolumeGrid
-import computability.multitape_weak_eth.SparseExpansion
+import Computability.MultitapeWeakETH.VolumeGrid
+import Computability.MultitapeWeakETH.SparseExpansion
 
 /-! # Uniform subexponential bounds on the three different enumeration indices -/
 

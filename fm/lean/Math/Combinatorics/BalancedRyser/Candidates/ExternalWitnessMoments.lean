@@ -1,8 +1,8 @@
-import combinatorics.balanced_ryser.candidates.ExternalFreshGeneratorBound
-import combinatorics.balanced_ryser.candidates.ExternalWitnessOldBridge
-import combinatorics.balanced_ryser.candidates.FreshExternalCountBound
-import combinatorics.balanced_ryser.candidates.MixedExternalAssembly
-import combinatorics.balanced_ryser.probability.PatternMomentModel
+import Combinatorics.BalancedRyser.Candidates.ExternalFreshGeneratorBound
+import Combinatorics.BalancedRyser.Candidates.ExternalWitnessOldBridge
+import Combinatorics.BalancedRyser.Candidates.FreshExternalCountBound
+import Combinatorics.BalancedRyser.Candidates.MixedExternalAssembly
+import Combinatorics.BalancedRyser.Probability.PatternMomentModel
 
 namespace OAI
 

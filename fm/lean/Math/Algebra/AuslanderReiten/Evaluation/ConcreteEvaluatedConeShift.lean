@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.EvaluatedCosyzygyShift
-import algebra.auslander_reiten.cones.TwoConeStableRepresentative
-import algebra.auslander_reiten.fibers.ConcreteFiberEvaluation
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCosyzygyShift
+import Algebra.AuslanderReiten.Cones.TwoConeStableRepresentative
+import Algebra.AuslanderReiten.Fibers.ConcreteFiberEvaluation
 
 namespace OAI
 

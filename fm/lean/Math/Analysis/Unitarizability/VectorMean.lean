@@ -1,5 +1,5 @@
-import analysis.unitarizability.Average
-import analysis.unitarizability.Model
+import Analysis.Unitarizability.Average
+import Analysis.Unitarizability.Model
 import Mathlib.Analysis.Normed.Module.WeakDual
 
 namespace OAI

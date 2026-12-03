@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.fourier.PureMode
+import Analysis.Conductivity.Fourier.PureMode
 
 namespace OAI
 

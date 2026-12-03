@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.Main
+import Combinatorics.EuclideanRamsey.Main
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

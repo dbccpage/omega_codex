@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeBalancing
+import Computability.BorderVNP.CubeBalancing
 
 /-!
 # Balancing all ordered cable counts and incoming data counts

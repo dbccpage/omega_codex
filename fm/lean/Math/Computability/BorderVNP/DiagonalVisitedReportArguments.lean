@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPreparedBundleRows
-import computability.border_vnp.DiagonalSignedNativePacketSeeds
+import Computability.BorderVNP.DiagonalPreparedBundleRows
+import Computability.BorderVNP.DiagonalSignedNativePacketSeeds
 
 /-! # The emitted supplemental fields at an actual owned report visit -/
 

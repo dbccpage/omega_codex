@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarRankValues
-import hierarchy.DescentContactReachedIndicators
+import Hierarchy.DescentCalendarRankValues
+import Hierarchy.DescentContactReachedIndicators
 
 namespace OAI
 /-! # Reading each projected contact on its actual compact actor and native group lane -/

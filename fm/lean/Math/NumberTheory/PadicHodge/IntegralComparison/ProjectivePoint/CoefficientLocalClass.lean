@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.GlobalTransferRecovery
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.GlobalTransferRecovery
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalCoordinates
 
 /-! # Coefficient Local Class -/
 

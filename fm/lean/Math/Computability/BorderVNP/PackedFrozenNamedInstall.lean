@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenNodeProgram
-import computability.border_vnp.PackedFrozenTapeSave
-import computability.border_vnp.PackedHistoryCompilerRows
-import computability.border_vnp.PackedHistoryPrivateNamedRows
-import computability.border_vnp.PackedInheritedWorkNames
+import Computability.BorderVNP.PackedFrozenNodeProgram
+import Computability.BorderVNP.PackedFrozenTapeSave
+import Computability.BorderVNP.PackedHistoryCompilerRows
+import Computability.BorderVNP.PackedHistoryPrivateNamedRows
+import Computability.BorderVNP.PackedInheritedWorkNames
 
 /-! # Installing the emitted shortening-node tape on the exact saved site programs
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialEtaCRTSelected
-import number_theory.ostmann.construction.InitialEtaRepeatedError
+import NumberTheory.Ostmann.Construction.InitialEtaCRTSelected
+import NumberTheory.Ostmann.Construction.InitialEtaRepeatedError
 
 namespace OAI
 

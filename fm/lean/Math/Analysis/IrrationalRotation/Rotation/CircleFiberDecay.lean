@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleWeightDecay
-import analysis.irrational_rotation.rotation.WeightedShiftPowers
+import Analysis.IrrationalRotation.Rotation.CircleWeightDecay
+import Analysis.IrrationalRotation.Rotation.WeightedShiftPowers
 
 namespace OAI
 

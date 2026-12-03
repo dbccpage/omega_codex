@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalResidueRAMPins
-import computability.border_vnp.ResidueEntryInput
-import computability.border_vnp.DiagonalEntry
+import Computability.BorderVNP.DiagonalResidueRAMPins
+import Computability.BorderVNP.ResidueEntryInput
+import Computability.BorderVNP.DiagonalEntry
 
 /-!
 # Wiring external pins and unshifted team tallies to the residue verifier

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.ComputedLargeForest
-import combinatorics.contingency_tables.machines.TightenedInputProgram
-import combinatorics.contingency_tables.counting.CompanionTerminalMass
+import Combinatorics.ContingencyTables.Rooted.ComputedLargeForest
+import Combinatorics.ContingencyTables.Machines.TightenedInputProgram
+import Combinatorics.ContingencyTables.Counting.CompanionTerminalMass
 
 namespace OAI
 

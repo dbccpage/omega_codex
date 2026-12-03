@@ -3,10 +3,10 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 import Mathlib.Order.Interval.Finset.Fin
-import combinatorics.progressions.estimates.SaturatedFlag
-import combinatorics.progressions.fourier.CyclicTorusCoordinates
-import combinatorics.progressions.lattices.NaturalScaleIntegerWindow
-import combinatorics.progressions.linear.MahlerBasis
+import Combinatorics.Progressions.Estimates.SaturatedFlag
+import Combinatorics.Progressions.Fourier.CyclicTorusCoordinates
+import Combinatorics.Progressions.Lattices.NaturalScaleIntegerWindow
+import Combinatorics.Progressions.Linear.MahlerBasis
 
 namespace OAI
 

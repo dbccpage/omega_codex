@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.WholePriorityValidSource
+import NumberTheory.DirichletL.Inversion.WholePriorityValidSource
 
 namespace OAI
 

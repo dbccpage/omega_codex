@@ -1,4 +1,4 @@
-import analysis.o_infinity.ConnectedProperComparison
+import Analysis.OInfinity.ConnectedProperComparison
 
 namespace OAI
 

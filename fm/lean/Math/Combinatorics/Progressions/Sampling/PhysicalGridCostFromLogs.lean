@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalCellLogCost
+import Combinatorics.Progressions.Estimates.PhysicalCellLogCost
 
 namespace OAI
 

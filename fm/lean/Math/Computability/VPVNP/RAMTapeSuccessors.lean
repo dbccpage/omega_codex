@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSuccessorDispatch
-import computability.vpvnp.RAMTapeSuccessorEdge
-import computability.vpvnp.RAMTapeSuccessorInitial
+import Computability.VPVNP.RAMTapeSuccessorDispatch
+import Computability.VPVNP.RAMTapeSuccessorEdge
+import Computability.VPVNP.RAMTapeSuccessorInitial
 
 /-!
 # Executing the two successor checks of a RAM processor

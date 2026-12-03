@@ -1,4 +1,4 @@
-import probability.free_ising.trees.ConeComplementFusion
+import Probability.FreeIsing.Trees.ConeComplementFusion
 
 namespace OAI
 

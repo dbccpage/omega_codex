@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.LinearRadialDecay
+import MeasureTheory.Falconer.Radial.LinearRadialDecay
 
 namespace OAI
 

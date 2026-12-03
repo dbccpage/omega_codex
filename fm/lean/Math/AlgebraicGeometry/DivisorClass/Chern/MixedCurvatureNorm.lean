@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.CurvatureNorm
-import algebraic_geometry.divisor_class.chern.line.RoughAnti
+import AlgebraicGeometry.DivisorClass.Chern.Line.CurvatureNorm
+import AlgebraicGeometry.DivisorClass.Chern.Line.RoughAnti
 
 /-! # Mixed Curvature Norm -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.EulerPointBound
-import algebraic_geometry.abelian_moduli.hilbert_construction.HyperplaneMixedEulerCoefficient
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldDimensionBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.EulerPointBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HyperplaneMixedEulerCoefficient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldDimensionBound
 
 /-! # Hyperplane Fiber Point Bound -/
 

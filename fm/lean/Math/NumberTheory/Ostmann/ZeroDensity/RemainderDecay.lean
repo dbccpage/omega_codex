@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import number_theory.ostmann.zero_density.Scales
+import NumberTheory.Ostmann.ZeroDensity.Scales
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFlatReplay
+import Computability.BorderVNP.DiagonalFlatReplay
 
 /-! # Tracing the actual owner of an exterior port through the shortening history
 

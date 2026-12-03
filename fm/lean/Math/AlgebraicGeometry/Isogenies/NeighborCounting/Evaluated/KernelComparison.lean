@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActionBlockIso
-import algebraic_geometry.isogenies.neighbor_counting.ActionKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActionBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionKernelComparison
 
 /-! # Kernel Comparison -/
 

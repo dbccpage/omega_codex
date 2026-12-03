@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PolarSmoothing
+import Analysis.KadisonKastler.PolarSmoothing
 
 namespace OAI
 

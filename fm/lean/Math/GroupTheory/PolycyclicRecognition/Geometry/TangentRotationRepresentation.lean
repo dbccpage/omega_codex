@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealTorusSmoothRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.RealTorusSmoothRepresentation
 
 namespace OAI
 

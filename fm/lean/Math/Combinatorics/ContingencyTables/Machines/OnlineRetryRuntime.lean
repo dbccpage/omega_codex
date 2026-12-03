@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.PhysicalRetryTail
+import Combinatorics.ContingencyTables.Sampling.PhysicalRetryTail
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.WOTCoefficientDuality
-import analysis.kadison_kastler.WOTDistanceSeparation
-import analysis.factor_generation.Bicommutant
+import Analysis.KadisonKastler.WOTCoefficientDuality
+import Analysis.KadisonKastler.WOTDistanceSeparation
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

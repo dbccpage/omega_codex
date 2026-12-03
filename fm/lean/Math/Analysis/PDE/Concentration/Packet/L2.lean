@@ -1,5 +1,5 @@
-import analysis.pde.concentration.SpatialCellL2
-import analysis.pde.concentration.DensityBounds
+import Analysis.PDE.Concentration.SpatialCellL2
+import Analysis.PDE.Concentration.DensityBounds
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.SecondVariablePrincipal
-import number_theory.dirichlet_l.descent.FirstWholeCubePriority
-import number_theory.dirichlet_l.descent.FirstWholeMarkedColumns
+import NumberTheory.DirichletL.Descent.SecondVariablePrincipal
+import NumberTheory.DirichletL.Descent.FirstWholeCubePriority
+import NumberTheory.DirichletL.Descent.FirstWholeMarkedColumns
 
 namespace OAI
 

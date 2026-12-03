@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.AbsMulExpLe
+import Probability.ParisiFinite.AbsMulExpLe
 
 namespace OAI
 

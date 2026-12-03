@@ -1,7 +1,7 @@
-import hierarchy.DescentPurchasedStageInstance
-import hierarchy.DescentPurchasedTerminalArchive
-import hierarchy.DescentNamedFinalOperandHeaders
-import hierarchy.DescentNamedFinalSitePrinted
+import Hierarchy.DescentPurchasedStageInstance
+import Hierarchy.DescentPurchasedTerminalArchive
+import Hierarchy.DescentNamedFinalOperandHeaders
+import Hierarchy.DescentNamedFinalSitePrinted
 
 namespace OAI
 /-! # Operand cells of the final purchased site image -/

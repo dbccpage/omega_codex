@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ActualDepthBudget
-import number_theory.dirichlet_l.descent.FirstTwoPassLowerRank
+import NumberTheory.DirichletL.Descent.ActualDepthBudget
+import NumberTheory.DirichletL.Descent.FirstTwoPassLowerRank
 
 namespace OAI
 

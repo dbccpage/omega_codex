@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralBoundedPolynomialAnalytic
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoefficientContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralBoundedPolynomialAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoefficientContinuity
 import Mathlib.Topology.ContinuousMap.Bounded.Star
 
 namespace OAI

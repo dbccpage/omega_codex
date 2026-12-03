@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.UniformDirichlet
+import Analysis.PDE.Dirichlet.Boundary.UniformDirichlet
 
 noncomputable section
 open Set Module Filter

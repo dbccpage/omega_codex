@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.NormalGNSRepresentation
-import analysis.bounded_hochschild.CompletelyBoundedRows
+import Analysis.BoundedHochschild.NormalGNSRepresentation
+import Analysis.BoundedHochschild.CompletelyBoundedRows
 
 namespace OAI
 

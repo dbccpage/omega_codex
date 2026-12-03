@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.LefschetzNormalization
-import algebraic_geometry.hodge_conjecture.cm_reduction.CoefficientVectors
-import algebraic_geometry.hodge_conjecture.cm_reduction.OppositePairs
+import AlgebraicGeometry.HodgeConjecture.LefschetzNormalization
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CoefficientVectors
+import AlgebraicGeometry.HodgeConjecture.CMReduction.OppositePairs
 
 /-! # Geometric Coefficients -/
 

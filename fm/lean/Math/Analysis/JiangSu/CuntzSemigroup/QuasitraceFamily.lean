@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.QuasitraceNaturality
-import analysis.jiang_su.nonunital.QuasitraceNonUnitalRestriction
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.QuasitraceNaturality
+import Analysis.JiangSu.Nonunital.QuasitraceNonUnitalRestriction
 
 namespace OAI
 

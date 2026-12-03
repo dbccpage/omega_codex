@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.NormalizedUniformBounds
+import Analysis.CircleDomains.Modulus.NormalizedUniformBounds
 import Mathlib.Topology.MetricSpace.HausdorffDistance
 import Mathlib.Topology.Sequences
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise

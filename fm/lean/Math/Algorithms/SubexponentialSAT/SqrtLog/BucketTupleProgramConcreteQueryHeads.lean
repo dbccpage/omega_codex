@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.BucketTupleProgramConcreteMerge
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteQueryPlan
-import algorithms.subexponential_sat.sqrt_log.LeafStatisticsProgramArity
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.BucketTupleProgramConcreteMerge
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteQueryPlan
+import Algorithms.SubexponentialSAT.SqrtLog.LeafStatisticsProgramArity
 
 namespace OAI.Algorithms
 

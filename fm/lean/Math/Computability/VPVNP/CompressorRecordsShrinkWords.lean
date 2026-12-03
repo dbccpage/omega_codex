@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsShrinkRAM
+import Computability.VPVNP.CompressorRecordsShrinkRAM
 
 /-!
 # Word correctness of the shrinking owner computation

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.bridges.RouteFrozen
-import analysis.hard_sphere.collisions.FirstCoordinate
-import analysis.hard_sphere.allocation.SeparatedPhysical
+import Analysis.HardSphere.Bridges.RouteFrozen
+import Analysis.HardSphere.Collisions.FirstCoordinate
+import Analysis.HardSphere.Allocation.SeparatedPhysical
 
 namespace OAI
 

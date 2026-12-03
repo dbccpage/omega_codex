@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SincMaskFourier
+import Analysis.LipschitzHilbert.Fourier.SincMaskFourier
 
 namespace OAI
 

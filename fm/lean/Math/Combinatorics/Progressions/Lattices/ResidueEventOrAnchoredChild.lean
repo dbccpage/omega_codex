@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AdaptedAnchoredComparison
+import Combinatorics.Progressions.Estimates.AdaptedAnchoredComparison
 
 namespace OAI
 

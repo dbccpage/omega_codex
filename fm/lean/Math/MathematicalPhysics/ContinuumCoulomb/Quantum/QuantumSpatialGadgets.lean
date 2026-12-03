@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialThird
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialThird
 
 namespace OAI
 

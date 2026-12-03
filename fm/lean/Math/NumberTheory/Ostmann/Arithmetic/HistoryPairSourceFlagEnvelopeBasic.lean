@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairSourceLawsSupport
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceLawsSupport
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualSources
 
 namespace OAI
 

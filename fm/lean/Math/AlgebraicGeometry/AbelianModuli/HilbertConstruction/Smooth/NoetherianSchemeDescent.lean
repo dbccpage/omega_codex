@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RecoveredGluedModelExistence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RecoveredGluedModelExistence
 
 /-! # Noetherian Scheme Descent -/
 

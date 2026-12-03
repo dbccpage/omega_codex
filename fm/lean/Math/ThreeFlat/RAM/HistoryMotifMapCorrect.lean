@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryMotifMaps
-import three_flat.diagonal.MotifSelectorChecks
-import three_flat.diagonal.MotifOrderedCells
+import ThreeFlat.RAM.HistoryMotifMaps
+import ThreeFlat.Diagonal.MotifSelectorChecks
+import ThreeFlat.Diagonal.MotifOrderedCells
 
 namespace OAI
 /-! # Physical addresses of the four actual histogram component maps -/

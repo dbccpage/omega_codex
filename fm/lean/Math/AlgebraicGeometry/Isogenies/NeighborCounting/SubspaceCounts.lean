@@ -4,7 +4,7 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.Data.Multiset.Bind
 import Mathlib.Tactic
-import algebraic_geometry.isogenies.neighbor_counting.Components
+import AlgebraicGeometry.Isogenies.NeighborCounting.Components
 
 /-! # Subspace Counts -/
 

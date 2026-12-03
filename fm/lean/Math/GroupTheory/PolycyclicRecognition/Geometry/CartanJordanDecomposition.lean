@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanWeightDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeightDerivation
 import Mathlib.LinearAlgebra.JordanChevalley
 import Mathlib.LinearAlgebra.Eigenspace.Semisimple
 

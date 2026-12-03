@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormChartLocalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalLocalization
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpComponents
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormChartLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpComponents
 
 /-! # Localized Differential -/
 

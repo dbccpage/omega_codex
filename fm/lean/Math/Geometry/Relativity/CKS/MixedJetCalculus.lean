@@ -1,6 +1,6 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.CollarExpansionRealization
-import geometry.relativity.cks.NonroundFrame
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.CollarExpansionRealization
+import Geometry.Relativity.CKS.NonroundFrame
 
 namespace OAI
 

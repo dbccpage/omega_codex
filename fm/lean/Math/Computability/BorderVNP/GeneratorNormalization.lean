@@ -1,4 +1,4 @@
-import computability.vpvnp.LinearNormalization
+import Computability.VPVNP.LinearNormalization
 
 /-! # Linear normalization over a prescribed infinite field of constants
 

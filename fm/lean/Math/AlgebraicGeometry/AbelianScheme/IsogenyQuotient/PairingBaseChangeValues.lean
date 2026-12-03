@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChange
-import algebraic_geometry.abelian_scheme.cartier_duality.EvaluationBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.EvaluationBaseChange
 
 /-! # Pairing Base Change Values -/
 

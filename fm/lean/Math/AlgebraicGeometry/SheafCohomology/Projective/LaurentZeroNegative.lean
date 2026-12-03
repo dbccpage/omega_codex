@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.DegreeZeroPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupport
+import AlgebraicGeometry.SheafCohomology.Projective.DegreeZeroPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupport
 
 /-! # Laurent Zero Negative -/
 

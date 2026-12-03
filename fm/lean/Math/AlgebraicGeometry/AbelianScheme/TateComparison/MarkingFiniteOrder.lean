@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingAutomorphism
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingAutomorphism
 
 /-! # Marking Finite Order -/
 

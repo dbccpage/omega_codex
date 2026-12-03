@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme_cycle.ParameterClass
-import algebraic_geometry.cycle_class.thom.scheme.ClosedImmersion
-import algebraic_geometry.cycle_class.thom.Equation
-import algebraic_geometry.cycle_class.thom.ExteriorImageCup
+import AlgebraicGeometry.Divisors.LineBundles.SchemeCycle.ParameterClass
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedImmersion
+import AlgebraicGeometry.CycleClass.Thom.Equation
+import AlgebraicGeometry.CycleClass.Thom.ExteriorImageCup
 
 /-! # Local Thom -/
 

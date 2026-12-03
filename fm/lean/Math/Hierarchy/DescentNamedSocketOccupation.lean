@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPurchasedSockets
-import hierarchy.DescentTerminalSocketOccupation
+import Hierarchy.DescentNamedPurchasedSockets
+import Hierarchy.DescentTerminalSocketOccupation
 
 namespace OAI
 /-! # Complete reached-venue chart at the dated physical socket memory -/

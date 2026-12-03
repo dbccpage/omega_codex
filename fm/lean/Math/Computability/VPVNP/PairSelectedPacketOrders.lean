@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTreePacketLayers
-import computability.vpvnp.PairTraversalSelectedOrder
+import Computability.VPVNP.PairTreePacketLayers
+import Computability.VPVNP.PairTraversalSelectedOrder
 
 /-!
 # The actual ordered half-wire packet at every selected pass

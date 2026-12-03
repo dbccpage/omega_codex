@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.WeakVolterra
+import MathematicalPhysics.NavierStokes.VelocityDetection.WeakVolterra
 
 namespace OAI
 

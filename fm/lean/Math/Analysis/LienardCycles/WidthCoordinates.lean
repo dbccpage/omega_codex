@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.CanonicalVariation
+import Analysis.LienardCycles.CanonicalVariation
 
 namespace OAI
 

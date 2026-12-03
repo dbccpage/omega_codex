@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import number_theory.siegel_zeros.local_algebra.ParameterCombinations
+import NumberTheory.SiegelZeros.LocalAlgebra.ParameterCombinations
 
 namespace OAI
 

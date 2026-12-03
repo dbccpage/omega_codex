@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.CubeIdentity
+import AlgebraicGeometry.FormalGeometry.Completion.CubeIdentity
 
 /-! # Translation Square -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.OriginalPencilEqualization
-import measure_theory.falconer.incidence.IncidenceScaleChoice
+import MeasureTheory.Falconer.Incidence.OriginalPencilEqualization
+import MeasureTheory.Falconer.Incidence.IncidenceScaleChoice
 
 namespace OAI
 

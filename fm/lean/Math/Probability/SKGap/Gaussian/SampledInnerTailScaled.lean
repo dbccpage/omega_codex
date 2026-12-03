@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.BilinearCoefficient
+import Probability.SKGap.Localization.BilinearCoefficient
 
 namespace OAI
 

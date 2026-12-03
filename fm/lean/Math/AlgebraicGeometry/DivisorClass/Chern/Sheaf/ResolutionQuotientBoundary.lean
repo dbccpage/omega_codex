@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.ResolutionQuotient
-import algebraic_geometry.divisor_class.chern.sheaf.TwoStepBoundary
-import algebraic_geometry.divisor_class.chern.sheaf.BoundaryResolution
+import AlgebraicGeometry.DivisorClass.Chern.ResolutionQuotient
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.TwoStepBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Sheaf.BoundaryResolution
 
 /-! # Resolution Quotient Boundary -/
 

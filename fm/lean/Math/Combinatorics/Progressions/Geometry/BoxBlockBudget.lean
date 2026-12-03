@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProgressionPartitionComposition
-import combinatorics.progressions.probability.ComplexPartitionMixture
+import Combinatorics.Progressions.Estimates.ProgressionPartitionComposition
+import Combinatorics.Progressions.Probability.ComplexPartitionMixture
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.SplitGroupDiagram
+import ArithmeticGeometry.Models.SpreadingOut.SplitGroupDiagram
 import Mathlib.CategoryTheory.Monoidal.CommMon_
 
 /-! # Split Diagram -/

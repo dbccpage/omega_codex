@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.InitialCellPriors
-import number_theory.ostmann.construction.InitialSampledProductWindow
-import number_theory.ostmann.construction.InitialCellRoundingBudget
-import number_theory.ostmann.construction.SmoothGiantActiveSupport
+import NumberTheory.Ostmann.Construction.InitialCellPriors
+import NumberTheory.Ostmann.Construction.InitialSampledProductWindow
+import NumberTheory.Ostmann.Construction.InitialCellRoundingBudget
+import NumberTheory.Ostmann.Construction.SmoothGiantActiveSupport
 
 namespace OAI
 

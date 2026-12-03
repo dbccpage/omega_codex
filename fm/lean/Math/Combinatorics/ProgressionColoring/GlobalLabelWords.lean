@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.ComparisonOutputs
-import combinatorics.progression_coloring.LabelIncidences
+import Combinatorics.ProgressionColoring.ComparisonOutputs
+import Combinatorics.ProgressionColoring.LabelIncidences
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Data.Fin.VecNotation

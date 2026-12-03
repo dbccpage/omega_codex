@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
-import geometry.complex_torus.riemann_projectivity.FiniteBranchesAt
-import geometry.complex_torus.riemann_projectivity.GenericProjectionOn
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
+import Geometry.ComplexTorus.RiemannProjectivity.FiniteBranchesAt
+import Geometry.ComplexTorus.RiemannProjectivity.GenericProjectionOn
 import Mathlib.Analysis.Calculus.Implicit
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphPolarJacobian
-import measure_theory.falconer.graphs.GraphLiftInverse
+import MeasureTheory.Falconer.Graphs.GraphPolarJacobian
+import MeasureTheory.Falconer.Graphs.GraphLiftInverse
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledMeter
-import hierarchy.DescentProfiledOriginalCourse
-import hierarchy.DescentProfiledFundedDates
-import hierarchy.DescentNamedEarnedSnapshotRanks
+import Hierarchy.DescentProfiledMeter
+import Hierarchy.DescentProfiledOriginalCourse
+import Hierarchy.DescentProfiledFundedDates
+import Hierarchy.DescentNamedEarnedSnapshotRanks
 
 namespace OAI
 /-! # The registered original course, private charge and snapshot ranks on the same ballot -/

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SmoothShortMoments
-import number_theory.cubic_moment.estimates.NeighborhoodGeometry
-import number_theory.cubic_moment.estimates.SmoothShortNeighborhoods
+import NumberTheory.CubicMoment.Estimates.SmoothShortMoments
+import NumberTheory.CubicMoment.Estimates.NeighborhoodGeometry
+import NumberTheory.CubicMoment.Estimates.SmoothShortNeighborhoods
 
 namespace OAI
 

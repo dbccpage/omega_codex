@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.split.FilteredExponentialCoordinates
-import number_theory.arithmetic_groups.lattices.positive.SplitConjugation
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredExponentialCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Positive.SplitConjugation
 
 /-! # Additive Split Product Coordinates -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightIdentification
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightIdentification
 
 namespace OAI
 

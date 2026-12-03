@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MarkedPairFibers
-import probability.signed_sweeps.IsometricFibers
+import Probability.SignedSweeps.MarkedPairFibers
+import Probability.SignedSweeps.IsometricFibers
 
 namespace OAI
 

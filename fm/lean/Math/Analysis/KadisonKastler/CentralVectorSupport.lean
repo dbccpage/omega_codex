@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.VectorSupportProjection
-import analysis.kadison_kastler.CentralVectorMatrixLimit
+import Analysis.KadisonKastler.VectorSupportProjection
+import Analysis.KadisonKastler.CentralVectorMatrixLimit
 
 namespace OAI
 

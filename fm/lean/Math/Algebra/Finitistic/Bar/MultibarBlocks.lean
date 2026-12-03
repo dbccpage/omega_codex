@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.MultibarSigns
+import Algebra.Finitistic.Bar.MultibarSigns
 
 namespace OAI
 open scoped TensorProduct

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedBranchEvents
-import hierarchy.DescentOrdinarySlotDegree
-import hierarchy.DescentResetSlotIndex
+import Hierarchy.DescentDatedBranchEvents
+import Hierarchy.DescentOrdinarySlotDegree
+import Hierarchy.DescentResetSlotIndex
 
 namespace OAI
 /-! # The amount on the ordinary state immediately preceding a reset -/

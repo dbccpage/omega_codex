@@ -1,4 +1,4 @@
-import analysis.free_group_factor.FiniteActive
+import Analysis.FreeGroupFactor.FiniteActive
 
 namespace OAI
 

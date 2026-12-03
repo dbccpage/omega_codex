@@ -1,7 +1,7 @@
 import Mathlib
-import ring_theory.multiplicity.FiniteLengthPrimary
-import ring_theory.multiplicity.FrobeniusTensorStage
-import ring_theory.multiplicity.LechLengthLe
+import RingTheory.Multiplicity.FiniteLengthPrimary
+import RingTheory.Multiplicity.FrobeniusTensorStage
+import RingTheory.Multiplicity.LechLengthLe
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.BonamiCube
+import NumberTheory.Ostmann.Characters.BonamiCube
 
 namespace OAI
 

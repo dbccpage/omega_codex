@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.Basic
+import NumberTheory.JointDickman.Basic
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Analysis.SpecificLimits.Normed
 

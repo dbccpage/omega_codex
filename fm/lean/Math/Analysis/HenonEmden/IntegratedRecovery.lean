@@ -1,4 +1,4 @@
-import analysis.henon_emden.WeightedEnergy
+import Analysis.HenonEmden.WeightedEnergy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.ProfileTerminalProgram
-import combinatorics.contingency_tables.machines.CachedTerminalSemantics
-import combinatorics.contingency_tables.sampling.ProfileMatrixLaw
-import combinatorics.contingency_tables.transport.IntegerMatrixPoint
+import Combinatorics.ContingencyTables.Sampling.ProfileTerminalProgram
+import Combinatorics.ContingencyTables.Machines.CachedTerminalSemantics
+import Combinatorics.ContingencyTables.Sampling.ProfileMatrixLaw
+import Combinatorics.ContingencyTables.Transport.IntegerMatrixPoint
 
 namespace OAI
 

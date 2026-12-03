@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.ProportionalPairs
+import Geometry.HeilbronnTriangle.ProportionalPairs
 
 namespace OAI
 

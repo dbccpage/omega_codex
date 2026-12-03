@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.OrderSampleCircuit
+import Computability.QuantumFactoring.OrderSampleCircuit
 
 namespace OAI
 

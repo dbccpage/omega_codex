@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.SphereSuspension
+import Geometry.NearbyLagrangian.SphereSuspension
 
 namespace OAI
 

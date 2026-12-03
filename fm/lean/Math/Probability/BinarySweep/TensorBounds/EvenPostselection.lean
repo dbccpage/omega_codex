@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungHilbert
-import probability.binary_sweep.tensor_bounds.TensorReduction
-import probability.binary_sweep.matrix_bounds.MatrixSqrtBlocks
+import Probability.BinarySweep.YoungTheory.YoungHilbert
+import Probability.BinarySweep.TensorBounds.TensorReduction
+import Probability.BinarySweep.MatrixBounds.MatrixSqrtBlocks
 
 namespace OAI
 

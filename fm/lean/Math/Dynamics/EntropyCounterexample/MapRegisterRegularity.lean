@@ -1,6 +1,6 @@
-import dynamics.entropy_counterexample.MapData
-import dynamics.entropy_counterexample.GainLocalExtension
-import dynamics.entropy_counterexample.StandardRegisterUpdate
+import Dynamics.EntropyCounterexample.MapData
+import Dynamics.EntropyCounterexample.GainLocalExtension
+import Dynamics.EntropyCounterexample.StandardRegisterUpdate
 
 namespace OAI
 

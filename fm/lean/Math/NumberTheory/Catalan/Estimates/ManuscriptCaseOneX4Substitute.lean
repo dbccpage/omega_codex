@@ -1,5 +1,5 @@
-import number_theory.catalan.estimates.ManuscriptCaseOneXAllPrecision
-import number_theory.catalan.polynomial.ManuscriptRationalFieldSubstitutes
+import NumberTheory.Catalan.Estimates.ManuscriptCaseOneXAllPrecision
+import NumberTheory.Catalan.Polynomial.ManuscriptRationalFieldSubstitutes
 
 namespace OAI
 

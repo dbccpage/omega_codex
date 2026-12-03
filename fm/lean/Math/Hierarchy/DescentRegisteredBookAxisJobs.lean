@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredAcquiredNumerals
-import hierarchy.DescentDatedOriginalTaggedHeads
-import hierarchy.DescentReachedPhysicalPinJob
+import Hierarchy.DescentRegisteredAcquiredNumerals
+import Hierarchy.DescentDatedOriginalTaggedHeads
+import Hierarchy.DescentReachedPhysicalPinJob
 
 namespace OAI
 /-! Both chart presentations of the same registered operand book give identical

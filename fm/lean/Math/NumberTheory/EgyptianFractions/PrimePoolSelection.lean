@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.PrimePool
-import number_theory.egyptian_fractions.ResidueDenominator
+import NumberTheory.EgyptianFractions.PrimePool
+import NumberTheory.EgyptianFractions.ResidueDenominator
 
 namespace OAI
 noncomputable section

@@ -1,9 +1,9 @@
-import algebraic_geometry.comparison.betti.AnalytifiedHolomorphicSurjectivity
-import algebraic_geometry.comparison.betti.AnalytifiedOpenSectionBases
-import algebraic_geometry.comparison.betti.StandardSmoothExteriorRank
-import algebraic_geometry.comparison.betti.holomorphic.ChartOpenRank
-import algebraic_geometry.comparison.betti.EqualRankSurjectivity
-import algebraic_geometry.comparison.betti.module.SheafLocalIso
+import AlgebraicGeometry.Comparison.Betti.AnalytifiedHolomorphicSurjectivity
+import AlgebraicGeometry.Comparison.Betti.AnalytifiedOpenSectionBases
+import AlgebraicGeometry.Comparison.Betti.StandardSmoothExteriorRank
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartOpenRank
+import AlgebraicGeometry.Comparison.Betti.EqualRankSurjectivity
+import AlgebraicGeometry.Comparison.Betti.Module.SheafLocalIso
 
 /-! # Holomorphic Module Iso -/
 

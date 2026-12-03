@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.ComplementAdjunction
-import number_theory.padic_hodge.integral_comparison.SectionIdealPuncturedCover
-import number_theory.padic_hodge.integral_comparison.supported.ZeroComplementComplex
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ComplementAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.SectionIdealPuncturedCover
+import NumberTheory.PadicHodge.IntegralComparison.Supported.ZeroComplementComplex
 
 /-! # Supported Survivor -/
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.LensQuantitative
+import Geometry.TranslativeCovering.LensQuantitative
 
 namespace OAI
 

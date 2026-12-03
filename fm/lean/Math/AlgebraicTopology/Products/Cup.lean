@@ -1,5 +1,5 @@
-import algebraic_topology.products.SimplexFaceIdentities
-import algebraic_topology.cohomology.singular.Formulas
+import AlgebraicTopology.Products.SimplexFaceIdentities
+import AlgebraicTopology.Cohomology.Singular.Formulas
 import Mathlib.Algebra.Algebra.Bilinear
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.Abel

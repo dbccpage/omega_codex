@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.UniformTable
-import optimization.linear_programming.primal_dual.RAMBudget
-import optimization.linear_programming.primal_dual.Layout
-import optimization.linear_programming.recovery.Slack
+import Optimization.LinearProgramming.Geometry.UniformTable
+import Optimization.LinearProgramming.PrimalDual.RAMBudget
+import Optimization.LinearProgramming.PrimalDual.Layout
+import Optimization.LinearProgramming.Recovery.Slack
 
 /-! The single fixed program that writes every entry of the homogeneous slack matrix
 from the caller's preserved row-major A,b input window. -/

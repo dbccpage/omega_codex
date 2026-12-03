@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeCalls
-import computability.near_square_root.InterchangeFrame
-import computability.integer_multiplication.staff.Nat
-import computability.integer_multiplication.param.Base
+import Computability.NearSquareRoot.InterchangeCalls
+import Computability.NearSquareRoot.InterchangeFrame
+import Computability.IntegerMultiplication.Staff.Nat
+import Computability.IntegerMultiplication.Param.Base
 
 /-! # Reading and bounding the recursive interchange descriptor -/
 

@@ -1,4 +1,4 @@
-import analysis.free_group_factor.FiniteRank
+import Analysis.FreeGroupFactor.FiniteRank
 
 namespace OAI
 

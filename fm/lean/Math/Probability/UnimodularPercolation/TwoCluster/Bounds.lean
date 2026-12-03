@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.two_cluster.Transport
+import Probability.UnimodularPercolation.TwoCluster.Transport
 
 namespace OAI
 

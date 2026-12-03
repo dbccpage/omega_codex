@@ -1,4 +1,4 @@
-import analysis.lp_dimension.CutoffEnvelope
+import Analysis.LpDimension.CutoffEnvelope
 
 namespace OAI
 

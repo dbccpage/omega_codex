@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionCensorMassBounds
-import combinatorics.balanced_ryser.selection.SelectionConcentrationAsymptotics
+import Combinatorics.BalancedRyser.Selection.SelectionCensorMassBounds
+import Combinatorics.BalancedRyser.Selection.SelectionConcentrationAsymptotics
 
 namespace OAI
 

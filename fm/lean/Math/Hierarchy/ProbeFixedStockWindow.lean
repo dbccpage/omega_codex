@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProtocolRAMCalendarEconomicBootFrame
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProtocolRAMCalendarEconomicBootFrame
 
 namespace OAI
 /-! # Physical stock, reserve, mode and integral-half windows of the fixed compiler -/

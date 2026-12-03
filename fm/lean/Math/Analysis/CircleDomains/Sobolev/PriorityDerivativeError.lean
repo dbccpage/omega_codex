@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PriorityLocalDerivative
+import Analysis.CircleDomains.Sobolev.PriorityLocalDerivative
 
 namespace OAI
 

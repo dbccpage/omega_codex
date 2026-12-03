@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.smooth.ContourDerivative
+import AlgebraicGeometry.Comparison.Betti.Smooth.ContourDerivative
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-! # Cauchy Parameter Coefficients -/

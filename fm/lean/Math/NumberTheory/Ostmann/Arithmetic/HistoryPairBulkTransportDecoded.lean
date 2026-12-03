@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairBulkTransportBasic
-import number_theory.ostmann.conclusion.SourcePermutation
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesValues
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkTransportBasic
+import NumberTheory.Ostmann.Conclusion.SourcePermutation
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesValues
 
 namespace OAI
 

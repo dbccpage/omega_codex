@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedControlledWalsh
-import computability.near_square_root.SynchronizedHalfTables
+import Computability.NearSquareRoot.SynchronizedControlledWalsh
+import Computability.NearSquareRoot.SynchronizedHalfTables
 
 /-! # Routing a radix stage to the fixed physical half-selector bit -/
 

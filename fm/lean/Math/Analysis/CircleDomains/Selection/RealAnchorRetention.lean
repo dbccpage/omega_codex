@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.CompactImageRetention
-import analysis.circle_domains.topology.FinitePlaneEmbedding
-import analysis.circle_domains.selection.RealSequenceRetention
-import analysis.circle_domains.transfer.RealMarkedModels
+import Analysis.CircleDomains.Topology.CompactImageRetention
+import Analysis.CircleDomains.Topology.FinitePlaneEmbedding
+import Analysis.CircleDomains.Selection.RealSequenceRetention
+import Analysis.CircleDomains.Transfer.RealMarkedModels
 
 namespace OAI
 

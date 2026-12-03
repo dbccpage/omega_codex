@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.WrongOwnerBoxMass
+import NumberTheory.Jacobsthal.Paths.WrongOwnerBoxMass
 
 namespace OAI
 

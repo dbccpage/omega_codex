@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.LocalDVR
+import LinearAlgebra.CirculantHadamard.LocalDVR
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Algebra.CharP.Algebra
 import Mathlib.Algebra.Module.End

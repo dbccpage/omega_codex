@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.RoundPowerConjugateProjectionUniform
-import geometry.smooth_yau.smoothness.ExistsSphericalRadialCutoff
+import Geometry.SmoothYau.Estimates.RoundPowerConjugateProjectionUniform
+import Geometry.SmoothYau.Smoothness.ExistsSphericalRadialCutoff
 
 namespace OAI
 

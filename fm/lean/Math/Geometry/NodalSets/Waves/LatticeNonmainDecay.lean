@@ -1,4 +1,4 @@
-import geometry.nodal_sets.waves.LatticeNormalizedWeights
+import Geometry.NodalSets.Waves.LatticeNormalizedWeights
 
 namespace OAI
 

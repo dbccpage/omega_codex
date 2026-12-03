@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.GramDyad
+import NumberTheory.CubicGram.GramDyad
 
 namespace OAI
 

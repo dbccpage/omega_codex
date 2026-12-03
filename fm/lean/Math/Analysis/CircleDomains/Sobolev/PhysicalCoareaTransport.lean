@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.PhysicalCoareaCoordinates
-import analysis.circle_domains.sobolev.SobolevScalarCoarea
-import analysis.circle_domains.sobolev.CoareaInput
+import Analysis.CircleDomains.Sobolev.PhysicalCoareaCoordinates
+import Analysis.CircleDomains.Sobolev.SobolevScalarCoarea
+import Analysis.CircleDomains.Sobolev.CoareaInput
 
 namespace OAI
 

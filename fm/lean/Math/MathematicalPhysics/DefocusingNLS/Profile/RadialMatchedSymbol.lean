@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialCartesianSymbol
-import mathematical_physics.defocusing_nls.linear.HomogeneousSymbolMembership
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCartesianSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSymbolMembership
 
 namespace OAI
 

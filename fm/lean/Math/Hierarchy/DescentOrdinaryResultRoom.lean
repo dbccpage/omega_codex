@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalOrdinaryReturn
-import hierarchy.DescentStageVenueWireRoom
-import hierarchy.DescentDatedOrdinaryVenueModel
+import Hierarchy.DescentPhysicalOrdinaryReturn
+import Hierarchy.DescentStageVenueWireRoom
+import Hierarchy.DescentDatedOrdinaryVenueModel
 
 namespace OAI
 /-! # Address bounds for the ordinary result at the attained receiver -/

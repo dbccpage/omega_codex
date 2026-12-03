@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.CappedNonflatTangents
-import analysis.riesz_rectifiability.foundations.AnnularDimensionTermination
+import Analysis.RieszRectifiability.Flatness.CappedNonflatTangents
+import Analysis.RieszRectifiability.Foundations.AnnularDimensionTermination
 
 namespace OAI
 

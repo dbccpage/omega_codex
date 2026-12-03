@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSignedWords
+import Hierarchy.DescentDatedSignedWords
 
 namespace OAI
 /-! Each of the eleven local record columns is derived in the actual

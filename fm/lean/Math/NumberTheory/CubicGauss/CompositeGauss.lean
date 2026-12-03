@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.PrimaryFactors
-import number_theory.cubic_gram.Mobius
+import NumberTheory.CubicGauss.PrimaryFactors
+import NumberTheory.CubicGram.Mobius
 
 namespace OAI
 

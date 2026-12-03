@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedGridlessProfileBound
+import Combinatorics.Progressions.Sampling.AllocatedGridlessProfileBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ProhibitedNumericalSingletonDecay
-import number_theory.two_point.bounds.TraceCatalogMaps
+import NumberTheory.TwoPoint.Walks.ProhibitedNumericalSingletonDecay
+import NumberTheory.TwoPoint.Bounds.TraceCatalogMaps
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.NativeReplacedRankFamily
+import Combinatorics.Progressions.Linear.NativeReplacedRankFamily
 
 namespace OAI
 

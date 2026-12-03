@@ -1,5 +1,5 @@
-import computability.integer_multiplication.toom.Use
-import computability.integer_multiplication.code.Static
+import Computability.IntegerMultiplication.Toom.Use
+import Computability.IntegerMultiplication.Code.Static
 
 namespace OAI
 namespace Computability

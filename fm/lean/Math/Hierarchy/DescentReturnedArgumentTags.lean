@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnedPackedMetadata
-import hierarchy.DescentNamedCutVectorPages
+import Hierarchy.DescentReturnedPackedMetadata
+import Hierarchy.DescentNamedCutVectorPages
 
 namespace OAI
 /-! All ordinary operand writer inputs on the same registered metadata memory. -/

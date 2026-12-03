@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.pullback.FrameCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
-import algebraic_geometry.divisor_class.chern.AnalyticCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticCover
 
 /-! # Analytic Pullback Transitions -/
 

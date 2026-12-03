@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBookInvoice
+import Hierarchy.DescentTerminalBookInvoice
 
 namespace OAI
 /-! # Packed emitter update and final decode over every terminal bin -/

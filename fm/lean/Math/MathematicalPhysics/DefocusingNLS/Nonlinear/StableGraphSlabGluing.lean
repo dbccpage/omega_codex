@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphReconstruction
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphReconstruction
 import Mathlib.Topology.LocallyFinite
 import Mathlib.Topology.Algebra.Order.Floor
 import Mathlib.Data.Set.UnionLift

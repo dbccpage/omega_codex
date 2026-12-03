@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NormedInteriorLimits
-import analysis.affine_bernstein.AffineCapArea
+import Analysis.AffineBernstein.NormedInteriorLimits
+import Analysis.AffineBernstein.AffineCapArea
 
 namespace OAI
 

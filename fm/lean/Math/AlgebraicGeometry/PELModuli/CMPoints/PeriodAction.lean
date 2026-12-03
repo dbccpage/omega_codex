@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.PeriodTorus
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodTorus
 
 /-! # Period Action -/
 

@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ShiftedSieveDenominator
-import number_theory.totient_asymptotic.SmoothResidualMass
-import number_theory.totient_asymptotic.NormalPrimeBands
+import NumberTheory.TotientAsymptotic.ShiftedSieveDenominator
+import NumberTheory.TotientAsymptotic.SmoothResidualMass
+import NumberTheory.TotientAsymptotic.NormalPrimeBands
 
 namespace OAI
 

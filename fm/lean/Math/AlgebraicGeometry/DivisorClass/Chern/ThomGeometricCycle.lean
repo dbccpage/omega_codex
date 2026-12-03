@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.GlobalThomTrace
-import algebraic_topology.de_rham.comparison.GeometricCycleClass
+import AlgebraicGeometry.DivisorClass.Chern.GlobalThomTrace
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleClass
 
 /-! # Thom Geometric Cycle -/
 

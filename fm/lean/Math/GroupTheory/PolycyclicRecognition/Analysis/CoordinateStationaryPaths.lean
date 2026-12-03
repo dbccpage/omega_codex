@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.StationaryPathSampling
-import group_theory.polycyclic_recognition.analysis.NormalizedEndpointMeasure
+import GroupTheory.PolycyclicRecognition.Analysis.StationaryPathSampling
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedEndpointMeasure
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 namespace OAI

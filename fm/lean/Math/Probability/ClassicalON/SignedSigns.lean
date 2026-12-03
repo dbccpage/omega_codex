@@ -1,4 +1,4 @@
-import probability.classical_on.BondConnectivity
+import Probability.ClassicalON.BondConnectivity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeScore
+import Hierarchy.ProbeScore
 
 namespace OAI
 /-! # Actual signed discrepancy when most native candidate slots are unused -/

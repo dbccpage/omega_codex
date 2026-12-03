@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.Rectangle
-import number_theory.dirichlet_l.moments.Support
+import NumberTheory.DirichletL.Moments.Rectangle
+import NumberTheory.DirichletL.Moments.Support
 
 namespace OAI
 

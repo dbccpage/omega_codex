@@ -1,5 +1,5 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.BarycentricMesh
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.BarycentricMesh
 import Mathlib.AlgebraicTopology.TopologicalSimplex
 import Mathlib.AlgebraicTopology.SingularSet
 import Mathlib.Order.Interval.Finset.Fin

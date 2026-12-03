@@ -1,8 +1,8 @@
-import algebraic_topology.cohomology.singular.NormalizedCubicalTriangulation
-import algebraic_topology.cohomology.singular.CubicalTriangulationBoundary
-import algebraic_topology.cohomology.singular.SmoothComparison
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.de_rham.comparison.CubicalLocalCochains
+import AlgebraicTopology.Cohomology.Singular.NormalizedCubicalTriangulation
+import AlgebraicTopology.Cohomology.Singular.CubicalTriangulationBoundary
+import AlgebraicTopology.Cohomology.Singular.SmoothComparison
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.DeRham.Comparison.CubicalLocalCochains
 import Mathlib.AlgebraicTopology.SingularHomology.HomotopyInvariance
 import Mathlib.AlgebraicTopology.SingularHomology.HomologyZero
 

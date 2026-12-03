@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedDyads
-import number_theory.cubic_moment.decomposition.PrimeProductDetector
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedDyads
+import NumberTheory.CubicMoment.Decomposition.PrimeProductDetector
 
 namespace OAI
 

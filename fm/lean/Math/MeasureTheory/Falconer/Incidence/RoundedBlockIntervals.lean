@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.OrderedEndpointIntervals
-import measure_theory.falconer.incidence.BlockGrid
+import MeasureTheory.Falconer.Recursion.OrderedEndpointIntervals
+import MeasureTheory.Falconer.Incidence.BlockGrid
 
 namespace OAI
 

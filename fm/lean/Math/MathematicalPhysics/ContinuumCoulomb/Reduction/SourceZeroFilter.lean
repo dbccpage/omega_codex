@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceCoefficientRounding
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceCoefficientRounding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.BatchGradientForm
+import Computability.VertexCover.Analysis.BatchGradientForm
 
 namespace OAI
 

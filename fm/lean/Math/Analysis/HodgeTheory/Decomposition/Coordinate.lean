@@ -1,8 +1,8 @@
-import analysis.hodge_theory.decomposition.CoordinateEstimates
-import analysis.hodge_theory.decomposition.SupportedCoordinates
-import analysis.hodge_theory.decomposition.LocalMetric
-import analysis.hodge_theory.decomposition.ChartIntegral
-import analysis.hodge_theory.decomposition.LocalAdjointForm
+import Analysis.HodgeTheory.Decomposition.CoordinateEstimates
+import Analysis.HodgeTheory.Decomposition.SupportedCoordinates
+import Analysis.HodgeTheory.Decomposition.LocalMetric
+import Analysis.HodgeTheory.Decomposition.ChartIntegral
+import Analysis.HodgeTheory.Decomposition.LocalAdjointForm
 
 /-! # Coordinate -/
 

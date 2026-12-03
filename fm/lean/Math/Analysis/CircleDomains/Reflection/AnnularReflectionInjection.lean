@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.AnnularCircleReflection
+import Analysis.CircleDomains.Reflection.AnnularCircleReflection
 
 namespace OAI
 

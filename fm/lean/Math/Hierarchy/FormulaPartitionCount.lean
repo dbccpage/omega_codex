@@ -1,6 +1,6 @@
-import hierarchy.FormulaPartitionRank
-import hierarchy.FormulaPartitionThreshold
-import hierarchy.SlotChains
+import Hierarchy.FormulaPartitionRank
+import Hierarchy.FormulaPartitionThreshold
+import Hierarchy.SlotChains
 import Mathlib.Data.List.OfFn
 
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.graph.CenterFamilyBetti
+import AlgebraicGeometry.Divisors.LineBundles.Graph.CenterFamilyBetti
 
 /-! # Center Family Parameter -/
 

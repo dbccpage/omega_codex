@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionFourCommand
+import Computability.NearSquareRoot.CRTPositionFourCommand
 
 /-! # Preparing the twelve keys of the four-stage position command
 

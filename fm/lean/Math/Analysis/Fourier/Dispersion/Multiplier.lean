@@ -1,5 +1,5 @@
-import analysis.pde.wave_equation.VelocityBound
-import analysis.pde.wave_equation.Formula
+import Analysis.PDE.WaveEquation.VelocityBound
+import Analysis.PDE.WaveEquation.Formula
 
 open OAI.Analysis.Fourier.Wave
 

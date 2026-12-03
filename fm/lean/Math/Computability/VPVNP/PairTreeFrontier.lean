@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTreeDecodeDomain
+import Computability.VPVNP.PairTreeDecodeDomain
 
 /-!
 # Prepared packets and the unvisited descriptor subtrees

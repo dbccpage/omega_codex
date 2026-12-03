@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszPretentiousCenter
-import number_theory.two_point_correlations.OscillatoryThetaError
+import NumberTheory.TwoPointCorrelations.HalaszPretentiousCenter
+import NumberTheory.TwoPointCorrelations.OscillatoryThetaError
 
 namespace OAI
 

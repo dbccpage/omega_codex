@@ -1,8 +1,8 @@
-import geometry.rcd.heat.BoundedHeatMixedGram
-import geometry.rcd.heat.BoundedHeatSobolevData
-import geometry.rcd.heat.HeatIteratedLaplacian
-import geometry.rcd.heat.HeatBridgeSecondDerivative
-import geometry.rcd.sobolev.SobolevSecondVariation
+import Geometry.RCD.Heat.BoundedHeatMixedGram
+import Geometry.RCD.Heat.BoundedHeatSobolevData
+import Geometry.RCD.Heat.HeatIteratedLaplacian
+import Geometry.RCD.Heat.HeatBridgeSecondDerivative
+import Geometry.RCD.Sobolev.SobolevSecondVariation
 
 namespace OAI
 

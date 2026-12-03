@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.ModFiveLogGrowth
-import number_theory.two_point.fourier.ModFivePrincipalCorrection
+import NumberTheory.TwoPoint.Fourier.ModFiveLogGrowth
+import NumberTheory.TwoPoint.Fourier.ModFivePrincipalCorrection
 import StrongPNT.Erdos970.PNT4_ZeroFreeRegion
 
 namespace OAI

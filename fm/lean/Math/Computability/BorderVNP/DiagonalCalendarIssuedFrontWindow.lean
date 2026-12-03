@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarPlacementExtents
-import computability.border_vnp.DiagonalCalendarFrontWindows
-import computability.border_vnp.DiagonalCalendarControlFormats
-import computability.border_vnp.PackedNativeDemandRows
-import computability.border_vnp.PackedFrozenTapedInstallation
-import computability.border_vnp.PackedTerminalSignedHosts
+import Computability.BorderVNP.DiagonalCalendarPlacementExtents
+import Computability.BorderVNP.DiagonalCalendarFrontWindows
+import Computability.BorderVNP.DiagonalCalendarControlFormats
+import Computability.BorderVNP.PackedNativeDemandRows
+import Computability.BorderVNP.PackedFrozenTapedInstallation
+import Computability.BorderVNP.PackedTerminalSignedHosts
 
 /-! # Native demand rows and both front windows of the issued calendar history -/
 

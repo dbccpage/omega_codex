@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingWireMessages
-import computability.border_vnp.TransmissionExteriorWire
+import Computability.BorderVNP.RoutingWireMessages
+import Computability.BorderVNP.TransmissionExteriorWire
 
 /-! # Native reads of the header, two transmission legs and padding
 

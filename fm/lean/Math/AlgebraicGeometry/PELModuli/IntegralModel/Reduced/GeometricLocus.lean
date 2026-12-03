@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.reduced.ImmersionFactorization
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ImmersionFactorization
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.AlgebraicGeometry.ResidueField
 

@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.BlockSize
-import combinatorics.sharp_threshold.VarianceConstants
+import Combinatorics.SharpThreshold.BlockSize
+import Combinatorics.SharpThreshold.VarianceConstants
 
 namespace OAI
 

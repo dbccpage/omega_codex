@@ -1,7 +1,7 @@
-import hierarchy.GridDiagonal
-import hierarchy.GridLens
-import hierarchy.GraphWireClass
-import hierarchy.WireProductPrice
+import Hierarchy.GridDiagonal
+import Hierarchy.GridLens
+import Hierarchy.GraphWireClass
+import Hierarchy.WireProductPrice
 
 namespace OAI
 /-! # The exact benchmark and the selector scale on the exterior foci -/

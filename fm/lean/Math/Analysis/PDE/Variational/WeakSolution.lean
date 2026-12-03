@@ -1,4 +1,4 @@
-import analysis.pde.variational.LaxMilgram
+import Analysis.PDE.Variational.LaxMilgram
 
 open Set _root_.MeasureTheory
 open scoped ContDiff InnerProductSpace

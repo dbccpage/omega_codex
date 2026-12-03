@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainController
-import algorithms.subexponential_sat.SubexpOrderedRawRuntime
-import algorithms.subexponential_sat.sqrt_log.StatementCanonical
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainController
+import Algorithms.SubexponentialSAT.SubexpOrderedRawRuntime
+import Algorithms.SubexponentialSAT.SqrtLog.StatementCanonical
 
 namespace OAI.Algorithms
 

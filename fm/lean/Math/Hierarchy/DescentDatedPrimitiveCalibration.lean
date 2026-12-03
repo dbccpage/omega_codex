@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPrimitivePitch
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentDatedPrimitivePitch
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! Public degree and occupancy budgets for the ordinary primitive archive's work and return pitches. -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentMatrixBirthLoad
-import hierarchy.DescentIntegralSiteLoad
-import hierarchy.DescentRecordedCore
+import Hierarchy.DescentMatrixBirthLoad
+import Hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentRecordedCore
 
 namespace OAI
 /-! # Physical nonhub load including the local history of the installed matrices -/

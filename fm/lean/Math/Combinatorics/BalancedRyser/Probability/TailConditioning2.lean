@@ -1,10 +1,10 @@
 import Mathlib.Probability.ConditionalProbability
-import combinatorics.balanced_ryser.local.HalfWeightLocalLemma
-import combinatorics.balanced_ryser.local.MeasureLocalLemma
-import combinatorics.balanced_ryser.probability.SlotProbability2
-import combinatorics.balanced_ryser.probability.TailConditioning
-import combinatorics.balanced_ryser.probability.TailEvents2
-import combinatorics.balanced_ryser.probability.TailGraphWeights
+import Combinatorics.BalancedRyser.Local.HalfWeightLocalLemma
+import Combinatorics.BalancedRyser.Local.MeasureLocalLemma
+import Combinatorics.BalancedRyser.Probability.SlotProbability2
+import Combinatorics.BalancedRyser.Probability.TailConditioning
+import Combinatorics.BalancedRyser.Probability.TailEvents2
+import Combinatorics.BalancedRyser.Probability.TailGraphWeights
 
 namespace OAI
 

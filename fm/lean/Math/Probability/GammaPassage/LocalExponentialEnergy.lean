@@ -1,7 +1,7 @@
-import probability.gamma_passage.LocalResamplingExponential
-import probability.gamma_passage.LocalRegularity
-import probability.gamma_passage.ResamplingEnergyIdentity
-import probability.gamma_passage.FiniteTilt
+import Probability.GammaPassage.LocalResamplingExponential
+import Probability.GammaPassage.LocalRegularity
+import Probability.GammaPassage.ResamplingEnergyIdentity
+import Probability.GammaPassage.FiniteTilt
 
 namespace OAI
 

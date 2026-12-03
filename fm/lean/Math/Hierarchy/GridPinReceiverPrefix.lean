@@ -1,6 +1,6 @@
-import hierarchy.GridPinReceiverIntervals
-import hierarchy.GridPinScheduledOffsets
-import hierarchy.GridPinStateFrames
+import Hierarchy.GridPinReceiverIntervals
+import Hierarchy.GridPinScheduledOffsets
+import Hierarchy.GridPinStateFrames
 
 namespace OAI
 /-! # Receiver-local recovery of genuine in-tick interval starts -/

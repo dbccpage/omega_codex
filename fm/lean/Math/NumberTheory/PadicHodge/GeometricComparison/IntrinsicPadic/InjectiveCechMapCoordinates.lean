@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveGlobalLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralPresheafLevelData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveGlobalLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralPresheafLevelData
 
 /-! # Injective Cech Map Coordinates -/
 

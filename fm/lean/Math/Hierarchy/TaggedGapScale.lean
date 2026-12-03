@@ -1,5 +1,5 @@
-import hierarchy.TaggedApproximation
-import hierarchy.TaggedRadixPrice
+import Hierarchy.TaggedApproximation
+import Hierarchy.TaggedRadixPrice
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Tactic
 

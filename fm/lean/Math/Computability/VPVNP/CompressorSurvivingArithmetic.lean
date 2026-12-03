@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSurvivingNative
-import computability.vpvnp.CompressorSurvivingCells
+import Computability.VPVNP.CompressorSurvivingNative
+import Computability.VPVNP.CompressorSurvivingCells
 
 /-!
 # Integer readback of the surviving subdivision instruction table

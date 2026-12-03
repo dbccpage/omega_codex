@@ -1,6 +1,6 @@
-import analysis.pureness.divisibility.NuclearTracelessFiniteComparison
-import analysis.pureness.completion.CompletedUniformComparison
-import analysis.pureness.completion.SharedMatrixBridge
+import Analysis.Pureness.Divisibility.NuclearTracelessFiniteComparison
+import Analysis.Pureness.Completion.CompletedUniformComparison
+import Analysis.Pureness.Completion.SharedMatrixBridge
 
 namespace OAI
 noncomputable section

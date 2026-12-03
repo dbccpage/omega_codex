@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuedOriginalInputs
-import computability.border_vnp.DiagonalSourceRosterIssuer
+import Computability.BorderVNP.DiagonalCalendarIssuedOriginalInputs
+import Computability.BorderVNP.DiagonalSourceRosterIssuer
 
 /-! # The complete original report roster of the selected calendar -/
 

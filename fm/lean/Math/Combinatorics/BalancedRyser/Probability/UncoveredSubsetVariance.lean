@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.FiniteUniformVariance
-import combinatorics.balanced_ryser.probability.ProductSubsetVariance
-import combinatorics.balanced_ryser.probability.UncoveredExchange
+import Combinatorics.BalancedRyser.Probability.FiniteUniformVariance
+import Combinatorics.BalancedRyser.Probability.ProductSubsetVariance
+import Combinatorics.BalancedRyser.Probability.UncoveredExchange
 
 namespace OAI
 

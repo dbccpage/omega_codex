@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Affine
-import algebraic_geometry.picard.homomorphisms.Group
+import AlgebraicGeometry.Picard.Homomorphisms.Affine
+import AlgebraicGeometry.Picard.Homomorphisms.Group
 
 /-! # Smooth Chart -/
 

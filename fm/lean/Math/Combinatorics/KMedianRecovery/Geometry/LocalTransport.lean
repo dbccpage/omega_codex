@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.LocalSets
+import Combinatorics.KMedianRecovery.Geometry.LocalSets
 
 namespace OAI
 

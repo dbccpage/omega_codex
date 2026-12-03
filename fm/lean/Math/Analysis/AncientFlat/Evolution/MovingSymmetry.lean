@@ -1,7 +1,7 @@
-import analysis.ancient_flat.profile.RadialRealCore
-import analysis.ancient_flat.profile.RotationCore
-import analysis.ancient_flat.evolution.OrthogonalCalculus
-import analysis.ancient_flat.evolution.MovingUnique
+import Analysis.AncientFlat.Profile.RadialRealCore
+import Analysis.AncientFlat.Profile.RotationCore
+import Analysis.AncientFlat.Evolution.OrthogonalCalculus
+import Analysis.AncientFlat.Evolution.MovingUnique
 
 namespace OAI
 noncomputable section

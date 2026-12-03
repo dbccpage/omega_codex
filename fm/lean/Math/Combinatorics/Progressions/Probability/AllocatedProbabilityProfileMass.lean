@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedActualProfileControl
-import combinatorics.progressions.linear.AllocatedProbabilityProfileKernel
+import Combinatorics.Progressions.Estimates.AllocatedActualProfileControl
+import Combinatorics.Progressions.Linear.AllocatedProbabilityProfileKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.KineticMeasures
+import MathematicalPhysics.BFSS.KineticMeasures
 
 namespace OAI
 

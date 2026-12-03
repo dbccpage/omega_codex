@@ -1,4 +1,4 @@
-import probability.continuum_transition.MomentBootstrap
+import Probability.ContinuumTransition.MomentBootstrap
 
 namespace OAI
 

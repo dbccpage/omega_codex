@@ -1,7 +1,7 @@
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.NormNum
-import number_theory.catalan.estimates.FixedTypedChebyshevTData
-import number_theory.catalan.estimates.FixedTypedChebyshevU18To23
+import NumberTheory.Catalan.Estimates.FixedTypedChebyshevTData
+import NumberTheory.Catalan.Estimates.FixedTypedChebyshevU18To23
 
 namespace OAI
 

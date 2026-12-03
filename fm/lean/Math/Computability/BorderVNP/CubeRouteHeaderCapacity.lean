@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeRouteIncidentLoad
-import computability.border_vnp.CubeISAHeaderSpellingCard
-import computability.border_vnp.CubeScales
-import computability.border_vnp.TransmissionHeaderFields
-import computability.border_vnp.TransmissionReferencePacket
+import Computability.BorderVNP.CubeRouteIncidentLoad
+import Computability.BorderVNP.CubeISAHeaderSpellingCard
+import Computability.BorderVNP.CubeScales
+import Computability.BorderVNP.TransmissionHeaderFields
+import Computability.BorderVNP.TransmissionReferencePacket
 
 /-! # Capacity of the complete emitted common header
 

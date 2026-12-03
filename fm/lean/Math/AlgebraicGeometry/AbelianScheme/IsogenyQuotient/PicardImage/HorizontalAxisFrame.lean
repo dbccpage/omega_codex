@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.BilinearProducts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageAxes
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.VerticalFrame
-import algebraic_geometry.formal_geometry.completion.geometric.IntegralConnected
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.BilinearProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageAxes
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.VerticalFrame
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.IntegralConnected
 
 /-! # Horizontal Axis Frame -/
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.NormIdentities
+import Analysis.TreePotential.NormIdentities
 
 namespace OAI
 

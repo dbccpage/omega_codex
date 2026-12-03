@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BoundedSimulation
+import Combinatorics.ParityLifts.BoundedSimulation
 
 namespace OAI
 

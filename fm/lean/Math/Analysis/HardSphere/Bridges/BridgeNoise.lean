@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.GaussianMixture
-import analysis.hard_sphere.bridges.BridgeMoment
+import Analysis.HardSphere.Bridges.GaussianMixture
+import Analysis.HardSphere.Bridges.BridgeMoment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.CompactUpdateLp
+import Analysis.Conductivity.Sobolev.CompactUpdateLp
 
 namespace OAI
 

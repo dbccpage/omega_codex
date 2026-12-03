@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.CoefficientRoot
+import Geometry.ComplexTorus.RiemannProjectivity.CoefficientRoot
 import Mathlib.Analysis.Normed.Field.Approximation
 
 /-! # Root Continuity At -/

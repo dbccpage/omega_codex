@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.free_divided.Powers
-import algebraic_geometry.crystalline.cohomology.multivariable.GeneralUniversal
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Powers
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.GeneralUniversal
 
 /-! # Universal -/
 

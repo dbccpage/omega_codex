@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.dictionary.InverseRawConjugateGates
-import number_theory.dirichlet_l.inversion.InitialExcludedForcing
+import NumberTheory.DirichletL.Dictionary.InverseRawConjugateGates
+import NumberTheory.DirichletL.Inversion.InitialExcludedForcing
 
 namespace OAI
 

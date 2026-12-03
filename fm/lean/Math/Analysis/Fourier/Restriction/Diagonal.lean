@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.MixedRange
-import measure_theory.kakeya.Overlap
+import Analysis.Fourier.Restriction.MixedRange
+import MeasureTheory.Kakeya.Overlap
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FinitelySuslinian
+import Analysis.CircleDomains.Selection.FinitelySuslinian
 import Mathlib.MeasureTheory.Measure.Hausdorff
 import Mathlib.Topology.Order.IntermediateValue
 

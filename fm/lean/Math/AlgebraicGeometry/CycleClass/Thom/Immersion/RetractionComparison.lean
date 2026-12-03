@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.immersion.Retraction
-import algebraic_geometry.cycle_class.thom.immersion.LocalSupportEquality
+import AlgebraicGeometry.CycleClass.Thom.Immersion.Retraction
+import AlgebraicGeometry.CycleClass.Thom.Immersion.LocalSupportEquality
 
 /-! # Retraction Comparison -/
 

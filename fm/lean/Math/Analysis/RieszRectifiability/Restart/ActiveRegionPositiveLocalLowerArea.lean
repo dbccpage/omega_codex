@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleInnerDisk
-import analysis.riesz_rectifiability.restart.ActiveRegionHighScaleInnerDisk
-import analysis.riesz_rectifiability.surfaces.PlaneDiskLowerArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleInnerDisk
+import Analysis.RieszRectifiability.Restart.ActiveRegionHighScaleInnerDisk
+import Analysis.RieszRectifiability.Surfaces.PlaneDiskLowerArea
 
 namespace OAI
 

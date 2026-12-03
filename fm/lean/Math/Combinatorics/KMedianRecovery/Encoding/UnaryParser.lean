@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RawSlices
+import Combinatorics.KMedianRecovery.Recovery.RawSlices
 
 namespace OAI
 

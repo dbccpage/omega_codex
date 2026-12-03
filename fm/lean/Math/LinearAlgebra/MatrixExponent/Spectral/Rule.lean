@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.spectral.Wire
+import LinearAlgebra.MatrixExponent.Spectral.Wire
 
 /-! # Local table expansions of simultaneous wire demands -/
 

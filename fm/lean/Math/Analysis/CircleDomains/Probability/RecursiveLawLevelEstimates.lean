@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RebasedLevelPresentations
-import analysis.circle_domains.selection.PresentedPriorLevels
-import analysis.circle_domains.probability.RecursiveCodeLaw
+import Analysis.CircleDomains.Selection.RebasedLevelPresentations
+import Analysis.CircleDomains.Selection.PresentedPriorLevels
+import Analysis.CircleDomains.Probability.RecursiveCodeLaw
 
 namespace OAI
 

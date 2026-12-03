@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinatePairing
-import number_theory.cubic_moment.theta.CubicThetaFunctionEnergyTransport
-import number_theory.cubic_moment.theta.CubicThetaComplexPointMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinatePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaFunctionEnergyTransport
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexPointMeasure
 
 namespace OAI
 

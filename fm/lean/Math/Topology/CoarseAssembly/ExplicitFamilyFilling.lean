@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ExplicitCircleFamily
-import topology.coarse_assembly.CompactFamilyHomotopy
-import topology.coarse_assembly.FamilyFilling
+import Topology.CoarseAssembly.ExplicitCircleFamily
+import Topology.CoarseAssembly.CompactFamilyHomotopy
+import Topology.CoarseAssembly.FamilyFilling
 
 namespace OAI
 

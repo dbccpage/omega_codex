@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.transport.BoundedHopfMap
-import geometry.weak_hessian.entropy.FisherDensity
+import Geometry.WeakHessian.Transport.BoundedHopfMap
+import Geometry.WeakHessian.Entropy.FisherDensity
 
 namespace OAI
 

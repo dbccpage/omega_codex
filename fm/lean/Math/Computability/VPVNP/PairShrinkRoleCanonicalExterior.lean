@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkMapExterior
-import computability.vpvnp.PairShrinkRoleCanonicalReader
-import computability.vpvnp.PairShrinkSiteSources
+import Computability.VPVNP.PairShrinkMapExterior
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkSiteSources
 
 /-!
 # Exterior scratch at a selected shrinking site

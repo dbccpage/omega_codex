@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.DetectorFourierActual
-import number_theory.dirichlet_l.hecke.DetectorTail
+import NumberTheory.DirichletL.Hecke.DetectorFourierActual
+import NumberTheory.DirichletL.Hecke.DetectorTail
 
 namespace OAI
 

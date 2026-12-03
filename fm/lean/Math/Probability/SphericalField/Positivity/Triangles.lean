@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.positivity.ReplicaMean
+import Probability.SphericalField.Positivity.ReplicaMean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.Basic
+import Combinatorics.DiscreteConvexity.Basic
 import Mathlib.Algebra.Order.Field.Basic
 import Mathlib.Algebra.Order.Monoid.Unbundled.Pow
 import Mathlib.Tactic.FieldSimp

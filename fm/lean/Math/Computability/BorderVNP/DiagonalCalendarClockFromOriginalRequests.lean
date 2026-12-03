@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarWriterPostChosenClock
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarWriterPostChosenClock
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
 
 /-! # The chosen signed clock from native writer requests on the original report family -/
 

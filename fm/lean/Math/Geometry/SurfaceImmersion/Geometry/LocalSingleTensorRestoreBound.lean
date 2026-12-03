@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.SingleTensorRestoreBound
-import geometry.surface_immersion.atlas.AtlasTensorLocalBounds
+import Geometry.SurfaceImmersion.Geometry.SingleTensorRestoreBound
+import Geometry.SurfaceImmersion.Atlas.AtlasTensorLocalBounds
 
 namespace OAI
 

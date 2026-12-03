@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledPositiveSplit
-import analysis.lipschitz_hilbert.packets.SourceFrozenCenteredCoefficient
-import analysis.lipschitz_hilbert.trees.SourceSlotTails
+import Analysis.LipschitzHilbert.Trees.SourceLabeledPositiveSplit
+import Analysis.LipschitzHilbert.Packets.SourceFrozenCenteredCoefficient
+import Analysis.LipschitzHilbert.Trees.SourceSlotTails
 
 namespace OAI
 

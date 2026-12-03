@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.PositiveMatchingTypeKey
-import topology.artin_groups.realizations.NoncriticalPositiveCell
+import Topology.ArtinGroups.Harmonic.PositiveMatchingTypeKey
+import Topology.ArtinGroups.Realizations.NoncriticalPositiveCell
 
 namespace OAI
 

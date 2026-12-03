@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.AnnihilatorRepresentation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.AnnihilatorRepresentation
 
 /-! # Cartier Functoriality -/
 

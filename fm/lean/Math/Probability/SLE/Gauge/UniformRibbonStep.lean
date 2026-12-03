@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonStepTranslation
+import Probability.SLE.Gauge.RibbonStepTranslation
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import geometry.rcd.coordinates.UniformRegularFlatnessInput
-import geometry.rcd.coordinates.RegularLimitEuclideanNeighborhood
-import geometry.rcd.metric.MovingCompactness
-import geometry.rcd.metric.MovingPointedData
-import geometry.rcd.metric.InnerIsometryApproximation
-import geometry.rcd.metric.LowerCurvatureVolume
+import Geometry.RCD.Coordinates.UniformRegularFlatnessInput
+import Geometry.RCD.Coordinates.RegularLimitEuclideanNeighborhood
+import Geometry.RCD.Metric.MovingCompactness
+import Geometry.RCD.Metric.MovingPointedData
+import Geometry.RCD.Metric.InnerIsometryApproximation
+import Geometry.RCD.Metric.LowerCurvatureVolume
 
 namespace OAI
 

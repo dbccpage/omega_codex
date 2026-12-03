@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateHostCalendar
-import hierarchy.DescentPrivateMeterClock
+import Hierarchy.DescentPrivateHostCalendar
+import Hierarchy.DescentPrivateMeterClock
 
 namespace OAI
 /-! # Address room for the terminal counter appended to the dated machine's arena -/

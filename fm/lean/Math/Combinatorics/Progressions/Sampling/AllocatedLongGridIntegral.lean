@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedProxyL1Averaging
-import combinatorics.progressions.geometry.AllocatedProxyOutputSupport
-import combinatorics.progressions.lattices.AllocatedLongLatticeScale
-import combinatorics.progressions.probability.SelectedDependentMeasure
+import Combinatorics.Progressions.Estimates.AllocatedProxyL1Averaging
+import Combinatorics.Progressions.Geometry.AllocatedProxyOutputSupport
+import Combinatorics.Progressions.Lattices.AllocatedLongLatticeScale
+import Combinatorics.Progressions.Probability.SelectedDependentMeasure
 
 namespace OAI
 

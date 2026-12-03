@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PreorderNodePaths
-import number_theory.ostmann.arithmetic.RecursiveNodeExpansion
+import NumberTheory.Ostmann.Tree.PreorderNodePaths
+import NumberTheory.Ostmann.Arithmetic.RecursiveNodeExpansion
 
 namespace OAI
 

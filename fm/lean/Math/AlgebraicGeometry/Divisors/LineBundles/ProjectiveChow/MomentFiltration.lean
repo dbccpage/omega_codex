@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.MomentClosed
-import algebraic_geometry.divisors.line_bundles.projective_chow.Filtration
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.MomentClosed
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.Filtration
 
 /-! # Moment Filtration -/
 

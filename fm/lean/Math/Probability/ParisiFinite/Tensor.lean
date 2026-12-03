@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.MixedMatrixOne
+import Probability.ParisiFinite.MixedMatrixOne
 
 namespace OAI
 

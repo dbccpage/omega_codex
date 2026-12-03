@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.RoundedProtectedTarget
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Construction.RoundedProtectedTarget
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RegularizationProperties
-import measure_theory.falconer.recursion.ProfileContactStability
+import MeasureTheory.Falconer.Estimates.RegularizationProperties
+import MeasureTheory.Falconer.Recursion.ProfileContactStability
 
 namespace OAI
 

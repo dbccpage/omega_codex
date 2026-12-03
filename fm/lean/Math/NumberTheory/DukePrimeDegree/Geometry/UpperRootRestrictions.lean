@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.UpperRootCoordinatesMeasure
-import number_theory.prime_packets.LeafNormalization
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootCoordinatesMeasure
+import NumberTheory.PrimePackets.LeafNormalization
 
 namespace OAI
 

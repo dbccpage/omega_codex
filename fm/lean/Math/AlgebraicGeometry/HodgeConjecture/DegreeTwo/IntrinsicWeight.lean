@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.TorusModel
-import algebraic_geometry.hodge_conjecture.degree_two.LatticePeriod
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.TorusModel
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LatticePeriod
 
 /-! # Intrinsic Weight -/
 

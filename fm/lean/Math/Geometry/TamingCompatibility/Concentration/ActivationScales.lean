@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.charts.SlowLogCutoff
+import Geometry.TamingCompatibility.Charts.SlowLogCutoff
 
 namespace OAI
 

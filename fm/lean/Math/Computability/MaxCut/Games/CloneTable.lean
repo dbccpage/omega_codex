@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.Encoding2
-import computability.max_cut.games.Incidence
+import Computability.MaxCut.Encoding.Encoding2
+import Computability.MaxCut.Games.Incidence
 
 namespace OAI
 

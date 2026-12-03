@@ -1,5 +1,5 @@
-import analysis.structural_crouzeix.Model
-import analysis.structural_crouzeix.SimilarityMinimum
+import Analysis.StructuralCrouzeix.Model
+import Analysis.StructuralCrouzeix.SimilarityMinimum
 
 namespace OAI
 

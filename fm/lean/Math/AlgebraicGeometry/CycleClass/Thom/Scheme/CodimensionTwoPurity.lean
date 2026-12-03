@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.CodimensionTwoPurity
-import algebraic_geometry.cycle_class.thom.scheme.SectionEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.CodimensionTwoPurity
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionEvaluation
 
 /-! # Codimension Two Purity -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterSums
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterSums
 import Mathlib.NumberTheory.LSeries.Nonvanishing
 import Mathlib.Data.Nat.Factorization.Induction
 

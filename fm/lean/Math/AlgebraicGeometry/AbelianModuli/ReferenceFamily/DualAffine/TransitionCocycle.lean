@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.AffineDerivationPresheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.AffineDerivationPresheaf
 
 /-! # Transition Cocycle -/
 

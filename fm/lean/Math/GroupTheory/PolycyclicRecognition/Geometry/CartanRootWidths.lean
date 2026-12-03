@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxDilation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxDilation
 
 namespace OAI
 

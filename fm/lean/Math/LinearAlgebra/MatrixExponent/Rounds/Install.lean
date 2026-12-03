@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.rounds.Costs
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.shaving.FieldStage
+import LinearAlgebra.MatrixExponent.Rounds.Costs
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Shaving.FieldStage
 
 /-!
 # Installing the expansion as one network

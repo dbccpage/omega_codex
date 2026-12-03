@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.UniversalDynkinTruncation
-import group_theory.polycyclic_recognition.algebra.PolynomialUnipotentModel
-import group_theory.polycyclic_recognition.geometry.UnipotentCoordinateBCH
-import group_theory.polycyclic_recognition.geometry.PolynomialModelExponential
+import GroupTheory.PolycyclicRecognition.Algebra.UniversalDynkinTruncation
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialUnipotentModel
+import GroupTheory.PolycyclicRecognition.Geometry.UnipotentCoordinateBCH
+import GroupTheory.PolycyclicRecognition.Geometry.PolynomialModelExponential
 
 namespace OAI
 

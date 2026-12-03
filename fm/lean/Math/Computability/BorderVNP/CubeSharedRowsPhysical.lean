@@ -1,8 +1,8 @@
-import computability.border_vnp.CubeSharedRowsLoad
-import computability.border_vnp.CubeISAOwnedPacketCount
-import computability.border_vnp.CubeISALengthImage
-import computability.border_vnp.CubeTeamNativeBudget
-import computability.border_vnp.CubeGroupLoad
+import Computability.BorderVNP.CubeSharedRowsLoad
+import Computability.BorderVNP.CubeISAOwnedPacketCount
+import Computability.BorderVNP.CubeISALengthImage
+import Computability.BorderVNP.CubeTeamNativeBudget
+import Computability.BorderVNP.CubeGroupLoad
 
 /-! # The shared seven-word records of a passing physical cube declaration
 

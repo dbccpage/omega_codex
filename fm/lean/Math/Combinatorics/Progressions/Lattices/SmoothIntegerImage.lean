@@ -1,5 +1,5 @@
 import Mathlib.Data.Matrix.ColumnRowPartitioned
-import combinatorics.progressions.estimates.SmoothProfileReindexing
+import Combinatorics.Progressions.Estimates.SmoothProfileReindexing
 
 namespace OAI
 

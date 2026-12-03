@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ExactGatePolynomial
+import Combinatorics.ContingencyTables.Sampling.ExactGatePolynomial
 
 namespace OAI
 

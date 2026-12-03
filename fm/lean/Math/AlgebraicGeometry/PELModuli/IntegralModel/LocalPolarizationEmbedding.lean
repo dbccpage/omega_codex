@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.GeometricAmpleNeighborhood
-import algebraic_geometry.pel_moduli.integral_model.relative.CMPolarizationLine
-import algebraic_geometry.pel_moduli.integral_model.AmpleSectionEmbedding
+import AlgebraicGeometry.PELModuli.IntegralModel.GeometricAmpleNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.CMPolarizationLine
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleSectionEmbedding
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Local Polarization Embedding -/

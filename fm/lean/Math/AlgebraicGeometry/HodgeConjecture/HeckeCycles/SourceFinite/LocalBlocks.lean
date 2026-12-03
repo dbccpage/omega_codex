@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.IntrinsicActiveClosure
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ActiveFiniteMatrix
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.IntrinsicActiveClosure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ActiveFiniteMatrix
 
 /-! # Local Blocks -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralApproximationSqueeze
+import Probability.InvariantIsing.Spectral.SpectralApproximationSqueeze
 import Mathlib.Topology.MetricSpace.Cauchy
 import Mathlib.Analysis.SpecificLimits.Basic
 

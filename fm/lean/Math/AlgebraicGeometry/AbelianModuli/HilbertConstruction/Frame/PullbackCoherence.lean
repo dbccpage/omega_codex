@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.Comparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.Comparison
 
 /-! # Pullback Coherence -/
 

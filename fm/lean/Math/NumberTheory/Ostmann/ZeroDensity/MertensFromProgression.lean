@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.MertensThetaKernel
-import number_theory.ostmann.preliminaries.MertensFromFirst
+import NumberTheory.Ostmann.Preliminaries.MertensThetaKernel
+import NumberTheory.Ostmann.Preliminaries.MertensFromFirst
 
 namespace OAI
 

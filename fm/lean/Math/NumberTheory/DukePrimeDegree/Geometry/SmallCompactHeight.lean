@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.SmallHeightEntropy
-import number_theory.duke_prime_degree.geometry.QuotientLogProper
+import NumberTheory.DukePrimeDegree.Entropy.SmallHeightEntropy
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLogProper
 
 namespace OAI
 

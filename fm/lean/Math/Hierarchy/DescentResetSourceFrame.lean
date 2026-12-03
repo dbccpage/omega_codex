@@ -1,5 +1,5 @@
-import hierarchy.DescentResetAtomLedger
-import hierarchy.DescentPlainTerminal
+import Hierarchy.DescentResetAtomLedger
+import Hierarchy.DescentPlainTerminal
 
 namespace OAI
 /-! # Original exterior attachments retain their actual selected hub prefix -/

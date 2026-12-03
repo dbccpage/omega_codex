@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.AffineOpenImmersionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ImmersionExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.AffineOpenImmersionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ImmersionExtension
 
 /-! # Affine Immersion Descent -/
 

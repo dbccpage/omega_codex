@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.SemialgebraicAnalyticLocalInverse
+import Analysis.SymmetricDomains.SemialgebraicAnalyticLocalInverse
 
 namespace OAI
 

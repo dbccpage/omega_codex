@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.Product
-import combinatorics.chromatic.shuffle.UnitalFiltration
+import Combinatorics.Chromatic.GradedAlgebra.Product
+import Combinatorics.Chromatic.Shuffle.UnitalFiltration
 
 namespace OAI
 

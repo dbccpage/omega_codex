@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchSpecializationBoundedClosure
-import computability.vpvnp.PerronBounds
+import Computability.BorderVNP.BranchSpecializationBoundedClosure
+import Computability.VPVNP.PerronBounds
 
 /-!
 # Polynomial bit length of the specialization prime

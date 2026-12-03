@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided.CoordinatesDeRham
-import number_theory.padic_hodge.integral_comparison.additive.Poincare
+import NumberTheory.PadicHodge.IntegralComparison.Divided.CoordinatesDeRham
+import NumberTheory.PadicHodge.IntegralComparison.Additive.Poincare
 
 /-! # Coordinates Poincare -/
 

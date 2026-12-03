@@ -1,7 +1,7 @@
-import hierarchy.DescentContactDonorScale
-import hierarchy.DescentContactProbeScale
-import hierarchy.DescentResetReceivedTariff
-import hierarchy.DescentResetReceiverPitch
+import Hierarchy.DescentContactDonorScale
+import Hierarchy.DescentContactProbeScale
+import Hierarchy.DescentResetReceivedTariff
+import Hierarchy.DescentResetReceiverPitch
 
 namespace OAI
 /-! # The two contact sections in the selected date's native receipt -/

@@ -1,4 +1,4 @@
-import algebra.finitistic.dimension.PDLowerBound
+import Algebra.Finitistic.Dimension.PDLowerBound
 
 namespace OAI
 noncomputable section

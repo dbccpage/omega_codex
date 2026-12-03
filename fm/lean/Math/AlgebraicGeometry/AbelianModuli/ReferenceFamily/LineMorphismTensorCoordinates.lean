@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
-import algebraic_geometry.abelian_moduli.reference_family.local.TensorTransitions
-import algebraic_geometry.abelian_moduli.reference_family.tensor.LineMorphismEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.TensorTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.LineMorphismEquiv
 
 /-! # Line Morphism Tensor Coordinates -/
 

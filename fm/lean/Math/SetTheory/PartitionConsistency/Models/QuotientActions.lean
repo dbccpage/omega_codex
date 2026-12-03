@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.models.OrdinalChoice
-import set_theory.partition_consistency.models.ConcreteSystem
+import SetTheory.PartitionConsistency.Models.OrdinalChoice
+import SetTheory.PartitionConsistency.Models.ConcreteSystem
 
 namespace OAI
 

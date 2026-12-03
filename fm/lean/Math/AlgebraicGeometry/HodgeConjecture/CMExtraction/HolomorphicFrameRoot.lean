@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FrameRoot
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FrameRoot
 
 /-! # Holomorphic Frame Root -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.PartitionOverlapIndex
+import Probability.SKBarriers.Scalar.PartitionOverlapIndex
 
 namespace OAI
 

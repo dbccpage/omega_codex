@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.FormalSections
-import representation_theory.restricted_tilting.AssociatedNumerator
+import RepresentationTheory.RestrictedTilting.FormalSections
+import RepresentationTheory.RestrictedTilting.AssociatedNumerator
 
 namespace OAI
 

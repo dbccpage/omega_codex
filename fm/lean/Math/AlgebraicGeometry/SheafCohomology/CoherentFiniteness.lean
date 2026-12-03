@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFinite
-import algebraic_geometry.sheaf_cohomology.projective.ComplexBase
-import algebraic_geometry.sheaf_cohomology.projective.BaseFiniteness
-import algebraic_geometry.sheaf_cohomology.LinearComparison
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFinite
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexBase
+import AlgebraicGeometry.SheafCohomology.Projective.BaseFiniteness
+import AlgebraicGeometry.SheafCohomology.LinearComparison
 
 /-! # Coherent Finiteness -/
 

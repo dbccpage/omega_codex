@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszGlobalDecay
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszGlobalDecay
 
 namespace OAI
 

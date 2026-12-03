@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinFieldUniform
+import MathematicalPhysics.Heisenberg.SpinFieldUniform
 
 namespace OAI
 

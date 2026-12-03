@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ConnectedDiskIntersection
+import Analysis.CircleDomains.Topology.ConnectedDiskIntersection
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

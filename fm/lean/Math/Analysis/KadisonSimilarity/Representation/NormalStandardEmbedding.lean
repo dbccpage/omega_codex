@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.NormalCyclicGraph
+import Analysis.KadisonSimilarity.Derivation.NormalCyclicGraph
 
 namespace OAI
 

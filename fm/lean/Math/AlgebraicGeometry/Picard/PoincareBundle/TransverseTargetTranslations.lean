@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.CoordinateTransverseTranslations
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateTransverseTranslations
 
 /-! # Transverse Target Translations -/
 

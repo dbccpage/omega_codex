@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.SubsetWindowEntropy
-import number_theory.joint_dickman.arithmetic.RegularPrimeSets
+import NumberTheory.JointDickman.Counting.SubsetWindowEntropy
+import NumberTheory.JointDickman.Arithmetic.RegularPrimeSets
 
 namespace OAI
 

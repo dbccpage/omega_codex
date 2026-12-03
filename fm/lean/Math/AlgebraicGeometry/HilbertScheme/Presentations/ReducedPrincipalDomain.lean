@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.IdealLocalizationZero
-import algebraic_geometry.hilbert_scheme.presentations.principal.PrimeLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.IdealLocalizationZero
+import AlgebraicGeometry.HilbertScheme.Presentations.Principal.PrimeLocalization
 import Mathlib.RingTheory.KrullDimension.Zero
 import Mathlib.RingTheory.LocalProperties.Reduced
 import Mathlib.RingTheory.Noetherian.Basic

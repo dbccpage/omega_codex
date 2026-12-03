@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.diagrams.Index
+import Topology.ArtinGroups.Diagrams.Index
 
 namespace OAI
 

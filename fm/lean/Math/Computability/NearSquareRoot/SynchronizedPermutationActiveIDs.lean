@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationDirectoryOffsets
-import computability.near_square_root.SynchronizedPermutationBudgetBox
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryOffsets
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetBox
 
 /-! # Enumerating active blocks in each physical Beneš half-stage
 

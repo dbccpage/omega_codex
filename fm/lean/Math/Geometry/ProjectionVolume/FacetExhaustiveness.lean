@@ -1,5 +1,5 @@
-import geometry.projection_volume.PolytopeFront
-import geometry.projection_volume.ExposedBounds
+import Geometry.ProjectionVolume.PolytopeFront
+import Geometry.ProjectionVolume.ExposedBounds
 import Mathlib.Analysis.Convex.Intrinsic
 
 namespace OAI

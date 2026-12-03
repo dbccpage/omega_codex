@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DistanceActivityStrip
-import measure_theory.falconer.angular.RotatedGraphEligibility
+import MeasureTheory.Falconer.Estimates.DistanceActivityStrip
+import MeasureTheory.Falconer.Angular.RotatedGraphEligibility
 
 namespace OAI
 

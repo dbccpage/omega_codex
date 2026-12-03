@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.IntegerExtensionDuality
-import group_theory.polycyclic_recognition.finiteness.PolyZResolution
-import group_theory.polycyclic_recognition.finiteness.GroupIsoDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerExtensionDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.PolyZResolution
+import GroupTheory.PolycyclicRecognition.Finiteness.GroupIsoDuality
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ParametricInverseMetric
-import analysis.affine_bernstein.NewtonBasis
+import Analysis.AffineBernstein.ParametricInverseMetric
+import Analysis.AffineBernstein.NewtonBasis
 
 namespace OAI
 

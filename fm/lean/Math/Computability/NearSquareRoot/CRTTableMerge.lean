@@ -1,8 +1,8 @@
-import computability.near_square_root.CRTTableLookup
-import computability.near_square_root.CRTTableObserved
-import computability.near_square_root.CRTTableInvalid
-import computability.near_square_root.CRTTableTags
-import computability.integer_multiplication.Partial
+import Computability.NearSquareRoot.CRTTableLookup
+import Computability.NearSquareRoot.CRTTableObserved
+import Computability.NearSquareRoot.CRTTableInvalid
+import Computability.NearSquareRoot.CRTTableTags
+import Computability.IntegerMultiplication.Partial
 
 /-! # Identifying generated tables with a CRT merge
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.TestEmit
-import computability.directed_feedback.games.SignaturePrepare
+import Computability.DirectedFeedback.Games.TestEmit
+import Computability.DirectedFeedback.Games.SignaturePrepare
 
 namespace OAI
 

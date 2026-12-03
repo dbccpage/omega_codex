@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorFormError
-import mathematical_physics.continuum_coulomb.reduction.Dilation
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorFormError
+import MathematicalPhysics.ContinuumCoulomb.Reduction.Dilation
 
 namespace OAI
 

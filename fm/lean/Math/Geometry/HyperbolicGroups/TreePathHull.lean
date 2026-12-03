@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.TreeHull
+import Geometry.HyperbolicGroups.TreeHull
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import three_flat.diagonal.TraceIssueCore
-import three_flat.diagonal.TraceWordOrder
-import three_flat.diagonal.TraceBoolNet
-import three_flat.diagonal.TraceBinaryOps
-import three_flat.diagonal.TraceFormulaPacket
-import three_flat.diagonal.TraceRowCode
+import ThreeFlat.Diagonal.TraceIssueCore
+import ThreeFlat.Diagonal.TraceWordOrder
+import ThreeFlat.Diagonal.TraceBoolNet
+import ThreeFlat.Diagonal.TraceBinaryOps
+import ThreeFlat.Diagonal.TraceFormulaPacket
+import ThreeFlat.Diagonal.TraceRowCode
 
 namespace OAI
 /-! # The bit circuits feeding a fetched RAM instruction from two packed rows -/

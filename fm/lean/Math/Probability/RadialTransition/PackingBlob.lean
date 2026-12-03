@@ -1,4 +1,4 @@
-import probability.radial_transition.TetraGeometry
+import Probability.RadialTransition.TetraGeometry
 
 namespace OAI
 

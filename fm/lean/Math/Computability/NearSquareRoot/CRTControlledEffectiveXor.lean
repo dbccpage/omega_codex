@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledEffectiveTemplate
-import computability.near_square_root.CRTControlledFlat
+import Computability.NearSquareRoot.CRTControlledEffectiveTemplate
+import Computability.NearSquareRoot.CRTControlledFlat
 
 /-! # A single command context for the prepared XOR with two physical chunks
 

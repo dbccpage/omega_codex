@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPriorPadPrice
-import hierarchy.DescentOrdinaryArgumentRetilePrice
-import hierarchy.DescentNativePhaseInvoice
+import Hierarchy.DescentOrdinaryPriorPadPrice
+import Hierarchy.DescentOrdinaryArgumentRetilePrice
+import Hierarchy.DescentNativePhaseInvoice
 
 namespace OAI
 /-! # Retiling the previous argument image with different source and destination host counts -/

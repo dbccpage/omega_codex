@@ -1,4 +1,4 @@
-import geometry.translative_covering.CapOverlap
+import Geometry.TranslativeCovering.CapOverlap
 
 namespace OAI
 

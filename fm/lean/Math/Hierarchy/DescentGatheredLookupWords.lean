@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFieldGather
-import hierarchy.DescentPackedLocalExecution
-import hierarchy.DescentPackedMaskedData
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentPackedLocalExecution
+import Hierarchy.DescentPackedMaskedData
 
 namespace OAI
 /-! # Native packed words from a vector gather followed by a local lookup -/

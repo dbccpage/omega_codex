@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.Eligibility
+import Combinatorics.ListHadwiger.Eligibility
 
 namespace OAI
 

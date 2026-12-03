@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralMatchedCaseIICoercivity
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGoodPoint
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMatchedCaseIICoercivity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGoodPoint
 
 namespace OAI
 

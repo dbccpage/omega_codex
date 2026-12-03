@@ -1,4 +1,4 @@
-import combinatorics.progressions.results.Reciprocal
+import Combinatorics.Progressions.Results.Reciprocal
 
 namespace OAI
 

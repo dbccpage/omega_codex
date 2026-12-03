@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.geometry.HoneycombVertex
-import combinatorics.polynomial_vacuum.cylinder.LocalTurn
+import Combinatorics.PolynomialVacuum.Geometry.HoneycombVertex
+import Combinatorics.PolynomialVacuum.Cylinder.LocalTurn
 
 namespace OAI
 

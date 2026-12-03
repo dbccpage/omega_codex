@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.open.ImmersionSmoothImage
+import AlgebraicGeometry.Resolution.Blowups.Open.ImmersionSmoothImage
 import Mathlib.Topology.NoetherianSpace
-import algebraic_geometry.resolution.blowups.global.MixedBoundary
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedBoundary
 
 /-! # Center Components -/
 

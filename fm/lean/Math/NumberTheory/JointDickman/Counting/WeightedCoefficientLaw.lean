@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CoefficientWeights
-import number_theory.joint_dickman.amplification.WeightedPartialSummation
-import number_theory.joint_dickman.arithmetic.RoughHarmonicLaw
+import NumberTheory.JointDickman.Counting.CoefficientWeights
+import NumberTheory.JointDickman.Amplification.WeightedPartialSummation
+import NumberTheory.JointDickman.Arithmetic.RoughHarmonicLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ConformalInverse
-import analysis.circle_domains.uniformization.LimitConformality
+import Analysis.CircleDomains.Uniformization.ConformalInverse
+import Analysis.CircleDomains.Uniformization.LimitConformality
 import Mathlib.Analysis.Complex.RemovableSingularity
 import Mathlib.Analysis.Analytic.IsolatedZeros
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapScratch
-import computability.vpvnp.PairSimulationHistogramFrame
-import computability.vpvnp.PairPendingArguments
+import Computability.VPVNP.PairSimulationMapScratch
+import Computability.VPVNP.PairSimulationHistogramFrame
+import Computability.VPVNP.PairPendingArguments
 
 /-!
 # Exterior words of the grouped map's deterministic scratch update

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteCutSelection
-import analysis.kadison_kastler.ConjugateFiniteThreshold
+import Analysis.KadisonKastler.FiniteCutSelection
+import Analysis.KadisonKastler.ConjugateFiniteThreshold
 
 namespace OAI
 

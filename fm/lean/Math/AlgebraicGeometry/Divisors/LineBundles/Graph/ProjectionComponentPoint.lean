@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponents
-import algebraic_geometry.divisors.line_bundles.integral.FiberCongr
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponents
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberCongr
 
 /-! # Projection Component Point -/
 

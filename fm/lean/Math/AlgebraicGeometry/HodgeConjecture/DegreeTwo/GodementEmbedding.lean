@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.LocalStalkQuasiIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalStalkQuasiIso
 import Mathlib.Topology.Sheaves.SheafOfFunctions
 import Mathlib.CategoryTheory.Preadditive.Injective.Basic
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.calculus.PairUpdate
+import Probability.SKRatio.Calculus.PairUpdate
 
 namespace OAI
 

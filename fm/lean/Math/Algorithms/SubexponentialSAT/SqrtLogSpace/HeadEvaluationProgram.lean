@@ -1,11 +1,11 @@
-import algorithms.subexponential_sat.sqrt_log.LeafWeightProgramModel
-import algorithms.subexponential_sat.BitProgramSpace
-import algorithms.subexponential_sat.sqrt_log_space.HeadEvaluation
-import algorithms.subexponential_sat.sqrt_log_space.AttainedSignatureProgram
-import algorithms.subexponential_sat.sqrt_log_space.HeadSpecializationProgram
-import algorithms.subexponential_sat.sqrt_log_space.CopySpace
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSBoundarySpace
+import Algorithms.SubexponentialSAT.SqrtLog.LeafWeightProgramModel
+import Algorithms.SubexponentialSAT.BitProgramSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatureProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSpecializationProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CopySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSBoundarySpace
 
 /-! Concrete correction-mask checking for a head rescan. This local routine
 preserves its input masters and charges every stack at every source prefix. -/

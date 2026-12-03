@@ -1,5 +1,5 @@
-import computability.depth_three.CylinderProbability
-import computability.depth_three.RestrictionNormalization
+import Computability.DepthThree.CylinderProbability
+import Computability.DepthThree.RestrictionNormalization
 import Mathlib.Tactic.Ring
 
 namespace OAI

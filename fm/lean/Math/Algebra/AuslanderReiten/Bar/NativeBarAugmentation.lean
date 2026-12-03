@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.bar.NativeBarEvaluation
-import algebra.auslander_reiten.bar.ModuleBarNative
+import Algebra.AuslanderReiten.Bar.NativeBarEvaluation
+import Algebra.AuslanderReiten.Bar.ModuleBarNative
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.NormalRibbonPatch
+import Probability.SLE.Gauge.NormalRibbonPatch
 
 namespace OAI
 

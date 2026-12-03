@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualityIntrinsicPointValues
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.RelativePairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationKernelSheafComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualityIntrinsicPointValues
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.RelativePairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationKernelSheafComparison
 
 /-! # Pairing Intrinsic Values -/
 

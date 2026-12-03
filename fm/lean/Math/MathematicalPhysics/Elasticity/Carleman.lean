@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.Bessel
-import mathematical_physics.elasticity.Augmented
+import MathematicalPhysics.Elasticity.Bessel
+import MathematicalPhysics.Elasticity.Augmented
 
 namespace OAI
 

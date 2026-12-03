@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RationalConstrainedMinima
+import Probability.InvariantIsing.Magnetic.RationalConstrainedMinima
 
 namespace OAI
 

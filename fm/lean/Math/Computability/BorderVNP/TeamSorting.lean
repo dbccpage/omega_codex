@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamRecords
-import computability.border_vnp.TeamScales
-import computability.vpvnp.RAMRecordIndex
-import computability.vpvnp.RAMSortFieldEquiv
+import Computability.BorderVNP.TeamRecords
+import Computability.BorderVNP.TeamScales
+import Computability.VPVNP.RAMRecordIndex
+import Computability.VPVNP.RAMSortFieldEquiv
 import Mathlib.Data.Nat.Log
 
 /-!

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.pulses.ShearedPulseRegions
-import geometry.isometric_immersion.comparison.FiniteApproximationJets
+import Geometry.IsometricImmersion.Pulses.ShearedPulseRegions
+import Geometry.IsometricImmersion.Comparison.FiniteApproximationJets
 
 namespace OAI
 

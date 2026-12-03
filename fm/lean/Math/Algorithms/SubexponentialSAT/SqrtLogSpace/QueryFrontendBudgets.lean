@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendPolynomial
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendPolynomial
 
 /-! Fixed polynomial bounds from the actual six frontend source words. -/
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.exploration.BallIncidence
-import probability.critical_percolation.criticality.SubexponentialVolumes
-import probability.critical_percolation.criticality.WitnessEvents
-import probability.critical_percolation.graph_geometry.UniformGeometry
-import probability.critical_percolation.product_measure.FiniteAdjacentMeasure
+import Probability.CriticalPercolation.Exploration.BallIncidence
+import Probability.CriticalPercolation.Criticality.SubexponentialVolumes
+import Probability.CriticalPercolation.Criticality.WitnessEvents
+import Probability.CriticalPercolation.GraphGeometry.UniformGeometry
+import Probability.CriticalPercolation.ProductMeasure.FiniteAdjacentMeasure
 
 namespace OAI
 

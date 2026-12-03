@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleSchedule
-import probability.sk_barriers.locking.NarrowClockAlgebra
+import Probability.SKBarriers.Replicas.TripleSchedule
+import Probability.SKBarriers.Locking.NarrowClockAlgebra
 
 namespace OAI
 

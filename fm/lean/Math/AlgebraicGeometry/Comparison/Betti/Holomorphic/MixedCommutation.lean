@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.smooth.DirectionalCommutation
-import algebraic_geometry.comparison.betti.smooth.HolomorphicSliceDerivatives
-import algebraic_geometry.comparison.betti.holomorphic.ParameterDerivatives
+import AlgebraicGeometry.Comparison.Betti.Smooth.DirectionalCommutation
+import AlgebraicGeometry.Comparison.Betti.Smooth.HolomorphicSliceDerivatives
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ParameterDerivatives
 
 /-! # Mixed Commutation -/
 

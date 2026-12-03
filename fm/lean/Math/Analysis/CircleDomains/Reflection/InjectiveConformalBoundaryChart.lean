@@ -1,6 +1,6 @@
-import analysis.circle_domains.reflection.ConformalBoundaryChart
-import analysis.circle_domains.reflection.InjectiveModulusContinuation
-import analysis.circle_domains.uniformization.ExteriorDiskNormalization
+import Analysis.CircleDomains.Reflection.ConformalBoundaryChart
+import Analysis.CircleDomains.Reflection.InjectiveModulusContinuation
+import Analysis.CircleDomains.Uniformization.ExteriorDiskNormalization
 
 namespace OAI
 

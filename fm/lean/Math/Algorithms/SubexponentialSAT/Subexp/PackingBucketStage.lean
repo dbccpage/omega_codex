@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.PackingProgramAuxiliary
-import algorithms.subexponential_sat.subexp.PackingBucketSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.PackingProgramAuxiliary
+import Algorithms.SubexponentialSAT.Subexp.PackingBucketSemantics
 
 namespace OAI.Algorithms
 

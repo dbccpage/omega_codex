@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.BandGraph
+import Analysis.CircleDomains.Selection.BandGraph
 import Mathlib.Topology.Order.LiminfLimsup
 import Mathlib.Topology.Sequences
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.ConnectedOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.OpenGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.ConnectedOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.OpenGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineGluing
 
 /-! # Connected Open -/
 

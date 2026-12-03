@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveExteriorRoutes
-import computability.border_vnp.RoutingISASignedPrepJoint
+import Computability.BorderVNP.DiagonalPositiveExteriorRoutes
+import Computability.BorderVNP.RoutingISASignedPrepJoint
 
 /-! # The exterior and route cut on the original signed preparation program -/
 

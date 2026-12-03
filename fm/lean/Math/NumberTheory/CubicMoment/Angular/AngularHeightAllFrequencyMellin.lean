@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularHeightAllFrequencyMass
-import number_theory.cubic_moment.estimates.HeightMellinWindow
-import number_theory.cubic_moment.estimates.FullStructuredHeightEnvelope
-import number_theory.cubic_moment.estimates.MellinWindowIntegral
+import NumberTheory.CubicMoment.Angular.AngularHeightAllFrequencyMass
+import NumberTheory.CubicMoment.Estimates.HeightMellinWindow
+import NumberTheory.CubicMoment.Estimates.FullStructuredHeightEnvelope
+import NumberTheory.CubicMoment.Estimates.MellinWindowIntegral
 
 namespace OAI
 

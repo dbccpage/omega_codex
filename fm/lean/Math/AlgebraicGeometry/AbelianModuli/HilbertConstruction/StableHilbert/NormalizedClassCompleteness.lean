@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationTensorTwisting
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.ZeroNormalizedBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.SpectrumLineBundleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationTensorTwisting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.ZeroNormalizedBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.SpectrumLineBundleFrames
 
 /-! # Normalized Class Completeness -/
 

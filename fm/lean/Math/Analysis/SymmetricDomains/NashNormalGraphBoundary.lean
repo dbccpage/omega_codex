@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.GenericNashNormalCoordinates
-import analysis.symmetric_domains.ProjectionNashChartGerms
+import Analysis.SymmetricDomains.GenericNashNormalCoordinates
+import Analysis.SymmetricDomains.ProjectionNashChartGerms
 
 namespace OAI
 

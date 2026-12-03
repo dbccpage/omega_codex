@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.LocalSampling
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LocalSampling
 
 namespace OAI
 

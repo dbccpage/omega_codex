@@ -1,8 +1,8 @@
-import number_theory.ostmann.quadratic_center.ActualArrayMeanScales
-import number_theory.ostmann.quadratic_center.CommonCenterProducts
-import number_theory.ostmann.quadratic_center.NumericCommonCenter
-import number_theory.ostmann.quadratic_center.NumericProductLift
-import number_theory.ostmann.quadratic_center.WitnessLiftCount
+import NumberTheory.Ostmann.QuadraticCenter.ActualArrayMeanScales
+import NumberTheory.Ostmann.QuadraticCenter.CommonCenterProducts
+import NumberTheory.Ostmann.QuadraticCenter.NumericCommonCenter
+import NumberTheory.Ostmann.QuadraticCenter.NumericProductLift
+import NumberTheory.Ostmann.QuadraticCenter.WitnessLiftCount
 
 namespace OAI
 

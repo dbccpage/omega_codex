@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.PolynomialScaling
-import analysis.hyperbolic_cones.LineEvaluation
+import Analysis.HyperbolicCones.PolynomialScaling
+import Analysis.HyperbolicCones.LineEvaluation
 
 namespace OAI
 

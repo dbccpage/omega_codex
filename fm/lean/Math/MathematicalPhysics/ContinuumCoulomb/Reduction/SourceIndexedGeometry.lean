@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourceIndexedSites
-import mathematical_physics.continuum_coulomb.one_particle.ContactPolynomialGeometry
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceIndexedSites
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactPolynomialGeometry
 
 namespace OAI
 

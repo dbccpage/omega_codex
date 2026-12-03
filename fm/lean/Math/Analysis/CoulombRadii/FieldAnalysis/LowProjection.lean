@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.TsumFixed
+import Analysis.CoulombRadii.FieldAnalysis.TsumFixed
 
 namespace OAI
 

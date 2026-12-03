@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.CutoffRateMajorant
+import Analysis.VlasovMaxwell.Retarded.CutoffRateMajorant
 
 namespace OAI
 

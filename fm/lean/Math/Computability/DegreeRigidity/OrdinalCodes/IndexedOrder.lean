@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.IndexMatrix
+import Computability.DegreeRigidity.OrdinalCodes.IndexMatrix
 
 namespace OAI
 

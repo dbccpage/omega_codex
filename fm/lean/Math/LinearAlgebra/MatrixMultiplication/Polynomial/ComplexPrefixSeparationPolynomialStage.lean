@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexSeparationPolynomialKernel
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexSeparationPolynomialKernel
 
 namespace OAI
 

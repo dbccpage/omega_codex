@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothTransportDifferenceEnergy
-import analysis.circle_domains.sobolev.PairedEnergyCauchy
-import analysis.circle_domains.sobolev.SobolevConformalTransport
+import Analysis.CircleDomains.Sobolev.SmoothTransportDifferenceEnergy
+import Analysis.CircleDomains.Sobolev.PairedEnergyCauchy
+import Analysis.CircleDomains.Sobolev.SobolevConformalTransport
 
 namespace OAI
 

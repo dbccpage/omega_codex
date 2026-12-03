@@ -1,4 +1,4 @@
-import analysis.lipschitz_free.MetricBlock
+import Analysis.LipschitzFree.MetricBlock
 
 namespace OAI
 

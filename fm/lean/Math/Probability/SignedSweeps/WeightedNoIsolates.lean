@@ -1,4 +1,4 @@
-import probability.signed_sweeps.WeightedGraph
+import Probability.SignedSweeps.WeightedGraph
 
 namespace OAI
 

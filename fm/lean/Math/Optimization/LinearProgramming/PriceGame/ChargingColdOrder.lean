@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.Skeletons
-import optimization.linear_programming.price_game.VertexEncoding
+import Optimization.LinearProgramming.PriceGame.Skeletons
+import Optimization.LinearProgramming.PriceGame.VertexEncoding
 
 /-! # Source enumeration order and binary vertex addresses -/
 namespace OAI

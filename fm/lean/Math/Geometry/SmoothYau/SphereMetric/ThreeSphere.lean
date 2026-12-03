@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.SphericalWitnessesUnbounded
-import geometry.smooth_yau.limits.SphericalFixedFormNorm
+import Geometry.SmoothYau.Estimates.SphericalWitnessesUnbounded
+import Geometry.SmoothYau.Limits.SphericalFixedFormNorm
 
 namespace OAI
 

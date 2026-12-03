@@ -1,6 +1,6 @@
-import analysis.pde.concentration.packet.Cell
-import analysis.pde.concentration.SpatialSplit
-import analysis.pde.concentration.Normalization
+import Analysis.PDE.Concentration.Packet.Cell
+import Analysis.PDE.Concentration.SpatialSplit
+import Analysis.PDE.Concentration.Normalization
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

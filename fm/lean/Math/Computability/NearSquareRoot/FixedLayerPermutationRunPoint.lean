@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepDispatch
-import computability.near_square_root.SynchronizedPermutationUniversal
+import Computability.NearSquareRoot.SynchronizedPermutationSweepDispatch
+import Computability.NearSquareRoot.SynchronizedPermutationUniversal
 
 /-! # A live Fourier batch as an input to the universal native switch program -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.sphere.SphereHeat
-import probability.perceptron.variational.GaussianBackward
-import probability.perceptron.variational.AmplitudeConvex
+import Probability.Perceptron.Sphere.SphereHeat
+import Probability.Perceptron.Variational.GaussianBackward
+import Probability.Perceptron.Variational.AmplitudeConvex
 
 namespace OAI
 

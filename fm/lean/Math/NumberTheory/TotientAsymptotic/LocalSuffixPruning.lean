@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LocalResidualExceptionData
-import number_theory.totient_asymptotic.LocalSuffixAggregation
+import NumberTheory.TotientAsymptotic.LocalResidualExceptionData
+import NumberTheory.TotientAsymptotic.LocalSuffixAggregation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedPrivateAccumulator
-import hierarchy.ProtocolRAMEndpointPrefixCheap
-import hierarchy.ProtocolRAMStaticSlotCheap
+import Hierarchy.DescentPackedPrivateAccumulator
+import Hierarchy.ProtocolRAMEndpointPrefixCheap
+import Hierarchy.ProtocolRAMStaticSlotCheap
 
 namespace OAI
 namespace Hierarchy.DescentPackedPrivateAccumulator

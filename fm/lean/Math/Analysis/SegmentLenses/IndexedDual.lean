@@ -1,4 +1,4 @@
-import analysis.segment_lenses.IndexedForest
+import Analysis.SegmentLenses.IndexedForest
 
 namespace OAI
 

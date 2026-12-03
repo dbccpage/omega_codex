@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.ExponentialUnitaryApprox
+import Analysis.FreeWords.ExponentialUnitaryApprox
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.AtTwoPackedReduction
-import linear_algebra.finite_fourier.DyadicPackedCircuits
-import linear_algebra.finite_fourier.IntegralTensorBound
+import LinearAlgebra.FiniteFourier.AtTwoPackedReduction
+import LinearAlgebra.FiniteFourier.DyadicPackedCircuits
+import LinearAlgebra.FiniteFourier.IntegralTensorBound
 
 /-! # Division-free convolution for the finite abelian Fourier upper bound
 

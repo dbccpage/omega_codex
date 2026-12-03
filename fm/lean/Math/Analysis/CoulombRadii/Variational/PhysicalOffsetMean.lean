@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.variational.PhysicalCoreMean
-import analysis.coulomb_radii.spectral_theory.CorePredecessor
+import Analysis.CoulombRadii.Variational.PhysicalCoreMean
+import Analysis.CoulombRadii.SpectralTheory.CorePredecessor
 
 namespace OAI
 

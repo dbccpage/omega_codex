@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.FrequencyTreeSum
-import number_theory.ostmann.characters.HistoryReconstruction
+import NumberTheory.Ostmann.Characters.FrequencyTreeSum
+import NumberTheory.Ostmann.Characters.HistoryReconstruction
 
 namespace OAI
 

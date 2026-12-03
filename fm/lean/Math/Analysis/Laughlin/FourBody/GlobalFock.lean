@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.GlobalHaar
+import Analysis.Laughlin.FourBody.GlobalHaar
 
 namespace OAI
 

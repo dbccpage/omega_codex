@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.ProductLogIntegral
-import analysis.irrational_rotation.analysis.BlockAngleConstruction
+import Analysis.IrrationalRotation.Product.ProductLogIntegral
+import Analysis.IrrationalRotation.Analysis.BlockAngleConstruction
 
 namespace OAI
 

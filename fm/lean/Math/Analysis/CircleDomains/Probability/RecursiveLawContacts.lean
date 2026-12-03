@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.RecursiveCodeLaw
-import analysis.circle_domains.selection.DustBoundDiffuseIntersections
+import Analysis.CircleDomains.Probability.RecursiveCodeLaw
+import Analysis.CircleDomains.Selection.DustBoundDiffuseIntersections
 
 namespace OAI
 

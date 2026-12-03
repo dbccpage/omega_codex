@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceRowPackets
+import ThreeFlat.Diagonal.TraceRowPackets
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

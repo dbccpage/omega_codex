@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionInitialStoredProgram
-import combinatorics.contingency_tables.counting.CompanionOuterHistoryProgram
+import Combinatorics.ContingencyTables.Counting.CompanionInitialStoredProgram
+import Combinatorics.ContingencyTables.Counting.CompanionOuterHistoryProgram
 
 namespace OAI
 

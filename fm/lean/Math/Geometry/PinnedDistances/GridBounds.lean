@@ -1,4 +1,4 @@
-import geometry.pinned_distances.ChartLimits
+import Geometry.PinnedDistances.ChartLimits
 
 namespace OAI
 

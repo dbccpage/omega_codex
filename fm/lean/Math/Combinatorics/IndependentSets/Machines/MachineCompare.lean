@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineComposition
-import combinatorics.independent_sets.machines.MachineTransfer
-import combinatorics.independent_sets.machines.Placement
+import Combinatorics.IndependentSets.Machines.MachineComposition
+import Combinatorics.IndependentSets.Machines.MachineTransfer
+import Combinatorics.IndependentSets.Machines.Placement
 
 namespace OAI
 

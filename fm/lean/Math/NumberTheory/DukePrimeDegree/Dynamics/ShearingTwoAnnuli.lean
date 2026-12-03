@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingNormalizedProfile
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingNormalizedProfile
 
 namespace OAI
 

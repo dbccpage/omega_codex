@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryStageCharges
+import ThreeFlat.Diagonal.HistoryStageCharges
 
 namespace OAI
 /-! # Depth of copies in the complete selected history -/

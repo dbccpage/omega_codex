@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.Experts
-import optimization.linear_programming.price_game.StatesOracle
+import Optimization.LinearProgramming.PriceGame.Experts
+import Optimization.LinearProgramming.PriceGame.StatesOracle
 
 namespace OAI
 namespace Optimization

@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.FilteredOperatorProjection
-import number_theory.arithmetic_groups.lattices.CommutingExponentialSubgroup
-import number_theory.arithmetic_groups.lattices.ClosedSubgroupPreimageImage
+import NumberTheory.ArithmeticGroups.Lattices.FilteredOperatorProjection
+import NumberTheory.ArithmeticGroups.Lattices.CommutingExponentialSubgroup
+import NumberTheory.ArithmeticGroups.Lattices.ClosedSubgroupPreimageImage
 
 /-! # Filtered Bracket Group -/
 

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.PolynomialOverhead
-import linear_algebra.spectral_books.RestrictionProfiles
-import linear_algebra.spectral_books.ScalarSpanDescent
-import linear_algebra.spectral_books.SpanValue
+import LinearAlgebra.SpectralBooks.PolynomialOverhead
+import LinearAlgebra.SpectralBooks.RestrictionProfiles
+import LinearAlgebra.SpectralBooks.ScalarSpanDescent
+import LinearAlgebra.SpectralBooks.SpanValue
 
 /-! # Ground-field spectral values respect geometric border restriction
 

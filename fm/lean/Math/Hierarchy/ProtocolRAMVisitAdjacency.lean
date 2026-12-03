@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnOrder
-import hierarchy.TaggedWireVisitOrder
+import Hierarchy.ProtocolRAMTurnOrder
+import Hierarchy.TaggedWireVisitOrder
 
 namespace OAI
 /-! # The forward endpoint recurrence on the actual chronological turn ordinal -/

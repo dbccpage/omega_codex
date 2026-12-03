@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorOrderIndex
+import ThreeFlat.Diagonal.CompressorOrderIndex
 import Mathlib.Data.Fintype.Card
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Logic.Equiv.Fin.Basic

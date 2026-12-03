@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.ShortCoordinates
-import algebraic_geometry.character_varieties.frames.FrameTransport
+import AlgebraicGeometry.CharacterVarieties.Frames.ShortCoordinates
+import AlgebraicGeometry.CharacterVarieties.Frames.FrameTransport
 
 namespace OAI
 

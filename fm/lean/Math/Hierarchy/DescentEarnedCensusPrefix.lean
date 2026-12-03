@@ -1,11 +1,11 @@
-import hierarchy.DescentProfiledEarlyEnd
-import hierarchy.DescentUniformReplaySpace
-import hierarchy.DescentDatedSliceShelfRate
-import hierarchy.DescentNamedEarnedPreflightRates
-import hierarchy.DescentCalendarHostLimit
-import hierarchy.DescentNamedReplayCalendar
-import hierarchy.DescentTerminalRoleTables
-import hierarchy.DescentTerminalFundedPreflight
+import Hierarchy.DescentProfiledEarlyEnd
+import Hierarchy.DescentUniformReplaySpace
+import Hierarchy.DescentDatedSliceShelfRate
+import Hierarchy.DescentNamedEarnedPreflightRates
+import Hierarchy.DescentCalendarHostLimit
+import Hierarchy.DescentNamedReplayCalendar
+import Hierarchy.DescentTerminalRoleTables
+import Hierarchy.DescentTerminalFundedPreflight
 
 namespace OAI
 /-! # The actual early reel, operand projection, packet replay and census headers -/

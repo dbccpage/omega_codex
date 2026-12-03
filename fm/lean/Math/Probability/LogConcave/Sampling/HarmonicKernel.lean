@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.ConditionalMeanArray
-import probability.log_concave.sampling.InnerBasisCoordinate
+import Probability.LogConcave.Sampling.ConditionalMeanArray
+import Probability.LogConcave.Sampling.InnerBasisCoordinate
 
 namespace OAI
 

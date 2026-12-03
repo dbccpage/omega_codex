@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.FermionCutoff
+import LinearAlgebra.SpectralBooks.Fermion.FermionCutoff
 
 /-! # Energy conservation in the truncated crossing identity -/
 

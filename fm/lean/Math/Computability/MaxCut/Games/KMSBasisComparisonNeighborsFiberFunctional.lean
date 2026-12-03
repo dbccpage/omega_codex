@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.MatrixChartDegreeNeighbors
+import Computability.MaxCut.Games.MatrixChartDegreeNeighbors
 
 namespace OAI
 

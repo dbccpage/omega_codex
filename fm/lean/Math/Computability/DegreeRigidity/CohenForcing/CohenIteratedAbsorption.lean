@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenAbsorptionGeneric
-import computability.degree_rigidity.cohen_forcing.TaggedProductExtension
+import Computability.DegreeRigidity.CohenForcing.CohenAbsorptionGeneric
+import Computability.DegreeRigidity.CohenForcing.TaggedProductExtension
 
 namespace OAI
 

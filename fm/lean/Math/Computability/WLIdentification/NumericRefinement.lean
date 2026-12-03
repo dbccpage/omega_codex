@@ -1,4 +1,4 @@
-import computability.wl_identification.GraphEnumeration
+import Computability.WLIdentification.GraphEnumeration
 
 namespace OAI
 

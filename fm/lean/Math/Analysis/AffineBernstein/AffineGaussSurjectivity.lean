@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualTubeArea
-import analysis.affine_bernstein.GaussSurjectivity
+import Analysis.AffineBernstein.ActualTubeArea
+import Analysis.AffineBernstein.GaussSurjectivity
 
 namespace OAI
 

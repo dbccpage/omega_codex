@@ -1,5 +1,5 @@
-import hierarchy.DescentEarlyReelScale
-import hierarchy.DescentExteriorLateReel
+import Hierarchy.DescentEarlyReelScale
+import Hierarchy.DescentExteriorLateReel
 
 namespace OAI
 /-! The two seventeen-column relocations and their separate matrix flights at the calibrated height. -/

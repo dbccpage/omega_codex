@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedWidthEnvelope
-import combinatorics.edit_approximation.refinement.ComputedPhysicalWork
+import Combinatorics.EditApproximation.Refinement.ComputedWidthEnvelope
+import Combinatorics.EditApproximation.Refinement.ComputedPhysicalWork
 
 namespace OAI
 

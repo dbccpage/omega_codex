@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.BernoulliTail
+import NumberTheory.TwoPoint.Bounds.BernoulliTail
 import Mathlib.Analysis.Complex.ExponentialBounds
 
 namespace OAI

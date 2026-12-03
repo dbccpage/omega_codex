@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.PolynomialLeadingExterior
-import analysis.riesz_rectifiability.kernel.HomogeneousExteriorVanishing
-import analysis.riesz_rectifiability.kernel.PolynomialDegreeDrop
+import Analysis.RieszRectifiability.Kernel.PolynomialLeadingExterior
+import Analysis.RieszRectifiability.Kernel.HomogeneousExteriorVanishing
+import Analysis.RieszRectifiability.Kernel.PolynomialDegreeDrop
 
 namespace OAI
 

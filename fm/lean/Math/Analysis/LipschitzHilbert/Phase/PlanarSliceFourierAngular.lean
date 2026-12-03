@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSliceFourierSupport
+import Analysis.LipschitzHilbert.Fourier.PlanarSliceFourierSupport
 
 namespace OAI
 

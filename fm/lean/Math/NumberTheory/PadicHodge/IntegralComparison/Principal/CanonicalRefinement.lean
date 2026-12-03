@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.CanonicalCover
-import number_theory.padic_hodge.integral_comparison.affine.ResolutionCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CanonicalCover
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ResolutionCechRefinement
 
 /-! # Canonical Refinement -/
 

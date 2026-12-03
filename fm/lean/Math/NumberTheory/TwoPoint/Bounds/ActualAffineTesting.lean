@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualAffineCompression
-import number_theory.two_point.bounds.ProjectedGraphTesting
+import NumberTheory.TwoPoint.Bounds.ActualAffineCompression
+import NumberTheory.TwoPoint.Bounds.ProjectedGraphTesting
 
 namespace OAI
 

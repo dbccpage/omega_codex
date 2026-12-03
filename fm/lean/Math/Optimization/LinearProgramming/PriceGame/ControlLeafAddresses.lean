@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlScalarMachine
-import optimization.linear_programming.price_game.ChargingColdRanges
+import Optimization.LinearProgramming.PriceGame.ControlScalarMachine
+import Optimization.LinearProgramming.PriceGame.ChargingColdRanges
 
 /-! The terminal row needs at most `2N²` addresses, even if the binary level
 parameter is inconsistent with the trial. Generate that range in unary and

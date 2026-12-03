@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.ModuleGraphIntertwiners
-import representation_theory.vertex_algebra.GeneratedNormalUniqueness
+import RepresentationTheory.VertexAlgebra.ModuleGraphIntertwiners
+import RepresentationTheory.VertexAlgebra.GeneratedNormalUniqueness
 
 namespace OAI
 

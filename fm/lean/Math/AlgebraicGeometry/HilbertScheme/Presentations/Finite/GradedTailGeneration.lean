@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.DegreeGeneratedIdeal
 
 /-! # Graded Tail Generation -/
 

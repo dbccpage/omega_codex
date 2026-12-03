@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.ShearingTimeSelection
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingTimeSelection
 
 namespace OAI
 

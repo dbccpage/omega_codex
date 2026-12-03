@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalAddressPlan
-import hierarchy.DescentTerminalRowArenaPrime
-import hierarchy.DescentTerminalEmitterParity
+import Hierarchy.DescentTerminalAddressPlan
+import Hierarchy.DescentTerminalRowArenaPrime
+import Hierarchy.DescentTerminalEmitterParity
 
 namespace OAI
 /-! # One terminal address interval measured from the final dated history -/

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SingularSupport
+import GroupTheory.FiniteType.SingularSupport
 
 namespace OAI
 

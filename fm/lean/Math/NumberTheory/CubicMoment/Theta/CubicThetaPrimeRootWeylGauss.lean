@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeRootWeylFormula
-import number_theory.cubic_moment.theta.CubicThetaGramSinglePrime
-import number_theory.cubic_moment.theta.CubicThetaPrimeLocalCases
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeFourierNormalization
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeRootWeylFormula
+import NumberTheory.CubicMoment.Theta.CubicThetaGramSinglePrime
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeLocalCases
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeFourierNormalization
 
 namespace OAI
 

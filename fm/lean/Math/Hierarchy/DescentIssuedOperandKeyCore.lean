@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMeasuredTicketRows
-import hierarchy.DescentDatedTicketResolve
+import Hierarchy.DescentDatedMeasuredTicketRows
+import Hierarchy.DescentDatedTicketResolve
 
 namespace OAI
 /-! The fragment read from the normalized source bank equals the mathematical

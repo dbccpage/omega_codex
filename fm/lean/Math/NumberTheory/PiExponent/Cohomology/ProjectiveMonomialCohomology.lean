@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.ProjectiveMonomialFinite
+import NumberTheory.PiExponent.Geometry.ProjectiveMonomialFinite
 
 namespace OAI
 

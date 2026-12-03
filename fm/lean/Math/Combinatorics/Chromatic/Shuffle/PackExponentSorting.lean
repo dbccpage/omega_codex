@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.Diagonal
+import Combinatorics.Chromatic.Shuffle.Diagonal
 
 namespace OAI
 

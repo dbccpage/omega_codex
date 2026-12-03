@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_blowup.EtaleBoundary
-import algebraic_geometry.resolution.blowups.global_blowup.OpenTransport
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.EtaleBoundary
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenTransport
 
 /-! # Open Comparison -/
 

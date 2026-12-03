@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentCalendarSceneIntake
-import hierarchy.DescentOriginalTrunkHeaderRoom
-import hierarchy.DescentResetAtlasRoom
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentCalendarSceneIntake
+import Hierarchy.DescentOriginalTrunkHeaderRoom
+import Hierarchy.DescentResetAtlasRoom
 
 namespace OAI
 /-! # The actual public reset probes read only allocated original banks -/

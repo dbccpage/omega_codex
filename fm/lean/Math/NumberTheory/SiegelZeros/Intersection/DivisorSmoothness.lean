@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
-import number_theory.siegel_zeros.determinants.GenericNormalizationFinite
-import number_theory.siegel_zeros.structure.CodimensionOne
+import NumberTheory.SiegelZeros.Determinants.GenericNormalizationFinite
+import NumberTheory.SiegelZeros.Structure.CodimensionOne
 
 namespace OAI
 

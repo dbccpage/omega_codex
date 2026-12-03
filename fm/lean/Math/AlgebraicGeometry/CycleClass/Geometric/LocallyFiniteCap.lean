@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteOperation
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteComparison
-import algebraic_topology.products.CapBoundary
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteOperation
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteComparison
+import AlgebraicTopology.Products.CapBoundary
 
 /-! # Locally Finite Cap -/
 

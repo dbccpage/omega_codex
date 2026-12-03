@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NonarchimedeanNorm
+import RepresentationTheory.Weil.Local.NonarchimedeanNorm
 import Mathlib.Topology.Algebra.Group.Quotient
 
 /-! # Bruhat Approximation -/

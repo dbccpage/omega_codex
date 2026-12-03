@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ComplementCharacterSquare
-import algebraic_geometry.isogenies.neighbor_counting.CartierRestrictionDetection
-import algebraic_geometry.isogenies.neighbor_counting.SheafKernelAnnihilator
+import AlgebraicGeometry.Isogenies.NeighborCounting.ComplementCharacterSquare
+import AlgebraicGeometry.Isogenies.NeighborCounting.CartierRestrictionDetection
+import AlgebraicGeometry.Isogenies.NeighborCounting.SheafKernelAnnihilator
 
 /-! # Complement Kernel Orthogonal -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ReflectedProfileMeasure
+import NumberTheory.DirichletL.Moments.ReflectedProfileMeasure
 
 namespace OAI
 

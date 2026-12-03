@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPaletteTariff
-import hierarchy.DescentPackedChunkWork
-import hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentOrdinaryPaletteTariff
+import Hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentOrdinaryOverlapReserve
 
 namespace OAI
 /-! The primitive ROM and row invoice after charging each genuine packed date at its actual occupancy. -/

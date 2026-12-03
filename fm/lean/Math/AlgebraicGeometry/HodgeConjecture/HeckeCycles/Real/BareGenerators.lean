@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.SchrodingerAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.real.Fourier
-import representation_theory.weil.local.RealFourierFamily
-import representation_theory.hecke.radial_dilation.QuadraticCommutator
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.SchrodingerAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Real.Fourier
+import RepresentationTheory.Weil.Local.RealFourierFamily
+import RepresentationTheory.Hecke.RadialDilation.QuadraticCommutator
 
 /-! # Bare Generators -/
 

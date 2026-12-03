@@ -1,5 +1,5 @@
-import hierarchy.ProbePurchasedOccurrence
-import hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProbePurchasedOccurrence
+import Hierarchy.ProtocolRAMCalendarSegments
 
 namespace OAI
 /-! # The archived purchase geometry read by a later inner attempt -/

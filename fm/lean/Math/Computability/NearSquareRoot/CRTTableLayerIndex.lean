@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTTableLayerProduct
+import Computability.NearSquareRoot.CRTTableLayerProduct
 
 /-! # Balanced CRT stages in the order used by the serial table generator -/
 

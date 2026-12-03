@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.RationalBicomplexHomology
-import group_theory.polycyclic_recognition.finiteness.NormalExtensionHomologyVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.RationalBicomplexHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.NormalExtensionHomologyVanishing
 
 namespace OAI
 

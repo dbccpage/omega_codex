@@ -1,5 +1,5 @@
-import geometry.complex_ball.PrescribedSignsTransportHolomorphic
-import geometry.complex_ball.PrescribedSignsPeriodTransport
+import Geometry.ComplexBall.PrescribedSignsTransportHolomorphic
+import Geometry.ComplexBall.PrescribedSignsPeriodTransport
 
 /-! # Intrinsic -/
 

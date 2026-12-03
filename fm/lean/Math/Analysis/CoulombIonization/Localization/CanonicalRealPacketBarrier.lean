@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.Radial
+import Analysis.CoulombIonization.RadialBounds.Radial
 
 namespace OAI
 

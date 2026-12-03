@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.RecordedEnsemble
-import analysis.coulomb_radii.thomas_fermi.BinaryEnsemble
+import Analysis.CoulombRadii.RandomFields.RecordedEnsemble
+import Analysis.CoulombRadii.ThomasFermi.BinaryEnsemble
 
 namespace OAI
 

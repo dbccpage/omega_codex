@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.DefiniteAnisotropy
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddingMatrixTransport
-import algebraic_geometry.abelian_moduli.reference_family.complex.HermitianMatrixForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DefiniteAnisotropy
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddingMatrixTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.HermitianMatrixForm
 
 /-! # Isometry Embedding -/
 

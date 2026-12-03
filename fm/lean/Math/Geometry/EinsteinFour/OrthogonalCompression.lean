@@ -1,4 +1,4 @@
-import geometry.einstein_four.DeterminantCompression
+import Geometry.EinsteinFour.DeterminantCompression
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

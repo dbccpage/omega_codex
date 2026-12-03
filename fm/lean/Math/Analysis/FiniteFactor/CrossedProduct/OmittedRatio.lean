@@ -1,6 +1,6 @@
-import analysis.finite_factor.crossed_product.OmittedBadEvents
-import analysis.finite_factor.crossed_product.TagGeometry
-import analysis.finite_factor.crossed_product.ConvolutionCocycle
+import Analysis.FiniteFactor.CrossedProduct.OmittedBadEvents
+import Analysis.FiniteFactor.CrossedProduct.TagGeometry
+import Analysis.FiniteFactor.CrossedProduct.ConvolutionCocycle
 
 namespace OAI
 

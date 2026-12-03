@@ -1,5 +1,5 @@
-import probability.sle.MomentGauge
-import probability.sle.ClippedCoordinates
+import Probability.SLE.MomentGauge
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

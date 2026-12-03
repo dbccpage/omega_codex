@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.specht.StandardColumns
-import representation_theory.universal_square.support.WordContents
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Specht.StandardColumns
+import RepresentationTheory.UniversalSquare.Support.WordContents
 
 namespace OAI
 

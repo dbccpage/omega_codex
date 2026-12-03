@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.GlobalSections
-import algebraic_geometry.formal_geometry.completion.finite_torsor.SchemeBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.GlobalSections
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.SchemeBaseChange
 
 /-! # Constant Trivialization -/
 

@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.WeightSlice
+import Analysis.TriangularHilbert.WeightSlice
 
 namespace OAI
 

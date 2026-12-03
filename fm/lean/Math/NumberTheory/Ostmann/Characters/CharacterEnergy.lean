@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.GaussFourier
+import NumberTheory.Ostmann.Characters.GaussFourier
 
 namespace OAI
 

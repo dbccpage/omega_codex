@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiPathVariation
-import geometry.rcd.transport.RenyiSobolev
+import Geometry.RCD.Transport.RenyiPathVariation
+import Geometry.RCD.Transport.RenyiSobolev
 
 namespace OAI
 

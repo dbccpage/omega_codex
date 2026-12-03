@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.SmallInverseRepairList
-import combinatorics.contingency_tables.sampling.SmallExchangeListProgram
-import combinatorics.contingency_tables.sampling.FirstPaperLocalNeighbors
+import Combinatorics.ContingencyTables.Sampling.SmallInverseRepairList
+import Combinatorics.ContingencyTables.Sampling.SmallExchangeListProgram
+import Combinatorics.ContingencyTables.Sampling.FirstPaperLocalNeighbors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.OpenEquivalence
-import analysis.differential_forms.manifold.ManifoldBidegree
+import Analysis.DifferentialForms.Manifold.OpenEquivalence
+import Analysis.DifferentialForms.Manifold.ManifoldBidegree
 
 /-! # Manifold Purity -/
 

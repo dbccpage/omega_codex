@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.WeylReindex
-import number_theory.prime_packets.RootRelations
+import NumberTheory.DukePrimeDegree.Geometry.WeylReindex
+import NumberTheory.PrimePackets.RootRelations
 
 namespace OAI
 

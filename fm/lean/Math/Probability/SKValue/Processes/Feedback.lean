@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_value.gaussian.CoupledCoordinates
-import probability.sk_value.equations.ValueStrip
-import probability.sk_value.equations.CubicEnvelopeMean
-import probability.sk_value.control.Controls
+import Probability.SKValue.Gaussian.CoupledCoordinates
+import Probability.SKValue.Equations.ValueStrip
+import Probability.SKValue.Equations.CubicEnvelopeMean
+import Probability.SKValue.Control.Controls
 
 namespace OAI
 

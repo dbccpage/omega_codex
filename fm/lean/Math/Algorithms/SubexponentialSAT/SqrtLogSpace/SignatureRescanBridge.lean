@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.SignatureTupleNative
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SignatureTupleNative
 
 /-!
 # Physical effects of one full-signature probe

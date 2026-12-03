@@ -1,4 +1,4 @@
-import geometry.hirsch.Tournament
+import Geometry.Hirsch.Tournament
 
 noncomputable section
 

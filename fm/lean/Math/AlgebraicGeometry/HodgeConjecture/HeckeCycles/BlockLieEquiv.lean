@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EtaleTangents
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockLieCharacter
-import representation_theory.hecke.LieRankZero
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsAt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EtaleTangents
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockLieCharacter
+import RepresentationTheory.Hecke.LieRankZero
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsAt
 
 /-! # Block Lie Equiv -/
 

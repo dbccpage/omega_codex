@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.RealZeroUniformMasterBound
+import NumberTheory.Jacobsthal.Siegel.RealZeroUniformMasterBound
 
 namespace OAI
 

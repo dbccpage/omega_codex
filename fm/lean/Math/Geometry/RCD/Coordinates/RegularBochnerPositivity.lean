@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularBochnerForm
+import Geometry.RCD.Coordinates.RegularBochnerForm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.nilpotent.FiniteDefinitions
-import geometry.cylinder_covering.nilpotent.Construction
-import geometry.cylinder_covering.nilpotent.C1
-import geometry.cylinder_covering.nilpotent.Field
+import Geometry.CylinderCovering.Nilpotent.FiniteDefinitions
+import Geometry.CylinderCovering.Nilpotent.Construction
+import Geometry.CylinderCovering.Nilpotent.C1
+import Geometry.CylinderCovering.Nilpotent.Field
 
 namespace OAI
 

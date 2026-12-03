@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.SpectrumIdealCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ClosedStalkContainment
-import algebraic_geometry.hilbert_scheme.presentations.proper.ClosedStalkJacobson
-import algebraic_geometry.hilbert_scheme.presentations.AdicIdealSeparation
+import AlgebraicGeometry.HilbertScheme.Presentations.SpectrumIdealCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ClosedStalkContainment
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.ClosedStalkJacobson
+import AlgebraicGeometry.HilbertScheme.Presentations.AdicIdealSeparation
 
 /-! # Adic Ideal Containment -/
 

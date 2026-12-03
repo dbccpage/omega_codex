@@ -1,4 +1,4 @@
-import linear_algebra.hadamard.Equivalence
+import LinearAlgebra.Hadamard.Equivalence
 
 namespace OAI
 

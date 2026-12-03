@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticStructuralSymmetricRefinementOutputs
-import set_theory.partition_principle.forcing.GroundMainFinalStructuralRefinementNames
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralSymmetricRefinementOutputs
+import SetTheory.PartitionPrinciple.Forcing.GroundMainFinalStructuralRefinementNames
 
 namespace OAI
 

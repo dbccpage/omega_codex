@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.IntegerLeafTransport
-import combinatorics.contingency_tables.transport.IntegerTransportLevels
+import Combinatorics.ContingencyTables.Transport.IntegerLeafTransport
+import Combinatorics.ContingencyTables.Transport.IntegerTransportLevels
 
 namespace OAI
 

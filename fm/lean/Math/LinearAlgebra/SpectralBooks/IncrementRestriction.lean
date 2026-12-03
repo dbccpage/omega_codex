@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.DiagonalRestriction
-import linear_algebra.spectral_books.IncrementFormat
-import linear_algebra.spectral_books.ZariskiCurve
+import LinearAlgebra.SpectralBooks.DiagonalRestriction
+import LinearAlgebra.SpectralBooks.IncrementFormat
+import LinearAlgebra.SpectralBooks.ZariskiCurve
 
 /-! # Restriction of the product of common-label diagonals
 

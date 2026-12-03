@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.FormalStageBudget
-import combinatorics.progressions.nilpotent.UniformControlledBracketStage
+import Combinatorics.Progressions.Dynamics.FormalStageBudget
+import Combinatorics.Progressions.Nilpotent.UniformControlledBracketStage
 
 namespace OAI
 

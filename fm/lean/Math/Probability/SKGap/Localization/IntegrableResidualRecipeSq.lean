@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.entropy.AdaptiveTrueAffineQuery
-import probability.sk_gap.matrix.CompletedMatrix
-import probability.sk_gap.entropy.OrthogonalCoefficients
+import Probability.SKGap.Entropy.AdaptiveTrueAffineQuery
+import Probability.SKGap.Matrix.CompletedMatrix
+import Probability.SKGap.Entropy.OrthogonalCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticScalarSlab
-import probability.invariant_ising.magnetic.MagneticHeatInverse
+import Probability.InvariantIsing.Magnetic.MagneticScalarSlab
+import Probability.InvariantIsing.Magnetic.MagneticHeatInverse
 
 namespace OAI
 

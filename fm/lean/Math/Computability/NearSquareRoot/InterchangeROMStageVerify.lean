@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageRoles
+import Computability.NearSquareRoot.InterchangeROMStageRoles
 
 /-! # Typed register sets for the rectangle stage's literal frame -/
 

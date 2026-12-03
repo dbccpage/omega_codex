@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseMatrixWalk
-import combinatorics.contingency_tables.transport.FiniteGridWords
+import Combinatorics.ContingencyTables.Dense.DenseMatrixWalk
+import Combinatorics.ContingencyTables.Transport.FiniteGridWords
 
 namespace OAI
 

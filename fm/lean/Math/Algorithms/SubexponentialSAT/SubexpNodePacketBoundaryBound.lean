@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeTemplateIterationBound
-import algorithms.subexponential_sat.SubexpFactorPacketBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeTemplateIterationBound
+import Algorithms.SubexponentialSAT.SubexpFactorPacketBounds
 
 namespace OAI.Algorithms
 

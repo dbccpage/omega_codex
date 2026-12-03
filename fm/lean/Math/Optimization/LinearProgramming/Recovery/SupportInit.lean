@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.SupportRAM
-import optimization.linear_programming.ram.ArrayFill
+import Optimization.LinearProgramming.Recovery.SupportRAM
+import Optimization.LinearProgramming.RAM.ArrayFill
 
 /-! Initialize the marked-support window, including the anchor, on the actual RAM. -/
 namespace OAI

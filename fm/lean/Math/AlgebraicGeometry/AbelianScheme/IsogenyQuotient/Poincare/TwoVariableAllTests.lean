@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TwoVariableSymmetry
-import algebraic_geometry.abelian_scheme.isogeny_quotient.IsoFourSquares
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TwoVariableSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.IsoFourSquares
 
 /-! # Two Variable All Tests -/
 

@@ -1,10 +1,10 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.IsogenyPolarizationSymmetry
-import algebraic_geometry.abelian_moduli.reference_family.paired.IsogenyLevelSymmetry
-import algebraic_geometry.abelian_moduli.reference_family.TorsionEtaleAt
-import algebraic_geometry.pel_moduli.integral_model.IsogenyFactorizationIs
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.PELBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.DualComplement
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ScalarComplement
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.IsogenyPolarizationSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.IsogenyLevelSymmetry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionEtaleAt
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyFactorizationIs
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.DualComplement
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ScalarComplement
 
 /-! # PEL Quotients -/
 

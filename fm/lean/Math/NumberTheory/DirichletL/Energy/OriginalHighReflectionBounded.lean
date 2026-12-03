@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.OriginalHighReflectionOriginal
-import number_theory.dirichlet_l.energy.StageReserveBounded
-import number_theory.dirichlet_l.energy.ReferenceProfileBudget
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionOriginal
+import NumberTheory.DirichletL.Energy.StageReserveBounded
+import NumberTheory.DirichletL.Energy.ReferenceProfileBudget
 
 namespace OAI
 

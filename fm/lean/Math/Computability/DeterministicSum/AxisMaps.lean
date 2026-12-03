@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.IndexedLoops
+import Computability.DeterministicSum.IndexedLoops
 
 namespace OAI
 

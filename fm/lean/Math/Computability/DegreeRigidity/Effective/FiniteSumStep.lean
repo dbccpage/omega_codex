@@ -1,6 +1,6 @@
-import computability.degree_rigidity.effective.FiniteSumDomains
-import computability.degree_rigidity.effective.FiniteSumGraph
-import computability.degree_rigidity.set_models.FinitePresentation
+import Computability.DegreeRigidity.Effective.FiniteSumDomains
+import Computability.DegreeRigidity.Effective.FiniteSumGraph
+import Computability.DegreeRigidity.SetModels.FinitePresentation
 
 namespace OAI
 

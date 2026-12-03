@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireReportedPath
-import hierarchy.TaggedWideCursorReportRows
-import hierarchy.WidthSignedPathCertificate
+import Hierarchy.TaggedWireReportedPath
+import Hierarchy.TaggedWideCursorReportRows
+import Hierarchy.WidthSignedPathCertificate
 
 namespace OAI
 /-! # Identifying each calendar branch with the original funded terminal row geometry -/

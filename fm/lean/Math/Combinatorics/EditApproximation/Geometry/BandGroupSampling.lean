@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.UnskippedBands
-import combinatorics.edit_approximation.geometry.GroupSampling
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.UnskippedBands
+import Combinatorics.EditApproximation.Geometry.GroupSampling
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

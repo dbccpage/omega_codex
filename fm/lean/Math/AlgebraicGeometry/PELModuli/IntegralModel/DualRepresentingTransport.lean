@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
 
 /-! # Dual Representing Transport -/
 

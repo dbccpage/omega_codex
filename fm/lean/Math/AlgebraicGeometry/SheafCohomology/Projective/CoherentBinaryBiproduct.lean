@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.CoherentQuotientFiniteType
-import algebraic_geometry.sheaf_cohomology.projective.FiniteTypeIso
+import AlgebraicGeometry.SheafCohomology.Projective.CoherentQuotientFiniteType
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteTypeIso
 
 /-! # Coherent Binary Biproduct -/
 

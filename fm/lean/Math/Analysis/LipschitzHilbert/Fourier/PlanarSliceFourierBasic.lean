@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.PlanarSchwartzDecay
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Fourier.PlanarSchwartzDecay
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 
 namespace OAI

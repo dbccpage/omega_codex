@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FixedRealExclusion
-import analysis.circle_domains.modulus.ProtrusionBarrierObstruction
+import Analysis.CircleDomains.Selection.FixedRealExclusion
+import Analysis.CircleDomains.Modulus.ProtrusionBarrierObstruction
 
 namespace OAI
 

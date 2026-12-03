@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.VectorFunctionalRelations
+import Analysis.FiniteFactor.CrossedProduct.VectorFunctionalRelations
 
 namespace OAI
 

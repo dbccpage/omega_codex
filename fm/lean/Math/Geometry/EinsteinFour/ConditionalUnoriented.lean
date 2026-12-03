@@ -1,5 +1,5 @@
-import geometry.einstein_four.MetricDoubleCover
-import geometry.einstein_four.FrameOrientation
+import Geometry.EinsteinFour.MetricDoubleCover
+import Geometry.EinsteinFour.FrameOrientation
 import Mathlib.Geometry.Manifold.Category.MfldCat.OfModel
 
 namespace OAI

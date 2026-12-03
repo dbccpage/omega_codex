@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.physical.CoordinatesDefinitions
-import geometry.cylinder_covering.radial.SweepDefinitions
+import Geometry.CylinderCovering.Physical.CoordinatesDefinitions
+import Geometry.CylinderCovering.Radial.SweepDefinitions
 
 namespace OAI
 

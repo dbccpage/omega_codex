@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorFiniteLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorFiniteLimit
 
 namespace OAI
 

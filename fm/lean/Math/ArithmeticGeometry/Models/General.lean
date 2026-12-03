@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Glued
+import ArithmeticGeometry.Models.Glued
 
 /-! # General -/
 

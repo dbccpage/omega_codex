@@ -1,15 +1,15 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Truncation
-import algorithms.subexponential_sat.Moments
-import algorithms.subexponential_sat.Separation
-import algorithms.subexponential_sat.GlobalPolynomial
-import algorithms.subexponential_sat.JetCRT
-import algorithms.subexponential_sat.LiftRing
-import algorithms.subexponential_sat.NilpotentDefect
-import algorithms.subexponential_sat.LayoutSpec
-import algorithms.subexponential_sat.Incidence
-import algorithms.subexponential_sat.TruncatedInverse
-import algorithms.subexponential_sat.ActualLiftRing
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Truncation
+import Algorithms.SubexponentialSAT.Moments
+import Algorithms.SubexponentialSAT.Separation
+import Algorithms.SubexponentialSAT.GlobalPolynomial
+import Algorithms.SubexponentialSAT.JetCRT
+import Algorithms.SubexponentialSAT.LiftRing
+import Algorithms.SubexponentialSAT.NilpotentDefect
+import Algorithms.SubexponentialSAT.LayoutSpec
+import Algorithms.SubexponentialSAT.Incidence
+import Algorithms.SubexponentialSAT.TruncatedInverse
+import Algorithms.SubexponentialSAT.ActualLiftRing
 
 namespace OAI.Algorithms
 

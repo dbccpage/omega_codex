@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAAdviceProof
-import computability.border_vnp.DiagonalTallyBitsPack
+import Computability.BorderVNP.RoutingISAAdviceProof
+import Computability.BorderVNP.DiagonalTallyBitsPack
 import Mathlib.Algebra.Order.Floor.Div
 
 /-! # Distributed geometry advice in the processors' actual literal fields

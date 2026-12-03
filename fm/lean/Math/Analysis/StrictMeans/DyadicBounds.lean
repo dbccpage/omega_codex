@@ -1,4 +1,4 @@
-import analysis.strict_means.TransferOperator
+import Analysis.StrictMeans.TransferOperator
 
 namespace OAI
 

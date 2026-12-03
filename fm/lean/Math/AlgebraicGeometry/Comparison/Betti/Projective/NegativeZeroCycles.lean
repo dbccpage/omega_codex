@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.ZeroCycleModel
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupport
+import AlgebraicGeometry.Comparison.Betti.Projective.ZeroCycleModel
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupport
 
 /-! # Negative Zero Cycles -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairTraversalControllerRun
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PairTraversalControllerRun
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Read footprint of a complete traversal-controller execution

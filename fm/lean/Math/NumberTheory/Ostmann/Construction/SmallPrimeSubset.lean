@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.GCD.BigOperators
-import number_theory.ostmann.supply.PrimeSubsetProducts
-import number_theory.ostmann.zero_density.DensityPrimeBlock
+import NumberTheory.Ostmann.Supply.PrimeSubsetProducts
+import NumberTheory.Ostmann.ZeroDensity.DensityPrimeBlock
 
 namespace OAI
 

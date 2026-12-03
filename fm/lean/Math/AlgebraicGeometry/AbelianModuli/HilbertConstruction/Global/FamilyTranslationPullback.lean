@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.BundlePicardClass
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.BundlePicardClass
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.BaseChange
 
 /-! # Family Translation Pullback -/
 

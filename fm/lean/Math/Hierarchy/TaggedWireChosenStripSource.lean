@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireStripDebitWire
-import hierarchy.ProbeFixedStripQuotes
-import hierarchy.TaggedWireStripTender
+import Hierarchy.TaggedWireStripDebitWire
+import Hierarchy.ProbeFixedStripQuotes
+import Hierarchy.TaggedWireStripTender
 
 namespace OAI
 /-! # One selected strip consumes precisely its own original padded debit words -/

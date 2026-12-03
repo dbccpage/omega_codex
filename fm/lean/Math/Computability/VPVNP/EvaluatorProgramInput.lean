@@ -1,7 +1,7 @@
-import computability.vpvnp.EvaluatorDigitFetch
-import computability.vpvnp.EvaluatorRadixRows
-import computability.vpvnp.EvaluatorRoutine
-import computability.vpvnp.EvaluatorRoutineFrame
+import Computability.VPVNP.EvaluatorDigitFetch
+import Computability.VPVNP.EvaluatorRadixRows
+import Computability.VPVNP.EvaluatorRoutine
+import Computability.VPVNP.EvaluatorRoutineFrame
 
 /-!
 # Native input conversion and the finite-algebra evaluator

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.OneCrystalline
-import number_theory.padic_hodge.integral_comparison.balanced.CrystallineCup
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.OneCrystalline
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.CrystallineCup
 
 /-! # One Small Crystalline -/
 

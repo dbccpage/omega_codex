@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularForcing
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialJet
-import mathematical_physics.defocusing_nls.profile.RadialExteriorTailData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularForcing
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorTailData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.SlowPeriodicDerivative
+import Geometry.SurfaceImmersion.Primitive.SlowPeriodicDerivative
 
 namespace OAI
 

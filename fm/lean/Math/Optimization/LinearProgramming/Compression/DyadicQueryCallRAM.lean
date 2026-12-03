@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.DyadicOracleRAM
-import optimization.linear_programming.compression.DyadicQueryArrayRAM
+import Optimization.LinearProgramming.Compression.DyadicOracleRAM
+import Optimization.LinearProgramming.Compression.DyadicQueryArrayRAM
 
 /-! ## Calling a sign routine on the bisection's actual integer rows -/
 

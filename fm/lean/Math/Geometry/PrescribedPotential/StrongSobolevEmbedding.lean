@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.SobolevEmbedding
-import geometry.prescribed_potential.SobolevParametrix
+import Geometry.PrescribedPotential.SobolevEmbedding
+import Geometry.PrescribedPotential.SobolevParametrix
 
 namespace OAI
 

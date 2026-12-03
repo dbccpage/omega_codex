@@ -1,7 +1,7 @@
-import hierarchy.UniversalGrid
-import three_flat.bit_network.OrderedGlue
-import three_flat.ram.ContractionGuess
-import three_flat.ram.GuardedRecord
+import Hierarchy.UniversalGrid
+import ThreeFlat.BitNetwork.OrderedGlue
+import ThreeFlat.RAM.ContractionGuess
+import ThreeFlat.RAM.GuardedRecord
 
 namespace OAI
 /-! # The addressed contraction used by the evaluator on each legal selector

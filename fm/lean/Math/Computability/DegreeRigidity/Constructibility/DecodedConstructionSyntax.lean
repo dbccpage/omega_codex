@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.CofinalPaddedDecoder
+import Computability.DegreeRigidity.SetModels.CofinalPaddedDecoder
 
 namespace OAI
 

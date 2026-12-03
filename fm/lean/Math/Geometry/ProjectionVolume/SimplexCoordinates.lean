@@ -1,4 +1,4 @@
-import geometry.projection_volume.SimplexGeometry
+import Geometry.ProjectionVolume.SimplexGeometry
 import Mathlib.Analysis.Convex.Combination
 
 namespace OAI

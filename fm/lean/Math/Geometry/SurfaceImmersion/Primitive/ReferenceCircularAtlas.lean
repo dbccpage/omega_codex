@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.UniformConvexCircularAtlas
-import geometry.surface_immersion.atlas.LocalReferencePhaseBasis
-import geometry.surface_immersion.atlas.PhaseParameterBalls
+import Geometry.SurfaceImmersion.Primitive.UniformConvexCircularAtlas
+import Geometry.SurfaceImmersion.Atlas.LocalReferencePhaseBasis
+import Geometry.SurfaceImmersion.Atlas.PhaseParameterBalls
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization.SmoothLocus
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.CycleClass.Thom.Normalization.SmoothLocus
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Nested Support Dimension -/
 

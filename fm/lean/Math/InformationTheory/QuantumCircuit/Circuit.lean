@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.ProductProjection
+import InformationTheory.QuantumCircuit.ProductProjection
 
 namespace OAI
 

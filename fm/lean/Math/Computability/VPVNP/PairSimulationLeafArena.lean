@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationStackSpace
-import computability.vpvnp.PairNodeArguments
+import Computability.VPVNP.PairSimulationStackSpace
+import Computability.VPVNP.PairNodeArguments
 
 /-! # Private addresses of the cursor-leaf verifier -/
 

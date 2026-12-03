@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PointedMidpointSets
+import Geometry.RCD.Transport.PointedMidpointSets
 import Mathlib.MeasureTheory.Measure.Hausdorff
 
 namespace OAI

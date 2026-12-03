@@ -1,7 +1,7 @@
-import hierarchy.DescentOrderedGoodRouter
-import hierarchy.DescentOrderedRotorDigits
-import hierarchy.DescentCanonicalScalars
-import hierarchy.DescentRotorRootRefs
+import Hierarchy.DescentOrderedGoodRouter
+import Hierarchy.DescentOrderedRotorDigits
+import Hierarchy.DescentCanonicalScalars
+import Hierarchy.DescentRotorRootRefs
 
 namespace OAI
 /-! # The real boundary source of every bit compared by an ordered rotor tap -/

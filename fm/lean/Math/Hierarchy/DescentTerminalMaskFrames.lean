@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalMaskedProgram
-import hierarchy.DescentTerminalCompiledAdmission
+import Hierarchy.DescentTerminalMaskedProgram
+import Hierarchy.DescentTerminalCompiledAdmission
 
 namespace OAI
 /-! # Protected seed, shelf and counted words in the native slotted and masked prefix -/

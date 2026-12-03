@@ -1,8 +1,8 @@
-import three_flat.diagonal.TraceNodeBankScale
-import three_flat.diagonal.TraceNodeLive
-import hierarchy.TraceArchivePlacement
-import hierarchy.TraceSeedLayerWords
-import three_flat.diagonal.NativeTrace
+import ThreeFlat.Diagonal.TraceNodeBankScale
+import ThreeFlat.Diagonal.TraceNodeLive
+import Hierarchy.TraceArchivePlacement
+import Hierarchy.TraceSeedLayerWords
+import ThreeFlat.Diagonal.NativeTrace
 
 namespace OAI
 /-! # Numeric admission of physical S43/S44 node locations on the selected trace chart -/

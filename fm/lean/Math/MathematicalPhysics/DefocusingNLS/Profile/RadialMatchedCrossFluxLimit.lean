@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformCrossBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralCrossFluxLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformCrossBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCrossFluxLimit
 
 namespace OAI
 

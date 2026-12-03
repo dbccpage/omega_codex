@@ -1,5 +1,5 @@
-import probability.lattice_passage.Stationarity
-import probability.lattice_passage.LocalPassage
+import Probability.LatticePassage.Stationarity
+import Probability.LatticePassage.LocalPassage
 
 namespace OAI
 

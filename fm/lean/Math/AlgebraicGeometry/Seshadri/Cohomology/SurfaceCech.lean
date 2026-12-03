@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.CurveCech
+import AlgebraicGeometry.Seshadri.Cohomology.CurveCech
 
 namespace OAI
 

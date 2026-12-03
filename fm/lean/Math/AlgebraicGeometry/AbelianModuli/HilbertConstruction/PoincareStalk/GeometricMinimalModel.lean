@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.MinimalSource
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.LocalMinimalCechModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.MinimalSource
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.LocalMinimalCechModel
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Geometric Minimal Model -/

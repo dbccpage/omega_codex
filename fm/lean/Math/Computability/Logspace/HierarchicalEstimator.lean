@@ -1,5 +1,5 @@
-import computability.logspace.EstimatorOperations
-import computability.logspace.ProbabilityHierarchy
+import Computability.Logspace.EstimatorOperations
+import Computability.Logspace.ProbabilityHierarchy
 
 namespace OAI
 

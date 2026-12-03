@@ -1,6 +1,6 @@
-import geometry.rcd.metric.IntervalMassDrop
-import geometry.rcd.metric.SeparatedPairRestriction
-import analysis.rcd_heat.DynamicalPlan
+import Geometry.RCD.Metric.IntervalMassDrop
+import Geometry.RCD.Metric.SeparatedPairRestriction
+import Analysis.RCDHeat.DynamicalPlan
 
 namespace OAI
 

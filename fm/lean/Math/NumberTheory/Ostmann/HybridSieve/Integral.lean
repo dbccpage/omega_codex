@@ -1,6 +1,6 @@
-import number_theory.ostmann.hybrid_sieve.CharacterFamily
-import number_theory.ostmann.hybrid_sieve.LogWindow
-import number_theory.ostmann.hybrid_sieve.PacketFamilyBound
+import NumberTheory.Ostmann.HybridSieve.CharacterFamily
+import NumberTheory.Ostmann.HybridSieve.LogWindow
+import NumberTheory.Ostmann.HybridSieve.PacketFamilyBound
 
 namespace OAI
 

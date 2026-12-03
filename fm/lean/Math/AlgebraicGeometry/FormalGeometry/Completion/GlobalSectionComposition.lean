@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.GlobalSectionCechPullback
-import algebraic_geometry.quotients.finite_descent.OrderedCechZeroGluing
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionCechPullback
+import AlgebraicGeometry.Quotients.FiniteDescent.OrderedCechZeroGluing
 
 /-! # Global Section Composition -/
 

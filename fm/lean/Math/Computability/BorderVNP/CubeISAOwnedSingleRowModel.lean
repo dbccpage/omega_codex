@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterSingletonRun
-import computability.border_vnp.CubeISAOwnedSingleFrame
+import Computability.BorderVNP.CubeScatterSingletonRun
+import Computability.BorderVNP.CubeISAOwnedSingleFrame
 
 /-! # Exact source cursors and memory of a physical singleton row -/
 

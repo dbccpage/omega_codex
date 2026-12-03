@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.Ambient
-import geometry.cannon.conformal.Round
+import Geometry.Cannon.Modulus.Ambient
+import Geometry.Cannon.Conformal.Round
 
 namespace OAI
 

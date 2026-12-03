@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfInfiniteFieldDominatesDilation
+import Analysis.CoulombIonization.ThomasFermi.TfInfiniteFieldDominatesDilation
 
 namespace OAI
 

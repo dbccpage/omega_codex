@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.square_zero.Subalgebra
+import RepresentationTheory.Theta.Geometric.SquareZero.Subalgebra
 import Mathlib.Algebra.Algebra.Subalgebra.Basic
 
 /-! # Factorization -/

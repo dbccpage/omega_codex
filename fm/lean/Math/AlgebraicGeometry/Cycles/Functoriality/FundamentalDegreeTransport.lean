@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.LocalOrientation
-import algebraic_geometry.cycles.functoriality.RationalCompactFundamental
+import AlgebraicGeometry.Cycles.Functoriality.LocalOrientation
+import AlgebraicGeometry.Cycles.Functoriality.RationalCompactFundamental
 
 /-! # Fundamental Degree Transport -/
 

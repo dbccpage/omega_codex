@@ -1,5 +1,5 @@
-import probability.gamma_passage.GridEvents
-import probability.gamma_passage.GridTail
+import Probability.GammaPassage.GridEvents
+import Probability.GammaPassage.GridTail
 
 namespace OAI
 

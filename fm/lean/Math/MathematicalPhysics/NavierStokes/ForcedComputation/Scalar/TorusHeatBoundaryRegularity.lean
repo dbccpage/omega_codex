@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatInitialContinuity
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatLaplacianTransfer
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatInitialContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatLaplacianTransfer
 import Mathlib.Analysis.Calculus.FDeriv.Extend
 import Mathlib.Analysis.Calculus.TangentCone.Real
 import Mathlib.Analysis.Calculus.TangentCone.Prod

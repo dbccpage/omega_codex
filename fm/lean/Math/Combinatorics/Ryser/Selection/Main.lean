@@ -1,6 +1,6 @@
-import combinatorics.ryser.selection.Quantitative
-import combinatorics.ryser.selection.Parameters
-import combinatorics.ryser.selection.NumericLimits
+import Combinatorics.Ryser.Selection.Quantitative
+import Combinatorics.Ryser.Selection.Parameters
+import Combinatorics.Ryser.Selection.NumericLimits
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 

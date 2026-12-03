@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalPrefixSegment
-import computability.vpvnp.CursorBranchCommunication
-import computability.vpvnp.PairLinkSlack
+import Computability.VPVNP.PairTerminalPrefixSegment
+import Computability.VPVNP.CursorBranchCommunication
+import Computability.VPVNP.PairLinkSlack
 
 /-!
 # Communication budget of the live terminal-prefix worker

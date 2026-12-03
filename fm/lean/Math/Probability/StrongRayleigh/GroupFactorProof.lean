@@ -1,7 +1,7 @@
-import probability.strong_rayleigh.GroupSampler
-import probability.strong_rayleigh.ReferenceInnovationLaw
-import probability.strong_rayleigh.ReferenceGroupPosterior
-import probability.strong_rayleigh.BrownianExistence
+import Probability.StrongRayleigh.GroupSampler
+import Probability.StrongRayleigh.ReferenceInnovationLaw
+import Probability.StrongRayleigh.ReferenceGroupPosterior
+import Probability.StrongRayleigh.BrownianExistence
 
 namespace OAI
 

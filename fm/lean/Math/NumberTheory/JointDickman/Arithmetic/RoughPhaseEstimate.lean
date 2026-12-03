@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughPrimePresence
+import NumberTheory.JointDickman.Arithmetic.RoughPrimePresence
 
 namespace OAI
 

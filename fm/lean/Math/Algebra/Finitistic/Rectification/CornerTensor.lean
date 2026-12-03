@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.CornerProjection
-import algebra.finitistic.rectification.TensorProjection
+import Algebra.Finitistic.Rectification.CornerProjection
+import Algebra.Finitistic.Rectification.TensorProjection
 
 namespace OAI
 noncomputable section

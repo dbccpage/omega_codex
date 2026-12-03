@@ -1,4 +1,4 @@
-import analysis.pde.green.MovingFiberSmooth
+import Analysis.PDE.Green.MovingFiberSmooth
 
 /-! The moving-fiber smoothness theorem needs no smooth extension through the
 rational singularities or outside the closed physical fibers. -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentRetainedOperandDateTables
-import hierarchy.DescentPhysicalOperandLaneSum
-import hierarchy.DescentResetRetainedCableValue
+import Hierarchy.DescentRetainedOperandDateTables
+import Hierarchy.DescentPhysicalOperandLaneSum
+import Hierarchy.DescentResetRetainedCableValue
 
 namespace OAI
 /-! Query and all seven operand columns at the same physical output of the native lookup books. -/

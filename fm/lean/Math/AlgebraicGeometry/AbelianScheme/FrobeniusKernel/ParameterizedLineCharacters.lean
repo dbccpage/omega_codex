@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RelativeCharacters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RelativeProperFunctions
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RelativeCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RelativeProperFunctions
 
 /-! # Parameterized Line Characters -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalCoordinates
-import number_theory.padic_hodge.integral_comparison.incoming.HomotopyChangeFrame
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.HomotopyChangeFrame
 
 /-! # Incoming Base Homotopy -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeStockRemainder
+import Hierarchy.ProbeStockRemainder
 
 namespace OAI
 /-! # A single native batch rate for all word lengths, populations and scheduled times -/

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.QuantitativeDimensionalCross
+import Geometry.RCD.Metric.QuantitativeDimensionalCross
 
 namespace OAI
 

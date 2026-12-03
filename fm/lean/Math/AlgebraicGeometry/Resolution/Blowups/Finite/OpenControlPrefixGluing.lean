@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.finite.OpenBlowupCenterGluing
-import algebraic_geometry.resolution.blowups.smooth.CenterOpenOverlap
-import algebraic_geometry.resolution.blowups.open.CompatiblePrefixTail
-import algebraic_geometry.resolution.blowups.control_prefix.LengthHead
+import AlgebraicGeometry.Resolution.Blowups.Finite.OpenBlowupCenterGluing
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterOpenOverlap
+import AlgebraicGeometry.Resolution.Blowups.Open.CompatiblePrefixTail
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.LengthHead
 
 /-! # Open Control Prefix Gluing -/
 

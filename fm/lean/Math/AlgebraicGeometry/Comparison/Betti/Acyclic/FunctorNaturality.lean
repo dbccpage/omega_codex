@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.HomFunctor
+import AlgebraicGeometry.Comparison.Betti.HomFunctor
 
 /-! # Functor Naturality -/
 

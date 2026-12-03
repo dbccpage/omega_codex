@@ -1,7 +1,7 @@
-import three_flat.ram.TickFixedPadding
-import three_flat.ram.SelectedPadHeader
-import three_flat.ram.TickEvaluationRun
-import three_flat.ram.TickProcedureContracts
+import ThreeFlat.RAM.TickFixedPadding
+import ThreeFlat.RAM.SelectedPadHeader
+import ThreeFlat.RAM.TickEvaluationRun
+import ThreeFlat.RAM.TickProcedureContracts
 
 namespace OAI
 /-! # Terminal selected-root counters to the fixed weighted interpreter frame -/

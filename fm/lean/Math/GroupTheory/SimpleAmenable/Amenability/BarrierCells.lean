@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.FiniteArrangementGerms
-import group_theory.simple_amenable.central_covers.FiniteSlotRefinement
+import GroupTheory.SimpleAmenable.PolygonGeometry.FiniteArrangementGerms
+import GroupTheory.SimpleAmenable.CentralCovers.FiniteSlotRefinement
 
 namespace OAI
 

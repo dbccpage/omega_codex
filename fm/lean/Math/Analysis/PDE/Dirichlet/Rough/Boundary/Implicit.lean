@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.C2HolderImplicit
+import Analysis.PDE.Dirichlet.C2HolderImplicit
 import Mathlib.Analysis.Calculus.ImplicitContDiff
 
 /-! The parameter trick does not require continuity of the action on a

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.packed.Rank
-import computability.integer_multiplication.Short
+import Computability.IntegerMultiplication.Packed.Rank
+import Computability.IntegerMultiplication.Short
 
 namespace OAI
 namespace Computability

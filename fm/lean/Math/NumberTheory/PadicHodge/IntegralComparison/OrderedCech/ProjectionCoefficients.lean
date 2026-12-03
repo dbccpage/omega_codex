@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjection
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientTotal
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.CoefficientTotal
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalCoefficient
-import number_theory.padic_hodge.integral_comparison.finite.TotalCoefficientSquare
-import number_theory.padic_hodge.integral_comparison.functor.HomologySquare
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjection
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.CoefficientTotal
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Finite.TotalCoefficientSquare
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologySquare
 
 /-! # Projection Coefficients -/
 

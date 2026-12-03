@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.heat.Tilt
+import Probability.SphericalField.Heat.Tilt
 
 namespace OAI
 

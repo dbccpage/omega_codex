@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSignedControl
-import computability.vpvnp.RAMTapeCoefficient
+import Computability.BorderVNP.TeamSignedControl
+import Computability.VPVNP.RAMTapeCoefficient
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 /-! # Realizing signed finite-stack validators inside the universal processor

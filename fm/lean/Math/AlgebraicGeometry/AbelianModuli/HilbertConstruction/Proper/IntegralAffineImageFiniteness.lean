@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.LineBundleSectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.SpecGlobalSectionIdentities
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SpecGlobalSectionIdentities
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Integral Affine Image Finiteness -/

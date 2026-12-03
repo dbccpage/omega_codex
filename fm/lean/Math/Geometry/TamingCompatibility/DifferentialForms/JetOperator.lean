@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Form
-import geometry.taming_compatibility.elliptic.LocalGarding
+import Geometry.TamingCompatibility.DifferentialForms.Form
+import Geometry.TamingCompatibility.Elliptic.LocalGarding
 
 namespace OAI
 

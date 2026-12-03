@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.ZetaLocalPreparation
-import number_theory.ostmann.dirichlet.ZetaLogDerivative
+import NumberTheory.Ostmann.Dirichlet.ZetaLocalPreparation
+import NumberTheory.Ostmann.Dirichlet.ZetaLogDerivative
 
 namespace OAI
 

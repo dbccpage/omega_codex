@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.SinglePresheafCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented_cech.SingleCoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.functor.MappedSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SinglePresheafCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Functor.MappedSingleCoordinates
 
 /-! # Single Module Coordinates -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.PeriodicCharacterSum
+import NumberTheory.Ostmann.Characters.PeriodicCharacterSum
 
 namespace OAI
 

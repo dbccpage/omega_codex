@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.FrameCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.tensor.FrameTransitions
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.FrameTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
 
 /-! # Tensor Transitions -/
 

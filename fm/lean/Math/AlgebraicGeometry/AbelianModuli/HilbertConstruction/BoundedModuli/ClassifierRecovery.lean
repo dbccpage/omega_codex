@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.ClassifyingMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.InverseClassifier
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.ClassifyingMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.InverseClassifier
 
 /-! # Classifier Recovery -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.RawCanonicalNormalizedPolynomial
+import Combinatorics.Progressions.Polynomial.RawCanonicalNormalizedPolynomial
 
 namespace OAI
 

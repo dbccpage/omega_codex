@@ -1,4 +1,4 @@
-import analysis.product_spaces.ClosedTails
+import Analysis.ProductSpaces.ClosedTails
 
 namespace OAI
 

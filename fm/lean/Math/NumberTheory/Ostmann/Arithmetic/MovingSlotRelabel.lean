@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingModularSpectator
-import number_theory.ostmann.arithmetic.MovingSampleSizes
+import NumberTheory.Ostmann.Arithmetic.MovingModularSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingSampleSizes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.StatusRecipes
+import Combinatorics.HadwigerCounterexample.StatusRecipes
 
 namespace OAI
 

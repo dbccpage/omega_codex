@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.RestrictedClassifyingEquiv
-import algebraic_geometry.pel_moduli.integral_model.SheafBaseChangeConservative
+import AlgebraicGeometry.PELModuli.IntegralModel.RestrictedClassifyingEquiv
+import AlgebraicGeometry.PELModuli.IntegralModel.SheafBaseChangeConservative
 import Mathlib.CategoryTheory.Sites.Subcanonical
 import Mathlib.CategoryTheory.Sites.SubcanonicalOver
 

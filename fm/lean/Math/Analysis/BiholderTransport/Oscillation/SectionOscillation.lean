@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.volume.RadialNull
-import analysis.biholder_transport.duality.CompactDual
+import Analysis.BiholderTransport.Volume.RadialNull
+import Analysis.BiholderTransport.Duality.CompactDual
 
 namespace OAI
 

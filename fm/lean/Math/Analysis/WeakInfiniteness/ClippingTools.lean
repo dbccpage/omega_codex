@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.Clipping
+import Analysis.WeakInfiniteness.Clipping
 
 namespace OAI
 

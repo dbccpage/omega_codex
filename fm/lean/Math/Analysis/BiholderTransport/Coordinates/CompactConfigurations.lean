@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.ActiveCompact
-import analysis.biholder_transport.convexity.UniformEnvelope
+import Analysis.BiholderTransport.Coordinates.ActiveCompact
+import Analysis.BiholderTransport.Convexity.UniformEnvelope
 
 namespace OAI
 

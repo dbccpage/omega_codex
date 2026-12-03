@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CoordinateSquares
+import Analysis.CircleDomains.Sobolev.CoordinateSquares
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

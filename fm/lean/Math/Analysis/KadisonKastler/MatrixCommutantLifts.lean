@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCommutant
-import analysis.kadison_kastler.UnitaryLifts
+import Analysis.KadisonKastler.MatrixCommutant
+import Analysis.KadisonKastler.UnitaryLifts
 
 namespace OAI
 

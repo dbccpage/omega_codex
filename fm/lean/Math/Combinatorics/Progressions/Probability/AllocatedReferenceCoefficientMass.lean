@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedIdealReferenceInsertion
+import Combinatorics.Progressions.Estimates.AllocatedIdealReferenceInsertion
 
 namespace OAI
 

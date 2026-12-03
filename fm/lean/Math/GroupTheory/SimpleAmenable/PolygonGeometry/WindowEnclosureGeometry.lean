@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.LatticeCounting
+import GroupTheory.SimpleAmenable.Arithmetic.LatticeCounting
 
 namespace OAI
 

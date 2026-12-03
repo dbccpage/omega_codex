@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphSignPartition
-import measure_theory.falconer.angular.CircleMaskCoordinates
+import MeasureTheory.Falconer.Graphs.GraphSignPartition
+import MeasureTheory.Falconer.Angular.CircleMaskCoordinates
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.FiniteUnchargedPrimeDensity
-import combinatorics.progressions.polynomial.RationalPolynomialForecastBoxError
+import Combinatorics.Progressions.Lattices.FiniteUnchargedPrimeDensity
+import Combinatorics.Progressions.Polynomial.RationalPolynomialForecastBoxError
 
 namespace OAI
 

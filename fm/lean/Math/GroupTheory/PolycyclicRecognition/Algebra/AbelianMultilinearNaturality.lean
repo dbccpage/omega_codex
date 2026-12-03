@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.AbelianMultilinearHomology
-import group_theory.polycyclic_recognition.finiteness.AbelianSecondHomologyNaturality
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianMultilinearHomology
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianSecondHomologyNaturality
 
 namespace OAI
 

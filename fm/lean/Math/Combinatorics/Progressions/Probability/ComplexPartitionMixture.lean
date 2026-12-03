@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.FrozenPartitionScore
+import Combinatorics.Progressions.Sampling.FrozenPartitionScore
 
 namespace OAI
 

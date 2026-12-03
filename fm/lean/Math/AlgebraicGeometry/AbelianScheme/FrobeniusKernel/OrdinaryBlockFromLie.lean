@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DerivedBlockSplitting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockLieEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LieRankUniqueness
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DerivedBlockSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockLieEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LieRankUniqueness
 
 /-! # Ordinary Block From Lie -/
 

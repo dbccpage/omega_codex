@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerEnergy
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_ricci.MatrixCofactorOrder
-import geometry.prescribed_potential.PotentialDensity
-import geometry.prescribed_ricci.KahlerVolumeVariation
+import Geometry.PrescribedRicci.GlobalKahlerEnergy
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.MatrixCofactorOrder
+import Geometry.PrescribedPotential.PotentialDensity
+import Geometry.PrescribedRicci.KahlerVolumeVariation
 
 namespace OAI
 

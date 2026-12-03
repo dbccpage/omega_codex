@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.TermCertificate
+import Computability.DegreeRigidity.Syntax.TermCertificate
 
 namespace OAI
 

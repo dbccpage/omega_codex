@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.FiniteEtaleLift
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FiniteEtaleLift
 import Mathlib.Topology.Clopen
 
 /-! # Etale Equality Is -/

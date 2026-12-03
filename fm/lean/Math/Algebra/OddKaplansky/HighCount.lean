@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.SimplexCount
+import Algebra.OddKaplansky.SimplexCount
 
 namespace OAI
 

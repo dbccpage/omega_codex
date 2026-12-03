@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.finite.Mixture
+import Analysis.FourierLLogL.Finite.Mixture
 /-! # Product laws -/
 open Set Function Filter
 open scoped BigOperators

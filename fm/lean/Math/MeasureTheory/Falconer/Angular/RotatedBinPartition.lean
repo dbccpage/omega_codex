@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SmoothRotatedCone
-import measure_theory.falconer.estimates.DistanceFormRemoval
+import MeasureTheory.Falconer.Angular.SmoothRotatedCone
+import MeasureTheory.Falconer.Estimates.DistanceFormRemoval
 
 namespace OAI
 

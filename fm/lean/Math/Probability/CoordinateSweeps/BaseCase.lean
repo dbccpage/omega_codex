@@ -1,7 +1,7 @@
 import Mathlib
-import probability.coordinate_sweeps.Induction
-import representation_theory.young.Entropy
-import probability.coordinate_sweeps.Scales
+import Probability.CoordinateSweeps.Induction
+import RepresentationTheory.Young.Entropy
+import Probability.CoordinateSweeps.Scales
 
 namespace OAI
 

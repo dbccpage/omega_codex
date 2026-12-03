@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryCompensationNormalizationBudgetCounts
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesMass
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesValues
-import number_theory.ostmann.construction.SmoothHistoryFactor
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationNormalizationBudgetCounts
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesMass
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesValues
+import NumberTheory.Ostmann.Construction.SmoothHistoryFactor
 
 namespace OAI
 

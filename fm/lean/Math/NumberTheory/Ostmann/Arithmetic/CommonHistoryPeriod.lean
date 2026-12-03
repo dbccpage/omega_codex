@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.GCD.BigOperators
-import number_theory.ostmann.arithmetic.ReconstructionTestBounds
+import NumberTheory.Ostmann.Arithmetic.ReconstructionTestBounds
 
 namespace OAI
 

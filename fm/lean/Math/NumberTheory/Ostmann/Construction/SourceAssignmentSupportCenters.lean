@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OffDiagonalFrequency
-import number_theory.ostmann.construction.SelectedSourceSupport
+import NumberTheory.Ostmann.Construction.OffDiagonalFrequency
+import NumberTheory.Ostmann.Construction.SelectedSourceSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EndpointCoarsening
-import measure_theory.falconer.estimates.ChildRetention
+import MeasureTheory.Falconer.Estimates.EndpointCoarsening
+import MeasureTheory.Falconer.Estimates.ChildRetention
 
 namespace OAI
 

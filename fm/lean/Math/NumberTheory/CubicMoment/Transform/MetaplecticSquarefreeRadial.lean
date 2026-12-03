@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.transform.MetaplecticRadialCentered
-import number_theory.cubic_moment.angular.AngularSquarefreeLattice
-import number_theory.cubic_moment.transform.MetaplecticRadialDensity
-import number_theory.cubic_moment.transform.MetaplecticRadialEulerTail
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialCentered
+import NumberTheory.CubicMoment.Angular.AngularSquarefreeLattice
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialDensity
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialEulerTail
 
 namespace OAI
 

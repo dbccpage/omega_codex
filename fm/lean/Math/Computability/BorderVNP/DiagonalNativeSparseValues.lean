@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorNativeOwned
-import computability.border_vnp.FragmentRowsPublishedStream
-import computability.border_vnp.DiagonalExternalFragmentValues
+import Computability.BorderVNP.CellSparseExteriorNativeOwned
+import Computability.BorderVNP.FragmentRowsPublishedStream
+import Computability.BorderVNP.DiagonalExternalFragmentValues
 
 /-! # The actual signed sparse cell driver reads the original geometric end assignment -/
 

@@ -1,10 +1,10 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.topology.SelectedCircleDomain
-import analysis.circle_domains.selection.SelectedMixedSelection
-import analysis.circle_domains.selection.PresentedRealSeed
-import analysis.circle_domains.uniformization.Conformal
-import analysis.circle_domains.selection.CountableSmallRealTests
-import analysis.circle_domains.selection.SeededSmallRealTests
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Topology.SelectedCircleDomain
+import Analysis.CircleDomains.Selection.SelectedMixedSelection
+import Analysis.CircleDomains.Selection.PresentedRealSeed
+import Analysis.CircleDomains.Uniformization.Conformal
+import Analysis.CircleDomains.Selection.CountableSmallRealTests
+import Analysis.CircleDomains.Selection.SeededSmallRealTests
 
 namespace OAI
 

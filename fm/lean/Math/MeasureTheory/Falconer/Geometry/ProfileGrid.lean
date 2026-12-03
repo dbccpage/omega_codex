@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ProfileInterpolation
+import MeasureTheory.Falconer.Estimates.ProfileInterpolation
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 namespace OAI

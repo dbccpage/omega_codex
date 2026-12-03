@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRetileStrip
-import hierarchy.DescentPackedNodeDigit
-import hierarchy.DescentSignedGLTotal
+import Hierarchy.DescentResetRetileStrip
+import Hierarchy.DescentPackedNodeDigit
+import Hierarchy.DescentSignedGLTotal
 
 namespace OAI
 /-! # One physically saved matrix changes basis on all prior reset operand books -/

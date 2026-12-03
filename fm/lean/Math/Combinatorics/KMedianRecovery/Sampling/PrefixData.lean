@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.EntryFreeMono
-import combinatorics.k_median_recovery.sampling.PrefixFreeMono
-import combinatorics.k_median_recovery.strictness.ClippedMap
+import Combinatorics.KMedianRecovery.Recovery.EntryFreeMono
+import Combinatorics.KMedianRecovery.Sampling.PrefixFreeMono
+import Combinatorics.KMedianRecovery.Strictness.ClippedMap
 
 namespace OAI
 

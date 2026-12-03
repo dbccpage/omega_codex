@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalAddressBanks
-import hierarchy.DescentTerminalEmitterAllocFrames
+import Hierarchy.DescentTerminalAddressBanks
+import Hierarchy.DescentTerminalEmitterAllocFrames
 
 namespace OAI
 /-! # One pair of genuine literal words for the address/value scans at all three dates -/

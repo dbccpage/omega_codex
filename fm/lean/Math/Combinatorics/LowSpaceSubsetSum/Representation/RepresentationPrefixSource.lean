@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPrefixArrays
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPrefixArrays
 
 namespace OAI
 

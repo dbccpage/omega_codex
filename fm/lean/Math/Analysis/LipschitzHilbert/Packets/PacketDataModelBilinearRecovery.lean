@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataHighDensityEnergyRecovery
-import analysis.lipschitz_hilbert.packets.PacketDataIntrinsicDensityPairing
-import analysis.lipschitz_hilbert.packets.PacketDataModelRestriction
+import Analysis.LipschitzHilbert.Packets.PacketDataHighDensityEnergyRecovery
+import Analysis.LipschitzHilbert.Packets.PacketDataIntrinsicDensityPairing
+import Analysis.LipschitzHilbert.Packets.PacketDataModelRestriction
 
 namespace OAI
 

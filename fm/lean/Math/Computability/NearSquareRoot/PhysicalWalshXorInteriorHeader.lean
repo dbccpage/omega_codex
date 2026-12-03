@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshSwapPrefix
+import Computability.NearSquareRoot.PhysicalWalshSwapPrefix
 
 /-! # The physical rulers of the interior Walsh XOR
 

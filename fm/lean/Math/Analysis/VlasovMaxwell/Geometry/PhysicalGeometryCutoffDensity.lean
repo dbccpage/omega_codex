@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.CutoffSourceTangent
+import Analysis.VlasovMaxwell.Retarded.CutoffSourceTangent
 
 namespace OAI
 

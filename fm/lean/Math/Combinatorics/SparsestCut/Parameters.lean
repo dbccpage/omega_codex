@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.ChartMetric
+import Combinatorics.SparsestCut.ChartMetric
 
 namespace OAI
 

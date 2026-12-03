@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.projection.Bound
-import combinatorics.k_median.projection.Tensor
+import Combinatorics.KMedian.Projection.Bound
+import Combinatorics.KMedian.Projection.Tensor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeTraceNormBound
-import number_theory.cubic_moment.theta.CubicThetaPrimeLiftEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeTraceNormBound
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeLiftEnergy
 
 namespace OAI
 

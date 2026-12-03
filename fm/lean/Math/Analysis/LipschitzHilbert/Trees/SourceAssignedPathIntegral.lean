@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedLabelCount
-import analysis.lipschitz_hilbert.trees.SourceAssignedVertexPath
-import analysis.lipschitz_hilbert.packets.SourceSupportedSelectorPlaneIntegral
-import analysis.lipschitz_hilbert.trees.SourcePathAmplitudeCongr
+import Analysis.LipschitzHilbert.Trees.SourceAssignedLabelCount
+import Analysis.LipschitzHilbert.Trees.SourceAssignedVertexPath
+import Analysis.LipschitzHilbert.Packets.SourceSupportedSelectorPlaneIntegral
+import Analysis.LipschitzHilbert.Trees.SourcePathAmplitudeCongr
 
 namespace OAI
 

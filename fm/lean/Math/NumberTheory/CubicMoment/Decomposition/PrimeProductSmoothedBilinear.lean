@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.PrimeProductCenteredTail
-import number_theory.cubic_moment.estimates.GroupedPrimeHeight
-import number_theory.cubic_moment.estimates.SemiprimeLowWindow
+import NumberTheory.CubicMoment.Decomposition.PrimeProductCenteredTail
+import NumberTheory.CubicMoment.Estimates.GroupedPrimeHeight
+import NumberTheory.CubicMoment.Estimates.SemiprimeLowWindow
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantOneAdjointIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.CovariantAntiPair
-import algebraic_geometry.divisor_class.chern.open.ManifoldDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantOneAdjointIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CovariantAntiPair
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldDolbeault
 
 /-! # Covariant One Dolbeault Pair -/
 

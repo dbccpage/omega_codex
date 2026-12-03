@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.GradedLocalizationExact
+import NumberTheory.PiExponent.Polynomials.GradedLocalizationExact
 
 namespace OAI
 

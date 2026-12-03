@@ -1,4 +1,4 @@
-import geometry.conjugate_points.Gluing
+import Geometry.ConjugatePoints.Gluing
 
 namespace OAI
 

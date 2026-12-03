@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AmplificationWeight
+import NumberTheory.Ostmann.QuadraticCenter.AmplificationWeight
 
 namespace OAI
 

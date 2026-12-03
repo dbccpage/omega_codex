@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterConstructors
-import computability.near_square_root.ScheduleGeneratorSyntax
-import computability.integer_multiplication.Interface
+import Computability.NearSquareRoot.ScheduleRegisterConstructors
+import Computability.NearSquareRoot.ScheduleGeneratorSyntax
+import Computability.IntegerMultiplication.Interface
 
 /-! # Computable families of register-bounded linear tree commands
 

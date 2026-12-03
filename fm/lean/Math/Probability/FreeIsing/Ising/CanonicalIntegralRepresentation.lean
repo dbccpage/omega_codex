@@ -1,9 +1,9 @@
-import probability.free_ising.brownian.MeanSquareDescent
-import probability.free_ising.ising.CanonicalCoordinateIdentification
-import probability.free_ising.ising.CanonicalCovarianceIntegrals
-import probability.free_ising.ising.ObservationPosteriorMartingale
-import probability.free_ising.ising.PosteriorIntegralRepresentation
-import probability.free_ising.martingales.IntegerIdentification
+import Probability.FreeIsing.Brownian.MeanSquareDescent
+import Probability.FreeIsing.Ising.CanonicalCoordinateIdentification
+import Probability.FreeIsing.Ising.CanonicalCovarianceIntegrals
+import Probability.FreeIsing.Ising.ObservationPosteriorMartingale
+import Probability.FreeIsing.Ising.PosteriorIntegralRepresentation
+import Probability.FreeIsing.Martingales.IntegerIdentification
 
 namespace OAI
 

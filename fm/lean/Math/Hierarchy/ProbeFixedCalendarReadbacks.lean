@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedAcquisition
-import hierarchy.ProbeFixedOuterFeed
+import Hierarchy.ProbeFixedAcquisition
+import Hierarchy.ProbeFixedOuterFeed
 
 namespace OAI
 /-! # Signed outer and replay receipts for the fixed, fully executed calendar -/

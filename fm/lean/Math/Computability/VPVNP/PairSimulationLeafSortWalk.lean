@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationLeafSortFields
+import Computability.VPVNP.PairSimulationLeafSortFields
 
 /-!
 # Executing the complete sorting-field traversal of a virtual RAM leaf

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.PersistentHypersurface
+import AlgebraicGeometry.Resolution.Blowups.PersistentHypersurface
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! # Differential Order Locus -/

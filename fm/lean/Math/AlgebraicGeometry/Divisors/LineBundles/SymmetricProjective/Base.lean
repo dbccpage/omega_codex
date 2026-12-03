@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.MapBase
-import algebraic_geometry.divisors.line_bundles.symmetric.ScalarGrading
+import AlgebraicGeometry.Divisors.LineBundles.Projective.MapBase
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.ScalarGrading
 
 /-! # Base -/
 

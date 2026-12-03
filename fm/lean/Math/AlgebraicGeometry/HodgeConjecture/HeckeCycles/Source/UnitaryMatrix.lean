@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuadraticForms
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexAction
-import representation_theory.theta.adelic.SpecialUnitary
-import algebraic_geometry.hodge_conjecture.hecke_cycles.UnitaryMatrixLemmas
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuadraticForms
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexAction
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.UnitaryMatrixLemmas
 
 /-! # Unitary Matrix -/
 

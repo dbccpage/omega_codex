@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.GainNonnegative
-import mathematical_physics.boltzmann.collision.AngularPairTests
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.GainNonnegative
+import MathematicalPhysics.Boltzmann.Collision.AngularPairTests
+import MathematicalPhysics.Boltzmann.Model
 
 namespace OAI
 

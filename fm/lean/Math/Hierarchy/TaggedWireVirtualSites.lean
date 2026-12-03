@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireOriginalSocketExpr
-import hierarchy.TaggedWireOriginalTableData
-import hierarchy.ProtocolRAMCoreCatalogueRows
-import hierarchy.TaggedWireHistorySockets
+import Hierarchy.TaggedWireOriginalSocketExpr
+import Hierarchy.TaggedWireOriginalTableData
+import Hierarchy.ProtocolRAMCoreCatalogueRows
+import Hierarchy.TaggedWireHistorySockets
 
 namespace OAI
 /-! # Native operand constructors for initial payload, held altimeter, and reserve legs -/

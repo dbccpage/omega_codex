@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.OrdinaryLineBundleRecovery
-import algebraic_geometry.picard.poincare_bundle.ordinary.LineDescentUniqueness
+import AlgebraicGeometry.PELModuli.IntegralModel.OrdinaryLineBundleRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.LineDescentUniqueness
 
 /-! # Iso From Descent -/
 

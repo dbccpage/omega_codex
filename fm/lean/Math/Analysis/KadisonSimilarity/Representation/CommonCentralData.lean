@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CommonCommutantFields
-import analysis.kadison_similarity.representation.ProjectionCentralData
+import Analysis.KadisonSimilarity.Representation.CommonCommutantFields
+import Analysis.KadisonSimilarity.Representation.ProjectionCentralData
 
 namespace OAI
 

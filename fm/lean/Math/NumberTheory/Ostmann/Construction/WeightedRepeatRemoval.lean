@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 import Mathlib.Topology.Algebra.InfiniteSum.Order
-import number_theory.ostmann.construction.RepeatRemovalPointwise
-import number_theory.ostmann.preliminaries.WeightedMomentShift
+import NumberTheory.Ostmann.Construction.RepeatRemovalPointwise
+import NumberTheory.Ostmann.Preliminaries.WeightedMomentShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AuxiliaryWeights
-import geometry.heilbronn_triangle.IndependentColumns
+import Geometry.HeilbronnTriangle.AuxiliaryWeights
+import Geometry.HeilbronnTriangle.IndependentColumns
 
 namespace OAI
 

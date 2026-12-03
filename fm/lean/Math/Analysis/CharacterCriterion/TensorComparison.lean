@@ -1,4 +1,4 @@
-import analysis.character_criterion.MinTensor
+import Analysis.CharacterCriterion.MinTensor
 
 namespace OAI
 

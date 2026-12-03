@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.CopyMove
-import linear_algebra.finite_fourier.CopySwap
-import linear_algebra.finite_fourier.PhaseCommonLabels
-import linear_algebra.finite_fourier.Saturation
+import LinearAlgebra.FiniteFourier.CopyMove
+import LinearAlgebra.FiniteFourier.CopySwap
+import LinearAlgebra.FiniteFourier.PhaseCommonLabels
+import LinearAlgebra.FiniteFourier.Saturation
 
 /-! # The character-table price on every rectangle
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.BranchHomProfile
-import algebra.auslander_reiten.evaluation.ConcreteBranchDetector
-import algebra.auslander_reiten.fibers.FiberBranchConsequences
+import Algebra.AuslanderReiten.Coordinates.BranchHomProfile
+import Algebra.AuslanderReiten.Evaluation.ConcreteBranchDetector
+import Algebra.AuslanderReiten.Fibers.FiberBranchConsequences
 
 namespace OAI
 

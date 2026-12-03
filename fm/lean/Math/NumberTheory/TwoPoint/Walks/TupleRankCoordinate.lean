@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.TupleRankWitness
-import number_theory.two_point.bounds.CoordinateFiberSum
+import NumberTheory.TwoPoint.Walks.TupleRankWitness
+import NumberTheory.TwoPoint.Bounds.CoordinateFiberSum
 
 namespace OAI
 

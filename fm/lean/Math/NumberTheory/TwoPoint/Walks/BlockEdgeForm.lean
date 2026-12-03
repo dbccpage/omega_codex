@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.BlockEndpointSum
+import NumberTheory.TwoPoint.Walks.BlockEndpointSum
 
 namespace OAI
 

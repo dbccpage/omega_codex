@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.moments.StripSquareMoment
-import probability.sk_support.regularity.PositiveRegularity
-import probability.sk_support.foundations.RightCoeffApprox
+import Probability.SKSupport.Moments.StripSquareMoment
+import Probability.SKSupport.Regularity.PositiveRegularity
+import Probability.SKSupport.Foundations.RightCoeffApprox
 
 namespace OAI
 

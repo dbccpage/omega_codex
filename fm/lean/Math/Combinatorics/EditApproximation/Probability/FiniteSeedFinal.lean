@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.probability.AdaptiveSeedLaw
-import combinatorics.edit_approximation.geometry.Accuracy
+import Combinatorics.EditApproximation.Probability.AdaptiveSeedLaw
+import Combinatorics.EditApproximation.Geometry.Accuracy
 
 namespace OAI
 

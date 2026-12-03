@@ -1,8 +1,8 @@
-import analysis.hodge_theory.decomposition.CompactInclusion
-import analysis.hodge_theory.decomposition.WeakResolvent
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactEnergy
+import Analysis.HodgeTheory.Decomposition.CompactInclusion
+import Analysis.HodgeTheory.Decomposition.WeakResolvent
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactEnergy
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
-import analysis.hodge_theory.decomposition.CompactIsometry
+import Analysis.HodgeTheory.Decomposition.CompactIsometry
 
 /-! # Weak Harmonics -/
 

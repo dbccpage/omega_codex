@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.PeriodicVolumeOrbits
+import Geometry.PeriodicTiling.PeriodicVolumeOrbits
 import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 import Mathlib.Tactic.Abel
 

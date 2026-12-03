@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTRieszKernel
+import NumberTheory.TwoPoint.ShortIntervals.MRTRieszKernel
 
 namespace OAI
 

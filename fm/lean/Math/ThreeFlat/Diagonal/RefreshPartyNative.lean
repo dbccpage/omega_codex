@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshPartyBounds
-import three_flat.diagonal.RefreshPartyLookup
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.Diagonal.RefreshPartyBounds
+import ThreeFlat.Diagonal.RefreshPartyLookup
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Native execution of the fixed refresh-party pin descriptor -/

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.ExternalOwnerCoordinateLaws
+import SetTheory.PartitionPrinciple.Geometry.ExternalOwnerCoordinateLaws
 
 namespace OAI
 

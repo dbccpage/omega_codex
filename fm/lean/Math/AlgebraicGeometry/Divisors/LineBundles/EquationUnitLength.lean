@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.EquationEulerLength
-import algebraic_geometry.divisors.line_bundles.PrimeIntersectionLength
+import AlgebraicGeometry.Divisors.LineBundles.EquationEulerLength
+import AlgebraicGeometry.Divisors.LineBundles.PrimeIntersectionLength
 
 /-! # Equation Unit Length -/
 

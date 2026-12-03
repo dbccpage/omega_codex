@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.RawPriceTransport
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.site_tensor.Identity
-import linear_algebra.spectral_books.site_tensor.WireProduct
+import LinearAlgebra.SpectralBooks.RawPriceTransport
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.SiteTensor.Identity
+import LinearAlgebra.SpectralBooks.SiteTensor.WireProduct
 
 /-! # Prices of the two exterior restrictions
 

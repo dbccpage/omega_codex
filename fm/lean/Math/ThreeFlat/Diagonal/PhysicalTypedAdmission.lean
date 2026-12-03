@@ -1,8 +1,8 @@
-import three_flat.diagonal.NavigationNodeArchive
-import three_flat.diagonal.PhysicalTreeFee
-import three_flat.diagonal.PhysicalProgramFreshPrices
-import three_flat.diagonal.PhysicalSelectedWork
-import three_flat.diagonal.HistorySelectedChronology
+import ThreeFlat.Diagonal.NavigationNodeArchive
+import ThreeFlat.Diagonal.PhysicalTreeFee
+import ThreeFlat.Diagonal.PhysicalProgramFreshPrices
+import ThreeFlat.Diagonal.PhysicalSelectedWork
+import ThreeFlat.Diagonal.HistorySelectedChronology
 
 namespace OAI
 /-! # Admission of the actual typed forests into the scheduled root work allowance -/

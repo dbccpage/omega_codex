@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailSpace
-import mathematical_physics.navier_stokes.velocity_detection.CylinderUniqueness
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpace
+import MathematicalPhysics.NavierStokes.VelocityDetection.CylinderUniqueness
 
 namespace OAI
 

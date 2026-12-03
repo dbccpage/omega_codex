@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.GeometricNewton
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.GeometricNewton
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 
 /-! # The factors of a geometric grid
 

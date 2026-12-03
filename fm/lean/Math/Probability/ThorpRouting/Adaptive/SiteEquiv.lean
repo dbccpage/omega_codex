@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.adaptive.TailShapes
+import Probability.ThorpRouting.Adaptive.TailShapes
 
 namespace OAI
 

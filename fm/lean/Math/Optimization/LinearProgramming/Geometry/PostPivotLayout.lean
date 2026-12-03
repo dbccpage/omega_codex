@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformGramInput
-import optimization.linear_programming.geometry.ResidualFWLayout
+import Optimization.LinearProgramming.Geometry.UniformGramInput
+import Optimization.LinearProgramming.Geometry.ResidualFWLayout
 
 /-! Allocate the Gram, residual and Frank–Wolfe arrays after the caller's retained
 data. The already rounded primal table remains in place. -/

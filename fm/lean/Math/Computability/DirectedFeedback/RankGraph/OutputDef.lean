@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.EqualityFiber
+import Computability.DirectedFeedback.Games.EqualityFiber
 
 namespace OAI
 

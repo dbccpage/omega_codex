@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkDirectory
-import computability.border_vnp.PackedBottomBoxInterpreter
-import computability.border_vnp.PackedBankInheritedSiteCharges
-import computability.border_vnp.DiagonalExternalSewFields
+import Computability.BorderVNP.PackedInheritedWorkDirectory
+import Computability.BorderVNP.PackedBottomBoxInterpreter
+import Computability.BorderVNP.PackedBankInheritedSiteCharges
+import Computability.BorderVNP.DiagonalExternalSewFields
 
 /-! # Private work of the true repeated original boxes
 

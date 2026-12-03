@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalEpochScales
-import computability.border_vnp.PackedHistoryRectangles
-import computability.border_vnp.ShortenPublicBottomCapacity
-import computability.border_vnp.ShortenPublicWordRange
-import computability.border_vnp.ShortenPublicSelectorWord
-import computability.border_vnp.PackedRoundProfiles
+import Computability.BorderVNP.DiagonalEpochScales
+import Computability.BorderVNP.PackedHistoryRectangles
+import Computability.BorderVNP.ShortenPublicBottomCapacity
+import Computability.BorderVNP.ShortenPublicWordRange
+import Computability.BorderVNP.ShortenPublicSelectorWord
+import Computability.BorderVNP.PackedRoundProfiles
 
 /-! # Public ranges for the actual selected combining stages
 

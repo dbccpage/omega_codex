@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.StandardLattice
-import number_theory.arithmetic_groups.lattices.CommensurableLattice
-import number_theory.arithmetic_groups.lattices.CompactTransport
+import NumberTheory.ArithmeticGroups.Lattices.StandardLattice
+import NumberTheory.ArithmeticGroups.Lattices.CommensurableLattice
+import NumberTheory.ArithmeticGroups.Lattices.CompactTransport
 
 /-! # Lattice -/
 

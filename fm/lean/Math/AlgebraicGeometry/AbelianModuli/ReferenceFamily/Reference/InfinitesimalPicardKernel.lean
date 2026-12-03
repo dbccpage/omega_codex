@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.InfinitesimalTheta
-import algebraic_geometry.abelian_moduli.reference_family.reference.InfinitesimalPicardLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.InfinitesimalTheta
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.InfinitesimalPicardLift
 
 /-! # Infinitesimal Picard Kernel -/
 

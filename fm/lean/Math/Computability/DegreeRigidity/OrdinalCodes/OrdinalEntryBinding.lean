@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalPaddingSyntax
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalPaddingSyntax
 
 namespace OAI
 

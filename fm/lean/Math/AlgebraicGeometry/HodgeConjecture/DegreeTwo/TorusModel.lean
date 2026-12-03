@@ -1,6 +1,6 @@
-import geometry.complex_torus.BettiLattice
-import algebraic_geometry.hodge_conjecture.degree_two.Periods
-import algebraic_geometry.hodge_conjecture.degree_two.Transport
+import Geometry.ComplexTorus.BettiLattice
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Periods
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Transport
 
 /-! # Torus Model -/
 

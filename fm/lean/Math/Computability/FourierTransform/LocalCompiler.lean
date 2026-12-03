@@ -1,5 +1,5 @@
-import computability.fourier_transform.ToeplitzCompiler
-import computability.fourier_transform.FourierWords
+import Computability.FourierTransform.ToeplitzCompiler
+import Computability.FourierTransform.FourierWords
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FormalInductionTerminal
-import combinatorics.progressions.linear.BasisProjectionRealification
+import Combinatorics.Progressions.Estimates.FormalInductionTerminal
+import Combinatorics.Progressions.Linear.BasisProjectionRealification
 
 namespace OAI
 

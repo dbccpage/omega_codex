@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.MedianLevel
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Sobolev.MedianLevel
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

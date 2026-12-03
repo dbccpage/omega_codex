@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.EmbeddingRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.EmbeddingRanks
 import Mathlib.Data.Fintype.BigOperators
 
 /-! # Lie Ranks -/

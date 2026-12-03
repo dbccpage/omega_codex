@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.encoding.Serialization
-import computability.vertex_cover.pcp.ClauseVerifier
+import Computability.VertexCover.Encoding.Serialization
+import Computability.VertexCover.PCP.ClauseVerifier
 
 namespace OAI
 

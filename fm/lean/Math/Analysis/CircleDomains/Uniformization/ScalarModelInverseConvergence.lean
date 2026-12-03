@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.CompactScalarCircleModelData
-import analysis.circle_domains.uniformization.LocalInverseConvergence
-import analysis.circle_domains.topology.ProjectionJordanCap
-import analysis.circle_domains.topology.FinitePlaneEmbedding
+import Analysis.CircleDomains.Topology.CompactScalarCircleModelData
+import Analysis.CircleDomains.Uniformization.LocalInverseConvergence
+import Analysis.CircleDomains.Topology.ProjectionJordanCap
+import Analysis.CircleDomains.Topology.FinitePlaneEmbedding
 
 namespace OAI
 

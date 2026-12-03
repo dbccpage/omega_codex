@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HashGreedyCNF
-import algorithms.subexponential_sat.sqrt_log_space.HashMassBounds
-import algorithms.subexponential_sat.sqrt_log_space.HashMassStaged
-import algorithms.subexponential_sat.sqrt_log_space.HashMassSpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashGreedyCNF
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassStaged
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HashMassSpace
 
 /-! The actual candidate attempt is the fixed normalizer, all-clause mass
 collector, and paid fixed-width padding. The only remaining query execution

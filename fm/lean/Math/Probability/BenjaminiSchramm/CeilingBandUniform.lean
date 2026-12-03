@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.BoundedLayerShift
+import Probability.BenjaminiSchramm.BoundedLayerShift
 
 namespace OAI
 

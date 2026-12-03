@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FreeBlockTensor3
-import analysis.commutator.HankelAlgebra
-import analysis.commutator.Regroup
-import analysis.commutator.TracialDevelopment
+import Analysis.Commutator.FreeBlockTensor3
+import Analysis.Commutator.HankelAlgebra
+import Analysis.Commutator.Regroup
+import Analysis.Commutator.TracialDevelopment
 
 namespace OAI
 

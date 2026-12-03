@@ -1,6 +1,6 @@
-import computability.vpvnp.HardnessCircuitRepresentation
-import computability.vpvnp.HardnessWitness
-import computability.vpvnp.VerifierFamily
+import Computability.VPVNP.HardnessCircuitRepresentation
+import Computability.VPVNP.HardnessWitness
+import Computability.VPVNP.VerifierFamily
 
 /-!
 # VNP-completeness of the integer family

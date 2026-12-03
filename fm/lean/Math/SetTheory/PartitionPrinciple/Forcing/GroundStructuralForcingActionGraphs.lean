@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.RefinementHistoryOrderOutputFormulas
-import set_theory.partition_principle.definability.StructuralAssignmentActionFormulas
+import SetTheory.PartitionPrinciple.Definability.RefinementHistoryOrderOutputFormulas
+import SetTheory.PartitionPrinciple.Definability.StructuralAssignmentActionFormulas
 
 namespace OAI
 

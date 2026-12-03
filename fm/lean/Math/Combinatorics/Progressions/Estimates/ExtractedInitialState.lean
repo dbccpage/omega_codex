@@ -1,9 +1,9 @@
-import combinatorics.progressions.dynamics.FastRemovalBudget
-import combinatorics.progressions.dynamics.InitialRemovalBudget
-import combinatorics.progressions.estimates.FullFastHorizontalNormalization
-import combinatorics.progressions.geometry.NativeCoordinateDerivativeSystem
-import combinatorics.progressions.polynomial.GradedPolynomialSymbolInverse
-import combinatorics.progressions.polynomial.NativeFormalPolynomialSystems
+import Combinatorics.Progressions.Dynamics.FastRemovalBudget
+import Combinatorics.Progressions.Dynamics.InitialRemovalBudget
+import Combinatorics.Progressions.Estimates.FullFastHorizontalNormalization
+import Combinatorics.Progressions.Geometry.NativeCoordinateDerivativeSystem
+import Combinatorics.Progressions.Polynomial.GradedPolynomialSymbolInverse
+import Combinatorics.Progressions.Polynomial.NativeFormalPolynomialSystems
 
 namespace OAI
 

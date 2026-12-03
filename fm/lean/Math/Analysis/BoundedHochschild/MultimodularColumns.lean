@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CompletelyBoundedLastSlices
+import Analysis.BoundedHochschild.CompletelyBoundedLastSlices
 
 namespace OAI
 

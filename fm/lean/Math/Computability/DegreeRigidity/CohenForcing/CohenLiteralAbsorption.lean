@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenPrefixDensity
-import computability.degree_rigidity.set_models.DenseInclusionExtension
-import computability.degree_rigidity.cohen_forcing.CohenIteratedAbsorption
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixDensity
+import Computability.DegreeRigidity.SetModels.DenseInclusionExtension
+import Computability.DegreeRigidity.CohenForcing.CohenIteratedAbsorption
 
 namespace OAI
 

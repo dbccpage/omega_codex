@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.MovingTotalPeriod
-import representation_theory.theta.CompletionAnalysis
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicAnalysis
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MovingTotalPeriod
+import RepresentationTheory.Theta.CompletionAnalysis
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicAnalysis
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 
 /-! # Total Jet Regularity -/
 

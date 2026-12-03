@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Noncrossing
+import Combinatorics.PlanarL1.Noncrossing
 
 namespace OAI
 

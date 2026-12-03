@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialJetRecursion
+import Geometry.SurfaceImmersion.Correction.PolynomialJetRecursion
 
 namespace OAI
 

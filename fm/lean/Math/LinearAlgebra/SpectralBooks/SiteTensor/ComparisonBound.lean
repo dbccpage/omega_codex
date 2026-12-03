@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ConcreteSpectrum
+import LinearAlgebra.SpectralBooks.ConcreteSpectrum
 
 /-! # Bounding one tensor by copies of a nonzero tensor
 

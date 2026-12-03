@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListData
-import mathematical_physics.continuum_coulomb.many_body.MediatorListCorrectness
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListData
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorListCorrectness
 
 namespace OAI
 

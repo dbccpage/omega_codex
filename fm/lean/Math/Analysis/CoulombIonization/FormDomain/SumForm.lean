@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.SobolevVector
+import Analysis.CoulombIonization.FormDomain.SobolevVector
 
 namespace OAI
 

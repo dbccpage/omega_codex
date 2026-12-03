@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.CenterDescent
-import algebraic_geometry.resolution.blowups.finite.OpenIdealSheafUniqueness
+import AlgebraicGeometry.Resolution.Blowups.Etale.CenterDescent
+import AlgebraicGeometry.Resolution.Blowups.Finite.OpenIdealSheafUniqueness
 
 /-! # Comparison Gluing -/
 

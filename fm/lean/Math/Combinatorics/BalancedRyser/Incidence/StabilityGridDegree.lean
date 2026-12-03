@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.Combinatorics.Nullstellensatz
-import combinatorics.balanced_ryser.incidence.FiniteGridPolynomial
+import Combinatorics.BalancedRyser.Incidence.FiniteGridPolynomial
 
 namespace OAI
 

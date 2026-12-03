@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundBelowFunctionGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundBelowFunctionGraphs
 
 namespace OAI
 

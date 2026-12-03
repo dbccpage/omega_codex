@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.SharpBandHigh
+import Analysis.LipschitzHilbert.Fourier.SharpBandHigh
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

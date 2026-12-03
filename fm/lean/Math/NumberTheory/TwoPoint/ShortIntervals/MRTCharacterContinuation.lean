@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterAbel
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterAbel
 import Mathlib.Analysis.MellinTransform
 import Mathlib.Analysis.Analytic.Uniqueness
 import Mathlib.Analysis.Convex.Topology

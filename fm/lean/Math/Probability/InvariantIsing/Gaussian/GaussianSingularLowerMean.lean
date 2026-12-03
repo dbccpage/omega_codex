@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.GaussianFiniteColumnMinimum
-import probability.invariant_ising.core.DenseFiniteMinimum
-import probability.invariant_ising.gaussian.GaussianNormLowerMean
+import Probability.InvariantIsing.Gaussian.GaussianFiniteColumnMinimum
+import Probability.InvariantIsing.Core.DenseFiniteMinimum
+import Probability.InvariantIsing.Gaussian.GaussianNormLowerMean
 
 namespace OAI
 

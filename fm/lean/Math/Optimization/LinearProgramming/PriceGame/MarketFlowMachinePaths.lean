@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketFlowMachine
-import optimization.linear_programming.price_game.MarketBitStackBridge
-import optimization.linear_programming.price_game.MarketAugmentSolver
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachine
+import Optimization.LinearProgramming.PriceGame.MarketBitStackBridge
+import Optimization.LinearProgramming.PriceGame.MarketAugmentSolver
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! The row-major arc identifier convention links a binary route and the flow in `State.pack`

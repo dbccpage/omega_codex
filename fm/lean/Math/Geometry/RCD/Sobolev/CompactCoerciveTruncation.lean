@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactLipschitzLocalization
+import Geometry.RCD.Sobolev.CompactLipschitzLocalization
 
 namespace OAI
 

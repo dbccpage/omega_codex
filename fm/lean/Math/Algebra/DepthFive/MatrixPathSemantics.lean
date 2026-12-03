@@ -1,5 +1,5 @@
-import algebra.depth_five.Basic
-import algebra.depth_five.MatrixPaths
+import Algebra.DepthFive.Basic
+import Algebra.DepthFive.MatrixPaths
 
 namespace OAI
 

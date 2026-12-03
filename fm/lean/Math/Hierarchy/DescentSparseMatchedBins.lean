@@ -1,4 +1,4 @@
-import hierarchy.DescentSparseBinTarget
+import Hierarchy.DescentSparseBinTarget
 
 namespace OAI
 /-! # Padded first-fit receipts at the local slots physically emitted for the old graph -/

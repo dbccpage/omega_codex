@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.EuclideanDerivativeBounds
-import mathematical_physics.navier_stokes.forced_computation.flow.SecondVariationSharp
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.EuclideanDerivativeBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SecondVariationSharp
 
 namespace OAI
 

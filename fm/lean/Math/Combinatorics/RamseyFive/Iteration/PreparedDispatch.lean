@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.iteration.ForwardPreparedStage
-import combinatorics.ramsey_five.streams.HighThreePrepared
+import Combinatorics.RamseyFive.Iteration.ForwardPreparedStage
+import Combinatorics.RamseyFive.Streams.HighThreePrepared
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiReplacementActualMetadata
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesPermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiReplacementActualMetadata
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesPermutation
 
 namespace OAI
 

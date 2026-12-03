@@ -1,6 +1,6 @@
-import analysis.mass_action.Model
-import analysis.mass_action.ODEGlobal
-import analysis.mass_action.SolutionUniqueness
+import Analysis.MassAction.Model
+import Analysis.MassAction.ODEGlobal
+import Analysis.MassAction.SolutionUniqueness
 
 namespace OAI
 

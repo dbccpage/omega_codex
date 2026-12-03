@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.LevelArrayMinimalApply
+import Topology.ArtinGroups.Complexes.LevelArrayMinimalApply
 
 namespace OAI
 

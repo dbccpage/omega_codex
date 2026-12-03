@@ -14,10 +14,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SubdivisionBarycentricAllDegrees
-import geometry.foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Singular.SubdivisionBarycentricAllDegrees
+import Geometry.Foundations.ConvexStdSimplexMetric
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
-import algebraic_topology.singular.SubdivisionBarycentricOuterFaces
+import AlgebraicTopology.Singular.SubdivisionBarycentricOuterFaces
 import Mathlib.Logic.Equiv.PartialEquiv
 
 /-! # Subdivision Affine -/

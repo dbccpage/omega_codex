@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityRootedSpinChange
+import Probability.InvariantIsing.Cavity.CavityRootedSpinChange
 
 namespace OAI
 

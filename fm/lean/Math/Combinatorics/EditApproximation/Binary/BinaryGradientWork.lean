@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinaryLogWork
+import Combinatorics.EditApproximation.Binary.BinaryLogWork
 
 namespace OAI
 

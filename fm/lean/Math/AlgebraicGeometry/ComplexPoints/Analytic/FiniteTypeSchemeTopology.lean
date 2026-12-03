@@ -1,7 +1,7 @@
-import algebraic_geometry.foundations.scheme.AffineSchemeComplexPoints
-import algebraic_geometry.complex_points.analytic.FiniteTypeAffineTopology
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import AlgebraicGeometry.Foundations.Scheme.AffineSchemeComplexPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeAffineTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Finite Type Scheme Topology -/

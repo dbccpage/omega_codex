@@ -1,4 +1,4 @@
-import analysis.pde.variational.Poincare
+import Analysis.PDE.Variational.Poincare
 import Mathlib.MeasureTheory.Function.L2Space
 
 open Set _root_.MeasureTheory

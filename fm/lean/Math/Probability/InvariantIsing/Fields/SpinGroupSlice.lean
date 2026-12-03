@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.RestrictedSpinLog
+import Probability.InvariantIsing.Magnetic.RestrictedSpinLog
 
 namespace OAI
 

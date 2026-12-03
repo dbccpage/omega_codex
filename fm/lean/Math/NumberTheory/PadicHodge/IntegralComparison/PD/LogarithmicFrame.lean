@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.pd.LogarithmicNaturality
+import NumberTheory.PadicHodge.IntegralComparison.PD.LogarithmicNaturality
 
 /-! # Logarithmic Frame -/
 

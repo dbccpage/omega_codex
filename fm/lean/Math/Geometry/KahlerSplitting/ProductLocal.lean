@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.ProductRetracts
+import Geometry.KahlerSplitting.ProductRetracts
 
 namespace OAI
 

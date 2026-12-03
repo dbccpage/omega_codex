@@ -1,4 +1,4 @@
-import probability.gamma_passage.SpatialEntropyProbability
+import Probability.GammaPassage.SpatialEntropyProbability
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.Analysis.SpecificLimits.Normed
 

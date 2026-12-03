@@ -1,9 +1,9 @@
-import hierarchy.TraceReceiverDescendantVisits
-import hierarchy.TraceReceiverOriginalSeed
-import hierarchy.TraceReceiverSeedFits
-import hierarchy.TraceReceiverCopyAdmission
-import hierarchy.GridChosenReceiverInstalledPrefix
-import hierarchy.GridChosenReceiverTariff
+import Hierarchy.TraceReceiverDescendantVisits
+import Hierarchy.TraceReceiverOriginalSeed
+import Hierarchy.TraceReceiverSeedFits
+import Hierarchy.TraceReceiverCopyAdmission
+import Hierarchy.GridChosenReceiverInstalledPrefix
+import Hierarchy.GridChosenReceiverTariff
 
 namespace OAI
 /-! # Scalar admission on a calibrated installed grid and its own journal -/

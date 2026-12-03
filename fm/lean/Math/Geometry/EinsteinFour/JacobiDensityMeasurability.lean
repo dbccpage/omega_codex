@@ -1,4 +1,4 @@
-import geometry.einstein_four.JacobiODEPositivity
+import Geometry.EinsteinFour.JacobiODEPositivity
 import Mathlib.Topology.Maps.Proper.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 import Mathlib.MeasureTheory.Integral.Prod

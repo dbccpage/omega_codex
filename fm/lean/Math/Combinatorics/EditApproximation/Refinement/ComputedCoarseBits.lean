@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarsePrecision
-import combinatorics.edit_approximation.coarse.CoarseGlobalSeed
-import combinatorics.edit_approximation.refinement.ComputedParameterRegisters
+import Combinatorics.EditApproximation.Coarse.CoarsePrecision
+import Combinatorics.EditApproximation.Coarse.CoarseGlobalSeed
+import Combinatorics.EditApproximation.Refinement.ComputedParameterRegisters
 
 namespace OAI
 

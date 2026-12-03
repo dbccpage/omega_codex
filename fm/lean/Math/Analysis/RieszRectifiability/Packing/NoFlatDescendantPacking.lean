@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.FlatDescendantAlternative
-import analysis.riesz_rectifiability.foundations.AnnularDescendantTotalMass
+import Analysis.RieszRectifiability.Flatness.FlatDescendantAlternative
+import Analysis.RieszRectifiability.Foundations.AnnularDescendantTotalMass
 
 namespace OAI
 

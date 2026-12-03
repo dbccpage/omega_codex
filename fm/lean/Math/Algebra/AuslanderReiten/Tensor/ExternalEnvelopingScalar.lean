@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalEnveloping
-import algebra.auslander_reiten.base_change.ScalarExtensionComplete
+import Algebra.AuslanderReiten.Tensor.ExternalEnveloping
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionComplete
 
 namespace OAI
 

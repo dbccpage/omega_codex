@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ModuleSheafificationForget
-import algebraic_geometry.divisor_class.chern.singular.GammaAugmentation
+import AlgebraicGeometry.DivisorClass.Chern.ModuleSheafificationForget
+import AlgebraicGeometry.DivisorClass.Chern.Singular.GammaAugmentation
 
 /-! # Module Global Sections Forget -/
 

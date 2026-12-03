@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.machines.RuntimeSpace
-import computability.max_cut.encoding.PositiveMultiplier
-import computability.max_cut.games.A5Induction
-import computability.max_cut.games.KMSBasisComparisonPseudorandomTupleMap
+import Computability.MaxCut.Machines.RuntimeSpace
+import Computability.MaxCut.Encoding.PositiveMultiplier
+import Computability.MaxCut.Games.A5Induction
+import Computability.MaxCut.Games.KMSBasisComparisonPseudorandomTupleMap
 
 namespace OAI
 

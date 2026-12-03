@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.ampleness.ClosedAmpleRestriction
-import number_theory.pi_exponent.ampleness.NakaiSectionLifting
-import number_theory.pi_exponent.approximation.SectionPowerOpens
-import number_theory.pi_exponent.approximation.SectionZeroSupport
+import NumberTheory.PiExponent.Ampleness.ClosedAmpleRestriction
+import NumberTheory.PiExponent.Ampleness.NakaiSectionLifting
+import NumberTheory.PiExponent.Approximation.SectionPowerOpens
+import NumberTheory.PiExponent.Approximation.SectionZeroSupport
 
 namespace OAI
 

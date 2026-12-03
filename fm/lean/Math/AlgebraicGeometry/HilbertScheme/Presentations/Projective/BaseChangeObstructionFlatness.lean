@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartObstructionFlatness
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.ReducedTensorFlatnessEquiv
-import algebraic_geometry.hilbert_scheme.presentations.finite.ChartObstructionDescent
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartObstructionFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.ReducedTensorFlatnessEquiv
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.ChartObstructionDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCharts
 
 /-! # Base Change Obstruction Flatness -/
 

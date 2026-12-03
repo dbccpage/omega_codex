@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineConvolutionLocal
-import analysis.lipschitz_hilbert.estimates.GeometricScaleWeights
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionLocal
+import Analysis.LipschitzHilbert.Estimates.GeometricScaleWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.MappingConeContractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MappingConeContractions
 
 /-! # Mapping Cone Top Term -/
 

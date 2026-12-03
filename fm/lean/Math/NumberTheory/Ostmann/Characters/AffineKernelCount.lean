@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AffineKernelBias
-import number_theory.ostmann.quadratic.KernelCountFromCenter
+import NumberTheory.Ostmann.Characters.AffineKernelBias
+import NumberTheory.Ostmann.Quadratic.KernelCountFromCenter
 
 namespace OAI
 

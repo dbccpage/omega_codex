@@ -1,11 +1,11 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import analysis.differential_forms.manifold.ChartEquiv
-import analysis.differential_forms.manifold.CovectorAction
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import Analysis.DifferentialForms.Manifold.ChartEquiv
+import Analysis.DifferentialForms.Manifold.CovectorAction
 import Mathlib.Analysis.Calculus.MeanValue
-import analysis.differential_forms.manifold.PullbackLaws
-import analysis.differential_forms.manifold.NormedSpace
-import analysis.differential_forms.manifold.ManifoldDeRham
-import analysis.differential_forms.manifold.DegreeZero
+import Analysis.DifferentialForms.Manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.NormedSpace
+import Analysis.DifferentialForms.Manifold.ManifoldDeRham
+import Analysis.DifferentialForms.Manifold.DegreeZero
 
 /-! # Algebraic Forms -/
 

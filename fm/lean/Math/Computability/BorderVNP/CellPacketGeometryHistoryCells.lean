@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryHistoryAnchors
+import Computability.BorderVNP.CellPacketGeometryHistoryAnchors
 
 /-! # Removing inactive and non-anchor slots from a real cell's grouped source rows -/
 

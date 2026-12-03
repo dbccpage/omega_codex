@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.PathData
-import analysis.pde.elliptic.calculus.boundary.LogCoefficient
+import Analysis.PDE.Schauder.Calculus.Interior.PathData
+import Analysis.PDE.Elliptic.Calculus.Boundary.LogCoefficient
 
 noncomputable section
 open Set Module InnerProductSpace

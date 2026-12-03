@@ -1,6 +1,6 @@
-import hierarchy.GridPassageRAMIndex
-import hierarchy.GridPassageRAMHistory
-import hierarchy.GridPassageSelection
+import Hierarchy.GridPassageRAMIndex
+import Hierarchy.GridPassageRAMHistory
+import Hierarchy.GridPassageSelection
 
 namespace OAI
 /-! # The native row-major counter is the rank of an untouched rail -/

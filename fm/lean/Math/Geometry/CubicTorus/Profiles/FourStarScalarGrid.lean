@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.DelaunayPeriodicMoments
+import Geometry.CubicTorus.Reflection.DelaunayPeriodicMoments
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import hierarchy.DescentReachedRetainedHub
-import hierarchy.DescentPhysicalBeforeRankPorts
-import hierarchy.DescentPhysicalSheetEntryFrame
-import hierarchy.DescentDatedRetainedSpace
-import hierarchy.DescentDatedPacketSnapshot
-import hierarchy.DescentPhysicalPreviousFieldFrame
-import hierarchy.DescentOperandSourcesBeforePacket
-import hierarchy.DescentResetConvertedOld
+import Hierarchy.DescentReachedRetainedHub
+import Hierarchy.DescentPhysicalBeforeRankPorts
+import Hierarchy.DescentPhysicalSheetEntryFrame
+import Hierarchy.DescentDatedRetainedSpace
+import Hierarchy.DescentDatedPacketSnapshot
+import Hierarchy.DescentPhysicalPreviousFieldFrame
+import Hierarchy.DescentOperandSourcesBeforePacket
+import Hierarchy.DescentResetConvertedOld
 
 namespace OAI
 /-! # Reading the source sibling ticket across the original operand setup -/

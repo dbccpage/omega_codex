@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePaidRead
-import hierarchy.ProtocolRAMCatalogueAlignment
+import Hierarchy.TaggedWirePaidRead
+import Hierarchy.ProtocolRAMCatalogueAlignment
 
 namespace OAI
 /-! # The actual native role on a positive final edge, by original chronological identity -/

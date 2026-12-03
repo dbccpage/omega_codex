@@ -1,5 +1,5 @@
-import analysis.triangular.construction.RepetitionOperators
-import analysis.triangular.construction.Schur
+import Analysis.Triangular.Construction.RepetitionOperators
+import Analysis.Triangular.Construction.Schur
 
 namespace OAI
 

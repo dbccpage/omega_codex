@@ -1,7 +1,7 @@
-import probability.free_ising.energy.RowEnergyL1
-import probability.free_ising.estimates.CompensatedSquareLimit
-import probability.free_ising.estimates.ProgressivePrimitive
-import probability.free_ising.gibbs.CovarianceCriticalRowConvergence
+import Probability.FreeIsing.Energy.RowEnergyL1
+import Probability.FreeIsing.Estimates.CompensatedSquareLimit
+import Probability.FreeIsing.Estimates.ProgressivePrimitive
+import Probability.FreeIsing.Gibbs.CovarianceCriticalRowConvergence
 
 namespace OAI
 

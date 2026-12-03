@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.cech.HomogeneousProjection
-import algebraic_geometry.hilbert_scheme.presentations.cech.Boundaries
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.HomogeneousProjection
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.Boundaries
 
 /-! # Cech Boundaries -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
-import algebraic_geometry.comparison.betti.TotalAdditiveFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
+import AlgebraicGeometry.Comparison.Betti.TotalAdditiveFunctor
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Total Quasi Iso -/

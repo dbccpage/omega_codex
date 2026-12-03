@@ -1,4 +1,4 @@
-import computability.wl_identification.StackMachines
+import Computability.WLIdentification.StackMachines
 
 namespace OAI
 

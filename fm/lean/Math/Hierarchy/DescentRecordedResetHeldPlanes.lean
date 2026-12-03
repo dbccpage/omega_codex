@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedResetHeld
-import hierarchy.DescentRecordedDateActorPlanes
-import hierarchy.DescentTerminalDatedScanBefore
+import Hierarchy.DescentRecordedResetHeld
+import Hierarchy.DescentRecordedDateActorPlanes
+import Hierarchy.DescentTerminalDatedScanBefore
 
 namespace OAI
 /-! # Register and single-block occupancy readback at the same final reset -/

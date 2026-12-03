@@ -1,4 +1,4 @@
-import analysis.markov_type.CoefficientBasic
+import Analysis.MarkovType.CoefficientBasic
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.Tactic.Linarith

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramModelMiddle
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramState
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramFrame
-import algorithms.subexponential_sat.sqrt_log.ReconstructionProgramResult
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramModelMiddle
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramState
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramFrame
+import Algorithms.SubexponentialSAT.SqrtLog.ReconstructionProgramResult
 
 namespace OAI.Algorithms
 

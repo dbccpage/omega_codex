@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.graphs.PathActivity
+import Combinatorics.MatchingCount.Graphs.PathActivity
 
 namespace OAI
 

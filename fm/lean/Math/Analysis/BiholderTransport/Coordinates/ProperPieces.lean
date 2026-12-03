@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.Reversal
+import Analysis.BiholderTransport.Regularity.Reversal
 
 namespace OAI
 

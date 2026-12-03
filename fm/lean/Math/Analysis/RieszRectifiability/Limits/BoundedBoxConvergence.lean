@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactWeakConvergence
-import analysis.riesz_rectifiability.kernel.BoundedBoxBoundary
+import Analysis.RieszRectifiability.Limits.CompactWeakConvergence
+import Analysis.RieszRectifiability.Kernel.BoundedBoxBoundary
 
 namespace OAI
 

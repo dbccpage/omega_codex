@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeSpectralClassification
-import mathematical_physics.defocusing_nls.certificates.MatchingSimpleZero
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSpectralClassification
+import MathematicalPhysics.DefocusingNLS.Certificates.MatchingSimpleZero
 
 namespace OAI
 

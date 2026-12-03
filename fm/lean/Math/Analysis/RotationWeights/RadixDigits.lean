@@ -1,4 +1,4 @@
-import analysis.rotation_weights.CoordinateLaws
+import Analysis.RotationWeights.CoordinateLaws
 
 namespace OAI
 

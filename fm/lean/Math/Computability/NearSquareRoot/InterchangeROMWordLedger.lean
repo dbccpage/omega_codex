@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMSequence
-import computability.near_square_root.InterchangeBQuestResolve
+import Computability.NearSquareRoot.InterchangeROMSequence
+import Computability.NearSquareRoot.InterchangeBQuestResolve
 
 /-! # Recursive call accounting inside the generated address word -/
 

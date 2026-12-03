@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureMapFurther
-import geometry.hyperbolic_groups.PermErasePair
-import geometry.hyperbolic_groups.GeneralSwitch
-import geometry.hyperbolic_groups.FaceWalk
+import Geometry.HyperbolicGroups.PictureMapFurther
+import Geometry.HyperbolicGroups.PermErasePair
+import Geometry.HyperbolicGroups.GeneralSwitch
+import Geometry.HyperbolicGroups.FaceWalk
 
 namespace OAI
 

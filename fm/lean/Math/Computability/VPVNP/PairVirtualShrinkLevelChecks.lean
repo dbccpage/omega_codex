@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVirtualShrinkPhysics
-import computability.vpvnp.PairVirtualShrinkPhysicalCost
-import computability.vpvnp.PairShrinkSelectedFootprint
-import computability.vpvnp.PairShrinkRoleCanonicalLevelChecks
-import computability.vpvnp.PairSelectedShrinkRows
+import Computability.VPVNP.PairVirtualShrinkPhysics
+import Computability.VPVNP.PairVirtualShrinkPhysicalCost
+import Computability.VPVNP.PairShrinkSelectedFootprint
+import Computability.VPVNP.PairShrinkRoleCanonicalLevelChecks
+import Computability.VPVNP.PairSelectedShrinkRows
 
 /-!
 # Shrinking level checks for the physical site readers of a virtual pair

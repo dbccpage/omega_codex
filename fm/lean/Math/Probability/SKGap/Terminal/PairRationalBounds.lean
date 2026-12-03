@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.Model
+import Probability.SKGap.Model
 
 namespace OAI
 

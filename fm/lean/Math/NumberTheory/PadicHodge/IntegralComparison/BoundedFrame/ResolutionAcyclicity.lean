@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presentation.ResolutionTerms
-import number_theory.padic_hodge.integral_comparison.free.PresentationAcyclicity
-import number_theory.padic_hodge.integral_comparison.bounded.FreeYonedaAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.ResolutionTerms
+import NumberTheory.PadicHodge.IntegralComparison.Free.PresentationAcyclicity
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.FreeYonedaAcyclicity
 
 /-! # Resolution Acyclicity -/
 

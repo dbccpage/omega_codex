@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.KernelContraction
+import Analysis.DirectCrouzeix.KernelContraction
 
 namespace OAI
 

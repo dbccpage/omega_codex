@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedOriginalInputs
-import hierarchy.DescentResetLocalRosterPrice
-import hierarchy.DescentResetPublicDonorRead
-import hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentNamedOriginalInputs
+import Hierarchy.DescentResetLocalRosterPrice
+import Hierarchy.DescentResetPublicDonorRead
+import Hierarchy.DescentResetStemOriginalSlots
 
 namespace OAI
 /-! # The numerical original-cable chart identifies every actual reserved slot -/

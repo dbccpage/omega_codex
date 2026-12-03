@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.VarianceH
+import Analysis.MatrixSigning.Potential.VarianceH
 
 namespace OAI
 

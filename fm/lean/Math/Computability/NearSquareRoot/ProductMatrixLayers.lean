@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedNorm
-import computability.near_square_root.PrecisionLayers
-import computability.near_square_root.PrecisionMixed
+import Computability.NearSquareRoot.SynchronizedNorm
+import Computability.NearSquareRoot.PrecisionLayers
+import Computability.NearSquareRoot.PrecisionMixed
 
 /-!
 # Chronological execution of a fixed-point transform

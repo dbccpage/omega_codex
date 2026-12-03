@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentEpochShelfWidths
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentEpochShelfWidths
 
 namespace OAI
 /-! Each allocated named selector shelf uses the genuine profile width and batch capacity. -/

@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetStep
-import hierarchy.DescentTerminalRegisteredRange
-import hierarchy.DescentArchiveCellRead
-import hierarchy.DescentNamedOperandWordRoom
+import Hierarchy.DescentRegisteredResetStep
+import Hierarchy.DescentTerminalRegisteredRange
+import Hierarchy.DescentArchiveCellRead
+import Hierarchy.DescentNamedOperandWordRoom
 
 namespace OAI
 /-! # Physical dimensions of the archive published by a scheduled reset -/

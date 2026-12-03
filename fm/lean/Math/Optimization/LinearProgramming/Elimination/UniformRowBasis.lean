@@ -1,8 +1,8 @@
-import optimization.linear_programming.elimination.UniformBasisLayout
-import optimization.linear_programming.elimination.UniformScan
-import optimization.linear_programming.geometry.UniformGramInput
-import optimization.linear_programming.geometry.UniformGramProducts
-import optimization.linear_programming.geometry.MatrixBits
+import Optimization.LinearProgramming.Elimination.UniformBasisLayout
+import Optimization.LinearProgramming.Elimination.UniformScan
+import Optimization.LinearProgramming.Geometry.UniformGramInput
+import Optimization.LinearProgramming.Geometry.UniformGramProducts
+import Optimization.LinearProgramming.Geometry.MatrixBits
 
 /-! One finite ordered-field RAM program computes a row basis from ordinary rectangular
 input. Both the number of arithmetic steps and the bit size of every scalar are bounded. -/

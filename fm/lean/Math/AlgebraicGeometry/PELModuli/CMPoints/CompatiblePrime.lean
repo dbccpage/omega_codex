@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.PrimeChoice
-import algebraic_geometry.pel_moduli.cm_points.CommonEmbeddedFields
+import AlgebraicGeometry.PELModuli.CMPoints.PrimeChoice
+import AlgebraicGeometry.PELModuli.CMPoints.CommonEmbeddedFields
 
 /-! # Compatible Prime -/
 

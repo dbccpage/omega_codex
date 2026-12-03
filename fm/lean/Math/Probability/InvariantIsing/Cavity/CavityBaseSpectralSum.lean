@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityBaseEigenspaces
+import Probability.InvariantIsing.Cavity.CavityBaseEigenspaces
 
 namespace OAI
 

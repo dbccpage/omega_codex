@@ -1,13 +1,13 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.stable_finiteness.ScalarTower
-import analysis.kaplansky.regular.HilbertTensorModel
-import analysis.kaplansky.ultrapower.Polar
-import analysis.kaplansky.ultrapower.Maximal
-import analysis.kaplansky.ultrapower.PartialCorners
-import analysis.kaplansky.ultrapower.Wandering
-import analysis.kaplansky.ultrapower.MatrixDenseUnits
-import analysis.kaplansky.stable_finiteness.SimpleTensor
-import analysis.kaplansky.stable_finiteness.QuasitraceLoss
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.StableFiniteness.ScalarTower
+import Analysis.Kaplansky.Regular.HilbertTensorModel
+import Analysis.Kaplansky.Ultrapower.Polar
+import Analysis.Kaplansky.Ultrapower.Maximal
+import Analysis.Kaplansky.Ultrapower.PartialCorners
+import Analysis.Kaplansky.Ultrapower.Wandering
+import Analysis.Kaplansky.Ultrapower.MatrixDenseUnits
+import Analysis.Kaplansky.StableFiniteness.SimpleTensor
+import Analysis.Kaplansky.StableFiniteness.QuasitraceLoss
 
 namespace OAI
 

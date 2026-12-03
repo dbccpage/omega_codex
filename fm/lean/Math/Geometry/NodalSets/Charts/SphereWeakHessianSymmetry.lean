@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealInteriorWeakRestrictionLemmas
-import geometry.nodal_sets.elliptic.RealWeakHessianSymmetry
-import geometry.nodal_sets.spectral.SphereResolventInteriorH2
+import Geometry.NodalSets.Elliptic.RealInteriorWeakRestrictionLemmas
+import Geometry.NodalSets.Elliptic.RealWeakHessianSymmetry
+import Geometry.NodalSets.Spectral.SphereResolventInteriorH2
 
 namespace OAI
 

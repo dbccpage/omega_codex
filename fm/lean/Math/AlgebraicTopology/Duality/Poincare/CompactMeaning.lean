@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.ComplexManifoldCap
-import algebraic_topology.duality.poincare.MixedCapHomology
-import algebraic_geometry.cycle_class.geometric.CompactManifoldFundamental
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldCap
+import AlgebraicTopology.Duality.Poincare.MixedCapHomology
+import AlgebraicGeometry.CycleClass.Geometric.CompactManifoldFundamental
 
 /-! # Compact Meaning -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.GOERegression
+import Probability.SKRatio.Matrices.GOERegression
 
 namespace OAI
 

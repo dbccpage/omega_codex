@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.SobolevMaximum
-import analysis.conductivity.variational.VoltageBoundaryTrace
+import Analysis.Conductivity.Sobolev.SobolevMaximum
+import Analysis.Conductivity.Variational.VoltageBoundaryTrace
 
 namespace OAI
 

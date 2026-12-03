@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.ConstraintMatrixExecution
-import algorithms.subexponential_sat.subexp.ConstraintEntries
-import algorithms.subexponential_sat.subexp.BlockCoefficientContext
-import algorithms.subexponential_sat.subexp.ConstraintMatrixListEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixExecution
+import Algorithms.SubexponentialSAT.Subexp.ConstraintEntries
+import Algorithms.SubexponentialSAT.Subexp.BlockCoefficientContext
+import Algorithms.SubexponentialSAT.Subexp.ConstraintMatrixListEncoding
 
 namespace OAI.Algorithms
 

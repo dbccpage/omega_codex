@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedInheritedState
-import computability.border_vnp.PackedBottomGridBank
-import computability.border_vnp.PackedBottomGridRepeat
-import computability.border_vnp.PackedBottomBankWitness
-import computability.border_vnp.PackedGridFineCapacity
+import Computability.BorderVNP.PackedInheritedState
+import Computability.BorderVNP.PackedBottomGridBank
+import Computability.BorderVNP.PackedBottomGridRepeat
+import Computability.BorderVNP.PackedBottomBankWitness
+import Computability.BorderVNP.PackedGridFineCapacity
 
 /-! # The complete one-copy directory and public birth program of a bottom site
 

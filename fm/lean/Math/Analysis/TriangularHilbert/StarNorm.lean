@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.RankJump
+import Analysis.TriangularHilbert.RankJump
 
 namespace OAI
 

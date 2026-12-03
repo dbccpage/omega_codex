@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CommonCMField
-import algebraic_geometry.complex_multiplication.DecompositionEmbeddingBasis
+import AlgebraicGeometry.ComplexMultiplication.CommonCMField
+import AlgebraicGeometry.ComplexMultiplication.DecompositionEmbeddingBasis
 
 /-! # Galois Signs -/
 

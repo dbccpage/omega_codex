@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxSimulation
-import computability.near_square_root.ScheduleGeneratorSourceRun
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxSimulation
+import Computability.NearSquareRoot.ScheduleGeneratorSourceRun
 
 /-! # Executing generated P192 programs on raw operand tapes -/
 

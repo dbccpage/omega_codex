@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungPlacement
-import probability.binary_sweep.trajectories.TrajectoryComplement
-import probability.binary_sweep.conditional.ComplementBlocks
+import Probability.BinarySweep.YoungTheory.YoungPlacement
+import Probability.BinarySweep.Trajectories.TrajectoryComplement
+import Probability.BinarySweep.Conditional.ComplementBlocks
 
 namespace OAI
 

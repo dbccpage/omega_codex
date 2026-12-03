@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.ComplexDeterminantBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.InjectiveDeterminant
-import algebraic_geometry.intersection_theory.projection_formula.NormalDivisibility
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ComplexDeterminantBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.InjectiveDeterminant
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.NormalDivisibility
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Complex Determinant Vanishing -/

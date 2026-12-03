@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.barycentric.FiniteDefinitions
+import Geometry.CylinderCovering.Barycentric.FiniteDefinitions
 
 namespace OAI
 

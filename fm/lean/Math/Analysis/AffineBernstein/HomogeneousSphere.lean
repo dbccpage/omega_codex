@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.LinearSphere
+import Analysis.AffineBernstein.LinearSphere
 
 namespace OAI
 

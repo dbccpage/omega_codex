@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCalendarStripElection
-import hierarchy.ProtocolRAMCalendarElectionBatch
-import hierarchy.ProtocolRAMCalendarElectionScore
-import hierarchy.TaggedWireCausalTape
+import Hierarchy.ProtocolRAMCalendarStripElection
+import Hierarchy.ProtocolRAMCalendarElectionBatch
+import Hierarchy.ProtocolRAMCalendarElectionScore
+import Hierarchy.TaggedWireCausalTape
 
 namespace OAI
 /-! # Shape of the genuine histogram choice before its counters are examined -/

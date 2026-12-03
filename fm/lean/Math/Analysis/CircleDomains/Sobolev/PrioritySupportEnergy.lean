@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PriorityL2Approximation
+import Analysis.CircleDomains.Sobolev.PriorityL2Approximation
 
 namespace OAI
 

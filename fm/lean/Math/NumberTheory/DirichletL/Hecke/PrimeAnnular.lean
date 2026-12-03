@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimePowers
-import number_theory.dirichlet_l.PrimeLogProfile
+import NumberTheory.DirichletL.Hecke.PrimePowers
+import NumberTheory.DirichletL.PrimeLogProfile
 
 namespace OAI
 

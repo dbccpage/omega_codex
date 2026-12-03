@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaNormalizedJets
-import number_theory.cubic_moment.theta.CubicThetaKernelEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaNormalizedJets
+import NumberTheory.CubicMoment.Theta.CubicThetaKernelEquation
 
 namespace OAI
 

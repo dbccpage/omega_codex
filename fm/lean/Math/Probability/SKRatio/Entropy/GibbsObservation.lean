@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.entropy.GaussianHistory
-import probability.sk_ratio.entropy.ProductEntropy
+import Probability.SKRatio.Entropy.GaussianHistory
+import Probability.SKRatio.Entropy.ProductEntropy
 
 namespace OAI
 

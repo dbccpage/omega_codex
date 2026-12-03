@@ -1,5 +1,5 @@
-import combinatorics.expectation_threshold.ThresholdCompactness
-import combinatorics.expectation_threshold.ThresholdBounds
+import Combinatorics.ExpectationThreshold.ThresholdCompactness
+import Combinatorics.ExpectationThreshold.ThresholdBounds
 
 namespace OAI
 

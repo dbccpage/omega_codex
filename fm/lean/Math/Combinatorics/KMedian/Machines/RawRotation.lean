@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.expanders.PortWalk
-import combinatorics.k_median.machines.Hardcoded
+import Combinatorics.KMedian.Expanders.PortWalk
+import Combinatorics.KMedian.Machines.Hardcoded
 
 namespace OAI
 

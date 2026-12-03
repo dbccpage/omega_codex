@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceGeometricIntersection
-import algebraic_geometry.divisors.line_bundles.affine.Divisor
-import algebraic_geometry.divisors.line_bundles.SurfaceRationalOrderIntersection
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceGeometricIntersection
+import AlgebraicGeometry.Divisors.LineBundles.Affine.Divisor
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceRationalOrderIntersection
 
 /-! # Surface Cartier Symmetry -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CellReportedWordEmit
-import computability.border_vnp.CellCQFPolynomialDegree
-import computability.border_vnp.CellCQFMeterPair
+import Computability.BorderVNP.CellReportedWordEmit
+import Computability.BorderVNP.CellCQFPolynomialDegree
+import Computability.BorderVNP.CellCQFMeterPair
 
 /-! # The finite checker for a single local subtotal word
 

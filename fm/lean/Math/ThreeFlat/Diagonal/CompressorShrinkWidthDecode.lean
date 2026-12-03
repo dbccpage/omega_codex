@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorShrinkWidthWriter
-import three_flat.diagonal.CompressorEdgeKey
+import ThreeFlat.Diagonal.CompressorShrinkWidthWriter
+import ThreeFlat.Diagonal.CompressorEdgeKey
 
 namespace OAI
 /-! # The admitted width reader decodes precisely the recorded rooted edge -/

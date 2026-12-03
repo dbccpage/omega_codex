@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SharpTimeMoment
+import Analysis.LipschitzHilbert.Estimates.SharpTimeMoment
 
 namespace OAI
 

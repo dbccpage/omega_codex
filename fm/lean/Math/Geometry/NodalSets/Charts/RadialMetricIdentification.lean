@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.IndependentAmbientMetric
-import geometry.nodal_sets.elliptic.RadialVolumeMatrix
+import Geometry.NodalSets.Charts.IndependentAmbientMetric
+import Geometry.NodalSets.Elliptic.RadialVolumeMatrix
 
 namespace OAI
 

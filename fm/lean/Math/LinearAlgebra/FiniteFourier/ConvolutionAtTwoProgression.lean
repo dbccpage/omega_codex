@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.ConvolutionDyadicProgressions
+import LinearAlgebra.FiniteFourier.ConvolutionDyadicProgressions
 
 namespace OAI
 namespace LinearAlgebra

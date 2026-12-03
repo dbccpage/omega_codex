@@ -1,6 +1,6 @@
-import hierarchy.DescentChronologicalBundle
-import hierarchy.DescentBundleSeedEpoch
-import hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentChronologicalBundle
+import Hierarchy.DescentBundleSeedEpoch
+import Hierarchy.DescentNormalizedEpochs
 
 namespace OAI
 /-! # Bundled local records of the same run that meets the final frontier bound -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeDiagonalMatching
+import NumberTheory.Ostmann.Construction.PrimeDiagonalMatching
 
 namespace OAI
 

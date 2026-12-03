@@ -1,7 +1,7 @@
-import algebra.depth_five.FiniteOperator
-import algebra.depth_five.LowerSchedule
-import algebra.depth_five.AnalyticParameters
-import algebra.depth_five.BinomialRatios
+import Algebra.DepthFive.FiniteOperator
+import Algebra.DepthFive.LowerSchedule
+import Algebra.DepthFive.AnalyticParameters
+import Algebra.DepthFive.BinomialRatios
 
 namespace OAI
 

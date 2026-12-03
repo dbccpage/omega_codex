@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.conductivity.sources.NestedWeightedLimit
-import analysis.conductivity.branching.ChildJetScaling
-import analysis.conductivity.sources.WordGeometry
-import analysis.conductivity.sources.PhysicalMaximum
-import analysis.conductivity.sources.CopiedEnergyAlgebra
-import analysis.conductivity.branching.PhysicalTraceTransport
-import analysis.conductivity.sobolev.OriginalMultiplierOperator
+import Analysis.Conductivity.Sources.NestedWeightedLimit
+import Analysis.Conductivity.Branching.ChildJetScaling
+import Analysis.Conductivity.Sources.WordGeometry
+import Analysis.Conductivity.Sources.PhysicalMaximum
+import Analysis.Conductivity.Sources.CopiedEnergyAlgebra
+import Analysis.Conductivity.Branching.PhysicalTraceTransport
+import Analysis.Conductivity.Sobolev.OriginalMultiplierOperator
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SecondTransverseFrameUnits
-import algebraic_geometry.picard.poincare_bundle.CoordinateQuotientTransport
-import algebraic_geometry.picard.poincare_bundle.QuotientHorizontalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.SecondTransverseFrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.CoordinateQuotientTransport
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientHorizontalProduct
 
 /-! # Second Neutral Axis Transport -/
 

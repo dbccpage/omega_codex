@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.separator.Summability
+import Combinatorics.PolynomialVacuum.Separator.Summability
 
 namespace OAI
 

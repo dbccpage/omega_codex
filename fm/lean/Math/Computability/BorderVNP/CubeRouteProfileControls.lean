@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteProfileInputs
-import computability.border_vnp.PackedHistoryRoutingControls
-import computability.border_vnp.RoutingISASignedTaskArena
+import Computability.BorderVNP.CubeRouteProfileInputs
+import Computability.BorderVNP.PackedHistoryRoutingControls
+import Computability.BorderVNP.RoutingISASignedTaskArena
 
 /-! # Secondary cell-bank controls in the published demand directory
 

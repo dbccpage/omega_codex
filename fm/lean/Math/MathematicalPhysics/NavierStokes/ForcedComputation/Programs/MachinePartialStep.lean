@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.material.Model
+import MathematicalPhysics.NavierStokes.Material.Model
 import Mathlib.Computability.StateTransition
 
 namespace OAI

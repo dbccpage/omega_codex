@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.Dimension.Constructions
-import computability.unique_games.decoding.PrivateStrategyLemmas
-import computability.unique_games.inverse.RowErasureMatrixLemmas
-import computability.unique_games.inverse.ShortcodeInterfaceLemmas
-import computability.unique_games.reduction.RealTargetLemmas
+import Computability.UniqueGames.Decoding.PrivateStrategyLemmas
+import Computability.UniqueGames.Inverse.RowErasureMatrixLemmas
+import Computability.UniqueGames.Inverse.ShortcodeInterfaceLemmas
+import Computability.UniqueGames.Reduction.RealTargetLemmas
 
 namespace OAI
 

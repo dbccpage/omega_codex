@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveComplementAggregateGrowth
-import number_theory.ostmann.QuadraticSieveComplementAggregateRaw
+import NumberTheory.Ostmann.QuadraticSieveComplementAggregateGrowth
+import NumberTheory.Ostmann.QuadraticSieveComplementAggregateRaw
 
 namespace OAI
 

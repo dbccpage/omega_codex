@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.WeaklySingularWeighted
-import mathematical_physics.navier_stokes.forced_computation.scalar.JetVolterraFixedPoint
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.WeaklySingularWeighted
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.JetVolterraFixedPoint
 
 namespace OAI
 

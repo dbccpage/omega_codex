@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityDetectorShift
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorShift
 
 namespace OAI
 

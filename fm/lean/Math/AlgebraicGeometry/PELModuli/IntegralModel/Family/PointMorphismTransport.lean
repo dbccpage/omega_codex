@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.family.PointBaseChange
-import algebraic_geometry.pel_moduli.integral_model.cartesian.FamilyMorphismComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Cartesian.FamilyMorphismComparison
 
 /-! # Point Morphism Transport -/
 

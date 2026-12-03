@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SeparatedNuclearNear
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SeparatedNuclearNear
 
 namespace OAI
 

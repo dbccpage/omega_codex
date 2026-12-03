@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterSelectCore
-import computability.near_square_root.PhysicalWalshContext
-import computability.near_square_root.ScheduleRegisterTagProgram
+import Computability.NearSquareRoot.ScheduleRegisterSelectCore
+import Computability.NearSquareRoot.PhysicalWalshContext
+import Computability.NearSquareRoot.ScheduleRegisterTagProgram
 
 /-! # Generated scale commands in recursive routed packets -/
 

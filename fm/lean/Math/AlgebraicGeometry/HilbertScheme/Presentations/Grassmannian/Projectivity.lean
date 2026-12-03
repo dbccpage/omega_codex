@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.plucker.ChartPreimages
+import AlgebraicGeometry.HilbertScheme.Presentations.Plucker.ChartPreimages
 
 /-! # Projectivity -/
 

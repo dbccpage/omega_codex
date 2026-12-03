@@ -1,4 +1,4 @@
-import hierarchy.DescentWholeEpochs
+import Hierarchy.DescentWholeEpochs
 
 namespace OAI
 /-! # Normalized frontier volume and coefficients of the final physical worlds -/

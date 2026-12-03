@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.AllocatedClipped
+import NumberTheory.DirichletL.Energy.AllocatedClipped
 
 namespace OAI
 

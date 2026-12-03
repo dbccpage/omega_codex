@@ -1,4 +1,4 @@
-import topology.coarse_assembly.OrthogonalBlock
+import Topology.CoarseAssembly.OrthogonalBlock
 
 namespace OAI
 

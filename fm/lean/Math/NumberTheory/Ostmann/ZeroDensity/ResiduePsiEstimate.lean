@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.ResiduePsiSmallModulus
-import number_theory.ostmann.zero_density.ResiduePsiLargeModulus
+import NumberTheory.Ostmann.ZeroDensity.ResiduePsiSmallModulus
+import NumberTheory.Ostmann.ZeroDensity.ResiduePsiLargeModulus
 
 namespace OAI
 

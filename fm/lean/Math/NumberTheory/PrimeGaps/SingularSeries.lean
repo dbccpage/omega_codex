@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.MangoldtBounds
+import NumberTheory.PrimeGaps.MangoldtBounds
 
 namespace OAI
 

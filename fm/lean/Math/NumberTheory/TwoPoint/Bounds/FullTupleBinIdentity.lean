@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.FullNumericalBins
-import number_theory.two_point.bounds.UncutCenteredProfile
-import number_theory.two_point.bounds.PartialCenteringSum
+import NumberTheory.TwoPoint.Bounds.FullNumericalBins
+import NumberTheory.TwoPoint.Bounds.UncutCenteredProfile
+import NumberTheory.TwoPoint.Bounds.PartialCenteringSum
 
 namespace OAI
 

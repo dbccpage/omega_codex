@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PairingRetraction
-import algebraic_geometry.abelian_moduli.hilbert_construction.TracedInversePairing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PairingRetraction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TracedInversePairing
 
 /-! # Trace Retraction -/
 

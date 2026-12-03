@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.Count
+import Probability.ParisiFinite.Count
 
 namespace OAI
 

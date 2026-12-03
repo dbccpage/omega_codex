@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.descent.PriorityRetainedMovingRadiusWindowOrder
-import number_theory.dirichlet_l.descent.GlobalRetainedGatesGeometry
-import number_theory.dirichlet_l.descent.GlobalPrioritySource
-import number_theory.dirichlet_l.inversion.WholePriorityRetainedSource
+import NumberTheory.DirichletL.Descent.PriorityRetainedMovingRadiusWindowOrder
+import NumberTheory.DirichletL.Descent.GlobalRetainedGatesGeometry
+import NumberTheory.DirichletL.Descent.GlobalPrioritySource
+import NumberTheory.DirichletL.Inversion.WholePriorityRetainedSource
 
 namespace OAI
 

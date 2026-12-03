@@ -1,16 +1,16 @@
-import linear_algebra.matrix_exponent.batch_descent.restore.Elect
-import linear_algebra.matrix_exponent.assembly.reset.ports.Correspondence
-import linear_algebra.matrix_exponent.assembly.reset.attachment.WriteNet
-import linear_algebra.matrix_exponent.batch_descent.Sweep
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
-import linear_algebra.matrix_exponent.assembly.reset.child.Described
-import linear_algebra.matrix_exponent.assembly.reset.ports.Eval
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.batch_descent.restore.Carry
-import linear_algebra.matrix_exponent.batch_descent.Transform
-import linear_algebra.matrix_exponent.batch_descent.beat.HeaderCost
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.assembly.template.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Restore.Elect
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Correspondence
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Attachment.WriteNet
+import LinearAlgebra.MatrixExponent.BatchDescent.Sweep
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Described
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Ports.Eval
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.BatchDescent.Restore.Carry
+import LinearAlgebra.MatrixExponent.BatchDescent.Transform
+import LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
 
 /-! # Load, width and table budgets of the elected reset -/
 

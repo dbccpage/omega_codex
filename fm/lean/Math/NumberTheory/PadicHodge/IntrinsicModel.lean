@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.IntrinsicParameters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ComparisonAction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BettiComparison
+import NumberTheory.PadicHodge.IntrinsicParameters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ComparisonAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BettiComparison
 
 /-! # Intrinsic Model -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireEarnedReads
-import hierarchy.TaggedWireEarnedTender
-import hierarchy.TaggedWireEarnedSites
+import Hierarchy.TaggedWireEarnedReads
+import Hierarchy.TaggedWireEarnedTender
+import Hierarchy.TaggedWireEarnedSites
 
 namespace OAI
 /-! Earned-role operands of the actual selected native calendar rows. -/

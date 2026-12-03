@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.UniformPhysical
-import number_theory.dirichlet_l.inversion.ReflectedArithmeticHeight
+import NumberTheory.DirichletL.Reflection.UniformPhysical
+import NumberTheory.DirichletL.Inversion.ReflectedArithmeticHeight
 
 namespace OAI
 

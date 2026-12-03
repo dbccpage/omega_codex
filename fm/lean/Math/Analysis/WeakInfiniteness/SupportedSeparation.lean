@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.weak_infiniteness.ClippingTools
-import analysis.weak_infiniteness.FiniteCoordinates
-import analysis.weak_infiniteness.FiniteReducingModels
-import analysis.weak_infiniteness.SupportedExact
-import analysis.weak_infiniteness.UniformModels
+import Analysis.WeakInfiniteness.ClippingTools
+import Analysis.WeakInfiniteness.FiniteCoordinates
+import Analysis.WeakInfiniteness.FiniteReducingModels
+import Analysis.WeakInfiniteness.SupportedExact
+import Analysis.WeakInfiniteness.UniformModels
 
 namespace OAI
 

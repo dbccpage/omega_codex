@@ -1,6 +1,6 @@
-import analysis.markov_type.FiniteWalkWitness
-import analysis.markov_type.OrderedCoordinates
-import analysis.markov_type.NormCompression
+import Analysis.MarkovType.FiniteWalkWitness
+import Analysis.MarkovType.OrderedCoordinates
+import Analysis.MarkovType.NormCompression
 
 namespace OAI
 

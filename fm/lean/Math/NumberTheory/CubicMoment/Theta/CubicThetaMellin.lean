@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaMellinWeights
+import NumberTheory.CubicMoment.Theta.CubicThetaMellinWeights
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PolygonComponentCompletion
-import group_theory.simple_amenable.homology.PolygonStableHomology
-import group_theory.simple_amenable.homology.GroupoidComponentHomology
-import group_theory.simple_amenable.homology.ComponentStable
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonComponentCompletion
+import GroupTheory.SimpleAmenable.Homology.PolygonStableHomology
+import GroupTheory.SimpleAmenable.Homology.GroupoidComponentHomology
+import GroupTheory.SimpleAmenable.Homology.ComponentStable
 
 namespace OAI
 

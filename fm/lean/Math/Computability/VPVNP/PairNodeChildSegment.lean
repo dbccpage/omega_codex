@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeChildImmediate
-import computability.vpvnp.PairVertexImage
+import Computability.VPVNP.PairNodeChildImmediate
+import Computability.VPVNP.PairVertexImage
 
 /-!
 # The child-argument block in the final vertex image

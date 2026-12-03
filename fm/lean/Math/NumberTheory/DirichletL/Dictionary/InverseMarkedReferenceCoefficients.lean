@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.dictionary.InverseMarkedPadding
+import NumberTheory.DirichletL.Dictionary.InverseMarkedPadding
 
 namespace OAI
 

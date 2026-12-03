@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorCanonicalWorkerRows
-import computability.vpvnp.CompressorCanonicalWorkerFit
-import computability.vpvnp.CompressorPrefixLevelScale
+import Computability.VPVNP.CompressorCanonicalWorkerRows
+import Computability.VPVNP.CompressorCanonicalWorkerFit
+import Computability.VPVNP.CompressorPrefixLevelScale
 
 /-!
 # Canonical worker inputs on every reachable selection

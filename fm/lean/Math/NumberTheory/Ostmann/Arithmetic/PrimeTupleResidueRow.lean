@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GroupedPhaseFactorization
+import NumberTheory.Ostmann.Construction.GroupedPhaseFactorization
 
 namespace OAI
 

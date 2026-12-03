@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.LearningGroupingList
-import optimization.linear_programming.price_game.MarketContextMap
+import Optimization.LinearProgramming.PriceGame.LearningGroupingList
+import Optimization.LinearProgramming.PriceGame.MarketContextMap
 
 /-! Polynomial-time sorting without repeated keys. Every running accumulator uses at
 most the encoded sizes of the original list and its initial accumulator together. -/

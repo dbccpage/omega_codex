@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarResidentTaskFrame
-import computability.border_vnp.DiagonalCalendarCanonicalPaths
+import Computability.BorderVNP.DiagonalCalendarResidentTaskFrame
+import Computability.BorderVNP.DiagonalCalendarCanonicalPaths
 
 /-! # The true three task operands on every returning native geometry history -/
 

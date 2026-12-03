@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackGramPorts
+import Computability.VPVNP.RankQueryStackGramPorts
 
 /-! # Input bank and bounds for the physical weighted Gram interpreter -/
 

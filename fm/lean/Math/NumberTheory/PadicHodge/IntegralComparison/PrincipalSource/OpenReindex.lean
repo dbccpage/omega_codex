@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.AdditiveSections
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientProducts
-import number_theory.padic_hodge.integral_comparison.relative_cech.Intersections
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientProducts
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Intersections
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenRestriction
 
 /-! # Open Reindex -/
 

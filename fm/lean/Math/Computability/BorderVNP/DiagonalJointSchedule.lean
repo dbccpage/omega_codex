@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalScheduleGeometry
-import computability.border_vnp.DiagonalScheduleProgramBudget
-import computability.border_vnp.DiagonalScheduleMachineBudget
-import computability.border_vnp.DiagonalScheduleWorkBudget
-import computability.border_vnp.DiagonalScheduledSizes
-import computability.border_vnp.ParseBatchStretchScale
+import Computability.BorderVNP.DiagonalScheduleGeometry
+import Computability.BorderVNP.DiagonalScheduleProgramBudget
+import Computability.BorderVNP.DiagonalScheduleMachineBudget
+import Computability.BorderVNP.DiagonalScheduleWorkBudget
+import Computability.BorderVNP.DiagonalScheduledSizes
+import Computability.BorderVNP.ParseBatchStretchScale
 
 /-! # A simultaneous physical schedule for the border diagonal
 

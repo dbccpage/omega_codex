@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedRowMembership
-import computability.near_square_root.SynchronizedBoxRow
+import Computability.NearSquareRoot.SynchronizedRowMembership
+import Computability.NearSquareRoot.SynchronizedBoxRow
 
 /-! # Exact local cases of an emitted permutation slot -/
 

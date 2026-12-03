@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.SiegelBranchData
+import RepresentationTheory.Theta.Adelic.SiegelBranchData
 
 /-! # Intrinsic Archimedean Independence -/
 

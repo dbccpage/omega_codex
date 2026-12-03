@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedPaidCableStage
-import hierarchy.DescentSeedLinkFields
+import Hierarchy.DescentSeedPaidCableStage
+import Hierarchy.DescentSeedLinkFields
 
 namespace OAI
 /-! # Reached initial world and physical links for each chosen original ballot -/

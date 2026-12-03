@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.IntegralAlgebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FactorThroughConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.IntegralAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FactorThroughConstants
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Connected Reduced Constants -/

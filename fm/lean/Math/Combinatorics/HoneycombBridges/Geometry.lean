@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_bridges.Factorization
+import Combinatorics.HoneycombBridges.Factorization
 
 namespace OAI
 

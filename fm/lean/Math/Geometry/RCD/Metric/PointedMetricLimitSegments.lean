@@ -1,5 +1,5 @@
-import geometry.rcd.metric.PointedLiftDistances
-import geometry.rcd.transport.RadialGeodesic
+import Geometry.RCD.Metric.PointedLiftDistances
+import Geometry.RCD.Transport.RadialGeodesic
 
 namespace OAI
 

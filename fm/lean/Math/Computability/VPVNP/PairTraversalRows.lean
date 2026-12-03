@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalHistory
+import Computability.VPVNP.PairTraversalHistory
 
 /-!
 # Storing placement-fiber rows for the depth-first traversal

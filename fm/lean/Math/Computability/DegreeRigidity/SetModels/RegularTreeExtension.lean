@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RegularTreeRecovery
-import computability.degree_rigidity.set_models.InternalNameEvaluation
+import Computability.DegreeRigidity.SetModels.RegularTreeRecovery
+import Computability.DegreeRigidity.SetModels.InternalNameEvaluation
 
 namespace OAI
 

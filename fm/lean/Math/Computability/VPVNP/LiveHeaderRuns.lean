@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderScan
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.LiveHeaderScan
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # Sequential execution of the distributed index scan

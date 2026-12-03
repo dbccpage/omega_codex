@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.completion.Labels
-import linear_algebra.matrix_multiplication.duality.Information
+import LinearAlgebra.MatrixMultiplication.Completion.Labels
+import LinearAlgebra.MatrixMultiplication.Duality.Information
 
 namespace OAI
 

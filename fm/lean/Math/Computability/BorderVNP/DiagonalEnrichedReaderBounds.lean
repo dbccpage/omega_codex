@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalEnrichedAssignedBounds
-import computability.border_vnp.DiagonalChosenTallyCapacity
-import computability.border_vnp.PackedEnrichedTotalPayload
+import Computability.BorderVNP.DiagonalEnrichedAssignedBounds
+import Computability.BorderVNP.DiagonalChosenTallyCapacity
+import Computability.BorderVNP.PackedEnrichedTotalPayload
 
 /-! # Numerical residue-reader bounds for the actual public program's assigned paths -/
 

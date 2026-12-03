@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.FiniteRealChartIntersections
-import analysis.circle_domains.sobolev.CircleBranchEnergy
-import analysis.circle_domains.selection.FiniteLevelAssembly
+import Analysis.CircleDomains.Transfer.FiniteRealChartIntersections
+import Analysis.CircleDomains.Sobolev.CircleBranchEnergy
+import Analysis.CircleDomains.Selection.FiniteLevelAssembly
 
 namespace OAI
 

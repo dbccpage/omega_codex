@@ -1,4 +1,4 @@
-import analysis.tree_potential.TestNorm
+import Analysis.TreePotential.TestNorm
 
 namespace OAI
 

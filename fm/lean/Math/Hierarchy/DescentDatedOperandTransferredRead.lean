@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSampledOperandValues
-import hierarchy.DescentDatedOperandPhysicalRead
-import hierarchy.DescentDatedOperandHeaderPair
+import Hierarchy.DescentDatedSampledOperandValues
+import Hierarchy.DescentDatedOperandPhysicalRead
+import Hierarchy.DescentDatedOperandHeaderPair
 
 namespace OAI
 /-! # Match all five earlier signed-pitch families to the achieved resolver memory -/

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeDiscardedSum
+import Analysis.LipschitzHilbert.Estimates.AmplitudeDiscardedSum
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

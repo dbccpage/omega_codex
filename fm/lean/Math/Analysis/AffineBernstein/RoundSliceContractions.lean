@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.InverseTracePullback
-import analysis.affine_bernstein.RoundCofactorInverse
+import Analysis.AffineBernstein.InverseTracePullback
+import Analysis.AffineBernstein.RoundCofactorInverse
 
 namespace OAI
 

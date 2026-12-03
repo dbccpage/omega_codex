@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.LeafPeriods
-import number_theory.prime_packets.ScalingCovariance
+import NumberTheory.PrimePackets.LeafPeriods
+import NumberTheory.PrimePackets.ScalingCovariance
 
 namespace OAI
 

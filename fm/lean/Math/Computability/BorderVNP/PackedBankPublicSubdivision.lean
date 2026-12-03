@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankPublicNodes
-import computability.border_vnp.PackedSubdivisionCharges
-import computability.border_vnp.ShortenEpochRoundRecordTree
+import Computability.BorderVNP.PackedBankPublicNodes
+import Computability.BorderVNP.PackedSubdivisionCharges
+import Computability.BorderVNP.ShortenEpochRoundRecordTree
 
 /-! # Public records on a realized wire subdivision
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CascadeSeedCoupling
-import probability.ising_perceptron.NoiseTreeKeep
+import Probability.InvariantIsing.Fields.CascadeSeedCoupling
+import Probability.IsingPerceptron.NoiseTreeKeep
 
 namespace OAI
 

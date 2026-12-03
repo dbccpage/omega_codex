@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.MetropolisChoice
+import Combinatorics.MatchingCount.Sampling.MetropolisChoice
 
 namespace OAI
 

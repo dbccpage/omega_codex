@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeModel
-import algebraic_geometry.hodge_conjecture.cm_extraction.RationalThetaSeed
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RationalThetaSeed
 
 /-! # Hecke Seed -/
 

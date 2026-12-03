@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.Exactness
-import computability.quantum_factoring.BitEncoding
-import computability.quantum_factoring.PhasePreparation
+import Computability.QuantumFactoring.Exactness
+import Computability.QuantumFactoring.BitEncoding
+import Computability.QuantumFactoring.PhasePreparation
 
 namespace OAI
 

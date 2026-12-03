@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.QuantizedFieldPressure
-import probability.invariant_ising.fields.FieldQuantizerError
+import Probability.InvariantIsing.Arrays.QuantizedFieldPressure
+import Probability.InvariantIsing.Fields.FieldQuantizerError
 
 namespace OAI
 

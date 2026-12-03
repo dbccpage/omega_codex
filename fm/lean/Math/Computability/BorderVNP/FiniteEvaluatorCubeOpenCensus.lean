@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRoutingPrefix
-import computability.border_vnp.PackedBundleGroups
+import Computability.BorderVNP.PackedRoutingPrefix
+import Computability.BorderVNP.PackedBundleGroups
 
 /-! # The physical width of the private description prefix in each receiving cell -/
 

@@ -1,4 +1,4 @@
-import probability.fk_maps.RadialBridge
+import Probability.FKMaps.RadialBridge
 
 namespace OAI
 

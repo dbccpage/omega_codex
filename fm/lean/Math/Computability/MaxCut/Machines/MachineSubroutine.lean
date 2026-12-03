@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.MachineLookupCore
+import Computability.MaxCut.Machines.MachineLookupCore
 
 namespace OAI
 

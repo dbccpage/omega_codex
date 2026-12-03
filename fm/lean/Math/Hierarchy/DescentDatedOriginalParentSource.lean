@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOriginalParentRecord
-import hierarchy.DescentOrdinaryParentVenue
-import hierarchy.DescentOrdinaryParentTicketCompare
+import Hierarchy.DescentDatedOriginalParentRecord
+import Hierarchy.DescentOrdinaryParentVenue
+import Hierarchy.DescentOrdinaryParentTicketCompare
 
 namespace OAI
 /-! The original emitted tuple reaches the two actual normalized venues. -/

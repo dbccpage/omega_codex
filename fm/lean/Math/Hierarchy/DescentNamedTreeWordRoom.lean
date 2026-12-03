@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedResetOutput
-import hierarchy.DescentStemCoordinateBook
+import Hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentStemCoordinateBook
 
 namespace OAI
 /-! # Word room for the old host and both fallback coordinates on a named reset -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeightPoissonDyadic
-import number_theory.cubic_moment.estimates.HighPoissonLogSaving
+import NumberTheory.CubicMoment.Estimates.HeightPoissonDyadic
+import NumberTheory.CubicMoment.Estimates.HighPoissonLogSaving
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.UpperRootRebase
+import NumberTheory.DukePrimeDegree.Geometry.UpperRootRebase
 
 namespace OAI
 

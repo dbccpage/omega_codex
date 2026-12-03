@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.FormulaRanks
-import computability.vpvnp.NetworkKernel
+import Computability.MultitapeWeakETH.FormulaRanks
+import Computability.VPVNP.NetworkKernel
 import Mathlib.Logic.Equiv.Fin.Rotate
 
 /-! # A closed bit network for the width-three counting problem

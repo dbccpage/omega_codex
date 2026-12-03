@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_functions.FiniteSpectralIntegralAbelian
-import analysis.jiang_su.matrix_algebras.PositiveContinuousRepresentation
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionFunctions.FiniteSpectralIntegralAbelian
+import Analysis.JiangSu.MatrixAlgebras.PositiveContinuousRepresentation
 
 namespace OAI
 

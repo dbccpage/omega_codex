@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedRetainedTicket
-import hierarchy.DescentOriginalPacketTrunk
+import Hierarchy.DescentRecordedRetainedTicket
+import Hierarchy.DescentOriginalPacketTrunk
 
 namespace OAI
 /-! # Both retained correction sources on the named calendar reset -/

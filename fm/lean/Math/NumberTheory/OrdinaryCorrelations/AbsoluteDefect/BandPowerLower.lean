@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.ModOneCharacter
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ModOneCharacter
 
 namespace OAI
 

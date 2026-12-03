@@ -1,4 +1,4 @@
-import algebra.finitistic.tensor.BalancedTensor
+import Algebra.Finitistic.Tensor.BalancedTensor
 
 namespace OAI
 noncomputable section

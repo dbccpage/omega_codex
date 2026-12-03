@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge.Retract
-import algebraic_geometry.complex_multiplication.DiagonalAction
+import AlgebraicGeometry.ComplexMultiplication.Hodge.Retract
+import AlgebraicGeometry.ComplexMultiplication.DiagonalAction
 import Mathlib.Algebra.Module.TransferInstance
 import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 

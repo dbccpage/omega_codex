@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.HomogeneousDegreeExtension
-import computability.degree_rigidity.representation.AmbientExtensionBody
+import Computability.DegreeRigidity.Representation.HomogeneousDegreeExtension
+import Computability.DegreeRigidity.Representation.AmbientExtensionBody
 
 namespace OAI
 

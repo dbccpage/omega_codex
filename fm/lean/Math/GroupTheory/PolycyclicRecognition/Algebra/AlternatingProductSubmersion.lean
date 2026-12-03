@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AmplitudeWordRank
+import GroupTheory.PolycyclicRecognition.Algebra.AmplitudeWordRank
 
 namespace OAI
 

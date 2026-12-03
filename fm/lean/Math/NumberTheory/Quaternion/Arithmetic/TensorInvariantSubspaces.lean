@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.AdjointAssociativeDensity
+import NumberTheory.Quaternion.Arithmetic.AdjointAssociativeDensity
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Map
 

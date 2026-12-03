@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GordonCovariance
-import probability.invariant_ising.gaussian.GordonValueBound
+import Probability.InvariantIsing.Gaussian.GordonCovariance
+import Probability.InvariantIsing.Gaussian.GordonValueBound
 
 namespace OAI
 

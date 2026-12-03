@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.HomogeneousLinePowers
-import algebraic_geometry.abelian_moduli.reference_family.ChernClassOperations
-import representation_theory.theta.geometric.AbelianScheme
-import algebraic_geometry.abelian_variety.PowerCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.HomogeneousLinePowers
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernClassOperations
+import RepresentationTheory.Theta.Geometric.AbelianScheme
+import AlgebraicGeometry.AbelianVariety.PowerCohomology
 
 /-! # Homogeneous Chern Vanishing -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledResetChart
-import hierarchy.DescentMeasuredLaneRoom
-import hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentScheduledResetChart
+import Hierarchy.DescentMeasuredLaneRoom
+import Hierarchy.DescentTerminalChartScale
 
 namespace OAI
 /-! # The repacking dictionary at the measured Walsh and receiver pitches -/

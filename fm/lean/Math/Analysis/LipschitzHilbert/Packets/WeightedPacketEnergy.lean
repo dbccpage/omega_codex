@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.EnvelopeSynthesis
-import analysis.lipschitz_hilbert.estimates.TileLatticeEnvelope
+import Analysis.LipschitzHilbert.Estimates.EnvelopeSynthesis
+import Analysis.LipschitzHilbert.Estimates.TileLatticeEnvelope
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.radial.BRDecay
-import analysis.fourier.bochner_riesz.Multiplier
+import Analysis.Fourier.Radial.BRDecay
+import Analysis.Fourier.BochnerRiesz.Multiplier
 
 open OAI.Analysis.Fourier.Wave
 

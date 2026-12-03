@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.SliceDerivative
+import Analysis.PDE.Schauder.Calculus.SliceDerivative
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.TypeFromAffineRestrictions
-import algebraic_geometry.pel_moduli.integral_model.QuasicoherentPushforward
-import algebraic_geometry.pel_moduli.integral_model.projective.SectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FiberProjectivity
-import arithmetic_geometry.ordinary_locus.openness.PushforwardSections
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.TypeFromAffineRestrictions
+import AlgebraicGeometry.PELModuli.IntegralModel.QuasicoherentPushforward
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.SectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FiberProjectivity
+import ArithmeticGeometry.OrdinaryLocus.Openness.PushforwardSections
 
 /-! # Line Pushforward -/
 

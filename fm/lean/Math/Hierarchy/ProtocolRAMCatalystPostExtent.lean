@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarMarketFrame
-import hierarchy.ProtocolRAMCalendarPriced
+import Hierarchy.ProtocolRAMCalendarMarketFrame
+import Hierarchy.ProtocolRAMCalendarPriced
 
 namespace OAI
 /-! # The address above all post-snapshot tests, inspection and receipt columns -/

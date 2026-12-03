@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.ThinSphereExposure
-import probability.benjamini_schramm.IntrinsicFreshPath
+import Probability.BenjaminiSchramm.ThinSphereExposure
+import Probability.BenjaminiSchramm.IntrinsicFreshPath
 
 namespace OAI
 

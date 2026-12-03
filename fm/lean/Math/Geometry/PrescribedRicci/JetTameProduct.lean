@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.DiscreteInterpolation
-import geometry.prescribed_ricci.InterpolationExponents
-import geometry.prescribed_ricci.JetInterpolation
+import Geometry.PrescribedRicci.DiscreteInterpolation
+import Geometry.PrescribedRicci.InterpolationExponents
+import Geometry.PrescribedRicci.JetInterpolation
 
 namespace OAI
 

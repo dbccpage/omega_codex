@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.ConvolutionCost
-import linear_algebra.finite_fourier.OpenConvolutionPolynomial
-import linear_algebra.finite_fourier.IntegralLinearCompile
+import LinearAlgebra.FiniteFourier.ConvolutionCost
+import LinearAlgebra.FiniteFourier.OpenConvolutionPolynomial
+import LinearAlgebra.FiniteFourier.IntegralLinearCompile
 
 /-! # Filling the child gates of an integral open convolution
 

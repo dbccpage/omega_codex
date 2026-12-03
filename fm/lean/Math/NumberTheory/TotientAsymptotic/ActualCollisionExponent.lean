@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.ActualGridSlack
-import number_theory.totient_asymptotic.CollisionCoordinateEndpoint
+import NumberTheory.TotientAsymptotic.ActualGridSlack
+import NumberTheory.TotientAsymptotic.CollisionCoordinateEndpoint
 
 namespace OAI
 

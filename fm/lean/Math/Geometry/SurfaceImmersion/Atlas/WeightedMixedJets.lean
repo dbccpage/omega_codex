@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.MixedJetRegularity
-import geometry.surface_immersion.correction.WeightedPolynomialVariation
+import Geometry.SurfaceImmersion.Geometry.MixedJetRegularity
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialVariation
 
 namespace OAI
 

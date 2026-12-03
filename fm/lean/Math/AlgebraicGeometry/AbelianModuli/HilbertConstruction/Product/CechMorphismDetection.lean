@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.MorphismOver
-import algebraic_geometry.abelian_moduli.hilbert_construction.HomotopyBoundaryDetection
-import algebraic_geometry.quotients.finite_descent.GeometricProduct
-import algebraic_geometry.quotients.finite_descent.RingEquiv
-import algebraic_geometry.abelian_moduli.reference_family.affine.CoefficientUnitExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.MorphismOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HomotopyBoundaryDetection
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricProduct
+import AlgebraicGeometry.Quotients.FiniteDescent.RingEquiv
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.CoefficientUnitExactness
 
 /-! # Cech Morphism Detection -/
 

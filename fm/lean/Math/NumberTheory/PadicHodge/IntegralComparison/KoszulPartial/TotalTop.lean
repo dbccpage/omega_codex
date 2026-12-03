@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul_partial.TotalResidue
-import number_theory.padic_hodge.integral_comparison.exterior.PowerVanishing
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPartial.TotalResidue
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.PowerVanishing
 
 /-! # Total Top -/
 

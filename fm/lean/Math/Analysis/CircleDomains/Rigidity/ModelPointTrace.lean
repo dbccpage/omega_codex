@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.ModelProjectionFibers
-import analysis.circle_domains.selection.PointFiberConcentration
-import analysis.circle_domains.topology.QuotientCollarJordan
+import Analysis.CircleDomains.Transfer.ModelProjectionFibers
+import Analysis.CircleDomains.Selection.PointFiberConcentration
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
 
 namespace OAI
 

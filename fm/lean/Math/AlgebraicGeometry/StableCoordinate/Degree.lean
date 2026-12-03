@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.Definitions
+import AlgebraicGeometry.StableCoordinate.Definitions
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Algebra.MvPolynomial.NoZeroDivisors
 import Mathlib.Tactic

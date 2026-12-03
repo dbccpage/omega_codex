@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.Application
-import probability.benjamini_schramm.GeneralCriticalFiniteness
-import probability.benjamini_schramm.SusceptibilityLaw
+import Probability.BenjaminiSchramm.Application
+import Probability.BenjaminiSchramm.GeneralCriticalFiniteness
+import Probability.BenjaminiSchramm.SusceptibilityLaw
 
 namespace OAI
 

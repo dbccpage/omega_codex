@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.AmpleHilbert
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationHilbertSections
-import arithmetic_geometry.ordinary_locus.openness.FinitePushforward
-import arithmetic_geometry.ordinary_locus.openness.EventualPolynomialIdentity
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmpleHilbert
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationHilbertSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.FinitePushforward
+import ArithmeticGeometry.OrdinaryLocus.Openness.EventualPolynomialIdentity
 
 /-! # Multiplication Hilbert Polynomials -/
 

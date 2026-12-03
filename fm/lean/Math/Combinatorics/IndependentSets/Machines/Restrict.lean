@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.LengthLoop
-import combinatorics.independent_sets.machines.ValuePolynomial
+import Combinatorics.IndependentSets.Machines.LengthLoop
+import Combinatorics.IndependentSets.Machines.ValuePolynomial
 
 namespace OAI
 

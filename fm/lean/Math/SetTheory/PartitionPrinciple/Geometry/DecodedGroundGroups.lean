@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.DecodedFunctionGraphs
+import SetTheory.PartitionPrinciple.Definability.DecodedFunctionGraphs
 
 namespace OAI
 

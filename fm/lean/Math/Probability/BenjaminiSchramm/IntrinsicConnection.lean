@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.BallSnapshot
+import Probability.BenjaminiSchramm.BallSnapshot
 
 namespace OAI
 

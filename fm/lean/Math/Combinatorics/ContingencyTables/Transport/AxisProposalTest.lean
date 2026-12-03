@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.NatListEquality
-import combinatorics.contingency_tables.dense.DenseAxisWordProgram
+import Combinatorics.ContingencyTables.Machines.NatListEquality
+import Combinatorics.ContingencyTables.Dense.DenseAxisWordProgram
 
 namespace OAI
 

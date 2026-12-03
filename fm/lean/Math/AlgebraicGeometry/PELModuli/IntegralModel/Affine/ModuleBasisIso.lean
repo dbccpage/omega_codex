@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.AffineSectionIs
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineSectionIs
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 
 /-! # Module Basis Iso -/
 

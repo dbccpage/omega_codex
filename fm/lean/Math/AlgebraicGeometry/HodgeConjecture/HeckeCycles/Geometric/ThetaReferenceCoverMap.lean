@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaLinearPrincipal
-import representation_theory.theta.geometric.Geometry
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceCover
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverDerivative
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverSmooth
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaLinearPrincipal
+import RepresentationTheory.Theta.Geometric.Geometry
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceCover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverDerivative
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverSmooth
 
 /-! # Theta Reference Cover Map -/
 

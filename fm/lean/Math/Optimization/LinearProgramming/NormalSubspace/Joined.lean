@@ -1,7 +1,7 @@
-import optimization.linear_programming.normal_subspace.Boot
-import optimization.linear_programming.normal_subspace.FiniteRun
-import optimization.linear_programming.recovery.SubspaceBounds
-import optimization.linear_programming.recovery.SubspaceAccess
+import Optimization.LinearProgramming.NormalSubspace.Boot
+import Optimization.LinearProgramming.NormalSubspace.FiniteRun
+import Optimization.LinearProgramming.Recovery.SubspaceBounds
+import Optimization.LinearProgramming.Recovery.SubspaceAccess
 
 /-! Use the initialized minor service and the finite price learner on the same
 physical machine, and account for the initialization, restarts and final read. -/

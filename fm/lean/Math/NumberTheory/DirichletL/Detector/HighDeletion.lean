@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighSeries
+import NumberTheory.DirichletL.Detector.HighSeries
 
 namespace OAI
 

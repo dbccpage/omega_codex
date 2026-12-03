@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.RegularLineBundle
-import algebraic_geometry.divisor_class.chern.regular.CocyclePullback
+import AlgebraicGeometry.DivisorClass.Chern.Projective.RegularLineBundle
+import AlgebraicGeometry.DivisorClass.Chern.Regular.CocyclePullback
 
 /-! # Generating Line Bundle -/
 

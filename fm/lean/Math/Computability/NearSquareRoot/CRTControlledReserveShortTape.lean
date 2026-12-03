@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionDescriptor
-import computability.integer_multiplication.staff.Nat
+import Computability.NearSquareRoot.CRTPositionDescriptor
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # Preparing two short matchings on the unary position table
 

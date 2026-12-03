@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSmallIso
-import number_theory.padic_hodge.integral_comparison.crystalline_principal.IsoOpens
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSmallIso
+import NumberTheory.PadicHodge.IntegralComparison.CrystallinePrincipal.IsoOpens
 
 /-! # Principal Family Iso -/
 

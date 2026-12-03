@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.LatticeTranslation
-import representation_theory.theta.geometric.UnitaryAutomorphyRigidity
+import RepresentationTheory.Theta.Geometric.Dual.LatticeTranslation
+import RepresentationTheory.Theta.Geometric.UnitaryAutomorphyRigidity
 
 /-! # Hermitian Translation Character -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.Colimits
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.Colimits
 import Mathlib.Algebra.Category.ModuleCat.Adjunctions
 import Mathlib.CategoryTheory.ShrinkYoneda
 import Mathlib.Topology.Sheaves.Flasque

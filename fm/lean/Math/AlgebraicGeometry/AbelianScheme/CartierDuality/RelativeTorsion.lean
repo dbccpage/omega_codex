@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafTorsionMaps
-import algebraic_geometry.picard.homomorphisms.UnbundledGeometricKernel
-import algebraic_geometry.picard.homomorphisms.UnbundledDualGroupComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafTorsionMaps
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGeometricKernel
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualGroupComparison
 
 /-! # Relative Torsion -/
 

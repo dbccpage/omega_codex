@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.transform.MetaplecticHeight
-import number_theory.cubic_gram.Mobius
-import number_theory.cubic_moment.estimates.ShortMoebiusFinite
-import number_theory.cubic_gram.CubicOperator
+import NumberTheory.CubicMoment.Transform.MetaplecticHeight
+import NumberTheory.CubicGram.Mobius
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusFinite
+import NumberTheory.CubicGram.CubicOperator
 
 namespace OAI
 

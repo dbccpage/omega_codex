@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.necessity.FreezeJ
-import geometry.ball_packing.necessity.SchauderBounds
+import Geometry.BallPacking.Necessity.FreezeJ
+import Geometry.BallPacking.Necessity.SchauderBounds
 
 namespace OAI
 

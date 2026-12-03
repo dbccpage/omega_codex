@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.NuclearPromise
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.NuclearPromise
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.PrincipalLaws
-import algebraic_geometry.divisors.line_bundles.geometric.FactoredResidue
+import AlgebraicGeometry.Divisors.LineBundles.Support.PrincipalLaws
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.FactoredResidue
 
 /-! # Principal Quotients -/
 

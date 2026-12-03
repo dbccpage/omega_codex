@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityProjectorLogAverage
-import probability.invariant_ising.cavity.CavityPhysicalProjectorIncrement
-import probability.invariant_ising.cavity.CavityOrientedProjectors
+import Probability.InvariantIsing.Cavity.CavityProjectorLogAverage
+import Probability.InvariantIsing.Cavity.CavityPhysicalProjectorIncrement
+import Probability.InvariantIsing.Cavity.CavityOrientedProjectors
 
 namespace OAI
 

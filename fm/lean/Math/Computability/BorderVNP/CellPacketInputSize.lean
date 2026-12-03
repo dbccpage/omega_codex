@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectoryInputSize
-import computability.border_vnp.CellPacketFields
+import Computability.BorderVNP.CellDirectoryInputSize
+import Computability.BorderVNP.CellPacketFields
 
 /-! # Physical length of a typed sparse cell packet
 

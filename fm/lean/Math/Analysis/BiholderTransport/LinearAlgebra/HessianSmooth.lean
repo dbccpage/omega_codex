@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.TransverseConcavity
-import analysis.biholder_transport.cost_geometry.CostSmooth
-import analysis.biholder_transport.regularity.ContDiffUncurryIterated
+import Analysis.BiholderTransport.LinearAlgebra.TransverseConcavity
+import Analysis.BiholderTransport.CostGeometry.CostSmooth
+import Analysis.BiholderTransport.Regularity.ContDiffUncurryIterated
 
 namespace OAI
 

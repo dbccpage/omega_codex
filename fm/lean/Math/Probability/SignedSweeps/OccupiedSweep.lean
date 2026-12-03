@@ -1,6 +1,6 @@
-import probability.signed_sweeps.HoleCount
-import probability.signed_sweeps.OccupiedTrace
-import probability.signed_sweeps.SweepCoefficients
+import Probability.SignedSweeps.HoleCount
+import Probability.SignedSweeps.OccupiedTrace
+import Probability.SignedSweeps.SweepCoefficients
 
 namespace OAI
 

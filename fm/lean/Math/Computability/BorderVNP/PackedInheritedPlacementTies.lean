@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedPlacement
-import computability.border_vnp.PackedBankInheritedValue
+import Computability.BorderVNP.PackedInheritedPlacement
+import Computability.BorderVNP.PackedBankInheritedValue
 
 /-! # Final compressed incidence ties in the owning cell
 

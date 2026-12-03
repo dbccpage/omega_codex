@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaZeroObservable
-import number_theory.cubic_moment.theta.CubicThetaRadialTent
-import number_theory.cubic_moment.estimates.MellinSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaZeroObservable
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialTent
+import NumberTheory.CubicMoment.Estimates.MellinSmooth
 
 namespace OAI
 

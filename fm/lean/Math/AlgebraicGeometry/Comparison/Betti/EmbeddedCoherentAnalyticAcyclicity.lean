@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.closed.AnalytificationCechAcyclicity
-import algebraic_geometry.comparison.betti.EmbeddedCoherentCech
+import AlgebraicGeometry.Comparison.Betti.Closed.AnalytificationCechAcyclicity
+import AlgebraicGeometry.Comparison.Betti.EmbeddedCoherentCech
 
 /-! # Embedded Coherent Analytic Acyclicity -/
 

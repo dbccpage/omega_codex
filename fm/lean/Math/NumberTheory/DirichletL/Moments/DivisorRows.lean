@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DivisorRectangle
+import NumberTheory.DirichletL.Moments.DivisorRectangle
 
 namespace OAI
 

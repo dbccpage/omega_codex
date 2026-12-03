@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPolynomialEntropyBound
+import Probability.InvariantIsing.Haar.HaarPolynomialEntropyBound
 
 namespace OAI
 

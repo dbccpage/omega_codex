@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.PrefixCosts
-import combinatorics.edit_approximation.geometry.WideActions
-import combinatorics.edit_approximation.geometry.SourcePrefixes
+import Combinatorics.EditApproximation.Geometry.PrefixCosts
+import Combinatorics.EditApproximation.Geometry.WideActions
+import Combinatorics.EditApproximation.Geometry.SourcePrefixes
 
 namespace OAI
 

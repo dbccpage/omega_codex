@@ -1,4 +1,4 @@
-import analysis.modular_theory.WeightGram
+import Analysis.ModularTheory.WeightGram
 
 namespace OAI
 

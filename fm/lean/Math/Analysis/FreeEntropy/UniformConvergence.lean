@@ -1,4 +1,4 @@
-import analysis.free_entropy.MicrostatesHeat
+import Analysis.FreeEntropy.MicrostatesHeat
 
 namespace OAI
 

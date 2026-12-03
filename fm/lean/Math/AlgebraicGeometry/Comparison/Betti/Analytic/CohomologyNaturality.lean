@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.derived.AnalytificationConstants
-import algebraic_geometry.comparison.betti.derived.AnalyticNaturality
-import algebraic_geometry.comparison.betti.ShiftedHomSquare
-import algebraic_geometry.comparison.betti.analytic.Naturality
+import AlgebraicGeometry.Comparison.Betti.Derived.AnalytificationConstants
+import AlgebraicGeometry.Comparison.Betti.Derived.AnalyticNaturality
+import AlgebraicGeometry.Comparison.Betti.ShiftedHomSquare
+import AlgebraicGeometry.Comparison.Betti.Analytic.Naturality
 
 /-! # Cohomology Naturality -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.PoincareCechData
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.RigidifiedLineObjectDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.LineOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.PoincareCechData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.RigidifiedLineObjectDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.LineOpenLocality
 
 /-! # Poincare Line Object -/
 

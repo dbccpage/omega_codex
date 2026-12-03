@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.BfsParent
+import Combinatorics.Ramsey.CycleClique.Construction.BfsParent
 
 namespace OAI
 

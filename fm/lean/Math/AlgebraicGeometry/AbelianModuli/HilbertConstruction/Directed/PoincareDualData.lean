@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.directed.PoincareLineObject
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.PoincareSecondZero
-import algebraic_geometry.abelian_moduli.reference_family.DescendedPicardCoverBijection
-import algebraic_geometry.abelian_moduli.reference_family.DescendedPicardOrigin
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Directed.PoincareLineObject
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.PoincareSecondZero
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DescendedPicardCoverBijection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DescendedPicardOrigin
 
 /-! # Poincare Dual Data -/
 

@@ -1,6 +1,6 @@
-import three_flat.ram.TickReadIdentifiers
-import three_flat.ram.TickPhase
-import three_flat.ram.TickDispatch
+import ThreeFlat.RAM.TickReadIdentifiers
+import ThreeFlat.RAM.TickPhase
+import ThreeFlat.RAM.TickDispatch
 
 namespace OAI
 /-! # A relocatable native prefix for the seven phases of a tick -/

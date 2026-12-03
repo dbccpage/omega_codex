@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteProcessorFrames
-import computability.border_vnp.FiniteProcessorWeightContraction
-import computability.border_vnp.TeamContractionPhysical
+import Computability.BorderVNP.FiniteProcessorFrames
+import Computability.BorderVNP.FiniteProcessorWeightContraction
+import Computability.BorderVNP.TeamContractionPhysical
 
 /-! # Reindexing the actual field processor leaves by adaptive native RAM paths -/
 

@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeWindow
-import number_theory.ordinary_correlations.absolute_defect.E
-import number_theory.ordinary_correlations.absolute_defect.PrimeLogReciprocalBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeWindow
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.E
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeLogReciprocalBound
 
 namespace OAI
 

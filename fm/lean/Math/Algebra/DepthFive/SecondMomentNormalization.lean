@@ -1,5 +1,5 @@
-import algebra.depth_five.SecondMomentPairing
-import algebra.depth_five.LocalMomentWeights
+import Algebra.DepthFive.SecondMomentPairing
+import Algebra.DepthFive.LocalMomentWeights
 
 namespace OAI
 

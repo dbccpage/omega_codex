@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPointFieldParameter
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPointFieldParameter
 
 namespace OAI
 

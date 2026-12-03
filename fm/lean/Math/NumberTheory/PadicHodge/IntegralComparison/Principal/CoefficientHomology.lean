@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.AmbientCechCoefficient
-import number_theory.padic_hodge.integral_comparison.relative.ExtensionCoefficient
-import number_theory.padic_hodge.integral_comparison.cech.RefinementCoefficientTotal
-import number_theory.padic_hodge.integral_comparison.functor.HomologySquare
+import NumberTheory.PadicHodge.IntegralComparison.AmbientCechCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ExtensionCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementCoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologySquare
 
 /-! # Coefficient Homology -/
 

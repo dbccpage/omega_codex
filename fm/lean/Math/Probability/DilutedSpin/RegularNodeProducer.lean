@@ -1,4 +1,4 @@
-import probability.diluted_spin.RegularNodeEstimates
+import Probability.DilutedSpin.RegularNodeEstimates
 
 namespace OAI
 

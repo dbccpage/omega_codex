@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.TensorProduct.Pi
-import combinatorics.progressions.estimates.RealifiedMultidegree
+import Combinatorics.Progressions.Estimates.RealifiedMultidegree
 
 namespace OAI
 

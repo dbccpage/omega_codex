@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceParentReferenceEvents
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceProperties
+import Analysis.LipschitzHilbert.Trees.SourceParentReferenceEvents
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceProperties
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinMonomials
-import probability.sk_barriers.calculus.ParameterBilinear
-import probability.sk_barriers.calculus.ParameterFiniteLog
-import probability.sk_barriers.calculus.ParameterRecursion
-import probability.sk_barriers.hierarchy.CascadeBlockLaw
+import Probability.SKBarriers.SpinGlass.SpinMonomials
+import Probability.SKBarriers.Calculus.ParameterBilinear
+import Probability.SKBarriers.Calculus.ParameterFiniteLog
+import Probability.SKBarriers.Calculus.ParameterRecursion
+import Probability.SKBarriers.Hierarchy.CascadeBlockLaw
 
 namespace OAI
 

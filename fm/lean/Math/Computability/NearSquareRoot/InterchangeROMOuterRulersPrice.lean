@@ -1,9 +1,9 @@
-import computability.near_square_root.InterchangeROMOuterRulers
-import computability.near_square_root.InterchangeROMBankRulers
-import computability.near_square_root.InterchangeROMBankReindex
-import computability.near_square_root.InterchangeROMRecursionThick
-import computability.near_square_root.InterchangeROMOuterGeometry
-import computability.near_square_root.PhysicalWalshRelease
+import Computability.NearSquareRoot.InterchangeROMOuterRulers
+import Computability.NearSquareRoot.InterchangeROMBankRulers
+import Computability.NearSquareRoot.InterchangeROMBankReindex
+import Computability.NearSquareRoot.InterchangeROMRecursionThick
+import Computability.NearSquareRoot.InterchangeROMOuterGeometry
+import Computability.NearSquareRoot.PhysicalWalshRelease
 
 /-! # Native accounting for the center bank's emitted wiring -/
 

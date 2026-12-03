@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.UniformFlag
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.Elimination.UniformFlag
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! A fixed RAM loop clears the active-column flags and preserves all other arrays. -/
 namespace OAI

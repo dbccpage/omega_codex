@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.polarization.TrivialitySieve
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Functor
+import AlgebraicGeometry.FormalGeometry.Completion.Polarization.TrivialitySieve
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Functor
 
 /-! # Group Condition -/
 

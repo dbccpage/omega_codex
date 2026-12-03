@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PacketPolynomialLoss
-import measure_theory.falconer.estimates.SampledRowCardinality
+import MeasureTheory.Falconer.Estimates.PacketPolynomialLoss
+import MeasureTheory.Falconer.Estimates.SampledRowCardinality
 
 namespace OAI
 

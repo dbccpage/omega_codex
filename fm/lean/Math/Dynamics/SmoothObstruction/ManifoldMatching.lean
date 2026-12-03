@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.NonlinearMatching
+import Dynamics.SmoothObstruction.NonlinearMatching
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.RootPrefixCountableInformation
-import number_theory.duke_prime_degree.entropy.InfiniteFutureStationarity
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixCountableInformation
+import NumberTheory.DukePrimeDegree.Entropy.InfiniteFutureStationarity
 
 namespace OAI
 

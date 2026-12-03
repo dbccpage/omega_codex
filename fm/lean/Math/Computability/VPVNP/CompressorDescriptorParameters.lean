@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorFormulaRow
-import computability.vpvnp.CompressorRecordsCursorParameterBounds
-import computability.vpvnp.CompressorRecordsLevelFields
+import Computability.VPVNP.CompressorFormulaRow
+import Computability.VPVNP.CompressorRecordsCursorParameterBounds
+import Computability.VPVNP.CompressorRecordsLevelFields
 
 /-!
 # Computing the cursor input frame in the tight descriptor layout

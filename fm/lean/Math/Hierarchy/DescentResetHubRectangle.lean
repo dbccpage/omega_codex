@@ -1,4 +1,4 @@
-import hierarchy.DescentResetHubBits
+import Hierarchy.DescentResetHubBits
 
 namespace OAI
 /-! # Fixed-width reset host compaction and the actual chronological chooser -/

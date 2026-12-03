@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ConjugatedWordAlgebra
-import analysis.commutator.FreeMoments
+import Analysis.Commutator.ConjugatedWordAlgebra
+import Analysis.Commutator.FreeMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.HodgeLayer
-import number_theory.padic_hodge.geometric_comparison.ExtendShort
-import number_theory.padic_hodge.geometric_comparison.TriangleFinitenessFinite
+import AlgebraicGeometry.Crystalline.Cohomology.HodgeLayer
+import NumberTheory.PadicHodge.GeometricComparison.ExtendShort
+import NumberTheory.PadicHodge.GeometricComparison.TriangleFinitenessFinite
 import Mathlib.Algebra.Homology.DerivedCategory.ShortExact
 
 /-! # Connective Hypercohomology -/

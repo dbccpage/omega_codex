@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QHighEquation
+import Geometry.IsometricImmersion.Darboux.QHighEquation
 
 namespace OAI
 

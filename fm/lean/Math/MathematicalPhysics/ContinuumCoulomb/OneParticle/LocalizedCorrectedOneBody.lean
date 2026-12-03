@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedOneBody
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedCountertermMatrix
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedOneBody
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedCountertermMatrix
 
 namespace OAI
 

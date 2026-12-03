@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataPacketGram
-import analysis.lipschitz_hilbert.packets.PacketDataInteractionGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataPacketGram
+import Analysis.LipschitzHilbert.Packets.PacketDataInteractionGeometry
 
 namespace OAI
 

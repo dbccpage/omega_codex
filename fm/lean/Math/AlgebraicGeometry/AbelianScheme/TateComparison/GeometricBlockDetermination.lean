@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FramedPreimageDecomposition
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricCompositeDetermination
+import AlgebraicGeometry.AbelianScheme.TateComparison.FramedPreimageDecomposition
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricCompositeDetermination
 
 /-! # Geometric Block Determination -/
 

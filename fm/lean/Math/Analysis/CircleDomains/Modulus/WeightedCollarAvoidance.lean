@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.WeightedOneEndedLevelTolls
-import analysis.circle_domains.modulus.WeightedTwoEndedLevelTolls
-import analysis.circle_domains.selection.ExclusionTolls
+import Analysis.CircleDomains.Modulus.WeightedOneEndedLevelTolls
+import Analysis.CircleDomains.Modulus.WeightedTwoEndedLevelTolls
+import Analysis.CircleDomains.Selection.ExclusionTolls
 
 namespace OAI
 

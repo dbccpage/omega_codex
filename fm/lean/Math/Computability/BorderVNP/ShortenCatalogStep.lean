@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenCatalogBounds
+import Computability.BorderVNP.ShortenCatalogBounds
 
 /-!
 # Preparing the next shortening round

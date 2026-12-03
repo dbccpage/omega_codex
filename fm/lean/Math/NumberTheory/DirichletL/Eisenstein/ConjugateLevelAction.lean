@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.row_completion.ThetaNonvanishing
-import number_theory.dirichlet_l.eisenstein.CuspResidues
+import NumberTheory.DirichletL.RowCompletion.ThetaNonvanishing
+import NumberTheory.DirichletL.Eisenstein.CuspResidues
 
 namespace OAI
 

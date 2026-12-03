@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RegularizationClasses
+import MeasureTheory.Falconer.Estimates.RegularizationClasses
 import Mathlib.Data.Finset.Max
 import Mathlib.Tactic.FieldSimp
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageFubini
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageMean
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageFubini
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageMean
 
 namespace OAI
 

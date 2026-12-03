@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.residue.Scalar
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Residue.Scalar
 
 /-! # Residue Scalar -/
 

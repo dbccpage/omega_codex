@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularShortUnsplitTuple
-import number_theory.cubic_moment.angular.AngularBalancedWeightedNeighborhood
+import NumberTheory.CubicMoment.Angular.AngularShortUnsplitTuple
+import NumberTheory.CubicMoment.Angular.AngularBalancedWeightedNeighborhood
 
 namespace OAI
 

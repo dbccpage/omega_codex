@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.integral_affine.FormCoherence
-import number_theory.padic_hodge.geometric_comparison.integral_first.ThreeCoordinateForms
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.FormCoherence
+import NumberTheory.PadicHodge.GeometricComparison.IntegralFirst.ThreeCoordinateForms
 
 /-! # First Three Coherence -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FiniteParametrix
+import Geometry.SurfaceImmersion.Geometry.FiniteParametrix
 
 namespace OAI
 

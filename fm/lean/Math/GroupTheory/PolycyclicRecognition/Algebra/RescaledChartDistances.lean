@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.GradedFlowLimit
-import group_theory.polycyclic_recognition.analysis.RescaledMetricSmallness
+import GroupTheory.PolycyclicRecognition.Geometry.GradedFlowLimit
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledMetricSmallness
 import Mathlib.Topology.MetricSpace.IsometricSMul
 
 namespace OAI

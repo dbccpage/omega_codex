@@ -1,5 +1,5 @@
-import computability.quantum_factoring.BooleanNetworkFurther
-import linear_algebra.spectral_books.SignedWitness
+import Computability.QuantumFactoring.BooleanNetworkFurther
+import LinearAlgebra.SpectralBooks.SignedWitness
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 /-! # Signed polynomial-size verifier circuits for the universal witness

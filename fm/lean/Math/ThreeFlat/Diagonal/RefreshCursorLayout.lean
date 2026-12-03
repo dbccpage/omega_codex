@@ -1,7 +1,7 @@
-import three_flat.diagonal.NavigationDirectory
-import three_flat.diagonal.RefreshArchiveLayout
-import three_flat.diagonal.RefreshPreparationImage
-import three_flat.ram.HeaderScanLayout
+import ThreeFlat.Diagonal.NavigationDirectory
+import ThreeFlat.Diagonal.RefreshArchiveLayout
+import ThreeFlat.Diagonal.RefreshPreparationImage
+import ThreeFlat.RAM.HeaderScanLayout
 
 namespace OAI
 /-! # The chronological allocator instantiates both refresh span certificates -/

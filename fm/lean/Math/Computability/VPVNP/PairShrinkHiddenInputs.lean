@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenGuess
-import computability.vpvnp.CompressorRegisterSetupTrace
+import Computability.VPVNP.PairShrinkHiddenGuess
+import Computability.VPVNP.CompressorRegisterSetupTrace
 
 /-!
 # Loading the published addresses used by the absorbed-field scan

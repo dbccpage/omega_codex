@@ -1,4 +1,4 @@
-import probability.gamma_passage.SurvivalQuantile
+import Probability.GammaPassage.SurvivalQuantile
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Instances.Int
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TwoBandCount
-import number_theory.totient_asymptotic.RegularValueCount
+import NumberTheory.TotientAsymptotic.TwoBandCount
+import NumberTheory.TotientAsymptotic.RegularValueCount
 
 namespace OAI
 

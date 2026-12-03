@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ScheduledInputPhase
+import NumberTheory.Ostmann.Construction.ScheduledInputPhase
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.complex_points.analytic.Affine
-import algebraic_geometry.complex_points.analytic.FiniteTypeAffineTopology
-import algebraic_geometry.complex_points.analytic.SmoothAffineCharts
-import algebraic_geometry.complex_points.analytic.OpenImmersion
-import algebraic_geometry.foundations.scheme.SmoothDomainDimension
-import algebraic_geometry.foundations.scheme.PresentationDimension
+import AlgebraicGeometry.ComplexPoints.Analytic.Affine
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeAffineTopology
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineCharts
+import AlgebraicGeometry.ComplexPoints.Analytic.OpenImmersion
+import AlgebraicGeometry.Foundations.Scheme.SmoothDomainDimension
+import AlgebraicGeometry.Foundations.Scheme.PresentationDimension
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 

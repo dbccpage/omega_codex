@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeBalance
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeBalance
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakOperator
 
 namespace OAI
 

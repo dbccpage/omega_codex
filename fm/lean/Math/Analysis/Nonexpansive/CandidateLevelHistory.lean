@@ -1,7 +1,7 @@
-import analysis.nonexpansive.CandidateLevel
-import analysis.nonexpansive.ParentReturnHistory
-import analysis.nonexpansive.FinitePrefixEmbedding
-import analysis.nonexpansive.ListRunPrefix
+import Analysis.Nonexpansive.CandidateLevel
+import Analysis.Nonexpansive.ParentReturnHistory
+import Analysis.Nonexpansive.FinitePrefixEmbedding
+import Analysis.Nonexpansive.ListRunPrefix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenSections
 
 /-! # Base Open Module Tower -/
 

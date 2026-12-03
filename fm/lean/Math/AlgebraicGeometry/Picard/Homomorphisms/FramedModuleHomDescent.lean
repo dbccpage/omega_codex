@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDescentFrames
-import algebraic_geometry.picard.homomorphisms.FramedDescentMorphisms
-import algebraic_geometry.picard.homomorphisms.UnitEndDescent
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDescentFrames
+import AlgebraicGeometry.Picard.Homomorphisms.FramedDescentMorphisms
+import AlgebraicGeometry.Picard.Homomorphisms.UnitEndDescent
 
 /-! # Framed Module Hom Descent -/
 

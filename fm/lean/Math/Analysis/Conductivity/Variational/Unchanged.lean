@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CompactDepthReductionTwo
+import Analysis.Conductivity.Variational.CompactDepthReductionTwo
 
 namespace OAI
 

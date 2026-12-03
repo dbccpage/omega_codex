@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.RegularityDefectPartition
+import NumberTheory.Jacobsthal.Partitions.RegularityDefectPartition
 
 namespace OAI
 

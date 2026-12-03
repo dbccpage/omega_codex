@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.AttachedWitnessCatalog
-import number_theory.two_point.bounds.NumericalWitnessEncoding
+import NumberTheory.TwoPoint.Walks.AttachedWitnessCatalog
+import NumberTheory.TwoPoint.Bounds.NumericalWitnessEncoding
 
 namespace OAI
 

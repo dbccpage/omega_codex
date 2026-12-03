@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.LocalizedConormalResidue
-import number_theory.padic_hodge.integral_comparison.exterior.KaehlerBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.LocalizedConormalResidue
+import NumberTheory.PadicHodge.IntegralComparison.Exterior.KaehlerBaseChange
 
 /-! # Localized Ambient Exterior Restriction -/
 

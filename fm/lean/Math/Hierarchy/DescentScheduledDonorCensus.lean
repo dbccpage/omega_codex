@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedReadUnique
-import hierarchy.DescentScheduledRangeInput
-import hierarchy.DescentRetainedRoleOccupancy
-import hierarchy.DescentArchivePaddedNodes
+import Hierarchy.DescentPackedReadUnique
+import Hierarchy.DescentScheduledRangeInput
+import Hierarchy.DescentRetainedRoleOccupancy
+import Hierarchy.DescentArchivePaddedNodes
 
 namespace OAI
 /-! # The full original local-node census in a paid remixed primary -/

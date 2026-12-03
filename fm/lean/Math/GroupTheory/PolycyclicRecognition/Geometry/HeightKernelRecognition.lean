@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RationalRecognitionEndgame
-import group_theory.polycyclic_recognition.geometry.HeightKernelVirtualSolvable
-import group_theory.polycyclic_recognition.finiteness.FiniteIndexFiniteness
+import GroupTheory.PolycyclicRecognition.Algebra.RationalRecognitionEndgame
+import GroupTheory.PolycyclicRecognition.Geometry.HeightKernelVirtualSolvable
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIndexFiniteness
 
 namespace OAI
 

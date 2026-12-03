@@ -1,9 +1,9 @@
-import three_flat.diagonal.TraceReceiverNodeCopy
-import three_flat.diagonal.TraceArchiveExtent
-import three_flat.diagonal.PhysicalBlockLength
-import three_flat.diagonal.PhysicalBlockTreeSize
-import three_flat.diagonal.ProgramDirectory
-import hierarchy.TraceRecordScale
+import ThreeFlat.Diagonal.TraceReceiverNodeCopy
+import ThreeFlat.Diagonal.TraceArchiveExtent
+import ThreeFlat.Diagonal.PhysicalBlockLength
+import ThreeFlat.Diagonal.PhysicalBlockTreeSize
+import ThreeFlat.Diagonal.ProgramDirectory
+import Hierarchy.TraceRecordScale
 
 namespace OAI
 /-! # All S44 words in a selected receiver history fit the startup clock -/

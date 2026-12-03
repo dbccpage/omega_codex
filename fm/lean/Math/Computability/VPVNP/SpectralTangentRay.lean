@@ -1,5 +1,5 @@
-import computability.vpvnp.SpectralTangent
-import computability.vpvnp.FractionalGeodesic
+import Computability.VPVNP.SpectralTangent
+import Computability.VPVNP.FractionalGeodesic
 import Mathlib.Tactic.FieldSimp
 
 /-!

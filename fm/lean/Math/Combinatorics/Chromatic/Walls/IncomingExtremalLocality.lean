@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.PolynomialIncomingPerturbation
-import combinatorics.chromatic.graded_algebra.RootSectionHalfspace
+import Combinatorics.Chromatic.Walls.PolynomialIncomingPerturbation
+import Combinatorics.Chromatic.GradedAlgebra.RootSectionHalfspace
 
 namespace OAI
 

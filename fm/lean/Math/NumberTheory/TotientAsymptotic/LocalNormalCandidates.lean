@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LocalHeadDiscard
+import NumberTheory.TotientAsymptotic.LocalHeadDiscard
 
 namespace OAI
 

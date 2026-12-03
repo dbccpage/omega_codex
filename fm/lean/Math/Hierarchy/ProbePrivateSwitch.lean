@@ -1,5 +1,5 @@
-import hierarchy.ProbeSiteAddress
-import hierarchy.TaggedShorterZero
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.TaggedShorterZero
 
 namespace OAI
 /-! # Ordinary scale-zero switches on the actual free links of the core -/

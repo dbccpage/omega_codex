@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.TensorPower
-import algebraic_geometry.quotients.finite_descent.LineBundleDual
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPower
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleDual
 
 /-! # Picard Powers Add -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.Equation
-import analysis.pde.nonlinear.BanachBootstrap
+import Analysis.PDE.Dirichlet.Fourth.Equation
+import Analysis.PDE.Nonlinear.BanachBootstrap
 
 /-! Fourth-order Hölder regularity obtained from the equation, without a
 fifth derivative or an assumed fourth-order Hölder bound. -/

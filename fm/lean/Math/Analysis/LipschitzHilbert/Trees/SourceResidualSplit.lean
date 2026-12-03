@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualSquare
-import analysis.lipschitz_hilbert.trees.SourceResidualMask
+import Analysis.LipschitzHilbert.Trees.SourceResidualSquare
+import Analysis.LipschitzHilbert.Trees.SourceResidualMask
 
 namespace OAI
 

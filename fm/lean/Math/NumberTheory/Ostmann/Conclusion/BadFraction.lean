@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.BadArrangementCount
+import NumberTheory.Ostmann.Conclusion.BadArrangementCount
 
 namespace OAI
 

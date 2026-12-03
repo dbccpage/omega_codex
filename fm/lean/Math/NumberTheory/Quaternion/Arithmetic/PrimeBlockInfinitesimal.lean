@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.LocalProductTangent
-import number_theory.quaternion.arithmetic.PrimeBlockLocalTangent
-import number_theory.quaternion.arithmetic.SimpleLie
-import number_theory.quaternion.arithmetic.LocalAlgebraicLieSimplicity
+import NumberTheory.Quaternion.Arithmetic.LocalProductTangent
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockLocalTangent
+import NumberTheory.Quaternion.Arithmetic.SimpleLie
+import NumberTheory.Quaternion.Arithmetic.LocalAlgebraicLieSimplicity
 
 /-! # Prime Block Infinitesimal -/
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.AdditionalProbeBounds
+import Combinatorics.HadwigerCounterexample.AdditionalProbeBounds
 
 namespace OAI
 

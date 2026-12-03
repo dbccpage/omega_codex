@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedWriterRetention
+import Computability.BorderVNP.DiagonalIssuedWriterRetention
 
 /-! # Reading the selected writer's published words on its original report return -/
 

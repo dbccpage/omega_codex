@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedStackRAMCode
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.PrimedStackRAMCode
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMRecords
 
 /-!
 # Inverting a rectangular endpoint table in external RAM

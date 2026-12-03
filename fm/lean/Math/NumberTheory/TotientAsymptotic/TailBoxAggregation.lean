@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeBoxGeometry
+import NumberTheory.TotientAsymptotic.PrimeBoxGeometry
 import Mathlib.MeasureTheory.Constructions.Pi
 
 namespace OAI

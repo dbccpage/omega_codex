@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.PerturbationEnclosure
-import number_theory.totient_asymptotic.NormalizedShell
-import number_theory.totient_asymptotic.CofactorWitnessAggregation
-import number_theory.totient_asymptotic.BandRemoval
+import NumberTheory.TotientAsymptotic.PerturbationEnclosure
+import NumberTheory.TotientAsymptotic.NormalizedShell
+import NumberTheory.TotientAsymptotic.CofactorWitnessAggregation
+import NumberTheory.TotientAsymptotic.BandRemoval
 
 namespace OAI
 

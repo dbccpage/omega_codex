@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.PlanarLeafInjection
-import measure_theory.falconer.geometry.CubeBallPacking
+import MeasureTheory.Falconer.Incidence.PlanarLeafInjection
+import MeasureTheory.Falconer.Geometry.CubeBallPacking
 
 namespace OAI
 

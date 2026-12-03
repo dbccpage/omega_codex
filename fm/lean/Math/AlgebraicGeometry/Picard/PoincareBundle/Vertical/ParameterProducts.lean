@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterKernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterKernelFrames
 
 /-! # Parameter Products -/
 

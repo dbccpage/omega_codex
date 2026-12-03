@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.FiniteGradedQuotient
-import algebraic_geometry.sheaf_cohomology.projective.GradedMinimalFiniteCover
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteGradedQuotient
+import AlgebraicGeometry.SheafCohomology.Projective.GradedMinimalFiniteCover
 
 /-! # Graded Quotient Lift -/
 

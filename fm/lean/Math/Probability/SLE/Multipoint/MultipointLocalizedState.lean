@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointLocalIdentification
-import probability.sle.multipoint.MultipointLocalization
+import Probability.SLE.Multipoint.MultipointLocalIdentification
+import Probability.SLE.Multipoint.MultipointLocalization
 
 namespace OAI
 

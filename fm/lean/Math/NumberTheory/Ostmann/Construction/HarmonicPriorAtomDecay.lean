@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HarmonicTuplePointBound
-import number_theory.ostmann.construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Construction.HarmonicTuplePointBound
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
 
 namespace OAI
 

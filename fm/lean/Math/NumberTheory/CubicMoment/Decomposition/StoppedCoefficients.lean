@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.RoughMoebius
-import number_theory.cubic_moment.estimates.IdealDivisorPower
+import NumberTheory.CubicMoment.Estimates.RoughMoebius
+import NumberTheory.CubicMoment.Estimates.IdealDivisorPower
 
 namespace OAI
 

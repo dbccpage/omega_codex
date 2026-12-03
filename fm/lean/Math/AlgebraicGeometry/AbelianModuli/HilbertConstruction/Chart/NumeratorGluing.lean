@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.OverlapStabilization
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.Extensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OverlapStabilization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.Extensions
 
 /-! # Numerator Gluing -/
 

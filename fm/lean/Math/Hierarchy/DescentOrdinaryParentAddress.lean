@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryParentGroups
+import Hierarchy.DescentOrdinaryParentGroups
 
 namespace OAI
 /-! # A signed ordinary parent computes its own group, donor row and role -/

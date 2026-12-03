@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundExternalStarSupports
+import SetTheory.PartitionPrinciple.Forcing.GroundExternalStarSupports
 
 namespace OAI
 

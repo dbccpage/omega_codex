@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorUniformRows
-import three_flat.ram.HeaderScanState
+import ThreeFlat.Diagonal.CompressorUniformRows
+import ThreeFlat.RAM.HeaderScanState
 
 namespace OAI
 /-! # Linking chronological shrinking stages into the tick navigator -/

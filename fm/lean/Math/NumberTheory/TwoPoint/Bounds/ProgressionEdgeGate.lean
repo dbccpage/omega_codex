@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.IntegerEdges
+import NumberTheory.TwoPoint.Bounds.IntegerEdges
 import Mathlib.Data.Int.ModEq
 
 namespace OAI

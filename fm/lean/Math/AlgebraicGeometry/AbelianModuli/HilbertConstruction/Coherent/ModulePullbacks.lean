@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.BinaryBiproduct
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.QuasicoherentKernels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.BinaryBiproduct
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.QuasicoherentKernels
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
 /-! # Module Pullbacks -/

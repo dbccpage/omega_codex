@@ -1,11 +1,11 @@
-import linear_algebra.finite_fourier.BatchedUpper
-import linear_algebra.finite_fourier.BatchedBoundedOrders
-import linear_algebra.finite_fourier.BatchedProjectedList
-import linear_algebra.finite_fourier.BatchedQuotient
-import linear_algebra.finite_fourier.BatchedTimeShift
-import linear_algebra.finite_fourier.BatchedLargeOrders
-import linear_algebra.finite_fourier.RadialPlaneLaws
-import linear_algebra.spectral_books.EveryField
+import LinearAlgebra.FiniteFourier.BatchedUpper
+import LinearAlgebra.FiniteFourier.BatchedBoundedOrders
+import LinearAlgebra.FiniteFourier.BatchedProjectedList
+import LinearAlgebra.FiniteFourier.BatchedQuotient
+import LinearAlgebra.FiniteFourier.BatchedTimeShift
+import LinearAlgebra.FiniteFourier.BatchedLargeOrders
+import LinearAlgebra.FiniteFourier.RadialPlaneLaws
+import LinearAlgebra.SpectralBooks.EveryField
 
 /-! # Theorem 1.1 of *Batched Fourier transforms and the geometry of linear networks*
 

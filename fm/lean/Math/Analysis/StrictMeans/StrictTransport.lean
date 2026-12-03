@@ -1,4 +1,4 @@
-import analysis.strict_means.TransportLimit
+import Analysis.StrictMeans.TransportLimit
 
 namespace OAI
 

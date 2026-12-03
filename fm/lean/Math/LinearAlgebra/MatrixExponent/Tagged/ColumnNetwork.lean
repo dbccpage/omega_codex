@@ -1,7 +1,7 @@
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Data.Fintype.Prod
-import linear_algebra.matrix_exponent.tagged.Array
+import LinearAlgebra.MatrixExponent.Tagged.Array
 
 section
 /-!

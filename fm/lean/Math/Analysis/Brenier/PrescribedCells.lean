@@ -1,5 +1,5 @@
-import analysis.brenier.CellGeometry
-import analysis.brenier.Minimizers
+import Analysis.Brenier.CellGeometry
+import Analysis.Brenier.Minimizers
 
 namespace OAI
 

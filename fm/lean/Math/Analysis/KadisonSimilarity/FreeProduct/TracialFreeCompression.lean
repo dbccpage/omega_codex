@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.free_product.BaseCommutatorCompression
-import analysis.kadison_similarity.free_product.BaseSymmetry
-import analysis.kadison_similarity.representation.ReducedCreationBlocks
-import analysis.kadison_similarity.tensor.TensorHeadSlices
+import Analysis.KadisonSimilarity.FreeProduct.BaseCommutatorCompression
+import Analysis.KadisonSimilarity.FreeProduct.BaseSymmetry
+import Analysis.KadisonSimilarity.Representation.ReducedCreationBlocks
+import Analysis.KadisonSimilarity.Tensor.TensorHeadSlices
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorEffective
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorEffective
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

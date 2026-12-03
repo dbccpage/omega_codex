@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialScaleIntersection
+import MeasureTheory.Falconer.Radial.RadialScaleIntersection
 
 namespace OAI
 

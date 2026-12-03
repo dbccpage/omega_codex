@@ -1,5 +1,5 @@
-import hierarchy.DescentEstimatorProgramBill
-import hierarchy.DescentGlobalControlRoom
+import Hierarchy.DescentEstimatorProgramBill
+import Hierarchy.DescentGlobalControlRoom
 
 namespace OAI
 /-! # Once per dated estimator, the common GL program and literal dictionaries fit the reserved public budget -/

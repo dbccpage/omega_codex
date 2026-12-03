@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteBottomGridLocality
-import computability.border_vnp.PackedHistoryPrivateModels
+import Computability.BorderVNP.FiniteBottomGridLocality
+import Computability.BorderVNP.PackedHistoryPrivateModels
 
 /-! # One field dictionary for original and paid factors in a physical history
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.CutArithmetic
-import computability.degree_rigidity.computability.EffectiveRecovery
+import Computability.DegreeRigidity.Computability.CutArithmetic
+import Computability.DegreeRigidity.Computability.EffectiveRecovery
 
 namespace OAI
 

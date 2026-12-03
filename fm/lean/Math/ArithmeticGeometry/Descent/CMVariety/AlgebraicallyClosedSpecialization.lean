@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.AlgebraicSpecialization
+import ArithmeticGeometry.Models.SpreadingOut.AlgebraicSpecialization
 import Mathlib.RingTheory.Localization.FractionRing
 
 /-! # Algebraically Closed Specialization -/

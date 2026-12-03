@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CoordinateExclusionTest
-import analysis.circle_domains.selection.ReanchoredSelection
+import Analysis.CircleDomains.Selection.CoordinateExclusionTest
+import Analysis.CircleDomains.Selection.ReanchoredSelection
 
 namespace OAI
 

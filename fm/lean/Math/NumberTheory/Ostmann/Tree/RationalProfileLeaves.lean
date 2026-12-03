@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.RationalTreeProfile
+import NumberTheory.Ostmann.Tree.RationalTreeProfile
 
 namespace OAI
 

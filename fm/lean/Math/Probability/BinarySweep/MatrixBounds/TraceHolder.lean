@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.SpectralMoment
-import probability.binary_sweep.matrix_bounds.TraceConvex
+import Probability.BinarySweep.MatrixBounds.SpectralMoment
+import Probability.BinarySweep.MatrixBounds.TraceConvex
 
 namespace OAI
 

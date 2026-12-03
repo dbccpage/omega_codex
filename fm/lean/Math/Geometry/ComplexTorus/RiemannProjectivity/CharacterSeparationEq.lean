@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.AffineCone
+import Geometry.ComplexTorus.RiemannProjectivity.AffineCone
 
 /-! # Character Separation Eq -/
 

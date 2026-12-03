@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.MainPrefixConditionalStepCodes
+import SetTheory.PartitionPrinciple.Forcing.MainPrefixConditionalStepCodes
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.CappedTightness
-import mathematical_physics.boltzmann.branching.CompactCapFamily
+import MathematicalPhysics.Boltzmann.Approximation.CappedTightness
+import MathematicalPhysics.Boltzmann.Branching.CompactCapFamily
 
 namespace OAI
 

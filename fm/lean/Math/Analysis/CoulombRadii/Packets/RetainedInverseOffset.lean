@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationPatchScale
-import analysis.coulomb_radii.random_fields.ObservationDyadicWidth
+import Analysis.CoulombRadii.RandomFields.ObservationPatchScale
+import Analysis.CoulombRadii.RandomFields.ObservationDyadicWidth
 
 namespace OAI
 

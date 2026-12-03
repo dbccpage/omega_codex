@@ -1,4 +1,4 @@
-import geometry.nikodym.riemannian.Coercivity
+import Geometry.Nikodym.Riemannian.Coercivity
 
 noncomputable section
 open Set Metric Filter

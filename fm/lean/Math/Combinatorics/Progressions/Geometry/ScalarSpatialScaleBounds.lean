@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RootDifferencePeriod
-import combinatorics.progressions.lattices.SmoothAffinePairLaw
+import Combinatorics.Progressions.Estimates.RootDifferencePeriod
+import Combinatorics.Progressions.Lattices.SmoothAffinePairLaw
 
 namespace OAI
 

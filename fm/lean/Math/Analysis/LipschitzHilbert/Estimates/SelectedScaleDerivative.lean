@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketVectorDerivative
-import analysis.lipschitz_hilbert.estimates.DyadicLongScales
+import Analysis.LipschitzHilbert.Packets.PacketVectorDerivative
+import Analysis.LipschitzHilbert.Estimates.DyadicLongScales
 
 namespace OAI
 

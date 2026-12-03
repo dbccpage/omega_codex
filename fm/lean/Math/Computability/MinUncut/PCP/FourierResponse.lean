@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.games.OuterQuestions
-import computability.min_uncut.encoding.Decoder
+import Computability.MinUncut.Games.OuterQuestions
+import Computability.MinUncut.Encoding.Decoder
 
 namespace OAI
 

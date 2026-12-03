@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedGaussExplicit
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedGaussExplicit
 
 namespace OAI
 

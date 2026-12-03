@@ -1,4 +1,4 @@
-import hierarchy.ProbeAdvisedPurchase
+import Hierarchy.ProbeAdvisedPurchase
 
 namespace OAI
 /-! # A positive native port span on the sampler used for every input -/

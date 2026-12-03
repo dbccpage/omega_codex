@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDemodulatedCellEnergy
-import analysis.lipschitz_hilbert.packets.SourceFrozenTreeGlobal
+import Analysis.LipschitzHilbert.Trees.SourceDemodulatedCellEnergy
+import Analysis.LipschitzHilbert.Packets.SourceFrozenTreeGlobal
 
 namespace OAI
 

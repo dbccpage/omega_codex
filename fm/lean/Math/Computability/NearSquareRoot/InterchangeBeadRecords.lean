@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeAlphabet
-import computability.near_square_root.InterchangePackedRequest
-import computability.integer_multiplication.Short
+import Computability.NearSquareRoot.InterchangeAlphabet
+import Computability.NearSquareRoot.InterchangePackedRequest
+import Computability.IntegerMultiplication.Short
 
 /-!
 # Binary data inside the larger interchange field

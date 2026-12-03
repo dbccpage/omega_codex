@@ -1,5 +1,5 @@
-import analysis.pde.green.FiberEnergy
-import analysis.pde.concentration.lattice.Comparison
+import Analysis.PDE.Green.FiberEnergy
+import Analysis.PDE.Concentration.Lattice.Comparison
 
 /-! Positivity/comparability of the actual combined energy from the spatial
 Dirichlet equation and periodic-cell Green's identity. -/

@@ -1,4 +1,4 @@
-import analysis.free_entropy.FisherLaw
+import Analysis.FreeEntropy.FisherLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.ExponentialDecay
+import Probability.BenjaminiSchramm.ExponentialDecay
 
 namespace OAI
 

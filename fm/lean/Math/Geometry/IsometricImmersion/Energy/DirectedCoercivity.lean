@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.DirectedBounds
+import Geometry.IsometricImmersion.Energy.DirectedBounds
 
 namespace OAI
 

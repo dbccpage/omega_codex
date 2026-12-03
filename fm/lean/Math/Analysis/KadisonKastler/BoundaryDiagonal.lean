@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.BoundaryIntertwiner
-import analysis.kadison_kastler.ConcreteTraceComplete
-import analysis.kadison_kastler.TraceLimits
+import Analysis.KadisonKastler.BoundaryIntertwiner
+import Analysis.KadisonKastler.ConcreteTraceComplete
+import Analysis.KadisonKastler.TraceLimits
 import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
 import Mathlib.Analysis.Convex.Topology
 

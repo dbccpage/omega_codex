@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.SmallControlCalculus
-import group_theory.simple_amenable.central_covers.ControlCalculus
-import group_theory.simple_amenable.central_covers.GridFormalPatching
+import GroupTheory.SimpleAmenable.PolygonGeometry.SmallControlCalculus
+import GroupTheory.SimpleAmenable.CentralCovers.ControlCalculus
+import GroupTheory.SimpleAmenable.CentralCovers.GridFormalPatching
 
 namespace OAI
 

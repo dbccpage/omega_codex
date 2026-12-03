@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.RegularizedModes
+import Dynamics.TriangleBilliards.RegularizedModes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.PowerTapeBuild
+import Optimization.LinearProgramming.Compression.PowerTapeBuild
 
 namespace OAI
 namespace Optimization

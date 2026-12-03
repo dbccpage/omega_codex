@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallActionMatrix
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoverLocalM
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallActionMatrix
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoverLocalM
 
 /-! # Ball Line Action -/
 

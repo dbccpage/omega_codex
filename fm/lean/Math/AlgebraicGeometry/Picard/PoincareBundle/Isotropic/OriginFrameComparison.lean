@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.NeutralRowFrame
-import algebraic_geometry.picard.poincare_bundle.SymmetryTransportedFrames
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.NeutralRowFrame
+import AlgebraicGeometry.Picard.PoincareBundle.SymmetryTransportedFrames
 
 /-! # Origin Frame Comparison -/
 

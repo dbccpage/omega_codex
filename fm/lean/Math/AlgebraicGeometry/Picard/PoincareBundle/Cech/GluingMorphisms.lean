@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.cech.ModelNaturality
-import algebraic_geometry.picard.poincare_bundle.CocycleSwitchMorphisms
-import algebraic_geometry.picard.poincare_bundle.CocycleEffectiveDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.ModelNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleSwitchMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.CocycleEffectiveDescent
 
 /-! # Gluing Morphisms -/
 

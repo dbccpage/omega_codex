@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedInheritedBasis
-import hierarchy.DescentNamedInheritedRoot
-import hierarchy.DescentNamedPrimitiveVenue
-import hierarchy.DescentMatchedPublicOrigins
-import hierarchy.DescentScheduledInheritedTokens
+import Hierarchy.DescentNamedInheritedBasis
+import Hierarchy.DescentNamedInheritedRoot
+import Hierarchy.DescentNamedPrimitiveVenue
+import Hierarchy.DescentMatchedPublicOrigins
+import Hierarchy.DescentScheduledInheritedTokens
 
 namespace OAI
 /-! # The inherited primitive register at a selected, scheduled reset -/

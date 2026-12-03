@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.ShiftedConjugateAction
+import Algebra.AuslanderReiten.Coordinates.ShiftedConjugateAction
 
 namespace OAI
 

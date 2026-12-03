@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSupportedGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalTopGlobal
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveTopFractionData
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSupportedGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalTopGlobal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveTopFractionData
 
 /-! # Principal Top Factor -/
 

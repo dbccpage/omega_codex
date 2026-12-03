@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverRegisteredClock
-import hierarchy.TraceReceiverJointRoot
-import hierarchy.TraceReceiverCachedDimensions
+import Hierarchy.TraceReceiverRegisteredClock
+import Hierarchy.TraceReceiverJointRoot
+import Hierarchy.TraceReceiverCachedDimensions
 
 namespace OAI
 /-! # Joint terminal bill from the actual decoded selected native root -/

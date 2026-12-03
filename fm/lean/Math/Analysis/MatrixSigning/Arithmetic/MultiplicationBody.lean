@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.NormalizeOutput
-import analysis.matrix_signing.machines.MachineRoundTrip
-import analysis.matrix_signing.machines.FixedCopyRestore
-import analysis.matrix_signing.machines.BinaryAccumulator
+import Analysis.MatrixSigning.Machines.NormalizeOutput
+import Analysis.MatrixSigning.Machines.MachineRoundTrip
+import Analysis.MatrixSigning.Machines.FixedCopyRestore
+import Analysis.MatrixSigning.Machines.BinaryAccumulator
 
 namespace OAI
 

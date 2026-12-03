@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiTangent
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Transport.RenyiTangent
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.OrdinaryState
-import combinatorics.planar_l1.FiniteL1
+import Combinatorics.PlanarL1.OrdinaryState
+import Combinatorics.PlanarL1.FiniteL1
 
 namespace OAI
 

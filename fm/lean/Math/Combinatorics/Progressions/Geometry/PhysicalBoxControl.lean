@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalCellResidual
+import Combinatorics.Progressions.Estimates.PhysicalCellResidual
 
 namespace OAI
 

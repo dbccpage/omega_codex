@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.CharacteristicNilpotentCore
+import Probability.CriticalPercolation.Nilpotent.CharacteristicNilpotentCore
 
 namespace OAI
 

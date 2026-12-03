@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.ResolutionCohomology
-import number_theory.padic_hodge.integral_comparison.frame_cech.ExtCoefficientEdge
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.ExtCoefficientEdge
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Frame Cech Cohomology -/
 

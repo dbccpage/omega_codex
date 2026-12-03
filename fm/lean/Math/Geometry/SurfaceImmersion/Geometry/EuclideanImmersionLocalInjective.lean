@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.SurfaceChartRepresentative
+import Geometry.SurfaceImmersion.Atlas.SurfaceChartRepresentative
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 namespace OAI

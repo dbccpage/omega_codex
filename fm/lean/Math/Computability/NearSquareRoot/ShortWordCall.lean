@@ -1,5 +1,5 @@
-import computability.integer_multiplication.Interface
-import computability.near_square_root.ShortWordStack
+import Computability.IntegerMultiplication.Interface
+import Computability.NearSquareRoot.ShortWordStack
 
 /-! # Returning from a compiled register program on its physical tapes -/
 

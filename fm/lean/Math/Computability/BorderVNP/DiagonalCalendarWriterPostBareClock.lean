@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarChosenBareClock
-import computability.border_vnp.DiagonalProfilePostBootCharge
-import computability.border_vnp.DiagonalCalendarIssuedHistory
-import computability.border_vnp.DiagonalCalendarJointPrefixEarly
-import computability.border_vnp.DiagonalCalendarRoutedNominalPost
+import Computability.BorderVNP.DiagonalCalendarChosenBareClock
+import Computability.BorderVNP.DiagonalProfilePostBootCharge
+import Computability.BorderVNP.DiagonalCalendarIssuedHistory
+import Computability.BorderVNP.DiagonalCalendarJointPrefixEarly
+import Computability.BorderVNP.DiagonalCalendarRoutedNominalPost
 
 /-! # The original bare visits on a measured writer's post family -/
 

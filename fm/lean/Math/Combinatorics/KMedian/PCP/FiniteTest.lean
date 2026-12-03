@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.pcp.Linearity
+import Combinatorics.KMedian.PCP.Linearity
 
 namespace OAI
 

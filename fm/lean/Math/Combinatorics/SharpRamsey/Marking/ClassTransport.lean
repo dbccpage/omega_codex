@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.ActualClassLaw
-import combinatorics.sharp_ramsey.marking.UniformSupports
+import Combinatorics.SharpRamsey.Marking.ActualClassLaw
+import Combinatorics.SharpRamsey.Marking.UniformSupports
 
 namespace OAI
 

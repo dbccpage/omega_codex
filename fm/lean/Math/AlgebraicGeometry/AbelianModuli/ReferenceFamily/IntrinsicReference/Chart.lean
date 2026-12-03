@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.IntrinsicReferenceModuliPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.BallChart
-import representation_theory.theta.geometric.finite.DimensionalHolomorphicInverse
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.IntrinsicReferenceModuliPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.BallChart
+import RepresentationTheory.Theta.Geometric.Finite.DimensionalHolomorphicInverse
 
 /-! # Chart -/
 

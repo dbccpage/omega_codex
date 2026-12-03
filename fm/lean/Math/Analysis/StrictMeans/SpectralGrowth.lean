@@ -1,4 +1,4 @@
-import analysis.strict_means.DyadicBounds
+import Analysis.StrictMeans.DyadicBounds
 
 namespace OAI
 

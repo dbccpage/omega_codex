@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.MixedAntisymmetricBox
-import combinatorics.progressions.geometry.MixedBoxFactorizationTransport
+import Combinatorics.Progressions.Geometry.MixedAntisymmetricBox
+import Combinatorics.Progressions.Geometry.MixedBoxFactorizationTransport
 
 namespace OAI
 

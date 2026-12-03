@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.incidence.AffinePencilForcing
+import Combinatorics.BalancedRyser.Incidence.AffinePencilForcing
 
 namespace OAI
 

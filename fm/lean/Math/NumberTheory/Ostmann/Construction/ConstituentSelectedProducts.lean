@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledWordLeafProducts
-import number_theory.ostmann.construction.ConstituentBlockProducts
+import NumberTheory.Ostmann.Construction.ScheduledWordLeafProducts
+import NumberTheory.Ostmann.Construction.ConstituentBlockProducts
 
 namespace OAI
 

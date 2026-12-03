@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.ChainSplittingD
+import AlgebraicTopology.Kunneth.ChainSplittingD
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed
 import Mathlib.Algebra.Homology.Monoidal
 import Mathlib.Algebra.Homology.BifunctorHomotopy

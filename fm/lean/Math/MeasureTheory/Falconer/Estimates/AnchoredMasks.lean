@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.MaskProductBudget
-import measure_theory.falconer.estimates.DyadicTree
+import MeasureTheory.Falconer.Measures.MaskProductBudget
+import MeasureTheory.Falconer.Estimates.DyadicTree
 
 namespace OAI
 

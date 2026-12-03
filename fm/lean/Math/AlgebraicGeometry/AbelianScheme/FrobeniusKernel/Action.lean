@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientActionBase
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FrobeniusLevel
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Prescribed
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientActionBase
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FrobeniusLevel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Prescribed
 
 /-! # Action -/
 

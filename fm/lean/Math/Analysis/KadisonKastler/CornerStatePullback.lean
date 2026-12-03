@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CornerStateConjugation
-import analysis.kadison_kastler.TypeIIIProjectionComparison
+import Analysis.KadisonKastler.CornerStateConjugation
+import Analysis.KadisonKastler.TypeIIIProjectionComparison
 
 namespace OAI
 

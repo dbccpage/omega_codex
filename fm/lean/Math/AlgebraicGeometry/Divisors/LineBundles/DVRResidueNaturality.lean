@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.DVRResidueRegularSteinberg
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.DVRResidueRegularSteinberg
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-! # DVR Residue Naturality -/

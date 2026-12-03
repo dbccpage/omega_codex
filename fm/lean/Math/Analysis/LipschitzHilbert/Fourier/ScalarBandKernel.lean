@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.ScalarBandDiagonal
-import analysis.lipschitz_hilbert.fourier.AnnularBinPairing
+import Analysis.LipschitzHilbert.Phase.ScalarBandDiagonal
+import Analysis.LipschitzHilbert.Fourier.AnnularBinPairing
 
 namespace OAI
 

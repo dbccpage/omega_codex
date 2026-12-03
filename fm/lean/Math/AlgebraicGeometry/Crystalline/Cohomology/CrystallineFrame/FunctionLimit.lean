@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.framed_polynomial.TowerDiagram
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Adjunction
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Operators
+import AlgebraicGeometry.Crystalline.Cohomology.FramedPolynomial.TowerDiagram
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Adjunction
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Operators
 
 /-! # Function Limit -/
 

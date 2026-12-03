@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageProgram
+import Hierarchy.ProbeStageProgram
 
 namespace OAI
 /-! # Execution and cost of the complete fixed subdivision program -/

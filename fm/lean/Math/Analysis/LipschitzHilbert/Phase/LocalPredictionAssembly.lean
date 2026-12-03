@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.TiledPredictionIntegral
+import Analysis.LipschitzHilbert.Phase.TiledPredictionIntegral
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingTransformedIntegerNode
+import NumberTheory.Ostmann.Arithmetic.MovingTransformedIntegerNode
 
 namespace OAI
 

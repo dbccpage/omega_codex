@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.FieldCertificates
+import Analysis.PeriodicLattice.FieldCertificates
 
 namespace OAI
 

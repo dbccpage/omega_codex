@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryCertificatePositivity
-import mathematical_physics.defocusing_nls.certificates.BoundaryCertificateSemantics
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryCertificatePositivity
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryCertificateSemantics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactArcWinding
-import analysis.circle_domains.probability.DiskStartLaw
+import Analysis.CircleDomains.Topology.CompactArcWinding
+import Analysis.CircleDomains.Probability.DiskStartLaw
 
 namespace OAI
 

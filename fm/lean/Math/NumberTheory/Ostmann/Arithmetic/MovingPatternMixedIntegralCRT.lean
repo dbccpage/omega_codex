@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternMixedCRT
-import number_theory.ostmann.arithmetic.MovingOuterKernel
+import NumberTheory.Ostmann.Arithmetic.MovingPatternMixedCRT
+import NumberTheory.Ostmann.Arithmetic.MovingOuterKernel
 
 namespace OAI
 

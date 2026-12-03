@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.UnitOriginalVector
-import combinatorics.contingency_tables.sampling.OriginalTableIndex
-import combinatorics.contingency_tables.machines.VectorRetryProgram
+import Combinatorics.ContingencyTables.Sampling.UnitOriginalVector
+import Combinatorics.ContingencyTables.Sampling.OriginalTableIndex
+import Combinatorics.ContingencyTables.Machines.VectorRetryProgram
 
 namespace OAI
 

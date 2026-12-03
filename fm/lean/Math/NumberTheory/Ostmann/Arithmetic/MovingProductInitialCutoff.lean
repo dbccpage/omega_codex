@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingProductFrequency
-import number_theory.ostmann.arithmetic.MovingFrequencyBudget
+import NumberTheory.Ostmann.Arithmetic.MovingProductFrequency
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyBudget
 
 namespace OAI
 

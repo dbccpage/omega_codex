@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.DecayWeightDeriv
+import Analysis.SymmetricDomains.DecayWeightDeriv
 
 namespace OAI
 

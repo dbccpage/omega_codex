@@ -1,10 +1,10 @@
-import hierarchy.DescentOrdinaryMarkWordPrice
-import hierarchy.DescentSelectedMaterialBill
-import hierarchy.DescentSelectedReturnRates
-import hierarchy.DescentIssuedSignedChart
-import hierarchy.DescentDonorMatcherSpace
-import hierarchy.DescentIncomingHosts
-import hierarchy.DescentOrdinarySuccessorInvoice
+import Hierarchy.DescentOrdinaryMarkWordPrice
+import Hierarchy.DescentSelectedMaterialBill
+import Hierarchy.DescentSelectedReturnRates
+import Hierarchy.DescentIssuedSignedChart
+import Hierarchy.DescentDonorMatcherSpace
+import Hierarchy.DescentIncomingHosts
+import Hierarchy.DescentOrdinarySuccessorInvoice
 
 namespace OAI
 /-! # The charged prefix through actual old and new host tables, masks, and all signed digits -/

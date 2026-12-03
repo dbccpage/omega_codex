@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularHeatFrameGeometry
+import Geometry.RCD.Coordinates.RegularHeatFrameGeometry
 
 namespace OAI
 

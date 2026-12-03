@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCoefficient
-import mathematical_physics.defocusing_nls.profile.RadialPolynomialPowerLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCoefficient
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPolynomialPowerLimit
 
 namespace OAI
 

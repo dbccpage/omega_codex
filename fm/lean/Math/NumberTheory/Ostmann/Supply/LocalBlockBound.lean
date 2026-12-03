@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.BlockNorm
-import number_theory.ostmann.supply.LocalBlock
+import NumberTheory.Ostmann.Supply.BlockNorm
+import NumberTheory.Ostmann.Supply.LocalBlock
 
 namespace OAI
 

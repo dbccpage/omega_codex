@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.KernelAverageL1
-import analysis.lipschitz_hilbert.estimates.ShortTimeAverageEnergy
+import Analysis.LipschitzHilbert.Fourier.KernelAverageL1
+import Analysis.LipschitzHilbert.Estimates.ShortTimeAverageEnergy
 
 namespace OAI
 

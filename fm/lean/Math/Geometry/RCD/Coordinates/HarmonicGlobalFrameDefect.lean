@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.GlobalFrameDefect
-import geometry.rcd.harmonic.RadialDerivativeError
+import Geometry.RCD.Coordinates.GlobalFrameDefect
+import Geometry.RCD.Harmonic.RadialDerivativeError
 
 namespace OAI
 

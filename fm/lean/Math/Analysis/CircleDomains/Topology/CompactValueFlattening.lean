@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CountableValueFlattening
+import Analysis.CircleDomains.Sobolev.CountableValueFlattening
 
 namespace OAI
 

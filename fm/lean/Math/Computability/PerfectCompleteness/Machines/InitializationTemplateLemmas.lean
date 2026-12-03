@@ -1,8 +1,8 @@
-import computability.perfect_completeness.machines.PositionLemmas
-import computability.perfect_completeness.machines.PostfixAlignment
-import computability.perfect_completeness.machines.TransitionMachine
-import computability.perfect_completeness.machines.TransitionTemplate
-import computability.perfect_completeness.machines.VerifierCircuit
+import Computability.PerfectCompleteness.Machines.PositionLemmas
+import Computability.PerfectCompleteness.Machines.PostfixAlignment
+import Computability.PerfectCompleteness.Machines.TransitionMachine
+import Computability.PerfectCompleteness.Machines.TransitionTemplate
+import Computability.PerfectCompleteness.Machines.VerifierCircuit
 
 namespace OAI
 

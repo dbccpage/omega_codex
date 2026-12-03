@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralIntegralGronwall
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralIntegralGronwall
 
 namespace OAI
 

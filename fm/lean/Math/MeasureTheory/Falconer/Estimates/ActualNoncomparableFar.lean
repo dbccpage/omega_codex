@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.ActualNoncomparableSpatial
-import measure_theory.falconer.angular.AngularNoncomparableCarrier
-import measure_theory.falconer.estimates.ProfileMassError
+import MeasureTheory.Falconer.Estimates.ActualNoncomparableSpatial
+import MeasureTheory.Falconer.Angular.AngularNoncomparableCarrier
+import MeasureTheory.Falconer.Estimates.ProfileMassError
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicSmallNorm
+import Geometry.RCD.Harmonic.HarmonicSmallNorm
 
 namespace OAI
 

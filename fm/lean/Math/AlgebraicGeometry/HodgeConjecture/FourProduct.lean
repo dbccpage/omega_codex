@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.Kunneth
-import algebraic_geometry.hodge_conjecture.Products
+import AlgebraicGeometry.HodgeConjecture.Kunneth
+import AlgebraicGeometry.HodgeConjecture.Products
 
 /-! # Four Product -/
 

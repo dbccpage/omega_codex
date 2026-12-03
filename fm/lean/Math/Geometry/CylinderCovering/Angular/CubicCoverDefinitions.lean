@@ -1,5 +1,5 @@
-import geometry.triangular_covering.Basic
-import geometry.cylinder_covering.angular.MarginsDefinitions
+import Geometry.TriangularCovering.Basic
+import Geometry.CylinderCovering.Angular.MarginsDefinitions
 
 namespace OAI
 

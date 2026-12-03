@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RationalSectionNeighborhood
-import algebraic_geometry.divisors.line_bundles.line_bundle.LocalGeneratorPullback
-import algebraic_geometry.divisors.line_bundles.point.SupportNaturality
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RationalSectionNeighborhood
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.LocalGeneratorPullback
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportNaturality
 
 /-! # Rational Section Restriction -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.BalanceProjection
-import representation_theory.universal_square.support.Neighboring
-import representation_theory.universal_square.balance.PackingSupport
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.BalanceProjection
+import RepresentationTheory.UniversalSquare.Support.Neighboring
+import RepresentationTheory.UniversalSquare.Balance.PackingSupport
 
 namespace OAI
 

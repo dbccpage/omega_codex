@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportedCycleClass
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportedCycleClass
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
 
 /-! # Normal Restriction -/
 

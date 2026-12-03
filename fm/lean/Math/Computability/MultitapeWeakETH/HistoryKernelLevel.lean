@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryRefreshKernelSpec
-import computability.multitape_weak_eth.HistoryVisit
-import computability.vpvnp.PairSelectedPacketOrders
+import Computability.MultitapeWeakETH.HistoryRefreshKernelSpec
+import Computability.MultitapeWeakETH.HistoryVisit
+import Computability.VPVNP.PairSelectedPacketOrders
 
 /-! # Typed operands of a chronological kernel call -/
 

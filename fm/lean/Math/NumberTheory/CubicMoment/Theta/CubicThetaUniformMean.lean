@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaUniformLong
-import number_theory.cubic_moment.theta.CubicThetaUniformShort
-import number_theory.cubic_moment.theta.CubicThetaCompletedMean
+import NumberTheory.CubicMoment.Theta.CubicThetaUniformLong
+import NumberTheory.CubicMoment.Theta.CubicThetaUniformShort
+import NumberTheory.CubicMoment.Theta.CubicThetaCompletedMean
 
 namespace OAI
 

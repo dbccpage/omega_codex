@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.algebraic.CechResolution
+import AlgebraicGeometry.Comparison.Betti.Algebraic.CechResolution
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 
 /-! # Affine Cover -/

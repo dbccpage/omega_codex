@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.PermutationSmoothing
+import Combinatorics.MatchingPSD.PermutationSmoothing
 
 namespace OAI
 

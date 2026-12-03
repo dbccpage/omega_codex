@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.JointBooleanRegularizationChoice
-import combinatorics.progressions.polynomial.PolynomialPerturbationScaleBudget
-import combinatorics.progressions.polynomial.SlicedPrincipalPolynomial
+import Combinatorics.Progressions.Estimates.JointBooleanRegularizationChoice
+import Combinatorics.Progressions.Polynomial.PolynomialPerturbationScaleBudget
+import Combinatorics.Progressions.Polynomial.SlicedPrincipalPolynomial
 
 namespace OAI
 

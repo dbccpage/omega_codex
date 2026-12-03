@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.MatrixUnitTopology
-import representation_theory.weil.unitary_splitting.FrameTransport
-import representation_theory.weil.unitary_splitting.Generic
+import RepresentationTheory.Weil.UnitarySplitting.MatrixUnitTopology
+import RepresentationTheory.Weil.UnitarySplitting.FrameTransport
+import RepresentationTheory.Weil.UnitarySplitting.Generic
 
 /-! # Matrix Frame Action -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentProgramBinary
-import algorithms.subexponential_sat.sqrt_log.RingProgramSerialization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentProgramBinary
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramSerialization
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafCacheWrite
-import computability.vpvnp.PrimedInputRAMFlow
+import Computability.VPVNP.PairSimulationLeafCacheWrite
+import Computability.VPVNP.PrimedInputRAMFlow
 
 /-!
 # A native arithmetic prelude followed by the pair's private cache stores

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkRoleMapActions
-import computability.vpvnp.PairSimulationMapScanAcceptance
-import computability.vpvnp.PairShrinkRoutedExterior
+import Computability.VPVNP.PairShrinkRoleMapActions
+import Computability.VPVNP.PairSimulationMapScanAcceptance
+import Computability.VPVNP.PairShrinkRoutedExterior
 
 /-!
 # Exterior scratch after the scheduled shrinking map scan

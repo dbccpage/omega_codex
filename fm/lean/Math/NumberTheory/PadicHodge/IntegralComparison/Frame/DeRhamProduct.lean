@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameComplexFunctor
-import number_theory.padic_hodge.integral_comparison.relative_frame.Product
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamProductNaturality
-import number_theory.padic_hodge.integral_comparison.pd.DeRhamLeibniz
-import number_theory.padic_hodge.integral_comparison.cochain.CohomologyCup
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameComplexFunctor
+import NumberTheory.PadicHodge.IntegralComparison.RelativeFrame.Product
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamProductNaturality
+import NumberTheory.PadicHodge.IntegralComparison.PD.DeRhamLeibniz
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.CohomologyCup
 
 /-! # De Rham Product -/
 

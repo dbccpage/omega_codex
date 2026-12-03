@@ -1,6 +1,6 @@
-import analysis.pde.concentration.BallBarrier
-import analysis.pde.concentration.BallDeterminant
-import analysis.pde.concentration.SpatialBarrier
+import Analysis.PDE.Concentration.BallBarrier
+import Analysis.PDE.Concentration.BallDeterminant
+import Analysis.PDE.Concentration.SpatialBarrier
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

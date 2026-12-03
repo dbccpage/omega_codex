@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedPathwiseFrozenMajorDetection
-import combinatorics.progressions.nilpotent.AllocatedKeptCommonCurrentGradeLocalNiltest
+import Combinatorics.Progressions.Dynamics.AllocatedPathwiseFrozenMajorDetection
+import Combinatorics.Progressions.Nilpotent.AllocatedKeptCommonCurrentGradeLocalNiltest
 
 namespace OAI
 

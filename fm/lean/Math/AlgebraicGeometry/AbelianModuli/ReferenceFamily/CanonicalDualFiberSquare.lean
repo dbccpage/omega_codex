@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CanonicalDualSpecialFiber
-import algebraic_geometry.abelian_moduli.reference_family.affine.QuotientSpecialFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CanonicalDualSpecialFiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.QuotientSpecialFiber
 
 /-! # Canonical Dual Fiber Square -/
 

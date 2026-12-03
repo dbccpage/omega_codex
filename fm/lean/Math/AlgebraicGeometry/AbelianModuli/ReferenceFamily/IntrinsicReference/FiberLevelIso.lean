@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.Fiber
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TransportedLevel
-import algebraic_geometry.abelian_moduli.reference_family.polarized.ComparisonMarkedLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.Fiber
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TransportedLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.ComparisonMarkedLevel
 
 /-! # Fiber Level Iso -/
 

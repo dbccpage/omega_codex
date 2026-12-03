@@ -1,6 +1,6 @@
-import analysis.o_infinity.RelativeGramCorrection
-import analysis.o_infinity.BergSeam
-import analysis.o_infinity.CornerContractionPath
+import Analysis.OInfinity.RelativeGramCorrection
+import Analysis.OInfinity.BergSeam
+import Analysis.OInfinity.CornerContractionPath
 
 namespace OAI
 

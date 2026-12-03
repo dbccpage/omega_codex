@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CommonWeightSum
+import NumberTheory.CubicMoment.Estimates.CommonWeightSum
 
 namespace OAI
 

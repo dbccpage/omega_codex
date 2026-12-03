@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RepresentationOrbitGenerators
+import GroupTheory.PolycyclicRecognition.Algebra.RepresentationOrbitGenerators
 
 namespace OAI
 

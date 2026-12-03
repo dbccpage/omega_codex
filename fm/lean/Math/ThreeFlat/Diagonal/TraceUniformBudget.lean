@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceUniformCircuit
+import ThreeFlat.Diagonal.TraceUniformCircuit
 
 namespace OAI
 /-! # Gate count of the program-independent two-row checker -/

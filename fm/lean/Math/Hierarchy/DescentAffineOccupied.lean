@@ -1,7 +1,7 @@
-import hierarchy.DescentColonyReindex
-import hierarchy.DescentAffineColors
-import hierarchy.DescentColonyWinningSlabs
-import hierarchy.DescentSparseStep
+import Hierarchy.DescentColonyReindex
+import Hierarchy.DescentAffineColors
+import Hierarchy.DescentColonyWinningSlabs
+import Hierarchy.DescentSparseStep
 
 namespace OAI
 /-! # Identifying the native paint objective on the actual old graph -/

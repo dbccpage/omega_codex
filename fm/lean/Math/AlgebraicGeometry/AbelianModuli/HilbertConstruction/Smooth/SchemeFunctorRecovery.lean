@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.AlgebraFunctorRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSchemeDiagramIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeTensorDiagramIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.AlgebraFunctorRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSchemeDiagramIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeTensorDiagramIso
 
 /-! # Scheme Functor Recovery -/
 

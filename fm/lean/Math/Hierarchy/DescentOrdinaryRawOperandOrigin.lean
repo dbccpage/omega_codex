@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBornOriginal
-import hierarchy.DescentReachedSourceOperand
-import hierarchy.DescentReachedPrimitiveOrigin
+import Hierarchy.DescentOrdinaryBornOriginal
+import Hierarchy.DescentReachedSourceOperand
+import Hierarchy.DescentReachedPrimitiveOrigin
 
 namespace OAI
 /-! Original flattened operand sources before the two ordinary contractions. -/

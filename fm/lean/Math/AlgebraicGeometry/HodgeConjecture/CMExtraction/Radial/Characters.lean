@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Hecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Algebra
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Hecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Algebra
 
 /-! # Characters -/
 

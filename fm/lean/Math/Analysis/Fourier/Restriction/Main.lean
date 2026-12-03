@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.Main
-import analysis.fourier.restriction.LocalSmoothing
+import Analysis.Fourier.LocalSmoothing.Main
+import Analysis.Fourier.Restriction.LocalSmoothing
 
 /-! # Spherical restriction throughout the strict mixed range -/
 

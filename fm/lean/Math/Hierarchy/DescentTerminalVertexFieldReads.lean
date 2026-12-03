@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalLeafDigits
-import hierarchy.DescentTerminalPositionPages
-import hierarchy.DescentTerminalVertexFields
+import Hierarchy.DescentTerminalLeafDigits
+import Hierarchy.DescentTerminalPositionPages
+import Hierarchy.DescentTerminalVertexFields
 
-import hierarchy.DescentTerminalRecordFields
+import Hierarchy.DescentTerminalRecordFields
 
 namespace OAI
 /-! # Numerical record reads in the printed terminal panel -/

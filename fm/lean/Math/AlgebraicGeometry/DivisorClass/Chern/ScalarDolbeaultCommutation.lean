@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.AntiOneFormCoordinates
-import algebraic_geometry.divisor_class.chern.open.DolbeaultSquared
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Open.DolbeaultSquared
 
 /-! # Scalar Dolbeault Commutation -/
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.TargetDensityBound
-import probability.sle.angle.AngleMomentWeight
+import Probability.SLE.Loewner.TargetDensityBound
+import Probability.SLE.Angle.AngleMomentWeight
 
 namespace OAI
 

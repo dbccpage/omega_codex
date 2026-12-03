@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.NormalizedFiberPolynomialBound
+import Combinatorics.Progressions.Polynomial.NormalizedFiberPolynomialBound
 
 namespace OAI
 

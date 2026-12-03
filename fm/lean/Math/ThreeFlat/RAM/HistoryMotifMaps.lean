@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalPinsNat
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.PhysicalPinsNat
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Fixed ROM for the pin maps inside a histogram party

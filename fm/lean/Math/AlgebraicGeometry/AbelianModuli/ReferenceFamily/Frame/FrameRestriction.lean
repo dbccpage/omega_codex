@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.IndependentFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.LevelFamilies
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IndependentFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.LevelFamilies
 
 /-! # Frame Restriction -/
 

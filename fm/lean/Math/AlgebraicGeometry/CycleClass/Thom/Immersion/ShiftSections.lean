@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ThomShiftSections
-import algebraic_geometry.hodge_conjecture.degree_two.ThomGoodShiftFlasque
-import algebraic_geometry.cycle_class.thom.immersion.GoodShift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomShiftSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ThomGoodShiftFlasque
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GoodShift
 
 /-! # Shift Sections -/
 

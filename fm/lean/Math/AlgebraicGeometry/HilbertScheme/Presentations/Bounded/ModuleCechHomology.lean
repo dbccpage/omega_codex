@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.module_cech.CechComplex
+import AlgebraicGeometry.HilbertScheme.Presentations.ModuleCech.CechComplex
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.RingTheory.Finiteness.Basic
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.geometric.GraphLineKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Geometric.GraphLineKernel
 
 /-! # Graph Independent Line -/
 

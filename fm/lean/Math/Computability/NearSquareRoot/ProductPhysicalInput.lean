@@ -1,5 +1,5 @@
-import computability.near_square_root.ProductRecovery
-import computability.near_square_root.PrecisionDigitEncoding
+import Computability.NearSquareRoot.ProductRecovery
+import Computability.NearSquareRoot.PrecisionDigitEncoding
 
 /-! # The input packet of the rounded multiplication program -/
 

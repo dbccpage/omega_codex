@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.CountableRealTransfer
-import analysis.circle_domains.selection.PhysicalRealCoordinate
-import analysis.circle_domains.uniformization.BandLimits
+import Analysis.CircleDomains.Transfer.CountableRealTransfer
+import Analysis.CircleDomains.Selection.PhysicalRealCoordinate
+import Analysis.CircleDomains.Uniformization.BandLimits
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

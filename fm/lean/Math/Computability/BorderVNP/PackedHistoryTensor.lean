@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryCorrect
+import Computability.BorderVNP.PackedHistoryCorrect
 
 /-! # Replacing the dependent tensor-history sum by the checked Boolean profile bits -/
 

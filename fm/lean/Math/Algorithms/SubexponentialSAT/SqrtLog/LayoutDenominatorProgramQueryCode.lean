@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutDenominatorProgramModel
-import algorithms.subexponential_sat.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutDenominatorProgramModel
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
 
 namespace OAI.Algorithms
 

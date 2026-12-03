@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FullCorrelation
-import number_theory.dirichlet_l.moments.Canonical
+import NumberTheory.DirichletL.Moments.FullCorrelation
+import NumberTheory.DirichletL.Moments.Canonical
 
 namespace OAI
 

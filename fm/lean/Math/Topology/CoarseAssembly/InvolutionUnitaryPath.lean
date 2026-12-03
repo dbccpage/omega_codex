@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ProjectionUnitaryPath
+import Topology.CoarseAssembly.ProjectionUnitaryPath
 
 namespace OAI
 

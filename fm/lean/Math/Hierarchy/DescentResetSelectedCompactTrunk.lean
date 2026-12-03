@@ -1,6 +1,6 @@
-import hierarchy.DescentResetCompactTrunkPrice
-import hierarchy.DescentResetSelectedRootRooms
-import hierarchy.DescentDatedOperandHeader
+import Hierarchy.DescentResetCompactTrunkPrice
+import Hierarchy.DescentResetSelectedRootRooms
+import Hierarchy.DescentDatedOperandHeader
 
 namespace OAI
 /-! The three compact trunk tables on the concrete selected reset calendar. -/

@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineBinaryLiteralMachine
+import Computability.UniqueGames.Machines.MachineBinaryLiteralMachine
 
 namespace OAI
 

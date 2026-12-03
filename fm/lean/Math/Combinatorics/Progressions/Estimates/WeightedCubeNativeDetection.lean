@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CubeMixtureAllDegrees
+import Combinatorics.Progressions.Polynomial.CubeMixtureAllDegrees
 
 namespace OAI
 

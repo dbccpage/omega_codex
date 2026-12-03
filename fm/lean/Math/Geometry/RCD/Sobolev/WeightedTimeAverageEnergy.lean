@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.TimeIntervalAverage
-import geometry.rcd.coordinates.IntervalVectorExtension
-import geometry.rcd.sobolev.WeightedSobolevIntegralLower
+import Geometry.RCD.Coordinates.TimeIntervalAverage
+import Geometry.RCD.Coordinates.IntervalVectorExtension
+import Geometry.RCD.Sobolev.WeightedSobolevIntegralLower
 
 namespace OAI
 

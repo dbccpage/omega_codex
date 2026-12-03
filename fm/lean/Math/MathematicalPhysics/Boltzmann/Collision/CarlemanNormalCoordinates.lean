@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.RedundantPlaneIntegral
-import mathematical_physics.boltzmann.Model
+import MathematicalPhysics.Boltzmann.Branching.RedundantPlaneIntegral
+import MathematicalPhysics.Boltzmann.Model
 
 namespace OAI
 

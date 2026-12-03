@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameRestrictionData
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameRestrictionData
 
 /-! # Restriction Laws -/
 

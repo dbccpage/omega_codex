@@ -1,6 +1,6 @@
-import probability.free_ising.martingales.PredictableL2Completion
-import probability.free_ising.martingales.TransformL2
-import probability.free_ising.stochastic.SimpleIntegralAssociativity
+import Probability.FreeIsing.Martingales.PredictableL2Completion
+import Probability.FreeIsing.Martingales.TransformL2
+import Probability.FreeIsing.Stochastic.SimpleIntegralAssociativity
 
 namespace OAI
 

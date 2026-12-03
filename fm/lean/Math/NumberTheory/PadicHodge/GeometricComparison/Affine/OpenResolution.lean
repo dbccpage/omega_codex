@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.affine.RestrictedResolution
-import number_theory.padic_hodge.geometric_comparison.OpenSheafComplex
+import NumberTheory.PadicHodge.GeometricComparison.Affine.RestrictedResolution
+import NumberTheory.PadicHodge.GeometricComparison.OpenSheafComplex
 
 /-! # Open Resolution -/
 

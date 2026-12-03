@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.evaluation.EvaluatedCoverCoordinates
-import algebra.auslander_reiten.evaluation.EvaluatedBaseShift
-import algebra.auslander_reiten.evaluation.EvaluatedQuotientCubic
-import algebra.auslander_reiten.hom_complex.FullHomShiftedMaps
-import algebra.auslander_reiten.hom_complex.TensorFullHomZero
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverCoordinates
+import Algebra.AuslanderReiten.Evaluation.EvaluatedBaseShift
+import Algebra.AuslanderReiten.Evaluation.EvaluatedQuotientCubic
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedMaps
+import Algebra.AuslanderReiten.HomComplex.TensorFullHomZero
 
 namespace OAI
 

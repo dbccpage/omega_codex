@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.SignedCostEnvelope
-import computability.perfect_completeness.foundations.SignedTupleSemantics
-import computability.perfect_completeness.foundations.SourceKeyBoundsLemmas
+import Computability.PerfectCompleteness.Foundations.SignedCostEnvelope
+import Computability.PerfectCompleteness.Foundations.SignedTupleSemantics
+import Computability.PerfectCompleteness.Foundations.SourceKeyBoundsLemmas
 
 namespace OAI
 

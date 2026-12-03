@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableBase
+import Optimization.LinearProgramming.RAM.CallableBase
 
 /-! A data-dependent final decision for a complete RAM caller. -/
 namespace OAI

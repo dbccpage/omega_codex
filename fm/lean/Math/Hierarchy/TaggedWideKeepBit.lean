@@ -1,4 +1,4 @@
-import hierarchy.TaggedRadixPins
+import Hierarchy.TaggedRadixPins
 
 namespace OAI
 /-! # The single positive indicator on an observed Boolean pin -/

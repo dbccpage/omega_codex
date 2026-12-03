@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.QuantileProductPath
+import Probability.InvariantIsing.Arrays.QuantileProductPath
 
 namespace OAI
 

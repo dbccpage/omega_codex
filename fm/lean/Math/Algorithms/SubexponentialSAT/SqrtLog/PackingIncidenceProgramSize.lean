@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceProgramGenerated
-import algorithms.subexponential_sat.sqrt_log.PackingIncidenceProgramCounts
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceProgramGenerated
+import Algorithms.SubexponentialSAT.SqrtLog.PackingIncidenceProgramCounts
 
 namespace OAI.Algorithms
 

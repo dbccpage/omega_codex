@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundSemanticAlignedCopyCollisions
-import set_theory.partition_principle.transfinite.GroundFairPreparationLimitCertificates
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticAlignedCopyCollisions
+import SetTheory.PartitionPrinciple.Transfinite.GroundFairPreparationLimitCertificates
 
 namespace OAI
 

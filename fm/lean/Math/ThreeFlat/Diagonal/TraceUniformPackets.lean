@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceUniformRow
+import ThreeFlat.Diagonal.TraceUniformRow
 
 namespace OAI
 /-! # Scalar and Boolean packets in the dynamically fetched trace -/

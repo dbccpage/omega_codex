@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.IntegerCellPriors
-import number_theory.ostmann.construction.PrimeCellIdealization
-import number_theory.ostmann.construction.FinitePairCells
+import NumberTheory.Ostmann.Construction.IntegerCellPriors
+import NumberTheory.Ostmann.Construction.PrimeCellIdealization
+import NumberTheory.Ostmann.Construction.FinitePairCells
 
 namespace OAI
 

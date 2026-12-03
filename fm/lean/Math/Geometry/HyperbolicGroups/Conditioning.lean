@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.Random
+import Geometry.HyperbolicGroups.Random
 
 namespace OAI
 

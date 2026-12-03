@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.GromovImport
-import group_theory.polycyclic_recognition.RecognitionFromGromov
-import group_theory.polycyclic_recognition.ConditionalBoundedHeight
-import group_theory.polycyclic_recognition.CoarseFiniteGeneration
-import group_theory.polycyclic_recognition.FiniteCovolumeLattice
+import GroupTheory.PolycyclicRecognition.GromovImport
+import GroupTheory.PolycyclicRecognition.RecognitionFromGromov
+import GroupTheory.PolycyclicRecognition.ConditionalBoundedHeight
+import GroupTheory.PolycyclicRecognition.CoarseFiniteGeneration
+import GroupTheory.PolycyclicRecognition.FiniteCovolumeLattice
 
 namespace OAI
 

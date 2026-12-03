@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.IntervalPlacement
-import linear_algebra.spectral_books.IntervalWireBounds
+import LinearAlgebra.SpectralBooks.IntervalPlacement
+import LinearAlgebra.SpectralBooks.IntervalWireBounds
 
 /-!
 # An interval point preserving every old tensor evaluation

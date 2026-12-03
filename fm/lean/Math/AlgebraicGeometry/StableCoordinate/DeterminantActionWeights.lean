@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.ActionWeightDerivative
-import algebraic_geometry.stable_coordinate.DeterminantGradedObstruction
+import AlgebraicGeometry.StableCoordinate.ActionWeightDerivative
+import AlgebraicGeometry.StableCoordinate.DeterminantGradedObstruction
 
 namespace OAI
 

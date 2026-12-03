@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.TransverseZeroKernel
-import geometry.smooth_yau.smoothness.RepresentedWeightedQuinticSmooth
+import Geometry.SmoothYau.Spectrum.TransverseZeroKernel
+import Geometry.SmoothYau.Smoothness.RepresentedWeightedQuinticSmooth
 
 namespace OAI
 

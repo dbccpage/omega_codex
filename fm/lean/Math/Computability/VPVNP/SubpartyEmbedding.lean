@@ -1,4 +1,4 @@
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.WireSpectrum
 
 /-!
 # Trivial legs outside a subset of parties

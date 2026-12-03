@@ -1,4 +1,4 @@
-import analysis.o_infinity.CornerShortPath
+import Analysis.OInfinity.CornerShortPath
 
 namespace OAI
 

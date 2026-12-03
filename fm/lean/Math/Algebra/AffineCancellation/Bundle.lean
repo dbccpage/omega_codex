@@ -1,5 +1,5 @@
-import algebra.affine_cancellation.Degeneration
-import algebra.affine_cancellation.Modification
+import Algebra.AffineCancellation.Degeneration
+import Algebra.AffineCancellation.Modification
 
 namespace OAI
 

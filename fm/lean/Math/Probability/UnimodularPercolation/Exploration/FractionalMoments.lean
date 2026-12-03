@@ -1,5 +1,5 @@
 import Mathlib
-import probability.unimodular_percolation.criticality.Susceptibility
+import Probability.UnimodularPercolation.Criticality.Susceptibility
 
 namespace OAI
 

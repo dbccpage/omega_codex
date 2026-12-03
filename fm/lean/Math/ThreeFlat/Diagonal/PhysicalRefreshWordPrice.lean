@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalRefreshWordStage
-import three_flat.diagonal.PhysicalRefreshSourcePrice
-import three_flat.diagonal.PhysicalRefreshIssuedPrice
+import ThreeFlat.Diagonal.PhysicalRefreshWordStage
+import ThreeFlat.Diagonal.PhysicalRefreshSourcePrice
+import ThreeFlat.Diagonal.PhysicalRefreshIssuedPrice
 
 namespace OAI
 /-! # Fresh resources of the numerical stage issued on the selected refresh move -/

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketGram
-import analysis.lipschitz_hilbert.trees.SourceInteractionGeometry
+import Analysis.LipschitzHilbert.Packets.SourcePacketGram
+import Analysis.LipschitzHilbert.Trees.SourceInteractionGeometry
 
 namespace OAI
 

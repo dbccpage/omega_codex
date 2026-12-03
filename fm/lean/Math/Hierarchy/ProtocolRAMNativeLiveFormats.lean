@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMNativeFormat
-import hierarchy.ProtocolRAMCalendarPrevious
+import Hierarchy.ProtocolRAMNativeFormat
+import Hierarchy.ProtocolRAMCalendarPrevious
 
 namespace OAI
 /-! # The stock address preceding each chronological repair -/

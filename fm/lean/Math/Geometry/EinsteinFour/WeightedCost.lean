@@ -1,5 +1,5 @@
-import geometry.einstein_four.ProjectionCost
-import geometry.einstein_four.HessianTraceEquation
+import Geometry.EinsteinFour.ProjectionCost
+import Geometry.EinsteinFour.HessianTraceEquation
 
 namespace OAI
 

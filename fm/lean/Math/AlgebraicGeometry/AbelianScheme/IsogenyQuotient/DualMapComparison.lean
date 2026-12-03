@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.DualPoincareBundleRepresentation
-import algebraic_geometry.picard.poincare_bundle.DualMaps
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.DualPoincareBundleRepresentation
+import AlgebraicGeometry.Picard.PoincareBundle.DualMaps
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardPullback
 
 /-! # Dual Map Comparison -/
 

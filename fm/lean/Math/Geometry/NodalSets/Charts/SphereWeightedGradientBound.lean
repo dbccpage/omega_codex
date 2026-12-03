@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereChartUniformH1Bounds
+import Geometry.NodalSets.Charts.SphereChartUniformH1Bounds
 
 namespace OAI
 

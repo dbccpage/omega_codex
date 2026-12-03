@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMLayout
-import computability.vpvnp.RAMSiteInput
+import Computability.VPVNP.PrimedInputRAMLayout
+import Computability.VPVNP.RAMSiteInput
 
 /-!
 # Full coefficient-machine inputs of the two primed groups

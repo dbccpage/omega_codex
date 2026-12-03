@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.StackingContributions
-import geometry.periodic_tiling.TilingTransport
+import Geometry.PeriodicTiling.StackingContributions
+import Geometry.PeriodicTiling.TilingTransport
 
 namespace OAI
 

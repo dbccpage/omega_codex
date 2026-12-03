@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.PreparedPhaseCrossingSlopes
-import geometry.surface_immersion.primitive.CircularPhaseBoundaryCurve
-import geometry.surface_immersion.primitive.TransverseCircularRadii
+import Geometry.SurfaceImmersion.Primitive.PreparedPhaseCrossingSlopes
+import Geometry.SurfaceImmersion.Primitive.CircularPhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Primitive.TransverseCircularRadii
 
 namespace OAI
 

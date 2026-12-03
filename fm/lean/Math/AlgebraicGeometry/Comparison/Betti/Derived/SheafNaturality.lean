@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ExtDerivedPullback
-import algebraic_geometry.comparison.betti.SingularExtNaturality
+import AlgebraicGeometry.Comparison.Betti.ExtDerivedPullback
+import AlgebraicGeometry.Comparison.Betti.SingularExtNaturality
 
 /-! # Sheaf Naturality -/
 

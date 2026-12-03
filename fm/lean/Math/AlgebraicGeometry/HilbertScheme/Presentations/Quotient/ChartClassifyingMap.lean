@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.relative.GrassmannianProjectivity
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.SubmoduleExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.GrassmannianProjectivity
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.SubmoduleExtension
 
 /-! # Chart Classifying Map -/
 

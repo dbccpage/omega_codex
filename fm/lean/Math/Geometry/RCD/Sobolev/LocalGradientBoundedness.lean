@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalGradientRepresentative
+import Geometry.RCD.Sobolev.LocalGradientRepresentative
 
 namespace OAI
 

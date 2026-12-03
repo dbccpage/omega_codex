@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.NonbacktrackingDecay
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.trees.ColoredEdgeLifts
+import Probability.FreeIsing.Estimates.NonbacktrackingDecay
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Trees.ColoredEdgeLifts
 
 namespace OAI
 

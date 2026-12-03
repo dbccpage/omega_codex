@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CommonPivotQuotientTop
-import combinatorics.progressions.nilpotent.NiltestVerticalBounds
+import Combinatorics.Progressions.Estimates.CommonPivotQuotientTop
+import Combinatorics.Progressions.Nilpotent.NiltestVerticalBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparsePrimitiveExpansion
-import number_theory.ostmann.characters.SparseWeightUnitMean
+import NumberTheory.Ostmann.Characters.SparsePrimitiveExpansion
+import NumberTheory.Ostmann.Characters.SparseWeightUnitMean
 
 namespace OAI
 

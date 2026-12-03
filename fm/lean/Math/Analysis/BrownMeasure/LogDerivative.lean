@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.brown_measure.MercatorCalculus
-import analysis.brown_measure.TraceDerivative
+import Analysis.BrownMeasure.MercatorCalculus
+import Analysis.BrownMeasure.TraceDerivative
 
 namespace OAI
 

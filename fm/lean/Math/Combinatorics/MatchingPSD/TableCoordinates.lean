@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.ColorPolynomials
+import Combinatorics.MatchingPSD.ColorPolynomials
 
 namespace OAI
 

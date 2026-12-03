@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelMeanMeasure
-import probability.sle.mass.LevelRadonExtraction
+import Probability.SLE.Mass.LevelMeanMeasure
+import Probability.SLE.Mass.LevelRadonExtraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCorrectionQuotient
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionQuotient
 
 namespace OAI
 

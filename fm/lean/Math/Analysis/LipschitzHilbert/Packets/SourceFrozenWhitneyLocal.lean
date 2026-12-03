@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceFiniteLongTree
-import analysis.lipschitz_hilbert.trees.SourceTreeCellGluing
+import Analysis.LipschitzHilbert.Trees.SourceFiniteLongTree
+import Analysis.LipschitzHilbert.Trees.SourceTreeCellGluing
 
 namespace OAI
 

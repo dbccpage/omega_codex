@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveProgramRouting
-import computability.vpvnp.LiveHeaderUnique
+import Computability.VPVNP.LiveProgramRouting
+import Computability.VPVNP.LiveHeaderUnique
 
 /-!
 # Exact transfers of the outer live router

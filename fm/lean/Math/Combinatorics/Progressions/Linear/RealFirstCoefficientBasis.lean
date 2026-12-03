@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealFirstCoefficientHorizontal
-import combinatorics.progressions.geometry.SupportedSubquotient
+import Combinatorics.Progressions.Estimates.RealFirstCoefficientHorizontal
+import Combinatorics.Progressions.Geometry.SupportedSubquotient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SurrogateProductBounds
+import Combinatorics.HadwigerCounterexample.SurrogateProductBounds
 
 namespace OAI
 

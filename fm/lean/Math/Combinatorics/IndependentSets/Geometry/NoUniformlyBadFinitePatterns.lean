@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.RestrictionLawBad
+import Combinatorics.IndependentSets.Reduction.RestrictionLawBad
 
 namespace OAI
 

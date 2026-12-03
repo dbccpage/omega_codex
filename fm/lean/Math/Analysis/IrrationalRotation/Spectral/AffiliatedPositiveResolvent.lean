@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.spectral.PositivePartialResolvent
-import analysis.irrational_rotation.operators.NormalAffiliatedTransport
+import Analysis.IrrationalRotation.Spectral.PositivePartialResolvent
+import Analysis.IrrationalRotation.Operators.NormalAffiliatedTransport
 
 namespace OAI
 

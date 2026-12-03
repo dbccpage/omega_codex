@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.FreeLawStationarity
-import probability.free_ising.posterior.PlantedSymmetry
-import probability.free_ising.spins.Moments
+import Probability.FreeIsing.Estimates.FreeLawStationarity
+import Probability.FreeIsing.Posterior.PlantedSymmetry
+import Probability.FreeIsing.Spins.Moments
 
 namespace OAI
 

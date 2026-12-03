@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.ZetaCompactStrip
-import number_theory.ostmann.dirichlet.ZetaStripBound
+import NumberTheory.Ostmann.Dirichlet.ZetaCompactStrip
+import NumberTheory.Ostmann.Dirichlet.ZetaStripBound
 
 namespace OAI
 

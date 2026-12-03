@@ -1,7 +1,7 @@
-import geometry.nodal_sets.smooth_limit.IterationGeometricTails
-import geometry.nodal_sets.smooth_limit.SphereCoefficientSummablePositiveLimit
-import geometry.nodal_sets.smooth_limit.SphereIterationSummability
-import geometry.nodal_sets.smooth_limit.SphereSummableIterationSequence
+import Geometry.NodalSets.SmoothLimit.IterationGeometricTails
+import Geometry.NodalSets.SmoothLimit.SphereCoefficientSummablePositiveLimit
+import Geometry.NodalSets.SmoothLimit.SphereIterationSummability
+import Geometry.NodalSets.SmoothLimit.SphereSummableIterationSequence
 
 namespace OAI
 

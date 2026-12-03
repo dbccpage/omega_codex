@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanApproximationDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanApproximationDefs
 
 namespace OAI
 

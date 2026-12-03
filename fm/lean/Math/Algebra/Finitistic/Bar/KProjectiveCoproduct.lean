@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.CoproductHomotopy
-import algebra.finitistic.bar.CoproductHomBijections
+import Algebra.Finitistic.Bar.CoproductHomotopy
+import Algebra.Finitistic.Bar.CoproductHomBijections
 import Mathlib.Algebra.Homology.DerivedCategory.KProjective
 
 namespace OAI

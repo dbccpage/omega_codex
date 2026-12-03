@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.NativeMixedPairNiltest
+import Combinatorics.Progressions.Nilpotent.NativeMixedPairNiltest
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootRamanujan
-import number_theory.cubic_moment.theta.CubicThetaResidueCount
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootRamanujan
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueCount
 
 namespace OAI
 

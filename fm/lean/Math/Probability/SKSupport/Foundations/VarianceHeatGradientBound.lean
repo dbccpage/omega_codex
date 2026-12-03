@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.regularity.BoundedSmoothFamily
-import probability.sk_support.foundations.InvSqrtNegHalf
+import Probability.SKSupport.Regularity.BoundedSmoothFamily
+import Probability.SKSupport.Foundations.InvSqrtNegHalf
 
 namespace OAI
 

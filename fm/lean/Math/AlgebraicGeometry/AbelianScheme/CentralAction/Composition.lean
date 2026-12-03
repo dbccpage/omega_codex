@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.central_action.PEL
-import algebraic_geometry.abelian_scheme.central_action.Separation
-import algebraic_geometry.abelian_scheme.central_action.Coefficients
+import AlgebraicGeometry.AbelianScheme.CentralAction.PEL
+import AlgebraicGeometry.AbelianScheme.CentralAction.Separation
+import AlgebraicGeometry.AbelianScheme.CentralAction.Coefficients
 
 /-! # Composition -/
 

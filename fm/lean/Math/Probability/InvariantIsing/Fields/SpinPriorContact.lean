@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorCascadeAverage
-import probability.invariant_ising.fields.PriorContactField
-import probability.invariant_ising.core.ContactModulus
+import Probability.InvariantIsing.Fields.SpinPriorCascadeAverage
+import Probability.InvariantIsing.Fields.PriorContactField
+import Probability.InvariantIsing.Core.ContactModulus
 
 namespace OAI
 

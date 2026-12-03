@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.Runtime2
-import computability.max_cut.machines.PoweringMachineLoop
+import Computability.MaxCut.Machines.Runtime2
+import Computability.MaxCut.Machines.PoweringMachineLoop
 
 namespace OAI
 

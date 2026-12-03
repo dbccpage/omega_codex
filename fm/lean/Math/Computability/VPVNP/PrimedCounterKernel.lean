@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterKernelExact
-import computability.vpvnp.PrimedCounterAdminExec
-import computability.vpvnp.PrimedStackRAMChoices
+import Computability.VPVNP.PrimedCounterKernelExact
+import Computability.VPVNP.PrimedCounterAdminExec
+import Computability.VPVNP.PrimedStackRAMChoices
 
 /-!
 # Choice suffixes and structured executions of the preorder counter

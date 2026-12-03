@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.product.ProductOrbitMarginals
+import Analysis.IrrationalRotation.Product.ProductOrbitMarginals
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 namespace OAI

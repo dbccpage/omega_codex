@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.LowerFubini
-import probability.posterior_replicas.regression.MemoryPrecision
+import Probability.PosteriorReplicas.Regression.LowerFubini
+import Probability.PosteriorReplicas.Regression.MemoryPrecision
 
 namespace OAI
 

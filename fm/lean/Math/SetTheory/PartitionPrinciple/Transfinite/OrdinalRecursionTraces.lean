@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.NaturalSetCodes
-import set_theory.partition_principle.forcing.FlatLimitConditionCodes
+import SetTheory.PartitionPrinciple.Definability.NaturalSetCodes
+import SetTheory.PartitionPrinciple.Forcing.FlatLimitConditionCodes
 
 namespace OAI
 

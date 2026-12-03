@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialLogSumRate
+import NumberTheory.Ostmann.Construction.InitialLogSumRate
 
 namespace OAI
 

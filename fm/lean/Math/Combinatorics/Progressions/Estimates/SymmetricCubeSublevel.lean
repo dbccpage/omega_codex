@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.SublevelThresholdBalance
-import combinatorics.progressions.probability.SymmetricCubeMeasure
+import Combinatorics.Progressions.Estimates.SublevelThresholdBalance
+import Combinatorics.Progressions.Probability.SymmetricCubeMeasure
 
 namespace OAI
 

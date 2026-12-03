@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.ConditionalShellField
-import analysis.coulomb_ionization.field_analysis.ShellBiasField
+import Analysis.CoulombIonization.FieldAnalysis.ConditionalShellField
+import Analysis.CoulombIonization.FieldAnalysis.ShellBiasField
 
 namespace OAI
 

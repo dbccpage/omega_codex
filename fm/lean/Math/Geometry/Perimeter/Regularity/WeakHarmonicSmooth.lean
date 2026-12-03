@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.WeakHarmonicRadial
-import geometry.perimeter.regularity.HarmonicApproxIdentity
+import Geometry.Perimeter.Regularity.WeakHarmonicRadial
+import Geometry.Perimeter.Regularity.HarmonicApproxIdentity
 
 namespace OAI
 

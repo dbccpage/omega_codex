@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CyclicSchreierKernel
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicSchreierKernel
 
 namespace OAI
 

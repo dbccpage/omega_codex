@@ -1,4 +1,4 @@
-import analysis.henon_emden.RootRecovery
+import Analysis.HenonEmden.RootRecovery
 
 namespace OAI
 

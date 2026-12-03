@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalFiniteEndingData
-import analysis.conductivity.flux.AttachedSplicedGreen
-import analysis.conductivity.branching.VariableBlockEnergy
+import Analysis.Conductivity.Branching.PhysicalFiniteEndingData
+import Analysis.Conductivity.Flux.AttachedSplicedGreen
+import Analysis.Conductivity.Branching.VariableBlockEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.MultiplicationCorrectionTransport
-import analysis.kadison_kastler.TypeIInjectivity
-import analysis.kadison_kastler.PublishedCorrection
+import Analysis.KadisonKastler.MultiplicationCorrectionTransport
+import Analysis.KadisonKastler.TypeIInjectivity
+import Analysis.KadisonKastler.PublishedCorrection
 
 namespace OAI
 

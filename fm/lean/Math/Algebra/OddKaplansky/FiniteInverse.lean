@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.AugmentBound
+import Algebra.OddKaplansky.AugmentBound
 
 namespace OAI
 

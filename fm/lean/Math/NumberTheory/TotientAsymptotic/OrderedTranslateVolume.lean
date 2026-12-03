@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TranslatedOrder
-import number_theory.totient_asymptotic.PrefixBudgetLower
+import NumberTheory.TotientAsymptotic.TranslatedOrder
+import NumberTheory.TotientAsymptotic.PrefixBudgetLower
 
 namespace OAI
 

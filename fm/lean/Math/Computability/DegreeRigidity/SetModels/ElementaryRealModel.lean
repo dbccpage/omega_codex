@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.ParameterCoveringModels
+import Computability.DegreeRigidity.Representation.ParameterCoveringModels
 
 namespace OAI
 

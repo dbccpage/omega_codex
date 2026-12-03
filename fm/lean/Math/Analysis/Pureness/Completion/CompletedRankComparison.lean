@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedHereditaryWeight
+import Analysis.Pureness.Completion.CompletedHereditaryWeight
 
 namespace OAI
 

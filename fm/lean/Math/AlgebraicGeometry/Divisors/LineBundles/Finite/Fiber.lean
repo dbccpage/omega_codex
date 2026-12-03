@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.closed.FiberPushforward
-import algebraic_geometry.divisors.line_bundles.GenericRegularFunction
+import AlgebraicGeometry.Divisors.LineBundles.Closed.FiberPushforward
+import AlgebraicGeometry.Divisors.LineBundles.GenericRegularFunction
 
 /-! # Fiber -/
 

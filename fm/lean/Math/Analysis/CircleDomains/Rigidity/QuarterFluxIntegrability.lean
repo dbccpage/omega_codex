@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CircleProjectionIntegrable
+import Analysis.CircleDomains.Sobolev.CircleProjectionIntegrable
 
 namespace OAI
 

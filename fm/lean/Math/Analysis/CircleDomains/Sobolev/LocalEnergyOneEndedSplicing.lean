@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.WeightedOneEndedSplicing
-import analysis.circle_domains.modulus.ShrinkingLocalWeightedCollars
+import Analysis.CircleDomains.Modulus.WeightedOneEndedSplicing
+import Analysis.CircleDomains.Modulus.ShrinkingLocalWeightedCollars
 
 namespace OAI
 

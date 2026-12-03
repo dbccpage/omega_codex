@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.necessity.AffineSlopes
-import geometry.ball_packing.necessity.TangentLimits
+import Geometry.BallPacking.Necessity.AffineSlopes
+import Geometry.BallPacking.Necessity.TangentLimits
 
 namespace OAI
 

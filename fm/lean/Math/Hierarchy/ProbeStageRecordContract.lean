@@ -1,7 +1,7 @@
-import hierarchy.ProbeStageCellAddress
-import hierarchy.ProbeStageProgram
-import hierarchy.ProbeStageHistoryCost
-import hierarchy.ProbeStagePrefixMemory
+import Hierarchy.ProbeStageCellAddress
+import Hierarchy.ProbeStageProgram
+import Hierarchy.ProbeStageHistoryCost
+import Hierarchy.ProbeStagePrefixMemory
 
 namespace OAI
 /-! # Observable effect of an ordinal on the phase's physical banks -/

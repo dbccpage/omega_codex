@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactBandNeighborhood
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Topology.CompactBandNeighborhood
+import Analysis.CircleDomains.Probability.CircleNullImage
 import Mathlib.Topology.Compactness.Lindelof
 
 namespace OAI

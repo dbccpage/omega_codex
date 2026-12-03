@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelFlattenedSelection
-import analysis.circle_domains.sobolev.IndicatorL2Energy
+import Analysis.CircleDomains.Transfer.ModelFlattenedSelection
+import Analysis.CircleDomains.Sobolev.IndicatorL2Energy
 
 namespace OAI
 

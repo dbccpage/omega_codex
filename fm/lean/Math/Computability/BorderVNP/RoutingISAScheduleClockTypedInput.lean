@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorTyped
-import computability.border_vnp.RoutingISATypedBudget
+import Computability.BorderVNP.CellSparseExteriorTyped
+import Computability.BorderVNP.RoutingISATypedBudget
 
 /-! # Physical typed directory sources after sparse exterior encoding -/
 

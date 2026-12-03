@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealMatrixEnergyProducts
+import Geometry.NodalSets.Elliptic.RealMatrixEnergyProducts
 
 namespace OAI
 

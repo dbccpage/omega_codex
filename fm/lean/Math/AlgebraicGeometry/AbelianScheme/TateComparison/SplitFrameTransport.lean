@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldBaseChange
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldBaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
 
 /-! # Split Frame Transport -/
 

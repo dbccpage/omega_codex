@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphApproximateNeighborhoods
-import probability.critical_percolation.growth.CosetBounded
+import Probability.CriticalPercolation.GraphGeometry.GraphApproximateNeighborhoods
+import Probability.CriticalPercolation.Growth.CosetBounded
 
 namespace OAI
 

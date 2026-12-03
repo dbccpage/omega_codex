@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentNamedOriginalFactor
-import hierarchy.DescentResetOriginalDatePrice
-import hierarchy.DescentResetRootPitchRows
-import hierarchy.DescentNamedResetPreflight
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentNamedOriginalFactor
+import Hierarchy.DescentResetOriginalDatePrice
+import Hierarchy.DescentResetRootPitchRows
+import Hierarchy.DescentNamedResetPreflight
 
 namespace OAI
 /-! The original share of the registered reset price, including its actual mounted predecessor. -/

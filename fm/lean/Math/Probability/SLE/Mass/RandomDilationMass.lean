@@ -1,6 +1,6 @@
-import probability.sle.mass.DilationMass
-import probability.sle.mass.WeightedImageRandomMass
-import probability.sle.stochastic.ProgressiveParameterTime
+import Probability.SLE.Mass.DilationMass
+import Probability.SLE.Mass.WeightedImageRandomMass
+import Probability.SLE.Stochastic.ProgressiveParameterTime
 
 namespace OAI
 

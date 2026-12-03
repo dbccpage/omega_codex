@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.PhaseCoding
+import InformationTheory.AmplitudeDamping.PhaseCoding
 
 namespace OAI
 

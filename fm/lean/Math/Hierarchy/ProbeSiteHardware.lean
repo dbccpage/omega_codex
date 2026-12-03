@@ -1,5 +1,5 @@
-import hierarchy.ProbeBatchReplacement
-import three_flat.diagonal.MotifNativeCompactors
+import Hierarchy.ProbeBatchReplacement
+import ThreeFlat.Diagonal.MotifNativeCompactors
 
 namespace OAI
 /-! # Native coefficient network for one site of a finite signed packet

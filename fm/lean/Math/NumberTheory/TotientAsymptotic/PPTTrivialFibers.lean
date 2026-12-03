@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PublishedFiber
+import NumberTheory.TotientAsymptotic.PublishedFiber
 
 namespace OAI
 

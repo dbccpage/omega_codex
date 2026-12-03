@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.RankProgram
+import Computability.MultitapeWeakETH.RankProgram
 import Mathlib.Data.Finset.Sort
 
 /-! # Polynomial-time sorting of the raw leaf's clauses and literals -/

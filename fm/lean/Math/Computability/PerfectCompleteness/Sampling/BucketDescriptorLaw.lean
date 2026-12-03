@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.DependentPredictionDifferenceLemmas
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Foundations.DependentPredictionDifferenceLemmas
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
 
 namespace OAI
 

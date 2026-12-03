@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.Endpoints
+import Computability.DegreeRigidity.Representation.Endpoints
 
 namespace OAI
 

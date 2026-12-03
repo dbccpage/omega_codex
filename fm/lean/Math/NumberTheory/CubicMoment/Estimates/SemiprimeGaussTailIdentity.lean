@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SemiprimeBilinear
-import number_theory.cubic_moment.estimates.ScaleFirstTailDecomposition
+import NumberTheory.CubicMoment.Estimates.SemiprimeBilinear
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailDecomposition
 
 namespace OAI
 

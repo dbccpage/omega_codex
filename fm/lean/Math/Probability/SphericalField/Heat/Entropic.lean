@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.sphere.EntropicParameter
-import probability.spherical_field.gaussian.ExponentialNorm
+import Probability.SphericalField.Sphere.EntropicParameter
+import Probability.SphericalField.Gaussian.ExponentialNorm
 
 namespace OAI
 

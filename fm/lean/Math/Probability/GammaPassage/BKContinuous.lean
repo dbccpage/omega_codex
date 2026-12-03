@@ -1,4 +1,4 @@
-import probability.gamma_passage.BKLimit
+import Probability.GammaPassage.BKLimit
 
 namespace OAI
 

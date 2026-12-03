@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ThomSourceOrientation
-import algebraic_geometry.divisor_class.chern.relative.CupUnit
+import AlgebraicGeometry.DivisorClass.Chern.ThomSourceOrientation
+import AlgebraicGeometry.DivisorClass.Chern.Relative.CupUnit
 
 /-! # Sheaf Augmentation -/
 

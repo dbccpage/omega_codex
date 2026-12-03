@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.CountableCohomologyDifference
-import number_theory.padic_hodge.integral_comparison.finite.InverseDifference
+import NumberTheory.PadicHodge.IntegralComparison.CountableCohomologyDifference
+import NumberTheory.PadicHodge.IntegralComparison.Finite.InverseDifference
 
 /-! # Product Cohomology -/
 

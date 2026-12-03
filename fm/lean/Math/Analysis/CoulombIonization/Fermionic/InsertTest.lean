@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.ManyTest
-import analysis.coulomb_ionization.form_domain.CompCL
+import Analysis.CoulombIonization.Fermionic.ManyTest
+import Analysis.CoulombIonization.FormDomain.CompCL
 
 namespace OAI
 

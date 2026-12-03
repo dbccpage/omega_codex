@@ -1,5 +1,5 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.balanced_ryser.incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsomorphicBundleHomSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsomorphicBundleHomSheaf
 
 /-! # Functions Subcanonical Sheaf -/
 

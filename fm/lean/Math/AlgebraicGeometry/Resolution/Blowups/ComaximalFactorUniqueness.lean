@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.NoetherianIdealSheafColon
+import AlgebraicGeometry.Resolution.Blowups.NoetherianIdealSheafColon
 
 /-! # Comaximal Factor Uniqueness -/
 

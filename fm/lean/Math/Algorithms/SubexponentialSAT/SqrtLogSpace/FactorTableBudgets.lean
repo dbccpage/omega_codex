@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableNative
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyPolynomial
-import algorithms.subexponential_sat.subexp.UniversalRowMismatchBound
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableNative
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyPolynomial
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowMismatchBound
 
 /-! Fixed polynomial bounds for the actual factor-table service. The scalar
 allowance includes physical signed-word lengths; it never bounds the integer

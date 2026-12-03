@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.NullFreeLaw
-import combinatorics.sharp_ramsey.execution.OriginalTargetLoss
+import Combinatorics.SharpRamsey.Selection.NullFreeLaw
+import Combinatorics.SharpRamsey.Execution.OriginalTargetLoss
 
 namespace OAI
 

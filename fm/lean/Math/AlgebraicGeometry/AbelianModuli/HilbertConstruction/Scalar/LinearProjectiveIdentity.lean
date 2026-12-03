@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.linear.ProjectiveChartCoordinateChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.QuotientCoordinateChart
-import algebraic_geometry.hilbert_scheme.presentations.projective.QuotientBot
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Linear.ProjectiveChartCoordinateChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.QuotientCoordinateChart
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.QuotientBot
 
 /-! # Linear Projective Identity -/
 

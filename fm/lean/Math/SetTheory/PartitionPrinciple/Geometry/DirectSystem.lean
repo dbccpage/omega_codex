@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.OrdinalExternalHeights
+import SetTheory.PartitionPrinciple.Transfinite.OrdinalExternalHeights
 
 namespace OAI
 

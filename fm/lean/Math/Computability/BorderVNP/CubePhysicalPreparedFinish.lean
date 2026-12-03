@@ -1,7 +1,7 @@
-import computability.border_vnp.CubePhysicalFinishReceipt
-import computability.border_vnp.CubePhysicalSignedVisitOrder
-import computability.border_vnp.DiagonalTallyGadgetOperands
-import computability.border_vnp.DiagonalTallySignedHeaderRoom
+import Computability.BorderVNP.CubePhysicalFinishReceipt
+import Computability.BorderVNP.CubePhysicalSignedVisitOrder
+import Computability.BorderVNP.DiagonalTallyGadgetOperands
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoom
 
 /-! # The actual selected cube and checked cell arrays construct the signed finish -/
 

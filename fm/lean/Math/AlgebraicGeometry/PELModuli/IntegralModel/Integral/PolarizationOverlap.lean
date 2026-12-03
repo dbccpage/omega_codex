@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.TotalSpace
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.TotalSpace
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleMap
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.TotalSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.TotalSpace
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleMap
 
 /-! # Polarization Overlap -/
 

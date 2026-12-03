@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperProfiles
-import combinatorics.contingency_tables.transport.NestedReindex
+import Combinatorics.ContingencyTables.Sampling.FirstPaperProfiles
+import Combinatorics.ContingencyTables.Transport.NestedReindex
 
 namespace OAI
 

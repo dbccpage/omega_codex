@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.LoglogGrid
+import NumberTheory.TotientAsymptotic.LoglogGrid
 
 namespace OAI
 

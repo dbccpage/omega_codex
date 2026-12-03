@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.sphere_metric.FourThree
+import Geometry.SmoothYau.SphereMetric.FourThree
 
 namespace OAI
 

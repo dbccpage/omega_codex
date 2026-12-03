@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedSeedPosition
-import hierarchy.DescentNamedSeedHeadRate
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentRegisteredSeedGeometry
-import hierarchy.DescentRegisteredProfileSeed
+import Hierarchy.DescentNamedSeedPosition
+import Hierarchy.DescentNamedSeedHeadRate
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentRegisteredSeedGeometry
+import Hierarchy.DescentRegisteredProfileSeed
 
 namespace OAI
 /-! # The same selected seed as the first position of the dated native calendar -/

@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.WeakPredual
+import Analysis.BoundedHochschild.WeakPredual
 
 namespace OAI
 

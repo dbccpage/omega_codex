@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AdditivePhaseBridge
-import number_theory.joint_dickman.amplification.CorrelationPhase
+import NumberTheory.JointDickman.Amplification.AdditivePhaseBridge
+import NumberTheory.JointDickman.Amplification.CorrelationPhase
 import Mathlib.Analysis.Fourier.ZMod
 
 namespace OAI

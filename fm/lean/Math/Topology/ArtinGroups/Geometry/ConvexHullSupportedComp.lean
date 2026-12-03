@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.geometry.ConvexWord
+import Topology.ArtinGroups.Geometry.ConvexWord
 
 namespace OAI
 

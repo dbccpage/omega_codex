@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReferenceNewModuliBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReferenceNewModuliBoundsBasic
 
 namespace OAI
 

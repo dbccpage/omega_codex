@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.MixedModelExhaustion
-import analysis.circle_domains.transfer.ShrinkingRealModels
+import Analysis.CircleDomains.Topology.MixedModelExhaustion
+import Analysis.CircleDomains.Transfer.ShrinkingRealModels
 
 namespace OAI
 

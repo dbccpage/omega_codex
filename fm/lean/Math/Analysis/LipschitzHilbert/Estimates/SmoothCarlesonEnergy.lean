@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SmoothCarlesonEstimate
+import Analysis.LipschitzHilbert.Estimates.SmoothCarlesonEstimate
 
 namespace OAI
 

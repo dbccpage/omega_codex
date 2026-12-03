@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellPathTemplates
-import mathematical_physics.continuum_coulomb.quantum.QuantumInnerPorts
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellPathTemplates
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumInnerPorts
 
 namespace OAI
 

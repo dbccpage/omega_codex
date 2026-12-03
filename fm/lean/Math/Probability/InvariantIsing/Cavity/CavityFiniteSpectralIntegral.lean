@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySpectralDensityIntegral
-import probability.invariant_ising.cavity.CavityFiniteDeficit
+import Probability.InvariantIsing.Cavity.CavitySpectralDensityIntegral
+import Probability.InvariantIsing.Cavity.CavityFiniteDeficit
 
 namespace OAI
 

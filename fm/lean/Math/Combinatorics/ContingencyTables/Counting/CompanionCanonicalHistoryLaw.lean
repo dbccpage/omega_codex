@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionCanonicalHistory
-import combinatorics.contingency_tables.transport.FiniteProjectedHistory
-import combinatorics.contingency_tables.rooted.RootedCountingWords
+import Combinatorics.ContingencyTables.Counting.CompanionCanonicalHistory
+import Combinatorics.ContingencyTables.Transport.FiniteProjectedHistory
+import Combinatorics.ContingencyTables.Rooted.RootedCountingWords
 
 namespace OAI
 

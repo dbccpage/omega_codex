@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.BinaryTensorOf
-import algebraic_geometry.quotients.finite_descent.BinaryTensorIs
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerLocus
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorOf
+import AlgebraicGeometry.Quotients.FiniteDescent.BinaryTensorIs
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerLocus
 
 /-! # Tensor Section -/
 

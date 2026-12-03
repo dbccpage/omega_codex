@@ -1,5 +1,5 @@
-import analysis.pde.weak.boundary.RegularityVector
-import analysis.pde.weak.boundary.H1WeakGradient
+import Analysis.PDE.Weak.Boundary.RegularityVector
+import Analysis.PDE.Weak.Boundary.H1WeakGradient
 
 noncomputable section
 open Set Filter _root_.MeasureTheory

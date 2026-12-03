@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRolePackedHidden
-import computability.vpvnp.PairShrinkPackedCapacity
+import Computability.VPVNP.PairShrinkRolePackedHidden
+import Computability.VPVNP.PairShrinkPackedCapacity
 
 /-!
 # Uniform capacity of the hidden fields at the selected shrinking sites

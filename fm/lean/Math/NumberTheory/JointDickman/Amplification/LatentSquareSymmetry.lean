@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LatentEdgeSquareBound
-import number_theory.joint_dickman.probability.CandidateSiteMean
+import NumberTheory.JointDickman.Amplification.LatentEdgeSquareBound
+import NumberTheory.JointDickman.Probability.CandidateSiteMean
 
 namespace OAI
 

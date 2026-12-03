@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.NoncomparableSphereKernel
-import measure_theory.falconer.fourier.JetStateNoncomparable
+import MeasureTheory.Falconer.Angular.NoncomparableSphereKernel
+import MeasureTheory.Falconer.Fourier.JetStateNoncomparable
 
 namespace OAI
 

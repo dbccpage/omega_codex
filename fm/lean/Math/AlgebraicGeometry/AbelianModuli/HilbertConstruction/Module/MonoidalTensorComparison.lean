@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SheafMonoidal
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SheafMonoidal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSheaf
 
 /-! # Monoidal Tensor Comparison -/
 

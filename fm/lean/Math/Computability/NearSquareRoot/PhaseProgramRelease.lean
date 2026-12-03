@@ -1,6 +1,6 @@
-import computability.integer_multiplication.code.CodePolyBasic
-import computability.integer_multiplication.Interface
-import computability.near_square_root.InterchangeSplitVisits
+import Computability.IntegerMultiplication.Code.CodePolyBasic
+import Computability.IntegerMultiplication.Interface
+import Computability.NearSquareRoot.InterchangeSplitVisits
 
 /-! # Physical cost of encoded-tree parameter generation
 

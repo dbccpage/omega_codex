@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedMouthBounds
-import hierarchy.DescentOperandVectorArena
+import Hierarchy.DescentDatedMouthBounds
+import Hierarchy.DescentOperandVectorArena
 
 namespace OAI
 /-! All native addresses in the three returned mouth fields, including the rounded

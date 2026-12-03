@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundedCompactCutoff
+import Analysis.CircleDomains.Topology.BoundedCompactCutoff
 
 namespace OAI
 

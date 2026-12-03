@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.AffineProductCoordinates
-import analysis.symmetric_domains.LieBracketIndicatorConst
+import Analysis.SymmetricDomains.AffineProductCoordinates
+import Analysis.SymmetricDomains.LieBracketIndicatorConst
 
 namespace OAI
 

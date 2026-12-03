@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.IntegerImageQuasiIso
-import algebraic_geometry.comparison.betti.FlasqueDerived
-import algebraic_geometry.comparison.betti.ReferenceGodement
-import algebraic_geometry.comparison.betti.godement.Hypercohomology
+import AlgebraicGeometry.Comparison.Betti.IntegerImageQuasiIso
+import AlgebraicGeometry.Comparison.Betti.FlasqueDerived
+import AlgebraicGeometry.Comparison.Betti.ReferenceGodement
+import AlgebraicGeometry.Comparison.Betti.Godement.Hypercohomology
 
 /-! # Godement Derived -/
 

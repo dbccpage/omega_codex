@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.RealCutoffWeakJetBounds
-import geometry.nodal_sets.elliptic.RealGlobalJetCommonBound
-import geometry.nodal_sets.elliptic.RealSmoothWeakJetIdentification
+import Geometry.NodalSets.Elliptic.RealCutoffWeakJetBounds
+import Geometry.NodalSets.Elliptic.RealGlobalJetCommonBound
+import Geometry.NodalSets.Elliptic.RealSmoothWeakJetIdentification
 
 namespace OAI
 

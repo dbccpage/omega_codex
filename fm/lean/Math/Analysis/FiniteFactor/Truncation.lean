@@ -1,5 +1,5 @@
-import analysis.finite_factor.Polynomial
-import analysis.finite_factor.Convolution
+import Analysis.FiniteFactor.Polynomial
+import Analysis.FiniteFactor.Convolution
 import Mathlib.Data.Int.Interval
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CountableUnitaryL2
+import Analysis.KadisonKastler.CountableUnitaryL2
 
 namespace OAI
 

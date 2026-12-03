@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.transport.ProjectiveDimension
+import Algebra.FinitisticAsymmetry.Transport.ProjectiveDimension
 
 namespace OAI
 

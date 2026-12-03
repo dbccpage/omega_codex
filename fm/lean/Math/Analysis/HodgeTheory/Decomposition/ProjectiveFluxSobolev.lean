@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.LocalFieldCutoff
-import analysis.hodge_theory.decomposition.CoefficientHodge
-import analysis.hodge_theory.decomposition.VectorEnergyLocalization
+import Analysis.HodgeTheory.Decomposition.LocalFieldCutoff
+import Analysis.HodgeTheory.Decomposition.CoefficientHodge
+import Analysis.HodgeTheory.Decomposition.VectorEnergyLocalization
 
 /-! # Projective Flux Sobolev -/
 

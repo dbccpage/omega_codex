@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.FilteredSmoothAdditiveAcyclic
-import algebraic_geometry.complex_multiplication.NatExtendedAcyclic
-import algebraic_geometry.complex_multiplication.reference.AcyclicGlobalClasses
+import AlgebraicGeometry.ComplexMultiplication.FilteredSmoothAdditiveAcyclic
+import AlgebraicGeometry.ComplexMultiplication.NatExtendedAcyclic
+import AlgebraicGeometry.ComplexMultiplication.Reference.AcyclicGlobalClasses
 
 /-! # Filtered Smooth Int -/
 

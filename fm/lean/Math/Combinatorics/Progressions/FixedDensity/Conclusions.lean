@@ -1,5 +1,5 @@
-import combinatorics.progressions.fixed_density.HypergraphBundleSourceGoodnessBridge
-import combinatorics.progressions.fixed_density.SourceFullBundleRemovalParameters
+import Combinatorics.Progressions.FixedDensity.HypergraphBundleSourceGoodnessBridge
+import Combinatorics.Progressions.FixedDensity.SourceFullBundleRemovalParameters
 
 namespace OAI
 

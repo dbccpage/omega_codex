@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.construction.Smooth
-import algebraic_geometry.albanese.construction.AffineCoordinates
+import AlgebraicGeometry.Albanese.Construction.Smooth
+import AlgebraicGeometry.Albanese.Construction.AffineCoordinates
 
 /-! # Projective Cover -/
 

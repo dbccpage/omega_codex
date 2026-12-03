@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.AllocatedExternalCandidateAllSiteLaw
+import Combinatorics.Progressions.Probability.AllocatedExternalCandidateAllSiteLaw
 
 namespace OAI
 

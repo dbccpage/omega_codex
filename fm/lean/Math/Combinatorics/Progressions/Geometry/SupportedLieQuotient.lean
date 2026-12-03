@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ImageRepresentatives
-import combinatorics.progressions.estimates.QuotientInducedMark
+import Combinatorics.Progressions.Estimates.ImageRepresentatives
+import Combinatorics.Progressions.Estimates.QuotientInducedMark
 
 namespace OAI
 

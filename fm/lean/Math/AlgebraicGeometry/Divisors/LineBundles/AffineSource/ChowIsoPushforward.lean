@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowOpenSquare
-import algebraic_geometry.divisors.line_bundles.proper.ChowFunctoriality
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowOpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.Proper.ChowFunctoriality
 
 /-! # Chow Iso Pushforward -/
 

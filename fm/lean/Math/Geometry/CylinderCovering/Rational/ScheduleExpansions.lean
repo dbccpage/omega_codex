@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.rational.CostActual
-import geometry.cylinder_covering.rational.Padding
+import Geometry.CylinderCovering.Rational.CostActual
+import Geometry.CylinderCovering.Rational.Padding
 
 namespace OAI
 

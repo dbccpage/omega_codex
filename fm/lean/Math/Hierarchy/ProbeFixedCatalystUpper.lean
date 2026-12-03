@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMBilledRadii
-import hierarchy.ProbeFixedDirectUpper
-import hierarchy.ProbeFixedCatalystFee
+import Hierarchy.ProtocolRAMBilledRadii
+import Hierarchy.ProbeFixedDirectUpper
+import Hierarchy.ProbeFixedCatalystFee
 
 namespace OAI
 /-! # Both terminal positive catalyst contributions use the one recorded charge -/

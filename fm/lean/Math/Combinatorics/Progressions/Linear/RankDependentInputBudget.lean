@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.SparseGeneratorBudget
+import Combinatorics.Progressions.Dynamics.SparseGeneratorBudget
 
 namespace OAI
 

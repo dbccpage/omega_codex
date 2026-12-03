@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ScheduledPreorderNodes
-import number_theory.ostmann.construction.ScaledWordLeaves
-import number_theory.ostmann.characters.TreeSplitResidues
+import NumberTheory.Ostmann.Construction.ScheduledPreorderNodes
+import NumberTheory.Ostmann.Construction.ScaledWordLeaves
+import NumberTheory.Ostmann.Characters.TreeSplitResidues
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedScheduleProgram
+import Computability.NearSquareRoot.SynchronizedScheduleProgram
 
 /-! # Semantics of serialized synchronized stages
 

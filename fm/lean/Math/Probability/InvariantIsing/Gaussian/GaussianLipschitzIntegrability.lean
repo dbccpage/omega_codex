@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.PublishedInputs
+import Probability.InvariantIsing.Haar.PublishedInputs
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 
 namespace OAI

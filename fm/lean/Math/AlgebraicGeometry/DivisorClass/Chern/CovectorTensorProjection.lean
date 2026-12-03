@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.BilinearComplexTrace
+import AlgebraicGeometry.DivisorClass.Chern.BilinearComplexTrace
 
 /-! # Covector Tensor Projection -/
 

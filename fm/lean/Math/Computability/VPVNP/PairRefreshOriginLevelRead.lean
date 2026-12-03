@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshOriginLevelView
-import computability.vpvnp.PairRefreshHookOrigin
+import Computability.VPVNP.PairRefreshOriginLevelView
+import Computability.VPVNP.PairRefreshHookOrigin
 
 /-! # Successful local tapes at a chronological refresh output
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCommittedTape
-import hierarchy.ProtocolRAMFailurePadding
+import Hierarchy.ProtocolRAMCommittedTape
+import Hierarchy.ProtocolRAMFailurePadding
 
 namespace OAI
 /-! # Counting committed histogram rows from the live discrepancy pass -/

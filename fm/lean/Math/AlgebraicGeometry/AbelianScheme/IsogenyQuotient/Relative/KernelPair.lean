@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Naturality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.KernelPair
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RestrictedKernelPairDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Naturality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.KernelPair
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RestrictedKernelPairDescent
 
 /-! # Kernel Pair -/
 

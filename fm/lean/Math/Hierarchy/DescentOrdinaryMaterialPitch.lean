@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryParallelSide
-import hierarchy.DescentIssuedDonorChart
+import Hierarchy.DescentOrdinaryParallelSide
+import Hierarchy.DescentIssuedDonorChart
 
 namespace OAI
 /-! The short trimmed heap names fit the actual full-host pitch, including the last leaf. -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TraceAffineFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TraceAffineFormula
 
 /-! # Trace Base Change Charts -/
 

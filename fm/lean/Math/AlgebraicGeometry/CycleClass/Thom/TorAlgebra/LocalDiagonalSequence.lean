@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.LocalDiagonalEuler
-import algebraic_geometry.cycle_class.thom.local.PolynomialDiagonalRegular
-import algebraic_geometry.cycle_class.thom.tor_algebra.IsolatedEuler
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LocalDiagonalEuler
+import AlgebraicGeometry.CycleClass.Thom.Local.PolynomialDiagonalRegular
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.IsolatedEuler
 
 /-! # Local Diagonal Sequence -/
 

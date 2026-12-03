@@ -1,5 +1,5 @@
-import analysis.triangular.signs.SignBase
-import analysis.triangular.taylor.TaylorRows15
+import Analysis.Triangular.Signs.SignBase
+import Analysis.Triangular.Taylor.TaylorRows15
 
 namespace OAI
 

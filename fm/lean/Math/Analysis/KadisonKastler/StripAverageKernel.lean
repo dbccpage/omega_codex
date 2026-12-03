@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FourierLaplace
+import Analysis.KadisonKastler.FourierLaplace
 
 namespace OAI
 

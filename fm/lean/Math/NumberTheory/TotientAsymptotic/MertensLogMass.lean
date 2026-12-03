@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CofactorEnvelope
+import NumberTheory.TotientAsymptotic.CofactorEnvelope
 import Mathlib.NumberTheory.Chebyshev
 
 namespace OAI

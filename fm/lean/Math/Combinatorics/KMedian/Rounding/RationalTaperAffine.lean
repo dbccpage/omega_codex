@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.Taper
-import combinatorics.k_median.geometry.RationalBrackets
+import Combinatorics.KMedian.Process.Taper
+import Combinatorics.KMedian.Geometry.RationalBrackets
 
 namespace OAI
 

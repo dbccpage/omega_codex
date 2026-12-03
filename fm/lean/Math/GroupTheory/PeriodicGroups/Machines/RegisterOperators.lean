@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.machines.ArithmeticDevices
+import GroupTheory.PeriodicGroups.Machines.ArithmeticDevices
 
 namespace OAI
 

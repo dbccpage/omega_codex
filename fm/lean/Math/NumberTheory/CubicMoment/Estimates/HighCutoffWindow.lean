@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowCutoffWindow
-import number_theory.cubic_moment.estimates.LocalizedStopped
+import NumberTheory.CubicMoment.Estimates.LowCutoffWindow
+import NumberTheory.CubicMoment.Estimates.LocalizedStopped
 
 namespace OAI
 

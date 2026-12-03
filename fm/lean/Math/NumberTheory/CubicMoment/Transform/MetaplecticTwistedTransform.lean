@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticTransformDecay
-import number_theory.cubic_moment.estimates.HeckeSmoothDual
+import NumberTheory.CubicMoment.Transform.MetaplecticTransformDecay
+import NumberTheory.CubicMoment.Estimates.HeckeSmoothDual
 
 namespace OAI
 

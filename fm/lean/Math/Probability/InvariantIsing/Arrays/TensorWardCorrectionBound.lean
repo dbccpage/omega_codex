@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorTruncatedWard
+import Probability.InvariantIsing.Arrays.TensorTruncatedWard
 
 namespace OAI
 

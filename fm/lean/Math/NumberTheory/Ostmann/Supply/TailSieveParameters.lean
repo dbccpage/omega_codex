@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.TailLogImbalance
-import number_theory.ostmann.supply.SieveBudgetParameters
-import number_theory.ostmann.characters.SparseBandMass
+import NumberTheory.Ostmann.Preliminaries.TailLogImbalance
+import NumberTheory.Ostmann.Supply.SieveBudgetParameters
+import NumberTheory.Ostmann.Characters.SparseBandMass
 
 namespace OAI
 

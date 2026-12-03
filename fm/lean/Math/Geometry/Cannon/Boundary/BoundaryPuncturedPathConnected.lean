@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cannon.flows.NormalizedComparison
-import geometry.cannon.scalar_limits.IntervalAvoiding
-import geometry.cannon.flows.ContinuousDomain
-import geometry.cannon.scalar_limits.OrderedVariationPath
+import Geometry.Cannon.Flows.NormalizedComparison
+import Geometry.Cannon.ScalarLimits.IntervalAvoiding
+import Geometry.Cannon.Flows.ContinuousDomain
+import Geometry.Cannon.ScalarLimits.OrderedVariationPath
 
 namespace OAI
 

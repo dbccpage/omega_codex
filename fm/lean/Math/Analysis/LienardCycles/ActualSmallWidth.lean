@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ScaledActual
+import Analysis.LienardCycles.ScaledActual
 
 namespace OAI
 

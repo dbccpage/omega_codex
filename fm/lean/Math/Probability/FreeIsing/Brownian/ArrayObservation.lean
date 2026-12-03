@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.Observation
-import probability.free_ising.posterior.PlantedBridgeInfinite
+import Probability.FreeIsing.Brownian.Observation
+import Probability.FreeIsing.Posterior.PlantedBridgeInfinite
 
 namespace OAI
 

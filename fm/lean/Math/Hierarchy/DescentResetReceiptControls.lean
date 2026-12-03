@@ -1,5 +1,5 @@
-import hierarchy.DescentResetAtlasControlScale
-import hierarchy.DescentResetReceivedSourcePrice
+import Hierarchy.DescentResetAtlasControlScale
+import Hierarchy.DescentResetReceivedSourcePrice
 
 namespace OAI
 /-! Fixed, noncircular local exponents for all original operands of the scheduled

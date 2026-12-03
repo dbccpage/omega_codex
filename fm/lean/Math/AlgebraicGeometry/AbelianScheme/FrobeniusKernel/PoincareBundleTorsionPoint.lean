@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointFieldPairing
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicMultiplicationPointComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.CoprimeTorsionIs
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentMap
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointFieldPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicMultiplicationPointComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CoprimeTorsionIs
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentMap
 
 /-! # Poincare Bundle Torsion Point -/
 

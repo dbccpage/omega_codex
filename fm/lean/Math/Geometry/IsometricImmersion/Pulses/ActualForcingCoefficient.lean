@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.HeightEnergy
+import Geometry.IsometricImmersion.Energy.HeightEnergy
 import Mathlib.Analysis.Matrix.PosDef
 import Mathlib.Topology.Order.IntermediateValue
 import Mathlib.Tactic.Linarith

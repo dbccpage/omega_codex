@@ -1,4 +1,4 @@
-import group_theory.universal_group.StackMachines
+import GroupTheory.UniversalGroup.StackMachines
 
 namespace OAI
 

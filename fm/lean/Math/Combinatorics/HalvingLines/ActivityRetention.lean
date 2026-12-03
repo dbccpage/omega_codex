@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.ThinStrips
+import Combinatorics.HalvingLines.ThinStrips
 
 namespace OAI
 

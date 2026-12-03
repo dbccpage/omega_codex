@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.TensorAtlasMean
+import Geometry.SurfaceImmersion.Correction.TensorAtlasMean
 
 namespace OAI
 

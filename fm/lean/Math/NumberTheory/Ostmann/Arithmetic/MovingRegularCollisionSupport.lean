@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.FrozenFrequencyAverage
-import number_theory.ostmann.arithmetic.MovingSupportedOuterFactor
-import number_theory.ostmann.arithmetic.MovingCompensationSupport
-import number_theory.ostmann.arithmetic.MovingPatternPrimeObservable
+import NumberTheory.Ostmann.Arithmetic.FrozenFrequencyAverage
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedOuterFactor
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeObservable
 
 namespace OAI
 

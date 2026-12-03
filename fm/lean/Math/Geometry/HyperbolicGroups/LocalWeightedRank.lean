@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.WeightedRank
+import Geometry.HyperbolicGroups.WeightedRank
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorFunction
+import Computability.NearSquareRoot.ScheduleGeneratorFunction
 
 /-! # Computable operations on the read buffer of the alphabet controller -/
 

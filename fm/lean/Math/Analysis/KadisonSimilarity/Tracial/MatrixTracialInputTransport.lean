@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.MatrixVonNeumannRange
-import analysis.kadison_similarity.tracial.TracialInputTransport
+import Analysis.KadisonSimilarity.Tracial.MatrixVonNeumannRange
+import Analysis.KadisonSimilarity.Tracial.TracialInputTransport
 
 namespace OAI
 

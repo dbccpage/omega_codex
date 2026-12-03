@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Local Isomorphisms -/

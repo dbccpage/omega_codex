@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GroupedPivotPhase
+import NumberTheory.Ostmann.Construction.GroupedPivotPhase
 
 namespace OAI
 

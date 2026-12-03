@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.Gibbs
+import MathematicalPhysics.CriticalSK.Gibbs
 
 namespace OAI
 

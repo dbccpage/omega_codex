@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.StationaryExistence
+import Probability.Perceptron.Variational.StationaryExistence
 
 namespace OAI
 

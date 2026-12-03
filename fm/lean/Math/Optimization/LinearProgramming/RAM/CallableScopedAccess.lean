@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.CallableInvoke
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.CallableInvoke
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! Bounds on memory operands of relocatable fragments. Program counters and return tags
 have their own types of use in the instruction dispatcher and never enter the memory bank. -/

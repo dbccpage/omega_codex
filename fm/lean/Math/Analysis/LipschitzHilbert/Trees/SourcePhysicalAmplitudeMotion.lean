@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictableAmplitudeMotion
-import analysis.lipschitz_hilbert.packets.SourcePacketMotionBudget
+import Analysis.LipschitzHilbert.Phase.SourcePredictableAmplitudeMotion
+import Analysis.LipschitzHilbert.Packets.SourcePacketMotionBudget
 
 namespace OAI
 

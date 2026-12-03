@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.period.Comparison
-import representation_theory.theta.geometric.period.Action
-import representation_theory.theta.geometric.reference.Action
+import RepresentationTheory.Theta.Geometric.Period.Comparison
+import RepresentationTheory.Theta.Geometric.Period.Action
+import RepresentationTheory.Theta.Geometric.Reference.Action
 
 /-! # CM Comparison -/
 

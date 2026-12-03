@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszLargeLogPolynomial
-import number_theory.two_point.halasz.HalaszMomentConstant
-import number_theory.two_point.halasz.HalaszDegreeSelection
+import NumberTheory.TwoPoint.Halasz.HalaszLargeLogPolynomial
+import NumberTheory.TwoPoint.Halasz.HalaszMomentConstant
+import NumberTheory.TwoPoint.Halasz.HalaszDegreeSelection
 
 namespace OAI
 

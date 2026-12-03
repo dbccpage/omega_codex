@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPrices
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMPrices
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Native marking of sampler tiles from their live signed stock readings

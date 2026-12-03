@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.RoundingBudgets
-import optimization.linear_programming.compression.InnerWire
-import optimization.linear_programming.contraction.Dyadic
-import optimization.linear_programming.lattice.QueryTheorem
+import Optimization.LinearProgramming.Compression.RoundingBudgets
+import Optimization.LinearProgramming.Compression.InnerWire
+import Optimization.LinearProgramming.Contraction.Dyadic
+import Optimization.LinearProgramming.Lattice.QueryTheorem
 
 /-! The framed input and both genuine binary radius arguments of the numerical service
 fit dimension polynomials before any matrix-dependent comparison is made. -/

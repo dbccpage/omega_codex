@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateEnergy
-import number_theory.ostmann.characters.TemplateHistoryRootNorm
+import NumberTheory.Ostmann.Characters.DiagonalEstimateEnergy
+import NumberTheory.Ostmann.Characters.TemplateHistoryRootNorm
 
 namespace OAI
 

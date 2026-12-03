@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CoefficientLinearity
-import analysis.hodge_theory.decomposition.Multiplier
+import Analysis.HodgeTheory.Decomposition.CoefficientLinearity
+import Analysis.HodgeTheory.Decomposition.Multiplier
 
 /-! # Chart Localization -/
 

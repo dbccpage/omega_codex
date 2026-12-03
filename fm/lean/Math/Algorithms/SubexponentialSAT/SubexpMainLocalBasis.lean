@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLocalBasisFrame
-import algorithms.subexponential_sat.SubexpMainLocalBasisCode
-import algorithms.subexponential_sat.subexp.LocalBasisBatchExecution
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLocalBasisFrame
+import Algorithms.SubexponentialSAT.SubexpMainLocalBasisCode
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchExecution
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.SiegelFrame
+import RepresentationTheory.Hecke.RadialDilation.SiegelFrame
 
 /-! # Positive Graph -/
 

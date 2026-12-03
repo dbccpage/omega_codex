@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.GeometryLink
-import combinatorics.independent_sets.reduction.FloydLoop
+import Combinatorics.IndependentSets.Geometry.GeometryLink
+import Combinatorics.IndependentSets.Reduction.FloydLoop
 
 namespace OAI
 

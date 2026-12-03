@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitColumn
+import Optimization.LinearProgramming.Lattice.BitColumn
 
 /-! The binary column transition agrees at every stored basis and coefficient entry
 with the actual Hex reduction. The input need not satisfy a Gram validity predicate. -/

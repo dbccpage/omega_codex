@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.physical.CoordinateStatementDefinitions
+import Geometry.CylinderCovering.Physical.CoordinateStatementDefinitions
 
 namespace OAI
 

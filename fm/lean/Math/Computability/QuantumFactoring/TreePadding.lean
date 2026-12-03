@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RetrospectiveTree
+import Computability.QuantumFactoring.RetrospectiveTree
 
 namespace OAI
 

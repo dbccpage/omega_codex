@@ -1,5 +1,5 @@
-import geometry.rcd.metric.GlobalVolumeGrowth
-import geometry.rcd.heat.HeatMassTail
+import Geometry.RCD.Metric.GlobalVolumeGrowth
+import Geometry.RCD.Heat.HeatMassTail
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.signed_sweeps.SwitchGeneration
+import Probability.SignedSweeps.SwitchGeneration
 
 namespace OAI
 

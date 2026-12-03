@@ -1,4 +1,4 @@
-import probability.radial_transition.CroppedCells
+import Probability.RadialTransition.CroppedCells
 
 namespace OAI
 

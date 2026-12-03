@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.LeftTangentTrivialization
-import group_theory.polycyclic_recognition.algebra.PullbackInnerProduct
+import GroupTheory.PolycyclicRecognition.Algebra.LeftTangentTrivialization
+import GroupTheory.PolycyclicRecognition.Algebra.PullbackInnerProduct
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

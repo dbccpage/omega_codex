@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.TorusFourierProduct
-import mathematical_physics.defocusing_nls.linear.TorusOrderedEnergy
-import mathematical_physics.defocusing_nls.linear.ExpandingOrderedSymbol
-import mathematical_physics.defocusing_nls.linear.ExpandingMultiplication
+import MathematicalPhysics.DefocusingNLS.Linear.TorusFourierProduct
+import MathematicalPhysics.DefocusingNLS.Linear.TorusOrderedEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingOrderedSymbol
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingMultiplication
 
 namespace OAI
 

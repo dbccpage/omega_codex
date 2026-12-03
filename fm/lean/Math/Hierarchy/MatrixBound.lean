@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.StudentTestFromFlat
-import hierarchy.MatrixFieldTransfer
-import hierarchy.FlatPrices
+import LinearAlgebra.SpectralBooks.StudentTestFromFlat
+import Hierarchy.MatrixFieldTransfer
+import Hierarchy.FlatPrices
 
 namespace OAI
 /-! # Rectangular matrix multiplication from unbounded spectral flats

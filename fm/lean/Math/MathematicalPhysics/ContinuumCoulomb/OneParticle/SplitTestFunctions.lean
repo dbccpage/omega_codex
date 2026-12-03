@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitSpectralBudget
-import mathematical_physics.continuum_coulomb.one_particle.PlanarMultiwellProjection
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitSpectralBudget
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarMultiwellProjection
 
 namespace OAI
 

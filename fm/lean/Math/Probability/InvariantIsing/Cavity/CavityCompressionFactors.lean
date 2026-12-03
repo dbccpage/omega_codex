@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityConcreteComplement
-import probability.invariant_ising.cavity.CavityContinuousCutoff
+import Probability.InvariantIsing.Cavity.CavityConcreteComplement
+import Probability.InvariantIsing.Cavity.CavityContinuousCutoff
 
 namespace OAI
 

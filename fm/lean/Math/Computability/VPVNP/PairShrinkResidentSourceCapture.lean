@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkResidentSources
-import computability.vpvnp.PairShrinkPhysicalSourceBounds
-import computability.vpvnp.PairShrinkResidentTermCapture
-import computability.vpvnp.CompressorShrinkScheduledOutput
-import computability.vpvnp.CompressorShrinkTailRetention
+import Computability.VPVNP.PairShrinkResidentSources
+import Computability.VPVNP.PairShrinkPhysicalSourceBounds
+import Computability.VPVNP.PairShrinkResidentTermCapture
+import Computability.VPVNP.CompressorShrinkScheduledOutput
+import Computability.VPVNP.CompressorShrinkTailRetention
 
 /-!
 # Capturing the resident sources from the selected shrink execution

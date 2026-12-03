@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ThetaCovariance
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DerivativeCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ThetaCovariance
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DerivativeCoordinates
 
 /-! # Theta Vector -/
 

@@ -1,6 +1,6 @@
-import topology.coarse_assembly.HexagonSides
-import topology.coarse_assembly.FiberedPersistence
-import topology.coarse_assembly.KazhdanInput
+import Topology.CoarseAssembly.HexagonSides
+import Topology.CoarseAssembly.FiberedPersistence
+import Topology.CoarseAssembly.KazhdanInput
 
 namespace OAI
 

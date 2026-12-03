@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularCoreStability
-import analysis.kadison_kastler.PreparedRightGraphRows
+import Analysis.KadisonKastler.ModularCoreStability
+import Analysis.KadisonKastler.PreparedRightGraphRows
 
 namespace OAI
 

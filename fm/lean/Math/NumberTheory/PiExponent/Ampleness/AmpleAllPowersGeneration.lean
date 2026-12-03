@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleGlobalGeneration
-import number_theory.pi_exponent.approximation.ModuleLinePowerLaws
-import number_theory.pi_exponent.geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Ampleness.AmpleGlobalGeneration
+import NumberTheory.PiExponent.Approximation.ModuleLinePowerLaws
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
 
 namespace OAI
 

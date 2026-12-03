@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.PosteriorField
-import probability.free_ising.posterior.InfinitePosteriorField
-import probability.free_ising.posterior.SelectedPosteriorStationarity
+import Probability.FreeIsing.Brownian.PosteriorField
+import Probability.FreeIsing.Posterior.InfinitePosteriorField
+import Probability.FreeIsing.Posterior.SelectedPosteriorStationarity
 
 namespace OAI
 

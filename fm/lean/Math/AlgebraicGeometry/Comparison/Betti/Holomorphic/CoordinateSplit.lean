@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective_twist.SectionCoordinates
-import algebraic_geometry.comparison.betti.laurent.SectionEquiv
-import algebraic_geometry.divisor_class.chern.CoordinatePolydiscUpdate
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.SectionCoordinates
+import AlgebraicGeometry.Comparison.Betti.Laurent.SectionEquiv
+import AlgebraicGeometry.DivisorClass.Chern.CoordinatePolydiscUpdate
 
 /-! # Coordinate Split -/
 

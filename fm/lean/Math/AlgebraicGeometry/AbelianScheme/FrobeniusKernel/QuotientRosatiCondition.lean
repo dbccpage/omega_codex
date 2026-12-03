@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicPoincare
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientRosati
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicPoincare
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientRosati
 
 /-! # Quotient Rosati Condition -/
 

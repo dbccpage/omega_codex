@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.SupportedPairConstruction
-import analysis.pure_infiniteness.AbsorptionFromCentralCopy
+import Analysis.PureInfiniteness.SupportedPairConstruction
+import Analysis.PureInfiniteness.AbsorptionFromCentralCopy
 
 namespace OAI
 

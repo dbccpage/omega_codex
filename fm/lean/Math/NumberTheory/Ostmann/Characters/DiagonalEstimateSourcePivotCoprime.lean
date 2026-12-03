@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateHistoryRatioBasic
-import number_theory.ostmann.characters.TemplateActualPivotFactors
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceSampleUnits
+import NumberTheory.Ostmann.Characters.DiagonalEstimateHistoryRatioBasic
+import NumberTheory.Ostmann.Characters.TemplateActualPivotFactors
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceSampleUnits
 
 namespace OAI
 

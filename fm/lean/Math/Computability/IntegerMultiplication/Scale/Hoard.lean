@@ -1,5 +1,5 @@
-import computability.integer_multiplication.scale.Season
-import computability.integer_multiplication.garden.Burst
+import Computability.IntegerMultiplication.Scale.Season
+import Computability.IntegerMultiplication.Garden.Burst
 
 namespace OAI
 namespace Computability

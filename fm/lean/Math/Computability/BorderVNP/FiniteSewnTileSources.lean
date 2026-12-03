@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteSewnTileOrdinal
-import computability.border_vnp.DiagonalExternalFreePhysical
+import Computability.BorderVNP.FiniteSewnTileOrdinal
+import Computability.BorderVNP.DiagonalExternalFreePhysical
 
 /-! # Affine terminal reads on a genuine finite candidate's tile runs -/
 

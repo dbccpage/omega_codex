@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockForkCost
+import Probability.SKFluctuations.ClockForkCost
 
 namespace OAI
 

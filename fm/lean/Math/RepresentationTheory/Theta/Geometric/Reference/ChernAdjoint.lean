@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference.PolarizationConstruction
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MarkedAction
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ChernPeriod
-import algebraic_geometry.abelian_moduli.reference_family.finite.ComplexFibers
+import RepresentationTheory.Theta.Geometric.Reference.PolarizationConstruction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MarkedAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ChernPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.ComplexFibers
 
 /-! # Chern Adjoint -/
 

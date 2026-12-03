@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.dyadic.LabelBounds
+import Probability.GaussianInformation.Dyadic.LabelBounds
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Set

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftIso
-import algebraic_geometry.sheaf_cohomology.projective.GlobalTensorSectionCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftIso
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalTensorSectionCoherence
 
 /-! # Positive Power Section Addition -/
 

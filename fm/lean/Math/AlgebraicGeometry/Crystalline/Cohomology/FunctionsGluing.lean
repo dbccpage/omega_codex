@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.FunctionsSeparation
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.IntersectionMaps
+import AlgebraicGeometry.Crystalline.Cohomology.FunctionsSeparation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.IntersectionMaps
 
 /-! # Functions Gluing -/
 

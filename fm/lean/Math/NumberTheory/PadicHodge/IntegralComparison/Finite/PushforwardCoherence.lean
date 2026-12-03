@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.ScalarRestriction
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import NumberTheory.PadicHodge.IntegralComparison.Finite.ScalarRestriction
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-! # Pushforward Coherence -/

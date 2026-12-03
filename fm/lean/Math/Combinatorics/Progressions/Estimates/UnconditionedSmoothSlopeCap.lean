@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.SmoothResidueWindowMass
+import Combinatorics.Progressions.Lattices.SmoothResidueWindowMass
 
 namespace OAI
 

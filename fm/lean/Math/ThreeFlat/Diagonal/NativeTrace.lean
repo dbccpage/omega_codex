@@ -1,5 +1,5 @@
-import three_flat.ram.SelfAdvice
-import three_flat.diagonal.TraceBitPins
+import ThreeFlat.RAM.SelfAdvice
+import ThreeFlat.Diagonal.TraceBitPins
 
 namespace OAI
 /-! # One-bit trace of a native executable with a mounted instruction header -/

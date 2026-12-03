@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Padding
-import computability.multitape_weak_eth.ShiftLaw
+import Computability.MultitapeWeakETH.Padding
+import Computability.MultitapeWeakETH.ShiftLaw
 
 /-! # Common supply, terminal and root estimates on the folded network -/
 

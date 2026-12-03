@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTraversalArena
+import Computability.VPVNP.PairTraversalArena
 
 /-!
 # Reading traversal workers from the resident terminal header

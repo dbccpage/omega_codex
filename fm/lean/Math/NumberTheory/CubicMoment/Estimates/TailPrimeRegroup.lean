@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.UpperTailTuple
-import number_theory.cubic_moment.estimates.LargeTupleKernelIntegral
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedTailEnvelope
+import NumberTheory.CubicMoment.Estimates.UpperTailTuple
+import NumberTheory.CubicMoment.Estimates.LargeTupleKernelIntegral
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedTailEnvelope
 
 namespace OAI
 

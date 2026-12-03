@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.EquivariantVerticalProduct
-import algebraic_geometry.picard.poincare_bundle.recovered.ProductObject
+import AlgebraicGeometry.Picard.PoincareBundle.EquivariantVerticalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.ProductObject
 
 /-! # Equivariant Vertical Product Recovery -/
 

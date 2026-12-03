@@ -1,4 +1,4 @@
-import analysis.free_group_factor.RankTwoWords
+import Analysis.FreeGroupFactor.RankTwoWords
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeHeightBlock
-import number_theory.cubic_moment.estimates.SemiprimeBlockEstimate
-import number_theory.cubic_moment.estimates.SemiprimeFullSupport
+import NumberTheory.CubicMoment.Estimates.SemiprimeHeightBlock
+import NumberTheory.CubicMoment.Estimates.SemiprimeBlockEstimate
+import NumberTheory.CubicMoment.Estimates.SemiprimeFullSupport
 
 namespace OAI
 

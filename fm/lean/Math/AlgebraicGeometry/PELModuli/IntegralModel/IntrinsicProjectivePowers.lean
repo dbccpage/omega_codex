@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.HyperplanePowers
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.HyperplanePowers
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Intrinsic Projective Powers -/
 

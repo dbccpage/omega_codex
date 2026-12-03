@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.Multiplication
+import ArithmeticGeometry.OrdinaryLocus.Openness.Multiplication
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Equalizers
 
 /-! # Base Change -/

@@ -1,5 +1,5 @@
-import hierarchy.ProbeSiteAddress
-import hierarchy.ProbeReportSockets
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.ProbeReportSockets
 
 namespace OAI
 /-! # Public socket ordinals and their original circuit sites -/

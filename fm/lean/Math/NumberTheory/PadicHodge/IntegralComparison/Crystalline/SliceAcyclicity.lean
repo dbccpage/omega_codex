@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.witt.PrincipalAbelian
-import number_theory.padic_hodge.integral_comparison.principal.BasisCohomology
-import number_theory.padic_hodge.integral_comparison.lifted.PrincipalSections
+import NumberTheory.PadicHodge.IntegralComparison.Witt.PrincipalAbelian
+import NumberTheory.PadicHodge.IntegralComparison.Principal.BasisCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.PrincipalSections
 
 /-! # Slice Acyclicity -/
 

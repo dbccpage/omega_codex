@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.WeakLaplacianProduct
+import Geometry.RCD.Sobolev.WeakLaplacianProduct
 
 namespace OAI
 

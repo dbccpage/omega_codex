@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.rough.parameter.MooreChart
-import analysis.pde.elliptic.calculus.SmoothCoordinateChart
-import analysis.pde.elliptic.PeriodicChartCoverage
-import analysis.pde.dirichlet.moore.GlobalSchauderGeometry
+import Analysis.PDE.Dirichlet.Rough.Parameter.MooreChart
+import Analysis.PDE.Elliptic.Calculus.SmoothCoordinateChart
+import Analysis.PDE.Elliptic.PeriodicChartCoverage
+import Analysis.PDE.Dirichlet.Moore.GlobalSchauderGeometry
 
 noncomputable section
 open Set Filter Metric Module

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedSourceThomIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedSourceThomIso
 
 /-! # Global Supported Source Thom -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialGreenOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenOperator
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 

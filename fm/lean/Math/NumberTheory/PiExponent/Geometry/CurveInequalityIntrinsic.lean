@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.AdmissibleCurveWeights
-import number_theory.pi_exponent.geometry.CurveInequality
-import number_theory.pi_exponent.geometry.CurvePrimeHeight
-import number_theory.pi_exponent.geometry.PlaceLocalRing
+import NumberTheory.PiExponent.Geometry.AdmissibleCurveWeights
+import NumberTheory.PiExponent.Geometry.CurveInequality
+import NumberTheory.PiExponent.Geometry.CurvePrimeHeight
+import NumberTheory.PiExponent.Geometry.PlaceLocalRing
 
 namespace OAI
 

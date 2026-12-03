@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNormCRT
-import number_theory.ostmann.construction.DiagonalTransform
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNormCRT
+import NumberTheory.Ostmann.Construction.DiagonalTransform
 
 namespace OAI
 

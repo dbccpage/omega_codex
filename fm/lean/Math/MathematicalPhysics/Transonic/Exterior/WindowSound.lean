@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.Certificate
-import mathematical_physics.transonic.exterior.FastRange
+import MathematicalPhysics.Transonic.Exterior.Certificate
+import MathematicalPhysics.Transonic.Exterior.FastRange
 
 namespace OAI
 

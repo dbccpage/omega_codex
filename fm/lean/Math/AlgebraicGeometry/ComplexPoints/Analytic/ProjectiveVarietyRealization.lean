@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.ComplexPointExistence
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeManifold
-import algebraic_geometry.complex_points.analytic.ProjectiveVarietyCompactness
+import AlgebraicGeometry.Foundations.Scheme.ComplexPointExistence
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveVarietyCompactness
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

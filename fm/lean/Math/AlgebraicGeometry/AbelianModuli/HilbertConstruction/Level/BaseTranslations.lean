@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.PointTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.PointTranslations
 
 /-! # Base Translations -/
 

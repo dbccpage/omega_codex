@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.RoughPhaseScales
+import NumberTheory.JointDickman.Arithmetic.RoughPhaseScales
 
 namespace OAI
 

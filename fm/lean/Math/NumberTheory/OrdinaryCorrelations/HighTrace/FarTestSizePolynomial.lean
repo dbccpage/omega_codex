@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.EventuallyConstPowLeExp
-import number_theory.ordinary_correlations.high_trace.RootCode
-import number_theory.ordinary_correlations.high_trace.FarFilling
+import NumberTheory.OrdinaryCorrelations.HighTrace.EventuallyConstPowLeExp
+import NumberTheory.OrdinaryCorrelations.HighTrace.RootCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.FarFilling
 
 namespace OAI
 

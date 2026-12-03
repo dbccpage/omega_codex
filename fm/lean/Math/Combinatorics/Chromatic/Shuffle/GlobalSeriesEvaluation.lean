@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalPrimitiveLog
+import Combinatorics.Chromatic.Shuffle.GlobalPrimitiveLog
 
 namespace OAI
 

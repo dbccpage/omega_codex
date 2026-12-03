@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Isomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Isomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 import Mathlib.Data.Nat.GCD.Basic
 import Mathlib.Tactic
 

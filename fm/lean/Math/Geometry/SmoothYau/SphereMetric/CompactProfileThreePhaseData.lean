@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CriticalTransversePositive
-import geometry.smooth_yau.estimates.RealPhaseLinear
+import Geometry.SmoothYau.Estimates.CriticalTransversePositive
+import Geometry.SmoothYau.Estimates.RealPhaseLinear
 
 namespace OAI
 

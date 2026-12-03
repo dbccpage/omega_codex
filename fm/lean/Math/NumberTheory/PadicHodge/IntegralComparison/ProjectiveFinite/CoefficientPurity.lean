@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_finite.CoefficientLocalPurity
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedCodimension
-import number_theory.padic_hodge.integral_comparison.closed.ComplementNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveFinite.CoefficientLocalPurity
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedCodimension
+import NumberTheory.PadicHodge.IntegralComparison.Closed.ComplementNeighborhood
 
 /-! # Coefficient Purity -/
 

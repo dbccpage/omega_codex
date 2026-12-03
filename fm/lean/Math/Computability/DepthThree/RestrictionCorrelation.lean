@@ -1,5 +1,5 @@
-import computability.depth_three.Core
-import computability.depth_three.FiniteProbability
+import Computability.DepthThree.Core
+import Computability.DepthThree.FiniteProbability
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 

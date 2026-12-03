@@ -1,5 +1,5 @@
-import analysis.planar_packing.HalfGapCore
-import analysis.planar_packing.TailEnvelope
+import Analysis.PlanarPacking.HalfGapCore
+import Analysis.PlanarPacking.TailEnvelope
 
 namespace OAI
 

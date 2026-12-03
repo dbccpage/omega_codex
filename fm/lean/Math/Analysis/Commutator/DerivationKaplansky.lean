@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.commutator.CyclicDecomposition
-import analysis.commutator.Definitions
-import analysis.commutator.DerivationCyclicColumns
-import analysis.commutator.KaplanskyFullRange
-import analysis.commutator.MatrixTowerGNS
+import Analysis.Commutator.CyclicDecomposition
+import Analysis.Commutator.Definitions
+import Analysis.Commutator.DerivationCyclicColumns
+import Analysis.Commutator.KaplanskyFullRange
+import Analysis.Commutator.MatrixTowerGNS
 
 namespace OAI
 

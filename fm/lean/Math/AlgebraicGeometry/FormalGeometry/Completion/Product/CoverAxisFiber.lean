@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.finite.EtaleProductCoverConnected
-import algebraic_geometry.formal_geometry.completion.proper.ProductAxis
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.EtaleProductCoverConnected
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ProductAxis
 
 /-! # Cover Axis Fiber -/
 

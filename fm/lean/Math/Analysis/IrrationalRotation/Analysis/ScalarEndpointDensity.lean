@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ScalarEndpointDensity
+import Analysis.IrrationalRotation.Model.ScalarEndpointDensity
 import Mathlib.Tactic
 import Mathlib.MeasureTheory.Integral.Prod
 

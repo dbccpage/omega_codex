@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.ActualCollisionExponent
-import number_theory.totient_asymptotic.CollisionAllSize
-import number_theory.totient_asymptotic.CollisionClassData
+import NumberTheory.TotientAsymptotic.ActualCollisionExponent
+import NumberTheory.TotientAsymptotic.CollisionAllSize
+import NumberTheory.TotientAsymptotic.CollisionClassData
 
 namespace OAI
 

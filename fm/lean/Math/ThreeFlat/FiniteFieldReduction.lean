@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchSpecializationConstants
-import linear_algebra.spectral_books.SquareExponent
+import Computability.BorderVNP.BranchSpecializationConstants
+import LinearAlgebra.SpectralBooks.SquareExponent
 
 namespace OAI
 /-! # Reduction of uniform square-exponent lower bounds to finite fields

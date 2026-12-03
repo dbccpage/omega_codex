@@ -1,4 +1,4 @@
-import computability.mean_payoff.Online
+import Computability.MeanPayoff.Online
 
 namespace OAI
 

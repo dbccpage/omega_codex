@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.StandardSaturation
+import Dynamics.EntropyCounterexample.StandardSaturation
 
 namespace OAI
 

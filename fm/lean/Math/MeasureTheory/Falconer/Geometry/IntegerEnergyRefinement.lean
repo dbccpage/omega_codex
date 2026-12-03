@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.IntegerSumEnergy
-import measure_theory.falconer.estimates.PathDifferenceBound
+import MeasureTheory.Falconer.Geometry.IntegerSumEnergy
+import MeasureTheory.Falconer.Estimates.PathDifferenceBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ChartedEnvelope
-import geometry.nodal_sets.elliptic.HessianLinearTransport
-import geometry.nodal_sets.elliptic.SeedEnvelopePatch
+import Geometry.NodalSets.Charts.ChartedEnvelope
+import Geometry.NodalSets.Elliptic.HessianLinearTransport
+import Geometry.NodalSets.Elliptic.SeedEnvelopePatch
 
 namespace OAI
 

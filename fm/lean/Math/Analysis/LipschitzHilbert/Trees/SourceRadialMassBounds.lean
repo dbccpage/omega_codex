@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceRadialScales
+import Analysis.LipschitzHilbert.Trees.SourceRadialScales
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationWorkerControl
-import computability.vpvnp.PairVertexOrdinalPhase
+import Computability.VPVNP.PairSimulationWorkerControl
+import Computability.VPVNP.PairVertexOrdinalPhase
 
 /-! # The vertex memory frame along successful prefixes of the terminal program -/
 

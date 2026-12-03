@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.search.ArithmeticExpression
+import Computability.MinUncut.Search.ArithmeticExpression
 
 namespace OAI
 

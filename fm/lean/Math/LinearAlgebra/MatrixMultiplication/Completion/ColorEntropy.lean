@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.completion.ColorLaws
+import LinearAlgebra.MatrixMultiplication.Completion.ColorLaws
 
 namespace OAI
 

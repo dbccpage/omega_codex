@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NonsingularBoundary
+import Analysis.KadisonKastler.NonsingularBoundary
 import Mathlib.MeasureTheory.Function.LpSpace.Complete
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 import Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm

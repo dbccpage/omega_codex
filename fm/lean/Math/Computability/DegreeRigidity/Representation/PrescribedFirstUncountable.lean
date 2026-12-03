@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ValidFirstUncountable
-import computability.degree_rigidity.representation.PrescribedCoveringModel
+import Computability.DegreeRigidity.SetModels.ValidFirstUncountable
+import Computability.DegreeRigidity.Representation.PrescribedCoveringModel
 
 namespace OAI
 

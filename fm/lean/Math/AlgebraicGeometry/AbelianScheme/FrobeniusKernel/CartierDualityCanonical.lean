@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_duality.PolarizedTorsion
-import algebraic_geometry.abelian_scheme.frobenius_kernel.HomomorphismsPolarizationAdapter
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.HomomorphismsPolarizationAdapter
 
 /-! # Cartier Duality Canonical -/
 

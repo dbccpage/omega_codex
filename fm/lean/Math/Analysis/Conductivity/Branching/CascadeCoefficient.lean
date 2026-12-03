@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.CascadeStageCurl
-import analysis.conductivity.flux.CascadeTensorBounds
+import Analysis.Conductivity.Flux.CascadeStageCurl
+import Analysis.Conductivity.Flux.CascadeTensorBounds
 
 namespace OAI
 

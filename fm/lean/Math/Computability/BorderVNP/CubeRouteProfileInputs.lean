@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedHistoryRoutingFrame
-import computability.border_vnp.PackedHistoryGeometryExecute
-import computability.border_vnp.PackedRoutingChooserHeader
-import computability.border_vnp.PackedCableColumns
-import computability.border_vnp.TransmissionReceivedFields
+import Computability.BorderVNP.PackedHistoryRoutingFrame
+import Computability.BorderVNP.PackedHistoryGeometryExecute
+import Computability.BorderVNP.PackedRoutingChooserHeader
+import Computability.BorderVNP.PackedCableColumns
+import Computability.BorderVNP.TransmissionReceivedFields
 
 /-! # Physical routing sources on the chosen profile return
 

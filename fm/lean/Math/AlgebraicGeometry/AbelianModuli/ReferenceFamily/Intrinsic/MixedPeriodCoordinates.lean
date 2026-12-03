@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RealPeriodMaps
-import algebraic_geometry.abelian_moduli.reference_family.MixedFromComplexComponents
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RealPeriodMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.MixedFromComplexComponents
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SphereNeighborhoods
+import Analysis.CircleDomains.Topology.SphereNeighborhoods
 
 namespace OAI
 

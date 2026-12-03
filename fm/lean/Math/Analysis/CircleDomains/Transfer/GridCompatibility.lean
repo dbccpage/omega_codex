@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.GridIncidence
-import analysis.circle_domains.selection.LusinInput
+import Analysis.CircleDomains.Modulus.GridIncidence
+import Analysis.CircleDomains.Selection.LusinInput
 
 namespace OAI
 

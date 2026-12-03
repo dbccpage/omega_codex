@@ -1,5 +1,5 @@
-import combinatorics.discrete_convexity.Bernoulli
-import combinatorics.discrete_convexity.ProductProbability
+import Combinatorics.DiscreteConvexity.Bernoulli
+import Combinatorics.DiscreteConvexity.ProductProbability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.feedback.FeedbackTransfer
-import linear_algebra.finite_fourier.feedback.WalkCount
+import LinearAlgebra.FiniteFourier.Feedback.FeedbackTransfer
+import LinearAlgebra.FiniteFourier.Feedback.WalkCount
 
 /-! # Taylor series of the rational transfer
 

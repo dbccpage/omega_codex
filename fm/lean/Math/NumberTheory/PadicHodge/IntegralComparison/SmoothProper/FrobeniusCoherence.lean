@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.FrobeniusCharts
-import number_theory.padic_hodge.integral_comparison.affine_open.ModuleGenerators
-import number_theory.padic_hodge.integral_comparison.projective.CoherentFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.FrobeniusCharts
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.ModuleGenerators
+import NumberTheory.PadicHodge.IntegralComparison.Projective.CoherentFiniteness
 
 /-! # Frobenius Coherence -/
 

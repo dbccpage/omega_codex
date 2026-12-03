@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationTerminalBlocks
-import computability.vpvnp.PairTraversalControllerTerminal
-import computability.vpvnp.PairTerminalPrefixLinked
-import computability.vpvnp.PairTraversalControllerSelectedRun
+import Computability.VPVNP.PairSimulationTerminalBlocks
+import Computability.VPVNP.PairTraversalControllerTerminal
+import Computability.VPVNP.PairTerminalPrefixLinked
+import Computability.VPVNP.PairTraversalControllerSelectedRun
 
 /-!
 # Deterministic terminal stages before the shared wire guesses

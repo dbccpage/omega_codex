@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.SphericalGU
+import RepresentationTheory.Theta.Geometric.SphericalGU
 
 /-! # Contragredient -/
 

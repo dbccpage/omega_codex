@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchDegreeExtraction
-import computability.border_vnp.BranchDegreeNormalization
+import Computability.BorderVNP.BranchDegreeExtraction
+import Computability.BorderVNP.BranchDegreeNormalization
 
 /-! # Effective separating equations for polynomial images
 

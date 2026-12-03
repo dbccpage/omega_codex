@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization.GenericFibers
-import algebraic_geometry.cycle_class.thom.GenericGraph
-import algebraic_geometry.cycle_class.thom.RestrictedGraphSmallerFibers
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GenericFibers
+import AlgebraicGeometry.CycleClass.Thom.GenericGraph
+import AlgebraicGeometry.CycleClass.Thom.RestrictedGraphSmallerFibers
 
 /-! # Open Graph -/
 

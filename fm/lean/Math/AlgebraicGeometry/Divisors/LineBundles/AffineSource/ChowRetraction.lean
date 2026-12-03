@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.affine_space.SourceChowPointClass
-import algebraic_geometry.divisors.line_bundles.finite_affine.SpaceChow
-import algebraic_geometry.divisors.line_bundles.open.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.DimensionChowTransportLaws
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.SourceChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.SpaceChow
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChowTransportLaws
 
 /-! # Chow Retraction -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.EndTransferCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.EndTransferCompatibility
 
 /-! # End Framed Pullback -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedProfileWindow
-import hierarchy.DescentTerminalEpochBits
-import computability.vpvnp.RAMMemory
+import Hierarchy.DescentPackedProfileWindow
+import Hierarchy.DescentTerminalEpochBits
+import Computability.VPVNP.RAMMemory
 
 namespace OAI
 /-! # A packed immutable dense profile tape with a final zero guard word -/

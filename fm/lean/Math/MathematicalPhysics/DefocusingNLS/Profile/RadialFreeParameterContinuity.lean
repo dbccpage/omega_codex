@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowJet
-import mathematical_physics.defocusing_nls.profile.SlowParameterHolomorphy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowJet
+import MathematicalPhysics.DefocusingNLS.Profile.SlowParameterHolomorphy
 
 namespace OAI
 

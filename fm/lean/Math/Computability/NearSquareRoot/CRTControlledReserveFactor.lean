@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledReserveShort
-import computability.near_square_root.CRTControlledReserveMiddle
-import computability.near_square_root.CRTControlledReserve
+import Computability.NearSquareRoot.CRTControlledReserveShort
+import Computability.NearSquareRoot.CRTControlledReserveMiddle
+import Computability.NearSquareRoot.CRTControlledReserve
 
 /-! # Four position matchings with reserved high and low address bits -/
 

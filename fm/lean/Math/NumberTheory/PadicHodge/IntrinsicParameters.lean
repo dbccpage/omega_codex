@@ -1,4 +1,4 @@
-import representation_theory.hecke.Intrinsic
+import RepresentationTheory.Hecke.Intrinsic
 
 /-! # Intrinsic Parameters -/
 

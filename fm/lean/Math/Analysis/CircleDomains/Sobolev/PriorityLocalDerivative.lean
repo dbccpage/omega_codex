@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PriorityFinite
+import Analysis.CircleDomains.Selection.PriorityFinite
 
 namespace OAI
 

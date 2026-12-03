@@ -1,4 +1,4 @@
-import probability.random_sat.Forcing
+import Probability.RandomSAT.Forcing
 
 namespace OAI
 

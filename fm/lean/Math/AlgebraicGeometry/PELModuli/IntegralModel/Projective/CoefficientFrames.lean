@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.projective.CoefficientRatios
-import algebraic_geometry.pel_moduli.integral_model.HyperplanePullbackPowers
-import representation_theory.theta.geometric.EqualFrameTransitionGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.Projective.CoefficientRatios
+import AlgebraicGeometry.PELModuli.IntegralModel.HyperplanePullbackPowers
+import RepresentationTheory.Theta.Geometric.EqualFrameTransitionGluing
 
 /-! # Coefficient Frames -/
 

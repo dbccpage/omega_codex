@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeStagePrepare
-import computability.near_square_root.InterchangeSupport
-import computability.near_square_root.InterchangeSupportedToken
+import Computability.NearSquareRoot.InterchangeStagePrepare
+import Computability.NearSquareRoot.InterchangeSupport
+import Computability.NearSquareRoot.InterchangeSupportedToken
 
 /-!
 # A zero-price endpoint change in the original P192 slot order

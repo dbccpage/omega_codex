@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.ExteriorTermExpansion
+import Analysis.LaughlinGap.ExteriorTermExpansion
 
 namespace OAI
 

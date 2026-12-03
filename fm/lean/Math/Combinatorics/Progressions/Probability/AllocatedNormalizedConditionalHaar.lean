@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedEarlyWindowVolume
-import combinatorics.progressions.lattices.AllocatedGridlessMeasurableResidue
+import Combinatorics.Progressions.Estimates.AllocatedEarlyWindowVolume
+import Combinatorics.Progressions.Lattices.AllocatedGridlessMeasurableResidue
 
 namespace OAI
 

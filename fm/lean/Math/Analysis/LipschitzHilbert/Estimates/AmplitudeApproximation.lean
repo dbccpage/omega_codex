@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.RestrictedStrongForm
+import Analysis.LipschitzHilbert.Estimates.RestrictedStrongForm
 import Mathlib.Algebra.BigOperators.Group.Finset.Indicator
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Algebra.Order.Archimedean.Basic

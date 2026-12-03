@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.RelativeCapacityRemoval
-import number_theory.dirichlet_l.moments.DetectorPlainSlotProfile
+import NumberTheory.DirichletL.Moments.RelativeCapacityRemoval
+import NumberTheory.DirichletL.Moments.DetectorPlainSlotProfile
 
 namespace OAI
 

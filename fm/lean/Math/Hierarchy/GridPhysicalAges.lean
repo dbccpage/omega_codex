@@ -1,4 +1,4 @@
-import hierarchy.GridDyadicScale
+import Hierarchy.GridDyadicScale
 
 namespace OAI
 /-! # Cofinal machine-width matching and simultaneous selections -/

@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicIntegerSupport
-import representation_theory.theta.kernel.IntrinsicRationalPhaseArithmetic
-import representation_theory.theta.kernel.IntrinsicPhaseCosets
+import RepresentationTheory.Theta.Kernel.IntrinsicIntegerSupport
+import RepresentationTheory.Theta.Kernel.IntrinsicRationalPhaseArithmetic
+import RepresentationTheory.Theta.Kernel.IntrinsicPhaseCosets
 
 /-! # Intrinsic Quadratic Phase -/
 

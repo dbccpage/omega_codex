@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.WeightedHeatHopfPointwise
-import geometry.weak_hessian.transport.PlanHamiltonJacobiAction
-import geometry.weak_hessian.heat_flow.HeatHopfPlanContinuity
+import Geometry.WeakHessian.HeatFlow.WeightedHeatHopfPointwise
+import Geometry.WeakHessian.Transport.PlanHamiltonJacobiAction
+import Geometry.WeakHessian.HeatFlow.HeatHopfPlanContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.refinement.ComputedEarlierInputBudget
+import Combinatorics.EditApproximation.Refinement.ComputedEarlierInputBudget
 
 namespace OAI
 

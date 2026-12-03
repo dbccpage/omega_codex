@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaTangentSobolev
+import NumberTheory.CubicMoment.Theta.CubicThetaTangentSobolev
 
 namespace OAI
 

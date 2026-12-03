@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Targets
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ModuliPoint
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Targets
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ModuliPoint
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Classified Field Target -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.AllHistoryWindowLoss
-import combinatorics.ramsey_five.marking.MarkingClassDomains
-import combinatorics.ramsey_five.marking.WindowCaps
-import combinatorics.ramsey_five.entropy.History
+import Combinatorics.RamseyFive.Marking.AllHistoryWindowLoss
+import Combinatorics.RamseyFive.Marking.MarkingClassDomains
+import Combinatorics.RamseyFive.Marking.WindowCaps
+import Combinatorics.RamseyFive.Entropy.History
 
 namespace OAI
 

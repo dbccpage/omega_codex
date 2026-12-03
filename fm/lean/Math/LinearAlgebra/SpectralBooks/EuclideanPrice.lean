@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PatchPrice
-import linear_algebra.spectral_books.Increment
+import LinearAlgebra.SpectralBooks.PatchPrice
+import LinearAlgebra.SpectralBooks.Increment
 
 /-! # Diagonal price inequalities on an embedded Euclidean patch
 

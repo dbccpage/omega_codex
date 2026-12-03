@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SphereQuotient
+import GroupTheory.FiniteType.SphereQuotient
 
 namespace OAI
 

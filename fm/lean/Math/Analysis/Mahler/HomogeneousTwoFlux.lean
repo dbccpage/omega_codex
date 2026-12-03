@@ -1,7 +1,7 @@
-import analysis.mahler.ExactSphereStokes
-import analysis.mahler.HomogeneousTwoTransgression
-import analysis.mahler.HomogeneousFluxFTC
-import analysis.mahler.SphereDensityBridge
+import Analysis.Mahler.ExactSphereStokes
+import Analysis.Mahler.HomogeneousTwoTransgression
+import Analysis.Mahler.HomogeneousFluxFTC
+import Analysis.Mahler.SphereDensityBridge
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.TargetCapLIntegral
-import analysis.affine_bernstein.GlobalFlatInverseLIntegral
-import analysis.affine_bernstein.FixedBasisCoordinates
+import Analysis.AffineBernstein.TargetCapLIntegral
+import Analysis.AffineBernstein.GlobalFlatInverseLIntegral
+import Analysis.AffineBernstein.FixedBasisCoordinates
 
 namespace OAI
 

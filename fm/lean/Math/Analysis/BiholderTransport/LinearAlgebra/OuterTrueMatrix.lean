@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.LowerTaylorComposition
-import analysis.biholder_transport.regularity.OuterIntrinsicSecond
-import analysis.biholder_transport.coordinates.NormalEndpointInverse
+import Analysis.BiholderTransport.Calculus.LowerTaylorComposition
+import Analysis.BiholderTransport.Regularity.OuterIntrinsicSecond
+import Analysis.BiholderTransport.Coordinates.NormalEndpointInverse
 
 namespace OAI
 

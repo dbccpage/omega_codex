@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.radius.FTC
-import analysis.fourier.restriction.FourierProduct
+import Analysis.Fourier.SquareFunction.Radius.FTC
+import Analysis.Fourier.Restriction.FourierProduct
 
 open OAI.Analysis.Fourier.Wave
 

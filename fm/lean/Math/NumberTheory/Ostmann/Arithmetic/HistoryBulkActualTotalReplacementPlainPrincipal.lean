@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualGoodPrincipalPlainSelected
-import number_theory.ostmann.arithmetic.HistoryBulkActualTotalReplacementPlainDefs
-import number_theory.ostmann.conclusion.LowLevelBadPairs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualGoodPrincipalPlainSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualTotalReplacementPlainDefs
+import NumberTheory.Ostmann.Conclusion.LowLevelBadPairs
 
 namespace OAI
 

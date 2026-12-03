@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.FiniteParameterSelection
-import combinatorics.independent_sets.reduction.DeletedProjection
-import combinatorics.independent_sets.reduction.Law
+import Combinatorics.IndependentSets.Reduction.FiniteParameterSelection
+import Combinatorics.IndependentSets.Reduction.DeletedProjection
+import Combinatorics.IndependentSets.Reduction.Law
 
 namespace OAI
 

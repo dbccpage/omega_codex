@@ -1,4 +1,4 @@
-import hierarchy.DescentFallbackShapeTable
+import Hierarchy.DescentFallbackShapeTable
 
 namespace OAI
 /-! # Numbering the shape and neighbor fields of a shared rank book -/

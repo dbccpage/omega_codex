@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.NarrowedTagRules
+import Analysis.CircleDomains.Selection.NarrowedTagRules
 
 namespace OAI
 

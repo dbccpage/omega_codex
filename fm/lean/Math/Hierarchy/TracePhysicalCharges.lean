@@ -1,7 +1,7 @@
-import hierarchy.TraceReceiverPublishedWork
-import hierarchy.TraceRecordScale
-import hierarchy.TraceSeedCharge
-import three_flat.diagonal.PhysicalPeakCharges
+import Hierarchy.TraceReceiverPublishedWork
+import Hierarchy.TraceRecordScale
+import Hierarchy.TraceSeedCharge
+import ThreeFlat.Diagonal.PhysicalPeakCharges
 
 namespace OAI
 /-! # The work scan and descriptor allocation on physical cursor histories -/

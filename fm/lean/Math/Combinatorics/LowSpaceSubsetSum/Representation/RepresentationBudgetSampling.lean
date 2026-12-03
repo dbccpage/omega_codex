@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationBudgets
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBudgets
 
 namespace OAI
 

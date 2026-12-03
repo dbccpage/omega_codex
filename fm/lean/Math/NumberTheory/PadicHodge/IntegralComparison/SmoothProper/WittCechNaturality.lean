@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechResolution
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittResolutionLevelCohomology
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittResolutionCoordinates
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainFunctorCoordinates
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechTermKernel
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechResolution
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittResolutionLevelCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittResolutionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainFunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechTermKernel
 
 /-! # Witt Cech Naturality -/
 

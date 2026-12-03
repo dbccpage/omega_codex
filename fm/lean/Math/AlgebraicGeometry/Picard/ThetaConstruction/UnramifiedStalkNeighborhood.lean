@@ -1,4 +1,4 @@
-import algebraic_geometry.cycles.functoriality.EtaleLocus
+import AlgebraicGeometry.Cycles.Functoriality.EtaleLocus
 import Mathlib.RingTheory.Unramified.Locus
 
 /-! # Unramified Stalk Neighborhood -/

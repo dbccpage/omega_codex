@@ -1,4 +1,4 @@
-import hierarchy.GridLensSites
+import Hierarchy.GridLensSites
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

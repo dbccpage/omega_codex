@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CoefficientDerivative
-import algebraic_geometry.complex_multiplication.hodge_comparison.SobolevDerivativeCoordinates
-import algebraic_geometry.complex_multiplication.hodge_comparison.Elliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CoefficientDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SobolevDerivativeCoordinates
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Elliptic
 
 /-! # Differentiate Flux Equation -/
 

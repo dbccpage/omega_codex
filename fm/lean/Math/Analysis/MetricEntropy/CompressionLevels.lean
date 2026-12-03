@@ -1,4 +1,4 @@
-import analysis.metric_entropy.PartitionGraph
+import Analysis.MetricEntropy.PartitionGraph
 import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.GroupLawFiniteIdentities
+import AlgebraicGeometry.HilbertScheme.Presentations.GroupLawFiniteIdentities
 
 /-! # Group Law Morphism Equation -/
 

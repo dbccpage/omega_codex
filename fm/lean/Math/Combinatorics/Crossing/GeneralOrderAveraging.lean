@@ -1,4 +1,4 @@
-import combinatorics.crossing.OrderShift
+import Combinatorics.Crossing.OrderShift
 
 namespace OAI
 

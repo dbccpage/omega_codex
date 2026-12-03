@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.NoncompactSubgradient
-import geometry.weak_hessian.local_bounds.LocalPairing
-import geometry.weak_hessian.entropy.FisherRoot
+import Geometry.WeakHessian.Sobolev.NoncompactSubgradient
+import Geometry.WeakHessian.LocalBounds.LocalPairing
+import Geometry.WeakHessian.Entropy.FisherRoot
 
 namespace OAI
 

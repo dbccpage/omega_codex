@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.chord_graph.ChordPeeling
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordPeeling
 import Mathlib.Basic.Real.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Tactic.FieldSimp

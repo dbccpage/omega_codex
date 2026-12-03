@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledOfferInvoice
-import hierarchy.DescentArgumentGeometryReceipt
-import hierarchy.DescentRegisteredSectionPopulation
-import hierarchy.DescentTerminalScheduleScale
+import Hierarchy.DescentProfiledOfferInvoice
+import Hierarchy.DescentArgumentGeometryReceipt
+import Hierarchy.DescentRegisteredSectionPopulation
+import Hierarchy.DescentTerminalScheduleScale
 
 namespace OAI
 /-! # One shared calendar charge for all the local ordinary phases -/

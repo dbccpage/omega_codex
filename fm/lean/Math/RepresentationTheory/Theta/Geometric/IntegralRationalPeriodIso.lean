@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.rational.PeriodInverse
-import representation_theory.theta.geometric.rational.PeriodCM
-import representation_theory.theta.geometric.period.Models
+import RepresentationTheory.Theta.Geometric.Rational.PeriodInverse
+import RepresentationTheory.Theta.Geometric.Rational.PeriodCM
+import RepresentationTheory.Theta.Geometric.Period.Models
 
 /-! # Integral Rational Period Iso -/
 

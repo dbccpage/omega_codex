@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.JensenHessian
-import analysis.biholder_transport.geodesics.MetricSegments
+import Analysis.BiholderTransport.LinearAlgebra.JensenHessian
+import Analysis.BiholderTransport.Geodesics.MetricSegments
 
 namespace OAI
 

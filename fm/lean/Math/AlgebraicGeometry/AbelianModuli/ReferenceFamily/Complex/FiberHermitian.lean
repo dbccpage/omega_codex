@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.geometric.EmbeddingRanks
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianNormalizer
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianNondegenerate
-import algebraic_geometry.abelian_moduli.reference_family.DefiniteAnisotropy
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.EmbeddingRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianNormalizer
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianNondegenerate
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DefiniteAnisotropy
 
 /-! # Fiber Hermitian -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.Solvable
-import group_theory.polycyclic_recognition.finiteness.PoincareDualityBase
+import GroupTheory.PolycyclicRecognition.Algebra.Solvable
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareDualityBase
 
 namespace OAI
 

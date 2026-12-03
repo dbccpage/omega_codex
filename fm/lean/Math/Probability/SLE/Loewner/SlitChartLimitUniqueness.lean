@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialLimitInverse
-import probability.sle.loewner.VerticalDisplacementLimit
+import Probability.SLE.Loewner.InitialLimitInverse
+import Probability.SLE.Loewner.VerticalDisplacementLimit
 
 namespace OAI
 

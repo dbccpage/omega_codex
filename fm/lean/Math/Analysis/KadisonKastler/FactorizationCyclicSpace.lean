@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowOperatorFactorization
+import Analysis.KadisonKastler.RowOperatorFactorization
 
 namespace OAI
 

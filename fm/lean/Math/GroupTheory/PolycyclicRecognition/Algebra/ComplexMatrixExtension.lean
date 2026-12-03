@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ComplexAdjointWeights
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointHeight
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexAdjointWeights
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointHeight
 
 namespace OAI
 

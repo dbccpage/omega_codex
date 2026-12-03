@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.interpolation.LaurentMoments
-import algebraic_geometry.seshadri.interpolation.RowCompression
+import AlgebraicGeometry.Seshadri.Interpolation.LaurentMoments
+import AlgebraicGeometry.Seshadri.Interpolation.RowCompression
 
 namespace OAI
 

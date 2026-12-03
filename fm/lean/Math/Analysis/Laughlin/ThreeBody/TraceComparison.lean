@@ -1,5 +1,5 @@
-import analysis.laughlin.asymptotics.ScalarBudget
-import analysis.laughlin.three_body.PhysicalTrace
+import Analysis.Laughlin.Asymptotics.ScalarBudget
+import Analysis.Laughlin.ThreeBody.PhysicalTrace
 
 namespace OAI
 

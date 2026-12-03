@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.machines.PostfixAlignment
-import computability.perfect_completeness.machines.PostfixMachine
+import Computability.PerfectCompleteness.Machines.PostfixAlignment
+import Computability.PerfectCompleteness.Machines.PostfixMachine
 
 namespace OAI
 

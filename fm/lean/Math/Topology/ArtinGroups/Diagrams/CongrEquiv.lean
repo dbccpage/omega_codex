@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.diagrams.SupportedKernel
+import Topology.ArtinGroups.Diagrams.SupportedKernel
 
 namespace OAI
 

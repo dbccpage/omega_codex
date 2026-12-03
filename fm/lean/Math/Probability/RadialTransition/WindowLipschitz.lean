@@ -1,4 +1,4 @@
-import probability.radial_transition.ParameterTools
+import Probability.RadialTransition.ParameterTools
 
 namespace OAI
 

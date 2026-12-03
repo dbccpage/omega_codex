@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ControlTrialSourceMarks
-import optimization.linear_programming.price_game.ControlCampaignScoreGuard
-import optimization.linear_programming.price_game.ControlPrepareWeightsMachine
+import Optimization.LinearProgramming.PriceGame.ControlTrialSourceMarks
+import Optimization.LinearProgramming.PriceGame.ControlCampaignScoreGuard
+import Optimization.LinearProgramming.PriceGame.ControlPrepareWeightsMachine
 
 /-! The physical score-shift clip is inactive on every actual cached prefix. -/
 namespace OAI

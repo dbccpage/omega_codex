@@ -1,6 +1,6 @@
 import Mathlib
-import probability.unimodular_percolation.Main
-import probability.unimodular_percolation.encounter.Measurability
+import Probability.UnimodularPercolation.Main
+import Probability.UnimodularPercolation.Encounter.Measurability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixRawCoveredAppend
-import set_theory.partition_principle.transfinite.GroundMainPrefixSelectedSuccessors
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixRawCoveredAppend
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixSelectedSuccessors
 
 namespace OAI
 

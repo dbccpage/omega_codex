@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.AmplificationFirstForm
-import number_theory.joint_dickman.arithmetic.AmplificationSmoothCutoff
+import NumberTheory.JointDickman.Amplification.AmplificationFirstForm
+import NumberTheory.JointDickman.Arithmetic.AmplificationSmoothCutoff
 
 namespace OAI
 

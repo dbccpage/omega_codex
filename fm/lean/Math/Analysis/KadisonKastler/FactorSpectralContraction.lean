@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SpectralHalfBounds
+import Analysis.KadisonKastler.SpectralHalfBounds
 
 namespace OAI
 

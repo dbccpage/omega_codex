@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.MaskSeparation
+import Combinatorics.FiniteCircle.MaskSeparation
 
 namespace OAI
 

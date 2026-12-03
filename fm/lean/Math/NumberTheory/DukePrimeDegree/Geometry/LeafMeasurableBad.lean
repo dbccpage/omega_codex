@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafRationalRadii
+import NumberTheory.DukePrimeDegree.Geometry.LeafRationalRadii
 
 namespace OAI
 

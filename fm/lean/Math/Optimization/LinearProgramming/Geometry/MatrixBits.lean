@@ -1,4 +1,4 @@
-import optimization.linear_programming.primal_dual.Bits
+import Optimization.LinearProgramming.PrimalDual.Bits
 
 /-! Uniform encoding bounds for rectangular rational matrix multiplication. -/
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealDiagonalNormalization
-import representation_theory.weil.local.SymmetricSquareLift
+import RepresentationTheory.Weil.Local.RealDiagonalNormalization
+import RepresentationTheory.Weil.Local.SymmetricSquareLift
 
 /-! # Reflection Algebra -/
 

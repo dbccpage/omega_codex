@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.EligibleDistanceGraphSum
-import measure_theory.falconer.graphs.ParentGraphIndices
-import measure_theory.falconer.graphs.GraphRetainedEdges
+import MeasureTheory.Falconer.Graphs.EligibleDistanceGraphSum
+import MeasureTheory.Falconer.Graphs.ParentGraphIndices
+import MeasureTheory.Falconer.Graphs.GraphRetainedEdges
 
 namespace OAI
 

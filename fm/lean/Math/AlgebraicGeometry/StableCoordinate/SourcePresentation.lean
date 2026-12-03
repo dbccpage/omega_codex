@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.Presentation
-import algebraic_geometry.stable_coordinate.ObstructionDefinitions
+import AlgebraicGeometry.StableCoordinate.Presentation
+import AlgebraicGeometry.StableCoordinate.ObstructionDefinitions
 import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.PrincipalIdealDomain
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeSpectralRequest
-import computability.near_square_root.InterchangePayloadBank
-import computability.near_square_root.InterchangeSpectralPackedCell
+import Computability.NearSquareRoot.InterchangeSpectralRequest
+import Computability.NearSquareRoot.InterchangePayloadBank
+import Computability.NearSquareRoot.InterchangeSpectralPackedCell
 
 /-!
 # Spectral conversion of packed payloads

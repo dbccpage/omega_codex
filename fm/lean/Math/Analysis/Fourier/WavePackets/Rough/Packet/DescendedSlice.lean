@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.rough.packet.SolutionComparison
-import analysis.fourier.wave_packets.packet.FixedSolution
+import Analysis.Fourier.WavePackets.Rough.Packet.SolutionComparison
+import Analysis.Fourier.WavePackets.Packet.FixedSolution
 
 noncomputable section
 open Set Filter Module

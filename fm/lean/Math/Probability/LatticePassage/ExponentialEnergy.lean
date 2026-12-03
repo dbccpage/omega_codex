@@ -1,4 +1,4 @@
-import probability.lattice_passage.ResamplingTransform
+import Probability.LatticePassage.ResamplingTransform
 
 namespace OAI
 

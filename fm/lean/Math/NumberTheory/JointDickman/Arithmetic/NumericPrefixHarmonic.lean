@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.MixedAffineHarmonic
-import number_theory.joint_dickman.arithmetic.SievePrefixProduct
+import NumberTheory.JointDickman.Arithmetic.MixedAffineHarmonic
+import NumberTheory.JointDickman.Arithmetic.SievePrefixProduct
 
 namespace OAI
 

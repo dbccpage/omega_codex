@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.frame.ChangeOnSlice
-import number_theory.padic_hodge.geometric_comparison.RelativeRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Frame.ChangeOnSlice
+import NumberTheory.PadicHodge.GeometricComparison.RelativeRestriction
 
 /-! # Change On Slice Map -/
 

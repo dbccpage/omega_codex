@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Translate
+import Analysis.PDE.Elliptic.Boundary.Translate
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

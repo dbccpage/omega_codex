@@ -1,4 +1,4 @@
-import computability.fourier_circuit.RawWordBound
+import Computability.FourierCircuit.RawWordBound
 
 namespace OAI
 

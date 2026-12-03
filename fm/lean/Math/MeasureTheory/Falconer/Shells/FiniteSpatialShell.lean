@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.FiniteShellSum
-import measure_theory.falconer.estimates.SpatialSharedRegularity
+import MeasureTheory.Falconer.Shells.FiniteShellSum
+import MeasureTheory.Falconer.Estimates.SpatialSharedRegularity
 
 namespace OAI
 

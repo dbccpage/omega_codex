@@ -1,4 +1,4 @@
-import computability.fourier_transform.AddressTables
+import Computability.FourierTransform.AddressTables
 
 namespace OAI
 

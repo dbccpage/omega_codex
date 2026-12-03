@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalOpenBlock
-import analysis.conductivity.flux.AttachedPhysicalSmoothGreen
+import Analysis.Conductivity.Branching.PhysicalOpenBlock
+import Analysis.Conductivity.Flux.AttachedPhysicalSmoothGreen
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroComponentExpansion
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartHomogeneous
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroComponentExpansion
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartHomogeneous
 
 /-! # Laurent Zero Polynomial Chart -/
 

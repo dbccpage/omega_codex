@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.NonpointModelEnds
-import analysis.circle_domains.sobolev.ModelLocalEnergy
+import Analysis.CircleDomains.Transfer.NonpointModelEnds
+import Analysis.CircleDomains.Sobolev.ModelLocalEnergy
 
 namespace OAI
 

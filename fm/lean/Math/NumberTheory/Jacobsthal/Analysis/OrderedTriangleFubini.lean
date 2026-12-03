@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.BoundedRectangleFubini
+import NumberTheory.Jacobsthal.Partitions.BoundedRectangleFubini
 
 namespace OAI
 

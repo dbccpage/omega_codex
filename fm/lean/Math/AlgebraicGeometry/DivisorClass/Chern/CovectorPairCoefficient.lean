@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.GradientTensorSmooth
+import AlgebraicGeometry.DivisorClass.Chern.GradientTensorSmooth
 
 /-! # Covector Pair Coefficient -/
 

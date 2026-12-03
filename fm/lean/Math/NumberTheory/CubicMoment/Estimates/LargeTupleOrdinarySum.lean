@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LargeTupleOrdinaryHigh
-import number_theory.cubic_moment.estimates.LargeTupleCount
-import number_theory.cubic_moment.estimates.PrimeModelLogTail
+import NumberTheory.CubicMoment.Estimates.LargeTupleOrdinaryHigh
+import NumberTheory.CubicMoment.Estimates.LargeTupleCount
+import NumberTheory.CubicMoment.Estimates.PrimeModelLogTail
 
 namespace OAI
 

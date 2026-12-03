@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseBinaryBox
-import combinatorics.edit_approximation.coarse.CoarseScalarBounds
-import combinatorics.edit_approximation.coarse.CoarseBinaryWeight
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryBox
+import Combinatorics.EditApproximation.Coarse.CoarseScalarBounds
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryWeight
 
 namespace OAI
 

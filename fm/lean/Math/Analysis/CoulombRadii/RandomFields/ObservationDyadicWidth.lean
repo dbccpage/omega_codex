@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.PhysicalRetainedLikelihood
+import Analysis.CoulombRadii.RandomFields.PhysicalRetainedLikelihood
 
 namespace OAI
 

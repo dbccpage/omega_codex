@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CommonOpenTangentDifferences
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.DerivationPresheaf
-import algebraic_geometry.abelian_moduli.reference_family.FiberTensorRestrictionDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CommonOpenTangentDifferences
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.DerivationPresheaf
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FiberTensorRestrictionDetection
 
 /-! # Difference Naturality -/
 

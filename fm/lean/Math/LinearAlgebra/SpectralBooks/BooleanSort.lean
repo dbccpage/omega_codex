@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.Batcher
-import computability.quantum_factoring.ArithmeticPredicates
-import computability.quantum_factoring.ModularMultiply
+import LinearAlgebra.SpectralBooks.Batcher
+import Computability.QuantumFactoring.ArithmeticPredicates
+import Computability.QuantumFactoring.ModularMultiply
 
 namespace OAI
 /-! # Batcher sorting on bounded-width Boolean records

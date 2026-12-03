@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSelectedSeedRanges
-import computability.border_vnp.PackedSeedBaseCaps
+import Computability.BorderVNP.PackedSelectedSeedRanges
+import Computability.BorderVNP.PackedSeedBaseCaps
 
 /-! # Word fits for the actual grouped bottom grid and its full birth payload -/
 

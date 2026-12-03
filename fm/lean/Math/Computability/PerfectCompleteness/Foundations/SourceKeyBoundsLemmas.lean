@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.machines.FiniteBlockMachineLemmas
-import computability.perfect_completeness.machines.SignedTupleBodyMachine
-import computability.perfect_completeness.reduction.NormalizedTarget
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Machines.FiniteBlockMachineLemmas
+import Computability.PerfectCompleteness.Machines.SignedTupleBodyMachine
+import Computability.PerfectCompleteness.Reduction.NormalizedTarget
 
 namespace OAI
 

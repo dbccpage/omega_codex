@@ -1,4 +1,4 @@
-import geometry.conjugate_points.Quotient
+import Geometry.ConjugatePoints.Quotient
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.DegreeFinitePresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.DegreeDetermination
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.DegreeFinitePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.DegreeDetermination
 
 /-! # Degree Flat Rank -/
 

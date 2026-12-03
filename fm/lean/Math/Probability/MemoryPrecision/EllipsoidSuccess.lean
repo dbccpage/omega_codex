@@ -1,7 +1,7 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.SuccessArithmetic
-import probability.memory_precision.ZeroHorizon
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.SuccessArithmetic
+import Probability.MemoryPrecision.ZeroHorizon
 
 namespace OAI
 

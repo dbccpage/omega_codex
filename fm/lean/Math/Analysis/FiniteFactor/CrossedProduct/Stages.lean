@@ -1,5 +1,5 @@
-import analysis.finite_factor.Polynomial
-import analysis.finite_factor.coupling.Products
+import Analysis.FiniteFactor.Polynomial
+import Analysis.FiniteFactor.Coupling.Products
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

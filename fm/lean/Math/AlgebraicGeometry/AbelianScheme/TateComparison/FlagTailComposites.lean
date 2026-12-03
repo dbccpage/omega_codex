@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagRecursion
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagRecursion
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagComposites
 
 /-! # Flag Tail Composites -/
 

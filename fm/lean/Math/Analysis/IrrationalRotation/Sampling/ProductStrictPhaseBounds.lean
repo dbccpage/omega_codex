@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.PhaseBlocks
-import analysis.irrational_rotation.product.IndependentRotation
-import analysis.irrational_rotation.analysis.TaggedThresholdCrossing
+import Analysis.IrrationalRotation.Model.PhaseBlocks
+import Analysis.IrrationalRotation.Product.IndependentRotation
+import Analysis.IrrationalRotation.Analysis.TaggedThresholdCrossing
 
 namespace OAI
 

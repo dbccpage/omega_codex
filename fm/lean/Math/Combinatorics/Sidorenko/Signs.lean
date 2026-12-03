@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Discriminant
+import Combinatorics.Sidorenko.Discriminant
 
 namespace OAI
 

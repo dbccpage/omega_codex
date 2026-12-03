@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringTables
-import combinatorics.independent_sets.machines.Block
+import Combinatorics.IndependentSets.Expansion.PoweringTables
+import Combinatorics.IndependentSets.Machines.Block
 
 namespace OAI
 

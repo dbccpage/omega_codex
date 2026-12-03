@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactLogEquation
-import geometry.rcd.metric.CompactFactorCenteredCompactness
+import Geometry.RCD.Heat.CompactLogEquation
+import Geometry.RCD.Metric.CompactFactorCenteredCompactness
 
 namespace OAI
 

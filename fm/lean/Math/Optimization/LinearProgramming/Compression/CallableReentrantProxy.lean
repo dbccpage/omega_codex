@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableReentrant
-import optimization.linear_programming.compression.CallableDirectProxy
+import Optimization.LinearProgramming.RAM.CallableReentrant
+import Optimization.LinearProgramming.Compression.CallableDirectProxy
 
 /-! A reusable minor-log oracle over the staged raw inputs. Every stage and native
 instruction is counted. Its entry and exit use the same finite callee-memory bound. -/

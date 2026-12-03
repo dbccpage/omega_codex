@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Terms
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.TotalAcyclic
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.TruncatedTotalAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Terms
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.TotalAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.TruncatedTotalAcyclic
 
 /-! # Truncated Sections -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier.wave.Basic
+import Analysis.Fourier.Wave.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 
 open _root_.MeasureTheory

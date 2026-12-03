@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarBallCandidates
+import MeasureTheory.Falconer.Geometry.ScalarBallCandidates
 
 namespace OAI
 

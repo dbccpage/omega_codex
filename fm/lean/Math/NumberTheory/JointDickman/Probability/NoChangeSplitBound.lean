@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.RegularOrientedSplit
+import NumberTheory.JointDickman.Probability.RegularOrientedSplit
 
 namespace OAI
 

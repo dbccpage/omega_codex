@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.DyadicRadialFits
-import geometry.rcd.harmonic.RadialPairingSize
+import Geometry.RCD.Coordinates.DyadicRadialFits
+import Geometry.RCD.Harmonic.RadialPairingSize
 
 namespace OAI
 

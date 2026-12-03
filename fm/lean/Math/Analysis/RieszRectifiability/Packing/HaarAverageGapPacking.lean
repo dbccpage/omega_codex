@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.HaarRieszBessel
-import analysis.riesz_rectifiability.packing.HaarCellMassRatio
+import Analysis.RieszRectifiability.Packing.HaarRieszBessel
+import Analysis.RieszRectifiability.Packing.HaarCellMassRatio
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.DualizingAdjunction
-import number_theory.padic_hodge.integral_comparison.DeterminantEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Affine.DualizingAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.DeterminantEvaluation
 
 /-! # Adjunction Evaluation -/
 

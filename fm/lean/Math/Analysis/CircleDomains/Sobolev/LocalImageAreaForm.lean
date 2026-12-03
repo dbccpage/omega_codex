@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.LocalComplexJacobianForm
-import analysis.circle_domains.sobolev.SmoothImageArea
+import Analysis.CircleDomains.Sobolev.LocalComplexJacobianForm
+import Analysis.CircleDomains.Sobolev.SmoothImageArea
 
 namespace OAI
 

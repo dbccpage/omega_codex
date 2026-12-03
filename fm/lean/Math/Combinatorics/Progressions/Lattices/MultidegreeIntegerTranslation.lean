@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeNilcharacterTranslationEquivalence
+import Combinatorics.Progressions.Estimates.NativeNilcharacterTranslationEquivalence
 
 namespace OAI
 

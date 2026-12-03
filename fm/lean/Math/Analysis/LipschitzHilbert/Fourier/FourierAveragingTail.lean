@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FourierAveragingMeasure
+import Analysis.LipschitzHilbert.Fourier.FourierAveragingMeasure
 
 namespace OAI
 

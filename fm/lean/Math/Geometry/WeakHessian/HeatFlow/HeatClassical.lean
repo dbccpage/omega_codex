@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.AddConst
-import geometry.weak_hessian.heat_flow.CheegerHeatContinuous
+import Geometry.WeakHessian.Sobolev.AddConst
+import Geometry.WeakHessian.HeatFlow.CheegerHeatContinuous
 
 namespace OAI
 

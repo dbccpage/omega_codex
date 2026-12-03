@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.punctured.SupportExtension
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.SupportExtension
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Support Preimage -/

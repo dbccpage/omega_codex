@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.protocol.Frame
-import linear_algebra.matrix_exponent.install.SumOut
-import linear_algebra.matrix_exponent.protocol.Alignment
-import linear_algebra.matrix_exponent.routing.uniform.System
-import linear_algebra.matrix_exponent.routing.Packets
-import linear_algebra.matrix_exponent.routing.control.Keys
-import linear_algebra.matrix_exponent.routing.Fixed
-import linear_algebra.matrix_exponent.protocol.Wired
+import LinearAlgebra.MatrixExponent.Protocol.Frame
+import LinearAlgebra.MatrixExponent.Install.SumOut
+import LinearAlgebra.MatrixExponent.Protocol.Alignment
+import LinearAlgebra.MatrixExponent.Routing.Uniform.System
+import LinearAlgebra.MatrixExponent.Routing.Packets
+import LinearAlgebra.MatrixExponent.Routing.Control.Keys
+import LinearAlgebra.MatrixExponent.Routing.Fixed
+import LinearAlgebra.MatrixExponent.Protocol.Wired
 
 /-! # Common binary local coordinates for finitely many tensor classes -/
 

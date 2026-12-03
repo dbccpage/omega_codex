@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireNamedAperture
-import hierarchy.TaggedWireTurnData
+import Hierarchy.TaggedWireNamedAperture
+import Hierarchy.TaggedWireTurnData
 
 namespace OAI
 /-! # Absolute offsets in the gathered native turn words -/

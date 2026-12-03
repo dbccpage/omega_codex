@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.split.FilteredBracketGroup
-import number_theory.arithmetic_groups.lattices.CommutingFilteredUnits
-import number_theory.arithmetic_groups.lattices.UnipotentFilteredUnits
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.CommutingFilteredUnits
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentFilteredUnits
 
 /-! # Filtered Factor Inclusions -/
 

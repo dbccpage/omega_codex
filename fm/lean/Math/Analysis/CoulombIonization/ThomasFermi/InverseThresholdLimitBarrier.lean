@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.RadialPatchCap
-import analysis.coulomb_ionization.localization.CanonicalRealPacketBarrier
-import analysis.coulomb_ionization.radial_bounds.InverseKernelMassBarrier
+import Analysis.CoulombIonization.ThomasFermi.RadialPatchCap
+import Analysis.CoulombIonization.Localization.CanonicalRealPacketBarrier
+import Analysis.CoulombIonization.RadialBounds.InverseKernelMassBarrier
 
 namespace OAI
 

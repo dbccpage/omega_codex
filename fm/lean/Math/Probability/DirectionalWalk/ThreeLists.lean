@@ -1,4 +1,4 @@
-import probability.directional_walk.BufferedComparison
+import Probability.DirectionalWalk.BufferedComparison
 
 namespace OAI
 

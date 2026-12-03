@@ -1,4 +1,4 @@
-import information_theory.entanglement.CombinatorialNumbers
+import InformationTheory.Entanglement.CombinatorialNumbers
 
 namespace OAI
 

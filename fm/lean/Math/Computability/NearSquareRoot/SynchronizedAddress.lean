@@ -1,6 +1,6 @@
-import computability.near_square_root.BoxFin
-import computability.near_square_root.CRTIsomorphism
-import computability.near_square_root.SynchronizedRecovery
+import Computability.NearSquareRoot.BoxFin
+import Computability.NearSquareRoot.CRTIsomorphism
+import Computability.NearSquareRoot.SynchronizedRecovery
 
 /-! # Lexicographic tape addresses for the padded residue tensor
 

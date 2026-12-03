@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.CircleSchwarzReflection
+import Analysis.CircleDomains.Reflection.CircleSchwarzReflection
 
 namespace OAI
 

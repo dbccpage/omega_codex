@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.ClosedEmbeddings
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
-import algebraic_geometry.pel_moduli.integral_model.GenericClosedModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.ClosedEmbeddings
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericClosedModels
 
 /-! # Coefficient Replacement -/
 

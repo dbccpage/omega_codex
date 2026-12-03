@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.CartesianTrivializationComparison
-import algebraic_geometry.quotients.finite_descent.ProductConstantTrivial
-import algebraic_geometry.quotients.finite_descent.SectionCoverProjective
-import algebraic_geometry.quotients.finite_descent.PullbackSectionCongr
+import ArithmeticGeometry.OrdinaryLocus.Openness.CartesianTrivializationComparison
+import AlgebraicGeometry.Quotients.FiniteDescent.ProductConstantTrivial
+import AlgebraicGeometry.Quotients.FiniteDescent.SectionCoverProjective
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionCongr
 
 /-! # Constant Product Open Triviality -/
 

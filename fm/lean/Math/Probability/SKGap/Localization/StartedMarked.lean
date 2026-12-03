@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.StartedGraph
-import probability.sk_gap.localization.ClosedMarked
+import Probability.SKGap.Localization.StartedGraph
+import Probability.SKGap.Localization.ClosedMarked
 
 namespace OAI
 

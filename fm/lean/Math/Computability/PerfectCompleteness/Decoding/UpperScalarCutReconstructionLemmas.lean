@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.CutNodeRows
-import computability.perfect_completeness.decoding.UpperScalarCutCalls
-import computability.perfect_completeness.foundations.HierarchicalAgreementMean
-import computability.perfect_completeness.foundations.OriginalWholeCutBridge
+import Computability.PerfectCompleteness.Construction.CutNodeRows
+import Computability.PerfectCompleteness.Decoding.UpperScalarCutCalls
+import Computability.PerfectCompleteness.Foundations.HierarchicalAgreementMean
+import Computability.PerfectCompleteness.Foundations.OriginalWholeCutBridge
 
 namespace OAI
 

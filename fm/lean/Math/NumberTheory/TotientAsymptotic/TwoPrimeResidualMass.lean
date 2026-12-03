@@ -1,8 +1,8 @@
-import number_theory.totient_asymptotic.FordCofactorStep
-import number_theory.totient_asymptotic.NormalityGridMass
-import number_theory.totient_asymptotic.TotientCountingEnvelope
-import number_theory.totient_asymptotic.PrimeReciprocalBound
-import number_theory.totient_asymptotic.MertensProduct
+import NumberTheory.TotientAsymptotic.FordCofactorStep
+import NumberTheory.TotientAsymptotic.NormalityGridMass
+import NumberTheory.TotientAsymptotic.TotientCountingEnvelope
+import NumberTheory.TotientAsymptotic.PrimeReciprocalBound
+import NumberTheory.TotientAsymptotic.MertensProduct
 
 namespace OAI
 

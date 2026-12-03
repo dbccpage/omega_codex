@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkLocality
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkInitialCells
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkLocality
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkInitialCells
 
 namespace OAI
 

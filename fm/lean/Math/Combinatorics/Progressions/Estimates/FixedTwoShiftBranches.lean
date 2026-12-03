@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NativeRetainedIntegerMultilinearQuadruples
+import Combinatorics.Progressions.Lattices.NativeRetainedIntegerMultilinearQuadruples
 
 namespace OAI
 

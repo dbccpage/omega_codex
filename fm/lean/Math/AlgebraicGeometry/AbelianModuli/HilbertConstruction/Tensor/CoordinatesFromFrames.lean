@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.UnitTensorEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.UnitTensorEquivalence
 
 /-! # Coordinates From Frames -/
 

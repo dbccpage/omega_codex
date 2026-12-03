@@ -1,9 +1,9 @@
-import hierarchy.GridPinArenaRoom
-import hierarchy.GridBandwidth
-import hierarchy.GridTraceCap
-import hierarchy.TraceRecordScale
-import hierarchy.TraceSeedDirectories
-import hierarchy.TracePhysicalSiteCount
+import Hierarchy.GridPinArenaRoom
+import Hierarchy.GridBandwidth
+import Hierarchy.GridTraceCap
+import Hierarchy.TraceRecordScale
+import Hierarchy.TraceSeedDirectories
+import Hierarchy.TracePhysicalSiteCount
 
 namespace OAI
 /-! # Pin-publisher room for the terminal factors of the selected native trace -/

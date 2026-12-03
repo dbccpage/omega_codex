@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.RadialRealSemigroup
+import Analysis.AncientFlat.Profile.RadialRealSemigroup
 
 namespace OAI
 noncomputable section

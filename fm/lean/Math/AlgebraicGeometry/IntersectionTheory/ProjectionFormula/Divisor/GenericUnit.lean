@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.Normal
-import algebraic_geometry.intersection_theory.projection_formula.CurveSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.Normal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveSupports
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.OrderOfVanishing.Noetherian
 import Mathlib.RingTheory.KrullDimension.Field

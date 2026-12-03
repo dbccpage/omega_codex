@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.counting.CompanionOuterPhaseProgram
+import Combinatorics.ContingencyTables.Counting.CompanionOuterPhaseProgram
 
 namespace OAI
 

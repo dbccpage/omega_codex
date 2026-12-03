@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.StarAllocator
-import combinatorics.uniform_k_server.TreeRankData
+import Combinatorics.UniformKServer.StarAllocator
+import Combinatorics.UniformKServer.TreeRankData
 
 namespace OAI
 

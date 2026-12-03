@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaCentralizerConjugation
+import Analysis.KadisonKastler.TomitaCentralizerConjugation
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

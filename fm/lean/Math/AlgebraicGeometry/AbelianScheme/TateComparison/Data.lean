@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
-import algebraic_geometry.abelian_scheme.tate_comparison.Products
-import algebraic_geometry.abelian_scheme.tate_comparison.Neighbors
-import algebraic_geometry.abelian_scheme.tate_comparison.HeckeKernel
-import algebraic_geometry.pel_moduli.integral_model.Product
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
+import AlgebraicGeometry.AbelianScheme.TateComparison.Products
+import AlgebraicGeometry.AbelianScheme.TateComparison.Neighbors
+import AlgebraicGeometry.AbelianScheme.TateComparison.HeckeKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.Product
 
 /-! # Data -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorObservableAverageLaw
-import probability.invariant_ising.arrays.TensorKernelDiagonalError
+import Probability.InvariantIsing.Arrays.TensorObservableAverageLaw
+import Probability.InvariantIsing.Arrays.TensorKernelDiagonalError
 
 namespace OAI
 

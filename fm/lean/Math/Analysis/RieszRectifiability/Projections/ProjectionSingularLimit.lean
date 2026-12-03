@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PlaneBoxGrowth
-import analysis.riesz_rectifiability.projections.ProjectionCompactness
-import analysis.riesz_rectifiability.limits.SingularCompactness
+import Analysis.RieszRectifiability.Flatness.PlaneBoxGrowth
+import Analysis.RieszRectifiability.Projections.ProjectionCompactness
+import Analysis.RieszRectifiability.Limits.SingularCompactness
 
 namespace OAI
 

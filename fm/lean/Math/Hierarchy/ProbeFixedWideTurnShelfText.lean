@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideTerminal
-import hierarchy.ProtocolRAMTurnShelfText
+import Hierarchy.ProbeFixedWideTerminal
+import Hierarchy.ProtocolRAMTurnShelfText
 
 namespace OAI
 /-! # Instruction, register, and public-word count of the actual terminal chronology -/

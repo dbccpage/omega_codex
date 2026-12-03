@@ -1,4 +1,4 @@
-import probability.radial_transition.CountWeights
+import Probability.RadialTransition.CountWeights
 
 namespace OAI
 

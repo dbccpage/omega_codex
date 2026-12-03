@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularReflection
+import Analysis.KadisonKastler.RegularReflection
 
 namespace OAI
 

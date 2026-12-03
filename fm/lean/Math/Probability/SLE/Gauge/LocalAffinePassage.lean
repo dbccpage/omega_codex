@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonPassageScaling
-import probability.sle.gauge.RibbonCoordinateLimit
+import Probability.SLE.Gauge.RibbonPassageScaling
+import Probability.SLE.Gauge.RibbonCoordinateLimit
 
 namespace OAI
 

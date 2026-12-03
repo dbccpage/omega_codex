@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.NormalizedRecipeLaw
-import probability.sk_gap.entropy.RegeneratedNormalizedQuery
+import Probability.SKGap.Matrix.NormalizedRecipeLaw
+import Probability.SKGap.Entropy.RegeneratedNormalizedQuery
 
 namespace OAI
 

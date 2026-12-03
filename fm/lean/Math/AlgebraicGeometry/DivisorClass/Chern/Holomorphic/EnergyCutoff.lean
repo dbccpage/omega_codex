@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffEnergyBound
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Equivalence
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffEnergyBound
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Equivalence
 
 /-! # Energy Cutoff -/
 

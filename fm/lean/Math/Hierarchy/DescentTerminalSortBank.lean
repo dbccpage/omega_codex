@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalShortSort
-import hierarchy.DescentTerminalPositiveBank
+import Hierarchy.DescentTerminalShortSort
+import Hierarchy.DescentTerminalPositiveBank
 
 namespace OAI
 /-! # Static bank of stable row sorts with its actual homogeneous sockets -/

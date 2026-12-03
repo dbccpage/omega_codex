@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedRootBook
-import hierarchy.DescentResetPreparedOperands
-import hierarchy.DescentPreparedReservations
+import Hierarchy.DescentRecordedRootBook
+import Hierarchy.DescentResetPreparedOperands
+import Hierarchy.DescentPreparedReservations
 
 namespace OAI
 /-! # Address bounds for the previous capacity and selected depth in a reset root -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombTestCharge
-import analysis.coulomb_ionization.variational.NewtonComparisonTest
+import Analysis.CoulombIonization.Variational.CoulombTestCharge
+import Analysis.CoulombIonization.Variational.NewtonComparisonTest
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.AffineJetCoefficientInterface
-import number_theory.pi_exponent.jets.AffineJetPackets
+import NumberTheory.PiExponent.Jets.AffineJetCoefficientInterface
+import NumberTheory.PiExponent.Jets.AffineJetPackets
 
 namespace OAI
 

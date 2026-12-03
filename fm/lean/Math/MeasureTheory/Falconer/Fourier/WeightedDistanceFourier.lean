@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.WeightedDistancePushforward
+import MeasureTheory.Falconer.Estimates.WeightedDistancePushforward
 import Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticCorrectionPowerCost
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionPowerCost
 
 namespace OAI
 

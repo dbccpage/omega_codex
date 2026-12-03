@@ -1,5 +1,5 @@
-import hierarchy.TaggedWidePageSweep
-import hierarchy.ProbeSparseParticipantROM
+import Hierarchy.TaggedWidePageSweep
+import Hierarchy.ProbeSparseParticipantROM
 
 namespace OAI
 /-! # Persistent output of a dated local control computation -/

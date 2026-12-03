@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
-import geometry.prescribed_potential.SobolevExponential
-import geometry.prescribed_potential.FixedScaleBootstrap
-import geometry.prescribed_potential.PositiveOpenness
-import geometry.prescribed_potential.TwoScaleRegularity
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
+import Geometry.PrescribedPotential.SobolevExponential
+import Geometry.PrescribedPotential.FixedScaleBootstrap
+import Geometry.PrescribedPotential.PositiveOpenness
+import Geometry.PrescribedPotential.TwoScaleRegularity
 
 namespace OAI
 

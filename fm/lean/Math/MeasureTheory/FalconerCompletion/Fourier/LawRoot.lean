@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.measures.AssemblyClassLaw
-import measure_theory.falconer_completion.recursion.AssemblyListsCard
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Measures.AssemblyClassLaw
+import MeasureTheory.FalconerCompletion.Recursion.AssemblyListsCard
 
 namespace OAI
 

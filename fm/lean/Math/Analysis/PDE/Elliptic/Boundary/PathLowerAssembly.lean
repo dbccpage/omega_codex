@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.SubtractedChartHolder
-import analysis.pde.elliptic.calculus.boundary.RemainderJets
+import Analysis.PDE.Elliptic.Boundary.SubtractedChartHolder
+import Analysis.PDE.Elliptic.Calculus.Boundary.RemainderJets
 
 noncomputable section
 open Set

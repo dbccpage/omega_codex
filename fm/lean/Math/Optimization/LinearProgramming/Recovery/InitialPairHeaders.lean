@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PairBuilderHeaders
+import Optimization.LinearProgramming.Recovery.PairBuilderHeaders
 
 /-! Fixed register installation for transposing the initial slack tableau and starting
 the first independent-row/orthogonal-complement pair. The entire scalar bank is framed. -/

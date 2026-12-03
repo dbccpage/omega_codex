@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.VolumeOperatorSiegelCover
-import number_theory.arithmetic_groups.lattices.integral.BilinearCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.VolumeOperatorSiegelCover
+import NumberTheory.ArithmeticGroups.Lattices.Integral.BilinearCoordinates
 
 /-! # Operator Bracket Stability -/
 

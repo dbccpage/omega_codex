@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarGroundDuality
-import mathematical_physics.continuum_coulomb.one_particle.PlanarProjectionGap
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarGroundDuality
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarProjectionGap
 
 namespace OAI
 

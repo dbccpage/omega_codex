@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EqualBasePullbackProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterPullbackNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EqualBasePullbackProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterPullbackNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Parameter Pullback Iso Comparison -/
 

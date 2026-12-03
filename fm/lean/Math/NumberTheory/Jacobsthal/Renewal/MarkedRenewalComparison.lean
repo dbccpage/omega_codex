@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.MarkedReturnKernel
+import NumberTheory.Jacobsthal.Probability.MarkedReturnKernel
 
 namespace OAI
 

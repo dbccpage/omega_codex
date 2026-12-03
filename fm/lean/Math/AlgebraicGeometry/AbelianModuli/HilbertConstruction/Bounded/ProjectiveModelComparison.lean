@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ProjectiveQuasiIsoLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveQuasiIsoLift
 
 /-! # Projective Model Comparison -/
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.ExternalStarCarrierRanks
-import set_theory.partition_principle.transfinite.ExternalBirthLayerSeparation
+import SetTheory.PartitionPrinciple.Definability.ExternalStarCarrierRanks
+import SetTheory.PartitionPrinciple.Transfinite.ExternalBirthLayerSeparation
 
 namespace OAI
 

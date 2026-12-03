@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.finite_chain.Mean
-import probability.sk_ratio.calculus.RowControl
+import Probability.SKRatio.FiniteChain.Mean
+import Probability.SKRatio.Calculus.RowControl
 
 namespace OAI
 

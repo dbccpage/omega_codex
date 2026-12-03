@@ -1,14 +1,14 @@
-import geometry.surface_immersion.geometry.CompactLeadingRegularity
-import geometry.surface_immersion.primitive.ExactCircularPrimitive
-import geometry.surface_immersion.atlas.PhaseMetricRegularity
-import geometry.surface_immersion.atlas.PhaseMetricRead
-import geometry.surface_immersion.primitive.PhaseCircularPeriod
-import geometry.surface_immersion.primitive.ExactPhaseOriginalProfiles
-import geometry.surface_immersion.primitive.PhaseLeadingProfileStability
-import geometry.surface_immersion.primitive.PrimitiveProfileStability
-import geometry.surface_immersion.geometry.ExactGeometricFastFamily
-import geometry.surface_immersion.primitive.PrimitiveMetric
-import geometry.surface_immersion.atlas.AtlasMetricJetMargins
+import Geometry.SurfaceImmersion.Geometry.CompactLeadingRegularity
+import Geometry.SurfaceImmersion.Primitive.ExactCircularPrimitive
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRegularity
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRead
+import Geometry.SurfaceImmersion.Primitive.PhaseCircularPeriod
+import Geometry.SurfaceImmersion.Primitive.ExactPhaseOriginalProfiles
+import Geometry.SurfaceImmersion.Primitive.PhaseLeadingProfileStability
+import Geometry.SurfaceImmersion.Primitive.PrimitiveProfileStability
+import Geometry.SurfaceImmersion.Geometry.ExactGeometricFastFamily
+import Geometry.SurfaceImmersion.Primitive.PrimitiveMetric
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetMargins
 
 namespace OAI
 

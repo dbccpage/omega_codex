@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.interior.ThirdJet
-import analysis.pde.dirichlet.InteriorPointwise
+import Analysis.PDE.Schauder.Calculus.Interior.ThirdJet
+import Analysis.PDE.Dirichlet.InteriorPointwise
 
 open Set Metric InnerProductSpace
 noncomputable section

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.PointTopologyEquality
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
-import algebraic_geometry.complex_point.AffineScheme
+import AlgebraicGeometry.ComplexMultiplication.PointTopologyEquality
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
+import AlgebraicGeometry.ComplexPoint.AffineScheme
 
 /-! # Regular Section Bridge -/
 

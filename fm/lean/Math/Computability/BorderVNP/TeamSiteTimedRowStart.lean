@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedPostlude
+import Computability.BorderVNP.TeamSiteTimedPostlude
 
 /-! # Actual trusted-clock row startup on every predecessor frame -/
 

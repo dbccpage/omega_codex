@@ -1,6 +1,6 @@
-import probability.free_ising.brownian.Martingale
-import probability.free_ising.estimates.IndependentEnlargement
-import probability.free_ising.martingales.InnovationMartingale
+import Probability.FreeIsing.Brownian.Martingale
+import Probability.FreeIsing.Estimates.IndependentEnlargement
+import Probability.FreeIsing.Martingales.InnovationMartingale
 
 namespace OAI
 

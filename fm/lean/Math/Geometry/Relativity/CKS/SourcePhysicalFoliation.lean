@@ -1,5 +1,5 @@
-import geometry.relativity.cks.LogPhysicalFoliation
-import geometry.relativity.cks.SourceMassRegularity
+import Geometry.Relativity.CKS.LogPhysicalFoliation
+import Geometry.Relativity.CKS.SourceMassRegularity
 
 namespace OAI
 

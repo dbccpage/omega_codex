@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.GroundPositionLaw
+import Analysis.HardSphere.Geometry.GroundPositionLaw
 
 namespace OAI
 

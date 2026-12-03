@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSobolevWeights
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSobolevWeights
 
 namespace OAI
 

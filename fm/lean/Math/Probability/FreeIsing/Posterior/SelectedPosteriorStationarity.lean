@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.Pullback
-import probability.free_ising.posterior.PlantedStationarity
+import Probability.FreeIsing.Conditioning.Pullback
+import Probability.FreeIsing.Posterior.PlantedStationarity
 
 namespace OAI
 

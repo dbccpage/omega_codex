@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.AdaptedPolynomialSubstitution
+import Combinatorics.Progressions.Polynomial.AdaptedPolynomialSubstitution
 
 namespace OAI
 

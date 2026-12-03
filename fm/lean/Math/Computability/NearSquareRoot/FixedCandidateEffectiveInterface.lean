@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidate
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.FixedCandidate
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Interfaces for the four effective large-input multiplication transports -/
 

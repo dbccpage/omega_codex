@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.RayCharacters
+import NumberTheory.DirichletL.GaussSum.RayCharacters
 
 namespace OAI
 

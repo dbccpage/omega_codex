@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.StructureModuleComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionModules
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.StructureModuleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarBaseChange
 
 /-! # Pushforward Structure Comparison -/
 

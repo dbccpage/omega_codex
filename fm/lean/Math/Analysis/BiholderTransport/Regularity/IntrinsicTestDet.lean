@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.volume.UniformCharts
-import analysis.biholder_transport.regularity.PullbackDet
-import analysis.biholder_transport.coordinates.NormalTestChart
-import analysis.biholder_transport.regularity.MixedDetIntrinsic
-import analysis.biholder_transport.regularity.UniformTestDet
+import Analysis.BiholderTransport.Volume.UniformCharts
+import Analysis.BiholderTransport.Regularity.PullbackDet
+import Analysis.BiholderTransport.Coordinates.NormalTestChart
+import Analysis.BiholderTransport.Regularity.MixedDetIntrinsic
+import Analysis.BiholderTransport.Regularity.UniformTestDet
 
 namespace OAI
 

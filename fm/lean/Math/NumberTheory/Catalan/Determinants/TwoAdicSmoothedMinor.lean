@@ -2,10 +2,10 @@ import Mathlib.Algebra.BigOperators.NatAntidiagonal
 import Mathlib.Analysis.Normed.Group.Ultra
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.LinearAlgebra.Span.Basic
-import number_theory.catalan.estimates.ChebyshevContact
-import number_theory.catalan.estimates.MomentFilter
-import number_theory.catalan.estimates.TwoAdicConvolution
-import number_theory.catalan.estimates.TwoAdicSmoothingDecomposition
+import NumberTheory.Catalan.Estimates.ChebyshevContact
+import NumberTheory.Catalan.Estimates.MomentFilter
+import NumberTheory.Catalan.Estimates.TwoAdicConvolution
+import NumberTheory.Catalan.Estimates.TwoAdicSmoothingDecomposition
 
 namespace OAI
 

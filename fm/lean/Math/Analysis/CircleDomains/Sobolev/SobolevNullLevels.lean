@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevCoareaFiniteLevels
+import Analysis.CircleDomains.Sobolev.SobolevCoareaFiniteLevels
 
 namespace OAI
 

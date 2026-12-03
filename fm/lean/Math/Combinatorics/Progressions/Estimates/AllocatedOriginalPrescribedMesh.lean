@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedReferencePrescribeData
-import combinatorics.progressions.probability.AllocatedIdealDensitySourceFamily
+import Combinatorics.Progressions.Estimates.AllocatedReferencePrescribeData
+import Combinatorics.Progressions.Probability.AllocatedIdealDensitySourceFamily
 
 namespace OAI
 

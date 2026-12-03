@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPurchaseMarketResult
+import Hierarchy.ProtocolRAMPurchaseMarketResult
 
 namespace OAI
 /-! # The physical rows, socket numbers and reverse digits left by a frozen market -/

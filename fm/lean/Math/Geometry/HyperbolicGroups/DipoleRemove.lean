@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureEuler
-import geometry.hyperbolic_groups.PictureRestrict
-import geometry.hyperbolic_groups.PictureMapFurther
-import geometry.hyperbolic_groups.DipoleSwitch
+import Geometry.HyperbolicGroups.PictureEuler
+import Geometry.HyperbolicGroups.PictureRestrict
+import Geometry.HyperbolicGroups.PictureMapFurther
+import Geometry.HyperbolicGroups.DipoleSwitch
 
 namespace OAI
 

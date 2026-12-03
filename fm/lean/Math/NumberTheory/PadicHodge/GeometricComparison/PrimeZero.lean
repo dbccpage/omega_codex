@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.global.FrobeniusGeometry
+import NumberTheory.PadicHodge.IntegralComparison.Global.FrobeniusGeometry
 
 /-! # Prime Zero -/
 

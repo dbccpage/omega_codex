@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.EtaleLocal
-import algebraic_geometry.quotients.finite_descent.PowerSeriesX
-import algebraic_geometry.quotients.finite_descent.PowerSeriesFin
+import AlgebraicGeometry.Quotients.FiniteDescent.EtaleLocal
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesX
+import AlgebraicGeometry.Quotients.FiniteDescent.PowerSeriesFin
 
 /-! # Etale Polynomial -/
 

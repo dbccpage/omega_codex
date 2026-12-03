@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.CorrectedAggregate
+import NumberTheory.Ostmann.Arithmetic.CorrectedAggregate
 
 namespace OAI
 

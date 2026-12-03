@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.InteriorRegularity
+import Geometry.TamingCompatibility.Elliptic.InteriorRegularity
 
 namespace OAI
 

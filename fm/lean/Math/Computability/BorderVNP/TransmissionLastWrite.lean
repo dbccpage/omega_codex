@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionReadback
-import computability.border_vnp.TransmissionProgram
+import Computability.BorderVNP.TransmissionReadback
+import Computability.BorderVNP.TransmissionProgram
 
 /-! # Final consumer words after all transmission rows -/
 

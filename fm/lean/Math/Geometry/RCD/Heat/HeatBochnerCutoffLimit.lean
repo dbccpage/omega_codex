@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.CutoffBochnerConvergence
-import geometry.rcd.heat.HeatLocalSourceConvergence
-import geometry.rcd.coordinates.BoundedRegularBochnerMass
-import geometry.rcd.heat.BoundedHeatSobolevData
+import Geometry.RCD.Sobolev.CutoffBochnerConvergence
+import Geometry.RCD.Heat.HeatLocalSourceConvergence
+import Geometry.RCD.Coordinates.BoundedRegularBochnerMass
+import Geometry.RCD.Heat.BoundedHeatSobolevData
 
 namespace OAI
 

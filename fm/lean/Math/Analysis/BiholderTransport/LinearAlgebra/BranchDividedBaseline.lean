@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.BranchJets
-import analysis.biholder_transport.linear_algebra.PositiveBilinearBound
+import Analysis.BiholderTransport.Coordinates.BranchJets
+import Analysis.BiholderTransport.LinearAlgebra.PositiveBilinearBound
 
 namespace OAI
 

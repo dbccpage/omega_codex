@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.VaughanWeighted
-import number_theory.egyptian_fractions.ThreePrimePartialSummation
+import NumberTheory.EgyptianFractions.VaughanWeighted
+import NumberTheory.EgyptianFractions.ThreePrimePartialSummation
 
 namespace OAI
 noncomputable section

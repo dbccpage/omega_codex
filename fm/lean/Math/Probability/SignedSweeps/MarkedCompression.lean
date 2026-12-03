@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MarkedPairFibers
-import probability.signed_sweeps.CoefficientPositivity
+import Probability.SignedSweeps.MarkedPairFibers
+import Probability.SignedSweeps.CoefficientPositivity
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCellKeyDirectory
-import computability.border_vnp.FiniteEvaluatorMergedHostScore
-import computability.border_vnp.CellPacketGeometryHistoryFinal
+import Computability.BorderVNP.FiniteEvaluatorCellKeyDirectory
+import Computability.BorderVNP.FiniteEvaluatorMergedHostScore
+import Computability.BorderVNP.CellPacketGeometryHistoryFinal
 
 /-! # The genuine geometry-emitted field validator in the numeric owned-cell table -/
 

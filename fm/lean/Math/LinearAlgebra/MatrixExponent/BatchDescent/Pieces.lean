@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.routing.control.Keys
+import LinearAlgebra.MatrixExponent.Routing.Control.Keys
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import linear_algebra.matrix_exponent.batch_descent.Transform
-import linear_algebra.matrix_exponent.assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.BatchDescent.Transform
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
 
 section
 /-!

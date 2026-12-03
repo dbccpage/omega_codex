@@ -1,7 +1,7 @@
-import analysis.brenier.CellMeasure
-import analysis.brenier.CutDerivative
-import analysis.brenier.Interfaces
-import analysis.brenier.SurfaceCoordinates
+import Analysis.Brenier.CellMeasure
+import Analysis.Brenier.CutDerivative
+import Analysis.Brenier.Interfaces
+import Analysis.Brenier.SurfaceCoordinates
 
 namespace OAI
 

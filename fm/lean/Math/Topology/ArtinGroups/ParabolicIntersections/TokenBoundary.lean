@@ -1,6 +1,6 @@
-import topology.artin_groups.parabolic_intersections.CoefficientPaths
-import topology.artin_groups.quivers.TokenTestVector
-import topology.artin_groups.complexes.GeneratorTokenTest
+import Topology.ArtinGroups.ParabolicIntersections.CoefficientPaths
+import Topology.ArtinGroups.Quivers.TokenTestVector
+import Topology.ArtinGroups.Complexes.GeneratorTokenTest
 
 namespace OAI
 

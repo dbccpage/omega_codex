@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlWeightFolds
-import optimization.linear_programming.oracle_spec.PolynomialFuel
+import Optimization.LinearProgramming.PriceGame.ControlWeightFolds
+import Optimization.LinearProgramming.OracleSpec.PolynomialFuel
 
 /-! # Uniform score multipliers for the outer campaign -/
 namespace OAI

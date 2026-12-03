@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.CodeLawMeasures
+import Analysis.CircleDomains.Probability.CodeLawMeasures
 
 namespace OAI
 

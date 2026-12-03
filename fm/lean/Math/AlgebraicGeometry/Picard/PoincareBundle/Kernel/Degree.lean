@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Degree -/

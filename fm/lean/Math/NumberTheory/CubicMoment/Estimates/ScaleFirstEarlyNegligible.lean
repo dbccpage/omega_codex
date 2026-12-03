@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedEarly
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedAggregation
-import number_theory.cubic_moment.estimates.ScaleFirstStoppedReduction
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedEarly
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedAggregation
+import NumberTheory.CubicMoment.Estimates.ScaleFirstStoppedReduction
 
 namespace OAI
 

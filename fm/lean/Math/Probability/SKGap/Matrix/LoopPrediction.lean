@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.FockTensor
+import Probability.SKGap.Matrix.FockTensor
 
 namespace OAI
 

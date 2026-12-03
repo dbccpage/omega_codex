@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineInfiniteArray
-import probability.sle.geometry.RoundedConnectorGeometry
+import Probability.SLE.Gauge.SerpentineInfiniteArray
+import Probability.SLE.Geometry.RoundedConnectorGeometry
 
 namespace OAI
 

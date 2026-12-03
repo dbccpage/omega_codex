@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.geometry.TriangularCover
+import Probability.LatticeSurface.Geometry.TriangularCover
 
 namespace OAI
 

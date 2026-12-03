@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatScalingCoupling
-import geometry.rcd.heat.ContinuousKernelSaturation
-import geometry.rcd.transport.CompactDualCost
+import Geometry.RCD.Heat.CompactHeatScalingCoupling
+import Geometry.RCD.Heat.ContinuousKernelSaturation
+import Geometry.RCD.Transport.CompactDualCost
 
 namespace OAI
 

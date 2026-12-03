@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalCandidateType
-import hierarchy.DescentTerminalScalarTransposes
-import computability.vpvnp.LiveHeaderBits
-import three_flat.diagonal.TraceBanks
+import Hierarchy.DescentTerminalCandidateType
+import Hierarchy.DescentTerminalScalarTransposes
+import Computability.VPVNP.LiveHeaderBits
+import ThreeFlat.Diagonal.TraceBanks
 
 namespace OAI
 /-! # Four literal word columns share two Boolean transpose proposals -/

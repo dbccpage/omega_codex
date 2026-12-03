@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMOuterHeaderGrowth
-import computability.near_square_root.InterchangeROMOuterCost
-import computability.near_square_root.InterchangeROMStageSelectFactor
+import Computability.NearSquareRoot.InterchangeROMOuterHeaderGrowth
+import Computability.NearSquareRoot.InterchangeROMOuterCost
+import Computability.NearSquareRoot.InterchangeROMStageSelectFactor
 
 /-! # Polynomial-width allowance for the grouped cubic bank
 

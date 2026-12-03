@@ -1,4 +1,4 @@
-import computability.fourier_circuit.SparseShear
+import Computability.FourierCircuit.SparseShear
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.QuotientVerticalProduct
-import algebraic_geometry.picard.poincare_bundle.QuotientProductComposition
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientVerticalProduct
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientProductComposition
 
 /-! # Quotient Composition -/
 

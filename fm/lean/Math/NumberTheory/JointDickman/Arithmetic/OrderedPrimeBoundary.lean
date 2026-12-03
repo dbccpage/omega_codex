@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeTupleDiagonals
-import number_theory.joint_dickman.arithmetic.MovingPrimeTuple
+import NumberTheory.JointDickman.Arithmetic.PrimeTupleDiagonals
+import NumberTheory.JointDickman.Arithmetic.MovingPrimeTuple
 
 namespace OAI
 

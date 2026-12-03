@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PotentialRectangleSobolev
-import analysis.circle_domains.sobolev.PlanarSobolevTransport
+import Analysis.CircleDomains.Sobolev.PotentialRectangleSobolev
+import Analysis.CircleDomains.Sobolev.PlanarSobolevTransport
 
 namespace OAI
 

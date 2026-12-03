@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProductCommutatorLinear
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProductCommutatorLinear
 
 namespace OAI
 

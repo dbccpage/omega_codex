@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationPrivateSlices
-import computability.vpvnp.CompressorRecordRefreshReadback
+import Computability.VPVNP.PairSimulationPrivateSlices
+import Computability.VPVNP.CompressorRecordRefreshReadback
 
 /-!
 # Reading and copying external segments at a refreshed port

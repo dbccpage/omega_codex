@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindex
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindex
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 
 /-! # Cech Reindex Total -/
 

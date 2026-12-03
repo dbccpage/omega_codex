@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.FamilyRecovery
-import algebraic_geometry.picard.poincare_bundle.product.Homomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.FamilyRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Homomorphism
 
 /-! # Family Map -/
 

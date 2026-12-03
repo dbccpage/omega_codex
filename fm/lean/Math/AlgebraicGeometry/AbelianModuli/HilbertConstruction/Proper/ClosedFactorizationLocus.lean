@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.IdealCartesianLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.FactorizationBaseChangeIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.IdealCartesianLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.FactorizationBaseChangeIdeal
 
 /-! # Closed Factorization Locus -/
 

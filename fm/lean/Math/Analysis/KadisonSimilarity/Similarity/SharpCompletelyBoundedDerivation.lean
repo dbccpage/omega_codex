@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.SharpDerivationImplementation
-import analysis.kadison_similarity.similarity.PaulsenDischarge
+import Analysis.KadisonSimilarity.Derivation.SharpDerivationImplementation
+import Analysis.KadisonSimilarity.Similarity.PaulsenDischarge
 
 namespace OAI
 

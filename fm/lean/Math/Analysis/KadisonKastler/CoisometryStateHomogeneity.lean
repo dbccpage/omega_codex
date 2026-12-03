@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.PositiveOrbitDensity
-import analysis.kadison_kastler.PositiveStateRepresentative
-import analysis.kadison_kastler.CornerHomogeneityApplication
+import Analysis.KadisonKastler.PositiveOrbitDensity
+import Analysis.KadisonKastler.PositiveStateRepresentative
+import Analysis.KadisonKastler.CornerHomogeneityApplication
 
 namespace OAI
 

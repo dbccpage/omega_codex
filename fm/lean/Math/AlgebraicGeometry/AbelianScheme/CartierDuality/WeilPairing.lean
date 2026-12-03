@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RelativeIso
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelTorsionComparison
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafBlocks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RelativeIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelTorsionComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafBlocks
 
 /-! # Weil Pairing -/
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.WeightedFreeDegreeComponents
-import algebraic_geometry.sheaf_cohomology.projective.DegreeZeroPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftIso
-import algebraic_geometry.sheaf_cohomology.projective.PositiveTwistEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.WeightedFreeDegreeComponents
+import AlgebraicGeometry.SheafCohomology.Projective.DegreeZeroPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftIso
+import AlgebraicGeometry.SheafCohomology.Projective.PositiveTwistEquivalence
 
 /-! # Twisted Coproduct Polynomial Sections -/
 

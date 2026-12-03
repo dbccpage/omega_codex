@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.LocalProfileRegularity
-import measure_theory.falconer.estimates.DyadicSecantError
+import MeasureTheory.Falconer.Recursion.LocalProfileRegularity
+import MeasureTheory.Falconer.Estimates.DyadicSecantError
 
 namespace OAI
 

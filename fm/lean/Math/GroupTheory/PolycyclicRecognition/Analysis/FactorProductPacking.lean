@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.MeasurePacking
+import GroupTheory.PolycyclicRecognition.Analysis.MeasurePacking
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.GroupTheory.SemidirectProduct
 

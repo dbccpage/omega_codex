@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProbeFixedElectionPages
-import hierarchy.ProtocolRAMCalendarAlphabetCap
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProbeFixedElectionPages
+import Hierarchy.ProtocolRAMCalendarAlphabetCap
 
 namespace OAI
 /-! # Both complete alphabet banks in the actual charged, finite calendar boot -/

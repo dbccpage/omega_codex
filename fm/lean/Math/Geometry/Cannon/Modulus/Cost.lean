@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.Weights
+import Geometry.Cannon.Modulus.Weights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.RealCardFiberBound
+import Combinatorics.TriangleRemoval.Process.RealCardFiberBound
 
 namespace OAI
 

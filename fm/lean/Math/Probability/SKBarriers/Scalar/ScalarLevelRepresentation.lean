@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarAverageCalculus
+import Probability.SKBarriers.Scalar.ScalarAverageCalculus
 
 namespace OAI
 

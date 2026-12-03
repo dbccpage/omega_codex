@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.GlobalSectionHomPullback
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionHomPullback
 
 /-! # Pullback Section Composition -/
 

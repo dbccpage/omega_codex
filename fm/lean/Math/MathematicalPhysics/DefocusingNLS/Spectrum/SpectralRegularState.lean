@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularLiftEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularLiftEquation
 
 namespace OAI
 

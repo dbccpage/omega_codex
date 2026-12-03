@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMInputs
+import Computability.BorderVNP.DiagonalResidueRAMInputs
 
 /-!
 # Separate public query and private guess tapes for a named residue verifier

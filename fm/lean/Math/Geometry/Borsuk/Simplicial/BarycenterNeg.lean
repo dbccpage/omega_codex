@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.CrossChainDimensionBound
+import Geometry.Borsuk.Simplicial.CrossChainDimensionBound
 
 namespace OAI
 

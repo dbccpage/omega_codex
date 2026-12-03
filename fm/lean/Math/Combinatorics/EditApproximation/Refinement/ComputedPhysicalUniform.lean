@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalUniformAccuracy
-import combinatorics.edit_approximation.refinement.ComputedFamilyMemoCode
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalUniformAccuracy
+import Combinatorics.EditApproximation.Refinement.ComputedFamilyMemoCode
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

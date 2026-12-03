@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortOuterLow
-import number_theory.cubic_moment.theta.CubicThetaCentralTypeIProductLow
+import NumberTheory.CubicMoment.Estimates.ShortOuterLow
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralTypeIProductLow
 
 namespace OAI
 

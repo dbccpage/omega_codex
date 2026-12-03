@@ -1,4 +1,4 @@
-import representation_theory.hecke.IntrinsicParameters
+import RepresentationTheory.Hecke.IntrinsicParameters
 
 /-! # Galois Valuation Satake -/
 

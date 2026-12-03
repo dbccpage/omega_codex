@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorModule
+import Algebra.AuslanderReiten.Tensor.ExternalTensorModule
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 namespace OAI

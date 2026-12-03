@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.CanonicalRefinement
-import number_theory.padic_hodge.integral_comparison.principal.SelectedSupportCover
-import number_theory.padic_hodge.integral_comparison.principal.SingleSupportedCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CanonicalRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SelectedSupportCover
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SingleSupportedCover
 
 /-! # Canonical Support Cover -/
 

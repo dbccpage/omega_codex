@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusOrderTransfer
-import ring_theory.multiplicity.TensorRingTwist
+import RingTheory.Multiplicity.FrobeniusOrderTransfer
+import RingTheory.Multiplicity.TensorRingTwist
 
 namespace OAI
 

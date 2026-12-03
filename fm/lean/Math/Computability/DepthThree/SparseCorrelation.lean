@@ -1,5 +1,5 @@
-import computability.depth_three.SparsePartition
-import computability.depth_three.RestrictionCorrelation
+import Computability.DepthThree.SparsePartition
+import Computability.DepthThree.RestrictionCorrelation
 
 namespace OAI
 

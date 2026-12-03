@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteCellDirectory
-import computability.border_vnp.DiagonalInitialGridCells
+import Computability.BorderVNP.FiniteCellDirectory
+import Computability.BorderVNP.DiagonalInitialGridCells
 
 /-! # A private component at one public cell of the finite-field construction
 

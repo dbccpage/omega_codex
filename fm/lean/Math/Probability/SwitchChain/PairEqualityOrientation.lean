@@ -1,5 +1,5 @@
-import probability.switch_chain.PairFiberOrientation
-import probability.switch_chain.PairEqualityProjection
+import Probability.SwitchChain.PairFiberOrientation
+import Probability.SwitchChain.PairEqualityProjection
 
 namespace OAI
 

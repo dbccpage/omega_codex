@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.ManifoldPullback
+import Analysis.DifferentialForms.Manifold.ManifoldPullback
 
 /-! # Pullback Laws -/
 

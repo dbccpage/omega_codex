@@ -1,5 +1,5 @@
-import analysis.finite_factor.coupling.Conditioning
-import analysis.finite_factor.coupling.Order
+import Analysis.FiniteFactor.Coupling.Conditioning
+import Analysis.FiniteFactor.Coupling.Order
 
 namespace OAI
 

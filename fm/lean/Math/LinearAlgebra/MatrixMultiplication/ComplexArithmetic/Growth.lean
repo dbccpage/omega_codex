@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.complex_arithmetic.Complexity
-import linear_algebra.matrix_multiplication.complex_arithmetic.MatrixPadding
-import linear_algebra.matrix_multiplication.complex_arithmetic.RecursiveBlockPrograms
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Complexity
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.MatrixPadding
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.RecursiveBlockPrograms
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

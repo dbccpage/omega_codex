@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.MatrixTransverseDefect
-import geometry.rcd.coordinates.TransverseCoordinateEnergy
+import Geometry.RCD.Coordinates.MatrixTransverseDefect
+import Geometry.RCD.Coordinates.TransverseCoordinateEnergy
 
 namespace OAI
 

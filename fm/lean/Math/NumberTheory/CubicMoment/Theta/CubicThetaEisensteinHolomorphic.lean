@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaEisensteinConvergence
+import NumberTheory.CubicMoment.Theta.CubicThetaEisensteinConvergence
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 
 namespace OAI

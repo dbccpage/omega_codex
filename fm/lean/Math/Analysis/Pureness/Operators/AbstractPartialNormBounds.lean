@@ -1,4 +1,4 @@
-import analysis.pureness.operators.ProjectionWeightedBounds
+import Analysis.Pureness.Operators.ProjectionWeightedBounds
 import Mathlib.Tactic.Linarith
 
 namespace OAI

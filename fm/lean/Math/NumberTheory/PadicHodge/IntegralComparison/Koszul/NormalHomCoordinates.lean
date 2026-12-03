@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.koszul_point.HomCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.KoszulPoint.HomCoordinates
 
 /-! # Normal Hom Coordinates -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenMapGluing
 
 /-! # Frame Coefficient Maps -/
 

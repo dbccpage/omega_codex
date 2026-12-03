@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.PeriodRing
-import number_theory.padic_hodge.period_invariants.PrincipalKernel
+import NumberTheory.PadicHodge.PeriodInvariants.PeriodRing
+import NumberTheory.PadicHodge.PeriodInvariants.PrincipalKernel
 
 /-! # Theta Kernel -/
 

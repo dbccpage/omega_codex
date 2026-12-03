@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedCanonicalLogLimit
-import probability.invariant_ising.magnetic.RestrictedCompressionLogLimit
+import Probability.InvariantIsing.Magnetic.RestrictedCanonicalLogLimit
+import Probability.InvariantIsing.Magnetic.RestrictedCompressionLogLimit
 
 namespace OAI
 

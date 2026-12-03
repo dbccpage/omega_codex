@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.AdjointCechInvariant
-import algebraic_geometry.picard.poincare_bundle.AdjointIsoUnits
+import AlgebraicGeometry.Picard.PoincareBundle.AdjointCechInvariant
+import AlgebraicGeometry.Picard.PoincareBundle.AdjointIsoUnits
 
 /-! # Adjunction Change -/
 

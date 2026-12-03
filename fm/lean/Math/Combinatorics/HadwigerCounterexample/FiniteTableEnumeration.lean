@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.NumericalGradientTests
+import Combinatorics.HadwigerCounterexample.NumericalGradientTests
 
 namespace OAI
 

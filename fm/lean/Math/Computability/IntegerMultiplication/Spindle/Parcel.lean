@@ -1,5 +1,5 @@
-import computability.integer_multiplication.spindle.Frame
-import computability.integer_multiplication.spindle.Rate
+import Computability.IntegerMultiplication.Spindle.Frame
+import Computability.IntegerMultiplication.Spindle.Rate
 
 namespace OAI
 namespace Computability

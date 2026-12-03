@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.KernelPointPairing
-import algebraic_geometry.picard.poincare_bundle.poincare.TorsionCharacter
-import algebraic_geometry.picard.poincare_bundle.intrinsic.KernelTranslation
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.KernelPointPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.TorsionCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.KernelTranslation
 
 /-! # Cartier Kernel Pairing Comparison -/
 

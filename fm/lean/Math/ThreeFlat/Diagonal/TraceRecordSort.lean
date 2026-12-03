@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortedRecords
+import Computability.VPVNP.RAMSortedRecords
 
 namespace OAI
 /-! # One sorted-memory slot per instruction

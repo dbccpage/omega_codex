@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.PhysicalPairAccuracyLogBounds
-import combinatorics.progressions.lattices.IntegerBoxCutoffLogBounds
-import combinatorics.progressions.lattices.IntegerWindowFactor
+import Combinatorics.Progressions.Estimates.PhysicalPairAccuracyLogBounds
+import Combinatorics.Progressions.Lattices.IntegerBoxCutoffLogBounds
+import Combinatorics.Progressions.Lattices.IntegerWindowFactor
 
 namespace OAI
 

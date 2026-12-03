@@ -1,5 +1,5 @@
-import computability.vpvnp.CharacteristicThreshold
-import computability.vpvnp.VerifierFamily
+import Computability.VPVNP.CharacteristicThreshold
+import Computability.VPVNP.VerifierFamily
 
 /-!
 # Quantifiers and consequences of the circuit lower bound

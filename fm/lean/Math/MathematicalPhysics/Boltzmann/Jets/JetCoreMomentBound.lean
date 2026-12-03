@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.MixedRealGain
-import mathematical_physics.boltzmann.jets.JetCoreConvergence
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Branching.MixedRealGain
+import MathematicalPhysics.Boltzmann.Jets.JetCoreConvergence
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

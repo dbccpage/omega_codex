@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PotentialPair
+import MeasureTheory.Falconer.Recursion.PotentialPair
 import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
 
 namespace OAI

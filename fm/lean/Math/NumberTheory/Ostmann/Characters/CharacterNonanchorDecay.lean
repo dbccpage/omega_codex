@@ -1,8 +1,8 @@
-import number_theory.ostmann.characters.CharacterAnchorDecay
-import number_theory.ostmann.characters.CharacterBandCutoffs
-import number_theory.ostmann.characters.CharacterComparisonCounts
-import number_theory.ostmann.construction.SelectedNonanchorProductDecay
-import number_theory.ostmann.construction.ConstituentHProductLower
+import NumberTheory.Ostmann.Characters.CharacterAnchorDecay
+import NumberTheory.Ostmann.Characters.CharacterBandCutoffs
+import NumberTheory.Ostmann.Characters.CharacterComparisonCounts
+import NumberTheory.Ostmann.Construction.SelectedNonanchorProductDecay
+import NumberTheory.Ostmann.Construction.ConstituentHProductLower
 
 namespace OAI
 

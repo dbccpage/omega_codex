@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineSubdivisionTableRead
+import Computability.UniqueGames.Machines.MachineSubdivisionTableRead
 
 namespace OAI
 

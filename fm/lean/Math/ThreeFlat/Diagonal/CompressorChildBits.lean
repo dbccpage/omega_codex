@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorChildOrder
+import ThreeFlat.Diagonal.CompressorChildOrder
 
 namespace OAI
 /-! # Numerical deletion of the public color digit in a shrinking child index -/

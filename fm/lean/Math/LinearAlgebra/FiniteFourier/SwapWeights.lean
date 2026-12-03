@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.SwapPrice
-import linear_algebra.spectral_books.MaskDiagonalPrice
-import linear_algebra.spectral_books.PlacementDiagonal
+import LinearAlgebra.FiniteFourier.SwapPrice
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.PlacementDiagonal
 
 /-! # Price of the unweighted swap
 

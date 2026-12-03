@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.PlanarJointFactorization
-import combinatorics.chromatic.walls.IsolatedPositivePlane
+import Combinatorics.Chromatic.Walls.PlanarJointFactorization
+import Combinatorics.Chromatic.Walls.IsolatedPositivePlane
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasureFamilyModulusBasic
+import Analysis.CircleDomains.Probability.MeasureFamilyModulusBasic
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 

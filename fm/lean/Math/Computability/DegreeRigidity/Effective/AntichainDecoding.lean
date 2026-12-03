@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticAtoms
-import computability.degree_rigidity.syntax.BoundedDecoding
+import Computability.DegreeRigidity.Computability.ArithmeticAtoms
+import Computability.DegreeRigidity.Syntax.BoundedDecoding
 
 namespace OAI
 

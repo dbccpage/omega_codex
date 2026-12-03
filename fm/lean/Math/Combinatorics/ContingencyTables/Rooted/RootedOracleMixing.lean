@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleChain
-import combinatorics.contingency_tables.counting.CompanionOracleBudget
+import Combinatorics.ContingencyTables.Rooted.RootedOracleChain
+import Combinatorics.ContingencyTables.Counting.CompanionOracleBudget
 
 namespace OAI
 

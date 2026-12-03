@@ -1,4 +1,4 @@
-import probability.directional_walk.FreshContacts
+import Probability.DirectionalWalk.FreshContacts
 
 namespace OAI
 

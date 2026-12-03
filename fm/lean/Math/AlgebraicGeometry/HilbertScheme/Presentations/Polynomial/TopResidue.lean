@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.GeneralPolynomialContraction
-import algebraic_geometry.hilbert_scheme.presentations.NegativeDegree
+import AlgebraicGeometry.HilbertScheme.Presentations.GeneralPolynomialContraction
+import AlgebraicGeometry.HilbertScheme.Presentations.NegativeDegree
 
 /-! # Top Residue -/
 

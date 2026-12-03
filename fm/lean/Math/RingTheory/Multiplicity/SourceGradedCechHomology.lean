@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.KoszulTensorSingle
+import RingTheory.Multiplicity.KoszulTensorSingle
 
 namespace OAI
 

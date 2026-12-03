@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.RegularLiftFaces
+import GroupTheory.SimpleAmenable.Homology.RegularLiftFaces
 
 namespace OAI
 

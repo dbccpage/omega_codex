@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.OriginalTwoTailContradiction
-import number_theory.ostmann.construction.OriginalLocalScaleBudget
-import number_theory.ostmann.construction.OriginalEndpointTransfer
+import NumberTheory.Ostmann.Construction.OriginalTwoTailContradiction
+import NumberTheory.Ostmann.Construction.OriginalLocalScaleBudget
+import NumberTheory.Ostmann.Construction.OriginalEndpointTransfer
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchLookupFrame
-import computability.border_vnp.ParseBatchVerifierCountWords
+import Computability.BorderVNP.ParseBatchLookupFrame
+import Computability.BorderVNP.ParseBatchVerifierCountWords
 
 /-! # Packing a bucket-sort record and its stable return address -/
 

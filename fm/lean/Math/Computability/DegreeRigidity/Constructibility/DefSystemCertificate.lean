@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SatisfactionSystemCertificate
+import Computability.DegreeRigidity.Syntax.SatisfactionSystemCertificate
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalFieldSize
-import hierarchy.DescentTerminalScalarHeader
+import Hierarchy.DescentTerminalFieldSize
+import Hierarchy.DescentTerminalScalarHeader
 
 namespace OAI
 /-! # Storage and decoder range of a terminal scalar row -/

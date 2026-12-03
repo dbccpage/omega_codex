@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.ParabolicMinimumStep
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicMinimumStep
 
 namespace OAI
 

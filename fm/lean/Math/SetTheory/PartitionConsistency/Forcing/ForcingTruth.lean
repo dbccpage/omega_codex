@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.forcing.AtomicForcing
-import set_theory.partition_consistency.forcing.ForcingQuotient
+import SetTheory.PartitionConsistency.Forcing.AtomicForcing
+import SetTheory.PartitionConsistency.Forcing.ForcingQuotient
 
 namespace OAI
 

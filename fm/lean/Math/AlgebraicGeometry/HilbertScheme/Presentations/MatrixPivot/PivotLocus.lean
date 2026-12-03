@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Rank
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.Locus
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Rank
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.Locus
 
 /-! # Pivot Locus -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSplitModulusBound
-import number_theory.ostmann.arithmetic.MovingPatternGiantBounds
+import NumberTheory.Ostmann.Arithmetic.MovingSplitModulusBound
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarIssuingRoutes
-import computability.border_vnp.DiagonalOwnerBaseAtRoutes
+import Computability.BorderVNP.DiagonalCalendarIssuingRoutes
+import Computability.BorderVNP.DiagonalOwnerBaseAtRoutes
 
 namespace OAI
 namespace Computability

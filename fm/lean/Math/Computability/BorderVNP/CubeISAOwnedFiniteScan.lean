@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedScan
+import Computability.BorderVNP.CubeISAOwnedScan
 
 /-! # Checking precisely the selected finite row indices
 

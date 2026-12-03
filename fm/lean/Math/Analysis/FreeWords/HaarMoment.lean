@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.TensorGram
-import analysis.free_words.TensorHaar
+import Analysis.FreeWords.TensorGram
+import Analysis.FreeWords.TensorHaar
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.AffinePlaneNormalFrame
-import analysis.riesz_rectifiability.flatness.PlaneSupportFromMoments
-import analysis.riesz_rectifiability.packing.IsometricFrameCompactness
+import Analysis.RieszRectifiability.Packing.AffinePlaneNormalFrame
+import Analysis.RieszRectifiability.Flatness.PlaneSupportFromMoments
+import Analysis.RieszRectifiability.Packing.IsometricFrameCompactness
 
 namespace OAI
 

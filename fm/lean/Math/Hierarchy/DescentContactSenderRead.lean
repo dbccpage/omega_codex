@@ -1,4 +1,4 @@
-import hierarchy.DescentContactSenderDate
+import Hierarchy.DescentContactSenderDate
 
 namespace OAI
 /-! # The sender date reads every original and returned field on its final shared memory -/

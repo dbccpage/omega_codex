@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.WeylSynthesisAdd
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesisAdd
 
 /-! # Weyl Synthesis -/
 

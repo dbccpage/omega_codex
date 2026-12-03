@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryNodeFinish
-import algorithms.subexponential_sat.sqrt_log.ProgramTapeReplayFootprint
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryNodeFinish
+import Algorithms.SubexponentialSAT.SqrtLog.ProgramTapeReplayFootprint
 
 /-! Concrete no-read/no-write certificates for the emitted-node tail.
 These check the actual finite port maps and calls, including every peek;

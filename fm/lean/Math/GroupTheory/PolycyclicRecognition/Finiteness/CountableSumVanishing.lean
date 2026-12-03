@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CountableSumPrefixes
+import GroupTheory.PolycyclicRecognition.Algebra.CountableSumPrefixes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.NonzeroGermDiffeomorphism
+import Geometry.SurfaceImmersion.Geometry.NonzeroGermDiffeomorphism
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

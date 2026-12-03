@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.LocalDomain
-import algebraic_geometry.resolution.blowups.LocalContainmentNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalDomain
+import AlgebraicGeometry.Resolution.Blowups.LocalContainmentNeighborhood
 
 /-! # Neighborhood -/
 

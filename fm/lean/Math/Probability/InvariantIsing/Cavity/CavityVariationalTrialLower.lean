@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityEntropyMaximum
+import Probability.InvariantIsing.Cavity.CavityEntropyMaximum
 
 namespace OAI
 

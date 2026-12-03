@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.SmallCoefficients
-import analysis.pde.schauder.calculus.boundary.CutoffEquation
+import Analysis.PDE.Schauder.Calculus.Boundary.SmallCoefficients
+import Analysis.PDE.Schauder.Calculus.Boundary.CutoffEquation
 
 /-! Localizing the halfspace Poisson estimate before coefficient freezing.
 The Poisson premise is an explicit intermediate input, separated from the

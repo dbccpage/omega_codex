@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialProfile
-import number_theory.dirichlet_l.descent.SecondSeparatedColumns
-import number_theory.dirichlet_l.inversion.AmbientProfileTower
+import NumberTheory.DirichletL.Inversion.InitialProfile
+import NumberTheory.DirichletL.Descent.SecondSeparatedColumns
+import NumberTheory.DirichletL.Inversion.AmbientProfileTower
 
 namespace OAI
 

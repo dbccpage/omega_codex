@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.FieldSpecialization
-import algebraic_geometry.hilbert_scheme.presentations.PointCoefficients
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.FieldSpecialization
+import AlgebraicGeometry.HilbertScheme.Presentations.PointCoefficients
 
 /-! # Field Points -/
 

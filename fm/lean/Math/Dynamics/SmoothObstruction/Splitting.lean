@@ -1,5 +1,5 @@
-import dynamics.smooth_obstruction.StationaryGauge
-import dynamics.smooth_obstruction.ShearGauge
+import Dynamics.SmoothObstruction.StationaryGauge
+import Dynamics.SmoothObstruction.ShearGauge
 
 namespace OAI
 

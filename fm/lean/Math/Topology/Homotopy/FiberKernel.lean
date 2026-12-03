@@ -1,6 +1,6 @@
 import Mathlib
-import topology.homotopy.HomotopyFiber
-import topology.homotopy.LoopHomotopy
+import Topology.Homotopy.HomotopyFiber
+import Topology.Homotopy.LoopHomotopy
 
 namespace OAI
 

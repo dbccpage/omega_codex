@@ -7,9 +7,9 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 import Mathlib.Data.Fintype.BigOperators
-import linear_algebra.matrix_exponent.diagram.Replacement
-import linear_algebra.matrix_exponent.spectral.Place
-import linear_algebra.matrix_exponent.diagram.Normalize
+import LinearAlgebra.MatrixExponent.Diagram.Replacement
+import LinearAlgebra.MatrixExponent.Spectral.Place
+import LinearAlgebra.MatrixExponent.Diagram.Normalize
 
 section
 /-!

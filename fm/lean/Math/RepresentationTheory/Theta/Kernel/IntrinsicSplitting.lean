@@ -1,5 +1,5 @@
-import representation_theory.theta.OneFormsIntrinsicOf
-import representation_theory.theta.kernel.IntrinsicExterior
+import RepresentationTheory.Theta.OneFormsIntrinsicOf
+import RepresentationTheory.Theta.Kernel.IntrinsicExterior
 
 /-! # Intrinsic Splitting -/
 

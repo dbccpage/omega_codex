@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.PullbackFrameCoefficient
+import NumberTheory.PiExponent.Polynomials.PullbackFrameCoefficient
 
 namespace OAI
 

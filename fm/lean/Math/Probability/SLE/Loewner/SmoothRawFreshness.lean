@@ -1,8 +1,8 @@
-import probability.sle.loewner.RawReverseComposition
-import probability.sle.loewner.RawSurvivingMonotone
-import probability.sle.loewner.SmoothRawReverseEstimates
-import probability.sle.loewner.SmoothRawTrace
-import probability.sle.loewner.ReverseHeightUpper
+import Probability.SLE.Loewner.RawReverseComposition
+import Probability.SLE.Loewner.RawSurvivingMonotone
+import Probability.SLE.Loewner.SmoothRawReverseEstimates
+import Probability.SLE.Loewner.SmoothRawTrace
+import Probability.SLE.Loewner.ReverseHeightUpper
 
 namespace OAI
 

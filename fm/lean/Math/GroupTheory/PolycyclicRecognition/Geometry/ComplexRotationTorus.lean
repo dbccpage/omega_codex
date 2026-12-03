@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexCartanRotations
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexCartanRotations
 import Mathlib.Analysis.Complex.Circle
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.Algebra.Group.Subgroup

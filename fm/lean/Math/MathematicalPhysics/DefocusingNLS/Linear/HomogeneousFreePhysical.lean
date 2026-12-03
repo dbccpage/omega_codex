@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSchrodingerMultiplier
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeGroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSchrodingerMultiplier
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeGroup
 
 namespace OAI
 

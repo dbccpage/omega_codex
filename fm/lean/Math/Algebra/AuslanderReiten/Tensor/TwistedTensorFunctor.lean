@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.TwistedTensor
-import algebra.auslander_reiten.tensor.BalancedTensorCategory
+import Algebra.AuslanderReiten.Tensor.TwistedTensor
+import Algebra.AuslanderReiten.Tensor.BalancedTensorCategory
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 namespace OAI

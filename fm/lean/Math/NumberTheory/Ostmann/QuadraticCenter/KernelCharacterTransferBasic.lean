@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.KernelFactorization
-import number_theory.ostmann.quadratic_center.MomentWeight
+import NumberTheory.Ostmann.QuadraticCenter.KernelFactorization
+import NumberTheory.Ostmann.QuadraticCenter.MomentWeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialResidualTupleEnergy
-import number_theory.dirichlet_l.inversion.InitialUniformFresh
-import number_theory.dirichlet_l.inversion.InitialResidualPool
+import NumberTheory.DirichletL.Inversion.InitialResidualTupleEnergy
+import NumberTheory.DirichletL.Inversion.InitialUniformFresh
+import NumberTheory.DirichletL.Inversion.InitialResidualPool
 
 namespace OAI
 

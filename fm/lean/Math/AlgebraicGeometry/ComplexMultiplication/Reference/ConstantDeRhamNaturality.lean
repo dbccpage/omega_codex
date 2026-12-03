@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantNaturality
-import algebraic_geometry.complex_multiplication.reference.FilteredPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredPullback
 
 /-! # Constant De Rham Naturality -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.UnitPartialHomogenizedComparison
-import algebraic_geometry.resolution.blowups.relative.HomogenizationBaseChange
+import AlgebraicGeometry.Resolution.Blowups.UnitPartialHomogenizedComparison
+import AlgebraicGeometry.Resolution.Blowups.Relative.HomogenizationBaseChange
 
 /-! # Nonzero Partial Homogenized Comparison -/
 

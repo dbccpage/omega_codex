@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLogCoefficients
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingDerivatives
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLogCoefficients
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingDerivatives
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.MarkedCore
-import optimization.linear_programming.geometry.LabelControl
+import Optimization.LinearProgramming.Geometry.MarkedCore
+import Optimization.LinearProgramming.Geometry.LabelControl
 
 /-! The post-prefix continuation cannot issue a new scalar query. -/
 namespace OAI

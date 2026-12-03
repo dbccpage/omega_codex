@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.sphere.install.Owners
-import linear_algebra.matrix_exponent.sphere.footprint.Load
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
-import linear_algebra.matrix_exponent.sphere.surface.Remnants
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Sphere.Install.Owners
+import LinearAlgebra.MatrixExponent.Sphere.Footprint.Load
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Remnants
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
 
 /-! # Turning a diagram of packet wires into local sphere templates -/
 

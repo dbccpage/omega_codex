@@ -1,4 +1,4 @@
-import probability.classical_on.SpinBondKernel
+import Probability.ClassicalON.SpinBondKernel
 
 namespace OAI
 

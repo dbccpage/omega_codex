@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.DisjointBlockForms
-import algebraic_geometry.intersection_theory.projection_formula.CoordinateBlock
-import algebraic_geometry.intersection_theory.projection_formula.SquareIso
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DisjointBlockForms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoordinateBlock
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SquareIso
 
 /-! # Block Data -/
 

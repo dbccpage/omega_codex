@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBundleBankConfig
-import computability.border_vnp.PackedRoutingExport
+import Computability.BorderVNP.PackedBundleBankConfig
+import Computability.BorderVNP.PackedRoutingExport
 
 /-! # Returning bundle-header and routing words from one shared geometry execution
 

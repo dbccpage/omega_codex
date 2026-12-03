@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityLabeledModel
-import probability.invariant_ising.cavity.CavityLabeledRoot
-import probability.invariant_ising.cavity.CavityMarkDepthLaw
+import Probability.InvariantIsing.Cavity.CavityLabeledModel
+import Probability.InvariantIsing.Cavity.CavityLabeledRoot
+import Probability.InvariantIsing.Cavity.CavityMarkDepthLaw
 
 namespace OAI
 

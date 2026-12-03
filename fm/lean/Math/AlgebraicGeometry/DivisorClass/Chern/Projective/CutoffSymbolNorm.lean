@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.line.Cutoff
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairSmooth
-import algebraic_geometry.divisor_class.chern.projective.BaseMetricBounds
+import AlgebraicGeometry.DivisorClass.Chern.Line.Cutoff
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairSmooth
+import AlgebraicGeometry.DivisorClass.Chern.Projective.BaseMetricBounds
 
 /-! # Cutoff Symbol Norm -/
 

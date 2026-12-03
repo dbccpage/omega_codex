@@ -1,4 +1,4 @@
-import geometry.nikodym.CompactCurveMaximal
+import Geometry.Nikodym.CompactCurveMaximal
 
 open Set Metric _root_.MeasureTheory
 open scoped ENNReal Topology

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PhysicalChartRadiusBudget
+import Combinatorics.Progressions.Geometry.PhysicalChartRadiusBudget
 
 namespace OAI
 

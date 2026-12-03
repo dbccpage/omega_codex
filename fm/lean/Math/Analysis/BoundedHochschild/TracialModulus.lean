@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.HarmonicSums
+import Analysis.BoundedHochschild.HarmonicSums
 
 namespace OAI
 

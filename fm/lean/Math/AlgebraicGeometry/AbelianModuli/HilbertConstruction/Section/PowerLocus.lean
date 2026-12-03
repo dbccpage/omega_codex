@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Units
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.LineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Units
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.LineBundles
 
 /-! # Power Locus -/
 

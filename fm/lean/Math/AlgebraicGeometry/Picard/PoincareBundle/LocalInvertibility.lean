@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.affine.LineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.LineDescent
 import Mathlib.RingTheory.LocalProperties.FinitePresentation
 import Mathlib.RingTheory.LocalProperties.Exactness
 

@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.RegularFunctionDescent
+import RepresentationTheory.Theta.Geometric.RegularFunctionDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Structure Coordinates -/

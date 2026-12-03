@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.RotatedInverseCoefficient
-import measure_theory.falconer.fourier.RotatedInverseIntegration
-import measure_theory.falconer.fourier.InverseJetShell
+import MeasureTheory.Falconer.Estimates.RotatedInverseCoefficient
+import MeasureTheory.Falconer.Fourier.RotatedInverseIntegration
+import MeasureTheory.Falconer.Fourier.InverseJetShell
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.modulus.Clip
-import geometry.cannon.energy.Plane
+import Geometry.Cannon.Modulus.Clip
+import Geometry.Cannon.Energy.Plane
 
 namespace OAI
 

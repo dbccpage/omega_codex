@@ -1,6 +1,6 @@
 import Mathlib.Analysis.SpecialFunctions.Sqrt
-import analysis.laughlin.four_body.Matrix
-import analysis.laughlin.operators.MatrixCongruence
+import Analysis.Laughlin.FourBody.Matrix
+import Analysis.Laughlin.Operators.MatrixCongruence
 
 namespace OAI
 

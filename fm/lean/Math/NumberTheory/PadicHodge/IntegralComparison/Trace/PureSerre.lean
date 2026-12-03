@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.trace.SerreTotalNaturality
-import number_theory.padic_hodge.integral_comparison.InternalHomConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.SerreTotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomConcentrationNaturality
 
 /-! # Pure Serre -/
 

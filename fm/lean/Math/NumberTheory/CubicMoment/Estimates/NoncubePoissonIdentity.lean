@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NoncubePoissonTotal
+import NumberTheory.CubicMoment.Estimates.NoncubePoissonTotal
 
 namespace OAI
 

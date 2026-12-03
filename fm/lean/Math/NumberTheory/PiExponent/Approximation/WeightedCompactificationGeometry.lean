@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.ProjectiveDenseChart
-import number_theory.pi_exponent.geometry.WeightedProjectiveStructure
+import NumberTheory.PiExponent.Geometry.ProjectiveDenseChart
+import NumberTheory.PiExponent.Geometry.WeightedProjectiveStructure
 
 namespace OAI
 

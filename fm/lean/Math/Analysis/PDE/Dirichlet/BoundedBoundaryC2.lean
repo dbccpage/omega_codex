@@ -1,9 +1,9 @@
-import analysis.pde.dirichlet.BoundedGradient
-import analysis.pde.dirichlet.BoundedPeriodicMixed
-import analysis.pde.dirichlet.periodic.Mixed
-import analysis.pde.dirichlet.periodic.Domain
-import analysis.pde.dirichlet.periodic.Barriers
-import analysis.pde.dirichlet.boundary.C2
+import Analysis.PDE.Dirichlet.BoundedGradient
+import Analysis.PDE.Dirichlet.BoundedPeriodicMixed
+import Analysis.PDE.Dirichlet.Periodic.Mixed
+import Analysis.PDE.Dirichlet.Periodic.Domain
+import Analysis.PDE.Dirichlet.Periodic.Barriers
+import Analysis.PDE.Dirichlet.Boundary.C2
 
 open Set Module
 open scoped Matrix ComplexOrder

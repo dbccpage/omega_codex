@@ -1,19 +1,19 @@
-import linear_algebra.matrix_exponent.sphere.layout.Squares
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.rounds.Local
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.sphere.panel.Terminal
-import linear_algebra.matrix_exponent.sphere.control.Initial
-import linear_algebra.matrix_exponent.sphere.print.children.Correct
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.sphere.general.Ballot
-import linear_algebra.matrix_exponent.assembly.prepare.Parcel
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.assembly.prepare.Status
-import linear_algebra.matrix_exponent.sphere.geometry.Decoding
-import linear_algebra.matrix_exponent.sphere.panel.Shapes
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Rounds.Local
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Terminal
+import LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Correct
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Sphere.General.Ballot
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Parcel
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Assembly.Prepare.Status
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Decoding
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Shapes
 
 /-! # Number of directed bundles at an input station -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.expanders.SpectralWalk
-import combinatorics.k_median.projection.IncidenceOperator
-import combinatorics.k_median.projection.Expansion
+import Combinatorics.KMedian.Expanders.SpectralWalk
+import Combinatorics.KMedian.Projection.IncidenceOperator
+import Combinatorics.KMedian.Projection.Expansion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.MeasurableSpace.Invariants
-import group_theory.polycyclic_recognition.algebra.InvariantDisintegration
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantDisintegration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.LimitProfilePersistence
+import SetTheory.PartitionPrinciple.Transfinite.LimitProfilePersistence
 
 namespace OAI
 

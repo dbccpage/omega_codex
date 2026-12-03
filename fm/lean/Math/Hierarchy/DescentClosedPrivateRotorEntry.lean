@@ -1,7 +1,7 @@
-import hierarchy.DescentClosedFreshArgumentKeys
-import hierarchy.DescentMountedPrivateWire
-import hierarchy.DescentResetOriginalOperandSite
-import hierarchy.DescentInstalledRotorCandidate
+import Hierarchy.DescentClosedFreshArgumentKeys
+import Hierarchy.DescentMountedPrivateWire
+import Hierarchy.DescentResetOriginalOperandSite
+import Hierarchy.DescentInstalledRotorCandidate
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ClosedReset.Window

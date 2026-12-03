@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.CircleDigitEnergy
-import analysis.irrational_rotation.couplings.ProductDensity
+import Analysis.IrrationalRotation.Sampling.CircleDigitEnergy
+import Analysis.IrrationalRotation.Couplings.ProductDensity
 
 namespace OAI
 

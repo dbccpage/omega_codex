@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ResidualTagAvoidance
+import Analysis.CircleDomains.Selection.ResidualTagAvoidance
 
 namespace OAI
 

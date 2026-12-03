@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.TransverseFlow
+import Dynamics.TriangleBilliards.TransverseFlow
 
 namespace OAI
 

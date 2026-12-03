@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHeckeFourier
-import number_theory.cubic_moment.theta.CubicThetaFourierRadialScaling
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHeckeEnergyOperator
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeHeightMultiplier
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHeckeFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierRadialScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHeckeEnergyOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeHeightMultiplier
 
 namespace OAI
 

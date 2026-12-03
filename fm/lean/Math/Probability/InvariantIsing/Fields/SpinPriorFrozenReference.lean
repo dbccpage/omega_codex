@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinPriorExponential
+import Probability.InvariantIsing.Fields.SpinPriorExponential
 
 namespace OAI
 

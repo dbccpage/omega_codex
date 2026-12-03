@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.MarkedPower
-import linear_algebra.spectral_books.TensorGroupCompose
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
+import LinearAlgebra.SpectralBooks.MarkedPower
+import LinearAlgebra.SpectralBooks.TensorGroupCompose
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
 
 /-! # Separating a distinguished factor of a placed tensor
 

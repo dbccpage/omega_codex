@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundCompletedCompressionCertificateFormulas
+import SetTheory.PartitionPrinciple.Definability.GroundCompletedCompressionCertificateFormulas
 
 namespace OAI
 

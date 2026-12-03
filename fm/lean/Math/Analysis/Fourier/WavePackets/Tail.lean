@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Uniform
+import Analysis.Fourier.WavePackets.Uniform
 
 namespace OAI.Analysis.Fourier.WavePackets
 

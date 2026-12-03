@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.TransitionDerivation
-import algebraic_geometry.abelian_moduli.reference_family.affine_product.AutomorphismLaws
-import algebraic_geometry.abelian_moduli.reference_family.dual.TransitionDerivationFaithfulness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.TransitionDerivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AffineProduct.AutomorphismLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TransitionDerivationFaithfulness
 
 /-! # Derivation Laws -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.ChartCoefficients
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartCoefficients
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 
 /-! # Scalar Coefficients -/
 

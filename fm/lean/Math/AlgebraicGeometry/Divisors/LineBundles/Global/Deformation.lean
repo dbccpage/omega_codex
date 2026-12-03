@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Localization
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Localization
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 import Mathlib.AlgebraicGeometry.Sites.SmallAffineZariski
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedWindowTransport
+import Computability.BorderVNP.DiagonalIssuedWindowTransport
 
 /-! # The original schedule and the window on its jointly deployed report -/
 

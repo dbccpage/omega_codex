@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.CoordinateTransitivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoCoefficientSectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectivePrecomposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.PowerBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.CoordinateTransitivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoCoefficientSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectivePrecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.PowerBaseChange
 
 /-! # Coordinate Orbits -/
 

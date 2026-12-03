@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.UniformPerturbation
+import Analysis.WeakInfiniteness.UniformPerturbation
 
 namespace OAI
 

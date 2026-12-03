@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.AffineCharts
-import algebraic_geometry.resolution.blowups.ideal_sheaf.AffinePullback
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.AffineCharts
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.AffinePullback
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
 
 /-! # Global Coefficient Etale Pullback -/
 

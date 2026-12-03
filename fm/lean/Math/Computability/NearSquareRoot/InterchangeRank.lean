@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeLabels
-import computability.near_square_root.InterchangeOuter
-import computability.near_square_root.InterchangeOuterSize
+import Computability.NearSquareRoot.InterchangeLabels
+import Computability.NearSquareRoot.InterchangeOuter
+import Computability.NearSquareRoot.InterchangeOuterSize
 
 /-! # Rank saving for the two-level interchange label matrix -/
 

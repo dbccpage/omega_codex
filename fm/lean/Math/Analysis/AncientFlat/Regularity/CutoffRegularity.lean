@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.CutoffCore
-import analysis.ancient_flat.regularity.CommutatorHolder
-import analysis.ancient_flat.regularity.HolderExtension
+import Analysis.AncientFlat.Evolution.CutoffCore
+import Analysis.AncientFlat.Regularity.CommutatorHolder
+import Analysis.AncientFlat.Regularity.HolderExtension
 
 namespace OAI
 noncomputable section

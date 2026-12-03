@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedModularDetectorBadProduct
-import combinatorics.progressions.estimates.PreparedShortLateFloorCertifiedBadProduct
+import Combinatorics.Progressions.Estimates.PreparedModularDetectorBadProduct
+import Combinatorics.Progressions.Estimates.PreparedShortLateFloorCertifiedBadProduct
 
 namespace OAI
 

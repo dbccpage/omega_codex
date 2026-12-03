@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.BettiDe
+import Geometry.ComplexTorus.RiemannProjectivity.BettiDe
 import Mathlib.RingTheory.Finiteness.Descent
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.ContinuousFormulas
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.ContinuousFormulas
 
 /-! # Rational Loops -/
 

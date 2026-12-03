@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_added.FineReduction
-import algebraic_geometry.pel_moduli.integral_model.integral_auxiliary.Automorphisms
-import algebraic_geometry.pel_moduli.integral_model.reduced.InvariantAffineCover
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAdded.FineReduction
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralAuxiliary.Automorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.InvariantAffineCover
 
 /-! # Relabel Reduction -/
 

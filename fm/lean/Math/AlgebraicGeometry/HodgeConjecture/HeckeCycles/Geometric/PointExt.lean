@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricExt
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 
 /-! # Point Ext -/

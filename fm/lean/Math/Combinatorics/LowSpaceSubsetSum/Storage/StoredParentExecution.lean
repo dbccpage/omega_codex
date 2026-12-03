@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.CountedParentJoin
-import combinatorics.low_space_subset_sum.streams.JoinReaderMap
-import combinatorics.low_space_subset_sum.representation.RepresentationStoredReader
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedParentJoin
+import Combinatorics.LowSpaceSubsetSum.Streams.JoinReaderMap
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationStoredReader
 
 namespace OAI
 

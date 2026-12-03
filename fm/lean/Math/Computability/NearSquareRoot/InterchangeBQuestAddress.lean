@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangePivotBatch
-import computability.near_square_root.InterchangeBQuestBank
+import Computability.NearSquareRoot.InterchangePivotBatch
+import Computability.NearSquareRoot.InterchangeBQuestBank
 
 /-!
 # Bounded execution of an address program

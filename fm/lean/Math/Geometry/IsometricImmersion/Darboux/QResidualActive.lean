@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QResidualL2
+import Geometry.IsometricImmersion.Darboux.QResidualL2
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMRetainedSource
-import hierarchy.ProtocolRAMTurnShelf
-import hierarchy.TaggedWireLiveVisits
-import hierarchy.ProtocolRAMTurnEdges
+import Hierarchy.ProtocolRAMRetainedSource
+import Hierarchy.ProtocolRAMTurnShelf
+import Hierarchy.TaggedWireLiveVisits
+import Hierarchy.ProtocolRAMTurnEdges
 
 namespace OAI
 /-! # The raw header's row and phase identify one genuine geometric visit, including reversed routes -/

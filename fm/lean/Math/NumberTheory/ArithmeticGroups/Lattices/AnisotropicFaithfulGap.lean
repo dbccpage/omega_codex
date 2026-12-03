@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.AdjointFaithfulGap
+import NumberTheory.ArithmeticGroups.Lattices.AdjointFaithfulGap
 
 /-! # Anisotropic Faithful Gap -/
 

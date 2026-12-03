@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.currents.ActionLimits
-import geometry.cat0_fillings.slices.Approximation
+import Geometry.CAT0Fillings.Currents.ActionLimits
+import Geometry.CAT0Fillings.Slices.Approximation
 
 namespace OAI
 

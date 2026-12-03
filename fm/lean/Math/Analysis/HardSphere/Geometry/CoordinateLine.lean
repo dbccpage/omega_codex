@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.Model
+import Analysis.HardSphere.Model
 
 namespace OAI
 

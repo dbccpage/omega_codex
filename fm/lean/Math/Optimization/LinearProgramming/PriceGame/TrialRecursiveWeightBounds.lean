@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.TrialExecutionWeightSize
+import Optimization.LinearProgramming.PriceGame.TrialExecutionWeightSize
 
 namespace OAI
 namespace Optimization

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupHomAmpleness
-import algebraic_geometry.picard.poincare_bundle.kernel.TranslationSymmetricDescent
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupHomAmpleness
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.TranslationSymmetricDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
 
 /-! # Symmetric Kernel Ample Descent -/
 

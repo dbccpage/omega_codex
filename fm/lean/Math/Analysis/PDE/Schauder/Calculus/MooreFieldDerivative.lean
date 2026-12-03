@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.Moore
-import analysis.pde.schauder.calculus.SliceDerivative
+import Analysis.Normed.Function.Holder.Moore
+import Analysis.PDE.Schauder.Calculus.SliceDerivative
 
 open scoped ContDiff Matrix.Norms.Elementwise
 noncomputable section

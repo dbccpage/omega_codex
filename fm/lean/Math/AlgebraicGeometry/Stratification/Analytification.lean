@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.smooth.SingularLocusDimension
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Smooth.SingularLocusDimension
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

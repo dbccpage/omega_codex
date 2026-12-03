@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.CascadeBlockLaw
-import probability.sk_barriers.hierarchy.CascadeRebase
-import probability.sk_barriers.replicas.ReplicaOverlap
+import Probability.SKBarriers.Hierarchy.CascadeBlockLaw
+import Probability.SKBarriers.Hierarchy.CascadeRebase
+import Probability.SKBarriers.Replicas.ReplicaOverlap
 
 namespace OAI
 

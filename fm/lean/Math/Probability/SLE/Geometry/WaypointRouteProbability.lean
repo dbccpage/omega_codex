@@ -1,5 +1,5 @@
-import probability.sle.geometry.WaypointRouteAvoidance
-import probability.sle.geometry.PublishedWienerSupport
+import Probability.SLE.Geometry.WaypointRouteAvoidance
+import Probability.SLE.Geometry.PublishedWienerSupport
 
 namespace OAI
 

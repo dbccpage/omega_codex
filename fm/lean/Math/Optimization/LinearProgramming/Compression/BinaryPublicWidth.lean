@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinarySerialization
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.BinarySerialization
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 namespace OAI
 namespace Optimization

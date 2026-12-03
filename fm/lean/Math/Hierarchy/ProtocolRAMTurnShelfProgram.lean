@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnChart
-import hierarchy.ProtocolRAMTurnInstalled
+import Hierarchy.ProtocolRAMTurnChart
+import Hierarchy.ProtocolRAMTurnInstalled
 
 namespace OAI
 /-! # Native code for the chronological gate shelf -/

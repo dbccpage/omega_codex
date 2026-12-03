@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.DomainRestriction
-import geometry.cat0_fillings.charts.Reparametrization
-import geometry.cat0_fillings.charts.StraightPieces
-import geometry.cat0_fillings.currents.DisjointUnions
+import Geometry.CAT0Fillings.Charts.DomainRestriction
+import Geometry.CAT0Fillings.Charts.Reparametrization
+import Geometry.CAT0Fillings.Charts.StraightPieces
+import Geometry.CAT0Fillings.Currents.DisjointUnions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMSinkData
-import hierarchy.ProtocolRAMCoreRouteOrder
-import hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProtocolRAMSinkData
+import Hierarchy.ProtocolRAMCoreRouteOrder
+import Hierarchy.ProtocolRAMCatalogueRowFields
 
 namespace OAI
 /-! # Physical catalogue sink and its seven native output words -/

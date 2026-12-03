@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalAcyclicSpecifications
+import Combinatorics.BalancedRyser.Local.LocalAcyclicSpecifications
 
 namespace OAI
 

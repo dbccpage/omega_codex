@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTTypicalCoarse
+import NumberTheory.TwoPoint.ShortIntervals.MRTTypicalCoarse
 
 namespace OAI
 

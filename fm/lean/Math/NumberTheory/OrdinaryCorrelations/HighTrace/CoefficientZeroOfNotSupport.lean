@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.VertexAt
-import number_theory.ordinary_correlations.high_trace.PrivateFamily
-import number_theory.ordinary_correlations.high_trace.SegmentEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexAt
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrivateFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.SegmentEdges
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakHalfspaceGeometry
+import Probability.BenjaminiSchramm.PeakHalfspaceGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedCanvasPlacement
-import hierarchy.DescentPackedCanvasCopy
-import hierarchy.DescentPackedFlowBook
+import Hierarchy.DescentPackedCanvasPlacement
+import Hierarchy.DescentPackedCanvasCopy
+import Hierarchy.DescentPackedFlowBook
 
 namespace OAI
 /-! # The fixed address book and the packed selector-independent native preparation code -/

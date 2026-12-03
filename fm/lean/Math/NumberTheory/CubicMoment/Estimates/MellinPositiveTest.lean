@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinNonvanishingTest
+import NumberTheory.CubicMoment.Estimates.MellinNonvanishingTest
 
 namespace OAI
 

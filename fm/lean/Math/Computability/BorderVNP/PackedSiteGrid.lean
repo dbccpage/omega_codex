@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSiteEpochs
-import computability.border_vnp.PackedGridSlots
-import computability.border_vnp.PackedGridDeck
+import Computability.BorderVNP.PackedSiteEpochs
+import Computability.BorderVNP.PackedGridSlots
+import Computability.BorderVNP.PackedGridDeck
 
 /-! # Integral site routes and potential of the initial public neighbor grid
 

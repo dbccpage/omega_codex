@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicFrameRestriction
-import number_theory.padic_hodge.geometric_comparison.smooth.WittFrameGenerators
-import number_theory.padic_hodge.geometric_comparison.frame.PostcompositionGenerators
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicFrameRestriction
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.WittFrameGenerators
+import NumberTheory.PadicHodge.GeometricComparison.Frame.PostcompositionGenerators
 
 /-! # Frame Generators -/
 

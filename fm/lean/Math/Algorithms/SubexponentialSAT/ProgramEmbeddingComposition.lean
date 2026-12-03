@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpProcedureCompose
-import algorithms.subexponential_sat.ExecWorklistLoopBounded
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpProcedureCompose
+import Algorithms.SubexponentialSAT.ExecWorklistLoopBounded
 
 namespace OAI.Algorithms
 

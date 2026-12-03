@@ -1,4 +1,4 @@
-import probability.sle.SimpleTails
+import Probability.SLE.SimpleTails
 import Mathlib.Analysis.SumIntegralComparisons
 
 namespace OAI

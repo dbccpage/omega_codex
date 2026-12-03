@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.FourStarScalarGrid
+import Geometry.CubicTorus.Profiles.FourStarScalarGrid
 
 namespace OAI
 

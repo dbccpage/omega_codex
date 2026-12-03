@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.GroupBrownianPosterior
-import probability.strong_rayleigh.ObservationNoiseReal
+import Probability.StrongRayleigh.GroupBrownianPosterior
+import Probability.StrongRayleigh.ObservationNoiseReal
 
 namespace OAI
 

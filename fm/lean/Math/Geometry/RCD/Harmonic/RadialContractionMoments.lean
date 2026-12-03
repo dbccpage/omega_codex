@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.SquaredDistanceEnergy
-import geometry.rcd.harmonic.CompressedRadialTime
+import Geometry.RCD.Sobolev.SquaredDistanceEnergy
+import Geometry.RCD.Harmonic.CompressedRadialTime
 
 namespace OAI
 

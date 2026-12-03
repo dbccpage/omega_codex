@@ -1,4 +1,4 @@
-import probability.classical_on.LatticeRestriction
+import Probability.ClassicalON.LatticeRestriction
 
 namespace OAI
 

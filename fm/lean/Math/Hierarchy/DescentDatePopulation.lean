@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedArchiveWidths
-import hierarchy.DescentOrdinaryHostShelfRoom
-import hierarchy.DescentPublicDegreeNumbers
-import hierarchy.DescentDyadicHostDates
+import Hierarchy.DescentDatedArchiveWidths
+import Hierarchy.DescentOrdinaryHostShelfRoom
+import Hierarchy.DescentPublicDegreeNumbers
+import Hierarchy.DescentDyadicHostDates
 
 namespace OAI
 /-! # Actual padded host axes at each of the three chronological register constructors -/

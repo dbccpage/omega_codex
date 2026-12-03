@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceVectorSlices
-import analysis.lipschitz_hilbert.trees.SourcePlanarKernelBound
+import Analysis.LipschitzHilbert.Trees.SourceVectorSlices
+import Analysis.LipschitzHilbert.Trees.SourcePlanarKernelBound
 
 namespace OAI
 

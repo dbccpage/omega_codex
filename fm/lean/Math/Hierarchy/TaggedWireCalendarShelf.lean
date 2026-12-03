@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireShelf
-import hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.TaggedWireShelf
+import Hierarchy.ProtocolRAMCalendarVerdict
 
 namespace OAI
 /-! # The actual private selector word at the point where a calendar attempt checks it -/

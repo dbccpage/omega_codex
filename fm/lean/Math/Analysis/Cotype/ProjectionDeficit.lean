@@ -1,5 +1,5 @@
-import analysis.cotype.ProjectionProducts
-import analysis.cotype.BConvexBlocking
+import Analysis.Cotype.ProjectionProducts
+import Analysis.Cotype.BConvexBlocking
 
 namespace OAI
 

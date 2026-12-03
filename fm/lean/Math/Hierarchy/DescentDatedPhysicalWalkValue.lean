@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSampledOperandValues
-import hierarchy.DescentDatedBroadcastWalkNumber
+import Hierarchy.DescentDatedSampledOperandValues
+import Hierarchy.DescentDatedBroadcastWalkNumber
 
 namespace OAI
 /-! # The measured inverse-ordinal column at the original dated receiver -/

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_residue.TopCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.AtOneHomology
-import number_theory.padic_hodge.integral_comparison.mapped.SingleCompositeHomology
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.TopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.AtOneHomology
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleCompositeHomology
 
 /-! # Survivor Data -/
 

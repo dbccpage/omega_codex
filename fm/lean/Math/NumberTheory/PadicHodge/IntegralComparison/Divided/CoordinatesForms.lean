@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.divided.CoordinatesFunctor
-import number_theory.padic_hodge.integral_comparison.pd.FormsCoefficientMap
+import NumberTheory.PadicHodge.IntegralComparison.Divided.CoordinatesFunctor
+import NumberTheory.PadicHodge.IntegralComparison.PD.FormsCoefficientMap
 
 /-! # Coordinates Forms -/
 

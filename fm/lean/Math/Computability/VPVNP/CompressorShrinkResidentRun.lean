@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkResidentDirectory
-import computability.vpvnp.CompressorShrinkResidentsPlan
+import Computability.VPVNP.CompressorShrinkResidentDirectory
+import Computability.VPVNP.CompressorShrinkResidentsPlan
 
 /-! # Native construction of both local resident tables in chronological memory -/
 

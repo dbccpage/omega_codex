@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.ServiceParameters
-import optimization.linear_programming.compression.ServiceNumericSpec
-import optimization.linear_programming.compression.ServiceInspectBounds
-import optimization.linear_programming.compression.MinorLoad
-import optimization.linear_programming.ram.TapeBits
+import Optimization.LinearProgramming.Compression.ServiceParameters
+import Optimization.LinearProgramming.Compression.ServiceNumericSpec
+import Optimization.LinearProgramming.Compression.ServiceInspectBounds
+import Optimization.LinearProgramming.Compression.MinorLoad
+import Optimization.LinearProgramming.RAM.TapeBits
 
 /-! Binary sizes of the original rational matrices and of the actual positive
 magnitudes supplied to the numerical minor solver. -/

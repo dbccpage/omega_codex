@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorDescriptorParameters
-import computability.vpvnp.CompressorDescriptorStride
+import Computability.VPVNP.CompressorDescriptorParameters
+import Computability.VPVNP.CompressorDescriptorStride
 
 /-!
 # Installing the initial history arena and traversal bounds

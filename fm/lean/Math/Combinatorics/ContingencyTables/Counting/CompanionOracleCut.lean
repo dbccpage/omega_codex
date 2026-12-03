@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionOracleDensity
-import combinatorics.contingency_tables.dense.GridMinCut
+import Combinatorics.ContingencyTables.Counting.CompanionOracleDensity
+import Combinatorics.ContingencyTables.Dense.GridMinCut
 
 namespace OAI
 

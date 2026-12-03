@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.FarEventuallyConstMulRpow
-import measure_theory.falconer_completion.estimates.StationaryScaleFactor
-import measure_theory.falconer_completion.graphs.RadialCutoffMemOfNeZero
+import MeasureTheory.FalconerCompletion.Estimates.FarEventuallyConstMulRpow
+import MeasureTheory.FalconerCompletion.Estimates.StationaryScaleFactor
+import MeasureTheory.FalconerCompletion.Graphs.RadialCutoffMemOfNeZero
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.plane_coloring.BinaryDynamics
-import geometry.plane_coloring.CircleMaps
+import Geometry.PlaneColoring.BinaryDynamics
+import Geometry.PlaneColoring.CircleMaps
 
 namespace OAI
 

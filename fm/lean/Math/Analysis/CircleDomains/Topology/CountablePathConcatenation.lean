@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CountablePathTimes
+import Analysis.CircleDomains.Topology.CountablePathTimes
 
 namespace OAI
 

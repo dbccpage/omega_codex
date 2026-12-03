@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.PointedGroupFamily
-import algebraic_geometry.pel_moduli.integral_model.WordGeneration
-import algebraic_geometry.pel_moduli.integral_model.GeneratingDimensionSpecialization
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedGroupFamily
+import AlgebraicGeometry.PELModuli.IntegralModel.WordGeneration
+import AlgebraicGeometry.PELModuli.IntegralModel.GeneratingDimensionSpecialization
 
 /-! # Pointed Family Specialization -/
 

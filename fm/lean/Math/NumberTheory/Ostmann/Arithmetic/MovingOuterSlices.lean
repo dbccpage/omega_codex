@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingOuterKernel
+import NumberTheory.Ostmann.Arithmetic.MovingOuterKernel
 
 namespace OAI
 

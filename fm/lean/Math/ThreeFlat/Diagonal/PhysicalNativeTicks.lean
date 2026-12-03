@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalShrinkBase
-import three_flat.diagonal.PhysicalShrinkAdmission
-import three_flat.diagonal.PhysicalRefreshAdmission
-import three_flat.diagonal.PhysicalBlockSchedule
+import ThreeFlat.Diagonal.PhysicalShrinkBase
+import ThreeFlat.Diagonal.PhysicalShrinkAdmission
+import ThreeFlat.Diagonal.PhysicalRefreshAdmission
+import ThreeFlat.Diagonal.PhysicalBlockSchedule
 
 namespace OAI
 /-! # Width-generic chronological stage clocks of the native shrinking and refresh program -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.FiniteRounded
+import Probability.SKValue.Equations.FiniteRounded
 
 namespace OAI
 

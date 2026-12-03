@@ -1,6 +1,6 @@
 import Mathlib.CategoryTheory.Generator.Sheaf
 import Mathlib.Topology.Sheaves.Flasque
-import algebraic_geometry.sheaf_cohomology.AffineTwo
+import AlgebraicGeometry.SheafCohomology.AffineTwo
 
 /-! # Affine Vanishing -/
 

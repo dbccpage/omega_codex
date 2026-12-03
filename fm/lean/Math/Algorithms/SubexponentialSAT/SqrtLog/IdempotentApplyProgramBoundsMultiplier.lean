@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramBounds
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramMultiplierKernel
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramBounds
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramMultiplierKernel
 
 namespace OAI.Algorithms
 

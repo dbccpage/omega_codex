@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.GenericFactor
-import computability.degree_rigidity.representation.CommonIdealSelection
+import Computability.DegreeRigidity.Representation.GenericFactor
+import Computability.DegreeRigidity.Representation.CommonIdealSelection
 
 namespace OAI
 

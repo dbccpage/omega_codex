@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.sobolev.Compact
-import geometry.cat0_fillings.sobolev.Constant
-import geometry.cat0_fillings.minimizers.NoLoss
+import Geometry.CAT0Fillings.Sobolev.Compact
+import Geometry.CAT0Fillings.Sobolev.Constant
+import Geometry.CAT0Fillings.Minimizers.NoLoss
 
 namespace OAI
 

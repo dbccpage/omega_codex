@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorHeight
-import group_theory.polycyclic_recognition.algebra.FactorOverlap
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorHeight
+import GroupTheory.PolycyclicRecognition.Algebra.FactorOverlap
 
 namespace OAI
 

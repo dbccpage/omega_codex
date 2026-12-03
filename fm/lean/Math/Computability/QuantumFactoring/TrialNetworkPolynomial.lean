@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.TrialControlCircuit
-import computability.quantum_factoring.RetentionExpressionResources
-import computability.quantum_factoring.ExpressionAt
-import computability.quantum_factoring.NetworkAtArithmetic
-import computability.quantum_factoring.PreparationPolynomial
+import Computability.QuantumFactoring.TrialControlCircuit
+import Computability.QuantumFactoring.RetentionExpressionResources
+import Computability.QuantumFactoring.ExpressionAt
+import Computability.QuantumFactoring.NetworkAtArithmetic
+import Computability.QuantumFactoring.PreparationPolynomial
 
 namespace OAI
 

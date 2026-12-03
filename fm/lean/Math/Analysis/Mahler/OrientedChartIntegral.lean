@@ -1,4 +1,4 @@
-import analysis.mahler.ChartStokes
+import Analysis.Mahler.ChartStokes
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.LinearAlgebra.Determinant
 

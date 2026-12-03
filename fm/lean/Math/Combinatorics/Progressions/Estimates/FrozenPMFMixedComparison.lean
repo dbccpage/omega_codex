@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PrincipalMixedMassBound
+import Combinatorics.Progressions.Probability.PrincipalMixedMassBound
 
 namespace OAI
 

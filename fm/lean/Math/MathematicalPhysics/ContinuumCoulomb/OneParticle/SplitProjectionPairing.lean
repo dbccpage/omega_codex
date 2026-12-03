@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitFrameBound
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitFrameBound
 
 namespace OAI
 

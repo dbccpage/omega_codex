@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ProjectedPrimeLiouville
-import number_theory.two_point.bounds.ProgressionCompressionGate
-import number_theory.two_point.walks.BlockEdgeForm
+import NumberTheory.TwoPoint.Bounds.ProjectedPrimeLiouville
+import NumberTheory.TwoPoint.Bounds.ProgressionCompressionGate
+import NumberTheory.TwoPoint.Walks.BlockEdgeForm
 
 namespace OAI
 

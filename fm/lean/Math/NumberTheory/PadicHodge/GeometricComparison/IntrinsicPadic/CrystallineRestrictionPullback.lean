@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineRestrictionExt
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallinePullbackCoordinates
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.PullbackRestriction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineRestrictionExt
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallinePullbackCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.PullbackRestriction
 
 /-! # Crystalline Restriction Pullback -/
 

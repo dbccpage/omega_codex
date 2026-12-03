@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightEarlierLower
-import topology.artin_groups.harmonic.ResidueEarlierLower
-import topology.artin_groups.harmonic.ResidueActive
-import topology.artin_groups.harmonic.ResidueRank
+import Topology.ArtinGroups.Realizations.WeightEarlierLower
+import Topology.ArtinGroups.Harmonic.ResidueEarlierLower
+import Topology.ArtinGroups.Harmonic.ResidueActive
+import Topology.ArtinGroups.Harmonic.ResidueRank
 
 namespace OAI
 

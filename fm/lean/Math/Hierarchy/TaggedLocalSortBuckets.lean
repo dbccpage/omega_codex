@@ -1,6 +1,6 @@
-import hierarchy.TaggedSweep
-import hierarchy.TaggedSortedKeys
-import hierarchy.TaggedStableObservations
+import Hierarchy.TaggedSweep
+import Hierarchy.TaggedSortedKeys
+import Hierarchy.TaggedStableObservations
 
 namespace OAI
 /-! # Sorting a block preserves the subsequence of each real digit -/

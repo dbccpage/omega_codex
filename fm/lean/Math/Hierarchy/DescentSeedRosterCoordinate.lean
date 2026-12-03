@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedNativeDirectory
-import hierarchy.DescentVenueRosterDefinition
+import Hierarchy.DescentSeedNativeDirectory
+import Hierarchy.DescentVenueRosterDefinition
 
 namespace OAI
 /-! # The original graph's ranked neighbors in the reached, padded seed roster -/

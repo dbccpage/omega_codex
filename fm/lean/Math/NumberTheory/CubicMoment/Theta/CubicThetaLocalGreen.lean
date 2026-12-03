@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGreenAlgebra
-import number_theory.cubic_moment.theta.CubicThetaPositiveStarProduct
+import NumberTheory.CubicMoment.Theta.CubicThetaGreenAlgebra
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveStarProduct
 
 namespace OAI
 

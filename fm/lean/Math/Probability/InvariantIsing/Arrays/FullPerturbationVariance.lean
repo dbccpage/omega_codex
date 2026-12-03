@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorPerturbationVariance
-import probability.invariant_ising.arrays.MonomialEnumeration
-import probability.invariant_ising.spectral.SpectralDiagonalPerturbation
+import Probability.InvariantIsing.Arrays.TensorPerturbationVariance
+import Probability.InvariantIsing.Arrays.MonomialEnumeration
+import Probability.InvariantIsing.Spectral.SpectralDiagonalPerturbation
 
 namespace OAI
 

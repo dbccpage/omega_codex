@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.streams.SelectedLength
+import Combinatorics.RamseyFive.Streams.SelectedLength
 
 namespace OAI
 

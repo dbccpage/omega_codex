@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.exterior.BarrierSound
-import mathematical_physics.transonic.shooting.SourceFamilyEuler
-import mathematical_physics.transonic.exterior.TaylorEntry
+import MathematicalPhysics.Transonic.Exterior.BarrierSound
+import MathematicalPhysics.Transonic.Shooting.SourceFamilyEuler
+import MathematicalPhysics.Transonic.Exterior.TaylorEntry
 
 namespace OAI
 

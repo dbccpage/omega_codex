@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ResolvedPairAgreement
-import geometry.rcd.transport.EndpointDominatedOptimality
+import Geometry.RCD.Transport.ResolvedPairAgreement
+import Geometry.RCD.Transport.EndpointDominatedOptimality
 
 namespace OAI
 

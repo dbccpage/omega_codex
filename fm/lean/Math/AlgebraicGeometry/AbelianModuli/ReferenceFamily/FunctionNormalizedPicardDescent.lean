@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.NormalizedPicardLocal
-import algebraic_geometry.pel_moduli.integral_model.CechHomCompatibility
-import algebraic_geometry.pel_moduli.integral_model.picard.ProductPullbacks
-import algebraic_geometry.pel_moduli.integral_model.picard.LineHomDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedPicardLocal
+import AlgebraicGeometry.PELModuli.IntegralModel.CechHomCompatibility
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ProductPullbacks
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.LineHomDescent
 
 /-! # Function Normalized Picard Descent -/
 

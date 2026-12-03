@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.DeformationCone
-import analysis.hyperbolic_cones.DeformationFamily
+import Analysis.HyperbolicCones.DeformationCone
+import Analysis.HyperbolicCones.DeformationFamily
 
 namespace OAI
 

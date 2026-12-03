@@ -1,4 +1,4 @@
-import analysis.character_criterion.SeparableReduction
+import Analysis.CharacterCriterion.SeparableReduction
 
 namespace OAI
 

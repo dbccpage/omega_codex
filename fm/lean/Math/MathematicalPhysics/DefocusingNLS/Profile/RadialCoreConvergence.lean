@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialLimitUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialLimitUniqueness
 
 namespace OAI
 

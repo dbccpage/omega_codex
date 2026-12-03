@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.SectionSupportedCycle
-import algebraic_geometry.divisors.line_bundles.scheme.SupportedGeneratorComparison
+import AlgebraicGeometry.Divisors.LineBundles.Finite.SectionSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportedGeneratorComparison
 
 /-! # Section Supported Class -/
 

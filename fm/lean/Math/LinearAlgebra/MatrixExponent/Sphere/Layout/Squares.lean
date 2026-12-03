@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.sphere.layout.Sharing
-import linear_algebra.matrix_exponent.sphere.layout.Host
-import linear_algebra.matrix_exponent.packing.Occupancy
-import linear_algebra.matrix_exponent.sphere.surface.Cardinality
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Sharing
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Host
+import LinearAlgebra.MatrixExponent.Packing.Occupancy
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Cardinality
 
 /-! # Width and incident bundle counts for ordinary keys -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialFamilies
-import group_theory.polycyclic_recognition.analysis.PolynomialEndpointSchemes
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialFamilies
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialEndpointSchemes
 
 namespace OAI
 

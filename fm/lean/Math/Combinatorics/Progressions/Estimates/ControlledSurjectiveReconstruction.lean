@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.ReconstructionBudget
-import combinatorics.progressions.lattices.FilteredLatticePowerIndex
+import Combinatorics.Progressions.Dynamics.ReconstructionBudget
+import Combinatorics.Progressions.Lattices.FilteredLatticePowerIndex
 
 namespace OAI
 

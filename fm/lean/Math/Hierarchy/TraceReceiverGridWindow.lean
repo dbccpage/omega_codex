@@ -1,4 +1,4 @@
-import hierarchy.GridReceiverBankAddresses
+import Hierarchy.GridReceiverBankAddresses
 
 namespace OAI
 /-! # Address separation of the native receiver's terminal workspace -/

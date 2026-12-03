@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondWholeCutoff
-import number_theory.dirichlet_l.inversion.SecondPrincipalCaller
+import NumberTheory.DirichletL.Descent.SecondWholeCutoff
+import NumberTheory.DirichletL.Inversion.SecondPrincipalCaller
 
 namespace OAI
 

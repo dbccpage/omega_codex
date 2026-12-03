@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.vnp_cube.CubeWirePrice
-import linear_algebra.spectral_books.SpectralCrossingShortening
-import linear_algebra.spectral_books.Theorem
+import LinearAlgebra.SpectralBooks.VNPCube.CubeWirePrice
+import LinearAlgebra.SpectralBooks.SpectralCrossingShortening
+import LinearAlgebra.SpectralBooks.Theorem
 
 /-! # Replacing antipodal wires by ordinary sums on cube edges
 

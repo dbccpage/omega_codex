@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.JetMetricCoordinatePullback
-import geometry.surface_immersion.correction.CutoffTensorPolynomial
-import geometry.surface_immersion.geometry.LocalizedTensorPullbackBound
+import Geometry.SurfaceImmersion.Atlas.JetMetricCoordinatePullback
+import Geometry.SurfaceImmersion.Correction.CutoffTensorPolynomial
+import Geometry.SurfaceImmersion.Geometry.LocalizedTensorPullbackBound
 
 namespace OAI
 

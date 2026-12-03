@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SequentialConjugacyTests
-import analysis.kadison_kastler.DenseUnitBallGap
+import Analysis.KadisonKastler.SequentialConjugacyTests
+import Analysis.KadisonKastler.DenseUnitBallGap
 
 namespace OAI
 

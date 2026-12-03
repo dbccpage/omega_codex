@@ -1,6 +1,6 @@
-import geometry.nodal_sets.waves.FixedDomainLatticeFrequencyAnnulus
-import geometry.nodal_sets.waves.LatticeNormalizedWeights
-import geometry.nodal_sets.waves.PlaneWaveSecondMoment
+import Geometry.NodalSets.Waves.FixedDomainLatticeFrequencyAnnulus
+import Geometry.NodalSets.Waves.LatticeNormalizedWeights
+import Geometry.NodalSets.Waves.PlaneWaveSecondMoment
 
 namespace OAI
 

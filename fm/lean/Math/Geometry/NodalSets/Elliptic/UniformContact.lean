@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Normed.Group.Bounded
-import geometry.nodal_sets.charts.NormalFrameContinuous
-import geometry.nodal_sets.waves.WaveEstimates
+import Geometry.NodalSets.Charts.NormalFrameContinuous
+import Geometry.NodalSets.Waves.WaveEstimates
 
 namespace OAI
 

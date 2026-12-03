@@ -1,5 +1,5 @@
-import hierarchy.TraceResourcePublisher
-import three_flat.diagonal.PhysicalRunRootNumber
+import Hierarchy.TraceResourcePublisher
+import ThreeFlat.Diagonal.PhysicalRunRootNumber
 
 namespace OAI
 /-! # Ordinals and integer columns of a registered factor table -/

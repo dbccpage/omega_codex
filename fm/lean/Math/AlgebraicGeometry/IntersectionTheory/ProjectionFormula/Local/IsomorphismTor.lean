@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
 
 /-! # Isomorphism Tor -/
 

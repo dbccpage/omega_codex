@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_ricci.WeightedMongeAmpereEnergy
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedRicci.WeightedMongeAmpereEnergy
 
 namespace OAI
 

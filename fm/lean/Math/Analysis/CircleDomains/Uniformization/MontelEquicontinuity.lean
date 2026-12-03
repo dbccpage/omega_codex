@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.MontelCutoffExhaustion
+import Analysis.CircleDomains.Topology.MontelCutoffExhaustion
 import Mathlib.Analysis.Complex.Schwarz
 import Mathlib.Topology.MetricSpace.Equicontinuity
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityKernelCost
+import NumberTheory.Ostmann.ZeroDensity.DensityKernelCost
 
 namespace OAI
 

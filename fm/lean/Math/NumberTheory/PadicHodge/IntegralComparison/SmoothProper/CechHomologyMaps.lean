@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.CechDeRhamNaturality
-import number_theory.padic_hodge.integral_comparison.functor.HomologyLocal
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.CechDeRhamNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologyLocal
 
 /-! # Cech Homology Maps -/
 

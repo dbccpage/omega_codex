@@ -1,5 +1,5 @@
-import geometry.rcd.metric.FiniteDensityMeasure
-import geometry.rcd.sobolev.LocalBochnerInput
+import Geometry.RCD.Metric.FiniteDensityMeasure
+import Geometry.RCD.Sobolev.LocalBochnerInput
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPacketCharges
-import computability.border_vnp.CellPacketGeometrySiteWords
+import Computability.BorderVNP.PackedBankPacketCharges
+import Computability.BorderVNP.CellPacketGeometrySiteWords
 
 /-! # A fixed public word bound for each paid box of a crossing identity -/
 

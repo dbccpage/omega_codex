@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.SourceSum
-import number_theory.dirichlet_l.descent.Quotients
+import NumberTheory.DirichletL.Reflection.SourceSum
+import NumberTheory.DirichletL.Descent.Quotients
 
 namespace OAI
 

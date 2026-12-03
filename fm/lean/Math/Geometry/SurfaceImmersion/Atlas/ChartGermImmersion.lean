@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ChartMapReplacement
+import Geometry.SurfaceImmersion.Atlas.ChartMapReplacement
 
 namespace OAI
 

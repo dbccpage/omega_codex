@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_point.Manifold
-import algebraic_geometry.smooth.Equidimensional
+import AlgebraicGeometry.ComplexPoint.Manifold
+import AlgebraicGeometry.Smooth.Equidimensional
 import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 /-! # Scheme Holomorphic -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TransportedTheta
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReindexedFrameGradient
-import representation_theory.theta.OneFormsIntrinsicLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TransportedTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReindexedFrameGradient
+import RepresentationTheory.Theta.OneFormsIntrinsicLattice
 
 /-! # Transported Geometric First -/
 

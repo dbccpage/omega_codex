@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.joint.EvaluationField
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ParameterPoints
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.EvaluationField
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ParameterPoints
 
 /-! # Intrinsic Evaluation -/
 

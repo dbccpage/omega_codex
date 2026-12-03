@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.ComplexSourceWitness
+import Analysis.CircleDomains.Transfer.ComplexSourceWitness
 
 namespace OAI
 

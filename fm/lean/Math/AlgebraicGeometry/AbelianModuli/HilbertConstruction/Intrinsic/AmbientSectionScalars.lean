@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.AmbientCechTensor
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FactorSheafNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleScalars
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.AmbientCechTensor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FactorSheafNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleScalars
 
 /-! # Ambient Section Scalars -/
 

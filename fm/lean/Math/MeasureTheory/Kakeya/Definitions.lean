@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.Definitions
-import analysis.fourier.restriction.Definitions
+import Analysis.Fourier.LocalSmoothing.Definitions
+import Analysis.Fourier.Restriction.Definitions
 import Mathlib.Topology.MetricSpace.HausdorffDimension
 
 open OAI.Analysis.Fourier.Wave

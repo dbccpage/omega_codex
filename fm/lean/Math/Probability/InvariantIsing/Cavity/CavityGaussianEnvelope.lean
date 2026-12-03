@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianRadialMoments
+import Probability.InvariantIsing.Cavity.CavityGaussianRadialMoments
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 
 namespace OAI

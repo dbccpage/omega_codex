@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.curvature.SurfaceJacobiLocalization
+import Geometry.CubicTorus.Curvature.SurfaceJacobiLocalization
 
 namespace OAI
 

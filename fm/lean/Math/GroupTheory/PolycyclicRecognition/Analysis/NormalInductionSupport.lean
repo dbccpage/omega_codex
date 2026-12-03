@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalInductionCoordinates
-import group_theory.polycyclic_recognition.algebra.RankOneCharacter
+import GroupTheory.PolycyclicRecognition.Algebra.NormalInductionCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.RankOneCharacter
 
 namespace OAI
 

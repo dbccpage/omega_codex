@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.GenericJointChambers
-import group_theory.polycyclic_recognition.algebra.ExtremeTemplateLabels
-import group_theory.polycyclic_recognition.geometry.FiniteFlowSlopes
-import group_theory.polycyclic_recognition.algebra.ChamberExtremeDirections
+import GroupTheory.PolycyclicRecognition.Algebra.GenericJointChambers
+import GroupTheory.PolycyclicRecognition.Algebra.ExtremeTemplateLabels
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteFlowSlopes
+import GroupTheory.PolycyclicRecognition.Algebra.ChamberExtremeDirections
 
 namespace OAI
 

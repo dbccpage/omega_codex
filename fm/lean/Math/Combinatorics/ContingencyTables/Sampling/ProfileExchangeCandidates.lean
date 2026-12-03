@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ProfileExchangeProgram
-import combinatorics.matching_count.machines.TreeFiniteCollections
+import Combinatorics.ContingencyTables.Sampling.ProfileExchangeProgram
+import Combinatorics.MatchingCount.Machines.TreeFiniteCollections
 
 namespace OAI
 

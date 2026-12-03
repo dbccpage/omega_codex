@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tensor.ProductDomain
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
+import AlgebraicGeometry.CycleClass.Thom.Tensor.ProductDomain
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.Analysis.Complex.Polynomial.Basic
 

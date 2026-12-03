@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanFixedTiledProbeChains
-import group_theory.polycyclic_recognition.geometry.CartanPolarTiledChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFixedTiledProbeChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarTiledChains
 
 namespace OAI
 

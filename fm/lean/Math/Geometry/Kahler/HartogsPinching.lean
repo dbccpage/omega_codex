@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsCurvatureContinuity
+import Geometry.Kahler.HartogsCurvatureContinuity
 
 namespace OAI
 

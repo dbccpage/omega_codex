@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionEnergyMatrix
-import algebraic_geometry.divisor_class.chern.projective_line.Gradient
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionEnergyMatrix
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.Gradient
 
 /-! # Connection Matrix -/
 

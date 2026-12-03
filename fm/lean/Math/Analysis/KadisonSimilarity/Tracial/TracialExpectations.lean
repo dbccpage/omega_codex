@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialBaseSpace
-import analysis.kadison_similarity.free_product.FreeExpectation
+import Analysis.KadisonSimilarity.Tracial.TracialBaseSpace
+import Analysis.KadisonSimilarity.FreeProduct.FreeExpectation
 
 namespace OAI
 

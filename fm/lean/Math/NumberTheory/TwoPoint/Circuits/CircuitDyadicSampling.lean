@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitBernoulli
+import NumberTheory.TwoPoint.Circuits.CircuitBernoulli
 import Mathlib.Data.Nat.Log
 
 namespace OAI

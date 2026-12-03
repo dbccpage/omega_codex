@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.PortPatchSubstitution
-import linear_algebra.spectral_books.port_graph.PortPinning
+import LinearAlgebra.SpectralBooks.PortGraph.PortPatchSubstitution
+import LinearAlgebra.SpectralBooks.PortGraph.PortPinning
 
 /-!
 # Assembling patches by their named boundary ports

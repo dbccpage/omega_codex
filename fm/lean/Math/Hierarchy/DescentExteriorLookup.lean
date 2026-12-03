@@ -1,7 +1,7 @@
-import hierarchy.DescentExteriorTableBits
-import hierarchy.DescentExteriorProposals
-import hierarchy.DescentColonyLayout
-import computability.vpvnp.RAMSerialization
+import Hierarchy.DescentExteriorTableBits
+import Hierarchy.DescentExteriorProposals
+import Hierarchy.DescentColonyLayout
+import Computability.VPVNP.RAMSerialization
 import Mathlib.LinearAlgebra.StdBasis
 
 namespace OAI

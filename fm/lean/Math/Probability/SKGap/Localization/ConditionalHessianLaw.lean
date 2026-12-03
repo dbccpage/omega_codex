@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.DiagonalHessianJoined
-import probability.sk_gap.localization.ConditionalEmpiricalLaw
-import probability.sk_gap.entropy.ConditionalBadSet
+import Probability.SKGap.Localization.DiagonalHessianJoined
+import Probability.SKGap.Localization.ConditionalEmpiricalLaw
+import Probability.SKGap.Entropy.ConditionalBadSet
 
 namespace OAI
 

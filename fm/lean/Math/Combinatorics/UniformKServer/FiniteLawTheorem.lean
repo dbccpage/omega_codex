@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RealFlowBounds
-import combinatorics.uniform_k_server.OfflineLaw
+import Combinatorics.UniformKServer.RealFlowBounds
+import Combinatorics.UniformKServer.OfflineLaw
 
 namespace OAI
 

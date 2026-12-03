@@ -1,4 +1,4 @@
-import representation_theory.hecke.CubicRelation
+import RepresentationTheory.Hecke.CubicRelation
 
 /-! # Operator Transport -/
 

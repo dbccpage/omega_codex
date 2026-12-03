@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseComposition
-import combinatorics.contingency_tables.counting.CompanionReferenceAccuracy
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseComposition
+import Combinatorics.ContingencyTables.Counting.CompanionReferenceAccuracy
 
 namespace OAI
 

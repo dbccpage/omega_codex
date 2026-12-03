@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.AffineExpansion
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicAffineEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.AffineExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicAffineEuler
 
 /-! # Intrinsic Principal Expansion -/
 

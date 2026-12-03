@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.AuxiliaryDilation
-import algebraic_geometry.hodge_conjecture.cm_extraction.Parameters
-import representation_theory.hecke.GaloisValuationCm
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.AuxiliaryDilation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Parameters
+import RepresentationTheory.Hecke.GaloisValuationCm
 
 /-! # Auxiliary -/
 

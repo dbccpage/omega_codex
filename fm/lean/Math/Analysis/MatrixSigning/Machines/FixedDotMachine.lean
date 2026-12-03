@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedDotBody
+import Analysis.MatrixSigning.Machines.FixedDotBody
 
 namespace OAI
 

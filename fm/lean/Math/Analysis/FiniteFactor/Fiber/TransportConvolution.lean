@@ -1,5 +1,5 @@
-import analysis.finite_factor.Convolution
-import analysis.finite_factor.fiber.ProjectionDiagonal
+import Analysis.FiniteFactor.Convolution
+import Analysis.FiniteFactor.Fiber.ProjectionDiagonal
 
 namespace OAI
 

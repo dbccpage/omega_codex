@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CorrectedOptionScalar
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedOptionTyped
+import NumberTheory.Ostmann.Arithmetic.CorrectedOptionScalar
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedOptionTyped
 
 namespace OAI
 

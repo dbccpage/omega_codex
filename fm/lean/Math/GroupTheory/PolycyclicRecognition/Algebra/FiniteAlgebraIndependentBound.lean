@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AlgebraicIndependentPrimeQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.AlgebraicIndependentPrimeQuotient
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 

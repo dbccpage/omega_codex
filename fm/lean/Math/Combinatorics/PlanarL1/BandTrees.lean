@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.Tiling
-import combinatorics.planar_l1.Ambient
+import Combinatorics.PlanarL1.Tiling
+import Combinatorics.PlanarL1.Ambient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.IntegralFibers
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.IntegralFibers
 import Mathlib.LinearAlgebra.Basis.Prod
 
 /-! # Basis Source Charts -/

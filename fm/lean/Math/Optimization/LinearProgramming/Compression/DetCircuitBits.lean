@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.DetCircuit
-import optimization.linear_programming.compression.Elimination
-import optimization.linear_programming.compression.CircuitMachineSafe
+import Optimization.LinearProgramming.Compression.DetCircuit
+import Optimization.LinearProgramming.Compression.Elimination
+import Optimization.LinearProgramming.Compression.CircuitMachineSafe
 
 /-! The bit bound for Bird registers applies to every subexpression in the compiled stage. -/
 

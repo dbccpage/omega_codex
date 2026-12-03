@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryExecution
-import hierarchy.DescentRegisterCutInduction
+import Hierarchy.DescentRegisteredOrdinaryExecution
+import Hierarchy.DescentRegisterCutInduction
 
 namespace OAI
 /-! Positive ordinary transitions on the physically executed public branch. -/

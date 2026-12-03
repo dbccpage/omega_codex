@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.GroupRegular
+import Analysis.WeakInfiniteness.GroupRegular
 
 namespace OAI
 

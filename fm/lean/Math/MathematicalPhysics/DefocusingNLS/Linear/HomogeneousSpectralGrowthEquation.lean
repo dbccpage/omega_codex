@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralGrowth
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralGrowth
 
 namespace OAI
 

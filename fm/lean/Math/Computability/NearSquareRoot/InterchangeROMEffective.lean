@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMEffectiveSeries
+import Computability.NearSquareRoot.InterchangeROMEffectiveSeries
 
 /-! # Effective finite movement lists -/
 

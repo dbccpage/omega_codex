@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.OrthogonalVertices
-import topology.artin_groups.complexes.Refl
+import Topology.ArtinGroups.Quivers.OrthogonalVertices
+import Topology.ArtinGroups.Complexes.Refl
 
 namespace OAI
 

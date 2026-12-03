@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.MultiplicationUniqueness
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SymmetricMultiplicationUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.MultiplicationUniqueness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SymmetricMultiplicationUnits
 
 /-! # Diagonal Multiplication Compatibility -/
 

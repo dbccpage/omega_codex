@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.CommonArrayTrace
+import Combinatorics.EditApproximation.Geometry.CommonArrayTrace
 
 namespace OAI
 

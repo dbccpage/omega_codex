@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.CanonicalAffineFrame
-import algebraic_geometry.sheaf_cohomology.projective.Evaluation
+import AlgebraicGeometry.SheafCohomology.Projective.CanonicalAffineFrame
+import AlgebraicGeometry.SheafCohomology.Projective.Evaluation
 
 /-! # Over Generator -/
 

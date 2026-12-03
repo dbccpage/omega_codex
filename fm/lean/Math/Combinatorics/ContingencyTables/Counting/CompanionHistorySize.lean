@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseSize
-import combinatorics.contingency_tables.counting.CompanionOuterHistoryProgram
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseSize
+import Combinatorics.ContingencyTables.Counting.CompanionOuterHistoryProgram
 
 namespace OAI
 

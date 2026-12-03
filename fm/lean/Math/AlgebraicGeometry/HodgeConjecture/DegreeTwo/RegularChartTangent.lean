@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothChartTangent
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothChartTangent
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Regular Chart Tangent -/
 

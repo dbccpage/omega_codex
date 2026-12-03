@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Properties
+import AlgebraicGeometry.Picard.Homomorphisms.Properties
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Group -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CorrectedCoverData
-import algebraic_geometry.abelian_moduli.reference_family.family.MappedCoverCoverage
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CorrectedCoverData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.MappedCoverCoverage
 
 /-! # Global Product -/
 

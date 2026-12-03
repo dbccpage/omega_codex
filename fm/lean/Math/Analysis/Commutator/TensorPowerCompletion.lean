@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.HilbertTensors
-import analysis.commutator.TensorCompletion
+import Analysis.Commutator.HilbertTensors
+import Analysis.Commutator.TensorCompletion
 
 namespace OAI
 

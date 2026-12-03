@@ -1,4 +1,4 @@
-import computability.fourier_transform.UniformBounds
+import Computability.FourierTransform.UniformBounds
 
 namespace OAI
 

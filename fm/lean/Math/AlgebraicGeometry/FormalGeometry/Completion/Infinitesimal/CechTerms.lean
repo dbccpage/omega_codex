@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.RelativeCechTerms
-import algebraic_geometry.formal_geometry.completion.infinitesimal.ModuleNaturality
-import algebraic_geometry.formal_geometry.completion.AdicReduction
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeCechTerms
+import AlgebraicGeometry.FormalGeometry.Completion.Infinitesimal.ModuleNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.AdicReduction
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 
 /-! # Cech Terms -/

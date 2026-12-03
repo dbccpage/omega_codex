@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GaussianConvolution
+import Analysis.TriangularHilbert.GaussianConvolution
 
 namespace OAI
 

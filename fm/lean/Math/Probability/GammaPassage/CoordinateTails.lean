@@ -1,5 +1,5 @@
-import probability.gamma_passage.FiniteTails
-import probability.first_passage.CoordinateTails
+import Probability.GammaPassage.FiniteTails
+import Probability.FirstPassage.CoordinateTails
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

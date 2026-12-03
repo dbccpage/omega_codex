@@ -1,5 +1,5 @@
 import Lean.Elab.Tactic.Omega
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
 
 namespace OAI
 

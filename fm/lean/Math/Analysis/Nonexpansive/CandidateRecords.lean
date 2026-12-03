@@ -1,7 +1,7 @@
-import analysis.nonexpansive.TreeFrontier
-import analysis.nonexpansive.PrefixPredictionOutputs
-import analysis.nonexpansive.TreeBudget
-import analysis.nonexpansive.TailMaps
+import Analysis.Nonexpansive.TreeFrontier
+import Analysis.Nonexpansive.PrefixPredictionOutputs
+import Analysis.Nonexpansive.TreeBudget
+import Analysis.Nonexpansive.TailMaps
 
 namespace OAI
 

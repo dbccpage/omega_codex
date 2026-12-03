@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FrozenDirection
+import Analysis.LipschitzHilbert.Geometry.FrozenDirection
 
 namespace OAI
 

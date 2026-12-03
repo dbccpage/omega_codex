@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RawUnary
-import combinatorics.k_median_recovery.branching.CategoricalResources
-import combinatorics.k_median_recovery.sampling.TensorEquiv
-import combinatorics.k_median_recovery.branching.CategoricalSize
+import Combinatorics.KMedianRecovery.Recovery.RawUnary
+import Combinatorics.KMedianRecovery.Branching.CategoricalResources
+import Combinatorics.KMedianRecovery.Sampling.TensorEquiv
+import Combinatorics.KMedianRecovery.Branching.CategoricalSize
 
 namespace OAI
 

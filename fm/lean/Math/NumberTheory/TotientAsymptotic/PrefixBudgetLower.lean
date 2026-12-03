@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SimplexExponential
+import NumberTheory.TotientAsymptotic.SimplexExponential
 
 namespace OAI
 

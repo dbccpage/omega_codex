@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorUniformRows
-import three_flat.diagonal.CompressorOpsMap
+import ThreeFlat.Diagonal.CompressorUniformRows
+import ThreeFlat.Diagonal.CompressorOpsMap
 
 namespace OAI
 /-! # Linking width-independent templates to the word-level coloring and ranking proofs -/

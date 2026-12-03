@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.PeriodicJointBudgetLimit
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicJointBudgetLimit
 
 namespace OAI
 

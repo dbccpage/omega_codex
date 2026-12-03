@@ -1,8 +1,8 @@
-import combinatorics.progressions.dynamics.MixedQuadrupleBudget
-import combinatorics.progressions.estimates.MixedFixedReduction
-import combinatorics.progressions.geometry.NativeCoordinateErrorReduction
-import combinatorics.progressions.lattices.NativeRetainedIntegerMultilinearQuadruples
-import combinatorics.progressions.polynomial.IntervalSplitPolynomialBudget
+import Combinatorics.Progressions.Dynamics.MixedQuadrupleBudget
+import Combinatorics.Progressions.Estimates.MixedFixedReduction
+import Combinatorics.Progressions.Geometry.NativeCoordinateErrorReduction
+import Combinatorics.Progressions.Lattices.NativeRetainedIntegerMultilinearQuadruples
+import Combinatorics.Progressions.Polynomial.IntervalSplitPolynomialBudget
 
 namespace OAI
 

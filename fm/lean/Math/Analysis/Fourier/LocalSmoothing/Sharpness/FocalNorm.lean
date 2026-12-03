@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.sharpness.FocalMoment
-import analysis.fourier.local_smoothing.sharpness.NormFromMoment
+import Analysis.Fourier.LocalSmoothing.Sharpness.FocalMoment
+import Analysis.Fourier.LocalSmoothing.Sharpness.NormFromMoment
 
 open OAI.Analysis.Fourier.Wave
 

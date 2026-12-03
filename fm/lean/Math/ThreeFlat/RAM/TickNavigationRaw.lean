@@ -1,5 +1,5 @@
-import three_flat.ram.TickNavigationEntry
-import three_flat.ram.TickParameterWords
+import ThreeFlat.RAM.TickNavigationEntry
+import ThreeFlat.RAM.TickParameterWords
 
 namespace OAI
 /-! # Raw public and boundary bits persist across the native clock prologue -/

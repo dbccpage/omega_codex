@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitState
-import optimization.linear_programming.lattice.LLLLoopNative
-import optimization.linear_programming.lattice.NativeStoredBits
+import Optimization.LinearProgramming.Lattice.BitState
+import Optimization.LinearProgramming.Lattice.LLLLoopNative
+import Optimization.LinearProgramming.Lattice.NativeStoredBits
 import HexGramSchmidtMathlib.Int.Augmented
 import HexGramSchmidtMathlib.Int.Swap
 

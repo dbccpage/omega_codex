@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.completion.BasisFrame
-import analysis.mutually_unbiased.completion.ProjectionBasis
+import Analysis.MutuallyUnbiased.Completion.BasisFrame
+import Analysis.MutuallyUnbiased.Completion.ProjectionBasis
 
 namespace OAI
 

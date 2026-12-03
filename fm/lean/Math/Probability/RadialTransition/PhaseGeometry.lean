@@ -1,4 +1,4 @@
-import probability.radial_transition.TruncatedFamily
+import Probability.RadialTransition.TruncatedFamily
 
 namespace OAI
 

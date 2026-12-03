@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.Variational
-import probability.invariant_ising.spectral.SpectralEndpoints
+import Probability.InvariantIsing.Core.Variational
+import Probability.InvariantIsing.Spectral.SpectralEndpoints
 
 namespace OAI
 

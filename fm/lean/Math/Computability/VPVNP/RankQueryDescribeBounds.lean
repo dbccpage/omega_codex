@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryDescribeSpace
+import Computability.VPVNP.RankQueryDescribeSpace
 
 /-! # A common polynomial allowance for the descriptor's own work
 

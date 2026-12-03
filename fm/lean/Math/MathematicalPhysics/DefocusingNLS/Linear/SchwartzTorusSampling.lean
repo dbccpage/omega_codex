@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzLatticeSampling
-import mathematical_physics.defocusing_nls.linear.ExpandingTorus
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzLatticeSampling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingTorus
 
 namespace OAI
 

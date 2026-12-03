@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HaagerupBoundedVectorWitness
-import analysis.kadison_kastler.SelfAdjointCentralGap
+import Analysis.KadisonKastler.HaagerupBoundedVectorWitness
+import Analysis.KadisonKastler.SelfAdjointCentralGap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.ParameterDerivatives
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ParameterDerivatives
 
 /-! # Parameter Jets -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.PrismPrefix
+import Topology.ArtinGroups.Harmonic.PrismPrefix
 
 namespace OAI
 

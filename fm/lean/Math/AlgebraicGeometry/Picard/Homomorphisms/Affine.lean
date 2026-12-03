@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Etale
-import algebraic_geometry.picard.homomorphisms.MvPolynomial
+import AlgebraicGeometry.Picard.Homomorphisms.Etale
+import AlgebraicGeometry.Picard.Homomorphisms.MvPolynomial
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 
 /-! # Affine -/

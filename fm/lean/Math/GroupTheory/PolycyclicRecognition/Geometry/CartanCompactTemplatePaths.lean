@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoundedTemplatePaths
-import group_theory.polycyclic_recognition.geometry.CartanTemplateSupports
-import group_theory.polycyclic_recognition.geometry.CartanGroupBoxes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundedTemplatePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTemplateSupports
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGroupBoxes
 
 namespace OAI
 

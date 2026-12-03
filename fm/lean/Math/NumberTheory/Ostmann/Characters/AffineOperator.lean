@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.AffineAction
+import NumberTheory.Ostmann.Characters.AffineAction
 
 namespace OAI
 

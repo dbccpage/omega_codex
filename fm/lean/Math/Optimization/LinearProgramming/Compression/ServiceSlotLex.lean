@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.ServiceGeneratorTable
+import Optimization.LinearProgramming.Compression.ServiceGeneratorTable
 import Mathlib.Data.List.TakeDrop
 
 /-! Lexicographic comparisons performed from the least significant index pair backwards.

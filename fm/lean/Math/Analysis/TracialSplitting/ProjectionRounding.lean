@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.ProjectionFrames
+import Analysis.TracialSplitting.ProjectionFrames
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TailPrimeUpperGroupBound
-import number_theory.cubic_moment.estimates.UpperHeightSuffix
+import NumberTheory.CubicMoment.Estimates.TailPrimeUpperGroupBound
+import NumberTheory.CubicMoment.Estimates.UpperHeightSuffix
 
 namespace OAI
 

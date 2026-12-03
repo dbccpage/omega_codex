@@ -1,4 +1,4 @@
-import analysis.pde.concentration.CompactMixing
+import Analysis.PDE.Concentration.CompactMixing
 
 namespace OAI.Analysis.PDE.Concentration
 

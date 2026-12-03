@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.RayCoefficients
+import NumberTheory.DirichletL.CubicSieve.RayCoefficients
 
 namespace OAI
 

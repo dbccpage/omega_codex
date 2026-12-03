@@ -1,4 +1,4 @@
-import computability.star_height.StreamRecovery
+import Computability.StarHeight.StreamRecovery
 
 namespace OAI
 

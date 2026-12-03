@@ -1,5 +1,5 @@
-import hierarchy.DescentCutAcquiredNumerals
-import hierarchy.DescentSelectedBoardOperandSpan
+import Hierarchy.DescentCutAcquiredNumerals
+import Hierarchy.DescentSelectedBoardOperandSpan
 
 namespace OAI
 /-! The three measured range digits for every real newborn on a selected ordinary date. -/

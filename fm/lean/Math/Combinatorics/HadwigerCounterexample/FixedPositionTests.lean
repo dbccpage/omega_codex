@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.UnaryCellComparisons
-import combinatorics.hadwiger_counterexample.KeyTestCorrespondence
+import Combinatorics.HadwigerCounterexample.UnaryCellComparisons
+import Combinatorics.HadwigerCounterexample.KeyTestCorrespondence
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.global.OverlapComparisonMaps
-import algebraic_geometry.resolution.blowups.NamedAffineSectionMap
-import algebraic_geometry.resolution.blowups.CommonBlowupTangentComparison
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruenceSections
-import algebraic_geometry.resolution.blowups.ideal_sheaf.CongruenceLocal
-import algebraic_geometry.resolution.blowups.global.DifferentialTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.OverlapComparisonMaps
+import AlgebraicGeometry.Resolution.Blowups.NamedAffineSectionMap
+import AlgebraicGeometry.Resolution.Blowups.CommonBlowupTangentComparison
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruenceSections
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.CongruenceLocal
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialTransform
 
 /-! # Overlap Tangent Congruence -/
 

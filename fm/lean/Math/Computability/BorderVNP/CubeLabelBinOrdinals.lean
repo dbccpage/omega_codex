@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeMeanRows
-import computability.border_vnp.CubeLabelISAPassImage
+import Computability.BorderVNP.CubeMeanRows
+import Computability.BorderVNP.CubeLabelISAPassImage
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Row-major numbering of cable and data bins in the public label chooser -/

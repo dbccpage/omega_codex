@@ -1,5 +1,5 @@
-import probability.diluted_spin.FiniteProjection
-import probability.diluted_spin.HeterogeneousVariance
+import Probability.DilutedSpin.FiniteProjection
+import Probability.DilutedSpin.HeterogeneousVariance
 
 namespace OAI
 

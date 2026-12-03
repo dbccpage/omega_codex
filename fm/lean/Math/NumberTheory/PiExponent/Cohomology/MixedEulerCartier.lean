@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.EulerPolynomialDegree
+import NumberTheory.PiExponent.Cohomology.EulerPolynomialDegree
 
 namespace OAI
 

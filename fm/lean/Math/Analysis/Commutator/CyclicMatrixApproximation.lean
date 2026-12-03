@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixCornerExtension
-import analysis.commutator.ModuleZeroExtension
+import Analysis.Commutator.MatrixCornerExtension
+import Analysis.Commutator.ModuleZeroExtension
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SimpleLoopCircle
+import Analysis.CircleDomains.Topology.SimpleLoopCircle
 
 namespace OAI
 

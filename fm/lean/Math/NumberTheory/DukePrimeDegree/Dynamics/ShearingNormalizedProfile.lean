@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ShearingProfile
-import number_theory.duke_prime_degree.dynamics.ShearingCentralizer
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingProfile
+import NumberTheory.DukePrimeDegree.Dynamics.ShearingCentralizer
 
 namespace OAI
 

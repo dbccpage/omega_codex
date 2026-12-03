@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedCoordinates
-import number_theory.cubic_moment.theta.CubicThetaUpperMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedCoordinates
+import NumberTheory.CubicMoment.Theta.CubicThetaUpperMellin
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotPacking
+import Computability.VPVNP.SlotPacking
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Pi
 

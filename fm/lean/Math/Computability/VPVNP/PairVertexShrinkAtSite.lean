@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVertexShrinkFamilies
-import computability.vpvnp.PairShrinkPhysicalSiteBank
-import computability.vpvnp.PairShrinkTraversalAtVertex
-import computability.vpvnp.PairVertexRootEntry
-import computability.vpvnp.PairTerminalNativeTable
+import Computability.VPVNP.PairVertexShrinkFamilies
+import Computability.VPVNP.PairShrinkPhysicalSiteBank
+import Computability.VPVNP.PairShrinkTraversalAtVertex
+import Computability.VPVNP.PairVertexRootEntry
+import Computability.VPVNP.PairTerminalNativeTable
 
 /-! # The shrinking handler at one linked vertex of the live pair machine -/
 

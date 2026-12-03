@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereChartWeakDerivative
-import geometry.nodal_sets.elliptic.RealCompactL2Product
-import geometry.nodal_sets.elliptic.RealDifferenceQuotientTest
+import Geometry.NodalSets.Charts.SphereChartWeakDerivative
+import Geometry.NodalSets.Elliptic.RealCompactL2Product
+import Geometry.NodalSets.Elliptic.RealDifferenceQuotientTest
 
 namespace OAI
 

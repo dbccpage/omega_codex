@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeColex
-import combinatorics.matching_count.machines.TreeFiniteCollections
+import Combinatorics.MatchingCount.Machines.TreeColex
+import Combinatorics.MatchingCount.Machines.TreeFiniteCollections
 
 namespace OAI
 

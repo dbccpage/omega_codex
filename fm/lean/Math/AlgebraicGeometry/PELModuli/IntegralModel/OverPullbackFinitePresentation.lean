@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.Finiteness
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.Finiteness
 
 /-! # Over Pullback Finite Presentation -/
 

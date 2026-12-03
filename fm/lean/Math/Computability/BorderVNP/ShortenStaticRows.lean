@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenCombiningStep
-import computability.border_vnp.PackedNames
+import Computability.BorderVNP.ShortenCombiningStep
+import Computability.BorderVNP.PackedNames
 
 /-!
 # Static row numbers for one sewn profile output

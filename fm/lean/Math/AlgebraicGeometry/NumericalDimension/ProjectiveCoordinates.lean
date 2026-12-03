@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.AmpleAbsorption
+import AlgebraicGeometry.NumericalDimension.AmpleAbsorption
 
 namespace OAI
 

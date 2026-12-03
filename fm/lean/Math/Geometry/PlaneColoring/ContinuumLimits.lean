@@ -1,6 +1,6 @@
-import geometry.plane_coloring.GraphRealization
-import geometry.plane_coloring.Interfaces
-import geometry.plane_coloring.Sectors
+import Geometry.PlaneColoring.GraphRealization
+import Geometry.PlaneColoring.Interfaces
+import Geometry.PlaneColoring.Sectors
 
 namespace OAI
 

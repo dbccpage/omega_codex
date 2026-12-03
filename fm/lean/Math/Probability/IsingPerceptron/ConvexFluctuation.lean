@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.FullPerturbation
+import Probability.IsingPerceptron.FullPerturbation
 
 namespace OAI
 

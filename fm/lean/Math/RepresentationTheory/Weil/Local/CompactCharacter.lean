@@ -1,5 +1,5 @@
-import representation_theory.weil.local.NonarchimedeanTestSpace
-import representation_theory.weil.local.FourierEquivalence
+import RepresentationTheory.Weil.Local.NonarchimedeanTestSpace
+import RepresentationTheory.Weil.Local.FourierEquivalence
 
 /-! # Compact Character -/
 

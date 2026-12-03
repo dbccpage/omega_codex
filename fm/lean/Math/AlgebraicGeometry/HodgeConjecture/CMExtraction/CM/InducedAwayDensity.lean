@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.AdelicBinaryClosure
-import algebraic_geometry.hodge_conjecture.cm_extraction.RotatedActiveDensity
-import algebraic_geometry.hodge_conjecture.cm_extraction.InducedProductClosure
-import algebraic_geometry.hodge_conjecture.cm_extraction.InducedProductCompatibility
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.AdelicBinaryClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RotatedActiveDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InducedProductClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InducedProductCompatibility
 
 /-! # Induced Away Density -/
 

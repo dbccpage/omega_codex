@@ -1,4 +1,4 @@
-import number_theory.siegel_zeros.intersection.LocalIntersectionFormula
+import NumberTheory.SiegelZeros.Intersection.LocalIntersectionFormula
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.TestBochner
+import Geometry.WeakHessian.Sobolev.TestBochner
 
 namespace OAI
 

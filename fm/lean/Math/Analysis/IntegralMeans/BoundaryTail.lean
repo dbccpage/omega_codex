@@ -1,4 +1,4 @@
-import analysis.integral_means.AreaTransport
+import Analysis.IntegralMeans.AreaTransport
 
 namespace OAI
 

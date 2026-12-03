@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SmoothCofactorTail
-import number_theory.totient_asymptotic.Mass
+import NumberTheory.TotientAsymptotic.SmoothCofactorTail
+import NumberTheory.TotientAsymptotic.Mass
 
 namespace OAI
 

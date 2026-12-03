@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMStage
+import Computability.BorderVNP.DiagonalTallyRAMStage
 
 /-! # Bit serialization of the global tally words
 

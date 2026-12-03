@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SupportTopCycles
-import algebraic_geometry.comparison.betti.projective_twist.CechVanishing
+import AlgebraicGeometry.Comparison.Betti.SupportTopCycles
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechVanishing
 
 /-! # Top Residue -/
 

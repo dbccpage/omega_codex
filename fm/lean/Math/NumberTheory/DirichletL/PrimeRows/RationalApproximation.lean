@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.poisson.OscillatoryGaussian
+import NumberTheory.DirichletL.Poisson.OscillatoryGaussian
 
 namespace OAI
 

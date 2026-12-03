@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphBaseProjection
-import algebraic_geometry.cycle_class.thom.PulledBackSupportSquare
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphBaseProjection
+import AlgebraicGeometry.CycleClass.Thom.PulledBackSupportSquare
 
 /-! # Intrinsic Graph Equation Support -/
 

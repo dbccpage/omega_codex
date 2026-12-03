@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinConcentration
+import Probability.InvariantIsing.Arrays.NSpinConcentration
 
 namespace OAI
 

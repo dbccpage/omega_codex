@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FiniteDyadicLogTail
-import number_theory.totient_asymptotic.UniformPrimeTripleBound
-import number_theory.totient_asymptotic.UniformPrimePairBound
+import NumberTheory.TotientAsymptotic.FiniteDyadicLogTail
+import NumberTheory.TotientAsymptotic.UniformPrimeTripleBound
+import NumberTheory.TotientAsymptotic.UniformPrimePairBound
 
 namespace OAI
 

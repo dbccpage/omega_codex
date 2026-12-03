@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ComponentTopology
+import Analysis.CircleDomains.Topology.ComponentTopology
 import Mathlib.Topology.Connected.LocallyConnected
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FieldCoefficientIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FieldCoefficientIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelScheme
 
 /-! # Field Coordinate Rank -/
 

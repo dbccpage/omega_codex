@@ -1,4 +1,4 @@
-import geometry.translative_covering.SourcePatternTail
+import Geometry.TranslativeCovering.SourcePatternTail
 
 namespace OAI
 

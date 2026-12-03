@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.construction.GroupAssignments
-import linear_algebra.matrix_fields.construction.Subdivision
-import linear_algebra.matrix_fields.extraction.GroupSelection
+import LinearAlgebra.MatrixFields.Construction.GroupAssignments
+import LinearAlgebra.MatrixFields.Construction.Subdivision
+import LinearAlgebra.MatrixFields.Extraction.GroupSelection
 
 namespace OAI
 

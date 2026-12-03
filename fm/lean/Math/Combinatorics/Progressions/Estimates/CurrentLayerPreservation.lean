@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Group
-import combinatorics.progressions.geometry.QuotientSubgroupCoordinates
-import combinatorics.progressions.linear.GradeProjectionRemainder
-import combinatorics.progressions.polynomial.PolynomialDerivativeInvariant
+import Combinatorics.Progressions.Geometry.QuotientSubgroupCoordinates
+import Combinatorics.Progressions.Linear.GradeProjectionRemainder
+import Combinatorics.Progressions.Polynomial.PolynomialDerivativeInvariant
 
 namespace OAI
 

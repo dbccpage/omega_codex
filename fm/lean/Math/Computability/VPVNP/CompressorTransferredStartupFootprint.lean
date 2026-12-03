@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorTransferredStartup
+import Computability.VPVNP.CompressorTransferredStartup
 
 /-!
 # Protected low memory across the eight native startup calls

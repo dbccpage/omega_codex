@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedProjectorCavity
-import probability.invariant_ising.cavity.CavityProjectorGibbsHaar
+import Probability.InvariantIsing.Magnetic.RestrictedProjectorCavity
+import Probability.InvariantIsing.Cavity.CavityProjectorGibbsHaar
 
 namespace OAI
 

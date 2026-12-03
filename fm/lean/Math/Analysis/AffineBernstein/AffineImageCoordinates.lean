@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.AffineSupport
-import analysis.affine_bernstein.AffineFamily
+import Analysis.AffineBernstein.AffineSupport
+import Analysis.AffineBernstein.AffineFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.WordAffine
-import geometry.periodic_tiling.WordAffineAlgebra
+import Geometry.PeriodicTiling.WordAffine
+import Geometry.PeriodicTiling.WordAffineAlgebra
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith

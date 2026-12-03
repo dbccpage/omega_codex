@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticAffineTemplateLower
-import probability.invariant_ising.core.AffineTemplateComparison
-import probability.invariant_ising.magnetic.MagneticResidueSelection
-import probability.invariant_ising.cavity.CavityResidueFamily
+import Probability.InvariantIsing.Magnetic.MagneticAffineTemplateLower
+import Probability.InvariantIsing.Core.AffineTemplateComparison
+import Probability.InvariantIsing.Magnetic.MagneticResidueSelection
+import Probability.InvariantIsing.Cavity.CavityResidueFamily
 
 namespace OAI
 

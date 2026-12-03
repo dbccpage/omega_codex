@@ -1,6 +1,6 @@
-import hierarchy.DescentFundedCensusLayout
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentFundedCensusLayout
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedColumnBatch
 
 namespace OAI
 /-! # Physical charged-record columns for the pre-compaction reset actors -/

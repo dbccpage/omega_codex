@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalShapeData
-import hierarchy.DescentTerminalAddressInput
+import Hierarchy.DescentTerminalShapeData
+import Hierarchy.DescentTerminalAddressInput
 import Mathlib.Data.Nat.Log
 
 namespace OAI

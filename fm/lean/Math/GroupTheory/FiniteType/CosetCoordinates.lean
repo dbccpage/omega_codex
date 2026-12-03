@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SemilinearCoinvariants
+import GroupTheory.FiniteType.SemilinearCoinvariants
 
 namespace OAI
 

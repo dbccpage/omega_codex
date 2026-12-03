@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.TransportFiltration
+import Combinatorics.PolynomialVacuum.Algebra.TransportFiltration
 
 namespace OAI
 

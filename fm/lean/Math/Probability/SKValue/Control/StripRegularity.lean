@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.processes.MeshBrownian
-import probability.sk_value.evolution.L1Terminal
+import Probability.SKValue.Processes.MeshBrownian
+import Probability.SKValue.Evolution.L1Terminal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticUnitCorrectionBounds
-import number_theory.ostmann.quadratic.QuadraticGrowthCorrectionBands
+import NumberTheory.Ostmann.Quadratic.QuadraticUnitCorrectionBounds
+import NumberTheory.Ostmann.Quadratic.QuadraticGrowthCorrectionBands
 
 namespace OAI
 

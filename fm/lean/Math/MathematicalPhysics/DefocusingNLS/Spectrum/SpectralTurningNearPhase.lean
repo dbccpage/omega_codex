@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPotentialBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBPhaseIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPotentialBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBPhaseIntegral
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 namespace OAI

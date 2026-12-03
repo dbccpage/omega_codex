@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge.Transport
+import AlgebraicGeometry.ComplexMultiplication.Hodge.Transport
 
 /-! # Hodge Equivalence Inverse -/
 

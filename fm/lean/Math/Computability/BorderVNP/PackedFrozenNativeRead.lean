@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNativeImage
-import computability.border_vnp.PackedFrozenNamedKernel
-import computability.border_vnp.PackedInheritedWorkNamed
+import Computability.BorderVNP.PackedFrozenNativeImage
+import Computability.BorderVNP.PackedFrozenNamedKernel
+import Computability.BorderVNP.PackedInheritedWorkNamed
 
 /-! # The complete saved state of the native geometry, work and record-tape node -/
 

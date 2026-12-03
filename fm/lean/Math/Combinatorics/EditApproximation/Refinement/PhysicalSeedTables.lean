@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalSeedPass
-import combinatorics.edit_approximation.probability.AdaptiveSeedLaw
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalSeedPass
+import Combinatorics.EditApproximation.Probability.AdaptiveSeedLaw
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

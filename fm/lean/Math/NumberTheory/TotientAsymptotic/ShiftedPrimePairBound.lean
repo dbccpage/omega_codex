@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.SieveEulerProduct
-import number_theory.totient_asymptotic.ShiftedSieveError
-import number_theory.totient_asymptotic.TotientRatioLogLog
+import NumberTheory.TotientAsymptotic.SieveEulerProduct
+import NumberTheory.TotientAsymptotic.ShiftedSieveError
+import NumberTheory.TotientAsymptotic.TotientRatioLogLog
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.IntegerArrays10
-import combinatorics.sum_product.alignment.MacroSelection02
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.IntegerArrays10
+import Combinatorics.SumProduct.Alignment.MacroSelection02
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

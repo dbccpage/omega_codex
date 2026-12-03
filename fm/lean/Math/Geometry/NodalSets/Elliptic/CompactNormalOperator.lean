@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.ChartOperatorIdentity
-import geometry.nodal_sets.charts.CommonSmoothChart
+import Geometry.NodalSets.Charts.ChartOperatorIdentity
+import Geometry.NodalSets.Charts.CommonSmoothChart
 
 namespace OAI
 

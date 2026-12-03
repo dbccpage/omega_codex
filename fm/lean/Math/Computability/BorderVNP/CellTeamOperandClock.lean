@@ -1,7 +1,7 @@
-import computability.border_vnp.CellTeamOccurrenceClock
-import computability.border_vnp.DiagonalTallyRAMEvaluation
-import computability.border_vnp.RoutingISACellControlProgram
-import computability.border_vnp.RoutingISATypedTaskProgram
+import Computability.BorderVNP.CellTeamOccurrenceClock
+import Computability.BorderVNP.DiagonalTallyRAMEvaluation
+import Computability.BorderVNP.RoutingISACellControlProgram
+import Computability.BorderVNP.RoutingISATypedTaskProgram
 
 /-! # Exact input size of the true physically emitted tally descriptors -/
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.WeightedDesignationBound
-import number_theory.two_point.walks.TupleWordPrimeSupport
+import NumberTheory.TwoPoint.Bounds.WeightedDesignationBound
+import NumberTheory.TwoPoint.Walks.TupleWordPrimeSupport
 
 namespace OAI
 

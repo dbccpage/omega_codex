@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandPreparedPacketPhase
-import hierarchy.DescentResetStemProjectRate
+import Hierarchy.DescentOperandPreparedPacketPhase
+import Hierarchy.DescentResetStemProjectRate
 
 namespace OAI
 /-! # Address exponents for the two aligned original operand packets -/

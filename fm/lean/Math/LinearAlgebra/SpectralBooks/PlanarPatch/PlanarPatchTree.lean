@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchGluing
-import linear_algebra.spectral_books.planar_patch.PlanarPatchTreeTables
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPrune
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchGluing
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchTreeTables
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
 import Mathlib.Data.List.Range
 
 /-!

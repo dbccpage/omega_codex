@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.UniformGrid
-import probability.free_ising.stochastic.RandomRiemannCompensator
+import Probability.FreeIsing.Brownian.UniformGrid
+import Probability.FreeIsing.Stochastic.RandomRiemannCompensator
 
 namespace OAI
 

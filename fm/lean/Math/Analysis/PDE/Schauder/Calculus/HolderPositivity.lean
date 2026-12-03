@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.PositiveOpen
-import analysis.pde.dirichlet.periodic.Representatives
-import analysis.pde.schauder.calculus.HolderPeriodicity
+import Analysis.PDE.Dirichlet.PositiveOpen
+import Analysis.PDE.Dirichlet.Periodic.Representatives
+import Analysis.PDE.Schauder.Calculus.HolderPeriodicity
 
 open Set Metric Filter Module
 open scoped Topology Matrix.Norms.Elementwise ComplexOrder

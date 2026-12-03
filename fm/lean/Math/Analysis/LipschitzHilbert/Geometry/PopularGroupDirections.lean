@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ProjectionFiberGeometry
+import Analysis.LipschitzHilbert.Fourier.ProjectionFiberGeometry
 
 namespace OAI
 

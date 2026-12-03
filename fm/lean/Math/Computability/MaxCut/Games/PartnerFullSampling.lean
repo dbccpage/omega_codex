@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.RawMapLaw
-import computability.max_cut.games.MaskMoment
+import Computability.MaxCut.Games.RawMapLaw
+import Computability.MaxCut.Games.MaskMoment
 
 namespace OAI
 

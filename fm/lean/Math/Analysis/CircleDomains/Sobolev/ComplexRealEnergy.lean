@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PlanarGradientDensity
-import analysis.circle_domains.sobolev.CoordinateEstimates
+import Analysis.CircleDomains.Sobolev.PlanarGradientDensity
+import Analysis.CircleDomains.Sobolev.CoordinateEstimates
 
 namespace OAI
 

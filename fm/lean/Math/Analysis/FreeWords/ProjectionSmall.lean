@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FactorCorners
-import analysis.free_words.TraceTransfer
+import Analysis.FreeWords.FactorCorners
+import Analysis.FreeWords.TraceTransfer
 
 namespace OAI
 

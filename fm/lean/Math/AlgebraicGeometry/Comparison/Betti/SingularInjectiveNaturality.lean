@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.SingularAugmentationNaturality
-import algebraic_geometry.comparison.betti.SingularGlobalNaturality
-import algebraic_geometry.comparison.betti.ResolutionUniqueness
+import AlgebraicGeometry.Comparison.Betti.SingularAugmentationNaturality
+import AlgebraicGeometry.Comparison.Betti.SingularGlobalNaturality
+import AlgebraicGeometry.Comparison.Betti.ResolutionUniqueness
 
 /-! # Singular Injective Naturality -/
 

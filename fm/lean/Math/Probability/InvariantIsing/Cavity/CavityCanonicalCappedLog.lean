@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGroupedCappedLog
-import probability.invariant_ising.cavity.CavityCanonicalGroupAverage
+import Probability.InvariantIsing.Cavity.CavityGroupedCappedLog
+import Probability.InvariantIsing.Cavity.CavityCanonicalGroupAverage
 
 namespace OAI
 

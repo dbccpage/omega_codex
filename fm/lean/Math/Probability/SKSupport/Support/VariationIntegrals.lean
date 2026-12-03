@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.moments.PerturbationLimits
+import Probability.SKSupport.Moments.PerturbationLimits
 
 namespace OAI
 

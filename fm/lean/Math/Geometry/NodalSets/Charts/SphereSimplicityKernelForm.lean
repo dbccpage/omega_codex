@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereSimplicityAnnihilation
-import geometry.nodal_sets.charts.SphereSimplicityBump
-import geometry.nodal_sets.charts.SphereSimplicityExtension
-import geometry.nodal_sets.charts.SphereSimplicityKernel
+import Geometry.NodalSets.Charts.SphereSimplicityAnnihilation
+import Geometry.NodalSets.Charts.SphereSimplicityBump
+import Geometry.NodalSets.Charts.SphereSimplicityExtension
+import Geometry.NodalSets.Charts.SphereSimplicityKernel
 
 namespace OAI
 

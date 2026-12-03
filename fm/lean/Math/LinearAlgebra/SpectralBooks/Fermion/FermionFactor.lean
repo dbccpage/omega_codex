@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.Fermion
+import LinearAlgebra.SpectralBooks.Fermion.Fermion
 import Mathlib.Data.Matrix.Basic
 
 /-!

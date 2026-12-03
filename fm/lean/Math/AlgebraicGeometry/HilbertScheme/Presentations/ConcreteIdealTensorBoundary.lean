@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.Boundary
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.Obstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.Boundary
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.Obstruction
 
 /-! # Concrete Ideal Tensor Boundary -/
 

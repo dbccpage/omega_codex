@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.InteriorChainSelection
-import combinatorics.ramsey.cycle_clique.construction.TerminalClassification
+import Combinatorics.Ramsey.CycleClique.Construction.InteriorChainSelection
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalClassification
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatEntropyDissipation
-import geometry.weak_hessian.heat_flow.HeatLipschitz
-import geometry.weak_hessian.heat_flow.HeatDifferential
+import Geometry.WeakHessian.HeatFlow.CheegerHeatEntropyDissipation
+import Geometry.WeakHessian.HeatFlow.HeatLipschitz
+import Geometry.WeakHessian.HeatFlow.HeatDifferential
 
 namespace OAI
 

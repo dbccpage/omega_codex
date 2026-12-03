@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.edges.Wire
+import Analysis.FourierLLogL.Edges.Wire
 /-! # Cost of an observed boundary window -/
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

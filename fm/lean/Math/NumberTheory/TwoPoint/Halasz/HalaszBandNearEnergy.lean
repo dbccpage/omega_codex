@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszTypicalCount
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalCount
 
 namespace OAI
 

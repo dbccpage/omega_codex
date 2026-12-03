@@ -1,7 +1,7 @@
-import optimization.linear_programming.primal_dual.DecoderHeader
-import optimization.linear_programming.primal_dual.DecoderExit
-import optimization.linear_programming.primal_dual.OptimalDecoder
-import optimization.linear_programming.primal_dual.RayDecoder
+import Optimization.LinearProgramming.PrimalDual.DecoderHeader
+import Optimization.LinearProgramming.PrimalDual.DecoderExit
+import Optimization.LinearProgramming.PrimalDual.OptimalDecoder
+import Optimization.LinearProgramming.PrimalDual.RayDecoder
 
 /-! The decoder entry points used immediately after the caller unpacks oracle buffers.
 They require only the original short address headers. -/

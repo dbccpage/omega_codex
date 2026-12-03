@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.probability.SourceCompactCoupling
-import number_theory.jacobsthal.renewal.ContinuousCompletedOccupation
+import NumberTheory.Jacobsthal.Probability.SourceCompactCoupling
+import NumberTheory.Jacobsthal.Renewal.ContinuousCompletedOccupation
 
 namespace OAI
 

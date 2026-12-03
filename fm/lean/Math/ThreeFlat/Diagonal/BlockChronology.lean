@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalScalar
-import three_flat.diagonal.OrderedTicks
+import ThreeFlat.Diagonal.PhysicalScalar
+import ThreeFlat.Diagonal.OrderedTicks
 import Mathlib.Data.Matrix.Block
 import Mathlib.Data.List.FinRange
 

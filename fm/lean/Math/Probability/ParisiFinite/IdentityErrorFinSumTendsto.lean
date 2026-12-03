@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ActualDisplacement
+import Probability.ParisiFinite.ActualDisplacement
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.OperationalMarkBounds
+import Probability.Ballisticity.Estimates.OperationalMarkBounds
 
 namespace OAI
 

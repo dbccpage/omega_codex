@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConcreteChosenFlags
-import algebraic_geometry.abelian_scheme.tate_comparison.RecursiveChosenFlagEquiv
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagTailComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConcreteChosenFlags
+import AlgebraicGeometry.AbelianScheme.TateComparison.RecursiveChosenFlagEquiv
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagTailComposites
 
 /-! # Recursive Flag Lattices -/
 

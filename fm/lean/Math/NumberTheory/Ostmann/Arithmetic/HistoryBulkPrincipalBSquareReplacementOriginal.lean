@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalBSquareReplacement
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregationOriginalBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalBSquareReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregationOriginalBasic
 
 namespace OAI
 

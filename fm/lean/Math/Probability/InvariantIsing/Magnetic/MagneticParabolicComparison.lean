@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticParabolicMinimum
+import Probability.InvariantIsing.Magnetic.MagneticParabolicMinimum
 
 namespace OAI
 

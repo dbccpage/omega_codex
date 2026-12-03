@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BinarySampledGroupWork
+import Combinatorics.EditApproximation.Binary.BinarySampledGroupWork
 
 namespace OAI
 

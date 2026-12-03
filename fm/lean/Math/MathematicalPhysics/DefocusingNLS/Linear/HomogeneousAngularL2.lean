@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolarL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolarL2
 
 namespace OAI
 

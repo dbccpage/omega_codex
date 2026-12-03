@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.ModEq
-import number_theory.ostmann.construction.IntegerIntervalDistribution
+import NumberTheory.Ostmann.Construction.IntegerIntervalDistribution
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.CumulativeIntervalBalance
+import MathematicalPhysics.Boltzmann.Branching.CumulativeIntervalBalance
 
 namespace OAI
 

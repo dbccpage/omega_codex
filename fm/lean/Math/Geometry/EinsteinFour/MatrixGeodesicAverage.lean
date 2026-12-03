@@ -1,5 +1,5 @@
-import geometry.einstein_four.GeodesicAverage
-import geometry.einstein_four.JacobiRadialDeficit
+import Geometry.EinsteinFour.GeodesicAverage
+import Geometry.EinsteinFour.JacobiRadialDeficit
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.CatalystSubstitutionHost
-import hierarchy.CatalystSubstitutionNetwork
-import three_flat.bit_network.PinMap
+import Hierarchy.CatalystSubstitutionHost
+import Hierarchy.CatalystSubstitutionNetwork
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # A physical host with a residual bank of future calls

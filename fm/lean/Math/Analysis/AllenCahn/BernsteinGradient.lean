@@ -1,4 +1,4 @@
-import analysis.allen_cahn.Cutoffs
+import Analysis.AllenCahn.Cutoffs
 
 namespace OAI
 

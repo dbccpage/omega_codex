@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.Charts
+import Analysis.DifferentialForms.Manifold.Charts
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex

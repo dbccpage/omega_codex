@@ -1,6 +1,6 @@
-import probability.invariant_ising.haar.SpecialPlaneRotation
-import probability.invariant_ising.arrays.TensorWardError
-import probability.invariant_ising.arrays.OffDiagonalWard
+import Probability.InvariantIsing.Haar.SpecialPlaneRotation
+import Probability.InvariantIsing.Arrays.TensorWardError
+import Probability.InvariantIsing.Arrays.OffDiagonalWard
 
 namespace OAI
 

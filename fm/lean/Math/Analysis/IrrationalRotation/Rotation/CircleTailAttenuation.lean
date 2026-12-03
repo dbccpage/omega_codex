@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.rotation.CircleTruncationEvent
-import analysis.irrational_rotation.sampling.CircleDigitMarginalLaws
-import analysis.irrational_rotation.couplings.CircleCouplingOrder
+import Analysis.IrrationalRotation.Rotation.CircleTruncationEvent
+import Analysis.IrrationalRotation.Sampling.CircleDigitMarginalLaws
+import Analysis.IrrationalRotation.Couplings.CircleCouplingOrder
 
 namespace OAI
 

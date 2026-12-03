@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normal.GysinLocalIso
-import algebraic_geometry.cycle_class.thom.immersion.GlobalSourceOpenNaturality
-import algebraic_geometry.cycle_class.thom.relative.MapDegreeSupport
+import AlgebraicGeometry.CycleClass.Thom.Normal.GysinLocalIso
+import AlgebraicGeometry.CycleClass.Thom.Immersion.GlobalSourceOpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.Relative.MapDegreeSupport
 
 /-! # Gysin Restriction -/
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.ScalarAverage
+import Geometry.PeriodicTiling.ScalarAverage
 import Mathlib.Analysis.InnerProductSpace.Basic
 import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Tactic.Abel

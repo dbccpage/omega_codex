@@ -1,10 +1,10 @@
-import hierarchy.DescentTerminalPriorArena
-import hierarchy.DescentTerminalCohortRun
-import hierarchy.DescentTerminalWeightShelf
-import hierarchy.DescentTerminalBookNative
-import hierarchy.DescentTerminalCableWidthMachine
-import hierarchy.DescentTerminalSiteControlBanks
-import hierarchy.DescentTerminalNativeHeaderField
+import Hierarchy.DescentTerminalPriorArena
+import Hierarchy.DescentTerminalCohortRun
+import Hierarchy.DescentTerminalWeightShelf
+import Hierarchy.DescentTerminalBookNative
+import Hierarchy.DescentTerminalCableWidthMachine
+import Hierarchy.DescentTerminalSiteControlBanks
+import Hierarchy.DescentTerminalNativeHeaderField
 
 namespace OAI
 /-! # Consecutive physical memory for terminal preprocessing before the fixed private meter -/

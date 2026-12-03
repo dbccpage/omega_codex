@@ -1,8 +1,8 @@
-import hierarchy.DescentIssuedFallbackPanel
-import hierarchy.DescentPriorOperandColumns
-import hierarchy.DescentResetFieldReturn
-import hierarchy.DescentResetChannelSubwords
-import hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentIssuedFallbackPanel
+import Hierarchy.DescentPriorOperandColumns
+import Hierarchy.DescentResetFieldReturn
+import Hierarchy.DescentResetChannelSubwords
+import Hierarchy.DescentOperandStateCodec
 
 namespace OAI
 /-! # Original operand digits at each physical reset donor and its remixed low coordinate -/

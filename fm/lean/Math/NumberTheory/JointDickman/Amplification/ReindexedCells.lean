@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.PartialWeightedChannel
-import number_theory.joint_dickman.amplification.ProductLogCells
+import NumberTheory.JointDickman.Probability.PartialWeightedChannel
+import NumberTheory.JointDickman.Amplification.ProductLogCells
 
 namespace OAI
 

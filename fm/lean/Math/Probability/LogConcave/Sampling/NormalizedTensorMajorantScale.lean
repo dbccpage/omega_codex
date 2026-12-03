@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.jet_estimates.ForestTensor
+import Probability.LogConcave.JetEstimates.ForestTensor
 
 namespace OAI
 

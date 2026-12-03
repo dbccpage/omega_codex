@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.VacuumMemNegative
+import RepresentationTheory.VertexAlgebra.VacuumMemNegative
 
 namespace OAI
 

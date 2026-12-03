@@ -1,9 +1,9 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.machines.MachineTransducerCopy
-import computability.unique_games.pcp.SourceMachine
-import computability.unique_games.reduction.CloneTable
-import computability.unique_games.reduction.MachineTransducer
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Machines.MachineTransducerCopy
+import Computability.UniqueGames.PCP.SourceMachine
+import Computability.UniqueGames.Reduction.CloneTable
+import Computability.UniqueGames.Reduction.MachineTransducer
 
 namespace OAI
 

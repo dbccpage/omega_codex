@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorNativeParts
-import hierarchy.DescentOrdinaryBornDigits
+import Hierarchy.DescentDonorNativeParts
+import Hierarchy.DescentOrdinaryBornDigits
 
 namespace OAI
 /-! # The first marked donor issues all eight actual newborn supply counts -/

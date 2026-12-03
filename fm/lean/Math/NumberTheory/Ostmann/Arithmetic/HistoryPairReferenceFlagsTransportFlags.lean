@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagsTransportBasic
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementFiniteReindex
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagsTransportBasic
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementFiniteReindex
 
 namespace OAI
 

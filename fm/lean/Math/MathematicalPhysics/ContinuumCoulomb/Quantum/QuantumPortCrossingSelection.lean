@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSelectFromSites
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSelectFromSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingSites
 
 namespace OAI
 

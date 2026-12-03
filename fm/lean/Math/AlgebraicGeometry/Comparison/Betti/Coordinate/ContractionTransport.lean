@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ContractionPullback
-import algebraic_geometry.divisor_class.chern.CoordinatePolydiscDolbeaultPoincare
+import AlgebraicGeometry.Comparison.Betti.Open.ContractionPullback
+import AlgebraicGeometry.DivisorClass.Chern.CoordinatePolydiscDolbeaultPoincare
 
 /-! # Contraction Transport -/
 

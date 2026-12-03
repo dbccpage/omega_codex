@@ -1,5 +1,5 @@
 import Mathlib.Combinatorics.SimpleGraph.Paths
-import mathematical_physics.continuum_coulomb.quantum.QuantumManhattanRoute
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumManhattanRoute
 
 namespace OAI
 

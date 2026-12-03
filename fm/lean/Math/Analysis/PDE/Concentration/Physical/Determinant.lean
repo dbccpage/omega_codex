@@ -1,4 +1,4 @@
-import analysis.pde.concentration.physical.Barrier
+import Analysis.PDE.Concentration.Physical.Barrier
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianSemigroup
-import probability.invariant_ising.magnetic.MagneticTailComparison
+import Probability.InvariantIsing.Fields.FieldGaussianSemigroup
+import Probability.InvariantIsing.Magnetic.MagneticTailComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkCallHeader
-import computability.vpvnp.CompressorShrinkHeaderReads
-import computability.vpvnp.CompressorBlockHeadStability
+import Computability.VPVNP.PairShrinkCallHeader
+import Computability.VPVNP.CompressorShrinkHeaderReads
+import Computability.VPVNP.CompressorBlockHeadStability
 
 /-!
 # A resident map's header after the native level publications

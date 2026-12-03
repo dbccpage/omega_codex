@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianPatternModel
+import Probability.InvariantIsing.Gaussian.GaussianPatternModel
 import Mathlib.LinearAlgebra.Matrix.PosDef
 
 namespace OAI

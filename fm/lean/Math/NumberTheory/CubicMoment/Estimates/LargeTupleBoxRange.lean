@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleOrdinaryScales
-import number_theory.cubic_moment.estimates.PrimeBoxRange
+import NumberTheory.CubicMoment.Estimates.LargeTupleOrdinaryScales
+import NumberTheory.CubicMoment.Estimates.PrimeBoxRange
 
 namespace OAI
 

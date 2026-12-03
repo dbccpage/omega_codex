@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingCompiled
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingCompiled
 
 namespace OAI
 

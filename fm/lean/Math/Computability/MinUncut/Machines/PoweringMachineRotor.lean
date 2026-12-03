@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.games.PoweringMasterState
-import computability.min_uncut.machines.MachinePreservingLookup
-import computability.min_uncut.pcp.PortTableLookup
+import Computability.MinUncut.Games.PoweringMasterState
+import Computability.MinUncut.Machines.MachinePreservingLookup
+import Computability.MinUncut.PCP.PortTableLookup
 
 namespace OAI
 

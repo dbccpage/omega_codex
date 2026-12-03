@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterLayout
-import computability.border_vnp.CubeCableHostScatter
+import Computability.BorderVNP.CubeHostScatterLayout
+import Computability.BorderVNP.CubeCableHostScatter
 
 /-! # The checked bit loop reads the actual directed-bin and endpoint descriptors -/
 

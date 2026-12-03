@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.LocalSobolevLipschitz
-import geometry.weak_hessian.local_bounds.GammaAddConstLeft
+import Geometry.WeakHessian.Sobolev.LocalSobolevLipschitz
+import Geometry.WeakHessian.LocalBounds.GammaAddConstLeft
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppingFailedStage
-import number_theory.cubic_moment.estimates.PrimeStoppingPairs
+import NumberTheory.CubicMoment.Decomposition.StoppingFailedStage
+import NumberTheory.CubicMoment.Estimates.PrimeStoppingPairs
 
 namespace OAI
 

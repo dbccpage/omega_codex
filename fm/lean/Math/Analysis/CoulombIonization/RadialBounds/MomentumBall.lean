@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.CoherentPhaseBasis
+import Analysis.CoulombIonization.ThomasFermi.CoherentPhaseBasis
 
 namespace OAI
 

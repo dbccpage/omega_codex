@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.RegularWeightsCentralizer
-import number_theory.arithmetic_groups.lattices.LinearIwasawaDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.RegularWeightsCentralizer
+import NumberTheory.ArithmeticGroups.Lattices.LinearIwasawaDecomposition
 
 /-! # Killing Split -/
 

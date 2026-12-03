@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridCells
-import computability.border_vnp.CoverLorentzSubdivisionRecords
+import Computability.BorderVNP.PackedGridCells
+import Computability.BorderVNP.CoverLorentzSubdivisionRecords
 import Mathlib.Combinatorics.SimpleGraph.Paths
 
 /-! # Realizing host-graph walks as physical cable routes

@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.SharedSeedLabels
-import geometry.periodic_tiling.SharedSeedInactive
+import Geometry.PeriodicTiling.SharedSeedLabels
+import Geometry.PeriodicTiling.SharedSeedInactive
 
 namespace OAI
 

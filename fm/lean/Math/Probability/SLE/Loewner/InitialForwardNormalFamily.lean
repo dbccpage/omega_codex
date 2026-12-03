@@ -1,5 +1,5 @@
-import probability.sle.loewner.InitialForwardChart
-import probability.sle.loewner.InitialInverseNormalFamily
+import Probability.SLE.Loewner.InitialForwardChart
+import Probability.SLE.Loewner.InitialInverseNormalFamily
 
 namespace OAI
 

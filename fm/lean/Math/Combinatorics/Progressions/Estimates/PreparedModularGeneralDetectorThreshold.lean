@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.SharedWidthAllocatedDetectedSpatialNativeSourceGeneral
+import Combinatorics.Progressions.Geometry.SharedWidthAllocatedDetectedSpatialNativeSourceGeneral
 
 namespace OAI
 

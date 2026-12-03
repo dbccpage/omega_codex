@@ -1,4 +1,4 @@
-import probability.free_ising.trees.ColoredPathCount
+import Probability.FreeIsing.Trees.ColoredPathCount
 
 namespace OAI
 

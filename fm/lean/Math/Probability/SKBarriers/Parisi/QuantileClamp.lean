@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarEndpoint
-import probability.sk_barriers.interpolation.FieldVarianceMonotone
+import Probability.SKBarriers.Scalar.ScalarEndpoint
+import Probability.SKBarriers.Interpolation.FieldVarianceMonotone
 
 namespace OAI
 

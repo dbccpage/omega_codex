@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.boundary.LowerJetHolder
+import Analysis.Normed.Function.Holder.Boundary.LowerJetHolder
 
 noncomputable section
 open Set

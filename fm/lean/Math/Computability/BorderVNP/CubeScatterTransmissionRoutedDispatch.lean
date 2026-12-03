@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterTransmissionRouted
+import Computability.BorderVNP.CubeScatterTransmissionRouted
 
 /-! # Reading the complete routed transmission in the native callback order -/
 

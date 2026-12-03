@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularTransformSplitting
-import measure_theory.falconer.fourier.InheritedSymbolMeasurability
+import MeasureTheory.Falconer.Angular.AngularTransformSplitting
+import MeasureTheory.Falconer.Fourier.InheritedSymbolMeasurability
 
 namespace OAI
 

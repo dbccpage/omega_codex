@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalHomologyProduct
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupCrossEvaluation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalHomologyProduct
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupCrossEvaluation
 import Mathlib.LinearAlgebra.Dual.Defs
 
 /-! # Normal Supported Cup Iso -/

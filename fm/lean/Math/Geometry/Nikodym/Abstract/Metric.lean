@@ -1,4 +1,4 @@
-import geometry.nikodym.abstract.MetricPullback
+import Geometry.Nikodym.Abstract.MetricPullback
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 noncomputable section

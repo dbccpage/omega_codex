@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableNode
-import computability.near_square_root.CRTTableSubstitution
+import Computability.NearSquareRoot.CRTTableNode
+import Computability.NearSquareRoot.CRTTableSubstitution
 
 /-! # Entries of the forward and inverse CRT node tables
 

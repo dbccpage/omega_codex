@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UniformCoordinateGeneration
+import GroupTheory.PolycyclicRecognition.Algebra.UniformCoordinateGeneration
 
 namespace OAI
 

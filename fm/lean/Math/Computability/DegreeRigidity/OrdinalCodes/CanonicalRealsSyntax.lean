@@ -1,6 +1,6 @@
-import computability.degree_rigidity.ordinal_codes.CanonicalOmegaSyntax
-import computability.degree_rigidity.representation.AmbientDegreeSyntax
-import computability.degree_rigidity.constructibility.ConstructibleGroundReals
+import Computability.DegreeRigidity.OrdinalCodes.CanonicalOmegaSyntax
+import Computability.DegreeRigidity.Representation.AmbientDegreeSyntax
+import Computability.DegreeRigidity.Constructibility.ConstructibleGroundReals
 
 namespace OAI
 

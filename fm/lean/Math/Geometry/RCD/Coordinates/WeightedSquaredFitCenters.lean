@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.WeightedInwardConstants
+import Geometry.RCD.Harmonic.WeightedInwardConstants
 
 namespace OAI
 

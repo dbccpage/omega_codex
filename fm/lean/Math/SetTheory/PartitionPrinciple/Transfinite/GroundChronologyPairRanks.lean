@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundBelowRelationSpaces
-import set_theory.partition_principle.definability.GroundLowRankFunctionGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundBelowRelationSpaces
+import SetTheory.PartitionPrinciple.Definability.GroundLowRankFunctionGraphs
 
 namespace OAI
 

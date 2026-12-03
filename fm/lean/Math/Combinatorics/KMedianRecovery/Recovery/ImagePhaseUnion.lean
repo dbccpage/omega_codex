@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.OpenableMap
+import Combinatorics.KMedianRecovery.Strictness.OpenableMap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.radial_transition.MixtureBounds
+import Probability.RadialTransition.MixtureBounds
 
 namespace OAI
 

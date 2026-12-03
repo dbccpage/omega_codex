@@ -1,6 +1,6 @@
-import computability.vpvnp.RankCoordinateFieldEquiv
-import computability.vpvnp.RankCoordinateSliceMinors
-import computability.vpvnp.RankCoordinateSelectedMinor
+import Computability.VPVNP.RankCoordinateFieldEquiv
+import Computability.VPVNP.RankCoordinateSliceMinors
+import Computability.VPVNP.RankCoordinateSelectedMinor
 
 /-!
 # Identifying the native and advised index sets of the slice minors

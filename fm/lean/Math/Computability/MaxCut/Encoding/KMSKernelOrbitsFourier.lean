@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.KMSKernelOrbits
-import computability.max_cut.games.KMSBasisInvariant
+import Computability.MaxCut.Encoding.KMSKernelOrbits
+import Computability.MaxCut.Games.KMSBasisInvariant
 
 namespace OAI
 

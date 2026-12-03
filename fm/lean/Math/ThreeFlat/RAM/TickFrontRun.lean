@@ -1,4 +1,4 @@
-import three_flat.ram.TickFrontROM
+import ThreeFlat.RAM.TickFrontROM
 
 namespace OAI
 /-! # Execution of the closed native tick front and its weighted identity branch -/

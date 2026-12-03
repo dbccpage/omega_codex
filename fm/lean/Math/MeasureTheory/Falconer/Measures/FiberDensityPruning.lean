@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.IncidenceMoment
+import MeasureTheory.Falconer.Incidence.IncidenceMoment
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkSignedBoxBound
-import number_theory.ostmann.arithmetic.BulkResidueMixtures
+import NumberTheory.Ostmann.Arithmetic.BulkSignedBoxBound
+import NumberTheory.Ostmann.Arithmetic.BulkResidueMixtures
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.SourceTimeIntegrability
+import Geometry.RCD.Heat.SourceTimeIntegrability
 
 namespace OAI
 

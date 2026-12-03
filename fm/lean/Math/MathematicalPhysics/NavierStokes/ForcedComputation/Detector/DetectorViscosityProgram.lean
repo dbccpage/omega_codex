@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorForceProgram
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorForceScaling
-import mathematical_physics.navier_stokes.forced_computation.programs.ProductNames
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorForceProgram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorForceScaling
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ProductNames
 
 namespace OAI
 

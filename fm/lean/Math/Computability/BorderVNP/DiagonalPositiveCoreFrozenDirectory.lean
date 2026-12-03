@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveCoreDirectories
-import computability.border_vnp.RoutingISASignedPrepSourceRows
+import Computability.BorderVNP.DiagonalPositiveCoreDirectories
+import Computability.BorderVNP.RoutingISASignedPrepSourceRows
 
 /-! # Comparing the actual grouped report directories across proposed claims -/
 

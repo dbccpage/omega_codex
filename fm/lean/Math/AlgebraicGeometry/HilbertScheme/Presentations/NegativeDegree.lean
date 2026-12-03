@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CechHomotopy
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CechHomotopy
 import Mathlib.Data.Int.Interval
 
 /-! # Negative Degree -/

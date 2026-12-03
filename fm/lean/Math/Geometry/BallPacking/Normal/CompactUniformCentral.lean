@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.hopf.DegreeHopfDeformation
+import Geometry.BallPacking.Hopf.DegreeHopfDeformation
 
 namespace OAI
 

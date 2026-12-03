@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechPushforward
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechPushforward
 
 /-! # Ordered Cech Pushforward Coordinates -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleHomOverlapGluing
-import algebraic_geometry.sheaf_cohomology.projective.Invertible
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleHomOverlapGluing
+import AlgebraicGeometry.SheafCohomology.Projective.Invertible
 
 /-! # Line Bundle Iso Gluing -/
 

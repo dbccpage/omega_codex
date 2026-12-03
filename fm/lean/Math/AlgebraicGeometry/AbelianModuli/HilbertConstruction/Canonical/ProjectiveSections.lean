@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.CoordinateSectionRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.CoordinateSectionRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresentationSectionData
 
 /-! # Projective Sections -/
 

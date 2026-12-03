@@ -1,12 +1,12 @@
 import Mathlib.Algebra.Field.ZMod
 import Mathlib.LinearAlgebra.Span.Basic
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.algebra.EvaluationMatrix
-import computability.perfect_completeness.algebra.MatrixErasure
-import computability.perfect_completeness.algebra.MatrixInverseConstantsLemmas
-import computability.perfect_completeness.foundations.CanonicalKeys
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.unique_games.foundations.FiniteTrialsLemmas
+import Computability.PerfectCompleteness.Algebra.EvaluationMatrix
+import Computability.PerfectCompleteness.Algebra.MatrixErasure
+import Computability.PerfectCompleteness.Algebra.MatrixInverseConstantsLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalKeys
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.UniqueGames.Foundations.FiniteTrialsLemmas
 
 namespace OAI
 

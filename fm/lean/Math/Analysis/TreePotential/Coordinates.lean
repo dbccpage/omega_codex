@@ -1,4 +1,4 @@
-import analysis.tree_potential.Dyadic
+import Analysis.TreePotential.Dyadic
 
 namespace OAI
 

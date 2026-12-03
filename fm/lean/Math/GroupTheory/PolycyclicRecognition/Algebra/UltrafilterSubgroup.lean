@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.LocallyBoundedDerivedSeries
+import GroupTheory.PolycyclicRecognition.Algebra.LocallyBoundedDerivedSeries
 import Mathlib.Order.Filter.Ultrafilter.Basic
 import Mathlib.Order.Filter.Finite
 

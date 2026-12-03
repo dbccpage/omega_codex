@@ -1,5 +1,5 @@
-import computability.near_square_root.BoxMask
-import computability.near_square_root.BoxMaskedRecords
+import Computability.NearSquareRoot.BoxMask
+import Computability.NearSquareRoot.BoxMaskedRecords
 
 /-! # Five-axis descriptors for binary-to-radix interchange -/
 

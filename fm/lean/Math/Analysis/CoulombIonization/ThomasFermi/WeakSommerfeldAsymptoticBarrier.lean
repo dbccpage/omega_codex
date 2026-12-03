@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.WeakSommerfeldBoundsBarrier
+import Analysis.CoulombIonization.ThomasFermi.WeakSommerfeldBoundsBarrier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LocalBinaryNorm
+import NumberTheory.Quaternion.Arithmetic.LocalBinaryNorm
 import Mathlib.Topology.Algebra.Valued.LocallyCompact
 
 /-! # Norm Residue Field -/

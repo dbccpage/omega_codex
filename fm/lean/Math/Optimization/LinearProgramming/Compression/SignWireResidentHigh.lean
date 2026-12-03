@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SignWireResidentData
-import optimization.linear_programming.compression.SignWireHighShell
+import Optimization.LinearProgramming.Compression.SignWireResidentData
+import Optimization.LinearProgramming.Compression.SignWireHighShell
 
 /-! The persistent outer numeric state, independent of the code serving a row. -/
 namespace OAI

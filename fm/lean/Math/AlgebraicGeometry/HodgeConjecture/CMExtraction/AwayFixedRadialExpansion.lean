@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ActiveRadialSpan
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.TensorCoefficients
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ActiveRadialSpan
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.TensorCoefficients
 
 /-! # Away Fixed Radial Expansion -/
 

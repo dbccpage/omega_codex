@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.SchwartzCoordinates
-import algebraic_geometry.divisor_class.chern.holomorphic.OuterCutoffNeighborhood
-import algebraic_geometry.divisor_class.chern.holomorphic.RealLocalizedRepresentative
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.SchwartzCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.OuterCutoffNeighborhood
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RealLocalizedRepresentative
 
 /-! # Cutoff Neighborhood -/
 

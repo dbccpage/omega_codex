@@ -1,5 +1,5 @@
-import probability.free_ising.conditioning.FiniteEntropySmallTime
-import probability.free_ising.posterior.FieldMoments
+import Probability.FreeIsing.Conditioning.FiniteEntropySmallTime
+import Probability.FreeIsing.Posterior.FieldMoments
 
 namespace OAI
 

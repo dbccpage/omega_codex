@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationActualPull
-import computability.near_square_root.SynchronizedPermutationDirectoryTicket
-import computability.near_square_root.SynchronizedPermutationSweepGeometryRow
+import Computability.NearSquareRoot.SynchronizedPermutationActualPull
+import Computability.NearSquareRoot.SynchronizedPermutationDirectoryTicket
+import Computability.NearSquareRoot.SynchronizedPermutationSweepGeometryRow
 
 /-! # One Fourier switch domain for all widths, reserve parameters and array payloads -/
 

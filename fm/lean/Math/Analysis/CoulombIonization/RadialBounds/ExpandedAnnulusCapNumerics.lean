@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.ExpandedAnnulusGeometry
+import Analysis.CoulombIonization.RadialBounds.ExpandedAnnulusGeometry
 
 namespace OAI
 

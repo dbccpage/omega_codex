@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryIsogenyLieBound
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ComplementaryAction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryIsogenyLieBound
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ComplementaryAction
 
 /-! # Ordinary Isogeny Lie Ranks -/
 

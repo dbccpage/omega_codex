@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementFamilyTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementNormalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.RecoveryComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementFamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.RecoveryComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Enhancement Restriction -/
 

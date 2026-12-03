@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveHighZeros
+import NumberTheory.TwoPointCorrelations.ModFiveHighZeros
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

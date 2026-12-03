@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.SectionCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.BasicOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.SectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.BasicOpen
 
 /-! # Section Cover -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistOtherTest2
-import topology.artin_groups.complexes.ScalarSupportedTokenShift
-import topology.artin_groups.complexes.PositiveTwistOtherTest3
-import topology.artin_groups.complexes.GeneratorTokenTest
-import topology.artin_groups.complexes.Test
+import Topology.ArtinGroups.Complexes.PositiveTwistOtherTest2
+import Topology.ArtinGroups.Complexes.ScalarSupportedTokenShift
+import Topology.ArtinGroups.Complexes.PositiveTwistOtherTest3
+import Topology.ArtinGroups.Complexes.GeneratorTokenTest
+import Topology.ArtinGroups.Complexes.Test
 
 namespace OAI
 

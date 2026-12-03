@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.GlobalFunctionsConnectedness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.GlobalFunctionsConnectedness
 import Mathlib.LinearAlgebra.Dimension.FreeAndStrongRankCondition
 
 /-! # Global Function Dimension -/

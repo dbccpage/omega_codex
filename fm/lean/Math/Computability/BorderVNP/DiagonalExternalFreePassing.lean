@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalInputCongr
-import computability.border_vnp.PackedGridExternal
+import Computability.BorderVNP.CubePhysicalInputCongr
+import Computability.BorderVNP.PackedGridExternal
 
 /-! # Passing assignments are independent of unused receiver lanes
 

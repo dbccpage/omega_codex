@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Base
-import algebraic_geometry.hodge_conjecture.cm_extraction.OpenPurity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Base
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OpenPurity
 
 /-! # Intrinsic Forms -/
 

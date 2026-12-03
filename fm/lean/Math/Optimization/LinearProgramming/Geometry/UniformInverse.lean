@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformCofactor
-import optimization.linear_programming.geometry.UniformGramProducts
+import Optimization.LinearProgramming.Geometry.UniformCofactor
+import Optimization.LinearProgramming.Geometry.UniformGramProducts
 
 /-! Compute the shared reciprocal once and run all inverse entries in the
 uniform table code. -/

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumAxisSampleAccuracy
-import mathematical_physics.continuum_coulomb.quantum.QuantumOffsetProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumBlockBudget
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumAxisSampleAccuracy
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOffsetProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBlockBudget
 
 namespace OAI
 

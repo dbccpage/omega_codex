@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafComplexProduct
-import number_theory.padic_hodge.integral_comparison.constant.CochainMap
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafComplexProduct
+import NumberTheory.PadicHodge.IntegralComparison.Constant.CochainMap
 
 /-! # Cone Product -/
 

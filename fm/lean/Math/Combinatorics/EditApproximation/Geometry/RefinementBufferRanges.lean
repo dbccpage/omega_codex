@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.probability.FiniteBufferRanges
-import combinatorics.edit_approximation.geometry.RefinementBandSupport
+import Combinatorics.EditApproximation.Probability.FiniteBufferRanges
+import Combinatorics.EditApproximation.Geometry.RefinementBandSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PlateauNeighborhoods
-import analysis.circle_domains.sobolev.PositivePartitionSmoothing
+import Analysis.CircleDomains.Topology.PlateauNeighborhoods
+import Analysis.CircleDomains.Sobolev.PositivePartitionSmoothing
 
 namespace OAI
 

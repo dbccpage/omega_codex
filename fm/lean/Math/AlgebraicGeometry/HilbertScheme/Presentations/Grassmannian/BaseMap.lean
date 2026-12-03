@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.OverlapBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.Gluing
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.OverlapBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.Gluing
 
 /-! # Base Map -/
 

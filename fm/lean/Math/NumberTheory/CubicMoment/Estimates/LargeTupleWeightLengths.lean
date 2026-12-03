@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleCoordinateWeights
-import number_theory.cubic_moment.estimates.LogarithmicWeightFamily
+import NumberTheory.CubicMoment.Estimates.LargeTupleCoordinateWeights
+import NumberTheory.CubicMoment.Estimates.LogarithmicWeightFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeChildSegment
-import computability.vpvnp.PairShrinkRoleHandoff
+import Computability.VPVNP.PairNodeChildSegment
+import Computability.VPVNP.PairShrinkRoleHandoff
 
 /-!
 # Preparing and linking the argument stages of a nonleaf visit

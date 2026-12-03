@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledOrdinaryOffer
-import hierarchy.DescentNamedDonorPhysicalRoof
-import hierarchy.DescentMatcherRoomCalendar
-import hierarchy.DescentPrivateDonorPopulation
-import hierarchy.DescentOrdinaryChargeArithmetic
+import Hierarchy.DescentProfiledOrdinaryOffer
+import Hierarchy.DescentNamedDonorPhysicalRoof
+import Hierarchy.DescentMatcherRoomCalendar
+import Hierarchy.DescentPrivateDonorPopulation
+import Hierarchy.DescentOrdinaryChargeArithmetic
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.SeedNamed.OrdinaryCut

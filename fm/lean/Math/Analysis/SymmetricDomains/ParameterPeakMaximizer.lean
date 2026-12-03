@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.DiscRelationCompactLocal
+import Analysis.SymmetricDomains.DiscRelationCompactLocal
 
 namespace OAI
 

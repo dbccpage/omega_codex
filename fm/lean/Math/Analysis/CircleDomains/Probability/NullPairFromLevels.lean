@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SobolevHeightLevelNull
+import Analysis.CircleDomains.Sobolev.SobolevHeightLevelNull
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

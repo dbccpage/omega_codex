@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.RootGeneralCurvature
-import probability.sk_barriers.scalar.DyadicSpin
-import probability.sk_barriers.scalar.ScalarGeneralTerminal
-import probability.sk_barriers.scalar.TerminalPerturbation
+import Probability.SKBarriers.Hierarchy.RootGeneralCurvature
+import Probability.SKBarriers.Scalar.DyadicSpin
+import Probability.SKBarriers.Scalar.ScalarGeneralTerminal
+import Probability.SKBarriers.Scalar.TerminalPerturbation
 
 namespace OAI
 

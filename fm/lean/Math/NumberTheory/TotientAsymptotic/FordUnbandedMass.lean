@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UnbandedSimplexMass
-import number_theory.totient_asymptotic.SimplexCube
+import NumberTheory.TotientAsymptotic.UnbandedSimplexMass
+import NumberTheory.TotientAsymptotic.SimplexCube
 
 namespace OAI
 

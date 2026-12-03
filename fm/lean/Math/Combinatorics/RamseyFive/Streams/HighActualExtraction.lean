@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.HighSampleRetention
-import combinatorics.ramsey_five.entropy.ConditionalSampling
+import Combinatorics.RamseyFive.Marking.HighSampleRetention
+import Combinatorics.RamseyFive.Entropy.ConditionalSampling
 
 namespace OAI
 

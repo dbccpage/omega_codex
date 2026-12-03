@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.AeWindowPatching
-import mathematical_physics.boltzmann.branching.DatumBounds
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
-import mathematical_physics.boltzmann.jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Branching.AeWindowPatching
+import MathematicalPhysics.Boltzmann.Branching.DatumBounds
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.MeasureTheory.Function.UniformIntegrable
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus

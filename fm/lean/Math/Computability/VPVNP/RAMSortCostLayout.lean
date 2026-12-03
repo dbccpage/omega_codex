@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSortFieldIndex
+import Computability.VPVNP.RAMSortFieldIndex
 
 /-!
 # Loop bounds and word addresses for replaying a sorting stage

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.IntegerRegularCoordinates
-import group_theory.polycyclic_recognition.finiteness.InducedTranslationCochains
-import group_theory.polycyclic_recognition.finiteness.ConjugationCochains
-import group_theory.polycyclic_recognition.algebra.FiniteFinsuppHom
+import GroupTheory.PolycyclicRecognition.Algebra.IntegerRegularCoordinates
+import GroupTheory.PolycyclicRecognition.Finiteness.InducedTranslationCochains
+import GroupTheory.PolycyclicRecognition.Finiteness.ConjugationCochains
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteFinsuppHom
 
 namespace OAI
 

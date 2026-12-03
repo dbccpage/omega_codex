@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CechDifferential
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.CechPotentialAdd
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CechDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.CechPotentialAdd
 
 /-! # Cech Boundary Reflection -/
 

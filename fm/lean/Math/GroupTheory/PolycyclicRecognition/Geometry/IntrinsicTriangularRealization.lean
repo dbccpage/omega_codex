@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.IntrinsicTriangularTopology
-import group_theory.polycyclic_recognition.geometry.ExponentialRepresentationInput
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicTriangularTopology
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialRepresentationInput
 
 namespace OAI
 

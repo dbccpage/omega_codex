@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTBandMixedBound
-import number_theory.two_point.short_intervals.MRTLogBinEndpoints
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandMixedBound
+import NumberTheory.TwoPoint.ShortIntervals.MRTLogBinEndpoints
 
 namespace OAI
 

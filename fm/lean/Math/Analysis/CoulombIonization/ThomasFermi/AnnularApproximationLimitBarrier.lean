@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RotationIntegralBarrier
+import Analysis.CoulombIonization.RadialBounds.RotationIntegralBarrier
 
 namespace OAI
 

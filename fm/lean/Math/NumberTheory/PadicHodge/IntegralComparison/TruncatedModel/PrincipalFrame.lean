@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.SmallFrame
-import number_theory.padic_hodge.integral_comparison.affine_principal.Diagram
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Functor
-import number_theory.padic_hodge.integral_comparison.small.PDComplexCoordinates
-import number_theory.padic_hodge.integral_comparison.supported.PDComplex
-import algebraic_geometry.crystalline.cohomology.ComplexAssemblyTrans
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SmallFrame
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Diagram
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Functor
+import NumberTheory.PadicHodge.IntegralComparison.Small.PDComplexCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Supported.PDComplex
+import AlgebraicGeometry.Crystalline.Cohomology.ComplexAssemblyTrans
 
 /-! # Principal Frame -/
 

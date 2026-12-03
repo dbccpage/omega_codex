@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalAcquiredIssuedCalls
+import Computability.BorderVNP.DiagonalAcquiredIssuedCalls
 
 /-! # Apply the issued-source theorem on the decoder's own startup -/
 

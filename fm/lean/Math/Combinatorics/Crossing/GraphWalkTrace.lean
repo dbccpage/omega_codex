@@ -1,5 +1,5 @@
-import combinatorics.crossing.EmbeddedGraphPaths
-import combinatorics.crossing.UniqueWalkPassage
+import Combinatorics.Crossing.EmbeddedGraphPaths
+import Combinatorics.Crossing.UniqueWalkPassage
 
 namespace OAI
 

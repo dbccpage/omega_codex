@@ -1,6 +1,6 @@
-import analysis.differential_forms.manifold.Basic
-import analysis.differential_forms.manifold.ExteriorDerivative
-import analysis.differential_forms.manifold.Derivative
+import Analysis.DifferentialForms.Manifold.Basic
+import Analysis.DifferentialForms.Manifold.ExteriorDerivative
+import Analysis.DifferentialForms.Manifold.Derivative
 
 /-! # Normed Space -/
 

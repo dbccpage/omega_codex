@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.PolarizationLineAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationLineAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Polarization Fiber Line -/
 

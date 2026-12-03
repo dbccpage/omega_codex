@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.RectangularExp
+import MathematicalPhysics.Heisenberg.RectangularExp
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenSignedEmitter
-import computability.border_vnp.PackedFrozenPacketDirectories
+import Computability.BorderVNP.PackedFrozenSignedEmitter
+import Computability.BorderVNP.PackedFrozenPacketDirectories
 
 /-! # Reading all original bundle words from the installed signed output -/
 

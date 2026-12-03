@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.LargeModuleAt
-import number_theory.padic_hodge.geometric_comparison.nonempty_cech.ProductBaseChange
-import algebraic_geometry.sheaf_cohomology.cech.TopCatRestrict
+import NumberTheory.PadicHodge.GeometricComparison.LargeModuleAt
+import NumberTheory.PadicHodge.GeometricComparison.NonemptyCech.ProductBaseChange
+import AlgebraicGeometry.SheafCohomology.Cech.TopCatRestrict
 
 /-! # Flasque Cech Subfamily -/
 

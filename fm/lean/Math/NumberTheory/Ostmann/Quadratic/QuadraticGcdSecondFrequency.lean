@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticSignedGcdCorrections
-import number_theory.ostmann.quadratic.QuadraticCorrectionNormalization
-import number_theory.ostmann.quadratic.QuadraticCorrectionCutoffGeometry
+import NumberTheory.Ostmann.Quadratic.QuadraticSignedGcdCorrections
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionNormalization
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionCutoffGeometry
 
 namespace OAI
 

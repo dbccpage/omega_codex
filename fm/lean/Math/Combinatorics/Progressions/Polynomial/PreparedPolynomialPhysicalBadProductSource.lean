@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedSameScaleBadProductBudget
-import combinatorics.progressions.estimates.PreparedPhysicalBadProductSource
+import Combinatorics.Progressions.Dynamics.PreparedSameScaleBadProductBudget
+import Combinatorics.Progressions.Estimates.PreparedPhysicalBadProductSource
 
 namespace OAI
 

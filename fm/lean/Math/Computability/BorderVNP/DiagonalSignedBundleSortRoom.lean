@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedOriginalBankCapacity
-import computability.border_vnp.DiagonalFrozenSignedOperandRoom
-import computability.border_vnp.PackedFrozenBundleShape
-import computability.border_vnp.CellPacketGeometryRate
+import Computability.BorderVNP.DiagonalSignedOriginalBankCapacity
+import Computability.BorderVNP.DiagonalFrozenSignedOperandRoom
+import Computability.BorderVNP.PackedFrozenBundleShape
+import Computability.BorderVNP.CellPacketGeometryRate
 
 /-! # Dimensions of the actual six-word bundle sort and description prefix scan -/
 

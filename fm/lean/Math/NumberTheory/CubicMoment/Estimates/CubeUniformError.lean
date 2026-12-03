@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CubeFiniteError
+import NumberTheory.CubicMoment.Estimates.CubeFiniteError
 
 namespace OAI
 

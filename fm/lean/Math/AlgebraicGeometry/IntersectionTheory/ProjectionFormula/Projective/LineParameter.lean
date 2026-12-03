@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.PointJets
-import algebraic_geometry.intersection_theory.projection_formula.generic.Fields
-import algebraic_geometry.intersection_theory.projection_formula.projective.Dimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.PointJets
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.Fields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.Dimension
 
 /-! # Line Parameter -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.ActualFixedSpatialSlicedDensityBounds
+import Combinatorics.Progressions.Probability.ActualFixedSpatialSlicedDensityBounds
 
 namespace OAI
 

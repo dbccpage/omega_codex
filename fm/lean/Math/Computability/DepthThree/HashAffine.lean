@@ -1,4 +1,4 @@
-import computability.depth_three.HashFibers
+import Computability.DepthThree.HashFibers
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Set.Function
 import Mathlib.Tactic.Push

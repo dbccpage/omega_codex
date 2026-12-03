@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideOutputPlane
-import hierarchy.ProtocolStackContraction
-import hierarchy.TaggedShorterFields
+import Hierarchy.TaggedWideOutputPlane
+import Hierarchy.ProtocolStackContraction
+import Hierarchy.TaggedShorterFields
 
 namespace OAI
 /-! # Reading the original row after the shorter stack assignments are identified -/

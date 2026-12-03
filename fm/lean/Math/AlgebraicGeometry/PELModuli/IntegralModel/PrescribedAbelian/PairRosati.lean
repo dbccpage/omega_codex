@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairPolarizedComparison
-import algebraic_geometry.pel_moduli.integral_model.FppfConditions
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairPolarizedComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.FppfConditions
 
 /-! # Pair Rosati -/
 

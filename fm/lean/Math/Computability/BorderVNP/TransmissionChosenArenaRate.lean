@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionChosenArena
-import computability.border_vnp.TransmissionStartupRate
-import computability.border_vnp.TeamProcessorLiteralScale
+import Computability.BorderVNP.TransmissionChosenArena
+import Computability.BorderVNP.TransmissionStartupRate
+import Computability.BorderVNP.TeamProcessorLiteralScale
 
 /-! # A uniform physical startup allocation for the selected stretch reader -/
 

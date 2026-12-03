@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.OperatorAmplification
+import Analysis.Commutator.OperatorAmplification
 
 namespace OAI
 

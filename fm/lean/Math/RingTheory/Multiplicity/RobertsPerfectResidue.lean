@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RobertsNormalization
+import RingTheory.Multiplicity.RobertsNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PEL
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FinePELPolarization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PEL
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FinePELPolarization
 
 /-! # Fine Target -/
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.TateFrame
-import representation_theory.theta.geometric.cleared.LocalRelativePosition
+import RepresentationTheory.Theta.Geometric.Reference.TateFrame
+import RepresentationTheory.Theta.Geometric.Cleared.LocalRelativePosition
 
 /-! # PEL Frame Lattices -/
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.CechDimensionComparison
-import representation_theory.theta.geometric.CechFieldBaseChange
-import algebraic_geometry.quotients.finite_descent.AffineCoverModel
+import RepresentationTheory.Theta.Geometric.CechDimensionComparison
+import RepresentationTheory.Theta.Geometric.CechFieldBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCoverModel
 
 /-! # Constant Fiber Dimension -/
 

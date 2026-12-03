@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ParameterBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ParameterBaseChange
 
 /-! # Parameter Functoriality -/
 

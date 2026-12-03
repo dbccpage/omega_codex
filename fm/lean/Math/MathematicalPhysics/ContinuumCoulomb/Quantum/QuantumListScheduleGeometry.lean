@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumListScheduleOrder
-import mathematical_physics.continuum_coulomb.quantum.QuantumPathRelabelingProperties
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListScheduleOrder
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPathRelabelingProperties
 
 namespace OAI
 

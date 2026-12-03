@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CentralDefectSelfAdjoint
-import analysis.kadison_kastler.SelfAdjointApproximation
+import Analysis.KadisonKastler.CentralDefectSelfAdjoint
+import Analysis.KadisonKastler.SelfAdjointApproximation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchSpecialization
-import computability.border_vnp.BranchSpecializationHeight
+import Computability.BorderVNP.BranchSpecialization
+import Computability.BorderVNP.BranchSpecializationHeight
 
 /-!
 # Specializing bounded-degree equations at a prime of controlled size

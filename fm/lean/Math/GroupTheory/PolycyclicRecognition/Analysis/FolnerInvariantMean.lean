@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ApproximateInvariantMean
-import group_theory.thompson.FiniteAverage
+import GroupTheory.PolycyclicRecognition.Analysis.ApproximateInvariantMean
+import GroupTheory.Thompson.FiniteAverage
 
 namespace OAI
 

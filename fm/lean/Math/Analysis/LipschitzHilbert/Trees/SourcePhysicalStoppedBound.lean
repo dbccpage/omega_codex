@@ -1,10 +1,10 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalFullResidual
-import analysis.lipschitz_hilbert.trees.SourcePhysicalUnaryEndpoint
-import analysis.lipschitz_hilbert.trees.SourceShiftedReferenceVariation
-import analysis.lipschitz_hilbert.trees.SourceStoppedMassPower
-import analysis.lipschitz_hilbert.trees.SourceMarkedResidual
-import analysis.lipschitz_hilbert.packets.SourcePacketStoppedBound
-import analysis.lipschitz_hilbert.phase.SourcePredictableDecay
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalFullResidual
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalUnaryEndpoint
+import Analysis.LipschitzHilbert.Trees.SourceShiftedReferenceVariation
+import Analysis.LipschitzHilbert.Trees.SourceStoppedMassPower
+import Analysis.LipschitzHilbert.Trees.SourceMarkedResidual
+import Analysis.LipschitzHilbert.Packets.SourcePacketStoppedBound
+import Analysis.LipschitzHilbert.Phase.SourcePredictableDecay
 
 namespace OAI
 

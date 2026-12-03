@@ -1,4 +1,4 @@
-import analysis.free_entropy.GaussianDeBruijn
+import Analysis.FreeEntropy.GaussianDeBruijn
 
 namespace OAI
 

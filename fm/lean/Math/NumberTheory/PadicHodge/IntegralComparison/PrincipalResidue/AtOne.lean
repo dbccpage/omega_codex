@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidueNormalization
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidueNormalization
 
 /-! # At One -/
 

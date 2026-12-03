@@ -1,4 +1,4 @@
-import probability.free_ising.brownian.IntegralTransport
+import Probability.FreeIsing.Brownian.IntegralTransport
 
 namespace OAI
 

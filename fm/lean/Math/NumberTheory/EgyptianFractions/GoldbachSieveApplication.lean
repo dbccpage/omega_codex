@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.GoldbachSieveRemainder
-import number_theory.egyptian_fractions.PrimePairSieveModel
+import NumberTheory.EgyptianFractions.GoldbachSieveRemainder
+import NumberTheory.EgyptianFractions.PrimePairSieveModel
 
 namespace OAI
 /-!

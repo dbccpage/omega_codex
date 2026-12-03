@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideObservationCore
+import Hierarchy.TaggedWideObservationCore
 
 namespace OAI
 /-! # Closing the native verifier over one untyped binary workspace -/

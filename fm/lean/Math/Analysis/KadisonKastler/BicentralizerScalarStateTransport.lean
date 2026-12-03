@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BicentralizerStateMembership
-import analysis.kadison_kastler.SpatialBicentralizer
+import Analysis.KadisonKastler.BicentralizerStateMembership
+import Analysis.KadisonKastler.SpatialBicentralizer
 
 namespace OAI
 

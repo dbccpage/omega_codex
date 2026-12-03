@@ -1,9 +1,9 @@
-import hierarchy.DescentColonies
-import hierarchy.DescentSeedCableWords
-import hierarchy.DescentSeedHeaderCharge
-import hierarchy.DescentSeedIncidenceLoad
-import hierarchy.DescentSeedRawBallot
-import hierarchy.DescentSeedRootJoinWords
+import Hierarchy.DescentColonies
+import Hierarchy.DescentSeedCableWords
+import Hierarchy.DescentSeedHeaderCharge
+import Hierarchy.DescentSeedIncidenceLoad
+import Hierarchy.DescentSeedRawBallot
+import Hierarchy.DescentSeedRootJoinWords
 
 namespace OAI
 /-! # One copy of the seed graph and short packed census fields for all stacked copies -/

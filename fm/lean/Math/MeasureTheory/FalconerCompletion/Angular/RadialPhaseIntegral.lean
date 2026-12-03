@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.fourier.SchwartzIteratedDerivIntegrable2
+import MeasureTheory.FalconerCompletion.Fourier.SchwartzIteratedDerivIntegrable2
 
 namespace OAI
 

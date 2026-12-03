@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.HarmonicVolumeDeterminant
+import GroupTheory.PolycyclicRecognition.Analysis.HarmonicVolumeDeterminant
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 namespace OAI

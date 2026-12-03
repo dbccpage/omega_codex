@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.NormalizedRadialError
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
-import geometry.rcd.coordinates.DyadicRadialFits
+import Geometry.RCD.Coordinates.NormalizedRadialError
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Coordinates.DyadicRadialFits
 
 namespace OAI
 

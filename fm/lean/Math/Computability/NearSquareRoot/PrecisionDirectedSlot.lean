@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionSlotSchedule
-import computability.near_square_root.SynchronizedBoxPlanProgram
+import Computability.NearSquareRoot.PrecisionSlotSchedule
+import Computability.NearSquareRoot.SynchronizedBoxPlanProgram
 
 /-! # Phase queries from the generated forward or inverse block schedule -/
 

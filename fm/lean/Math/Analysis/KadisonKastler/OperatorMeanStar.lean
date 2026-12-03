@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.OperatorCoefficientMean
-import analysis.kadison_kastler.ScalarMeanStar
+import Analysis.KadisonKastler.OperatorCoefficientMean
+import Analysis.KadisonKastler.ScalarMeanStar
 
 namespace OAI
 

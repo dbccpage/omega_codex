@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.BaseExt
+import Algebra.AuslanderReiten.Ext.BaseExt
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 
 namespace OAI

@@ -1,5 +1,5 @@
-import hierarchy.DescentDepotResidentRoom
-import hierarchy.DescentPrivateGatherPhase
+import Hierarchy.DescentDepotResidentRoom
+import Hierarchy.DescentPrivateGatherPhase
 
 namespace OAI
 /-! # Exact ordinary date on arbitrary input values at the full mounted layout -/

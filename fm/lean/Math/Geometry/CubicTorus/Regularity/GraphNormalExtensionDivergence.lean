@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.GraphInverseMetric
+import Geometry.CubicTorus.Estimates.GraphInverseMetric
 
 namespace OAI
 

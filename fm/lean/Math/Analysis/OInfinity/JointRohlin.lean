@@ -1,4 +1,4 @@
-import analysis.o_infinity.RohlinPolar
+import Analysis.OInfinity.RohlinPolar
 
 namespace OAI
 

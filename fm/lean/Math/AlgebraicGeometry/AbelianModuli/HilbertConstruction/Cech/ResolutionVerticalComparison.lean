@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.InjectiveVerticalEdge
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.AcyclicIntersectionColumns
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.VerticalComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.InjectiveVerticalEdge
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.AcyclicIntersectionColumns
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.VerticalComparison
 
 /-! # Resolution Vertical Comparison -/
 

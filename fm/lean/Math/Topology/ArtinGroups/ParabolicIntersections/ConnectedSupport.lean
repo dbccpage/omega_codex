@@ -1,8 +1,8 @@
-import topology.artin_groups.complexes.BlockClosed
-import topology.artin_groups.complexes.HomDetector
-import topology.artin_groups.complexes.DiagonalVertex
-import topology.artin_groups.complexes.ColorBoundary
-import topology.artin_groups.harmonic.FusionOrbitModel
+import Topology.ArtinGroups.Complexes.BlockClosed
+import Topology.ArtinGroups.Complexes.HomDetector
+import Topology.ArtinGroups.Complexes.DiagonalVertex
+import Topology.ArtinGroups.Complexes.ColorBoundary
+import Topology.ArtinGroups.Harmonic.FusionOrbitModel
 
 namespace OAI
 

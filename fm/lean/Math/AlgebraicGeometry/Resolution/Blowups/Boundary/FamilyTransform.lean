@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.ControlledGeneratorFamily
-import algebraic_geometry.resolution.blowups.boundary.CountReduction
-import algebraic_geometry.resolution.blowups.smooth.BoundaryAuxiliaryOrder
+import AlgebraicGeometry.Resolution.Blowups.ControlledGeneratorFamily
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CountReduction
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BoundaryAuxiliaryOrder
 
 /-! # Family Transform -/
 

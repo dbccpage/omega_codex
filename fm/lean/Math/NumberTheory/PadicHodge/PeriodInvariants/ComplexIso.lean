@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.AdicCompletionContraction
+import NumberTheory.PadicHodge.PeriodInvariants.AdicCompletionContraction
 
 /-! # Complex Iso -/
 

@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.EntropyPrice
+import Computability.MultitapeWeakETH.EntropyPrice
 
 /-! # Charging pin entropy to a point outside the placed network -/
 

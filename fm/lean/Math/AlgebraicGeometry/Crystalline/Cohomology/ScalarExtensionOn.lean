@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.ScalarExtensionBase
-import algebraic_geometry.crystalline.cohomology.IntrinsicScalarExtensionExact
-import algebraic_geometry.crystalline.cohomology.TwistedHomology
-import algebraic_geometry.crystalline.cohomology.module.TwistedConjugation
+import AlgebraicGeometry.Crystalline.Cohomology.ScalarExtensionBase
+import AlgebraicGeometry.Crystalline.Cohomology.IntrinsicScalarExtensionExact
+import AlgebraicGeometry.Crystalline.Cohomology.TwistedHomology
+import AlgebraicGeometry.Crystalline.Cohomology.Module.TwistedConjugation
 
 /-! # Scalar Extension On -/
 

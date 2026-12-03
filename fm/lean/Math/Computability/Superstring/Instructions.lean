@@ -1,4 +1,4 @@
-import computability.superstring.Schedule
+import Computability.Superstring.Schedule
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ProjectedHistogramError
+import NumberTheory.JointDickman.Probability.ProjectedHistogramError
 
 namespace OAI
 

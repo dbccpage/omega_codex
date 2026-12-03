@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SphereChartInversePairs
+import Analysis.CircleDomains.Topology.SphereChartInversePairs
 
 namespace OAI
 

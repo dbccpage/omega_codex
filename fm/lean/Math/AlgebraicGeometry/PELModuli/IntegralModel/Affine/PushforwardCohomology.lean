@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.QuasicoherentPushforward
-import algebraic_geometry.pel_moduli.integral_model.CohomologyExactFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
+import AlgebraicGeometry.PELModuli.IntegralModel.QuasicoherentPushforward
+import AlgebraicGeometry.PELModuli.IntegralModel.CohomologyExactFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Pushforward Cohomology -/

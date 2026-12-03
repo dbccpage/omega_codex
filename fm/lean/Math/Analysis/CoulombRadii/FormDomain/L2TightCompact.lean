@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.WeakHilbertCompact
-import analysis.coulomb_radii.form_domain.L1L2Fourier
+import Analysis.CoulombRadii.FormDomain.WeakHilbertCompact
+import Analysis.CoulombRadii.FormDomain.L1L2Fourier
 
 namespace OAI
 

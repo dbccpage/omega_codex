@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.WordBaseBias
-import probability.sk_gap.terminal.ConsDiag
-import probability.sk_gap.matrix.InverseSeries
+import Probability.SKGap.Matrix.WordBaseBias
+import Probability.SKGap.Terminal.ConsDiag
+import Probability.SKGap.Matrix.InverseSeries
 
 namespace OAI
 

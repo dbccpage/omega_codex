@@ -1,5 +1,5 @@
-import probability.sle.gauge.CanonicalGaugeTails
-import probability.sle.geometry.FinitePastTrivialBound
+import Probability.SLE.Gauge.CanonicalGaugeTails
+import Probability.SLE.Geometry.FinitePastTrivialBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelNative
-import computability.border_vnp.CubeGroupWeightSemantic
-import computability.border_vnp.CubeGroupWeightFrame
+import Computability.BorderVNP.CubeLabelNative
+import Computability.BorderVNP.CubeGroupWeightSemantic
+import Computability.BorderVNP.CubeGroupWeightFrame
 
 /-! # Physical group-weight inputs returned by the native cube directory
 

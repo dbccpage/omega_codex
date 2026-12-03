@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.VanishingFirst
-import representation_theory.foulkes_howe.SecondTransfer
+import RepresentationTheory.FoulkesHowe.VanishingFirst
+import RepresentationTheory.FoulkesHowe.SecondTransfer
 
 namespace OAI
 

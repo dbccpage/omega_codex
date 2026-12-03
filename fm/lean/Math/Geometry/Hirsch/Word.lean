@@ -1,4 +1,4 @@
-import geometry.hirsch.Forest
+import Geometry.Hirsch.Forest
 
 noncomputable section
 

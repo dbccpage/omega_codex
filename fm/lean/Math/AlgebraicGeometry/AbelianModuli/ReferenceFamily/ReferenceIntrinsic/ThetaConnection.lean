@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.TorusCurvature
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.ChernSmooth
-import analysis.differential_forms.manifold.LocalPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.TorusCurvature
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.ChernSmooth
+import Analysis.DifferentialForms.Manifold.LocalPullback
 
 /-! # Theta Connection -/
 

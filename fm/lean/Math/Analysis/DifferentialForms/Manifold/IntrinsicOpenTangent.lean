@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Open
-import analysis.differential_forms.manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.Open
+import Analysis.DifferentialForms.Manifold.PullbackLaws
 
 /-! # Intrinsic Open Tangent -/
 

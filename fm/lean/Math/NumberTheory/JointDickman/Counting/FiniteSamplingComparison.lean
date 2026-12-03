@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SampledColumnTail
+import NumberTheory.JointDickman.Amplification.SampledColumnTail
 
 namespace OAI
 

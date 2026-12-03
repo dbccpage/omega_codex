@@ -1,4 +1,4 @@
-import analysis.operator_algebra.CyclicStateNorm
+import Analysis.OperatorAlgebra.CyclicStateNorm
 
 namespace OAI
 

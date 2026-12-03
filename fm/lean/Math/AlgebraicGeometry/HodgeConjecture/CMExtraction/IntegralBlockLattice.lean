@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralCoordinates
 import Mathlib.LinearAlgebra.Pi
 
 /-! # Integral Block Lattice -/

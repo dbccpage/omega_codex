@@ -1,8 +1,8 @@
-import analysis.hyperbolic_cones.ConeRoots
-import analysis.hyperbolic_cones.ResidualOrder
-import analysis.hyperbolic_cones.ResidualBound
-import analysis.hyperbolic_cones.ShiftValue
-import analysis.hyperbolic_cones.PositivePath
+import Analysis.HyperbolicCones.ConeRoots
+import Analysis.HyperbolicCones.ResidualOrder
+import Analysis.HyperbolicCones.ResidualBound
+import Analysis.HyperbolicCones.ShiftValue
+import Analysis.HyperbolicCones.PositivePath
 
 namespace OAI
 

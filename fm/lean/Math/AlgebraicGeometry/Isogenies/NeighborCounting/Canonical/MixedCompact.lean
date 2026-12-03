@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.FrobeniusKernelComparison
-import algebraic_geometry.isogenies.neighbor_counting.CompositeCompactPowers
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.XYActiveKernel
-import algebraic_geometry.isogenies.neighbor_counting.canonical.OneStepKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.FrobeniusKernelComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompositeCompactPowers
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.XYActiveKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.OneStepKernel
 
 /-! # Mixed Compact -/
 

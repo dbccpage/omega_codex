@@ -1,5 +1,5 @@
-import probability.sat_computability.WeightedExpressions
-import probability.sat_computability.SATModel
+import Probability.SATComputability.WeightedExpressions
+import Probability.SATComputability.SATModel
 
 namespace OAI
 

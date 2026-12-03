@@ -2,11 +2,11 @@ import Mathlib.Data.Rat.Cast.Order
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.configurations.K4Soundness
-import computability.bin_packing.configurations.ReductionCompleteness
-import computability.bin_packing.machines.GraphPackingOutput
-import computability.bin_packing.pcp.PCPSourceHardness
-import computability.bin_packing.packing.LiteralSlotGap
+import Computability.BinPacking.Configurations.K4Soundness
+import Computability.BinPacking.Configurations.ReductionCompleteness
+import Computability.BinPacking.Machines.GraphPackingOutput
+import Computability.BinPacking.PCP.PCPSourceHardness
+import Computability.BinPacking.Packing.LiteralSlotGap
 
 namespace OAI
 

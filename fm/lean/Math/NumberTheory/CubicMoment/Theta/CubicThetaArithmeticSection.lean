@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticRemainder
-import number_theory.cubic_moment.theta.CubicThetaSpatialContinuity
-import number_theory.cubic_moment.theta.CubicThetaIncomingSmooth
-import number_theory.cubic_moment.theta.CubicThetaAutomorphicSections
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticRemainder
+import NumberTheory.CubicMoment.Theta.CubicThetaSpatialContinuity
+import NumberTheory.CubicMoment.Theta.CubicThetaIncomingSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaAutomorphicSections
 
 namespace OAI
 

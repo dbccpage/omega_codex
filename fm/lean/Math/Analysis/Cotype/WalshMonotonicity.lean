@@ -1,4 +1,4 @@
-import analysis.cotype.WalshCoordinates
+import Analysis.Cotype.WalshCoordinates
 
 namespace OAI
 

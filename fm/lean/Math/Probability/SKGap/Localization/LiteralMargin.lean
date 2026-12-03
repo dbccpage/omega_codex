@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.LiteralConstruction
-import probability.sk_gap.matrix.LiteralTrace
-import probability.sk_gap.matrix.StartedMatrixEvent
+import Probability.SKGap.Localization.LiteralConstruction
+import Probability.SKGap.Matrix.LiteralTrace
+import Probability.SKGap.Matrix.StartedMatrixEvent
 
 namespace OAI
 

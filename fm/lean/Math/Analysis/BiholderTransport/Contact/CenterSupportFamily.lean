@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.contact.ActualEnvelopeJets
-import analysis.biholder_transport.regularity.ActualCenterRay
-import analysis.biholder_transport.geodesics.MinimizingCoordinateLimit
+import Analysis.BiholderTransport.Contact.ActualEnvelopeJets
+import Analysis.BiholderTransport.Regularity.ActualCenterRay
+import Analysis.BiholderTransport.Geodesics.MinimizingCoordinateLimit
 
 namespace OAI
 

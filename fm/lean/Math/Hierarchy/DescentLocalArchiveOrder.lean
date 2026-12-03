@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalNodeCapacity
-import hierarchy.DescentNodeLocalEnumeration
-import hierarchy.DescentIssuedChronology
-import hierarchy.DescentResetLocalNodes
-import hierarchy.DescentOrdinaryLocalBirth
+import Hierarchy.DescentOriginalNodeCapacity
+import Hierarchy.DescentNodeLocalEnumeration
+import Hierarchy.DescentIssuedChronology
+import Hierarchy.DescentResetLocalNodes
+import Hierarchy.DescentOrdinaryLocalBirth
 
 namespace OAI
 /-! # The local scalar directory on the selected branch -/

@@ -1,8 +1,8 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineMultiplicationBound
-import arithmetic_geometry.ordinary_locus.openness.AffineChartPullback
-import arithmetic_geometry.ordinary_locus.openness.ChartAlgebras
-import arithmetic_geometry.ordinary_locus.openness.TorsionGenericCount
-import arithmetic_geometry.ordinary_locus.openness.FieldReduction
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineMultiplicationBound
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineChartPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.ChartAlgebras
+import ArithmeticGeometry.OrdinaryLocus.Openness.TorsionGenericCount
+import ArithmeticGeometry.OrdinaryLocus.Openness.FieldReduction
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! # Degree Reduction -/

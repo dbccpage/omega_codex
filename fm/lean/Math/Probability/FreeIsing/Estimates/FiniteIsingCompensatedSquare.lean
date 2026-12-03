@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ArrayCompensator
-import probability.free_ising.stochastic.FiniteIsingFilteringIntegral
+import Probability.FreeIsing.Brownian.ArrayCompensator
+import Probability.FreeIsing.Stochastic.FiniteIsingFilteringIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.GraphCommutants
+import RepresentationTheory.VertexAlgebra.GraphCommutants
 
 namespace OAI
 

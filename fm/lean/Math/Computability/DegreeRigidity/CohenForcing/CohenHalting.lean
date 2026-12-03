@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenCompleteness
+import Computability.DegreeRigidity.CohenForcing.CohenCompleteness
 
 namespace OAI
 

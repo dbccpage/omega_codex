@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightTree
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportCode
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightTree
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportCode
 
 namespace OAI
 

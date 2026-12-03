@@ -1,5 +1,5 @@
-import computability.border_vnp.CellAddressEvaluator
-import computability.border_vnp.CellPrefixGenerator
+import Computability.BorderVNP.CellAddressEvaluator
+import Computability.BorderVNP.CellPrefixGenerator
 
 /-! # Fixed address and control depths for private sparse generators -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPositiveIntegral
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPositiveIntegral
 
 namespace OAI
 

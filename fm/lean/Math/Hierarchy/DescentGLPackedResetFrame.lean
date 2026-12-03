@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPackedReset
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentGLPackedReset
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Incoming and outgoing memory frames of the measured change of basis -/

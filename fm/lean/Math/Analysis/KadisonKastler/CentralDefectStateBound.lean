@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.AsymptoticCentralizer
-import analysis.factor_generation.LocalizedStates
+import Analysis.KadisonKastler.AsymptoticCentralizer
+import Analysis.FactorGeneration.LocalizedStates
 
 namespace OAI
 

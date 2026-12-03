@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ReturningCornerArc
-import geometry.surface_immersion.whitney.AdvancingCornerArc
+import Geometry.SurfaceImmersion.Whitney.ReturningCornerArc
+import Geometry.SurfaceImmersion.Whitney.AdvancingCornerArc
 
 namespace OAI
 

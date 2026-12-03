@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkSelectedOccurrence
+import Computability.VPVNP.PairShrinkSelectedOccurrence
 
 /-! # Numerical owner of a selected shrinking output row -/
 

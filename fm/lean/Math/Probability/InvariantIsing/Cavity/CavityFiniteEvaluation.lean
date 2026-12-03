@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityValueIdentity
-import probability.invariant_ising.cavity.CavityFiniteNormalizer
-import probability.invariant_ising.cavity.CavityScalarRoot
+import Probability.InvariantIsing.Cavity.CavityValueIdentity
+import Probability.InvariantIsing.Cavity.CavityFiniteNormalizer
+import Probability.InvariantIsing.Cavity.CavityScalarRoot
 
 namespace OAI
 

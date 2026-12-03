@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.CanonicalChildSupport
-import number_theory.dirichlet_l.descent.FirstLabelCellStep
+import NumberTheory.DirichletL.Descent.CanonicalChildSupport
+import NumberTheory.DirichletL.Descent.FirstLabelCellStep
 
 namespace OAI
 

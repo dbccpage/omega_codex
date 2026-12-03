@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeEndpointCosets
-import linear_algebra.finite_fourier.PrimeQueryProduct
+import LinearAlgebra.FiniteFourier.PrimeEndpointCosets
+import LinearAlgebra.FiniteFourier.PrimeQueryProduct
 
 /-! # Auxiliary Fourier endpoints independent of the selected digit
 

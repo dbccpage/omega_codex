@@ -1,6 +1,6 @@
-import geometry.nikodym.ProjectiveLp
-import geometry.nikodym.CoordinateMeasure
-import geometry.nikodym.StripMass
+import Geometry.Nikodym.ProjectiveLp
+import Geometry.Nikodym.CoordinateMeasure
+import Geometry.Nikodym.StripMass
 
 open OAI.Analysis.Fourier.Wave
 

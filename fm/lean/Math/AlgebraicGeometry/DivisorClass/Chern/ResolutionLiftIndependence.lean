@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ConnectingExtDegreeTwo
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingExtDegreeTwo
 
 /-! # Resolution Lift Independence -/
 

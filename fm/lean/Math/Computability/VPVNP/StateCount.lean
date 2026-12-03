@@ -1,4 +1,4 @@
-import computability.vpvnp.ShiftedFactorization
+import Computability.VPVNP.ShiftedFactorization
 import Lemmata.FockCircuits.PartitionAnalysis
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Finset.Fin

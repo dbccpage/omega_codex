@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallReduction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Coefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallReduction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Coefficient
 
 /-! # Coefficient Reduction -/
 

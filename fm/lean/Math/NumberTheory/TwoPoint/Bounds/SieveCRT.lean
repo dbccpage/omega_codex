@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SieveModel
-import number_theory.two_point.bounds.ResidueBox
+import NumberTheory.TwoPoint.Bounds.SieveModel
+import NumberTheory.TwoPoint.Bounds.ResidueBox
 
 namespace OAI
 

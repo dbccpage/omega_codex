@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialInverse
-import number_theory.cubic_moment.estimates.GammaQuotientGrowth
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialInverse
+import NumberTheory.CubicMoment.Estimates.GammaQuotientGrowth
 
 namespace OAI
 

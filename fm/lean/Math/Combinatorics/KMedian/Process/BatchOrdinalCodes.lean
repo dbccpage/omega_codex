@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.BatchActionList
-import combinatorics.k_median.binary.BinaryAutoFiniteLists
+import Combinatorics.KMedian.Process.BatchActionList
+import Combinatorics.KMedian.Binary.BinaryAutoFiniteLists
 
 namespace OAI
 

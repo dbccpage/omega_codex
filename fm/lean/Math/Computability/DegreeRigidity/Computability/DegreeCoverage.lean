@@ -1,6 +1,6 @@
-import computability.degree_rigidity.computability.BinaryCut
-import computability.degree_rigidity.computability.BinaryRecovery
-import computability.degree_rigidity.representation.Assembly
+import Computability.DegreeRigidity.Computability.BinaryCut
+import Computability.DegreeRigidity.Computability.BinaryRecovery
+import Computability.DegreeRigidity.Representation.Assembly
 
 namespace OAI
 

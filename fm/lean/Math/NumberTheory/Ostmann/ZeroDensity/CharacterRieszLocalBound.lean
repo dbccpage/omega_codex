@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.CharacterRieszBoundary
-import number_theory.ostmann.zero_density.CharacterRieszZeroSelection
-import number_theory.ostmann.zero_density.CharacterRieszResidueBound
+import NumberTheory.Ostmann.ZeroDensity.CharacterRieszBoundary
+import NumberTheory.Ostmann.ZeroDensity.CharacterRieszZeroSelection
+import NumberTheory.Ostmann.ZeroDensity.CharacterRieszResidueBound
 
 namespace OAI
 

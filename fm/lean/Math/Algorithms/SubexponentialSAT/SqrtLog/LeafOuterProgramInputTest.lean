@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramInput
-import algorithms.subexponential_sat.ExecSparsifyObserved
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramInput
+import Algorithms.SubexponentialSAT.ExecSparsifyObserved
 
 namespace OAI.Algorithms
 

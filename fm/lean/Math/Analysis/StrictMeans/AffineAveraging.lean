@@ -1,4 +1,4 @@
-import analysis.strict_means.HorizontalAveraging
+import Analysis.StrictMeans.HorizontalAveraging
 
 namespace OAI
 

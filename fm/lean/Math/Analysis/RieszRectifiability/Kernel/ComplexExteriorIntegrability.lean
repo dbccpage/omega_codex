@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ComplexHeightPairing
-import analysis.riesz_rectifiability.kernel.KernelTestSupport
+import Analysis.RieszRectifiability.Kernel.ComplexHeightPairing
+import Analysis.RieszRectifiability.Kernel.KernelTestSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.GeometricKernelIdentity
-import number_theory.joint_dickman.probability.SampledLogKernelBound
+import NumberTheory.JointDickman.Probability.GeometricKernelIdentity
+import NumberTheory.JointDickman.Probability.SampledLogKernelBound
 
 namespace OAI
 

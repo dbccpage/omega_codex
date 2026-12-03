@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.IntrinsicSphere
+import Probability.BenjaminiSchramm.IntrinsicSphere
 
 namespace OAI
 

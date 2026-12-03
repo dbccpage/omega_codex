@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.probability.PencilFactor
-import combinatorics.ramsey_five.probability.QB
-import combinatorics.ramsey_five.decoding.Threshold
+import Combinatorics.RamseyFive.Probability.PencilFactor
+import Combinatorics.RamseyFive.Probability.QB
+import Combinatorics.RamseyFive.Decoding.Threshold
 
 namespace OAI
 

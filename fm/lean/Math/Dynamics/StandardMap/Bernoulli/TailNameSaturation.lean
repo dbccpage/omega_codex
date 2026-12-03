@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.bernoulli.ErgodicAverages
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Bernoulli.ErgodicAverages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.ImmersionOverlapLifts
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.ImmersionOverlapLifts
 
 /-! # Factorization Criterion -/
 

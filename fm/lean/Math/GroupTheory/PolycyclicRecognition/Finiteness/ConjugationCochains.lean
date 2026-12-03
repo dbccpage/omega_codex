@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.InducedTranslation
-import group_theory.polycyclic_recognition.finiteness.RepCochainMaps
+import GroupTheory.PolycyclicRecognition.Algebra.InducedTranslation
+import GroupTheory.PolycyclicRecognition.Finiteness.RepCochainMaps
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.FrobeniusCoherence
-import number_theory.padic_hodge.integral_comparison.module.CoherentHomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.FrobeniusCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Module.CoherentHomology
 
 /-! # Frobenius Homology -/
 

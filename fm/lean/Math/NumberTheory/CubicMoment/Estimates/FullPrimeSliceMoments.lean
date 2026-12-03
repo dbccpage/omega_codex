@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullPrimeSlice
-import number_theory.cubic_moment.estimates.DilatedNoncubeSieve
-import number_theory.cubic_moment.estimates.LogarithmicPrimeWeights
+import NumberTheory.CubicMoment.Estimates.FullPrimeSlice
+import NumberTheory.CubicMoment.Estimates.DilatedNoncubeSieve
+import NumberTheory.CubicMoment.Estimates.LogarithmicPrimeWeights
 
 namespace OAI
 

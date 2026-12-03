@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.PointFin
-import analysis.hard_sphere.geometry.SubsetPointLinear
+import Analysis.HardSphere.Geometry.PointFin
+import Analysis.HardSphere.Geometry.SubsetPointLinear
 
 namespace OAI
 

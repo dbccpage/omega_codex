@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.CompactSupportColimit
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
 import Mathlib.CategoryTheory.Category.Preorder
 
 /-! # Compact Support Inside Maps -/

@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityBaseRestrictedLaw
-import probability.invariant_ising.magnetic.RestrictedLogMap
-import probability.invariant_ising.cavity.CavityCutoffMap
-import probability.invariant_ising.cavity.CavitySpinSplit
+import Probability.InvariantIsing.Cavity.CavityBaseRestrictedLaw
+import Probability.InvariantIsing.Magnetic.RestrictedLogMap
+import Probability.InvariantIsing.Cavity.CavityCutoffMap
+import Probability.InvariantIsing.Cavity.CavitySpinSplit
 
 namespace OAI
 

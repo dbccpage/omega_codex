@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.BrutalMappedExtension
-import algebraic_geometry.comparison.betti.algebraic.InverseExtension
-import algebraic_geometry.comparison.betti.algebraic.OpenNatComplex
-import algebraic_geometry.comparison.betti.algebraic.FiltrationExtension
+import AlgebraicGeometry.Comparison.Betti.BrutalMappedExtension
+import AlgebraicGeometry.Comparison.Betti.Algebraic.InverseExtension
+import AlgebraicGeometry.Comparison.Betti.Algebraic.OpenNatComplex
+import AlgebraicGeometry.Comparison.Betti.Algebraic.FiltrationExtension
 
 /-! # Truncated Pullback -/
 

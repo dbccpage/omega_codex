@@ -1,4 +1,4 @@
-import geometry.hirsch.Blocking
+import Geometry.Hirsch.Blocking
 
 noncomputable section
 

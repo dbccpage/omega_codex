@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.ExceptionalResidues
+import NumberTheory.Jacobsthal.Sieve.ExceptionalResidues
 
 namespace OAI
 

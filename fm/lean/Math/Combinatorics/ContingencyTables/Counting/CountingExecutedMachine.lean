@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingPositiveWordBound
-import combinatorics.contingency_tables.counting.CountingBranchMachine
-import combinatorics.contingency_tables.counting.CountingMachineTime
+import Combinatorics.ContingencyTables.Counting.CountingPositiveWordBound
+import Combinatorics.ContingencyTables.Counting.CountingBranchMachine
+import Combinatorics.ContingencyTables.Counting.CountingMachineTime
 
 namespace OAI
 

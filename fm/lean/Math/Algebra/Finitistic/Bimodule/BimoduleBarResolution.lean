@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BoundedBimoduleDerived
-import algebra.finitistic.bimodule.BimoduleLeftNaturality
-import algebra.finitistic.bar.IntegerDerivedMultibar
+import Algebra.Finitistic.Bimodule.BoundedBimoduleDerived
+import Algebra.Finitistic.Bimodule.BimoduleLeftNaturality
+import Algebra.Finitistic.Bar.IntegerDerivedMultibar
 
 namespace OAI
 noncomputable section

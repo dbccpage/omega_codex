@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasicOpenRestrictionLocalization
-import algebraic_geometry.abelian_moduli.hilbert_construction.sheaf.SectionLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasicOpenRestrictionLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Sheaf.SectionLocalization
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 import Mathlib.AlgebraicGeometry.Morphisms.Separated

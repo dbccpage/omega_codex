@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.LocalNormedFormEquivalence
+import Analysis.DifferentialForms.Manifold.LocalNormedFormEquivalence
 
 /-! # Manifold Restriction -/
 

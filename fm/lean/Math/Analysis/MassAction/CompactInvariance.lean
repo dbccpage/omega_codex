@@ -1,6 +1,6 @@
-import analysis.mass_action.CompactBounds
-import analysis.mass_action.MassActionRegularity
-import analysis.mass_action.CompactContinuation
+import Analysis.MassAction.CompactBounds
+import Analysis.MassAction.MassActionRegularity
+import Analysis.MassAction.CompactContinuation
 
 namespace OAI
 

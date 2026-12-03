@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.WeightedTranslationRealBCHCoordinates
+import Combinatorics.Progressions.Nilpotent.WeightedTranslationRealBCHCoordinates
 
 namespace OAI
 

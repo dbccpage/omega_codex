@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternLogTwoPrimeObservable
-import number_theory.ostmann.arithmetic.MovingLogPrimeAverage
-import number_theory.ostmann.arithmetic.MovingPairedLogSlots
-import number_theory.ostmann.arithmetic.MovingPatternBulkBudgets
+import NumberTheory.Ostmann.Arithmetic.MovingPatternLogTwoPrimeObservable
+import NumberTheory.Ostmann.Arithmetic.MovingLogPrimeAverage
+import NumberTheory.Ostmann.Arithmetic.MovingPairedLogSlots
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkBudgets
 
 namespace OAI
 

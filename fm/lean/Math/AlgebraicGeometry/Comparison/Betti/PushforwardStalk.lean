@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.open.Image
+import AlgebraicGeometry.Comparison.Betti.Open.Image
 
 /-! # Pushforward Stalk -/
 

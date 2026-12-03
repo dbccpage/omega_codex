@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.HomogeneousLaurent
+import AlgebraicGeometry.Comparison.Betti.HomogeneousLaurent
 
 /-! # Cone Coordinates -/
 

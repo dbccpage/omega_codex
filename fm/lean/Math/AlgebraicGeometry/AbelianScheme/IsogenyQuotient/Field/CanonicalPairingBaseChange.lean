@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.WeilCharacterValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionReferencePoint
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeFlip
-import algebraic_geometry.picard.poincare_bundle.field.WeilBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.MultiplicativeUnitBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.WeilCharacterValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionReferencePoint
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeFlip
+import AlgebraicGeometry.Picard.PoincareBundle.Field.WeilBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.MultiplicativeUnitBaseChange
 
 /-! # Canonical Pairing Base Change -/
 

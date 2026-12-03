@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.CartierModule
-import algebraic_geometry.seshadri.cohomology.KernelVertices
-import algebraic_geometry.seshadri.geometry.FreeVertexClearing
+import AlgebraicGeometry.Seshadri.Sheaves.CartierModule
+import AlgebraicGeometry.Seshadri.Cohomology.KernelVertices
+import AlgebraicGeometry.Seshadri.Geometry.FreeVertexClearing
 
 namespace OAI
 

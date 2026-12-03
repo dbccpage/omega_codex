@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.FiniteMatrixLimit
-import analysis.pureness.completion.NonUnitalCStarCompletion
+import Analysis.Pureness.Cuntz.FiniteMatrixLimit
+import Analysis.Pureness.Completion.NonUnitalCStarCompletion
 
 namespace OAI
 noncomputable section

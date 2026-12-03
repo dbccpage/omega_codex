@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySchurEvaluation
+import Probability.InvariantIsing.Cavity.CavitySchurEvaluation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.estimates.RowShiftTopSymbol
-import combinatorics.progressions.estimates.ShiftedSmoothProductAmplitudeTransfer
-import combinatorics.progressions.estimates.ShiftedSmoothSelectedMarginal
-import combinatorics.progressions.geometry.FiniteSupportApproximation
+import Combinatorics.Progressions.Estimates.RowShiftTopSymbol
+import Combinatorics.Progressions.Estimates.ShiftedSmoothProductAmplitudeTransfer
+import Combinatorics.Progressions.Estimates.ShiftedSmoothSelectedMarginal
+import Combinatorics.Progressions.Geometry.FiniteSupportApproximation
 
 namespace OAI
 

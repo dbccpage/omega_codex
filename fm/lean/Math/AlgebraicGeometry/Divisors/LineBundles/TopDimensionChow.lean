@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.point.DimensionGeneric
-import algebraic_geometry.divisors.line_bundles.principal.PushforwardDimensionDrop
-import algebraic_geometry.divisors.line_bundles.open.ChowRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Point.DimensionGeneric
+import AlgebraicGeometry.Divisors.LineBundles.Principal.PushforwardDimensionDrop
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowRestriction
 
 /-! # Top Dimension Chow -/
 

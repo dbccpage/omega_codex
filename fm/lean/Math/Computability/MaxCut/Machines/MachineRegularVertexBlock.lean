@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.SelectorMachine
-import computability.max_cut.pcp.PreprocessingPaddingWords
+import Computability.MaxCut.Machines.SelectorMachine
+import Computability.MaxCut.PCP.PreprocessingPaddingWords
 
 namespace OAI
 

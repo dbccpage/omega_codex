@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNodeChildLoop
-import computability.vpvnp.CompressorShrinkSliceTable
+import Computability.VPVNP.PairNodeChildLoop
+import Computability.VPVNP.CompressorShrinkSliceTable
 
 /-!
 # Reading the width of a hidden shrinking field

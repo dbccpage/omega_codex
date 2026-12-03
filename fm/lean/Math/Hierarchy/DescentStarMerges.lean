@@ -1,4 +1,4 @@
-import hierarchy.DescentMatchedSlabs
+import Hierarchy.DescentMatchedSlabs
 
 namespace OAI
 /-! # Components of the native whole-item contraction in the two common layouts -/

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.triangular.TriangularComplete
+import Algebra.AuslanderReiten.Triangular.TriangularComplete
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplex
 
 namespace OAI

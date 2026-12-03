@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PinSplicing
+import MathematicalPhysics.Heisenberg.PinSplicing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalPeriods
-import algebraic_geometry.complex_multiplication.WeightOne
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalPeriods
+import AlgebraicGeometry.ComplexMultiplication.WeightOne
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

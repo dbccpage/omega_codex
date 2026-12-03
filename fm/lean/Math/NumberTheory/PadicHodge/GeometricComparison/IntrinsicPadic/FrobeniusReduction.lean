@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusPrincipalZero
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CrystallineRestrictionPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusPrincipalZero
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CrystallineRestrictionPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCoordinates
 
 /-! # Frobenius Reduction -/
 

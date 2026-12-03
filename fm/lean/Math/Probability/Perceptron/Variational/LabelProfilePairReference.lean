@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.QuantileReference
-import probability.perceptron.variational.CompactRestorationWitness
-import probability.perceptron.cascade.TwoVisitWeights
+import Probability.Perceptron.Variational.QuantileReference
+import Probability.Perceptron.Variational.CompactRestorationWitness
+import Probability.Perceptron.Cascade.TwoVisitWeights
 
 namespace OAI
 

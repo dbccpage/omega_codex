@@ -1,4 +1,4 @@
-import combinatorics.clique_free.Packing
+import Combinatorics.CliqueFree.Packing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.HomKunnethClass
+import Algebra.AuslanderReiten.HomComplex.HomKunnethClass
 
 namespace OAI
 

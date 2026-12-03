@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszParameters
+import NumberTheory.TwoPoint.Halasz.HalaszParameters
 
 namespace OAI
 

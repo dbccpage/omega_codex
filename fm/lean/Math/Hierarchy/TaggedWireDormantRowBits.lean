@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireChordRouter
+import Hierarchy.TaggedWireChordRouter
 
 namespace OAI
 /-! # The mixed-radix bit decoding depends only on paid chord endpoints -/

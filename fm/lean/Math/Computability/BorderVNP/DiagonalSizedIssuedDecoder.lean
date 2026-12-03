@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedOnDecoder
+import Computability.BorderVNP.DiagonalIssuedOnDecoder
 
 /-! # Fix the reader and private clock before instantiating its source charts -/
 

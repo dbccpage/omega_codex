@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.supported.SourceCohomology
-import algebraic_geometry.divisor_class.chern.supported.SectionQuasiIso
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SourceCohomology
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SectionQuasiIso
 
 /-! # Source Pullback -/
 

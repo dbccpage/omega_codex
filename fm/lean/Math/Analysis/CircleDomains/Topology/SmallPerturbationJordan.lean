@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.SmallPerturbationHomeomorph
+import Analysis.CircleDomains.Topology.SmallPerturbationHomeomorph
 import Mathlib.Analysis.Normed.MulAction
-import analysis.circle_domains.topology.PositiveJordanIsotopy
+import Analysis.CircleDomains.Topology.PositiveJordanIsotopy
 
 namespace OAI
 

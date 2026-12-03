@@ -1,4 +1,4 @@
-import probability.directional_walk.LateEndpoints
+import Probability.DirectionalWalk.LateEndpoints
 
 namespace OAI
 

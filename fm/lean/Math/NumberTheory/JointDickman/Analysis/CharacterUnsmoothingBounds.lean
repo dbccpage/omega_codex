@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterRieszDifference
-import number_theory.joint_dickman.analysis.CharacterRieszLogBound
+import NumberTheory.JointDickman.Analysis.CharacterRieszDifference
+import NumberTheory.JointDickman.Analysis.CharacterRieszLogBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.SequenceCover
+import NumberTheory.PadicHodge.IntegralComparison.Affine.SequenceCover
 import Mathlib.CategoryTheory.Functor.OfSequence
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.Etale

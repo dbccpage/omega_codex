@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialPairL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialPairL2
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

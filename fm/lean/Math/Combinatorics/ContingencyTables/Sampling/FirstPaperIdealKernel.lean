@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperProposal
-import combinatorics.contingency_tables.sampling.FirstPaperCompletionLaws
+import Combinatorics.ContingencyTables.Sampling.FirstPaperProposal
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCompletionLaws
 
 namespace OAI
 

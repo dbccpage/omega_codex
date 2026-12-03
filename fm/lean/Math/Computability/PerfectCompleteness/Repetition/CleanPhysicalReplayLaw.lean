@@ -1,5 +1,5 @@
-import computability.perfect_completeness.repetition.CleanPhysicalReplay
-import computability.perfect_completeness.sampling.FilledUniformSampler
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplay
+import Computability.PerfectCompleteness.Sampling.FilledUniformSampler
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrimeSumInputs
-import number_theory.ostmann.quadratic.KernelPrimeCutoffs
+import NumberTheory.Ostmann.ZeroDensity.PrimeSumInputs
+import NumberTheory.Ostmann.Quadratic.KernelPrimeCutoffs
 
 namespace OAI
 

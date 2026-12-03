@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.ConditionNested
+import Computability.VertexCover.Reduction.ConditionNested
 
 namespace OAI
 

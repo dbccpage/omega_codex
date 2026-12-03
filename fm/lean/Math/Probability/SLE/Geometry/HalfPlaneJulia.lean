@@ -1,4 +1,4 @@
-import probability.sle.geometry.HalfPlaneSchwarzPick
+import Probability.SLE.Geometry.HalfPlaneSchwarzPick
 
 namespace OAI
 

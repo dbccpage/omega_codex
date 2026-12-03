@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairFiveCaps
-import computability.vpvnp.LiveCompressedPairVertexAssembly
-import computability.vpvnp.LiveCompressedPairPreludeCosts
+import Computability.VPVNP.LiveCompressedPairFiveCaps
+import Computability.VPVNP.LiveCompressedPairVertexAssembly
+import Computability.VPVNP.LiveCompressedPairPreludeCosts
 
 /-! # Charging the descriptor and terminal reports of one physical pair path -/
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryBlockDerived
+import Algebra.Finitistic.Ordinary.OrdinaryBlockDerived
 import Mathlib.Algebra.Homology.DerivedCategory.ExactFunctor
 
 namespace OAI

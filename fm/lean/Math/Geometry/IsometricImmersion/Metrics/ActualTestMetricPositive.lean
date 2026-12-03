@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.metrics.ActualLowMetricFloor
-import geometry.isometric_immersion.metrics.MetricPatchOpen
+import Geometry.IsometricImmersion.Metrics.ActualLowMetricFloor
+import Geometry.IsometricImmersion.Metrics.MetricPatchOpen
 
 namespace OAI
 

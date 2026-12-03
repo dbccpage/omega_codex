@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FourierLinearSubstitution
+import RepresentationTheory.Weil.Local.FourierLinearSubstitution
 
 /-! # Symmetric Square Lift -/
 

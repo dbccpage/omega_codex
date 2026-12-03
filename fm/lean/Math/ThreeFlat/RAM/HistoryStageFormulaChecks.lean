@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageBounds
-import three_flat.ram.ExpressionArgumentReads
+import ThreeFlat.RAM.HistoryStageBounds
+import ThreeFlat.RAM.ExpressionArgumentReads
 
 namespace OAI
 /-! # Physical scratch-bank writes preserve the source words of the stage formula -/

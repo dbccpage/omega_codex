@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.SpectralReturn
+import Computability.VertexCover.PCP.SpectralReturn
 
 namespace OAI
 

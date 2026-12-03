@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.FiniteNormalizedPacketLattice
+import Analysis.LipschitzHilbert.Packets.FiniteNormalizedPacketLattice
 
 namespace OAI
 

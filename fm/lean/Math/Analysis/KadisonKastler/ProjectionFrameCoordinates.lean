@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProjectionRangeFrame
+import Analysis.KadisonKastler.ProjectionRangeFrame
 
 namespace OAI
 

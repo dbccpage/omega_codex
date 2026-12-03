@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTraversalControllerReference
-import computability.vpvnp.PairTraversalControllerStep
-import computability.vpvnp.LiveHeaderUnique
+import Computability.VPVNP.PairTraversalControllerReference
+import Computability.VPVNP.PairTraversalControllerStep
+import Computability.VPVNP.LiveHeaderUnique
 
 /-!
 # Chronological execution of the traversal controller

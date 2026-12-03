@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.AtlasPolynomialValueBounds
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialValueBounds
 
 namespace OAI
 

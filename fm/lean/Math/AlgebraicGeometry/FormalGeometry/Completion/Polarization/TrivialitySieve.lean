@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.KernelSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.KernelSheaf
 
 /-! # Triviality Sieve -/
 

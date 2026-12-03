@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplatePrimeStatisticBound
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitude
+import NumberTheory.Ostmann.Arithmetic.MovingTemplatePrimeStatisticBound
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitude
 
 namespace OAI
 

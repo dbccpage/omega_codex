@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.DiagonalExternalMeasure
-import number_theory.ostmann.construction.SourcePriorGridDeletionBasic
+import NumberTheory.Ostmann.Construction.DiagonalExternalMeasure
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletionBasic
 
 namespace OAI
 

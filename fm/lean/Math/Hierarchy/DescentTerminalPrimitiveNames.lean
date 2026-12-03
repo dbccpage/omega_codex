@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalPassNames
-import hierarchy.DescentTerminalPrimitivePair
-import hierarchy.DescentTerminalPointerPair
-import hierarchy.DescentTerminalCountWidthPair
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalPassNames
+import Hierarchy.DescentTerminalPrimitivePair
+import Hierarchy.DescentTerminalPointerPair
+import Hierarchy.DescentTerminalCountWidthPair
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Instruction names and clocks for the six native terminal field passes -/

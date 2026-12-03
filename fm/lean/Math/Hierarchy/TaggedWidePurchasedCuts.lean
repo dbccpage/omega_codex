@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePurchasedMenu
-import hierarchy.TaggedWideCutParts
-import hierarchy.TaggedWidePoolReady
+import Hierarchy.TaggedWidePurchasedMenu
+import Hierarchy.TaggedWideCutParts
+import Hierarchy.TaggedWidePoolReady
 
 namespace OAI
 /-! # Purchasing both physical compactors for every code of the reported menu -/

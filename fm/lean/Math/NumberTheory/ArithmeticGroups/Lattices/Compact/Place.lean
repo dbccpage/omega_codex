@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.Laurent
-import number_theory.arithmetic_groups.lattices.Realizations
+import NumberTheory.ArithmeticGroups.Lattices.Laurent
+import NumberTheory.ArithmeticGroups.Lattices.Realizations
 
 /-! # Place -/
 

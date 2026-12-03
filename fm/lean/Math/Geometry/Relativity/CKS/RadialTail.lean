@@ -1,4 +1,4 @@
-import geometry.relativity.cks.ConstructedOuterMetric
+import Geometry.Relativity.CKS.ConstructedOuterMetric
 
 namespace OAI
 

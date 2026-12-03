@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.metric.MatrixBound
+import Combinatorics.ThinTrees.Metric.MatrixBound
 
 namespace OAI
 

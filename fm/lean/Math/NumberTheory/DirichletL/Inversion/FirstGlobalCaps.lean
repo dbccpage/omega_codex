@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.FirstGlobalParents
-import number_theory.dirichlet_l.descent.FirstChildWindowsLive
-import number_theory.dirichlet_l.descent.FirstChildWindowsPhysical
+import NumberTheory.DirichletL.Inversion.FirstGlobalParents
+import NumberTheory.DirichletL.Descent.FirstChildWindowsLive
+import NumberTheory.DirichletL.Descent.FirstChildWindowsPhysical
 
 namespace OAI
 

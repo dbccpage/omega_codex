@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMUniform
-import computability.vpvnp.RAMTapeISAPorts
-import computability.vpvnp.RAMTapeWordComparison
+import Computability.VPVNP.RAMUniform
+import Computability.VPVNP.RAMTapeISAPorts
+import Computability.VPVNP.RAMTapeWordComparison
 
 /-!
 # Instruction dispatch and its typed exits

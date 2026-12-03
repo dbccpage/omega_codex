@@ -1,7 +1,7 @@
-import computability.vpvnp.PairTraversalControllerPrepare
-import computability.vpvnp.PairTraversalControllerRoute
-import computability.vpvnp.PairTraversalControllerBody
-import computability.vpvnp.PairTraversalControllerMemory
+import Computability.VPVNP.PairTraversalControllerPrepare
+import Computability.VPVNP.PairTraversalControllerRoute
+import Computability.VPVNP.PairTraversalControllerBody
+import Computability.VPVNP.PairTraversalControllerMemory
 
 /-!
 # Native active, reset and terminal bursts of the descriptor controller

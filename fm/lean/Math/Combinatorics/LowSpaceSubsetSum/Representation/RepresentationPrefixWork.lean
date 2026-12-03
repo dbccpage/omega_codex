@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationScheduleWitness
-import combinatorics.low_space_subset_sum.streams.PrefixTaskCount
-import combinatorics.low_space_subset_sum.counting.CheckListWork
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScheduleWitness
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixTaskCount
+import Combinatorics.LowSpaceSubsetSum.Counting.CheckListWork
 
 namespace OAI
 

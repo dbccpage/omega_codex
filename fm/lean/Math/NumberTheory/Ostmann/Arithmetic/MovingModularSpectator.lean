@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingFrequencyFormulaGate
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyFormulaGate
 
 namespace OAI
 

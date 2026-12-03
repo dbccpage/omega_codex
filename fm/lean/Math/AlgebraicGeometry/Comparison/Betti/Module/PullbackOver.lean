@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.OverRingedComposition
+import AlgebraicGeometry.Comparison.Betti.OverRingedComposition
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.PullbackContinuous
 
 /-! # Pullback Over -/

@@ -1,10 +1,10 @@
-import computability.vpvnp.CompressorSlotState
-import computability.vpvnp.CompressorRecordsDemandOutput
-import computability.vpvnp.CompressorSlotOwnerAux
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorSlicePreparation
-import computability.vpvnp.CompressorSlotPhaseCosts
-import computability.vpvnp.CompressorSlotWidth
+import Computability.VPVNP.CompressorSlotState
+import Computability.VPVNP.CompressorRecordsDemandOutput
+import Computability.VPVNP.CompressorSlotOwnerAux
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorSlicePreparation
+import Computability.VPVNP.CompressorSlotPhaseCosts
+import Computability.VPVNP.CompressorSlotWidth
 
 /-!
 # Preparing the input tables for the selected slot directory

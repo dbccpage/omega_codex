@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ComponentFormFaithfulness
-import algebraic_geometry.hodge_conjecture.cm_extraction.PeriodJet
+import RepresentationTheory.Theta.Geometric.ComponentFormFaithfulness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PeriodJet
 
 /-! # Component Labels -/
 

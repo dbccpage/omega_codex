@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # Rewriting the group words of unoccupied native records -/

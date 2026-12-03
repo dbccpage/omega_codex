@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.diffusion.CompactDrift
+import Probability.SKSupport.Diffusion.CompactDrift
 
 namespace OAI
 

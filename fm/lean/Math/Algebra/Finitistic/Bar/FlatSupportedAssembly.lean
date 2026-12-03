@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.LeadingSupportedComparison
-import algebra.finitistic.bar.IndexedPatternEmbedding
+import Algebra.Finitistic.Bar.LeadingSupportedComparison
+import Algebra.Finitistic.Bar.IndexedPatternEmbedding
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits TensorProduct TrivSqZeroExt

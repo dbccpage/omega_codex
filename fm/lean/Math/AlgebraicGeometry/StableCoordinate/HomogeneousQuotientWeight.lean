@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.LaurentWeightObstruction
+import AlgebraicGeometry.StableCoordinate.LaurentWeightObstruction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.two_point.halasz.HalaszOriginalShortMean
-import number_theory.two_point.short_intervals.MRTFinalBandBudget
-import number_theory.two_point.short_intervals.MRTCommonDistance
-import number_theory.two_point.short_intervals.MRTShortMeanQuarterRate
+import NumberTheory.TwoPoint.Halasz.HalaszOriginalShortMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTFinalBandBudget
+import NumberTheory.TwoPoint.ShortIntervals.MRTCommonDistance
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortMeanQuarterRate
 
 namespace OAI
 

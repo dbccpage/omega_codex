@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.RegularPathEndpointPieces
-import geometry.surface_immersion.whitney.FiniteRegularPathSmooth
-import geometry.surface_immersion.whitney.PathCornerNeighborhood
+import Geometry.SurfaceImmersion.Whitney.RegularPathEndpointPieces
+import Geometry.SurfaceImmersion.Whitney.FiniteRegularPathSmooth
+import Geometry.SurfaceImmersion.Whitney.PathCornerNeighborhood
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.AtTwoPrimeFourierBasis
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeCRT
-import linear_algebra.finite_fourier.Cyclic
+import LinearAlgebra.FiniteFourier.AtTwoPrimeFourierBasis
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeCRT
+import LinearAlgebra.FiniteFourier.Cyclic
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 
 /-! # Signed-orbit Fourier coordinates on the full prime cyclic algebra

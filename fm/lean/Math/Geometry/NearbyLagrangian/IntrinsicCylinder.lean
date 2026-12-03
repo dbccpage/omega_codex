@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.nearby_lagrangian.CylinderCutoffs
-import geometry.nearby_lagrangian.CylinderTransport
-import geometry.nearby_lagrangian.Isotopies
-import geometry.nearby_lagrangian.SymplecticCylinder
+import Geometry.NearbyLagrangian.CylinderCutoffs
+import Geometry.NearbyLagrangian.CylinderTransport
+import Geometry.NearbyLagrangian.Isotopies
+import Geometry.NearbyLagrangian.SymplecticCylinder
 
 namespace OAI
 

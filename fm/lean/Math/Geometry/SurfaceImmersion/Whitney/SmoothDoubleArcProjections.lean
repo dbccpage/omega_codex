@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothDoubleArc
-import geometry.surface_immersion.whitney.DoubleCurveVelocities
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleArc
+import Geometry.SurfaceImmersion.Whitney.DoubleCurveVelocities
 
 namespace OAI
 

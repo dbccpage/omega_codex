@@ -1,4 +1,4 @@
-import analysis.numerical_range.ExteriorKernel
+import Analysis.NumericalRange.ExteriorKernel
 
 namespace OAI
 

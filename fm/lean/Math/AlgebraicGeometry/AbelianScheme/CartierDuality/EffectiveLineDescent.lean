@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.LineModuleDescent
-import algebraic_geometry.picard.poincare_bundle.GlobalLineDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineModuleDescent
+import AlgebraicGeometry.Picard.PoincareBundle.GlobalLineDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
 
 /-! # Effective Line Descent -/
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CyclicWordBounds
+import NumberTheory.ArithmeticGroups.Lattices.CyclicWordBounds
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 

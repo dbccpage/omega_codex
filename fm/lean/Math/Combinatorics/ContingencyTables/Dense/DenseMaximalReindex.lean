@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseBooleanDraw
-import combinatorics.contingency_tables.transport.TableReindex
+import Combinatorics.ContingencyTables.Dense.DenseBooleanDraw
+import Combinatorics.ContingencyTables.Transport.TableReindex
 import Mathlib.Data.Finset.Max
 
 namespace OAI

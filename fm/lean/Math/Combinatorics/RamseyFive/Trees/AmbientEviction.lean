@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.GuardedNodeOriginal
+import Combinatorics.RamseyFive.Entropy.GuardedNodeOriginal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussianCrude
-import number_theory.dirichlet_l.detector.GaussianTailBudget
+import NumberTheory.DirichletL.Detector.GaussianCrude
+import NumberTheory.DirichletL.Detector.GaussianTailBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.MatrixAddressArithmetic
-import analysis.matrix_signing.arithmetic.BinaryAddressLookup
+import Analysis.MatrixSigning.Matrices.MatrixAddressArithmetic
+import Analysis.MatrixSigning.Arithmetic.BinaryAddressLookup
 
 namespace OAI
 

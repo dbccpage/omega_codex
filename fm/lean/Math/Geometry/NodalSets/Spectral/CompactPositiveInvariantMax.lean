@@ -1,4 +1,4 @@
-import geometry.nodal_sets.spectral.CompactPositiveMaxEigenvector
+import Geometry.NodalSets.Spectral.CompactPositiveMaxEigenvector
 
 namespace OAI
 

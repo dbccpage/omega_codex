@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundBoundedExternalBirths
-import set_theory.partition_principle.transfinite.GroundHistoryUnionBounds
+import SetTheory.PartitionPrinciple.Definability.GroundBoundedExternalBirths
+import SetTheory.PartitionPrinciple.Transfinite.GroundHistoryUnionBounds
 
 namespace OAI
 

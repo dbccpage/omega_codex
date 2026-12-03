@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.projective.LineBundleSectionScheme
-import algebraic_geometry.formal_geometry.completion.frame.SchemeNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.LineBundleSectionScheme
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SchemeNaturality
 
 /-! # Line Bundle Trivialization -/
 

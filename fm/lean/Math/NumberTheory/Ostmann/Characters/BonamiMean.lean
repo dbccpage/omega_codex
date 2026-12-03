@@ -1,5 +1,5 @@
 import Mathlib.Analysis.MeanInequalitiesPow
-import number_theory.ostmann.characters.BonamiTwoPoint
+import NumberTheory.Ostmann.Characters.BonamiTwoPoint
 
 namespace OAI
 

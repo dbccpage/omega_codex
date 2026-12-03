@@ -1,5 +1,5 @@
-import hierarchy.DescentReachedRotorMatrixData
-import hierarchy.DescentOperandPreparedPacketPhase
+import Hierarchy.DescentReachedRotorMatrixData
+import Hierarchy.DescentOperandPreparedPacketPhase
 
 namespace OAI
 /-! # Read both halves of the same original operand register at their shared physical parent -/

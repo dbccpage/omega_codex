@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.CompactAxisRectangle
+import Geometry.SurfaceImmersion.Geometry.CompactAxisRectangle
 
 namespace OAI
 

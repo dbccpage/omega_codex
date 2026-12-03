@@ -1,12 +1,12 @@
-import hierarchy.DescentRegisteredCableOriginWords
-import hierarchy.DescentReachedPhysicalBornHeader
-import hierarchy.DescentRegisteredBornPorts
-import hierarchy.DescentOrdinaryRosterRead
-import hierarchy.DescentRegisteredReceiver
-import hierarchy.DescentRegisteredCableJobs
-import hierarchy.DescentRegisteredSiteKeys
-import hierarchy.DescentRegisteredCableAlive
-import hierarchy.DescentDatedSourcePublicPointer
+import Hierarchy.DescentRegisteredCableOriginWords
+import Hierarchy.DescentReachedPhysicalBornHeader
+import Hierarchy.DescentRegisteredBornPorts
+import Hierarchy.DescentOrdinaryRosterRead
+import Hierarchy.DescentRegisteredReceiver
+import Hierarchy.DescentRegisteredCableJobs
+import Hierarchy.DescentRegisteredSiteKeys
+import Hierarchy.DescentRegisteredCableAlive
+import Hierarchy.DescentDatedSourcePublicPointer
 
 namespace OAI
 /-! Native cable jobs at the literal reached node, source block, register and cohort. -/

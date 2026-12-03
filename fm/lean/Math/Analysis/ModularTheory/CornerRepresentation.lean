@@ -1,6 +1,6 @@
-import analysis.operator_algebra.HilbertProjectionRange
-import analysis.operator_algebra.IsometricCornerExpectation
-import analysis.modular_theory.FiniteStates
+import Analysis.OperatorAlgebra.HilbertProjectionRange
+import Analysis.OperatorAlgebra.IsometricCornerExpectation
+import Analysis.ModularTheory.FiniteStates
 
 namespace OAI
 

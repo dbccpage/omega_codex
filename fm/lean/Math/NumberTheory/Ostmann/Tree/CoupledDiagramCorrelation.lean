@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CycleProjection
-import number_theory.ostmann.tree.CycleQuartets
+import NumberTheory.Ostmann.Tree.CycleProjection
+import NumberTheory.Ostmann.Tree.CycleQuartets
 
 namespace OAI
 

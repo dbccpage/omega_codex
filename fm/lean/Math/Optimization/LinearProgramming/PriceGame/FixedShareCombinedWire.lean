@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.FixedShareCursorWire
-import optimization.linear_programming.price_game.ControlTrialEnvelope
+import Optimization.LinearProgramming.PriceGame.FixedShareCursorWire
+import Optimization.LinearProgramming.PriceGame.ControlTrialEnvelope
 
 /-! One bound for both kinds of physical campaign state. The inner bound counts
 the current program counter and every saved frame, including its prepared market,

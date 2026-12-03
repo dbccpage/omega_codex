@@ -1,4 +1,4 @@
-import analysis.henon_emden.Mollification
+import Analysis.HenonEmden.Mollification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.cavity.LogOdds
-import probability.free_ising.gibbs.Leaf
+import Probability.FreeIsing.Cavity.LogOdds
+import Probability.FreeIsing.Gibbs.Leaf
 
 namespace OAI
 

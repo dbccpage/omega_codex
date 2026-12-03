@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.Pointwise
+import Analysis.HodgeTheory.Decomposition.Pointwise
 import Mathlib.Algebra.BigOperators.Ring.List
-import analysis.differential_forms.manifold.PullbackLaws
+import Analysis.DifferentialForms.Manifold.PullbackLaws
 
 /-! # Projectors -/
 

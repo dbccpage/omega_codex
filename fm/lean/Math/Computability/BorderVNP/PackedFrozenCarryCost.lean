@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenHistoryCapacity
-import computability.border_vnp.CellPacketGeometryRate
-import computability.border_vnp.PackedSelectedTreeWork
+import Computability.BorderVNP.PackedFrozenHistoryCapacity
+import Computability.BorderVNP.CellPacketGeometryRate
+import Computability.BorderVNP.PackedSelectedTreeWork
 
 /-! # Cost of moving complete immutable tapes through the true history
 

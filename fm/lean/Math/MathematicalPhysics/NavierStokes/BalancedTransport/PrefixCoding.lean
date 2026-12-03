@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.RecorderRules
+import MathematicalPhysics.NavierStokes.BalancedTransport.RecorderRules
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.CoefficientApproximation
+import Analysis.TracialSplitting.CoefficientApproximation
 
 namespace OAI
 

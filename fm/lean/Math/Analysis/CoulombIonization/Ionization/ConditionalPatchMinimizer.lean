@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.ionization.ConditionalPricedUpper
-import analysis.coulomb_ionization.field_analysis.CoreFieldRegularity
-import analysis.coulomb_ionization.variational.PatchTranslatedDensity
+import Analysis.CoulombIonization.Ionization.ConditionalPricedUpper
+import Analysis.CoulombIonization.FieldAnalysis.CoreFieldRegularity
+import Analysis.CoulombIonization.Variational.PatchTranslatedDensity
 
 namespace OAI
 

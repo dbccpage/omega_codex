@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNormalizeProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.ExecLiteralDedupProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNormalizeProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.ExecLiteralDedupProgram
 
 namespace OAI.Algorithms
 

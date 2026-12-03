@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.koszul.ObjectwiseResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.ObjectwiseResolution
 
 /-! # Augmentation Formula -/
 

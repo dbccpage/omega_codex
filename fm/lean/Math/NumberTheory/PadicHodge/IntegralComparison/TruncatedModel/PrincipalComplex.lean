@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameFunctor
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameClosed
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameComplex
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameFunctor
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameClosed
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameComplex
 
 /-! # Principal Complex -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshSelectedPass
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshSelectedPass
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Effective command for Walsh on any Boolean selection mask
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTTerminalGap
-import number_theory.totient_asymptotic.PPTGridSeparation
+import NumberTheory.TotientAsymptotic.PPTTerminalGap
+import NumberTheory.TotientAsymptotic.PPTGridSeparation
 
 namespace OAI
 

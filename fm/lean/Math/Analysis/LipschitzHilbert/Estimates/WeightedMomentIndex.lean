@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.WeightedExceptionalArea
+import Analysis.LipschitzHilbert.Estimates.WeightedExceptionalArea
 import Mathlib.Algebra.Order.Floor.Ring
 
 namespace OAI

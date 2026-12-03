@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.DihedralFourier
-import analysis.kadison_similarity.representation.OrthogonalColumns
+import Analysis.KadisonSimilarity.FreeProduct.DihedralFourier
+import Analysis.KadisonSimilarity.Representation.OrthogonalColumns
 import Mathlib.Algebra.Star.Subalgebra
 
 namespace OAI

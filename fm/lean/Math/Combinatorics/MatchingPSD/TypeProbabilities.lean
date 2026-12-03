@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.TensorBounds
+import Combinatorics.MatchingPSD.TensorBounds
 
 namespace OAI
 

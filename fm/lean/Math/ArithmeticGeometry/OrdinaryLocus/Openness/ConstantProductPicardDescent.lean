@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ConstantProductToTriple
-import arithmetic_geometry.ordinary_locus.openness.TensorPicardDescent
+import ArithmeticGeometry.OrdinaryLocus.Openness.ConstantProductToTriple
+import ArithmeticGeometry.OrdinaryLocus.Openness.TensorPicardDescent
 
 /-! # Constant Product Picard Descent -/
 

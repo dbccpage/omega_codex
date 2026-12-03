@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripScore
-import hierarchy.ProtocolRAMCalendarGlobalCalibration
+import Hierarchy.ProbeStripScore
+import Hierarchy.ProtocolRAMCalendarGlobalCalibration
 
 namespace OAI
 /-! # The phase quote reads shared with the two preceding global tests -/

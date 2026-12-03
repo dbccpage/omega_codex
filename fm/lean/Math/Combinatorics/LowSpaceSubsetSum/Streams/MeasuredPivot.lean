@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationPivotWork
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPivotWork
 
 namespace OAI
 

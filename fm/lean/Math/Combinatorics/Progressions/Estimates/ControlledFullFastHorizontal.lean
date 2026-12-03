@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.FullFastHorizontalSpanning
+import Combinatorics.Progressions.Linear.FullFastHorizontalSpanning
 
 namespace OAI
 

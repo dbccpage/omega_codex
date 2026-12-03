@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedSiteWindowLogBounds
-import combinatorics.progressions.estimates.UniformProductAccuracyLogBounds
-import combinatorics.progressions.fourier.AllocatedSiteErrorFourierBudget
-import combinatorics.progressions.geometry.AllocatedSiteSpatialPrimitiveBudget
+import Combinatorics.Progressions.Estimates.AllocatedSiteWindowLogBounds
+import Combinatorics.Progressions.Estimates.UniformProductAccuracyLogBounds
+import Combinatorics.Progressions.Fourier.AllocatedSiteErrorFourierBudget
+import Combinatorics.Progressions.Geometry.AllocatedSiteSpatialPrimitiveBudget
 
 namespace OAI
 

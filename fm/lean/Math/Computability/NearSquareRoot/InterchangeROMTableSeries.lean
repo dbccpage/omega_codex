@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMTableSpelling
+import Computability.NearSquareRoot.InterchangeROMTableSpelling
 
 /-! # Matrix table rows in native interchange serialization order -/
 

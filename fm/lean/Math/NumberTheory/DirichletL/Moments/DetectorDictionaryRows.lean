@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionarySlots
-import number_theory.dirichlet_l.detector.DetectorMomentData
+import NumberTheory.DirichletL.Moments.DetectorDictionarySlots
+import NumberTheory.DirichletL.Detector.DetectorMomentData
 
 namespace OAI
 

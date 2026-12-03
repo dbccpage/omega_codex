@@ -1,4 +1,4 @@
-import analysis.daugavet.Stages
+import Analysis.Daugavet.Stages
 
 namespace OAI
 

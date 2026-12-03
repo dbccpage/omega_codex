@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSafeAllocation
-import computability.border_vnp.TransmissionScheduled
+import Computability.BorderVNP.TransmissionSafeAllocation
+import Computability.BorderVNP.TransmissionScheduled
 
 /-! # Endpoint address safety throughout the actual sequence of memory updates -/
 

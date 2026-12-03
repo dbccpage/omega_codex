@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.ProductFrames
-import representation_theory.theta.geometric.ProductValues
-import representation_theory.theta.geometric.FrameTransitionUnitCoherence
-import representation_theory.theta.geometric.ConsecutiveGauge
+import RepresentationTheory.Theta.Geometric.ProductFrames
+import RepresentationTheory.Theta.Geometric.ProductValues
+import RepresentationTheory.Theta.Geometric.FrameTransitionUnitCoherence
+import RepresentationTheory.Theta.Geometric.ConsecutiveGauge
 
 /-! # Quotient Indexed Frames -/
 

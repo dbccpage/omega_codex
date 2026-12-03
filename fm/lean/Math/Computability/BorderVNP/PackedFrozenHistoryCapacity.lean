@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenRowCapacity
-import computability.border_vnp.PackedSelectedScheduleRanges
-import computability.border_vnp.PackedResources
+import Computability.BorderVNP.PackedFrozenRowCapacity
+import Computability.BorderVNP.PackedSelectedScheduleRanges
+import Computability.BorderVNP.PackedResources
 
 /-! # Capacity of all earlier frozen blocks in the same physical tree
 

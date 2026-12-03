@@ -1,4 +1,4 @@
-import probability.sle.gauge.SerpentineInfiniteArray
+import Probability.SLE.Gauge.SerpentineInfiniteArray
 
 namespace OAI
 

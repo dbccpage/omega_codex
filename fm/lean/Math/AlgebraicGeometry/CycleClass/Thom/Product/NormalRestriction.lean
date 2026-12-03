@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.product.NormalPair
+import AlgebraicGeometry.CycleClass.Thom.Product.NormalPair
 
 /-! # Normal Restriction -/
 

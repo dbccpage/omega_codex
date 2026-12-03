@@ -1,6 +1,6 @@
-import analysis.modular_theory.CoreIntegrals
-import analysis.modular_theory.FourierTranslation
-import analysis.operator_algebra.ScalarSliceContinuity
+import Analysis.ModularTheory.CoreIntegrals
+import Analysis.ModularTheory.FourierTranslation
+import Analysis.OperatorAlgebra.ScalarSliceContinuity
 
 namespace OAI
 

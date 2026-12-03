@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.CountableFieldEmbedding
+import Probability.CriticalPercolation.LinearGroups.CountableFieldEmbedding
 
 namespace OAI
 

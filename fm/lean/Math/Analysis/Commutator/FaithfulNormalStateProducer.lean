@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FaithfulNormalFunctional
-import analysis.commutator.NormalGNS
+import Analysis.Commutator.FaithfulNormalFunctional
+import Analysis.Commutator.NormalGNS
 
 namespace OAI
 

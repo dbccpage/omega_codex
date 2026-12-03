@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.OverSection
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.Frames
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerLocus
+import AlgebraicGeometry.Quotients.FiniteDescent.OverSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerLocus
 
 /-! # Section Frame Apps -/
 

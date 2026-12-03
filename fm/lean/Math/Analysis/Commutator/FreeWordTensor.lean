@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FreeMoments
+import Analysis.Commutator.FreeMoments
 
 namespace OAI
 

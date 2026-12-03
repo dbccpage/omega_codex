@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.DeterminantFractions
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.MonomialSpan
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomialExponentExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.DeterminantFractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.MonomialSpan
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomialExponentExtension
 
 /-! # Homogeneous Transformations -/
 

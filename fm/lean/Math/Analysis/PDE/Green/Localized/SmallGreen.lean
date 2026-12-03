@@ -1,6 +1,6 @@
-import analysis.pde.green.localized.FluxCoordinates
-import analysis.pde.green.localized.Green
-import analysis.pde.green.SmallGreen
+import Analysis.PDE.Green.Localized.FluxCoordinates
+import Analysis.PDE.Green.Localized.Green
+import Analysis.PDE.Green.SmallGreen
 
 /-! The quantitative Green estimate with boundary data localized to the test. -/
 

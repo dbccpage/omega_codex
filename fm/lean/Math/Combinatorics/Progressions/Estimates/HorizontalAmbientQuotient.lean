@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealSubquotientEquiv
-import combinatorics.progressions.polynomial.DegreeRankSunflower
+import Combinatorics.Progressions.Estimates.RealSubquotientEquiv
+import Combinatorics.Progressions.Polynomial.DegreeRankSunflower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.UnitConvolutionParameter
-import analysis.lipschitz_hilbert.fourier.SymbolAverageBound
+import Analysis.LipschitzHilbert.Fourier.UnitConvolutionParameter
+import Analysis.LipschitzHilbert.Fourier.SymbolAverageBound
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.encoding.GameEncoding
-import combinatorics.independent_sets.pcp.ClauseVerifier
-import combinatorics.independent_sets.pcp.GenericGraphTables
+import Combinatorics.IndependentSets.Encoding.GameEncoding
+import Combinatorics.IndependentSets.PCP.ClauseVerifier
+import Combinatorics.IndependentSets.PCP.GenericGraphTables
 
 namespace OAI
 

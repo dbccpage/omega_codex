@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameOpen
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.DiagonalCech
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexDiagonal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameOpen
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.DiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexDiagonal
 
 /-! # Frame Diagonal -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedOwnedPrefixPacket
-import computability.border_vnp.DiagonalSelectedReachedBudget
-import computability.border_vnp.DiagonalSelectedIssuedReportBodies
+import Computability.BorderVNP.DiagonalSelectedOwnedPrefixPacket
+import Computability.BorderVNP.DiagonalSelectedReachedBudget
+import Computability.BorderVNP.DiagonalSelectedIssuedReportBodies
 
 /-! # The selected prefix with earned argument quota and authenticated original descriptions -/
 

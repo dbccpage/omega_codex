@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ZeroBalancedDictionary
-import number_theory.dirichlet_l.energy.NaturalSourceAdmission
+import NumberTheory.DirichletL.Energy.ZeroBalancedDictionary
+import NumberTheory.DirichletL.Energy.NaturalSourceAdmission
 
 namespace OAI
 

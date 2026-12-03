@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedGeometricMean
-import probability.invariant_ising.magnetic.RestrictedSpecialCutoffError
-import probability.invariant_ising.cavity.CavityFactorScaling
-import probability.invariant_ising.cavity.CavityOrientation
+import Probability.InvariantIsing.Magnetic.RestrictedGeometricMean
+import Probability.InvariantIsing.Magnetic.RestrictedSpecialCutoffError
+import Probability.InvariantIsing.Cavity.CavityFactorScaling
+import Probability.InvariantIsing.Cavity.CavityOrientation
 
 namespace OAI
 

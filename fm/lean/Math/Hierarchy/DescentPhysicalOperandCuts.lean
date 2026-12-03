@@ -1,6 +1,6 @@
-import hierarchy.DescentResetControlCuts
-import hierarchy.DescentPhysicalStemOperand
-import hierarchy.DescentPhysicalResetOperandRoom
+import Hierarchy.DescentResetControlCuts
+import Hierarchy.DescentPhysicalStemOperand
+import Hierarchy.DescentPhysicalResetOperandRoom
 
 namespace OAI
 /-! Later operand passes can read all physical stem, donor, rank and parent rows. -/

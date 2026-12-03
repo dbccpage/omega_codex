@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.FlowSmoothedL2
-import number_theory.duke_prime_degree.dynamics.BoundedGenericSet
+import NumberTheory.DukePrimeDegree.Dynamics.FlowSmoothedL2
+import NumberTheory.DukePrimeDegree.Dynamics.BoundedGenericSet
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

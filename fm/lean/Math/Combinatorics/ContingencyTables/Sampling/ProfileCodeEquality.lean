@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallProfileFlatCode
-import combinatorics.matching_count.machines.TreeCanonical
+import Combinatorics.ContingencyTables.Sampling.SmallProfileFlatCode
+import Combinatorics.MatchingCount.Machines.TreeCanonical
 
 namespace OAI
 

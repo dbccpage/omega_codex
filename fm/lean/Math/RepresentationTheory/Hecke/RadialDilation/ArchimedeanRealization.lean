@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.GeometricTheta
-import representation_theory.hecke.radial_dilation.SymplecticBasis
-import representation_theory.hecke.radial_dilation.PairingTransport
+import RepresentationTheory.Hecke.RadialDilation.GeometricTheta
+import RepresentationTheory.Hecke.RadialDilation.SymplecticBasis
+import RepresentationTheory.Hecke.RadialDilation.PairingTransport
 
 /-! # Archimedean Realization -/
 

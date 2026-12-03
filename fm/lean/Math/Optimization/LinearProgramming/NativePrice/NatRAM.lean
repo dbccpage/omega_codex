@@ -1,5 +1,5 @@
-import optimization.linear_programming.native_price.Scan
-import optimization.linear_programming.native_price.Horner
+import Optimization.LinearProgramming.NativePrice.Scan
+import Optimization.LinearProgramming.NativePrice.Horner
 
 /-! Decode the canonical interleaved natural and advance the shared packet cursor. -/
 namespace OAI

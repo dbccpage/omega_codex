@@ -1,5 +1,5 @@
-import analysis.nuclearity.NuclearCommutingCP
-import analysis.weak_infiniteness.CentralState
+import Analysis.Nuclearity.NuclearCommutingCP
+import Analysis.WeakInfiniteness.CentralState
 
 namespace OAI
 

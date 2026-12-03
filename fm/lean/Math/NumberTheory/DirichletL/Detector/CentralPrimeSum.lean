@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.CentralAllSlots
-import number_theory.dirichlet_l.prime_rows.CentralTargetCost
+import NumberTheory.DirichletL.Detector.CentralAllSlots
+import NumberTheory.DirichletL.PrimeRows.CentralTargetCost
 
 namespace OAI
 

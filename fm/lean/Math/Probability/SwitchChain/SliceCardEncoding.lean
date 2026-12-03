@@ -1,5 +1,5 @@
-import probability.switch_chain.SliceReindexedComparison
-import probability.switch_chain.SlicePermutationAction
+import Probability.SwitchChain.SliceReindexedComparison
+import Probability.SwitchChain.SlicePermutationAction
 
 namespace OAI
 

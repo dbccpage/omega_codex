@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerFrozenChart
-import combinatorics.progressions.lattices.ResidueBoxSliceSubtypeSites
+import Combinatorics.Progressions.Lattices.IntegerFrozenChart
+import Combinatorics.Progressions.Lattices.ResidueBoxSliceSubtypeSites
 
 namespace OAI
 

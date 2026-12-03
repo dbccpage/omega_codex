@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralEventualNoSplitting
-import mathematical_physics.defocusing_nls.spectrum.SpectralNonzeroKernelLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralEventualNoSplitting
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralNonzeroKernelLimit
 import Mathlib.Analysis.Normed.Module.HahnBanach
 
 namespace OAI

@@ -1,10 +1,10 @@
 import Init.Data.Vector.OfFn
-import optimization.linear_programming.geometry.Projection
-import optimization.linear_programming.geometry.MatrixBits
-import optimization.linear_programming.elimination.Basic
-import optimization.linear_programming.compression.RationalMinorSize
-import optimization.linear_programming.compression.PowerBits
-import optimization.linear_programming.compression.DetCircuitBits
+import Optimization.LinearProgramming.Geometry.Projection
+import Optimization.LinearProgramming.Geometry.MatrixBits
+import Optimization.LinearProgramming.Elimination.Basic
+import Optimization.LinearProgramming.Compression.RationalMinorSize
+import Optimization.LinearProgramming.Compression.PowerBits
+import Optimization.LinearProgramming.Compression.DetCircuitBits
 
 /-! # Rational computation of the rounded row-space projector
 

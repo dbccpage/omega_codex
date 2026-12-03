@@ -1,8 +1,8 @@
-import hierarchy.DescentMatcherRateNumbers
-import hierarchy.DescentPackedCensusRAM
-import hierarchy.DescentPackedPhase
-import hierarchy.DescentPackedMinimumHardware
-import hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentMatcherRateNumbers
+import Hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentPackedPhase
+import Hierarchy.DescentPackedMinimumHardware
+import Hierarchy.DescentPackedPayloadBudget
 
 namespace OAI
 /-! # Bit-price and finite hardware of the whole native packed chooser -/

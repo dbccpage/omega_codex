@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.Space
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.Space
 
 /-! # Zero Naturality -/
 

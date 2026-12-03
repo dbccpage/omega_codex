@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ContinuousEndMatrixEquiv
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousEndMatrixEquiv
 import Mathlib.LinearAlgebra.Matrix.Block
 
 /-! # Upper Unitriangular Matrices -/

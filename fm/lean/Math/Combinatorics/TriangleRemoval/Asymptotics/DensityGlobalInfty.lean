@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.AveragingProjectorInftyOne
+import Combinatorics.TriangleRemoval.Process.AveragingProjectorInftyOne
 
 namespace OAI
 

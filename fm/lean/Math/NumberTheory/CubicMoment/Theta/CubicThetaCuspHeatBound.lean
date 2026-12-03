@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaGaussianLinearTail
+import NumberTheory.CubicMoment.Theta.CubicThetaGaussianLinearTail
 
 namespace OAI
 

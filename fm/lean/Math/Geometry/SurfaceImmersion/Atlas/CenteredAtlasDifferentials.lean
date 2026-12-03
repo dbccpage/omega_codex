@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CenteredConvexPhase
-import geometry.surface_immersion.geometry.CovectorPullbackParameters
+import Geometry.SurfaceImmersion.Atlas.CenteredConvexPhase
+import Geometry.SurfaceImmersion.Geometry.CovectorPullbackParameters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterCompletedLogGrowth
+import NumberTheory.Ostmann.Characters.CharacterCompletedLogGrowth
 
 namespace OAI
 

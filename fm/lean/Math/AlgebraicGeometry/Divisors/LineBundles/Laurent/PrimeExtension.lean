@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.polynomial.PrimeExtension
+import AlgebraicGeometry.Divisors.LineBundles.Polynomial.PrimeExtension
 import Mathlib.Algebra.Polynomial.Laurent
 
 /-! # Prime Extension -/

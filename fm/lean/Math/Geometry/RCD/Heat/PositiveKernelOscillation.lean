@@ -1,4 +1,4 @@
-import geometry.rcd.heat.PositiveKernelLogDerivative
+import Geometry.RCD.Heat.PositiveKernelLogDerivative
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

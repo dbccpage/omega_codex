@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.smooth.CoefficientLinearity
-import algebraic_geometry.comparison.betti.holomorphic.Factorization
-import algebraic_geometry.comparison.betti.ManifoldHolomorphicModules
-import algebraic_geometry.comparison.betti.holomorphic.RegularSections
+import AlgebraicGeometry.Comparison.Betti.Smooth.CoefficientLinearity
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Factorization
+import AlgebraicGeometry.Comparison.Betti.ManifoldHolomorphicModules
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.RegularSections
 
 /-! # Coefficient Linearity -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.probability.KMSFourthMomentMixedRestriction
-import computability.directed_feedback.games.NaturalTransport
+import Computability.DirectedFeedback.Probability.KMSFourthMomentMixedRestriction
+import Computability.DirectedFeedback.Games.NaturalTransport
 
 namespace OAI
 

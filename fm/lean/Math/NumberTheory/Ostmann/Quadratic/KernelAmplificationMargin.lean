@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PhysicalAmplificationBudget
+import NumberTheory.Ostmann.Construction.PhysicalAmplificationBudget
 
 namespace OAI
 

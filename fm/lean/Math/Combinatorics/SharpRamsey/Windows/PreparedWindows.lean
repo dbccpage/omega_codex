@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.windows.ExposureWindows
+import Combinatorics.SharpRamsey.Windows.ExposureWindows
 
 namespace OAI
 

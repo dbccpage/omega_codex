@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PathRequired
+import Combinatorics.TriangleRemoval.Process.PathRequired
 
 namespace OAI
 

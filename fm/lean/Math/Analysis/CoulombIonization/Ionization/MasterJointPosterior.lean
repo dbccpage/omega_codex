@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.FreshPosteriorSandwich
-import analysis.coulomb_ionization.localization.OriginalPosteriorKernel
+import Analysis.CoulombIonization.Localization.FreshPosteriorSandwich
+import Analysis.CoulombIonization.Localization.OriginalPosteriorKernel
 
 namespace OAI
 

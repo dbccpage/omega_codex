@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopTotal
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.Functor
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
-import number_theory.padic_hodge.integral_comparison.pd.LogarithmicHomotopyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopTotal
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.Functor
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
+import NumberTheory.PadicHodge.IntegralComparison.PD.LogarithmicHomotopyNaturality
 
 /-! # PD Complex -/
 

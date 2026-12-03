@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.PairFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.PairFormula
 
 /-! # Reduction Family -/
 

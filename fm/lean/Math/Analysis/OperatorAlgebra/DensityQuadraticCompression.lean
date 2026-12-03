@@ -1,4 +1,4 @@
-import analysis.operator_algebra.DensityRootTrace
+import Analysis.OperatorAlgebra.DensityRootTrace
 
 namespace OAI
 

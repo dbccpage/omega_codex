@@ -1,5 +1,5 @@
 import Mathlib.SetTheory.Cardinal.Finite
-import computability.near_square_root.InterchangeIncidence
+import Computability.NearSquareRoot.InterchangeIncidence
 
 /-!
 # Products of directed rectangles on the outer labels

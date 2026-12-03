@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceBlocks
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceBlocks
 
 namespace OAI
 

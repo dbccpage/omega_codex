@@ -18,7 +18,7 @@ import Mathlib.RingTheory.Polynomial.Basic
 import Mathlib.RingTheory.Regular.RegularSequence
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.intersection.LocalIntersectionFormula
+import NumberTheory.SiegelZeros.Intersection.LocalIntersectionFormula
 
 namespace OAI
 

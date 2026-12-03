@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.Produce
-import combinatorics.k_median_recovery.recovery.PowerBound
+import Combinatorics.KMedianRecovery.Recovery.Produce
+import Combinatorics.KMedianRecovery.Recovery.PowerBound
 
 namespace OAI
 

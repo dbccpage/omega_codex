@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SieveInterval
-import number_theory.joint_dickman.counting.TiltedCoefficientTriple
+import NumberTheory.JointDickman.Arithmetic.SieveInterval
+import NumberTheory.JointDickman.Counting.TiltedCoefficientTriple
 
 namespace OAI
 

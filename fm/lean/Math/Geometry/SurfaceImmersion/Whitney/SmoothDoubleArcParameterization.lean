@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SmoothDoubleArcExtension
-import geometry.surface_immersion.whitney.DoubleArcChartPartition
+import Geometry.SurfaceImmersion.Whitney.SmoothDoubleArcExtension
+import Geometry.SurfaceImmersion.Whitney.DoubleArcChartPartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.PlaneRowTransport
+import Geometry.HeilbronnTriangle.PlaneRowTransport
 
 namespace OAI
 

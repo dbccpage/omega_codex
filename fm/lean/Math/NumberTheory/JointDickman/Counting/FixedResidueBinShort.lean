@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.FixedResidueEnergy
-import number_theory.joint_dickman.counting.PrescribedCenterShort
+import NumberTheory.JointDickman.Counting.FixedResidueEnergy
+import NumberTheory.JointDickman.Counting.PrescribedCenterShort
 
 namespace OAI
 

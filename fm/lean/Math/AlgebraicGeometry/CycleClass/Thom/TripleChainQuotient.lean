@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.TripleDegreeQuotient
+import AlgebraicGeometry.CycleClass.Thom.TripleDegreeQuotient
 
 /-! # Triple Chain Quotient -/
 

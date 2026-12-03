@@ -1,5 +1,5 @@
-import geometry.projection_volume.ProductVolume
-import geometry.projection_volume.SimplexProjection
+import Geometry.ProjectionVolume.ProductVolume
+import Geometry.ProjectionVolume.SimplexProjection
 import Mathlib.Analysis.InnerProductSpace.NormDet
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSampleTranslation
-import mathematical_physics.defocusing_nls.linear.ExpandingDerivativeWeight
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSampleTranslation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDerivativeWeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.HighWeightScaleBudget
-import number_theory.ostmann.quadratic_center.PositiveFrequencyNumericAbsorb
-import number_theory.ostmann.quadratic_center.PositiveFrequencyNumericUniformMertens
+import NumberTheory.Ostmann.QuadraticCenter.HighWeightScaleBudget
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyNumericAbsorb
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyNumericUniformMertens
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELDatum
-import algebraic_geometry.abelian_moduli.reference_family.Definitions
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELDatum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Definitions
 
 /-! # Moduli -/
 

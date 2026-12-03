@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.PoincareDetection
-import algebraic_geometry.abelian_moduli.reference_family.PoincarePeriodPairing
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodMaps
+import RepresentationTheory.Theta.Geometric.Reference.PoincareDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincarePeriodPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodMaps
 
 /-! # To Polarized Form -/
 

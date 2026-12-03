@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.boundary.gradient.Periodic
-import analysis.normed.function.holder.boundary.gradient.Lift
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Periodic
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Lift
 
 noncomputable section
 open Set Metric Module

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryThreeLocal
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryThreeLocal
 
 namespace OAI
 

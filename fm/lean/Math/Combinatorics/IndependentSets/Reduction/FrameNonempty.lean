@@ -1,10 +1,10 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.LabelCoverData
-import combinatorics.independent_sets.fourier.Game
-import combinatorics.independent_sets.fourier.Gap
-import combinatorics.independent_sets.reduction.Parameters
-import combinatorics.independent_sets.reduction.OccurrenceTuple
-import combinatorics.independent_sets.encoding.TargetFormula
+import Combinatorics.IndependentSets.PCP.LabelCoverData
+import Combinatorics.IndependentSets.Fourier.Game
+import Combinatorics.IndependentSets.Fourier.Gap
+import Combinatorics.IndependentSets.Reduction.Parameters
+import Combinatorics.IndependentSets.Reduction.OccurrenceTuple
+import Combinatorics.IndependentSets.Encoding.TargetFormula
 
 namespace OAI
 

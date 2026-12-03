@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FinCoordinateGerms
-import algebraic_geometry.comparison.betti.GermPolynomialNe
+import AlgebraicGeometry.Comparison.Betti.FinCoordinateGerms
+import AlgebraicGeometry.Comparison.Betti.GermPolynomialNe
 
 /-! # Fin Coordinate Germ Normalization -/
 

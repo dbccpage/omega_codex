@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceBucketImage
-import three_flat.diagonal.TraceBucketOriginal
-import three_flat.diagonal.TraceBucketDigits
-import three_flat.ram.TraceBucketOriginalArgs
+import ThreeFlat.Diagonal.TraceBucketImage
+import ThreeFlat.Diagonal.TraceBucketOriginal
+import ThreeFlat.Diagonal.TraceBucketDigits
+import ThreeFlat.RAM.TraceBucketOriginalArgs
 
 namespace OAI
 /-! # The original trace-cell substream of a numeric initial history atom -/

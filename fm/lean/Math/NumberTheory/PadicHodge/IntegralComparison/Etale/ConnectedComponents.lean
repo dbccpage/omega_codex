@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ConnectedComponentSections
-import number_theory.padic_hodge.integral_comparison.etale.DegreeZeroPullback
-import number_theory.padic_hodge.integral_comparison.PermutationPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.ConnectedComponentSections
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DegreeZeroPullback
+import NumberTheory.PadicHodge.IntegralComparison.PermutationPolynomial
 
 /-! # Connected Components -/
 

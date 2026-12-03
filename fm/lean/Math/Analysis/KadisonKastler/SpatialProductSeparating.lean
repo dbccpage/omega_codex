@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialProductCyclic
-import analysis.kadison_kastler.ModularConjugationData
-import analysis.kadison_kastler.PreparedPairCorrection
+import Analysis.KadisonKastler.SpatialProductCyclic
+import Analysis.KadisonKastler.ModularConjugationData
+import Analysis.KadisonKastler.PreparedPairCorrection
 
 namespace OAI
 

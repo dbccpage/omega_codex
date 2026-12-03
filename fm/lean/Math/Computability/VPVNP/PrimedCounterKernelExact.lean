@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedCounterCallPaths
-import computability.vpvnp.PrimedStackRAMNodeRun
+import Computability.VPVNP.PrimedCounterCallPaths
+import Computability.VPVNP.PrimedStackRAMNodeRun
 
 /-!
 # Observing a bounded kernel through its compiled flow

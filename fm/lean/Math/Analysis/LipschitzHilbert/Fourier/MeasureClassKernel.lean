@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteSchur
+import Analysis.LipschitzHilbert.Estimates.FiniteSchur
 import Mathlib.Analysis.PSeries
 
 namespace OAI

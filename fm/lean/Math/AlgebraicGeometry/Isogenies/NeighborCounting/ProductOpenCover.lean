@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.isogenies.neighbor_counting.OpenImmersionGluing
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.Isogenies.NeighborCounting.OpenImmersionGluing
 
 /-! # Product Open Cover -/
 

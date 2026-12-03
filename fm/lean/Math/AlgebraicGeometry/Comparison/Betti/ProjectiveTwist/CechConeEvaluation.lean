@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.ReferenceCechFactors
-import algebraic_geometry.comparison.betti.projective_twist.ConeUnit
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ReferenceCechFactors
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.ConeUnit
 
 /-! # Cech Cone Evaluation -/
 

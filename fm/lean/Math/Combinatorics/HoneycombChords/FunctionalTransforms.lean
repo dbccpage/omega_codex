@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.ControlledTransforms
-import combinatorics.honeycomb_chords.EntireCosine
+import Combinatorics.HoneycombChords.ControlledTransforms
+import Combinatorics.HoneycombChords.EntireCosine
 
 namespace OAI
 

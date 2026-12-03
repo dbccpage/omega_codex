@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.bilinear.StabilizerLocalImage
-import number_theory.arithmetic_groups.lattices.minkowski.LieLocalExponential
-import number_theory.arithmetic_groups.lattices.LinearIwasawaDecomposition
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.StabilizerLocalImage
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieLocalExponential
+import NumberTheory.ArithmeticGroups.Lattices.LinearIwasawaDecomposition
 
 /-! # Triple Exponential Local Product -/
 

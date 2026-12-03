@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationIsogeny
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationType
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PositiveFormula
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PELAction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationIsogeny
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationType
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PositiveFormula
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PELAction
 
 /-! # Polarization Assembly -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProbeBroadcastMatrix
+import Hierarchy.ProbeBroadcastMatrix
 
 namespace OAI
 /-! # Reading the unique physical selector at each incident site -/

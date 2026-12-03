@@ -1,4 +1,4 @@
-import analysis.markov_type.TriangularBasic
+import Analysis.MarkovType.TriangularBasic
 import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorPositive
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorSeparation
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorOldMass
-import mathematical_physics.navier_stokes.forced_computation.scalar.HeatComparison
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorPositive
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorSeparation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorOldMass
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.HeatComparison
 
 namespace OAI
 

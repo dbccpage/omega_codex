@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandHeadShape
-import hierarchy.DescentDatedOperandPages
-import hierarchy.DescentOperandReadShape
-import hierarchy.DescentSharedLeafImage
+import Hierarchy.DescentDatedOperandHeadShape
+import Hierarchy.DescentDatedOperandPages
+import Hierarchy.DescentOperandReadShape
+import Hierarchy.DescentSharedLeafImage
 
 namespace OAI
 /-! # Exact public footprint of the original ordinary operand source prefix -/

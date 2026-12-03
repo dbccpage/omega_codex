@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.PhaseMean
-import geometry.immersion.closed_surface.ChartModel
+import Geometry.Immersion.ClosedSurface.PhaseMean
+import Geometry.Immersion.ClosedSurface.ChartModel
 
 namespace OAI
 

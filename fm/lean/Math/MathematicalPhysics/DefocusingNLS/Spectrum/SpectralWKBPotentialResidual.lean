@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationWKB
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationWKB
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.NormalizedArgumentBasic
-import analysis.circle_domains.topology.CirclePathPrefixes
-import analysis.circle_domains.probability.PathHitLaws
+import Analysis.CircleDomains.Modulus.NormalizedArgumentBasic
+import Analysis.CircleDomains.Topology.CirclePathPrefixes
+import Analysis.CircleDomains.Probability.PathHitLaws
 import Mathlib.Analysis.SpecialFunctions.Complex.Circle
 
 namespace OAI

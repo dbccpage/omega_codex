@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveSmoothedPsi
+import NumberTheory.TwoPointCorrelations.ModFiveSmoothedPsi
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

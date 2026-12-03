@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.InducingPicardPullback
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilAmpleProductLine
-import algebraic_geometry.picard.poincare_bundle.canonical.WeilPolarizedDescent
+import AlgebraicGeometry.Picard.PoincareBundle.InducingPicardPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilAmpleProductLine
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.WeilPolarizedDescent
 
 /-! # Weil Positive Descent -/
 

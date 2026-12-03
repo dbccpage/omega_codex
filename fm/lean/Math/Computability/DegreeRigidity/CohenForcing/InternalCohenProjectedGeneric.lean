@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.InternalCohenFactor
-import computability.degree_rigidity.cohen_forcing.CohenProductFilters
-import computability.degree_rigidity.representation.CountableGroundGeneric
+import Computability.DegreeRigidity.CohenForcing.InternalCohenFactor
+import Computability.DegreeRigidity.CohenForcing.CohenProductFilters
+import Computability.DegreeRigidity.Representation.CountableGroundGeneric
 
 namespace OAI
 

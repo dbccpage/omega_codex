@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.ClosedImmersionPurity
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomCoherence
-import number_theory.padic_hodge.integral_comparison.affine.LocalExactness
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ClosedImmersionPurity
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Affine.LocalExactness
 
 /-! # Purity Concentration -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReference
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceFinite
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferencePermutation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceFinite
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferencePermutation
 
 namespace OAI
 

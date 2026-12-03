@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.Column
+import Analysis.KadisonKastler.Column
 
 namespace OAI
 

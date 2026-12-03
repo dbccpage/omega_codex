@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.geometry.BirationalOpenIso
-import number_theory.pi_exponent.geometry.CurveGeometricFunctionField
-import number_theory.pi_exponent.geometry.CurveGlobalMonomial
-import number_theory.pi_exponent.geometry.CurveMorphismFinite
-import number_theory.pi_exponent.geometry.CurveNormalizationDimension
+import NumberTheory.PiExponent.Geometry.BirationalOpenIso
+import NumberTheory.PiExponent.Geometry.CurveGeometricFunctionField
+import NumberTheory.PiExponent.Geometry.CurveGlobalMonomial
+import NumberTheory.PiExponent.Geometry.CurveMorphismFinite
+import NumberTheory.PiExponent.Geometry.CurveNormalizationDimension
 
 namespace OAI
 

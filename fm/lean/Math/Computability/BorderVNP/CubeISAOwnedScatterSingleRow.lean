@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedSingleRowModel
+import Computability.BorderVNP.CubeISAOwnedSingleRowModel
 
 /-! # Actual native scatter through the full singleton-candidate row -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentColonySplitRAM
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentColonySplitRAM
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Packed lane values and sums of compiled row expressions -/

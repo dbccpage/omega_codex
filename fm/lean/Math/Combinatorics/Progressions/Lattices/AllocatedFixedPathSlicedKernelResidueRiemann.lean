@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import combinatorics.progressions.estimates.AllocatedOriginalSampleFullSliceLipschitz
-import combinatorics.progressions.lattices.AffineKernelResidueRetained
-import combinatorics.progressions.linear.ContainedKernelPhysicalDisplacement
-import combinatorics.progressions.sampling.AllocatedKernelForecastSourceDecoupling
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleFullSliceLipschitz
+import Combinatorics.Progressions.Lattices.AffineKernelResidueRetained
+import Combinatorics.Progressions.Linear.ContainedKernelPhysicalDisplacement
+import Combinatorics.Progressions.Sampling.AllocatedKernelForecastSourceDecoupling
 
 namespace OAI
 

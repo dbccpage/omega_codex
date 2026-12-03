@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.PhysicalRowsStandardCoordinates
+import Combinatorics.Progressions.Geometry.PhysicalRowsStandardCoordinates
 
 namespace OAI
 

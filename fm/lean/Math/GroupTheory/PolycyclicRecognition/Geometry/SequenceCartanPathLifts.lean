@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanPathLifts
-import group_theory.polycyclic_recognition.analysis.TemplateBoxEnvelopes
-import group_theory.polycyclic_recognition.analysis.ControlledPathErrorEnvelope
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPathLifts
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateBoxEnvelopes
+import GroupTheory.PolycyclicRecognition.Analysis.ControlledPathErrorEnvelope
 
 namespace OAI
 

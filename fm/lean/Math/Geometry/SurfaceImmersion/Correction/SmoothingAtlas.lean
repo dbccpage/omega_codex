@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.FiniteSmootherLinearity
-import geometry.immersion.closed_surface.SquarePartition
-import geometry.immersion.closed_surface.MetricModel
+import Geometry.SurfaceImmersion.Correction.FiniteSmootherLinearity
+import Geometry.Immersion.ClosedSurface.SquarePartition
+import Geometry.Immersion.ClosedSurface.MetricModel
 
 namespace OAI
 

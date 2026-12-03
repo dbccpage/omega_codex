@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.MixedPeriodCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HermitianMarking
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RiemannAdjoints
-import algebraic_geometry.abelian_moduli.reference_family.real.PeriodEmbeddingChanges
-import algebraic_geometry.abelian_moduli.reference_family.normalized.HodgeLine
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.MixedPeriodCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HermitianMarking
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RiemannAdjoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.PeriodEmbeddingChanges
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.HodgeLine
 
 /-! # Real Period Changes -/
 

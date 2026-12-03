@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.SemidirectProductTopology
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectProductTopology
 import Mathlib.MeasureTheory.Measure.Haar.Basic
 import Mathlib.MeasureTheory.Group.Prod
 

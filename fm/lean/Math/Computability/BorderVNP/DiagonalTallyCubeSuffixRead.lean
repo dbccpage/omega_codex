@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyCubeSuffix
-import computability.border_vnp.DiagonalTallyCellOperands
+import Computability.BorderVNP.DiagonalTallyCubeSuffix
+import Computability.BorderVNP.DiagonalTallyCellOperands
 
 /-! # Reading the physically assembled cube operands -/
 

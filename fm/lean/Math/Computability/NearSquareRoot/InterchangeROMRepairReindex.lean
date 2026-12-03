@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMRepairLowerSizes
+import Computability.NearSquareRoot.InterchangeROMRepairLowerSizes
 
 /-! # One-dimensional serial row and check indices -/
 

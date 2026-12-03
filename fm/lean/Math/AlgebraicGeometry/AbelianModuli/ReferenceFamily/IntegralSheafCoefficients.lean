@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.TorusIntegralInjection
-import algebraic_geometry.abelian_moduli.reference_family.IntegerSheafCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.SheafCoefficientInjection
-import algebraic_geometry.abelian_moduli.reference_family.LatticeQuotientLocalTopology
-import algebraic_geometry.divisor_class.chern.rational.HolomorphicPeriod
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorusIntegralInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntegerSheafCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SheafCoefficientInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LatticeQuotientLocalTopology
+import AlgebraicGeometry.DivisorClass.Chern.Rational.HolomorphicPeriod
 
 /-! # Integral Sheaf Coefficients -/
 

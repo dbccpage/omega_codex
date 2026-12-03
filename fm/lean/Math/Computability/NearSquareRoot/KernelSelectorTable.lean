@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelSelector
-import computability.near_square_root.KernelSelectorAlign
+import Computability.NearSquareRoot.KernelSelector
+import Computability.NearSquareRoot.KernelSelectorAlign
 import Mathlib.Tactic.FinCases
 
 /-! # Looking up binary-kernel coefficients from a packed slot-major address -/

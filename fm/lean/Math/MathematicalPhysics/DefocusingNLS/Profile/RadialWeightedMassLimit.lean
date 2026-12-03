@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialPoincare
-import mathematical_physics.defocusing_nls.profile.RadialWeightedGaugeBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialPoincare
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightedGaugeBoundary
 
 namespace OAI
 

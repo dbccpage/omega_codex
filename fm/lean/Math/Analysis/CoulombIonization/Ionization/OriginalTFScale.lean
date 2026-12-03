@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.SelectedBarrierTransferBarrier
+import Analysis.CoulombIonization.FieldAnalysis.SelectedBarrierTransferBarrier
 
 namespace OAI
 

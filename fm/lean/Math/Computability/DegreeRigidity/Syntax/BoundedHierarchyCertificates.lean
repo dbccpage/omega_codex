@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.HierarchyWitnessCollection
+import Computability.DegreeRigidity.Constructibility.HierarchyWitnessCollection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.AveragingUniformCovariance
+import GroupTheory.SimpleAmenable.RandomFields.AveragingUniformCovariance
 
 namespace OAI
 

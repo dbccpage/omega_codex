@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.WeightedPolynomialRestriction
+import Combinatorics.Progressions.Polynomial.WeightedPolynomialRestriction
 
 namespace OAI
 

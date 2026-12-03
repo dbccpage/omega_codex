@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCommonTail
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCanonical
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCommonTail
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCanonical
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

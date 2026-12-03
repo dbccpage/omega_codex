@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PreparedUniformDegreeProductiveSourceModel
-import combinatorics.progressions.sampling.PrecenterForecastNativePartners
+import Combinatorics.Progressions.Polynomial.PreparedUniformDegreeProductiveSourceModel
+import Combinatorics.Progressions.Sampling.PrecenterForecastNativePartners
 
 namespace OAI
 

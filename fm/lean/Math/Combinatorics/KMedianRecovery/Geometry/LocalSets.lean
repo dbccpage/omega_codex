@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.FiniteContext
-import combinatorics.k_median_recovery.geometry.AllBadCostBound
-import combinatorics.k_median_recovery.recovery.NatConnection
+import Combinatorics.KMedianRecovery.Recovery.FiniteContext
+import Combinatorics.KMedianRecovery.Geometry.AllBadCostBound
+import Combinatorics.KMedianRecovery.Recovery.NatConnection
 
 namespace OAI
 

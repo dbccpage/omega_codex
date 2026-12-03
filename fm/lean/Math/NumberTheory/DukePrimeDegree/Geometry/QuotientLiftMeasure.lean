@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.QuotientMeasurableSection
+import NumberTheory.DukePrimeDegree.Geometry.QuotientMeasurableSection
 import Mathlib.MeasureTheory.Measure.Sum
 
 namespace OAI

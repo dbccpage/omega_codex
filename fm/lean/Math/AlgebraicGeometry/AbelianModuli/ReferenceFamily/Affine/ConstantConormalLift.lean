@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConstantConormalGroupLifts
-import algebraic_geometry.abelian_moduli.reference_family.affine.ConormalLift
-import algebraic_geometry.abelian_moduli.reference_family.affine.PresentationConormalLinearity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConstantConormalGroupLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.ConormalLift
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.PresentationConormalLinearity
 
 /-! # Constant Conormal Lift -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ParametricCauchyF
-import algebraic_geometry.divisor_class.chern.CauchyLocalPrimitive
+import AlgebraicGeometry.DivisorClass.Chern.ParametricCauchyF
+import AlgebraicGeometry.DivisorClass.Chern.CauchyLocalPrimitive
 
 /-! # Parametric Cauchy Local Primitive -/
 

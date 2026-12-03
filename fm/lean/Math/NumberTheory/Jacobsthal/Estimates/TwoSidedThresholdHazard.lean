@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.TwoSidedThresholdKernel
+import NumberTheory.Jacobsthal.Probability.TwoSidedThresholdKernel
 
 namespace OAI
 

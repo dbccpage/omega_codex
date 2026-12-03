@@ -1,9 +1,9 @@
-import computability.vpvnp.PairShrinkCallABI
-import computability.vpvnp.PairShrinkCallPublished
-import computability.vpvnp.CompressorRefreshTraversalHeaders
-import computability.vpvnp.CompressorShrinkScheduledRetention
-import computability.vpvnp.CompressorShrinkTailReadback
-import computability.vpvnp.CompressorSelectedPayloadHistory
+import Computability.VPVNP.PairShrinkCallABI
+import Computability.VPVNP.PairShrinkCallPublished
+import Computability.VPVNP.CompressorRefreshTraversalHeaders
+import Computability.VPVNP.CompressorShrinkScheduledRetention
+import Computability.VPVNP.CompressorShrinkTailReadback
+import Computability.VPVNP.CompressorSelectedPayloadHistory
 
 /-!
 # Resident shrinking headers from the native publication groups

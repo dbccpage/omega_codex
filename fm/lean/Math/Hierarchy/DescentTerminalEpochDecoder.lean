@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalEpochChart
-import hierarchy.DescentSeedProjection
-import hierarchy.DescentTerminalSeedSelectors
-import hierarchy.DescentScheduledBitHistory
-import hierarchy.DescentMatchedPublication
+import Hierarchy.DescentTerminalEpochChart
+import Hierarchy.DescentSeedProjection
+import Hierarchy.DescentTerminalSeedSelectors
+import Hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentMatchedPublication
 
 namespace OAI
 /-! # One original Boolean selector encoding for every reached terminal history -/

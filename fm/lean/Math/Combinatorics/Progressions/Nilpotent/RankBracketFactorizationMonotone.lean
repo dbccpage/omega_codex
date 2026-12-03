@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.JoinedFrequencyQuotientInjectivity
-import combinatorics.progressions.polynomial.RaisedDegreeRank
+import Combinatorics.Progressions.Fourier.JoinedFrequencyQuotientInjectivity
+import Combinatorics.Progressions.Polynomial.RaisedDegreeRank
 
 namespace OAI
 

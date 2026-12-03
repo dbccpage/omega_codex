@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.IndexedTwoShape
-import probability.perceptron.variational.ShapeProbability
+import Probability.Perceptron.Variational.IndexedTwoShape
+import Probability.Perceptron.Variational.ShapeProbability
 
 namespace OAI
 

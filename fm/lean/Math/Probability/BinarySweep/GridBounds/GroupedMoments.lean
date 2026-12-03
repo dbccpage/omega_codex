@@ -1,9 +1,9 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.BoardProduct
-import probability.binary_sweep.matrix_bounds.MatrixRegularize
-import probability.binary_sweep.matrix_bounds.SchattenBasic
-import probability.binary_sweep.grid_bounds.GroupedTypes
-import probability.binary_sweep.finite_laws.ActiveTypes
+import Probability.BinarySweep.GridBounds.BoardProduct
+import Probability.BinarySweep.MatrixBounds.MatrixRegularize
+import Probability.BinarySweep.MatrixBounds.SchattenBasic
+import Probability.BinarySweep.GridBounds.GroupedTypes
+import Probability.BinarySweep.FiniteLaws.ActiveTypes
 
 namespace OAI
 

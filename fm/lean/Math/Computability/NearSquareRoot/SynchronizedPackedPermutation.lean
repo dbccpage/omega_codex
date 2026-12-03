@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedNumberedBits
-import computability.near_square_root.CRTControlledBenesParallel
-import computability.near_square_root.CRTTableWordEquiv
+import Computability.NearSquareRoot.SynchronizedNumberedBits
+import Computability.NearSquareRoot.CRTControlledBenesParallel
+import Computability.NearSquareRoot.CRTTableWordEquiv
 
 /-! # Effect of the grouped Beneš execution on the original register array -/
 

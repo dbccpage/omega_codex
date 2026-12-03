@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedRawPacking
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedThirdSites
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedYYReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedRawPacking
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedThirdSites
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedYYReduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedPrepOwnedReports
-import computability.border_vnp.RoutingISASignedPrepRows
+import Computability.BorderVNP.RoutingISASignedPrepOwnedReports
+import Computability.BorderVNP.RoutingISASignedPrepRows
 
 namespace OAI
 namespace Computability

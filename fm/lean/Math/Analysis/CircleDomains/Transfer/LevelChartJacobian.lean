@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ComplexC1LevelChart
-import analysis.circle_domains.sobolev.ComplexCoareaJacobian
+import Analysis.CircleDomains.Transfer.ComplexC1LevelChart
+import Analysis.CircleDomains.Sobolev.ComplexCoareaJacobian
 
 namespace OAI
 

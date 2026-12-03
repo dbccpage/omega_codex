@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.Amplification
+import NumberTheory.DirichletL.Moments.Amplification
 
 namespace OAI
 

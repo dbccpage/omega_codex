@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.OpenCechTransport
-import algebraic_topology.cohomology.singular.OpenCochainPresheafComparison
+import AlgebraicTopology.Cohomology.Singular.OpenCechTransport
+import AlgebraicTopology.Cohomology.Singular.OpenCochainPresheafComparison
 
 /-! # Smooth Relative Cech Transport -/
 

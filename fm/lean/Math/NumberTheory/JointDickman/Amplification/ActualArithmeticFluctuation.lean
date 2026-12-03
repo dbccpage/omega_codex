@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticForcedCost
-import number_theory.joint_dickman.amplification.MaskedArithmeticFluctuation
+import NumberTheory.JointDickman.Amplification.ArithmeticForcedCost
+import NumberTheory.JointDickman.Amplification.MaskedArithmeticFluctuation
 
 namespace OAI
 

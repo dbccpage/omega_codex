@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.GradedCupTransport
+import NumberTheory.PadicHodge.IntegralComparison.GradedCupTransport
 import Mathlib.Algebra.DirectSum.Algebra
 
 /-! # Graded Cup Algebra -/

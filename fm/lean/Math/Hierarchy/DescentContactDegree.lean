@@ -1,4 +1,4 @@
-import hierarchy.DescentBinaryContact
+import Hierarchy.DescentBinaryContact
 
 namespace OAI
 /-! # Three physical port roles and the exact size of the fallback router -/

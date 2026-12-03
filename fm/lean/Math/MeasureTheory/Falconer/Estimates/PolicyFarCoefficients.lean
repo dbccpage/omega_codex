@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PolicyBranchCoefficients
+import MeasureTheory.Falconer.Recursion.PolicyBranchCoefficients
 
 namespace OAI
 

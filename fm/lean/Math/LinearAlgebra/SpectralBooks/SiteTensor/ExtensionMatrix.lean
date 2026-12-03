@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.DiagonalProduct
-import linear_algebra.spectral_books.SpectralSpace
+import LinearAlgebra.SpectralBooks.DiagonalProduct
+import LinearAlgebra.SpectralBooks.SpectralSpace
 
 /-! # Endpoint matrices and their two wire bounds
 

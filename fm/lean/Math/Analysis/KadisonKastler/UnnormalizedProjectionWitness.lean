@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NormalizedCornerGeometry
+import Analysis.KadisonKastler.NormalizedCornerGeometry
 
 namespace OAI
 

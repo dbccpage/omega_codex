@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ValuativeCenter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ValuativeCenter
 import Mathlib.AlgebraicGeometry.Birational.RationalMap
 
 /-! # Valuation Extension -/

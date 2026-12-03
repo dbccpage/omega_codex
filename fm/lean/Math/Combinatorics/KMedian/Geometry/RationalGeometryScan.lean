@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.geometry.RationalBundleGeometry
-import combinatorics.k_median.preparation.SelectedPreparationOutcome
-import combinatorics.k_median.preparation.RationalSupplierScan
+import Combinatorics.KMedian.Geometry.RationalBundleGeometry
+import Combinatorics.KMedian.Preparation.SelectedPreparationOutcome
+import Combinatorics.KMedian.Preparation.RationalSupplierScan
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.halving_lines.Decomposition
+import Combinatorics.HalvingLines.Decomposition
 
 namespace OAI
 

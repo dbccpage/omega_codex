@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoChart
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicExteriorTrace
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoChart
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicExteriorTrace
 
 /-! # Two Exterior -/
 

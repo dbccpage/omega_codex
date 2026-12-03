@@ -1,4 +1,4 @@
-import three_flat.Profile
+import ThreeFlat.Profile
 import Mathlib.Analysis.Real.Pi.Bounds
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 

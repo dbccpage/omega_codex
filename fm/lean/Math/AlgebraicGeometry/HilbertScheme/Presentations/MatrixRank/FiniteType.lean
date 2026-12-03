@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix.FlatRankLocus
-import algebraic_geometry.hilbert_scheme.presentations.matrix_pivot.AmbientOpen
+import AlgebraicGeometry.HilbertScheme.Presentations.Matrix.FlatRankLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixPivot.AmbientOpen
 
 /-! # Finite Type -/
 

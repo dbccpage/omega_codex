@@ -1,5 +1,5 @@
-import geometry.riemannian.harmonic_core.Distributions
-import geometry.riemannian.harmonic_core.Fourier
+import Geometry.Riemannian.HarmonicCore.Distributions
+import Geometry.Riemannian.HarmonicCore.Fourier
 
 namespace OAI
 

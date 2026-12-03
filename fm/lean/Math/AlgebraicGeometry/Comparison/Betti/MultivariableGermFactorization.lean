@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.FinCoordinateGermNormalization
+import AlgebraicGeometry.Comparison.Betti.FinCoordinateGermNormalization
 import Mathlib.Algebra.MvPolynomial.Equiv
 
 /-! # Multivariable Germ Factorization -/

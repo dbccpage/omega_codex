@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusBoundPositive
-import number_theory.ostmann.arithmetic.HistorySignedResiduesXiSelectedBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusBoundPositive
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesXiSelectedBasic
 
 namespace OAI
 

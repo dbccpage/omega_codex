@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.ComplexEulerLength
-import algebraic_geometry.intersection_theory.projection_formula.FreeTensorLength
-import algebraic_geometry.intersection_theory.projection_formula.finite.BoundedResolution
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ComplexEulerLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FreeTensorLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.BoundedResolution
 import Mathlib.Algebra.Homology.SingleHomology
 
 /-! # Resolution Euler -/

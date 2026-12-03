@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.ResidualRankPrivateFamily
-import number_theory.ordinary_correlations.high_trace.Witness
+import NumberTheory.OrdinaryCorrelations.HighTrace.ResidualRankPrivateFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.Witness
 
 namespace OAI
 

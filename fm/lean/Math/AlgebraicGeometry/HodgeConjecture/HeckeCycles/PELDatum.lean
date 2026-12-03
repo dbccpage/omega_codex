@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralTrace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlternatingPolarization
-import algebraic_geometry.abelian_moduli.reference_family.Datum
-import geometry.complex_ball.Fields
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralTrace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlternatingPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Datum
+import Geometry.ComplexBall.Fields
 
 /-! # PEL Datum -/
 

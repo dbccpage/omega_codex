@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FarRebin
+import MeasureTheory.Falconer.Estimates.FarRebin
 
 namespace OAI
 

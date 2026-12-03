@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedResetDonors
-import hierarchy.DescentResetAtomLedger
+import Hierarchy.DescentPackedResetDonors
+import Hierarchy.DescentResetAtomLedger
 
 namespace OAI
 /-! # The previous private operand donors of the physically installed ordered reset -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.AdicIdealTensorFlatness
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.Presentation
-import algebraic_geometry.hilbert_scheme.presentations.TensorNilpotentDevissage
+import AlgebraicGeometry.HilbertScheme.Presentations.AdicIdealTensorFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.Presentation
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorNilpotentDevissage
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
 
 /-! # Flatness Criterion -/

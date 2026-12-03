@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionGateOrder
-import computability.border_vnp.PackedSubdivisionGatePhysical
+import Computability.BorderVNP.PackedSubdivisionGateOrder
+import Computability.BorderVNP.PackedSubdivisionGatePhysical
 
 /-! # Stable physical source names at every original and inserted subdivision site -/
 

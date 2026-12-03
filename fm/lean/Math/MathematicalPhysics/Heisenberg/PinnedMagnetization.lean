@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PinnedColors
+import MathematicalPhysics.Heisenberg.PinnedColors
 
 namespace OAI
 

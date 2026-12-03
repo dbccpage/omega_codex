@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAScheduleClockWindows
-import computability.border_vnp.CubePhysicalAlignedClaims
-import computability.border_vnp.DiagonalTallyCubeOperands
+import Computability.BorderVNP.RoutingISAScheduleClockWindows
+import Computability.BorderVNP.CubePhysicalAlignedClaims
+import Computability.BorderVNP.DiagonalTallyCubeOperands
 
 /-! # The post-call window on an actual returning signed trace
 

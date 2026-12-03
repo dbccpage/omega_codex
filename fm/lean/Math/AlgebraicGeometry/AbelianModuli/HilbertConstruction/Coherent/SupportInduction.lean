@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.SupportSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.SupportSplitting
 import Mathlib.CategoryTheory.ObjectProperty.Extensions
 
 /-! # Support Induction -/

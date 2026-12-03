@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ManifoldMetric
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ManifoldMetric
 
 /-! # Projective Gluing -/
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkRoleCachedSetup
-import computability.vpvnp.PairShrinkRoleHeaderSetup
-import computability.vpvnp.PairShrinkRoleHidden
-import computability.vpvnp.PairShrinkVertexLinks
+import Computability.VPVNP.PairShrinkRoleCachedSetup
+import Computability.VPVNP.PairShrinkRoleHeaderSetup
+import Computability.VPVNP.PairShrinkRoleHidden
+import Computability.VPVNP.PairShrinkVertexLinks
 
 /-!
 # The absorbed-field scan in the selected shrinking stage

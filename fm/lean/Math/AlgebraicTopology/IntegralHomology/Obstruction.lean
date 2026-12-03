@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.GraphNormalization
-import geometry.bundle_tests.Complement
+import AlgebraicTopology.IntegralHomology.GraphNormalization
+import Geometry.BundleTests.Complement
 
 namespace OAI
 

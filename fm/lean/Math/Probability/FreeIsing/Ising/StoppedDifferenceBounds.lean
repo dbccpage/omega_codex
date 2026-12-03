@@ -1,4 +1,4 @@
-import probability.free_ising.ising.CanonicalContinuousFields
+import Probability.FreeIsing.Ising.CanonicalContinuousFields
 
 namespace OAI
 

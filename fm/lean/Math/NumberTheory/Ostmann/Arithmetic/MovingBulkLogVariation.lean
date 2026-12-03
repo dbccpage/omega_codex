@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingBulkLogWeight
+import NumberTheory.Ostmann.Arithmetic.MovingBulkLogWeight
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.translative_covering.LocalizationMeans
+import Geometry.TranslativeCovering.LocalizationMeans
 
 namespace OAI
 

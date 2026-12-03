@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.JordanDiskCompression
-import analysis.circle_domains.topology.FiniteSupportedHomeomorphs
+import Analysis.CircleDomains.Topology.JordanDiskCompression
+import Analysis.CircleDomains.Topology.FiniteSupportedHomeomorphs
 
 namespace OAI
 

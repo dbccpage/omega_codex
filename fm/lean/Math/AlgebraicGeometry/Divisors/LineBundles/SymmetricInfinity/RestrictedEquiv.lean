@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Equiv
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.IdealRestriction
-import algebraic_geometry.divisors.line_bundles.line_bundle.PullbackIso
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Equiv
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.IdealRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PullbackIso
 
 /-! # Restricted Equiv -/
 

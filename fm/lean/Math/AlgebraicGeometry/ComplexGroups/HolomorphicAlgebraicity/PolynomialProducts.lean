@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ExtendedFibers
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AnalyticElimination
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ExtendedFibers
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AnalyticElimination
 
 /-! # Polynomial Products -/
 

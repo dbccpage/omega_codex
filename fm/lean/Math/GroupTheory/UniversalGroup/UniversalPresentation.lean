@@ -1,4 +1,4 @@
-import group_theory.universal_group.HigmanEmbedding
+import GroupTheory.UniversalGroup.HigmanEmbedding
 
 namespace OAI
 

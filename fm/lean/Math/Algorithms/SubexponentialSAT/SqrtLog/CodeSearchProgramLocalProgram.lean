@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramLocalExistence
-import algorithms.subexponential_sat.sqrt_log.CodeSearchProgramGenerateFrame
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramLocalExistence
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSearchProgramGenerateFrame
 
 namespace OAI.Algorithms
 

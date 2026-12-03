@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.KernelSumComplexTransition
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonIndexedGraphs
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicPeriodGraph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.KernelSumComplexTransition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonIndexedGraphs
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicPeriodGraph
 
 /-! # Intrinsic Kernel Sum Period -/
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.NonlinearDirichlet
+import Dynamics.StandardMap.NonlinearDirichlet
 
 namespace OAI
 

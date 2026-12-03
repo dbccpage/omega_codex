@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.CommonBlocks
+import NumberTheory.GaussianMoat.CommonBlocks
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Palette
+import Geometry.Hirsch.Palette
 
 noncomputable section
 

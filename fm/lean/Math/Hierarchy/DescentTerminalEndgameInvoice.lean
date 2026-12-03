@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedBudget
-import hierarchy.DescentTerminalBoot
+import Hierarchy.DescentTerminalPlacedBudget
+import Hierarchy.DescentTerminalBoot
 
 namespace OAI
 /-! # The terminal charge on the same dyadic container as the realized native program -/

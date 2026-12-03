@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedCompiledEpochBoxRoster
-import computability.border_vnp.PackedOuterBoxRoster
-import computability.border_vnp.PackedHistoryNormalizedProcessor
-import computability.border_vnp.PackedSelectedEpochNodeFrames
+import Computability.BorderVNP.PackedCompiledEpochBoxRoster
+import Computability.BorderVNP.PackedOuterBoxRoster
+import Computability.BorderVNP.PackedHistoryNormalizedProcessor
+import Computability.BorderVNP.PackedSelectedEpochNodeFrames
 
 /-! # The padded box roster on the selected schedule
 

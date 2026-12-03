@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledRow
-import computability.near_square_root.CRTControlledXor
+import Computability.NearSquareRoot.CRTControlledRow
+import Computability.NearSquareRoot.CRTControlledXor
 
 /-! # Rotation of a guarded address chunk from a virtual control word
 

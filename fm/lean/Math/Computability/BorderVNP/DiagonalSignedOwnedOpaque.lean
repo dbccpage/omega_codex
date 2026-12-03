@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedOpaqueReportRetention
-import computability.border_vnp.DiagonalExternalFragmentOwnedWords
-import computability.border_vnp.FiniteEvaluatorOpenBoxDelivery
+import Computability.BorderVNP.DiagonalSignedOpaqueReportRetention
+import Computability.BorderVNP.DiagonalExternalFragmentOwnedWords
+import Computability.BorderVNP.FiniteEvaluatorOpenBoxDelivery
 
 /-! # The received original body on the complete signed owned and report suffix -/
 

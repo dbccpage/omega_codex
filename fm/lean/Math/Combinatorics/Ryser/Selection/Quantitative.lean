@@ -1,8 +1,8 @@
-import combinatorics.ryser.selection.CertificateBounds
-import combinatorics.ryser.selection.CertificateUnion
-import combinatorics.ryser.selection.LayerNormalization
-import combinatorics.ryser.selection.LayerBounds
-import combinatorics.ryser.selection.NumericLimits
+import Combinatorics.Ryser.Selection.CertificateBounds
+import Combinatorics.Ryser.Selection.CertificateUnion
+import Combinatorics.Ryser.Selection.LayerNormalization
+import Combinatorics.Ryser.Selection.LayerBounds
+import Combinatorics.Ryser.Selection.NumericLimits
 
 namespace OAI
 

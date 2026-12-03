@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.Copies
-import analysis.laughlin.operators.PhysicalCoupling
+import Analysis.Laughlin.FourBody.Copies
+import Analysis.Laughlin.Operators.PhysicalCoupling
 
 namespace OAI
 

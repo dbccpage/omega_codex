@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeRowNorm
-import number_theory.ostmann.arithmetic.MovingRegularTransfer
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeRowNorm
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTransfer
 
 namespace OAI
 

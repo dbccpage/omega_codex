@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMStageTableMatrix
+import Computability.NearSquareRoot.InterchangeROMStageTableMatrix
 
 /-! # Primitive recursive construction of the physical rectangle matrices -/
 

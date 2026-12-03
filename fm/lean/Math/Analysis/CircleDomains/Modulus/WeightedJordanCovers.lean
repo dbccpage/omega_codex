@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothJordanNeighborhoods
-import analysis.circle_domains.sobolev.WeightedSmoothContours
+import Analysis.CircleDomains.Sobolev.SmoothJordanNeighborhoods
+import Analysis.CircleDomains.Sobolev.WeightedSmoothContours
 
 namespace OAI
 

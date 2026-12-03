@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.UnitHistoryExtension
-import algebraic_geometry.resolution.blowups.global_boundary.OrderSequenceExtension
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Global.UnitHistoryExtension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.OrderSequenceExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhood
 
 /-! # Cleared History Neighborhood -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularFullPrimeConvolution
-import number_theory.cubic_moment.angular.AngularRoughKummerLowHeight
-import number_theory.cubic_moment.angular.AngularStructuredResidualFrequencies
+import NumberTheory.CubicMoment.Angular.AngularFullPrimeConvolution
+import NumberTheory.CubicMoment.Angular.AngularRoughKummerLowHeight
+import NumberTheory.CubicMoment.Angular.AngularStructuredResidualFrequencies
 
 namespace OAI
 

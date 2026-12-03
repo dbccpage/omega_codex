@@ -1,5 +1,5 @@
-import analysis.fourier.bochner_riesz.Projection
-import analysis.fourier.square_function.KernelDilation
+import Analysis.Fourier.BochnerRiesz.Projection
+import Analysis.Fourier.SquareFunction.KernelDilation
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.ChartedFiniteMean
+import Geometry.SurfaceImmersion.Correction.ChartedFiniteMean
 
 namespace OAI
 

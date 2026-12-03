@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.relative.LogarithmicIdeal
-import algebraic_geometry.resolution.blowups.boundary.AuxiliaryIdeal
-import algebraic_geometry.resolution.blowups.etale.TransverseHypersurfaceCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Relative.LogarithmicIdeal
+import AlgebraicGeometry.Resolution.Blowups.Boundary.AuxiliaryIdeal
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseHypersurfaceCoordinates
 
 /-! # Logarithmic Power -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalTrailingCensus
-import hierarchy.DescentTerminalChipBootExtent
-import hierarchy.DescentTerminalPublicIdentity
-import hierarchy.DescentDatedExteriorSources
+import Hierarchy.DescentTerminalTrailingCensus
+import Hierarchy.DescentTerminalChipBootExtent
+import Hierarchy.DescentTerminalPublicIdentity
+import Hierarchy.DescentDatedExteriorSources
 
 namespace OAI
 /-! # Address width of the complete trailing census on its original input alphabet -/

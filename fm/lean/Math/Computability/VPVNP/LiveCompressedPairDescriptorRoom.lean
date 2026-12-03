@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairPaperStartup
-import computability.vpvnp.CompressorBlockCapacity
-import computability.vpvnp.CompressorBlockClock
+import Computability.VPVNP.LiveCompressedPairPaperStartup
+import Computability.VPVNP.CompressorBlockCapacity
+import Computability.VPVNP.CompressorBlockClock
 
 /-! # Uniform workspace and clock bounds of the concrete pair table
 

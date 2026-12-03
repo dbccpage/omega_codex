@@ -1,7 +1,7 @@
-import algebraic_geometry.cycles.functoriality.UnitCap
-import algebraic_geometry.divisors.line_bundles.geometric.MapCharacterization
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
-import algebraic_geometry.complex_multiplication.ClassDescent
+import AlgebraicGeometry.Cycles.Functoriality.UnitCap
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.MapCharacterization
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
+import AlgebraicGeometry.ComplexMultiplication.ClassDescent
 
 /-! # Cycle Operations -/
 

@@ -1,8 +1,8 @@
-import number_theory.totient_asymptotic.FixedCoordinateCenters
-import number_theory.totient_asymptotic.CoordinateBoxError
-import number_theory.totient_asymptotic.CoordinateGridConcentration
-import number_theory.totient_asymptotic.CoordinateGridPrefactor
-import number_theory.totient_asymptotic.FordUnbandedMass
+import NumberTheory.TotientAsymptotic.FixedCoordinateCenters
+import NumberTheory.TotientAsymptotic.CoordinateBoxError
+import NumberTheory.TotientAsymptotic.CoordinateGridConcentration
+import NumberTheory.TotientAsymptotic.CoordinateGridPrefactor
+import NumberTheory.TotientAsymptotic.FordUnbandedMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianRankCorrection
+import Probability.SKGap.Gaussian.GaussianRankCorrection
 
 namespace OAI
 

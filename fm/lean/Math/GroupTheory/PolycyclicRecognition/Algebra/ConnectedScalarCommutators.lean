@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixStabilizer
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixCommutator
-import group_theory.polycyclic_recognition.algebra.InvariantSubspaceDeterminant
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixStabilizer
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixCommutator
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantSubspaceDeterminant
 import Mathlib.Topology.Connected.TotallyDisconnected
 import Mathlib.Algebra.Polynomial.Roots
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.TeamBurstProbeStep
-import computability.border_vnp.TeamBurstProbeEntry
-import computability.border_vnp.TeamMemoryCallback
-import computability.border_vnp.TeamLocalClockLoop
-import computability.border_vnp.TeamPrivateCompiler
+import Computability.BorderVNP.TeamBurstProbeStep
+import Computability.BorderVNP.TeamBurstProbeEntry
+import Computability.BorderVNP.TeamMemoryCallback
+import Computability.BorderVNP.TeamLocalClockLoop
+import Computability.BorderVNP.TeamPrivateCompiler
 
 /-! # Physical ports shared by one processor's instruction loop
 

@@ -1,5 +1,5 @@
-import analysis.calculus.smooth_extension.periodic.extension.Sublevel
-import analysis.pde.dirichlet.rough.boundary.C2Representative
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Sublevel
+import Analysis.PDE.Dirichlet.Rough.Boundary.C2Representative
 
 noncomputable section
 open Set Filter Module

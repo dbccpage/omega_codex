@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySplitSpinTest
-import probability.invariant_ising.magnetic.RestrictedFullTest
-import probability.invariant_ising.magnetic.RestrictedFullTail
+import Probability.InvariantIsing.Cavity.CavitySplitSpinTest
+import Probability.InvariantIsing.Magnetic.RestrictedFullTest
+import Probability.InvariantIsing.Magnetic.RestrictedFullTail
 
 namespace OAI
 

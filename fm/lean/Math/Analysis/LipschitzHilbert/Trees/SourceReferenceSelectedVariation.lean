@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceReferencePhysicalIdentity
-import analysis.lipschitz_hilbert.trees.SourceSelectedGoodEvent
+import Analysis.LipschitzHilbert.Trees.SourceReferencePhysicalIdentity
+import Analysis.LipschitzHilbert.Trees.SourceSelectedGoodEvent
 
 namespace OAI
 

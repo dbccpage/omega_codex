@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimeTupleIntegral
-import number_theory.joint_dickman.amplification.SublevelContinuity
-import number_theory.joint_dickman.amplification.MovingMonotoneLimit
+import NumberTheory.JointDickman.Arithmetic.PrimeTupleIntegral
+import NumberTheory.JointDickman.Amplification.SublevelContinuity
+import NumberTheory.JointDickman.Amplification.MovingMonotoneLimit
 
 namespace OAI
 

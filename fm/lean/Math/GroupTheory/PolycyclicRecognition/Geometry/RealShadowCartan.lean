@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealShadowSplit
+import GroupTheory.PolycyclicRecognition.Geometry.RealShadowSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceWeightReindex
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceWeightReindex
 
 namespace OAI
 

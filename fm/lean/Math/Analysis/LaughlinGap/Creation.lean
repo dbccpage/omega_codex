@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.NormalOrder
+import Analysis.LaughlinGap.NormalOrder
 
 namespace OAI
 

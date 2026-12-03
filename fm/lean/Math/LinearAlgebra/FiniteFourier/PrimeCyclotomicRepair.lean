@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeCyclotomicExtension
-import linear_algebra.finite_fourier.PrimeFixedRepair
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicExtension
+import LinearAlgebra.FiniteFourier.PrimeFixedRepair
 
 /-! # The finite coefficient environment of a repaired prime Fourier template
 

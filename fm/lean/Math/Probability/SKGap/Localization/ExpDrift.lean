@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.terminal.GibbsExpectation
-import probability.sk_gap.localization.JumpEnergy
+import Probability.SKGap.Terminal.GibbsExpectation
+import Probability.SKGap.Localization.JumpEnergy
 
 namespace OAI
 

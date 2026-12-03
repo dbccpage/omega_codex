@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PriorGGExistence
+import Probability.InvariantIsing.Fields.PriorGGExistence
 
 namespace OAI
 

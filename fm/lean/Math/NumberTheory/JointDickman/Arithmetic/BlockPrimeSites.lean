@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.RootSiteLaw
+import NumberTheory.JointDickman.Probability.RootSiteLaw
 
 namespace OAI
 

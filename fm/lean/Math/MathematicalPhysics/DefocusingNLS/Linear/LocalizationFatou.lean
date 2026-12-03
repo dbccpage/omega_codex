@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SobolevWeights
+import MathematicalPhysics.DefocusingNLS.Linear.SobolevWeights
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

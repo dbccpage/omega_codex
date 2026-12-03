@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.ProductConditionalAttenuation
-import analysis.irrational_rotation.sampling.ProductStrictPhaseBounds
+import Analysis.IrrationalRotation.Couplings.ProductConditionalAttenuation
+import Analysis.IrrationalRotation.Sampling.ProductStrictPhaseBounds
 
 namespace OAI
 

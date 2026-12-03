@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorDifferenceConvergence
-import analysis.hodge_theory.decomposition.VectorEmbeddingRange
+import Analysis.HodgeTheory.Decomposition.VectorDifferenceConvergence
+import Analysis.HodgeTheory.Decomposition.VectorEmbeddingRange
 
 /-! # Vector Derivative Coordinates -/
 

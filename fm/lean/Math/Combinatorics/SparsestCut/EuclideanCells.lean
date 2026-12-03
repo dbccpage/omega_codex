@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.CoordinateSplit
+import Combinatorics.SparsestCut.CoordinateSplit
 
 namespace OAI
 

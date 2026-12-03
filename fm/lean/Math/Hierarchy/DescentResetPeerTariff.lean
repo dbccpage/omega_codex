@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerProgram
+import Hierarchy.DescentResetPeerProgram
 
 namespace OAI
 /-! # Exact native row and ROM costs for the zero-width-inclusive peer observation -/

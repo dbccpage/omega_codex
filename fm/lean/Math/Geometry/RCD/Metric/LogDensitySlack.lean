@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ContinuousDensityEntropy
-import geometry.rcd.sobolev.UniformRealAlgebra
+import Geometry.RCD.Transport.ContinuousDensityEntropy
+import Geometry.RCD.Sobolev.UniformRealAlgebra
 
 namespace OAI
 

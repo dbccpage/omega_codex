@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedPolarizedPoincareCompatibility
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.PreservationRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservationOpenLocality
-import algebraic_geometry.pel_moduli.integral_model.open.BaseGroupReflection
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedPolarizedPoincareCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.PreservationRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservationOpenLocality
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.BaseGroupReflection
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Noetherian Target PEL Recovery -/
 

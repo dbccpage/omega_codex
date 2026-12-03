@@ -1,5 +1,5 @@
-import probability.sle.loewner.CanonicalRadiusKernel
-import probability.sle.OccupationBound
+import Probability.SLE.Loewner.CanonicalRadiusKernel
+import Probability.SLE.OccupationBound
 
 namespace OAI
 

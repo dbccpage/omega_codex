@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.PrefixEpsilon
-import combinatorics.triangle_removal.process.LookupGraph
+import Combinatorics.TriangleRemoval.Tracking.PrefixEpsilon
+import Combinatorics.TriangleRemoval.Process.LookupGraph
 
 namespace OAI
 

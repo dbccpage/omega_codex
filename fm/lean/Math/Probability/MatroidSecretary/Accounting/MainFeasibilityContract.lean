@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Main
-import probability.matroid_secretary.transport.InformationRestriction
+import Probability.MatroidProphet.Main
+import Probability.MatroidSecretary.Transport.InformationRestriction
 import Mathlib.Combinatorics.Matroid.Loop
 
 namespace OAI

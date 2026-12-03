@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.RelativeZeroTriviality
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.RelativeZeroTriviality
 
 /-! # Rigidified Bundle Relative Zero -/
 

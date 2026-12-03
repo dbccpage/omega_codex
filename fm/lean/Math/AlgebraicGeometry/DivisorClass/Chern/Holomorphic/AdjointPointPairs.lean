@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.Codifferential
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.Tests
-import algebraic_geometry.divisor_class.chern.holomorphic.FormIntegralPair
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.Codifferential
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.Tests
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormIntegralPair
 
 /-! # Adjoint Point Pairs -/
 

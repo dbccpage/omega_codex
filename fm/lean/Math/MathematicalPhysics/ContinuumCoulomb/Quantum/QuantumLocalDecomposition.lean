@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPropagationAction
-import mathematical_physics.continuum_coulomb.quantum.QuantumLocalPenalties
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPropagationAction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLocalPenalties
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentPackingOrdinals
+import Hierarchy.DescentPackingOrdinals
 
 namespace OAI
 /-! # Finite directories in the order of their actual physical addresses -/

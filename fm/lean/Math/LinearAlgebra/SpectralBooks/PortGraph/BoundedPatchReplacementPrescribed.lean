@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementOpen
-import linear_algebra.spectral_books.port_graph.BoundedPatchReplacementOrder
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementOpen
+import LinearAlgebra.SpectralBooks.PortGraph.BoundedPatchReplacementOrder
 
 /-! # Patch replacement with a prescribed cyclic order on the named stubs -/
 

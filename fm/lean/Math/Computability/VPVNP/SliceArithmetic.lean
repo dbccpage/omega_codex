@@ -1,4 +1,4 @@
-import computability.vpvnp.SliceField
+import Computability.VPVNP.SliceField
 
 /-!
 # Binary coefficient vectors for the evaluator's slice field

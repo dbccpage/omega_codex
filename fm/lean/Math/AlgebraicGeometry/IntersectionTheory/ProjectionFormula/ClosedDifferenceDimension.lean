@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
-import algebraic_geometry.foundations.scheme.SupportDimensionDrop
+import AlgebraicGeometry.Foundations.Scheme.SupportDimensionDrop
 
 /-! # Closed Difference Dimension -/
 

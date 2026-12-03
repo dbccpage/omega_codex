@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.universal.GroupJet
-import algebraic_geometry.abelian_scheme.tate_comparison.KaehlerPointDetection
+import RepresentationTheory.Theta.Geometric.Universal.GroupJet
+import AlgebraicGeometry.AbelianScheme.TateComparison.KaehlerPointDetection
 
 /-! # Differential Jet Evaluation -/
 

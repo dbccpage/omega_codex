@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidResidentCount
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPaidResidentCount
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Authentic printed lookup pages and execution for funded successor counts -/

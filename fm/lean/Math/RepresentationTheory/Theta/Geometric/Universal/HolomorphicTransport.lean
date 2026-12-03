@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.universal.PELConditions
-import representation_theory.theta.geometric.universal.PeriodFrame
-import representation_theory.theta.geometric.intrinsic.HolomorphicTransport
+import RepresentationTheory.Theta.Geometric.Universal.PELConditions
+import RepresentationTheory.Theta.Geometric.Universal.PeriodFrame
+import RepresentationTheory.Theta.Geometric.Intrinsic.HolomorphicTransport
 
 /-! # Holomorphic Transport -/
 

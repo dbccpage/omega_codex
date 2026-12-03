@@ -1,8 +1,8 @@
-import hierarchy.DescentStageSignedGL
-import hierarchy.DescentSignedRetile
-import hierarchy.DescentResetWindowIngress
-import hierarchy.DescentResetWindowColumns
-import hierarchy.DescentResetMeasuredStencil
+import Hierarchy.DescentStageSignedGL
+import Hierarchy.DescentSignedRetile
+import Hierarchy.DescentResetWindowIngress
+import Hierarchy.DescentResetWindowColumns
+import Hierarchy.DescentResetMeasuredStencil
 
 namespace OAI
 /-! # The measured stencil and signed fields with independently chosen previous and next packet pitches -/

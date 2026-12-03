@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SmoothMaskDerivatives
-import measure_theory.falconer.fourier.SymbolProductBounds
+import MeasureTheory.Falconer.Fourier.SmoothMaskDerivatives
+import MeasureTheory.Falconer.Fourier.SymbolProductBounds
 
 namespace OAI
 

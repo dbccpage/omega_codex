@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.PowerSeriesSplitLeading
+import Combinatorics.Chromatic.GradedAlgebra.PowerSeriesSplitLeading
 
 namespace OAI
 

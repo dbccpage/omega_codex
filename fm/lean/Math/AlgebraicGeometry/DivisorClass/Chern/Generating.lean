@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.GeneratingGaugeIdentity
-import algebraic_geometry.divisor_class.chern.LogCech
-import algebraic_geometry.divisor_class.chern.Iso
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingGaugeIdentity
+import AlgebraicGeometry.DivisorClass.Chern.LogCech
+import AlgebraicGeometry.DivisorClass.Chern.Iso
 
 /-! # Generating -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedGoodHeaders
-import hierarchy.DescentResetLocalRoster
-import hierarchy.DescentRotorWindowBases
+import Hierarchy.DescentIssuedGoodHeaders
+import Hierarchy.DescentResetLocalRoster
+import Hierarchy.DescentRotorWindowBases
 
 namespace OAI
 /-! # Select the portable root from the attained signed port and its two earlier endpoint stencils -/

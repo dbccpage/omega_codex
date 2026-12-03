@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme.SectionChart
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionChart
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedNormalPair
 
 /-! # Section Normal Pair -/
 

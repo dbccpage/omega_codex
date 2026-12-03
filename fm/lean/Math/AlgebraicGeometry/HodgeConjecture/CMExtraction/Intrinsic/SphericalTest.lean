@@ -1,4 +1,4 @@
-import representation_theory.hecke.IntrinsicDatum
+import RepresentationTheory.Hecke.IntrinsicDatum
 
 /-! # Spherical Test -/
 

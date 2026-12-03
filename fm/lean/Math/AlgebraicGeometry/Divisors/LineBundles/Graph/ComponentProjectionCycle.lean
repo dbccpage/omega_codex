@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.graph.ComponentProjectionLift
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponentCycle
-import algebraic_geometry.divisors.line_bundles.integral.FiberFundamentalCycle
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ComponentProjectionLift
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponentCycle
+import AlgebraicGeometry.Divisors.LineBundles.Integral.FiberFundamentalCycle
 
 /-! # Component Projection Cycle -/
 

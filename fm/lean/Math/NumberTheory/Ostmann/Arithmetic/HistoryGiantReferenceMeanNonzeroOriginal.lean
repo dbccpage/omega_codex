@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanLaws
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanNonzeroSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanNonzeroSelected
 
 namespace OAI
 

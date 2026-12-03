@@ -1,9 +1,9 @@
-import algebraic_geometry.pel_moduli.integral_model.GeometricTorsionRank
-import algebraic_geometry.pel_moduli.integral_model.finite.EtaleGeometricCardinality
-import algebraic_geometry.pel_moduli.integral_model.PrimeTorsionLabels
-import algebraic_geometry.pel_moduli.integral_model.TorsionDivision
-import algebraic_geometry.abelian_moduli.reference_family.geometric.Splitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupIsomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.GeometricTorsionRank
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.EtaleGeometricCardinality
+import AlgebraicGeometry.PELModuli.IntegralModel.PrimeTorsionLabels
+import AlgebraicGeometry.PELModuli.IntegralModel.TorsionDivision
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.Splitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupIsomorphisms
 
 /-! # Geometric Prime Level -/
 

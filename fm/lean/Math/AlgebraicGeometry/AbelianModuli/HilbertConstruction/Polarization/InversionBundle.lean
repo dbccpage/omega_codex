@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.GraphPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.Quadratic
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.GraphPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.Quadratic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
 
 /-! # Inversion Bundle -/
 

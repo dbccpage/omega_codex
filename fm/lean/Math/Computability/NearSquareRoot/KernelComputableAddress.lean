@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPass
+import Computability.NearSquareRoot.KernelPass
 import Mathlib.Computability.Partrec
 import Mathlib.Computability.Primrec.List
 import Mathlib.Algebra.BigOperators.Fin

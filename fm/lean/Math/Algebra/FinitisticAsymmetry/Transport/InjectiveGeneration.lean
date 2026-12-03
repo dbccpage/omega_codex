@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finitistic_asymmetry.transport.DerivedEquivalence
+import Algebra.FinitisticAsymmetry.Transport.DerivedEquivalence
 
 namespace OAI
 

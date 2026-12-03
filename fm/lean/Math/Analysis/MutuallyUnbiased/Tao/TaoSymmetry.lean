@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.matrix.Definitions
-import linear_algebra.hadamard.TaoFourier
+import Analysis.MutuallyUnbiased.Matrix.Definitions
+import LinearAlgebra.Hadamard.TaoFourier
 
 namespace OAI
 

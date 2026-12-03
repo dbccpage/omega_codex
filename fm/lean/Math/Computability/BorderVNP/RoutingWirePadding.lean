@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingWireReads
-import computability.border_vnp.TransmissionAcross
-import computability.border_vnp.RoutingISAPaddingSchedule
+import Computability.BorderVNP.RoutingWireReads
+import Computability.BorderVNP.TransmissionAcross
+import Computability.BorderVNP.RoutingISAPaddingSchedule
 
 /-! # Padding scans of the physical routing blocks
 

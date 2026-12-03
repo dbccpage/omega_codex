@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.KernelGraphCoordinates
-import algebraic_geometry.complex_points.analytic.LocalGraphChart
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.KernelGraphCoordinates
+import AlgebraicGeometry.ComplexPoints.Analytic.LocalGraphChart
 
 /-! # Graph Chart Tangent -/
 

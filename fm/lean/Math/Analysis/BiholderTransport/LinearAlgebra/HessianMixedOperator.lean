@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.InverseProfile
-import analysis.biholder_transport.linear_algebra.MixedOperator
-import analysis.biholder_transport.coordinates.ExpReciprocity
-import analysis.biholder_transport.coordinates.NormalEndpointJoin
+import Analysis.BiholderTransport.LinearAlgebra.InverseProfile
+import Analysis.BiholderTransport.LinearAlgebra.MixedOperator
+import Analysis.BiholderTransport.Coordinates.ExpReciprocity
+import Analysis.BiholderTransport.Coordinates.NormalEndpointJoin
 
 namespace OAI
 

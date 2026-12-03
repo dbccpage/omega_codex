@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MonoidAlgebra.Basic
 import Mathlib.NumberTheory.ArithmeticFunction.Moebius
-import number_theory.ostmann.quadratic.QuadraticCoprimeBound
+import NumberTheory.Ostmann.Quadratic.QuadraticCoprimeBound
 
 namespace OAI
 

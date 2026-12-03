@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.coordinate.Hypersurface
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Hypersurface
 import Mathlib.RingTheory.PolynomialAlgebra
 
 /-! # Polynomial Fiber -/

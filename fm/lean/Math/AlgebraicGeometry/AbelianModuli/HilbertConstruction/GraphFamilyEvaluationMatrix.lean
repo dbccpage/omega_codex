@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.FamilyEvaluationMatrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionSectionEvaluationInjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisEvaluationMatrices
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.FamilyEvaluationMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionSectionEvaluationInjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisEvaluationMatrices
 
 /-! # Graph Family Evaluation Matrix -/
 

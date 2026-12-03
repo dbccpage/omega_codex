@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.dyadic.Root
+import Analysis.Fourier.SquareFunction.Dyadic.Root
 
 /-! Cube geometry and exhaustion used to remove the root-average term. -/
 

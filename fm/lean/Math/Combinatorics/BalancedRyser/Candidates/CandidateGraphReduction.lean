@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.candidates.CandidateSecondary
+import Combinatorics.BalancedRyser.Candidates.CandidateSecondary
 
 namespace OAI
 

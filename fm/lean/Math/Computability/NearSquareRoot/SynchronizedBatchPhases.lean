@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionPlacedSlot
-import computability.near_square_root.SynchronizedPlacedTables
-import computability.near_square_root.SynchronizedBatchWordSemantics
+import Computability.NearSquareRoot.PrecisionPlacedSlot
+import Computability.NearSquareRoot.SynchronizedPlacedTables
+import Computability.NearSquareRoot.SynchronizedBatchWordSemantics
 
 /-! # Computed phase entries are the entries of the exact block instruction -/
 

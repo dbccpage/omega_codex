@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceRows
-import three_flat.diagonal.TraceRecordSort
+import ThreeFlat.Diagonal.TraceRows
+import ThreeFlat.Diagonal.TraceRecordSort
 
 namespace OAI
 /-! # Adjacent constraints of the register and memory traces -/

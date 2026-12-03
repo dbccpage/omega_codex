@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaSmoothWeakDefect
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothWeakDefect
 
 namespace OAI
 

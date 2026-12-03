@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.DividedComparisonCongruence
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
-import algebraic_geometry.resolution.blowups.ideal.ImageCongruence
+import AlgebraicGeometry.Resolution.Blowups.DividedComparisonCongruence
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.Ideal.ImageCongruence
 
 /-! # Tangent Comparison Congruence -/
 

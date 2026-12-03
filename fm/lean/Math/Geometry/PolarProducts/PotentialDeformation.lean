@@ -1,4 +1,4 @@
-import geometry.polar_products.PotentialForms
+import Geometry.PolarProducts.PotentialForms
 
 namespace OAI
 

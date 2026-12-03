@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.RelativeChainD
-import algebraic_geometry.cycle_class.geometric.RationalRelativeHomology
-import algebraic_geometry.cycle_class.geometric.DualNormalization
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainD
+import AlgebraicGeometry.CycleClass.Geometric.RationalRelativeHomology
+import AlgebraicGeometry.CycleClass.Geometric.DualNormalization
 
 /-! # Rational Local Purity -/
 

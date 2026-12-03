@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Parameters
+import Combinatorics.FiniteCircle.Parameters
 
 namespace OAI
 

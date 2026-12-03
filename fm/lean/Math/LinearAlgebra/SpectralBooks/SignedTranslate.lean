@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ConeTranslate
+import LinearAlgebra.SpectralBooks.ConeTranslate
 
 namespace OAI
 /-! # Pairing along an oriented cone axis -/

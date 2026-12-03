@@ -1,5 +1,5 @@
-import combinatorics.planar_l1.SelectedGain
-import combinatorics.planar_l1.FamilyPersistence
+import Combinatorics.PlanarL1.SelectedGain
+import Combinatorics.PlanarL1.FamilyPersistence
 
 namespace OAI
 

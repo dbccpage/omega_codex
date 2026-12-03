@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ParameterHalfDet
-import algebraic_geometry.hodge_conjecture.theta_cycle.Slots
-import algebraic_geometry.hodge_conjecture.theta_cycle.InitialTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ParameterHalfDet
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Slots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.InitialTensor
 
 /-! # Total Graph Slots -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.MovingZeroCoefficient
-import algebraic_geometry.intersection_theory.projection_formula.cone.CycleAmbientComparison
-import algebraic_geometry.intersection_theory.projection_formula.cone.MovingPosition
-import algebraic_geometry.intersection_theory.projection_formula.LinearFormMatrix
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovingZeroCoefficient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.CycleAmbientComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.MovingPosition
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LinearFormMatrix
 
 /-! # Chow Moving -/
 

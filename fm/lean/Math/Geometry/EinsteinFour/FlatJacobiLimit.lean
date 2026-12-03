@@ -1,5 +1,5 @@
-import geometry.einstein_four.FlatGreenDeterminant
-import geometry.einstein_four.JacobiODELimit
+import Geometry.EinsteinFour.FlatGreenDeterminant
+import Geometry.EinsteinFour.JacobiODELimit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.SupportedCapMayerVietoris
-import algebraic_topology.duality.poincare.CanonicalSmallCapClass
+import AlgebraicTopology.Duality.Poincare.SupportedCapMayerVietoris
+import AlgebraicTopology.Duality.Poincare.CanonicalSmallCapClass
 
 /-! # Canonical Support Cap Endpoints -/
 

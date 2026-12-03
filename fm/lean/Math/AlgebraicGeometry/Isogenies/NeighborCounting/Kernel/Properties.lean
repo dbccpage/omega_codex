@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.GenericParameters
+import AlgebraicGeometry.Isogenies.NeighborCounting.GenericParameters
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Properties -/

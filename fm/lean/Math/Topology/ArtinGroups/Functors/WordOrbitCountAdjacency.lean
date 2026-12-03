@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.functors.LevelGeneratorEquiv
-import topology.artin_groups.functors.SignedPacketPerm
-import topology.artin_groups.harmonic.EigenvectorProportional
-import topology.artin_groups.harmonic.SumNeighborsSubtype
+import Topology.ArtinGroups.Functors.LevelGeneratorEquiv
+import Topology.ArtinGroups.Functors.SignedPacketPerm
+import Topology.ArtinGroups.Harmonic.EigenvectorProportional
+import Topology.ArtinGroups.Harmonic.SumNeighborsSubtype
 
 namespace OAI
 

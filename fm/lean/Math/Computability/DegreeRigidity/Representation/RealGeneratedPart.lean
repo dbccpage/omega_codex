@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.RegularProjection
-import computability.degree_rigidity.set_models.GeneratedBooleanPart
+import Computability.DegreeRigidity.SetModels.RegularProjection
+import Computability.DegreeRigidity.SetModels.GeneratedBooleanPart
 
 namespace OAI
 

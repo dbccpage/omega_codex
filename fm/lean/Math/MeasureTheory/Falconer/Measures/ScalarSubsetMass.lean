@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGrowthOfCover
+import MeasureTheory.Falconer.Geometry.ScalarGrowthOfCover
 
 namespace OAI
 

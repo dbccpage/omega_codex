@@ -1,7 +1,7 @@
-import analysis.pureness.states.FiniteFamilyNuclearSpatial
-import analysis.pureness.states.FiniteFamilyAWPositive
-import analysis.pureness.states.RegularizedStateSpatialTransport
-import analysis.pureness.tensor.CauchySpatialFaithful
+import Analysis.Pureness.States.FiniteFamilyNuclearSpatial
+import Analysis.Pureness.States.FiniteFamilyAWPositive
+import Analysis.Pureness.States.RegularizedStateSpatialTransport
+import Analysis.Pureness.Tensor.CauchySpatialFaithful
 
 namespace OAI
 noncomputable section

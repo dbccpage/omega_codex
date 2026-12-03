@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UnitVerticalCyclicDifference
+import Combinatorics.Progressions.Estimates.UnitVerticalCyclicDifference
 
 namespace OAI
 

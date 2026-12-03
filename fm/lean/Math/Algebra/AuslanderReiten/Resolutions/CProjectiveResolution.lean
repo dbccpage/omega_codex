@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.Resolution
-import algebra.auslander_reiten.Parameters
+import Algebra.AuslanderReiten.Resolutions.Resolution
+import Algebra.AuslanderReiten.Parameters
 import Mathlib.Algebra.Category.ModuleCat.Projective
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.CategoryTheory.Abelian.Projective.Resolution

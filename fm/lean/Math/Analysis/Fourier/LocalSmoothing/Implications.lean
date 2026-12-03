@@ -1,7 +1,7 @@
-import analysis.fourier.restriction.LocalSmoothing
-import analysis.fourier.radial.BRConjecture
-import analysis.fourier.square_function.LocalSmoothing
-import analysis.fourier.square_function.maximal.BR
+import Analysis.Fourier.Restriction.LocalSmoothing
+import Analysis.Fourier.Radial.BRConjecture
+import Analysis.Fourier.SquareFunction.LocalSmoothing
+import Analysis.Fourier.SquareFunction.Maximal.BR
 
 noncomputable section
 namespace OAI.Analysis.Fourier.LocalSmoothing

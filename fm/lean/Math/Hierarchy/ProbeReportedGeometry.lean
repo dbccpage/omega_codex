@@ -1,8 +1,8 @@
-import hierarchy.ProbeCoreCode
-import hierarchy.ProbeReportLabels
-import hierarchy.ProbeCoreGeometry
-import hierarchy.TaggedWireBoardLayout
-import hierarchy.ProtocolRAMPrune
+import Hierarchy.ProbeCoreCode
+import Hierarchy.ProbeReportLabels
+import Hierarchy.ProbeCoreGeometry
+import Hierarchy.TaggedWireBoardLayout
+import Hierarchy.ProtocolRAMPrune
 
 namespace OAI
 /-! # Global pruning geometry of the actual core and activated positive links -/

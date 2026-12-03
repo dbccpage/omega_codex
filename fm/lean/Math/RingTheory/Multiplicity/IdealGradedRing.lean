@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechBoundedEquiv
+import RingTheory.Multiplicity.LechBoundedEquiv
 
 namespace OAI
 

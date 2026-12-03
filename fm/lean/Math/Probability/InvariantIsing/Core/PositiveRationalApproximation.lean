@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityCanonicalMass
+import Probability.InvariantIsing.Cavity.CavityCanonicalMass
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularLimitMidpointFamily
+import Geometry.RCD.Coordinates.RegularLimitMidpointFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.SublinearScaleOffsets
-import group_theory.polycyclic_recognition.analysis.SequenceScaleExtraction
+import GroupTheory.PolycyclicRecognition.Analysis.SublinearScaleOffsets
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceScaleExtraction
 
 namespace OAI
 

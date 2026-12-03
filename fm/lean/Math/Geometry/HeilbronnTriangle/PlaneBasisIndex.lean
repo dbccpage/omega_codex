@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.LatticeSplit
+import Geometry.HeilbronnTriangle.LatticeSplit
 
 namespace OAI
 

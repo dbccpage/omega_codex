@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.exploration.CompileContactPrefixCongr
-import probability.critical_percolation.entropy.BinaryMarks
+import Probability.CriticalPercolation.Exploration.CompileContactPrefixCongr
+import Probability.CriticalPercolation.Entropy.BinaryMarks
 
 namespace OAI
 

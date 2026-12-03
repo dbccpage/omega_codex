@@ -1,5 +1,5 @@
-import analysis.pde.concentration.TorusPacket
-import analysis.fourier.wave_packets.FiniteFourier
+import Analysis.PDE.Concentration.TorusPacket
+import Analysis.Fourier.WavePackets.FiniteFourier
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

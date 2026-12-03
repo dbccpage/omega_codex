@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.LineParameter
-import algebraic_geometry.intersection_theory.projection_formula.FormStalkComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.LineParameter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FormStalkComparison
 import Mathlib.RingTheory.Algebraic.MvPolynomial
 
 /-! # Coordinate Transcendence -/

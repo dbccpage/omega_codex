@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedFrozenTapeRound
-import computability.border_vnp.PackedFrozenBirthSection
-import computability.border_vnp.PackedFrozenLayerSaved
-import computability.border_vnp.PackedFrozenLayerTape
-import computability.border_vnp.PackedFrozenHookSection
+import Computability.BorderVNP.PackedFrozenTapeRound
+import Computability.BorderVNP.PackedFrozenBirthSection
+import Computability.BorderVNP.PackedFrozenLayerSaved
+import Computability.BorderVNP.PackedFrozenLayerTape
+import Computability.BorderVNP.PackedFrozenHookSection
 
 /-! # Shared-input record emitter of one selected shortening node
 

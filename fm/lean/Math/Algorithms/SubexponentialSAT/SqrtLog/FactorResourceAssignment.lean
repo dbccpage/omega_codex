@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.FactorResourceReady
-import algorithms.subexponential_sat.sqrt_log.FactorResourcePhysical
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorCallbackNative
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorLoopContract
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.FactorResourceReady
+import Algorithms.SubexponentialSAT.SqrtLog.FactorResourcePhysical
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorCallbackNative
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorLoopContract
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SmoothOrderedArc
+import Geometry.SurfaceImmersion.Whitney.SmoothOrderedArc
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.FiniteGaussianMap
-import geometry.nodal_sets.waves.SeededGaussianJet
+import Geometry.NodalSets.Waves.FiniteGaussianMap
+import Geometry.NodalSets.Waves.SeededGaussianJet
 
 namespace OAI
 

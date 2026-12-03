@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ClassicalCovariance
-import representation_theory.theta.kernel.Factorization
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ClassicalCovariance
+import RepresentationTheory.Theta.Kernel.Factorization
 
 /-! # Normalized Covariance -/
 

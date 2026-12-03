@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.KrullDimension.Regular
 import Mathlib.RingTheory.KrullDimension.Zero
 import Mathlib.RingTheory.LocalRing.RingHom.Basic
-import number_theory.pi_exponent.local_algebra.RegularParameterAvoidance
+import NumberTheory.PiExponent.LocalAlgebra.RegularParameterAvoidance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredInitialization
-import combinatorics.low_space_subset_sum.storage.MeasuredReaderCells
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredInitialization
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredReaderCells
 
 namespace OAI
 

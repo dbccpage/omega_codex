@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.PlateScales
+import MeasureTheory.Falconer.Radial.PlateScales
 
 namespace OAI
 

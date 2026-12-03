@@ -1,4 +1,4 @@
-import tensor.TensorComposition
+import Tensor.TensorComposition
 import Mathlib.Geometry.Convex.Cone.Pointed
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 

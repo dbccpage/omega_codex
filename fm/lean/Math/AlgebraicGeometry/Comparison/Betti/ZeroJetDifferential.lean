@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.MixedJetDifferential
+import AlgebraicGeometry.Comparison.Betti.MixedJetDifferential
 
 /-! # Zero Jet Differential -/
 

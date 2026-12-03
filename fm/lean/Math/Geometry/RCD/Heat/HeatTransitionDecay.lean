@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatOffDiagonalL2
-import geometry.rcd.heat.HeatDetailedBalance
+import Geometry.RCD.Heat.HeatOffDiagonalL2
+import Geometry.RCD.Heat.HeatDetailedBalance
 
 namespace OAI
 

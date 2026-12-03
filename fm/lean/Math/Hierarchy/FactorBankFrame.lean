@@ -1,5 +1,5 @@
-import hierarchy.FactorOwnerPass
-import hierarchy.FactorDigitPass
+import Hierarchy.FactorOwnerPass
+import Hierarchy.FactorDigitPass
 
 namespace OAI
 /-! # Exact memory frames of the native threshold and owner scans -/

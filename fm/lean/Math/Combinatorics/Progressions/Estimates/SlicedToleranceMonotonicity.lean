@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.SlicedPolynomialPerturbation
+import Combinatorics.Progressions.Polynomial.SlicedPolynomialPerturbation
 
 namespace OAI
 

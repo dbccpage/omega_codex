@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFiniteNestedSourceArrays
-import combinatorics.progressions.linear.PositiveKernelNativeDescentBudget
+import Combinatorics.Progressions.Estimates.PreparedFiniteNestedSourceArrays
+import Combinatorics.Progressions.Linear.PositiveKernelNativeDescentBudget
 
 namespace OAI
 

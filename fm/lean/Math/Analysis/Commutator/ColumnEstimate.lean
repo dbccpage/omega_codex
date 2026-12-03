@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ColumnModule
-import analysis.commutator.LittleGrothendieckSequence
+import Analysis.Commutator.ColumnModule
+import Analysis.Commutator.LittleGrothendieckSequence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStencilAddressBook
-import hierarchy.DescentResetPortReaders
+import Hierarchy.DescentResetStencilAddressBook
+import Hierarchy.DescentResetPortReaders
 
 namespace OAI
 /-! # Reading each paid and original-coordinate field from the same smaller physical bank -/

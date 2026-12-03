@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAdjointPairingBound
-import analysis.lipschitz_hilbert.trees.SourceOriginalIntegrability
-import analysis.lipschitz_hilbert.packets.PacketDataAdjointPolarization
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjointPairingBound
+import Analysis.LipschitzHilbert.Trees.SourceOriginalIntegrability
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjointPolarization
 
 namespace OAI
 

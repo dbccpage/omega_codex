@@ -1,7 +1,7 @@
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.RAMRecords
-import computability.vpvnp.RAMChoicePrefix
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.RAMRecords
+import Computability.VPVNP.RAMChoicePrefix
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Event support of the private compressor computations

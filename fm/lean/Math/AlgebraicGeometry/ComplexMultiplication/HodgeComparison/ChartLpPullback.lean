@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartMeasure
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpLocalization
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartMeasure
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpLocalization
 
 /-! # Chart Lp Pullback -/
 

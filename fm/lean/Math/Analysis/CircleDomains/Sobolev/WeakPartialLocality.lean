@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.PartitionTestDecomposition
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Sobolev.PartitionTestDecomposition
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
 
 namespace OAI
 

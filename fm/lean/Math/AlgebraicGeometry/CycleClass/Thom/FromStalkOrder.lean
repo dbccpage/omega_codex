@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.LocalizationStalks
-import algebraic_geometry.cycle_class.thom.MorphismOrderStalk
-import algebraic_geometry.cycle_class.thom.SupportStalkModule
+import AlgebraicGeometry.CycleClass.Thom.LocalizationStalks
+import AlgebraicGeometry.CycleClass.Thom.MorphismOrderStalk
+import AlgebraicGeometry.CycleClass.Thom.SupportStalkModule
 
 /-! # From Stalk Order -/
 

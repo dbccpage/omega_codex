@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalTables
-import computability.near_square_root.InterchangeROMRepairPhysicalScript
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalTables
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalScript
 
 /-! # Numeric source matrices for the five ordinary repair leaves
 

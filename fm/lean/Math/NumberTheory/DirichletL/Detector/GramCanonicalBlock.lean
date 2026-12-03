@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramClassification
-import number_theory.dirichlet_l.detector.GramLatticeWindow
+import NumberTheory.DirichletL.Detector.GramClassification
+import NumberTheory.DirichletL.Detector.GramLatticeWindow
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSourceRelativeMap
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSourceRelativeMap
 
 /-! # Closed Support Relative Unit -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetSignedHaloDate
-import hierarchy.ProtocolRAMRowChoiceWork
-import hierarchy.DescentRosterExpressionPrice
+import Hierarchy.DescentResetSignedHaloDate
+import Hierarchy.ProtocolRAMRowChoiceWork
+import Hierarchy.DescentRosterExpressionPrice
 
 namespace OAI
 /-! # Price of the one signed old-halo matrix and all of its lookup expressions -/

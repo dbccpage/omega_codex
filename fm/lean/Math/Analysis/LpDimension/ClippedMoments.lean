@@ -1,4 +1,4 @@
-import analysis.lp_dimension.FourierTails
+import Analysis.LpDimension.FourierTails
 
 namespace OAI
 

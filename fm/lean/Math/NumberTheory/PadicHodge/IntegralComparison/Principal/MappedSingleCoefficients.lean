@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.MappedSingleCoordinates
-import number_theory.padic_hodge.integral_comparison.presheaf.CoverCoefficients
-import number_theory.padic_hodge.integral_comparison.augmented_cech.SingleCoefficientCoordinates
-import number_theory.padic_hodge.integral_comparison.ordered_cech.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.MappedSingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presheaf.CoverCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.SingleCoefficientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.SingleCoefficientCoordinates
 
 /-! # Mapped Single Coefficients -/
 

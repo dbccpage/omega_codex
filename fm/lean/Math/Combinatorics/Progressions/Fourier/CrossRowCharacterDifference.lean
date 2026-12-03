@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.BooleanCubeProduct
-import combinatorics.progressions.fourier.FiniteFourierSmoothing
+import Combinatorics.Progressions.Estimates.BooleanCubeProduct
+import Combinatorics.Progressions.Fourier.FiniteFourierSmoothing
 
 namespace OAI
 

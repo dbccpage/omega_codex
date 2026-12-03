@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumGadgetCounterterms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGadgetCounterterms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.FockMonomials
-import algebra.depth_five.MixedOperator
+import Algebra.DepthFive.FockMonomials
+import Algebra.DepthFive.MixedOperator
 
 namespace OAI
 

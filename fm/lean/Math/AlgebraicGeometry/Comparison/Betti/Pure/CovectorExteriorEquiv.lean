@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.pure.CovectorExteriorDual
-import algebraic_geometry.comparison.betti.finite.MultilinearContinuity
+import AlgebraicGeometry.Comparison.Betti.Pure.CovectorExteriorDual
+import AlgebraicGeometry.Comparison.Betti.Finite.MultilinearContinuity
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Covector Exterior Equiv -/

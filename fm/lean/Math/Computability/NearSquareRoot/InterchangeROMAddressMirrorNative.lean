@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressMirror
-import computability.near_square_root.InterchangeROMAddressMirrorHeader
+import Computability.NearSquareRoot.InterchangeROMAddressMirror
+import Computability.NearSquareRoot.InterchangeROMAddressMirrorHeader
 
 /-! # The physical field reversal implements the signed affine mirror -/
 

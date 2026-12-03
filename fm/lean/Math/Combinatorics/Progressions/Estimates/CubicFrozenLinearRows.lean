@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CubicPermutedSeven
+import Combinatorics.Progressions.Estimates.CubicPermutedSeven
 
 namespace OAI
 

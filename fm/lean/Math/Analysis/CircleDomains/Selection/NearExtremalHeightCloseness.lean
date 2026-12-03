@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ControlledHeightCloseness
-import analysis.circle_domains.topology.ModelHeightComponents
+import Analysis.CircleDomains.Selection.ControlledHeightCloseness
+import Analysis.CircleDomains.Topology.ModelHeightComponents
 
 namespace OAI
 

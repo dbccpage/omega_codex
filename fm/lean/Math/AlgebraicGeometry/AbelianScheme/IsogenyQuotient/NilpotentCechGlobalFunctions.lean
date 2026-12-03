@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NilpotentCechConstants
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CechEvaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NilpotentCechConstants
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CechEvaluation
 
 /-! # Nilpotent Cech Global Functions -/
 

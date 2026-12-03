@@ -1,18 +1,18 @@
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Values0
-import analysis.mutually_unbiased.mixed_semantics.SoundPriority
-import analysis.mutually_unbiased.mixed_semantics.Single0
-import analysis.mutually_unbiased.mixed_semantics.Single1
-import analysis.mutually_unbiased.mixed_semantics.Single2
-import analysis.mutually_unbiased.mixed_semantics.Single3
-import analysis.mutually_unbiased.mixed_semantics.Single4
-import analysis.mutually_unbiased.mixed_semantics.Single5
-import analysis.mutually_unbiased.mixed_semantics.Single6
-import analysis.mutually_unbiased.mixed_semantics.Single7
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup0
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup1
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup2
-import analysis.mutually_unbiased.mixed_semantics.SingleGroup3
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Values0
+import Analysis.MutuallyUnbiased.MixedSemantics.SoundPriority
+import Analysis.MutuallyUnbiased.MixedSemantics.Single0
+import Analysis.MutuallyUnbiased.MixedSemantics.Single1
+import Analysis.MutuallyUnbiased.MixedSemantics.Single2
+import Analysis.MutuallyUnbiased.MixedSemantics.Single3
+import Analysis.MutuallyUnbiased.MixedSemantics.Single4
+import Analysis.MutuallyUnbiased.MixedSemantics.Single5
+import Analysis.MutuallyUnbiased.MixedSemantics.Single6
+import Analysis.MutuallyUnbiased.MixedSemantics.Single7
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup0
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup1
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup2
+import Analysis.MutuallyUnbiased.MixedSemantics.SingleGroup3
 
 namespace OAI
 

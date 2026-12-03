@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.supported.AnalyticRestriction
+import AlgebraicGeometry.CycleClass.Thom.Supported.AnalyticRestriction
 
 /-! # Supported Lift -/
 

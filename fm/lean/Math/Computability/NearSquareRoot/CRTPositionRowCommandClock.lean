@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionRowCommandRun
+import Computability.NearSquareRoot.CRTPositionRowCommandRun
 
 /-! # Charging the named grouped table program to its physical row -/
 

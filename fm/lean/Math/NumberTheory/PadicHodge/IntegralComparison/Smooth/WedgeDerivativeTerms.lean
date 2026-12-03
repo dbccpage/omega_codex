@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.WedgeLeibniz
+import AlgebraicTopology.Kunneth.WedgeLeibniz
 
 /-! # Wedge Derivative Terms -/
 

@@ -3,7 +3,7 @@ import Mathlib.Analysis.Calculus.Deriv.Support
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 import Mathlib.NumberTheory.AbelSummation
 import Mathlib.Tactic
-import number_theory.ostmann.zero_density.Target
+import NumberTheory.Ostmann.ZeroDensity.Target
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.TopInvariantIntegerExpansion
+import Combinatorics.Progressions.Lattices.TopInvariantIntegerExpansion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.Scales
-import number_theory.ostmann.construction.HalfListStatistic
+import NumberTheory.Ostmann.Conclusion.Scales
+import NumberTheory.Ostmann.Construction.HalfListStatistic
 
 namespace OAI
 

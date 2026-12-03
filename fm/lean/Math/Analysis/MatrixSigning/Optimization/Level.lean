@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.optimization.SearchStep
-import analysis.matrix_signing.optimization.BlockScalar
+import Analysis.MatrixSigning.Optimization.SearchStep
+import Analysis.MatrixSigning.Optimization.BlockScalar
 
 namespace OAI
 

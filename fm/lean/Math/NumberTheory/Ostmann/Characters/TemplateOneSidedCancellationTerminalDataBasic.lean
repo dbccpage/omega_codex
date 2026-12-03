@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSourcePairActual
-import number_theory.ostmann.characters.TemplateOneSidedRelabel
-import number_theory.ostmann.characters.TemplateOneSidedSupportTelescopingPairWeight
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSourcePairActual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedRelabel
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTelescopingPairWeight
 
 namespace OAI
 

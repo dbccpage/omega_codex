@@ -1,5 +1,5 @@
-import analysis.rcd_heat.ExistingAnalytic
-import geometry.rcd.sobolev.InnerProductVariation
+import Analysis.RCDHeat.ExistingAnalytic
+import Geometry.RCD.Sobolev.InnerProductVariation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.IntegerProjectiveCoefficientDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerProjectiveCoefficientDimension
 
 namespace OAI
 

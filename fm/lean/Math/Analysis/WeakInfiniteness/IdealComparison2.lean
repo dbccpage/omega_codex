@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CuntzCopies
-import analysis.weak_infiniteness.IdealComparison
-import analysis.weak_infiniteness.IdealSpan
+import Analysis.WeakInfiniteness.CuntzCopies
+import Analysis.WeakInfiniteness.IdealComparison
+import Analysis.WeakInfiniteness.IdealSpan
 
 namespace OAI
 

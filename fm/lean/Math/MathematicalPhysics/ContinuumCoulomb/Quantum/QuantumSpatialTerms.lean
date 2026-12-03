@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSparseEndpoint
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialClockTerms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSparseEndpoint
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialClockTerms
 
 namespace OAI
 

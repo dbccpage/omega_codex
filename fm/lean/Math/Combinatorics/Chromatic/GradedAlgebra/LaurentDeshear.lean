@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.LaurentRegrade
+import Combinatorics.Chromatic.GradedAlgebra.LaurentRegrade
 
 namespace OAI
 

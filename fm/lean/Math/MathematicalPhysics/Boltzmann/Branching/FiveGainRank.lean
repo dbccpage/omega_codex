@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.CompactParameterConvergence
-import mathematical_physics.boltzmann.collision.AxialJointAnalytic
-import mathematical_physics.boltzmann.jets.JetBarrierKinetic
+import MathematicalPhysics.Boltzmann.Branching.CompactParameterConvergence
+import MathematicalPhysics.Boltzmann.Collision.AxialJointAnalytic
+import MathematicalPhysics.Boltzmann.Jets.JetBarrierKinetic
 import Mathlib.Analysis.Calculus.Deriv.Add
 import Mathlib.Analysis.Calculus.Deriv.Mul
 import Mathlib.Analysis.Convex.Topology

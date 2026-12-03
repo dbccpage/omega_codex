@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.AnalyticalLimits
+import Combinatorics.Ryser.Selection.AnalyticalLimits
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring

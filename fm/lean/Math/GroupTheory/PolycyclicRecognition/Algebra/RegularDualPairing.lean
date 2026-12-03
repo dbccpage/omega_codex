@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RegularCoefficientAction
+import GroupTheory.PolycyclicRecognition.Algebra.RegularCoefficientAction
 import Mathlib.RepresentationTheory.Coinvariants
 
 namespace OAI

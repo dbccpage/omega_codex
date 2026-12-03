@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.ExactMatrixTrial
-import combinatorics.contingency_tables.sampling.OriginalBoxLaw
+import Combinatorics.ContingencyTables.Sampling.ExactMatrixTrial
+import Combinatorics.ContingencyTables.Sampling.OriginalBoxLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GnomonicConeVolume
+import MeasureTheory.Falconer.Angular.GnomonicConeVolume
 
 namespace OAI
 

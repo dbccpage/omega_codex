@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSelectedPayloadHistory
-import computability.vpvnp.CompressorSelectedDirectoryEmission
-import computability.vpvnp.CompressorShrinkSuccessorIndex
+import Computability.VPVNP.CompressorSelectedPayloadHistory
+import Computability.VPVNP.CompressorSelectedDirectoryEmission
+import Computability.VPVNP.CompressorShrinkSuccessorIndex
 
 /-!
 # Reading selected role-specific payloads and successor pitches

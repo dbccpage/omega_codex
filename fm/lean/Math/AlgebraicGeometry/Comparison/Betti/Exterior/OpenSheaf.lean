@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.ExteriorPresheaf
-import algebraic_geometry.comparison.betti.module.SheafificationRestriction
+import AlgebraicGeometry.Comparison.Betti.Open.ExteriorPresheaf
+import AlgebraicGeometry.Comparison.Betti.Module.SheafificationRestriction
 
 /-! # Open Sheaf -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRowPlan
-import hierarchy.ProtocolRAMBinarySpan
+import Hierarchy.DescentTerminalRowPlan
+import Hierarchy.ProtocolRAMBinarySpan
 
 namespace OAI
 /-! # Consecutive physical banks for the terminal row allocator -/

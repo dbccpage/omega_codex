@@ -1,7 +1,7 @@
-import hierarchy.DescentResetActorIssued
-import hierarchy.DescentResetActorRaster
-import hierarchy.DescentResetHeaderPlacement
-import hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentResetActorIssued
+import Hierarchy.DescentResetActorRaster
+import Hierarchy.DescentResetHeaderPlacement
+import Hierarchy.DescentPackedMatchPrepareIssued
 
 namespace OAI
 /-! # Successor actor occupancy in the actual reset output coordinate system -/

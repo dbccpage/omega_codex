@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVirtualShrinkCapacity
-import computability.vpvnp.PairShrinkPhysicalSiteData
+import Computability.VPVNP.PairVirtualShrinkCapacity
+import Computability.VPVNP.PairShrinkPhysicalSiteData
 
 /-!
 # The virtual pair's selected shrinking operands

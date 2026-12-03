@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.TwoExceptionalPrimeLayer
-import number_theory.totient_asymptotic.ShiftDivisorMass
+import NumberTheory.TotientAsymptotic.TwoExceptionalPrimeLayer
+import NumberTheory.TotientAsymptotic.ShiftDivisorMass
 
 namespace OAI
 

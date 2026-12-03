@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.PrincipalChow
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.PrincipalChow
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Chow Intersection -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOrdinaryArea
-import hierarchy.DescentDatedAddressRate
-import hierarchy.DescentPackedOrdinaryUnit
+import Hierarchy.DescentDatedOrdinaryArea
+import Hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentPackedOrdinaryUnit
 
 namespace OAI
 /-! # A uniform linear address exponent for complete ordinary matching dates -/

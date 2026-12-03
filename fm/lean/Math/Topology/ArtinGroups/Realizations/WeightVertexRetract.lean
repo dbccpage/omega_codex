@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.realizations.WeightAttach
-import topology.artin_groups.harmonic.LateDelay
+import Topology.ArtinGroups.Realizations.WeightAttach
+import Topology.ArtinGroups.Harmonic.LateDelay
 
 namespace OAI
 

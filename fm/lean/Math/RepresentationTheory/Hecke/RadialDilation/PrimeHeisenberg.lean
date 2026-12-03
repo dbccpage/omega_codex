@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.PrimePairing
-import representation_theory.hecke.radial_dilation.FiniteSchur
-import representation_theory.weil.local.FunctionsMetaplectic
+import RepresentationTheory.Hecke.RadialDilation.PrimePairing
+import RepresentationTheory.Hecke.RadialDilation.FiniteSchur
+import RepresentationTheory.Weil.Local.FunctionsMetaplectic
 
 /-! # Prime Heisenberg -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNativeResetEdgeTape
-import hierarchy.DescentCommonHostEdges
+import Hierarchy.DescentNativeResetEdgeTape
+import Hierarchy.DescentCommonHostEdges
 
 namespace OAI
 /-! # Raw header fields of the physical old stem, transfer trunk and public contact -/

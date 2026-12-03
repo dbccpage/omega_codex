@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ExtensionPowerSectionDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointwiseGeometricProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ExtensionPowerSectionDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointwiseGeometricProjectivity
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Geometric Ampleness -/

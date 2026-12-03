@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.OpenAmbient
-import algebraic_geometry.divisors.line_bundles.open.KernelBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Graph.OpenAmbient
+import AlgebraicGeometry.Divisors.LineBundles.Open.KernelBaseChange
 
 /-! # Open Square -/
 

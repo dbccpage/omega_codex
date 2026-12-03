@@ -1,4 +1,4 @@
-import probability.gamma_passage.ConnectorGeometry
+import Probability.GammaPassage.ConnectorGeometry
 
 namespace OAI
 

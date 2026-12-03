@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CechExtFinite
-import number_theory.pi_exponent.cohomology.LaurentCechFinite
+import NumberTheory.PiExponent.Cohomology.CechExtFinite
+import NumberTheory.PiExponent.Cohomology.LaurentCechFinite
 
 namespace OAI
 

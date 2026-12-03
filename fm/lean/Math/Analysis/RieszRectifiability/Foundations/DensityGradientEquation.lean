@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.GradientRieszTestIdentity
-import analysis.riesz_rectifiability.limits.CompactDerivativeTests
+import Analysis.RieszRectifiability.Kernel.GradientRieszTestIdentity
+import Analysis.RieszRectifiability.Limits.CompactDerivativeTests
 
 namespace OAI
 

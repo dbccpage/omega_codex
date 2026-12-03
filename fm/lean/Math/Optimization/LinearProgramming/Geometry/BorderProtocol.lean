@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Compression
-import optimization.linear_programming.contract.AppOracleMachine
+import Optimization.LinearProgramming.OracleSpec.Compression
+import Optimization.LinearProgramming.Contract.AppOracleMachine
 
 /-! Scalar encoding of the frozen index words and service reply tags. Kept independent
 of determinant computation so replaying the persistent service requires only its contract. -/

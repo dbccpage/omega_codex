@@ -1,4 +1,4 @@
-import probability.classical_on.FamilyLower
+import Probability.ClassicalON.FamilyLower
 
 namespace OAI
 

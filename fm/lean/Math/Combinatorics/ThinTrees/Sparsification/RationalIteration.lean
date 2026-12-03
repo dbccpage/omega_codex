@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.thin_trees.encoding.GreedyTree
-import combinatorics.thin_trees.encoding.OrderedGraph
-import combinatorics.thin_trees.Iteration
-import combinatorics.thin_trees.sparsification.IterationPotential
-import combinatorics.thin_trees.sparsification.Step
+import Combinatorics.ThinTrees.Encoding.GreedyTree
+import Combinatorics.ThinTrees.Encoding.OrderedGraph
+import Combinatorics.ThinTrees.Iteration
+import Combinatorics.ThinTrees.Sparsification.IterationPotential
+import Combinatorics.ThinTrees.Sparsification.Step
 
 namespace OAI
 

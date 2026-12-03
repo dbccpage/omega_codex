@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTArcSubdivision
+import NumberTheory.TwoPoint.ShortIntervals.MRTArcSubdivision
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 namespace OAI

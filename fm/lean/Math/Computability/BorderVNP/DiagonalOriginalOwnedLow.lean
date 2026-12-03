@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootedOriginalOwnedBanks
-import computability.border_vnp.DiagonalBootedGeometryProfile
+import Computability.BorderVNP.DiagonalBootedOriginalOwnedBanks
+import Computability.BorderVNP.DiagonalBootedGeometryProfile
 
 /-! # The original readback on the frozen publication's actual boot residence -/
 

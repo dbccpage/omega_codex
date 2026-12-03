@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.probability.IntegralForcedHits
-import combinatorics.ramsey_five.geometry.ModifiedRadialSchedule
-import combinatorics.ramsey_five.probability.FailureCount
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Probability.IntegralForcedHits
+import Combinatorics.RamseyFive.Geometry.ModifiedRadialSchedule
+import Combinatorics.RamseyFive.Probability.FailureCount
 
 namespace OAI
 

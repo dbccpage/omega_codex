@@ -1,5 +1,5 @@
-import hierarchy.DescentMixingLayout
-import hierarchy.DescentMixingTrajectory
+import Hierarchy.DescentMixingLayout
+import Hierarchy.DescentMixingTrajectory
 
 namespace OAI
 /-! # The selected prefix rows achieve the geometric estimator bound -/

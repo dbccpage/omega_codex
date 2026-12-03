@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterOwnedPaddingFrame
-import computability.border_vnp.CubeScatterOwnedPaddingWidths
-import computability.border_vnp.CubeScatterPaddingTableReadback
+import Computability.BorderVNP.CubeScatterOwnedPaddingFrame
+import Computability.BorderVNP.CubeScatterOwnedPaddingWidths
+import Computability.BorderVNP.CubeScatterPaddingTableReadback
 
 /-! # Real occupied widths, owner and packet addresses at the distributed padding guard -/
 

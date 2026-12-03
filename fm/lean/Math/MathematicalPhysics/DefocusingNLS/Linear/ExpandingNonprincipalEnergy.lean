@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCompactEnergyError
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCompactEnergyError
 
 namespace OAI
 

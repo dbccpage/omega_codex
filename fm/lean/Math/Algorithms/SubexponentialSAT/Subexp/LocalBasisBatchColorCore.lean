@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalBasisBatchMatrix
-import algorithms.subexponential_sat.subexp.LocalBasisBatchSearchBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchMatrix
+import Algorithms.SubexponentialSAT.Subexp.LocalBasisBatchSearchBounds
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalBottomBundlePowerRead
-import computability.border_vnp.PackedGridSeedValue
-import computability.border_vnp.PackedBottomWiredSite
+import Computability.BorderVNP.DiagonalBottomBundlePowerRead
+import Computability.BorderVNP.PackedGridSeedValue
+import Computability.BorderVNP.PackedBottomWiredSite
 
 /-! # Recovering original fine input bits from the actual retained public input
 

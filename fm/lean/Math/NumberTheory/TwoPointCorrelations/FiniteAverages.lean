@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.CRTComparison
+import NumberTheory.TwoPointCorrelations.CRTComparison
 import Mathlib.Logic.Equiv.Prod
 
 namespace OAI

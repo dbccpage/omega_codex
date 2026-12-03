@@ -1,4 +1,4 @@
-import geometry.translative_covering.MeasureCut
+import Geometry.TranslativeCovering.MeasureCut
 
 namespace OAI
 

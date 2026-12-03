@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.TiltedCoefficient
-import number_theory.joint_dickman.amplification.LogProductBounds
+import NumberTheory.JointDickman.Counting.TiltedCoefficient
+import NumberTheory.JointDickman.Amplification.LogProductBounds
 
 namespace OAI
 

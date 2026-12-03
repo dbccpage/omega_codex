@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.BadStripMass
+import Analysis.LipschitzHilbert.Trees.BadStripMass
 import Mathlib.Algebra.Order.Archimedean.Basic
 
 namespace OAI

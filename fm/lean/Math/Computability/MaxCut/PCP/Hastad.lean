@@ -1,9 +1,9 @@
 import Mathlib
-import computability.max_cut.pcp.TableIteration
-import computability.max_cut.pcp.RoundComputation
-import computability.max_cut.games.Probability
-import computability.max_cut.machines.MachineLazyTableRuntime
-import computability.max_cut.machines.MachineTableIteration
+import Computability.MaxCut.PCP.TableIteration
+import Computability.MaxCut.PCP.RoundComputation
+import Computability.MaxCut.Games.Probability
+import Computability.MaxCut.Machines.MachineLazyTableRuntime
+import Computability.MaxCut.Machines.MachineTableIteration
 
 namespace OAI
 

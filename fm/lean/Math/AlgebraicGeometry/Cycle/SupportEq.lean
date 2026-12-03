@@ -15,12 +15,12 @@ limitations under the License.
 This file has been modified.
 -/
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
-import algebraic_geometry.cycle.Support
-import algebraic_geometry.smooth.Locus
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Cycle.Support
+import AlgebraicGeometry.Smooth.Locus
+import CategoryTheory.ConcreteCategory.Notation
 import Mathlib.AlgebraicGeometry.AlgClosed.Basic
 import Mathlib.Analysis.Complex.Polynomial.Basic
-import algebraic_geometry.complex_point.BasicNe
+import AlgebraicGeometry.ComplexPoint.BasicNe
 import Mathlib.AlgebraicGeometry.AlgebraicCycle.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 

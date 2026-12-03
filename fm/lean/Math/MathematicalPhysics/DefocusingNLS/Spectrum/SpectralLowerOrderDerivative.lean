@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralLowerOrderAnalytic
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLowerOrderAnalytic
 
 namespace OAI
 

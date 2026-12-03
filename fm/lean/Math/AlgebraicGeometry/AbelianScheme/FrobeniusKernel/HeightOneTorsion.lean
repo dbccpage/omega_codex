@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.Verschiebung
+import AlgebraicGeometry.GroupSchemes.Verschiebung
 import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-! # Height One Torsion -/

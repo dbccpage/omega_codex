@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.QuotientCalculus
+import Geometry.IsometricImmersion.Calculus.QuotientCalculus
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

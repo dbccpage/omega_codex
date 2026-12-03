@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResidueTransportForms
-import number_theory.padic_hodge.integral_comparison.truncated_model.SupportedReindexBase
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechReindexCoefficientTop
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResidueTransportForms
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SupportedReindexBase
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechReindexCoefficientTop
 
 /-! # Residue Transport -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.evans.OscillationMoment
-import analysis.pde.elliptic.evans.DeficitComparison
+import Analysis.PDE.Elliptic.Evans.OscillationMoment
+import Analysis.PDE.Elliptic.Evans.DeficitComparison
 
 open Set BoxIntegral _root_.MeasureTheory
 open scoped ENNReal

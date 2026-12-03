@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BoundaryGrid
-import number_theory.totient_asymptotic.PrimeErrorDecay
+import NumberTheory.TotientAsymptotic.BoundaryGrid
+import NumberTheory.TotientAsymptotic.PrimeErrorDecay
 
 namespace OAI
 

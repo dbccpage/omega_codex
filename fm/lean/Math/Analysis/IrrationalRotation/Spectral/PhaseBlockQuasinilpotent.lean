@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.sampling.PhaseBlockWeight
-import analysis.irrational_rotation.spectral.ProductBlockQuasinilpotent
+import Analysis.IrrationalRotation.Sampling.PhaseBlockWeight
+import Analysis.IrrationalRotation.Spectral.ProductBlockQuasinilpotent
 
 namespace OAI
 

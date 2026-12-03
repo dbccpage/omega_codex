@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.ResolventFamily
+import Analysis.RCDHeat.ResolventFamily
 
 namespace OAI
 

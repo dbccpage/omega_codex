@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.HighDegreeProjectiveEquations
-import algebraic_geometry.hilbert_scheme.presentations.projective.SaturationOrder
-import algebraic_geometry.hilbert_scheme.presentations.projective.SaturationBaseChangeEquality
-import algebraic_geometry.hilbert_scheme.presentations.projective.EquationCoefficientIdeal
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.GeneratorsBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.HighDegreeProjectiveEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SaturationOrder
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SaturationBaseChangeEquality
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.EquationCoefficientIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.GeneratorsBaseChange
 
 /-! # Containment Coefficient Ideal -/
 

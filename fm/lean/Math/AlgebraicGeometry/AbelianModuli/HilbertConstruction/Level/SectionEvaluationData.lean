@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.GlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.EmbeddingNumerics
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.LineBundleEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.GlobalSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.EmbeddingNumerics
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.LineBundleEvaluation
 
 /-! # Section Evaluation Data -/
 

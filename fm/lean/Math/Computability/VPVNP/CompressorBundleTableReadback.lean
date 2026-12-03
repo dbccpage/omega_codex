@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBundleFixedGatherTable
-import computability.vpvnp.CompressorRecordsBundleGather
+import Computability.VPVNP.CompressorBundleFixedGatherTable
+import Computability.VPVNP.CompressorRecordsBundleGather
 
 /-!
 # Typed readback of the complete rectangular bundle key table

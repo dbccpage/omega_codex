@@ -1,8 +1,8 @@
 import Mathlib
-import algebraic_geometry.seshadri.configurations.RationalPoint
-import algebraic_geometry.seshadri.configurations.GlobalCenter
-import algebraic_geometry.seshadri.projective.QuarticReindex
-import algebraic_geometry.seshadri.configurations.SmoothRationalPoints
+import AlgebraicGeometry.Seshadri.Configurations.RationalPoint
+import AlgebraicGeometry.Seshadri.Configurations.GlobalCenter
+import AlgebraicGeometry.Seshadri.Projective.QuarticReindex
+import AlgebraicGeometry.Seshadri.Configurations.SmoothRationalPoints
 
 namespace OAI
 

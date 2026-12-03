@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.HeapPush
-import optimization.linear_programming.bit_ram.HeapAccess
+import Optimization.LinearProgramming.BitRAM.HeapPush
+import Optimization.LinearProgramming.BitRAM.HeapAccess
 
 /-! Concrete scalar-RAM implementation of the ordinary instructions of the frozen bit program. -/
 namespace OAI

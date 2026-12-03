@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.EquationData
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.CanonicalTargets
-import algebraic_geometry.hodge_conjecture.hecke_cycles.AlbaneseMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.EquationData
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.CanonicalTargets
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.AlbaneseMap
 
 /-! # Neighbor Images -/
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.DirectSumIntertwining
+import Topology.CoarseAssembly.DirectSumIntertwining
 
 namespace OAI
 

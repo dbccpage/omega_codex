@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.ShiftedPolynomialBasis
+import Combinatorics.Progressions.Polynomial.ShiftedPolynomialBasis
 
 namespace OAI
 

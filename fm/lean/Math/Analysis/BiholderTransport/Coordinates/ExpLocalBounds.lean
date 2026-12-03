@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.CompactLocalPositiveBounds
-import analysis.biholder_transport.coordinates.ExpVertical
-import analysis.biholder_transport.linear_algebra.OperatorBounds
+import Analysis.BiholderTransport.LinearAlgebra.CompactLocalPositiveBounds
+import Analysis.BiholderTransport.Coordinates.ExpVertical
+import Analysis.BiholderTransport.LinearAlgebra.OperatorBounds
 
 namespace OAI
 

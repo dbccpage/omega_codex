@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.CompanionIdeal
-import algebraic_geometry.resolution.blowups.ResidualCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionIdeal
+import AlgebraicGeometry.Resolution.Blowups.ResidualCoefficientTransform
 
 /-! # Companion Transform -/
 

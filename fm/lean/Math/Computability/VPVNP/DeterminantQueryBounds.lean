@@ -1,4 +1,4 @@
-import computability.vpvnp.SchurCoefficientQueries
+import Computability.VPVNP.SchurCoefficientQueries
 import Mathlib.Tactic.Ring
 
 /-!

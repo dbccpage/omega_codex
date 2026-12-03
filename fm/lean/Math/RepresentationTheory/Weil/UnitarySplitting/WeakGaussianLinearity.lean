@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.WeakWeylGaussian
+import RepresentationTheory.Weil.UnitarySplitting.WeakWeylGaussian
 
 /-! # Weak Gaussian Linearity -/
 

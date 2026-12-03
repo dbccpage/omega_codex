@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.TensorHilbertSum
+import Analysis.WeakInfiniteness.TensorHilbertSum
 
 namespace OAI
 

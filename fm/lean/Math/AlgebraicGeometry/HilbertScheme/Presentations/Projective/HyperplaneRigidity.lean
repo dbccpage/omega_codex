@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.SectionRank
-import algebraic_geometry.hilbert_scheme.presentations.projective.TwistLineBundles
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.SectionRank
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.TwistLineBundles
 
 /-! # Hyperplane Rigidity -/
 

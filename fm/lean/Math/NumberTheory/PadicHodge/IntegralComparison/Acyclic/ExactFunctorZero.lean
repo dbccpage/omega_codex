@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.ExactFunctorComplex
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ExactFunctorComplex
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 
 /-! # Exact Functor Zero -/
 

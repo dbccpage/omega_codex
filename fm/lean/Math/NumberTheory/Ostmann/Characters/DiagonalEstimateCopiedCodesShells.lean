@@ -1,7 +1,7 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesEdgesBasic
-import number_theory.ostmann.characters.DiagonalEstimateNormalization
-import number_theory.ostmann.characters.SourceTemplateActualDisjoint
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrencePrimeSizeBasic
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesEdgesBasic
+import NumberTheory.Ostmann.Characters.DiagonalEstimateNormalization
+import NumberTheory.Ostmann.Characters.SourceTemplateActualDisjoint
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrencePrimeSizeBasic
 
 namespace OAI
 

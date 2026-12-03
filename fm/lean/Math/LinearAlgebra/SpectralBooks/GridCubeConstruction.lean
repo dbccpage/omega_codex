@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.GridPriceRealization
-import linear_algebra.spectral_books.GridSpectralLimit
+import LinearAlgebra.SpectralBooks.GridPriceRealization
+import LinearAlgebra.SpectralBooks.GridSpectralLimit
 
 /-! # Construction of the two doubled spectral cubes
 

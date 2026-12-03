@@ -1,4 +1,4 @@
-import computability.wl_identification.RejectingMates
+import Computability.WLIdentification.RejectingMates
 
 namespace OAI
 

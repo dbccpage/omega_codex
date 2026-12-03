@@ -1,6 +1,6 @@
-import probability.free_ising.posterior.LatentObservationIndependence
-import probability.free_ising.trees.BroadcastBranchLabels
-import probability.free_ising.trees.BroadcastJointLaw
+import Probability.FreeIsing.Posterior.LatentObservationIndependence
+import Probability.FreeIsing.Trees.BroadcastBranchLabels
+import Probability.FreeIsing.Trees.BroadcastJointLaw
 
 namespace OAI
 

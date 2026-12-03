@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.FieldCW
-import linear_algebra.matrix_multiplication.field_construction.Witness
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialRestriction
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorBatching
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.FieldCW
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.Witness
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialRestriction
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorBatching
 
 namespace OAI
 

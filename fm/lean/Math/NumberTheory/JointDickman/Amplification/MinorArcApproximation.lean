@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientScalePower
+import NumberTheory.JointDickman.Counting.CoefficientScalePower
 import Mathlib.NumberTheory.DiophantineApproximation.Basic
 
 namespace OAI

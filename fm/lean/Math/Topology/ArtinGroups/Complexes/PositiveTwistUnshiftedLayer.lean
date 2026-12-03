@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistModern
-import topology.artin_groups.complexes.LayerSocleDimensionLayer
-import topology.artin_groups.complexes.HighConeRetainedPure
+import Topology.ArtinGroups.Complexes.PositiveTwistModern
+import Topology.ArtinGroups.Complexes.LayerSocleDimensionLayer
+import Topology.ArtinGroups.Complexes.HighConeRetainedPure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenCechShortComplex
-import arithmetic_geometry.ordinary_locus.openness.ModuleCechNaturality
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenCechShortComplex
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleCechNaturality
 
 /-! # Open Cech Coefficient Map -/
 

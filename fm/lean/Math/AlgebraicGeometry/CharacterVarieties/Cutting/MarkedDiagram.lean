@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.GraftValues
+import AlgebraicGeometry.CharacterVarieties.Cutting.GraftValues
 
 namespace OAI
 

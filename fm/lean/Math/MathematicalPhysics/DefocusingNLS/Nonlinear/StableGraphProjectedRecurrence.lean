@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphFrameBounds
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphFrameBounds
 
 namespace OAI
 

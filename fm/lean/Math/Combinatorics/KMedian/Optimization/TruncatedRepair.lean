@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.optimization.TruncatedObjective
+import Combinatorics.KMedian.Optimization.TruncatedObjective
 
 namespace OAI
 

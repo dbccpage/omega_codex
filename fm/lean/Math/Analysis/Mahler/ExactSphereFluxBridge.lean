@@ -1,5 +1,5 @@
-import analysis.mahler.ExactFormCoordinates
-import analysis.mahler.SphereCoordinateIntegral
+import Analysis.Mahler.ExactFormCoordinates
+import Analysis.Mahler.SphereCoordinateIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.operator_algebra.ScalarOperatorSlices
-import analysis.operator_algebra.PointwiseTomita
+import Analysis.OperatorAlgebra.ScalarOperatorSlices
+import Analysis.OperatorAlgebra.PointwiseTomita
 
 namespace OAI
 

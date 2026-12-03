@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.HomologicalCauchy
+import Analysis.Crouzeix.HomologicalCauchy
 
 namespace OAI
 

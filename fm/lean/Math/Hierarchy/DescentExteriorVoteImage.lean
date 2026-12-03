@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorContent
-import computability.vpvnp.RAMMemory
+import Hierarchy.DescentExteriorContent
+import Computability.VPVNP.RAMMemory
 
 namespace OAI
 /-! # The seventeen exterior vote banks above the original ballot -/

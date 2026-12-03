@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedPrivateCells
-import computability.border_vnp.DiagonalPhysicalPassGuard
+import Computability.BorderVNP.DiagonalTaggedPrivateCells
+import Computability.BorderVNP.DiagonalPhysicalPassGuard
 
 /-! # Reading a full mathematical cube path directly from physical private cells -/
 

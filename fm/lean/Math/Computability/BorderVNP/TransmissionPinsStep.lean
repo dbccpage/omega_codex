@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPinsRead
-import computability.border_vnp.TransmissionPinsEffects
+import Computability.BorderVNP.TransmissionPinsRead
+import Computability.BorderVNP.TransmissionPinsEffects
 
 /-! # Semantics of one substituted index position -/
 

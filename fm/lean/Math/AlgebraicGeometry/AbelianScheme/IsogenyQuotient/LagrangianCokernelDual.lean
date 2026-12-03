@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LagrangianDual
-import algebraic_geometry.abelian_scheme.cartier_duality.QuotientRepresentability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LagrangianDual
+import AlgebraicGeometry.AbelianScheme.CartierDuality.QuotientRepresentability
 
 /-! # Lagrangian Cokernel Dual -/
 

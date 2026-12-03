@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarTwoClockPressure
+import Probability.SKFluctuations.ScalarTwoClockPressure
 
 namespace OAI
 

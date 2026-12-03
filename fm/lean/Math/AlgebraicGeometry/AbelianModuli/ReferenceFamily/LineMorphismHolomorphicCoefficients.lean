@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameEvaluation
-import algebraic_geometry.divisor_class.chern.holomorphic.RegularEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.RegularEvaluation
 
 /-! # Line Morphism Holomorphic Coefficients -/
 

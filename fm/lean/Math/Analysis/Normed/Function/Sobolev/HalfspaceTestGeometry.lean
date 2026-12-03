@@ -1,5 +1,5 @@
-import analysis.normed.function.sobolev.HalfspaceCutoff
-import analysis.pde.weak.elliptic.LocalDerivative
+import Analysis.Normed.Function.Sobolev.HalfspaceCutoff
+import Analysis.PDE.Weak.Elliptic.LocalDerivative
 
 open Set Filter _root_.MeasureTheory
 open scoped Topology ContDiff

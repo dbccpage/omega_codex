@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.FinitePairDefinitions
+import Geometry.CylinderCovering.Radial.FinitePairDefinitions
 
 namespace OAI
 

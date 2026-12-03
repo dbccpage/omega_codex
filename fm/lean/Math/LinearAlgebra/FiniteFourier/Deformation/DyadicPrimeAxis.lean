@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.deformation.DyadicPrimeCoordinates
-import linear_algebra.finite_fourier.deformation.DyadicDeformationBlock
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeCoordinates
+import LinearAlgebra.FiniteFourier.Deformation.DyadicDeformationBlock
 import Mathlib.LinearAlgebra.Basis.Prod
 
 /-! # Scalar extension of a dyadic-list prime-axis matrix

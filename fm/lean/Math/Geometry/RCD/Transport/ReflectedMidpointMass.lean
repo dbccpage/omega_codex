@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ConstantDensitySetMass
-import geometry.rcd.transport.ReflectedMidpointDiameter
+import Geometry.RCD.Metric.ConstantDensitySetMass
+import Geometry.RCD.Transport.ReflectedMidpointDiameter
 
 namespace OAI
 

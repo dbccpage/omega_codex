@@ -1,5 +1,5 @@
-import computability.depth_three.TapeProgram
-import computability.depth_three.MachineBasic
+import Computability.DepthThree.TapeProgram
+import Computability.DepthThree.MachineBasic
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

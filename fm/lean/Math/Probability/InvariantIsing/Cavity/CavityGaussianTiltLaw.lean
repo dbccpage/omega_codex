@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityTiltTransport
-import probability.invariant_ising.cavity.CavityGaussianAffineImage
-import probability.invariant_ising.cavity.CavityTiltCovariance
+import Probability.InvariantIsing.Cavity.CavityTiltTransport
+import Probability.InvariantIsing.Cavity.CavityGaussianAffineImage
+import Probability.InvariantIsing.Cavity.CavityTiltCovariance
 
 namespace OAI
 

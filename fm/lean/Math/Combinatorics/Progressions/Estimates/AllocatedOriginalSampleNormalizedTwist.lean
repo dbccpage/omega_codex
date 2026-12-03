@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ForecastOriginalSampleResidueFactor
-import combinatorics.progressions.sampling.ForecastNormalizedTwistExtension
+import Combinatorics.Progressions.Lattices.ForecastOriginalSampleResidueFactor
+import Combinatorics.Progressions.Sampling.ForecastNormalizedTwistExtension
 
 namespace OAI
 

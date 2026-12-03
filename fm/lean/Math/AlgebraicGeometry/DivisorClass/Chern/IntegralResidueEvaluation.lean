@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.NormalWinding
-import algebraic_geometry.divisor_class.chern.SubspaceCechD
-import algebraic_topology.duality.poincare.RelativeRationalEvaluationComparison
-import algebraic_geometry.cycle_class.geometric.ControlledChainSupport
+import AlgebraicGeometry.DivisorClass.Chern.NormalWinding
+import AlgebraicGeometry.DivisorClass.Chern.SubspaceCechD
+import AlgebraicTopology.Duality.Poincare.RelativeRationalEvaluationComparison
+import AlgebraicGeometry.CycleClass.Geometric.ControlledChainSupport
 
 /-! # Integral Residue Evaluation -/
 

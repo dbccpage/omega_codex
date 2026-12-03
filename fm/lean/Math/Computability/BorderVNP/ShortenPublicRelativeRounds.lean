@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicRelative
+import Computability.BorderVNP.ShortenPublicRelative
 
 /-!
 # Dynamic motion selection throughout the finite catalog sequence

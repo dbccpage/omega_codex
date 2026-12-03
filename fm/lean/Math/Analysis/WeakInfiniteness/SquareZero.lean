@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.FiniteSelection
+import Analysis.WeakInfiniteness.FiniteSelection
 
 namespace OAI
 

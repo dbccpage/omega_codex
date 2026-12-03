@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.BaseChangeMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.BaseFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.BaseChangeMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.BaseFunctoriality
 
 /-! # Parameter Base Change -/
 

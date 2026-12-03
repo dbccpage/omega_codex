@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.FinitePrimeTwistsPowerLogarithmic
-import number_theory.ordinary_correlations.absolute_defect.ForwardOnUnit
-import number_theory.ordinary_correlations.absolute_defect.EventualGate
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FinitePrimeTwistsPowerLogarithmic
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.ForwardOnUnit
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.EventualGate
 
 namespace OAI
 

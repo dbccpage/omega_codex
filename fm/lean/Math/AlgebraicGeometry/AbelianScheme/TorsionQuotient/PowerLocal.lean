@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.SmoothLocal
-import algebraic_geometry.abelian_scheme.torsion_quotient.SurjectiveReductionEq
-import algebraic_geometry.abelian_scheme.torsion_quotient.Power
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SmoothLocal
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.SurjectiveReductionEq
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Power
 
 /-! # Power Local -/
 

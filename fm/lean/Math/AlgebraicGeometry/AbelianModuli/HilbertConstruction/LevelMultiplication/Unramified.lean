@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.DiagonalPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.DiagonalComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.DiagonalPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.DiagonalComparison
 
 /-! # Unramified -/
 

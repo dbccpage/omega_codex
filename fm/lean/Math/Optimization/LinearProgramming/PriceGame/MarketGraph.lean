@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Market
+import Optimization.LinearProgramming.PriceGame.Market
 import Mathlib.Combinatorics.Quiver.Path.Vertices
 import Mathlib.Combinatorics.Quiver.Path.Weight
 import Mathlib.Data.Fintype.Sum

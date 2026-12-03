@@ -2,13 +2,13 @@ import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Fintype.Sigma
-import linear_algebra.matrix_exponent.transcript.route.Choices
+import LinearAlgebra.MatrixExponent.Transcript.Route.Choices
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import linear_algebra.matrix_exponent.sphere.control.Depth
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.concentration.Kits
-import linear_algebra.matrix_exponent.sphere.scalar.Term
-import linear_algebra.matrix_exponent.rounds.Local
+import LinearAlgebra.MatrixExponent.Sphere.Control.Depth
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
+import LinearAlgebra.MatrixExponent.Sphere.Scalar.Term
+import LinearAlgebra.MatrixExponent.Rounds.Local
 
 /-!
 # Checking regional budgets using a bounded alphabet

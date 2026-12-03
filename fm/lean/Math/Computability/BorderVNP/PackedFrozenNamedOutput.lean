@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenNamedHistory
-import computability.border_vnp.PackedInheritedWorkFlat
-import computability.border_vnp.PackedFrozenNativeRead
+import Computability.BorderVNP.PackedFrozenNamedHistory
+import Computability.BorderVNP.PackedInheritedWorkFlat
+import Computability.BorderVNP.PackedFrozenNativeRead
 
 /-! # Full tape readback on the actual named inner histogram -/
 

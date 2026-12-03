@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalInputPhases
 import Mathlib.Tactic.Ring
 import Mathlib.Data.Nat.Log
 

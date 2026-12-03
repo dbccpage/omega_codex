@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystPayloadDate
-import hierarchy.ProtocolRAMCatalystPurchasedDate
+import Hierarchy.ProtocolRAMCatalystPayloadDate
+import Hierarchy.ProtocolRAMCatalystPurchasedDate
 
 namespace OAI
 /-! # Constructing the signed archive at every actual date of the same calendar -/

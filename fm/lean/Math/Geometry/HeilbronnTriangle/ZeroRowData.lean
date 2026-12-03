@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.PrimePowerRowData
-import geometry.heilbronn_triangle.ZeroDeterminantCount
+import Geometry.HeilbronnTriangle.PrimePowerRowData
+import Geometry.HeilbronnTriangle.ZeroDeterminantCount
 
 namespace OAI
 

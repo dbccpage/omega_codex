@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCanvasSetup
-import hierarchy.DescentPackedCanvasSources
+import Hierarchy.DescentPackedCanvasSetup
+import Hierarchy.DescentPackedCanvasSources
 
 namespace OAI
 /-! # Copy, literal installation, sorted roster and raw witness on a single real RAM image -/

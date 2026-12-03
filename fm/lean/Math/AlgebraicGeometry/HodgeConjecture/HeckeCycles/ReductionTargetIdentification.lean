@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReductionComparisonModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReductionComparisonModel
 
 /-! # Reduction Target Identification -/
 

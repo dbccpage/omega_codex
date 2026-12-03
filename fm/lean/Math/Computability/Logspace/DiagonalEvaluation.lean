@@ -1,5 +1,5 @@
-import computability.logspace.EstimatorMachine
-import computability.logspace.HierarchyEvaluation
+import Computability.Logspace.EstimatorMachine
+import Computability.Logspace.HierarchyEvaluation
 
 namespace OAI
 

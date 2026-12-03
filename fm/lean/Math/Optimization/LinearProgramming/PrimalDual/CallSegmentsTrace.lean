@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.CallSegmentsFirst
-import optimization.linear_programming.primal_dual.CallSegmentsJoint
+import Optimization.LinearProgramming.PrimalDual.CallSegmentsFirst
+import Optimization.LinearProgramming.PrimalDual.CallSegmentsJoint
 
 /-! The original and optional joint feasibility invocations are contiguous segments of
 the same bounded, normal-entry trace that produces the optimization answer. -/

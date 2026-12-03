@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.ChamberGlobalFold
+import Geometry.CubicTorus.Reflection.ChamberGlobalFold
 
 namespace OAI
 

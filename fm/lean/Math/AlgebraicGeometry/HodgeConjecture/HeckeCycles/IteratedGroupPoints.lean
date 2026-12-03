@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupBaseChange
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PrimeFieldPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupBaseChange
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PrimeFieldPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Iterated Group Points -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawSound
-import combinatorics.uniform_k_server.ControllerBound
-import combinatorics.uniform_k_server.RawAccepted
-import combinatorics.uniform_k_server.OffsetInstance
+import Combinatorics.UniformKServer.RawSound
+import Combinatorics.UniformKServer.ControllerBound
+import Combinatorics.UniformKServer.RawAccepted
+import Combinatorics.UniformKServer.OffsetInstance
 
 namespace OAI
 

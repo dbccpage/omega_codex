@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.InterchangeTransport
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplicationPullback
-import algebraic_geometry.picard.poincare_bundle.MultiplicationCoordinates
-import algebraic_geometry.picard.poincare_bundle.MultiplicationCoordinateMap
-import algebraic_geometry.picard.poincare_bundle.MultiplicationFixedMap
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.InterchangeTransport
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplicationPullback
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationCoordinateMap
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationFixedMap
 
 /-! # Fiberwise Interchange -/
 

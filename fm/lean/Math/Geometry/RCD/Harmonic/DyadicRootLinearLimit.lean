@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.DyadicRootHarmonicLimit
-import geometry.rcd.harmonic.DyadicRootDirectionData
-import geometry.rcd.metric.PointedCenteredLimit
-import geometry.rcd.coordinates.NormalizedHarmonicLinearLimit
+import Geometry.RCD.Harmonic.DyadicRootHarmonicLimit
+import Geometry.RCD.Harmonic.DyadicRootDirectionData
+import Geometry.RCD.Metric.PointedCenteredLimit
+import Geometry.RCD.Coordinates.NormalizedHarmonicLinearLimit
 
 namespace OAI
 

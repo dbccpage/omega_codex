@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondFreshTruncation
+import NumberTheory.DirichletL.Descent.SecondFreshTruncation
 
 namespace OAI
 

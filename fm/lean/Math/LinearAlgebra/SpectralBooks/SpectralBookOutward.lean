@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.book.BookOutward
-import linear_algebra.spectral_books.SpectralFlatLaw
+import LinearAlgebra.SpectralBooks.Book.BookOutward
+import LinearAlgebra.SpectralBooks.SpectralFlatLaw
 
 /-!
 # Outward comparison for spectral placement prices

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPaidHeaderCoverage
-import hierarchy.DescentTerminalNeighborSlots
+import Hierarchy.DescentTerminalPaidHeaderCoverage
+import Hierarchy.DescentTerminalNeighborSlots
 
 namespace OAI
 /-! # Embedding each actual group into its sorted physical aperture, including the exterior -/

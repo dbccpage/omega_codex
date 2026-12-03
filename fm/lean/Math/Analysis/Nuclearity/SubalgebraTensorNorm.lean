@@ -1,5 +1,5 @@
-import analysis.operator_algebra.HilbertTensorExtension
-import analysis.operator_algebra.TracialSpatialMultiplication
+import Analysis.OperatorAlgebra.HilbertTensorExtension
+import Analysis.OperatorAlgebra.TracialSpatialMultiplication
 
 namespace OAI
 

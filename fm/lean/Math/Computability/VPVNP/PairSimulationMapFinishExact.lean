@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapFinish
+import Computability.VPVNP.PairSimulationMapFinish
 
 /-!
 # Exact native time for the successful width check and label histogram

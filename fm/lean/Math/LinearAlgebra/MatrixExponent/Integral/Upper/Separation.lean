@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.tensor_spectrum.SeparationWeights
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialApproximation
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.TensorSpectrum.SeparationWeights
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialApproximation
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum.Separation
 

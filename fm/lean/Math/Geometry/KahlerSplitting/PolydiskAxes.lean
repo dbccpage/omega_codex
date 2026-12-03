@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.ParameterGrid
+import Geometry.KahlerSplitting.ParameterGrid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineDrain
+import Combinatorics.IndependentSets.Machines.MachineDrain
 
 namespace OAI
 

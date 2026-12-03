@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeRoutedCancellation
-import linear_algebra.finite_fourier.PrimeRoutedConstant
-import linear_algebra.finite_fourier.PrimeRoutedPieces
+import LinearAlgebra.FiniteFourier.PrimeRoutedCancellation
+import LinearAlgebra.FiniteFourier.PrimeRoutedConstant
+import LinearAlgebra.FiniteFourier.PrimeRoutedPieces
 
 /-! # Combining the constant, charged, and free parts of a pencil -/
 

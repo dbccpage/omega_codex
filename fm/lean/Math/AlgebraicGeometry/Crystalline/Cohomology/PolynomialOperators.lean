@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.PolynomialFunctor
-import algebraic_geometry.crystalline.cohomology.free_divided.Constants
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.FreeDivided.Constants
 
 /-! # Polynomial Operators -/
 

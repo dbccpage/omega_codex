@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.WeightedCZero
-import geometry.weak_hessian.local_bounds.AverageLipschitz
+import Geometry.WeakHessian.LocalBounds.WeightedCZero
+import Geometry.WeakHessian.LocalBounds.AverageLipschitz
 
 namespace OAI
 

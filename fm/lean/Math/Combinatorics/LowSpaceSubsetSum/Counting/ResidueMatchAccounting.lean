@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.counting.MatchPotential
-import combinatorics.low_space_subset_sum.streams.FilteredRow
-import combinatorics.low_space_subset_sum.streams.ResidueFilters
+import Combinatorics.LowSpaceSubsetSum.Counting.MatchPotential
+import Combinatorics.LowSpaceSubsetSum.Streams.FilteredRow
+import Combinatorics.LowSpaceSubsetSum.Streams.ResidueFilters
 
 namespace OAI
 

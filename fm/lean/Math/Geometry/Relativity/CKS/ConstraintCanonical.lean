@@ -1,5 +1,5 @@
-import geometry.relativity.cks.ConstraintCompareInterior
-import geometry.relativity.cks.DenseInterior
+import Geometry.Relativity.CKS.ConstraintCompareInterior
+import Geometry.Relativity.CKS.DenseInterior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.Additivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.FunctorFiniteCoproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.Additivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.FunctorFiniteCoproducts
 
 /-! # Finite Coproducts -/
 

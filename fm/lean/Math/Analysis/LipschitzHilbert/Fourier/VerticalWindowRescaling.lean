@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.PartitionedBandForm
+import Analysis.LipschitzHilbert.Fourier.PartitionedBandForm
 
 namespace OAI
 

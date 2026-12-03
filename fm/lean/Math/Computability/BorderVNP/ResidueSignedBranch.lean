@@ -1,5 +1,5 @@
-import computability.border_vnp.ResiduePinsQuantitative
-import computability.border_vnp.ResidueNumberedExpansion
+import Computability.BorderVNP.ResiduePinsQuantitative
+import Computability.BorderVNP.ResidueNumberedExpansion
 
 /-!
 # The boundary row for the signed family at a nonsingular arithmetic place

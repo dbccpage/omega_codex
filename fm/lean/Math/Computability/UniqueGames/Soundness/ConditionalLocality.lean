@@ -1,4 +1,4 @@
-import computability.unique_games.soundness.ZeroInformationLemmas
+import Computability.UniqueGames.Soundness.ZeroInformationLemmas
 
 namespace OAI
 

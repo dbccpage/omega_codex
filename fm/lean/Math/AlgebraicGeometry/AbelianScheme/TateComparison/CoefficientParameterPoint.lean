@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.AbelianEndomorphism
-import arithmetic_geometry.ordinary_locus.openness.Rigidity
+import ArithmeticGeometry.Descent.CMVariety.AbelianEndomorphism
+import ArithmeticGeometry.OrdinaryLocus.Openness.Rigidity
 
 /-! # Coefficient Parameter Point -/
 

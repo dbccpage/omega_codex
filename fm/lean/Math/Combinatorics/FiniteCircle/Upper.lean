@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.UpperParameters
+import Combinatorics.FiniteCircle.UpperParameters
 
 namespace OAI
 

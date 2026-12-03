@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRotorEntries
-import hierarchy.DescentResetStemDecoder
+import Hierarchy.DescentPhysicalRotorEntries
+import Hierarchy.DescentResetStemDecoder
 
 namespace OAI
 /-! # The selected old slot determines the physical endpoints of a reset stem -/

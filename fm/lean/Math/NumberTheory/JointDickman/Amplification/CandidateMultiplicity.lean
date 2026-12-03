@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.LatentContributionCap
+import NumberTheory.JointDickman.Amplification.LatentContributionCap
 
 namespace OAI
 

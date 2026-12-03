@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingCellGap
+import NumberTheory.Ostmann.Arithmetic.MovingCellGap
 
 namespace OAI
 

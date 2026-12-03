@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.RealComplexNormalModel
+import AlgebraicGeometry.CycleClass.Geometric.RealComplexNormalModel
 
 /-! # Ordered Radial Naturality -/
 

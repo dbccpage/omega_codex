@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalPreflightChipEarlier
+import Hierarchy.DescentTerminalPreflightChipEarlier
 
 namespace OAI
 /-! # The original occupied, primitive and mask table extents in the later meter -/

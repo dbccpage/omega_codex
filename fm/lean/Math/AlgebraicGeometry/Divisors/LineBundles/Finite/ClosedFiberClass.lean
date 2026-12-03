@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.closed.FiberPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Closed.FiberPushforward
 
 /-! # Closed Fiber Class -/
 

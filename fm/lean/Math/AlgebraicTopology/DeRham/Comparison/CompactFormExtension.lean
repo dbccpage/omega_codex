@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.SmoothLocalExtension
+import AlgebraicTopology.DeRham.Comparison.SmoothLocalExtension
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 

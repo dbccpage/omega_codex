@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.BaseSectionVectorChange
-import algebraic_geometry.cycle_class.thom.normalization_affine.SectionSupport
+import AlgebraicGeometry.CycleClass.Thom.BaseSectionVectorChange
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.SectionSupport
 
 /-! # Base Vector Normal -/
 

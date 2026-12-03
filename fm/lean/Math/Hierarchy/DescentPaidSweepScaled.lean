@@ -1,5 +1,5 @@
-import hierarchy.DescentPaidSweepWordVolume
-import hierarchy.DescentPaidSweepHeldBill
+import Hierarchy.DescentPaidSweepWordVolume
+import Hierarchy.DescentPaidSweepHeldBill
 
 namespace OAI
 /-! # The actual funded and occupied publication at occupied, unequal group pitches -/

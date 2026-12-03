@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.SplitFormIdentity
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedWellField
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.SplitFormIdentity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedWellField
 
 namespace OAI
 

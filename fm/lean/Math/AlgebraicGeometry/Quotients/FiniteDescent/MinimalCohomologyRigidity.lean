@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.ZeroComplexHomologyMap
-import algebraic_geometry.quotients.finite_descent.ModuleBaseChangeComplex
-import algebraic_geometry.quotients.finite_descent.LocalComplexRigidity
+import AlgebraicGeometry.Quotients.FiniteDescent.ZeroComplexHomologyMap
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleBaseChangeComplex
+import AlgebraicGeometry.Quotients.FiniteDescent.LocalComplexRigidity
 
 /-! # Minimal Cohomology Rigidity -/
 

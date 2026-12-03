@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.evaluation.RegularEvaluatedAugmentation
-import algebra.auslander_reiten.ext.ExternalNativeBarAugmentation
-import algebra.auslander_reiten.bar.ConcreteNativeBar
-import algebra.auslander_reiten.evaluation.ConcreteBaseAugmentation
+import Algebra.AuslanderReiten.Evaluation.RegularEvaluatedAugmentation
+import Algebra.AuslanderReiten.Ext.ExternalNativeBarAugmentation
+import Algebra.AuslanderReiten.Bar.ConcreteNativeBar
+import Algebra.AuslanderReiten.Evaluation.ConcreteBaseAugmentation
 
 namespace OAI
 

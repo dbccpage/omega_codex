@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.BilinearForm.Properties
-import computability.unique_games.quadratic.AlignmentCertificateLemmas
-import computability.unique_games.quadratic.Block
+import Computability.UniqueGames.Quadratic.AlignmentCertificateLemmas
+import Computability.UniqueGames.Quadratic.Block
 
 namespace OAI
 

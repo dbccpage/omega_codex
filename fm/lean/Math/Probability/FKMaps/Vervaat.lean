@@ -1,4 +1,4 @@
-import probability.fk_maps.BridgeLimit
+import Probability.FKMaps.BridgeLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralFiniteBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralFiniteBasic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedFiniteScheduleCandidateDetection
-import combinatorics.progressions.estimates.SharedWidthPreparedPerturbativeCertifiedSource
+import Combinatorics.Progressions.Estimates.PreparedFiniteScheduleCandidateDetection
+import Combinatorics.Progressions.Estimates.SharedWidthPreparedPerturbativeCertifiedSource
 
 namespace OAI
 

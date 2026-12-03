@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactCoreForm
-import geometry.weak_hessian.sobolev.LaplacianLocality
+import Geometry.WeakHessian.Calculus.CompactCoreForm
+import Geometry.WeakHessian.Sobolev.LaplacianLocality
 
 namespace OAI
 

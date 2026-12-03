@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.ControlPhaseTree
-import algebraic_geometry.resolution.blowups.boundary.FamilyTransform
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ControlPhaseTree
+import AlgebraicGeometry.Resolution.Blowups.Boundary.FamilyTransform
 
 /-! # Phase Leaves -/
 

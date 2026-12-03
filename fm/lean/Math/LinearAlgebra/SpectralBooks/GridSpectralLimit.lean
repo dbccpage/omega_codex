@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GridTensorDoubling
-import linear_algebra.spectral_books.SpectralGridLimit
-import linear_algebra.spectral_books.SpectralBookOutward
+import LinearAlgebra.SpectralBooks.GridTensorDoubling
+import LinearAlgebra.SpectralBooks.SpectralGridLimit
+import LinearAlgebra.SpectralBooks.SpectralBookOutward
 
 /-! # The two doubled cubes with their spectral prices
 

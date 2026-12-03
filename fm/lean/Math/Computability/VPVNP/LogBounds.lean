@@ -1,4 +1,4 @@
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.PolynomialBounds
 import Mathlib.Data.Nat.Log
 
 /-!

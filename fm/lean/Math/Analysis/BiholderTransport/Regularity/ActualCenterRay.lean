@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.contact.CoordinateSupportGradient
+import Analysis.BiholderTransport.Contact.CoordinateSupportGradient
 
 namespace OAI
 

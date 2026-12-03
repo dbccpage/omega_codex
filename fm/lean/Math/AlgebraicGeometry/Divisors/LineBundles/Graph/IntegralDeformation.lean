@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.graph.DeformationOneBetti
-import algebraic_geometry.divisors.line_bundles.smooth.IntegralGeometricFibers
+import AlgebraicGeometry.Divisors.LineBundles.Graph.DeformationOneBetti
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.IntegralGeometricFibers
 
 /-! # Integral Deformation -/
 

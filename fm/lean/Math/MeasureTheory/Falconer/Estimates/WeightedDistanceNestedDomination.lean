@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.WeightedDistanceNestedSupport
+import MeasureTheory.Falconer.Estimates.WeightedDistanceNestedSupport
 
 namespace OAI
 

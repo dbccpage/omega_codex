@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedSelectorCircuit
-import hierarchy.ProbeNativePacketAmounts
+import Hierarchy.ProbeFixedSelectorCircuit
+import Hierarchy.ProbeNativePacketAmounts
 
 namespace OAI
 /-! # The fixed signed circuit on the actual selected counter words -/

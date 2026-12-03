@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.IndexedSerreUnitTrace
+import NumberTheory.PadicHodge.IntegralComparison.IndexedSerreUnitTrace
 
 /-! # Indexed Concentration Trace -/
 

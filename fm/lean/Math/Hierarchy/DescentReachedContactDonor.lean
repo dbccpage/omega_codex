@@ -1,7 +1,7 @@
-import hierarchy.DescentContactDonorSelection
-import hierarchy.DescentContactSenderSearch
-import hierarchy.DescentResetPublicParentRaster
-import hierarchy.DescentReservedPeerMarker
+import Hierarchy.DescentContactDonorSelection
+import Hierarchy.DescentContactSenderSearch
+import Hierarchy.DescentResetPublicParentRaster
+import Hierarchy.DescentReservedPeerMarker
 
 namespace OAI
 /-! # Selecting actual original signed donors at a fixed reached reset receiver -/

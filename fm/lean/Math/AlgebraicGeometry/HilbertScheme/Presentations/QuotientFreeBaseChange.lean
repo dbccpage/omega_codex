@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureFunction
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureFunction
 
 /-! # Quotient Free Base Change -/
 

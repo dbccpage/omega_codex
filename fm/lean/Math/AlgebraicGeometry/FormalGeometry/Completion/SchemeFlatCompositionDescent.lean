@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.FlatCompositionDescent
+import AlgebraicGeometry.FormalGeometry.Completion.FlatCompositionDescent
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Scheme Flat Composition Descent -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.AbelianArithmeticModels
-import algebraic_geometry.pel_moduli.cm_points.CommonEmbeddedFields
-import algebraic_geometry.pel_moduli.cm_points.AbelianDiagramSpreading
-import algebraic_geometry.pel_moduli.cm_points.HomNumberFieldDescent
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianArithmeticModels
+import AlgebraicGeometry.PELModuli.CMPoints.CommonEmbeddedFields
+import AlgebraicGeometry.PELModuli.CMPoints.AbelianDiagramSpreading
+import AlgebraicGeometry.PELModuli.CMPoints.HomNumberFieldDescent
 
 /-! # Arithmetic Complex Diagrams -/
 

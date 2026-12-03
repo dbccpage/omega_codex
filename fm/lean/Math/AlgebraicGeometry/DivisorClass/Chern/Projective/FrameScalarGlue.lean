@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_line.MetricCoordinates
-import algebraic_geometry.divisor_class.chern.line.Cutoff
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.MetricCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Line.Cutoff
 
 /-! # Frame Scalar Glue -/
 

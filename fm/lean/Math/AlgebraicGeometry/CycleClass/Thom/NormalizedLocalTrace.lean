@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.local.ProductCoefficientOne
-import algebraic_geometry.hodge_conjecture.degree_two.NormalCoordinateIntegration
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairIntrinsicTrace
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCupEvaluation
-import algebraic_geometry.hodge_conjecture.degree_two.CompactLeftCup
+import AlgebraicGeometry.CycleClass.Thom.Local.ProductCoefficientOne
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalCoordinateIntegration
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairIntrinsicTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCupEvaluation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactLeftCup
 
 /-! # Normalized Local Trace -/
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedPrimarySupport
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMissingCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedPrimarySupport
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMissingCoefficient
 
 namespace OAI
 

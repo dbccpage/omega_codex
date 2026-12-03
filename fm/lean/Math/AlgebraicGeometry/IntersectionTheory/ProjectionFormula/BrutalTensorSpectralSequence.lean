@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BrutalFiltrationQuotient
-import algebraic_geometry.intersection_theory.projection_formula.tensor.TensorSingle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalFiltrationQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tensor.TensorSingle
 import Mathlib.Algebra.Homology.SpectralObject.FirstPage
 
 /-! # Brutal Tensor Spectral Sequence -/

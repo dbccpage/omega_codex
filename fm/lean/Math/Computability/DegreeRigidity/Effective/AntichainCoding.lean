@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.CodingGeneric
-import computability.degree_rigidity.effective.CodingRequirements
+import Computability.DegreeRigidity.Effective.CodingGeneric
+import Computability.DegreeRigidity.Effective.CodingRequirements
 
 namespace OAI
 

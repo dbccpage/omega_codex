@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ControlledSmallification
-import algebraic_geometry.cycle_class.geometric.RelativeChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.ControlledSmallification
+import AlgebraicGeometry.CycleClass.Geometric.RelativeChainSupport
 
 /-! # Controlled Smallification Map -/
 

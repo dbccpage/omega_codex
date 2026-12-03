@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshFrontFrame
-import computability.vpvnp.CompressorRecordRefreshInputs
+import Computability.VPVNP.CompressorRefreshFrontFrame
+import Computability.VPVNP.CompressorRecordRefreshInputs
 
 /-!
 # Replaying the three ordered external refresh scans

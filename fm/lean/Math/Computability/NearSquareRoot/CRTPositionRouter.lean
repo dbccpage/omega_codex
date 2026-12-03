@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionCommand
-import computability.near_square_root.CRTPositionNamedOpcode
-import computability.near_square_root.CRTPositionEffectiveTable
-import computability.near_square_root.FixedCandidateBoxCutoff
+import Computability.NearSquareRoot.CRTPositionCommand
+import Computability.NearSquareRoot.CRTPositionNamedOpcode
+import Computability.NearSquareRoot.CRTPositionEffectiveTable
+import Computability.NearSquareRoot.FixedCandidateBoxCutoff
 
 /-! # The register-bounded native position-permutation source -/
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.GaugeFourierDiagonal
-import analysis.irrational_rotation.product.ProductFieldDiagonals
+import Analysis.IrrationalRotation.Rotation.GaugeFourierDiagonal
+import Analysis.IrrationalRotation.Product.ProductFieldDiagonals
 
 namespace OAI
 

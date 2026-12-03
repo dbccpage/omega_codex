@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialMixedRecoveryLimit
-import geometry.rcd.harmonic.HarmonicStrongRecovery
+import Geometry.RCD.Harmonic.RadialMixedRecoveryLimit
+import Geometry.RCD.Harmonic.HarmonicStrongRecovery
 
 namespace OAI
 

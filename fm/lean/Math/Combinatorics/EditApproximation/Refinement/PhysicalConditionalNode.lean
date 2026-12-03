@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalParentDraw
-import combinatorics.edit_approximation.refinement.PhysicalResampledRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalParentDraw
+import Combinatorics.EditApproximation.Refinement.PhysicalResampledRegret
 
 namespace OAI
 

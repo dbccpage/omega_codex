@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionRegionDepthCharts
-import analysis.riesz_rectifiability.projections.ContractingProjectionRegions
+import Analysis.RieszRectifiability.Projections.ProjectionRegionDepthCharts
+import Analysis.RieszRectifiability.Projections.ContractingProjectionRegions
 
 namespace OAI
 

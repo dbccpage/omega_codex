@@ -1,5 +1,5 @@
-import hierarchy.DescentDepotSetup
-import hierarchy.DescentDepotZipRoom
+import Hierarchy.DescentDepotSetup
+import Hierarchy.DescentDepotZipRoom
 
 namespace OAI
 /-! # Retain all actually installed donor tables across the per-date preparation -/

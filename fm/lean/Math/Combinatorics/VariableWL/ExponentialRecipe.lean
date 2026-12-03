@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.MatrixOutput
+import Combinatorics.VariableWL.MatrixOutput
 
 namespace OAI
 

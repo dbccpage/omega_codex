@@ -1,4 +1,4 @@
-import group_theory.thompson.BasicIntervalNesting
+import GroupTheory.Thompson.BasicIntervalNesting
 import Mathlib.Data.Finset.Preimage
 import Mathlib.Topology.Order.DenselyOrdered
 import Mathlib.Topology.Instances.Real.Lemmas

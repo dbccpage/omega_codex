@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenStaticRowEmit
-import computability.border_vnp.ShortenStaticRowHoles
+import Computability.BorderVNP.ShortenStaticRowEmit
+import Computability.BorderVNP.ShortenStaticRowHoles
 
 /-! # Fixed pin order for the three old-band rectangles and the paid seed bank -/
 

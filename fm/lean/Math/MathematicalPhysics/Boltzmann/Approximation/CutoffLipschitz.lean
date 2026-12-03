@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.GainSmoothingError
+import MathematicalPhysics.Boltzmann.Branching.GainSmoothingError
 
 namespace OAI
 

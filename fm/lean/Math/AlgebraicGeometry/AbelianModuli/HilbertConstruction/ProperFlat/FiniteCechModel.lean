@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.AffineCoherentCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AllDegreeComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.LineBundleCechFlat
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.FiniteProjectiveComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CechIntersections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.AffineCoherentCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AllDegreeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.LineBundleCechFlat
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.FiniteProjectiveComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CechIntersections
 
 /-! # Finite Cech Model -/
 

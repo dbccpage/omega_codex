@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.NonlinearParameterJet
+import Analysis.PDE.Dirichlet.NonlinearParameterJet
 
 noncomputable section
 open Set

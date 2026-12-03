@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_ricci.ChernConnection
-import geometry.prescribed_ricci.ChernBianchi
-import geometry.prescribed_ricci.CurvatureCompactBounds
-import geometry.prescribed_ricci.WirtingerScalar
+import Geometry.PrescribedRicci.ChernConnection
+import Geometry.PrescribedRicci.ChernBianchi
+import Geometry.PrescribedRicci.CurvatureCompactBounds
+import Geometry.PrescribedRicci.WirtingerScalar
 
 namespace OAI
 

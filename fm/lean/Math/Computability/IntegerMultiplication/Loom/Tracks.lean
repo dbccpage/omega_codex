@@ -1,4 +1,4 @@
-import computability.integer_multiplication.loom.Slot
+import Computability.IntegerMultiplication.Loom.Slot
 import Mathlib.Data.Fin.Tuple.Basic
 
 namespace OAI

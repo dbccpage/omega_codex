@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ResolutionClassPullback
-import algebraic_geometry.abelian_moduli.reference_family.PositiveCochainClassRepresentatives
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ResolutionClassPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PositiveCochainClassRepresentatives
 
 /-! # Section Comparison Pullback -/
 

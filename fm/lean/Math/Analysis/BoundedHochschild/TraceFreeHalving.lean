@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.PartialIsometryChains
-import analysis.tracial_cohomology.TypeII
+import Analysis.BoundedHochschild.PartialIsometryChains
+import Analysis.TracialCohomology.TypeII
 
 namespace OAI
 

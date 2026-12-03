@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.PartialAlignment
-import combinatorics.balanced_ryser.probability.ConditionalRestriction
-import combinatorics.balanced_ryser.probability.GlobalTupleLaw
+import Combinatorics.BalancedRyser.Local.PartialAlignment
+import Combinatorics.BalancedRyser.Probability.ConditionalRestriction
+import Combinatorics.BalancedRyser.Probability.GlobalTupleLaw
 
 namespace OAI
 

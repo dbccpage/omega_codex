@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Support
-import linear_algebra.matrix_multiplication.recovery.InheritedOrbitProfiles
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Support
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedOrbitProfiles
 
 namespace OAI
 

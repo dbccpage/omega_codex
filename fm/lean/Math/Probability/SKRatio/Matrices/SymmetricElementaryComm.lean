@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianFiniteIBPError
-import probability.sk_ratio.matrices.MatrixCoordinates
+import Probability.SKRatio.Matrices.GaussianFiniteIBPError
+import Probability.SKRatio.Matrices.MatrixCoordinates
 
 namespace OAI
 

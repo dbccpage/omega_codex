@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarPreparedPacket
-import computability.border_vnp.PackedFrozenInverseRanks
-import computability.border_vnp.DiagonalCalendarLocatedEmitter
-import computability.border_vnp.DiagonalCalendarPacketNumerals
-import computability.border_vnp.PackedLocatedEmitterOperands
-import computability.border_vnp.PackedFrozenPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarPreparedPacket
+import Computability.BorderVNP.PackedFrozenInverseRanks
+import Computability.BorderVNP.DiagonalCalendarLocatedEmitter
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.PackedLocatedEmitterOperands
+import Computability.BorderVNP.PackedFrozenPreparedPacket
 
 /-! # The actual marked cell directory on a selected calendar return -/
 

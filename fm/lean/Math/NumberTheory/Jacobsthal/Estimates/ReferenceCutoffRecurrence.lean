@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.ReferencePrefixRecurrence
+import NumberTheory.Jacobsthal.Paths.ReferencePrefixRecurrence
 
 namespace OAI
 

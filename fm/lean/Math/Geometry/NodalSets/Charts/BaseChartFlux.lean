@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ChartFrameSmooth
-import geometry.nodal_sets.charts.ProductChartPullback
-import geometry.nodal_sets.elliptic.LocalMatrixSmooth
+import Geometry.NodalSets.Charts.ChartFrameSmooth
+import Geometry.NodalSets.Charts.ProductChartPullback
+import Geometry.NodalSets.Elliptic.LocalMatrixSmooth
 
 namespace OAI
 

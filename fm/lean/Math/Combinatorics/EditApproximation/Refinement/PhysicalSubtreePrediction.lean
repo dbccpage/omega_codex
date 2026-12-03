@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalSubtreeCharges
-import combinatorics.edit_approximation.refinement.StageComparisonPrediction
-import combinatorics.edit_approximation.refinement.PhysicalOnlineBand
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtreeCharges
+import Combinatorics.EditApproximation.Refinement.StageComparisonPrediction
+import Combinatorics.EditApproximation.Refinement.PhysicalOnlineBand
 
 namespace OAI
 

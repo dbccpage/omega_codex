@@ -1,4 +1,4 @@
-import hierarchy.ProbeCoreBoard
+import Hierarchy.ProbeCoreBoard
 
 namespace OAI
 /-! # The finite integer length code of each genuine core edge -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverRelativeChart
-import computability.border_vnp.CoverFrameTangentAngle
-import computability.border_vnp.ShortenEpochCrossingBins
+import Computability.BorderVNP.CoverRelativeChart
+import Computability.BorderVNP.CoverFrameTangentAngle
+import Computability.BorderVNP.ShortenEpochCrossingBins
 
 /-!
 # Actual product-frame law for one ordered speed tuple

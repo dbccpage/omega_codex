@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.GlobalKahlerIntegral
-import geometry.prescribed_ricci.KahlerEnergyCutoff
-import geometry.prescribed_ricci.KahlerSobolevLocal
+import Geometry.PrescribedRicci.GlobalKahlerIntegral
+import Geometry.PrescribedRicci.KahlerEnergyCutoff
+import Geometry.PrescribedRicci.KahlerSobolevLocal
 
 namespace OAI
 

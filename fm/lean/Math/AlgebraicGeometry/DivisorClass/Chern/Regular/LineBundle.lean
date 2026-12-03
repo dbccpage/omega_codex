@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.regular.LineModuleSheaf
-import algebraic_geometry.divisor_class.chern.regular.LineSectionFrames
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineModuleSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Regular.LineSectionFrames
 
 /-! # Line Bundle -/
 

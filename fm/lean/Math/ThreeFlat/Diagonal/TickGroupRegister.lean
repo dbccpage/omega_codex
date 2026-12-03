@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickSharedStates
-import three_flat.ram.TickPairHeader
+import ThreeFlat.Diagonal.TickSharedStates
+import ThreeFlat.RAM.TickPairHeader
 
 namespace OAI
 /-! # Encoding a terminal history and the two active group pair arrays in AUX -/

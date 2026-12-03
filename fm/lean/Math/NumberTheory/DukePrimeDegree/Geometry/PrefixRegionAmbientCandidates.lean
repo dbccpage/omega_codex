@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RootPrefixRegionCandidates
-import number_theory.duke_prime_degree.geometry.RootPrefixAmbientGood
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixRegionCandidates
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixAmbientGood
 
 namespace OAI
 

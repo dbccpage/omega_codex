@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.BettiFiltration
-import number_theory.padic_hodge.geometric_comparison.SemilinearFiltrationT
+import NumberTheory.PadicHodge.GeometricComparison.BettiFiltration
+import NumberTheory.PadicHodge.GeometricComparison.SemilinearFiltrationT
 
 /-! # Betti Half Dimension -/
 

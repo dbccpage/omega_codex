@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.CycleSupport
-import algebraic_geometry.intersection_theory.projection_formula.CycleLinearExpansion
-import algebraic_geometry.intersection_theory.projection_formula.relative.Moving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.CycleSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CycleLinearExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.Moving
 
 /-! # Dimension Drop -/
 

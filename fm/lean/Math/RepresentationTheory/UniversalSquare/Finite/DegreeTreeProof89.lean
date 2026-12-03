@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.finite.DegreeTreeData89
-import representation_theory.universal_square.finite.PieriRows89
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Finite.DegreeTreeData89
+import RepresentationTheory.UniversalSquare.Finite.PieriRows89
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.TwoBlockGaussChart
+import NumberTheory.DukePrimeDegree.Dynamics.TwoBlockGaussChart
 
 namespace OAI
 

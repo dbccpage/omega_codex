@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ProjectionFirm
-import probability.lattice_surface.convexity.ClusterDynamicsDefs
+import Probability.LatticeSurface.Dynamics.ProjectionFirm
+import Probability.LatticeSurface.Convexity.ClusterDynamicsDefs
 
 namespace OAI
 

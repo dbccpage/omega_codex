@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.support.Specialization
-import algebraic_geometry.divisors.line_bundles.normal.ConeNaturality
+import AlgebraicGeometry.Divisors.LineBundles.Support.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ConeNaturality
 
 /-! # Cone Charts -/
 

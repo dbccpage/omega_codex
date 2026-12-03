@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.GlobalCleanPairRegularization
+import Geometry.SurfaceImmersion.Whitney.GlobalCleanPairRegularization
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireRoleSides
-import hierarchy.TaggedWireTurnData
-import hierarchy.ProtocolRAMTurnStepOrder
-import hierarchy.ProtocolRAMTurnOperands
+import Hierarchy.TaggedWireRoleSides
+import Hierarchy.TaggedWireTurnData
+import Hierarchy.ProtocolRAMTurnStepOrder
+import Hierarchy.ProtocolRAMTurnOperands
 
 namespace OAI
 /-! # The signed role fields at the native core occurrence and its real printed link -/

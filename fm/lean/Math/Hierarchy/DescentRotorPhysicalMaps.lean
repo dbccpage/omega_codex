@@ -1,4 +1,4 @@
-import hierarchy.DescentCommonPalette
+import Hierarchy.DescentCommonPalette
 
 namespace OAI
 /-! # Transport of physical rotor sites, edges and fibre ordinals -/

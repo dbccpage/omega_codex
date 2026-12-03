@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.Filtration
-import algebraic_geometry.divisors.line_bundles.open.ChowReindex
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowOpenPower
-import algebraic_geometry.divisors.line_bundles.line_bundle.ChowOverProjection
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowOpenSquare
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.Filtration
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowReindex
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowOpenPower
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.ChowOverProjection
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowOpenSquare
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowBaseChange
 
 /-! # Generators Open -/
 

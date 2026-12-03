@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
-import probability.critical_percolation.graph_geometry.GraphBalls
-import probability.critical_percolation.graph_geometry.FiniteInduced
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
+import Probability.CriticalPercolation.GraphGeometry.GraphBalls
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianZeroUpperExcess
-import probability.invariant_ising.spectral.ClippedEmpiricalTransform
+import Probability.InvariantIsing.Gaussian.GaussianZeroUpperExcess
+import Probability.InvariantIsing.Spectral.ClippedEmpiricalTransform
 
 namespace OAI
 

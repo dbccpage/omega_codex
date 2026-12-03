@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SieveDischargedMains
-import number_theory.cubic_moment.estimates.KummerPrimeFromPrimitive
+import NumberTheory.CubicMoment.Estimates.SieveDischargedMains
+import NumberTheory.CubicMoment.Estimates.KummerPrimeFromPrimitive
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.SourceOddListsLemmas
+import Computability.PerfectCompleteness.Foundations.SourceOddListsLemmas
 
 namespace OAI
 

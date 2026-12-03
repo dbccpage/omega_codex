@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundaryPolarMeasurable
-import analysis.kadison_kastler.NonsingularBoundary
+import Analysis.KadisonKastler.BoundaryPolarMeasurable
+import Analysis.KadisonKastler.NonsingularBoundary
 import Mathlib.MeasureTheory.Function.StronglyMeasurable.Lemmas
 
 namespace OAI

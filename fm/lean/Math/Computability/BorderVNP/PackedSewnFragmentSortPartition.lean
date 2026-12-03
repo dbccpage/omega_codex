@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnFragmentProjection
-import computability.border_vnp.PackedSewnFragmentSort
+import Computability.BorderVNP.PackedSewnFragmentProjection
+import Computability.BorderVNP.PackedSewnFragmentSort
 
 /-! # Recovering each site's chronological interval partition after the sparse sort
 

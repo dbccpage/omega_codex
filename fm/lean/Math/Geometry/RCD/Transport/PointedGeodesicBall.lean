@@ -1,6 +1,6 @@
-import geometry.rcd.transport.PointedGeodesicInterpolation
-import geometry.rcd.harmonic.PointedRadialDistance
-import analysis.rcd_heat.DynamicalPlan
+import Geometry.RCD.Transport.PointedGeodesicInterpolation
+import Geometry.RCD.Harmonic.PointedRadialDistance
+import Analysis.RCDHeat.DynamicalPlan
 
 namespace OAI
 

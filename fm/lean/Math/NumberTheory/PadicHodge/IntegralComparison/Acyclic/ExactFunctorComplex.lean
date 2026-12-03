@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ext.ExactFunctorModule
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionCycleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ExactFunctorModule
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionCycleMaps
 
 /-! # Exact Functor Complex -/
 

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.regularity.TopInteriorEstimate
+import Analysis.AncientFlat.Regularity.TopInteriorEstimate
 
 namespace OAI
 noncomputable section

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSectionGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.SectionGlobalValue
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.ScalarSectionGlobalValue
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSectionGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.SectionGlobalValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.ScalarSectionGlobalValue
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsPushforward
 
 /-! # Basis Pullback Section Surjectivity -/
 

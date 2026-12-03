@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.line.AutomorphismUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Line.AutomorphismUnits
 
 /-! # Iso Ratios -/
 

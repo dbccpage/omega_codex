@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramHotLookup
-import linear_algebra.spectral_books.signed_program.SignedProgramLocal
-import linear_algebra.spectral_books.signed_program.SignedProgramUnaryCircuit
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramHotLookup
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramLocal
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramUnaryCircuit
 
 /-! # Boolean duplicate-key rejection for the signed verifier's program parser
 

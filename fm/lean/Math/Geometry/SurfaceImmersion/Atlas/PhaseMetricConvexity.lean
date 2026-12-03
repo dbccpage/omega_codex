@@ -1,9 +1,9 @@
-import geometry.surface_immersion.atlas.PhaseBoundaryCurve
-import geometry.surface_immersion.atlas.AtlasMetricReadGerms
-import geometry.surface_immersion.primitive.AtlasBoundaryProfile
-import geometry.surface_immersion.atlas.ImmersedAtlasNormal
-import geometry.surface_immersion.geometry.MetricConnectionNaturality
-import geometry.surface_immersion.atlas.RealPhaseChart
+import Geometry.SurfaceImmersion.Atlas.PhaseBoundaryCurve
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricReadGerms
+import Geometry.SurfaceImmersion.Primitive.AtlasBoundaryProfile
+import Geometry.SurfaceImmersion.Atlas.ImmersedAtlasNormal
+import Geometry.SurfaceImmersion.Geometry.MetricConnectionNaturality
+import Geometry.SurfaceImmersion.Atlas.RealPhaseChart
 
 namespace OAI
 

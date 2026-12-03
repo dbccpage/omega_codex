@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryFreeTensorExactness
+import Algebra.Finitistic.Ordinary.OrdinaryFreeTensorExactness
 
 namespace OAI
 noncomputable section

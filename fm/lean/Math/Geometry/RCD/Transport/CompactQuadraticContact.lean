@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.CoerciveQuadraticEnvelope
-import geometry.rcd.sobolev.CompactCoerciveTruncation
-import geometry.rcd.transport.CompactContactCompletion
+import Geometry.RCD.Sobolev.CoerciveQuadraticEnvelope
+import Geometry.RCD.Sobolev.CompactCoerciveTruncation
+import Geometry.RCD.Transport.CompactContactCompletion
 
 namespace OAI
 

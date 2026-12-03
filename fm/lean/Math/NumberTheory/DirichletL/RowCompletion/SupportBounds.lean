@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CompactEnergyFamilies
+import NumberTheory.DirichletL.Eisenstein.CompactEnergyFamilies
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.FlatSuccessorConditionUnions
+import SetTheory.PartitionPrinciple.Forcing.FlatSuccessorConditionUnions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.DiscreteHeightKernel
-import group_theory.polycyclic_recognition.geometry.SimultaneousAdjointBasis
-import group_theory.polycyclic_recognition.geometry.ExponentialHomExt
+import GroupTheory.PolycyclicRecognition.Geometry.DiscreteHeightKernel
+import GroupTheory.PolycyclicRecognition.Geometry.SimultaneousAdjointBasis
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHomExt
 
 namespace OAI
 

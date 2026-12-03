@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.FieldSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.FieldSurjectivity
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Degree Field -/

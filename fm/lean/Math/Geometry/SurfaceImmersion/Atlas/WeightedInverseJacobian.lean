@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.PlaneAdjugate
-import geometry.surface_immersion.atlas.WeightedReciprocal
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Geometry.PlaneAdjugate
+import Geometry.SurfaceImmersion.Atlas.WeightedReciprocal
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

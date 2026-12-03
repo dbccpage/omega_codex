@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.hom_complex.FullHomMapLinear
-import algebra.auslander_reiten.hom_complex.FullHomShiftedIdentity
-import algebra.auslander_reiten.hom_complex.FullHomHomotopyMaps
+import Algebra.AuslanderReiten.HomComplex.FullHomMapLinear
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedIdentity
+import Algebra.AuslanderReiten.HomComplex.FullHomHomotopyMaps
 
 namespace OAI
 

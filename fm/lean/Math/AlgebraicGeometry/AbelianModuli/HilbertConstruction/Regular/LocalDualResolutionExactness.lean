@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.DualFirstRelations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.DualFirstRelations
 
 /-! # Local Dual Resolution Exactness -/
 

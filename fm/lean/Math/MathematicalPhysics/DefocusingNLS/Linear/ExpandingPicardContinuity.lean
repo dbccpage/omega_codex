@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingDuhamelFamily
-import mathematical_physics.defocusing_nls.linear.ExpandingBielecki
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingDuhamelFamily
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBielecki
 
 namespace OAI
 

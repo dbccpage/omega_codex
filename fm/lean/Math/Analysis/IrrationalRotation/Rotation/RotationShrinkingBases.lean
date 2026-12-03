@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.Rotation
-import analysis.irrational_rotation.analysis.BackgroundBumps
-import analysis.irrational_rotation.sampling.SyndeticSampling
+import Analysis.IrrationalRotation.Model.Rotation
+import Analysis.IrrationalRotation.Analysis.BackgroundBumps
+import Analysis.IrrationalRotation.Sampling.SyndeticSampling
 
 namespace OAI
 

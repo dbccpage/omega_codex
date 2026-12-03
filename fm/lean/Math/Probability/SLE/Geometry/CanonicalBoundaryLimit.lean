@@ -1,6 +1,6 @@
-import probability.sle.loewner.CanonicalTraceCandidate
-import probability.sle.loewner.TargetBoundaryLimit
-import probability.sle.geometry.FiniteParameterProjection
+import Probability.SLE.Loewner.CanonicalTraceCandidate
+import Probability.SLE.Loewner.TargetBoundaryLimit
+import Probability.SLE.Geometry.FiniteParameterProjection
 
 namespace OAI
 

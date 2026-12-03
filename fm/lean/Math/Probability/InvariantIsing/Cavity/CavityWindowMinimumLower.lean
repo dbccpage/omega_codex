@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityWindowVariationalLower
-import probability.invariant_ising.cavity.CavityFixedMinimumLimit
-import probability.invariant_ising.cavity.CavityGroupPartition
-import probability.invariant_ising.cavity.CavitySubsequenceLower
+import Probability.InvariantIsing.Cavity.CavityWindowVariationalLower
+import Probability.InvariantIsing.Cavity.CavityFixedMinimumLimit
+import Probability.InvariantIsing.Cavity.CavityGroupPartition
+import Probability.InvariantIsing.Cavity.CavitySubsequenceLower
 
 namespace OAI
 

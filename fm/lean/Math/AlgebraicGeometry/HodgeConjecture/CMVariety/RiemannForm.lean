@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.PeriodSpace
+import AlgebraicGeometry.HodgeConjecture.CMVariety.PeriodSpace
 
 /-! # Riemann Form -/
 

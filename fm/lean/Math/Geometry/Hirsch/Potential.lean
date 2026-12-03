@@ -1,4 +1,4 @@
-import geometry.hirsch.Legs
+import Geometry.Hirsch.Legs
 
 noncomputable section
 

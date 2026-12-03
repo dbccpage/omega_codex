@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeClockProduct
-import linear_algebra.finite_fourier.PrimePencil
+import LinearAlgebra.FiniteFourier.PrimeClockProduct
+import LinearAlgebra.FiniteFourier.PrimePencil
 import Mathlib.Algebra.MvPolynomial.Degrees
 
 /-! # Weighted clock and shift matrices for simultaneous matrix evaluation

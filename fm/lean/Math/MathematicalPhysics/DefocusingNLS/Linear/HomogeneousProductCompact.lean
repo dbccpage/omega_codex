@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLowCompact
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLowCompact
 
 namespace OAI
 

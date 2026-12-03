@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackItemGeometry
-import hierarchy.DescentResetStemCompactOrder
+import Hierarchy.DescentFallbackItemGeometry
+import Hierarchy.DescentResetStemCompactOrder
 
 namespace OAI
 /-! # The old signed local order is the actual item order of each installed tree cell -/

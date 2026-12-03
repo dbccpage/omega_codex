@@ -1,5 +1,5 @@
-import probability.sle.stochastic.BrownianOptionalIntervals
-import probability.sle.multipoint.MultipointAngular
+import Probability.SLE.Stochastic.BrownianOptionalIntervals
+import Probability.SLE.Multipoint.MultipointAngular
 
 namespace OAI
 

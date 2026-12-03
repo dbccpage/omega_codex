@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.BaseNatural
-import combinatorics.polynomial_vacuum.algebra.BaseThreeNode
+import Combinatorics.PolynomialVacuum.Algebra.BaseNatural
+import Combinatorics.PolynomialVacuum.Algebra.BaseThreeNode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.HomEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_open.QuasicoherentLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Affine.HomEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineOpen.QuasicoherentLocalization
 import Mathlib.RingTheory.Localization.BaseChange
 
 /-! # Sections -/

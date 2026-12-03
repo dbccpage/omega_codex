@@ -1,6 +1,6 @@
-import computability.integer_multiplication.code.Dup
-import computability.integer_multiplication.code.Carry
-import computability.integer_multiplication.bits.Word
+import Computability.IntegerMultiplication.Code.Dup
+import Computability.IntegerMultiplication.Code.Carry
+import Computability.IntegerMultiplication.Bits.Word
 
 /-! # A tape pass for one padded axis
 

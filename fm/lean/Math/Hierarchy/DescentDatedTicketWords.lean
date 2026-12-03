@@ -1,4 +1,4 @@
-import hierarchy.DescentTicketFragment
+import Hierarchy.DescentTicketFragment
 
 namespace OAI
 /-! # The original side and role cells encoded by the eight native ticket words -/

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryEvaluation
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryEvaluation
 
 /-! Canonical cutoff identities for immediate Boolean scalarization. These
 identities retain precisely the same lifting and Taylor coefficient ranges. -/

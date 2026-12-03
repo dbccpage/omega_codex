@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.RankLimit
+import LinearAlgebra.SpectralBooks.RankLimit
 
 /-! # Powers of asymptotic tensor rank
 

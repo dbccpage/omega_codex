@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ScalarQuotientMk
-import algebraic_geometry.abelian_moduli.reference_family.TorsionCongruence
+import AlgebraicGeometry.PELModuli.CMPoints.ScalarQuotientMk
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.TorsionCongruence
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Lattice Division -/

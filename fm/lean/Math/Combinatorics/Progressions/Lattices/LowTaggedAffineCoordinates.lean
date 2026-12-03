@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.VectorPolynomialAffineSubspace
-import combinatorics.progressions.sampling.LowTaggedSamplingRank
+import Combinatorics.Progressions.Polynomial.VectorPolynomialAffineSubspace
+import Combinatorics.Progressions.Sampling.LowTaggedSamplingRank
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.OrderedProductDerivative
-import number_theory.quaternion.arithmetic.SpanLocal
+import NumberTheory.Quaternion.Arithmetic.OrderedProductDerivative
+import NumberTheory.Quaternion.Arithmetic.SpanLocal
 
 /-! # Exponential Products -/
 

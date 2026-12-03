@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CutoffEnergyAlgebra
-import analysis.circle_domains.sobolev.CompactWeakDerivativeIntegral
+import Analysis.CircleDomains.Sobolev.CutoffEnergyAlgebra
+import Analysis.CircleDomains.Sobolev.CompactWeakDerivativeIntegral
 
 namespace OAI
 

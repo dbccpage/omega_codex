@@ -1,6 +1,6 @@
-import three_flat.diagonal.MotifHistoryStep
-import three_flat.diagonal.HistoryAssembly
-import three_flat.diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.MotifHistoryStep
+import ThreeFlat.Diagonal.HistoryAssembly
+import ThreeFlat.Diagonal.MotifBinaryPacking
 
 namespace OAI
 /-! # Realizing the grouped site tensor by its occupied motif parties

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.ConcreteEvaluatedConeShift
-import algebra.auslander_reiten.cones.ConcreteTwoConeCoordinates
+import Algebra.AuslanderReiten.Evaluation.ConcreteEvaluatedConeShift
+import Algebra.AuslanderReiten.Cones.ConcreteTwoConeCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackPower
+import Computability.VPVNP.RankQueryStackPower
 
 /-!
 # Stack execution of the Schur determinant product

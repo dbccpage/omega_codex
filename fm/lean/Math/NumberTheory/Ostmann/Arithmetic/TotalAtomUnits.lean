@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ExpandedUnitReplay
-import number_theory.ostmann.construction.ExpandedRangedWeight
+import NumberTheory.Ostmann.Construction.ExpandedUnitReplay
+import NumberTheory.Ostmann.Construction.ExpandedRangedWeight
 
 namespace OAI
 

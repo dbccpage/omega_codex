@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedCalendarPeers
-import hierarchy.DescentFrontEarlierRoot
-import hierarchy.DescentResetPeerOldReadings
+import Hierarchy.DescentReachedCalendarPeers
+import Hierarchy.DescentFrontEarlierRoot
+import Hierarchy.DescentResetPeerOldReadings
 
 namespace OAI
 /-! # The attained actor and private-root banks are the original operands of the calendar scan -/

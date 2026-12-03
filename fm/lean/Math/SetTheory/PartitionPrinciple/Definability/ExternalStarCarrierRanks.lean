@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundBoundedExternalBirths
-import set_theory.partition_principle.transfinite.ExternalRequestRankBounds
+import SetTheory.PartitionPrinciple.Definability.GroundBoundedExternalBirths
+import SetTheory.PartitionPrinciple.Transfinite.ExternalRequestRankBounds
 
 namespace OAI
 

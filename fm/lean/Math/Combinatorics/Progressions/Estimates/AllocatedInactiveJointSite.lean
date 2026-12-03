@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedActiveBudgetedSite
+import Combinatorics.Progressions.Dynamics.AllocatedActiveBudgetedSite
 
 namespace OAI
 

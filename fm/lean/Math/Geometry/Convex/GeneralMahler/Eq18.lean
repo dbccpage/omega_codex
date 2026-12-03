@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.LinTest
-import geometry.convex.general_mahler.LFun
+import Geometry.Convex.GeneralMahler.LinTest
+import Geometry.Convex.GeneralMahler.LFun
 
 namespace OAI
 /-! Eq18 with fixed profiles. -/

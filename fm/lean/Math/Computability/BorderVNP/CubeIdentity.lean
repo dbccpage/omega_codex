@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeEnergy
-import computability.vpvnp.WireCATZero
-import computability.vpvnp.MotifBase
+import Computability.BorderVNP.CubeEnergy
+import Computability.VPVNP.WireCATZero
+import Computability.VPVNP.MotifBase
 
 /-!
 # Antipodal equality wires as ordinary sums of edge networks

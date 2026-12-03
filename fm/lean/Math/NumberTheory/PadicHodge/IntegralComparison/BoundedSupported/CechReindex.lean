@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_supported.Cech
-import number_theory.padic_hodge.integral_comparison.supported.OrderedCechReindexHomology
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.Cech
+import NumberTheory.PadicHodge.IntegralComparison.Supported.OrderedCechReindexHomology
 
 /-! # Cech Reindex -/
 

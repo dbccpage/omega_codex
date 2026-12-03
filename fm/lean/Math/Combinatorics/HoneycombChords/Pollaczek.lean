@@ -1,7 +1,7 @@
-import combinatorics.honeycomb_chords.Meixner
-import combinatorics.honeycomb_chords.PolynomialKernels
-import combinatorics.honeycomb_chords.SechExpectation
-import combinatorics.honeycomb_chords.TransformSurjectivity
+import Combinatorics.HoneycombChords.Meixner
+import Combinatorics.HoneycombChords.PolynomialKernels
+import Combinatorics.HoneycombChords.SechExpectation
+import Combinatorics.HoneycombChords.TransformSurjectivity
 
 namespace OAI
 

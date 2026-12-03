@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.HeavyLabelReturn
-import combinatorics.progression_coloring.RationalSeparation
+import Combinatorics.ProgressionColoring.HeavyLabelReturn
+import Combinatorics.ProgressionColoring.RationalSeparation
 
 namespace OAI
 

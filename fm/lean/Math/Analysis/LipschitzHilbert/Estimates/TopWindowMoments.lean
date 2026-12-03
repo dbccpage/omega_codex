@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.TopPacketWindow
-import analysis.lipschitz_hilbert.fourier.UniformLineMoments
+import Analysis.LipschitzHilbert.Packets.TopPacketWindow
+import Analysis.LipschitzHilbert.Fourier.UniformLineMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FieldPointOpenLift
-import algebraic_geometry.pel_moduli.integral_model.reduced.GeometricLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldPointOpenLift
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.GeometricLocus
 import Mathlib.Topology.LocalAtTarget
 
 /-! # Local Locus Point Criterion -/

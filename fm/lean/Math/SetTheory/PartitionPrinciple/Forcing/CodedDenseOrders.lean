@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.GroundCountableQuotients
+import SetTheory.PartitionPrinciple.Models.GroundCountableQuotients
 
 namespace OAI
 

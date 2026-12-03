@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.FiberVanishing
-import algebraic_geometry.comparison.betti.holomorphic.Restrictions
+import AlgebraicGeometry.Comparison.Betti.Laurent.FiberVanishing
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.Restrictions
 
 /-! # Section Restriction -/
 

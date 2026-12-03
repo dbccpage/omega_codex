@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.MinimalSource
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.MinimalSource
 
 /-! # Residue Frame -/
 

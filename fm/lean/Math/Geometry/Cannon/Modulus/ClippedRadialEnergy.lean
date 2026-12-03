@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.RadialCellEnergy
+import Geometry.Cannon.Modulus.RadialCellEnergy
 
 namespace OAI
 

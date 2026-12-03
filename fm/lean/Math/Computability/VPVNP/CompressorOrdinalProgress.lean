@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSourceOnline
-import computability.vpvnp.RAMFinite
+import Computability.VPVNP.CompressorSourceOnline
+import Computability.VPVNP.RAMFinite
 
 /-!
 # Guard progress and work of a native packet

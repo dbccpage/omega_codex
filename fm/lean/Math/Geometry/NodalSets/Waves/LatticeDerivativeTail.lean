@@ -1,5 +1,5 @@
-import geometry.nodal_sets.waves.GaussianTailBound
-import geometry.nodal_sets.waves.LatticeVarianceUpper
+import Geometry.NodalSets.Waves.GaussianTailBound
+import Geometry.NodalSets.Waves.LatticeVarianceUpper
 
 namespace OAI
 

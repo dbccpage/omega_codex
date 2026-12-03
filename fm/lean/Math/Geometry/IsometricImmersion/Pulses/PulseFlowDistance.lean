@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseProfiles
-import geometry.isometric_immersion.flows.FlowImageFirstBounds
-import geometry.isometric_immersion.caps.FixedMetricLowerCap
+import Geometry.IsometricImmersion.Pulses.PulseProfiles
+import Geometry.IsometricImmersion.Flows.FlowImageFirstBounds
+import Geometry.IsometricImmersion.Caps.FixedMetricLowerCap
 
 namespace OAI
 

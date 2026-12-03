@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PointDerivations
-import arithmetic_geometry.models.spreading_out.AlgebraicSpecialization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PointDerivations
+import ArithmeticGeometry.Models.SpreadingOut.AlgebraicSpecialization
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Smooth.Kaehler
 

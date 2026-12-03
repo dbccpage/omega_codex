@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.LusinInput
+import Analysis.CircleDomains.Selection.LusinInput
 import Mathlib.Topology.MetricSpace.PiNat
 
 namespace OAI

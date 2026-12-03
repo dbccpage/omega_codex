@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.smooth.LocalWeightedEuler
-import algebraic_geometry.intersection_theory.projection_formula.smooth.GeometricEuler
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.LocalWeightedEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.GeometricEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorSupport
 
 /-! # Geometric Weighted Euler -/
 

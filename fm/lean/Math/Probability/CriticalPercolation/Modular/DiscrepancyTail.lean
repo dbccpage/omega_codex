@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.modular.WeightedPeakTransport
-import probability.critical_percolation.modular.GeometricPeakBand
-import probability.critical_percolation.modular.NormalizedDiscrepancy
+import Probability.CriticalPercolation.Modular.WeightedPeakTransport
+import Probability.CriticalPercolation.Modular.GeometricPeakBand
+import Probability.CriticalPercolation.Modular.NormalizedDiscrepancy
 
 namespace OAI
 

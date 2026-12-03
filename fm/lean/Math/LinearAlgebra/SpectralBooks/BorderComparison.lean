@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.PowerClosure
-import linear_algebra.spectral_books.RankGrowth
-import linear_algebra.spectral_books.RankProfiles
-import linear_algebra.spectral_books.RankSpan
-import linear_algebra.spectral_books.SpanDescent
+import LinearAlgebra.SpectralBooks.PowerClosure
+import LinearAlgebra.SpectralBooks.RankGrowth
+import LinearAlgebra.SpectralBooks.RankProfiles
+import LinearAlgebra.SpectralBooks.RankSpan
+import LinearAlgebra.SpectralBooks.SpanDescent
 
 /-! # Asymptotic rank is bounded by geometric border rank over every field
 

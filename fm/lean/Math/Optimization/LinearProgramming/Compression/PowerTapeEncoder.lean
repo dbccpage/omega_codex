@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.PowerTape
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.Compression.PowerTape
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! A fixed transducer reads an explicit stream of signed binary exponents and constructs
 the five-opcode power tape. The sign bit follows the digits of each term. -/

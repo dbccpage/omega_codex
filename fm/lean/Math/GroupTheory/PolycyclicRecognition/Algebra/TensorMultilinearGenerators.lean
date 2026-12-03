@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ScalarMultilinearExtension
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarMultilinearExtension
 
 namespace OAI
 

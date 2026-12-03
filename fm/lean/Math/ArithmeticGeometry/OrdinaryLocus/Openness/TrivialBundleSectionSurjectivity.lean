@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.AffineBasePointSections
-import arithmetic_geometry.ordinary_locus.openness.UniversalGlobalSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.AffineBasePointSections
+import ArithmeticGeometry.OrdinaryLocus.Openness.UniversalGlobalSections
 
 /-! # Trivial Bundle Section Surjectivity -/
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.RequestBasis
-import optimization.linear_programming.compression.ProjectionAffineHeight
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.Compression.RequestBasis
+import Optimization.LinearProgramming.Compression.ProjectionAffineHeight
+import Optimization.LinearProgramming.RAM.Array
 
 /-! A fixed scalar RAM block inspects one contiguous row of a reduced graph basis.
 Both readers in the norm computation point to the same row. The second-to-last cell

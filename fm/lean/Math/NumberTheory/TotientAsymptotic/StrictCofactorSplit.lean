@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FirstFailedRow
-import number_theory.totient_asymptotic.FordLargestPrime
+import NumberTheory.TotientAsymptotic.FirstFailedRow
+import NumberTheory.TotientAsymptotic.FordLargestPrime
 
 namespace OAI
 

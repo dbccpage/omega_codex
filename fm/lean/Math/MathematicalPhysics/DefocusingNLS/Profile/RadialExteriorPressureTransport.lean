@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformJet
-import mathematical_physics.defocusing_nls.profile.RadialUniformExteriorPressure
-import mathematical_physics.defocusing_nls.profile.RadialExteriorPressureDerivative
-import mathematical_physics.defocusing_nls.profile.RadialMatchedPressureTransport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformJet
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformExteriorPressure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorPressureDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedPressureTransport
 
 namespace OAI
 

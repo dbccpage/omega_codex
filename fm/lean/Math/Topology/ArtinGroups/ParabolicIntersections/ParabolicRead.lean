@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.ParabolicCosetProjection
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicCosetProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitiveReachedRole
-import hierarchy.DescentTerminalResetRoleArity
+import Hierarchy.DescentPrimitiveReachedRole
+import Hierarchy.DescentTerminalResetRoleArity
 
 namespace OAI
 /-! # Reading the archived primitive role from the final memory of a reset date -/

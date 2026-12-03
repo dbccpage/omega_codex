@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.AmbientClass
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.AmbientClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalCoordinates
 
 /-! # Ambient Class -/
 

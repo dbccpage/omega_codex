@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticContinuationClosedPDE
-import probability.invariant_ising.magnetic.MagneticScaledCurvatureOrder
+import Probability.InvariantIsing.Magnetic.MagneticContinuationClosedPDE
+import Probability.InvariantIsing.Magnetic.MagneticScaledCurvatureOrder
 
 namespace OAI
 

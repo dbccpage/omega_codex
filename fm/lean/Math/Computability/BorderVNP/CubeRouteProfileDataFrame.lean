@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeRouteProfileInputs
-import computability.border_vnp.CubeRoutePinnedFrame
-import computability.border_vnp.CubeISAHeaderInstallExtension
-import computability.border_vnp.PackedRoutingDemandHeader
+import Computability.BorderVNP.CubeRouteProfileInputs
+import Computability.BorderVNP.CubeRoutePinnedFrame
+import Computability.BorderVNP.CubeISAHeaderInstallExtension
+import Computability.BorderVNP.PackedRoutingDemandHeader
 
 /-! # Actual scalar operands at private placement and demand publication
 

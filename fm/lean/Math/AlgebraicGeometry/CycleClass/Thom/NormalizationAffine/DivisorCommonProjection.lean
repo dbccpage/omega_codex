@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.IntersectionSupport
-import algebraic_geometry.cycle_class.thom.normalization_affine.GraphProjection
-import algebraic_geometry.cycle_class.thom.normalization_divisor.GraphBaseRange
-import algebraic_geometry.cycle_class.thom.projection.BothSupportEnlargement
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.IntersectionSupport
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.GraphProjection
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.GraphBaseRange
+import AlgebraicGeometry.CycleClass.Thom.Projection.BothSupportEnlargement
 
 /-! # Divisor Common Projection -/
 

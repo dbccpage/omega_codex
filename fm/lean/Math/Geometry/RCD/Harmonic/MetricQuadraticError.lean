@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.SplittingApproximation
+import Geometry.RCD.Coordinates.SplittingApproximation
 
 namespace OAI
 

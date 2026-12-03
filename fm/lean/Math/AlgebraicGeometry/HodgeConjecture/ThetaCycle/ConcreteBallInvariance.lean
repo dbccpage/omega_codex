@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationCoefficientAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallTopFormInvariance
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteSplitBallForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationCoefficientAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallTopFormInvariance
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteSplitBallForms
 
 /-! # Concrete Ball Invariance -/
 

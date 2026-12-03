@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.RegularGoodCoordinateSets
+import Geometry.RCD.Coordinates.RegularGoodCoordinateSets
 
 namespace OAI
 

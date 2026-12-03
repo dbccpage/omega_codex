@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePaidRoleRead
-import hierarchy.TaggedWireRoleProgram
+import Hierarchy.TaggedWirePaidRoleRead
+import Hierarchy.TaggedWireRoleProgram
 
 namespace OAI
 

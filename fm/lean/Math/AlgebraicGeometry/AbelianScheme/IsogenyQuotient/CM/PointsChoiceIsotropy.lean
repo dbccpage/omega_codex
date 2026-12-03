@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ChoiceIsotropy
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsIntrinsicFamily
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.Labels
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ChoiceIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsIntrinsicFamily
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.Labels
 
 /-! # Points Choice Isotropy -/
 

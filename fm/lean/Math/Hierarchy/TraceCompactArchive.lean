@@ -1,4 +1,4 @@
-import hierarchy.TraceSeedDirectories
+import Hierarchy.TraceSeedDirectories
 
 namespace OAI
 /-! # The compact seed directory at its public receiver address -/

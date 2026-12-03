@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.StandardDeficitMoments
+import NumberTheory.Jacobsthal.Probability.StandardDeficitMoments
 
 namespace OAI
 

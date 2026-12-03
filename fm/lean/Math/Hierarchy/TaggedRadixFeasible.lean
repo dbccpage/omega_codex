@@ -1,7 +1,7 @@
-import hierarchy.TaggedPassBill
-import hierarchy.TaggedPassRun
-import hierarchy.TaggedRadixBatches
-import hierarchy.TaggedWidthLimit
+import Hierarchy.TaggedPassBill
+import Hierarchy.TaggedPassRun
+import Hierarchy.TaggedRadixBatches
+import Hierarchy.TaggedWidthLimit
 
 namespace OAI
 /-! # Feasibility of the installed stable radix construction at width h -/

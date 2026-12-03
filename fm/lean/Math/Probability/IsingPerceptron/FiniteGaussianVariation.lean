@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ising_perceptron.GaussianFamilyGenerator
+import Probability.IsingPerceptron.GaussianFamilyGenerator
 
 namespace OAI
 

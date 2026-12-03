@@ -1,7 +1,7 @@
-import analysis.ancient_flat.regularity.CutoffRegularity
-import analysis.ancient_flat.regularity.HolderC0Extension
-import analysis.ancient_flat.evolution.BCFTimeDerivative
-import analysis.ancient_flat.regularity.FrozenLongSchauder
+import Analysis.AncientFlat.Regularity.CutoffRegularity
+import Analysis.AncientFlat.Regularity.HolderC0Extension
+import Analysis.AncientFlat.Evolution.BCFTimeDerivative
+import Analysis.AncientFlat.Regularity.FrozenLongSchauder
 
 namespace OAI
 noncomputable section

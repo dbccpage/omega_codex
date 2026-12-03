@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.OccurrenceSum
-import number_theory.ostmann.zero_density.ZeroFreeWeights
+import NumberTheory.Ostmann.ZeroDensity.OccurrenceSum
+import NumberTheory.Ostmann.ZeroDensity.ZeroFreeWeights
 
 namespace OAI
 

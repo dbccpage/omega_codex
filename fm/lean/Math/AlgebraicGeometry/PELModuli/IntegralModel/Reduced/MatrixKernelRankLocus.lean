@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.MatrixKernelRankLocus
-import algebraic_geometry.pel_moduli.integral_model.reduced.SubfunctorLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.MatrixKernelRankLocus
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.SubfunctorLocus
 
 /-! # Matrix Kernel Rank Locus -/
 

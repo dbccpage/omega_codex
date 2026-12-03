@@ -1,7 +1,7 @@
-import combinatorics.complete_crossing.CycleSpace
-import combinatorics.complete_crossing.Tracks
-import combinatorics.crossing.FinitePolygonalComposition
-import combinatorics.crossing.PolygonalEndpointCasts
+import Combinatorics.CompleteCrossing.CycleSpace
+import Combinatorics.CompleteCrossing.Tracks
+import Combinatorics.Crossing.FinitePolygonalComposition
+import Combinatorics.Crossing.PolygonalEndpointCasts
 
 namespace OAI
 

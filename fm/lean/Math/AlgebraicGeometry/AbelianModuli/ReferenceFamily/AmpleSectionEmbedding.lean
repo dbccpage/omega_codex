@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Ample Section Embedding -/
 

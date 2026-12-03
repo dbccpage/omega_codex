@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorInitialLiveBoundary
-import computability.vpvnp.CompressorInitialPairInput
-import computability.vpvnp.LiveVirtualPairOrdinalData
+import Computability.VPVNP.CompressorInitialLiveBoundary
+import Computability.VPVNP.CompressorInitialPairInput
+import Computability.VPVNP.LiveVirtualPairOrdinalData
 
 /-! # The physical startup graph of the actual virtual pair
 

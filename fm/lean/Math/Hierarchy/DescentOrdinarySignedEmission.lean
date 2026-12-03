@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryWindowFields
-import hierarchy.DescentOrdinarySignedAll
+import Hierarchy.DescentOrdinaryWindowFields
+import Hierarchy.DescentOrdinarySignedAll
 
 namespace OAI
 /-! The physical rank/panel apparatus is specialized to the named result of an actual ordinary rewrite. -/

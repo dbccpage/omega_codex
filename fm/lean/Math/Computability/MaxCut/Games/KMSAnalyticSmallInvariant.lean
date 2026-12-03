@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.games.KMSAnalyticHybridEnergyImageSplit
-import computability.max_cut.encoding.KMSKernelOrbitsFourier
+import Computability.MaxCut.Games.KMSAnalyticHybridEnergyImageSplit
+import Computability.MaxCut.Encoding.KMSKernelOrbitsFourier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.PosteriorBareResponse
-import probability.free_ising.energy.ProgressiveIsingCovariance
+import Probability.FreeIsing.Brownian.PosteriorBareResponse
+import Probability.FreeIsing.Energy.ProgressiveIsingCovariance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.TransvectionLayer
+import LinearAlgebra.FiniteFourier.TransvectionLayer
 
 /-! # Disjoint scalar shears on two arrays
 

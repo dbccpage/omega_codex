@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.WeightedInitialIdeal
-import algebraic_geometry.stable_coordinate.GradedRelation
+import AlgebraicGeometry.StableCoordinate.WeightedInitialIdeal
+import AlgebraicGeometry.StableCoordinate.GradedRelation
 
 namespace OAI
 

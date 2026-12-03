@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.PullbackNormalization
-import number_theory.padic_hodge.geometric_comparison.intrinsic.SectionComplexPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.SectionsTotal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.PullbackNormalization
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.SectionComplexPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.SectionsTotal
 
 /-! # Section Pullback Total -/
 

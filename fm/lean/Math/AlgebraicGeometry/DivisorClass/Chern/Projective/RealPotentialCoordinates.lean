@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.ScalarCoordinates
-import algebraic_geometry.divisor_class.chern.GlobalRealScalarForm
-import algebraic_geometry.divisor_class.chern.RealChartExtension
+import AlgebraicGeometry.DivisorClass.Chern.Projective.ScalarCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.GlobalRealScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.RealChartExtension
 
 /-! # Real Potential Coordinates -/
 

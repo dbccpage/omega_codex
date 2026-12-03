@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.BinaryPriorExposure
+import NumberTheory.Ostmann.Characters.BinaryPriorExposure
 
 namespace OAI
 

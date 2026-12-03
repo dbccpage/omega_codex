@@ -1,6 +1,6 @@
-import geometry.rcd.transport.ReducedRecovery
-import geometry.rcd.transport.DominatedEndpointTails
-import geometry.rcd.transport.WeakOptimalRecovery
+import Geometry.RCD.Transport.ReducedRecovery
+import Geometry.RCD.Transport.DominatedEndpointTails
+import Geometry.RCD.Transport.WeakOptimalRecovery
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.TBoundaryCochain
-import algebra.auslander_reiten.homology.ProjectiveNullhomotopyAbove
+import Algebra.AuslanderReiten.Homology.TBoundaryCochain
+import Algebra.AuslanderReiten.Homology.ProjectiveNullhomotopyAbove
 
 namespace OAI
 

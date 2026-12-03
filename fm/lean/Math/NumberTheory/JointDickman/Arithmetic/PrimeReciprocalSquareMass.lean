@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ChebyshevDischarge
+import NumberTheory.JointDickman.Amplification.ChebyshevDischarge
 
 namespace OAI
 

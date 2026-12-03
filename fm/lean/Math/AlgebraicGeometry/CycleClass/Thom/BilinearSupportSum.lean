@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.Betti
+import AlgebraicGeometry.CycleClass.Thom.Betti
 
 /-! # Bilinear Support Sum -/
 

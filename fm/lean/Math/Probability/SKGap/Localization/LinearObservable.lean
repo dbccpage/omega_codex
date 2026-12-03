@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.localization.Magnetization
-import probability.sk_gap.terminal.GibbsExpectationMono
-import probability.sk_gap.localization.CubeWeight
+import Probability.SKGap.Localization.Magnetization
+import Probability.SKGap.Terminal.GibbsExpectationMono
+import Probability.SKGap.Localization.CubeWeight
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import three_flat.diagonal.RefreshFixedGrid
-import three_flat.diagonal.RefreshHistogramStep
-import three_flat.diagonal.RefreshEnergy
+import ThreeFlat.Diagonal.RefreshFixedGrid
+import ThreeFlat.Diagonal.RefreshHistogramStep
+import ThreeFlat.Diagonal.RefreshEnergy
 
 namespace OAI
 /-! # The fixed refresh table on an arbitrary actual history opening -/

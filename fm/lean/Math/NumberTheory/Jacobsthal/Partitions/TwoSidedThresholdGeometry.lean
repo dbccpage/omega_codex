@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.EvenThresholdEvent
+import NumberTheory.Jacobsthal.Probability.EvenThresholdEvent
 
 namespace OAI
 

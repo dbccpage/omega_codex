@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.HomogeneousChartFractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.HomogeneousChartFractions
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Factor Ratios -/

@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.polynomials.PowerCoverExponents
+import NumberTheory.PiExponent.Polynomials.PowerCoverExponents
 
 namespace OAI
 

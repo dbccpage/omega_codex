@@ -1,4 +1,4 @@
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # Eight stage-wide inequalities governing the ordinary period -/

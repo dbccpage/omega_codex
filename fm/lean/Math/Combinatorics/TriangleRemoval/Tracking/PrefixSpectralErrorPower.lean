@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.LinkStarMatrix
-import combinatorics.triangle_removal.asymptotics.OneAddLogRpow
+import Combinatorics.TriangleRemoval.Spectral.LinkStarMatrix
+import Combinatorics.TriangleRemoval.Asymptotics.OneAddLogRpow
 
 namespace OAI
 

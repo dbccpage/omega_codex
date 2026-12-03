@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.ClosedImmersion
-import algebraic_geometry.divisors.line_bundles.projective.LocalizationRange
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ClosedImmersion
+import AlgebraicGeometry.Divisors.LineBundles.Projective.LocalizationRange
 
 /-! # Surjective Range -/
 

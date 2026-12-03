@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.RoundCorrectionDenominator
-import geometry.nodal_sets.elliptic.FrequencyLeibniz
+import Geometry.NodalSets.Coefficients.RoundCorrectionDenominator
+import Geometry.NodalSets.Elliptic.FrequencyLeibniz
 
 namespace OAI
 

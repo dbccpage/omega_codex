@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelHeatGeneratorBochner
+import Geometry.RCD.Heat.KernelHeatGeneratorBochner
 
 namespace OAI
 

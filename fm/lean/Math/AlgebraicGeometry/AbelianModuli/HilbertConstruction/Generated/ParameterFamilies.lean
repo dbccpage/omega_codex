@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.ParameterClosedFamilies
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Families
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.RankTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.ParameterClosedFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.RankTests
 
 /-! # Parameter Families -/
 

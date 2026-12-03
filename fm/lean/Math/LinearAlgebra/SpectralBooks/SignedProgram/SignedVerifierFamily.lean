@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.signed_program.SignedVerifierAssembly
-import linear_algebra.spectral_books.signed_program.SignedVerifierBudget
-import linear_algebra.spectral_books.signed_program.SignedProgramGuessWidth
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedVerifierAssembly
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedVerifierBudget
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramGuessWidth
 
 /-! # Assembling polynomial-size families of clocked signed verifiers -/
 

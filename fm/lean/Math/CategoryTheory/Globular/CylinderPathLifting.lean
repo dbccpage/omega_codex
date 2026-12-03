@@ -1,4 +1,4 @@
-import category_theory.globular.CylinderSplitting
+import CategoryTheory.Globular.CylinderSplitting
 
 namespace OAI
 

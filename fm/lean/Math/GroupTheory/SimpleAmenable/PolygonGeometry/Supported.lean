@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.TupleChartDomain
+import GroupTheory.SimpleAmenable.PolygonGeometry.TupleChartDomain
 
 namespace OAI
 

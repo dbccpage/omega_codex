@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CoprimeMellinMass
+import NumberTheory.CubicMoment.Estimates.CoprimeMellinMass
 
 namespace OAI
 

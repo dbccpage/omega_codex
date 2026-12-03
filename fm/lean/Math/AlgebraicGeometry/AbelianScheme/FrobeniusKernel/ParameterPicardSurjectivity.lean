@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterizedLineCharacters
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterSection
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterizedLineCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterSection
 
 /-! # Parameter Picard Surjectivity -/
 

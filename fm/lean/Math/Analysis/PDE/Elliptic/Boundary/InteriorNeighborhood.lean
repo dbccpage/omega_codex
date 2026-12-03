@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.uniform.Interior
+import Analysis.PDE.Dirichlet.Uniform.Interior
 
 /-! Uniform pairwise interior Hölder control on a neighborhood, formulated
 for the same physical Hessian as the closed-boundary estimate. -/

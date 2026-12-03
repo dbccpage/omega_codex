@@ -1,7 +1,7 @@
-import hierarchy.DescentResetActorClassRAM
-import hierarchy.DescentResetActorCalendar
-import hierarchy.DescentResetActorOperands
-import hierarchy.DescentResetHubRectangle
+import Hierarchy.DescentResetActorClassRAM
+import Hierarchy.DescentResetActorCalendar
+import Hierarchy.DescentResetActorOperands
+import Hierarchy.DescentResetHubRectangle
 
 namespace OAI
 /-! # From the fixed role roster and the attained inverse to the actor at the current checkpoint -/

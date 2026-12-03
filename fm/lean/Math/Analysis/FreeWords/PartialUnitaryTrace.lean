@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.PartialUnitaryNorm
-import analysis.free_words.PartialUnitaryOrder
-import analysis.free_words.ProjectionRound
+import Analysis.FreeWords.PartialUnitaryNorm
+import Analysis.FreeWords.PartialUnitaryOrder
+import Analysis.FreeWords.ProjectionRound
 
 namespace OAI
 

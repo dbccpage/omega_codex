@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.machines.ProgramAssembly
+import GroupTheory.PeriodicGroups.Machines.ProgramAssembly
 
 namespace OAI
 

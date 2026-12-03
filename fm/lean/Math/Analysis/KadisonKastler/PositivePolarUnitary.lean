@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StatePolarSymmetry
-import analysis.kadison_kastler.TomitaCoreDensity
-import analysis.kadison_kastler.TomitaPolarCorePairing
+import Analysis.KadisonKastler.StatePolarSymmetry
+import Analysis.KadisonKastler.TomitaCoreDensity
+import Analysis.KadisonKastler.TomitaPolarCorePairing
 
 namespace OAI
 

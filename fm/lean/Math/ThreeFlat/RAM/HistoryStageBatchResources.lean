@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageGenericLeafResources
-import three_flat.ram.HistoryPartyBatchExec
+import ThreeFlat.RAM.HistoryStageGenericLeafResources
+import ThreeFlat.RAM.HistoryPartyBatchExec
 
 namespace OAI
 /-! # Static resources of the party batch -/

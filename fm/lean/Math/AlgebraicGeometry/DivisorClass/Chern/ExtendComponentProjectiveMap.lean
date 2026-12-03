@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ComponentOverDesc
-import algebraic_geometry.divisor_class.chern.ConstantProjectiveMap
+import AlgebraicGeometry.DivisorClass.Chern.ComponentOverDesc
+import AlgebraicGeometry.DivisorClass.Chern.ConstantProjectiveMap
 
 /-! # Extend Component Projective Map -/
 

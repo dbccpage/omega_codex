@@ -1,6 +1,6 @@
-import analysis.factor_generation.OrbitMinima
-import analysis.factor_generation.PartialIsometries
-import analysis.factor_generation.Supports
+import Analysis.FactorGeneration.OrbitMinima
+import Analysis.FactorGeneration.PartialIsometries
+import Analysis.FactorGeneration.Supports
 
 namespace OAI
 

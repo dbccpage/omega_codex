@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FiniteOrderAveraging
+import Analysis.KadisonKastler.FiniteOrderAveraging
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

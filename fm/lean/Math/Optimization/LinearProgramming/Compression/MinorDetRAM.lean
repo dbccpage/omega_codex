@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.MinorDetSetup
-import optimization.linear_programming.compression.MinorLoadTape
-import optimization.linear_programming.compression.MinorLoad
-import optimization.linear_programming.compression.UniformBirdCell
-import optimization.linear_programming.compression.UniformDet
+import Optimization.LinearProgramming.Compression.MinorDetSetup
+import Optimization.LinearProgramming.Compression.MinorLoadTape
+import Optimization.LinearProgramming.Compression.MinorLoad
+import Optimization.LinearProgramming.Compression.UniformBirdCell
+import Optimization.LinearProgramming.Compression.UniformDet
 
 /-! One fixed RAM program for evaluating any requested minor, preserving the two source
 matrices for later queries. Loading and intermediate scalars are both charged. -/

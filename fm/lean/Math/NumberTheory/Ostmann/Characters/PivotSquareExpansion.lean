@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotResidueEquation
-import number_theory.ostmann.characters.PivotResidueGrouping
+import NumberTheory.Ostmann.Characters.PivotResidueEquation
+import NumberTheory.Ostmann.Characters.PivotResidueGrouping
 
 namespace OAI
 

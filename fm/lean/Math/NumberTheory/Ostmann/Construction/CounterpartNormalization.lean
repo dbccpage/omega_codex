@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialSourceChoice
-import number_theory.ostmann.construction.RemainingRows
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.RemainingRows
 
 namespace OAI
 

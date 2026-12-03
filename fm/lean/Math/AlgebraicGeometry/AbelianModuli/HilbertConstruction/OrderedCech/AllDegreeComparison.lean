@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cech.DegreeZeroLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.ZariskiComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.DegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCech.DegreeZeroLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.ZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.DegreeZero
 
 /-! # All Degree Comparison -/
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSumScores
+import Hierarchy.ProtocolRAMSumScores
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Tactic
 

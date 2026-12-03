@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.AmbientLitOrigin
+import NumberTheory.TwoPoint.Bounds.AmbientLitOrigin
 
 namespace OAI
 

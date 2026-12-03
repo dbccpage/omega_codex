@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.FiniteHarmonicSubsequence
+import Geometry.RCD.Harmonic.FiniteHarmonicSubsequence
 
 namespace OAI
 

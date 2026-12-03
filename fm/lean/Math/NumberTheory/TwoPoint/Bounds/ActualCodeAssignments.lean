@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActualSlotClasses
-import number_theory.two_point.bounds.PositiveWordProbability
+import NumberTheory.TwoPoint.Bounds.ActualSlotClasses
+import NumberTheory.TwoPoint.Bounds.PositiveWordProbability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointCenteredWeights
-import probability.sle.multipoint.MultipointFixedCenterKernel
+import Probability.SLE.Multipoint.MultipointCenteredWeights
+import Probability.SLE.Multipoint.MultipointFixedCenterKernel
 
 namespace OAI
 

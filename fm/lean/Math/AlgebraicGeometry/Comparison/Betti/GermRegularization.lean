@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.GermCoordinateEquiv
-import algebraic_geometry.comparison.betti.RegularHolomorphicLine
-import algebraic_geometry.comparison.betti.LinearCoordinateDirection
-import algebraic_geometry.comparison.betti.GermPreparation
+import AlgebraicGeometry.Comparison.Betti.GermCoordinateEquiv
+import AlgebraicGeometry.Comparison.Betti.RegularHolomorphicLine
+import AlgebraicGeometry.Comparison.Betti.LinearCoordinateDirection
+import AlgebraicGeometry.Comparison.Betti.GermPreparation
 
 /-! # Germ Regularization -/
 

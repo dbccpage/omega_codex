@@ -1,9 +1,9 @@
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PELQuotient
-import algebraic_geometry.isogenies.neighbor_counting.PointQuotientWitness
-import algebraic_geometry.isogenies.neighbor_counting.kernel.KernelIsoTransport
-import algebraic_geometry.picard.poincare_bundle.kernel.ContainmentBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PELQuotient
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointQuotientWitness
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.KernelIsoTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.ContainmentBaseChange
 
 /-! # Point Isogeny -/
 

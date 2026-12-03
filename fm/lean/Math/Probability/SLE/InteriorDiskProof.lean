@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.InteriorEntrance
+import Probability.SLE.InteriorEntrance
 
 namespace OAI
 

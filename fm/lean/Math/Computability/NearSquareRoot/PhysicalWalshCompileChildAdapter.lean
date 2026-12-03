@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCompileChildAdapterSpec
+import Computability.NearSquareRoot.PhysicalWalshCompileChildAdapterSpec
 
 /-! # Source-generating the descent and return frames of a recursive call -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.geometric.AffinePrimePoint
-import algebraic_geometry.divisors.line_bundles.affine.ExtendedPrimeStalk
-import algebraic_geometry.divisors.line_bundles.GenericFiberDivisorZero
+import AlgebraicGeometry.Divisors.LineBundles.Geometric.AffinePrimePoint
+import AlgebraicGeometry.Divisors.LineBundles.Affine.ExtendedPrimeStalk
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiberDivisorZero
 
 /-! # Affine Divisor Pullback -/
 

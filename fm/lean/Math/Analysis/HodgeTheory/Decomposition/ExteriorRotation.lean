@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ExteriorConstantBracket
-import analysis.hodge_theory.decomposition.CovectorSymbolAction
+import Analysis.HodgeTheory.Decomposition.ExteriorConstantBracket
+import Analysis.HodgeTheory.Decomposition.CovectorSymbolAction
 
 /-! # Exterior Rotation -/
 

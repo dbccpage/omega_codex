@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.RawExpansion
+import Combinatorics.UniformKServer.RawExpansion
 
 namespace OAI
 

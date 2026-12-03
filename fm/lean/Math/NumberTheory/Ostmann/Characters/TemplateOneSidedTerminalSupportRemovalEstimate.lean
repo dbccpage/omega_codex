@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalFrequency
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalPhase
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalFrequency
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalPhase
 
 namespace OAI
 

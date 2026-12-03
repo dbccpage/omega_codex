@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.RealCoordinateLines
-import analysis.circle_domains.rigidity.AxialTargetDiskMeasure
+import Analysis.CircleDomains.Sobolev.RealCoordinateLines
+import Analysis.CircleDomains.Rigidity.AxialTargetDiskMeasure
 
 namespace OAI
 

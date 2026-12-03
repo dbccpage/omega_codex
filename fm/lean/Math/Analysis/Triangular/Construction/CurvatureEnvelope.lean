@@ -1,6 +1,6 @@
-import analysis.triangular.construction.CurvatureAnalytic
-import analysis.triangular.taylor.CoefficientSpectral
-import analysis.triangular.construction.CurvatureSums
+import Analysis.Triangular.Construction.CurvatureAnalytic
+import Analysis.Triangular.Taylor.CoefficientSpectral
+import Analysis.Triangular.Construction.CurvatureSums
 
 namespace OAI
 

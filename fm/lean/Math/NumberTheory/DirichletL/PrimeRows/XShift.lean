@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.prime_rows.XBoundary
+import NumberTheory.DirichletL.PrimeRows.XBoundary
 
 namespace OAI
 

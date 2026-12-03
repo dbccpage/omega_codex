@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialPencils
-import combinatorics.sharp_ramsey.geometry.SourceRadialUniform
+import Combinatorics.SharpRamsey.Spatial.SpatialPencils
+import Combinatorics.SharpRamsey.Geometry.SourceRadialUniform
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.ArithmeticBlockAverage
+import NumberTheory.JointDickman.Counting.ArithmeticBlockAverage
 
 namespace OAI
 

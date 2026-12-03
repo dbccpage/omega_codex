@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConjugateHilbertProjection
+import Analysis.KadisonKastler.ConjugateHilbertProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.ReadyProjectiveValidation
+import Combinatorics.SharpRamsey.Geometry.ReadyProjectiveValidation
 
 namespace OAI
 

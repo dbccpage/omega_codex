@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.ActualWeights
-import geometry.hyperbolic_groups.ActualLabel
-import geometry.hyperbolic_groups.ContactCapacity
-import geometry.hyperbolic_groups.LocalWeightedRank
+import Geometry.HyperbolicGroups.ActualWeights
+import Geometry.HyperbolicGroups.ActualLabel
+import Geometry.HyperbolicGroups.ContactCapacity
+import Geometry.HyperbolicGroups.LocalWeightedRank
 
 namespace OAI
 

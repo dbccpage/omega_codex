@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SequentialColimit
+import GroupTheory.FiniteType.SequentialColimit
 
 namespace OAI
 

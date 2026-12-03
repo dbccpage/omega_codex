@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedInputRAMOnce
-import computability.vpvnp.PrimedInputRAMOpcodes
-import computability.vpvnp.PrimedInputRAMDispatch
+import Computability.VPVNP.PrimedInputRAMOnce
+import Computability.VPVNP.PrimedInputRAMOpcodes
+import Computability.VPVNP.PrimedInputRAMDispatch
 import Mathlib.Data.ZMod.Defs
 
 /-!

@@ -1,8 +1,8 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.bin_packing.arithmetic.BinaryPowerMachine
-import computability.bin_packing.computation.MachineExpanderRowDivision
-import computability.bin_packing.hardness.LiteralSlotGraph
-import computability.bin_packing.search.SearchInitialItemsMachine
+import Computability.BinPacking.Arithmetic.BinaryPowerMachine
+import Computability.BinPacking.Computation.MachineExpanderRowDivision
+import Computability.BinPacking.Hardness.LiteralSlotGraph
+import Computability.BinPacking.Search.SearchInitialItemsMachine
 
 namespace OAI
 

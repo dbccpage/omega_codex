@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignGuarded
-import optimization.linear_programming.price_game.ControlTrialGuarded
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuarded
+import Optimization.LinearProgramming.PriceGame.ControlTrialGuarded
 
 /-! # One complete marked root trial within a suspended outer campaign -/
 namespace OAI

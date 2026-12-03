@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRawRowTables
-import algorithms.subexponential_sat.subexp.UniversalRowAssemblyPrepared
-import algorithms.subexponential_sat.SubexpRowToTaylorCalls
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRawRowTables
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowAssemblyPrepared
+import Algorithms.SubexponentialSAT.SubexpRowToTaylorCalls
 
 namespace OAI.Algorithms
 

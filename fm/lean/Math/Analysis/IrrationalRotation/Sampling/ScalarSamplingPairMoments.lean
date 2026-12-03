@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.sampling.ScalarSamplingFull
-import analysis.irrational_rotation.sampling.ScalarSamplingMomentConsequences
-import analysis.irrational_rotation.sampling.ScalarSamplingNumerics
-import analysis.irrational_rotation.analysis.ScalarKernelMomentRates
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingFull
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingMomentConsequences
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingNumerics
+import Analysis.IrrationalRotation.Analysis.ScalarKernelMomentRates
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

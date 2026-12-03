@@ -1,10 +1,10 @@
-import computability.vpvnp.ConfigurationCompletion
-import computability.vpvnp.FractionalGeodesic
-import computability.vpvnp.MetricMidpoints
-import computability.vpvnp.RealizedTransport
-import computability.vpvnp.SpectralMidpointTower
-import computability.vpvnp.WireCompletion
-import computability.vpvnp.WireCoupling
+import Computability.VPVNP.ConfigurationCompletion
+import Computability.VPVNP.FractionalGeodesic
+import Computability.VPVNP.MetricMidpoints
+import Computability.VPVNP.RealizedTransport
+import Computability.VPVNP.SpectralMidpointTower
+import Computability.VPVNP.WireCompletion
+import Computability.VPVNP.WireCoupling
 
 /-!
 # The geodesic completion of a spectral wire pseudometric

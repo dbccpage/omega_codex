@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.ZeroLeafRates
-import linear_algebra.matrix_fields.tensors.ComplexSeparatedTensorDecomposition
+import LinearAlgebra.MatrixFields.Entropy.ZeroLeafRates
+import LinearAlgebra.MatrixFields.Tensors.ComplexSeparatedTensorDecomposition
 
 namespace OAI
 

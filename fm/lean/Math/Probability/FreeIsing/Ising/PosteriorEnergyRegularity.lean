@@ -1,5 +1,5 @@
-import probability.free_ising.gibbs.CovarianceCriticalEnergy
-import probability.free_ising.ising.ObservationComparison
+import Probability.FreeIsing.Gibbs.CovarianceCriticalEnergy
+import Probability.FreeIsing.Ising.ObservationComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.GenericPulledPhases
-import geometry.surface_immersion.atlas.CenteredAtlasDifferentials
+import Geometry.SurfaceImmersion.Atlas.GenericPulledPhases
+import Geometry.SurfaceImmersion.Atlas.CenteredAtlasDifferentials
 
 namespace OAI
 

@@ -1,15 +1,15 @@
-import analysis.mutually_unbiased.mixed_semantics.Rules
-import analysis.mutually_unbiased.mixed_semantics.Permutations
-import analysis.mutually_unbiased.mixed_semantics.Nodes43
-import analysis.mutually_unbiased.mixed_semantics.Nodes47
-import analysis.mutually_unbiased.mixed_semantics.Nodes55
-import analysis.mutually_unbiased.mixed_semantics.Nodes56
-import analysis.mutually_unbiased.mixed_semantics.Nodes57
-import analysis.mutually_unbiased.mixed_semantics.Nodes58
-import analysis.mutually_unbiased.mixed_semantics.Nodes59
-import analysis.mutually_unbiased.mixed_semantics.Nodes82
-import analysis.mutually_unbiased.mixed_semantics.Nodes83
-import analysis.mutually_unbiased.mixed_semantics.Nodes84
+import Analysis.MutuallyUnbiased.MixedSemantics.Rules
+import Analysis.MutuallyUnbiased.MixedSemantics.Permutations
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes43
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes47
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes55
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes56
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes57
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes58
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes59
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes82
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes83
+import Analysis.MutuallyUnbiased.MixedSemantics.Nodes84
 
 namespace OAI
 

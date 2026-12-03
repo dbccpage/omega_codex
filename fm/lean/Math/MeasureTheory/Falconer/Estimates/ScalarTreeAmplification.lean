@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarLogAverages
+import MeasureTheory.Falconer.Estimates.ScalarLogAverages
 
 namespace OAI
 

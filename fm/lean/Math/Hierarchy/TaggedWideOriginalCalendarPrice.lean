@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSignedDatedPrice
-import hierarchy.ProbeFixedWideCalendarRow
+import Hierarchy.TaggedWideSignedDatedPrice
+import Hierarchy.ProbeFixedWideCalendarRow
 
 namespace OAI
 /-! # Price on the installed parent calendar at its original public addresses -/

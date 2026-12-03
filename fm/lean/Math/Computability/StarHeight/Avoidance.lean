@@ -1,4 +1,4 @@
-import computability.star_height.Actions
+import Computability.StarHeight.Actions
 
 namespace OAI
 

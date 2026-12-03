@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.Cohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentEpimorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.Cohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentEpimorphisms
 import Mathlib.CategoryTheory.ObjectProperty.Kernels
 
 /-! # Zariski Exactness -/

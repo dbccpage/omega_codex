@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalSeedLayer
-import three_flat.diagonal.CompressorHalfValues
-import three_flat.diagonal.NumberedArchiveSites
-import three_flat.diagonal.TraceCursorOrdinals
+import ThreeFlat.Diagonal.PhysicalSeedLayer
+import ThreeFlat.Diagonal.CompressorHalfValues
+import ThreeFlat.Diagonal.NumberedArchiveSites
+import ThreeFlat.Diagonal.TraceCursorOrdinals
 
 namespace OAI
 /-! # Numbering the physical seed rows of an arbitrary mounted cursor

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PPTPointwiseGrid
+import NumberTheory.TotientAsymptotic.PPTPointwiseGrid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.PoissonBinomialProbability
+import Probability.SKGap.Localization.PoissonBinomialProbability
 
 namespace OAI
 

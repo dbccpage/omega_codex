@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.ActionFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.ActionFunctor
 import Mathlib.CategoryTheory.Subfunctor.Image
 
 /-! # Bounded Action Functor -/

@@ -1,4 +1,4 @@
-import hierarchy.DescentRegisteredResetSample
+import Hierarchy.DescentRegisteredResetSample
 
 namespace OAI
 /-! Fixed coefficients for all stages precede both public height parameters.

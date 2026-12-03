@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MorphismSectionEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MorphismSectionEquivalence
 
 /-! # Morphism Section Naturality -/
 

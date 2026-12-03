@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SurfacePrimitiveError
-import geometry.surface_immersion.atlas.CoordinateTaylorIdentity
+import Geometry.SurfaceImmersion.Primitive.SurfacePrimitiveError
+import Geometry.SurfaceImmersion.Atlas.CoordinateTaylorIdentity
 
 namespace OAI
 

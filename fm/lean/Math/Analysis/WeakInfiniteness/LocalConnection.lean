@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.PerturbationRows
+import Analysis.WeakInfiniteness.PerturbationRows
 
 namespace OAI
 

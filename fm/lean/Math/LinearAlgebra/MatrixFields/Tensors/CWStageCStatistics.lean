@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.tensors.CWStageCPlacements
+import LinearAlgebra.MatrixFields.Tensors.CWStageCPlacements
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentRetainedSevenChart
-import hierarchy.DescentOperandPublicCasts
-import hierarchy.DescentOperandPreparedPacketPhase
-import hierarchy.DescentResetRetainedChart
-import hierarchy.DescentResetRetainedPlacementChart
+import Hierarchy.DescentRetainedSevenChart
+import Hierarchy.DescentOperandPublicCasts
+import Hierarchy.DescentOperandPreparedPacketPhase
+import Hierarchy.DescentResetRetainedChart
+import Hierarchy.DescentResetRetainedPlacementChart
 
 namespace OAI
 /-! # Public addresses of the reset operand preparation passes -/

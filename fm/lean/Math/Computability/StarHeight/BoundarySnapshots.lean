@@ -1,4 +1,4 @@
-import computability.star_height.SuffixDecoder
+import Computability.StarHeight.SuffixDecoder
 
 namespace OAI
 

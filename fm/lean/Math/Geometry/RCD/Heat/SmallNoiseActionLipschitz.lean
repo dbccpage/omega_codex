@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledNoiseLipschitz
-import geometry.rcd.heat.ScaledHeatActionLimit
+import Geometry.RCD.Heat.ScaledNoiseLipschitz
+import Geometry.RCD.Heat.ScaledHeatActionLimit
 
 namespace OAI
 

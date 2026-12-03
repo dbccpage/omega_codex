@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPrefixTeamFamily
+import Computability.BorderVNP.DiagonalCalendarPrefixTeamFamily
 
 /-! # The common public frame of the supported frozen processors -/
 

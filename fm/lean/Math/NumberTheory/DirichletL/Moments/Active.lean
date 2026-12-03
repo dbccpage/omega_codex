@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.Canonical
-import number_theory.dirichlet_l.moments.FirstPoisson
+import NumberTheory.DirichletL.Moments.Canonical
+import NumberTheory.DirichletL.Moments.FirstPoisson
 
 namespace OAI
 

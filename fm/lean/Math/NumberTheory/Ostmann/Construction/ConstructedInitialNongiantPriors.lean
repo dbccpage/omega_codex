@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailInitialBroadPriors
-import number_theory.ostmann.construction.InitialCellPriors
+import NumberTheory.Ostmann.Construction.TailInitialBroadPriors
+import NumberTheory.Ostmann.Construction.InitialCellPriors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UnipotentLocalExponential
-import number_theory.arithmetic_groups.lattices.split.ConjugationBracketOperators
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentLocalExponential
+import NumberTheory.ArithmeticGroups.Lattices.Split.ConjugationBracketOperators
 
 /-! # Unipotent Global Exponential -/
 

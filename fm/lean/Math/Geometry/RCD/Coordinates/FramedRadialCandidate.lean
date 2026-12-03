@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FramedPointValues
-import geometry.rcd.coordinates.CovectorRadialSmallness
+import Geometry.RCD.Coordinates.FramedPointValues
+import Geometry.RCD.Coordinates.CovectorRadialSmallness
 
 namespace OAI
 

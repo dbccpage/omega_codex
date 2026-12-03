@@ -1,6 +1,6 @@
-import hierarchy.ProbeCoreCongestion
-import hierarchy.ProtocolRAMCalendarPaidSlices
-import hierarchy.ProtocolRAMCalendarHeldStock
+import Hierarchy.ProbeCoreCongestion
+import Hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCalendarHeldStock
 
 namespace OAI
 /-! # Static widths for earlier spill rows and held commodity rows at every calendar prefix -/

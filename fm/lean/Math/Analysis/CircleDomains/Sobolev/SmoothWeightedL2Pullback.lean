@@ -1,5 +1,5 @@
-import analysis.circle_domains.reflection.SmoothBeltramiCancellation
-import geometry.cannon.beltrami.ContinuousMemLpRestrict
+import Analysis.CircleDomains.Reflection.SmoothBeltramiCancellation
+import Geometry.Cannon.Beltrami.ContinuousMemLpRestrict
 
 namespace OAI
 

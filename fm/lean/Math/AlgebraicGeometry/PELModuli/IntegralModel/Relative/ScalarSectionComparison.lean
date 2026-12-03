@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.ScalarIntrinsicComparison
-import algebraic_geometry.pel_moduli.integral_model.group.SectionPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ScalarIntrinsicComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.SectionPullback
 
 /-! # Scalar Section Comparison -/
 

@@ -1,4 +1,4 @@
-import computability.fourier_circuit.RectStableAlgebra
+import Computability.FourierCircuit.RectStableAlgebra
 
 namespace OAI
 

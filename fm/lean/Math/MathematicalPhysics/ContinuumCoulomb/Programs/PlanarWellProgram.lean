@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarWellNumerics
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarWellNumerics
 
 namespace OAI
 

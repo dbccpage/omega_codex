@@ -1,4 +1,4 @@
-import hierarchy.DescentDenseParentColumn
+import Hierarchy.DescentDenseParentColumn
 
 namespace OAI
 /-! # A bounded destination for every possible reset survivor word and ordinal -/

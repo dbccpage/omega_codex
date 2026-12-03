@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.polynomial.AbsoluteFrobenius
-import algebraic_geometry.crystalline.cohomology.polynomial.Semilinear
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.AbsoluteFrobenius
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.Semilinear
 
 /-! # Polynomial Absolute Frobenius -/
 

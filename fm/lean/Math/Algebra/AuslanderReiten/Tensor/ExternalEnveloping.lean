@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.tensor.ExternalTensorProjective
+import Algebra.AuslanderReiten.Tensor.ExternalTensorProjective
 import Mathlib.LinearAlgebra.TensorProduct.Opposite
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 

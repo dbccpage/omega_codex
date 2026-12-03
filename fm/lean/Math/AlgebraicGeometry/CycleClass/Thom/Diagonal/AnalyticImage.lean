@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.diagonal.SupportedProduct
-import algebraic_geometry.cycle_class.thom.closed.SupportAnalyticImage
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.SupportedProduct
+import AlgebraicGeometry.CycleClass.Thom.Closed.SupportAnalyticImage
 
 /-! # Analytic Image -/
 

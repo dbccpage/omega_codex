@@ -4,7 +4,7 @@ import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NoncommRing
 import Mathlib.Topology.Algebra.InfiniteSum.Constructions
-import analysis.factor_generation.Bicommutant
+import Analysis.FactorGeneration.Bicommutant
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FlatRankLevels
+import Combinatorics.HadwigerCounterexample.FlatRankLevels
 
 namespace OAI
 

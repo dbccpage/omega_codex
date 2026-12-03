@@ -1,6 +1,6 @@
-import probability.diluted_spin.MixedDeviation
-import probability.diluted_spin.QSubtreePotential
-import probability.diluted_spin.RootOverlapBounds
+import Probability.DilutedSpin.MixedDeviation
+import Probability.DilutedSpin.QSubtreePotential
+import Probability.DilutedSpin.RootOverlapBounds
 
 namespace OAI
 

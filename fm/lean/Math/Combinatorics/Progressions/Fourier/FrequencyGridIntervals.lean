@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.IntegerFiberCount
+import Combinatorics.Progressions.Lattices.IntegerFiberCount
 
 namespace OAI
 

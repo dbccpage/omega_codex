@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.ConsecutivePrimeHits
+import NumberTheory.JointDickman.Arithmetic.ConsecutivePrimeHits
 
 namespace OAI
 

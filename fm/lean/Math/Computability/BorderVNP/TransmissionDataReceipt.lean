@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionPlacedBanks
-import computability.border_vnp.CellPacketDelivered
-import computability.border_vnp.RoutingWireNative
+import Computability.BorderVNP.TransmissionPlacedBanks
+import Computability.BorderVNP.CellPacketDelivered
+import Computability.BorderVNP.RoutingWireNative
 
 /-! # Actual receipts from local copies and checked remote data transfers -/
 

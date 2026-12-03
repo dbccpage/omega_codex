@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.ProjectionRounding
+import Analysis.TracialSplitting.ProjectionRounding
 
 namespace OAI
 

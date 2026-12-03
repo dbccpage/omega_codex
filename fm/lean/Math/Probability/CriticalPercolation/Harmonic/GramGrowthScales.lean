@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.harmonic.FunctionGramMatrix
-import probability.critical_percolation.criticality.PairedSparseScales
-import probability.critical_percolation.growth.WordLengthGeometry
-import probability.critical_percolation.harmonic.PolynomialHarmonicSpace
-import probability.critical_percolation.growth.WordBallPacking
+import Probability.CriticalPercolation.Harmonic.FunctionGramMatrix
+import Probability.CriticalPercolation.Criticality.PairedSparseScales
+import Probability.CriticalPercolation.Growth.WordLengthGeometry
+import Probability.CriticalPercolation.Harmonic.PolynomialHarmonicSpace
+import Probability.CriticalPercolation.Growth.WordBallPacking
 
 namespace OAI
 

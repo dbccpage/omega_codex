@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.DualPointedHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.DualPointedHomomorphism
 
 /-! # Canonical Dual Group -/
 

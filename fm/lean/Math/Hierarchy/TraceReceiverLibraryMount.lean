@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverHeaderMount
-import hierarchy.TraceDistributionScale
-import hierarchy.TraceReceiverAge
+import Hierarchy.TraceReceiverHeaderMount
+import Hierarchy.TraceDistributionScale
+import Hierarchy.TraceReceiverAge
 
 namespace OAI
 /-! # Loading the selected stage codebook from the receiver's structural tape -/

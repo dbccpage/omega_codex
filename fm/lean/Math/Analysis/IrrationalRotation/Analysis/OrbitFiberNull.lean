@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.OrbitMeasurable
-import analysis.irrational_rotation.spectral.PolarStructure
+import Analysis.IrrationalRotation.Analysis.OrbitMeasurable
+import Analysis.IrrationalRotation.Spectral.PolarStructure
 
 namespace OAI
 

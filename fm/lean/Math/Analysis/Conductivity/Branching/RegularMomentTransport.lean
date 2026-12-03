@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CompactPhysicalCorrections
+import Analysis.Conductivity.Variational.CompactPhysicalCorrections
 
 namespace OAI
 

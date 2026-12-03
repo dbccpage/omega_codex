@@ -1,4 +1,4 @@
-import analysis.mass_action.CoordinateEmbedding
+import Analysis.MassAction.CoordinateEmbedding
 
 namespace OAI
 

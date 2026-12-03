@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.EntropyScalars
+import InformationTheory.BooleanNoise.EntropyScalars
 import Mathlib.Data.Set.Function
 import Mathlib.Analysis.Calculus.Deriv.Inverse
 import Mathlib.Analysis.Convex.Deriv

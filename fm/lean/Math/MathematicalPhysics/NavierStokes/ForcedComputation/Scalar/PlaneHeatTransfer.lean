@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatTimeDerivative
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatTimeDerivative
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

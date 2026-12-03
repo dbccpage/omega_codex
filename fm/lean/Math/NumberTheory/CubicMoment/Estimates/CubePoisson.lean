@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubeLattice
-import number_theory.cubic_gram.CubeExtraction
+import NumberTheory.CubicMoment.Estimates.CubeLattice
+import NumberTheory.CubicGram.CubeExtraction
 
 namespace OAI
 

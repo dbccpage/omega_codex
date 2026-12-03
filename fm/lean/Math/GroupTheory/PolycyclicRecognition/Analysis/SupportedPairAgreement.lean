@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.UniformProfileConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.UniformProfileConcentration
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import optimization.linear_programming.price_game.TrialExecutionInduction
-import optimization.linear_programming.price_game.TrialComparisons
-import optimization.linear_programming.price_game.TrialExecutionChargeView
-import optimization.linear_programming.price_game.ChargingRecordedAllocation
-import optimization.linear_programming.price_game.Majority
+import Optimization.LinearProgramming.PriceGame.TrialExecutionInduction
+import Optimization.LinearProgramming.PriceGame.TrialComparisons
+import Optimization.LinearProgramming.PriceGame.TrialExecutionChargeView
+import Optimization.LinearProgramming.PriceGame.ChargingRecordedAllocation
+import Optimization.LinearProgramming.PriceGame.Majority
 
 /-! Failure of the executed trial implies the score charge on its selected experts, including
 the root anchor. The only condition on the selected raw values is preservation of comparisons

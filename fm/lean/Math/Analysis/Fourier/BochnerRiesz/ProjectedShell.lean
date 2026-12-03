@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.Projection
+import Analysis.Fourier.BochnerRiesz.Projection
 
 open OAI.Analysis.Fourier.Wave
 

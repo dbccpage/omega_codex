@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.PublishedRootDistortion
-import group_theory.polycyclic_recognition.geometry.CartanResidualAction
+import GroupTheory.PolycyclicRecognition.Geometry.PublishedRootDistortion
+import GroupTheory.PolycyclicRecognition.Geometry.CartanResidualAction
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRegisterSetupClock
-import computability.vpvnp.PairSimulationReverseSlices
-import computability.vpvnp.PairSimulationSliceReads
-import computability.vpvnp.PrimedInputRAMFlowEval
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.CompressorRegisterSetupClock
+import Computability.VPVNP.PairSimulationReverseSlices
+import Computability.VPVNP.PairSimulationSliceReads
+import Computability.VPVNP.PrimedInputRAMFlowEval
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-!
 # Native copying of all intervals of a resident operand

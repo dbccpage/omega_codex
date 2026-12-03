@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarNetAmplification
+import MeasureTheory.Falconer.Geometry.ScalarNetAmplification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.IidSampling
+import MeasureTheory.Falconer.Estimates.IidSampling
 
 namespace OAI
 

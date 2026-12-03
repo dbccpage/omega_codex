@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.RadialPatchCap
-import analysis.coulomb_ionization.variational.NegativePatchControl
+import Analysis.CoulombIonization.ThomasFermi.RadialPatchCap
+import Analysis.CoulombIonization.Variational.NegativePatchControl
 
 namespace OAI
 

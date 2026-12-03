@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.global.OrderCenterExtension
-import algebraic_geometry.resolution.blowups.global_blowup.OpenTransport
-import algebraic_geometry.resolution.blowups.global.MonomialSequence
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
-import algebraic_geometry.resolution.blowups.global_blowup.Nonzero
+import AlgebraicGeometry.Resolution.Blowups.Global.OrderCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialSequence
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Nonzero
 
 /-! # Order Sequence Extension -/
 

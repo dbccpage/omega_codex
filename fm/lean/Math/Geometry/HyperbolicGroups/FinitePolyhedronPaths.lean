@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronLocal
-import geometry.hyperbolic_groups.FinitePolyhedronVoltage
-import geometry.hyperbolic_groups.PathInSet
+import Geometry.HyperbolicGroups.FinitePolyhedronLocal
+import Geometry.HyperbolicGroups.FinitePolyhedronVoltage
+import Geometry.HyperbolicGroups.PathInSet
 
 namespace OAI
 

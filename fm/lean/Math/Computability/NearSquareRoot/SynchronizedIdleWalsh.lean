@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPair
-import computability.integer_multiplication.fourier.Phase
+import Computability.NearSquareRoot.SynchronizedPair
+import Computability.IntegerMultiplication.Fourier.Phase
 
 /-! # Explicit phase table for an idle Walsh pair -/
 

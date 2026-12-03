@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCompiledGuardedDirectory
-import computability.border_vnp.DiagonalCalendarPlannerTask
-import computability.border_vnp.DiagonalCalendarPreparedPacket
-import computability.border_vnp.DiagonalCalendarWriterTopology
-import computability.border_vnp.DiagonalFundedWriterCableIndex
-import computability.border_vnp.PackedFrozenRoutingNames
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCompiledGuardedDirectory
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarWriterTopology
+import Computability.BorderVNP.DiagonalFundedWriterCableIndex
+import Computability.BorderVNP.PackedFrozenRoutingNames
 
 /-! # The named writer inputs of the funded signed seed plan -/
 

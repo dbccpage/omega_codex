@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SmoothScalarWeakLimit
+import Analysis.CircleDomains.Sobolev.SmoothScalarWeakLimit
 
 namespace OAI
 

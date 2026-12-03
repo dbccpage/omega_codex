@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularPacketIntegrals
+import Analysis.KadisonKastler.RegularPacketIntegrals
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

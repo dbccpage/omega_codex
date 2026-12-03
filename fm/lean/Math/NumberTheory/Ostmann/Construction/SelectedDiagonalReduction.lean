@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedDiagonalBadEnergy
-import number_theory.ostmann.construction.SelectedDiagonalGoodEnergy
+import NumberTheory.Ostmann.Construction.SelectedDiagonalBadEnergy
+import NumberTheory.Ostmann.Construction.SelectedDiagonalGoodEnergy
 
 namespace OAI
 

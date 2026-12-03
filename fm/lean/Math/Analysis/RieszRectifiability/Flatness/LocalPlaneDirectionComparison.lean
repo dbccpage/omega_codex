@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.PairwisePlaneProjection
+import Analysis.RieszRectifiability.Projections.PairwisePlaneProjection
 
 namespace OAI
 

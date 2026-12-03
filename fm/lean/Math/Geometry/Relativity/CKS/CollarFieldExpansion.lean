@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CollarFieldJets
+import Geometry.Relativity.CKS.CollarFieldJets
 
 namespace OAI
 

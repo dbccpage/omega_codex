@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.TensorExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.FaithfulScalarExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.TensorExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FaithfulScalarExactness
 import Mathlib.CategoryTheory.MorphismProperty.Basic
 
 /-! # Monomorphisms -/

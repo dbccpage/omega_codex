@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.Coinduced
-import algebra.auslander_reiten.algebras.TrivialExtension
+import Algebra.AuslanderReiten.Modules.Coinduced
+import Algebra.AuslanderReiten.Algebras.TrivialExtension
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.CoherentFiniteness
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechAllDegrees
+import AlgebraicGeometry.SheafCohomology.CoherentFiniteness
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechAllDegrees
 import Mathlib.Algebra.Field.Equiv
 
 /-! # Cech Finrank Comparison -/

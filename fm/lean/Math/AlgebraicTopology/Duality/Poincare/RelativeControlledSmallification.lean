@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.ControlledSmallificationMap
-import algebraic_geometry.cycle_class.geometric.CokernelHomotopyDescent
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicGeometry.CycleClass.Geometric.ControlledSmallificationMap
+import AlgebraicGeometry.CycleClass.Geometric.CokernelHomotopyDescent
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Relative Controlled Smallification -/
 

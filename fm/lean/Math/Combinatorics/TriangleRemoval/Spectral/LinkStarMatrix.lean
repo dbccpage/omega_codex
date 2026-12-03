@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.GoodPrefixStarApproximation
-import combinatorics.triangle_removal.process.ReindexQuadratic
-import combinatorics.triangle_removal.spectral.EdgeStar
+import Combinatorics.TriangleRemoval.Tracking.GoodPrefixStarApproximation
+import Combinatorics.TriangleRemoval.Process.ReindexQuadratic
+import Combinatorics.TriangleRemoval.Spectral.EdgeStar
 
 namespace OAI
 

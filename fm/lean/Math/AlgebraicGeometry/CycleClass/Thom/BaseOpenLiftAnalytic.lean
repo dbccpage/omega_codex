@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.IntrinsicGraphBaseProjection
+import AlgebraicGeometry.CycleClass.Thom.IntrinsicGraphBaseProjection
 
 /-! # Base Open Lift Analytic -/
 

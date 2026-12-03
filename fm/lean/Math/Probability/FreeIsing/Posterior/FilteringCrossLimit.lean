@@ -1,5 +1,5 @@
-import probability.free_ising.energy.CrossEnergyRiemann
-import probability.free_ising.posterior.FilteringSimpleCrossEnergy
+import Probability.FreeIsing.Energy.CrossEnergyRiemann
+import Probability.FreeIsing.Posterior.FilteringSimpleCrossEnergy
 
 namespace OAI
 

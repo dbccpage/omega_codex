@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CrudeTraceWeights
+import NumberTheory.TwoPoint.Bounds.CrudeTraceWeights
 
 namespace OAI
 

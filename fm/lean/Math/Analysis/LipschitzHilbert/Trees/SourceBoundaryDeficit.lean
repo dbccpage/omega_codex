@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularAmplitudeIdentity
+import Analysis.LipschitzHilbert.Phase.AngularAmplitudeIdentity
 
 namespace OAI
 

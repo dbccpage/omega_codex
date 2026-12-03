@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.PlaneReduction
-import geometry.heilbronn_triangle.EqualCoordinatePlane
-import geometry.heilbronn_triangle.PlaneLines
+import Geometry.HeilbronnTriangle.PlaneReduction
+import Geometry.HeilbronnTriangle.EqualCoordinatePlane
+import Geometry.HeilbronnTriangle.PlaneLines
 
 namespace OAI
 

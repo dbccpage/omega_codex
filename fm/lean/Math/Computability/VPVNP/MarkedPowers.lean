@@ -1,5 +1,5 @@
-import computability.vpvnp.MarkedTensor
-import computability.vpvnp.ExteriorLevelRates
+import Computability.VPVNP.MarkedTensor
+import Computability.VPVNP.ExteriorLevelRates
 
 /-!
 # Tensor powers of a marked index

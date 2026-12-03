@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ConstantPermutations
-import algebraic_geometry.abelian_scheme.tate_comparison.LocalTrace
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConstantPermutations
+import AlgebraicGeometry.AbelianScheme.TateComparison.LocalTrace
 
 /-! # Nonreduced Trace -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticCorrelationNormalization
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrelationNormalization
 
 namespace OAI
 

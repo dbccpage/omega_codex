@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.FrameSections
-import number_theory.pi_exponent.approximation.TwistGlobalExtension
-import number_theory.pi_exponent.approximation.TwistPowerSection
-import number_theory.pi_exponent.geometry.LineBundleCoherent
+import NumberTheory.PiExponent.Approximation.FrameSections
+import NumberTheory.PiExponent.Approximation.TwistGlobalExtension
+import NumberTheory.PiExponent.Approximation.TwistPowerSection
+import NumberTheory.PiExponent.Geometry.LineBundleCoherent
 
 namespace OAI
 

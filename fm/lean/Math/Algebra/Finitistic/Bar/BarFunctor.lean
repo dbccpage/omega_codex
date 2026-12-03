@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.Bar
+import Algebra.Finitistic.Bar.Bar
 import Mathlib.Algebra.Homology.TotalComplex
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 

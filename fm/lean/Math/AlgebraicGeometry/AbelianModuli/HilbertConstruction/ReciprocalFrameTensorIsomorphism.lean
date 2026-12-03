@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReciprocalFrameTensorCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSheafificationIsomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenMapGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReciprocalFrameTensorCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSheafificationIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenMapGluing
 
 /-! # Reciprocal Frame Tensor Isomorphism -/
 

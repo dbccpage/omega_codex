@@ -1,5 +1,5 @@
-import measure_theory.falconer.measures.SupportPairFilter
-import measure_theory.falconer.angular.CapTransport
+import MeasureTheory.Falconer.Measures.SupportPairFilter
+import MeasureTheory.Falconer.Angular.CapTransport
 
 namespace OAI
 

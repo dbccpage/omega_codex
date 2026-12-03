@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEvent
-import probability.critical_percolation.graph_geometry.OpenGraphIso
-import probability.critical_percolation.product_measure.ContinuousProbability
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
+import Probability.CriticalPercolation.ProductMeasure.ContinuousProbability
 
 namespace OAI
 

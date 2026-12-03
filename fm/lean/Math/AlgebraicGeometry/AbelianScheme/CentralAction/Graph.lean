@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Etale
+import AlgebraicGeometry.AbelianScheme.TateComparison.Etale
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Graph -/

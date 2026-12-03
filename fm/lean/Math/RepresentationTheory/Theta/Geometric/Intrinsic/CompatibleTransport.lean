@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic_frame.FieldTransport
-import representation_theory.theta.geometric.intrinsic_frame.Polarization
-import representation_theory.theta.geometric.intrinsic.LevelTransport
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.FieldTransport
+import RepresentationTheory.Theta.Geometric.IntrinsicFrame.Polarization
+import RepresentationTheory.Theta.Geometric.Intrinsic.LevelTransport
 
 /-! # Compatible Transport -/
 

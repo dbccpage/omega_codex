@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CrudeNumericalWordSum
+import NumberTheory.TwoPoint.Bounds.CrudeNumericalWordSum
 
 namespace OAI
 

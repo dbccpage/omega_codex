@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ReductionOrdinary
-import algebraic_geometry.pel_moduli.cm_points.CompatiblePrime
+import AlgebraicGeometry.PELModuli.CMPoints.ReductionOrdinary
+import AlgebraicGeometry.PELModuli.CMPoints.CompatiblePrime
 
 /-! # Ordinary Component Prime -/
 

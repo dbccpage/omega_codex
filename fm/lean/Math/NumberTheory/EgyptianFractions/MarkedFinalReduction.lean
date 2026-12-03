@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MarkedPrimeSupplyReduction
-import number_theory.egyptian_fractions.MarkedPrefixBridge
+import NumberTheory.EgyptianFractions.MarkedPrimeSupplyReduction
+import NumberTheory.EgyptianFractions.MarkedPrefixBridge
 
 namespace OAI
 noncomputable section

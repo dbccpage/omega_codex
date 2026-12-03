@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryRemovalStep
-import analysis.lipschitz_hilbert.trees.SourceModelThresholdScale
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryRemovalStep
+import Analysis.LipschitzHilbert.Trees.SourceModelThresholdScale
 
 namespace OAI
 

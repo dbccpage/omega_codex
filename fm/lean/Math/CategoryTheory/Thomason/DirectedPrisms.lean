@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.StrictCategories
+import CategoryTheory.Thomason.StrictCategories
 
 namespace OAI
 

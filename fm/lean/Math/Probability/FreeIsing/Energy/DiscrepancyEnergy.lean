@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.AbsoluteContinuity
+import Probability.FreeIsing.Estimates.AbsoluteContinuity
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.EmptyCoefficientDensity
+import Combinatorics.Progressions.Probability.EmptyCoefficientDensity
 
 namespace OAI
 

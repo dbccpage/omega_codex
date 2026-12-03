@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.PlantedEdgeRegression
-import probability.free_ising.trees.NoisyBranchSeparation
+import Probability.FreeIsing.Posterior.PlantedEdgeRegression
+import Probability.FreeIsing.Trees.NoisyBranchSeparation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledResetPrivateWord
-import hierarchy.DescentAcceptedPrivateStep
-import hierarchy.DescentProfiledOriginalReadbacks
-import hierarchy.DescentNamedShelfWidths
+import Hierarchy.DescentProfiledResetPrivateWord
+import Hierarchy.DescentAcceptedPrivateStep
+import Hierarchy.DescentProfiledOriginalReadbacks
+import Hierarchy.DescentNamedShelfWidths
 
 namespace OAI
 /-! # The true private charge accumulated at every selected ordinary and reset cut -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentSparseWordOrder
-import hierarchy.DescentBinaryContact
+import Hierarchy.DescentSparseWordOrder
+import Hierarchy.DescentBinaryContact
 
 namespace OAI
 /-! # Equivalence between the sorted cable layout and the former abstract bit ordering -/

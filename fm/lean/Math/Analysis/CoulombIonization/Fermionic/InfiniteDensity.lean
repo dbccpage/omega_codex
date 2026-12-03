@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.DyadicPowerSq
+import Analysis.CoulombIonization.Fermionic.DyadicPowerSq
 
 namespace OAI
 

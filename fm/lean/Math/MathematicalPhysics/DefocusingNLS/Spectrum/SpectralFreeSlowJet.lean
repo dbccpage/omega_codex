@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreeSlowEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalJet
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeSlowEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalJet
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularField
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallPartCharacter
+import NumberTheory.CubicMoment.Estimates.SmallPartCharacter
 
 namespace OAI
 

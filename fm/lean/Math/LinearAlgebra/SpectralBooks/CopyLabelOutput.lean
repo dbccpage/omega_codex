@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.CopyLabelTensor
-import linear_algebra.spectral_books.DiagonalProduct
+import LinearAlgebra.SpectralBooks.CopyLabelTensor
+import LinearAlgebra.SpectralBooks.DiagonalProduct
 
 /-! # Factoring the output of label copying
 

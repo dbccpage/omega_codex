@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.MachineDecisionInput
-import mathematical_physics.navier_stokes.forced_computation.detector.TorusDetectorMain
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.MachineDecisionInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.TorusDetectorMain
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingMain
 
 namespace OAI
 

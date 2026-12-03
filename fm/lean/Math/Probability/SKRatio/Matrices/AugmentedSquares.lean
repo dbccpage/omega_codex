@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.matrices.PlantedGOE
-import probability.sk_ratio.matrices.WeightedDiagonalSquares
+import Probability.SKRatio.Matrices.PlantedGOE
+import Probability.SKRatio.Matrices.WeightedDiagonalSquares
 
 namespace OAI
 

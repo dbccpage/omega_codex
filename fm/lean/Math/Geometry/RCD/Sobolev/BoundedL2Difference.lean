@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LipschitzL2PointControl
+import Geometry.RCD.Sobolev.LipschitzL2PointControl
 
 namespace OAI
 

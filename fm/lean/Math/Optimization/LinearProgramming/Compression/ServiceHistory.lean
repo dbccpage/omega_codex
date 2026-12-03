@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.Online
-import optimization.linear_programming.oracle_spec.Compression
+import Optimization.LinearProgramming.Compression.Online
+import Optimization.LinearProgramming.OracleSpec.Compression
 
 /-! Relating the internal epoch state and the externally observable ordered response history. -/
 

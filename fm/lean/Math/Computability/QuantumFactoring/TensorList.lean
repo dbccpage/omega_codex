@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.SortingCircuit
+import Computability.QuantumFactoring.SortingCircuit
 
 namespace OAI
 

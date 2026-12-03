@@ -1,6 +1,6 @@
-import analysis.mass_action.TypeFamily
-import analysis.mass_action.AffineCertificates
-import analysis.mass_action.AffineLayers
+import Analysis.MassAction.TypeFamily
+import Analysis.MassAction.AffineCertificates
+import Analysis.MassAction.AffineLayers
 
 namespace OAI
 

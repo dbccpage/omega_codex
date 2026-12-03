@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.radius.Normalization
-import analysis.fourier.square_function.radius.Continuity
+import Analysis.Fourier.SquareFunction.Radius.Normalization
+import Analysis.Fourier.SquareFunction.Radius.Continuity
 
 open OAI.Analysis.Fourier.Wave
 

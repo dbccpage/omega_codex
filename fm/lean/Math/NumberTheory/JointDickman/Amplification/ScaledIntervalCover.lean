@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteWeightedUnion
-import number_theory.joint_dickman.counting.CountingModelMean
+import NumberTheory.JointDickman.Amplification.FiniteWeightedUnion
+import NumberTheory.JointDickman.Counting.CountingModelMean
 
 namespace OAI
 

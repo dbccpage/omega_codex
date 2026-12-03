@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkDirectory
-import computability.border_vnp.PackedHistoryNormalizedTransport
+import Computability.BorderVNP.PackedInheritedWorkDirectory
+import Computability.BorderVNP.PackedHistoryNormalizedTransport
 
 /-! # Returning the root's work and extent at the scheduled row indices -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin.Model
+import Analysis.Laughlin.Model
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.transform.MetaplecticTailSieve
+import NumberTheory.CubicMoment.Transform.MetaplecticTailSieve
 
 namespace OAI
 

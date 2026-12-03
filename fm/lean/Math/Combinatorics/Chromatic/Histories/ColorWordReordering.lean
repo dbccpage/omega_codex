@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.WordLengthFiltration
+import Combinatorics.Chromatic.Walls.WordLengthFiltration
 
 namespace OAI
 

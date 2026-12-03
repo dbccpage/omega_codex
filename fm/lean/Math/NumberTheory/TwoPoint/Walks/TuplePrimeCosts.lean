@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrimeTuplePool
+import NumberTheory.TwoPoint.Bounds.PrimeTuplePool
 
 namespace OAI
 

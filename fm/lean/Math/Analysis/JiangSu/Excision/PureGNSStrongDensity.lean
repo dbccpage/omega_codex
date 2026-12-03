@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.nonunital.Regularization
-import analysis.jiang_su.tensor_products.FiniteHilbertAmplification
-import analysis.jiang_su.excision.PureGNSCommutant
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Nonunital.Regularization
+import Analysis.JiangSu.TensorProducts.FiniteHilbertAmplification
+import Analysis.JiangSu.Excision.PureGNSCommutant
 
 namespace OAI
 

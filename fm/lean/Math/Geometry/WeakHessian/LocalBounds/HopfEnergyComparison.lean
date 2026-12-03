@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.IntegralHopfInitial
-import geometry.weak_hessian.local_bounds.HopfEnergyInitial
+import Geometry.WeakHessian.Calculus.IntegralHopfInitial
+import Geometry.WeakHessian.LocalBounds.HopfEnergyInitial
 
 namespace OAI
 

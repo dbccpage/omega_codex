@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.geometry.Nearest
-import combinatorics.k_median_recovery.recovery.Height
+import Combinatorics.KMedianRecovery.Geometry.Nearest
+import Combinatorics.KMedianRecovery.Recovery.Height
 
 namespace OAI
 

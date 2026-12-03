@@ -1,7 +1,7 @@
-import computability.border_vnp.CrossingFusionProjection
-import computability.border_vnp.CrossingFusionBudget
-import computability.border_vnp.CrossingStageChecker
-import computability.border_vnp.CrossingFromApproximation
+import Computability.BorderVNP.CrossingFusionProjection
+import Computability.BorderVNP.CrossingFusionBudget
+import Computability.BorderVNP.CrossingStageChecker
+import Computability.BorderVNP.CrossingFromApproximation
 
 /-!
 # The all-length signed side projections in Section 4.3

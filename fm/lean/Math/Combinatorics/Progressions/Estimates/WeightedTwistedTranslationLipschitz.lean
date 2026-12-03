@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ComplexUnitLocalLipschitz
-import combinatorics.progressions.geometry.WeightedTranslationBufferedCoordinates
+import Combinatorics.Progressions.Estimates.ComplexUnitLocalLipschitz
+import Combinatorics.Progressions.Geometry.WeightedTranslationBufferedCoordinates
 
 namespace OAI
 

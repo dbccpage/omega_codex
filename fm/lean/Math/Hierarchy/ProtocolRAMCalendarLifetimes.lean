@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarArchive
-import hierarchy.ProtocolRAMCalendarMount
+import Hierarchy.ProtocolRAMCalendarArchive
+import Hierarchy.ProtocolRAMCalendarMount
 
 namespace OAI
 /-! # The mode-word archive from one mounted RAM image and public address separation -/

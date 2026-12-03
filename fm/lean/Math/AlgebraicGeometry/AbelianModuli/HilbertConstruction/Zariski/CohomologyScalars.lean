@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.Cohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ScalarRingAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.Cohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ScalarRingAction
 
 /-! # Cohomology Scalars -/
 

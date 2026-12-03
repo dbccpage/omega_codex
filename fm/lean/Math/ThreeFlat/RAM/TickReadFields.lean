@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMMemory
-import computability.vpvnp.RAMProgram
-import three_flat.diagonal.ApproximateImage
+import Computability.VPVNP.RAMMemory
+import Computability.VPVNP.RAMProgram
+import ThreeFlat.Diagonal.ApproximateImage
 
 namespace OAI
 /-! # External memory addresses of the team and absolute step fields -/

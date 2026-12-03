@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RescaledWordPrefixes
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledWordPrefixes
 
 namespace OAI
 

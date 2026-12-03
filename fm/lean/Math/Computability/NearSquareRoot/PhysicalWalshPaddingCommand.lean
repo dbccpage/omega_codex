@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshParamLiterals
-import computability.near_square_root.PhysicalWalshParamHeader
-import computability.near_square_root.PhysicalWalshPaddingSetup
+import Computability.NearSquareRoot.PhysicalWalshParamLiterals
+import Computability.NearSquareRoot.PhysicalWalshParamHeader
+import Computability.NearSquareRoot.PhysicalWalshPaddingSetup
 
 /-! # A named effective padding command
 

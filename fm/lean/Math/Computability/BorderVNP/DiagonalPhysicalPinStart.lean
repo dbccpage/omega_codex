@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalExteriorPrefixBanks
+import Computability.BorderVNP.DiagonalExteriorPrefixBanks
 
 /-! # Physical post-boot pin states on every positive exterior -/
 

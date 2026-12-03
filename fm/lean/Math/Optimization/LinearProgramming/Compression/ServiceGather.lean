@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ServiceGatherLoop
-import optimization.linear_programming.compression.ServiceGatherPointers
-import optimization.linear_programming.compression.ServiceMagnitudeView
+import Optimization.LinearProgramming.Compression.ServiceGatherLoop
+import Optimization.LinearProgramming.Compression.ServiceGatherPointers
+import Optimization.LinearProgramming.Compression.ServiceMagnitudeView
 
 namespace OAI
 namespace Optimization

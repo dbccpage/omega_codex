@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.FirstPaperContextTransport
-import combinatorics.contingency_tables.transport.IntegerChildLogConcavity
+import Combinatorics.ContingencyTables.Sampling.FirstPaperContextTransport
+import Combinatorics.ContingencyTables.Transport.IntegerChildLogConcavity
 
 namespace OAI
 

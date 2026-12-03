@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicSegment
-import computability.border_vnp.CoverProductMetadataFrame
+import Computability.BorderVNP.ShortenPublicSegment
+import Computability.BorderVNP.CoverProductMetadataFrame
 
 /-!
 # Boolean circuits for recovering segment tags from ordered site rows

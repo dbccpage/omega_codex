@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFrameOrbit
+import Probability.InvariantIsing.Cavity.CavityFrameOrbit
 
 namespace OAI
 

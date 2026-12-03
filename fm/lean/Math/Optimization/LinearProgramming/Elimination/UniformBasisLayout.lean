@@ -1,6 +1,6 @@
-import optimization.linear_programming.elimination.UniformInitialize
-import optimization.linear_programming.elimination.UniformProbe
-import optimization.linear_programming.geometry.UniformGramLayout
+import Optimization.LinearProgramming.Elimination.UniformInitialize
+import Optimization.LinearProgramming.Elimination.UniformProbe
+import Optimization.LinearProgramming.Geometry.UniformGramLayout
 
 /-! An existing rectangular-matrix allocation contains the entire rank-scan workspace. -/
 namespace OAI

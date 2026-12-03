@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.SecondDiscrepancy
-import analysis.finite_factor.orbit_sampling.FirstCorrelation
+import Analysis.FiniteFactor.Sampling.SecondDiscrepancy
+import Analysis.FiniteFactor.OrbitSampling.FirstCorrelation
 
 namespace OAI
 

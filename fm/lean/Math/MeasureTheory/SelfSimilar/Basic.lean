@@ -1,4 +1,4 @@
-import measure_theory.self_similar.Model
+import MeasureTheory.SelfSimilar.Model
 
 namespace OAI
 

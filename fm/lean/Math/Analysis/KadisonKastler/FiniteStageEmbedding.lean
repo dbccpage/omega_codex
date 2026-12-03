@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.LocalizedMatrixChainEmbedding
-import analysis.kadison_kastler.IncreasingMatrixPreparation
+import Analysis.KadisonKastler.LocalizedMatrixChainEmbedding
+import Analysis.KadisonKastler.IncreasingMatrixPreparation
 
 namespace OAI
 

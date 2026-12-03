@@ -1,10 +1,10 @@
-import analysis.laughlin.finite_flux.ComputeGram10
-import analysis.laughlin.finite_flux.ComputeRow10
-import analysis.laughlin.finite_flux.ComputeRow102
-import analysis.laughlin.finite_flux.ComputeRow103
-import analysis.laughlin.finite_flux.Data10
-import analysis.laughlin.four_body.NumericBridge
-import analysis.laughlin.four_body.Symmetry
+import Analysis.Laughlin.FiniteFlux.ComputeGram10
+import Analysis.Laughlin.FiniteFlux.ComputeRow10
+import Analysis.Laughlin.FiniteFlux.ComputeRow102
+import Analysis.Laughlin.FiniteFlux.ComputeRow103
+import Analysis.Laughlin.FiniteFlux.Data10
+import Analysis.Laughlin.FourBody.NumericBridge
+import Analysis.Laughlin.FourBody.Symmetry
 
 namespace OAI
 

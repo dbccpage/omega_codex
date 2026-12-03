@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.Definitions
+import Combinatorics.Ryser.LineCover.Definitions
 
 namespace OAI
 

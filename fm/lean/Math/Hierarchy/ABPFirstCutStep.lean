@@ -1,4 +1,4 @@
-import hierarchy.Models
+import Hierarchy.Models
 
 namespace OAI
 /-! # Squarefree coefficient transitions for affine branching programs -/

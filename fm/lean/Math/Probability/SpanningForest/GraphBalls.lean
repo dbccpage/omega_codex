@@ -1,4 +1,4 @@
-import probability.spanning_forest.EdgeAction
+import Probability.SpanningForest.EdgeAction
 
 namespace OAI
 

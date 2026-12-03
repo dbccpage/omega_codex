@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.RankFillings
+import RepresentationTheory.PartialPermutation.RankFillings
 
 namespace OAI
 

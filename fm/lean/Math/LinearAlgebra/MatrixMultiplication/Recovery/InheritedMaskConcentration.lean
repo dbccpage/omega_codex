@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.recovery.PermutationMatchingHalves
-import linear_algebra.matrix_multiplication.recovery.InheritedMasks
-import linear_algebra.matrix_multiplication.recovery.OrbitCounting
+import LinearAlgebra.MatrixMultiplication.Recovery.PermutationMatchingHalves
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMasks
+import LinearAlgebra.MatrixMultiplication.Recovery.OrbitCounting
 import Mathlib.Algebra.BigOperators.Field
 
 namespace OAI

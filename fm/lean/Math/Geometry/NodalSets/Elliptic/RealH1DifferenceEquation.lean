@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealBallCubeContainmentLemmas
-import geometry.nodal_sets.elliptic.RealH1TestExtension
+import Geometry.NodalSets.Elliptic.RealBallCubeContainmentLemmas
+import Geometry.NodalSets.Elliptic.RealH1TestExtension
 
 namespace OAI
 

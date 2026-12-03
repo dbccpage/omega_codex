@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FinalErrorScale
-import number_theory.two_point.bounds.QuantitativeCenteringAssembly
+import NumberTheory.TwoPoint.Bounds.FinalErrorScale
+import NumberTheory.TwoPoint.Bounds.QuantitativeCenteringAssembly
 
 namespace OAI
 

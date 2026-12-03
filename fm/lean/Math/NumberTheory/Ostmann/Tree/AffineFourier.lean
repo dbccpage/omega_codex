@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.AffineEnergy
-import number_theory.ostmann.tree.Parseval
+import NumberTheory.Ostmann.Tree.AffineEnergy
+import NumberTheory.Ostmann.Tree.Parseval
 
 namespace OAI
 

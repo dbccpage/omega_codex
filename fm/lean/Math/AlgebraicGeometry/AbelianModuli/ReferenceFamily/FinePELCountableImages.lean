@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.CountableImages
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.TestFiberIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.CountableImages
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.TestFiberIso
 
 /-! # Fine PEL Countable Images -/
 

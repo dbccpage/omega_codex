@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.PullbackChartCompatibility
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackChartCompatibility
 
 /-! # Canonical Chart Sections -/
 

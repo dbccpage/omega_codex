@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.LabelledFibers
-import category_theory.thomason.SubdivisionWeak
+import CategoryTheory.Thomason.LabelledFibers
+import CategoryTheory.Thomason.SubdivisionWeak
 
 namespace OAI
 

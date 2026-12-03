@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationIncomingProbes
-import combinatorics.chromatic.quantum_torus.NearCutGeometry
+import Combinatorics.Chromatic.Walls.MutationIncomingProbes
+import Combinatorics.Chromatic.QuantumTorus.NearCutGeometry
 
 namespace OAI
 

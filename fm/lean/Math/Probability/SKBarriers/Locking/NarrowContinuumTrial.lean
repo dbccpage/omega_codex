@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowCDFTrial
-import probability.sk_barriers.replicas.TripleContinuumTrial
+import Probability.SKBarriers.Locking.NarrowCDFTrial
+import Probability.SKBarriers.Replicas.TripleContinuumTrial
 
 namespace OAI
 

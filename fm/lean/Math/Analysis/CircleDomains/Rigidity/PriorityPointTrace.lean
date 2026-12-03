@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PriorityStability
-import analysis.circle_domains.selection.PriorityTermination
+import Analysis.CircleDomains.Selection.PriorityStability
+import Analysis.CircleDomains.Selection.PriorityTermination
 
 namespace OAI
 

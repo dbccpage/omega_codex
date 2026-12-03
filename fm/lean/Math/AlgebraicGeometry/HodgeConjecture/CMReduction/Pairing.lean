@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.EmbeddingHodgeType
-import algebraic_geometry.hodge_conjecture.cm_reduction.Contraction
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingHodgeType
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Contraction
 
 /-! # Pairing -/
 

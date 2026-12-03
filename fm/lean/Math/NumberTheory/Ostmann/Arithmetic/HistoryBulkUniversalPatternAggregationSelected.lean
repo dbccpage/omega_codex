@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregationBasic
-import number_theory.ostmann.arithmetic.HistoryCompensationPrincipalBudgetBiased
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregationBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationPrincipalBudgetBiased
 
 namespace OAI
 

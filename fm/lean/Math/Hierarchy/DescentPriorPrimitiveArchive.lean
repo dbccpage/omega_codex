@@ -1,10 +1,10 @@
-import hierarchy.DescentResetTerminalRegisterLayout
-import hierarchy.DescentInitialRolePages
-import hierarchy.DescentSeedTokenStartup
-import hierarchy.DescentDatedPrimitiveExtent
-import hierarchy.DescentDatedOrdinaryCountRoof
-import hierarchy.DescentPrimitiveCheckpointShape
-import hierarchy.DescentDatedResetOutput
+import Hierarchy.DescentResetTerminalRegisterLayout
+import Hierarchy.DescentInitialRolePages
+import Hierarchy.DescentSeedTokenStartup
+import Hierarchy.DescentDatedPrimitiveExtent
+import Hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentPrimitiveCheckpointShape
+import Hierarchy.DescentDatedResetOutput
 
 namespace OAI
 /-! The carried primitive label register has a fixed physical bank on every issuing date. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.PointApproximation
-import algebraic_geometry.intersection_theory.projection_formula.principal.Integral
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.PointApproximation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Integral
 
 /-! # Divisor Point Moving -/
 

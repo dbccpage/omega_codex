@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.presentations.PresentationFrames
-import representation_theory.theta.geometric.AlgebraicTensorFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.PresentationFrames
+import RepresentationTheory.Theta.Geometric.AlgebraicTensorFrames
 
 /-! # Segre Tensor Frames -/
 

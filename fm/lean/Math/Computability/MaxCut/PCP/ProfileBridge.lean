@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.Bounds
-import computability.max_cut.machines.MachineFieldProfile
+import Computability.MaxCut.PCP.Bounds
+import Computability.MaxCut.Machines.MachineFieldProfile
 
 namespace OAI
 

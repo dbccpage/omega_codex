@@ -1,6 +1,6 @@
-import computability.border_vnp.FragmentRowsPublishedRoom
-import computability.border_vnp.FragmentRowsProgram
-import computability.border_vnp.FragmentBucketHeader
+import Computability.BorderVNP.FragmentRowsPublishedRoom
+import Computability.BorderVNP.FragmentRowsProgram
+import Computability.BorderVNP.FragmentBucketHeader
 
 /-! # Stable fragment bucket bounds and native control readback
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.field_history.GroupCore
-import linear_algebra.matrix_multiplication.field_history.Recovery
-import linear_algebra.matrix_multiplication.recovery.GroupOrbitProjection
-import linear_algebra.matrix_multiplication.recovery.RecoveryOrbitDecisions
+import LinearAlgebra.MatrixMultiplication.FieldHistory.GroupCore
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Recovery
+import LinearAlgebra.MatrixMultiplication.Recovery.GroupOrbitProjection
+import LinearAlgebra.MatrixMultiplication.Recovery.RecoveryOrbitDecisions
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.continuum_transition.Tetrahedron
+import Probability.ContinuumTransition.Tetrahedron
 
 namespace OAI
 

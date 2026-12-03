@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.actions.Triples
-import geometry.cannon.conformal.FiniteB
-import geometry.cannon.actions.Proper
+import Geometry.Cannon.Actions.Triples
+import Geometry.Cannon.Conformal.FiniteB
+import Geometry.Cannon.Actions.Proper
 
 namespace OAI
 

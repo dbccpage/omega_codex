@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundLiftedRowTupleSupports
-import set_theory.partition_principle.forcing.GroundStageThreeDataBoundFixation
-import set_theory.partition_principle.forcing.GroundStageTwoNamePositionSupports
+import SetTheory.PartitionPrinciple.Definability.GroundLiftedRowTupleSupports
+import SetTheory.PartitionPrinciple.Forcing.GroundStageThreeDataBoundFixation
+import SetTheory.PartitionPrinciple.Forcing.GroundStageTwoNamePositionSupports
 
 namespace OAI
 

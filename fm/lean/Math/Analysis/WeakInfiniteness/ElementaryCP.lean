@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.NuclearCompression
+import Analysis.WeakInfiniteness.NuclearCompression
 
 namespace OAI
 

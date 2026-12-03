@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.NormMaps
+import RepresentationTheory.RestrictedTilting.NormMaps
 
 namespace OAI
 

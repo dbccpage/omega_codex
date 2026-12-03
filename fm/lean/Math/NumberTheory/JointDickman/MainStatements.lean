@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.Basic
-import number_theory.jacobsthal.renewal.DickmanFiniteDecay
+import NumberTheory.JointDickman.Basic
+import NumberTheory.Jacobsthal.Renewal.DickmanFiniteDecay
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

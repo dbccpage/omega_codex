@@ -1,5 +1,5 @@
-import probability.cube_shuffle.PairRouting
-import representation_theory.finite_unitary.Sampling
+import Probability.CubeShuffle.PairRouting
+import RepresentationTheory.FiniteUnitary.Sampling
 
 namespace OAI
 

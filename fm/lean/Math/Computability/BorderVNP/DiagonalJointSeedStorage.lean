@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSeedParseCaps
-import computability.border_vnp.DiagonalJointLength
-import computability.border_vnp.PackedBankSelectedWordRoom
+import Computability.BorderVNP.PackedSeedParseCaps
+import Computability.BorderVNP.DiagonalJointLength
+import Computability.BorderVNP.PackedBankSelectedWordRoom
 
 /-! # Original tape and per-cell budgets on the already selected processor sequence -/
 

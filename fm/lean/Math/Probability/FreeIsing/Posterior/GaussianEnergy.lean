@@ -1,6 +1,6 @@
-import probability.free_ising.gaussian.PiIntegrationByParts
-import probability.free_ising.posterior.GaussianGradient
-import probability.free_ising.posterior.GaussianTesting
+import Probability.FreeIsing.Gaussian.PiIntegrationByParts
+import Probability.FreeIsing.Posterior.GaussianGradient
+import Probability.FreeIsing.Posterior.GaussianTesting
 
 namespace OAI
 

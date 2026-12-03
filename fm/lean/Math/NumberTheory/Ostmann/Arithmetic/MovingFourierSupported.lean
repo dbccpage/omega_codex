@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingFourierVariation
+import NumberTheory.Ostmann.Arithmetic.MovingFourierVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.BlowupIdeal
-import number_theory.pi_exponent.local_algebra.IdealPowerAnnihilator
+import NumberTheory.PiExponent.Ampleness.BlowupIdeal
+import NumberTheory.PiExponent.LocalAlgebra.IdealPowerAnnihilator
 
 namespace OAI
 

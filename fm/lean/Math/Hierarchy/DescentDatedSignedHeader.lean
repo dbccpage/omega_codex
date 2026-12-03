@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSignedWords
-import hierarchy.DescentDatedOrdinarySignedIssued
-import hierarchy.DescentOrdinaryRawFaces
+import Hierarchy.DescentDatedSignedWords
+import Hierarchy.DescentDatedOrdinarySignedIssued
+import Hierarchy.DescentOrdinaryRawFaces
 
 namespace OAI
 /-! # Decode the seven signed parent fields from the actual dated input pages -/

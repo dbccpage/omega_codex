@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.CutoffLossFrequency
-import mathematical_physics.boltzmann.branching.MixedPhysicalMeasures
-import mathematical_physics.boltzmann.compactness.PairBoundedTruncation
+import MathematicalPhysics.Boltzmann.Approximation.CutoffLossFrequency
+import MathematicalPhysics.Boltzmann.Branching.MixedPhysicalMeasures
+import MathematicalPhysics.Boltzmann.Compactness.PairBoundedTruncation
 
 namespace OAI
 

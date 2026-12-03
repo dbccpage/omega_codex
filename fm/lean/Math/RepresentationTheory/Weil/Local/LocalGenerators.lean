@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ArchimedeanTheorem
-import representation_theory.weil.local.NonarchimedeanLevi
+import RepresentationTheory.Weil.Local.ArchimedeanTheorem
+import RepresentationTheory.Weil.Local.NonarchimedeanLevi
 import Mathlib.Analysis.Normed.Field.Ultra
 
 /-! # Local Generators -/

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.PrimeMoebiusExtraction
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongPrimeSW
-import number_theory.cubic_moment.decomposition.StoppedCoefficientBounds
+import NumberTheory.CubicMoment.Estimates.PrimeMoebiusExtraction
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeSW
+import NumberTheory.CubicMoment.Decomposition.StoppedCoefficientBounds
 
 namespace OAI
 

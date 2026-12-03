@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.homology.FullPositiveModel
-import algebra.auslander_reiten.hom_complex.TensorFullHomPositive
-import algebra.auslander_reiten.ext.AExtActions
+import Algebra.AuslanderReiten.Homology.FullPositiveModel
+import Algebra.AuslanderReiten.HomComplex.TensorFullHomPositive
+import Algebra.AuslanderReiten.Ext.AExtActions
 
 namespace OAI
 

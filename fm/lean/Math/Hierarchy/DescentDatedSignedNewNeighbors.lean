@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedSignedAfterMark
-import hierarchy.DescentOrdinaryVenueProof
-import hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentDatedSignedAfterMark
+import Hierarchy.DescentOrdinaryVenueProof
+import Hierarchy.DescentDatedVenueBelow
 
 namespace OAI
 /-! # The normalized successor neighbor directory at the signed writer's input -/

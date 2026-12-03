@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.FunctionSheaf
-import algebraic_geometry.comparison.betti.holomorphic.GermMaps
-import geometry.complex_torus.riemann_projectivity.HolomorphicContourF
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FunctionSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.GermMaps
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicContourF
 
 /-! # Section Germs -/
 

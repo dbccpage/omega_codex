@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.PairLists
-import probability.sk_barriers.parisi.CDFSuffixSemigroup
-import probability.sk_barriers.replicas.PairContinuumConvergence
+import Probability.SKBarriers.Replicas.PairLists
+import Probability.SKBarriers.Parisi.CDFSuffixSemigroup
+import Probability.SKBarriers.Replicas.PairContinuumConvergence
 
 namespace OAI
 

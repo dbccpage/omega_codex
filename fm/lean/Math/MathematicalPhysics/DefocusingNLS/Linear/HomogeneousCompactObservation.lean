@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEvaluationContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEvaluationContinuity
 import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 

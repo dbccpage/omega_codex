@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.MatrixBounds
+import Computability.WeisfeilerLeman.MatrixBounds
 
 namespace OAI
 

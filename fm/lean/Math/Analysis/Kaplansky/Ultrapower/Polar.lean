@@ -1,8 +1,8 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.UltraSaturation
-import analysis.kaplansky.ultrapower.PolarDefect
-import analysis.kaplansky.ultrapower.PartialIsometry
-import analysis.kaplansky.ultrapower.CornerPolarCut
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.UltraSaturation
+import Analysis.Kaplansky.Ultrapower.PolarDefect
+import Analysis.Kaplansky.Ultrapower.PartialIsometry
+import Analysis.Kaplansky.Ultrapower.CornerPolarCut
 
 namespace OAI
 

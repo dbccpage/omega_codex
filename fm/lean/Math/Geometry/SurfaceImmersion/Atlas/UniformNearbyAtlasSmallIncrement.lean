@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.ProfiledNearbyAtlasSmallIncrement
-import geometry.surface_immersion.correction.UniformAtlasPhaseMeanData
+import Geometry.SurfaceImmersion.Primitive.ProfiledNearbyAtlasSmallIncrement
+import Geometry.SurfaceImmersion.Correction.UniformAtlasPhaseMeanData
 
 namespace OAI
 

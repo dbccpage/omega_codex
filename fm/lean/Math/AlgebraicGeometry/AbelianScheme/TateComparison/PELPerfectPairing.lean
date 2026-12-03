@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.WeilValues
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricWeilNondegeneracy
-import algebraic_geometry.abelian_scheme.tate_comparison.PadicPairingPerfection
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.WeilValues
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricWeilNondegeneracy
+import AlgebraicGeometry.AbelianScheme.TateComparison.PadicPairingPerfection
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricLattice
 
 /-! # PEL Perfect Pairing -/
 

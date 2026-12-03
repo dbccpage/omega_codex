@@ -1,6 +1,6 @@
-import geometry.coboundary.Flags
-import group_theory.congruence.Basic
-import group_theory.congruence.Elementary
+import Geometry.Coboundary.Flags
+import GroupTheory.Congruence.Basic
+import GroupTheory.Congruence.Elementary
 
 namespace OAI
 

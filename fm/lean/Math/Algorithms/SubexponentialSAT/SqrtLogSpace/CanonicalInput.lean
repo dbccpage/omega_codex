@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.ExecQuantitativeSparsify
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.CNFNormalize
-import algorithms.subexponential_sat.sqrt_log_space.EncodingBounds
+import Algorithms.SubexponentialSAT.ExecQuantitativeSparsify
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.CNFNormalize
+import Algorithms.SubexponentialSAT.SqrtLogSpace.EncodingBounds
 
 /-! The canonical input is already the declared-variable raw input of the
 disjoint counting machine. Normalization preserves its exact ambient count. -/

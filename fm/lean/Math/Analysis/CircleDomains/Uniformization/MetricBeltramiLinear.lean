@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.MetricBeltramiReconstruction
+import Analysis.CircleDomains.Uniformization.MetricBeltramiReconstruction
 
 namespace OAI
 

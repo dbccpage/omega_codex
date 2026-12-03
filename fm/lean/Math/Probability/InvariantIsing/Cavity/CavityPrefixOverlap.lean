@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavitySpinSplitOverlap
+import Probability.InvariantIsing.Cavity.CavitySpinSplitOverlap
 
 namespace OAI
 

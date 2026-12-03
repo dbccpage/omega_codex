@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.Placement
-import computability.multitape_weak_eth.Geometry
+import Computability.MultitapeWeakETH.Placement
+import Computability.MultitapeWeakETH.Geometry
 
 /-! # Concentration of pairwise distances in the common placement -/
 

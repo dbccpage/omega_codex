@@ -1,7 +1,7 @@
 import Mathlib.Geometry.Manifold.ContMDiffMFDeriv
 import Mathlib.Geometry.Manifold.Riemannian.Basic
-import geometry.nodal_sets.elliptic.PositiveBilinearBound
-import geometry.nodal_sets.elliptic.SmoothBilinearPullback
+import Geometry.NodalSets.Elliptic.PositiveBilinearBound
+import Geometry.NodalSets.Elliptic.SmoothBilinearPullback
 
 namespace OAI
 

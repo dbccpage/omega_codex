@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.TensorSemiring
+import LinearAlgebra.SpectralBooks.TensorSemiring
 import Mathlib.Data.Fintype.Option
 
 /-! # Finite tagged sums of basis presentations in the tensor semiring -/

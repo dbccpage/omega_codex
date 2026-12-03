@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.PacketSpan
+import Computability.MultitapeWeakETH.PacketSpan
 
 /-! # The parent output packet as a physical source for reverse-copy frames -/
 

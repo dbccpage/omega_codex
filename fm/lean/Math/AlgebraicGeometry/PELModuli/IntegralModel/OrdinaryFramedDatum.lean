@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.KernelPairDescentMorphisms
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.GlobalSquareFrame
-import algebraic_geometry.picard.poincare_bundle.recovered.OrdinaryDatum
-import algebraic_geometry.picard.poincare_bundle.DescentComponentIsomorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.KernelPairDescentMorphisms
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.GlobalSquareFrame
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OrdinaryDatum
+import AlgebraicGeometry.Picard.PoincareBundle.DescentComponentIsomorphisms
 
 /-! # Ordinary Framed Datum -/
 

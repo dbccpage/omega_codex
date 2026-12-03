@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSpectatorDiagramAverageCanonical
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSpectatorDiagramAverageCanonical
 
 namespace OAI
 

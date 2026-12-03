@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.StatesOracle
-import optimization.linear_programming.price_game.ChargingTrial
+import Optimization.LinearProgramming.PriceGame.StatesOracle
+import Optimization.LinearProgramming.PriceGame.ChargingTrial
 
 /-! # Feedback from a successful child at a trial probe
 

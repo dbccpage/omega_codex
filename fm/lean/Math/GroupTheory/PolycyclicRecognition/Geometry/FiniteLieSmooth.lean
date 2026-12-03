@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DynkinWords
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinWords
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

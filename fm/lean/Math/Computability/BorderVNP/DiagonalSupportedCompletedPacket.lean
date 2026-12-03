@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPreparedCompletedPacket
-import computability.border_vnp.DiagonalBootedLeadInput
-import computability.border_vnp.DiagonalJointBootedSupport
+import Computability.BorderVNP.DiagonalPreparedCompletedPacket
+import Computability.BorderVNP.DiagonalBootedLeadInput
+import Computability.BorderVNP.DiagonalJointBootedSupport
 
 /-! # The lead reader of the actual jointly supported teams -/
 

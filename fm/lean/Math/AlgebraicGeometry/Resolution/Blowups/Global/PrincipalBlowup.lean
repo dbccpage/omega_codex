@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_blowup.Local
-import algebraic_geometry.resolution.blowups.global_controlled.Factorization
-import algebraic_geometry.resolution.blowups.integral.IdealSheafProducts
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Local
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Factorization
+import AlgebraicGeometry.Resolution.Blowups.Integral.IdealSheafProducts
 
 /-! # Principal Blowup -/
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SuffixCollision
+import MeasureTheory.Falconer.Estimates.SuffixCollision
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GenericCharacterCorrection
-import representation_theory.weil.unitary_splitting.CayleyCentralizers
+import RepresentationTheory.Weil.UnitarySplitting.GenericCharacterCorrection
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCentralizers
 
 /-! # Generic Centralizers -/
 

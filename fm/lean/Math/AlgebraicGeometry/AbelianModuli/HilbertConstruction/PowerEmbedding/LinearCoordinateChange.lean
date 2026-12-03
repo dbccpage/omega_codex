@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.SectionLinearCoordinateAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.EmbeddingFrameCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.GeneratingSectionFrameChanges
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.SectionLinearCoordinateAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EmbeddingFrameCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GeneratingSectionFrameChanges
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationSectionData
 
 /-! # Linear Coordinate Change -/
 

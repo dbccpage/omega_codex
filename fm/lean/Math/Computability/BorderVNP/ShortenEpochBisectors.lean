@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochTangent
-import computability.border_vnp.ShortenEpochBoundary
+import Computability.BorderVNP.ShortenEpochTangent
+import Computability.BorderVNP.ShortenEpochBoundary
 
 /-!
 # Turning hyperbolic bisectors into finite geodesic sides

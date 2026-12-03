@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PPTNormalWitness
-import number_theory.totient_asymptotic.UniformNonNormalCount
+import NumberTheory.TotientAsymptotic.PPTNormalWitness
+import NumberTheory.TotientAsymptotic.UniformNonNormalCount
 
 namespace OAI
 

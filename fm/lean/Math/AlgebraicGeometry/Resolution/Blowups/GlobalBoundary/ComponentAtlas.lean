@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.ComponentFiber
-import algebraic_geometry.resolution.blowups.global.ClosedCarrierBoundaryAtlas
-import algebraic_geometry.resolution.blowups.global_boundary.Labels
+import AlgebraicGeometry.Resolution.Blowups.Boundary.ComponentFiber
+import AlgebraicGeometry.Resolution.Blowups.Global.ClosedCarrierBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Labels
 
 /-! # Component Atlas -/
 

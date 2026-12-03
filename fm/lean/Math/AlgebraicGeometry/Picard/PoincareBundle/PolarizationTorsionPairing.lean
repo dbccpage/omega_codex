@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.reference.PositiveFormula
-import algebraic_geometry.picard.poincare_bundle.reference.PairingIndependence
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.PositiveFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.PairingIndependence
 
 /-! # Polarization Torsion Pairing -/
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.RareFastEvents
+import Probability.GammaPassage.RareFastEvents
 
 namespace OAI
 

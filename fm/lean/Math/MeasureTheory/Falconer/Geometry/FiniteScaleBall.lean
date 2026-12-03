@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ConditionalFrostman
+import MeasureTheory.Falconer.Measures.ConditionalFrostman
 
 namespace OAI
 

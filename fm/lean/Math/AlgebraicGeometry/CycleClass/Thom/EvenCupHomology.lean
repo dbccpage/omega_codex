@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.EvenCupComplex
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftRepresentatives
-import algebraic_geometry.hodge_conjecture.degree_two.NormalOrdinaryThomIso
+import AlgebraicGeometry.CycleClass.Thom.EvenCupComplex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftRepresentatives
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalOrdinaryThomIso
 
 /-! # Even Cup Homology -/
 

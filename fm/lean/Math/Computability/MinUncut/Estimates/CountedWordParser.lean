@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.machines.ArenaMachineProgram
-import computability.min_uncut.search.CodeLayoutComputable
-import computability.min_uncut.machines.FramedWordDecoder
+import Computability.MinUncut.Machines.ArenaMachineProgram
+import Computability.MinUncut.Search.CodeLayoutComputable
+import Computability.MinUncut.Machines.FramedWordDecoder
 
 namespace OAI
 

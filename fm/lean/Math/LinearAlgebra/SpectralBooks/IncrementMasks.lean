@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.IncrementRestriction
-import linear_algebra.spectral_books.MaskDiagonal
-import linear_algebra.spectral_books.PriceOrdinary
+import LinearAlgebra.SpectralBooks.IncrementRestriction
+import LinearAlgebra.SpectralBooks.MaskDiagonal
+import LinearAlgebra.SpectralBooks.PriceOrdinary
 
 /-! # Factoring the source and target of the common-label degeneration
 

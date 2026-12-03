@@ -1,1 +1,1 @@
-import probability.spanning_forest.IntrinsicBridge
+import Probability.SpanningForest.IntrinsicBridge

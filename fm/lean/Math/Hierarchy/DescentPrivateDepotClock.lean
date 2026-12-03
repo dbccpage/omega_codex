@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorGatherRAM
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentDonorGatherRAM
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Actual clocks and physical controller size for the six-field donor gather -/

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.FDeriv.Mul
 import Mathlib.Analysis.Complex.Basic
-import geometry.nodal_sets.waves.WaveJetAssembly
+import Geometry.NodalSets.Waves.WaveJetAssembly
 
 namespace OAI
 

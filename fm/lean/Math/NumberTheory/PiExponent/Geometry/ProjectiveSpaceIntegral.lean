@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.ProjectiveCharts
-import number_theory.pi_exponent.geometry.ProjectiveDenseChart
-import number_theory.pi_exponent.geometry.ProjectiveRatioCocycle
+import NumberTheory.PiExponent.Geometry.ProjectiveCharts
+import NumberTheory.PiExponent.Geometry.ProjectiveDenseChart
+import NumberTheory.PiExponent.Geometry.ProjectiveRatioCocycle
 
 namespace OAI
 

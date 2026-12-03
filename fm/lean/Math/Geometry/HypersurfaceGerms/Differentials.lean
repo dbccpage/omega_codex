@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hypersurface_germs.CriticalBounds
-import geometry.hypersurface_germs.Preparation
+import Geometry.HypersurfaceGerms.CriticalBounds
+import Geometry.HypersurfaceGerms.Preparation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.descent.cm_variety.OverEndomorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Transport
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import ArithmeticGeometry.Descent.CMVariety.OverEndomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Transport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Abelian Coefficient Comparison -/
 

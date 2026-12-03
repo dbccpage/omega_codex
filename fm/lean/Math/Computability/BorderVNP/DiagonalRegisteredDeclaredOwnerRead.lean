@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedDeclaredOwnerRead
-import computability.border_vnp.DiagonalPublishedOwnerRead
-import computability.border_vnp.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalSelectedDeclaredOwnerRead
+import Computability.BorderVNP.DiagonalPublishedOwnerRead
+import Computability.BorderVNP.DiagonalIssuedEnumerations
 
 /-! # Declared owner words at a supplied selected lookup
 

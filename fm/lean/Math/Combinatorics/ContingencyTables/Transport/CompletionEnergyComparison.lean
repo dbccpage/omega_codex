@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.CompletionChainFlow
+import Combinatorics.ContingencyTables.Transport.CompletionChainFlow
 
 namespace OAI
 

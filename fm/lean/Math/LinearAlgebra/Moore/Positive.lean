@@ -1,5 +1,5 @@
-import linear_algebra.moore.PositiveInverse
-import linear_algebra.moore.ODE
+import LinearAlgebra.Moore.PositiveInverse
+import LinearAlgebra.Moore.ODE
 
 /-! Positivity of the signed Moore determinant on the entire positive cone. -/
 

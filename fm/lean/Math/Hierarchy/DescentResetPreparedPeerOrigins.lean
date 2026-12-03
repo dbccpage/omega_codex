@@ -1,5 +1,5 @@
-import hierarchy.DescentRecordedRootSnapshot
-import hierarchy.DescentResetPeerObservedFallback
+import Hierarchy.DescentRecordedRootSnapshot
+import Hierarchy.DescentResetPeerObservedFallback
 
 namespace OAI
 /-! # Structural neighbor roots from the preceding physically prepared receiver -/

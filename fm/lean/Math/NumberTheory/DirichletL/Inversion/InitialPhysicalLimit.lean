@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.inversion.InitialPhysicalReassembly
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailInfinite
-import number_theory.dirichlet_l.inversion.InitialConjugateEnergy
+import NumberTheory.DirichletL.Inversion.InitialPhysicalReassembly
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailInfinite
+import NumberTheory.DirichletL.Inversion.InitialConjugateEnergy
 
 namespace OAI
 

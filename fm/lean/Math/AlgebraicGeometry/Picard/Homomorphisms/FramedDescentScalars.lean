@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnitPullbackCoherence
-import algebraic_geometry.picard.homomorphisms.IntrinsicModuleDescent
+import AlgebraicGeometry.Picard.Homomorphisms.UnitPullbackCoherence
+import AlgebraicGeometry.Picard.Homomorphisms.IntrinsicModuleDescent
 
 /-! # Framed Descent Scalars -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.HarmonicEnergyTailCover
+import Geometry.RCD.Sobolev.HarmonicEnergyTailCover
 
 namespace OAI
 

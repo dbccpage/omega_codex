@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.AllocatedMaskedCoefficientFourier
-import combinatorics.progressions.probability.CanonicalCoverLaw
+import Combinatorics.Progressions.Fourier.AllocatedMaskedCoefficientFourier
+import Combinatorics.Progressions.Probability.CanonicalCoverLaw
 
 namespace OAI
 

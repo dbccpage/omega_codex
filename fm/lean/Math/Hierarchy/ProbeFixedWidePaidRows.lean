@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedPaidRows
-import hierarchy.ProbeFixedWidePaidReadout
-import hierarchy.ProbeFixedPaidBirth
-import hierarchy.ProbeFixedPaidFit
-import hierarchy.ProbeFixedWideBirthRows
-import hierarchy.ProbeFixedPaidEconomicRows
+import Hierarchy.ProbeFixedPaidRows
+import Hierarchy.ProbeFixedWidePaidReadout
+import Hierarchy.ProbeFixedPaidBirth
+import Hierarchy.ProbeFixedPaidFit
+import Hierarchy.ProbeFixedWideBirthRows
+import Hierarchy.ProbeFixedPaidEconomicRows
 
 namespace OAI
 /-! # Paid row geometry of the true original wide native tape -/

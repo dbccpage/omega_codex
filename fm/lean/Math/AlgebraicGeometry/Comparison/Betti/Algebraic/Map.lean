@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytic.De
-import algebraic_geometry.comparison.betti.derived.DerivedSheafBetti
+import AlgebraicGeometry.Comparison.Betti.Analytic.De
+import AlgebraicGeometry.Comparison.Betti.Derived.DerivedSheafBetti
 
 /-! # Map -/
 

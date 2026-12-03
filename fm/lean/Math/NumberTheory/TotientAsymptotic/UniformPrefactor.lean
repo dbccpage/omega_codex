@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.Prefactor
+import NumberTheory.TotientAsymptotic.Prefactor
 
 namespace OAI
 

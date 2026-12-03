@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.KernelGaussianDifference
-import geometry.rcd.heat.HeatBallPowerVolume
-import geometry.rcd.heat.GaussianAnnularGradient
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.KernelGaussianDifference
+import Geometry.RCD.Heat.HeatBallPowerVolume
+import Geometry.RCD.Heat.GaussianAnnularGradient
 
 namespace OAI
 

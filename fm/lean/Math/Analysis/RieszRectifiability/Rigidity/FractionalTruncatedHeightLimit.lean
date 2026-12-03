@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalHeightPairingContinuity
-import analysis.riesz_rectifiability.rigidity.FractionalTruncatedSpatialDecay
+import Analysis.RieszRectifiability.Rigidity.FractionalHeightPairingContinuity
+import Analysis.RieszRectifiability.Rigidity.FractionalTruncatedSpatialDecay
 
 namespace OAI
 

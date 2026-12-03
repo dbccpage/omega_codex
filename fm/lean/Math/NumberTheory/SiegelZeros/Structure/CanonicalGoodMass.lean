@@ -1,6 +1,6 @@
-import number_theory.siegel_zeros.characters.MangoldtMass
-import number_theory.siegel_zeros.characters.PrimePowerTail
-import number_theory.siegel_zeros.entire_functions.AvoidZeroRadii
+import NumberTheory.SiegelZeros.Characters.MangoldtMass
+import NumberTheory.SiegelZeros.Characters.PrimePowerTail
+import NumberTheory.SiegelZeros.EntireFunctions.AvoidZeroRadii
 
 namespace OAI
 

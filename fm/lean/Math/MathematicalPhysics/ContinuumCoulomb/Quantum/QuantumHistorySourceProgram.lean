@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryPreparedProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumFinalRoutingProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumPreparedVerifier
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryPreparedProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFinalRoutingProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPreparedVerifier
 
 namespace OAI
 

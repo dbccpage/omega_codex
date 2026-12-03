@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.CRTPolynomialPatchComposition
+import Combinatorics.Progressions.Polynomial.CRTPolynomialPatchComposition
 
 namespace OAI
 

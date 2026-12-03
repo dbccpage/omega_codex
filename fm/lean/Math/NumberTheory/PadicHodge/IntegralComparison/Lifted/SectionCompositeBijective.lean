@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.lifted.CompositeBijective
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.CompositeBijective
 
 /-! # Section Composite Bijective -/
 

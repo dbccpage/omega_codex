@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.AddedKernelExactness
+import AlgebraicGeometry.HilbertScheme.Presentations.AddedKernelExactness
 
 /-! # Cover Expansion -/
 

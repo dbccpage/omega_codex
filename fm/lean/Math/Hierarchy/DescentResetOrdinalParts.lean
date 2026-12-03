@@ -1,5 +1,5 @@
-import hierarchy.DescentResetOrdinalDigits
-import hierarchy.DescentResetCableSlots
+import Hierarchy.DescentResetOrdinalDigits
+import Hierarchy.DescentResetCableSlots
 
 namespace OAI
 /-! # The original componentwise priority of every installed reset parent -/

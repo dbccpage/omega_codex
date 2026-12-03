@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseKernelUnitFactor
-import number_theory.ostmann.characters.SparseTensorKernel
+import NumberTheory.Ostmann.Characters.SparseKernelUnitFactor
+import NumberTheory.Ostmann.Characters.SparseTensorKernel
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.PolynomialCoeListSum
-import probability.sk_gap.localization.PrimaryPrediction
+import Probability.SKGap.Matrix.PolynomialCoeListSum
+import Probability.SKGap.Localization.PrimaryPrediction
 
 namespace OAI
 

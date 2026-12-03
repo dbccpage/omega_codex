@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.CodedProfileImageTests
-import set_theory.partition_principle.definability.MainLimitCoverageFormulas
-import set_theory.partition_principle.forcing.FixedTopProfilePreservation
-import set_theory.partition_principle.geometry.GroundMainFinalRowTerms
+import SetTheory.PartitionPrinciple.Definability.CodedProfileImageTests
+import SetTheory.PartitionPrinciple.Definability.MainLimitCoverageFormulas
+import SetTheory.PartitionPrinciple.Forcing.FixedTopProfilePreservation
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalRowTerms
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.SmallFirstGain
-import mathematical_physics.boltzmann.branching.LargeOutput
+import MathematicalPhysics.Boltzmann.Branching.SmallFirstGain
+import MathematicalPhysics.Boltzmann.Branching.LargeOutput
 
 namespace OAI
 

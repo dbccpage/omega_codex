@@ -1,7 +1,7 @@
-import dynamics.entropy_counterexample.Map
-import dynamics.entropy_counterexample.SphereCutoffsAffine
-import dynamics.entropy_counterexample.Saturation
-import dynamics.entropy_counterexample.GainProfile
+import Dynamics.EntropyCounterexample.Map
+import Dynamics.EntropyCounterexample.SphereCutoffsAffine
+import Dynamics.EntropyCounterexample.Saturation
+import Dynamics.EntropyCounterexample.GainProfile
 
 namespace OAI
 

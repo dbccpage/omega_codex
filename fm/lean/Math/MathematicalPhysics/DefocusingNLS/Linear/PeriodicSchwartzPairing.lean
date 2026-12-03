@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzFourierConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzFourierConvolution
 
 namespace OAI
 

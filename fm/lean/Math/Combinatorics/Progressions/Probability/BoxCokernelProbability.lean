@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LargeCokernelReciprocalBound
-import combinatorics.progressions.fourier.IntegerBoxCharacterBound
+import Combinatorics.Progressions.Estimates.LargeCokernelReciprocalBound
+import Combinatorics.Progressions.Fourier.IntegerBoxCharacterBound
 
 namespace OAI
 

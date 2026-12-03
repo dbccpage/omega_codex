@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshStageFrame
-import computability.vpvnp.CompressorRecordRefreshPrepareAllocation
+import Computability.VPVNP.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorRecordRefreshPrepareAllocation
 
 /-!
 # Scheduler frames for the refresh demand, supply and expander-ROM workers

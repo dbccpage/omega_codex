@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedBooksTagPages
-import hierarchy.DescentOrdinaryPublishedRows
-import hierarchy.DescentOrdinaryBornHeader
-import hierarchy.DescentDatedRegisteredPointerRows
+import Hierarchy.DescentDatedBooksTagPages
+import Hierarchy.DescentOrdinaryPublishedRows
+import Hierarchy.DescentOrdinaryBornHeader
+import Hierarchy.DescentDatedRegisteredPointerRows
 
 namespace OAI
 /-! # Pointer types of the actual prior retile and the freshly mounted donor-chip pages -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.HarmonicKernel
-import probability.log_concave.dynamics.HarmonicFlow
+import Probability.LogConcave.Sampling.HarmonicKernel
+import Probability.LogConcave.Dynamics.HarmonicFlow
 
 namespace OAI
 

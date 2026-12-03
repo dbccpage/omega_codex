@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.DivisionLoopRun
-import analysis.matrix_signing.encoding.FrameActivity
+import Analysis.MatrixSigning.Arithmetic.DivisionLoopRun
+import Analysis.MatrixSigning.Encoding.FrameActivity
 
 namespace OAI
 

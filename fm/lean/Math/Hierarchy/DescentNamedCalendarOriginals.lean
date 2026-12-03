@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedOriginalHeader
-import hierarchy.DescentNamedReindexedBanks
-import hierarchy.DescentCalendarSenderCoordinates
+import Hierarchy.DescentNamedOriginalHeader
+import Hierarchy.DescentNamedReindexedBanks
+import Hierarchy.DescentCalendarSenderCoordinates
 
 namespace OAI
 /-! # The named date reads the actual previously measured root and actor banks -/

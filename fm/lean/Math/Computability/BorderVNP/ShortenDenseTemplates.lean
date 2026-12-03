@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenDenseEpoch
-import computability.border_vnp.ShortenDenseCatalog
-import computability.border_vnp.ShortenCatalogEpoch
+import Computability.BorderVNP.ShortenDenseEpoch
+import Computability.BorderVNP.ShortenDenseCatalog
+import Computability.BorderVNP.ShortenCatalogEpoch
 
 /-!
 # Prepared geometry on the stable public cable order

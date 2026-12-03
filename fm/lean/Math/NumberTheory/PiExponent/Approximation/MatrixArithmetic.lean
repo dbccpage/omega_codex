@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.Arithmetic
-import number_theory.pi_exponent.approximation.InterpolationMatrix
-import number_theory.pi_exponent.approximation.RowTranslation
+import NumberTheory.PiExponent.Approximation.Arithmetic
+import NumberTheory.PiExponent.Approximation.InterpolationMatrix
+import NumberTheory.PiExponent.Approximation.RowTranslation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.PrefixVariationNonneg
-import probability.ballisticity.crossings.PhysicalFirstHitGapHitWords
+import Probability.Ballisticity.Estimates.PrefixVariationNonneg
+import Probability.Ballisticity.Crossings.PhysicalFirstHitGapHitWords
 
 namespace OAI
 

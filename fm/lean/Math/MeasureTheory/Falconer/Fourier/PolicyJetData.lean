@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.FarPolicyScales
-import measure_theory.falconer.recursion.InheritedPolicyState
-import measure_theory.falconer.recursion.MinimalDescriptorLength
-import measure_theory.falconer.estimates.ActualFarBuffer
+import MeasureTheory.Falconer.Estimates.FarPolicyScales
+import MeasureTheory.Falconer.Recursion.InheritedPolicyState
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Estimates.ActualFarBuffer
 
 namespace OAI
 

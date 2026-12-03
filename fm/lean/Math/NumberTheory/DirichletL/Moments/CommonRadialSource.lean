@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonRadialData
+import NumberTheory.DirichletL.Moments.CommonRadialData
 
 namespace OAI
 

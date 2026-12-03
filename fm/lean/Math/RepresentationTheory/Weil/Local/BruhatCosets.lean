@@ -1,4 +1,4 @@
-import representation_theory.weil.local.SchurIndicators
+import RepresentationTheory.Weil.Local.SchurIndicators
 
 /-! # Bruhat Cosets -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ReferenceEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSpecializationFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ReferenceEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSpecializationFormula
 
 /-! # Test Equation -/
 

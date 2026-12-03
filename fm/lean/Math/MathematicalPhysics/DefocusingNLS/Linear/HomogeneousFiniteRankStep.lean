@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteCodimension
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteCodimension
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension

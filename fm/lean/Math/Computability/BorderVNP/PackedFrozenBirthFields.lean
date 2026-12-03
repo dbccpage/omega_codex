@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedSeedPacket
-import computability.border_vnp.PackedFrozenTapeRows
+import Computability.BorderVNP.PackedInheritedSeedPacket
+import Computability.BorderVNP.PackedFrozenTapeRows
 
 /-! # Scalar locations of the immutable main birth records
 

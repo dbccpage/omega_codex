@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.LengthContentNull
+import Analysis.CircleDomains.Probability.LengthContentNull
 import Mathlib.Topology.MetricSpace.Lipschitz
 
 namespace OAI

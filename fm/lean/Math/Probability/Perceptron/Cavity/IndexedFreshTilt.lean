@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.pressure.IndexedGibbsPartition
-import probability.perceptron.cascade.CascadeIndependentTilt
+import Probability.Perceptron.Pressure.IndexedGibbsPartition
+import Probability.Perceptron.Cascade.CascadeIndependentTilt
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeSymmetry11
-import analysis.commutator.Regroup
-import analysis.commutator.TensorPowerCompletion
+import Analysis.Commutator.FreeSymmetry11
+import Analysis.Commutator.Regroup
+import Analysis.Commutator.TensorPowerCompletion
 
 namespace OAI
 

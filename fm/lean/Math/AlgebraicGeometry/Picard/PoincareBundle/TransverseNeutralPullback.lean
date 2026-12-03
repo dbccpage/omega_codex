@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.InterchangeNeutralFrames
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplicationPullback
-import algebraic_geometry.picard.poincare_bundle.MultiplicationCoordinates
+import AlgebraicGeometry.Picard.PoincareBundle.InterchangeNeutralFrames
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplicationPullback
+import AlgebraicGeometry.Picard.PoincareBundle.MultiplicationCoordinates
 
 /-! # Transverse Neutral Pullback -/
 

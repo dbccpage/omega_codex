@@ -1,5 +1,5 @@
-import hierarchy.DescentPrimitivePalettePrintedBits
-import hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentPrimitivePalettePrintedBits
+import Hierarchy.DescentSeedTokenNumbers
 
 namespace OAI
 /-! # The physical pitch of the initial global original-role pages -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.FirstModeColumns
+import NumberTheory.DirichletL.Descent.FirstModeColumns
 
 namespace OAI
 

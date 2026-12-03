@@ -1,9 +1,9 @@
-import hierarchy.DescentPackedCanvasRoom
-import hierarchy.DescentEstimatorArenaExtent
-import hierarchy.DescentEstimatorImmutableExtent
-import hierarchy.DescentDatedResetArea
-import hierarchy.DescentSubwordReturn
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentPackedCanvasRoom
+import Hierarchy.DescentEstimatorArenaExtent
+import Hierarchy.DescentEstimatorImmutableExtent
+import Hierarchy.DescentDatedResetArea
+import Hierarchy.DescentSubwordReturn
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # The actual measured canvas, estimator, signed remix and reblocking in one address book -/

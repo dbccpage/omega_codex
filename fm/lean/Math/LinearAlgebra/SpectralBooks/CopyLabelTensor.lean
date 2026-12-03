@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SpectralSpace
+import LinearAlgebra.SpectralBooks.SpectralSpace
 
 /-! # Appending a shared basis label
 

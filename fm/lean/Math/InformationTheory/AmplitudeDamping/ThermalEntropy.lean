@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.ZeroBlockEntropy
+import InformationTheory.AmplitudeDamping.ZeroBlockEntropy
 
 namespace OAI
 

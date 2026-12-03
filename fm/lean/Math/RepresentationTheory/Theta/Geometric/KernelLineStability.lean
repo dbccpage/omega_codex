@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.normalized.KernelCoordinates
+import RepresentationTheory.Theta.Geometric.Normalized.KernelCoordinates
 
 /-! # Kernel Line Stability -/
 

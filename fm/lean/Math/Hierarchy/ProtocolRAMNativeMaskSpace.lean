@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarRun
+import Hierarchy.ProtocolRAMCalendarRun
 
 namespace OAI
 /-! # Placement of the real test, repair-bit, audit and verdict words -/

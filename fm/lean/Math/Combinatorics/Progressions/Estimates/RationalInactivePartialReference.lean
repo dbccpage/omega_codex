@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedPeriodicGridQuadrature
+import Combinatorics.Progressions.Sampling.AllocatedPeriodicGridQuadrature
 
 namespace OAI
 

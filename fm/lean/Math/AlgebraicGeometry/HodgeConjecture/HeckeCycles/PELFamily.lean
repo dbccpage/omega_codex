@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
-import algebraic_geometry.pel_moduli.integral_model.pel.BaseChange
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.BaseChange
 
 /-! # PEL Family -/
 

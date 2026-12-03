@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSlotLevel
+import Computability.VPVNP.CompressorSlotLevel
 
 /-!
 # The physical base matching produced by a shrinking level

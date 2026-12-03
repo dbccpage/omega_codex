@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WordBlockGeometry
+import NumberTheory.TwoPoint.Walks.WordBlockGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.TopWeightedPacket
-import analysis.lipschitz_hilbert.estimates.SelectedScaleDerivative
+import Analysis.LipschitzHilbert.Packets.TopWeightedPacket
+import Analysis.LipschitzHilbert.Estimates.SelectedScaleDerivative
 
 namespace OAI
 

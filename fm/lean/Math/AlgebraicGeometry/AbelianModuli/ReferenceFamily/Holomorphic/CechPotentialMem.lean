@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CechDifferential
-import algebraic_geometry.divisor_class.chern.holomorphic.FunctionGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CechDifferential
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FunctionGluing
 
 /-! # Cech Potential Mem -/
 

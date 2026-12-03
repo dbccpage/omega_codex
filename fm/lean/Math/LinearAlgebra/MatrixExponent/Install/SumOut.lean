@@ -1,11 +1,11 @@
 import Mathlib.Combinatorics.Pigeonhole
 import Mathlib.Data.Fintype.EquivFin
-import linear_algebra.matrix_exponent.install.Weight
-import linear_algebra.matrix_exponent.install.Products
+import LinearAlgebra.MatrixExponent.Install.Weight
+import LinearAlgebra.MatrixExponent.Install.Products
 import Mathlib.Data.Fintype.Option
-import linear_algebra.matrix_exponent.install.Close
-import linear_algebra.matrix_exponent.control.Named
-import linear_algebra.matrix_exponent.control.BucketNet
+import LinearAlgebra.MatrixExponent.Install.Close
+import LinearAlgebra.MatrixExponent.Control.Named
+import LinearAlgebra.MatrixExponent.Control.BucketNet
 import Mathlib.Data.Nat.Log
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 

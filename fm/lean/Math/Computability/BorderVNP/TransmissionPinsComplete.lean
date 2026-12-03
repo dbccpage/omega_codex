@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionPinsLoop
-import computability.border_vnp.TransmissionPinsReplay
-import computability.border_vnp.TransmissionPinsPositive
+import Computability.BorderVNP.TransmissionPinsLoop
+import Computability.BorderVNP.TransmissionPinsReplay
+import Computability.BorderVNP.TransmissionPinsPositive
 
 /-!
 # The exact fixed-length index guess in the native evaluator

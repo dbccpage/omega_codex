@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.Metric
+import Geometry.IsometricImmersion.Metric
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.Calculus.Deriv.Slope
 import Mathlib.Analysis.Calculus.ContDiff.Operations

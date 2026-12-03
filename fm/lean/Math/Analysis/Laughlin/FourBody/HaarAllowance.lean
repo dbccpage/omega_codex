@@ -1,6 +1,6 @@
-import analysis.laughlin.fock.OrbitIntegration
-import analysis.laughlin.four_body.PhysicalAllowance
-import analysis.laughlin.operators.LocalFourCardinality
+import Analysis.Laughlin.Fock.OrbitIntegration
+import Analysis.Laughlin.FourBody.PhysicalAllowance
+import Analysis.Laughlin.Operators.LocalFourCardinality
 
 namespace OAI
 

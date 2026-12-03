@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.MessageFunction
-import probability.free_ising.gaussian.BinaryFusion
+import Probability.FreeIsing.Estimates.MessageFunction
+import Probability.FreeIsing.Gaussian.BinaryFusion
 
 namespace OAI
 

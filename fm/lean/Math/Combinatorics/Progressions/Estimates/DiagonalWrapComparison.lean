@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.NativeBinaryAssignments
-import combinatorics.progressions.estimates.UnitVerticalMeanRowCorrelation
-import combinatorics.progressions.geometry.MixedCoordinateTransfer
-import combinatorics.progressions.lattices.MultidegreeIntegerTranslation
+import Combinatorics.Progressions.Estimates.NativeBinaryAssignments
+import Combinatorics.Progressions.Estimates.UnitVerticalMeanRowCorrelation
+import Combinatorics.Progressions.Geometry.MixedCoordinateTransfer
+import Combinatorics.Progressions.Lattices.MultidegreeIntegerTranslation
 
 namespace OAI
 

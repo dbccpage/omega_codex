@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.SiftedModuli
+import NumberTheory.Ostmann.Preliminaries.SiftedModuli
 
 namespace OAI
 

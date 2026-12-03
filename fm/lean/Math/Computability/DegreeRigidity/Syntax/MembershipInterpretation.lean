@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ExtensionBasicAxioms
-import computability.degree_rigidity.set_models.RecursiveNameSymmetry
+import Computability.DegreeRigidity.SetModels.ExtensionBasicAxioms
+import Computability.DegreeRigidity.SetModels.RecursiveNameSymmetry
 
 namespace OAI
 

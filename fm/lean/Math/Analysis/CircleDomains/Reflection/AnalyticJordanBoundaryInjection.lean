@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.AnalyticBoundaryGerms
-import analysis.circle_domains.topology.BoundaryGlobalInjectivity
-import analysis.circle_domains.reflection.ClosedExteriorBoundaryValues
+import Analysis.CircleDomains.Topology.AnalyticBoundaryGerms
+import Analysis.CircleDomains.Topology.BoundaryGlobalInjectivity
+import Analysis.CircleDomains.Reflection.ClosedExteriorBoundaryValues
 
 namespace OAI
 

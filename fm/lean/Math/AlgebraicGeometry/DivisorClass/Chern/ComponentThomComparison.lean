@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.Components
-import algebraic_geometry.divisor_class.chern.Thom
+import AlgebraicGeometry.DivisorClass.Chern.Components
+import AlgebraicGeometry.DivisorClass.Chern.Thom
 
 /-! # Component Thom Comparison -/
 

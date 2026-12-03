@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageRegularization
+import Hierarchy.ProbeStageRegularization
 
 namespace OAI
 /-! # The original permutation remains readable after subdivision -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotientBaseChange
-import algebraic_geometry.abelian_moduli.reference_family.paired.IsogenyNaturality
-import algebraic_geometry.abelian_moduli.reference_family.pel.Classifying
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotientBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.IsogenyNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Classifying
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # PEL Functor -/
 

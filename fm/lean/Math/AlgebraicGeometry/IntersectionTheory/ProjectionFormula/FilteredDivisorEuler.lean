@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.PrimeFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.PrimeFiltration
 
 /-! # Filtered Divisor Euler -/
 

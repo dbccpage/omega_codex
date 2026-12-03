@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteHeaderCapacity
-import computability.border_vnp.DiagonalEpochScales
+import Computability.BorderVNP.CubeRouteHeaderCapacity
+import Computability.BorderVNP.DiagonalEpochScales
 
 /-! # Joint header and link capacities on the chosen epoch schedule -/
 

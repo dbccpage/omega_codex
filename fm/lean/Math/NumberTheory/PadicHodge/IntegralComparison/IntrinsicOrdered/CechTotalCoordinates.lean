@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_ordered.CechCoordinates
-import number_theory.padic_hodge.integral_comparison.cech.ConcentrationNaturality
-import number_theory.padic_hodge.integral_comparison.relative_cech.Total
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicOrdered.CechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Total
 
 /-! # Cech Total Coordinates -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldScalarOverlap
-import probability.invariant_ising.arrays.NSpinTensorLabeled
+import Probability.InvariantIsing.Fields.FieldScalarOverlap
+import Probability.InvariantIsing.Arrays.NSpinTensorLabeled
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 namespace OAI

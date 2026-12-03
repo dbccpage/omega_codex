@@ -1,9 +1,9 @@
-import hierarchy.TaggedWidePathRoleCells
-import hierarchy.TaggedWideBranchEndpointPlacement
-import hierarchy.TaggedWideFundedInitialAmounts
-import hierarchy.TaggedWideFundedBoundary
-import hierarchy.TaggedWideFundedCursorRows
-import hierarchy.TaggedWireFundedContinuation
+import Hierarchy.TaggedWidePathRoleCells
+import Hierarchy.TaggedWideBranchEndpointPlacement
+import Hierarchy.TaggedWideFundedInitialAmounts
+import Hierarchy.TaggedWideFundedBoundary
+import Hierarchy.TaggedWideFundedCursorRows
+import Hierarchy.TaggedWireFundedContinuation
 
 namespace OAI
 /-! # The original site-bit placements of a complete signed categorical path -/

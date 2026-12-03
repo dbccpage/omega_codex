@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.AffineCoordinatesM
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveSmoothTo
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothClosedImmersion
-import algebraic_geometry.complex_points.analytic.ProjectiveScheme
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.AffineCoordinatesM
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveSmoothTo
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveScheme
 
 /-! # Projective Coordinates M -/
 

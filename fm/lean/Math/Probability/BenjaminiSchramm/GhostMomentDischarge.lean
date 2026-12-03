@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostDifferentialAssembly
-import probability.benjamini_schramm.ModularSchur
+import Probability.BenjaminiSchramm.GhostDifferentialAssembly
+import Probability.BenjaminiSchramm.ModularSchur
 
 namespace OAI
 

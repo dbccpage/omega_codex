@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.TapeSnocEquiv
-import probability.log_concave.oracle_programs.Program
+import Probability.LogConcave.Sampling.TapeSnocEquiv
+import Probability.LogConcave.OraclePrograms.Program
 
 namespace OAI
 

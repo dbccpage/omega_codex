@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianFourthMoment
+import Probability.InvariantIsing.Gaussian.GaussianFourthMoment
 
 namespace OAI
 

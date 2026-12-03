@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpectralClipping
-import analysis.kadison_kastler.TracialCauchySchwarz
+import Analysis.KadisonKastler.SpectralClipping
+import Analysis.KadisonKastler.TracialCauchySchwarz
 import Mathlib.Algebra.Order.BigOperators.Expect
 
 namespace OAI

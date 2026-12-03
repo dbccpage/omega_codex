@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.SourcePriorGridDeletionHardCell
-import number_theory.ostmann.construction.SourcePriorGridDeletionMixed
-import number_theory.ostmann.construction.SourcePriorGridDeletionPair
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletionHardCell
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletionMixed
+import NumberTheory.Ostmann.Construction.SourcePriorGridDeletionPair
 
 namespace OAI
 

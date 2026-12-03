@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.pair_targets.IntegerTerms
-import analysis.mutually_unbiased.pair_sources.Data
+import Analysis.MutuallyUnbiased.PairTargets.IntegerTerms
+import Analysis.MutuallyUnbiased.PairSources.Data
 
 namespace OAI
 

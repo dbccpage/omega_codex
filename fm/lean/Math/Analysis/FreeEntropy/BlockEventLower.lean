@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixHeatLaw
+import Analysis.FreeEntropy.MatrixHeatLaw
 
 namespace OAI
 

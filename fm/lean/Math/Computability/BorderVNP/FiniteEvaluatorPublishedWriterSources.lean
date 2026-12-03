@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorDeclarationReturn
-import computability.border_vnp.FiniteEvaluatorRouteScheduleOwners
-import computability.border_vnp.RoutingISASignedPrepRange
-import computability.border_vnp.FiniteEvaluatorSharedCubeSource
+import Computability.BorderVNP.FiniteEvaluatorDeclarationReturn
+import Computability.BorderVNP.FiniteEvaluatorRouteScheduleOwners
+import Computability.BorderVNP.RoutingISASignedPrepRange
+import Computability.BorderVNP.FiniteEvaluatorSharedCubeSource
 
 /-! # Signed scanner and declaration data on the actual published finite schedule -/
 

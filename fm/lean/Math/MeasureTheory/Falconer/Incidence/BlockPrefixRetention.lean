@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PrefixRetention
-import measure_theory.falconer.incidence.BlockLeafCounts
+import MeasureTheory.Falconer.Estimates.PrefixRetention
+import MeasureTheory.Falconer.Incidence.BlockLeafCounts
 
 namespace OAI
 

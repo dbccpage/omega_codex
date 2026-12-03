@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.OrderedHaarRigidity
+import Analysis.IrrationalRotation.Analysis.OrderedHaarRigidity
 
 namespace OAI
 

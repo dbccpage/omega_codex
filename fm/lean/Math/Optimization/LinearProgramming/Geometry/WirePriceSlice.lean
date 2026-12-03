@@ -1,9 +1,9 @@
-import optimization.linear_programming.geometry.WirePriceHistory
-import optimization.linear_programming.geometry.RecordedHistory
-import optimization.linear_programming.geometry.QueryKeys
-import optimization.linear_programming.price_game.Model
-import optimization.linear_programming.recovery.Restart
-import optimization.linear_programming.oracle_spec.PriceGame
+import Optimization.LinearProgramming.Geometry.WirePriceHistory
+import Optimization.LinearProgramming.Geometry.RecordedHistory
+import Optimization.LinearProgramming.Geometry.QueryKeys
+import Optimization.LinearProgramming.PriceGame.Model
+import Optimization.LinearProgramming.Recovery.Restart
+import Optimization.LinearProgramming.OracleSpec.PriceGame
 
 /-! A segment of outer price words together with precisely the minor exchanges used to answer them. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.RankClosedPoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.RankClosedPoints
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Countable Rank Scheme Points -/

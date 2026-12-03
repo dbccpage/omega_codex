@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.TerminalRemainder
-import analysis.circle_domains.topology.CompatibleFillingDisks
-import analysis.circle_domains.selection.UpperPairs
+import Analysis.CircleDomains.Selection.TerminalRemainder
+import Analysis.CircleDomains.Topology.CompatibleFillingDisks
+import Analysis.CircleDomains.Selection.UpperPairs
 
 namespace OAI
 

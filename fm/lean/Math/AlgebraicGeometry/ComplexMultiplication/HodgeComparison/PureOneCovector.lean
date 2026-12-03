@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ExteriorMetricLowDegree
-import analysis.differential_forms.manifold.Bidegree
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ExteriorMetricLowDegree
+import Analysis.DifferentialForms.Manifold.Bidegree
 
 /-! # Pure One Covector -/
 

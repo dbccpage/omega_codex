@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProcessorAccepted
+import Computability.BorderVNP.FiniteProcessorAccepted
 
 /-! # Field values of actual passing processor rows
 

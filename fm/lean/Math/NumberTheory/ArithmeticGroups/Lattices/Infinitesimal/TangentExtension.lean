@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.finite.TangentEquations
-import number_theory.arithmetic_groups.lattices.MatrixFlatExtension
+import NumberTheory.ArithmeticGroups.Lattices.Finite.TangentEquations
+import NumberTheory.ArithmeticGroups.Lattices.MatrixFlatExtension
 
 /-! # Tangent Extension -/
 

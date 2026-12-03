@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseTransforms
-import combinatorics.edit_approximation.coarse.CoarseWork
+import Combinatorics.EditApproximation.Coarse.CoarseTransforms
+import Combinatorics.EditApproximation.Coarse.CoarseWork
 
 namespace OAI
 

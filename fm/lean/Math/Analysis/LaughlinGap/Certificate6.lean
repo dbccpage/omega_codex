@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.Certificate5
+import Analysis.LaughlinGap.Certificate5
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Split
-import linear_algebra.spectral_books.RawPriceTransport
+import LinearAlgebra.SpectralBooks.SiteTensor.Split
+import LinearAlgebra.SpectralBooks.RawPriceTransport
 
 /-! # Placed tensors in the two-endpoint coupling proof
 

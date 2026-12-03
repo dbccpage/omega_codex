@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Digits
+import Computability.WeisfeilerLeman.Digits
 
 namespace OAI
 

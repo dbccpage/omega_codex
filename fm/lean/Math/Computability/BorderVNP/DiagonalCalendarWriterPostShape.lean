@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarSourceRoom
-import computability.border_vnp.DiagonalCalendarEarlyParameters
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarEarlyParameters
 
 /-! # Header and control coordinates of the calendar’s physical post request -/
 

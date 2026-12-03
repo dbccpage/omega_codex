@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.LieBCHContinuity
+import Combinatorics.Progressions.Nilpotent.LieBCHContinuity
 
 namespace OAI
 

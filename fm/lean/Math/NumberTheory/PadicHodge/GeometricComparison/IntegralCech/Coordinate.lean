@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.SectionTotalNaturality
-import number_theory.padic_hodge.geometric_comparison.integral_affine.CechCoordinateUnit
-import number_theory.padic_hodge.geometric_comparison.integral_cech.Sections
-import number_theory.padic_hodge.geometric_comparison.FlatFiltered
-import number_theory.padic_hodge.geometric_comparison.integral.GlobalOneBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.SectionTotalNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntegralAffine.CechCoordinateUnit
+import NumberTheory.PadicHodge.GeometricComparison.IntegralCech.Sections
+import NumberTheory.PadicHodge.GeometricComparison.FlatFiltered
+import NumberTheory.PadicHodge.GeometricComparison.Integral.GlobalOneBaseChange
 
 /-! # Coordinate -/
 

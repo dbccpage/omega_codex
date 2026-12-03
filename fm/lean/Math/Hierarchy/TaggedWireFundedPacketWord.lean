@@ -1,7 +1,7 @@
-import hierarchy.TaggedWireFundedExecution
-import hierarchy.ProbeFixedMenuSnapshot
-import hierarchy.ProbeFixedElectionRange
-import hierarchy.ProbeFixedWideMenuRange
+import Hierarchy.TaggedWireFundedExecution
+import Hierarchy.ProbeFixedMenuSnapshot
+import Hierarchy.ProbeFixedElectionRange
+import Hierarchy.ProbeFixedWideMenuRange
 
 namespace OAI
 /-! # The native packet and term-count words of each funded election -/

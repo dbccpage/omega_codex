@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.OriginalWholeCutBridge
-import computability.perfect_completeness.reduction.CompletionSoundness
-import computability.perfect_completeness.sampling.OriginalUniformCut
+import Computability.PerfectCompleteness.Foundations.OriginalWholeCutBridge
+import Computability.PerfectCompleteness.Reduction.CompletionSoundness
+import Computability.PerfectCompleteness.Sampling.OriginalUniformCut
 
 namespace OAI
 

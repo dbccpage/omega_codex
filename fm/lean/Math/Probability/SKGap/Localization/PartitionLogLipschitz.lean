@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.PartitionSecondMoment
+import Probability.SKGap.Gaussian.PartitionSecondMoment
 
 namespace OAI
 

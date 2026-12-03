@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PreparedLateToleranceCertifiedSource
-import combinatorics.progressions.estimates.SharedWidthPreparedModularGeneralDirectDetectionFreeTrim
+import Combinatorics.Progressions.Estimates.PreparedLateToleranceCertifiedSource
+import Combinatorics.Progressions.Estimates.SharedWidthPreparedModularGeneralDirectDetectionFreeTrim
 
 namespace OAI
 

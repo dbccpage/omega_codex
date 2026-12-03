@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.IntegralPrimitive
+import Analysis.SymmetricDomains.IntegralPrimitive
 
 namespace OAI
 

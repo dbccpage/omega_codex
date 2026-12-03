@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.OmegaReciprocal
-import number_theory.totient_asymptotic.PrimeDiscardCutoff
+import NumberTheory.TotientAsymptotic.OmegaReciprocal
+import NumberTheory.TotientAsymptotic.PrimeDiscardCutoff
 
 namespace OAI
 

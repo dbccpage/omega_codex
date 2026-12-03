@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.ModuleHomologyMaps
+import NumberTheory.PadicHodge.PeriodInvariants.ModuleHomologyMaps
 
 /-! # Zero Differential Homology Maps -/
 

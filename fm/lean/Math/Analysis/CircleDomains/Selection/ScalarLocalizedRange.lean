@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ScalarBoundedRepresentative
-import analysis.circle_domains.sobolev.LocalizedSobolevRange
+import Analysis.CircleDomains.Selection.ScalarBoundedRepresentative
+import Analysis.CircleDomains.Sobolev.LocalizedSobolevRange
 
 namespace OAI
 

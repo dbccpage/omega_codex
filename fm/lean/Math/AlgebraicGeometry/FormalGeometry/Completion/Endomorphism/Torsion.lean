@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.Multiplication
-import algebraic_geometry.formal_geometry.completion.proper.GlobalFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Multiplication
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.GlobalFunctions
 
 /-! # Torsion -/
 

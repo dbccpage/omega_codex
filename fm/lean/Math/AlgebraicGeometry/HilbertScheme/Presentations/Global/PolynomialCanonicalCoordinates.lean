@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.PointComposition
-import algebraic_geometry.hilbert_scheme.presentations.affine.IntrinsicHomogeneousCoordinates
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.PointComposition
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IntrinsicHomogeneousCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 
 /-! # Polynomial Canonical Coordinates -/
 

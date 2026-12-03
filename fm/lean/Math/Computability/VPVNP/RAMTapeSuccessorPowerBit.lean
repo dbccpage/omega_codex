@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRoutinePorts
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.VPVNP.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-! # Writing a power of two into a fixed-width little-endian word -/
 

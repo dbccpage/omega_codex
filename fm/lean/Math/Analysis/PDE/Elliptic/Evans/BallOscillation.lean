@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.evans.CenteredCube
+import Analysis.PDE.Elliptic.Evans.CenteredCube
 
 open Set Metric BoxIntegral
 noncomputable section

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedSewnRecordCompile
-import computability.border_vnp.PackedSewnRecordMeasures
-import computability.border_vnp.PackedFrozenCarryCost
-import computability.border_vnp.PackedSewnFragmentJoin
+import Computability.BorderVNP.PackedSewnRecordCompile
+import Computability.BorderVNP.PackedSewnRecordMeasures
+import Computability.BorderVNP.PackedFrozenCarryCost
+import Computability.BorderVNP.PackedSewnFragmentJoin
 
 /-! # Gate budget of the complete authentic exterior sewing record compiler
 

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.KernelDerivative
-import analysis.pde.schauder.calculus.schauder.Reflection
+import Analysis.PDE.Schauder.Calculus.Schauder.KernelDerivative
+import Analysis.PDE.Schauder.Calculus.Schauder.Reflection
 
 /-! Smooth even radial cutoffs for the sharp near/far Schauder decomposition. -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabPlanarIntegral
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabPlanarIntegral
 import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 
 namespace OAI

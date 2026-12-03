@@ -1,5 +1,5 @@
-import linear_algebra.circulant_hadamard.BinaryNorms
-import linear_algebra.circulant_hadamard.PrimeCharacterEvaluations
+import LinearAlgebra.CirculantHadamard.BinaryNorms
+import LinearAlgebra.CirculantHadamard.PrimeCharacterEvaluations
 
 namespace OAI
 

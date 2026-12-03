@@ -1,8 +1,8 @@
-import analysis.normed.function.holder.boundary.gradient.Global
-import analysis.normed.function.holder.boundary.gradient.Interior
-import analysis.normed.function.holder.boundary.gradient.Boundary
-import analysis.pde.weak.PeriodicDirichletSublevel
-import analysis.pde.dirichlet.IndexedHolderApprox
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Global
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Interior
+import Analysis.Normed.Function.Holder.Boundary.Gradient.Boundary
+import Analysis.PDE.Weak.PeriodicDirichletSublevel
+import Analysis.PDE.Dirichlet.IndexedHolderApprox
 
 /-! The gradient is a bounded linear map from the actual periodic
 Dirichlet C²,α space to the Cα space of covectors. The estimate is derived

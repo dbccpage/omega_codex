@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafFieldCopy
-import computability.vpvnp.CursorInitialCheck
+import Computability.VPVNP.PairSimulationLeafFieldCopy
+import Computability.VPVNP.CursorInitialCheck
 
 /-!
 # Loading a selected incident field from the four resident cursor arcs

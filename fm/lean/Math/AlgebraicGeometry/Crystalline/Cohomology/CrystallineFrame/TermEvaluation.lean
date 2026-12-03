@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.TowerEvaluation
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.TermLimit
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.TowerEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.TermLimit
 
 /-! # Term Evaluation -/
 

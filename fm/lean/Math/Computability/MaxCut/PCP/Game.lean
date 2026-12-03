@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.pcp.Occurrences
-import computability.max_cut.games.RowErasureSliceQuotient
-import computability.max_cut.encoding.GameDecoder
-import computability.max_cut.games.Reindexing
+import Computability.MaxCut.PCP.Occurrences
+import Computability.MaxCut.Games.RowErasureSliceQuotient
+import Computability.MaxCut.Encoding.GameDecoder
+import Computability.MaxCut.Games.Reindexing
 
 namespace OAI
 

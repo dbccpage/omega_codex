@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PlanarWeakDepth
+import MeasureTheory.Falconer.Recursion.PlanarWeakDepth
 
 namespace OAI
 

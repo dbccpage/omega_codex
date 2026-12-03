@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedRootReindex
-import hierarchy.DescentResetPeerRootPages
+import Hierarchy.DescentNamedRootReindex
+import Hierarchy.DescentResetPeerRootPages
 
 namespace OAI
 namespace Hierarchy.DescentFallbackPeriod.Projected.Receiver.IndexedRoots

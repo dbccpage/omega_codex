@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.BoundedGlobalDimensionalBochner
-import geometry.rcd.heat.FisherBochnerIdentity
-import geometry.rcd.heat.ShiftedLogarithmSquare
-import geometry.rcd.coordinates.RegularizedFisherInterpolation
-import geometry.rcd.heat.HeatLogarithmData
+import Geometry.RCD.Sobolev.BoundedGlobalDimensionalBochner
+import Geometry.RCD.Heat.FisherBochnerIdentity
+import Geometry.RCD.Heat.ShiftedLogarithmSquare
+import Geometry.RCD.Coordinates.RegularizedFisherInterpolation
+import Geometry.RCD.Heat.HeatLogarithmData
 
 namespace OAI
 

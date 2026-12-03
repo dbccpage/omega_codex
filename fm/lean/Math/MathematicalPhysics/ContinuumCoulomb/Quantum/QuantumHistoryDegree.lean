@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawIncidence
-import mathematical_physics.continuum_coulomb.quantum.QuantumHistoryFork
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListFinalDegree
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawIncidence
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumHistoryFork
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListFinalDegree
 
 namespace OAI
 

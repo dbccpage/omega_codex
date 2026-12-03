@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.NonnegativeProfileValueStep
+import Probability.SKFluctuations.NonnegativeProfileValueStep
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.RamifiedValuation
+import NumberTheory.DirichletL.Eisenstein.RamifiedValuation
 
 namespace OAI
 

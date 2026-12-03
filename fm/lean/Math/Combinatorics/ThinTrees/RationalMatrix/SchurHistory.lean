@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialIterateFamilies
-import analysis.matrix_signing.complexity.PolynomialOptimize
-import combinatorics.thin_trees.normalization.Realization
-import combinatorics.thin_trees.rational_matrix.Gram
-import combinatorics.thin_trees.rational_matrix.MatrixRealization
+import Analysis.MatrixSigning.Complexity.PolynomialIterateFamilies
+import Analysis.MatrixSigning.Complexity.PolynomialOptimize
+import Combinatorics.ThinTrees.Normalization.Realization
+import Combinatorics.ThinTrees.RationalMatrix.Gram
+import Combinatorics.ThinTrees.RationalMatrix.MatrixRealization
 
 namespace OAI
 

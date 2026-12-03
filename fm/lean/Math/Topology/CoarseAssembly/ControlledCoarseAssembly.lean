@@ -1,5 +1,5 @@
-import topology.coarse_assembly.ControlledRipsCoarsening
-import topology.coarse_assembly.Assembly
+import Topology.CoarseAssembly.ControlledRipsCoarsening
+import Topology.CoarseAssembly.Assembly
 
 namespace OAI
 

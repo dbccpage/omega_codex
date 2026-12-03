@@ -1,5 +1,5 @@
-import probability.first_passage.BKQuantization
-import probability.first_passage.FiniteEdgeEvents
+import Probability.FirstPassage.BKQuantization
+import Probability.FirstPassage.FiniteEdgeEvents
 import Mathlib.MeasureTheory.Function.Floor
 
 namespace OAI

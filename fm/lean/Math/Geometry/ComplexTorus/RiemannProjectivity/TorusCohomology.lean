@@ -1,7 +1,7 @@
-import geometry.complex_torus.riemann_projectivity.FormsEq
-import geometry.complex_torus.riemann_projectivity.PrimitiveEq
-import algebraic_topology.de_rham.comparison.RadialOne
-import analysis.differential_forms.manifold.ClassRepresentatives
+import Geometry.ComplexTorus.RiemannProjectivity.FormsEq
+import Geometry.ComplexTorus.RiemannProjectivity.PrimitiveEq
+import AlgebraicTopology.DeRham.Comparison.RadialOne
+import Analysis.DifferentialForms.Manifold.ClassRepresentatives
 
 /-! # Torus Cohomology -/
 

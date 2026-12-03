@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationPosteriorStep
-import analysis.coulomb_radii.random_fields.CompactRandomField
+import Analysis.CoulombRadii.Propagation.PropagationPosteriorStep
+import Analysis.CoulombRadii.RandomFields.CompactRandomField
 
 namespace OAI
 

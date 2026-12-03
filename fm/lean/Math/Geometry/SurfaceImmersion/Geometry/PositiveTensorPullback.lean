@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinateTensorPullback
-import geometry.immersion.closed_surface.MetricPullback
+import Geometry.SurfaceImmersion.Atlas.CoordinateTensorPullback
+import Geometry.Immersion.ClosedSurface.MetricPullback
 
 namespace OAI
 

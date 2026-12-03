@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantPriorGridResiduesPrime
-import number_theory.ostmann.arithmetic.PrimeCellGridReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantPriorGridResiduesPrime
+import NumberTheory.Ostmann.Arithmetic.PrimeCellGridReplacement
 
 namespace OAI
 

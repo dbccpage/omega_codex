@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeTestPairing
-import geometry.taming_compatibility.hodge.HodgeNormalSliceIntegral
-import geometry.taming_compatibility.concentration.HodgeResidualSlices
+import Geometry.TamingCompatibility.Hodge.HodgeTestPairing
+import Geometry.TamingCompatibility.Hodge.HodgeNormalSliceIntegral
+import Geometry.TamingCompatibility.Concentration.HodgeResidualSlices
 
 namespace OAI
 

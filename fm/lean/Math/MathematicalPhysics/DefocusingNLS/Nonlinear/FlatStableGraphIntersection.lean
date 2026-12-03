@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalParameterZero
-import mathematical_physics.defocusing_nls.certificates.ContinuousCoordinateStableOrbit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalParameterZero
+import MathematicalPhysics.DefocusingNLS.Certificates.ContinuousCoordinateStableOrbit
 
 namespace OAI
 

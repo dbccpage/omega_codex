@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.WeightEncoding
+import Combinatorics.LowSpaceSubsetSum.Streams.WeightEncoding
 
 namespace OAI
 

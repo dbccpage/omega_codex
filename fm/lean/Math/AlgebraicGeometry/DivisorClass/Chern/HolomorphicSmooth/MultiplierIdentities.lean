@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.SchwartzTestCutoff
-import algebraic_geometry.divisor_class.chern.holomorphic.FormPartition
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SchwartzTestCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormPartition
 
 /-! # Multiplier Identities -/
 

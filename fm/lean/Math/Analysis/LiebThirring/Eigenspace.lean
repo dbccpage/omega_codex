@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.SpectralMoment
+import Analysis.LiebThirring.SpectralMoment
 
 namespace OAI
 

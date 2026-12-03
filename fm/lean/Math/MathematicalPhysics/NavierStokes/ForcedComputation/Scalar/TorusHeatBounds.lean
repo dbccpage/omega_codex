@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatInput
-import mathematical_physics.navier_stokes.forced_computation.scalar.HeatGaussianBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatInput
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.HeatGaussianBounds
 
 namespace OAI
 

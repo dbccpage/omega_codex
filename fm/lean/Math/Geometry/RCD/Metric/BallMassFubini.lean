@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ClosedBallMassLimit
+import Geometry.RCD.Metric.ClosedBallMassLimit
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 import Mathlib.MeasureTheory.Integral.Prod
 

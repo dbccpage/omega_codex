@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactPatchFields
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricDirichlet
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactPatchFields
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricDirichlet
 
 /-! # Global Metric Coefficient -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.geometric.FiberMap
-import number_theory.padic_hodge.integral_comparison.etale.Frobenius
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.FiberMap
+import NumberTheory.PadicHodge.IntegralComparison.Etale.Frobenius
 
 /-! # Fiber Scheme Iso -/
 

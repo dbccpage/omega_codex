@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleDualHeightOne
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Scalar
-import arithmetic_geometry.ordinary_locus.openness.SmoothReduced
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleDualHeightOne
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Scalar
+import ArithmeticGeometry.OrdinaryLocus.Openness.SmoothReduced
 
 /-! # Etale Dual -/
 

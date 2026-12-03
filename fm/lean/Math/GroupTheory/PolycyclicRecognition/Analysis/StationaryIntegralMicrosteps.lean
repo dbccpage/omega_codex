@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.OccupationLimitSelection
-import group_theory.polycyclic_recognition.algebra.OccupationMicrostepLimit
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationLimitSelection
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationMicrostepLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.UnitalCycleNormalization
+import Topology.CoarseAssembly.UnitalCycleNormalization
 import Mathlib.Analysis.InnerProductSpace.Spectrum
 
 namespace OAI

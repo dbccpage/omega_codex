@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.SectionFiberCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.SectionFiberCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionBundleTransport
 
 /-! # Bundle Transport -/
 

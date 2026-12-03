@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ModuleTensorHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.CochainBicomplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ModuleTensorHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.CochainBicomplex
 
 /-! # Tensor Homology Naturality -/
 

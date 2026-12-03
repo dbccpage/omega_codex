@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.WordLiftSurgery
+import Algebra.GroupRing.WordLiftSurgery
 
 namespace OAI
 

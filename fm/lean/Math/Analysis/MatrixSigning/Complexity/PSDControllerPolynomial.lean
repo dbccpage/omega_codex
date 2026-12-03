@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.NaturalPolynomial
-import analysis.matrix_signing.machines.ControllerRuntime
+import Analysis.MatrixSigning.Complexity.NaturalPolynomial
+import Analysis.MatrixSigning.Machines.ControllerRuntime
 
 namespace OAI
 

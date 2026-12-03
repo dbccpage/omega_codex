@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridBoxBudget
-import computability.border_vnp.DiagonalInitialGrid
+import Computability.BorderVNP.PackedGridBoxBudget
+import Computability.BorderVNP.DiagonalInitialGrid
 
 /-! # Private zero factors for unused directed cable lanes
 

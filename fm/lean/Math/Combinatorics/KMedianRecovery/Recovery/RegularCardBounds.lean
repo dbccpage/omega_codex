@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.strictness.ValidExecutionFinalDual
-import combinatorics.k_median_recovery.recovery.EntryReplay
+import Combinatorics.KMedianRecovery.Strictness.ValidExecutionFinalDual
+import Combinatorics.KMedianRecovery.Recovery.EntryReplay
 
 namespace OAI
 

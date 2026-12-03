@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GoodPrimeLogCells
-import number_theory.ostmann.zero_density.DensityDefectSelection
+import NumberTheory.Ostmann.Construction.GoodPrimeLogCells
+import NumberTheory.Ostmann.ZeroDensity.DensityDefectSelection
 
 namespace OAI
 

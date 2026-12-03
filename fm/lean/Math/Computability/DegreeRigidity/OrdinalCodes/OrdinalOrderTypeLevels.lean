@@ -1,5 +1,5 @@
-import computability.degree_rigidity.ordinal_codes.OrdinalOrderPresentation
-import computability.degree_rigidity.constructibility.RelativeLevySchemas
+import Computability.DegreeRigidity.OrdinalCodes.OrdinalOrderPresentation
+import Computability.DegreeRigidity.Constructibility.RelativeLevySchemas
 
 namespace OAI
 

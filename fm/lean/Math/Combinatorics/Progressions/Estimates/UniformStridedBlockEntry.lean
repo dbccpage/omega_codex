@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PrependPolynomialVariable
+import Combinatorics.Progressions.Polynomial.PrependPolynomialVariable
 
 namespace OAI
 

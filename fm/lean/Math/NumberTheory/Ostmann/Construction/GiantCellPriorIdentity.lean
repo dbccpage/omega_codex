@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.GiantEmpirical
-import number_theory.ostmann.construction.LogCellPrior
-import number_theory.ostmann.construction.LogCellReindex
+import NumberTheory.Ostmann.Construction.GiantEmpirical
+import NumberTheory.Ostmann.Construction.LogCellPrior
+import NumberTheory.Ostmann.Construction.LogCellReindex
 
 namespace OAI
 

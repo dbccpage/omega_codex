@@ -7,9 +7,9 @@ This file has been modified.
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.AlgebraicGeometry.Noetherian
-import algebraic_geometry.sheaf_cohomology.projective.LaurentCocycleDecomposition
-import algebraic_geometry.sheaf_cohomology.projective.OrderedCechSupportAlternating
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeights
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentCocycleDecomposition
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedCechSupportAlternating
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeights
 
 /-! # Twist Cech Higher -/
 

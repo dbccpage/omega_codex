@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import geometry.complex_torus.riemann_projectivity.GraphRegular
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicRegularConeEquations
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import Geometry.ComplexTorus.RiemannProjectivity.GraphRegular
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicRegularConeEquations
 
 /-! # Algebraic Regular Cone Neighborhood -/
 

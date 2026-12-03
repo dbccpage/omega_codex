@@ -1,7 +1,7 @@
 import Mathlib.Data.Finset.Max
 import Mathlib.Order.Hom.PowersetCard
-import combinatorics.progressions.fixed_density.BooleanCutReduction
-import combinatorics.progressions.fixed_density.OrderedPattern
+import Combinatorics.Progressions.FixedDensity.BooleanCutReduction
+import Combinatorics.Progressions.FixedDensity.OrderedPattern
 
 namespace OAI
 

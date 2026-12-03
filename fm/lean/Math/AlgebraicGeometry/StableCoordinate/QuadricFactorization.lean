@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.FrameLiftUniqueness
+import AlgebraicGeometry.StableCoordinate.FrameLiftUniqueness
 import Mathlib.Algebra.GCDMonoid.Basic
 import Mathlib.Tactic.Ring
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.WeightedReferenceVariation
-import analysis.lipschitz_hilbert.estimates.ThresholdSynthesis
-import analysis.lipschitz_hilbert.estimates.WeightedIntegral
+import Analysis.LipschitzHilbert.Estimates.WeightedReferenceVariation
+import Analysis.LipschitzHilbert.Estimates.ThresholdSynthesis
+import Analysis.LipschitzHilbert.Estimates.WeightedIntegral
 
 namespace OAI
 

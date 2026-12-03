@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionGridInstruction
-import computability.near_square_root.SynchronizedPhysicalRouting
+import Computability.NearSquareRoot.PrecisionGridInstruction
+import Computability.NearSquareRoot.SynchronizedPhysicalRouting
 
 /-! # Scalar dimensions for the scheduled block permutation tables
 

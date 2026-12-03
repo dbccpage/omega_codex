@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarLocatedEmitter
-import computability.border_vnp.DiagonalCalendarIssuedReportGeometry
-import computability.border_vnp.DiagonalCalendarPacketNumerals
-import computability.border_vnp.PackedLocatedEmitterOperands
-import computability.border_vnp.PackedFrozenPreparedPacket
+import Computability.BorderVNP.DiagonalCalendarLocatedEmitter
+import Computability.BorderVNP.DiagonalCalendarIssuedReportGeometry
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.PackedLocatedEmitterOperands
+import Computability.BorderVNP.PackedFrozenPreparedPacket
 
 /-! # The sorted original bundle headers at their issued addresses -/
 

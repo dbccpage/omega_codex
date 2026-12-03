@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.TensorWardCorrectionBound
-import probability.ising_perceptron.NormalizedRestrictionPi
+import Probability.InvariantIsing.Arrays.TensorWardCorrectionBound
+import Probability.IsingPerceptron.NormalizedRestrictionPi
 
 namespace OAI
 

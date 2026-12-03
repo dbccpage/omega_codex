@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedActualNormalizedTupleComparison
+import Combinatorics.Progressions.Estimates.AllocatedActualNormalizedTupleComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.spectral.FieldResolvent
-import analysis.irrational_rotation.operators.AffiliatedTransportSupplement
-import analysis.irrational_rotation.model.AffiliatedTransport
+import Analysis.IrrationalRotation.Spectral.FieldResolvent
+import Analysis.IrrationalRotation.Operators.AffiliatedTransportSupplement
+import Analysis.IrrationalRotation.Model.AffiliatedTransport
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 namespace OAI

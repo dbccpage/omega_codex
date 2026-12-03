@@ -1,4 +1,4 @@
-import hierarchy.ProbeStopping
+import Hierarchy.ProbeStopping
 
 namespace OAI
 /-! # The finite outer repair loop with conservative completion -/

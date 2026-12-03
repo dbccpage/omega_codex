@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.EmbeddingFieldCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeometricGraphEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.EmbeddingFieldCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeometricGraphEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Families
 
 /-! # Graph Embedding -/
 

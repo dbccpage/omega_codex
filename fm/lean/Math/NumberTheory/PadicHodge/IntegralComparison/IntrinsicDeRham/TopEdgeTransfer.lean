@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdge
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechTransfer
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdge
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechTransfer
 
 /-! # Top Edge Transfer -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentResetOriginalPosted
-import hierarchy.DescentResetActualSourcePull
-import hierarchy.DescentResetPublicParentRaster
-import hierarchy.DescentResetPublicParentStatics
+import Hierarchy.DescentResetOriginalPosted
+import Hierarchy.DescentResetActualSourcePull
+import Hierarchy.DescentResetPublicParentRaster
+import Hierarchy.DescentResetPublicParentStatics
 
 namespace OAI
 /-! # Direct and trunk words on the same original slots used by source-ticket selection -/

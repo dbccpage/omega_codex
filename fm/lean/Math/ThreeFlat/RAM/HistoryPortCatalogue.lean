@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryPartyCatalogueData
-import three_flat.ram.HistoryPartyImage
+import ThreeFlat.RAM.HistoryPartyCatalogueData
+import ThreeFlat.RAM.HistoryPartyImage
 
 namespace OAI
 /-! # Immutable bounded port tables for the selected grid tile -/

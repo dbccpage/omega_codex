@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.UnitTrialProgram
-import combinatorics.contingency_tables.sampling.ProfilePublicProgram
+import Combinatorics.ContingencyTables.Sampling.UnitTrialProgram
+import Combinatorics.ContingencyTables.Sampling.ProfilePublicProgram
 
 namespace OAI
 

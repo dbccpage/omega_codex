@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingWeightedDuhamel
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingWeightedDuhamel
 
 namespace OAI
 

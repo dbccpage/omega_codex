@@ -1,6 +1,6 @@
-import algebraic_geometry.plane_curves.Interpolation
-import algebraic_geometry.plane_curves.PolynomialBases
-import algebraic_geometry.plane_curves.SectionDimensions
+import AlgebraicGeometry.PlaneCurves.Interpolation
+import AlgebraicGeometry.PlaneCurves.PolynomialBases
+import AlgebraicGeometry.PlaneCurves.SectionDimensions
 
 namespace OAI
 

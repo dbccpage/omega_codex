@@ -1,6 +1,6 @@
-import geometry.rcd.metric.EuclideanCompactConvolution
-import geometry.rcd.metric.EuclideanMollifierSequence
-import geometry.rcd.heat.EuclideanRadialKernel
+import Geometry.RCD.Metric.EuclideanCompactConvolution
+import Geometry.RCD.Metric.EuclideanMollifierSequence
+import Geometry.RCD.Heat.EuclideanRadialKernel
 
 namespace OAI
 

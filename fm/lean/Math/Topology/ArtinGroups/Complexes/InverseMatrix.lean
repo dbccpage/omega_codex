@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.MinimalModelEquivalence
+import Topology.ArtinGroups.Complexes.MinimalModelEquivalence
 
 namespace OAI
 

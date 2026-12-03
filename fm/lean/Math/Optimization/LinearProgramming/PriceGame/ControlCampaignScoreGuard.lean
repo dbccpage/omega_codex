@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialQueryTraces
-import optimization.linear_programming.price_game.TrialExecutionSize
-import optimization.linear_programming.price_game.Campaign
+import Optimization.LinearProgramming.PriceGame.TrialQueryTraces
+import Optimization.LinearProgramming.PriceGame.TrialExecutionSize
+import Optimization.LinearProgramming.PriceGame.Campaign
 
 /-! # The outer score guard accepts every physically emitted trial
 

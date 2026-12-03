@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.TruncatedWeight
-import number_theory.ostmann.tree.MellinTransform
+import NumberTheory.Ostmann.Supply.TruncatedWeight
+import NumberTheory.Ostmann.Tree.MellinTransform
 
 namespace OAI
 

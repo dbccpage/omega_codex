@@ -1,4 +1,4 @@
-import computability.integer_multiplication.net.Boxes
+import Computability.IntegerMultiplication.Net.Boxes
 
 namespace OAI
 namespace Computability

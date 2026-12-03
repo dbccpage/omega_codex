@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.ObservationNegativeMean
+import Analysis.CoulombRadii.RandomFields.ObservationNegativeMean
 
 namespace OAI
 

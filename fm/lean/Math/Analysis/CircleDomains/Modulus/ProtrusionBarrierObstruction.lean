@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ProtrusionTestGeometry
-import analysis.circle_domains.modulus.LocalPlateauPayment
+import Analysis.CircleDomains.Selection.ProtrusionTestGeometry
+import Analysis.CircleDomains.Modulus.LocalPlateauPayment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowMellinFubini
-import number_theory.dirichlet_l.detector.LowRayAmplitude
+import NumberTheory.DirichletL.Detector.LowMellinFubini
+import NumberTheory.DirichletL.Detector.LowRayAmplitude
 
 namespace OAI
 

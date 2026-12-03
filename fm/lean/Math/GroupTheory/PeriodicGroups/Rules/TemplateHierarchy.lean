@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.periodic_groups.machines.TimedExecution
-import group_theory.periodic_groups.rules.DataWords
+import GroupTheory.PeriodicGroups.Machines.TimedExecution
+import GroupTheory.PeriodicGroups.Rules.DataWords
 
 namespace OAI
 

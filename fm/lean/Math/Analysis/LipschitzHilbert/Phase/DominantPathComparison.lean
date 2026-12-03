@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.LogEnergyGradient
-import analysis.lipschitz_hilbert.estimates.RadialShrink
+import Analysis.LipschitzHilbert.Estimates.LogEnergyGradient
+import Analysis.LipschitzHilbert.Estimates.RadialShrink
 
 namespace OAI
 

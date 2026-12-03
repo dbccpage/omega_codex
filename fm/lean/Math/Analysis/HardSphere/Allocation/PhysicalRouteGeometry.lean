@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.EndpointsExterior
-import analysis.hard_sphere.allocation.PhysicalVertex
+import Analysis.HardSphere.Geometry.EndpointsExterior
+import Analysis.HardSphere.Allocation.PhysicalVertex
 
 namespace OAI
 

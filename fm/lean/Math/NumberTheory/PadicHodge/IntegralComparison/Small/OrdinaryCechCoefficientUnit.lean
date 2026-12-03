@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.small.OrdinaryCechTotal
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.SectionUnit
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechComplex
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjection
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.ProductCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.Small.OrdinaryCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.SectionUnit
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechComplex
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjection
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.ProductCoefficient
 
 /-! # Ordinary Cech Coefficient Unit -/
 

@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.jets.DifferentialConstant
-import number_theory.pi_exponent.jets.NormalFrameBasis
-import number_theory.pi_exponent.jets.PolynomialTangentDifferential
-import number_theory.pi_exponent.polynomials.PolynomialNormalNonzero
+import NumberTheory.PiExponent.Jets.DifferentialConstant
+import NumberTheory.PiExponent.Jets.NormalFrameBasis
+import NumberTheory.PiExponent.Jets.PolynomialTangentDifferential
+import NumberTheory.PiExponent.Polynomials.PolynomialNormalNonzero
 
 namespace OAI
 

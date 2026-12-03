@@ -1,5 +1,5 @@
-import information_theory.photon_number.GibbsVariational
-import information_theory.photon_number.Contraction
+import InformationTheory.PhotonNumber.GibbsVariational
+import InformationTheory.PhotonNumber.Contraction
 
 namespace OAI
 

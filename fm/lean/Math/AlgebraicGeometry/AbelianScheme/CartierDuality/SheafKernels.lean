@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafExactness
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafExactness
 import Mathlib.Algebra.Category.Grp.EpiMono
 import Mathlib.CategoryTheory.Limits.FunctorCategory.Basic
 

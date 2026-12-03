@@ -1,5 +1,5 @@
-import geometry.rcd.metric.ScaledCompactHamiltonJacobi
-import geometry.rcd.sobolev.ScaledCompactFactorGradient
+import Geometry.RCD.Metric.ScaledCompactHamiltonJacobi
+import Geometry.RCD.Sobolev.ScaledCompactFactorGradient
 
 namespace OAI
 

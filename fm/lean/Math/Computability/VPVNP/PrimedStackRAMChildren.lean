@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedStackRAMMemory
+import Computability.VPVNP.PrimedStackRAMMemory
 
 /-!
 # Pushing two pending subtrees

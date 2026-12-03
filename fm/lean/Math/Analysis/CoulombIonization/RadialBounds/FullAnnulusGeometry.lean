@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.PolynomialProbabilityBudgetBarrier
-import analysis.coulomb_ionization.radial_bounds.FullAnnulusWidthNumerics
+import Analysis.CoulombIonization.RadialBounds.PolynomialProbabilityBudgetBarrier
+import Analysis.CoulombIonization.RadialBounds.FullAnnulusWidthNumerics
 
 namespace OAI
 

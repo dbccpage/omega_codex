@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.homology.ShortExactTriangle
-import algebra.auslander_reiten.homology.CochainNullhomotopy
+import Algebra.AuslanderReiten.Homology.ShortExactTriangle
+import Algebra.AuslanderReiten.Homology.CochainNullhomotopy
 
 namespace OAI
 

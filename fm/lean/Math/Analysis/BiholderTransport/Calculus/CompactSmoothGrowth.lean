@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.UniformFiniteGrowth
-import analysis.biholder_transport.calculus.PartialDerivatives
-import analysis.biholder_transport.calculus.TaylorBound
+import Analysis.BiholderTransport.Regularity.UniformFiniteGrowth
+import Analysis.BiholderTransport.Calculus.PartialDerivatives
+import Analysis.BiholderTransport.Calculus.TaylorBound
 
 namespace OAI
 

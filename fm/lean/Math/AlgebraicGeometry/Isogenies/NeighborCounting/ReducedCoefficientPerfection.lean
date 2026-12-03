@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.ReducedCanonicalAdjoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsSheafKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectBlocks
-import algebraic_geometry.pel_moduli.cm_points.BlockDecomposition
+import AlgebraicGeometry.Isogenies.NeighborCounting.ReducedCanonicalAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsSheafKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectBlocks
+import AlgebraicGeometry.PELModuli.CMPoints.BlockDecomposition
 
 /-! # Reduced Coefficient Perfection -/
 

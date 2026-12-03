@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.pullback.Algebraic
-import representation_theory.theta.geometric.OpenSectionPullback
-import representation_theory.theta.geometric.PowerGauge
+import RepresentationTheory.Theta.Geometric.Pullback.Algebraic
+import RepresentationTheory.Theta.Geometric.OpenSectionPullback
+import RepresentationTheory.Theta.Geometric.PowerGauge
 
 /-! # Twist Transitions -/
 

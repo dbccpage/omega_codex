@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ConnectingDerivedDegreeTwo
-import algebraic_geometry.divisor_class.chern.ConnectingResolutionCocycle
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingDerivedDegreeTwo
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingResolutionCocycle
 
 /-! # Connecting Resolution Degree Two -/
 

@@ -1,6 +1,6 @@
-import three_flat.routing.CompareBits
-import three_flat.routing.SwitchPins
-import computability.quantum_factoring.BitNumbers
+import ThreeFlat.Routing.CompareBits
+import ThreeFlat.Routing.SwitchPins
+import Computability.QuantumFactoring.BitNumbers
 import Mathlib.Data.Prod.Lex
 
 namespace OAI

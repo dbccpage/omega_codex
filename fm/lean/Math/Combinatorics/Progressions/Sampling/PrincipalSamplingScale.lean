@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientScaleGap
-import combinatorics.progressions.probability.PrincipalCoefficientLaw
+import Combinatorics.Progressions.Estimates.CoefficientScaleGap
+import Combinatorics.Progressions.Probability.PrincipalCoefficientLaw
 
 namespace OAI
 

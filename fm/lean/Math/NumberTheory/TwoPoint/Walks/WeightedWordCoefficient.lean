@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.PaddingStateWeights
-import number_theory.two_point.walks.ProhibitedWordIdentity
+import NumberTheory.TwoPoint.Bounds.PaddingStateWeights
+import NumberTheory.TwoPoint.Walks.ProhibitedWordIdentity
 
 namespace OAI
 

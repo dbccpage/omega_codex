@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ContractedAmpleFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ContractedAmpleFiniteness
 
 /-! # Rational Fiber Finiteness -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.AnnihilatorStates
-import analysis.weak_infiniteness.CompressedStates
+import Analysis.WeakInfiniteness.AnnihilatorStates
+import Analysis.WeakInfiniteness.CompressedStates
 
 namespace OAI
 

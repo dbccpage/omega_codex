@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.Translation
-import representation_theory.theta.geometric.HermitianTranslationCharacter
-import representation_theory.theta.geometric.intrinsic.IsoGauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.Translation
+import RepresentationTheory.Theta.Geometric.HermitianTranslationCharacter
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoGauge
 
 /-! # Translation Rigidity -/
 

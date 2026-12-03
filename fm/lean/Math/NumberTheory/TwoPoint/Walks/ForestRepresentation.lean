@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.LabeledForest
-import number_theory.two_point.walks.ForestLeaves
+import NumberTheory.TwoPoint.Bounds.LabeledForest
+import NumberTheory.TwoPoint.Walks.ForestLeaves
 
 namespace OAI
 

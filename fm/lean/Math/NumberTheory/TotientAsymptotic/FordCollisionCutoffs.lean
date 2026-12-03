@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.GoodTuples
+import NumberTheory.TotientAsymptotic.GoodTuples
 
 namespace OAI
 

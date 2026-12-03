@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CoordinateRepresentation
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateRepresentation
 
 /-! # Coordinate Integral Vector -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FiniteTimeKernelMoment
+import Analysis.LipschitzHilbert.Fourier.FiniteTimeKernelMoment
 
 namespace OAI
 

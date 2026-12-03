@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockHeaderPlan
-import computability.vpvnp.CompressorRefreshLevelRecipe
+import Computability.VPVNP.CompressorBlockHeaderPlan
+import Computability.VPVNP.CompressorRefreshLevelRecipe
 
 /-!
 # The degree-refresh phase list of a fixed compressor block

@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ScalarBranchingLevel
-import measure_theory.falconer.estimates.ScalarTreeUniformization
+import MeasureTheory.Falconer.Recursion.ScalarBranchingLevel
+import MeasureTheory.Falconer.Estimates.ScalarTreeUniformization
 
 namespace OAI
 

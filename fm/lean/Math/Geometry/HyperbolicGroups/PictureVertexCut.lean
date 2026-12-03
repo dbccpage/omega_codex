@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.RelativePartition
-import geometry.hyperbolic_groups.PictureUnderlyingGraph
+import Geometry.HyperbolicGroups.RelativePartition
+import Geometry.HyperbolicGroups.PictureUnderlyingGraph
 
 namespace OAI
 

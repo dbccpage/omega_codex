@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OptionComposition
+import Combinatorics.RamseyFive.Entropy.OptionComposition
 
 namespace OAI
 

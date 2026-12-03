@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformMachine
+import Combinatorics.ParityLifts.UniformMachine
 
 namespace OAI
 

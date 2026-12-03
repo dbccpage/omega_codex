@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedTerminalRetainedReturn
-import computability.border_vnp.PackedHistoryRoutingControls
+import Computability.BorderVNP.PackedTerminalRetainedReturn
+import Computability.BorderVNP.PackedHistoryRoutingControls
 
 /-! # Physical length-only controls of the retained packet emitter
 

@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.ProtocolRAMRepairHistogram
 
 namespace OAI
 /-! # Public input endpoints for finite packet and repair expressions -/

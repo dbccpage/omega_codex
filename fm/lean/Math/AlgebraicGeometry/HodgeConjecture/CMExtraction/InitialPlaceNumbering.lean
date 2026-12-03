@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
 
 /-! # Initial Place Numbering -/
 

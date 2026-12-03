@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentNamedOrdinaryVenue
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentNamedOrdinaryVenue
 
 namespace OAI
 /-! # Width of the two ordinary successor buses at the issued clipped pitch -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorLoads
-import computability.border_vnp.CellTeamOccurrenceClock
+import Computability.BorderVNP.CellSparseExteriorLoads
+import Computability.BorderVNP.CellTeamOccurrenceClock
 
 /-! # The native compression time and the bytes passed to the typed initializer -/
 

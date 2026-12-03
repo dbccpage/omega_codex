@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionCycles
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionCycles
 
 /-! # Resolution Cycle Maps -/
 

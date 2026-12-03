@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.MatrixInverse
+import Analysis.PDE.Schauder.Calculus.Schauder.MatrixInverse
 
 /-! A uniform inverse bound on a fixed small coefficient ball. -/
 

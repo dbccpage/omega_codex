@@ -1,7 +1,7 @@
-import three_flat.diagonal.PhysicalChargeArray
-import three_flat.diagonal.PhysicalShrinkCharges
-import three_flat.diagonal.CompressorIncidentAddresses
-import three_flat.diagonal.CompressorHalfValues
+import ThreeFlat.Diagonal.PhysicalChargeArray
+import ThreeFlat.Diagonal.PhysicalShrinkCharges
+import ThreeFlat.Diagonal.CompressorIncidentAddresses
+import ThreeFlat.Diagonal.CompressorHalfValues
 
 namespace OAI
 /-! # Site ordinals and copy counts through native shrink casts -/

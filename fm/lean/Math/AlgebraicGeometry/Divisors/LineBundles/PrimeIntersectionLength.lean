@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.LocalIntersectionLength
-import algebraic_geometry.divisors.line_bundles.LocalizedPrimeFactor
+import AlgebraicGeometry.Divisors.LineBundles.LocalIntersectionLength
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedPrimeFactor
 
 /-! # Prime Intersection Length -/
 

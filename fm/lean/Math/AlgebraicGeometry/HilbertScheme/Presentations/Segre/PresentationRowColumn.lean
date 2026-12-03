@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.segre.PresentationOpens
-import algebraic_geometry.hilbert_scheme.presentations.SectionPullbackComposition
+import AlgebraicGeometry.HilbertScheme.Presentations.Segre.PresentationOpens
+import AlgebraicGeometry.HilbertScheme.Presentations.SectionPullbackComposition
 
 /-! # Presentation Row Column -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.CupGeneration
-import algebraic_geometry.abelian_variety.PureAverage
+import AlgebraicGeometry.AbelianVariety.CupGeneration
+import AlgebraicGeometry.AbelianVariety.PureAverage
 import Mathlib.LinearAlgebra.Basis.Prod
 
 /-! # Hodge Basis -/

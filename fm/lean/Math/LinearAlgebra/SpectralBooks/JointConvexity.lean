@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.PlacedCoupledRelocation
+import LinearAlgebra.SpectralBooks.PlacedCoupledRelocation
 
 /-! # Joint convexity for a finite family of marked indices
 

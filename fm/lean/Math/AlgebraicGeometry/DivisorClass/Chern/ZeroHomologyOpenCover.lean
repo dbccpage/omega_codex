@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
 import Mathlib.AlgebraicTopology.SimplicialSet.TopAdj
 
 /-! # Zero Homology Open Cover -/

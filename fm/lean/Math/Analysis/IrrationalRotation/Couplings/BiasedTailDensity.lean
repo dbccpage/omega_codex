@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.BiasedTailDensity
+import Analysis.IrrationalRotation.Model.BiasedTailDensity
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Measure.WithDensity
 import Mathlib.Tactic

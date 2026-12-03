@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ProductNatural
+import GroupTheory.SimpleAmenable.Homology.ProductNatural
 
 namespace OAI
 

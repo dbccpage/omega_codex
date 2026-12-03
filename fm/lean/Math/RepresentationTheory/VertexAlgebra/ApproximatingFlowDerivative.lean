@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.BoundedFlows
+import RepresentationTheory.VertexAlgebra.BoundedFlows
 
 namespace OAI
 

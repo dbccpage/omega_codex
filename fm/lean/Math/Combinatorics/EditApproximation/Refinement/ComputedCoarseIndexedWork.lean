@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseReadBudget
-import combinatorics.edit_approximation.coarse.CoarseIndexedRootBound
-import combinatorics.edit_approximation.coarse.CoarseIndexedInitialCost
-import combinatorics.edit_approximation.refinement.ComputedCoarseInitialWork
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseReadBudget
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedRootBound
+import Combinatorics.EditApproximation.Coarse.CoarseIndexedInitialCost
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseInitialWork
 
 namespace OAI
 

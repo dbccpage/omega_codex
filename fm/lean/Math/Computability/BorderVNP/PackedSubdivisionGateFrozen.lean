@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionGateOwners
-import computability.border_vnp.PackedInheritedLayerFreeze
+import Computability.BorderVNP.PackedSubdivisionGateOwners
+import Computability.BorderVNP.PackedInheritedLayerFreeze
 
 /-! # Actual nine-field stable sections of the fixed subdivision row emitter -/
 

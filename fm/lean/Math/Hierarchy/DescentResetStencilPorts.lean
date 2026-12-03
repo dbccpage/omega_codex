@@ -1,6 +1,6 @@
-import hierarchy.DescentResetFlowColumns
-import hierarchy.DescentResetMeasuredFields
-import hierarchy.DescentResetPortLevels
+import Hierarchy.DescentResetFlowColumns
+import Hierarchy.DescentResetMeasuredFields
+import Hierarchy.DescentResetPortLevels
 
 namespace OAI
 /-! # The two signed directions use one measured old cable column -/

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryEarlierInputs
-import combinatorics.edit_approximation.refinement.ComputedCurrentQueryBudget
+import Combinatorics.EditApproximation.Queries.QueryEarlierInputs
+import Combinatorics.EditApproximation.Refinement.ComputedCurrentQueryBudget
 
 namespace OAI
 

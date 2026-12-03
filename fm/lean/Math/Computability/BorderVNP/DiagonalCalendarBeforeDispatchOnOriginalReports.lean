@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalAttainedReportOperands
-import computability.border_vnp.DiagonalCalendarCandidateOnOriginalReports
+import Computability.BorderVNP.DiagonalAttainedReportOperands
+import Computability.BorderVNP.DiagonalCalendarCandidateOnOriginalReports
 
 /-! # Allocated report rows on the original registered candidate before sparse emission -/
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.local.RealStandardBareKernel
-import representation_theory.weil.local.OscillatorRescaling
-import representation_theory.weil.local.RealLevi
+import RepresentationTheory.Weil.Local.RealStandardBareKernel
+import RepresentationTheory.Weil.Local.OscillatorRescaling
+import RepresentationTheory.Weil.Local.RealLevi
 
 /-! # Real Bare Kernel -/
 

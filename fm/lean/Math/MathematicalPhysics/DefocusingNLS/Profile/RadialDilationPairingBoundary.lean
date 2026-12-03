@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialComplexDilationIdentity
-import mathematical_physics.defocusing_nls.spectrum.SpectralDilationDecomposition
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalContinuousTest
+import MathematicalPhysics.DefocusingNLS.Profile.RadialComplexDilationIdentity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralDilationDecomposition
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalContinuousTest
 
 namespace OAI
 

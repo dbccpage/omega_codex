@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.NormalizedPacketProfiles
-import analysis.lipschitz_hilbert.estimates.ScaledWindowSpectrum
-import analysis.lipschitz_hilbert.packets.ConvolutionPacketSpectrum
+import Analysis.LipschitzHilbert.Packets.NormalizedPacketProfiles
+import Analysis.LipschitzHilbert.Estimates.ScaledWindowSpectrum
+import Analysis.LipschitzHilbert.Packets.ConvolutionPacketSpectrum
 
 namespace OAI
 

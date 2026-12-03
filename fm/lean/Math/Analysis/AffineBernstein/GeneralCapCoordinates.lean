@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.CapCovariance
-import analysis.affine_bernstein.SupportCoordinates
+import Analysis.AffineBernstein.CapCovariance
+import Analysis.AffineBernstein.SupportCoordinates
 
 namespace OAI
 

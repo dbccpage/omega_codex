@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularScaleFirstCentralReduction
-import number_theory.cubic_moment.angular.AngularScaleFirstEarlyNegligible
-import number_theory.cubic_moment.angular.AngularScaleFirstLateNegligible
-import number_theory.cubic_moment.decomposition.StoppingBoundaryShift
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstCentralReduction
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstEarlyNegligible
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstLateNegligible
+import NumberTheory.CubicMoment.Decomposition.StoppingBoundaryShift
 
 namespace OAI
 

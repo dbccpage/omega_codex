@@ -1,5 +1,5 @@
-import combinatorics.clique_free.Reach
-import combinatorics.clique_free.FiniteKernel
+import Combinatorics.CliqueFree.Reach
+import Combinatorics.CliqueFree.FiniteKernel
 
 namespace OAI
 

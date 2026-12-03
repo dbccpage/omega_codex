@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.UniformFormalCurrentLayerStep
-import combinatorics.progressions.polynomial.FormalPolynomialOperationBounds
+import Combinatorics.Progressions.Estimates.UniformFormalCurrentLayerStep
+import Combinatorics.Progressions.Polynomial.FormalPolynomialOperationBounds
 
 namespace OAI
 

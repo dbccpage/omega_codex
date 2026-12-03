@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.RealOperator
-import analysis.pde.elliptic.HessianNorm
-import analysis.pde.elliptic.RescaleMeasure
+import Analysis.PDE.Dirichlet.RealOperator
+import Analysis.PDE.Elliptic.HessianNorm
+import Analysis.PDE.Elliptic.RescaleMeasure
 
 open InnerProductSpace
 noncomputable section

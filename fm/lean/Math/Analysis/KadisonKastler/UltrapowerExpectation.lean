@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedUltrapower
-import analysis.kadison_kastler.ConcreteWeakTransfer
+import Analysis.KadisonKastler.PublishedUltrapower
+import Analysis.KadisonKastler.ConcreteWeakTransfer
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicAlgebraizationGraph
-import geometry.complex_torus.riemann_projectivity.IntrinsicPeriodComparison
-import algebraic_geometry.albanese.construction.SegreClosed
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicAlgebraizationGraph
+import Geometry.ComplexTorus.RiemannProjectivity.IntrinsicPeriodComparison
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-! # Algebraic Operations -/

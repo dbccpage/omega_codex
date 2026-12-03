@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.CutoffTestMoments
+import Analysis.RieszRectifiability.Kernel.CutoffTestMoments
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.ActualPoissonMass
-import geometry.rcd.sobolev.PoissonPairSpan
-import geometry.rcd.coordinates.PoissonSpanCoordinates
-import geometry.rcd.harmonic.RadialHarmonicApproximation
+import Geometry.RCD.Sobolev.ActualPoissonMass
+import Geometry.RCD.Sobolev.PoissonPairSpan
+import Geometry.RCD.Coordinates.PoissonSpanCoordinates
+import Geometry.RCD.Harmonic.RadialHarmonicApproximation
 
 namespace OAI
 

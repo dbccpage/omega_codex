@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.AuxiliarySqrtPairCharacterField
-import number_theory.siegel_zeros.structure.SqrtTwoField
+import NumberTheory.SiegelZeros.Characters.AuxiliarySqrtPairCharacterField
+import NumberTheory.SiegelZeros.Structure.SqrtTwoField
 
 namespace OAI
 

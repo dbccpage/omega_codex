@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.SparseCoefficientSupport
-import number_theory.ostmann.characters.SparseWeightMellinExpansion
-import number_theory.ostmann.construction.InjectiveCoefficientTransport
+import NumberTheory.Ostmann.Characters.SparseCoefficientSupport
+import NumberTheory.Ostmann.Characters.SparseWeightMellinExpansion
+import NumberTheory.Ostmann.Construction.InjectiveCoefficientTransport
 
 namespace OAI
 

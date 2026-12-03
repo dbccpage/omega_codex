@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingCompensationLines
-import number_theory.ostmann.arithmetic.MovingAuxiliaryPeriod
+import NumberTheory.Ostmann.Arithmetic.MovingCompensationLines
+import NumberTheory.Ostmann.Arithmetic.MovingAuxiliaryPeriod
 
 namespace OAI
 

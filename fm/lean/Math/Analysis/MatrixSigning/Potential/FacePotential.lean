@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.Line
-import analysis.matrix_signing.potential.CoarseBudget
-import analysis.matrix_signing.calculus.Translate
+import Analysis.MatrixSigning.Potential.Line
+import Analysis.MatrixSigning.Potential.CoarseBudget
+import Analysis.MatrixSigning.Calculus.Translate
 
 namespace OAI
 

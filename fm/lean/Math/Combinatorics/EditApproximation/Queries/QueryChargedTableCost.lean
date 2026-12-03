@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.queries.QueryChargedFamily
-import combinatorics.edit_approximation.queries.QueryChargedWarmupCost
+import Combinatorics.EditApproximation.Queries.QueryChargedFamily
+import Combinatorics.EditApproximation.Queries.QueryChargedWarmupCost
 
 namespace OAI
 

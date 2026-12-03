@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorCallbackMountSafety
-import computability.vpvnp.EvaluatorProgramInputBounds
+import Computability.VPVNP.EvaluatorCallbackMountSafety
+import Computability.VPVNP.EvaluatorProgramInputBounds
 
 /-! # Resource bounds for the native finite-algebra evaluator
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryTensorResolution
-import algebra.finitistic.ordinary.OrdinaryTerminal
+import Algebra.Finitistic.Ordinary.OrdinaryTensorResolution
+import Algebra.Finitistic.Ordinary.OrdinaryTerminal
 
 namespace OAI
 noncomputable section

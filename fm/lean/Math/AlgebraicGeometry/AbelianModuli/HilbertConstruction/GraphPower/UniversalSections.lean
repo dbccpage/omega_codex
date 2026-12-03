@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.FamilyBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.SectionFiberCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.FieldSectionIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.FamilyBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.SectionFiberCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.FieldSectionIsomorphism
 
 /-! # Universal Sections -/
 

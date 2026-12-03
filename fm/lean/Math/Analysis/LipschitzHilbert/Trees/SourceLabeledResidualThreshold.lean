@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceResidualPolynomial
-import analysis.lipschitz_hilbert.trees.SourceLabeledMainTail
+import Analysis.LipschitzHilbert.Trees.SourceResidualPolynomial
+import Analysis.LipschitzHilbert.Trees.SourceLabeledMainTail
 
 namespace OAI
 

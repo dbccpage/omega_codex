@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.FiniteRefinementImportAll
-import combinatorics.chromatic.walls.AffineCutTelescoping
+import Combinatorics.Chromatic.Walls.FiniteRefinementImportAll
+import Combinatorics.Chromatic.Walls.AffineCutTelescoping
 
 namespace OAI
 

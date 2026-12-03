@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.point.CycleSet
-import algebraic_geometry.divisors.line_bundles.point.CyclePartition
-import algebraic_geometry.divisors.line_bundles.closed.ChowPointClass
-import algebraic_geometry.divisors.line_bundles.open.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleSet
+import AlgebraicGeometry.Divisors.LineBundles.Point.CyclePartition
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.Open.ChowPointClass
 
 /-! # Clopen Point Chow -/
 

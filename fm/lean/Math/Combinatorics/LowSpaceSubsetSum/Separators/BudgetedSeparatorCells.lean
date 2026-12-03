@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.BudgetedSeparatorRefinement
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedSeparatorRefinement
 
 namespace OAI
 

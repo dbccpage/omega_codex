@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.ArithmeticPeriod
-import number_theory.joint_dickman.probability.ResidueQuotientMean
+import NumberTheory.JointDickman.Amplification.ArithmeticPeriod
+import NumberTheory.JointDickman.Probability.ResidueQuotientMean
 
 namespace OAI
 

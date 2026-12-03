@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveTransport
+import Analysis.LienardCycles.PositiveTransport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.pcp.Product
-import computability.max_cut.pcp.AnalyticCheeger
-import computability.max_cut.pcp.Overlap
+import Computability.MaxCut.PCP.Product
+import Computability.MaxCut.PCP.AnalyticCheeger
+import Computability.MaxCut.PCP.Overlap
 
 namespace OAI
 

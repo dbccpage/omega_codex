@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.banach.Maps
-import analysis.normed.function.holder.DerivativeBanach
+import Analysis.Normed.Function.Holder.Banach.Maps
+import Analysis.Normed.Function.Holder.DerivativeBanach
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

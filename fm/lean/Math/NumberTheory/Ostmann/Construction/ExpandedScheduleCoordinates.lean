@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ExpandedScheduleState
+import NumberTheory.Ostmann.Construction.ExpandedScheduleState
 
 namespace OAI
 

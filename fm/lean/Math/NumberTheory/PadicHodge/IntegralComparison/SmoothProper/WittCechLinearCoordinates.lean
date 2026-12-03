@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechLinearEquiv
-import number_theory.padic_hodge.integral_comparison.lifted.HomologyCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechLinearEquiv
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.HomologyCoordinates
 
 /-! # Witt Cech Linear Coordinates -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LeadingProfileIdentification
-import geometry.surface_immersion.geometry.JetVariations
+import Geometry.SurfaceImmersion.Primitive.LeadingProfileIdentification
+import Geometry.SurfaceImmersion.Geometry.JetVariations
 
 namespace OAI
 

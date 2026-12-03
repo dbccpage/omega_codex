@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.PlaneScaleEquiv
+import Geometry.CubicTorus.Estimates.PlaneScaleEquiv
 
 namespace OAI
 

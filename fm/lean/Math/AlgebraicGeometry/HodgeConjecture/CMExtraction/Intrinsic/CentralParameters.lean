@@ -1,9 +1,9 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CentralFinite
-import algebraic_geometry.hodge_conjecture.cm_extraction.CentralParameters
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.MinusculeParameters
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.Base
-import algebraic_geometry.hodge_conjecture.cm_extraction.DualRadialSatake
-import algebraic_geometry.abelian_scheme.tate_comparison.Commutativity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CentralFinite
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CentralParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.MinusculeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.Base
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.DualRadialSatake
+import AlgebraicGeometry.AbelianScheme.TateComparison.Commutativity
 
 /-! # Central Parameters -/
 

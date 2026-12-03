@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceMemoryControl
-import three_flat.diagonal.TraceMemoryCircuit
+import ThreeFlat.Diagonal.TraceMemoryControl
+import ThreeFlat.Diagonal.TraceMemoryCircuit
 
 namespace OAI
 /-! # A single two-track sort template controlled by public row coordinates -/

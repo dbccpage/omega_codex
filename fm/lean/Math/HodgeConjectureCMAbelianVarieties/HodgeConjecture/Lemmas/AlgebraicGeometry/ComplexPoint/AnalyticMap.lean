@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.complex_point.Manifold
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.ComplexPoint.Manifold
 import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 namespace OAI.AlgebraicGeometry.ComplexPoint.AnalyticMap

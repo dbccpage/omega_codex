@@ -1,7 +1,7 @@
-import analysis.pde.concentration.lattice.Jacobian
-import analysis.pde.concentration.packet.Gradient
-import analysis.pde.concentration.packet.Flux
-import analysis.pde.concentration.input.Normalized
+import Analysis.PDE.Concentration.Lattice.Jacobian
+import Analysis.PDE.Concentration.Packet.Gradient
+import Analysis.PDE.Concentration.Packet.Flux
+import Analysis.PDE.Concentration.Input.Normalized
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

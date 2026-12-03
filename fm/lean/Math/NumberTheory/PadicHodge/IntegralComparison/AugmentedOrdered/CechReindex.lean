@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechCoordinates
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechZero
-import algebraic_geometry.crystalline.cohomology.cech.BaseChange
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechZero
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.BaseChange
 
 /-! # Cech Reindex -/
 

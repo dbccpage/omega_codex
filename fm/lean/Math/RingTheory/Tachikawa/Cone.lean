@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.DownHom
+import RingTheory.Tachikawa.DownHom
 
 namespace OAI
 

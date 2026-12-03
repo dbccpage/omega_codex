@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadAcceptedProgram
-import algorithms.subexponential_sat.sqrt_log_space.FactorCommandFrames
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorCommandFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumFrames
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HeadAcceptedProgram
 open OAI BitProgram StructuredCalls CommandRegisterFrames

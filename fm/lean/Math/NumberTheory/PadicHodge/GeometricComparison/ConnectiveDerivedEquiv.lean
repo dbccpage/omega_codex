@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.ConnectiveDerivedIs
+import NumberTheory.PadicHodge.GeometricComparison.ConnectiveDerivedIs
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Connective Derived Equiv -/

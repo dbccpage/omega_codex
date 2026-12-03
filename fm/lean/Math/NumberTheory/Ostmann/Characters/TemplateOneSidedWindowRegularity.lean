@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedLeafProfilesBasic
-import number_theory.ostmann.characters.TemplateOneSidedWindowRegularityBasic
-import number_theory.ostmann.characters.TemplateOneSidedWindowRegularityValue
+import NumberTheory.Ostmann.Characters.TemplateOneSidedLeafProfilesBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedWindowRegularityBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedWindowRegularityValue
 
 namespace OAI
 

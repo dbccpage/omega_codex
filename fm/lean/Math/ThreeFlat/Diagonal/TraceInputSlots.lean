@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceAdjacent
-import three_flat.diagonal.TraceSortReplay
+import ThreeFlat.Diagonal.TraceAdjacent
+import ThreeFlat.Diagonal.TraceSortReplay
 
 namespace OAI
 /-! # Local sources of the paired initialization and CPU-probe slots -/

@@ -1,4 +1,4 @@
-import probability.diluted_spin.TreeAnchor
+import Probability.DilutedSpin.TreeAnchor
 
 namespace OAI
 

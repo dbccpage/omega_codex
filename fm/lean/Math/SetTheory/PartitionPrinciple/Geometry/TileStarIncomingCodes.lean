@@ -1,7 +1,7 @@
 import Mathlib.Data.List.Chain
-import set_theory.partition_principle.definability.FiniteWordMapCodes
-import set_theory.partition_principle.geometry.GroundIndexedClassInclusions
-import set_theory.partition_principle.transfinite.GroundNaturalRecursion
+import SetTheory.PartitionPrinciple.Definability.FiniteWordMapCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundIndexedClassInclusions
+import SetTheory.PartitionPrinciple.Transfinite.GroundNaturalRecursion
 
 namespace OAI
 

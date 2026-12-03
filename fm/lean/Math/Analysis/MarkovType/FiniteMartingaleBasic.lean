@@ -1,5 +1,5 @@
-import analysis.markov_type.FiniteProbability
-import analysis.markov_type.FiniteStoppingTime
+import Analysis.MarkovType.FiniteProbability
+import Analysis.MarkovType.FiniteStoppingTime
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Analysis.Normed.Module.Basic

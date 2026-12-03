@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorPrincipalWard
-import probability.invariant_ising.fields.PriorArrayLaw
-import probability.invariant_ising.arrays.TensorArrayWard
+import Probability.InvariantIsing.Fields.PriorPrincipalWard
+import Probability.InvariantIsing.Fields.PriorArrayLaw
+import Probability.InvariantIsing.Arrays.TensorArrayWard
 
 namespace OAI
 

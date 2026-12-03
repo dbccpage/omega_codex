@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.spreading_out.GeometricProper
-import arithmetic_geometry.models.spreading_out.CommonGeometric
-import arithmetic_geometry.models.spreading_out.OpenPartitionIso
+import ArithmeticGeometry.Models.SpreadingOut.GeometricProper
+import ArithmeticGeometry.Models.SpreadingOut.CommonGeometric
+import ArithmeticGeometry.Models.SpreadingOut.OpenPartitionIso
 
 /-! # Split Proper -/
 

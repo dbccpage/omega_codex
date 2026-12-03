@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BinScale
-import number_theory.ostmann.construction.NominalTotalsBounds
+import NumberTheory.Ostmann.Construction.BinScale
+import NumberTheory.Ostmann.Construction.NominalTotalsBounds
 
 namespace OAI
 

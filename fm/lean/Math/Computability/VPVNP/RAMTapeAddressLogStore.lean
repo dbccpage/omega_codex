@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeAddressLogControl
+import Computability.VPVNP.RAMTapeAddressLogControl
 
 /-!
 # Prepending a private RAM write

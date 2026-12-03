@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCheapCode
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Packed output positions from one carry per measured chunk -/

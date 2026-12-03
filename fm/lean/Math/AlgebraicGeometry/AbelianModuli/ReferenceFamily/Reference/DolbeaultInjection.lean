@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.TranslationDolbeaultLinear
-import algebraic_geometry.abelian_moduli.reference_family.reference.DualHolomorphicInjection
-import algebraic_geometry.abelian_moduli.reference_family.DiscreteComplexKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.TranslationDolbeaultLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DualHolomorphicInjection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DiscreteComplexKernel
 
 /-! # Dolbeault Injection -/
 

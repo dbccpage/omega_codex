@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.ChangedGroupGraph
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.EmbeddingField
-import algebraic_geometry.abelian_moduli.hilbert_construction.InversionGraph
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.ChangedGroupGraph
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.EmbeddingField
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InversionGraph
 
 /-! # Embedded Group Graph Bounds -/
 

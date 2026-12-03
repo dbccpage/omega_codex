@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalChildIntegral
-import analysis.conductivity.branching.PhysicalAttachedAssembly
+import Analysis.Conductivity.Branching.PhysicalChildIntegral
+import Analysis.Conductivity.Branching.PhysicalAttachedAssembly
 
 namespace OAI
 

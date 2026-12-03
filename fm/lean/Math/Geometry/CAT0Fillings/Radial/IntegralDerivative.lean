@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.radial.IntrinsicSlope
-import geometry.cat0_fillings.radial.MetricSlope
+import Geometry.CAT0Fillings.Radial.IntrinsicSlope
+import Geometry.CAT0Fillings.Radial.MetricSlope
 
 namespace OAI
 

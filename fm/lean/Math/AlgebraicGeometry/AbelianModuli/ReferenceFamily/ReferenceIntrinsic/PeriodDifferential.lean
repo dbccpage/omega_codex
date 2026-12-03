@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ModelDerivative
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ModelDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 
 /-! # Period Differential -/
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEnrichedNode
-import computability.border_vnp.PackedSelectedNodeCost
+import Computability.BorderVNP.ShortenEnrichedNode
+import Computability.BorderVNP.PackedSelectedNodeCost
 
 /-! # Compiling a scheduled node on the actual named child arrays
 

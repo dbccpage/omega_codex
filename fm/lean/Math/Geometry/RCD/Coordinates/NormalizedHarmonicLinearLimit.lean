@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.ScaledHarmonicValueConvergence
-import geometry.rcd.sobolev.HarmonicLinearEnergyL1
-import geometry.rcd.harmonic.MeanGramControl
+import Geometry.RCD.Harmonic.ScaledHarmonicValueConvergence
+import Geometry.RCD.Sobolev.HarmonicLinearEnergyL1
+import Geometry.RCD.Harmonic.MeanGramControl
 
 namespace OAI
 

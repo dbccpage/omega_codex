@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalOriginalRowExecution
-import computability.border_vnp.PackedHistoryNormalizedMachine
-import computability.border_vnp.PackedInheritedFlatOrder
-import computability.border_vnp.PackedHistoryPrivateSave
-import computability.border_vnp.PackedHistorySiteModelRows
+import Computability.BorderVNP.DiagonalOriginalRowExecution
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.PackedInheritedFlatOrder
+import Computability.BorderVNP.PackedHistoryPrivateSave
+import Computability.BorderVNP.PackedHistorySiteModelRows
 
 /-! # Physical cable and port directories for field models across an epoch
 

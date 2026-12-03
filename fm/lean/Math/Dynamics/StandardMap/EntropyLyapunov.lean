@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.lyapunov.ActualLyapunov
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Lyapunov.ActualLyapunov
 
 namespace OAI
 

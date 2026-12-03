@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.UniformIndex
-import optimization.linear_programming.compression.ServiceAddressPlan
+import Optimization.LinearProgramming.Compression.UniformIndex
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! ## Dimension-dependent capacity in the address bank of the minor service

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.FrameSubopens
-import number_theory.pi_exponent.geometry.ProjectiveChartSections
-import number_theory.pi_exponent.polynomials.FrameCoefficients
+import NumberTheory.PiExponent.Approximation.FrameSubopens
+import NumberTheory.PiExponent.Geometry.ProjectiveChartSections
+import NumberTheory.PiExponent.Polynomials.FrameCoefficients
 
 namespace OAI
 

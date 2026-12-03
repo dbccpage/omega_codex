@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ExtOneExtensions
+import ArithmeticGeometry.OrdinaryLocus.Openness.ExtOneExtensions
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-! # Adjunction Ext One -/

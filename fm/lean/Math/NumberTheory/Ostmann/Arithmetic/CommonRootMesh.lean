@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.RootCellPrimeComparison
-import number_theory.ostmann.arithmetic.RootCellIntegerComparison
+import NumberTheory.Ostmann.Arithmetic.RootCellPrimeComparison
+import NumberTheory.Ostmann.Arithmetic.RootCellIntegerComparison
 
 namespace OAI
 

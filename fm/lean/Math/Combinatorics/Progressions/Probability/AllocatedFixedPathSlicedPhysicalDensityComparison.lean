@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedFixedPathRationalComparison
-import combinatorics.progressions.estimates.AllocatedActiveContainedTupleMap
-import combinatorics.progressions.probability.AllocatedFixedPathSlicedRationalDensityComparison
+import Combinatorics.Progressions.Dynamics.AllocatedFixedPathRationalComparison
+import Combinatorics.Progressions.Estimates.AllocatedActiveContainedTupleMap
+import Combinatorics.Progressions.Probability.AllocatedFixedPathSlicedRationalDensityComparison
 
 namespace OAI
 

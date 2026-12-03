@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.LocalExpDerivative
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
+import NumberTheory.Quaternion.Arithmetic.LocalExpDerivative
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
 import Mathlib.Analysis.Analytic.Order
-import number_theory.arithmetic_groups.lattices.CoordinateIdeal
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateIdeal
 
 /-! # Local Exp Integration -/
 

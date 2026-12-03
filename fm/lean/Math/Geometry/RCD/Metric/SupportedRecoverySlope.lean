@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.RecoveryEnergyFromSlope
-import analysis.rcd_heat.RelaxedChain
+import Geometry.RCD.Sobolev.RecoveryEnergyFromSlope
+import Analysis.RCDHeat.RelaxedChain
 
 namespace OAI
 

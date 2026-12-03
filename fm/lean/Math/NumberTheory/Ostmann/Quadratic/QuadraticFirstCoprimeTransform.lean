@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticFirstSignedTransform
-import number_theory.ostmann.quadratic.QuadraticFrequencyTwist
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstSignedTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticFrequencyTwist
 
 namespace OAI
 

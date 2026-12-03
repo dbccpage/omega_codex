@@ -1,4 +1,4 @@
-import computability.integer_multiplication.atoll.Squall
+import Computability.IntegerMultiplication.Atoll.Squall
 
 namespace OAI
 namespace Computability

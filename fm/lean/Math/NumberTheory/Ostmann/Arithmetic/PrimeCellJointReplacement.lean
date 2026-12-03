@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellJointReplacementAlgebra
-import number_theory.ostmann.arithmetic.PrimeCellJointReplacementPrior
+import NumberTheory.Ostmann.Arithmetic.PrimeCellJointReplacementAlgebra
+import NumberTheory.Ostmann.Arithmetic.PrimeCellJointReplacementPrior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.sharpness.MomentLower
-import analysis.fourier.local_smoothing.sharpness.LogIntegral
+import Analysis.Fourier.LocalSmoothing.Sharpness.MomentLower
+import Analysis.Fourier.LocalSmoothing.Sharpness.LogIntegral
 
 open OAI.Analysis.Fourier.Wave
 

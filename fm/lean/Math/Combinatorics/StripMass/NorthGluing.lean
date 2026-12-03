@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.NorthMerging
+import Combinatorics.StripMass.NorthMerging
 
 namespace OAI
 

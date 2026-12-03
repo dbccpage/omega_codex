@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.TypeICentralPieces
-import analysis.bounded_hochschild.OrthogonalProjectionSums
+import Analysis.BoundedHochschild.TypeICentralPieces
+import Analysis.BoundedHochschild.OrthogonalProjectionSums
 
 namespace OAI
 

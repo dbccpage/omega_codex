@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.RelaxationBounds
+import MathematicalPhysics.CriticalSK.RelaxationBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PositiveWordStatistic
+import NumberTheory.Ostmann.Construction.PositiveWordStatistic
 
 namespace OAI
 

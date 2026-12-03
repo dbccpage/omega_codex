@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ProjectorLevels
-import algebraic_geometry.isogenies.neighbor_counting.MixedKernelExhaustion
+import AlgebraicGeometry.Isogenies.NeighborCounting.ProjectorLevels
+import AlgebraicGeometry.Isogenies.NeighborCounting.MixedKernelExhaustion
 
 /-! # Block Kernel Exhaustion -/
 

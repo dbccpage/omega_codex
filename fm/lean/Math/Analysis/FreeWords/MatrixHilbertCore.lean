@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.MatrixHilbertDefinitions
+import Analysis.FreeWords.MatrixHilbertDefinitions
 
 namespace OAI
 

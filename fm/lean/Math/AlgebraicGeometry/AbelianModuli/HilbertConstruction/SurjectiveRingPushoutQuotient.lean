@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RingPushoutTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RingPushoutTensorComparison
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Surjective Ring Pushout Quotient -/

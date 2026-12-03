@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeLabelISASelect
+import Computability.BorderVNP.CubeLabelISASelect
 import Mathlib.Algebra.BigOperators.Intervals
 
 /-! # Traversal and memory readback of the native cube-label program

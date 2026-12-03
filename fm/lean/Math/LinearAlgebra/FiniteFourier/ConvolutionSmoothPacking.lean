@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.WorkingLengths
-import linear_algebra.finite_fourier.ConvolutionPrimes
-import linear_algebra.finite_fourier.ConvolutionShiftedPrimes
+import LinearAlgebra.FiniteFourier.WorkingLengths
+import LinearAlgebra.FiniteFourier.ConvolutionPrimes
+import LinearAlgebra.FiniteFourier.ConvolutionShiftedPrimes
 
 /-! # Packing smooth prime axes with a common root order
 

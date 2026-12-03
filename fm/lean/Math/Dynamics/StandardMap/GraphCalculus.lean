@@ -1,4 +1,4 @@
-import dynamics.standard_map.VariedDirichlet
+import Dynamics.StandardMap.VariedDirichlet
 
 namespace OAI
 

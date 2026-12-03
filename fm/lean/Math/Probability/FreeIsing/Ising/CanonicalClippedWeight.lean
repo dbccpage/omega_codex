@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.ClippedArtanhWeight
-import probability.free_ising.ising.CanonicalArtanh
-import probability.free_ising.ising.ContinuousRootResponse
-import probability.free_ising.stochastic.StoppedIntegralLocality
+import Probability.FreeIsing.Estimates.ClippedArtanhWeight
+import Probability.FreeIsing.Ising.CanonicalArtanh
+import Probability.FreeIsing.Ising.ContinuousRootResponse
+import Probability.FreeIsing.Stochastic.StoppedIntegralLocality
 
 namespace OAI
 

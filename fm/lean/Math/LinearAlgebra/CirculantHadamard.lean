@@ -1,1 +1,1 @@
-import linear_algebra.circulant_hadamard.Main
+import LinearAlgebra.CirculantHadamard.Main

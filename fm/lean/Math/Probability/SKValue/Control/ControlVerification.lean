@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_value.processes.EulerMemLp
-import probability.sk_value.equations.CubicEnvelopeMean
-import probability.sk_value.gaussian.ShiftedBrownianCoordinates
-import probability.sk_value.control.Verification
-import probability.sk_value.control.Controls
+import Probability.SKValue.Processes.EulerMemLp
+import Probability.SKValue.Equations.CubicEnvelopeMean
+import Probability.SKValue.Gaussian.ShiftedBrownianCoordinates
+import Probability.SKValue.Control.Verification
+import Probability.SKValue.Control.Controls
 
 namespace OAI
 

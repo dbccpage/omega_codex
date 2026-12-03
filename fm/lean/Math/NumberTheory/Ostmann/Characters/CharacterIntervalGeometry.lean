@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.CharacterTargetCenters
+import NumberTheory.Ostmann.Characters.CharacterTargetCenters
 
 namespace OAI
 

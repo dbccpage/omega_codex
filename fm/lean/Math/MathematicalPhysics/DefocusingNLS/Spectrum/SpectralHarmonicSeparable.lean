@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicObservation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicObservation
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 
 namespace OAI

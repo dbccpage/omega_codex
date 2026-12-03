@@ -1,5 +1,5 @@
-import representation_theory.hecke.SphericalActionModelInverse
-import representation_theory.satake.RationalStructure
+import RepresentationTheory.Hecke.SphericalActionModelInverse
+import RepresentationTheory.Satake.RationalStructure
 
 /-! # Galois Valuation Intrinsic -/
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.SourceTuplePlacement
-import computability.perfect_completeness.machines.SourceTupleResetMachine
-import computability.unique_games.machines.MachineRegularLift
+import Computability.PerfectCompleteness.Foundations.SourceTuplePlacement
+import Computability.PerfectCompleteness.Machines.SourceTupleResetMachine
+import Computability.UniqueGames.Machines.MachineRegularLift
 
 namespace OAI
 

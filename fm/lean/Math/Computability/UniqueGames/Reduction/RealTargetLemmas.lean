@@ -5,10 +5,10 @@ import Mathlib.LinearAlgebra.Pi
 import Mathlib.LinearAlgebra.Prod
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.Model
-import computability.unique_games.reduction.BinaryLinear
-import computability.unique_games.reduction.GapSemanticsLemmas
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.Model
+import Computability.UniqueGames.Reduction.BinaryLinear
+import Computability.UniqueGames.Reduction.GapSemanticsLemmas
 
 namespace OAI
 

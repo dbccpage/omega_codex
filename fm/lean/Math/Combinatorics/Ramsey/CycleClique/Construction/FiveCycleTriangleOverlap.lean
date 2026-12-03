@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiveCycleFourClique
+import Combinatorics.Ramsey.CycleClique.Construction.FiveCycleFourClique
 
 namespace OAI
 

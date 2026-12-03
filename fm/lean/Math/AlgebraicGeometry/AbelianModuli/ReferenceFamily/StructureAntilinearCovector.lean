@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.CechAnalytificationLinear
-import algebraic_geometry.abelian_moduli.reference_family.DolbeaultClassScalars
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HomogeneousCovector
-import algebraic_geometry.abelian_moduli.reference_family.AntilinearDualCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CechAnalytificationLinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DolbeaultClassScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HomogeneousCovector
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AntilinearDualCoordinates
 
 /-! # Structure Antilinear Covector -/
 

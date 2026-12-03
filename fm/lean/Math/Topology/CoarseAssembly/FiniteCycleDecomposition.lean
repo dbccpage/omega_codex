@@ -1,5 +1,5 @@
-import topology.coarse_assembly.HilbertHeadTail
-import topology.coarse_assembly.FiniteCycleSum
+import Topology.CoarseAssembly.HilbertHeadTail
+import Topology.CoarseAssembly.FiniteCycleSum
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsEmbedding
-import topology.coarse_assembly.Assembly
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsEmbedding
+import Topology.CoarseAssembly.Assembly
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.ampleness.BlowupProperIntegral
-import number_theory.pi_exponent.ampleness.WeightedProjectiveAmple
-import number_theory.pi_exponent.approximation.WeightedGeometryScale
-import number_theory.pi_exponent.geometry.AdmissibleCurveInequality
-import number_theory.pi_exponent.geometry.CurveMonomialMap
-import number_theory.pi_exponent.jets.CompactLogJetIdeal
+import NumberTheory.PiExponent.Ampleness.BlowupProperIntegral
+import NumberTheory.PiExponent.Ampleness.WeightedProjectiveAmple
+import NumberTheory.PiExponent.Approximation.WeightedGeometryScale
+import NumberTheory.PiExponent.Geometry.AdmissibleCurveInequality
+import NumberTheory.PiExponent.Geometry.CurveMonomialMap
+import NumberTheory.PiExponent.Jets.CompactLogJetIdeal
 
 namespace OAI
 

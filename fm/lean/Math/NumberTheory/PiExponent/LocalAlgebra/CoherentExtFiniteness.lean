@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.EulerExact
-import number_theory.pi_exponent.cohomology.SerreVanishing
+import NumberTheory.PiExponent.Cohomology.EulerExact
+import NumberTheory.PiExponent.Cohomology.SerreVanishing
 
 namespace OAI
 

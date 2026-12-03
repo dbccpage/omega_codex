@@ -1,6 +1,6 @@
-import computability.vpvnp.BitSlotIndex
-import computability.vpvnp.SlotTranslation
-import computability.vpvnp.SurvivingSlots
+import Computability.VPVNP.BitSlotIndex
+import Computability.VPVNP.SlotTranslation
+import Computability.VPVNP.SurvivingSlots
 
 /-!
 # Integer keys for the unweighted shrinking slots

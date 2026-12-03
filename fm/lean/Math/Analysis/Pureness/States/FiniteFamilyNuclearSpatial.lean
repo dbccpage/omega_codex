@@ -1,5 +1,5 @@
-import analysis.pureness.states.FiniteFamilyFreeGroup
-import analysis.pureness.tensor.OriginalFreeGroupSpatialTensor
+import Analysis.Pureness.States.FiniteFamilyFreeGroup
+import Analysis.Pureness.Tensor.OriginalFreeGroupSpatialTensor
 
 namespace OAI
 noncomputable section

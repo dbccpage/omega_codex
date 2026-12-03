@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FieldMultiplicationFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.FieldMultiplicationFlat
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Multiplication Rank -/

@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.ManyUnlitWeightedWords
-import number_theory.two_point.bounds.NumericalTupleLabels
-import number_theory.two_point.walks.ProhibitedTraceTerms
+import NumberTheory.TwoPoint.Walks.ManyUnlitWeightedWords
+import NumberTheory.TwoPoint.Bounds.NumericalTupleLabels
+import NumberTheory.TwoPoint.Walks.ProhibitedTraceTerms
 
 namespace OAI
 

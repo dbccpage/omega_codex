@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.FiniteDescent
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Action
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Markings
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
+import AlgebraicGeometry.Isogenies.NeighborCounting.FiniteDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Action
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Markings
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
 
 /-! # Modeled Abelian -/
 

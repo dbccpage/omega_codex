@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.ExprCoding
+import MathematicalPhysics.RapidForcing.ExprCoding
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.SupportedForms
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.Frames
-import algebraic_geometry.divisor_class.chern.holomorphic_line.MetricWeight
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SupportedForms
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.Frames
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.MetricWeight
 
 /-! # Form Partition -/
 

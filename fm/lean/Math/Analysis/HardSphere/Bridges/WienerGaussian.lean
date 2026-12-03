@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PartialIndex
-import analysis.hard_sphere.operators.Regularize
+import Analysis.HardSphere.Bridges.PartialIndex
+import Analysis.HardSphere.Operators.Regularize
 
 namespace OAI
 

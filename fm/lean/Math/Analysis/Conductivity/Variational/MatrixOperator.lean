@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.NormalStretch
+import Analysis.Conductivity.Variational.NormalStretch
 
 namespace OAI
 

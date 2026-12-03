@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.PathEncounter
+import Analysis.HardSphere.Geometry.PathEncounter
 
 namespace OAI
 

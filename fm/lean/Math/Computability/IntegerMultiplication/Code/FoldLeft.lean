@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Fold
+import Computability.IntegerMultiplication.Code.Fold
 import Mathlib.Data.List.Infix
 
 namespace OAI

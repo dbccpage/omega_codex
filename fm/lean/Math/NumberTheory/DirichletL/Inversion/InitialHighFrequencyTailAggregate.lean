@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailSource
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailSource
 
 namespace OAI
 

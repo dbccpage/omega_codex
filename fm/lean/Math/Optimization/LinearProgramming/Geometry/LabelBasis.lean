@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.Oracle
-import optimization.linear_programming.geometry.Projection
-import optimization.linear_programming.geometry.Triangular
+import Optimization.LinearProgramming.Geometry.Oracle
+import Optimization.LinearProgramming.Geometry.Projection
+import Optimization.LinearProgramming.Geometry.Triangular
 
 /-! Correctness of the actual rational test, from rounded primal and dual bases. -/
 namespace OAI

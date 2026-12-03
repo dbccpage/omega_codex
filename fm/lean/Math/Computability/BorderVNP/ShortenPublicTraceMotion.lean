@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverDeckInverseFrame
-import computability.border_vnp.CoverDeckPackSequence
-import computability.border_vnp.ShortenPublicPreBatchSample
+import Computability.BorderVNP.CoverDeckInverseFrame
+import Computability.BorderVNP.CoverDeckPackSequence
+import Computability.BorderVNP.ShortenPublicPreBatchSample
 
 /-!
 # Recovering the shared forward motions from the concentration circuit

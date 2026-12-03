@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.reflection.NormalMeasureCoordinateReflection
+import Geometry.CubicTorus.Reflection.NormalMeasureCoordinateReflection
 
 namespace OAI
 

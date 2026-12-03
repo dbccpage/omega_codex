@@ -1,4 +1,4 @@
-import geometry.projection_bodies.ScalarBounds
+import Geometry.ProjectionBodies.ScalarBounds
 
 namespace OAI
 

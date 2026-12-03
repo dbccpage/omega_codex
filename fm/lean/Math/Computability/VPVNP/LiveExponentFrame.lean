@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveExponentPaths
-import computability.vpvnp.LiveStagePaths
+import Computability.VPVNP.LiveExponentPaths
+import Computability.VPVNP.LiveStagePaths
 
 /-!
 # Frame and address guarantees for the linked exponent stage

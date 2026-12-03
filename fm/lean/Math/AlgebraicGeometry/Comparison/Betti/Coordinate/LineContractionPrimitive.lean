@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.pure.CoordinateLineCauchy
-import algebraic_geometry.comparison.betti.ContractionCauchyPrimitive
+import AlgebraicGeometry.Comparison.Betti.Pure.CoordinateLineCauchy
+import AlgebraicGeometry.Comparison.Betti.ContractionCauchyPrimitive
 
 /-! # Line Contraction Primitive -/
 

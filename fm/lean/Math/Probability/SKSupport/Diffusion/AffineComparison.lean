@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.parabolic.FullLineComparison
+import Probability.SKSupport.Parabolic.FullLineComparison
 
 namespace OAI
 

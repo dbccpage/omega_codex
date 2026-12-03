@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveKernelMatrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.KernelDimensionOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveKernelMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.KernelDimensionOpen
 
 /-! # Projective Kernel Open -/
 

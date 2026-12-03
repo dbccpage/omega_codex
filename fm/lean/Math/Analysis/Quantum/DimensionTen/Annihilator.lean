@@ -1,5 +1,5 @@
-import analysis.quantum.dimension_ten.IntegerPolynomials
-import analysis.quantum.dimension_ten.PolynomialData
+import Analysis.Quantum.DimensionTen.IntegerPolynomials
+import Analysis.Quantum.DimensionTen.PolynomialData
 
 namespace OAI
 

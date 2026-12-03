@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeMeasureWeak
+import NumberTheory.JointDickman.Arithmetic.PrimeMeasureWeak
 import Mathlib.MeasureTheory.Measure.FiniteMeasurePi
 
 namespace OAI

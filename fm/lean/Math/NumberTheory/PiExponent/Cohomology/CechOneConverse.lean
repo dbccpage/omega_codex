@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CechZero
-import number_theory.pi_exponent.cohomology.FreeCechSections
+import NumberTheory.PiExponent.Cohomology.CechZero
+import NumberTheory.PiExponent.Cohomology.FreeCechSections
 
 namespace OAI
 

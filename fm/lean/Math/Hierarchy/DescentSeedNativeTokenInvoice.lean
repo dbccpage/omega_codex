@@ -1,8 +1,8 @@
-import hierarchy.DescentSeedTokenWidths
-import hierarchy.DescentSeedTokenCharge
-import hierarchy.DescentSeedTokenLaneFit
-import hierarchy.DescentSeedStageCharge
-import hierarchy.DescentSeedInitialBlockKeys
+import Hierarchy.DescentSeedTokenWidths
+import Hierarchy.DescentSeedTokenCharge
+import Hierarchy.DescentSeedTokenLaneFit
+import Hierarchy.DescentSeedStageCharge
+import Hierarchy.DescentSeedInitialBlockKeys
 
 namespace OAI
 /-! # Bit-invoice for the real first ballot-dependent primitive archive -/

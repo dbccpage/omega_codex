@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.Model
+import RepresentationTheory.FoulkesHowe.Model
 
 namespace OAI
 

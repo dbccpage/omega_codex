@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.positive.SmoothDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Positive.SmoothDolbeault
 
 /-! # Section Correction -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.section.StalkMap
-import algebraic_geometry.cycle_class.thom.finite.SectionStepIsolation
-import algebraic_geometry.cycle_class.thom.local.EulerIdeal
-import algebraic_geometry.cycle_class.thom.local.EulerFilter
+import AlgebraicGeometry.CycleClass.Thom.Section.StalkMap
+import AlgebraicGeometry.CycleClass.Thom.Finite.SectionStepIsolation
+import AlgebraicGeometry.CycleClass.Thom.Local.EulerIdeal
+import AlgebraicGeometry.CycleClass.Thom.Local.EulerFilter
 
 /-! # Vector Step Euler -/
 

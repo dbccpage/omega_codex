@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.execution.OutputRebase
-import combinatorics.sharp_ramsey.entropy.SelectedEntropy
+import Combinatorics.SharpRamsey.Execution.OutputRebase
+import Combinatorics.SharpRamsey.Entropy.SelectedEntropy
 
 namespace OAI
 

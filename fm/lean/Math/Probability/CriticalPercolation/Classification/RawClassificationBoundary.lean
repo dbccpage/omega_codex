@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.classification.ClassificationProducerBoundary
-import probability.critical_percolation.graph_geometry.SubgroupOrbitKernel
-import probability.critical_percolation.growth.CosetBallIndex
+import Probability.CriticalPercolation.Classification.ClassificationProducerBoundary
+import Probability.CriticalPercolation.GraphGeometry.SubgroupOrbitKernel
+import Probability.CriticalPercolation.Growth.CosetBallIndex
 
 namespace OAI
 

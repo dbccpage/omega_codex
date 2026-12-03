@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Polynomial.Derivative
-import algebraic_geometry.plane_curves.LineConfigurations
-import algebraic_geometry.plane_curves.LineRestriction
+import AlgebraicGeometry.PlaneCurves.LineConfigurations
+import AlgebraicGeometry.PlaneCurves.LineRestriction
 
 namespace OAI
 

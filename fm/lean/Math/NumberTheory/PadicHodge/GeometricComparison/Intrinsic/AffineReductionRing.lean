@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.AlgebraPushout
-import number_theory.padic_hodge.geometric_comparison.OpenSectionBase
+import NumberTheory.PadicHodge.GeometricComparison.AlgebraPushout
+import NumberTheory.PadicHodge.GeometricComparison.OpenSectionBase
 
 /-! # Affine Reduction Ring -/
 

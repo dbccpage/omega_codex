@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMCatalystArchiveDirectory
-import hierarchy.ProtocolRAMCalendarBootStart
-import hierarchy.ProtocolRAMCalendarVerdict
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMCatalystArchiveDirectory
+import Hierarchy.ProtocolRAMCalendarBootStart
+import Hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Retention of the original permutation and the historical reserve directory -/

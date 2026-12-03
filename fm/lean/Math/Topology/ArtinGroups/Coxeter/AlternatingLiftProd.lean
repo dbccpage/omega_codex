@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.coxeter.AltList
-import topology.artin_groups.harmonic.FusionPacketPerm
+import Topology.ArtinGroups.Coxeter.AltList
+import Topology.ArtinGroups.Harmonic.FusionPacketPerm
 
 namespace OAI
 

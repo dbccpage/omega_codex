@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFreeGroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFreeGroup
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

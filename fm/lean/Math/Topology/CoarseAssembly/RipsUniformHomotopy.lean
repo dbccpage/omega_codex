@@ -1,5 +1,5 @@
-import topology.coarse_assembly.LocalizationUniformEstimate
-import topology.coarse_assembly.SeparatedFamilyHomotopy
+import Topology.CoarseAssembly.LocalizationUniformEstimate
+import Topology.CoarseAssembly.SeparatedFamilyHomotopy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.PoissonAutomorphyNormalizationData
-import representation_theory.theta.adelic.GaussianSchwartz
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Theta.Adelic.GaussianSchwartz
 
 /-! # Vacuum -/
 

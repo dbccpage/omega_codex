@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.retracted.BlowupFiber
-import algebraic_geometry.resolution.blowups.PolynomialTransformIdeals
+import AlgebraicGeometry.Resolution.Blowups.Retracted.BlowupFiber
+import AlgebraicGeometry.Resolution.Blowups.PolynomialTransformIdeals
 
 /-! # Coefficient Transport -/
 

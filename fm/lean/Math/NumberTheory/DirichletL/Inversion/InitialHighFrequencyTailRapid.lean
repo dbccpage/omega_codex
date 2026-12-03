@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTail
-import number_theory.dirichlet_l.inversion.InitialHighFrequencyTailPower
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTail
+import NumberTheory.DirichletL.Inversion.InitialHighFrequencyTailPower
 
 namespace OAI
 

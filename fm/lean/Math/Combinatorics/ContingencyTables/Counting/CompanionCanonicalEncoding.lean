@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.CanonicalInitialEncoding
-import combinatorics.contingency_tables.counting.CompanionInitialDraw
-import combinatorics.contingency_tables.counting.CompanionOrderedProposal
+import Combinatorics.ContingencyTables.Machines.CanonicalInitialEncoding
+import Combinatorics.ContingencyTables.Counting.CompanionInitialDraw
+import Combinatorics.ContingencyTables.Counting.CompanionOrderedProposal
 
 namespace OAI
 

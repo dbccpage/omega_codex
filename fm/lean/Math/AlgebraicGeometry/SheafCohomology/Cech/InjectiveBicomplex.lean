@@ -6,7 +6,7 @@ This file has been modified.
 -/
 import Mathlib.Algebra.Homology.HomologicalBicomplex
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
-import algebraic_geometry.sheaf_cohomology.cech.FlasqueOne
+import AlgebraicGeometry.SheafCohomology.Cech.FlasqueOne
 
 /-! # Injective Bicomplex -/
 

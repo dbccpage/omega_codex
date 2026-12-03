@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.Image
-import algebraic_geometry.cycle_class.thom.finite.SupportGoodOpen
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.Image
+import AlgebraicGeometry.CycleClass.Thom.Finite.SupportGoodOpen
 
 /-! # Open -/
 

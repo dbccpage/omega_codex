@@ -1,4 +1,4 @@
-import hierarchy.FactorSchedule
+import Hierarchy.FactorSchedule
 
 namespace OAI
 /-! # Recovering the tick assigned to each labelled factor occurrence -/

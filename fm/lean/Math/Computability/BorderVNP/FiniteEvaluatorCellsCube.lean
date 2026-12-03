@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCellsPost
-import computability.border_vnp.FiniteEvaluatorCubePacket
-import computability.border_vnp.GeometryAdviceCharge
+import Computability.BorderVNP.FiniteEvaluatorCellsPost
+import Computability.BorderVNP.FiniteEvaluatorCubePacket
+import Computability.BorderVNP.GeometryAdviceCharge
 
 /-! # The complete local field multiplier of the positive diagonal branch
 

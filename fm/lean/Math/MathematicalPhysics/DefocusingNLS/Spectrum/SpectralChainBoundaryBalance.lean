@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFirstBalance
-import mathematical_physics.defocusing_nls.spectrum.SpectralChainFluxBalance
-import mathematical_physics.defocusing_nls.spectrum.SpectralRepresentativeTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFirstBalance
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralChainFluxBalance
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRepresentativeTrace
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.decoding.Training
-import combinatorics.ramsey_five.geometry.PeelingGeometry
+import Combinatorics.RamseyFive.Decoding.Training
+import Combinatorics.RamseyFive.Geometry.PeelingGeometry
 
 namespace OAI
 

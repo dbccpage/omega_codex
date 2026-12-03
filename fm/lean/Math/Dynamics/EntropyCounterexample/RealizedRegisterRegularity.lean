@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.MapRegisterRegularity
-import dynamics.entropy_counterexample.RealizedConstruction
+import Dynamics.EntropyCounterexample.MapRegisterRegularity
+import Dynamics.EntropyCounterexample.RealizedConstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.KilledEigenvector
+import Analysis.HardSphere.Geometry.KilledEigenvector
 
 namespace OAI
 

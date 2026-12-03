@@ -1,4 +1,4 @@
-import probability.sle.loewner.RawRestartAdaptation
+import Probability.SLE.Loewner.RawRestartAdaptation
 
 namespace OAI
 

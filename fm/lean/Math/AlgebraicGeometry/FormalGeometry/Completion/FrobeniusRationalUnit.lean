@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.RationalRegularElement
-import algebraic_geometry.formal_geometry.completion.endomorphism.FiniteGeneration
-import algebraic_geometry.formal_geometry.completion.geometric.FrobeniusFlat
+import AlgebraicGeometry.FormalGeometry.Completion.RationalRegularElement
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.FiniteGeneration
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.FrobeniusFlat
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Frobenius Rational Unit -/

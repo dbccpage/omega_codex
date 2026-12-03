@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.Separation
-import linear_algebra.matrix_exponent.integral.upper.tensor.Powers
-import linear_algebra.tensor_spectrum.TagWords
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Separation
+import LinearAlgebra.MatrixExponent.Integral.Upper.Tensor.Powers
+import LinearAlgebra.TensorSpectrum.TagWords
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum
 

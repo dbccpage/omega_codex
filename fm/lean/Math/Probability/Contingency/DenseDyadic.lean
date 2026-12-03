@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.DenseWeightBounds
+import Probability.Contingency.DenseWeightBounds
 
 namespace OAI
 

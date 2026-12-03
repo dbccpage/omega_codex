@@ -1,4 +1,4 @@
-import geometry.kahler.BaseDensityMeasure
+import Geometry.Kahler.BaseDensityMeasure
 
 namespace OAI
 

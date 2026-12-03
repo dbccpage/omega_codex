@@ -1,5 +1,5 @@
-import probability.matroid_prophet.density.Birth
-import probability.matroid_prophet.LayerRank
+import Probability.MatroidProphet.Density.Birth
+import Probability.MatroidProphet.LayerRank
 
 namespace OAI
 

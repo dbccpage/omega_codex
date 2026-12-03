@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.FromLogarithmic
-import analysis.fourier.wave_packets.AllScales
-import analysis.fourier.wave_packets.PositivePacketSolvability
+import Analysis.Fourier.LocalSmoothing.FromLogarithmic
+import Analysis.Fourier.WavePackets.AllScales
+import Analysis.Fourier.WavePackets.PositivePacketSolvability
 
 /-! # Euclidean wave local smoothing and its logarithmic refinement -/
 

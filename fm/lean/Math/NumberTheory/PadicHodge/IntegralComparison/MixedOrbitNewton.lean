@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.EndomorphismOrbitDifference
+import AlgebraicGeometry.SheafCohomology.Projective.EndomorphismOrbitDifference
 import Mathlib.Data.Rat.Cast.Defs
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega

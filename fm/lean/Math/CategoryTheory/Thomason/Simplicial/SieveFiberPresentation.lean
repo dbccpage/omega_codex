@@ -1,7 +1,7 @@
-import category_theory.thomason.simplicial.ConstructedPosetCosieves
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.TerminalConeUniversal
-import category_theory.thomason.strict.FiniteLabelledPresentation
+import CategoryTheory.Thomason.Simplicial.ConstructedPosetCosieves
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.TerminalConeUniversal
+import CategoryTheory.Thomason.Strict.FiniteLabelledPresentation
 import Mathlib.Tactic.FinCases
 
 namespace OAI

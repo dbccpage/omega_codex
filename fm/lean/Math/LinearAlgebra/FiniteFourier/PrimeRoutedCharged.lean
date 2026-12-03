@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.prime_template_program.PrimeRoutedBlocks
+import LinearAlgebra.FiniteFourier.PrimeTemplateProgram.PrimeRoutedBlocks
 
 /-! # Gathering and scattering one charged rectangle
 

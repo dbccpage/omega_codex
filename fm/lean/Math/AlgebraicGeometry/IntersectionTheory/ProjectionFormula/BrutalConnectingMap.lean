@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BrutalFiltrationQuotient
-import algebraic_geometry.intersection_theory.projection_formula.SplitSequenceCochain
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BrutalFiltrationQuotient
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SplitSequenceCochain
 
 /-! # Brutal Connecting Map -/
 

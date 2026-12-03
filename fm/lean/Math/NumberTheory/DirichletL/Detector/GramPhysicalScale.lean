@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramMobiusLattice
-import number_theory.dirichlet_l.detector.GramNonexceptionalBlock
+import NumberTheory.DirichletL.Detector.GramMobiusLattice
+import NumberTheory.DirichletL.Detector.GramNonexceptionalBlock
 
 namespace OAI
 

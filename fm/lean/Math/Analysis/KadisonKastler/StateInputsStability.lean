@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedBicentralizerInputs
-import analysis.kadison_kastler.RemainingInputs
+import Analysis.KadisonKastler.PublishedBicentralizerInputs
+import Analysis.KadisonKastler.RemainingInputs
 
 namespace OAI
 

@@ -1,14 +1,14 @@
-import number_theory.dirichlet_l.moments.SecondNonexceptionalChosenBlock
-import number_theory.dirichlet_l.moments.SecondNonexceptionalScalar
-import number_theory.dirichlet_l.moments.SecondNonexceptionalPhysical
-import number_theory.dirichlet_l.moments.SecondExceptionalFamily
-import number_theory.dirichlet_l.moments.SecondEnergySplit
-import number_theory.dirichlet_l.moments.SecondDyadicRowSupport
-import number_theory.dirichlet_l.moments.FirstAmplificationChoice
-import number_theory.dirichlet_l.moments.OriginalCommonHarmonic
-import number_theory.dirichlet_l.moments.SecondSupportedChildren
-import number_theory.dirichlet_l.moments.SecondPhysicalCost
-import number_theory.dirichlet_l.moments.ExceptionalAmplitudePair
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalChosenBlock
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalScalar
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalPhysical
+import NumberTheory.DirichletL.Moments.SecondExceptionalFamily
+import NumberTheory.DirichletL.Moments.SecondEnergySplit
+import NumberTheory.DirichletL.Moments.SecondDyadicRowSupport
+import NumberTheory.DirichletL.Moments.FirstAmplificationChoice
+import NumberTheory.DirichletL.Moments.OriginalCommonHarmonic
+import NumberTheory.DirichletL.Moments.SecondSupportedChildren
+import NumberTheory.DirichletL.Moments.SecondPhysicalCost
+import NumberTheory.DirichletL.Moments.ExceptionalAmplitudePair
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.boundary.MonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialTransform
 
 /-! # Residual Boundary Monomial Update -/
 

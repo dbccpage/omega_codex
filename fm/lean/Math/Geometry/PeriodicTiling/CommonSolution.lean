@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.CommonModel
-import geometry.periodic_tiling.EncodedSystem
+import Geometry.PeriodicTiling.CommonModel
+import Geometry.PeriodicTiling.EncodedSystem
 
 namespace OAI
 

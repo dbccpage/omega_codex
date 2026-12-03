@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.SquarefreeCharacterEuler
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterEuler
 
 namespace OAI
 

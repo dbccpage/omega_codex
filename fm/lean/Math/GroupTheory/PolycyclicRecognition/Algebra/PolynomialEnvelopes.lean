@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.CoarsePackingAsymptotics
+import GroupTheory.PolycyclicRecognition.Analysis.CoarsePackingAsymptotics
 
 namespace OAI
 

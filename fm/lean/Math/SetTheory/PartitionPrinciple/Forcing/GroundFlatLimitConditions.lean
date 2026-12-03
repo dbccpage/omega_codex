@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.FlatLimitConditionFormulas
+import SetTheory.PartitionPrinciple.Definability.FlatLimitConditionFormulas
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeLogIntervals
+import NumberTheory.JointDickman.Arithmetic.PrimeLogIntervals
 import Mathlib.MeasureTheory.Measure.FiniteMeasure
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 

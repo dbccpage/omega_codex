@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.CommonRectangles
-import measure_theory.falconer.estimates.ScalarRatioCard
+import MeasureTheory.Falconer.Geometry.CommonRectangles
+import MeasureTheory.Falconer.Estimates.ScalarRatioCard
 
 namespace OAI
 

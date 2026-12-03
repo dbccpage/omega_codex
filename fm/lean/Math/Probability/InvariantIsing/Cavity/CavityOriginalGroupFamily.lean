@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityOriginalGroupCutoffLimit
-import probability.invariant_ising.cavity.CavityCanonicalGroupAverage
-import probability.invariant_ising.cavity.CavityHaarCutoffFamily
+import Probability.InvariantIsing.Cavity.CavityOriginalGroupCutoffLimit
+import Probability.InvariantIsing.Cavity.CavityCanonicalGroupAverage
+import Probability.InvariantIsing.Cavity.CavityHaarCutoffFamily
 
 namespace OAI
 

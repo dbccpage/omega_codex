@@ -1,5 +1,5 @@
-import combinatorics.discrete_convexity.Basic
-import combinatorics.discrete_convexity.FiniteProbability
+import Combinatorics.DiscreteConvexity.Basic
+import Combinatorics.DiscreteConvexity.FiniteProbability
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.Tactic.Ring

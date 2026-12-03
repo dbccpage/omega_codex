@@ -1,4 +1,4 @@
-import geometry.rcd.transport.HyperbolicChord
+import Geometry.RCD.Transport.HyperbolicChord
 import Mathlib.Analysis.Calculus.Deriv.Slope
 
 namespace OAI

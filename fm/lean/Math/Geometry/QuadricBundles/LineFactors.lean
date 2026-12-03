@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Regularity
+import Geometry.QuadricBundles.Regularity
 
 namespace OAI
 

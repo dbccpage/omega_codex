@@ -1,7 +1,7 @@
-import hierarchy.GridNativeImage
-import hierarchy.GridDispatchFlag
-import hierarchy.GridWriterSpace
-import hierarchy.GridCompilerAdmission
+import Hierarchy.GridNativeImage
+import Hierarchy.GridDispatchFlag
+import Hierarchy.GridWriterSpace
+import Hierarchy.GridCompilerAdmission
 
 namespace OAI
 /-! # The one selector setting for the physical grid emitter

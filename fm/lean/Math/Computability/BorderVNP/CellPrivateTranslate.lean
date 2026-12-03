@@ -1,9 +1,9 @@
-import computability.border_vnp.CellGadgetEmit
-import computability.border_vnp.CellRecordEmit
-import computability.border_vnp.CellPacketTypedDecoder
-import computability.border_vnp.CellPrivateProcedure
-import computability.border_vnp.CellCQFCost
-import computability.border_vnp.CellSparseCompiled
+import Computability.BorderVNP.CellGadgetEmit
+import Computability.BorderVNP.CellRecordEmit
+import Computability.BorderVNP.CellPacketTypedDecoder
+import Computability.BorderVNP.CellPrivateProcedure
+import Computability.BorderVNP.CellCQFCost
+import Computability.BorderVNP.CellSparseCompiled
 
 /-! # Fixed private translation from sparse typed packets to the cell evaluator
 

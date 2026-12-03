@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSLoop
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSLoop
 
 /-! Instantiate the loop invariant using actual normalized formulas, concrete
 frontier bytes and the count-mass invariant. Only the concrete streamed leaf

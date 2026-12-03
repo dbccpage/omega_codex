@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.FamilyPowers
+import RepresentationTheory.Theta.Geometric.FamilyPowers
 
 /-! # Extended Coordinates -/
 

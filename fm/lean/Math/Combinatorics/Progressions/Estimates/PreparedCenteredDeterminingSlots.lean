@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.AllocatedExternalCandidateBufferedCoordinates
-import combinatorics.progressions.geometry.PreparedDeterminingCoordinates
-import combinatorics.progressions.geometry.SortedLayerCoordinateEnumeration
-import combinatorics.progressions.linear.PreparedDeterminingRank
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateBufferedCoordinates
+import Combinatorics.Progressions.Geometry.PreparedDeterminingCoordinates
+import Combinatorics.Progressions.Geometry.SortedLayerCoordinateEnumeration
+import Combinatorics.Progressions.Linear.PreparedDeterminingRank
 
 namespace OAI
 

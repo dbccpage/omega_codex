@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 import Mathlib.MeasureTheory.Function.JacobianOneDim
-import number_theory.jacobsthal.harmonic.CompactAnomalyTest
-import number_theory.jacobsthal.renewal.OccupationDensityIntegral
+import NumberTheory.Jacobsthal.Harmonic.CompactAnomalyTest
+import NumberTheory.Jacobsthal.Renewal.OccupationDensityIntegral
 
 namespace OAI
 

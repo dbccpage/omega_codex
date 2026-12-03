@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.RegularConeOf
-import geometry.complex_torus.riemann_projectivity.ConeInverseOf
-import geometry.complex_torus.riemann_projectivity.ConeSurjectivityEq
+import Geometry.ComplexTorus.RiemannProjectivity.RegularConeOf
+import Geometry.ComplexTorus.RiemannProjectivity.ConeInverseOf
+import Geometry.ComplexTorus.RiemannProjectivity.ConeSurjectivityEq
 
 /-! # Pointwise Regular -/
 

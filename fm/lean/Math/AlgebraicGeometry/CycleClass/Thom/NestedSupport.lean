@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.NestedLocalComposition
-import algebraic_geometry.cycle_class.thom.ComposedSupport
-import algebraic_geometry.cycle_class.thom.closed.ImmersionOpenRestriction
-import algebraic_geometry.cycle_class.thom.open.RestrictionNormalPair
+import AlgebraicGeometry.CycleClass.Thom.NestedLocalComposition
+import AlgebraicGeometry.CycleClass.Thom.ComposedSupport
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImmersionOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Open.RestrictionNormalPair
 
 /-! # Nested Support -/
 

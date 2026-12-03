@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.InvertibleIdealLocal
-import number_theory.pi_exponent.local_algebra.TensorIdealInclusion
+import NumberTheory.PiExponent.LocalAlgebra.InvertibleIdealLocal
+import NumberTheory.PiExponent.LocalAlgebra.TensorIdealInclusion
 
 namespace OAI
 

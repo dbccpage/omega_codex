@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.EmbeddingCycle
-import algebraic_geometry.intersection_theory.projection_formula.cone.Multiplicity
-import algebraic_geometry.intersection_theory.projection_formula.integral.Fundamental
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.EmbeddingCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cone.Multiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.Fundamental
 
 /-! # Embedded Fundamental Support -/
 

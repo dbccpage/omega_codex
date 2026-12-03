@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.UniformQuantization
+import Analysis.IrrationalRotation.Model.UniformQuantization
 import Mathlib.Probability.Distributions.Uniform
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Function.Floor

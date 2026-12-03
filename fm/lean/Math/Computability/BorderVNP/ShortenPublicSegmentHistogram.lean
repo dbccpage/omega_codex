@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicSegmentStage
-import computability.border_vnp.ShortenPublicPopulationJoint
-import computability.border_vnp.ShortenPublicPopulationMovedRows
+import Computability.BorderVNP.ShortenPublicSegmentStage
+import Computability.BorderVNP.ShortenPublicPopulationJoint
+import Computability.BorderVNP.ShortenPublicPopulationMovedRows
 
 /-!
 # The exact moved histogram from the named geometric network

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceDensityKeepers
+import Analysis.LipschitzHilbert.Trees.SourceDensityKeepers
 
 namespace OAI
 

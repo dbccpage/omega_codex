@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.LatticeSubspaceEq
-import number_theory.padic_hodge.geometric_comparison.SplitLattice
+import NumberTheory.PadicHodge.GeometricComparison.LatticeSubspaceEq
+import NumberTheory.PadicHodge.GeometricComparison.SplitLattice
 
 /-! # Lattice Bound -/
 

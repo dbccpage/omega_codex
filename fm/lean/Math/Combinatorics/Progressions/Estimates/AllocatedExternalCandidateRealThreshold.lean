@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateAxisFreezingConclusion
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateAxisFreezingConclusion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.LevelForgetful
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.LevelForgetful
 
 /-! # Level Transition Recovery -/
 

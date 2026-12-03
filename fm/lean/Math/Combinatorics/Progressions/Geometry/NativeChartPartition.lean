@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.RealifiedBCHSmoothPartition
-import combinatorics.progressions.polynomial.PolynomialShearParameterBudget
+import Combinatorics.Progressions.Nilpotent.RealifiedBCHSmoothPartition
+import Combinatorics.Progressions.Polynomial.PolynomialShearParameterBudget
 
 namespace OAI
 

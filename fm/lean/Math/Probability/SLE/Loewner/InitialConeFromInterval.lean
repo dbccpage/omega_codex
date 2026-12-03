@@ -1,5 +1,5 @@
-import probability.sle.loewner.LocalReverseCone
-import probability.sle.LoewnerCharts
+import Probability.SLE.Loewner.LocalReverseCone
+import Probability.SLE.LoewnerCharts
 
 namespace OAI
 

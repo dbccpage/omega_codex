@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.BorderService
+import Optimization.LinearProgramming.Geometry.BorderService
 import Mathlib.Algebra.Polynomial.Eval.Defs
 
 /-! The concrete initializer, service program and polynomial bounds chosen

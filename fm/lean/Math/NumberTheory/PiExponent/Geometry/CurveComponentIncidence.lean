@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.CurveComponentZeroPoints
+import NumberTheory.PiExponent.Geometry.CurveComponentZeroPoints
 
 namespace OAI
 

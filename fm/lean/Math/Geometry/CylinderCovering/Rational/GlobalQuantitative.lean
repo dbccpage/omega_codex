@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.rational.GlobalInversion
+import Geometry.CylinderCovering.Rational.GlobalInversion
 
 namespace OAI
 

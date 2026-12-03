@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.GlobalDensityConstant
-import analysis.coulomb_ionization.radial_bounds.BarrierRetainedFiniteBarrier
+import Analysis.CoulombIonization.Fermionic.GlobalDensityConstant
+import Analysis.CoulombIonization.RadialBounds.BarrierRetainedFiniteBarrier
 
 namespace OAI
 

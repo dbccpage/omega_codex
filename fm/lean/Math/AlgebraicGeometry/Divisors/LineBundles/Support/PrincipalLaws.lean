@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.principal.DivisorLaws
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.Principal.DivisorLaws
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Principal Laws -/
 

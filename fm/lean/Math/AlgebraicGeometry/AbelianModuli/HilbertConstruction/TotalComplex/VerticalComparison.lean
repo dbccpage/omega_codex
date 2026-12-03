@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.HomologyComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.VerticalEdge
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.HomologyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.VerticalEdge
 
 /-! # Vertical Comparison -/
 

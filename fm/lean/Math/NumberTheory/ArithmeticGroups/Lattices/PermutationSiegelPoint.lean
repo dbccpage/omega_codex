@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.PermutationDiagonalFactorization
-import number_theory.arithmetic_groups.lattices.PermutationLogControl
+import NumberTheory.ArithmeticGroups.Lattices.PermutationDiagonalFactorization
+import NumberTheory.ArithmeticGroups.Lattices.PermutationLogControl
 
 /-! # Permutation Siegel Point -/
 

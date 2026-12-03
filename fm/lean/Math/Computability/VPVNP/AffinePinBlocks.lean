@@ -1,6 +1,6 @@
-import computability.vpvnp.AffinePinExponents
-import computability.vpvnp.MacaulayExponentPack
-import computability.vpvnp.SliceGeometryProjection
+import Computability.VPVNP.AffinePinExponents
+import Computability.VPVNP.MacaulayExponentPack
+import Computability.VPVNP.SliceGeometryProjection
 
 /-! # Recovering the pin coefficient from its physical bit pattern -/
 

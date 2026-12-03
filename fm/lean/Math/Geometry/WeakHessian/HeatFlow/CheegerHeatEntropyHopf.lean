@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.LipschitzMulDist
-import geometry.weak_hessian.calculus.TendstoIntegralBoundedPairing
-import geometry.weak_hessian.entropy.StrongEntropyConfinement
+import Geometry.WeakHessian.LocalBounds.LipschitzMulDist
+import Geometry.WeakHessian.Calculus.TendstoIntegralBoundedPairing
+import Geometry.WeakHessian.Entropy.StrongEntropyConfinement
 
 namespace OAI
 

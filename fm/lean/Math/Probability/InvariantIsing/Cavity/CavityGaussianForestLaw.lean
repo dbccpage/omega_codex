@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityGaussianNodeLaw
-import probability.invariant_ising.cavity.CavityOneReplicaPath
-import probability.invariant_ising.cavity.CavityProjectedForest
+import Probability.InvariantIsing.Cavity.CavityGaussianNodeLaw
+import Probability.InvariantIsing.Cavity.CavityOneReplicaPath
+import Probability.InvariantIsing.Cavity.CavityProjectedForest
 
 namespace OAI
 

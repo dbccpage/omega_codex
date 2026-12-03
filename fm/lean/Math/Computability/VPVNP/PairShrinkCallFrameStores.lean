@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkCallFrameLive
-import computability.vpvnp.PairVertexFrameData
-import computability.vpvnp.PairShrinkHiddenStep
-import computability.vpvnp.PairNodeChildPackets
+import Computability.VPVNP.PairShrinkCallFrameLive
+import Computability.VPVNP.PairVertexFrameData
+import Computability.VPVNP.PairShrinkHiddenStep
+import Computability.VPVNP.PairNodeChildPackets
 
 /-!
 # Private geometry through the two shrinking stores

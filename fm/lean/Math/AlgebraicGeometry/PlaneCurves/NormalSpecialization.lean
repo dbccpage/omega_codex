@@ -1,4 +1,4 @@
-import algebraic_geometry.plane_curves.HomogeneousOrder
+import AlgebraicGeometry.PlaneCurves.HomogeneousOrder
 
 namespace OAI
 

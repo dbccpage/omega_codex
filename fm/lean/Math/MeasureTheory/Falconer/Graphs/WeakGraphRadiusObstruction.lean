@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.RegularGraphRadiusObstruction
-import measure_theory.falconer.graphs.RegularGraphRadiusCosts
+import MeasureTheory.Falconer.Graphs.RegularGraphRadiusObstruction
+import MeasureTheory.Falconer.Graphs.RegularGraphRadiusCosts
 
 namespace OAI
 

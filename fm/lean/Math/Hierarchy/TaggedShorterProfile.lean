@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterChoice
-import hierarchy.TaggedWidthProfile
+import Hierarchy.TaggedShorterChoice
+import Hierarchy.TaggedWidthProfile
 
 namespace OAI
 /-! # A common shorter-call allocation across a smooth width profile -/

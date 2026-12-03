@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.MaximalInfiniteProjection
-import analysis.bounded_hochschild.InfiniteCentralReduction
+import Analysis.BoundedHochschild.MaximalInfiniteProjection
+import Analysis.BoundedHochschild.InfiniteCentralReduction
 
 namespace OAI
 

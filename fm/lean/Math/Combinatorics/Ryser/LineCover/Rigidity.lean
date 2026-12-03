@@ -1,7 +1,7 @@
-import combinatorics.ryser.line_cover.GoodCounts
-import combinatorics.ryser.line_cover.GoodTuples
-import combinatorics.ryser.line_cover.CoverEstimates
-import combinatorics.ryser.line_cover.RigiditySampling
+import Combinatorics.Ryser.LineCover.GoodCounts
+import Combinatorics.Ryser.LineCover.GoodTuples
+import Combinatorics.Ryser.LineCover.CoverEstimates
+import Combinatorics.Ryser.LineCover.RigiditySampling
 
 namespace OAI
 

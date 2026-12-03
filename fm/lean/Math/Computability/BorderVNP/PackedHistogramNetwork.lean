@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistogramWords
-import computability.border_vnp.PackedHistogramSum
-import computability.border_vnp.PackedScan
+import Computability.BorderVNP.PackedHistogramWords
+import Computability.BorderVNP.PackedHistogramSum
+import Computability.BorderVNP.PackedScan
 
 /-! # Two Batcher sorts and a shared segmented scan for weighted bucket queries -/
 

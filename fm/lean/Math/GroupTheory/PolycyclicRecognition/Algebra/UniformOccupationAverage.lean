@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.UniformBoxTranslation
+import GroupTheory.PolycyclicRecognition.Analysis.UniformBoxTranslation
 
 namespace OAI
 

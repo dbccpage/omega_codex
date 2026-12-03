@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.criticality.BlockIndependence
+import Probability.CriticalPercolation.Criticality.BlockIndependence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.PrimitiveFiberInverse
+import Geometry.SurfaceImmersion.Primitive.PrimitiveFiberInverse
 
 namespace OAI
 

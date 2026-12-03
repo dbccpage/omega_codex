@@ -1,5 +1,5 @@
-import combinatorics.crossing.CircleOffset
-import combinatorics.crossing.CircleDeterminantOrder
+import Combinatorics.Crossing.CircleOffset
+import Combinatorics.Crossing.CircleDeterminantOrder
 import Mathlib.Tactic.FunProp
 
 namespace OAI

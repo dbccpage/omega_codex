@@ -1,4 +1,4 @@
-import algebra.determinantal.Selector
+import Algebra.Determinantal.Selector
 
 namespace OAI
 

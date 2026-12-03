@@ -1,6 +1,6 @@
 import Mathlib
-import probability.subsphere.Models
-import probability.subsphere.estimates.Numerics
+import Probability.Subsphere.Models
+import Probability.Subsphere.Estimates.Numerics
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.operator_algebra.GNSSeparatingSequence
-import analysis.operator_algebra.GNSStandardForm
-import analysis.weak_infiniteness.CentralState
+import Analysis.OperatorAlgebra.GNSSeparatingSequence
+import Analysis.OperatorAlgebra.GNSStandardForm
+import Analysis.WeakInfiniteness.CentralState
 
 namespace OAI
 

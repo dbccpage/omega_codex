@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalChipReadback
-import hierarchy.DescentTerminalTransposePins
-import hierarchy.DescentTerminalScalarScanRead
+import Hierarchy.DescentTerminalChipReadback
+import Hierarchy.DescentTerminalTransposePins
+import Hierarchy.DescentTerminalScalarScanRead
 
 namespace OAI
 /-! # Unique shared proposals selected by the two real native mismatch flags -/

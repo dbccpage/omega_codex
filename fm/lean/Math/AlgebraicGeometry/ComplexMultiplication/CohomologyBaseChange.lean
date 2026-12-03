@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.coefficient.Duality
-import algebraic_geometry.complex_multiplication.coefficient.CoefficientRestriction
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.Duality
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.CoefficientRestriction
 import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.RingTheory.TensorProduct.IsBaseChangeHom
 

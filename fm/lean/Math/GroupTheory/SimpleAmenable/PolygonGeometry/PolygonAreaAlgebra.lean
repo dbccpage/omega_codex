@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.Supported
-import group_theory.simple_amenable.polygon_geometry.PolygonArea
+import GroupTheory.SimpleAmenable.PolygonGeometry.Supported
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonArea
 
 namespace OAI
 

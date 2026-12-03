@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalCommonSymmetry
-import number_theory.dirichlet_l.moments.ExceptionalAsymmetricCanonical
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalCommonSymmetry
+import NumberTheory.DirichletL.Moments.ExceptionalAsymmetricCanonical
 
 namespace OAI
 

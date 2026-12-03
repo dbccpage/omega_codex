@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StateActionStates
-import analysis.kadison_kastler.StateActionFubini
-import analysis.kadison_kastler.PoissonNormContinuity
+import Analysis.KadisonKastler.StateActionStates
+import Analysis.KadisonKastler.StateActionFubini
+import Analysis.KadisonKastler.PoissonNormContinuity
 
 namespace OAI
 

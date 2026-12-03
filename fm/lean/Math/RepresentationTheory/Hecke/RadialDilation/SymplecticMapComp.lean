@@ -1,4 +1,4 @@
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Symplectic Map Comp -/
 

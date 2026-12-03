@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ImmersionFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ImmersionFactorization
 
 /-! # Ideal Parameter -/
 

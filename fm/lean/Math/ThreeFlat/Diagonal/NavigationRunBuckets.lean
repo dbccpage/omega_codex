@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRunRootNumber
-import three_flat.diagonal.NavigationRootPublication
+import ThreeFlat.Diagonal.PhysicalRunRootNumber
+import ThreeFlat.Diagonal.NavigationRootPublication
 
 namespace OAI
 /-! # Common semantic and native group assignments for every actual cursor lane -/

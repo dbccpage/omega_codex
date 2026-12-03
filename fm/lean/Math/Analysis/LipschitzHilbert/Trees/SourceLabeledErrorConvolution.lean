@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSelectorEnvelope
-import analysis.lipschitz_hilbert.phase.AngularErrorConvolution
-import analysis.lipschitz_hilbert.fourier.ActualErrorConvolution
+import Analysis.LipschitzHilbert.Packets.SourceSelectorEnvelope
+import Analysis.LipschitzHilbert.Phase.AngularErrorConvolution
+import Analysis.LipschitzHilbert.Fourier.ActualErrorConvolution
 
 namespace OAI
 

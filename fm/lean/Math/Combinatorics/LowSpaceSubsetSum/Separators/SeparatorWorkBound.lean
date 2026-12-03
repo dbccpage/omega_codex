@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorNumericWork
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorNumericWork
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeValues
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeValues
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectBlocks
 
 /-! # Torsion Pairing Base Change -/
 

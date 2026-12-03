@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.GeneratedBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.GeneratedBlowupCover
 
 /-! # Two Generator Blowup Cover -/
 

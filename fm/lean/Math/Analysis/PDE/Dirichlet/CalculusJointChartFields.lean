@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.CalculusJointChartAlgebra
+import Analysis.PDE.Dirichlet.CalculusJointChartAlgebra
 
 noncomputable section
 open Set Filter

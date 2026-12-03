@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSpectralCoercivity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralCoercivity
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 namespace OAI

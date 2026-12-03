@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeRouteDirectoryPass
-import computability.border_vnp.CubeRouteDemandEntry
+import Computability.BorderVNP.CubeRouteDirectoryPass
+import Computability.BorderVNP.CubeRouteDemandEntry
 
 /-! # The checked group prefix and the genuine native transmission-data entry -/
 

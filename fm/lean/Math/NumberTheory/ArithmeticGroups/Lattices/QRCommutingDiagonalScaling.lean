@@ -1,7 +1,7 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRDiagonalTranslation
-import number_theory.arithmetic_groups.lattices.OperatorQRUnipotentTranslation
-import number_theory.arithmetic_groups.lattices.OperatorQRVal
-import number_theory.arithmetic_groups.lattices.compact.TriangularConjugates
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRDiagonalTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRUnipotentTranslation
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRVal
+import NumberTheory.ArithmeticGroups.Lattices.Compact.TriangularConjugates
 
 /-! # QR Commuting Diagonal Scaling -/
 

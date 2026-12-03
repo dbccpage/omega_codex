@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactCost
+import Geometry.WeakHessian.Calculus.CompactCost
 
 namespace OAI
 

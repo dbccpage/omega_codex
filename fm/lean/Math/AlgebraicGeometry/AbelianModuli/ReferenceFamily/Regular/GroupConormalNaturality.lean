@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupConormalLiftNaturality
-import algebraic_geometry.abelian_moduli.reference_family.constructed.ConormalCoefficientSquare
-import algebraic_geometry.abelian_moduli.reference_family.complex.CoefficientDetection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupConormalLiftNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.ConormalCoefficientSquare
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.CoefficientDetection
 
 /-! # Group Conormal Naturality -/
 

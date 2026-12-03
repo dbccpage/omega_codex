@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.SpinModel
+import MathematicalPhysics.CriticalSK.SpinModel
 
 namespace OAI
 

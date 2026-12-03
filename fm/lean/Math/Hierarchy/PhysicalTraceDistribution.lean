@@ -1,6 +1,6 @@
-import hierarchy.TraceNativeScale
-import hierarchy.CompressionBlock
-import three_flat.diagonal.PhysicalBlockCharge
+import Hierarchy.TraceNativeScale
+import Hierarchy.CompressionBlock
+import ThreeFlat.Diagonal.PhysicalBlockCharge
 
 namespace OAI
 /-! # A single physical compressor for every sufficiently large native verifier -/

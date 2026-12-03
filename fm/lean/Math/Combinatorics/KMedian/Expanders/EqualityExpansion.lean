@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.SpectralWalk
+import Combinatorics.KMedian.Expanders.SpectralWalk
 
 namespace OAI
 

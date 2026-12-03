@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleScheduledUpdate
-import computability.vpvnp.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkRoleScheduledUpdate
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
 
 /-!
 # Reading a scheduled shrinking witness with the canonical parent parser

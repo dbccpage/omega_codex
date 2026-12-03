@@ -1,7 +1,7 @@
-import combinatorics.progressions.dynamics.ReturnShapeWidthBudget
-import combinatorics.progressions.dynamics.SmallRatioPotential
-import combinatorics.progressions.estimates.SelectedChildBound
-import combinatorics.progressions.nilpotent.MatchedFlatNiltest
+import Combinatorics.Progressions.Dynamics.ReturnShapeWidthBudget
+import Combinatorics.Progressions.Dynamics.SmallRatioPotential
+import Combinatorics.Progressions.Estimates.SelectedChildBound
+import Combinatorics.Progressions.Nilpotent.MatchedFlatNiltest
 
 namespace OAI
 

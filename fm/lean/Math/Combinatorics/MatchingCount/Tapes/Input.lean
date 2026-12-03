@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeListMore
-import combinatorics.matching_count.tapes.Parse
+import Combinatorics.MatchingCount.Machines.TreeListMore
+import Combinatorics.MatchingCount.Tapes.Parse
 
 namespace OAI
 

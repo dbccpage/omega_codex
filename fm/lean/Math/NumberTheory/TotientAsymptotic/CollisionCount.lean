@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PublishedComparison
-import number_theory.totient_asymptotic.TupleRecovery
+import NumberTheory.TotientAsymptotic.PublishedComparison
+import NumberTheory.TotientAsymptotic.TupleRecovery
 
 namespace OAI
 

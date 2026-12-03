@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBeforeIssuedCalls
-import computability.border_vnp.DiagonalSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalBeforeIssuedCalls
+import Computability.BorderVNP.DiagonalSparsePlacementEvidence
 
 /-! # Indices of the physical receipt at an original calendar site
 

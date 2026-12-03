@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.RepresentativeProductAgreement
-import set_theory.partition_principle.transfinite.GroundInvariantSuccessors
+import SetTheory.PartitionPrinciple.Definability.RepresentativeProductAgreement
+import SetTheory.PartitionPrinciple.Transfinite.GroundInvariantSuccessors
 
 namespace OAI
 

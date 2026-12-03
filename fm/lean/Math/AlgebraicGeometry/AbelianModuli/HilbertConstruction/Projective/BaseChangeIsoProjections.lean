@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.BaseMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
-import algebraic_geometry.abelian_moduli.hilbert_construction.EqualBasePullbackProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.BaseMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EqualBasePullbackProjections
 
 /-! # Base Change Iso Projections -/
 

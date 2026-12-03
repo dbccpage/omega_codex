@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_source.OpenTopClass
-import number_theory.padic_hodge.integral_comparison.principal.OrdinaryFractionScalar
-import number_theory.padic_hodge.integral_comparison.augmented_cech.TopClassCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.OpenTopClass
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrdinaryFractionScalar
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.TopClassCoefficients
 
 /-! # Section Fraction Restriction -/
 

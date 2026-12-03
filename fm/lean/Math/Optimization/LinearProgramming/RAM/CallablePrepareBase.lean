@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Shared layout for initializing a callee on the even register bank without overwriting
 the caller on the odd bank. Each logical address stored in the caller is an odd address. -/

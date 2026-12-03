@@ -1,4 +1,4 @@
-import combinatorics.ryser.line_cover.SamplingNumerics
+import Combinatorics.Ryser.LineCover.SamplingNumerics
 
 namespace OAI
 

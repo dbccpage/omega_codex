@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
-import algebraic_geometry.abelian_scheme.central_action.Marking
-import algebraic_geometry.abelian_scheme.central_action.Descent
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.CentralAction.Marking
+import AlgebraicGeometry.AbelianScheme.CentralAction.Descent
 
 /-! # Scalar -/
 

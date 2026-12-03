@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedPicardTangentBijection
-import algebraic_geometry.abelian_moduli.reference_family.polarized.Projectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedPicardTangentBijection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.Projectivity
 
 /-! # Picard Tangent -/
 

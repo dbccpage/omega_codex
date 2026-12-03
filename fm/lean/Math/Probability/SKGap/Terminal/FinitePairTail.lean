@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.ResidualPairMoments
+import Probability.SKGap.Terminal.ResidualPairMoments
 
 namespace OAI
 

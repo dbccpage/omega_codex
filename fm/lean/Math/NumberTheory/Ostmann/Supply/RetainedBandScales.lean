@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.TensorModeBudget
+import NumberTheory.Ostmann.Supply.TensorModeBudget
 
 namespace OAI
 

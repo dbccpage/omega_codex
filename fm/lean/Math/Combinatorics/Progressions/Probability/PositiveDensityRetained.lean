@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.VectorSiteBudget
-import combinatorics.progressions.geometry.PrincipalSpatialSiteComparison
-import combinatorics.progressions.geometry.SupportedMeanBounds
+import Combinatorics.Progressions.Dynamics.VectorSiteBudget
+import Combinatorics.Progressions.Geometry.PrincipalSpatialSiteComparison
+import Combinatorics.Progressions.Geometry.SupportedMeanBounds
 
 namespace OAI
 

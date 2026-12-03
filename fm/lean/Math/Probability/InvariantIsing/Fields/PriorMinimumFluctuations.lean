@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorDiagonalMinimum
-import probability.invariant_ising.fields.PriorReplicaAverage
-import probability.invariant_ising.arrays.PerturbationMinimumRates
+import Probability.InvariantIsing.Fields.PriorDiagonalMinimum
+import Probability.InvariantIsing.Fields.PriorReplicaAverage
+import Probability.InvariantIsing.Arrays.PerturbationMinimumRates
 
 namespace OAI
 

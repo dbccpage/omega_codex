@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningBoundarySlope
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningRobinCoercive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningBoundarySlope
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningRobinCoercive
 
 namespace OAI
 

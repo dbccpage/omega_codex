@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactHeatHessianTails
+import Geometry.RCD.Heat.CompactHeatHessianTails
 
 namespace OAI
 /-! # A common integral bound for the actual scaled heat Hessian -/

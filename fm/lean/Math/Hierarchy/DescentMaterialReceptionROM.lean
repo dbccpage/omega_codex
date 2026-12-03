@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryMaterialSocket
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentOrdinaryMaterialSocket
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! Shared block projection, compact-host addresses, and receiving path numbers. -/

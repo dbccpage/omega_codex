@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.cycle.GoodOpenRestriction
-import algebraic_geometry.cycle_class.thom.cycle.OpenRegularMap
-import algebraic_geometry.cycle_class.thom.open.SubsetHomeomorph
+import AlgebraicGeometry.CycleClass.Thom.Cycle.GoodOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Cycle.OpenRegularMap
+import AlgebraicGeometry.CycleClass.Thom.Open.SubsetHomeomorph
 
 /-! # Good Open Map -/
 

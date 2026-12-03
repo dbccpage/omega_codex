@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.RawInitialMachineReadClause
-import combinatorics.independent_sets.machines.RawInitialMachineRows
+import Combinatorics.IndependentSets.Machines.RawInitialMachineReadClause
+import Combinatorics.IndependentSets.Machines.RawInitialMachineRows
 
 namespace OAI
 

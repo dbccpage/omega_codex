@@ -1,4 +1,4 @@
-import analysis.rotation_weights.TaggedEvents
+import Analysis.RotationWeights.TaggedEvents
 
 namespace OAI
 

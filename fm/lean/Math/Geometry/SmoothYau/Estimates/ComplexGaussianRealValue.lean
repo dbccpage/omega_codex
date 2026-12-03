@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.nodal_measure.ExtrusionEquiv
-import geometry.smooth_yau.spectrum.StdGaussianMapInnerUnit
-import geometry.smooth_yau.sphere_metric.UnitCorrelation
+import Geometry.SmoothYau.NodalMeasure.ExtrusionEquiv
+import Geometry.SmoothYau.Spectrum.StdGaussianMapInnerUnit
+import Geometry.SmoothYau.SphereMetric.UnitCorrelation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularTerminalBound
+import MeasureTheory.Falconer.Angular.AngularTerminalBound
 
 namespace OAI
 

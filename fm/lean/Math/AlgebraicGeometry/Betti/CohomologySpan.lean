@@ -1,4 +1,4 @@
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
 import Mathlib.Algebra.Homology.QuasiIso
 import Mathlib.Algebra.Homology.Homotopy
 

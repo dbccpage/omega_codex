@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.OwnInputReferenceLemmas
-import computability.perfect_completeness.sampling.WholeArrayHiddenLaw
+import Computability.PerfectCompleteness.Machines.OwnInputReferenceLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArrayHiddenLaw
 
 namespace OAI
 

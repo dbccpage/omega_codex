@@ -1,5 +1,5 @@
-import probability.sle.gauge.StrictPastCountable
-import probability.sle.geometry.WeightedCompactTerminal
+import Probability.SLE.Gauge.StrictPastCountable
+import Probability.SLE.Geometry.WeightedCompactTerminal
 
 namespace OAI
 

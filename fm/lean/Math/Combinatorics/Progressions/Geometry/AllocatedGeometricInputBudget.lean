@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFixedInitializedCover
-import combinatorics.progressions.estimates.AllocatedInitializedIdealCover
+import Combinatorics.Progressions.Estimates.AllocatedFixedInitializedCover
+import Combinatorics.Progressions.Estimates.AllocatedInitializedIdealCover
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenSpectatorAverage
-import number_theory.ostmann.arithmetic.FrequencyBulkNorm
+import NumberTheory.Ostmann.Arithmetic.FrozenSpectatorAverage
+import NumberTheory.Ostmann.Arithmetic.FrequencyBulkNorm
 
 namespace OAI
 

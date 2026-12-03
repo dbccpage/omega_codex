@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.RectanglePoint
-import linear_algebra.spectral_books.SpectralFlatLaw
+import LinearAlgebra.FiniteFourier.RectanglePoint
+import LinearAlgebra.SpectralBooks.SpectralFlatLaw
 
 /-! # The common diagonal price of the four rectangle corners
 

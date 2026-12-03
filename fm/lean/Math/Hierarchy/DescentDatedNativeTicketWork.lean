@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandNativePreparation
-import hierarchy.DescentDatedReadPipelineFee
-import hierarchy.DescentDatedWOriginPrice
+import Hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentDatedReadPipelineFee
+import Hierarchy.DescentDatedWOriginPrice
 
 namespace OAI
 /-! # Native expression work after resampling the dated operand source words -/

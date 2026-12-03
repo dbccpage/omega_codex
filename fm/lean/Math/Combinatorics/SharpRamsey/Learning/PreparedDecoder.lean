@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestActualRow
-import combinatorics.sharp_ramsey.learning.GreedyIndexed
+import Combinatorics.SharpRamsey.Learning.TestActualRow
+import Combinatorics.SharpRamsey.Learning.GreedyIndexed
 
 namespace OAI
 

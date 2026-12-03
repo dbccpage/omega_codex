@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.ChartedPartitionLeading
-import geometry.surface_immersion.correction.ChartedMeanFamilyData
+import Geometry.SurfaceImmersion.Atlas.ChartedPartitionLeading
+import Geometry.SurfaceImmersion.Correction.ChartedMeanFamilyData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.TangentExtension
-import number_theory.arithmetic_groups.lattices.MatrixDerivation
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.TangentExtension
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDerivation
 
 /-! # Evaluation -/
 

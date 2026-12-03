@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedFreePencilDerivative
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedFreePencilDerivative
 
 namespace OAI
 

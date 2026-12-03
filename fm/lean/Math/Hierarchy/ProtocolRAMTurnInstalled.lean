@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMTurnRead
-import hierarchy.ProtocolRAMTurnShelf
+import Hierarchy.ProtocolRAMTurnRead
+import Hierarchy.ProtocolRAMTurnShelf
 
 namespace OAI
 /-! # Installing the true adjacent itinerary visits in fixed physical gate seats -/

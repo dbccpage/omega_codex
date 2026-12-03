@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.PairPoincareClass
-import algebraic_geometry.pel_moduli.integral_model.SheafRepresentationDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PairPoincareClass
+import AlgebraicGeometry.PELModuli.IntegralModel.SheafRepresentationDescent
 
 /-! # Pair Picard Representation Descent -/
 

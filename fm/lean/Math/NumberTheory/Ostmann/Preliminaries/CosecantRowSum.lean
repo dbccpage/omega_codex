@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.CircleSeparatedPoints
+import NumberTheory.Ostmann.Preliminaries.CircleSeparatedPoints
 
 namespace OAI
 

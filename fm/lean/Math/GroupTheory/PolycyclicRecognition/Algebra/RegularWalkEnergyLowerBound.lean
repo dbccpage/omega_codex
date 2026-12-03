@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RegularLazyWalk
-import group_theory.polycyclic_recognition.analysis.WordBallEscape
+import GroupTheory.PolycyclicRecognition.Algebra.RegularLazyWalk
+import GroupTheory.PolycyclicRecognition.Analysis.WordBallEscape
 
 namespace OAI
 

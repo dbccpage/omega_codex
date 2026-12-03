@@ -1,4 +1,4 @@
-import category_theory.globular.Density
+import CategoryTheory.Globular.Density
 
 namespace OAI
 

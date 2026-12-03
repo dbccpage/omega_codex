@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.SourcePredictionValues
+import Analysis.LipschitzHilbert.Phase.SourcePredictionValues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetSelectedPrimitivePrice
-import hierarchy.DescentRetainedHomeMoverVolume
+import Hierarchy.DescentResetSelectedPrimitivePrice
+import Hierarchy.DescentRetainedHomeMoverVolume
 
 namespace OAI
 /-! # A single registered prior-role move on the selected reset date -/

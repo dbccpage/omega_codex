@@ -1,4 +1,4 @@
-import analysis.signed_disk.DiskMoments1
+import Analysis.SignedDisk.DiskMoments1
 
 namespace OAI
 

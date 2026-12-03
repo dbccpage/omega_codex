@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.profiles.LocalMarkedAnchors
+import Combinatorics.BalancedRyser.Profiles.LocalMarkedAnchors
 
 namespace OAI
 

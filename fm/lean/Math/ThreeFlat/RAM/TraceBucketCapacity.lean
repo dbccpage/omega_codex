@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FinCases
-import three_flat.ram.TraceBucketLayout
-import three_flat.ram.TraceOwnerFormula
-import three_flat.diagonal.TraceSourceRectangle
+import ThreeFlat.RAM.TraceBucketLayout
+import ThreeFlat.RAM.TraceOwnerFormula
+import ThreeFlat.Diagonal.TraceSourceRectangle
 
 namespace OAI
 /-! # Region-size bounds for record generation on every physical source -/

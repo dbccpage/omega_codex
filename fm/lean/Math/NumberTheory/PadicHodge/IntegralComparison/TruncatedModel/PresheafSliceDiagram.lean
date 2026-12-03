@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechPresheaf
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalProduct
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalCechContraction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalProduct
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalCechContraction
 
 /-! # Presheaf Slice Diagram -/
 

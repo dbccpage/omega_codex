@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.PowerPullback
-import algebraic_geometry.abelian_moduli.reference_family.NonvanishingPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.PowerPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NonvanishingPullback
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Ample Affine Pullback -/

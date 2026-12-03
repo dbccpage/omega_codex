@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.FiniteCycles
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProjectiveCoordinatePieces
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedCechHomology
-import algebraic_geometry.hilbert_scheme.presentations.cech.AugmentationMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.FiniteCycles
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProjectiveCoordinatePieces
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedCechHomology
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.AugmentationMap
 
 /-! # Cech Complex -/
 

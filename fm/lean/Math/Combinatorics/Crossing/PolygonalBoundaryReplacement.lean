@@ -1,4 +1,4 @@
-import combinatorics.crossing.SimultaneousPolygonalReplacement
+import Combinatorics.Crossing.SimultaneousPolygonalReplacement
 
 namespace OAI
 

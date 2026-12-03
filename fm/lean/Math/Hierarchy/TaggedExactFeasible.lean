@@ -1,6 +1,6 @@
-import hierarchy.TaggedApproximation
-import hierarchy.TaggedExact
-import three_flat.bit_network.PinMap
+import Hierarchy.TaggedApproximation
+import Hierarchy.TaggedExact
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Initial feasible rates for the tagged predicate

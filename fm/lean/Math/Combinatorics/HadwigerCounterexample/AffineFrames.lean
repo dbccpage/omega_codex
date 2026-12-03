@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.QuadraticTesters
-import combinatorics.hadwiger_counterexample.SampledGraphs
+import Combinatorics.HadwigerCounterexample.QuadraticTesters
+import Combinatorics.HadwigerCounterexample.SampledGraphs
 import Mathlib.Data.Matrix.ColumnRowPartitioned
 
 namespace OAI

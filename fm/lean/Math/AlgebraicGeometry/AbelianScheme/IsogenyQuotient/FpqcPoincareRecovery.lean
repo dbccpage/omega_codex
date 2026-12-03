@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FpqcHomogeneousPicard
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FpqcPicardOrigin
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.PoincareSecondAxis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FpqcHomogeneousPicard
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FpqcPicardOrigin
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.PoincareSecondAxis
 
 /-! # Fpqc Poincare Recovery -/
 

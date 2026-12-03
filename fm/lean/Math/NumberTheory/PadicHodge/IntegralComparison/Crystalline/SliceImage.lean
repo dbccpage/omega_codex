@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.SeparatedProductLift
-import number_theory.padic_hodge.integral_comparison.crystalline.SliceStructure
-import number_theory.padic_hodge.integral_comparison.SliceExactExtension
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SeparatedProductLift
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SliceStructure
+import NumberTheory.PadicHodge.IntegralComparison.SliceExactExtension
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 
 /-! # Slice Image -/

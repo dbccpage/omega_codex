@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalRegisteredReportCut
-import computability.border_vnp.DiagonalExactCandidateReportCut
-import computability.border_vnp.DiagonalPrefixFinishRun
+import Computability.BorderVNP.DiagonalRegisteredReportCut
+import Computability.BorderVNP.DiagonalExactCandidateReportCut
+import Computability.BorderVNP.DiagonalPrefixFinishRun
 
 /-! # Keeping a registered source prefix while reindexing its report frame -/
 

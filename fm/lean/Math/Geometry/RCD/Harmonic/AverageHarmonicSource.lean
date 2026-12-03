@@ -1,6 +1,6 @@
-import geometry.rcd.heat.HarmonicBochnerHeatSource
-import geometry.rcd.metric.AverageMassEnvelope
-import geometry.rcd.heat.AveragedHeatSource
+import Geometry.RCD.Heat.HarmonicBochnerHeatSource
+import Geometry.RCD.Metric.AverageMassEnvelope
+import Geometry.RCD.Heat.AveragedHeatSource
 
 namespace OAI
 

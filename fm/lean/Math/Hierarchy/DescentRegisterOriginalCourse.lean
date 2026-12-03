@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisterObservedPath
-import hierarchy.DescentChronologicalHeld
+import Hierarchy.DescentRegisterObservedPath
+import Hierarchy.DescentChronologicalHeld
 
 namespace OAI
 /-! # The selected census, saved rotations and private meter on one registered history -/

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.LocalizedFamily
-import algebraic_geometry.complex_points.analytic.SchemeAffineCover
+import ArithmeticGeometry.Descent.CMVariety.LocalizedFamily
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemeAffineCover
 
 /-! # Canonical Affine Section -/
 

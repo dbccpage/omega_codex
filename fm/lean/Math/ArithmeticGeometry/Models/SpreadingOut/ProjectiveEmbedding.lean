@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.spreading_out.Projective
-import arithmetic_geometry.models.spreading_out.Affine
-import arithmetic_geometry.models.FoundationsPullback
+import ArithmeticGeometry.Models.SpreadingOut.Projective
+import ArithmeticGeometry.Models.SpreadingOut.Affine
+import ArithmeticGeometry.Models.FoundationsPullback
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 
 /-! # Projective Embedding -/

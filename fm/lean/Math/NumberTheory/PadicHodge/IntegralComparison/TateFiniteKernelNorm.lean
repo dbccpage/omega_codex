@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite.PrimaryTorsionCard
-import number_theory.padic_hodge.integral_comparison.TateKernelDeterminant
-import algebraic_geometry.abelian_scheme.tate_comparison.FiniteKernelDivision
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PrimaryTorsionCard
+import NumberTheory.PadicHodge.IntegralComparison.TateKernelDeterminant
+import AlgebraicGeometry.AbelianScheme.TateComparison.FiniteKernelDivision
 
 /-! # Tate Finite Kernel Norm -/
 

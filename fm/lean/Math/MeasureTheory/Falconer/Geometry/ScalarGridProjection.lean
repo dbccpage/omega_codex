@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarDyadicGrid
+import MeasureTheory.Falconer.Geometry.ScalarDyadicGrid
 
 namespace OAI
 

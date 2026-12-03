@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzSamplingLocalBound
-import mathematical_physics.defocusing_nls.linear.SchwartzPeriodizationLimit
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzSamplingLocalBound
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPeriodizationLimit
 import Mathlib.Analysis.Normed.Group.Tannery
 
 namespace OAI

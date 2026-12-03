@@ -1,6 +1,6 @@
-import representation_theory.kazhdan_lusztig.Sheaves
-import representation_theory.kazhdan_lusztig.GradedModules
-import representation_theory.kazhdan_lusztig.ReflectionSchedules
+import RepresentationTheory.KazhdanLusztig.Sheaves
+import RepresentationTheory.KazhdanLusztig.GradedModules
+import RepresentationTheory.KazhdanLusztig.ReflectionSchedules
 
 namespace OAI
 

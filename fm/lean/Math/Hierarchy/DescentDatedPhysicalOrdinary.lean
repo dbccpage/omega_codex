@@ -1,20 +1,20 @@
-import hierarchy.DescentOrdinaryPaletteConfig
-import hierarchy.DescentOrdinaryMarkShapeRate
-import hierarchy.DescentDatedPriorHeader
-import hierarchy.DescentDatedMaterialExtent
-import hierarchy.DescentOrdinaryVenueExtent
-import hierarchy.DescentPrivateInstalledWidth
-import hierarchy.DescentDatedOriginPlan
-import hierarchy.DescentOrdinaryBornChart
-import hierarchy.DescentOrdinaryRefsShape
-import hierarchy.DescentDatedReturnMetadata
-import hierarchy.DescentDatedOrdinaryProfile
-import hierarchy.DescentOrdinaryFinalChart
-import hierarchy.DescentStageVenueChange
-import hierarchy.DescentDatedOrdinarySignedExtent
-import hierarchy.DescentDatedOrdinaryOutput
-import hierarchy.DescentDatedOrdinaryProgram
-import hierarchy.DescentDatedPriorOperandRate
+import Hierarchy.DescentOrdinaryPaletteConfig
+import Hierarchy.DescentOrdinaryMarkShapeRate
+import Hierarchy.DescentDatedPriorHeader
+import Hierarchy.DescentDatedMaterialExtent
+import Hierarchy.DescentOrdinaryVenueExtent
+import Hierarchy.DescentPrivateInstalledWidth
+import Hierarchy.DescentDatedOriginPlan
+import Hierarchy.DescentOrdinaryBornChart
+import Hierarchy.DescentOrdinaryRefsShape
+import Hierarchy.DescentDatedReturnMetadata
+import Hierarchy.DescentDatedOrdinaryProfile
+import Hierarchy.DescentOrdinaryFinalChart
+import Hierarchy.DescentStageVenueChange
+import Hierarchy.DescentDatedOrdinarySignedExtent
+import Hierarchy.DescentDatedOrdinaryOutput
+import Hierarchy.DescentDatedOrdinaryProgram
+import Hierarchy.DescentDatedPriorOperandRate
 
 namespace OAI
 /-! # Original ordinary dates retain their actual normalization, operand roster and chosen receiver -/

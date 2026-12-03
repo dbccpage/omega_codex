@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.TuplePairCompatibility
-import analysis.circle_domains.probability.SlotPairNull
-import analysis.circle_domains.topology.TagPairTopology
+import Analysis.CircleDomains.Selection.TuplePairCompatibility
+import Analysis.CircleDomains.Probability.SlotPairNull
+import Analysis.CircleDomains.Topology.TagPairTopology
 
 namespace OAI
 

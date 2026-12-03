@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MixedResidueCharacters
-import number_theory.cubic_moment.estimates.MultiplicativeBessel
+import NumberTheory.CubicMoment.Estimates.MixedResidueCharacters
+import NumberTheory.CubicMoment.Estimates.MultiplicativeBessel
 
 namespace OAI
 

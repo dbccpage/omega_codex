@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Operators
-import algebraic_geometry.crystalline.cohomology.PolynomialResolution
-import algebraic_geometry.crystalline.cohomology.koszul.ObjectwiseResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Operators
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.ObjectwiseResolution
 
 /-! # Resolution -/
 

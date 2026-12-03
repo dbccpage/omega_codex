@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.fields.FiniteModels
-import probability.spherical_field.fields.Rounding
+import Probability.SphericalField.Fields.FiniteModels
+import Probability.SphericalField.Fields.Rounding
 
 namespace OAI
 

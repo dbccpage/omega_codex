@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.relative.HodgeLevel
-import representation_theory.theta.geometric.relative.HodgeAction
+import RepresentationTheory.Theta.Geometric.Relative.HodgeLevel
+import RepresentationTheory.Theta.Geometric.Relative.HodgeAction
 
 /-! # Level Iso -/
 

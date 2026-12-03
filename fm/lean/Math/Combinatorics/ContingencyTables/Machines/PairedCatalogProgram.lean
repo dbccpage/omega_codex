@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.CanonicalInitialEncoding
+import Combinatorics.ContingencyTables.Machines.CanonicalInitialEncoding
 
 namespace OAI
 

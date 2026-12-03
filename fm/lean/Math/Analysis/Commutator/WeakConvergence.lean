@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.WeakOperatorLimit
+import Analysis.Commutator.WeakOperatorLimit
 
 namespace OAI
 

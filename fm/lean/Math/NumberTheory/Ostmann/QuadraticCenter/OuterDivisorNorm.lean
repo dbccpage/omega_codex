@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticMultiples
+import NumberTheory.Ostmann.Quadratic.QuadraticMultiples
 
 namespace OAI
 

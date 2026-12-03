@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitSemiExact
+import NumberTheory.TwoPoint.Circuits.CircuitSemiExact
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineExpanderRow
-import combinatorics.independent_sets.machines.MachineExpanderTableBoundary
-import combinatorics.independent_sets.expansion.ExpanderTableEnumeration
+import Combinatorics.IndependentSets.Machines.MachineExpanderRow
+import Combinatorics.IndependentSets.Machines.MachineExpanderTableBoundary
+import Combinatorics.IndependentSets.Expansion.ExpanderTableEnumeration
 
 namespace OAI
 

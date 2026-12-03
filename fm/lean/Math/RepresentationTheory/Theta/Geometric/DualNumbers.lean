@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.DerivationBaseChange
+import RepresentationTheory.Theta.Geometric.DerivationBaseChange
 
 /-! # Dual Numbers -/
 

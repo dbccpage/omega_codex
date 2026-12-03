@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductCechCoordinates
-import algebraic_geometry.quotients.finite_descent.CubeProductSectionsNaturality
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductCechCoordinates
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductSectionsNaturality
 
 /-! # Cube Product Cech Overlaps -/
 

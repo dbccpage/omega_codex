@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.ClosedCycleGysinClass
-import algebraic_geometry.cycle_class.thom.supported.GysinEnlargement
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.ClosedCycleGysinClass
+import AlgebraicGeometry.CycleClass.Thom.Supported.GysinEnlargement
 
 /-! # Intersection Gysin -/
 

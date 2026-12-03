@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
 
 /-! # Chronological words of the native enriched pack history
 

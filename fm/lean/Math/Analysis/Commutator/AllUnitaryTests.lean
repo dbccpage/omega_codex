@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CenteredContractionDensity
-import analysis.commutator.CountableUnitaryTests
-import analysis.commutator.WordCoefficientContinuity
+import Analysis.Commutator.CenteredContractionDensity
+import Analysis.Commutator.CountableUnitaryTests
+import Analysis.Commutator.WordCoefficientContinuity
 
 namespace OAI
 

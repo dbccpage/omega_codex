@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.StripCoefficient
+import RepresentationTheory.FoulkesSixth.StripCoefficient
 
 namespace OAI
 

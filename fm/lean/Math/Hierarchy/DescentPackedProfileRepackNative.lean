@@ -1,6 +1,6 @@
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentNativeBankLookup
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # A native unequal-pitch word transfer with a change of field width -/

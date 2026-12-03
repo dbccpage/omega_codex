@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TestDifferenceHomomorphism
-import representation_theory.theta.geometric.FppfPairLift
+import RepresentationTheory.Theta.Geometric.TestDifferenceHomomorphism
+import RepresentationTheory.Theta.Geometric.FppfPairLift
 
 /-! # Descended Picard Homomorphism -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.ConvolutionPacketSchwartz
-import analysis.lipschitz_hilbert.trees.SourceVerticalDemodulation
+import Analysis.LipschitzHilbert.Packets.ConvolutionPacketSchwartz
+import Analysis.LipschitzHilbert.Trees.SourceVerticalDemodulation
 
 namespace OAI
 

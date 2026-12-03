@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.PictureRestrict
+import Geometry.HyperbolicGroups.PictureRestrict
 
 namespace OAI
 

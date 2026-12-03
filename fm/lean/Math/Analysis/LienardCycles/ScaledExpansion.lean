@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.ScaledAlgebraic
+import Analysis.LienardCycles.ScaledAlgebraic
 
 namespace OAI
 

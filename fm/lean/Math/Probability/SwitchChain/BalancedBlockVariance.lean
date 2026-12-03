@@ -1,4 +1,4 @@
-import probability.switch_chain.VariableBlockVariance
+import Probability.SwitchChain.VariableBlockVariance
 
 namespace OAI
 

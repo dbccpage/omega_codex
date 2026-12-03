@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.pd.LogarithmicHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.PD.LogarithmicHomotopy
 
 /-! # Logarithmic Homotopy Naturality -/
 

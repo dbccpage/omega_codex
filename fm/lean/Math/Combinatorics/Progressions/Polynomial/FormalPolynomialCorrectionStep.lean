@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.CurrentBracketInductionStep
-import combinatorics.progressions.nilpotent.PolynomialBCHRemoval
+import Combinatorics.Progressions.Nilpotent.CurrentBracketInductionStep
+import Combinatorics.Progressions.Nilpotent.PolynomialBCHRemoval
 
 namespace OAI
 

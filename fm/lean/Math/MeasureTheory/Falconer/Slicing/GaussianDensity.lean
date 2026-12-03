@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianLebesgue
+import MeasureTheory.Falconer.Slicing.GaussianLebesgue
 
 namespace OAI
 

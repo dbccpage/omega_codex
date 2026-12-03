@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.LocalPositionInclusion
-import representation_theory.theta.adelic.PeriodHolomorphic
+import RepresentationTheory.Theta.Adelic.LocalPositionInclusion
+import RepresentationTheory.Theta.Adelic.PeriodHolomorphic
 
 /-! # Local Period Holomorphic -/
 

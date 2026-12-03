@@ -1,4 +1,4 @@
-import probability.sle.loewner.PositiveSlitCapacity
+import Probability.SLE.Loewner.PositiveSlitCapacity
 
 namespace OAI
 

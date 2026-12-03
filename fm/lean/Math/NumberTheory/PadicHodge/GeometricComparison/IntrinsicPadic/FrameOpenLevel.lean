@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenSectionLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameSourceLevelMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenSectionLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameSourceLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionLevelMap
 
 /-! # Frame Open Level -/
 

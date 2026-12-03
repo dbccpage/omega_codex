@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.BandAllocation
-import representation_theory.universal_square.specht.ColumnClearance
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.BandAllocation
+import RepresentationTheory.UniversalSquare.Specht.ColumnClearance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.FixedKernelEuclideanDensity
+import Combinatorics.Progressions.Linear.FixedKernelEuclideanDensity
 
 namespace OAI
 

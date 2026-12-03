@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.duality.ProjectiveStableDuality
+import Algebra.AuslanderReiten.Duality.ProjectiveStableDuality
 
 namespace OAI
 

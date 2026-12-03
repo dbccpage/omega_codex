@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.CenteredProductHeight
+import NumberTheory.CubicMoment.Estimates.CenteredProductHeight
 
 namespace OAI
 

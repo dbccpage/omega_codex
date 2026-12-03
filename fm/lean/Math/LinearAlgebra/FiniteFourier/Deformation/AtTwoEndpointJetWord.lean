@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.OccupiedWord
-import linear_algebra.finite_fourier.AtTwoJetMatrixReindex
-import linear_algebra.finite_fourier.deformation.AtTwoJetCoordinates
-import linear_algebra.finite_fourier.JetOpenAssemblyMonomial
-import linear_algebra.finite_fourier.IntegralGridInputs
+import LinearAlgebra.FiniteFourier.OccupiedWord
+import LinearAlgebra.FiniteFourier.AtTwoJetMatrixReindex
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoJetCoordinates
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyMonomial
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
 
 /-! # Descent of a synchronized word on the Eisenstein jet at two -/
 

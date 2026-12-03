@@ -1,4 +1,4 @@
-import dynamics.standard_map.CoverContraction
+import Dynamics.StandardMap.CoverContraction
 
 namespace OAI
 

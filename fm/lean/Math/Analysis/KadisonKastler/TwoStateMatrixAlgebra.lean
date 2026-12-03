@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TwoStateMatrixCyclicity
-import analysis.kadison_kastler.DiagonalPairAlgebra
+import Analysis.KadisonKastler.TwoStateMatrixCyclicity
+import Analysis.KadisonKastler.DiagonalPairAlgebra
 
 namespace OAI
 

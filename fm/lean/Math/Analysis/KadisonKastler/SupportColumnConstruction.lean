@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarAmplification
-import analysis.kadison_kastler.RectangularOperator
+import Analysis.KadisonKastler.ScalarAmplification
+import Analysis.KadisonKastler.RectangularOperator
 import Mathlib.Data.Matrix.Basis
 
 namespace OAI

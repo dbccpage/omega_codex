@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.QuotientIntegralSignature
-import algebraic_geometry.abelian_moduli.reference_family.reference.Discriminant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.QuotientIntegralSignature
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Discriminant
 
 /-! # Tangent Signature -/
 

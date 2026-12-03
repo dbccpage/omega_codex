@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.MPAngularShift
-import probability.invariant_ising.gaussian.MarchenkoPasturTransform
+import Probability.InvariantIsing.Gaussian.MPAngularShift
+import Probability.InvariantIsing.Gaussian.MarchenkoPasturTransform
 
 namespace OAI
 

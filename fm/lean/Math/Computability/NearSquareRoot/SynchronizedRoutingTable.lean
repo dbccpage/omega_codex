@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedBorrowing
+import Computability.NearSquareRoot.SynchronizedBorrowing
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.Perm.Basic
 

@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.RegularClassSmallTrouble
-import measure_theory.falconer.radial.DyadicRadialPruning
-import measure_theory.falconer.radial.RadialFreezingScales
-import measure_theory.falconer.radial.RadialProfileProduct
+import MeasureTheory.Falconer.Estimates.RegularClassSmallTrouble
+import MeasureTheory.Falconer.Radial.DyadicRadialPruning
+import MeasureTheory.Falconer.Radial.RadialFreezingScales
+import MeasureTheory.Falconer.Radial.RadialProfileProduct
 
 namespace OAI
 

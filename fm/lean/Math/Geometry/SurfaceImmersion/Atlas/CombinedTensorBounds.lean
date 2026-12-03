@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CombinedMeanTensor
+import Geometry.SurfaceImmersion.Correction.CombinedMeanTensor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.group.SectionPullback
-import algebraic_geometry.pel_moduli.integral_model.LevelMapPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.SectionPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.LevelMapPullback
 
 /-! # Level From Local Sections -/
 

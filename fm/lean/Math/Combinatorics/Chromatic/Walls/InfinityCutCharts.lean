@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.InfinityLaurentFinite
-import combinatorics.chromatic.quantum_torus.InfinityUnitAlgebra
-import combinatorics.chromatic.walls.MutationInfinityAlgebra
+import Combinatorics.Chromatic.Shuffle.InfinityLaurentFinite
+import Combinatorics.Chromatic.QuantumTorus.InfinityUnitAlgebra
+import Combinatorics.Chromatic.Walls.MutationInfinityAlgebra
 
 namespace OAI
 

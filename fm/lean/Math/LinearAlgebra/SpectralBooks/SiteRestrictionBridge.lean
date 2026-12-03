@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Crossing
-import linear_algebra.spectral_books.PermutationStretch
+import LinearAlgebra.SpectralBooks.Crossing
+import LinearAlgebra.SpectralBooks.PermutationStretch
 
 /-!
 # Restriction at the common site and the two private site families

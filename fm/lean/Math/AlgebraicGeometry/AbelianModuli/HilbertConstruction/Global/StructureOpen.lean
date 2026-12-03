@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.StructureRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.StructureRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.StructureRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.StructureRestriction
 
 /-! # Structure Open -/
 

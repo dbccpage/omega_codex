@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentResidueMultiplication
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentResidueMultiplication
 
 namespace OAI
 /-! # A family of binary-linear address layouts indexed by nonzero field multipliers -/

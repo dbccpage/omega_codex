@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.MatchedRealMaskData
-import analysis.circle_domains.rigidity.TraceMaskOpenSobolev
-import analysis.circle_domains.rigidity.TraceEnumerationUnion
+import Analysis.CircleDomains.Rigidity.MatchedRealMaskData
+import Analysis.CircleDomains.Rigidity.TraceMaskOpenSobolev
+import Analysis.CircleDomains.Rigidity.TraceEnumerationUnion
 
 namespace OAI
 

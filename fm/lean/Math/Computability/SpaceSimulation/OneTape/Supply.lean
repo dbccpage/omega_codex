@@ -1,6 +1,6 @@
-import computability.space_simulation.one_tape.Wander
-import computability.space_simulation.epoch.Uniform
-import computability.space_simulation.register.External
+import Computability.SpaceSimulation.OneTape.Wander
+import Computability.SpaceSimulation.Epoch.Uniform
+import Computability.SpaceSimulation.Register.External
 
 namespace OAI
 

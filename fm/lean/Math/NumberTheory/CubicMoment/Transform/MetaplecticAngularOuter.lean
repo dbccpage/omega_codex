@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticUniformInverse
-import number_theory.cubic_moment.estimates.TypeIFinal
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformInverse
+import NumberTheory.CubicMoment.Estimates.TypeIFinal
 
 namespace OAI
 

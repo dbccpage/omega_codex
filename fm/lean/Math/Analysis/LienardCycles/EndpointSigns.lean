@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.SchwarzianScaling
+import Analysis.LienardCycles.SchwarzianScaling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.spectral_theory.SectorFormBottom
-import analysis.coulomb_radii.field_analysis.RetainedFineDensity
+import Analysis.CoulombRadii.SpectralTheory.SectorFormBottom
+import Analysis.CoulombRadii.FieldAnalysis.RetainedFineDensity
 
 namespace OAI
 

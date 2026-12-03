@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.PublishedRadialMoment
-import measure_theory.falconer.radial.RadialMomentParameters
+import MeasureTheory.Falconer.Radial.PublishedRadialMoment
+import MeasureTheory.Falconer.Radial.RadialMomentParameters
 
 namespace OAI
 

@@ -3,11 +3,11 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.SectionRestrictionConeNaturality
-import algebraic_topology.support.SingularSectionCohomology
-import algebraic_topology.singular.CochainOpenConeNaturality
-import algebraic_topology.support.RelativeCohomologyEq
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.SectionRestrictionConeNaturality
+import AlgebraicTopology.Support.SingularSectionCohomology
+import AlgebraicTopology.Singular.CochainOpenConeNaturality
+import AlgebraicTopology.Support.RelativeCohomologyEq
 
 /-! # Singular Section Naturality -/
 

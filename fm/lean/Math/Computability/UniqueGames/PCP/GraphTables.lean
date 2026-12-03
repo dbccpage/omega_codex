@@ -1,7 +1,7 @@
 import Mathlib.Computability.Encoding
 import Mathlib.Logic.Equiv.Fin.Basic
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.pcp.AlphabetReductionLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
 
 namespace OAI
 

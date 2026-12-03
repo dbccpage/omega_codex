@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ComponentKernelEquality
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicLineCoordinate
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentKernelEquality
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicLineCoordinate
 import Mathlib.Analysis.Calculus.FDeriv.CompCLM
 
 /-! # Holomorphic Coefficient Patch -/

@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.direct_finiteness.HNNPresentation
-import ring_theory.direct_finiteness.PrescribedOutputs
+import RingTheory.DirectFiniteness.HNNPresentation
+import RingTheory.DirectFiniteness.PrescribedOutputs
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.MarkedMoments
+import NumberTheory.PrimeGaps.MarkedMoments
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.FourierTails
+import Dynamics.TriangleBilliards.FourierTails
 
 namespace OAI
 

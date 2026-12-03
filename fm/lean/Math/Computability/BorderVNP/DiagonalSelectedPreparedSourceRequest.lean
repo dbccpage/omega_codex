@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSelectedRunWithSourceFacts
+import Computability.BorderVNP.DiagonalSelectedRunWithSourceFacts
 
 /-! # Original run requests after fixing the prepared inverse -/
 

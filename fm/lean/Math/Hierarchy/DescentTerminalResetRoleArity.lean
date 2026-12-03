@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalResetBanks
+import Hierarchy.DescentTerminalResetBanks
 
 namespace OAI
 /-! # The primitive token and flat arity in the same physical reset memory -/

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.ConcurrentAnchors
-import group_theory.simple_amenable.polygon_geometry.PlaneCornerKernel
+import GroupTheory.SimpleAmenable.PolygonGeometry.ConcurrentAnchors
+import GroupTheory.SimpleAmenable.PolygonGeometry.PlaneCornerKernel
 
 namespace OAI
 

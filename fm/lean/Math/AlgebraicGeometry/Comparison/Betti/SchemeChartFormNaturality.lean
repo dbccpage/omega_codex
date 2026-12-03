@@ -1,8 +1,8 @@
-import algebraic_geometry.comparison.betti.affine.SectionAlgebra
-import algebraic_geometry.comparison.betti.affine.ChartFormEvaluation
-import algebraic_geometry.comparison.betti.holomorphic.FormNaturality
-import algebraic_geometry.comparison.betti.holomorphic.ChartMaps
-import algebraic_geometry.comparison.betti.algebraic.Holomorphic
+import AlgebraicGeometry.Comparison.Betti.Affine.SectionAlgebra
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartFormEvaluation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FormNaturality
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartMaps
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Holomorphic
 
 /-! # Scheme Chart Form Naturality -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecSunflowerInputBounds
-import algorithms.subexponential_sat.DyadicMaskedSearchBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecSunflowerInputBounds
+import Algorithms.SubexponentialSAT.DyadicMaskedSearchBounds
 
 namespace OAI.Algorithms
 

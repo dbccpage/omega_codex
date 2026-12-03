@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkCanonicalJob
-import computability.vpvnp.PairShrinkMapJobInput
-import computability.vpvnp.PairShrinkCallFrameLive
+import Computability.VPVNP.PairShrinkCanonicalJob
+import Computability.VPVNP.PairShrinkMapJobInput
+import Computability.VPVNP.PairShrinkCallFrameLive
 
 /-!
 # The resident map jobs of a selected shrinking vertex

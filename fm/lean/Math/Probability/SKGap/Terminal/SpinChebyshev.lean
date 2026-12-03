@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.ResidualRecipe
-import probability.sk_gap.localization.SemicircleDensity
+import Probability.SKGap.Localization.ResidualRecipe
+import Probability.SKGap.Localization.SemicircleDensity
 
 namespace OAI
 

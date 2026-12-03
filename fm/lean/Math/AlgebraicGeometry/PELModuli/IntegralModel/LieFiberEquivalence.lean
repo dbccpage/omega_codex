@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.SectionLie
-import algebraic_geometry.pel_moduli.integral_model.LieFiniteness
-import algebraic_geometry.pel_moduli.integral_model.StalkLiftEquivalence
-import algebraic_geometry.pel_moduli.integral_model.relative.TangentBaseChange
-import algebraic_geometry.pel_moduli.integral_model.group.PointsBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.SectionLie
+import AlgebraicGeometry.PELModuli.IntegralModel.LieFiniteness
+import AlgebraicGeometry.PELModuli.IntegralModel.StalkLiftEquivalence
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.TangentBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Group.PointsBaseChange
 
 /-! # Lie Fiber Equivalence -/
 

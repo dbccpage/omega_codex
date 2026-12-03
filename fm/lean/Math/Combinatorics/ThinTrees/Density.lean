@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Capture
+import Combinatorics.ThinTrees.Capture
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CohomologyPullback
-import algebraic_geometry.formal_geometry.completion.ConstantCoherence
-import algebraic_geometry.formal_geometry.completion.ExtFunctoriality
+import AlgebraicGeometry.FormalGeometry.Completion.CohomologyPullback
+import AlgebraicGeometry.FormalGeometry.Completion.ConstantCoherence
+import AlgebraicGeometry.FormalGeometry.Completion.ExtFunctoriality
 
 /-! # Cohomology Functoriality -/
 

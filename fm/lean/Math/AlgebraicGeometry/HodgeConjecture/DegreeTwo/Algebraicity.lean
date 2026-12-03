@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicWeight
-import algebraic_geometry.hodge_conjecture.degree_two.Established
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicWeight
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.Established
 
 /-! # Algebraicity -/
 

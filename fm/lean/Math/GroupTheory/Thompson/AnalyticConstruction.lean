@@ -1,7 +1,7 @@
-import group_theory.thompson.AnalyticCurveRotation
-import group_theory.thompson.AnalyticCurveSeparation
-import group_theory.thompson.AnalyticCorrection
-import group_theory.thompson.AnalyticNormalization
+import GroupTheory.Thompson.AnalyticCurveRotation
+import GroupTheory.Thompson.AnalyticCurveSeparation
+import GroupTheory.Thompson.AnalyticCorrection
+import GroupTheory.Thompson.AnalyticNormalization
 
 namespace OAI
 

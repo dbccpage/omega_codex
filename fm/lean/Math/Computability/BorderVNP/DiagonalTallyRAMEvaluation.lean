@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyRAMArena
-import computability.border_vnp.DiagonalTallyRAMBroadcast
+import Computability.BorderVNP.DiagonalTallyRAMArena
+import Computability.BorderVNP.DiagonalTallyRAMBroadcast
 
 /-! # The complete native tally evaluator on its physical allocation -/
 

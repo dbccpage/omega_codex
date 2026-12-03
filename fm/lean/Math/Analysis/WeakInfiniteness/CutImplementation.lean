@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.CuntzComparison
-import analysis.weak_infiniteness.RectangularPolar
-import analysis.weak_infiniteness.SpectralCut
+import Analysis.WeakInfiniteness.CuntzComparison
+import Analysis.WeakInfiniteness.RectangularPolar
+import Analysis.WeakInfiniteness.SpectralCut
 
 namespace OAI
 

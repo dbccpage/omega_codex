@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentColonyLayout
-import hierarchy.DescentWalshPhysical
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentColonyLayout
+import Hierarchy.DescentWalshPhysical
 
 namespace OAI
 /-! # Short signed Walsh butterfly on two packed source words, including intra-word partners -/

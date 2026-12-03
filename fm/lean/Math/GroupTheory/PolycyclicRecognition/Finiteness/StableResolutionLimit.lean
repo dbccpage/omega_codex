@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.StableSyzygyMap
+import GroupTheory.PolycyclicRecognition.Finiteness.StableSyzygyMap
 import Mathlib.Algebra.Colimit.Module
 
 namespace OAI

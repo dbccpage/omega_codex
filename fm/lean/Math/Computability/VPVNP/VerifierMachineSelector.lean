@@ -1,6 +1,6 @@
-import computability.bin_packing.cook_levin.ConfigIndex
-import computability.vpvnp.VerifierMachineSimulation
-import computability.vpvnp.VerifierMachineDecodeWire
+import Computability.BinPacking.CookLevin.ConfigIndex
+import Computability.VPVNP.VerifierMachineSimulation
+import Computability.VPVNP.VerifierMachineDecodeWire
 
 /-!
 # Selecting one transition from the decoded program

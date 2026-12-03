@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedWarmStart
-import combinatorics.contingency_tables.rooted.RootedObservableApplication
-import combinatorics.contingency_tables.counting.CompanionTrace
+import Combinatorics.ContingencyTables.Rooted.RootedWarmStart
+import Combinatorics.ContingencyTables.Rooted.RootedObservableApplication
+import Combinatorics.ContingencyTables.Counting.CompanionTrace
 
 namespace OAI
 

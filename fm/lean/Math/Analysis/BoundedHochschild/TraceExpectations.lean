@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.bounded_hochschild.CentralPrimitives
+import Analysis.BoundedHochschild.CentralPrimitives
 
 namespace OAI
 

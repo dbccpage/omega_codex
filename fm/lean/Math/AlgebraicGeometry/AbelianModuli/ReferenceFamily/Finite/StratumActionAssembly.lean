@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.LocallyConstantBasePartition
-import algebraic_geometry.pel_moduli.integral_model.RosatiRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.LocallyConstantBasePartition
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiRestriction
 
 /-! # Stratum Action Assembly -/
 

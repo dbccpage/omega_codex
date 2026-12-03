@@ -1,5 +1,5 @@
-import analysis.separable_quotients.positive.ScalarBasis
-import analysis.separable_quotients.positive.ScalarAdjoint
+import Analysis.SeparableQuotients.Positive.ScalarBasis
+import Analysis.SeparableQuotients.Positive.ScalarAdjoint
 
 namespace OAI
 

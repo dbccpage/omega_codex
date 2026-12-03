@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.third.NormalRecovery
+import Analysis.PDE.Elliptic.Boundary.Third.NormalRecovery
 
 /-! Exact differentiation of the real elliptic equation used in the
 second boundary bootstrap. All derivatives are actual Fréchet derivatives. -/

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.MixedRadix
-import analysis.irrational_rotation.analysis.ParameterTails
+import Analysis.IrrationalRotation.Model.MixedRadix
+import Analysis.IrrationalRotation.Analysis.ParameterTails
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.Tactic
 

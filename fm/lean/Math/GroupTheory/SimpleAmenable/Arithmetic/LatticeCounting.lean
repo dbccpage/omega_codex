@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.PolygonArithmetic
+import GroupTheory.SimpleAmenable.Arithmetic.PolygonArithmetic
 
 namespace OAI
 

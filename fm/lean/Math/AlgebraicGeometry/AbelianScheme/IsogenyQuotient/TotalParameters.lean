@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.KernelQuotient
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.KernelQuotient
 
 /-! # Total Parameters -/
 

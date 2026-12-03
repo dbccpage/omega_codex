@@ -1,4 +1,4 @@
-import computability.border_vnp.CellLoopBound
+import Computability.BorderVNP.CellLoopBound
 
 /-! # Emitting fixed instructions and indexed reads on the reversed bytecode stack
 

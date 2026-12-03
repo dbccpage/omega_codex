@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UniformControlledNativeExternalNetsOfRecovery
+import Combinatorics.Progressions.Estimates.UniformControlledNativeExternalNetsOfRecovery
 
 namespace OAI
 

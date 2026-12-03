@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstEarlyNegligible
-import number_theory.cubic_moment.theta.CubicThetaCentralScaleFirstStoppedEarly
+import NumberTheory.CubicMoment.Estimates.ScaleFirstEarlyNegligible
+import NumberTheory.CubicMoment.Theta.CubicThetaCentralScaleFirstStoppedEarly
 
 namespace OAI
 

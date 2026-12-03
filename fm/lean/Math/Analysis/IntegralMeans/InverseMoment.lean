@@ -1,5 +1,5 @@
-import analysis.integral_means.DomainArea
-import analysis.integral_means.KoebeReduction
+import Analysis.IntegralMeans.DomainArea
+import Analysis.IntegralMeans.KoebeReduction
 
 namespace OAI
 

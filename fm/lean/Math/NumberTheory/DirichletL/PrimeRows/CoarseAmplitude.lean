@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CoarsePhysical
-import number_theory.dirichlet_l.prime_rows.BufferedIntegral
+import NumberTheory.DirichletL.PrimeRows.CoarsePhysical
+import NumberTheory.DirichletL.PrimeRows.BufferedIntegral
 
 namespace OAI
 

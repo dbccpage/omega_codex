@@ -1,6 +1,6 @@
-import three_flat.PortRounding
-import three_flat.PortSpectrum
-import three_flat.PortTile
+import ThreeFlat.PortRounding
+import ThreeFlat.PortSpectrum
+import ThreeFlat.PortTile
 
 namespace OAI
 /-! # Ordinary cloud restrictions from a single regular spectral graph

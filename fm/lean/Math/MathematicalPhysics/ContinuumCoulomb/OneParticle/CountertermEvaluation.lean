@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.programs.CoulombPairProgram
-import mathematical_physics.continuum_coulomb.reduction.ComputableHopping
-import mathematical_physics.continuum_coulomb.nuclei.MoserVelocityNumerics
-import mathematical_physics.continuum_coulomb.one_particle.PlanarFieldBounds
+import MathematicalPhysics.ContinuumCoulomb.Programs.CoulombPairProgram
+import MathematicalPhysics.ContinuumCoulomb.Reduction.ComputableHopping
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserVelocityNumerics
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarFieldBounds
 
 namespace OAI
 

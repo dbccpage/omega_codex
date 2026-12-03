@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCanvasAmount
+import Hierarchy.DescentResetCanvasAmount
 
 namespace OAI
 namespace Hierarchy.DescentResetCanvasAmount.Layout

@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.PolynomialResolution
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialResolution
 import Mathlib.CategoryTheory.Sites.Abelian
 import Mathlib.Algebra.Homology.SingleHomology
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact

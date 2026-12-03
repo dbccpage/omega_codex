@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.open.InclusionDifferential
-import algebraic_geometry.complex_points.analytic.NormalCoordinatesDifferentiable
-import algebraic_geometry.cycle_class.geometric.NormalChartPurity
+import AlgebraicGeometry.CycleClass.Thom.Open.InclusionDifferential
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalCoordinatesDifferentiable
+import AlgebraicGeometry.CycleClass.Geometric.NormalChartPurity
 
 /-! # Differential -/
 

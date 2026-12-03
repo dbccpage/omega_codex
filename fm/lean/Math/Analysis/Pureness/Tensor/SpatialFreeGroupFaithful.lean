@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialPowersSmallAverage
+import Analysis.Pureness.Tensor.SpatialPowersSmallAverage
 
 namespace OAI
 noncomputable section

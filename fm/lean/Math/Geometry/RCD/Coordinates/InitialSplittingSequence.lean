@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.HarmonicCoordinateGram
-import geometry.rcd.harmonic.FirstOrderFromScaledFamily
+import Geometry.RCD.Coordinates.HarmonicCoordinateGram
+import Geometry.RCD.Harmonic.FirstOrderFromScaledFamily
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularGaussTail
-import number_theory.cubic_moment.angular.AngularPrimeTailReduction
-import number_theory.cubic_moment.estimates.RadialFirstMoment
-import number_theory.cubic_moment.angular.AngularModel
+import NumberTheory.CubicMoment.Angular.AngularGaussTail
+import NumberTheory.CubicMoment.Angular.AngularPrimeTailReduction
+import NumberTheory.CubicMoment.Estimates.RadialFirstMoment
+import NumberTheory.CubicMoment.Angular.AngularModel
 
 namespace OAI
 

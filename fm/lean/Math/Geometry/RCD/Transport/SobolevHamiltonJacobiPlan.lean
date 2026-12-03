@@ -1,5 +1,5 @@
-import geometry.rcd.transport.HamiltonJacobiPlanBound
-import geometry.rcd.transport.TestPlanMeanSlope
+import Geometry.RCD.Transport.HamiltonJacobiPlanBound
+import Geometry.RCD.Transport.TestPlanMeanSlope
 
 namespace OAI
 

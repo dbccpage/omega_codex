@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.VectorRealization
-import analysis.matrix_signing.realization.BinaryNaturalRealization
-import analysis.matrix_signing.realization.PSDCleanRoutine
+import Analysis.MatrixSigning.Realization.VectorRealization
+import Analysis.MatrixSigning.Realization.BinaryNaturalRealization
+import Analysis.MatrixSigning.Realization.PSDCleanRoutine
 
 namespace OAI
 

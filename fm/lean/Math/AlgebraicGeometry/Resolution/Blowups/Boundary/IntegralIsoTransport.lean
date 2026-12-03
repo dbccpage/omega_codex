@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_boundary.OrderSequenceExtension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.OrderSequenceExtension
 
 /-! # Integral Iso Transport -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MismatchPlanSpec
-import algorithms.subexponential_sat.SubexpUnaryRangeProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MismatchPlanSpec
+import Algorithms.SubexponentialSAT.SubexpUnaryRangeProgram
 
 namespace OAI.Algorithms
 

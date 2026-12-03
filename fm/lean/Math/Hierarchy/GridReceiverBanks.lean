@@ -1,6 +1,6 @@
-import hierarchy.GridReceiverBankAddresses
-import hierarchy.GridReceiverDirectory
-import hierarchy.TraceReceiverScheduledSource
+import Hierarchy.GridReceiverBankAddresses
+import Hierarchy.GridReceiverDirectory
+import Hierarchy.TraceReceiverScheduledSource
 
 namespace OAI
 /-! # The addresses used by the selected-root map and the weighted receiver -/

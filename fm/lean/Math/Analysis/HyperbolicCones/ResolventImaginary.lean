@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.MatrixResolvent
+import Analysis.HyperbolicCones.MatrixResolvent
 
 namespace OAI
 

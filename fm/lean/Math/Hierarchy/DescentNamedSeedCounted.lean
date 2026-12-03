@@ -1,7 +1,7 @@
-import hierarchy.DescentNamedUnitExponent
-import hierarchy.DescentNamedMaskedHomeGate
-import hierarchy.DescentNamedHistoryShape
-import hierarchy.DescentPlacedPrivateSeed
+import Hierarchy.DescentNamedUnitExponent
+import Hierarchy.DescentNamedMaskedHomeGate
+import Hierarchy.DescentNamedHistoryShape
+import Hierarchy.DescentPlacedPrivateSeed
 
 namespace OAI
 /-! # The seed exponent from the genuine named terminal local records -/

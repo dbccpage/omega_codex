@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.GlobalModel
-import algebraic_geometry.quotients.finite_descent.CechGlobalPullbackZero
-import algebraic_geometry.quotients.finite_descent.ModelOneTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.GlobalModel
+import AlgebraicGeometry.Quotients.FiniteDescent.CechGlobalPullbackZero
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelOneTensor
 
 /-! # Model Fiber Nonzero -/
 

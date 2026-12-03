@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.BlockCapacity
+import Combinatorics.BalancedRyser.Probability.BlockCapacity
 
 namespace OAI
 

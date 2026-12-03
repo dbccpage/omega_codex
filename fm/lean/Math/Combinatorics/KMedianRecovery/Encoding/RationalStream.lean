@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.Encode2
-import combinatorics.k_median_recovery.encoding.UnaryParser
+import Combinatorics.KMedianRecovery.Encoding.Encode2
+import Combinatorics.KMedianRecovery.Encoding.UnaryParser
 
 namespace OAI
 

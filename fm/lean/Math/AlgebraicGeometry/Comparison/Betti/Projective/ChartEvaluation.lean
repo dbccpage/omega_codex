@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective.CoordinateEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.SpaceChart
+import AlgebraicGeometry.Comparison.Betti.Projective.CoordinateEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.SpaceChart
 
 /-! # Chart Evaluation -/
 

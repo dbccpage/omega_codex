@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerSweep
-import computability.near_square_root.FixedCandidateEffectiveTask
-import computability.near_square_root.ScheduleRegisterLookup
+import Computability.NearSquareRoot.FixedLayerSweep
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.ScheduleRegisterLookup
 
 /-! # The literal chronological Fourier sweep for a supplied row command -/
 

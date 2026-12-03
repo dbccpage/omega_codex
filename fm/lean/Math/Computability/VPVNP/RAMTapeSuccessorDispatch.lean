@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSuccessorEnds
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeSuccessorEnds
+import Computability.VPVNP.RAMTapeRoutinePorts
 import Mathlib.Data.Fintype.Sigma
 
 /-!

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.WeightedMoment
+import Analysis.RCDHeat.WeightedMoment
 
 namespace OAI
 

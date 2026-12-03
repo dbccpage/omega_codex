@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ProductiveFrozenLocalMajorFamily
+import Combinatorics.Progressions.Estimates.ProductiveFrozenLocalMajorFamily
 
 namespace OAI
 

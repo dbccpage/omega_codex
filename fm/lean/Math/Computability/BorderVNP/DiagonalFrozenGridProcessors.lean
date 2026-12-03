@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalJointLength
-import computability.border_vnp.DiagonalExternalGridBlockHosts
+import Computability.BorderVNP.DiagonalJointLength
+import Computability.BorderVNP.DiagonalExternalGridBlockHosts
 
 /-! # One initial physical tile for every processor in the selected batch -/
 

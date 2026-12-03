@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.CompactParametricIntegral
-import analysis.conductivity.variational.IntervalMeanPoincare
+import Analysis.Conductivity.Variational.CompactParametricIntegral
+import Analysis.Conductivity.Variational.IntervalMeanPoincare
 
 namespace OAI
 

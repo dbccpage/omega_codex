@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.AttachedEndL2
-import analysis.conductivity.flux.AttachedEndDifferential
+import Analysis.Conductivity.Branching.AttachedEndL2
+import Analysis.Conductivity.Flux.AttachedEndDifferential
 
 namespace OAI
 

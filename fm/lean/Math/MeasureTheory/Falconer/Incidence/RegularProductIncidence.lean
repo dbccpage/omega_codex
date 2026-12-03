@@ -1,6 +1,6 @@
-import measure_theory.falconer.geometry.RegularSmallProjections
-import measure_theory.falconer.measures.ProductProjectionReduction
-import measure_theory.falconer.measures.ScalarSubsetMass
+import MeasureTheory.Falconer.Geometry.RegularSmallProjections
+import MeasureTheory.Falconer.Measures.ProductProjectionReduction
+import MeasureTheory.Falconer.Measures.ScalarSubsetMass
 
 namespace OAI
 

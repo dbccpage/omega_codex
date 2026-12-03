@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineBinaryFormulaLemmas
-import computability.unique_games.machines.MachineBinaryNameMachine
-import computability.unique_games.Model
+import Computability.UniqueGames.Machines.MachineBinaryFormulaLemmas
+import Computability.UniqueGames.Machines.MachineBinaryNameMachine
+import Computability.UniqueGames.Model
 
 namespace OAI
 

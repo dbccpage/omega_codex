@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.RectangularPolar
+import Analysis.WeakInfiniteness.RectangularPolar
 
 namespace OAI
 

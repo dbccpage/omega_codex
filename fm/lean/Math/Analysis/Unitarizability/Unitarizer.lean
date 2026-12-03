@@ -1,5 +1,5 @@
-import analysis.unitarizability.Triangular
-import analysis.unitarizability.InvariantProjection
+import Analysis.Unitarizability.Triangular
+import Analysis.Unitarizability.InvariantProjection
 
 namespace OAI
 

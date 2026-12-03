@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SpherePositiveMargins
-import geometry.nodal_sets.elliptic.AmbientMatrixForm
-import geometry.nodal_sets.elliptic.IntrinsicAmbientSmooth
-import geometry.nodal_sets.elliptic.UniformContact
+import Geometry.NodalSets.Charts.SpherePositiveMargins
+import Geometry.NodalSets.Elliptic.AmbientMatrixForm
+import Geometry.NodalSets.Elliptic.IntrinsicAmbientSmooth
+import Geometry.NodalSets.Elliptic.UniformContact
 
 namespace OAI
 

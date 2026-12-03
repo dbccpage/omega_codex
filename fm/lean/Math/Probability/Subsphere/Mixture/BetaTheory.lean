@@ -1,6 +1,6 @@
 import Mathlib
-import probability.subsphere.mixture.Haar
-import probability.subsphere.geometry.Integration
+import Probability.Subsphere.Mixture.Haar
+import Probability.Subsphere.Geometry.Integration
 
 namespace OAI
 

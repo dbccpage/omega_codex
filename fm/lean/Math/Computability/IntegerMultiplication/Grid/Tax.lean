@@ -1,4 +1,4 @@
-import computability.integer_multiplication.grid.Signs
+import Computability.IntegerMultiplication.Grid.Signs
 
 namespace OAI
 namespace Computability

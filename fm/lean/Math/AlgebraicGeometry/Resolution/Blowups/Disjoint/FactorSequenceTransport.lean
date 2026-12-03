@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.disjoint.FactorControlledTransform
-import algebraic_geometry.resolution.blowups.global.IntegralOrderSequenceExtension
-import algebraic_geometry.resolution.blowups.blowup.DisjointCenter
+import AlgebraicGeometry.Resolution.Blowups.Disjoint.FactorControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.IntegralOrderSequenceExtension
+import AlgebraicGeometry.Resolution.Blowups.Blowup.DisjointCenter
 
 /-! # Factor Sequence Transport -/
 

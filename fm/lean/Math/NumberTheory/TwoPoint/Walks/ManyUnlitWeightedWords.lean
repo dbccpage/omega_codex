@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ManyUnlitNumericalWords
-import number_theory.two_point.bounds.WeightedDesignationBound
+import NumberTheory.TwoPoint.Walks.ManyUnlitNumericalWords
+import NumberTheory.TwoPoint.Bounds.WeightedDesignationBound
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameDiagonalIso
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicDiagonalCechComparison
-import number_theory.padic_hodge.geometric_comparison.QuasiIsoLeft
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameDiagonalIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicDiagonalCechComparison
+import NumberTheory.PadicHodge.GeometricComparison.QuasiIsoLeft
 
 /-! # Frame Injective -/
 

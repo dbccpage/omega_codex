@@ -1,6 +1,6 @@
-import hierarchy.DescentGLFeasibleRows
-import hierarchy.DescentGLSelection
-import hierarchy.DescentRowScore
+import Hierarchy.DescentGLFeasibleRows
+import Hierarchy.DescentGLSelection
+import Hierarchy.DescentRowScore
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

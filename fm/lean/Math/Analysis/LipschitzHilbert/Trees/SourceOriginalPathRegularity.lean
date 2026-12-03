@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledStoppingVariation
-import analysis.lipschitz_hilbert.trees.SourcePathIntegrand
+import Analysis.LipschitzHilbert.Trees.SourceLabeledStoppingVariation
+import Analysis.LipschitzHilbert.Trees.SourcePathIntegrand
 
 namespace OAI
 

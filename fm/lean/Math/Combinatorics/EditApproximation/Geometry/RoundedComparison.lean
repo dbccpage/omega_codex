@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.AlignedStates
-import combinatorics.edit_approximation.geometry.SharedActions
-import combinatorics.edit_approximation.geometry.WideActions
+import Combinatorics.EditApproximation.Geometry.AlignedStates
+import Combinatorics.EditApproximation.Geometry.SharedActions
+import Combinatorics.EditApproximation.Geometry.WideActions
 
 namespace OAI
 

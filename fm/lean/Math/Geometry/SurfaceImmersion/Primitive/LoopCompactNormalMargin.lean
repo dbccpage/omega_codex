@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SurfaceVelocityFamily
-import geometry.surface_immersion.primitive.PeriodicNormalStability
+import Geometry.SurfaceImmersion.Primitive.SurfaceVelocityFamily
+import Geometry.SurfaceImmersion.Primitive.PeriodicNormalStability
 
 namespace OAI
 

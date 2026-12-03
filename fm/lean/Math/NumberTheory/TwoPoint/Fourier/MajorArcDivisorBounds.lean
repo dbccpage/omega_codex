@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MajorArcGCD
+import NumberTheory.TwoPoint.Fourier.MajorArcGCD
 import Mathlib.NumberTheory.Harmonic.Bounds
 
 namespace OAI

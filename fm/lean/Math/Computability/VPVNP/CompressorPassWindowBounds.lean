@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorPassTimeline
+import Computability.VPVNP.CompressorPassTimeline
 
 /-! # The exclusive bound of every located pass in a live block -/
 

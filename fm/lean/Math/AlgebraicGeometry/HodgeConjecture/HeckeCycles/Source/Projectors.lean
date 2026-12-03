@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaBettiClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntrinsicHecke
-import algebraic_geometry.hodge_conjecture.cm_extraction.CommutingComparisonProjectors
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparisonAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaBettiClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntrinsicHecke
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CommutingComparisonProjectors
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparisonAction
 
 /-! # Projectors -/
 

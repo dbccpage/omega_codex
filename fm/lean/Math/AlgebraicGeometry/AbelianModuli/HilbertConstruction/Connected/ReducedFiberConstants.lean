@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ConnectedReducedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ConnectedReducedConstants
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 

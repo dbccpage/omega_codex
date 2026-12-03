@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.AlbaneseArithmeticIsogeny
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.IsogenyDiagram
-import algebraic_geometry.pel_moduli.integral_model.IntrinsicPointedSections
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.TowerComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.AlbaneseArithmeticIsogeny
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.IsogenyDiagram
+import AlgebraicGeometry.PELModuli.IntegralModel.IntrinsicPointedSections
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.TowerComparison
 
 /-! # Albanese Tower -/
 

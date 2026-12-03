@@ -1,5 +1,5 @@
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentActorRechunk
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentActorRechunk
 
 namespace OAI
 /-! # From occupied reset shape cells to the physical successor's packed actor pages -/

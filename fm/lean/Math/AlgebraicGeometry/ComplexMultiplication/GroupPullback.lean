@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
-import algebraic_geometry.complex_multiplication.RationalGroupEndomorphisms
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.RationalGroupEndomorphisms
+import Algebra.Homology.Notation
 
 /-! # Group Pullback -/
 

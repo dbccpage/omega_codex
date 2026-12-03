@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
-import algebraic_geometry.divisors.line_bundles.point.CycleChow
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleChow
 
 /-! # Principal Chow -/
 

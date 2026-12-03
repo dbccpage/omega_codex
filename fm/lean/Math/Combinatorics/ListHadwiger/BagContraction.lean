@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.MinorModels
+import Combinatorics.ListHadwiger.MinorModels
 
 namespace OAI
 

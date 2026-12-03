@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.LinearPlacement
-import combinatorics.ryser.geometry.AffineJoins
+import Combinatorics.Ryser.Construction.LinearPlacement
+import Combinatorics.Ryser.Geometry.AffineJoins
 
 namespace OAI
 

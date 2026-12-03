@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondLiveBlock
+import NumberTheory.DirichletL.Moments.SecondLiveBlock
 
 namespace OAI
 

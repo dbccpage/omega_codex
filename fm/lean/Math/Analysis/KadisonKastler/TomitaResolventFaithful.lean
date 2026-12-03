@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TomitaGraphInvolution
-import analysis.kadison_kastler.GraphResolventCompression
+import Analysis.KadisonKastler.TomitaGraphInvolution
+import Analysis.KadisonKastler.GraphResolventCompression
 
 namespace OAI
 

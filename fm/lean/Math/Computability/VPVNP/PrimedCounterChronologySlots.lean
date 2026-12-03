@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterCursor
+import Computability.VPVNP.PrimedCounterCursor
 
 /-!
 # Chronological branch lists of the pair counter

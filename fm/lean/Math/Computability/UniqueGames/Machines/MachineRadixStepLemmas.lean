@@ -1,7 +1,7 @@
 import Mathlib.Data.Fin.Embedding
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.MachineUnaryAddAt
-import computability.unique_games.machines.MachineUnaryMultiply
+import Computability.UniqueGames.Machines.MachineUnaryAddAt
+import Computability.UniqueGames.Machines.MachineUnaryMultiply
 
 namespace OAI
 

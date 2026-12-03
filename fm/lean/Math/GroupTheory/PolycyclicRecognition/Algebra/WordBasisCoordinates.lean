@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FiniteWordBases
-import group_theory.polycyclic_recognition.geometry.WeightedColumnBasis
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteWordBases
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedColumnBasis
 import Mathlib.LinearAlgebra.Matrix.Basis
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

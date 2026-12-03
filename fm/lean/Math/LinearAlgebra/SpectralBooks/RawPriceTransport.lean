@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
-import linear_algebra.spectral_books.WireTransport
-import linear_algebra.spectral_books.WireSymmetry
-import linear_algebra.spectral_books.SiteTransportChain
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+import LinearAlgebra.SpectralBooks.WireTransport
+import LinearAlgebra.SpectralBooks.WireSymmetry
+import LinearAlgebra.SpectralBooks.SiteTransportChain
 
 /-! # Transport and collapse for an actual spectral point
 

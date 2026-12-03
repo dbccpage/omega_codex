@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.GeneralizedLieEigenvectors
-import group_theory.polycyclic_recognition.geometry.SpectralLieDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.GeneralizedLieEigenvectors
+import GroupTheory.PolycyclicRecognition.Geometry.SpectralLieDerivation
 
 namespace OAI
 

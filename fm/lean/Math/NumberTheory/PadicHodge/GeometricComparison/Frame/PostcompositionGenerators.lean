@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FramePostcomposition
-import number_theory.padic_hodge.geometric_comparison.smooth.WittFrameGenerators
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FramePostcomposition
+import NumberTheory.PadicHodge.GeometricComparison.Smooth.WittFrameGenerators
 
 /-! # Postcomposition Generators -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.LitBlockGeometry
+import NumberTheory.TwoPoint.Bounds.LitBlockGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Exp
-import combinatorics.progressions.estimates.AllocatedUnitSiteFactors
+import Combinatorics.Progressions.Estimates.AllocatedUnitSiteFactors
 
 namespace OAI
 

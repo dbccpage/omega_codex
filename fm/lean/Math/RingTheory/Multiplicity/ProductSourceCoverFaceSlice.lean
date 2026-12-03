@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.AlternatingCechPrismPrimitive
+import RingTheory.Multiplicity.AlternatingCechPrismPrimitive
 
 namespace OAI
 

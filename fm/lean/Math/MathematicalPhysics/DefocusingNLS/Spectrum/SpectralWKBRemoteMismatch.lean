@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBSlopeError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBSlopeError
 
 namespace OAI
 

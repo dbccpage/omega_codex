@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.BooleanPolynomial
+import Algebra.OddKaplansky.BooleanPolynomial
 
 namespace OAI
 

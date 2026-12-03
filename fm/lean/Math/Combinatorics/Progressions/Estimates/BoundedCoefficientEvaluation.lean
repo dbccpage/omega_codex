@@ -1,6 +1,6 @@
-import combinatorics.progressions.polynomial.BoundedRealPolynomialBasis
-import combinatorics.progressions.polynomial.PolynomialTermCount
-import combinatorics.progressions.polynomial.RealPolynomialEvaluationMass
+import Combinatorics.Progressions.Polynomial.BoundedRealPolynomialBasis
+import Combinatorics.Progressions.Polynomial.PolynomialTermCount
+import Combinatorics.Progressions.Polynomial.RealPolynomialEvaluationMass
 
 namespace OAI
 

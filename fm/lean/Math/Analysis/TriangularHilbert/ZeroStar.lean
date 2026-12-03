@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.StarNorm
+import Analysis.TriangularHilbert.StarNorm
 
 namespace OAI
 

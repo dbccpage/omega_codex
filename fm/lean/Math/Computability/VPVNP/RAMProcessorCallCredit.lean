@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorCreditReset
-import computability.vpvnp.RAMProcessorProbeCredit
-import computability.vpvnp.RAMProcessorGlobalCredit
+import Computability.VPVNP.RAMProcessorCreditReset
+import Computability.VPVNP.RAMProcessorProbeCredit
+import Computability.VPVNP.RAMProcessorGlobalCredit
 
 /-!
 # Starting a metered call

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.characters.SquarePullback
+import NumberTheory.Ostmann.Characters.SquarePullback
 
 namespace OAI
 

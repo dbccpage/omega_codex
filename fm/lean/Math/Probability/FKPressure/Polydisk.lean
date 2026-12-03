@@ -1,4 +1,4 @@
-import probability.fk_pressure.ComplexSeries
+import Probability.FKPressure.ComplexSeries
 
 namespace OAI
 

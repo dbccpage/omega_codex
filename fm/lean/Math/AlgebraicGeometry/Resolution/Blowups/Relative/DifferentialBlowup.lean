@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.Derivation
-import algebraic_geometry.resolution.blowups.DifferentialBlowupTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.Derivation
+import AlgebraicGeometry.Resolution.Blowups.DifferentialBlowupTransform
 
 /-! # Differential Blowup -/
 

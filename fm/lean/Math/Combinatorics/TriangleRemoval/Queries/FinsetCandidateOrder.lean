@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.queries.MarkedRow
-import combinatorics.triangle_removal.queries.OrderedMarkedRow
+import Combinatorics.TriangleRemoval.Queries.MarkedRow
+import Combinatorics.TriangleRemoval.Queries.OrderedMarkedRow
 
 namespace OAI
 

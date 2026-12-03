@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandWordBank
-import hierarchy.DescentDatedOperandRun
-import hierarchy.DescentOperandResolverWords
+import Hierarchy.DescentDatedOperandWordBank
+import Hierarchy.DescentDatedOperandRun
+import Hierarchy.DescentOperandResolverWords
 
 namespace OAI
 /-! Whole packed rows retained by the actual dated ordinary operand pass. -/

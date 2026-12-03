@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.FairBitTail
-import combinatorics.progression_coloring.FiniteProbability
+import Combinatorics.ProgressionColoring.FairBitTail
+import Combinatorics.ProgressionColoring.FiniteProbability
 
 namespace OAI
 

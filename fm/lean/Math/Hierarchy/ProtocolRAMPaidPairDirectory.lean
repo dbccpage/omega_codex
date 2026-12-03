@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidWidthCore
-import hierarchy.ProtocolRAMCalendarVerdict
-import hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMCalendarVerdict
+import Hierarchy.ProtocolRAMOccurrenceHeader
 
 namespace OAI
 /-! # Public ordinal and parity words shared by every paid-width scatter -/

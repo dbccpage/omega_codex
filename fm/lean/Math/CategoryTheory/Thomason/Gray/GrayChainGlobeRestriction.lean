@@ -1,11 +1,11 @@
-import category_theory.thomason.gray.CylinderAssembly
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.GlobePastingDensity
-import category_theory.thomason.gray.PastingGlobeChains
-import category_theory.thomason.gray.PastingGlobeCylinderAtoms
-import category_theory.thomason.gray.PastingGlobeCylinderRetractions
-import category_theory.thomason.gray.StrictAbelianization
-import category_theory.thomason.transfer.StrictPushoutGeneration
+import CategoryTheory.Thomason.Gray.CylinderAssembly
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.GlobePastingDensity
+import CategoryTheory.Thomason.Gray.PastingGlobeChains
+import CategoryTheory.Thomason.Gray.PastingGlobeCylinderAtoms
+import CategoryTheory.Thomason.Gray.PastingGlobeCylinderRetractions
+import CategoryTheory.Thomason.Gray.StrictAbelianization
+import CategoryTheory.Thomason.Transfer.StrictPushoutGeneration
 
 namespace OAI
 

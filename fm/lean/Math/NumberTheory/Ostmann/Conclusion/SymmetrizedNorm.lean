@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.BadPairAverages
-import number_theory.ostmann.conclusion.PermutationSymmetrization
+import NumberTheory.Ostmann.Conclusion.BadPairAverages
+import NumberTheory.Ostmann.Conclusion.PermutationSymmetrization
 
 namespace OAI
 

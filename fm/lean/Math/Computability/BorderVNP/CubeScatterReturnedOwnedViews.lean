@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterRawArenaDelivery
-import computability.border_vnp.CubeTeamOwnedScannerWords
+import Computability.BorderVNP.CubeScatterRawArenaDelivery
+import Computability.BorderVNP.CubeTeamOwnedScannerWords
 
 /-! # The full unvalidated shared words at the owned-team replay entry
 

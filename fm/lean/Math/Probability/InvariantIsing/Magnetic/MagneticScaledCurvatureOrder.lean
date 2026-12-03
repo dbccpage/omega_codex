@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticScaledBounds
-import probability.invariant_ising.magnetic.MagneticBoundedInverseComparison
+import Probability.InvariantIsing.Magnetic.MagneticScaledBounds
+import Probability.InvariantIsing.Magnetic.MagneticBoundedInverseComparison
 
 namespace OAI
 

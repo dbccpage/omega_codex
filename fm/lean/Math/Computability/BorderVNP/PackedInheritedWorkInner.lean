@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedInheritedWorkFlat
-import computability.border_vnp.PackedInheritedWorkNamed
-import computability.border_vnp.PackedInheritedWorkPrep
-import computability.border_vnp.PackedInheritedWorkWrapped
+import Computability.BorderVNP.PackedInheritedWorkFlat
+import Computability.BorderVNP.PackedInheritedWorkNamed
+import Computability.BorderVNP.PackedInheritedWorkPrep
+import Computability.BorderVNP.PackedInheritedWorkWrapped
 
 /-! # Executing the complete inner work-width compiler on its actual outer history -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.FormalSchur
-import computability.vpvnp.MatrixPowerQueries
+import Computability.VPVNP.FormalSchur
+import Computability.VPVNP.MatrixPowerQueries
 
 /-!
 # Bivariate coefficient queries for the Schur product

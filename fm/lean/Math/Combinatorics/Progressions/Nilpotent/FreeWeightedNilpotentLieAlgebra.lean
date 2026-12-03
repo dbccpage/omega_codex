@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FreeWeightedLayerBounds
+import Combinatorics.Progressions.Estimates.FreeWeightedLayerBounds
 
 namespace OAI
 

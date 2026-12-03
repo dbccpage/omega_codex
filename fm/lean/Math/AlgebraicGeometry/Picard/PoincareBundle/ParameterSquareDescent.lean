@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.ParameterSquareIntrinsic
-import algebraic_geometry.picard.poincare_bundle.intrinsic.TranslationTests
-import algebraic_geometry.picard.poincare_bundle.ordinary.DescentIso
+import AlgebraicGeometry.Picard.PoincareBundle.ParameterSquareIntrinsic
+import AlgebraicGeometry.Picard.PoincareBundle.Intrinsic.TranslationTests
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.DescentIso
 
 /-! # Parameter Square Descent -/
 

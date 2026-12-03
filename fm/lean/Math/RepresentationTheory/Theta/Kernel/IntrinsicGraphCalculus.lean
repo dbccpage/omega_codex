@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.MatrixCalculus
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MatrixCalculus
 
 /-! # Intrinsic Graph Calculus -/
 

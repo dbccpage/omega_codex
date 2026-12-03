@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelGreenLimit
-import probability.sle.FiniteMass
+import Probability.SLE.Mass.LevelGreenLimit
+import Probability.SLE.FiniteMass
 
 namespace OAI
 

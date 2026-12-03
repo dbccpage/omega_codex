@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.SmoothZeroSplit
+import NumberTheory.Ostmann.ZeroDensity.SmoothZeroSplit
 
 namespace OAI
 

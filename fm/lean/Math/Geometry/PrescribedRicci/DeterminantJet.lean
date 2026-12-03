@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.JetRemainder
-import geometry.prescribed_ricci.MatrixDifferentialNew
-import geometry.prescribed_potential.NonlinearHessianCommutator
+import Geometry.PrescribedRicci.JetRemainder
+import Geometry.PrescribedRicci.MatrixDifferentialNew
+import Geometry.PrescribedPotential.NonlinearHessianCommutator
 
 namespace OAI
 

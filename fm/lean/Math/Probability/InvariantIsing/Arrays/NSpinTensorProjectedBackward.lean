@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.NSpinTensorBackwardPaths
+import Probability.InvariantIsing.Arrays.NSpinTensorBackwardPaths
 
 namespace OAI
 

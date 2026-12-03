@@ -1,7 +1,7 @@
-import combinatorics.sensitivity.Construction
-import combinatorics.sensitivity.Labeling
-import combinatorics.sensitivity.ParameterBounds
-import combinatorics.sensitivity.Iterates
+import Combinatorics.Sensitivity.Construction
+import Combinatorics.Sensitivity.Labeling
+import Combinatorics.Sensitivity.ParameterBounds
+import Combinatorics.Sensitivity.Iterates
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMTapeSortRowAddressUnary
-import computability.vpvnp.RAMTapeInputParametersMultiply
-import computability.vpvnp.EvaluatorRadixDivision
+import Computability.VPVNP.RAMTapeSortRowAddressUnary
+import Computability.VPVNP.RAMTapeInputParametersMultiply
+import Computability.VPVNP.EvaluatorRadixDivision
 
 /-! # Computing packed pin-table offsets from the live binary row index
 

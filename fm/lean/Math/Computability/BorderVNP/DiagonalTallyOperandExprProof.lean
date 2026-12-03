@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyOperandExpressions
+import Computability.BorderVNP.DiagonalTallyOperandExpressions
 
 /-! # Arithmetic correctness and word bounds for compact tally descriptors -/
 

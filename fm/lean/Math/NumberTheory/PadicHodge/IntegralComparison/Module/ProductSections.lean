@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.OverProductSections
-import number_theory.padic_hodge.integral_comparison.module.ConstantSections
+import NumberTheory.PadicHodge.IntegralComparison.OverProductSections
+import NumberTheory.PadicHodge.IntegralComparison.Module.ConstantSections
 
 /-! # Product Sections -/
 

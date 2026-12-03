@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.DescentRecurrence
+import NumberTheory.EgyptianFractions.DescentRecurrence
 
 namespace OAI
 namespace Problem337

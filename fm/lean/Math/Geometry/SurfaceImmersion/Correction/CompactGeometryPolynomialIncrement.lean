@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.UniformPolynomialSmallIncrement
-import geometry.surface_immersion.atlas.AtlasOuterDomains
-import geometry.surface_immersion.correction.AtlasPhaseMeanDomains
+import Geometry.SurfaceImmersion.Correction.UniformPolynomialSmallIncrement
+import Geometry.SurfaceImmersion.Atlas.AtlasOuterDomains
+import Geometry.SurfaceImmersion.Correction.AtlasPhaseMeanDomains
 
 namespace OAI
 

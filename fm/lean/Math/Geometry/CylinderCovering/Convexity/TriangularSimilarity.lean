@@ -1,5 +1,5 @@
-import geometry.triangular_covering.Basic
-import geometry.cylinder_covering.convexity.CylinderSimilarity
+import Geometry.TriangularCovering.Basic
+import Geometry.CylinderCovering.Convexity.CylinderSimilarity
 
 namespace OAI
 

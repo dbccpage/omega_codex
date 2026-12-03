@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryRawObserved
-import hierarchy.DescentMaterialRegisterJoin
-import hierarchy.DescentActorRechunk
+import Hierarchy.DescentOrdinaryRawObserved
+import Hierarchy.DescentMaterialRegisterJoin
+import Hierarchy.DescentActorRechunk
 
 namespace OAI
 /-! All signed and capture fields share one contiguous allocation and one change of group pitch. -/

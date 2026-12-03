@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PhasePreparedOutcomes
+import Combinatorics.HadwigerCounterexample.PhasePreparedOutcomes
 
 namespace OAI
 

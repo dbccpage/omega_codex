@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddressPivot
-import computability.near_square_root.KernelComputableAddress
+import Computability.NearSquareRoot.InterchangeROMAddressPivot
+import Computability.NearSquareRoot.KernelComputableAddress
 
 /-! # Freezing mixed-word routing prices at template generation time -/
 

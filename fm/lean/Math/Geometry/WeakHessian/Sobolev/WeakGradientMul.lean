@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.measure.InlinedFile0
-import geometry.weak_hessian.sobolev.Minimal
-import geometry.weak_hessian.local_bounds.MulBounded
+import Geometry.WeakHessian.Measure.InlinedFile0
+import Geometry.WeakHessian.Sobolev.Minimal
+import Geometry.WeakHessian.LocalBounds.MulBounded
 
 namespace OAI
 

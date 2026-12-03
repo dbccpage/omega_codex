@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_server.Experiments
-import combinatorics.k_server.Potential
-import combinatorics.k_server.RankProportions
+import Combinatorics.KServer.Experiments
+import Combinatorics.KServer.Potential
+import Combinatorics.KServer.RankProportions
 
 namespace OAI
 

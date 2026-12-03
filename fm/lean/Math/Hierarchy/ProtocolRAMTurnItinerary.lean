@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Native observations for adjacent occurrences of a terminal route -/

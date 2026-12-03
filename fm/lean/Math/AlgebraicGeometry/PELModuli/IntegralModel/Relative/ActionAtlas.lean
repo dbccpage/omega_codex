@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.affine.OpenRepresentations
-import algebraic_geometry.pel_moduli.integral_model.reduced.RepresentationAtlasProperties
-import algebraic_geometry.pel_moduli.integral_model.reduced.AtlasCoverValues
+import AlgebraicGeometry.PELModuli.IntegralModel.Affine.OpenRepresentations
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.RepresentationAtlasProperties
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.AtlasCoverValues
 
 /-! # Action Atlas -/
 

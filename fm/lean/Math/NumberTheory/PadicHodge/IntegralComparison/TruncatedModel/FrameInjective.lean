@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameDiagonalIso
-import number_theory.padic_hodge.integral_comparison.truncated_model.DiagonalCech
-import number_theory.padic_hodge.geometric_comparison.QuasiIsoLeft
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameDiagonalIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.DiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.QuasiIsoLeft
 
 /-! # Frame Injective -/
 

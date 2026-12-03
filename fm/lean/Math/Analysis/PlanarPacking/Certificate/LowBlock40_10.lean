@@ -1,5 +1,5 @@
-import analysis.planar_packing.certificate.TableDensityValues
-import analysis.planar_packing.certificate.HighHeaders40
+import Analysis.PlanarPacking.Certificate.TableDensityValues
+import Analysis.PlanarPacking.Certificate.HighHeaders40
 
 namespace OAI
 

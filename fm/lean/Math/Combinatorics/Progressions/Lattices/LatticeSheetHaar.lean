@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.OrthogonalBlockGram
-import combinatorics.progressions.estimates.QuotientTranslatePartition
-import combinatorics.progressions.linear.NormalHyperplaneProjection
-import combinatorics.progressions.polynomial.SchmidtHyperplaneTransfer
+import Combinatorics.Progressions.Estimates.OrthogonalBlockGram
+import Combinatorics.Progressions.Estimates.QuotientTranslatePartition
+import Combinatorics.Progressions.Linear.NormalHyperplaneProjection
+import Combinatorics.Progressions.Polynomial.SchmidtHyperplaneTransfer
 
 namespace OAI
 

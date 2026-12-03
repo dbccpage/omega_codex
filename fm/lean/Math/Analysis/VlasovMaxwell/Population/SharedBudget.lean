@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.TransportRemainder
+import Analysis.VlasovMaxwell.Population.TransportRemainder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.CompletedImageEvaluation
+import Algebra.Finitistic.Localization.CompletedImageEvaluation
 
 namespace OAI
 noncomputable section

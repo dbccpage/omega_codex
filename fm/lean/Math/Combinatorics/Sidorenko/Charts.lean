@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Monomials
+import Combinatorics.Sidorenko.Monomials
 
 namespace OAI
 

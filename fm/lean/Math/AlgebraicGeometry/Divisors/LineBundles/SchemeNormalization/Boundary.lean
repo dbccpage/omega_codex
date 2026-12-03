@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.NestedSupportDimension
-import algebraic_geometry.cycle_class.thom.scheme.ClosedSupportPurity
+import AlgebraicGeometry.CycleClass.Thom.NestedSupportDimension
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedSupportPurity
 
 /-! # Boundary -/
 

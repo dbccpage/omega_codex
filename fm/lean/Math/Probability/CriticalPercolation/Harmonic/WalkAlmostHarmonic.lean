@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.growth.WordLengthGeometry
-import probability.critical_percolation.growth.SparseEnergyRatio
-import probability.critical_percolation.harmonic.LazyWalkProbability
-import probability.critical_percolation.harmonic.WalkEnergyLower
+import Probability.CriticalPercolation.Growth.WordLengthGeometry
+import Probability.CriticalPercolation.Growth.SparseEnergyRatio
+import Probability.CriticalPercolation.Harmonic.LazyWalkProbability
+import Probability.CriticalPercolation.Harmonic.WalkEnergyLower
 
 namespace OAI
 

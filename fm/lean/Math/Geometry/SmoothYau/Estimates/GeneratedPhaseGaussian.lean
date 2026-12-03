@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.HessianJet
-import geometry.smooth_yau.smoothness.PolynomialFiniteWave
+import Geometry.SmoothYau.Smoothness.HessianJet
+import Geometry.SmoothYau.Smoothness.PolynomialFiniteWave
 
 namespace OAI
 

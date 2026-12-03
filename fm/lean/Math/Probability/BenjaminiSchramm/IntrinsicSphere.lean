@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.IntrinsicBallExposure
+import Probability.BenjaminiSchramm.IntrinsicBallExposure
 
 namespace OAI
 

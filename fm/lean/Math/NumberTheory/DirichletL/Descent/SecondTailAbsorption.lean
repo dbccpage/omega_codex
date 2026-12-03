@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.SecondSourceSize
+import NumberTheory.DirichletL.Descent.SecondSourceSize
 
 namespace OAI
 

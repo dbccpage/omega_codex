@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.ClockExponentialTail
+import NumberTheory.Jacobsthal.Sieve.ClockExponentialTail
 
 namespace OAI
 

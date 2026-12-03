@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.AffineElimination
-import combinatorics.k_median.compression.RationalScaling
+import Combinatorics.KMedian.Compression.AffineElimination
+import Combinatorics.KMedian.Compression.RationalScaling
 
 namespace OAI
 

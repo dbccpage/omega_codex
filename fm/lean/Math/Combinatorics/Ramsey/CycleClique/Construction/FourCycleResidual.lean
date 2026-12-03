@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.SmallIndependent
-import combinatorics.ramsey.cycle_clique.construction.FourCycleCounts
+import Combinatorics.Ramsey.CycleClique.Construction.SmallIndependent
+import Combinatorics.Ramsey.CycleClique.Construction.FourCycleCounts
 
 namespace OAI
 

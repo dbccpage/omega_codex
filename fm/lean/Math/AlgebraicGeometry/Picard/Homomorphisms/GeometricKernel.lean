@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.GeometricSheafification
-import algebraic_geometry.picard.homomorphisms.DualPullback
-import algebraic_geometry.picard.homomorphisms.HomogeneousGroup
+import AlgebraicGeometry.Picard.Homomorphisms.GeometricSheafification
+import AlgebraicGeometry.Picard.Homomorphisms.DualPullback
+import AlgebraicGeometry.Picard.Homomorphisms.HomogeneousGroup
 
 /-! # Geometric Kernel -/
 

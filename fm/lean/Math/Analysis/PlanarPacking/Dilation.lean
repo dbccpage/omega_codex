@@ -1,4 +1,4 @@
-import analysis.planar_packing.Cardinal
+import Analysis.PlanarPacking.Cardinal
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 import Mathlib.Analysis.Fourier.FourierTransform
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace

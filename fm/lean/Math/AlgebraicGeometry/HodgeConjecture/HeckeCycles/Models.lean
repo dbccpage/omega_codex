@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELModuli
-import algebraic_geometry.abelian_scheme.tate_comparison.Data
-import algebraic_geometry.pel_moduli.integral_model.GenericIdentities
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELModuli
+import AlgebraicGeometry.AbelianScheme.TateComparison.Data
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericIdentities
 
 /-! # Models -/
 

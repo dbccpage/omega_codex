@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ConstructedPairedAmplification
-import analysis.kadison_kastler.BlockCommutantConstruction
-import analysis.kadison_kastler.ConcreteUCP
+import Analysis.KadisonKastler.ConstructedPairedAmplification
+import Analysis.KadisonKastler.BlockCommutantConstruction
+import Analysis.KadisonKastler.ConcreteUCP
 
 namespace OAI
 

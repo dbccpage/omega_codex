@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamOwnedGroupImage
-import computability.border_vnp.CubeTeamOwnedPhysicalCapacity
-import computability.border_vnp.CubeISALocalRowGroupPrefix
+import Computability.BorderVNP.CubeTeamOwnedGroupImage
+import Computability.BorderVNP.CubeTeamOwnedPhysicalCapacity
+import Computability.BorderVNP.CubeISALocalRowGroupPrefix
 
 /-! # The honest public group prefix at the rounded physical epoch parameters -/
 

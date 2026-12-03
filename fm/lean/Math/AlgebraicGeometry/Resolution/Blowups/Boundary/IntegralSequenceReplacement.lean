@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.finite.BoundaryCenterFactorSequence
-import algebraic_geometry.resolution.blowups.integral.CenterSequenceReplacement
+import AlgebraicGeometry.Resolution.Blowups.Finite.BoundaryCenterFactorSequence
+import AlgebraicGeometry.Resolution.Blowups.Integral.CenterSequenceReplacement
 
 /-! # Integral Sequence Replacement -/
 

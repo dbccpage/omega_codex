@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpActualSourceSpec
-import algorithms.subexponential_sat.SubexpProducedSourceRefinement
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpActualSourceSpec
+import Algorithms.SubexponentialSAT.SubexpProducedSourceRefinement
 
 namespace OAI.Algorithms
 

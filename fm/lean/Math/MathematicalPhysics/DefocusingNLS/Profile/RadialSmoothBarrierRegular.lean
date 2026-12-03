@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSmoothBarrier
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSmoothBarrier
 
 namespace OAI
 

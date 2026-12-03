@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.complexes.HomDimension2
-import topology.artin_groups.complexes.HomDimensionZeroHom
+import Topology.ArtinGroups.Complexes.HomDimension2
+import Topology.ArtinGroups.Complexes.HomDimensionZeroHom
 
 namespace OAI
 

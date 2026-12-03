@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.UniformGrid
-import probability.free_ising.energy.EnergyRiemannApproximation
+import Probability.FreeIsing.Brownian.UniformGrid
+import Probability.FreeIsing.Energy.EnergyRiemannApproximation
 
 namespace OAI
 

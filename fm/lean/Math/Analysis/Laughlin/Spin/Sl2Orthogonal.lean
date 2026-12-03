@@ -1,4 +1,4 @@
-import analysis.laughlin.spin.Sl2DescendantNorm
+import Analysis.Laughlin.Spin.Sl2DescendantNorm
 
 namespace OAI
 

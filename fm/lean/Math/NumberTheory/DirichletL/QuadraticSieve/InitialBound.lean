@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.mellin.CompactWeights
-import number_theory.dirichlet_l.quadratic_sieve.CoefficientCancellation
+import NumberTheory.DirichletL.Mellin.CompactWeights
+import NumberTheory.DirichletL.QuadraticSieve.CoefficientCancellation
 
 namespace OAI
 

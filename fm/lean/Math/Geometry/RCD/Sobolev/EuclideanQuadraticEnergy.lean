@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.GradientEnergyFromDensity
+import Geometry.RCD.Sobolev.GradientEnergyFromDensity
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

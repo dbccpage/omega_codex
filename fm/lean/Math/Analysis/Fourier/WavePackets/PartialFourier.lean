@@ -1,5 +1,5 @@
-import analysis.pde.concentration.Kernel
-import analysis.calculus.quaternion.CompactSmooth
+import Analysis.PDE.Concentration.Kernel
+import Analysis.Calculus.Quaternion.CompactSmooth
 
 namespace OAI.Analysis.Fourier.WavePackets
 

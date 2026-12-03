@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ComplexRestriction
 
 /-! # Restriction Augmentation -/
 

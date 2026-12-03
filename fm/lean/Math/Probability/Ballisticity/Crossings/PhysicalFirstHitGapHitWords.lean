@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.EndpointPrefix
-import probability.ballisticity.estimates.ClippedAbsThreeHalves
+import Probability.Ballisticity.Estimates.EndpointPrefix
+import Probability.Ballisticity.Estimates.ClippedAbsThreeHalves
 
 namespace OAI
 

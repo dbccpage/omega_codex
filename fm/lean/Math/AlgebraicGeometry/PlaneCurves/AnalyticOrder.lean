@@ -1,8 +1,8 @@
-import algebraic_geometry.plane_curves.AnalyticTaylor
-import algebraic_geometry.plane_curves.CoefficientSpaces
-import algebraic_geometry.plane_curves.FrechetMultiplicity
-import algebraic_geometry.plane_curves.MixedDerivatives
-import algebraic_geometry.plane_curves.NormalCoefficients
+import AlgebraicGeometry.PlaneCurves.AnalyticTaylor
+import AlgebraicGeometry.PlaneCurves.CoefficientSpaces
+import AlgebraicGeometry.PlaneCurves.FrechetMultiplicity
+import AlgebraicGeometry.PlaneCurves.MixedDerivatives
+import AlgebraicGeometry.PlaneCurves.NormalCoefficients
 
 namespace OAI
 

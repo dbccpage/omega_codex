@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.Source
-import number_theory.padic_hodge.integral_comparison.principal_point.SingleCoordinates
-import number_theory.padic_hodge.integral_comparison.principal_source.ClassCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Source
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.SingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.ClassCoordinates
 
 /-! # Source -/
 

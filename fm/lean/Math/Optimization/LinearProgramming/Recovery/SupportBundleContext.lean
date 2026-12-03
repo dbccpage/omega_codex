@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.SupportContextFrame
-import optimization.linear_programming.recovery.MaskedInput
-import optimization.linear_programming.recovery.DenseEncoding
-import optimization.linear_programming.ram.CallableRawTapes
+import Optimization.LinearProgramming.Recovery.SupportContextFrame
+import Optimization.LinearProgramming.Recovery.MaskedInput
+import Optimization.LinearProgramming.Recovery.DenseEncoding
+import Optimization.LinearProgramming.RAM.CallableRawTapes
 import Mathlib.Tactic.IntervalCases
 
 /-! The opposite equation basis and the live support flags form the ordinary input tape

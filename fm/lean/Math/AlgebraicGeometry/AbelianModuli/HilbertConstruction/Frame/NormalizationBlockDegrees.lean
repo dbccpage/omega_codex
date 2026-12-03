@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.ChartDenominators
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.DeterminantAlgebra
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.ExponentCompletion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.ChartDenominators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.DeterminantAlgebra
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.ExponentCompletion
 
 /-! # Normalization Block Degrees -/
 

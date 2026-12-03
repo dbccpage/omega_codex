@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkPhysicalSiteBank
-import computability.vpvnp.PairShrinkSitePhysical
-import computability.vpvnp.PairShrinkRoleCanonicalData
+import Computability.VPVNP.PairShrinkPhysicalSiteBank
+import Computability.VPVNP.PairShrinkSitePhysical
+import Computability.VPVNP.PairShrinkRoleCanonicalData
 
 /-!
 # Published map operands at the physical shrinking site

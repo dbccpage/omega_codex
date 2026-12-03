@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.CenteredGaussLabels
-import mathematical_physics.continuum_coulomb.one_particle.TransformedGaussList
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CenteredGaussLabels
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.TransformedGaussList
 
 namespace OAI
 

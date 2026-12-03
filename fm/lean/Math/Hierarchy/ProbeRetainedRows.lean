@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStoredMarkFlags
-import hierarchy.ProbePurchasedOccurrence
-import hierarchy.ProbePurchasePopulation
+import Hierarchy.ProtocolRAMStoredMarkFlags
+import Hierarchy.ProbePurchasedOccurrence
+import Hierarchy.ProbePurchasePopulation
 
 namespace OAI
 /-! # Distinct native rows for all bought strips in their admitted signed strata -/

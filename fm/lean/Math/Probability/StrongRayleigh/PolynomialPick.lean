@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.StableUnivariate
+import Probability.StrongRayleigh.StableUnivariate
 
 namespace OAI
 

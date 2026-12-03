@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.product.ProductCovariance
-import analysis.irrational_rotation.rotation.ActualRotationCentrality
-import analysis.irrational_rotation.analysis.ScalarFieldLift
-import analysis.irrational_rotation.operators.RepresentedCommutation
-import analysis.irrational_rotation.product.ProductHilbert
-import analysis.irrational_rotation.model.OperatorProperties
+import Analysis.IrrationalRotation.Product.ProductCovariance
+import Analysis.IrrationalRotation.Rotation.ActualRotationCentrality
+import Analysis.IrrationalRotation.Analysis.ScalarFieldLift
+import Analysis.IrrationalRotation.Operators.RepresentedCommutation
+import Analysis.IrrationalRotation.Product.ProductHilbert
+import Analysis.IrrationalRotation.Model.OperatorProperties
 
 namespace OAI
 

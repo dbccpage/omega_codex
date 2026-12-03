@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionPacketFrame
-import computability.border_vnp.DiagonalNativeUnitStartup
+import Computability.BorderVNP.TransmissionPacketFrame
+import Computability.BorderVNP.DiagonalNativeUnitStartup
 
 /-! # Boot, physical packet gather and extended-frame installation before the signed selector -/
 

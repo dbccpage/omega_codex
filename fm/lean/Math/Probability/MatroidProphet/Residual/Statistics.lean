@@ -1,6 +1,6 @@
-import probability.matroid_prophet.residual.Nominal
-import probability.matroid_prophet.residual.Transfer
-import probability.matroid_prophet.reverse.Paths
+import Probability.MatroidProphet.Residual.Nominal
+import Probability.MatroidProphet.Residual.Transfer
+import Probability.MatroidProphet.Reverse.Paths
 
 namespace OAI
 

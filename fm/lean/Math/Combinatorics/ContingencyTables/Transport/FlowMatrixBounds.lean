@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.FlowMatrixProgram
+import Combinatorics.ContingencyTables.Machines.FlowMatrixProgram
 
 namespace OAI
 

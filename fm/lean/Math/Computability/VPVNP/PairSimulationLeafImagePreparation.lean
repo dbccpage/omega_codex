@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationLeafImage
-import computability.vpvnp.PairSimulationLeafBootClock
-import computability.vpvnp.PairSimulationLeafIncidentArena
-import computability.vpvnp.PairSimulationLeafPhysicalInput
+import Computability.VPVNP.PairSimulationLeafImage
+import Computability.VPVNP.PairSimulationLeafBootClock
+import Computability.VPVNP.PairSimulationLeafIncidentArena
+import Computability.VPVNP.PairSimulationLeafPhysicalInput
 
 /-! # Running the actual finite cursor-leaf image on a stored DFS packet -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.IdealClasses
+import NumberTheory.PrimePackets.IdealClasses
 
 namespace OAI
 

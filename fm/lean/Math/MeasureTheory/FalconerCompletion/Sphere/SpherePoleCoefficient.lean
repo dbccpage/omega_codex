@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.SpherePairRadialCoefficient
-import measure_theory.falconer_completion.sphere.SphereLPolynomial
+import MeasureTheory.FalconerCompletion.Graphs.SpherePairRadialCoefficient
+import MeasureTheory.FalconerCompletion.Sphere.SphereLPolynomial
 
 namespace OAI
 

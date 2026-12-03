@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.axis.Half
-import algebraic_geometry.divisor_class.chern.axis.HalfProductMaps
-import algebraic_topology.kunneth.ProductModelsAs
+import AlgebraicGeometry.DivisorClass.Chern.Axis.Half
+import AlgebraicGeometry.DivisorClass.Chern.Axis.HalfProductMaps
+import AlgebraicTopology.Kunneth.ProductModelsAs
 
 /-! # Zero Equator -/
 

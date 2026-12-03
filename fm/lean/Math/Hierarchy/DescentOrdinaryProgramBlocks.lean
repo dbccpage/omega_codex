@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPublicOrdinaryCode
-import hierarchy.DescentPublicReturnProgram
+import Hierarchy.DescentDatedPublicOrdinaryCode
+import Hierarchy.DescentPublicReturnProgram
 
 namespace OAI
 /-! # Printed ordinary code after the scalar donor and before the private meter -/

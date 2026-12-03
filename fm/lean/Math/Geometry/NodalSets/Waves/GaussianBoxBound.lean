@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Constructions.Pi
-import geometry.nodal_sets.waves.GaussianIntervalBound
+import Geometry.NodalSets.Waves.GaussianIntervalBound
 
 namespace OAI
 

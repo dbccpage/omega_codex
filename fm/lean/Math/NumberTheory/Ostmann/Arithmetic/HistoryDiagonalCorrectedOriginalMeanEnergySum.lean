@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergy
-import number_theory.ostmann.arithmetic.HistoryGiantOriginalMeanChoicesDefs
-import number_theory.ostmann.construction.SelectedDiagonalEnvironment
+import NumberTheory.Ostmann.Arithmetic.HistoryDiagonalCorrectedOriginalMeanEnergy
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantOriginalMeanChoicesDefs
+import NumberTheory.Ostmann.Construction.SelectedDiagonalEnvironment
 
 namespace OAI
 

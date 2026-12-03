@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingArithmeticFeatures
-import number_theory.joint_dickman.amplification.RampedCandidateMean
-import number_theory.joint_dickman.arithmetic.SubsetPrimeModel
+import NumberTheory.JointDickman.Counting.CountingArithmeticFeatures
+import NumberTheory.JointDickman.Amplification.RampedCandidateMean
+import NumberTheory.JointDickman.Arithmetic.SubsetPrimeModel
 
 namespace OAI
 

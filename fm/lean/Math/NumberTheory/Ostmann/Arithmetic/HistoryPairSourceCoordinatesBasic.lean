@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesBasic
-import number_theory.ostmann.arithmetic.HistoryPairRepresentativeVariables
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRepresentativeVariables
 
 namespace OAI
 

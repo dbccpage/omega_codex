@@ -1,4 +1,4 @@
-import computability.border_vnp.CellSparseExteriorNative
+import Computability.BorderVNP.CellSparseExteriorNative
 
 /-! # Genuine gap and live-field emissions of the sparse exterior writer -/
 

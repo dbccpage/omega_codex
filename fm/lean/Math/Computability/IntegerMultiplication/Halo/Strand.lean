@@ -1,4 +1,4 @@
-import computability.integer_multiplication.halo.Group
+import Computability.IntegerMultiplication.Halo.Group
 
 namespace OAI
 namespace Computability

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalQuotientCoordinates
-import group_theory.polycyclic_recognition.finiteness.FinsuppCohomology
+import GroupTheory.PolycyclicRecognition.Algebra.NormalQuotientCoordinates
+import GroupTheory.PolycyclicRecognition.Finiteness.FinsuppCohomology
 import Mathlib.RepresentationTheory.Rep.Res
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryChosenReservedGeometry
-import computability.border_vnp.PackedHistoryNormalizedRAM
-import computability.border_vnp.PackedHistoryProjectedProfile
+import Computability.BorderVNP.PackedHistoryChosenReservedGeometry
+import Computability.BorderVNP.PackedHistoryNormalizedRAM
+import Computability.BorderVNP.PackedHistoryProjectedProfile
 
 /-! # Decoding the augmented public program on an arbitrary shared-header exterior -/
 

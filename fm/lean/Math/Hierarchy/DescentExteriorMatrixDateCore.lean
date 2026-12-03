@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorMatrixROM
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorMatrixROM
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # A single native cumulative binary matrix, shared by all exterior slabs -/

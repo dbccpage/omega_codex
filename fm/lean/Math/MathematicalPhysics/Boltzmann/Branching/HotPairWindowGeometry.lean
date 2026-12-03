@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.approximation.CapHotTransportBalance
+import MathematicalPhysics.Boltzmann.Approximation.CapHotTransportBalance
 
 namespace OAI
 

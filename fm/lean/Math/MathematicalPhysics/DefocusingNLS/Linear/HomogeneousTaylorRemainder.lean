@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDerivativeBounds
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDerivativeBounds
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
 
 namespace OAI
 

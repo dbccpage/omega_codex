@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseFactorCode
-import computability.border_vnp.CellSparseSemantics
+import Computability.BorderVNP.CellSparseFactorCode
+import Computability.BorderVNP.CellSparseSemantics
 
 /-!
 # Signed denotation of a compact cell directory

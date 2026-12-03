@@ -1,4 +1,4 @@
-import probability.sle.angle.AnglePolynomialCoefficients
+import Probability.SLE.Angle.AnglePolynomialCoefficients
 
 namespace OAI
 

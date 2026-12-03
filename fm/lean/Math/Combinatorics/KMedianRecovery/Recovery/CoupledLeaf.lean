@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.LeafOrder
+import Combinatorics.KMedianRecovery.Recovery.LeafOrder
 
 namespace OAI
 

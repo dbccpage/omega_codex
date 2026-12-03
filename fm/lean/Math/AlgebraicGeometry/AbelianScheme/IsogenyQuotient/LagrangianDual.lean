@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.DoubleAnnihilator
+import AlgebraicGeometry.AbelianScheme.CartierDuality.DoubleAnnihilator
 
 /-! # Lagrangian Dual -/
 

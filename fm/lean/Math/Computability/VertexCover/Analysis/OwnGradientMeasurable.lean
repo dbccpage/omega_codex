@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.OwnGradientUnsupported
+import Computability.VertexCover.Analysis.OwnGradientUnsupported
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PhysicalPairAccuracyLogBounds
+import Combinatorics.Progressions.Estimates.PhysicalPairAccuracyLogBounds
 
 namespace OAI
 

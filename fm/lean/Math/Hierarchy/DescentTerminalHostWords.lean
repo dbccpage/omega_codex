@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalSnapshotBitRoom
-import hierarchy.DescentTerminalPrivateWordRoom
-import hierarchy.DescentChosenExteriorHeadWidths
-import hierarchy.DescentWideSeedCalendarFee
-import hierarchy.DescentTerminalScheduleScale
+import Hierarchy.DescentTerminalSnapshotBitRoom
+import Hierarchy.DescentTerminalPrivateWordRoom
+import Hierarchy.DescentChosenExteriorHeadWidths
+import Hierarchy.DescentWideSeedCalendarFee
+import Hierarchy.DescentTerminalScheduleScale
 
 namespace OAI
 /-! # Physical payload and register widths for the original terminal stage host -/

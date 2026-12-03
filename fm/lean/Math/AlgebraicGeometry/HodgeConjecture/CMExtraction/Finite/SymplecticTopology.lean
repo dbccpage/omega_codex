@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.PhaseAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.CompactPrincipalLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.PhaseAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CompactPrincipalLevel
 import Mathlib.Topology.Instances.Matrix
 
 /-! # Symplectic Topology -/

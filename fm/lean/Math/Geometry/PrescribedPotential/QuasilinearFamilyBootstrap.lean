@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.QuasilinearHighResiduals
-import geometry.prescribed_potential.ResidualFamilyBootstrap
+import Geometry.PrescribedPotential.QuasilinearHighResiduals
+import Geometry.PrescribedPotential.ResidualFamilyBootstrap
 
 namespace OAI
 

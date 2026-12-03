@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionProductPass
-import computability.near_square_root.PrecisionSqrtSetup
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.PrecisionProductPass
+import Computability.NearSquareRoot.PrecisionSqrtSetup
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # Applying a physically prepared scale to an address-ordered array
 

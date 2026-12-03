@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.MultidegreeIntegerTranslation
-import combinatorics.progressions.lattices.NativeIntegerEquivalenceFiniteFamily
+import Combinatorics.Progressions.Lattices.MultidegreeIntegerTranslation
+import Combinatorics.Progressions.Lattices.NativeIntegerEquivalenceFiniteFamily
 
 namespace OAI
 

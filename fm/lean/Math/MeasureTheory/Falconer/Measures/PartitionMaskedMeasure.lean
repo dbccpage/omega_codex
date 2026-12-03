@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.FinitePartitionMask
+import MeasureTheory.Falconer.Estimates.FinitePartitionMask
 
 namespace OAI
 

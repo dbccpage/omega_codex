@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionInverseBit
-import computability.border_vnp.TransmissionDispatch
+import Computability.BorderVNP.TransmissionInverseBit
+import Computability.BorderVNP.TransmissionDispatch
 
 /-! # Recovering the actual local choices and sender checks of a full bit scan -/
 

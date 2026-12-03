@@ -1,5 +1,5 @@
-import geometry.projection_body.GraphChart
-import geometry.projection_body.SimplexFacets
+import Geometry.ProjectionBody.GraphChart
+import Geometry.ProjectionBody.SimplexFacets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.LowerBound
-import algebraic_geometry.divisor_class.chern.positive.BochnerCurvature
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.LowerBound
+import AlgebraicGeometry.DivisorClass.Chern.Positive.BochnerCurvature
 
 /-! # Bochner Pair -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.RawDensitySampleProgram
-import mathematical_physics.continuum_coulomb.one_particle.CappedRawModulus
+import MathematicalPhysics.ContinuumCoulomb.Programs.RawDensitySampleProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CappedRawModulus
 
 namespace OAI
 

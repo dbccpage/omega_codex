@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticGeneralSpectrum
-import probability.invariant_ising.pressure.PhysicalPressureMean
+import Probability.InvariantIsing.Magnetic.MagneticGeneralSpectrum
+import Probability.InvariantIsing.Pressure.PhysicalPressureMean
 
 namespace OAI
 

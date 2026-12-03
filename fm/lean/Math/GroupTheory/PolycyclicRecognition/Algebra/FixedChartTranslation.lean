@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ChartedInvariantFrame
-import group_theory.polycyclic_recognition.algebra.RightTranslationInvariant
-import group_theory.polycyclic_recognition.geometry.ManifoldRelatedBracket
+import GroupTheory.PolycyclicRecognition.Algebra.ChartedInvariantFrame
+import GroupTheory.PolycyclicRecognition.Algebra.RightTranslationInvariant
+import GroupTheory.PolycyclicRecognition.Geometry.ManifoldRelatedBracket
 
 namespace OAI
 

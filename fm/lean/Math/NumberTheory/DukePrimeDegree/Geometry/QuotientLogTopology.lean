@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.QuotientLogDistance
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLogDistance
 
 namespace OAI
 

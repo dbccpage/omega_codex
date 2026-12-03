@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.HierarchyPenalty
+import Probability.SKFluctuations.HierarchyPenalty
 
 namespace OAI
 

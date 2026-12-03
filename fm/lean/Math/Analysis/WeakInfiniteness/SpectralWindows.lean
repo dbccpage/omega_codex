@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ContinuousDeletion
-import analysis.weak_infiniteness.LocalFamily
+import Analysis.WeakInfiniteness.ContinuousDeletion
+import Analysis.WeakInfiniteness.LocalFamily
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionScale
-import mathematical_physics.continuum_coulomb.quantum.QubitPhysicalComparison
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionScale
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitPhysicalComparison
 
 namespace OAI
 

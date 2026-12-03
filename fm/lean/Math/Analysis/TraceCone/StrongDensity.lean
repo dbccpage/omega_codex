@@ -1,4 +1,4 @@
-import analysis.commutator.KaplanskySelfAdjoint
+import Analysis.Commutator.KaplanskySelfAdjoint
 import Mathlib.Analysis.InnerProductSpace.WeakOperatorTopology
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Basic
 

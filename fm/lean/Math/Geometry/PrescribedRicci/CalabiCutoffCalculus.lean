@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiTensorBounds
-import geometry.prescribed_ricci.KahlerGradientEnergy
-import geometry.prescribed_ricci.VolumePathRicci
+import Geometry.PrescribedRicci.CalabiTensorBounds
+import Geometry.PrescribedRicci.KahlerGradientEnergy
+import Geometry.PrescribedRicci.VolumePathRicci
 
 namespace OAI
 

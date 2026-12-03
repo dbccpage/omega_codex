@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalVertexFramePacked
-import computability.vpvnp.PairTerminalPrefixBudget
-import computability.vpvnp.CompressorBlockCapacity
+import Computability.VPVNP.PairTerminalVertexFramePacked
+import Computability.VPVNP.PairTerminalPrefixBudget
+import Computability.VPVNP.CompressorBlockCapacity
 
 /-!
 # Selected vertex arenas in the chronological block allocation

@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.TorusCharacters
+import Analysis.FiniteFactor.CrossedProduct.TorusCharacters
 
 namespace OAI
 

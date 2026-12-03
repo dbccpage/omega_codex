@@ -1,4 +1,4 @@
-import analysis.tree_potential.HilbertSum
+import Analysis.TreePotential.HilbertSum
 
 namespace OAI
 

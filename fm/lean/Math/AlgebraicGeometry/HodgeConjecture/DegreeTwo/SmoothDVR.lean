@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothNormal
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothNormal
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 import Mathlib.RingTheory.DiscreteValuationRing.TFAE
 import Mathlib.RingTheory.KrullDimension.Field
 

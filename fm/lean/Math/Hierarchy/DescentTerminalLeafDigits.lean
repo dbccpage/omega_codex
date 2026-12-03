@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalFieldCoordinates
-import hierarchy.DescentTerminalPrintedFieldsRAM
-import hierarchy.DescentTerminalDenseHeaderRAM
+import Hierarchy.DescentTerminalFieldCoordinates
+import Hierarchy.DescentTerminalPrintedFieldsRAM
+import Hierarchy.DescentTerminalDenseHeaderRAM
 
 namespace OAI
 /-! # Sparse local digit addresses of the ordered rows in one scalar book -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.complex.BallPeriods
-import algebraic_geometry.abelian_moduli.reference_family.FinePELPointClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.BallPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FinePELPointClassification
 
 /-! # Complex Universal -/
 

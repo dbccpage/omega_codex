@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GraphRotatedWeights
+import MeasureTheory.Falconer.Angular.GraphRotatedWeights
 
 namespace OAI
 

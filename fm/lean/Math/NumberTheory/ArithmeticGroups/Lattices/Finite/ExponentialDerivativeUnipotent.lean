@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.CommutingNilpotentPolynomials
+import NumberTheory.ArithmeticGroups.Lattices.CommutingNilpotentPolynomials
 import Mathlib.Algebra.Algebra.Bilinear
 
 /-! # Exponential Derivative Unipotent -/

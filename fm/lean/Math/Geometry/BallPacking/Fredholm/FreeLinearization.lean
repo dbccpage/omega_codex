@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.ball_packing.compactness.AffineCorrectionInfinity
-import geometry.ball_packing.fredholm.PointwiseMarkedCR
+import Geometry.BallPacking.Compactness.AffineCorrectionInfinity
+import Geometry.BallPacking.Fredholm.PointwiseMarkedCR
 
 namespace OAI
 

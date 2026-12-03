@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IsomorphismUniversalPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IsomorphismUniversalPoints
 
 /-! # Parameter Classifier Faithfulness -/
 

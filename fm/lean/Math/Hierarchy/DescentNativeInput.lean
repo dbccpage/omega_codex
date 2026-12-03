@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedMarkedGraph
-import hierarchy.DescentSeedInternal
-import hierarchy.DescentInitialCopies
-import hierarchy.DescentHubNetwork
+import Hierarchy.DescentSeedMarkedGraph
+import Hierarchy.DescentSeedInternal
+import Hierarchy.DescentInitialCopies
+import Hierarchy.DescentHubNetwork
 
 namespace OAI
 /-! # Field-valued physical initial histories at the independent-copy package boundary -/

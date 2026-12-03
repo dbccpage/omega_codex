@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.QuadraticCrosscapIsolation
-import geometry.surface_immersion.atlas.ChartGermImmersion
+import Geometry.SurfaceImmersion.Whitney.QuadraticCrosscapIsolation
+import Geometry.SurfaceImmersion.Atlas.ChartGermImmersion
 
 namespace OAI
 

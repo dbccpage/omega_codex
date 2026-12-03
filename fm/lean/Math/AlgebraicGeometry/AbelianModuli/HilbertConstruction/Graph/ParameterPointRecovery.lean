@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ClassifierFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.InverseModelFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.EmbeddedGraphFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ClassifierFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InverseModelFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.EmbeddedGraphFamilies
 
 /-! # Parameter Point Recovery -/
 

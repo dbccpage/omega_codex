@@ -1,7 +1,7 @@
-import hierarchy.ProbePublicGeometry
-import hierarchy.ProbeStrictActivation
-import hierarchy.ProbePurchaseFunding
-import hierarchy.ProbeStripThreshold
+import Hierarchy.ProbePublicGeometry
+import Hierarchy.ProbeStrictActivation
+import Hierarchy.ProbePurchaseFunding
+import Hierarchy.ProbeStripThreshold
 
 namespace OAI
 /-! # Public geometry and prices shared by all input lengths, selectors and mesh phases -/

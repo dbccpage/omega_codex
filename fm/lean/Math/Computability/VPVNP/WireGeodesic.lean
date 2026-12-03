@@ -1,4 +1,4 @@
-import computability.vpvnp.SpectralRealizable
+import Computability.VPVNP.SpectralRealizable
 import Mathlib.Topology.MetricSpace.Pseudo.Lemmas
 
 /-!

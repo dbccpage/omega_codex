@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.field.WeilPairing
-import algebraic_geometry.picard.poincare_bundle.WeilTorsionCharacter
-import algebraic_geometry.picard.poincare_bundle.WeilUnitDetection
+import AlgebraicGeometry.Picard.PoincareBundle.Field.WeilPairing
+import AlgebraicGeometry.Picard.PoincareBundle.WeilTorsionCharacter
+import AlgebraicGeometry.Picard.PoincareBundle.WeilUnitDetection
 
 /-! # Weil Canonical Comparison -/
 

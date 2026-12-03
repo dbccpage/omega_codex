@@ -1,4 +1,4 @@
-import geometry.einstein_four.DeterminantCompression
+import Geometry.EinsteinFour.DeterminantCompression
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 namespace OAI

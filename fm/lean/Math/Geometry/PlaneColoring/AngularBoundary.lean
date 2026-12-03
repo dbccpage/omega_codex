@@ -1,4 +1,4 @@
-import geometry.plane_coloring.BoundaryTrace
+import Geometry.PlaneColoring.BoundaryTrace
 
 namespace OAI
 

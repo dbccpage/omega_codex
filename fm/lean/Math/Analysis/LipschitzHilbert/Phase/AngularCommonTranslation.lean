@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.BoundaryDistanceAverage
+import Analysis.LipschitzHilbert.Trees.BoundaryDistanceAverage
 
 namespace OAI
 

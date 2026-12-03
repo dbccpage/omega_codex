@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFundedElectedRow
-import hierarchy.TaggedWireElectedTender
-import hierarchy.ProbeFixedReadbackProducer
+import Hierarchy.TaggedWireFundedElectedRow
+import Hierarchy.TaggedWireElectedTender
+import Hierarchy.ProbeFixedReadbackProducer
 
 namespace OAI
 /-! # The fixed original row family of a funded signed calendar election -/

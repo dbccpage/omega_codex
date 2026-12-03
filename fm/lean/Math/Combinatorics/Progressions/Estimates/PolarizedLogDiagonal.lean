@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PolarizedCoefficientCoordinates
-import combinatorics.progressions.polynomial.BlockMonomialWeight
+import Combinatorics.Progressions.Geometry.PolarizedCoefficientCoordinates
+import Combinatorics.Progressions.Polynomial.BlockMonomialWeight
 
 namespace OAI
 

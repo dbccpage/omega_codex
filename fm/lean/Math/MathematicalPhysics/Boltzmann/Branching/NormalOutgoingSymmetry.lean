@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
-import mathematical_physics.boltzmann.collision.SphereAntipodal
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Collision.SphereAntipodal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialEtaCRTBasic
+import NumberTheory.Ostmann.Construction.InitialEtaCRTBasic
 
 namespace OAI
 

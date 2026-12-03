@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPrimitiveCheckpoint
-import hierarchy.DescentResetAtlasMenu
-import hierarchy.DescentPrimitiveBirthCases
+import Hierarchy.DescentResetPrimitiveCheckpoint
+import Hierarchy.DescentResetAtlasMenu
+import Hierarchy.DescentPrimitiveBirthCases
 
 namespace OAI
 /-! # The global reached primitive at each genuinely occupied compact node -/

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.path.C2
-import analysis.pde.dirichlet.HessianMapNorm
-import linear_algebra.moore.Smooth
+import Analysis.PDE.Dirichlet.Path.C2
+import Analysis.PDE.Dirichlet.HessianMapNorm
+import LinearAlgebra.Moore.Smooth
 
 open Set Module
 open scoped Matrix ComplexOrder Matrix.Norms.Elementwise

@@ -1,4 +1,4 @@
-import analysis.strict_means.TriangularIndex
+import Analysis.StrictMeans.TriangularIndex
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.reflection.AnalyticRoundCapImages
-import analysis.circle_domains.reflection.AnalyticStraighteningHolomorphic
-import analysis.circle_domains.topology.ExteriorHomeomorphGerm
-import analysis.circle_domains.uniformization.ConformalInverse
-import analysis.circle_domains.topology.BoundedRoundDisks
+import Analysis.CircleDomains.Reflection.AnalyticRoundCapImages
+import Analysis.CircleDomains.Reflection.AnalyticStraighteningHolomorphic
+import Analysis.CircleDomains.Topology.ExteriorHomeomorphGerm
+import Analysis.CircleDomains.Uniformization.ConformalInverse
+import Analysis.CircleDomains.Topology.BoundedRoundDisks
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RegularLocalizationAverage
-import analysis.kadison_kastler.RegularCoreBasis
-import analysis.kadison_kastler.CountableAmplificationNormal
+import Analysis.KadisonKastler.RegularLocalizationAverage
+import Analysis.KadisonKastler.RegularCoreBasis
+import Analysis.KadisonKastler.CountableAmplificationNormal
 
 namespace OAI
 

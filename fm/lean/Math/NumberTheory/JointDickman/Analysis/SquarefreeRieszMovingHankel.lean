@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszHankelExpansion
-import number_theory.joint_dickman.analysis.SquarefreeRieszLocalBound
-import number_theory.joint_dickman.analysis.LaplaceMovingLocal
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszHankelExpansion
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszLocalBound
+import NumberTheory.JointDickman.Analysis.LaplaceMovingLocal
 
 namespace OAI
 

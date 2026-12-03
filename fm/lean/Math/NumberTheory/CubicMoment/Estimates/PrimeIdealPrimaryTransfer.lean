@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimeIdealBall
-import number_theory.cubic_moment.estimates.PrimeToThreeIdeals
-import number_theory.cubic_moment.estimates.FixedAngularHecke
+import NumberTheory.CubicMoment.Estimates.PrimeIdealBall
+import NumberTheory.CubicMoment.Estimates.PrimeToThreeIdeals
+import NumberTheory.CubicMoment.Estimates.FixedAngularHecke
 
 namespace OAI
 

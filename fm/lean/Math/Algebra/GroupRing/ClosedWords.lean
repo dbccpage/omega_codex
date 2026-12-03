@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.BalancedPieces
+import Algebra.GroupRing.BalancedPieces
 
 namespace OAI
 

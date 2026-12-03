@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_section.Detection
-import number_theory.padic_hodge.integral_comparison.affine.ModuleHomology
-import number_theory.padic_hodge.integral_comparison.module.CoherentHomology
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.Detection
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Module.CoherentHomology
 import Mathlib.Algebra.Homology.QuasiIso
 
 /-! # Local Quasi Iso -/

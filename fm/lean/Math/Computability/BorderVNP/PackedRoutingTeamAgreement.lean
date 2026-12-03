@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRoutingTraffic
+import Computability.BorderVNP.PackedRoutingTraffic
 
 /-! # Agreement of the positive delivery directories reconstructed on different teams
 

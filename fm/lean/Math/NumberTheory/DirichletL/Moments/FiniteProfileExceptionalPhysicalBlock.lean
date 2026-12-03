@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalPhysicalPair
-import number_theory.dirichlet_l.moments.SecondExceptionalKernel
-import number_theory.dirichlet_l.moments.SecondDivisorSupport
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalPhysicalPair
+import NumberTheory.DirichletL.Moments.SecondExceptionalKernel
+import NumberTheory.DirichletL.Moments.SecondDivisorSupport
 
 namespace OAI
 

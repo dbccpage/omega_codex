@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.GeneratingFrames
-import algebraic_geometry.divisor_class.chern.regular.FrameAnalyticTransitions
-import algebraic_geometry.divisor_class.chern.projective.RatioPointEvaluation
+import AlgebraicGeometry.DivisorClass.Chern.GeneratingFrames
+import AlgebraicGeometry.DivisorClass.Chern.Regular.FrameAnalyticTransitions
+import AlgebraicGeometry.DivisorClass.Chern.Projective.RatioPointEvaluation
 
 /-! # Generating Point Transitions -/
 

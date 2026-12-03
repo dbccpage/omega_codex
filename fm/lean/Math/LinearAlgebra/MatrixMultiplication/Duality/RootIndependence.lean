@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.duality.CompletionIndependence
-import linear_algebra.matrix_multiplication.duality.InformationLabelConditioning
-import linear_algebra.matrix_multiplication.duality.UniformMixtures
+import LinearAlgebra.MatrixMultiplication.Duality.CompletionIndependence
+import LinearAlgebra.MatrixMultiplication.Duality.InformationLabelConditioning
+import LinearAlgebra.MatrixMultiplication.Duality.UniformMixtures
 
 namespace OAI
 

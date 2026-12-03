@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseBitWork
-import combinatorics.edit_approximation.refinement.PhysicalIndexedCoarseWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseBitWork
+import Combinatorics.EditApproximation.Refinement.PhysicalIndexedCoarseWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.CompactDirectionCutoff
+import Analysis.LipschitzHilbert.Geometry.CompactDirectionCutoff
 import Mathlib.Analysis.Calculus.BumpFunction.Convolution
 import Mathlib.Analysis.Calculus.ContDiff.Convolution
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic

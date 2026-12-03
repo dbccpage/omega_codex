@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.homomorphisms.CanonicalDescentFrames
-import representation_theory.theta.geometric.OrdinaryDescentIsomorphisms
-import representation_theory.theta.geometric.FactoredPullbackFrames
-import algebraic_geometry.picard.homomorphisms.LineMorphismDescent
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDescentFrames
+import RepresentationTheory.Theta.Geometric.OrdinaryDescentIsomorphisms
+import RepresentationTheory.Theta.Geometric.FactoredPullbackFrames
+import AlgebraicGeometry.Picard.Homomorphisms.LineMorphismDescent
 
 /-! # Framed Descent -/
 

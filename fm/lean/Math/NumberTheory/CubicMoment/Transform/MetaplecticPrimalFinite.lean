@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticCubeMean
-import number_theory.cubic_moment.estimates.RamifiedIdealParts
+import NumberTheory.CubicMoment.Transform.MetaplecticCubeMean
+import NumberTheory.CubicMoment.Estimates.RamifiedIdealParts
 
 namespace OAI
 

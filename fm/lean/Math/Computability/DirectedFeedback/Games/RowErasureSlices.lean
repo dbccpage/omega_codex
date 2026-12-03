@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.PositiveMultiplier
+import Computability.DirectedFeedback.Games.PositiveMultiplier
 
 namespace OAI
 

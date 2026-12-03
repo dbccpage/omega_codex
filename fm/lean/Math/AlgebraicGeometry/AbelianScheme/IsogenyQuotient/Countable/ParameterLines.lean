@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.countable.CoefficientFields
-import algebraic_geometry.abelian_moduli.reference_family.finite.CoefficientLineDescent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Countable.CoefficientFields
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.CoefficientLineDescent
 
 /-! # Parameter Lines -/
 

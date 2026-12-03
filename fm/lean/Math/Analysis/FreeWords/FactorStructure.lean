@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.FactorBase
-import analysis.free_words.FactorHullGeneric
+import Analysis.FreeWords.FactorBase
+import Analysis.FreeWords.FactorHullGeneric
 
 namespace OAI
 

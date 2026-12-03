@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Change
-import number_theory.padic_hodge.integral_comparison.bounded_open.Subsite
-import number_theory.padic_hodge.integral_comparison.ExactInjectiveResolution
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Change
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Subsite
+import NumberTheory.PadicHodge.IntegralComparison.ExactInjectiveResolution
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionHomotopy
 
 /-! # Frame Homotopy -/
 

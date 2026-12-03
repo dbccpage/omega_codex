@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchTargetBaseChange
-import computability.border_vnp.BranchAffineJacobian
+import Computability.BorderVNP.BranchTargetBaseChange
+import Computability.BorderVNP.BranchAffineJacobian
 
 /-! # A good constant target for the cleared affine equations
 

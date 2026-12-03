@@ -1,6 +1,6 @@
-import analysis.circle_domains.uniformization.JordanExteriorDiskMap
-import analysis.circle_domains.modulus.PrincipalNormalization
-import analysis.circle_domains.topology.BoundedRoundDisks
+import Analysis.CircleDomains.Uniformization.JordanExteriorDiskMap
+import Analysis.CircleDomains.Modulus.PrincipalNormalization
+import Analysis.CircleDomains.Topology.BoundedRoundDisks
 
 namespace OAI
 

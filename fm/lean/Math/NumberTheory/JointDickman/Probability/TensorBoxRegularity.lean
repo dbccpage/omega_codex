@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SignedLocalRegularity
-import number_theory.joint_dickman.counting.DyadicScaleWindow
+import NumberTheory.JointDickman.Amplification.SignedLocalRegularity
+import NumberTheory.JointDickman.Counting.DyadicScaleWindow
 
 namespace OAI
 

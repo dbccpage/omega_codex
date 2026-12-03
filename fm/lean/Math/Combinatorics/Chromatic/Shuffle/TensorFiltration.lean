@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.DimensionEquivBTrans
-import combinatorics.chromatic.walls.RationalTensorDetection
+import Combinatorics.Chromatic.Shuffle.DimensionEquivBTrans
+import Combinatorics.Chromatic.Walls.RationalTensorDetection
 
 namespace OAI
 

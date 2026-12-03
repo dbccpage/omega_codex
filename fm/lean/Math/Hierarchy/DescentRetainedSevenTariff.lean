@@ -1,7 +1,7 @@
-import hierarchy.DescentRetainedSeven
-import hierarchy.DescentRetainedMoveTariff
-import hierarchy.DescentRetainedTargetPlacementTariff
-import hierarchy.DescentRetainedControlTariff
+import Hierarchy.DescentRetainedSeven
+import Hierarchy.DescentRetainedMoveTariff
+import Hierarchy.DescentRetainedTargetPlacementTariff
+import Hierarchy.DescentRetainedControlTariff
 
 namespace OAI
 /-! # Time and code of the physically sorted seven-field table issuer -/

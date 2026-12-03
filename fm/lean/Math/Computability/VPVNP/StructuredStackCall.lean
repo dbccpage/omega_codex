@@ -1,4 +1,4 @@
-import computability.vpvnp.StructuredStacks
+import Computability.VPVNP.StructuredStacks
 
 /-! # Using an existing finite stack program as a returning routine
 

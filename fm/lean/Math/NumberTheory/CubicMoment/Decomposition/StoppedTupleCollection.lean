@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.DistinguishedCoefficients
+import NumberTheory.CubicMoment.Decomposition.DistinguishedCoefficients
 
 namespace OAI
 

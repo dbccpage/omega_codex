@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.RepresentedAveragingOrbit
+import Analysis.BoundedHochschild.RepresentedAveragingOrbit
 
 namespace OAI
 

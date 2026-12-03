@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPaletteHead
+import Hierarchy.DescentOrdinaryPaletteHead
 
 namespace OAI
 /-! The durable checkpoint selects from the physically gathered primitive pool with the original one-based stamp. -/

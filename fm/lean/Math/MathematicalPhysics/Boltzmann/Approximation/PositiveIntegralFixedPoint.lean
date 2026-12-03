@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.BoundedCollisionBlocks
-import mathematical_physics.boltzmann.compactness.WeakL1ToWeakStar
+import MathematicalPhysics.Boltzmann.Branching.BoundedCollisionBlocks
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1ToWeakStar
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

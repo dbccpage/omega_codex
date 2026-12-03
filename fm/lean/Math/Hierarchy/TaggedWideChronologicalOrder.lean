@@ -1,8 +1,8 @@
-import hierarchy.ProbeSiteOrder
-import hierarchy.ProtocolRAMCatalogueOrdinal
-import hierarchy.TaggedWireRoleIndices
-import hierarchy.ProtocolRAMRepairCommodity
-import hierarchy.TaggedWireHistorySockets
+import Hierarchy.ProbeSiteOrder
+import Hierarchy.ProtocolRAMCatalogueOrdinal
+import Hierarchy.TaggedWireRoleIndices
+import Hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.TaggedWireHistorySockets
 
 namespace OAI
 /-! # Original terminal ordinals in the native order of every chronological site state -/

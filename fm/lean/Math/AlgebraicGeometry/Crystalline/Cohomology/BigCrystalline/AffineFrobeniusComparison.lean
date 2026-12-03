@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.AffineFrobeniusSheaves
-import algebraic_geometry.crystalline.cohomology.big_crystalline.TwistComparison
-import number_theory.padic_hodge.period_invariants.WittFrobeniusGeometry
-import algebraic_geometry.crystalline.cohomology.acyclic.TransportNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.AffineFrobeniusSheaves
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.TwistComparison
+import NumberTheory.PadicHodge.PeriodInvariants.WittFrobeniusGeometry
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.TransportNaturality
 
 /-! # Affine Frobenius Comparison -/
 

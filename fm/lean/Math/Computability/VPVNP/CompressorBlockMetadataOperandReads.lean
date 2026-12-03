@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorPublishedHeadWindows
-import computability.vpvnp.CompressorShrinkABSliceOperands
-import computability.vpvnp.CompressorGreedyPlannerFootprint
+import Computability.VPVNP.CompressorPublishedHeadWindows
+import Computability.VPVNP.CompressorShrinkABSliceOperands
+import Computability.VPVNP.CompressorGreedyPlannerFootprint
 
 /-! # Planner reads for the three DFS metadata rows
 

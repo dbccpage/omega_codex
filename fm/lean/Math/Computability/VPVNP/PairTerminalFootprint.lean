@@ -1,5 +1,5 @@
-import computability.vpvnp.PairVertexActiveGeometry
-import computability.vpvnp.PairSimulationTerminalSplice
+import Computability.VPVNP.PairVertexActiveGeometry
+import Computability.VPVNP.PairSimulationTerminalSplice
 
 /-! # Source reads outside the two online terminal-controller cells -/
 

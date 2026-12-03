@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CollisionDyadicCount
+import NumberTheory.TotientAsymptotic.CollisionDyadicCount
 import Mathlib.Data.Nat.Log
 
 namespace OAI

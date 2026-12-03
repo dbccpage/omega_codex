@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialFrozenAmplitude
-import number_theory.ostmann.arithmetic.MovingTransferTransform
+import NumberTheory.Ostmann.Construction.InitialFrozenAmplitude
+import NumberTheory.Ostmann.Arithmetic.MovingTransferTransform
 
 namespace OAI
 

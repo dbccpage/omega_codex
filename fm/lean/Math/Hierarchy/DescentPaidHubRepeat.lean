@@ -1,6 +1,6 @@
-import hierarchy.DescentSIMDLookup
-import hierarchy.DescentNativeBankLookup
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentSIMDLookup
+import Hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Broadcasting each physical one-bit hub word across the live group lanes at its previous host -/

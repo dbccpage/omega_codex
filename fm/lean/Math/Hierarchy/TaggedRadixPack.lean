@@ -1,4 +1,4 @@
-import hierarchy.TaggedData
+import Hierarchy.TaggedData
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Data.List.SplitLengths
 import Mathlib.Order.Hom.Set

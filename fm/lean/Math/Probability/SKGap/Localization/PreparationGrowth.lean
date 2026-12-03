@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.RefreshGenerator
+import Probability.SKGap.Localization.RefreshGenerator
 
 namespace OAI
 

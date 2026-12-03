@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.ProEtaleLinear
-import number_theory.padic_hodge.geometric_comparison.PrimePowerFrobeniusIdentification
-import number_theory.padic_hodge.geometric_comparison.FrobeniusFactorization
+import NumberTheory.PadicHodge.GeometricComparison.ProEtaleLinear
+import NumberTheory.PadicHodge.GeometricComparison.PrimePowerFrobeniusIdentification
+import NumberTheory.PadicHodge.GeometricComparison.FrobeniusFactorization
 
 /-! # Frobenius Cohomology -/
 

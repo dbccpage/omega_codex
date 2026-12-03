@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.ProperTrace
-import number_theory.padic_hodge.integral_comparison.projective.SectionClass
-import number_theory.padic_hodge.integral_comparison.cech.SectionCoefficientUnit
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.ProperTrace
+import NumberTheory.PadicHodge.IntegralComparison.Projective.SectionClass
+import NumberTheory.PadicHodge.IntegralComparison.Cech.SectionCoefficientUnit
 
 /-! # Section Unit -/
 

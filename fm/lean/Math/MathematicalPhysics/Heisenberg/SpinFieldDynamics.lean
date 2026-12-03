@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinDeep
+import MathematicalPhysics.Heisenberg.SpinDeep
 
 namespace OAI
 

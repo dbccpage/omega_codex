@@ -1,4 +1,4 @@
-import analysis.modular_recovery.CanonicalCalculus
+import Analysis.ModularRecovery.CanonicalCalculus
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.SeparatedCrystallineExtension
-import number_theory.padic_hodge.integral_comparison.LocalConstantSheafRestriction
-import number_theory.padic_hodge.integral_comparison.crystalline.PresentationCover
-import number_theory.padic_hodge.integral_comparison.ext.Criterion
-import number_theory.padic_hodge.integral_comparison.crystalline.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.SeparatedCrystallineExtension
+import NumberTheory.PadicHodge.IntegralComparison.LocalConstantSheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.PresentationCover
+import NumberTheory.PadicHodge.IntegralComparison.Ext.Criterion
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.SheafInjectives
 
 /-! # Crystalline -/
 

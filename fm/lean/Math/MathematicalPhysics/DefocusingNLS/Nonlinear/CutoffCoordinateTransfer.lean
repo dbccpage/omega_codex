@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCoordinateSequence
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStableTransfer
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCoordinateSequence
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStableTransfer
 
 namespace OAI
 

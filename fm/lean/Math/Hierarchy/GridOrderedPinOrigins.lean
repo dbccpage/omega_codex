@@ -1,8 +1,8 @@
-import hierarchy.GridOrderedDataRAM
-import hierarchy.GridThroughOrdered
-import hierarchy.GridThroughScheduled
-import hierarchy.GridThroughIdle
-import hierarchy.GridWiringNetwork
+import Hierarchy.GridOrderedDataRAM
+import Hierarchy.GridThroughOrdered
+import Hierarchy.GridThroughScheduled
+import Hierarchy.GridThroughIdle
+import Hierarchy.GridWiringNetwork
 
 namespace OAI
 /-! # Native scatter addresses of a tick assignment -/

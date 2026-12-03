@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLinePeriodGraph
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicFrameDeterminant
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceHalfDetAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLinePeriodGraph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceHalfDetAction
 
 /-! # Single Line Frame Determinant -/
 

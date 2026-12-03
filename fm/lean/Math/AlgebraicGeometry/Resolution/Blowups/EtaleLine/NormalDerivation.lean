@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.etale.RelativeLineBlowup
-import algebraic_geometry.resolution.blowups.retracted.HypersurfaceCenters
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativeLineBlowup
+import AlgebraicGeometry.Resolution.Blowups.Retracted.HypersurfaceCenters
 
 /-! # Normal Derivation -/
 

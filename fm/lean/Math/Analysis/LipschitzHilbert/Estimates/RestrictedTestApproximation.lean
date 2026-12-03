@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.CompactMollificationSupport
-import analysis.lipschitz_hilbert.trees.SourceL2Gram
+import Analysis.LipschitzHilbert.Estimates.CompactMollificationSupport
+import Analysis.LipschitzHilbert.Trees.SourceL2Gram
 
 namespace OAI
 

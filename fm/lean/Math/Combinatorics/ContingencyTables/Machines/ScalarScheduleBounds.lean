@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.ScalarScheduleProgram
+import Combinatorics.ContingencyTables.Machines.ScalarScheduleProgram
 
 namespace OAI
 

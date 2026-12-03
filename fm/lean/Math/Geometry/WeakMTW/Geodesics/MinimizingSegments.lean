@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.GeodesicDistance
+import Geometry.WeakMTW.Geodesics.GeodesicDistance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedBufferedGridIdeal
+import Combinatorics.Progressions.Sampling.AllocatedBufferedGridIdeal
 
 namespace OAI
 

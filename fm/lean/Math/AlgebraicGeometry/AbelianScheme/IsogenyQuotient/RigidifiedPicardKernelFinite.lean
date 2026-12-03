@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.PicardHomKernel
-import algebraic_geometry.formal_geometry.completion.rigidified.RelativeZeroTriviality
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
-import algebraic_geometry.quotients.finite_descent.Ample
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.PicardHomKernel
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.RelativeZeroTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
+import AlgebraicGeometry.Quotients.FiniteDescent.Ample
 
 /-! # Rigidified Picard Kernel Finite -/
 

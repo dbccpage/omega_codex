@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrincipalLocalizationNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrincipalLocalizationNaturality
 
 /-! # Natural Principal Map Descent -/
 

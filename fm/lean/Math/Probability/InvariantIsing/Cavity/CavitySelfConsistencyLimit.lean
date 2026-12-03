@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityMeasurableTests
+import Probability.InvariantIsing.Cavity.CavityMeasurableTests
 
 namespace OAI
 

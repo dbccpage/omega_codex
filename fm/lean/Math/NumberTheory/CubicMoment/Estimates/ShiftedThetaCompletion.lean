@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HeckeThetaCompletion
-import number_theory.cubic_moment.angular.AngularHeckeGrowth
+import NumberTheory.CubicMoment.Estimates.HeckeThetaCompletion
+import NumberTheory.CubicMoment.Angular.AngularHeckeGrowth
 
 namespace OAI
 

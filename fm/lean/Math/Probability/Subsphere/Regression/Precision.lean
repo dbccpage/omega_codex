@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.regression.Streaming
+import Probability.Subsphere.Regression.Streaming
 
 namespace OAI
 

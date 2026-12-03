@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineRegularTable
+import Computability.UniqueGames.Machines.MachineRegularTable
 
 namespace OAI
 

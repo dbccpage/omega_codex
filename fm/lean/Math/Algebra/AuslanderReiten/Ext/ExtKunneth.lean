@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.tensor.ExternalTensorHomKunneth
-import algebra.auslander_reiten.tensor.ExternalTensorResolution
-import algebra.auslander_reiten.hom_complex.HomCochainExt
-import algebra.auslander_reiten.hom_complex.HomCochainScalar
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomKunneth
+import Algebra.AuslanderReiten.Tensor.ExternalTensorResolution
+import Algebra.AuslanderReiten.HomComplex.HomCochainExt
+import Algebra.AuslanderReiten.HomComplex.HomCochainScalar
 
 namespace OAI
 

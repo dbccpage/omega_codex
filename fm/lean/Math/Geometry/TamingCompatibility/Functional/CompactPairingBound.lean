@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationChart
-import geometry.taming_compatibility.hodge.HodgeL2Coefficients
+import Geometry.TamingCompatibility.Concentration.ConcentrationChart
+import Geometry.TamingCompatibility.Hodge.HodgeL2Coefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.TestTransport
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.RationalSubstitution
-import representation_theory.hecke.radial_dilation.PositionReindex
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.TestTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.RationalSubstitution
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
 
 /-! # Basis Transport -/
 

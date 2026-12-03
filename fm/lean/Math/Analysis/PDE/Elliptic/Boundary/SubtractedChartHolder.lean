@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.third.ChartHolder
-import analysis.pde.elliptic.boundary.third.Subtract
+import Analysis.PDE.Elliptic.Boundary.Third.ChartHolder
+import Analysis.PDE.Elliptic.Boundary.Third.Subtract
 
 /-! The third-jet norm after flattening and subtraction of fixed boundary
 data. Only the original third-jet norm remains as an absorbable error. -/

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateGraphTransport
-import analysis.kadison_kastler.ModularSpatialTransport
+import Analysis.KadisonKastler.StateGraphTransport
+import Analysis.KadisonKastler.ModularSpatialTransport
 
 namespace OAI
 

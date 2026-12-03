@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteConsistencyExits
-import computability.border_vnp.TeamSiteEvents
+import Computability.BorderVNP.TeamSiteConsistencyExits
+import Computability.BorderVNP.TeamSiteEvents
 
 /-! # Bounds forced by each real processor's charged events
 

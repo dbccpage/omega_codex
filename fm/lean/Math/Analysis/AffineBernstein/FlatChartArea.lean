@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.FlatParametricArea
-import analysis.affine_bernstein.ActualChartArea
+import Analysis.AffineBernstein.FlatParametricArea
+import Analysis.AffineBernstein.ActualChartArea
 
 namespace OAI
 

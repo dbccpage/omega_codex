@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.fourier.LineTiling
-import analysis.lipschitz_hilbert.fourier.LineWeightAverage
-import analysis.lipschitz_hilbert.estimates.TopWeightIntegral
-import analysis.lipschitz_hilbert.estimates.PartitionIntegral
+import Analysis.LipschitzHilbert.Fourier.LineTiling
+import Analysis.LipschitzHilbert.Fourier.LineWeightAverage
+import Analysis.LipschitzHilbert.Estimates.TopWeightIntegral
+import Analysis.LipschitzHilbert.Estimates.PartitionIntegral
 
 namespace OAI
 

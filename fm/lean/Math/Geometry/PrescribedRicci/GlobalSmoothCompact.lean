@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalRellich
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_ricci.SobolevInterpolation
+import Geometry.PrescribedPotential.GlobalRellich
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedRicci.SobolevInterpolation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralInjective
-import number_theory.padic_hodge.geometric_comparison.cech.TotalOneQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralInjective
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalOneQuasiIso
 
 /-! # Integral Cech One -/
 

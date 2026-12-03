@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RelativeUnitaryStateDefect
-import analysis.kadison_kastler.NormalizedPositivePinching
+import Analysis.KadisonKastler.RelativeUnitaryStateDefect
+import Analysis.KadisonKastler.NormalizedPositivePinching
 
 namespace OAI
 

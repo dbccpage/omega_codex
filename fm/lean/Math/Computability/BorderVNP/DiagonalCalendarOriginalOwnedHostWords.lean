@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarOwnedHostWordsType
-import computability.border_vnp.DiagonalCalendarBareReportAssignments
-import computability.border_vnp.DiagonalNativeOwnerBankObserved
+import Computability.BorderVNP.DiagonalCalendarOwnedHostWordsType
+import Computability.BorderVNP.DiagonalCalendarBareReportAssignments
+import Computability.BorderVNP.DiagonalNativeOwnerBankObserved
 
 /-! # The joint host reading on every original calendar field -/
 

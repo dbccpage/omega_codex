@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.Tor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.Tor
 import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-! # Order -/

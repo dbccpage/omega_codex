@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.RationalComplementVanishing
-import algebraic_geometry.cycle_class.thom.open.ComplementPurity
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeLocalDetection
+import AlgebraicGeometry.CycleClass.Thom.RationalComplementVanishing
+import AlgebraicGeometry.CycleClass.Thom.Open.ComplementPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeLocalDetection
 
 /-! # Rational Divisor Neighborhood -/
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.SourceVisitOrder
-import computability.perfect_completeness.sampling.CompletedSignedLaw
+import Computability.PerfectCompleteness.Foundations.SourceVisitOrder
+import Computability.PerfectCompleteness.Sampling.CompletedSignedLaw
 
 namespace OAI
 

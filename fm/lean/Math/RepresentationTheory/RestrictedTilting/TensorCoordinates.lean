@@ -1,4 +1,4 @@
-import representation_theory.restricted_tilting.CoordinateTensor
+import RepresentationTheory.RestrictedTilting.CoordinateTensor
 
 namespace OAI
 

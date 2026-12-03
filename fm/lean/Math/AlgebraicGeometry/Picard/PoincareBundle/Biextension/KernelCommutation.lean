@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.biextension.Compatibility
-import algebraic_geometry.picard.poincare_bundle.biextension.KernelRectangle
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.Compatibility
+import AlgebraicGeometry.Picard.PoincareBundle.Biextension.KernelRectangle
 
 /-! # Kernel Commutation -/
 

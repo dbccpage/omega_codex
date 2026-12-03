@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismDiagram
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameDiagramPullback
-import number_theory.padic_hodge.integral_comparison.smooth_witt.DeRham
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameDiagonalMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismDiagram
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameDiagramPullback
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameDiagonalMap
 
 /-! # Morphism Frame Source -/
 

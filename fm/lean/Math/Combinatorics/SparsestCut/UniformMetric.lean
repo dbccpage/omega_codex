@@ -1,5 +1,5 @@
-import combinatorics.sparsest_cut.UniformReplication
-import combinatorics.sparsest_cut.VertexCount
+import Combinatorics.SparsestCut.UniformReplication
+import Combinatorics.SparsestCut.VertexCount
 
 namespace OAI
 

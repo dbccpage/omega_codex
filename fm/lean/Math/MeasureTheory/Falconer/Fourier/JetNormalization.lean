@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.JetStateBudgetOrder
-import measure_theory.falconer.geometry.NormalizedSpatialFactors
+import MeasureTheory.Falconer.Fourier.JetStateBudgetOrder
+import MeasureTheory.Falconer.Geometry.NormalizedSpatialFactors
 
 namespace OAI
 

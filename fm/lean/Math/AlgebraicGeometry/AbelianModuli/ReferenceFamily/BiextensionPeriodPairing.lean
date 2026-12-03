@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProductCohomology
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProductCohomology
 
 /-! # Biextension Period Pairing -/
 

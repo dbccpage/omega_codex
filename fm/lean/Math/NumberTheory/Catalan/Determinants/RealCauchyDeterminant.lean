@@ -1,6 +1,6 @@
-import number_theory.catalan.estimates.MixedOneStart
-import number_theory.catalan.estimates.RealCauchyStep
-import number_theory.catalan.estimates.RealPermutationAlgebra
+import NumberTheory.Catalan.Estimates.MixedOneStart
+import NumberTheory.Catalan.Estimates.RealCauchyStep
+import NumberTheory.Catalan.Estimates.RealPermutationAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.QuartetFullCoordinates
-import number_theory.ostmann.characters.QuartetCutConjugations
+import NumberTheory.Ostmann.Characters.QuartetFullCoordinates
+import NumberTheory.Ostmann.Characters.QuartetCutConjugations
 
 namespace OAI
 

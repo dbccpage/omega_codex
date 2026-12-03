@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixProjectionCut
+import Analysis.KadisonKastler.MatrixProjectionCut
 
 namespace OAI
 

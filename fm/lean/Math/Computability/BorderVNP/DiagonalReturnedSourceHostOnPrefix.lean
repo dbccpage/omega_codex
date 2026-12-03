@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedOriginalHostOnPrefix
-import computability.border_vnp.DiagonalReturnedPreparedOriginalRows
+import Computability.BorderVNP.DiagonalReturnedOriginalHostOnPrefix
+import Computability.BorderVNP.DiagonalReturnedPreparedOriginalRows
 
 /-! # Original delivered bundles at the checked lookup's own reached team -/
 

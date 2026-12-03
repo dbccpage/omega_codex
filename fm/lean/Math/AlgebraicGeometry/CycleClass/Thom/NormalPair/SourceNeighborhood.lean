@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.NormalPairRecenter
+import AlgebraicGeometry.ComplexPoints.Analytic.NormalPairRecenter
 
 /-! # Source Neighborhood -/
 

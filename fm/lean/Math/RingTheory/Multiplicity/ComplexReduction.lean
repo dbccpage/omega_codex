@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorQuotientCommutation
+import RingTheory.Multiplicity.TensorQuotientCommutation
 
 namespace OAI
 

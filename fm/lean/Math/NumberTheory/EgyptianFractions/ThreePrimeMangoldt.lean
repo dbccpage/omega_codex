@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.RationalSupplyReduction
+import NumberTheory.EgyptianFractions.RationalSupplyReduction
 import Mathlib.NumberTheory.Chebyshev
 
 namespace OAI

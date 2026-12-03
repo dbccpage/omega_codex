@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RelativeCoprimeTorsion
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RelativeCoprimeTorsion
 
 /-! # Sheaf Torsion Maps -/
 

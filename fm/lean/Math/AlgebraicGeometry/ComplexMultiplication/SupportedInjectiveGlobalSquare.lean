@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SupportedToGlobalHom
-import algebraic_geometry.complex_multiplication.InjectiveSupportSheafNormalization
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.SupportedToGlobalHom
+import AlgebraicGeometry.ComplexMultiplication.InjectiveSupportSheafNormalization
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
 
 /-! # Supported Injective Global Square -/
 

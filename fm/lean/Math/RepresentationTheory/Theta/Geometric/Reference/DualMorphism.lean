@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.reference.PoincareDetection
-import algebraic_geometry.pel_moduli.integral_model.DualPoincareClass
+import RepresentationTheory.Theta.Geometric.Reference.PoincareDetection
+import AlgebraicGeometry.PELModuli.IntegralModel.DualPoincareClass
 
 /-! # Dual Morphism -/
 

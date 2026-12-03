@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationHistory
-import computability.vpvnp.LiveNominationSweep
-import computability.vpvnp.RAMRecords
-import computability.vpvnp.RAMUniform
+import Computability.VPVNP.PairSimulationHistory
+import Computability.VPVNP.LiveNominationSweep
+import Computability.VPVNP.RAMRecords
+import Computability.VPVNP.RAMUniform
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Tactic.FinCases
 

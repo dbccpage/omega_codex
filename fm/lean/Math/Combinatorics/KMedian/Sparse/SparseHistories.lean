@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseRealExpectation
+import Combinatorics.KMedian.Sparse.SparseRealExpectation
 
 namespace OAI
 

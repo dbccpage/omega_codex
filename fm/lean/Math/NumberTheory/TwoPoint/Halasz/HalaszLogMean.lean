@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszHyperbola
+import NumberTheory.TwoPoint.Halasz.HalaszHyperbola
 import Mathlib.Analysis.SpecialFunctions.Stirling
 
 namespace OAI

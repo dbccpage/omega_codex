@@ -1,5 +1,5 @@
-import computability.border_vnp.PrivatePlacementImage
-import computability.border_vnp.RoutingISATableSetup
+import Computability.BorderVNP.PrivatePlacementImage
+import Computability.BorderVNP.RoutingISATableSetup
 
 /-! # Native execution and cost of the original-site placement pass -/
 

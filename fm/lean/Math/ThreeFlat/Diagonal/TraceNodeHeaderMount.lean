@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceNodeHeaderScan
-import three_flat.diagonal.PhysicalNodeTape
+import ThreeFlat.Diagonal.TraceNodeHeaderScan
+import ThreeFlat.Diagonal.PhysicalNodeTape
 
 namespace OAI
 /-! # Native compaction from the actual mounted 64-word table -/

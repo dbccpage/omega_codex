@@ -1,4 +1,4 @@
-import analysis.markov_type.OrderedSequences
+import Analysis.MarkovType.OrderedSequences
 import Mathlib.Topology.MetricSpace.Cauchy
 import Mathlib.Topology.Order.OrderClosed
 import Mathlib.Tactic.Linarith

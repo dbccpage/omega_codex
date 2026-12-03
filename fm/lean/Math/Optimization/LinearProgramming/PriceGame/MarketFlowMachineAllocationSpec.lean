@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketFlowMachineAllocation
-import optimization.linear_programming.price_game.MarketFlowMachineModel
-import optimization.linear_programming.price_game.MarketCompute
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineAllocation
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineModel
+import Optimization.LinearProgramming.PriceGame.MarketCompute
 
 /-! Correctness of the serialized allocation for every original expert and option. -/
 

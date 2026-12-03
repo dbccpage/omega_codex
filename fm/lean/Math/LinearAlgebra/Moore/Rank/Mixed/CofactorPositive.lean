@@ -1,6 +1,6 @@
-import linear_algebra.moore.rank.mixed.Positive
-import linear_algebra.moore.rank.mixed.Pairing
-import linear_algebra.moore.Adjugate
+import LinearAlgebra.Moore.Rank.Mixed.Positive
+import LinearAlgebra.Moore.Rank.Mixed.Pairing
+import LinearAlgebra.Moore.Adjugate
 
 noncomputable section
 

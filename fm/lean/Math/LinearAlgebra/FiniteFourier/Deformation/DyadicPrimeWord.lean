@@ -1,8 +1,8 @@
-import linear_algebra.finite_fourier.deformation.DyadicPrimeWordMatrix
-import linear_algebra.finite_fourier.deformation.DyadicPrimeWordMix
-import linear_algebra.finite_fourier.deformation.DyadicPrimeWordLift
-import linear_algebra.finite_fourier.DyadicFourierWord
-import linear_algebra.finite_fourier.AtTwoFourierInverse
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeWordMatrix
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeWordMix
+import LinearAlgebra.FiniteFourier.Deformation.DyadicPrimeWordLift
+import LinearAlgebra.FiniteFourier.DyadicFourierWord
+import LinearAlgebra.FiniteFourier.AtTwoFourierInverse
 
 /-! # Prime-axis words for the dyadic-list CRT
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.MatrixFactorization
+import Combinatorics.HadwigerCounterexample.MatrixFactorization
 
 namespace OAI
 

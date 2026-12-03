@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalScalarPadded
+import Hierarchy.DescentTerminalScalarPadded
 
 namespace OAI
 /-! # Full native word receipts for the two fixed terminal comparison banks -/

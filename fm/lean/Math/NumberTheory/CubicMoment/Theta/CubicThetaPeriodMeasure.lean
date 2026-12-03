@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalCompact
-import number_theory.cubic_moment.theta.CubicThetaTorusModes
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalCompact
+import NumberTheory.CubicMoment.Theta.CubicThetaTorusModes
 
 namespace OAI
 

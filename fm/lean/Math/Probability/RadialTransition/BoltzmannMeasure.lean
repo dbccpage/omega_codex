@@ -1,4 +1,4 @@
-import probability.radial_transition.ParticleMeasure
+import Probability.RadialTransition.ParticleMeasure
 
 namespace OAI
 

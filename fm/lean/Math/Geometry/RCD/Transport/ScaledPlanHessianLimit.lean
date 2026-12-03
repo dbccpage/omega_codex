@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.UniformLocalL1Pairing
+import Geometry.RCD.Harmonic.UniformLocalL1Pairing
 
 namespace OAI
 

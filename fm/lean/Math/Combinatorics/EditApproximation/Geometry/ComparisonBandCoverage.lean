@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RepresentativeBands
-import combinatorics.edit_approximation.geometry.Curvature
+import Combinatorics.EditApproximation.Geometry.RepresentativeBands
+import Combinatorics.EditApproximation.Geometry.Curvature
 
 namespace OAI
 

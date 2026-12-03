@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.GumbelReplacement
+import Probability.SKValue.GroundState.GumbelReplacement
 
 namespace OAI
 

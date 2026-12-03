@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.positive.SplitConjugation
-import number_theory.arithmetic_groups.lattices.MeasureScalingConjugacy
-import number_theory.arithmetic_groups.lattices.UnipotentExponentialHaar
+import NumberTheory.ArithmeticGroups.Lattices.Positive.SplitConjugation
+import NumberTheory.ArithmeticGroups.Lattices.MeasureScalingConjugacy
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentExponentialHaar
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-! # Unipotent Conjugation Haar Scaling -/

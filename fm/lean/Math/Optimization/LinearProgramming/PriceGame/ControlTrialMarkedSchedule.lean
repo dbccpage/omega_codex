@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlTrialMarked
-import optimization.linear_programming.price_game.ControlTrialSchedule
+import Optimization.LinearProgramming.PriceGame.ControlTrialMarked
+import Optimization.LinearProgramming.PriceGame.ControlTrialSchedule
 
 namespace OAI
 namespace Optimization

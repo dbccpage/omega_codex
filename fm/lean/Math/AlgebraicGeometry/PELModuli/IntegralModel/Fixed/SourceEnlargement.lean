@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.CoefficientModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.CommonStage
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.CoefficientModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.CommonStage
 
 /-! # Source Enlargement -/
 

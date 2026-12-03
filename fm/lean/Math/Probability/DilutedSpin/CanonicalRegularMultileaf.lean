@@ -1,6 +1,6 @@
-import probability.diluted_spin.PhysicalMultileafMoments
-import probability.diluted_spin.ScheduledRegularFrame
-import probability.diluted_spin.TwoPointLabeling
+import Probability.DilutedSpin.PhysicalMultileafMoments
+import Probability.DilutedSpin.ScheduledRegularFrame
+import Probability.DilutedSpin.TwoPointLabeling
 
 namespace OAI
 

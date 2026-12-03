@@ -1,4 +1,4 @@
-import analysis.numerical_range.HolomorphicEvaluation
+import Analysis.NumericalRange.HolomorphicEvaluation
 
 namespace OAI
 

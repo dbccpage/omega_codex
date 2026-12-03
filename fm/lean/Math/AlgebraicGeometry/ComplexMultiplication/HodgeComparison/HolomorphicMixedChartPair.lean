@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicChartPair
-import algebraic_geometry.complex_multiplication.hodge_comparison.ComplexCovector
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicChartPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ComplexCovector
 
 /-! # Holomorphic Mixed Chart Pair -/
 

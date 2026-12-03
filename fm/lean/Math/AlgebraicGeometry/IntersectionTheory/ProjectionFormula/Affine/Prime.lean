@@ -1,9 +1,9 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalBaseChange
-import algebraic_geometry.intersection_theory.projection_formula.affine.CoverIsolation
-import algebraic_geometry.intersection_theory.projection_formula.open.SupportTor
-import algebraic_geometry.intersection_theory.projection_formula.Truncation
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedFixedFiltration
-import algebraic_geometry.intersection_theory.projection_formula.affine.FiltrationAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalBaseChange
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.CoverIsolation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Open.SupportTor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Truncation
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedFixedFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.FiltrationAvoidance
 
 /-! # Prime -/
 

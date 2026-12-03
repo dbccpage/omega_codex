@@ -1,4 +1,4 @@
-import combinatorics.crossing.PlanarDeterminant
+import Combinatorics.Crossing.PlanarDeterminant
 import Mathlib.Tactic.FunProp
 import Mathlib.Topology.Homeomorph.Defs
 

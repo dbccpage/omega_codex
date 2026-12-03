@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.CayleyConjugation
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylCoefficients
-import representation_theory.weil.local.Analytic
+import RepresentationTheory.Theta.Adelic.CayleyConjugation
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylCoefficients
+import RepresentationTheory.Weil.Local.Analytic
 
 /-! # Weak Cayley Conjugation -/
 

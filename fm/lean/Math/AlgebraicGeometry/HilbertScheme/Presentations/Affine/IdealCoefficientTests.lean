@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.KernelFlatBaseChange
-import algebraic_geometry.hilbert_scheme.presentations.SpectrumIdealCoordinates
+import AlgebraicGeometry.HilbertScheme.Presentations.KernelFlatBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.SpectrumIdealCoordinates
 
 /-! # Ideal Coefficient Tests -/
 

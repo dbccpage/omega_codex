@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.ChainAcceleration
+import Geometry.CubicTorus.Estimates.ChainAcceleration
 
 namespace OAI
 

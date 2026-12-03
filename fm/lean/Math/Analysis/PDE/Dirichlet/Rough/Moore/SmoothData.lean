@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.periodic.SmoothJet
-import analysis.pde.dirichlet.UnconditionalLinear
-import analysis.normed.function.holder.C2HolderEquationLimit
+import Analysis.PDE.Dirichlet.Periodic.SmoothJet
+import Analysis.PDE.Dirichlet.UnconditionalLinear
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
 
 noncomputable section
 open Set Module

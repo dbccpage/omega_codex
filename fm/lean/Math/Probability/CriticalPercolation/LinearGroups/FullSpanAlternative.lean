@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.FiniteSubspaceOrbit
-import probability.critical_percolation.linear_groups.LocalFurstenbergBound
+import Probability.CriticalPercolation.LinearGroups.FiniteSubspaceOrbit
+import Probability.CriticalPercolation.LinearGroups.LocalFurstenbergBound
 
 namespace OAI
 

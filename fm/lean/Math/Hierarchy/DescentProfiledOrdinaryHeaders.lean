@@ -1,14 +1,14 @@
-import hierarchy.DescentProfiledOrdinaryResolverJobs
-import hierarchy.DescentProfiledOrdinarySpans
-import hierarchy.DescentProfiledOrdinaryHeaderSources
-import hierarchy.DescentProfiledHeaderNodeRows
-import hierarchy.DescentProfiledOriginalCourse
-import hierarchy.DescentProfiledOrdinaryArgumentTables
-import hierarchy.DescentProfiledResetTagSource
-import hierarchy.DescentOriginalTaggedArchivePrefix
-import hierarchy.DescentBoughtRoleRegister
-import hierarchy.DescentProfiledHeaderSources
-import hierarchy.DescentRegisteredHeaderPlaces
+import Hierarchy.DescentProfiledOrdinaryResolverJobs
+import Hierarchy.DescentProfiledOrdinarySpans
+import Hierarchy.DescentProfiledOrdinaryHeaderSources
+import Hierarchy.DescentProfiledHeaderNodeRows
+import Hierarchy.DescentProfiledOriginalCourse
+import Hierarchy.DescentProfiledOrdinaryArgumentTables
+import Hierarchy.DescentProfiledResetTagSource
+import Hierarchy.DescentOriginalTaggedArchivePrefix
+import Hierarchy.DescentBoughtRoleRegister
+import Hierarchy.DescentProfiledHeaderSources
+import Hierarchy.DescentRegisteredHeaderPlaces
 
 namespace OAI
 /-! # The padded archive tags acquired from the actual ordinary and reset shelves on an earned cut -/

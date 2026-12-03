@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.dynamics.GreedyStep
-import probability.sk_barriers.dynamics.GreedyRecursion
+import Probability.SKBarriers.Dynamics.GreedyStep
+import Probability.SKBarriers.Dynamics.GreedyRecursion
 
 namespace OAI
 

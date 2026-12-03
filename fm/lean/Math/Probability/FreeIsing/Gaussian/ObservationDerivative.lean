@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.IntegrationByParts
-import probability.free_ising.posterior.SqrtObservationDerivative
+import Probability.FreeIsing.Gaussian.IntegrationByParts
+import Probability.FreeIsing.Posterior.SqrtObservationDerivative
 
 namespace OAI
 

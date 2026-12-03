@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartEquations
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalWeightTransport
-import algebraic_geometry.intersection_theory.projection_formula.principal.WeightDifference
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartEquations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalWeightTransport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.WeightDifference
 
 /-! # Chart Coefficient -/
 

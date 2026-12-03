@@ -1,5 +1,5 @@
-import probability.first_passage.LocalizedEvents
-import probability.first_passage.PathConcatenation
+import Probability.FirstPassage.LocalizedEvents
+import Probability.FirstPassage.PathConcatenation
 
 namespace OAI
 

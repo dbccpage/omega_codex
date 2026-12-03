@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileXorRoute
-import computability.near_square_root.FixedCandidateEffectiveTask
+import Computability.NearSquareRoot.PhysicalWalshCompileXorRoute
+import Computability.NearSquareRoot.FixedCandidateEffectiveTask
 
 /-! # Supplying a generated local header to an ordered Walsh pass -/
 

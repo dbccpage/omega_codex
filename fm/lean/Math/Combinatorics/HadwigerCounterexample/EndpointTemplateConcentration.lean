@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.ConcentrationScales
+import Combinatorics.HadwigerCounterexample.ConcentrationScales
 
 namespace OAI
 

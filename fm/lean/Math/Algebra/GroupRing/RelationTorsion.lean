@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.RelationArea
-import algebra.group_ring.CellNorm
+import Algebra.GroupRing.RelationArea
+import Algebra.GroupRing.CellNorm
 
 namespace OAI
 

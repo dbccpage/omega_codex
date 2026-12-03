@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.physical.FiniteDefinitions
+import Geometry.CylinderCovering.Physical.FiniteDefinitions
 
 namespace OAI
 

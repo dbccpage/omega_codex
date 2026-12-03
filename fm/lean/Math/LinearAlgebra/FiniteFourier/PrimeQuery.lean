@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.Cyclic
+import LinearAlgebra.FiniteFourier.Cyclic
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.Tactic
 

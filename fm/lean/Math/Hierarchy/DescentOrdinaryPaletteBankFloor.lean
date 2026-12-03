@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPaletteLayout
+import Hierarchy.DescentOrdinaryPaletteLayout
 
 namespace OAI
 /-! The block output of a durable role palette follows its prior, birth, spread and selection tables. -/

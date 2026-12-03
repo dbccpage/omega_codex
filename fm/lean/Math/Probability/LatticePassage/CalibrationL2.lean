@@ -1,5 +1,5 @@
-import probability.lattice_passage.PlanarCalibration
-import probability.lattice_passage.HilbertWeakCompactness
+import Probability.LatticePassage.PlanarCalibration
+import Probability.LatticePassage.HilbertWeakCompactness
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Function.LpOrder
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianPrunedPair
+import MeasureTheory.Falconer.Slicing.GaussianPrunedPair
 
 namespace OAI
 

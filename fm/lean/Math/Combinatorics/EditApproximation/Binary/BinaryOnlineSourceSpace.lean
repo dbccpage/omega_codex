@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.binary.BinarySampledOnlineSpace
-import combinatorics.edit_approximation.queries.QueryOnlineRangeSpace
-import combinatorics.edit_approximation.binary.BinaryUnskippedSpace
-import combinatorics.edit_approximation.binary.BinaryLocalOnlineSource
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinarySampledOnlineSpace
+import Combinatorics.EditApproximation.Queries.QueryOnlineRangeSpace
+import Combinatorics.EditApproximation.Binary.BinaryUnskippedSpace
+import Combinatorics.EditApproximation.Binary.BinaryLocalOnlineSource
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

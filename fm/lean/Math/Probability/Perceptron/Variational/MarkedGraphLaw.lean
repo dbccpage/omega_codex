@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.MarkedTangentCanonical
-import probability.perceptron.variational.RoundedCoupling
+import Probability.Perceptron.Variational.MarkedTangentCanonical
+import Probability.Perceptron.Variational.RoundedCoupling
 
 namespace OAI
 

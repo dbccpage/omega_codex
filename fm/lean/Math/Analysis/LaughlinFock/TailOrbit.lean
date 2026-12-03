@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.SquareSplitting
-import analysis.laughlin_fock.ThreeOrbit
+import Analysis.LaughlinFock.SquareSplitting
+import Analysis.LaughlinFock.ThreeOrbit
 
 namespace OAI
 

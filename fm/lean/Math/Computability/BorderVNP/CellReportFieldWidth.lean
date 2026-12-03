@@ -1,6 +1,6 @@
-import computability.border_vnp.CellLocalFinish
-import computability.border_vnp.CellVisitWidth
-import computability.border_vnp.DiagonalTallyCellReports
+import Computability.BorderVNP.CellLocalFinish
+import Computability.BorderVNP.CellVisitWidth
+import Computability.BorderVNP.DiagonalTallyCellReports
 
 /-! # Local subtotal word widths in the actual supplied bit layout -/
 

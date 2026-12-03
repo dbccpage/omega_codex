@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MainMatrix
-import analysis.commutator.ReducingCompression
+import Analysis.Commutator.MainMatrix
+import Analysis.Commutator.ReducingCompression
 
 namespace OAI
 

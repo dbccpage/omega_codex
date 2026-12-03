@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized.RetractionLevel
-import algebraic_geometry.abelian_moduli.reference_family.dual.RetractionIsoIdentification
-import algebraic_geometry.abelian_moduli.reference_family.VaryingDualReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.RetractionLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.RetractionIsoIdentification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.VaryingDualReduction
 import Mathlib.Analysis.Complex.Basic
 
 /-! # Product Level -/

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_hessian.transport.LocalSlopeCompContraction
-import geometry.weak_hessian.measure.LocalSlopeNotMem
-import geometry.weak_hessian.heat_flow.ScaledResolventCfc
+import Geometry.WeakHessian.Transport.LocalSlopeCompContraction
+import Geometry.WeakHessian.Measure.LocalSlopeNotMem
+import Geometry.WeakHessian.HeatFlow.ScaledResolventCfc
 
 namespace OAI
 

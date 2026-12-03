@@ -1,4 +1,4 @@
-import number_theory.power_free.PositiveCoordinates
+import NumberTheory.PowerFree.PositiveCoordinates
 
 namespace OAI
 

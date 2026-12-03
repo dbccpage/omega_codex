@@ -1,4 +1,4 @@
-import analysis.tree_potential.CostObstruction
+import Analysis.TreePotential.CostObstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalBoardGeometry
-import hierarchy.DescentNamedResetSheets
+import Hierarchy.DescentOriginalBoardGeometry
+import Hierarchy.DescentNamedResetSheets
 
 namespace OAI
 /-! Bits allocated by the actual numbered reset for all three public donor fields. -/

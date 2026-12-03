@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshLiteral
-import hierarchy.DescentPackedWalshCube
+import Hierarchy.DescentPackedWalshLiteral
+import Hierarchy.DescentPackedWalshCube
 
 namespace OAI
 /-! # The fixed chronological sequence of packed butterfly layers for a full Walsh transform -/

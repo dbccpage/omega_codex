@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.CyclicNorm
+import LinearAlgebra.CirculantHadamard.CyclicNorm
 import Mathlib.Algebra.Ring.Parity
 import Mathlib.Tactic.NormNum
 

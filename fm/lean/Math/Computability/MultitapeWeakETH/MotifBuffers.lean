@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifFixed
+import Computability.MultitapeWeakETH.MotifFixed
 
 /-! # Assembling a motif argument from its numerical widths and operand ranges -/
 

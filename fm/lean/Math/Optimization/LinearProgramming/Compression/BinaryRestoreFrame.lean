@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.CallMemory
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.CallMemory
 import Mathlib.Tactic
 
 /-! # Restoring the caller's scalar bank after a binary reply

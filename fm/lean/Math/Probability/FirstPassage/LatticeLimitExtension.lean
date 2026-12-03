@@ -1,4 +1,4 @@
-import probability.first_passage.RealScaleConnections
+import Probability.FirstPassage.RealScaleConnections
 
 namespace OAI
 

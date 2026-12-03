@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISASingleTallyFamily
-import computability.border_vnp.CubeISARowAccumSubtotals
+import Computability.BorderVNP.CubeISASingleTallyFamily
+import Computability.BorderVNP.CubeISARowAccumSubtotals
 
 /-! # Exact memory image of a row's accepted singleton intervals
 

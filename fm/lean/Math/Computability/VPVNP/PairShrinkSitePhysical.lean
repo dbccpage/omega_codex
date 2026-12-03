@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkSiteSources
-import computability.vpvnp.PairShrinkSiteHistory
-import computability.vpvnp.CompressorCompiledResident
-import computability.vpvnp.CompressorShrinkHistoryDirectory
+import Computability.VPVNP.PairShrinkSiteSources
+import Computability.VPVNP.PairShrinkSiteHistory
+import Computability.VPVNP.CompressorCompiledResident
+import Computability.VPVNP.CompressorShrinkHistoryDirectory
 
 /-!
 # The complete resident bank in the running terminal worker

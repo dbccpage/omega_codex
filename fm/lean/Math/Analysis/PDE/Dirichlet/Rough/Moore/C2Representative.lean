@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.C2Representative
-import analysis.pde.dirichlet.boundary.Tangential
+import Analysis.PDE.Dirichlet.Rough.Boundary.C2Representative
+import Analysis.PDE.Dirichlet.Boundary.Tangential
 
 noncomputable section
 open Set Module

@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.approximation.CappedDensitySequence
-import mathematical_physics.boltzmann.approximation.CappedTightness
-import mathematical_physics.boltzmann.branching.AverageMajorant
-import mathematical_physics.boltzmann.branching.AveragedPairIntegrability
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
-import mathematical_physics.boltzmann.collision.CollisionSources
+import MathematicalPhysics.Boltzmann.Approximation.CappedDensitySequence
+import MathematicalPhysics.Boltzmann.Approximation.CappedTightness
+import MathematicalPhysics.Boltzmann.Branching.AverageMajorant
+import MathematicalPhysics.Boltzmann.Branching.AveragedPairIntegrability
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Collision.CollisionSources
 
 namespace OAI
 

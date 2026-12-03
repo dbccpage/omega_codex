@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.NormalFlux
+import Analysis.PDE.Weak.Boundary.NormalFlux
 
 /-! Dividing a weak scalar flux by a smooth nowhere-zero coefficient.
 This is the final algebraic step in normal-derivative recovery. -/

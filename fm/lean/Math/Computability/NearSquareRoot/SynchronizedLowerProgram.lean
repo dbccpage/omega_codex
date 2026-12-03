@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedFixedWord
-import computability.near_square_root.SynchronizedAxisProgram
+import Computability.NearSquareRoot.SynchronizedFixedWord
+import Computability.NearSquareRoot.SynchronizedAxisProgram
 
 /-! # Generation of the routed single-bit Walsh instruction stream
 

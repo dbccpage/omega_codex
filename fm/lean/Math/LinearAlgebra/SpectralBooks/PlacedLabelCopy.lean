@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.CopyLabelGroundField
-import linear_algebra.spectral_books.Prices
-import linear_algebra.spectral_books.TensorGroupCompose
+import LinearAlgebra.SpectralBooks.CopyLabelGroundField
+import LinearAlgebra.SpectralBooks.Prices
+import LinearAlgebra.SpectralBooks.TensorGroupCompose
 
 /-! # Cost of copying a label at a spectral placement
 

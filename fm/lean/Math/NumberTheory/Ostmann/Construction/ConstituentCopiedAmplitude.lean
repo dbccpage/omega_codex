@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.ConstituentOriginalAmplitude
+import NumberTheory.Ostmann.Construction.ConstituentOriginalAmplitude
 
 namespace OAI
 

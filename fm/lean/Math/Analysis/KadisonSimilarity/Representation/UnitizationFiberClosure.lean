@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.UnitizationProjection
-import analysis.kadison_similarity.representation.CompressedBicommutant
+import Analysis.KadisonSimilarity.Representation.UnitizationProjection
+import Analysis.KadisonSimilarity.Representation.CompressedBicommutant
 
 namespace OAI
 

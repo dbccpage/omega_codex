@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RationalSplitCompletion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RationalSplitCompletion
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Tensor Coordinates -/

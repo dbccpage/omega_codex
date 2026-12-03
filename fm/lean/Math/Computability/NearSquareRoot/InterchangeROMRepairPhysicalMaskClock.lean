@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskEmit
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskPrice
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskEmit
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskPrice
 
 /-! # A computable row-linear clock for the persistent repair mask -/
 

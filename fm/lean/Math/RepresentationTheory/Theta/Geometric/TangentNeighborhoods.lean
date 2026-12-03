@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.affine.Tangents
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
+import RepresentationTheory.Theta.Geometric.Affine.Tangents
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
 
 /-! # Tangent Neighborhoods -/
 

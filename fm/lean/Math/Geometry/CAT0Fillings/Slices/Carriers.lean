@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.Superlevels
-import geometry.cat0_fillings.slices.Approximation
+import Geometry.CAT0Fillings.Slicing.Superlevels
+import Geometry.CAT0Fillings.Slices.Approximation
 
 namespace OAI
 

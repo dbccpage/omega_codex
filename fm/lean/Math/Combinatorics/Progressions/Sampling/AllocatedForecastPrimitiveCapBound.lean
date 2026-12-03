@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedRecoveredForecastDecay
+import Combinatorics.Progressions.Sampling.AllocatedRecoveredForecastDecay
 
 namespace OAI
 

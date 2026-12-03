@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.BitBudget
+import Optimization.LinearProgramming.Compression.BitBudget
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic

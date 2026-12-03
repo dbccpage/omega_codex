@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.counting.ParentRestrictionUniverse
-import combinatorics.low_space_subset_sum.streams.PrefixCheckList
+import Combinatorics.LowSpaceSubsetSum.Counting.ParentRestrictionUniverse
+import Combinatorics.LowSpaceSubsetSum.Streams.PrefixCheckList
 
 namespace OAI
 

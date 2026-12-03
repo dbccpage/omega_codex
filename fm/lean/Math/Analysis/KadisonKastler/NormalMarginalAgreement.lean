@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PoissonActionApproximation
-import analysis.kadison_kastler.MarginalStateApproximation
+import Analysis.KadisonKastler.PoissonActionApproximation
+import Analysis.KadisonKastler.MarginalStateApproximation
 
 namespace OAI
 

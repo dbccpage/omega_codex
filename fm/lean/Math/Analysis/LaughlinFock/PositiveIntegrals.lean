@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.NormalOrdering
+import Analysis.LaughlinFock.NormalOrdering
 
 namespace OAI
 

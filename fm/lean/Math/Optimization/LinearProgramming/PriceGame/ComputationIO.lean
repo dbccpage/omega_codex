@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Computation
+import Optimization.LinearProgramming.PriceGame.Computation
 
 /-! Total oracle communication in a finite computation, including inconsistent transcripts. -/
 

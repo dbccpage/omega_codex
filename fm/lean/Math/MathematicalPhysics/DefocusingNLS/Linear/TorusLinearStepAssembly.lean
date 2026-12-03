@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.TorusLinearStep
-import mathematical_physics.defocusing_nls.nonlinear.CutoffCoordinateInverse
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalRealCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.TorusLinearStep
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffCoordinateInverse
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalRealCoordinates
 
 namespace OAI
 

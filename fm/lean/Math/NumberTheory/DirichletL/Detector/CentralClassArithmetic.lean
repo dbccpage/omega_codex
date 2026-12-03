@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.CubeSlotExponent
-import number_theory.dirichlet_l.detector.CentralDyadicWeight
+import NumberTheory.DirichletL.PrimeRows.CubeSlotExponent
+import NumberTheory.DirichletL.Detector.CentralDyadicWeight
 
 namespace OAI
 

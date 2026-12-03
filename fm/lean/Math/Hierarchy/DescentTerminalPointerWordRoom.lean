@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPointerPrice
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentTerminalNodeDigit
+import Hierarchy.DescentTerminalPointerPrice
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentTerminalNodeDigit
 
 namespace OAI
 /-! # Choosing a single short input width for every actual terminal pointer column -/

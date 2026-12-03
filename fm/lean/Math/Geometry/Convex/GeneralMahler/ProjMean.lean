@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.Matrix
-import geometry.convex.general_mahler.Proj
-import geometry.convex.general_mahler.IBP
+import Geometry.Convex.GeneralMahler.Matrix
+import Geometry.Convex.GeneralMahler.Proj
+import Geometry.Convex.GeneralMahler.IBP
 
 namespace OAI
 

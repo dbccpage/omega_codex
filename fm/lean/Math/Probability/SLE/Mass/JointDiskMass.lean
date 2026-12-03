@@ -1,7 +1,7 @@
-import probability.sle.mass.DiskChartMass
-import probability.sle.mass.RadonRandomTesting
-import probability.sle.stochastic.ProgressiveParameterTime
-import probability.sle.geometry.CanonicalRawTerminal
+import Probability.SLE.Mass.DiskChartMass
+import Probability.SLE.Mass.RadonRandomTesting
+import Probability.SLE.Stochastic.ProgressiveParameterTime
+import Probability.SLE.Geometry.CanonicalRawTerminal
 
 namespace OAI
 

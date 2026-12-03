@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.affine.FormPushforwardAcyclic
-import algebraic_geometry.comparison.betti.finite.ProductCohomology
-import algebraic_geometry.comparison.betti.affine.CechForms
-import algebraic_geometry.comparison.betti.sheaf.CechFunctor
+import AlgebraicGeometry.Comparison.Betti.Affine.FormPushforwardAcyclic
+import AlgebraicGeometry.Comparison.Betti.Finite.ProductCohomology
+import AlgebraicGeometry.Comparison.Betti.Affine.CechForms
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechFunctor
 
 /-! # Affine Cech Acyclic -/
 

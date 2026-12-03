@@ -1,4 +1,4 @@
-import probability.posterior_replicas.kernels.DensityRatio
+import Probability.PosteriorReplicas.Kernels.DensityRatio
 
 namespace OAI
 

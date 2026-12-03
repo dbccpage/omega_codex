@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.ContinuousApproximateRepresentative
-import geometry.rcd.coordinates.EuclideanCoordinateBound
+import Geometry.RCD.Harmonic.ContinuousApproximateRepresentative
+import Geometry.RCD.Coordinates.EuclideanCoordinateBound
 
 namespace OAI
 

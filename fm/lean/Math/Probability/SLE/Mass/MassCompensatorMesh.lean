@@ -1,5 +1,5 @@
-import probability.sle.mass.MassUniquenessMesh
-import probability.sle.MomentGauge
+import Probability.SLE.Mass.MassUniquenessMesh
+import Probability.SLE.MomentGauge
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

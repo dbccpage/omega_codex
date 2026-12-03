@@ -1,7 +1,7 @@
-import hierarchy.DescentPrimitivePaletteLabels
-import hierarchy.DescentSeedHistory
-import hierarchy.DescentSeedHubTrivalence
-import hierarchy.DescentSeedInternal
+import Hierarchy.DescentPrimitivePaletteLabels
+import Hierarchy.DescentSeedHistory
+import Hierarchy.DescentSeedHubTrivalence
+import Hierarchy.DescentSeedInternal
 
 namespace OAI
 /-! # The one shared structural equality at each genuine exterior stack -/

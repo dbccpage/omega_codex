@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionFlatWalshInteger
-import computability.near_square_root.PrecisionFlatWalshNormalize
-import computability.near_square_root.PrecisionRecordArithmetic
-import computability.near_square_root.PrecisionDiagonal
-import computability.near_square_root.SynchronizedNorm
+import Computability.NearSquareRoot.PrecisionFlatWalshInteger
+import Computability.NearSquareRoot.PrecisionFlatWalshNormalize
+import Computability.NearSquareRoot.PrecisionRecordArithmetic
+import Computability.NearSquareRoot.PrecisionDiagonal
+import Computability.NearSquareRoot.SynchronizedNorm
 
 /-! # A rounded selected Walsh transform on packed record addresses
 

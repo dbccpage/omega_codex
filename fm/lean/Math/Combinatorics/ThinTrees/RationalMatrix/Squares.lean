@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.BitSupport
-import analysis.matrix_signing.realization.FaceQueryRealization
+import Analysis.MatrixSigning.Complexity.BitSupport
+import Analysis.MatrixSigning.Realization.FaceQueryRealization
 
 namespace OAI
 

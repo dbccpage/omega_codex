@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorBlockMetadata
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorSourceScanned
+import Computability.VPVNP.CompressorBlockMetadata
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorSourceScanned
 
 /-! # Native online packets for the three DFS metadata publications -/
 

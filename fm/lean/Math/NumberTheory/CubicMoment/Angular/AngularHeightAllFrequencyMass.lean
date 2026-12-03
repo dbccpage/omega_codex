@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularHeightNoncubeMass
-import number_theory.cubic_moment.estimates.HeightCubeMass
+import NumberTheory.CubicMoment.Angular.AngularHeightNoncubeMass
+import NumberTheory.CubicMoment.Estimates.HeightCubeMass
 
 namespace OAI
 

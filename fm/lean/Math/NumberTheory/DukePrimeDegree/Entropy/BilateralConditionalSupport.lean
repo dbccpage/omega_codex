@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.NeutralFiberNames
+import NumberTheory.DukePrimeDegree.Entropy.NeutralFiberNames
 
 namespace OAI
 

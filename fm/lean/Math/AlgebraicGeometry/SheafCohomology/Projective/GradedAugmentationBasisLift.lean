@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.HomogeneousVectorSpaceBasis
+import AlgebraicGeometry.SheafCohomology.Projective.HomogeneousVectorSpaceBasis
 
 /-! # Graded Augmentation Basis Lift -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.HalfRestrictedMean
+import Geometry.RCD.Coordinates.HalfRestrictedMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SobolevRepresentative
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Sobolev.SobolevRepresentative
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 import Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts
 
 namespace OAI

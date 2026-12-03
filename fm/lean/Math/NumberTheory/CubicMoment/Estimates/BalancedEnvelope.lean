@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DominantSmoothPower
+import NumberTheory.CubicMoment.Estimates.DominantSmoothPower
 
 namespace OAI
 

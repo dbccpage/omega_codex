@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.AcyclicTerms
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.AcyclicTerms
 
 /-! # Form Descent -/
 

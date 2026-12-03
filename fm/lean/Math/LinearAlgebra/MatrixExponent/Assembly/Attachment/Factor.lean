@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.assembly.attachment.Frame
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.batch_descent.trail.Hop
-import linear_algebra.matrix_exponent.assembly.history.FaceNames
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Frame
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Hop
+import LinearAlgebra.MatrixExponent.Assembly.History.FaceNames
 
 /-! # Pulling a scalar factor through the attached border -/
 

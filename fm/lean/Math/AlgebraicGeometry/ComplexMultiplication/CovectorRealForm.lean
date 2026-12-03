@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.CovectorAction
 
 /-! # Covector Real Form -/
 

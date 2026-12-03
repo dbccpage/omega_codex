@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.CompactHopfDualLimit
-import geometry.weak_hessian.entropy.ReducedEntropyDual
+import Geometry.WeakHessian.Calculus.CompactHopfDualLimit
+import Geometry.WeakHessian.Entropy.ReducedEntropyDual
 
 namespace OAI
 

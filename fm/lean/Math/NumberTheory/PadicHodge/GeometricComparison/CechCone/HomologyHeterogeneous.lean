@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.HeterogeneousCongruence
-import number_theory.padic_hodge.geometric_comparison.HomologicalComponent
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.HeterogeneousCongruence
+import NumberTheory.PadicHodge.GeometricComparison.HomologicalComponent
 
 /-! # Homology Heterogeneous -/
 

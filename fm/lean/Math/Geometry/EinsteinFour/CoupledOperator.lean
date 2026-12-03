@@ -1,5 +1,5 @@
-import geometry.einstein_four.HighestProjection
-import geometry.einstein_four.GradientOperator
+import Geometry.EinsteinFour.HighestProjection
+import Geometry.EinsteinFour.GradientOperator
 
 namespace OAI
 

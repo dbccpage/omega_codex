@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.DirectIntegralConjugacy
+import Analysis.KadisonKastler.DirectIntegralConjugacy
 
 namespace OAI
 

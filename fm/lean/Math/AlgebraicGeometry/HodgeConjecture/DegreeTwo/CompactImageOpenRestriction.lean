@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OpenEmbeddingExtension
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportRepresentative
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenEmbeddingExtension
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportRepresentative
 
 /-! # Compact Image Open Restriction -/
 

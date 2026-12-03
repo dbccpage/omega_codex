@@ -1,4 +1,4 @@
-import analysis.ancient_flat.kernel.SymbolBounds
+import Analysis.AncientFlat.Kernel.SymbolBounds
 
 namespace OAI
 noncomputable section

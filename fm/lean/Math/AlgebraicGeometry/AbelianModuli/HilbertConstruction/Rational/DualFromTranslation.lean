@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.TranslationGeometricPicard
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.PicardRepresentation
-import algebraic_geometry.abelian_scheme.isogeny_quotient.HomogeneousPicardDescent
-import representation_theory.theta.geometric.dual.PicardData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.TranslationGeometricPicard
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.PicardRepresentation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.HomogeneousPicardDescent
+import RepresentationTheory.Theta.Geometric.Dual.PicardData
 
 /-! # Dual From Translation -/
 

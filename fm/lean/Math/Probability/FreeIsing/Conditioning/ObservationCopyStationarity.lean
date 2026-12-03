@@ -1,6 +1,6 @@
-import probability.free_ising.conditioning.CopyInvariance
-import probability.free_ising.posterior.ObservationFactorRecovery
-import probability.free_ising.trees.Transitivity
+import Probability.FreeIsing.Conditioning.CopyInvariance
+import Probability.FreeIsing.Posterior.ObservationFactorRecovery
+import Probability.FreeIsing.Trees.Transitivity
 
 namespace OAI
 

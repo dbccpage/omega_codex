@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.EuclideanRestoration
-import geometry.surface_immersion.atlas.AtlasWeightedBounds
+import Geometry.SurfaceImmersion.Geometry.EuclideanRestoration
+import Geometry.SurfaceImmersion.Atlas.AtlasWeightedBounds
 
 namespace OAI
 

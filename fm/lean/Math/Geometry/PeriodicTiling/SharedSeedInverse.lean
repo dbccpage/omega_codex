@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.SharedSeedLabelEquiv
+import Geometry.PeriodicTiling.SharedSeedLabelEquiv
 
 namespace OAI
 

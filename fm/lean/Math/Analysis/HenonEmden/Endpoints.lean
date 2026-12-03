@@ -1,4 +1,4 @@
-import analysis.henon_emden.LayerPressure
+import Analysis.HenonEmden.LayerPressure
 
 namespace OAI
 

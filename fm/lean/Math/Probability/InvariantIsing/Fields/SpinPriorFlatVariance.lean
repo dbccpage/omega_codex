@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinPriorRootVariance
+import Probability.InvariantIsing.Fields.SpinPriorRootVariance
 
 namespace OAI
 

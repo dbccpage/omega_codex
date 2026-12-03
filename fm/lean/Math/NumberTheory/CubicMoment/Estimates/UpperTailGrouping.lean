@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.UpperTailTuple
-import number_theory.cubic_moment.estimates.PrimeGroupingBounds
-import number_theory.cubic_moment.estimates.FixedScalePowers
+import NumberTheory.CubicMoment.Estimates.UpperTailTuple
+import NumberTheory.CubicMoment.Estimates.PrimeGroupingBounds
+import NumberTheory.CubicMoment.Estimates.FixedScalePowers
 
 namespace OAI
 

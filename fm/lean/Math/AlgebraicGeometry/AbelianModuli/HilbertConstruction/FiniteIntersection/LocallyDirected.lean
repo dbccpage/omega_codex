@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.BaseChangePullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite_intersection.ConcreteOverlapDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally.DirectedPullbackDiagram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.BaseChangePullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteIntersection.ConcreteOverlapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Locally.DirectedPullbackDiagram
 
 /-! # Locally Directed -/
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.TowerArraySplit
+import Probability.DilutedSpin.TowerArraySplit
 
 namespace OAI
 

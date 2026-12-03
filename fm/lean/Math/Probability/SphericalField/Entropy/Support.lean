@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.entropy.StepIntegral
+import Probability.SphericalField.Entropy.StepIntegral
 
 namespace OAI
 

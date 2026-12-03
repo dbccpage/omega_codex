@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.theta_construction.CoefficientLineDescent
+import AlgebraicGeometry.Picard.ThetaConstruction.CoefficientLineDescent
 
 /-! # Noetherian Line Model -/
 

@@ -1,9 +1,9 @@
-import hierarchy.TraceReceiverTerminalMap
-import hierarchy.TraceReceiverMapsRun
-import three_flat.ram.TickTerminalRootGeometry
-import three_flat.ram.HistoryNodeValueRetain
-import three_flat.ram.HistoryNodeDirectoryFields
-import three_flat.diagonal.HistoryPostorder
+import Hierarchy.TraceReceiverTerminalMap
+import Hierarchy.TraceReceiverMapsRun
+import ThreeFlat.RAM.TickTerminalRootGeometry
+import ThreeFlat.RAM.HistoryNodeValueRetain
+import ThreeFlat.RAM.HistoryNodeDirectoryFields
+import ThreeFlat.Diagonal.HistoryPostorder
 
 namespace OAI
 /-! # Physical bounds for the receiver's selected S13 root -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.PrimeDichotomy
-import algebraic_geometry.group_schemes.DualPoints
+import AlgebraicGeometry.GroupSchemes.PrimeDichotomy
+import AlgebraicGeometry.GroupSchemes.DualPoints
 
 /-! # First Level -/
 

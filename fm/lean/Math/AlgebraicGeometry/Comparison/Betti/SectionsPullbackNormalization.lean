@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ConstantPullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.ConstantPullbackNormalization
 
 /-! # Sections Pullback Normalization -/
 

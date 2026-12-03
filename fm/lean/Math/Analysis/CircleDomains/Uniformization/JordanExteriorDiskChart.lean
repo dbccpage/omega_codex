@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RetainedJordanSides
-import analysis.circle_domains.modulus.ConformalNormalization
+import Analysis.CircleDomains.Topology.RetainedJordanSides
+import Analysis.CircleDomains.Modulus.ConformalNormalization
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinaryDeRhamIs
-import number_theory.padic_hodge.integral_comparison.smooth_witt.ReductionComplex
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryDeRhamIs
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.ReductionComplex
 
 /-! # Witt Coefficient Reduction Iso -/
 

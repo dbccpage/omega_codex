@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 import Mathlib.Tactic
 
 /-! The RPC packet is serialized in sorted column order, using only comparisons of

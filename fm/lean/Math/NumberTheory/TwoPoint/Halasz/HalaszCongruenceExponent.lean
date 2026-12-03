@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszMixedCongruenceCount
+import NumberTheory.TwoPoint.Halasz.HalaszMixedCongruenceCount
 import Mathlib.Algebra.BigOperators.Intervals
 
 namespace OAI

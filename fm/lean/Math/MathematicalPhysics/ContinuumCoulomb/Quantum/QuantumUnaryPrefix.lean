@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumBitTransfer
-import mathematical_physics.continuum_coulomb.quantum.QuantumCircuitCode
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBitTransfer
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCircuitCode
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.TemperedFiniteOrderBound
+import Analysis.RieszRectifiability.Rigidity.TemperedFiniteOrderBound
 
 namespace OAI
 

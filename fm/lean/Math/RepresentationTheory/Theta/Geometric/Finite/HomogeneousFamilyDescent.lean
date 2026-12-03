@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.RigidifiedFiniteLineDescent
-import representation_theory.theta.geometric.finite.MultiplicativeFamilyDescent
-import representation_theory.theta.geometric.HomogeneousUniversalTensor
-import representation_theory.theta.geometric.RigidifiedParameterPullback
-import representation_theory.theta.geometric.AbelianScheme
+import RepresentationTheory.Theta.Geometric.RigidifiedFiniteLineDescent
+import RepresentationTheory.Theta.Geometric.Finite.MultiplicativeFamilyDescent
+import RepresentationTheory.Theta.Geometric.HomogeneousUniversalTensor
+import RepresentationTheory.Theta.Geometric.RigidifiedParameterPullback
+import RepresentationTheory.Theta.Geometric.AbelianScheme
 
 /-! # Homogeneous Family Descent -/
 

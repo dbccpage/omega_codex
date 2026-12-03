@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.EffectiveCoordinateUnits
-import number_theory.jacobsthal.primes.PrimeEventCounting
+import NumberTheory.Jacobsthal.Partitions.EffectiveCoordinateUnits
+import NumberTheory.Jacobsthal.Primes.PrimeEventCounting
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.factor_generation.HaarSequences
+import Analysis.FactorGeneration.HaarSequences
 
 namespace OAI
 

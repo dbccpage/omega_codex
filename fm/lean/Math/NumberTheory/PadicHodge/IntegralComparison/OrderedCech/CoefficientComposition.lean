@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered.SingleGlobalSourceCoefficients
-import number_theory.padic_hodge.integral_comparison.functor.HomologyComposition
-import number_theory.padic_hodge.geometric_comparison.cech.CoefficientComposition
+import NumberTheory.PadicHodge.IntegralComparison.Ordered.SingleGlobalSourceCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.Functor.HomologyComposition
+import NumberTheory.PadicHodge.GeometricComparison.Cech.CoefficientComposition
 
 /-! # Coefficient Composition -/
 

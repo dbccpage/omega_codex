@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.ThomGlobalComparison
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSourceThomNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.ThomGlobalComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSourceThomNaturality
 
 /-! # Thom Support Equality -/
 

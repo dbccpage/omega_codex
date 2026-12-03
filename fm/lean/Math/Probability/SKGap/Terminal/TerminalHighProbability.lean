@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.terminal.TerminalMatrixMeasurable
+import Probability.SKGap.Terminal.TerminalMatrixMeasurable
 
 namespace OAI
 

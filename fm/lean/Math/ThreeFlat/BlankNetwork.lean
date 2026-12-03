@@ -1,4 +1,4 @@
-import three_flat.ram.ContractionMemory
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Seed memory outside the cell records -/

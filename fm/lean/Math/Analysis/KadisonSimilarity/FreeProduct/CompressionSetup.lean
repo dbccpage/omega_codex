@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreeCreationDischarge
-import analysis.kadison_similarity.free_product.GeneratedWordDensity
+import Analysis.KadisonSimilarity.FreeProduct.FreeCreationDischarge
+import Analysis.KadisonSimilarity.FreeProduct.GeneratedWordDensity
 
 namespace OAI
 

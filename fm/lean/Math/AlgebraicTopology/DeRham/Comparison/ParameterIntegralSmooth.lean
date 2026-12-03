@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.ParameterIntegralDerivative
+import AlgebraicTopology.DeRham.Comparison.ParameterIntegralDerivative
 import Mathlib.Analysis.Calculus.ContDiff.FiniteDimension
 
 /-! # Parameter Integral Smooth -/

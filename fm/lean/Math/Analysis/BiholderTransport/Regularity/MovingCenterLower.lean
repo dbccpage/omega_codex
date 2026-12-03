@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.MovingCenterUpper
+import Analysis.BiholderTransport.Regularity.MovingCenterUpper
 
 namespace OAI
 

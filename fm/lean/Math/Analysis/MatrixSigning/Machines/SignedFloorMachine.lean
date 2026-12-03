@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedPortRunSpec
-import analysis.matrix_signing.machines.MachineRoundTrip
-import analysis.matrix_signing.machines.SignedFloorModel
-import analysis.matrix_signing.encoding.SignedQuotientSerializer
-import analysis.matrix_signing.arithmetic.EncodedDivision
+import Analysis.MatrixSigning.Machines.FixedPortRunSpec
+import Analysis.MatrixSigning.Machines.MachineRoundTrip
+import Analysis.MatrixSigning.Machines.SignedFloorModel
+import Analysis.MatrixSigning.Encoding.SignedQuotientSerializer
+import Analysis.MatrixSigning.Arithmetic.EncodedDivision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.EmbeddingCoefficientField
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingCoefficientField
 
 /-! # Scalar Descent Of -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.InjectivityOpen
-import analysis.biholder_transport.regularity.InteriorCompactUniqueFiber
-import analysis.biholder_transport.coordinates.BranchInverse
+import Analysis.BiholderTransport.Geodesics.InjectivityOpen
+import Analysis.BiholderTransport.Regularity.InteriorCompactUniqueFiber
+import Analysis.BiholderTransport.Coordinates.BranchInverse
 
 namespace OAI
 

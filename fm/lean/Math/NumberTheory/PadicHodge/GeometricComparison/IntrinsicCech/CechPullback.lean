@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ImageAugmentation
-import number_theory.padic_hodge.geometric_comparison.AdjunctionResolutionAugmentation
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Refinement
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ImageAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.AdjunctionResolutionAugmentation
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Refinement
 
 /-! # Cech Pullback -/
 

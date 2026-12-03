@@ -1,5 +1,5 @@
-import analysis.mahler.CompactFluxDifferentiation
-import analysis.mahler.SphereFluxIntegral
+import Analysis.Mahler.CompactFluxDifferentiation
+import Analysis.Mahler.SphereFluxIntegral
 
 namespace OAI
 

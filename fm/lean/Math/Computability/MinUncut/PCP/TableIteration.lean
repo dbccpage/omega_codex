@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.PoweringFinalConstants
-import computability.min_uncut.machines.RawInitialMachineBudget
+import Computability.MinUncut.PCP.PoweringFinalConstants
+import Computability.MinUncut.Machines.RawInitialMachineBudget
 
 namespace OAI
 

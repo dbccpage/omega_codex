@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.contraction.PairForms
-import representation_theory.universal_square.support.SingletonPairs
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Contraction.PairForms
+import RepresentationTheory.UniversalSquare.Support.SingletonPairs
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.sobolev.SmoothPlaneLinePayment
-import analysis.circle_domains.sobolev.PhysicalCoordinateLines
-import analysis.circle_domains.sobolev.MollificationEnergy
-import analysis.circle_domains.sobolev.UniformLocalMollification
+import Analysis.CircleDomains.Sobolev.SmoothPlaneLinePayment
+import Analysis.CircleDomains.Sobolev.PhysicalCoordinateLines
+import Analysis.CircleDomains.Sobolev.MollificationEnergy
+import Analysis.CircleDomains.Sobolev.UniformLocalMollification
 
 namespace OAI
 

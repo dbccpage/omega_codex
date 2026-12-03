@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryCapacity
-import computability.vpvnp.PairShrinkRolePackedHidden
-import computability.vpvnp.PairShrinkHiddenSeedBudget
+import Computability.MultitapeWeakETH.HistoryCapacity
+import Computability.VPVNP.PairShrinkRolePackedHidden
+import Computability.VPVNP.PairShrinkHiddenSeedBudget
 
 /-! # Capacity of the shrinking hidden-field directory on the sparse grid -/
 

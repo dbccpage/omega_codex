@@ -1,5 +1,5 @@
-import optimization.linear_programming.elimination.UniformTabulate
-import optimization.linear_programming.elimination.UniformMaskCell
+import Optimization.LinearProgramming.Elimination.UniformTabulate
+import Optimization.LinearProgramming.Elimination.UniformMaskCell
 
 /-! One fixed nested loop materializes the entire padded Gram matrix. The matrix and flags
 are disjoint from the output, and only the low scratch cells and the output interval change. -/

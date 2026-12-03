@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.UnipotentProducts
+import GroupTheory.PolycyclicRecognition.Algebra.UnipotentProducts
 import Mathlib.Analysis.Normed.Algebra.MatrixExponential
 import Mathlib.RingTheory.Nilpotent.Exp
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.duality.CompactDual
-import analysis.biholder_transport.volume.DensityBounds
+import Analysis.BiholderTransport.Duality.CompactDual
+import Analysis.BiholderTransport.Volume.DensityBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationSurvivingPrimeBound
-import number_theory.ostmann.characters.TemplateOneSidedPhasePriorJoinMean
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationSurvivingPrimeBound
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhasePriorJoinMean
 
 namespace OAI
 

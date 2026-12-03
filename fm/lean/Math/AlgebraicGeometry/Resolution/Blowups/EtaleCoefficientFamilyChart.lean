@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.FamilyCharts
-import algebraic_geometry.resolution.blowups.smooth.GlobalCoefficientEtalePullback
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.FamilyCharts
+import AlgebraicGeometry.Resolution.Blowups.Smooth.GlobalCoefficientEtalePullback
 
 /-! # Etale Coefficient Family Chart -/
 

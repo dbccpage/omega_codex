@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Data.Fintype.Sum
-import computability.unique_games.foundations.FiniteTrialsLemmas
-import computability.unique_games.repetition.AnalyticCheegerLemmas
-import computability.unique_games.repetition.CollisionLemmas
+import Computability.UniqueGames.Foundations.FiniteTrialsLemmas
+import Computability.UniqueGames.Repetition.AnalyticCheegerLemmas
+import Computability.UniqueGames.Repetition.CollisionLemmas
 
 namespace OAI
 

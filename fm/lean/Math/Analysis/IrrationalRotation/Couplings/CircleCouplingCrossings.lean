@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.couplings.CircleCouplingConditioning
-import analysis.irrational_rotation.sampling.CircleCharacterDynamics
+import Analysis.IrrationalRotation.Couplings.CircleCouplingConditioning
+import Analysis.IrrationalRotation.Sampling.CircleCharacterDynamics
 
 namespace OAI
 

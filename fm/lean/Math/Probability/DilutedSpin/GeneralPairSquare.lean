@@ -1,6 +1,6 @@
-import probability.diluted_spin.ActualNegligible
-import probability.diluted_spin.ActualPrefix
-import probability.diluted_spin.PairSquare
+import Probability.DilutedSpin.ActualNegligible
+import Probability.DilutedSpin.ActualPrefix
+import Probability.DilutedSpin.PairSquare
 
 namespace OAI
 

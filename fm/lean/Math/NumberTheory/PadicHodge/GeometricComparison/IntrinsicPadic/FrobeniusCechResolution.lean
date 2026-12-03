@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusResolutionDiagram
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSheafAugmentationCoordinates
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalLevelMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSheafAugmentationCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalLevelMap
 
 /-! # Frobenius Cech Resolution -/
 

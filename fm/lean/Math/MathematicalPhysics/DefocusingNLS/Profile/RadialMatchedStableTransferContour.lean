@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.nonlinear.SymmetryRangeGenerator
-import mathematical_physics.defocusing_nls.profile.RadialMatchedCommonOrder
-import mathematical_physics.defocusing_nls.linear.HomogeneousRealStableCoordinates
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStableTransfer
+import MathematicalPhysics.DefocusingNLS.Nonlinear.SymmetryRangeGenerator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedCommonOrder
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRealStableCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStableTransfer
 
 namespace OAI
 

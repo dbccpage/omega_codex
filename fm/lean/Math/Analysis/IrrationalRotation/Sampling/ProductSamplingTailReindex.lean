@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ProductSamplingTrimming
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTrimming
 
 namespace OAI
 

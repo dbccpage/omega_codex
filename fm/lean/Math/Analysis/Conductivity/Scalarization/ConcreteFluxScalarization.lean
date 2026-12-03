@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.UniformMatrixScalarization
-import analysis.conductivity.fourier.FourierFiniteEnding
+import Analysis.Conductivity.Scalarization.UniformMatrixScalarization
+import Analysis.Conductivity.Fourier.FourierFiniteEnding
 
 namespace OAI
 

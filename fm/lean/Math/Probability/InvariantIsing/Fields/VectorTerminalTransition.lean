@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.VectorTerminalCascade
+import Probability.InvariantIsing.Fields.VectorTerminalCascade
 
 namespace OAI
 

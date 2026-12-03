@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.StructureMorphism
-import algebraic_geometry.comparison.betti.exterior.HolomorphicNaturality
-import algebraic_geometry.comparison.betti.exterior.ModuleSheaf
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StructureMorphism
+import AlgebraicGeometry.Comparison.Betti.Exterior.HolomorphicNaturality
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleSheaf
 
 /-! # Analytified Form -/
 

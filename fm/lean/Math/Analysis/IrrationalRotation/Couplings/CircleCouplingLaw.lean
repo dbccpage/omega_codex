@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.CircleCoupling
-import analysis.irrational_rotation.couplings.CircleCouplingParameters
-import analysis.irrational_rotation.sampling.CircleDigitCrossings
-import analysis.irrational_rotation.product.IndependentCoordinateConditioning
+import Analysis.IrrationalRotation.Model.CircleCoupling
+import Analysis.IrrationalRotation.Couplings.CircleCouplingParameters
+import Analysis.IrrationalRotation.Sampling.CircleDigitCrossings
+import Analysis.IrrationalRotation.Product.IndependentCoordinateConditioning
 
 namespace OAI
 

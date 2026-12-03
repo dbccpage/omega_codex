@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.ListSurgery
-import combinatorics.ramsey.cycle_clique.construction.OptimalPathSystem
-import combinatorics.ramsey.cycle_clique.construction.OutsidePathRules
+import Combinatorics.Ramsey.CycleClique.Construction.ListSurgery
+import Combinatorics.Ramsey.CycleClique.Construction.OptimalPathSystem
+import Combinatorics.Ramsey.CycleClique.Construction.OutsidePathRules
 
 namespace OAI
 

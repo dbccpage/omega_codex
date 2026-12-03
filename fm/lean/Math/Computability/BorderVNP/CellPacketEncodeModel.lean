@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectoryWire
-import computability.border_vnp.RoutingISACompactWrite
+import Computability.BorderVNP.CellDirectoryWire
+import Computability.BorderVNP.RoutingISACompactWrite
 
 /-! # Native encoding of the natural-word sparse directory
 

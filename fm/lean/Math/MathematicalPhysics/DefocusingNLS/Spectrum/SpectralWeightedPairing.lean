@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2ComplexMultiplier
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicCoordinates
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2ComplexMultiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicCoordinates
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramServices
-import algorithms.subexponential_sat.sqrt_log.IdempotentApplyProgramMultiplierKeyCore
-import algorithms.subexponential_sat.sqrt_log.MomentsCanonical
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramServices
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentApplyProgramMultiplierKeyCore
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsCanonical
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

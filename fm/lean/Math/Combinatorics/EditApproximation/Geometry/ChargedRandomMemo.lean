@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.geometry.ChargedRandomGlobalQuery
-import combinatorics.edit_approximation.refinement.PhysicalRandomValue
-import combinatorics.edit_approximation.geometry.SourceRankedProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.ChargedRandomGlobalQuery
+import Combinatorics.EditApproximation.Refinement.PhysicalRandomValue
+import Combinatorics.EditApproximation.Geometry.SourceRankedProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

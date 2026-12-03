@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedSpinKernel
-import probability.invariant_ising.fields.VectorTransitionEntropy
+import Probability.InvariantIsing.Magnetic.RestrictedSpinKernel
+import Probability.InvariantIsing.Fields.VectorTransitionEntropy
 
 namespace OAI
 

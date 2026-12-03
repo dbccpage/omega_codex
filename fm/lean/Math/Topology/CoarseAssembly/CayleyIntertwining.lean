@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CayleyNaturality
-import topology.coarse_assembly.FredholmModule
+import Topology.CoarseAssembly.CayleyNaturality
+import Topology.CoarseAssembly.FredholmModule
 
 namespace OAI
 

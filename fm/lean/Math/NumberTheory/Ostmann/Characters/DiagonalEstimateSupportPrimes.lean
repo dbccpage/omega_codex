@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.DiagonalEstimateSupportTags
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitSource
-import number_theory.ostmann.characters.TemplateDiagonalMatching
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportTags
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitSource
+import NumberTheory.Ostmann.Characters.TemplateDiagonalMatching
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.TopCatRestrict
+import AlgebraicGeometry.SheafCohomology.Cech.TopCatRestrict
 import Mathlib.CategoryTheory.Sites.Pullback
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 

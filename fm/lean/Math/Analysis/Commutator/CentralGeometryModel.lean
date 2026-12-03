@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FactorModelMain
-import analysis.commutator.FiberCommutes
-import analysis.commutator.FiberFactorProducer
+import Analysis.Commutator.FactorModelMain
+import Analysis.Commutator.FiberCommutes
+import Analysis.Commutator.FiberFactorProducer
 
 namespace OAI
 

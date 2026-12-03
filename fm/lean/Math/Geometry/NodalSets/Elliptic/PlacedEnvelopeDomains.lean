@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.SeedCoefficientPlacement
-import geometry.nodal_sets.elliptic.EnvelopeRegion
-import geometry.nodal_sets.elliptic.LocalEnvelopeDomains
+import Geometry.NodalSets.Coefficients.SeedCoefficientPlacement
+import Geometry.NodalSets.Elliptic.EnvelopeRegion
+import Geometry.NodalSets.Elliptic.LocalEnvelopeDomains
 
 namespace OAI
 

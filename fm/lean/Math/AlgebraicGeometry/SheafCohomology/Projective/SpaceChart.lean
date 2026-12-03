@@ -6,7 +6,7 @@ Authors: AINTLIB ModularCurves project
 ForMathlib (OURS, not vendored): upstream candidate. Ticket T-A2d (step 4).
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.AwayCongr
+import AlgebraicGeometry.SheafCohomology.Projective.AwayCongr
 import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.RingTheory.Localization.Away.Basic

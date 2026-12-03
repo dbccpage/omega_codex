@@ -1,8 +1,8 @@
-import computability.border_vnp.CellTeamOperandClock
-import computability.border_vnp.DiagonalTallyAlignedEvaluation
-import computability.border_vnp.DiagonalResidueRAMLeadSum
-import computability.border_vnp.TransmissionChosenPacket
-import computability.border_vnp.RoutingISAScheduleClockRate
+import Computability.BorderVNP.CellTeamOperandClock
+import Computability.BorderVNP.DiagonalTallyAlignedEvaluation
+import Computability.BorderVNP.DiagonalResidueRAMLeadSum
+import Computability.BorderVNP.TransmissionChosenPacket
+import Computability.BorderVNP.RoutingISAScheduleClockRate
 
 /-! # Charging the aligned tally and final lead-team reader
 

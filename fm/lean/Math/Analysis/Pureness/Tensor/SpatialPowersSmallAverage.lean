@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialPowersPolynomial
-import analysis.pureness.tensor.SpatialCenteredPolynomials
+import Analysis.Pureness.Tensor.SpatialPowersPolynomial
+import Analysis.Pureness.Tensor.SpatialCenteredPolynomials
 import Mathlib.Algebra.Order.Archimedean.Basic
 import Mathlib.Tactic.FieldSimp
 

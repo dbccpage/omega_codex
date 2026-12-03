@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.MidpointGrids
+import GroupTheory.PolycyclicRecognition.Algebra.MidpointGrids
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

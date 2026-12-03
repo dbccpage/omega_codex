@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleSmooth
-import algebraic_geometry.abelian_moduli.reference_family.geometric.PairedHeckeRealization
-import algebraic_geometry.abelian_moduli.reference_family.FinePELPointClassification
-import algebraic_geometry.complex_points.analytic.SchemePointUnderlying
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleSmooth
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Geometric.PairedHeckeRealization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FinePELPointClassification
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointUnderlying
 
 /-! # Hecke Smooth Locus -/
 

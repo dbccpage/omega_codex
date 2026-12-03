@@ -1,7 +1,7 @@
-import analysis.hodge_theory.decomposition.LocalEnergy
-import analysis.hodge_theory.decomposition.SchwartzGradientSupport
-import analysis.hodge_theory.decomposition.SchwartzEnergy
-import analysis.hodge_theory.decomposition.CoefficientHodge
+import Analysis.HodgeTheory.Decomposition.LocalEnergy
+import Analysis.HodgeTheory.Decomposition.SchwartzGradientSupport
+import Analysis.HodgeTheory.Decomposition.SchwartzEnergy
+import Analysis.HodgeTheory.Decomposition.CoefficientHodge
 
 /-! # Bounded Chart Integrand -/
 

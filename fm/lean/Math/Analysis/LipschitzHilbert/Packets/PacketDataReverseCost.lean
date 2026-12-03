@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataUniformReverseModel
-import analysis.lipschitz_hilbert.packets.PacketDataModelCostPolynomial
+import Analysis.LipschitzHilbert.Packets.PacketDataUniformReverseModel
+import Analysis.LipschitzHilbert.Packets.PacketDataModelCostPolynomial
 
 namespace OAI
 

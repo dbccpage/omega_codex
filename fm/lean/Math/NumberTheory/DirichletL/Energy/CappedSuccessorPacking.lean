@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.CappedWidthInduction
-import number_theory.dirichlet_l.energy.StageMonotonicity
+import NumberTheory.DirichletL.Energy.CappedWidthInduction
+import NumberTheory.DirichletL.Energy.StageMonotonicity
 
 namespace OAI
 

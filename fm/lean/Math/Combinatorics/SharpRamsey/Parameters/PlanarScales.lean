@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.planar.PlanarBudget
+import Combinatorics.SharpRamsey.Planar.PlanarBudget
 
 namespace OAI
 

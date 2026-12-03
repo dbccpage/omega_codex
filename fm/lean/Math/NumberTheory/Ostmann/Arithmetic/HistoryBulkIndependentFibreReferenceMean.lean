@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentFibreMassCompatibility
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentFibreMassFactorization
-import number_theory.ostmann.arithmetic.HistoryBulkIndependentFibreReferenceTerm
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentFibreMassCompatibility
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentFibreMassFactorization
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIndependentFibreReferenceTerm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleKernelProjection
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleKernelProjection
 import Mathlib.RingTheory.Nilpotent.Basic
 import Mathlib.Tactic.NoncommRing
 

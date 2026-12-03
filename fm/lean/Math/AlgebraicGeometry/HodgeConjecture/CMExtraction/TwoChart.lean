@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ClosedTwoDerivatives
-import algebraic_geometry.hodge_conjecture.cm_extraction.TwoMetric
-import analysis.hodge_theory.decomposition.EuclideanForms
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ClosedTwoDerivatives
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TwoMetric
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
 
 /-! # Two Chart -/
 

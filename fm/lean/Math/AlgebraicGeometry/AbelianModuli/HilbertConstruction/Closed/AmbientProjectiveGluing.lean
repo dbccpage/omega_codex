@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AmbientDirectedGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.DiagramBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ClosedDiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AmbientDirectedGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.DiagramBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ClosedDiagramGluing
 
 /-! # Ambient Projective Gluing -/
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingForwardEnergy
+import NumberTheory.JointDickman.Counting.CountingForwardEnergy
 
 namespace OAI
 

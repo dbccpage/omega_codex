@@ -1,6 +1,6 @@
-import probability.fk_maps.ExcursionKernel
-import probability.fk_maps.InventoryRenewal
-import probability.fk_maps.WordCoefficients
+import Probability.FKMaps.ExcursionKernel
+import Probability.FKMaps.InventoryRenewal
+import Probability.FKMaps.WordCoefficients
 
 namespace OAI
 

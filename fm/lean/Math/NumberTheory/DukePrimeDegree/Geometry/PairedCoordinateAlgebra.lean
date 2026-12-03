@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.PrimeBlockRationality
+import NumberTheory.DukePrimeDegree.Dynamics.PrimeBlockRationality
 import Mathlib.Algebra.Algebra.Prod
 
 namespace OAI

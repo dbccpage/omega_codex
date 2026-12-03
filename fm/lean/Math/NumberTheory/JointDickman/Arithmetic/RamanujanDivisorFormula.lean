@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ResidueFourierParseval
+import NumberTheory.JointDickman.Probability.ResidueFourierParseval
 
 namespace OAI
 

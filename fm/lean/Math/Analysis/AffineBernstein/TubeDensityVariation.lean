@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.DeterminantVariation
-import analysis.affine_bernstein.JetCalculus
-import analysis.affine_bernstein.TubeFrame
+import Analysis.AffineBernstein.DeterminantVariation
+import Analysis.AffineBernstein.JetCalculus
+import Analysis.AffineBernstein.TubeFrame
 
 namespace OAI
 

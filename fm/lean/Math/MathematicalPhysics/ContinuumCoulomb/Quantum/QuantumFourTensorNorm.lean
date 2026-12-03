@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorEffective
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourCouplingBounds
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorEffective
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourCouplingBounds
 
 namespace OAI
 

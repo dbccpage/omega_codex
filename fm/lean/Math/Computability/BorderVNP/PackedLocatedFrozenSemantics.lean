@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedLocatedFrozenEmission
-import computability.border_vnp.PackedFrozenProfileTable
+import Computability.BorderVNP.PackedLocatedFrozenEmission
+import Computability.BorderVNP.PackedFrozenProfileTable
 
 /-! # Semantics and native output words of the table at its physical addresses -/
 

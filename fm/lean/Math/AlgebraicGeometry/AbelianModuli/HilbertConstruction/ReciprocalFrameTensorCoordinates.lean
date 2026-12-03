@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompatibleSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.InverseFrameTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.ProductSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompatibleSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InverseFrameTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.ProductSheaf
 
 /-! # Reciprocal Frame Tensor Coordinates -/
 

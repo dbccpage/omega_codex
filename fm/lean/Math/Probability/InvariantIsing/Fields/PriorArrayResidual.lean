@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorArrayLaw
-import probability.invariant_ising.fields.PriorFiniteGG
-import probability.invariant_ising.arrays.TensorArrayResidual
+import Probability.InvariantIsing.Fields.PriorArrayLaw
+import Probability.InvariantIsing.Fields.PriorFiniteGG
+import Probability.InvariantIsing.Arrays.TensorArrayResidual
 
 namespace OAI
 

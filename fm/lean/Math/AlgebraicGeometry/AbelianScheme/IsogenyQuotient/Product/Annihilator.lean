@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.Pairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.Pairing
 
 /-! # Annihilator -/
 

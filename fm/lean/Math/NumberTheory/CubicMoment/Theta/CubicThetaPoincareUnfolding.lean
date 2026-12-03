@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPoincarePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPoincarePairing
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

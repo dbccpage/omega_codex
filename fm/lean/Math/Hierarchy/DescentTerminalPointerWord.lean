@@ -1,9 +1,9 @@
-import hierarchy.DescentTerminalPointerInputs
-import hierarchy.DescentTerminalPointerColumns
-import hierarchy.DescentTerminalNodeDigit
-import hierarchy.DescentTerminalPointerFrame
-import hierarchy.DescentTerminalPointerBasis
-import hierarchy.DescentSignedCableCodec
+import Hierarchy.DescentTerminalPointerInputs
+import Hierarchy.DescentTerminalPointerColumns
+import Hierarchy.DescentTerminalNodeDigit
+import Hierarchy.DescentTerminalPointerFrame
+import Hierarchy.DescentTerminalPointerBasis
+import Hierarchy.DescentSignedCableCodec
 
 namespace OAI
 /-! # Producing the entire last scalar argument family from genuine short state pages -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulus
-import number_theory.ostmann.arithmetic.HistorySignedResiduesPrecision
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulus
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesPrecision
 
 namespace OAI
 

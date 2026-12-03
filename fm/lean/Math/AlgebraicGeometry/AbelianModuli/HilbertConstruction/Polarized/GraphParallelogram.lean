@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.Parallelogram
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.Parallelogram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
 
 /-! # Graph Parallelogram -/
 

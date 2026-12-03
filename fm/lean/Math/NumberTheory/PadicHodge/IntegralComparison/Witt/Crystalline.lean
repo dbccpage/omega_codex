@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Site
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Site
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
 
 /-! # Crystalline -/
 

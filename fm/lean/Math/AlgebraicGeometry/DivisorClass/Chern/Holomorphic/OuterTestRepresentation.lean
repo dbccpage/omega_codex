@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_frame.TestCutoffIndependence
-import algebraic_geometry.divisor_class.chern.holomorphic_green.TestRepresentation
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicFrame.TestCutoffIndependence
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.TestRepresentation
 
 /-! # Outer Test Representation -/
 

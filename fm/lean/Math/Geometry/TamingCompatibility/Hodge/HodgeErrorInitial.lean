@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeGlobalCorrection
-import geometry.taming_compatibility.heat_flow.HodgeHeatBoundL2
+import Geometry.TamingCompatibility.Hodge.HodgeGlobalCorrection
+import Geometry.TamingCompatibility.HeatFlow.HodgeHeatBoundL2
 
 namespace OAI
 

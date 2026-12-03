@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AxisCompression
+import Combinatorics.Progressions.Estimates.AxisCompression
 
 namespace OAI
 

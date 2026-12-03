@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.SchemeImageClosedLift
-import algebraic_geometry.resolution.blowups.StrictTransform
+import AlgebraicGeometry.Resolution.Blowups.SchemeImageClosedLift
+import AlgebraicGeometry.Resolution.Blowups.StrictTransform
 
 /-! # Embedded Strict Transform -/
 

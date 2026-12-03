@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.relative.Slant
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupCrossEvaluation
+import AlgebraicGeometry.CycleClass.Thom.Relative.Slant
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupCrossEvaluation
 
 /-! # Exterior Cross Degrees -/
 

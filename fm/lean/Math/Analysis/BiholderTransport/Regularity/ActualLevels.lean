@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.oscillation.SectionOscillation
-import analysis.biholder_transport.regularity.TemplateRightWeight
-import analysis.biholder_transport.regularity.ModifiedData
+import Analysis.BiholderTransport.Oscillation.SectionOscillation
+import Analysis.BiholderTransport.Regularity.TemplateRightWeight
+import Analysis.BiholderTransport.Regularity.ModifiedData
 
 namespace OAI
 

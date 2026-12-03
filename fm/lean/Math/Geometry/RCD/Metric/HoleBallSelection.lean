@@ -1,4 +1,4 @@
-import geometry.rcd.metric.HoleSourceBall
+import Geometry.RCD.Metric.HoleSourceBall
 
 namespace OAI
 

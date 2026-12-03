@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.RefinedPointFraction
-import number_theory.padic_hodge.integral_comparison.projective_point.LocalClass
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedScalarCoordinates
-import number_theory.padic_hodge.integral_comparison.SectionEquationQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Projective.RefinedPointFraction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.LocalClass
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedScalarCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.SectionEquationQuotient
 
 /-! # Scalar Fraction -/
 

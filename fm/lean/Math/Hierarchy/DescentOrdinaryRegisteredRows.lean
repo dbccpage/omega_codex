@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinarySelectedMeasure
-import hierarchy.DescentOrdinaryVenueClipRun
+import Hierarchy.DescentOrdinarySelectedMeasure
+import Hierarchy.DescentOrdinaryVenueClipRun
 
 namespace OAI
 /-! # All operand pages of the ordinary gather from the previous physical raster -/

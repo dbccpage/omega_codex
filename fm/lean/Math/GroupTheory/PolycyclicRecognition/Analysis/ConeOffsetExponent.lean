@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

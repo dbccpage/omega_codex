@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.JumpBlockCodes
+import Analysis.CircleDomains.Selection.JumpBlockCodes
 
 namespace OAI
 

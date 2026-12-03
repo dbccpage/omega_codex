@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProjectiveCharts
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.Projective
-import algebraic_geometry.hilbert_scheme.presentations.relative.AffinePoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProjectiveCharts
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.Projective
+import AlgebraicGeometry.HilbertScheme.Presentations.Relative.AffinePoints
 
 /-! # Projective Scheme -/
 

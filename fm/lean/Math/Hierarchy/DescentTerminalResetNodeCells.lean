@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalResetReachedRole
-import hierarchy.DescentReachedNodeCells
+import Hierarchy.DescentTerminalResetReachedRole
+import Hierarchy.DescentReachedNodeCells
 
 namespace OAI
 /-! # The returned primitive bank at its actual reached coordinates -/

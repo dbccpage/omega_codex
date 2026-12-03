@@ -1,4 +1,4 @@
-import analysis.free_entropy.MicrostatesLogLower
+import Analysis.FreeEntropy.MicrostatesLogLower
 
 namespace OAI
 

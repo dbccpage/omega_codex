@@ -1,5 +1,5 @@
-import information_theory.entanglement.WeakStateUnique
-import information_theory.entanglement.HilbertMeasure
+import InformationTheory.Entanglement.WeakStateUnique
+import InformationTheory.Entanglement.HilbertMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.sheet_flows.Model
+import MathematicalPhysics.SheetFlows.Model
 
 namespace OAI
 

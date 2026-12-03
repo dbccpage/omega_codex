@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.RelativeSingularCochainBridge
-import algebraic_topology.singular.RelativeCochainIntMap
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.ComplexMultiplication.RelativeSingularCochainBridge
+import AlgebraicTopology.Singular.RelativeCochainIntMap
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Relative Dual Absolute Extension -/
 

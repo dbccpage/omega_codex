@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.CechPushforwardNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.CohomologyNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardZariskiComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.CechPushforwardNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.CohomologyNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardZariskiComparison
 
 /-! # Common Cover Cohomology -/
 

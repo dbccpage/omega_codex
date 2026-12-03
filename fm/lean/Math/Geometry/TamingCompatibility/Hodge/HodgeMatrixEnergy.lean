@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.UnitaryFrame
-import geometry.taming_compatibility.elliptic.LocalGarding
+import Geometry.TamingCompatibility.DifferentialForms.UnitaryFrame
+import Geometry.TamingCompatibility.Elliptic.LocalGarding
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.CircularFamilyGeometry
-import geometry.surface_immersion.primitive.ShrinkingCircularWeight
+import Geometry.SurfaceImmersion.Primitive.CircularFamilyGeometry
+import Geometry.SurfaceImmersion.Primitive.ShrinkingCircularWeight
 
 namespace OAI
 

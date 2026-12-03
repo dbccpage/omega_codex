@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.NilpotentProductHomeomorphism
-import number_theory.arithmetic_groups.lattices.weight.RaisingSplitFlowInverse
-import number_theory.arithmetic_groups.lattices.weight.RaisingExponential
+import NumberTheory.ArithmeticGroups.Lattices.NilpotentProductHomeomorphism
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingSplitFlowInverse
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingExponential
 
 /-! # Raising Product Coordinates -/
 

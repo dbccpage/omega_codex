@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldConstantPrefix
-import probability.invariant_ising.fields.FieldEvenTransition
+import Probability.InvariantIsing.Fields.FieldConstantPrefix
+import Probability.InvariantIsing.Fields.FieldEvenTransition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.BoundaryWitness
+import MathematicalPhysics.Heisenberg.BoundaryWitness
 
 namespace OAI
 

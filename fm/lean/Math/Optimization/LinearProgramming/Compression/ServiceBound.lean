@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Companion
-import optimization.linear_programming.compression.ServiceHistory
+import Optimization.LinearProgramming.OracleSpec.Companion
+import Optimization.LinearProgramming.Compression.ServiceHistory
 
 /-! Manuscript restart count expressed in the integer units of the sealed service contract. -/
 

@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldGaussianFolding
-import probability.ising_perceptron.FieldChain
-import probability.ising_perceptron.BoundedTiltAverage
+import Probability.InvariantIsing.Fields.FieldGaussianFolding
+import Probability.IsingPerceptron.FieldChain
+import Probability.IsingPerceptron.BoundedTiltAverage
 
 namespace OAI
 

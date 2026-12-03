@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningRootConstruction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningRootConstruction
 
 namespace OAI
 

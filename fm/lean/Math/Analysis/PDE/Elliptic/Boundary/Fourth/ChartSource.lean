@@ -1,7 +1,7 @@
-import analysis.pde.elliptic.boundary.schauder.Drift
-import analysis.pde.elliptic.boundary.LocalExtension
-import analysis.pde.elliptic.boundary.HolderActions
-import analysis.calculus.smooth_extension.periodic.TangentChartDerivatives
+import Analysis.PDE.Elliptic.Boundary.Schauder.Drift
+import Analysis.PDE.Elliptic.Boundary.LocalExtension
+import Analysis.PDE.Elliptic.Boundary.HolderActions
+import Analysis.Calculus.SmoothExtension.Periodic.TangentChartDerivatives
 
 noncomputable section
 open Set Filter

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.PolynomialValueBounds
-import geometry.surface_immersion.geometry.TensorRestoreFinite
-import geometry.surface_immersion.atlas.AtlasFiniteCancellation
-import geometry.surface_immersion.atlas.AtlasMetricBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialValueBounds
+import Geometry.SurfaceImmersion.Geometry.TensorRestoreFinite
+import Geometry.SurfaceImmersion.Atlas.AtlasFiniteCancellation
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricBounds
 
 namespace OAI
 

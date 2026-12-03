@@ -4,7 +4,7 @@ import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Conv
 import Mathlib.Tactic.Convert
 import Mathlib.Tactic.Ring
-import number_theory.pi_exponent.geometry.NormalizationGrowth
+import NumberTheory.PiExponent.Geometry.NormalizationGrowth
 
 namespace OAI
 

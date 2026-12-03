@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.ModelTensorCoordinates
-import algebraic_geometry.formal_geometry.completion.SectionScalarComposition
-import algebraic_geometry.formal_geometry.completion.ScalarKernelTransition
+import AlgebraicGeometry.FormalGeometry.Completion.ModelTensorCoordinates
+import AlgebraicGeometry.FormalGeometry.Completion.SectionScalarComposition
+import AlgebraicGeometry.FormalGeometry.Completion.ScalarKernelTransition
 
 /-! # Model Coordinate Composition -/
 

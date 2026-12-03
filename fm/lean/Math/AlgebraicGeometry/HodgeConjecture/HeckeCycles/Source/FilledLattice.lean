@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.IntrinsicFilledPEL
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LatticeSplit
-import algebraic_geometry.hodge_conjecture.cm_extraction.AffineCoordinateCompatibility
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.IntrinsicFilledPEL
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LatticeSplit
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AffineCoordinateCompatibility
 
 /-! # Filled Lattice -/
 

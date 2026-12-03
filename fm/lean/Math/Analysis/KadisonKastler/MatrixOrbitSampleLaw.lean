@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixOrbitPairings
-import analysis.kadison_kastler.VectorStateFourthMoment
+import Analysis.KadisonKastler.MatrixOrbitPairings
+import Analysis.KadisonKastler.VectorStateFourthMoment
 
 namespace OAI
 

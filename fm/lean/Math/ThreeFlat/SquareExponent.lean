@@ -1,8 +1,8 @@
-import linear_algebra.spectral_books.SquareExponent
-import linear_algebra.spectral_books.StudentTestFromFlat
-import three_flat.StudentProfile
-import three_flat.RationalBound
-import three_flat.FiniteFieldReduction
+import LinearAlgebra.SpectralBooks.SquareExponent
+import LinearAlgebra.SpectralBooks.StudentTestFromFlat
+import ThreeFlat.StudentProfile
+import ThreeFlat.RationalBound
+import ThreeFlat.FiniteFieldReduction
 
 namespace OAI
 /-! # The square exponent from the dimension-three Student inequality

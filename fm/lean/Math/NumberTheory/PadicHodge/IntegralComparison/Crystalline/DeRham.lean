@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.StructureDescent
-import algebraic_geometry.crystalline.cohomology.pd.DeRhamGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.StructureDescent
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DeRhamGlobal
 
 /-! # De Rham -/
 

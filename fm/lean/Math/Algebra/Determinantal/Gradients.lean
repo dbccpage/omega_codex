@@ -1,4 +1,4 @@
-import algebra.determinantal.PencilSeparability
+import Algebra.Determinantal.PencilSeparability
 
 namespace OAI
 
