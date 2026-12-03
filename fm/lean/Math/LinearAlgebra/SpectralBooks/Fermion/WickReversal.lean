@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickOrder
+import LinearAlgebra.SpectralBooks.Fermion.WickOrder
 
 /-! # Interchanging the two blocks of a Wick matching -/
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CommonLargestPrime
+import NumberTheory.TotientAsymptotic.CommonLargestPrime
 import Mathlib.Algebra.BigOperators.Associated
 
 namespace OAI

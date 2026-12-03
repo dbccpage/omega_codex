@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorBatchRow
-import computability.border_vnp.CellSparseExteriorNativeRun
+import Computability.BorderVNP.CellSparseExteriorBatchRow
+import Computability.BorderVNP.CellSparseExteriorNativeRun
 
 /-! # Execution of the full owned sparse external input preparation -/
 

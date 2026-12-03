@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterAssignmentViews
-import computability.border_vnp.CubeScatterVisits
+import Computability.BorderVNP.CubeScatterAssignmentViews
+import Computability.BorderVNP.CubeScatterVisits
 
 /-! # Directed group views owning the private bits of a selected packet row
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.chinese_remainder.PrimaryCompletions
+import NumberTheory.DirichletL.ChineseRemainder.PrimaryCompletions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousJordanChannels
-import mathematical_physics.defocusing_nls.linear.HomogeneousHarmonicEigenmode
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousJordanChannels
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousHarmonicEigenmode
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationCovers
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
-import algebraic_geometry.abelian_scheme.cartier_duality.KernelTorsionComparison
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationCovers
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
+import AlgebraicGeometry.AbelianScheme.CartierDuality.KernelTorsionComparison
 
 /-! # Torsion -/
 

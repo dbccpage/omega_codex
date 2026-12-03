@@ -1,4 +1,4 @@
-import probability.diluted_spin.RealEncoding
+import Probability.DilutedSpin.RealEncoding
 
 namespace OAI
 

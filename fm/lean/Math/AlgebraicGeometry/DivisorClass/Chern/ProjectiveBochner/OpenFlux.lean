@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective_bochner.FluxTest
-import analysis.hodge_theory.decomposition.VectorTestDensity
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveBochner.FluxTest
+import Analysis.HodgeTheory.Decomposition.VectorTestDensity
 
 /-! # Open Flux -/
 

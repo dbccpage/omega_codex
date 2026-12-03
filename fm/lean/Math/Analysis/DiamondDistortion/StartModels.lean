@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.Relations
+import Analysis.DiamondDistortion.Relations
 
 namespace OAI
 

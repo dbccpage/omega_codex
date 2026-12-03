@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularProjectionRows
-import geometry.rcd.harmonic.LocalProjectionMeasure
-import geometry.rcd.coordinates.NormalizedProjectionConfiguration
+import Geometry.RCD.Coordinates.RegularProjectionRows
+import Geometry.RCD.Harmonic.LocalProjectionMeasure
+import Geometry.RCD.Coordinates.NormalizedProjectionConfiguration
 
 namespace OAI
 

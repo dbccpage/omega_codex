@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.ExteriorCertificateRecipe
-import mathematical_physics.defocusing_nls.certificates.BoundaryEnclosureStateLink
+import MathematicalPhysics.DefocusingNLS.Certificates.ExteriorCertificateRecipe
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryEnclosureStateLink
 
 namespace OAI
 

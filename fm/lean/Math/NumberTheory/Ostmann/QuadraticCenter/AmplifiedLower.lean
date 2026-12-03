@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.BiasedMoment
-import number_theory.ostmann.quadratic_center.MomentWeight
+import NumberTheory.Ostmann.QuadraticCenter.BiasedMoment
+import NumberTheory.Ostmann.QuadraticCenter.MomentWeight
 
 namespace OAI
 

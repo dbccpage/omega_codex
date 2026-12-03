@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireHistogramBranches
-import hierarchy.TaggedWireTapeMemory
+import Hierarchy.TaggedWireHistogramBranches
+import Hierarchy.TaggedWireTapeMemory
 
 namespace OAI
 /-! # Canonical native tapes for the actually chosen per-ball histograms -/

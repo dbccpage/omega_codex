@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMRecords
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-!

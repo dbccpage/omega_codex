@@ -1,11 +1,11 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleHypergraphLinear
-import combinatorics.triangle_removal.process.LookupGraph
-import combinatorics.triangle_removal.queries.RecordedCallForest
-import combinatorics.triangle_removal.process.EdgeMatching
-import combinatorics.triangle_removal.embeddings.TriangleGrowth2
-import combinatorics.triangle_removal.process.PathSuffix
-import combinatorics.triangle_removal.queries.KeyCandidate
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraphLinear
+import Combinatorics.TriangleRemoval.Process.LookupGraph
+import Combinatorics.TriangleRemoval.Queries.RecordedCallForest
+import Combinatorics.TriangleRemoval.Process.EdgeMatching
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth2
+import Combinatorics.TriangleRemoval.Process.PathSuffix
+import Combinatorics.TriangleRemoval.Queries.KeyCandidate
 
 namespace OAI
 

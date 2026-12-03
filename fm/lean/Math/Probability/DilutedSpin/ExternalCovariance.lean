@@ -1,5 +1,5 @@
-import probability.diluted_spin.ExternalAverageTaylor
-import probability.diluted_spin.SingletonRoot
+import Probability.DilutedSpin.ExternalAverageTaylor
+import Probability.DilutedSpin.SingletonRoot
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.TensorDensity
+import Analysis.KadisonSimilarity.Tensor.TensorDensity
 import Mathlib.Logic.Equiv.Option
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

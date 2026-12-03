@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.incidence.AffineIncidence
-import combinatorics.balanced_ryser.probability.FreshWitnessProbability
-import combinatorics.balanced_ryser.probability.GlobalTupleLaw
+import Combinatorics.BalancedRyser.Incidence.AffineIncidence
+import Combinatorics.BalancedRyser.Probability.FreshWitnessProbability
+import Combinatorics.BalancedRyser.Probability.GlobalTupleLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.spanning_forest.IntrinsicTreeDrift
-import probability.spanning_forest.IntrinsicRelabel
-import probability.spanning_forest.WeightedTreeEquiv
+import Probability.SpanningForest.IntrinsicTreeDrift
+import Probability.SpanningForest.IntrinsicRelabel
+import Probability.SpanningForest.WeightedTreeEquiv
 
 namespace OAI
 

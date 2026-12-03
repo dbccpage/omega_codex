@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.Extensions
-import representation_theory.universal_square.support.ProjectedTensor
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.Extensions
+import RepresentationTheory.UniversalSquare.Support.ProjectedTensor
 
 namespace OAI
 

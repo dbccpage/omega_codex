@@ -1,9 +1,9 @@
-import computability.border_vnp.ShortenSourceSelectedPath
-import computability.border_vnp.ShortenSiteExecution
-import computability.border_vnp.ShortenDenseSiteCalibration
-import computability.border_vnp.ShortenDenseSiteInputs
-import computability.border_vnp.ShortenEpochTerminalChoice
-import computability.border_vnp.ShortenEpochRoundDenseSiteRecords
+import Computability.BorderVNP.ShortenSourceSelectedPath
+import Computability.BorderVNP.ShortenSiteExecution
+import Computability.BorderVNP.ShortenDenseSiteCalibration
+import Computability.BorderVNP.ShortenDenseSiteInputs
+import Computability.BorderVNP.ShortenEpochTerminalChoice
+import Computability.BorderVNP.ShortenEpochRoundDenseSiteRecords
 
 /-!
 # Public choices and stored histories of a site-to-site epoch

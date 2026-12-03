@@ -1,4 +1,4 @@
-import analysis.factor_generation.Dimension
+import Analysis.FactorGeneration.Dimension
 
 namespace OAI
 

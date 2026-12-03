@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.cook_levin.PolynomialMachine
+import Computability.DirectedFeedback.CookLevin.PolynomialMachine
 
 namespace OAI
 

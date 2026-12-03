@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.OrdinaryReduction
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.Principal
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.OrdinaryReduction
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.Principal
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Reduced De Rham -/
 

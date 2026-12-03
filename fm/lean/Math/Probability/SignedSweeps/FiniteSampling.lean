@@ -1,4 +1,4 @@
-import probability.signed_sweeps.TupleNorm
+import Probability.SignedSweeps.TupleNorm
 
 namespace OAI
 

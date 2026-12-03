@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkJobOperands
-import computability.vpvnp.PairShrinkRoleMapWitness
+import Computability.VPVNP.PairShrinkJobOperands
+import Computability.VPVNP.PairShrinkRoleMapWitness
 
 /-!
 # Initializing the first resident map from the actual child scan

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalTranslation
-import number_theory.cubic_moment.theta.CubicThetaResidueCount
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalTranslation
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueCount
 
 namespace OAI
 

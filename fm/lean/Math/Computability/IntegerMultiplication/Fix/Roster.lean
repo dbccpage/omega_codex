@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Filter
+import Computability.IntegerMultiplication.Code.Filter
 
 namespace OAI
 namespace Computability

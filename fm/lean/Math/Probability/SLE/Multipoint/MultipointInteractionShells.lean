@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointInteraction
-import probability.sle.multipoint.MultipointRegularizer
+import Probability.SLE.Multipoint.MultipointInteraction
+import Probability.SLE.Multipoint.MultipointRegularizer
 
 namespace OAI
 

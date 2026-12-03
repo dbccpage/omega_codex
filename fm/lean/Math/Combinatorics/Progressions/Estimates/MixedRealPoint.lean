@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.MixedPolynomialChart
+import Combinatorics.Progressions.Polynomial.MixedPolynomialChart
 
 namespace OAI
 

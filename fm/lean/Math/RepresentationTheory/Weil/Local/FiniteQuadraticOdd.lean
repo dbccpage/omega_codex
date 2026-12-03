@@ -1,4 +1,4 @@
-import representation_theory.weil.local.FiniteQuadraticOf
+import RepresentationTheory.Weil.Local.FiniteQuadraticOf
 import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 
 /-! # Finite Quadratic Odd -/

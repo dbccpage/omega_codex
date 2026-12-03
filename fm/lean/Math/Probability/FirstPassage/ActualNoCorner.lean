@@ -1,4 +1,4 @@
-import probability.first_passage.NoCornerContradiction
+import Probability.FirstPassage.NoCornerContradiction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.Model
-import probability.strong_rayleigh.NoisePastIndependence
-import probability.strong_rayleigh.IIDNoiseIncrements
+import Probability.StrongRayleigh.Model
+import Probability.StrongRayleigh.NoisePastIndependence
+import Probability.StrongRayleigh.IIDNoiseIncrements
 
 namespace OAI
 

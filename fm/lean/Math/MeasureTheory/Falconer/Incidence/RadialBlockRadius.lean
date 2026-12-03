@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RadialFreezingScales
-import measure_theory.falconer.recursion.FrostmanProfiles
+import MeasureTheory.Falconer.Radial.RadialFreezingScales
+import MeasureTheory.Falconer.Recursion.FrostmanProfiles
 
 namespace OAI
 

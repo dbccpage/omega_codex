@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.ExposureSupport
-import combinatorics.sharp_ramsey.trees.GoodChronology
+import Combinatorics.SharpRamsey.Exposure.ExposureSupport
+import Combinatorics.SharpRamsey.Trees.GoodChronology
 
 namespace OAI
 

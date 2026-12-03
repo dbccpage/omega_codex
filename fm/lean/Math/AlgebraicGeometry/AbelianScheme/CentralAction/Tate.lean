@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.Interface
+import AlgebraicGeometry.AbelianScheme.CentralAction.Interface
 
 /-! # Tate -/
 

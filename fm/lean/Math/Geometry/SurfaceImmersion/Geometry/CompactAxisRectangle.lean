@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactArcTimeChart
+import Geometry.SurfaceImmersion.Whitney.CompactArcTimeChart
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

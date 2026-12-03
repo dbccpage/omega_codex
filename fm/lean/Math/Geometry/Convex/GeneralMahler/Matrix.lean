@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Cone
-import geometry.convex.general_mahler.Growth
+import Geometry.Convex.GeneralMahler.Cone
+import Geometry.Convex.GeneralMahler.Growth
 
 namespace OAI
 /-! Matrix notation and ordered Euclidean operators used in §§02--06. -/

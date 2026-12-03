@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ComplementaryKernelIso
-import algebraic_geometry.abelian_scheme.isogeny_quotient.kernel.IsoExponent
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ComplementaryKernelIso
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Kernel.IsoExponent
 
 /-! # Coprime Complement Kernel Comparison -/
 

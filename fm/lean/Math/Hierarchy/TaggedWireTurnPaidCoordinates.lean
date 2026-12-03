@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPaidTurnPlacement
-import hierarchy.TaggedWireTurnSparseMatrix
+import Hierarchy.ProtocolRAMPaidTurnPlacement
+import Hierarchy.TaggedWireTurnSparseMatrix
 
 namespace OAI
 /-! # Native scatter coordinates at the canonical paid itinerary boundary -/

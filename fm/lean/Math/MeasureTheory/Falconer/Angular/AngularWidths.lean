@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.ActualAngularRegularization
+import MeasureTheory.Falconer.Angular.ActualAngularRegularization
 
 namespace OAI
 

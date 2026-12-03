@@ -1,4 +1,4 @@
-import geometry.kahler.BaseDensityMoments
+import Geometry.Kahler.BaseDensityMoments
 
 namespace OAI
 

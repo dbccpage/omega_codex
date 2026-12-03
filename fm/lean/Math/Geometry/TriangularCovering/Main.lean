@@ -1,5 +1,5 @@
-import geometry.triangular_covering.Shadows
-import geometry.triangular_covering.Asymptotics
+import Geometry.TriangularCovering.Shadows
+import Geometry.TriangularCovering.Asymptotics
 
 namespace OAI
 

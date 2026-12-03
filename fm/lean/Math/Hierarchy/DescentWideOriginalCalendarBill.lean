@@ -1,5 +1,5 @@
-import hierarchy.DescentWideSeedCalendarFee
-import hierarchy.DescentStageLedger
+import Hierarchy.DescentWideSeedCalendarFee
+import Hierarchy.DescentStageLedger
 
 namespace OAI
 /-! # The first date pays the original packed ballots and the seed circuit -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CoupledRootIntervals
-import group_theory.polycyclic_recognition.algebra.GoodSourceBundleImage
+import GroupTheory.PolycyclicRecognition.Geometry.CoupledRootIntervals
+import GroupTheory.PolycyclicRecognition.Algebra.GoodSourceBundleImage
 import Mathlib.Topology.Algebra.ContinuousMonoidHom
 import Mathlib.MeasureTheory.Group.Measure
 

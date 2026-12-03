@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tensor.Cycles
+import AlgebraicGeometry.CycleClass.Thom.Tensor.Cycles
 
 /-! # Homology Product Associativity -/
 

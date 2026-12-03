@@ -1,8 +1,8 @@
 import Mathlib.Algebra.Module.ZLattice.Covolume
 import Mathlib.Topology.MetricSpace.HausdorffDistance
-import combinatorics.progressions.estimates.EuclideanBisectorNull
-import combinatorics.progressions.linear.SpanSubsetBasis
-import combinatorics.progressions.linear.ZSpanRounding
+import Combinatorics.Progressions.Estimates.EuclideanBisectorNull
+import Combinatorics.Progressions.Linear.SpanSubsetBasis
+import Combinatorics.Progressions.Linear.ZSpanRounding
 
 namespace OAI
 

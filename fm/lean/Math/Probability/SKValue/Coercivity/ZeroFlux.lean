@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.gaussian.DensityDerivative
-import probability.sk_value.coercivity.Coercivity
+import Probability.SKValue.Gaussian.DensityDerivative
+import Probability.SKValue.Coercivity.Coercivity
 
 namespace OAI
 

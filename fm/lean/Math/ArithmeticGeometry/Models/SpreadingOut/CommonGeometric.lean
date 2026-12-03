@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.OpenModel
+import ArithmeticGeometry.Models.SpreadingOut.OpenModel
 
 /-! # Common Geometric -/
 

@@ -1,8 +1,8 @@
-import optimization.linear_programming.recovery.ConstraintBases
-import optimization.linear_programming.geometry.UniformGramTimeBound
-import optimization.linear_programming.geometry.UniformGramInput
-import optimization.linear_programming.geometry.GramEncoding
-import optimization.linear_programming.geometry.ResidualPass
+import Optimization.LinearProgramming.Recovery.ConstraintBases
+import Optimization.LinearProgramming.Geometry.UniformGramTimeBound
+import Optimization.LinearProgramming.Geometry.UniformGramInput
+import Optimization.LinearProgramming.Geometry.GramEncoding
+import Optimization.LinearProgramming.Geometry.ResidualPass
 
 /-! One fixed normal-entry routine returns a dense generating matrix of the kernel of
 an independent row system. The residual reuses the cofactor workspace after Gram has

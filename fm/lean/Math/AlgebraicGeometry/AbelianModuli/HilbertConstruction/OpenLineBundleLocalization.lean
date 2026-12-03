@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.LineBundleLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.LineBundleLocalization
 
 /-! # Open Line Bundle Localization -/
 

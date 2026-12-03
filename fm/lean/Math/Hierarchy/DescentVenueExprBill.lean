@@ -1,4 +1,4 @@
-import hierarchy.DescentVenueShape
+import Hierarchy.DescentVenueShape
 
 namespace OAI
 /-! # The native gather and pitch-transfer charge of a fixed array of input expressions -/

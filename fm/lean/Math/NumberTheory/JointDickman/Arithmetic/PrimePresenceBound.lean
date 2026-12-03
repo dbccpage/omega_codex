@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimePresencePhase
-import number_theory.joint_dickman.arithmetic.PrimeSubsetTail
-import number_theory.joint_dickman.amplification.FiniteProductTail
+import NumberTheory.JointDickman.Arithmetic.PrimePresencePhase
+import NumberTheory.JointDickman.Arithmetic.PrimeSubsetTail
+import NumberTheory.JointDickman.Amplification.FiniteProductTail
 
 namespace OAI
 

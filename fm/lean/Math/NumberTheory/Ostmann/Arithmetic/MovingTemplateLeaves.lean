@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingTemplatePrior
-import number_theory.ostmann.arithmetic.MovingPatternBulkData
+import NumberTheory.Ostmann.Arithmetic.MovingTemplatePrior
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkData
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.supported.DerivedNaturality
-import algebraic_geometry.divisor_class.chern.supported.SourcePullback
-import algebraic_geometry.hodge_conjecture.degree_two.AllThomSource
+import AlgebraicGeometry.DivisorClass.Chern.Supported.DerivedNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Supported.SourcePullback
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AllThomSource
 
 /-! # Thom Source Comparison -/
 

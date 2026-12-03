@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.LocalFourEventWitnesses
-import combinatorics.balanced_ryser.local.LocalUnusedOffsetProbability
-import combinatorics.balanced_ryser.probability.UnusedOffsetAveraging
+import Combinatorics.BalancedRyser.Local.LocalFourEventWitnesses
+import Combinatorics.BalancedRyser.Local.LocalUnusedOffsetProbability
+import Combinatorics.BalancedRyser.Probability.UnusedOffsetAveraging
 
 namespace OAI
 

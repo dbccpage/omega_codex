@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianImage
+import Probability.InvariantIsing.Cavity.CavityGaussianImage
 
 namespace OAI
 

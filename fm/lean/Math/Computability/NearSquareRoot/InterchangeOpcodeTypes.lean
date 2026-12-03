@@ -1,4 +1,4 @@
-import computability.integer_multiplication.port.Lag
+import Computability.IntegerMultiplication.Port.Lag
 import Mathlib.Computability.Primrec.List
 
 /-! # Finite integer syntax of the address operations -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.PhysicalDirectTransportDensity
+import Analysis.VlasovMaxwell.Retarded.PhysicalDirectTransportDensity
 
 namespace OAI
 

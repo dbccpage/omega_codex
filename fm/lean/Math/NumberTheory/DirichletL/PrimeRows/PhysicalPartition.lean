@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.ExhaustivePartition
-import number_theory.dirichlet_l.detector.CanonicalPhysicalRows
+import NumberTheory.DirichletL.PrimeRows.ExhaustivePartition
+import NumberTheory.DirichletL.Detector.CanonicalPhysicalRows
 
 namespace OAI
 

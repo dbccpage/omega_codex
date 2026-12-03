@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticRegularMellin
-import number_theory.cubic_moment.transform.MetaplecticUniformWeights
+import NumberTheory.CubicMoment.Transform.MetaplecticRegularMellin
+import NumberTheory.CubicMoment.Transform.MetaplecticUniformWeights
 
 namespace OAI
 

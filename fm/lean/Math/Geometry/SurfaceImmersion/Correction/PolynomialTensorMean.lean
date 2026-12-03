@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.TensorFiniteMean
-import geometry.surface_immersion.correction.PolynomialMeanThreshold
+import Geometry.SurfaceImmersion.Correction.TensorFiniteMean
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanThreshold
 
 namespace OAI
 

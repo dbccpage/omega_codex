@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.localized.QuotientFlatness
-import algebraic_geometry.hilbert_scheme.presentations.MaximalIdealFlatReduction
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.QuotientFlatness
+import AlgebraicGeometry.HilbertScheme.Presentations.MaximalIdealFlatReduction
 
 /-! # Reduced Tensor Flatness Equiv -/
 

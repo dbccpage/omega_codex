@@ -1,5 +1,5 @@
-import probability.sle.gauge.CanonicalDenseIntegration
-import probability.sle.gauge.RestartDenseWeight
+import Probability.SLE.Gauge.CanonicalDenseIntegration
+import Probability.SLE.Gauge.RestartDenseWeight
 
 namespace OAI
 

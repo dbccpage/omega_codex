@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EvenGraphSectionFactorization
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphPowerBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EvenGraphSectionFactorization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphPowerBasis
 
 /-! # Even Graph Power Basis -/
 

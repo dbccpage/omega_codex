@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MarketAugmentMachineStep
-import optimization.linear_programming.price_game.MarketFlowMachineModel
-import optimization.linear_programming.price_game.MarketActionsMachine
+import Optimization.LinearProgramming.PriceGame.MarketAugmentMachineStep
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineModel
+import Optimization.LinearProgramming.PriceGame.MarketActionsMachine
 
 /-! The flow, dual banks and expert address at each step of the market machine. -/
 

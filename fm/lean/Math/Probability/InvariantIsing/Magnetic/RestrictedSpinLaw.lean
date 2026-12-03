@@ -1,6 +1,6 @@
-import probability.invariant_ising.core.ConditionalRelativeEntropy
-import probability.invariant_ising.fields.CanonicalSpinWeights
-import probability.invariant_ising.magnetic.RestrictedFieldTerminal
+import Probability.InvariantIsing.Core.ConditionalRelativeEntropy
+import Probability.InvariantIsing.Fields.CanonicalSpinWeights
+import Probability.InvariantIsing.Magnetic.RestrictedFieldTerminal
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.ShiftPointClass
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PointClass
-import number_theory.padic_hodge.integral_comparison.truncated_model.ModelTopCoverComparison
-import number_theory.padic_hodge.integral_comparison.truncated_model.AdditiveGlobal
-import number_theory.padic_hodge.integral_comparison.intrinsic.RefinedTransferTrace
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.ShiftPointClass
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PointClass
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ModelTopCoverComparison
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.AdditiveGlobal
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.RefinedTransferTrace
 
 /-! # Point Value Data -/
 

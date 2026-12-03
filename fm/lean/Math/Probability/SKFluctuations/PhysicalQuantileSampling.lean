@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.PhysicalLayerSum
+import Probability.SKFluctuations.PhysicalLayerSum
 
 namespace OAI
 

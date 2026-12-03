@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.ChooseCoordinate
-import analysis.matrix_signing.realization.FaceArrayRealization
-import analysis.matrix_signing.realization.PencilCompileRealization
+import Analysis.MatrixSigning.Potential.ChooseCoordinate
+import Analysis.MatrixSigning.Realization.FaceArrayRealization
+import Analysis.MatrixSigning.Realization.PencilCompileRealization
 
 namespace OAI
 

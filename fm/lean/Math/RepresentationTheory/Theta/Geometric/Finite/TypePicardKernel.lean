@@ -1,10 +1,10 @@
-import representation_theory.theta.geometric.NilpotentPicardKernel
-import representation_theory.theta.geometric.ReducedPicardParameterInjectivity
+import RepresentationTheory.Theta.Geometric.NilpotentPicardKernel
+import RepresentationTheory.Theta.Geometric.ReducedPicardParameterInjectivity
 import Mathlib.RingTheory.Noetherian.Nilpotent
 import Mathlib.RingTheory.FiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
-import algebraic_geometry.complex_points.analytic.FiniteTypeSchemeTopology
-import representation_theory.theta.geometric.affine.TestMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.FiniteTypeSchemeTopology
+import RepresentationTheory.Theta.Geometric.Affine.TestMaps
 
 /-! # Type Picard Kernel -/
 

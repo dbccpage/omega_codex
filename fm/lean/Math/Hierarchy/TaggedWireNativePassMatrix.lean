@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireRepairStock
-import hierarchy.TaggedWirePassMatrix
+import Hierarchy.TaggedWireRepairStock
+import Hierarchy.TaggedWirePassMatrix
 
 namespace OAI
 /-! # The prescribed signed table at the actual committed native stock transition -/

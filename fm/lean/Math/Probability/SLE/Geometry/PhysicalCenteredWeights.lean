@@ -1,5 +1,5 @@
-import probability.sle.multipoint.MultipointCenteredWeights
-import probability.sle.angle.TargetDiskRadius
+import Probability.SLE.Multipoint.MultipointCenteredWeights
+import Probability.SLE.Angle.TargetDiskRadius
 
 namespace OAI
 

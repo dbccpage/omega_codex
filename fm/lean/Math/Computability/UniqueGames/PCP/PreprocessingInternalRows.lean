@@ -1,4 +1,4 @@
-import computability.unique_games.pcp.PreprocessingPaddingOffsets
+import Computability.UniqueGames.PCP.PreprocessingPaddingOffsets
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.ComponentLifts
+import AlgebraicGeometry.Isogenies.NeighborCounting.ComponentLifts
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 
 /-! # Finite Local Extension -/

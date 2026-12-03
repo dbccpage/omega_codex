@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.PointProduct
+import AlgebraicGeometry.CycleClass.Thom.Scheme.PointProduct
 
 /-! # Point Pair Continuity -/
 

@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.WedgeAlgebra
-import algebraic_topology.kunneth.FinAlternatingProduct
+import AlgebraicTopology.Kunneth.WedgeAlgebra
+import AlgebraicTopology.Kunneth.FinAlternatingProduct
 
 /-! # Wedge Associativity -/
 

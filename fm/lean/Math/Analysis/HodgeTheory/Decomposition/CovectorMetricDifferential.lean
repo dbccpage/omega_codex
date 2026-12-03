@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.BilinearMetricDifferential
-import analysis.hodge_theory.decomposition.BilinearMetricInner
+import Analysis.HodgeTheory.Decomposition.BilinearMetricDifferential
+import Analysis.HodgeTheory.Decomposition.BilinearMetricInner
 
 /-! # Covector Metric Differential -/
 

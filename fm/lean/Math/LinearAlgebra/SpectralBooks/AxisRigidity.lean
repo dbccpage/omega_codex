@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.CATZero
+import Geometry.HyperbolicGroups.CATZero
 
 /-!
 # Rigidity of the marked axes

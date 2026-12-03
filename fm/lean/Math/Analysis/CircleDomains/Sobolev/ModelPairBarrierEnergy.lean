@@ -1,7 +1,7 @@
-import analysis.circle_domains.modulus.ModelPairBarrier
-import analysis.circle_domains.topology.ModelCompactTransport
-import analysis.circle_domains.sobolev.ConformalSobolevEnergyIdentity
-import analysis.circle_domains.sobolev.LocalWeakGradientEnergy
+import Analysis.CircleDomains.Modulus.ModelPairBarrier
+import Analysis.CircleDomains.Topology.ModelCompactTransport
+import Analysis.CircleDomains.Sobolev.ConformalSobolevEnergyIdentity
+import Analysis.CircleDomains.Sobolev.LocalWeakGradientEnergy
 
 namespace OAI
 

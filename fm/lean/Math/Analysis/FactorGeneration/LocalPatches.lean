@@ -1,6 +1,6 @@
-import analysis.factor_generation.PatchingBounds
-import analysis.factor_generation.RepresentedCorners
-import analysis.factor_generation.ResidualEstimates
+import Analysis.FactorGeneration.PatchingBounds
+import Analysis.FactorGeneration.RepresentedCorners
+import Analysis.FactorGeneration.ResidualEstimates
 
 namespace OAI
 

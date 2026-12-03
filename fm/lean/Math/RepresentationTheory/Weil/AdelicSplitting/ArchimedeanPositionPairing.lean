@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanPositionChart
-import representation_theory.weil.adelic_splitting.ArchimedeanDualLattice
-import representation_theory.weil.adelic_splitting.CharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanPositionChart
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanDualLattice
+import RepresentationTheory.Weil.AdelicSplitting.CharacterProduct
 
 /-! # Archimedean Position Pairing -/
 

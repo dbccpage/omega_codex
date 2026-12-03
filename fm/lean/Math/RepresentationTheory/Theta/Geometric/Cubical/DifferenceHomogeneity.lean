@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TestDifferenceClasses
-import representation_theory.theta.geometric.picard.BaseTwists
+import RepresentationTheory.Theta.Geometric.TestDifferenceClasses
+import RepresentationTheory.Theta.Geometric.Picard.BaseTwists
 
 /-! # Difference Homogeneity -/
 

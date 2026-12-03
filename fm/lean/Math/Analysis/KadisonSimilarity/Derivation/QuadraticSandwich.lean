@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.derivation.BoundedHomRow
-import analysis.naimark.States
+import Analysis.KadisonSimilarity.Derivation.BoundedHomRow
+import Analysis.Naimark.States
 import Mathlib.Analysis.Convex.Cone.Extension
 
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.OppositePredictions
+import Combinatorics.HadwigerCounterexample.OppositePredictions
 
 namespace OAI
 

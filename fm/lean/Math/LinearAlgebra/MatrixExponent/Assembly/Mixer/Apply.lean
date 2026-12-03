@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.assembly.Matching
-import linear_algebra.matrix_exponent.packing.BadBases
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.mixer.Score
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.packing.Budget
-import linear_algebra.matrix_exponent.packing.ResetLocation
+import LinearAlgebra.MatrixExponent.Assembly.Matching
+import LinearAlgebra.MatrixExponent.Packing.BadBases
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Mixer.Score
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Packing.Budget
+import LinearAlgebra.MatrixExponent.Packing.ResetLocation
 
 /-!
 # Applying a single linear mixer in every host row

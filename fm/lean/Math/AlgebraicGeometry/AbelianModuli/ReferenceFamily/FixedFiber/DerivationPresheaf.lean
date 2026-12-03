@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.AffineDiagram
-import algebraic_geometry.abelian_moduli.reference_family.EtaleAlgebraDerivationFunctor
-import algebraic_geometry.abelian_moduli.reference_family.family.AffineTangentLifts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.AffineDiagram
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleAlgebraDerivationFunctor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.AffineTangentLifts
 
 /-! # Derivation Presheaf -/
 

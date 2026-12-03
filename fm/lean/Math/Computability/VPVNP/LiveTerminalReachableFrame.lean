@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveCompressedPairProtection
+import Computability.VPVNP.LiveCompressedPairProtection
 
 /-! # All reachable terminal reports preserve a selected cell
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cm
-import geometry.complex_torus.riemann_projectivity.HolomorphicManifold
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
-import analysis.differential_forms.manifold.ClosedPullback
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cm
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
+import Analysis.DifferentialForms.Manifold.ClosedPullback
 
 /-! # Cover Pullback -/
 

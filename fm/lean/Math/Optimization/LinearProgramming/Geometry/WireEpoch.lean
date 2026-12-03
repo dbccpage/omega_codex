@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.WirePriceCall
-import optimization.linear_programming.geometry.WireMinorService
-import optimization.linear_programming.geometry.ComparatorAccuracy
-import optimization.linear_programming.geometry.SubspaceDecision
+import Optimization.LinearProgramming.Geometry.WirePriceCall
+import Optimization.LinearProgramming.Geometry.WireMinorService
+import Optimization.LinearProgramming.Geometry.ComparatorAccuracy
+import Optimization.LinearProgramming.Geometry.SubspaceDecision
 
 /-! The persistent minor service supplies the cumulative restart bound and one four-term
 assignment realizing every completed price label of each uninterrupted learner epoch. -/

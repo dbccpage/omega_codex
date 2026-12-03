@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryGuardedFrame
-import computability.border_vnp.GeometryFrameEncoding
+import Computability.BorderVNP.PackedHistoryGuardedFrame
+import Computability.BorderVNP.GeometryFrameEncoding
 
 /-! # Shared geometry output words for a physically addressed profile reservation
 

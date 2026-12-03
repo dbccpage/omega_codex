@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.computation.GraphCounterStart
-import computability.bin_packing.pcp.PCPSource
+import Computability.BinPacking.Computation.GraphCounterStart
+import Computability.BinPacking.PCP.PCPSource
 
 namespace OAI
 

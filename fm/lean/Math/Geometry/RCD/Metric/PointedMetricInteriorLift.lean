@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedApproximationLifts
+import Geometry.RCD.Metric.PointedApproximationLifts
 
 namespace OAI
 

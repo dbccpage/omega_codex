@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.dirichlet.Closed
-import analysis.normed.function.holder.C2HolderEquationLimit
-import analysis.pde.dirichlet.UnconditionalLinear
+import Analysis.Fourier.WavePackets.Dirichlet.Closed
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
+import Analysis.PDE.Dirichlet.UnconditionalLinear
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

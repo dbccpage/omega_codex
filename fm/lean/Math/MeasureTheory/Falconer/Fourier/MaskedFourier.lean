@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.WeightedLowpass
+import MeasureTheory.Falconer.Estimates.WeightedLowpass
 import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
 
 namespace OAI

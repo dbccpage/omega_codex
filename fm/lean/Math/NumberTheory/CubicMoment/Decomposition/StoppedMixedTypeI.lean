@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppedCharacterRows
-import number_theory.cubic_moment.estimates.TypeIMixedLow
+import NumberTheory.CubicMoment.Decomposition.StoppedCharacterRows
+import NumberTheory.CubicMoment.Estimates.TypeIMixedLow
 
 namespace OAI
 

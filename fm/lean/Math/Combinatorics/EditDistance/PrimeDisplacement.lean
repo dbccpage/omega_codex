@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.FourierAverages
-import combinatorics.edit_distance.Cuts
+import Combinatorics.EditDistance.FourierAverages
+import Combinatorics.EditDistance.Cuts
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.pcp.Overlay
-import computability.vertex_cover.pcp.PoweringLazy
+import Computability.VertexCover.PCP.Overlay
+import Computability.VertexCover.PCP.PoweringLazy
 
 namespace OAI
 

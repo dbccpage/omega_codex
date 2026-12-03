@@ -1,4 +1,4 @@
-import probability.sle.geometry.SmallLoopCrossing
+import Probability.SLE.Geometry.SmallLoopCrossing
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
 
 namespace OAI

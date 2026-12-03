@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.affine.SiteDensity
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.SiteDensity
 import Mathlib.AlgebraicGeometry.Cover.QuasiCompact
 
 /-! # Cover Refinement -/

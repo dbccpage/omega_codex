@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.WeightedMatchedJoin
-import geometry.rcd.harmonic.WeightedQuadraticGluing
-import geometry.rcd.transport.TripletTransportCost
+import Geometry.RCD.Sobolev.WeightedMatchedJoin
+import Geometry.RCD.Harmonic.WeightedQuadraticGluing
+import Geometry.RCD.Transport.TripletTransportCost
 
 namespace OAI
 

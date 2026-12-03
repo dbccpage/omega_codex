@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.WeightedPacketEnergy
+import Analysis.LipschitzHilbert.Packets.WeightedPacketEnergy
 
 namespace OAI
 

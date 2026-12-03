@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.linear_groups.LocalPositiveSubspaceOrbit
-import probability.critical_percolation.linear_groups.LocalFurstenbergConcentration
+import Probability.CriticalPercolation.LinearGroups.LocalPositiveSubspaceOrbit
+import Probability.CriticalPercolation.LinearGroups.LocalFurstenbergConcentration
 
 namespace OAI
 

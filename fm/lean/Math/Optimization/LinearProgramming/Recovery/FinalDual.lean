@@ -1,7 +1,7 @@
-import optimization.linear_programming.recovery.PublishOdd
-import optimization.linear_programming.bit_ram.IndexScript
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.ram.CallableControl
+import Optimization.LinearProgramming.Recovery.PublishOdd
+import Optimization.LinearProgramming.BitRAM.IndexScript
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.RAM.CallableControl
 
 /-! The dual output is the tail of the computed normalized nonnegative vector.
 This branch copies the actual stored coordinates into the public tape. -/

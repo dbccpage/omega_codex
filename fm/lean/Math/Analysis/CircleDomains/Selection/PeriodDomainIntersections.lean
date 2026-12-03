@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.FiniteCircleChartIntersections
-import analysis.circle_domains.topology.QuotientLocalChart
+import Analysis.CircleDomains.Topology.FiniteCircleChartIntersections
+import Analysis.CircleDomains.Topology.QuotientLocalChart
 
 namespace OAI
 

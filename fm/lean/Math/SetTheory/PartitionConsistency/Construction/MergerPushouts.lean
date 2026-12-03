@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.MergerCones
-import set_theory.partition_consistency.construction.SaturatedMonoids
+import SetTheory.PartitionConsistency.Algebra.MergerCones
+import SetTheory.PartitionConsistency.Construction.SaturatedMonoids
 
 namespace OAI
 

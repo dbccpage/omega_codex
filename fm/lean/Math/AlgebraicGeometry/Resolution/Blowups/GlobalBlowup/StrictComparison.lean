@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_blowup.ClosedImmersion
-import algebraic_geometry.resolution.blowups.integral.StrictTransform
-import algebraic_geometry.resolution.blowups.ControlledIdealKernel
-import algebraic_geometry.resolution.blowups.integral.IdealSheafProducts
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.ClosedImmersion
+import AlgebraicGeometry.Resolution.Blowups.Integral.StrictTransform
+import AlgebraicGeometry.Resolution.Blowups.ControlledIdealKernel
+import AlgebraicGeometry.Resolution.Blowups.Integral.IdealSheafProducts
 
 /-! # Strict Comparison -/
 

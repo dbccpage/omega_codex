@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.CenteredBandProjection
-import analysis.lipschitz_hilbert.estimates.HilbertTimeDecomposition
-import analysis.lipschitz_hilbert.fourier.RestrictedSchwartzSizes
+import Analysis.LipschitzHilbert.Fourier.CenteredBandProjection
+import Analysis.LipschitzHilbert.Estimates.HilbertTimeDecomposition
+import Analysis.LipschitzHilbert.Fourier.RestrictedSchwartzSizes
 
 namespace OAI
 

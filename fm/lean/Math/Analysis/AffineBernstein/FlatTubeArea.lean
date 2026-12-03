@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.TubeDensityVariation
+import Analysis.AffineBernstein.TubeDensityVariation
 
 namespace OAI
 

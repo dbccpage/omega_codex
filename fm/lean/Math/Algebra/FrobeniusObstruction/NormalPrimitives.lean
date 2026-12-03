@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.GraphPotential
-import algebra.frobenius_obstruction.GlobalForms
+import Algebra.FrobeniusObstruction.GraphPotential
+import Algebra.FrobeniusObstruction.GlobalForms
 
 namespace OAI
 

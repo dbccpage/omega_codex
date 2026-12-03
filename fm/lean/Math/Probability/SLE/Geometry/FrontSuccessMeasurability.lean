@@ -1,4 +1,4 @@
-import probability.sle.gauge.PassageSuccess
+import Probability.SLE.Gauge.PassageSuccess
 import Mathlib.Topology.TietzeExtension
 
 namespace OAI

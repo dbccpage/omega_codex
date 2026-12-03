@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedRawRescale
-import analysis.lipschitz_hilbert.packets.SourceSupportedPacketData
+import Analysis.LipschitzHilbert.Packets.SourceSupportedRawRescale
+import Analysis.LipschitzHilbert.Packets.SourceSupportedPacketData
 
 namespace OAI
 

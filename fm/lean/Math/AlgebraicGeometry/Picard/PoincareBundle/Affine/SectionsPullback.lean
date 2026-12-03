@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.affine.QuasiCoherent
-import algebraic_geometry.picard.poincare_bundle.QuasiCoherent
+import AlgebraicGeometry.Picard.PoincareBundle.Affine.QuasiCoherent
+import AlgebraicGeometry.Picard.PoincareBundle.QuasiCoherent
 
 /-! # Sections Pullback -/
 

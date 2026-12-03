@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildPointwise
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetTranslation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildPointwise
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetTranslation
 
 namespace OAI
 

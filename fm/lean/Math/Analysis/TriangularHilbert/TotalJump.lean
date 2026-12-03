@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.InitialPlane
+import Analysis.TriangularHilbert.InitialPlane
 
 namespace OAI
 

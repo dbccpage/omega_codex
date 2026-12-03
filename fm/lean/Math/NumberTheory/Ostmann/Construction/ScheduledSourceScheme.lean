@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.AtomAncestorSources
-import number_theory.ostmann.characters.TreeAncestorScheme
-import number_theory.ostmann.arithmetic.SingleFrequencyModulus
-import number_theory.ostmann.arithmetic.SampledHistoryEnergy
+import NumberTheory.Ostmann.Construction.AtomAncestorSources
+import NumberTheory.Ostmann.Characters.TreeAncestorScheme
+import NumberTheory.Ostmann.Arithmetic.SingleFrequencyModulus
+import NumberTheory.Ostmann.Arithmetic.SampledHistoryEnergy
 
 namespace OAI
 

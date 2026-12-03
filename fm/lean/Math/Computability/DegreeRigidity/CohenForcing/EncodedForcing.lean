@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticBounded
-import computability.degree_rigidity.effective.CodingForcing
+import Computability.DegreeRigidity.Computability.ArithmeticBounded
+import Computability.DegreeRigidity.Effective.CodingForcing
 
 namespace OAI
 

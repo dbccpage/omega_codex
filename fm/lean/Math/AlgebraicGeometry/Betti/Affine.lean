@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.AffinePointMaps
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicGeometry.ComplexPoints.Analytic.AffinePointMaps
+import AlgebraicTopology.Cohomology.Singular.Functor
 
 /-! # Affine -/
 

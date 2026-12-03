@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.CandidateNormalMass
-import number_theory.totient_asymptotic.LocalNormalityDecay
+import NumberTheory.TotientAsymptotic.CandidateNormalMass
+import NumberTheory.TotientAsymptotic.LocalNormalityDecay
 
 namespace OAI
 

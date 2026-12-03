@@ -1,4 +1,4 @@
-import hierarchy.TraceReceiverGather
+import Hierarchy.TraceReceiverGather
 
 namespace OAI
 /-! # Reading original S12 rows and persistent source maps at each selected root -/

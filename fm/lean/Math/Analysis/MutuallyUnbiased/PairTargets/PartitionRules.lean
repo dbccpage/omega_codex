@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.CardEmbedding
-import analysis.mutually_unbiased.pair_moments.PairAverage
-import analysis.mutually_unbiased.mixed_semantics.FiniteSums
-import analysis.mutually_unbiased.moments.SmallPartitions
+import Analysis.MutuallyUnbiased.PairMoments.PairAverage
+import Analysis.MutuallyUnbiased.MixedSemantics.FiniteSums
+import Analysis.MutuallyUnbiased.Moments.SmallPartitions
 
 namespace OAI
 

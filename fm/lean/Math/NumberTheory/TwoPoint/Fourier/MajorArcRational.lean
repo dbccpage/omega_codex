@@ -1,5 +1,5 @@
-import number_theory.two_point.fourier.MajorArcResidues
-import number_theory.two_point.bounds.ProgressionFourier
+import NumberTheory.TwoPoint.Fourier.MajorArcResidues
+import NumberTheory.TwoPoint.Bounds.ProgressionFourier
 
 namespace OAI
 

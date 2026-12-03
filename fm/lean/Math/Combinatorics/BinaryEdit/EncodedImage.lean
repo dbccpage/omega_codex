@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.EncodingUpper
-import combinatorics.binary_edit.EditMetric
-import combinatorics.binary_edit.Distortion
+import Combinatorics.BinaryEdit.EncodingUpper
+import Combinatorics.BinaryEdit.EditMetric
+import Combinatorics.BinaryEdit.Distortion
 
 namespace OAI
 

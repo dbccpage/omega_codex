@@ -1,5 +1,5 @@
-import hierarchy.DescentObservedPublicRotorRows
-import hierarchy.DescentPreparedRotorInputs
+import Hierarchy.DescentObservedPublicRotorRows
+import Hierarchy.DescentPreparedRotorInputs
 
 namespace OAI
 /-! # The state published by the preceding matrix gather supplies the public rotor board -/

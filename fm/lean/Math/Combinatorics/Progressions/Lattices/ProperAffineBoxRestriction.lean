@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.DenseRealBoxCell
-import combinatorics.progressions.lattices.NaturalScaleIntegerWindow
+import Combinatorics.Progressions.Geometry.DenseRealBoxCell
+import Combinatorics.Progressions.Lattices.NaturalScaleIntegerWindow
 
 namespace OAI
 

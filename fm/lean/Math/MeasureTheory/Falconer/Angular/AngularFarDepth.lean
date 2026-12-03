@@ -1,2 +1,2 @@
-import measure_theory.falconer.angular.AngularFarGeometry
-import measure_theory.falconer.recursion.DisplacementDepth
+import MeasureTheory.Falconer.Angular.AngularFarGeometry
+import MeasureTheory.Falconer.Recursion.DisplacementDepth

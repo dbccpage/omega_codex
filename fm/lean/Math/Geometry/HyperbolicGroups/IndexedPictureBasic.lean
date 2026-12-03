@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.WordPictureExist
-import geometry.hyperbolic_groups.IndexedWordPicture
-import geometry.hyperbolic_groups.PolygonBoundaryList
+import Geometry.HyperbolicGroups.WordPictureExist
+import Geometry.HyperbolicGroups.IndexedWordPicture
+import Geometry.HyperbolicGroups.PolygonBoundaryList
 
 namespace OAI
 

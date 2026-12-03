@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryCoordinateLinear
-import algebraic_geometry.isogenies.neighbor_counting.SourceKernelImages
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryCoordinateLinear
+import AlgebraicGeometry.Isogenies.NeighborCounting.SourceKernelImages
 
 /-! # Ordinary Kernel Images -/
 

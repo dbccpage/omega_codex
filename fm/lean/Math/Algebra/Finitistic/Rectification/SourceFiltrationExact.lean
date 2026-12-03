@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.SourceFiltration
-import algebra.finitistic.localization.SplitComponentExact
+import Algebra.Finitistic.Rectification.SourceFiltration
+import Algebra.Finitistic.Localization.SplitComponentExact
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits HomologicalComplex CochainComplex

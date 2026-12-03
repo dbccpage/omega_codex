@@ -1,4 +1,4 @@
-import combinatorics.ryser.probability.Variance
+import Combinatorics.Ryser.Probability.Variance
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.NormNum

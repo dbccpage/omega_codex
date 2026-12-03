@@ -1,6 +1,6 @@
-import number_theory.two_point.short_intervals.MRTCosineLower
-import number_theory.two_point.short_intervals.MRTCharacterSmallHeight
-import number_theory.two_point.short_intervals.MRTLiouvillePrimitive
+import NumberTheory.TwoPoint.ShortIntervals.MRTCosineLower
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterSmallHeight
+import NumberTheory.TwoPoint.ShortIntervals.MRTLiouvillePrimitive
 
 namespace OAI
 

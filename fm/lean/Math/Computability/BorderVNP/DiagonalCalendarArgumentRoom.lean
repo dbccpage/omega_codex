@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCalendarPublicationRoom
+import Computability.BorderVNP.DiagonalCalendarPublicationRoom
 
 /-! # Word and address bounds of the issued argument directory -/
 

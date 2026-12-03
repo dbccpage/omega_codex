@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.AffineFunctionUnits
+import AlgebraicGeometry.Divisors.LineBundles.AffineFunctionUnits
 
 /-! # Prime Pair Reciprocity -/
 

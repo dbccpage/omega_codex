@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.fourier.TorusPoissonFlow
-import analysis.conductivity.variational.CentralSmoothTrace
-import analysis.conductivity.variational.UniformC1Bounds
+import Analysis.Conductivity.Fourier.TorusPoissonFlow
+import Analysis.Conductivity.Variational.CentralSmoothTrace
+import Analysis.Conductivity.Variational.UniformC1Bounds
 
 namespace OAI
 

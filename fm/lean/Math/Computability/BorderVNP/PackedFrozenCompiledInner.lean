@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenPreparedLeaf
-import computability.border_vnp.PackedFrozenNativeFrames
-import computability.border_vnp.PackedFrozenNamedOutput
+import Computability.BorderVNP.PackedFrozenPreparedLeaf
+import Computability.BorderVNP.PackedFrozenNativeFrames
+import Computability.BorderVNP.PackedFrozenNamedOutput
 
 /-! # Complete readback on the physical selected inner tree -/
 

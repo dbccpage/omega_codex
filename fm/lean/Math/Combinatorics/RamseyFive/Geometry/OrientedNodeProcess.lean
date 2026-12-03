@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.FiniteNodeProcess
-import combinatorics.ramsey_five.geometry.OrientedNodeCaps
-import combinatorics.ramsey_five.geometry.GuardedNode
+import Combinatorics.RamseyFive.Entropy.FiniteNodeProcess
+import Combinatorics.RamseyFive.Geometry.OrientedNodeCaps
+import Combinatorics.RamseyFive.Geometry.GuardedNode
 
 namespace OAI
 

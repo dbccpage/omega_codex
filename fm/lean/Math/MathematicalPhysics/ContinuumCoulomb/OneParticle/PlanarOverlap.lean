@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarExponentialEnvelope
-import mathematical_physics.continuum_coulomb.one_particle.PlanarNormalized
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarExponentialEnvelope
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarNormalized
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentRecordedActorBits
-import hierarchy.DescentActorHeaderGateRun
-import hierarchy.DescentActorHeaderControl
-import hierarchy.DescentHostMaskCore
+import Hierarchy.DescentRecordedActorBits
+import Hierarchy.DescentActorHeaderGateRun
+import Hierarchy.DescentActorHeaderControl
+import Hierarchy.DescentHostMaskCore
 
 namespace OAI
 /-! # The recorded reset actor planes from physical shared books and old host rows -/

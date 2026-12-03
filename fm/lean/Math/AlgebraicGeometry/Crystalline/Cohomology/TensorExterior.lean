@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.ExteriorCoordinate
+import AlgebraicGeometry.Crystalline.Cohomology.ExteriorCoordinate
 import Mathlib.LinearAlgebra.TensorProduct.Basic
 
 /-! # Tensor Exterior -/

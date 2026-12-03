@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.machines.FiniteWordOutput
-import combinatorics.contingency_tables.machines.MatrixEncoding
-import combinatorics.contingency_tables.machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Machines.FiniteWordOutput
+import Combinatorics.ContingencyTables.Machines.MatrixEncoding
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
 
 namespace OAI
 

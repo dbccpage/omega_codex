@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.AllocatedModularRankMixedUniform
+import Combinatorics.Progressions.Linear.AllocatedModularRankMixedUniform
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.ActualAmplifiedMoment
-import number_theory.ostmann.quadratic_center.AmplifiedDistinctLower
-import number_theory.ostmann.quadratic_center.AmplifiedRepeatScales
+import NumberTheory.Ostmann.QuadraticCenter.ActualAmplifiedMoment
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedDistinctLower
+import NumberTheory.Ostmann.QuadraticCenter.AmplifiedRepeatScales
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedPlaceProduct
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedAwaySame
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedPlaceProduct
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedAwaySame
 
 /-! # Restricted Away Comparison -/
 

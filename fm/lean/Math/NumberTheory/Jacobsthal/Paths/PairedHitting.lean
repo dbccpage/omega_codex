@@ -1,5 +1,5 @@
 import Mathlib.Probability.Kernel.Composition.KernelLemmas
-import number_theory.jacobsthal.probability.FirstHitKernels
+import NumberTheory.Jacobsthal.Probability.FirstHitKernels
 
 namespace OAI
 

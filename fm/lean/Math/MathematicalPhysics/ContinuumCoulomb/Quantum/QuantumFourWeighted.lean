@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourCross
-import mathematical_physics.continuum_coulomb.many_body.MediatorGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourCross
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorGraph
 
 namespace OAI
 

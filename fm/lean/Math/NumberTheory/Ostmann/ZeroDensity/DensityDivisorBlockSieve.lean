@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensitySubsetAbscissaSieve
-import number_theory.ostmann.zero_density.DensityDivisorBlock
+import NumberTheory.Ostmann.ZeroDensity.DensitySubsetAbscissaSieve
+import NumberTheory.Ostmann.ZeroDensity.DensityDivisorBlock
 
 namespace OAI
 

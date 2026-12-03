@@ -1,5 +1,5 @@
-import computability.perfect_completeness.sampling.BucketSampler
-import computability.perfect_completeness.sampling.UniformDifference
+import Computability.PerfectCompleteness.Sampling.BucketSampler
+import Computability.PerfectCompleteness.Sampling.UniformDifference
 
 namespace OAI
 

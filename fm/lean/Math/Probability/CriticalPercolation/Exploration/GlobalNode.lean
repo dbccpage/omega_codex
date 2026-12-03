@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.WeightedCauchy
-import probability.critical_percolation.modular.InputMass
+import Probability.CriticalPercolation.Modular.WeightedCauchy
+import Probability.CriticalPercolation.Modular.InputMass
 
 namespace OAI
 

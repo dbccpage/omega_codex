@@ -1,4 +1,4 @@
-import probability.signed_sweeps.PairConstituents
+import Probability.SignedSweeps.PairConstituents
 
 namespace OAI
 

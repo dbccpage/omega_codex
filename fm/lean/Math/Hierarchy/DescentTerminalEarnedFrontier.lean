@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalEarnedRates
-import hierarchy.DescentTerminalPhysicalFieldCount
-import hierarchy.DescentTerminalFullAddress
+import Hierarchy.DescentTerminalEarnedRates
+import Hierarchy.DescentTerminalPhysicalFieldCount
+import Hierarchy.DescentTerminalFullAddress
 
 namespace OAI
 /-! # An absolute marginal address bound for the realized terminal suffix -/

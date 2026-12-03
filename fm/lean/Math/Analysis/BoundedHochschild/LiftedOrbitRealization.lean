@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.AveragingOrbitFactorization
+import Analysis.BoundedHochschild.AveragingOrbitFactorization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.LabelEvaluator
-import computability.vpvnp.SliceArithmeticAdvice
+import Computability.VPVNP.LabelEvaluator
+import Computability.VPVNP.SliceArithmeticAdvice
 
 /-!
 # Binary advice for the finite-algebra evaluator

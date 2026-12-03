@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.WordArithmetic
+import Computability.DeterministicSum.WordArithmetic
 
 namespace OAI
 

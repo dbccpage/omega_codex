@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.machines.Runtime2
+import Computability.MaxCut.Machines.Runtime2
 
 namespace OAI
 

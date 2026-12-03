@@ -1,5 +1,5 @@
-import geometry.rcd.metric.MetricLawMassGeneral
-import geometry.rcd.metric.PointedBoundedLifts
+import Geometry.RCD.Metric.MetricLawMassGeneral
+import Geometry.RCD.Metric.PointedBoundedLifts
 
 namespace OAI
 

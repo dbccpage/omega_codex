@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.PreprocessingRegularTables
-import computability.max_cut.pcp.GraphGap
+import Computability.MaxCut.PCP.PreprocessingRegularTables
+import Computability.MaxCut.PCP.GraphGap
 
 namespace OAI
 

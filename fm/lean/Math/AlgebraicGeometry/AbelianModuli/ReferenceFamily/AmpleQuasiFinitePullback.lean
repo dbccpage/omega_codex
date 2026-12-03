@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionExtension
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.SectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Addition
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroTensorPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.AffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Addition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroTensorPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.AffinePullback
 import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-! # Ample Quasi Finite Pullback -/

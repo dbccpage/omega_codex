@@ -1,4 +1,4 @@
-import analysis.jiang_su.nuclearity.NuclearNormApproximation
+import Analysis.JiangSu.Nuclearity.NuclearNormApproximation
 
 namespace OAI
 

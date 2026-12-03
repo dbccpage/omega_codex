@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RowWeightedStep
+import Probability.JammingConcavity.RowWeightedStep
 
 namespace OAI
 

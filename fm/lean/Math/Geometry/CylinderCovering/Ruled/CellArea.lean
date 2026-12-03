@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.ruled.CellGeometry
+import Geometry.CylinderCovering.Ruled.CellGeometry
 
 namespace OAI
 

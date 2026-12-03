@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMProcessorFlow
-import computability.vpvnp.RAMTapeISADispatch
-import computability.vpvnp.RAMProcessorLogged
+import Computability.VPVNP.RAMProcessorFlow
+import Computability.VPVNP.RAMTapeISADispatch
+import Computability.VPVNP.RAMProcessorLogged
 
 /-!
 # Fuel-checked private instruction execution between external probes

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.specification.ConcreteFootprints
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.ConcreteFootprints
+import Combinatorics.EditApproximation.Definitions
 
 namespace OAI.EditApproximation
 

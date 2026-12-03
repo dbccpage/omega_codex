@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamTapeSortingRecords
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.BorderVNP.TeamTapeSortingRecords
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-!
 # Extending logical probe words to physical sorting words

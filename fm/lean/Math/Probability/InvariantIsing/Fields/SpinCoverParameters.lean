@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinCoverError
+import Probability.InvariantIsing.Fields.SpinCoverError
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.InteriorData
-import analysis.pde.dirichlet.RescalePotential
+import Analysis.PDE.Dirichlet.InteriorData
+import Analysis.PDE.Dirichlet.RescalePotential
 
 open Set Metric InnerProductSpace
 open scoped Matrix ComplexOrder

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.ext.ModuleFunctor
-import number_theory.padic_hodge.integral_comparison.ext.DimensionShift
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
-import number_theory.padic_hodge.integral_comparison.augmented.ResolutionCycleMaps
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ModuleFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Ext.DimensionShift
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
+import NumberTheory.PadicHodge.IntegralComparison.Augmented.ResolutionCycleMaps
 
 /-! # Source Module -/
 

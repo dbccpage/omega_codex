@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.CurvatureCoefficient
-import algebraic_geometry.divisor_class.chern.projective.NormalizedConnectionEnergy
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CurvatureCoefficient
+import AlgebraicGeometry.DivisorClass.Chern.Projective.NormalizedConnectionEnergy
 
 /-! # Weak Matrix -/
 

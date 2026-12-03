@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.PrefixInverseSupremum
-import measure_theory.falconer.shells.ActualHighShellEquation21
+import MeasureTheory.Falconer.Recursion.PrefixInverseSupremum
+import MeasureTheory.Falconer.Shells.ActualHighShellEquation21
 
 namespace OAI
 

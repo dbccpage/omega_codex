@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.jets.AffineJetPolynomial
+import NumberTheory.PiExponent.Jets.AffineJetPolynomial
 
 namespace OAI
 

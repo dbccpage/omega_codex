@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CovariantHeat
-import geometry.relativity.cks.AreaCuts
+import Geometry.Relativity.CKS.CovariantHeat
+import Geometry.Relativity.CKS.AreaCuts
 
 namespace OAI
 

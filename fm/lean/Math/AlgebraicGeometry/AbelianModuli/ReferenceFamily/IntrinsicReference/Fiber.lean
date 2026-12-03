@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.FiberInvariants
-import representation_theory.theta.geometric.intrinsic.PolarizedComparisonAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.FiberInvariants
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparisonAction
 
 /-! # Fiber -/
 

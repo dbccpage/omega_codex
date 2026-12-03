@@ -3,7 +3,7 @@ import Mathlib.RingTheory.Ideal.GoingDown
 import Mathlib.RingTheory.Ideal.MinimalPrime.Localization
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.Localization.Submodule
-import number_theory.pi_exponent.polynomials.ConeHomogeneousEquations
+import NumberTheory.PiExponent.Polynomials.ConeHomogeneousEquations
 
 namespace OAI
 

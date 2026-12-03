@@ -1,14 +1,14 @@
-import geometry.cylinder_covering.radial.PairedActualDefinitions
-import geometry.cylinder_covering.radial.CapVariantsDefinitions
-import geometry.cylinder_covering.radial.SqrtRealizationDefinitions
-import geometry.cylinder_covering.footprints.CertificatesDefinitions
-import geometry.cylinder_covering.footprints.ConvergenceDefinitions
-import geometry.cylinder_covering.physical.PhysicalFootprintsDefinitions
-import geometry.cylinder_covering.barycentric.CoreDefinitions
-import geometry.cylinder_covering.physical.CoordinateStatementDefinitions
-import geometry.cylinder_covering.radial.OverlapDefinitions
-import geometry.cylinder_covering.caps.CapsDefinitions
-import geometry.cylinder_covering.radial.InducedFieldDefinitions
+import Geometry.CylinderCovering.Radial.PairedActualDefinitions
+import Geometry.CylinderCovering.Radial.CapVariantsDefinitions
+import Geometry.CylinderCovering.Radial.SqrtRealizationDefinitions
+import Geometry.CylinderCovering.Footprints.CertificatesDefinitions
+import Geometry.CylinderCovering.Footprints.ConvergenceDefinitions
+import Geometry.CylinderCovering.Physical.PhysicalFootprintsDefinitions
+import Geometry.CylinderCovering.Barycentric.CoreDefinitions
+import Geometry.CylinderCovering.Physical.CoordinateStatementDefinitions
+import Geometry.CylinderCovering.Radial.OverlapDefinitions
+import Geometry.CylinderCovering.Caps.CapsDefinitions
+import Geometry.CylinderCovering.Radial.InducedFieldDefinitions
 
 namespace OAI
 

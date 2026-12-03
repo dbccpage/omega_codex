@@ -1,5 +1,5 @@
 import Mathlib
-import set_theory.partition_consistency.construction.CellCuts
+import SetTheory.PartitionConsistency.Construction.CellCuts
 
 namespace OAI
 

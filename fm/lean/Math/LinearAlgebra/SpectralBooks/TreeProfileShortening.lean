@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FinitePlaneCriterion
-import linear_algebra.spectral_books.SpectralAxisExtension
+import LinearAlgebra.SpectralBooks.FinitePlaneCriterion
+import LinearAlgebra.SpectralBooks.SpectralAxisExtension
 
 /-! # Profile shortening in the tree case
 

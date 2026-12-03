@@ -1,6 +1,6 @@
-import hierarchy.DescentPaidSweepHeldRepacked
-import hierarchy.DescentOrdinaryRasterRun
-import hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentPaidSweepHeldRepacked
+import Hierarchy.DescentOrdinaryRasterRun
+import Hierarchy.DescentDatedOrdinaryCountRoof
 
 namespace OAI
 /-! # From the retained chooser target raster to normalized live and paid host pages -/

@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.KeyReferenceLaws
-import combinatorics.hadwiger_counterexample.EndpointTemplateConcentration
+import Combinatorics.HadwigerCounterexample.KeyReferenceLaws
+import Combinatorics.HadwigerCounterexample.EndpointTemplateConcentration
 
 namespace OAI
 

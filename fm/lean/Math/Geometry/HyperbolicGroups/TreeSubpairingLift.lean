@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.hyperbolic_groups.PlanarSubpairing
-import geometry.hyperbolic_groups.PairingForest
-import geometry.hyperbolic_groups.SubpairingGraph
-import geometry.hyperbolic_groups.SubpairingTree
-import geometry.hyperbolic_groups.GraphSubpairing
+import Geometry.HyperbolicGroups.PlanarSubpairing
+import Geometry.HyperbolicGroups.PairingForest
+import Geometry.HyperbolicGroups.SubpairingGraph
+import Geometry.HyperbolicGroups.SubpairingTree
+import Geometry.HyperbolicGroups.GraphSubpairing
 
 namespace OAI
 

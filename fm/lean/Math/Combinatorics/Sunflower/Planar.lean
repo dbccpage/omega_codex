@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.MinkowskiSupport
-import linear_algebra.spectral_books.TriangleWidth
+import LinearAlgebra.SpectralBooks.MinkowskiSupport
+import LinearAlgebra.SpectralBooks.TriangleWidth
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-! The finite planar configurations used for the anchor and satellite rules. -/

@@ -1,4 +1,4 @@
-import probability.sle.LoewnerCharts
+import Probability.SLE.LoewnerCharts
 import Mathlib.Topology.ExtendFrom
 
 namespace OAI

@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.modeled.UniformCarrierAtlasProgram
-import algebraic_geometry.resolution.blowups.control_prefix.HomogenizedTransport
-import algebraic_geometry.resolution.blowups.SameEtalePullbackExistence
-import algebraic_geometry.resolution.blowups.IncidenceTraceComposition
-import algebraic_geometry.resolution.blowups.TerminalSourcePrefixComparison
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformCarrierAtlasProgram
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.HomogenizedTransport
+import AlgebraicGeometry.Resolution.Blowups.SameEtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceComposition
+import AlgebraicGeometry.Resolution.Blowups.TerminalSourcePrefixComparison
 
 /-! # Coefficient Program -/
 

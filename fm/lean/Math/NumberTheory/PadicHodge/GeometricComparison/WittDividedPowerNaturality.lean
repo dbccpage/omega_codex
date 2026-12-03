@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.FlatWittDividedPowers
+import NumberTheory.PadicHodge.IntegralComparison.FlatWittDividedPowers
 
 /-! # Witt Divided Power Naturality -/
 

@@ -1,5 +1,5 @@
-import probability.posterior_replicas.regression.GaussianDomination
-import probability.posterior_replicas.regression.ReplicaKernel
+import Probability.PosteriorReplicas.Regression.GaussianDomination
+import Probability.PosteriorReplicas.Regression.ReplicaKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalRefreshIssuedStage
+import ThreeFlat.Diagonal.PhysicalRefreshIssuedStage
 
 namespace OAI
 /-! # The selected data of the issued physical refresh stage -/

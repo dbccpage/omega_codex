@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.FusionSmallSets
+import Analysis.CircleDomains.Probability.FusionSmallSets
 import Mathlib.Topology.Bases
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.FiltrationIntegral
-import probability.free_ising.brownian.UniformIsometry
+import Probability.FreeIsing.Brownian.FiltrationIntegral
+import Probability.FreeIsing.Brownian.UniformIsometry
 
 namespace OAI
 

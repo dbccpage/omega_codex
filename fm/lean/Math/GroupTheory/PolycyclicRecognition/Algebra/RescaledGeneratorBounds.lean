@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NormalizedWordBrackets
-import group_theory.polycyclic_recognition.geometry.CartanWordModel
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedWordBrackets
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordModel
 
 namespace OAI
 

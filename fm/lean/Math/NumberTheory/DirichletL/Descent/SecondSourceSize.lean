@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstSourceSize
-import number_theory.dirichlet_l.descent.SecondCanonicalTail
+import NumberTheory.DirichletL.Descent.FirstSourceSize
+import NumberTheory.DirichletL.Descent.SecondCanonicalTail
 
 namespace OAI
 

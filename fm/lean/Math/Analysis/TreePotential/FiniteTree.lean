@@ -1,4 +1,4 @@
-import analysis.tree_potential.LinearCost
+import Analysis.TreePotential.LinearCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.evaluation.ConcreteEndpointCoordinates
-import algebra.auslander_reiten.evaluation.ConcreteBetaTransfer
+import Algebra.AuslanderReiten.Evaluation.ConcreteEndpointCoordinates
+import Algebra.AuslanderReiten.Evaluation.ConcreteBetaTransfer
 
 namespace OAI
 

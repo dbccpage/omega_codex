@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.NormalInternalDiscard
-import number_theory.totient_asymptotic.NormalHeadDiscard
+import NumberTheory.TotientAsymptotic.NormalInternalDiscard
+import NumberTheory.TotientAsymptotic.NormalHeadDiscard
 
 namespace OAI
 

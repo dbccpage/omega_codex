@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.GradedRealSelection
-import analysis.circle_domains.selection.OrderedSelectionSlots
+import Analysis.CircleDomains.Selection.GradedRealSelection
+import Analysis.CircleDomains.Selection.OrderedSelectionSlots
 
 namespace OAI
 

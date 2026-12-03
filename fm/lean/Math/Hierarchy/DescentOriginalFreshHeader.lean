@@ -1,8 +1,8 @@
-import hierarchy.DescentOriginalGoodHeader
-import hierarchy.DescentOriginalTreeHeader
-import hierarchy.DescentOriginalRelayHeader
-import hierarchy.DescentFreshOperandObservation
-import hierarchy.DescentClosedFreshOriginal
+import Hierarchy.DescentOriginalGoodHeader
+import Hierarchy.DescentOriginalTreeHeader
+import Hierarchy.DescentOriginalRelayHeader
+import Hierarchy.DescentFreshOperandObservation
+import Hierarchy.DescentClosedFreshOriginal
 
 namespace OAI
 /-! # Every fresh archive node's four operand header fields in the attained register row -/

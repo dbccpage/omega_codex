@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.lower_bounds.PrefixSpace
+import Probability.LogConcave.LowerBounds.PrefixSpace
 
 namespace OAI
 

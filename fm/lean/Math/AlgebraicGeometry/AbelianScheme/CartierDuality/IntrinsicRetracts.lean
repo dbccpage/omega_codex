@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteLocallyFreeCoordinates
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteLocallyFreeCoordinates
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! # Intrinsic Retracts -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenHookSection
-import computability.border_vnp.PackedInheritedEndpointViews
-import computability.border_vnp.PackedBankInheritedCharges
+import Computability.BorderVNP.PackedFrozenHookSection
+import Computability.BorderVNP.PackedInheritedEndpointViews
+import Computability.BorderVNP.PackedBankInheritedCharges
 
 /-! # Immutable seed and hook source with literal singleton-cell metadata
 

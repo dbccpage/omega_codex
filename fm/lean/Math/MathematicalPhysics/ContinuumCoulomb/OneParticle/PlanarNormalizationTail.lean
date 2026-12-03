@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarExponentialEnvelope
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHeatBoxCoordinates
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarExponentialEnvelope
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHeatBoxCoordinates
 
 namespace OAI
 

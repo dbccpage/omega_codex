@@ -1,5 +1,5 @@
-import probability.sle.loewner.SlitCapacityChart
-import probability.sle.mass.HalfPlaneZeroMass
+import Probability.SLE.Loewner.SlitCapacityChart
+import Probability.SLE.Mass.HalfPlaneZeroMass
 
 namespace OAI
 

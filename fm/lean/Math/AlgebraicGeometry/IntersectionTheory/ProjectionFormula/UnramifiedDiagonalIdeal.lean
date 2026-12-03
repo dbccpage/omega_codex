@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.TensorKernel
-import algebraic_geometry.intersection_theory.projection_formula.local.IdempotentKernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.TensorKernel
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.IdempotentKernel
 import Mathlib.RingTheory.Unramified.Basic
 
 /-! # Unramified Diagonal Ideal -/

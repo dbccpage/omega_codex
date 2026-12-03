@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.RegularMatrixEmbedding
+import NumberTheory.Quaternion.Arithmetic.RegularMatrixEmbedding
 
 /-! # Prime Block Algebra Embedding -/
 

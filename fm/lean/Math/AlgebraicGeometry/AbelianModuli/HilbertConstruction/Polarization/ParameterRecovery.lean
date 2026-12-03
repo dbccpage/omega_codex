@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.ParameterRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.ParameterRestriction
 
 /-! # Parameter Recovery -/
 

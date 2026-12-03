@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.RieszIntegralRepresentation
+import NumberTheory.Jacobsthal.Analysis.RieszIntegralRepresentation
 
 namespace OAI
 

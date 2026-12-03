@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.MarginalBounds
+import Probability.ThorpShuffle.MarginalBounds
 
 namespace OAI
 

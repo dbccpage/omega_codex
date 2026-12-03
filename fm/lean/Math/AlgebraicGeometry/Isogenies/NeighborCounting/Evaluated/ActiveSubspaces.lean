@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.SplitBlockPointExtension
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitBlockPointExtension
 
 /-! # Active Subspaces -/
 

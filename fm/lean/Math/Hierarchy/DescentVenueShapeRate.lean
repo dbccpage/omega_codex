@@ -1,5 +1,5 @@
-import hierarchy.DescentVenueShape
-import hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentVenueShape
+import Hierarchy.DescentDatedOverlapAperture
 
 namespace OAI
 /-! # Physical word extent of a lane-width conversion -/

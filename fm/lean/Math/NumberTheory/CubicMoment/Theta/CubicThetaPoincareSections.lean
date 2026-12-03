@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaAutomorphicSections
+import NumberTheory.CubicMoment.Theta.CubicThetaAutomorphicSections
 import Mathlib.Topology.ContinuousMap.CompactlySupported
 
 namespace OAI

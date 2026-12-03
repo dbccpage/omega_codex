@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DetectorDictionarySlots
+import NumberTheory.DirichletL.Moments.DetectorDictionarySlots
 
 namespace OAI
 

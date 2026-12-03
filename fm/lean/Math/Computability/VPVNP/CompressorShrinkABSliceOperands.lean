@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockSlices
-import computability.vpvnp.CompressorHeaderOperands
+import Computability.VPVNP.CompressorBlockSlices
+import Computability.VPVNP.CompressorHeaderOperands
 
 /-!
 # Memory reads of the fixed AB launch recipes

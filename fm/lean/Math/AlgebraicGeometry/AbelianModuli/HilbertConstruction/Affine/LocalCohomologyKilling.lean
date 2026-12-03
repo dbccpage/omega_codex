@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionDegreeOneKilling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionDegreeOneKilling
 
 /-! # Local Cohomology Killing -/
 

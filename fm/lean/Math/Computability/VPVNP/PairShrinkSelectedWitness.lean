@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkSelectedOccurrence
-import computability.vpvnp.PairShrinkRoleScheduledSuffix
+import Computability.VPVNP.PairShrinkSelectedOccurrence
+import Computability.VPVNP.PairShrinkRoleScheduledSuffix
 
 /-!
 # Witnesses of the shrinking kernel at a selected physical row

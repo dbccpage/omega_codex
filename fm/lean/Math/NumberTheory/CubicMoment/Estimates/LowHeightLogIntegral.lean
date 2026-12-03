@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowHeightIntegral
-import number_theory.cubic_moment.estimates.SharpHeightMultiplier
+import NumberTheory.CubicMoment.Estimates.LowHeightIntegral
+import NumberTheory.CubicMoment.Estimates.SharpHeightMultiplier
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

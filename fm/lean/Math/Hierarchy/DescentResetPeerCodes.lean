@@ -1,5 +1,5 @@
-import hierarchy.DescentResetPeerAxes
-import hierarchy.DescentResetPeerValues
+import Hierarchy.DescentResetPeerAxes
+import Hierarchy.DescentResetPeerValues
 
 namespace OAI
 /-! # Relating raw endpoint words to the actual receiver geometry and local sockets -/

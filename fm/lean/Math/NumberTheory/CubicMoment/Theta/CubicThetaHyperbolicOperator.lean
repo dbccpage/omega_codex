@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaKernelEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaKernelEquation
 import Mathlib.Analysis.Calculus.Deriv.Shift
 
 namespace OAI

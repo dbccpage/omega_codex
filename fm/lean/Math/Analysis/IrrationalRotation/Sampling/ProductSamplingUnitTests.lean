@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ProductSamplingTestAlmostSure
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTestAlmostSure
 
 namespace OAI
 

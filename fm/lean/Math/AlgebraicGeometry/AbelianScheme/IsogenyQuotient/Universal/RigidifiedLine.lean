@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.RigidifiedLine
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.BundleNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.RigidifiedLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.BundleNormalization
 
 /-! # Rigidified Line -/
 

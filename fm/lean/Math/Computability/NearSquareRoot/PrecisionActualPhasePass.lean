@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionActualBlockPhase
-import computability.near_square_root.PrecisionBoxPhaseInputs
-import computability.near_square_root.PrecisionDirectedSlot
-import computability.near_square_root.PrecisionGridPreparedPass
+import Computability.NearSquareRoot.PrecisionActualBlockPhase
+import Computability.NearSquareRoot.PrecisionBoxPhaseInputs
+import Computability.NearSquareRoot.PrecisionDirectedSlot
+import Computability.NearSquareRoot.PrecisionGridPreparedPass
 
 /-! # Execution of a generated synchronized phase row on the canonical full array -/
 

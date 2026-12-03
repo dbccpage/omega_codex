@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarMeanCoefficients
-import analysis.kadison_kastler.RationalComplexCore
+import Analysis.KadisonKastler.ScalarMeanCoefficients
+import Analysis.KadisonKastler.RationalComplexCore
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.gamma_passage.SpatialChunkGeometry
+import Probability.GammaPassage.SpatialChunkGeometry
 
 namespace OAI
 

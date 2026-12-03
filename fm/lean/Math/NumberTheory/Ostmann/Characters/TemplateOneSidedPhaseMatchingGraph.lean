@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateDiagonalMatchingCount
-import number_theory.ostmann.characters.TemplateGraphFibers
-import number_theory.ostmann.characters.TemplateOneSidedPhaseAction
+import NumberTheory.Ostmann.Characters.TemplateDiagonalMatchingCount
+import NumberTheory.Ostmann.Characters.TemplateGraphFibers
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseAction
 
 namespace OAI
 

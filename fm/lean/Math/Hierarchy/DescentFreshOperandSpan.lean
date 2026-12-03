@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBornInventory
-import hierarchy.DescentFreshRoleHeaderData
-import hierarchy.DescentRangePage
+import Hierarchy.DescentOrdinaryBornInventory
+import Hierarchy.DescentFreshRoleHeaderData
+import Hierarchy.DescentRangePage
 
 namespace OAI
 /-! The three range fields of a fresh party operand, including unused slots. -/

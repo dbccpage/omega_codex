@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledPrimePhase
-import number_theory.ostmann.arithmetic.ReconstructedPhaseWeight
+import NumberTheory.Ostmann.Construction.ScheduledPrimePhase
+import NumberTheory.Ostmann.Arithmetic.ReconstructedPhaseWeight
 
 namespace OAI
 

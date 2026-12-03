@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Code
-import optimization.linear_programming.contract.AppOracleMachine
+import Optimization.LinearProgramming.RAM.Code
+import Optimization.LinearProgramming.Contract.AppOracleMachine
 
 /-! ## Running certified scalar RAM blocks inside the arithmetic-oracle machine
 

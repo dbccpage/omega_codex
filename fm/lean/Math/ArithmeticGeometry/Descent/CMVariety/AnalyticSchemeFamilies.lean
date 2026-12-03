@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.RelativeTensorPoints
-import algebraic_geometry.complex_points.analytic.AffineOverlap
+import ArithmeticGeometry.Descent.CMVariety.RelativeTensorPoints
+import AlgebraicGeometry.ComplexPoints.Analytic.AffineOverlap
 
 /-! # Analytic Scheme Families -/
 

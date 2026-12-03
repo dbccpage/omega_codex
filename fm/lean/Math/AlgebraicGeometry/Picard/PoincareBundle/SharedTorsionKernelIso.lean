@@ -1,9 +1,9 @@
-import algebraic_geometry.picard.poincare_bundle.canonical_poincare.FamilyRecovery
-import algebraic_geometry.picard.poincare_bundle.poincare.CoprimeKernelIso
-import algebraic_geometry.picard.poincare_bundle.SharedDualComplement
-import algebraic_geometry.picard.poincare_bundle.PositiveScalar
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
-import algebraic_geometry.picard.poincare_bundle.DualHomomorphism
+import AlgebraicGeometry.Picard.PoincareBundle.CanonicalPoincare.FamilyRecovery
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.CoprimeKernelIso
+import AlgebraicGeometry.Picard.PoincareBundle.SharedDualComplement
+import AlgebraicGeometry.Picard.PoincareBundle.PositiveScalar
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
+import AlgebraicGeometry.Picard.PoincareBundle.DualHomomorphism
 
 /-! # Shared Torsion Kernel Iso -/
 

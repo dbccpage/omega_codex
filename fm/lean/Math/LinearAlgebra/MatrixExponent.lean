@@ -1,14 +1,14 @@
-import linear_algebra.matrix_exponent.integral.RingFormula
-import linear_algebra.matrix_exponent.rectangle.Consequences
-import linear_algebra.matrix_exponent.rectangle.Interior
-import linear_algebra.matrix_exponent.rectangle.verification.Randomness
-import linear_algebra.matrix_exponent.rounds.Compression
-import linear_algebra.matrix_exponent.routing.algorithm.LocalSort
-import linear_algebra.matrix_exponent.routing.Uniform
-import linear_algebra.matrix_exponent.sphere.general.Local
-import linear_algebra.matrix_exponent.transcript.Protocol
-import linear_algebra.matrix_exponent.transcript.protocol.ReaderInputs
-import linear_algebra.spectral_books.ExactExponent
+import LinearAlgebra.MatrixExponent.Integral.RingFormula
+import LinearAlgebra.MatrixExponent.Rectangle.Consequences
+import LinearAlgebra.MatrixExponent.Rectangle.Interior
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Randomness
+import LinearAlgebra.MatrixExponent.Rounds.Compression
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.LocalSort
+import LinearAlgebra.MatrixExponent.Routing.Uniform
+import LinearAlgebra.MatrixExponent.Sphere.General.Local
+import LinearAlgebra.MatrixExponent.Transcript.Protocol
+import LinearAlgebra.MatrixExponent.Transcript.Protocol.ReaderInputs
+import LinearAlgebra.SpectralBooks.ExactExponent
 
 /-!
 # Matrix multiplication exponents

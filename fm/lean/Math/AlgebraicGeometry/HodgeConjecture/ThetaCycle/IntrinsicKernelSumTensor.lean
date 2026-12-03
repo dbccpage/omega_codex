@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicKernelSumJets
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineGeometricTensor
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalAdaptedDualSlots
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationGeometricTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicKernelSumJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineGeometricTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalAdaptedDualSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationGeometricTensor
 
 /-! # Intrinsic Kernel Sum Tensor -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPrimePowerRoots
+import NumberTheory.TwoPoint.Halasz.HalaszPrimePowerRoots
 import Mathlib.RingTheory.MvPolynomial.Symmetric.NewtonIdentities
 import Mathlib.RingTheory.Polynomial.Vieta
 

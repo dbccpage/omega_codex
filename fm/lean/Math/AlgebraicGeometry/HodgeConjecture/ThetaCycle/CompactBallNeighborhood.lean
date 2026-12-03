@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SplitFactorConstant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SplitFactorConstant
 
 /-! # Compact Ball Neighborhood -/
 

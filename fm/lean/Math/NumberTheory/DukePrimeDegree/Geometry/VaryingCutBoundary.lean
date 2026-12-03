@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ControlledCutObservation
+import NumberTheory.DukePrimeDegree.Entropy.ControlledCutObservation
 
 namespace OAI
 

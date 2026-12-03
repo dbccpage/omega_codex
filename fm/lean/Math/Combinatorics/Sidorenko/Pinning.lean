@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Refinement
+import Combinatorics.Sidorenko.Refinement
 
 namespace OAI
 

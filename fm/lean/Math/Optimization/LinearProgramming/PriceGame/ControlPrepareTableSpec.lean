@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketFlowMachineModel
-import optimization.linear_programming.price_game.ControlTrialPackets
+import Optimization.LinearProgramming.PriceGame.MarketFlowMachineModel
+import Optimization.LinearProgramming.PriceGame.ControlTrialPackets
 
 /-! The packed market and the trial read the same expert rows. The dummy option is
 column zero, followed in order by every real good. -/

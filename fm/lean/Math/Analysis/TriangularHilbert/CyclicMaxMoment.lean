@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MomentPower
+import Analysis.TriangularHilbert.MomentPower
 
 namespace OAI
 

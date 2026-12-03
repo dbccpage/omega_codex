@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarIssuedPrivateFields
-import computability.border_vnp.DiagonalCalendarFrozenReportK
-import computability.border_vnp.DiagonalIssuedPrivateWordReadback
-import computability.border_vnp.DiagonalCalendarSourceRoom
+import Computability.BorderVNP.DiagonalCalendarIssuedPrivateFields
+import Computability.BorderVNP.DiagonalCalendarFrozenReportK
+import Computability.BorderVNP.DiagonalIssuedPrivateWordReadback
+import Computability.BorderVNP.DiagonalCalendarSourceRoom
 
 /-! # The calendar geometry's private fields at their numbered report addresses -/
 

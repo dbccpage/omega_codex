@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.TypeIColumnExtension
+import Analysis.BoundedHochschild.TypeIColumnExtension
 
 namespace OAI
 

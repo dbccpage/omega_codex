@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteIncrement
-import probability.invariant_ising.cavity.CavityCappedIncrement
+import Probability.InvariantIsing.Cavity.CavityFiniteIncrement
+import Probability.InvariantIsing.Cavity.CavityCappedIncrement
 
 namespace OAI
 

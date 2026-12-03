@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.LongPeriodRegularity
-import combinatorics.progression_coloring.RationalGridCount
+import Combinatorics.ProgressionColoring.LongPeriodRegularity
+import Combinatorics.ProgressionColoring.RationalGridCount
 
 namespace OAI
 

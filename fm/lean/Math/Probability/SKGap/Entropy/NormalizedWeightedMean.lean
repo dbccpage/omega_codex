@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.entropy.WeightedMean
+import Probability.SKGap.Entropy.WeightedMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicRealComplexification
-import representation_theory.theta.kernel.IntrinsicCompactOne
+import RepresentationTheory.Theta.Kernel.IntrinsicRealComplexification
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactOne
 
 /-! # Intrinsic Place Projection -/
 

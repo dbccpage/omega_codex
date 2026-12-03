@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ConjugateBeltramiL2
-import analysis.circle_domains.rigidity.RealBeltramiCoefficientReduction
+import Analysis.CircleDomains.Rigidity.ConjugateBeltramiL2
+import Analysis.CircleDomains.Rigidity.RealBeltramiCoefficientReduction
 
 namespace OAI
 

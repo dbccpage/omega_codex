@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.GlobalParentSource
+import NumberTheory.DirichletL.Descent.GlobalParentSource
 
 namespace OAI
 

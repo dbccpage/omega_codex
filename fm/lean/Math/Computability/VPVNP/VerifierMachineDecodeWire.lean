@@ -1,4 +1,4 @@
-import computability.vpvnp.UniversalMachine
+import Computability.VPVNP.UniversalMachine
 import Mathlib.Tactic.DeriveFintype
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Sum

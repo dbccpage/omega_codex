@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SortedWindows
+import Analysis.TriangularHilbert.SortedWindows
 
 namespace OAI
 

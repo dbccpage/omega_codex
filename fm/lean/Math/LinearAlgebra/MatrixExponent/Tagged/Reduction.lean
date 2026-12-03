@@ -1,11 +1,11 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.tagged.Tags
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.diagram.Permute
-import linear_algebra.matrix_exponent.tagged.ColumnNetwork
-import linear_algebra.matrix_exponent.tagged.SortOne
-import linear_algebra.matrix_exponent.tagged.SortBack
-import linear_algebra.matrix_exponent.tagged.Hard
+import LinearAlgebra.MatrixExponent.Tagged.Tags
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Diagram.Permute
+import LinearAlgebra.MatrixExponent.Tagged.ColumnNetwork
+import LinearAlgebra.MatrixExponent.Tagged.SortOne
+import LinearAlgebra.MatrixExponent.Tagged.SortBack
+import LinearAlgebra.MatrixExponent.Tagged.Hard
 
 section
 /-! # Width and sorting costs for many independent lists -/

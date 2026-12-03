@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialBoundaryProfile
-import mathematical_physics.defocusing_nls.profile.RadialBoundaryContinuity
-import mathematical_physics.defocusing_nls.profile.ProfileQuotientContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialBoundaryProfile
+import MathematicalPhysics.DefocusingNLS.Profile.RadialBoundaryContinuity
+import MathematicalPhysics.DefocusingNLS.Profile.ProfileQuotientContinuity
 
 namespace OAI
 

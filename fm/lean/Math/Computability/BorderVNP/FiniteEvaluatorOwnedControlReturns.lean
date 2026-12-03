@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenSuffix
-import computability.border_vnp.CubeISAOwnedTrace
-import computability.border_vnp.CubeScatterPaddingTail
-import computability.border_vnp.RoutingISASignedPrepCoupling
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSuffix
+import Computability.BorderVNP.CubeISAOwnedTrace
+import Computability.BorderVNP.CubeScatterPaddingTail
+import Computability.BorderVNP.RoutingISASignedPrepCoupling
 
 /-! # Native control returns and the two physical padding pins
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarSelectedReportState
-import computability.border_vnp.DiagonalCalendarLookupPacketLabels
+import Computability.BorderVNP.DiagonalCalendarSelectedReportState
+import Computability.BorderVNP.DiagonalCalendarLookupPacketLabels
 
 /-! # Reports and packet labels on the actual selected calendar frame -/
 

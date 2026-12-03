@@ -1,5 +1,5 @@
-import probability.sle.loewner.CanonicalHydrodynamic
-import probability.sle.loewner.CanonicalFlowEvolution
+import Probability.SLE.Loewner.CanonicalHydrodynamic
+import Probability.SLE.Loewner.CanonicalFlowEvolution
 
 namespace OAI
 

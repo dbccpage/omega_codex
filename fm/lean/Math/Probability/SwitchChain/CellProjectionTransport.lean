@@ -1,5 +1,5 @@
-import probability.switch_chain.PairFibers
-import probability.switch_chain.OrthogonalPairResampling
+import Probability.SwitchChain.PairFibers
+import Probability.SwitchChain.OrthogonalPairResampling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismOrdinaryCech
-import number_theory.padic_hodge.integral_comparison.IndexedOrdinaryCech
-import number_theory.padic_hodge.integral_comparison.affine.CoverOrdinaryCech
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismOrdinaryCech
+import NumberTheory.PadicHodge.IntegralComparison.IndexedOrdinaryCech
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoverOrdinaryCech
 
 /-! # Morphism Cover Coordinates -/
 

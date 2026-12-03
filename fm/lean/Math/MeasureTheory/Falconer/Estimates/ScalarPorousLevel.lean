@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarClusterWeights
-import measure_theory.falconer.estimates.ScalarTreeAmplification
+import MeasureTheory.Falconer.Estimates.ScalarClusterWeights
+import MeasureTheory.Falconer.Estimates.ScalarTreeAmplification
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeLp
-import analysis.lipschitz_hilbert.estimates.FiniteRestrictedStrongNull
+import Analysis.LipschitzHilbert.Estimates.AmplitudeLp
+import Analysis.LipschitzHilbert.Estimates.FiniteRestrictedStrongNull
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 
 namespace OAI

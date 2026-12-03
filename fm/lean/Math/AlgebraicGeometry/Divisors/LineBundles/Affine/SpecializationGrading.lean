@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Transcendence
-import algebraic_geometry.divisors.line_bundles.affine.Specialization
-import algebraic_geometry.divisor_class.chern.HeightOneDimension
-import algebraic_geometry.foundations.scheme.CycleSupports
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Transcendence
+import AlgebraicGeometry.Divisors.LineBundles.Affine.Specialization
+import AlgebraicGeometry.DivisorClass.Chern.HeightOneDimension
+import AlgebraicGeometry.Foundations.Scheme.CycleSupports
 
 /-! # Specialization Grading -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.GlobalEdge
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCommonGlobal
-import number_theory.padic_hodge.geometric_comparison.bounded.SectionGlobalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.GlobalEdge
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCommonGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.SectionGlobalCoordinates
 
 /-! # Morphism Global Refinement Coordinates -/
 

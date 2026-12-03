@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.AtomicRootEntropyZero
-import number_theory.duke_prime_degree.entropy.RegularEntropyScaling
-import number_theory.duke_prime_degree.geometry.CanonicalRootBasic
+import NumberTheory.DukePrimeDegree.Entropy.AtomicRootEntropyZero
+import NumberTheory.DukePrimeDegree.Entropy.RegularEntropyScaling
+import NumberTheory.DukePrimeDegree.Geometry.CanonicalRootBasic
 
 namespace OAI
 

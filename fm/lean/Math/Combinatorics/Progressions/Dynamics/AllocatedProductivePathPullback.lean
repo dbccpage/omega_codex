@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedCenteredStagedModelProductiveGood
+import Combinatorics.Progressions.Estimates.PreparedCenteredStagedModelProductiveGood
 
 namespace OAI
 

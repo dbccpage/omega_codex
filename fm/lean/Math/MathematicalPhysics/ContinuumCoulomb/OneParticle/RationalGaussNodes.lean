@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.nuclei.TransportedNodes
-import mathematical_physics.continuum_coulomb.one_particle.RationalSquareRoot
-import mathematical_physics.continuum_coulomb.nuclei.EulerGeometry
-import mathematical_physics.continuum_coulomb.one_particle.ResolventNumericalBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedNodes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalSquareRoot
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.EulerGeometry
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ResolventNumericalBounds
 
 namespace OAI
 

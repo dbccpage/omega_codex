@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_cech.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineCech.Resolution
 import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 

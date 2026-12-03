@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionGather
-import linear_algebra.finite_fourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.ConvolutionGather
+import LinearAlgebra.FiniteFourier.CircuitReindex
 
 /-! # Recovering open convolution from quadratic coordinates
 

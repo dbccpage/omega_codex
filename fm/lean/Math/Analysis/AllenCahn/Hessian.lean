@@ -1,5 +1,5 @@
-import analysis.allen_cahn.DefectCalculus
-import analysis.allen_cahn.DriftBounds
+import Analysis.AllenCahn.DefectCalculus
+import Analysis.AllenCahn.DriftBounds
 
 namespace OAI
 

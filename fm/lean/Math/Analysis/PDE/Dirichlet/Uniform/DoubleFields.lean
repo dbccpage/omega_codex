@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.fourth.DoubleHolder
-import analysis.calculus.smooth_extension.DirichletInteriorPeriodicFields
+import Analysis.PDE.Elliptic.Boundary.Fourth.DoubleHolder
+import Analysis.Calculus.SmoothExtension.DirichletInteriorPeriodicFields
 
 noncomputable section
 open Set Filter Metric Module

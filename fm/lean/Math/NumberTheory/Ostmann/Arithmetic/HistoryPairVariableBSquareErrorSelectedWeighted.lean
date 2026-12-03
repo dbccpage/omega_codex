@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryPairVariableBSquareErrorSelectedOriginal
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBSquareErrorSelectedOriginal
 
 namespace OAI
 

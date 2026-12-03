@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPublicWords
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentTerminalPublicWords
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # One cheap gather per real whole-word exterior row, including shared homes -/

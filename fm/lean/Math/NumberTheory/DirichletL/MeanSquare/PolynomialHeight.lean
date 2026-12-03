@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.row_completion.PolynomialHeight
+import NumberTheory.DirichletL.RowCompletion.PolynomialHeight
 
 namespace OAI
 

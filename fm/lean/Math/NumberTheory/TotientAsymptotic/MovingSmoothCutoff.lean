@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SmoothTotientCount
-import number_theory.totient_asymptotic.BootstrapSquareDecay
+import NumberTheory.TotientAsymptotic.SmoothTotientCount
+import NumberTheory.TotientAsymptotic.BootstrapSquareDecay
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.material.Velocity
-import mathematical_physics.navier_stokes.material.Residual
-import mathematical_physics.navier_stokes.material.SpatialL2
+import MathematicalPhysics.NavierStokes.Material.Velocity
+import MathematicalPhysics.NavierStokes.Material.Residual
+import MathematicalPhysics.NavierStokes.Material.SpatialL2
 
 namespace OAI
 

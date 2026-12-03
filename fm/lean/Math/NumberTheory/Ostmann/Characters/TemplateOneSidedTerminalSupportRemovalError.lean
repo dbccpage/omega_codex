@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalEstimate
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalLiteral
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalEstimate
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalLiteral
 
 namespace OAI
 

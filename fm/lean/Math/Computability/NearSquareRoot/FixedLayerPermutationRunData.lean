@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedLayerPermutationRunPoint
-import computability.near_square_root.SynchronizedPermutationSweepBeads
-import computability.near_square_root.SynchronizedPermutationSweepExecute
-import computability.near_square_root.SynchronizedPermutationBudgetNativeTick
+import Computability.NearSquareRoot.FixedLayerPermutationRunPoint
+import Computability.NearSquareRoot.SynchronizedPermutationSweepBeads
+import Computability.NearSquareRoot.SynchronizedPermutationSweepExecute
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetNativeTick
 
 /-! # The native switch on an actual Fourier interpreter batch -/
 

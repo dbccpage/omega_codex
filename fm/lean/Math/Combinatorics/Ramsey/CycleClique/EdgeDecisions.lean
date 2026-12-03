@@ -1,13 +1,13 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.BallPacking
-import combinatorics.ramsey.cycle_clique.CertificateDecisions
-import combinatorics.ramsey.cycle_clique.CertificateModel
-import combinatorics.ramsey.cycle_clique.CompactDecisions
-import combinatorics.ramsey.cycle_clique.CompactLabels
-import combinatorics.ramsey.cycle_clique.EdgeBits
-import combinatorics.ramsey.cycle_clique.FiniteGraphs
-import combinatorics.ramsey.cycle_clique.LabelDecisions
-import combinatorics.ramsey.cycle_clique.MatrixBits
+import Combinatorics.Ramsey.CycleClique.BallPacking
+import Combinatorics.Ramsey.CycleClique.CertificateDecisions
+import Combinatorics.Ramsey.CycleClique.CertificateModel
+import Combinatorics.Ramsey.CycleClique.CompactDecisions
+import Combinatorics.Ramsey.CycleClique.CompactLabels
+import Combinatorics.Ramsey.CycleClique.EdgeBits
+import Combinatorics.Ramsey.CycleClique.FiniteGraphs
+import Combinatorics.Ramsey.CycleClique.LabelDecisions
+import Combinatorics.Ramsey.CycleClique.MatrixBits
 
 namespace OAI
 

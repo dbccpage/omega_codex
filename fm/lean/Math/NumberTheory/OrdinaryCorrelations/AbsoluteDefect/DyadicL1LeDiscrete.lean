@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.SharpWindowIocAdd
-import number_theory.ordinary_correlations.absolute_defect.CellSumFull
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpWindowIocAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CellSumFull
 
 namespace OAI
 

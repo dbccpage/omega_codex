@@ -1,6 +1,6 @@
 import Mathlib.Util.AssertNoSorry
-import hierarchy.DescentOrdinaryOriginMask
-import hierarchy.DescentOrdinaryOriginPrice
+import Hierarchy.DescentOrdinaryOriginMask
+import Hierarchy.DescentOrdinaryOriginPrice
 
 namespace OAI
 /-! # Return each real ordinary W compactor donor to the next physical checkpoint -/

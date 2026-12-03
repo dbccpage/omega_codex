@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.AlgebraHomLieDifferential
-import group_theory.polycyclic_recognition.geometry.AlgebraExponentialNaturality
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraHomLieDifferential
+import GroupTheory.PolycyclicRecognition.Geometry.AlgebraExponentialNaturality
 import Mathlib.Geometry.Manifold.Instances.UnitsOfNormedAlgebra
 
 namespace OAI

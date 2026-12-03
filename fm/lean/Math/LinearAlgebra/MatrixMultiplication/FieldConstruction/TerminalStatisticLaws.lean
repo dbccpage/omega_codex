@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_history.Populations
-import linear_algebra.matrix_multiplication.field_parameters.HalfLaws
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Populations
+import LinearAlgebra.MatrixMultiplication.FieldParameters.HalfLaws
 
 namespace OAI
 

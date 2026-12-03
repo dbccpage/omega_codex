@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! Native addition of the operand families, including the last partial word. -/

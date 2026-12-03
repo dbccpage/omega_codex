@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverMotionFrames
-import computability.border_vnp.CoverDeckProductKey
-import computability.border_vnp.CoverProductPlacementFrame
+import Computability.BorderVNP.CoverMotionFrames
+import Computability.BorderVNP.CoverDeckProductKey
+import Computability.BorderVNP.CoverProductPlacementFrame
 
 /-! # Inverting a dynamically selected product-deck key
 

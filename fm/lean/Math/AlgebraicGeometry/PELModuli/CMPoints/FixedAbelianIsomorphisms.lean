@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.GenericProjectionMaps
-import algebraic_geometry.pel_moduli.cm_points.FixedArithmeticIsomorphisms
+import AlgebraicGeometry.PELModuli.CMPoints.GenericProjectionMaps
+import AlgebraicGeometry.PELModuli.CMPoints.FixedArithmeticIsomorphisms
 
 /-! # Fixed Abelian Isomorphisms -/
 

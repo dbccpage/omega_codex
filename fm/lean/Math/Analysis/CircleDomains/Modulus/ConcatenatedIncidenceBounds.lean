@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ConcatenatedResidualPieces
-import analysis.circle_domains.selection.ResidualPieceAssembly
+import Analysis.CircleDomains.Selection.ConcatenatedResidualPieces
+import Analysis.CircleDomains.Selection.ResidualPieceAssembly
 
 namespace OAI
 

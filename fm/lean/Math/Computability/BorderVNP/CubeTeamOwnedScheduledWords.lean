@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeTeamOwnedArenaSetup
-import computability.border_vnp.CubeISALocalRowPinnedBoot
-import computability.border_vnp.CubeScatterArenaDelivered
-import computability.border_vnp.TransmissionInverseBit
+import Computability.BorderVNP.CubeTeamOwnedArenaSetup
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.CubeScatterArenaDelivered
+import Computability.BorderVNP.TransmissionInverseBit
 
 /-! # Scanner metadata in the returned native group schedule
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.RiemannianChartControl
-import geometry.taming_compatibility.differential_forms.PositiveTestMass
+import Geometry.TamingCompatibility.Charts.RiemannianChartControl
+import Geometry.TamingCompatibility.DifferentialForms.PositiveTestMass
 
 namespace OAI
 

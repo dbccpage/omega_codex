@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.IdealCoefficientTests
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentOpenLocality
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.IdealCoefficientTests
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentOpenLocality
 
 /-! # Coefficient Open Cover -/
 

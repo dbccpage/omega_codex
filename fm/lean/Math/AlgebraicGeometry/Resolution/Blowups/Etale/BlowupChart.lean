@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.blowup.FlatBaseChange
-import algebraic_geometry.resolution.blowups.coordinate.Hypersurface
+import AlgebraicGeometry.Resolution.Blowups.Blowup.FlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.Hypersurface
 
 /-! # Blowup Chart -/
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.PolynomialInterpolation
+import Combinatorics.MatchingPSD.PolynomialInterpolation
 
 namespace OAI
 

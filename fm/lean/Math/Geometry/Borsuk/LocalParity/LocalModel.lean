@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.projectors.NegativeQuadratic
-import geometry.borsuk.support.FacetTangent
+import Geometry.Borsuk.Projectors.NegativeQuadratic
+import Geometry.Borsuk.Support.FacetTangent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ExceptionalWholeSource
-import number_theory.dirichlet_l.moments.SourceRectangleEnergy
+import NumberTheory.DirichletL.Moments.ExceptionalWholeSource
+import NumberTheory.DirichletL.Moments.SourceRectangleEnergy
 
 namespace OAI
 

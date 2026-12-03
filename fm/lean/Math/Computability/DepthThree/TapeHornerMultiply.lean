@@ -1,7 +1,7 @@
-import computability.depth_three.TapeConvolve
-import computability.depth_three.TapeRemainder
-import computability.depth_three.TapeHornerTake
-import computability.depth_three.LanguageBitReductionLoop
+import Computability.DepthThree.TapeConvolve
+import Computability.DepthThree.TapeRemainder
+import Computability.DepthThree.TapeHornerTake
+import Computability.DepthThree.LanguageBitReductionLoop
 
 namespace OAI
 

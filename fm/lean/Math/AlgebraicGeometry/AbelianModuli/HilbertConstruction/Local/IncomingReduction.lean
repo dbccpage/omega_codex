@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.OutgoingReduction
-import algebraic_geometry.abelian_moduli.hilbert_construction.GaussianIncomingComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.OutgoingReduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GaussianIncomingComplex
 
 /-! # Incoming Reduction -/
 

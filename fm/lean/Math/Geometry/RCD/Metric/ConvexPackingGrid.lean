@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ConvexSubprobability
+import Geometry.RCD.Sobolev.ConvexSubprobability
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.LinearAlgebra.LinearIndependent.Defs
 

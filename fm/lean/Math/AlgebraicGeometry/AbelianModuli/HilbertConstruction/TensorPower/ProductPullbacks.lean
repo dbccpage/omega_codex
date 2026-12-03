@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.FrameComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.FrameComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionTransitions
 
 /-! # Product Pullbacks -/
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SurfaceCrosscapTransverseNeighborhood
+import Geometry.SurfaceImmersion.Whitney.SurfaceCrosscapTransverseNeighborhood
 
 namespace OAI
 

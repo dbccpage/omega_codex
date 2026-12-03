@@ -1,4 +1,4 @@
-import hierarchy.FormulaPartitionSegments
+import Hierarchy.FormulaPartitionSegments
 import Mathlib.Data.List.OfFn
 import Mathlib.Algebra.BigOperators.Fin
 

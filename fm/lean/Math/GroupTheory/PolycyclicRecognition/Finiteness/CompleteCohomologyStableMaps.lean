@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ShiftedCohomologyDimensionShift
-import group_theory.polycyclic_recognition.finiteness.ProjectivePresentationComparison
+import GroupTheory.PolycyclicRecognition.Finiteness.ShiftedCohomologyDimensionShift
+import GroupTheory.PolycyclicRecognition.Finiteness.ProjectivePresentationComparison
 
 namespace OAI
 

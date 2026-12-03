@@ -1,5 +1,5 @@
-import hierarchy.DescentResetAtlasRoom
-import hierarchy.DescentIssuedPacketAddresses
+import Hierarchy.DescentResetAtlasRoom
+import Hierarchy.DescentIssuedPacketAddresses
 
 namespace OAI
 /-! # Certified original root-packet bank extents in a named atlas -/

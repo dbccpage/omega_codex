@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.GreedyLift
+import Algebra.OddKaplansky.GreedyLift
 
 namespace OAI
 

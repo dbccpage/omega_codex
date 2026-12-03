@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_compatibility.ConditionalEntropy
+import Probability.ThorpCompatibility.ConditionalEntropy
 
 namespace OAI
 

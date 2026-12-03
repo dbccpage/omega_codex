@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.ExpDuhamel
+import Probability.SKGap.Localization.ExpDuhamel
 
 namespace OAI
 

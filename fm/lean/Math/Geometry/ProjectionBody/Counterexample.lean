@@ -1,7 +1,7 @@
-import geometry.projection_body.ProductBrightness
-import geometry.projection_body.ProductZonotopeBridge
-import geometry.zonotope.EuclideanVolume
-import geometry.projection_body.Arithmetic
+import Geometry.ProjectionBody.ProductBrightness
+import Geometry.ProjectionBody.ProductZonotopeBridge
+import Geometry.Zonotope.EuclideanVolume
+import Geometry.ProjectionBody.Arithmetic
 
 namespace OAI
 

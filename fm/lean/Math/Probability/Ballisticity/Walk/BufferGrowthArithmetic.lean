@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.BufferTree
+import Probability.Ballisticity.Estimates.BufferTree
 
 namespace OAI
 

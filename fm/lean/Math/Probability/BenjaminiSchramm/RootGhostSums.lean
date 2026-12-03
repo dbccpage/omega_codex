@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.RootTiltedGhost
+import Probability.BenjaminiSchramm.RootTiltedGhost
 
 namespace OAI
 

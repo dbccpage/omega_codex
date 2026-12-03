@@ -1,4 +1,4 @@
-import computability.fourier_transform.SectorPacking
+import Computability.FourierTransform.SectorPacking
 
 namespace OAI
 /-! CRT permutations. Using the same scaled index for input and output,

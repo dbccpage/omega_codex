@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticGroupSupport
-import probability.invariant_ising.magnetic.MagneticTrialLimit
+import Probability.InvariantIsing.Magnetic.MagneticGroupSupport
+import Probability.InvariantIsing.Magnetic.MagneticTrialLimit
 
 namespace OAI
 

@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.spectrum.Comparison
-import linear_algebra.matrix_exponent.integral.Nodes
-import linear_algebra.matrix_multiplication.tensor.ComplexTensor
+import LinearAlgebra.MatrixExponent.Spectrum.Comparison
+import LinearAlgebra.MatrixExponent.Integral.Nodes
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensor
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.LinearAlgebra.FreeModule.PID
-import linear_algebra.matrix_exponent.rectangle.Dual
-import linear_algebra.matrix_exponent.integral.WeightedGrowth
-import linear_algebra.matrix_exponent.integral.upper.character.Rank
-import linear_algebra.matrix_exponent.rectangle.Support
-import linear_algebra.matrix_exponent.Growth
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
+import LinearAlgebra.MatrixExponent.Integral.WeightedGrowth
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.Rank
+import LinearAlgebra.MatrixExponent.Rectangle.Support
+import LinearAlgebra.MatrixExponent.Growth
 
 section
 /-! Strict comparison for two elements that dominate the unit. -/

@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialStepWire
+import Optimization.LinearProgramming.PriceGame.ControlTrialStepWire
 
 /-! Each phase of the packed control word is compiled independently. -/
 namespace OAI

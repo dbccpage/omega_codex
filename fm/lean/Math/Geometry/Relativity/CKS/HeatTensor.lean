@@ -1,5 +1,5 @@
-import geometry.relativity.cks.HeatPotential
-import geometry.relativity.cks.RoundCasimir
+import Geometry.Relativity.CKS.HeatPotential
+import Geometry.Relativity.CKS.RoundCasimir
 
 namespace OAI
 

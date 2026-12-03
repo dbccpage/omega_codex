@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.integral.upper.character.Tag
-import linear_algebra.matrix_exponent.integral.upper.character.PolynomialDegeneration
-import linear_algebra.matrix_exponent.integral.upper.TagPolynomialBranches
-import linear_algebra.matrix_exponent.integral.upper.character.PermutationPowers
-import linear_algebra.matrix_exponent.rectangle.Weighted
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.Tag
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.PolynomialDegeneration
+import LinearAlgebra.MatrixExponent.Integral.Upper.TagPolynomialBranches
+import LinearAlgebra.MatrixExponent.Integral.Upper.Character.PermutationPowers
+import LinearAlgebra.MatrixExponent.Rectangle.Weighted
 
 /-!
 # The weighted growth bound for actual tensor characters

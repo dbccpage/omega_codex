@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.ResidueCycleLifting
+import AlgebraicGeometry.PELModuli.IntegralModel.ResidueCycleLifting
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.Algebra.Module.Projective
 

@@ -1,4 +1,4 @@
-import probability.free_ising.energy.CoupledAttenuation
+import Probability.FreeIsing.Energy.CoupledAttenuation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.PrincipalGrowth
+import NumberTheory.PrimeGaps.PrincipalGrowth
 
 namespace OAI
 

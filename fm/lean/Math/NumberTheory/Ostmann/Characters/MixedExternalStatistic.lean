@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.MixedBulkSymmetrization
+import NumberTheory.Ostmann.Characters.MixedBulkSymmetrization
 
 namespace OAI
 

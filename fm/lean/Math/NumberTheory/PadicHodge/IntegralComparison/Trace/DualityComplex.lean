@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.trace.DualityDescent
-import number_theory.padic_hodge.integral_comparison.ExactModuleDualFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Trace.DualityDescent
+import NumberTheory.PadicHodge.IntegralComparison.ExactModuleDualFunctor
 import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
 import Mathlib.Algebra.Homology.Additive
 import Mathlib.Algebra.Category.Grp.Limits

@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStoredPurchaseCount
-import hierarchy.ProbePositiveSampler
-import hierarchy.ProtocolRAMPurchaseMarketResult
-import hierarchy.ProtocolRAMPurchaseDensity
+import Hierarchy.ProtocolRAMStoredPurchaseCount
+import Hierarchy.ProbePositiveSampler
+import Hierarchy.ProtocolRAMPurchaseMarketResult
+import Hierarchy.ProtocolRAMPurchaseDensity
 
 namespace OAI
 /-! # Purchase density in the single contiguous output of a frozen-market run -/

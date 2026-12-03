@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.BigCrystallineSite
-import number_theory.padic_hodge.integral_comparison.divided_power.Nilpotence
-import algebraic_geometry.crystalline.cohomology.free_relative.Augmentation
-import algebraic_geometry.crystalline.cohomology.free_relative.Poincare
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallineSite
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Nilpotence
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Augmentation
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.Poincare
 
 /-! # Divided Coordinates -/
 

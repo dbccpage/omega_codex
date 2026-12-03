@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SmallProductComparison
-import algebraic_topology.kunneth.TensorAlexanderWhitney
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmallProductComparison
+import AlgebraicTopology.Kunneth.TensorAlexanderWhitney
 
 /-! # Relative Tensor Functional -/
 

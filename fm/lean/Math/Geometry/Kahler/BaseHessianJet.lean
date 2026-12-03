@@ -1,4 +1,4 @@
-import geometry.kahler.BaseJetNorms
+import Geometry.Kahler.BaseJetNorms
 
 namespace OAI
 

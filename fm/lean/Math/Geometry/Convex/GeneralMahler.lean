@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Theorem
+import Geometry.Convex.GeneralMahler.Theorem
 
 namespace OAI
 

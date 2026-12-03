@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusFrameInjectiveHomotopy
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrobeniusFrameTruncation
-import number_theory.padic_hodge.geometric_comparison.cech.HomotopyImageZero
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusFrameInjectiveHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrobeniusFrameTruncation
+import NumberTheory.PadicHodge.GeometricComparison.Cech.HomotopyImageZero
 
 /-! # Frobenius Image -/
 

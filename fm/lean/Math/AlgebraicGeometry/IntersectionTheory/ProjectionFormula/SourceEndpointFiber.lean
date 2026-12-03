@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.CompactHorizontalFamilyFiber
-import algebraic_geometry.intersection_theory.projection_formula.parameter.FamilyChart
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CompactHorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.FamilyChart
 
 /-! # Source Endpoint Fiber -/
 

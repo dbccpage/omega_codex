@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingData
-import number_theory.ostmann.arithmetic.MovingLeafAmplitude
+import NumberTheory.Ostmann.Construction.InitialMovingData
+import NumberTheory.Ostmann.Arithmetic.MovingLeafAmplitude
 
 namespace OAI
 

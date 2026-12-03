@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveVirtualPairContinuation
+import Computability.VPVNP.LiveVirtualPairContinuation
 
 /-! # The canonical virtual pair's reset memory in the live shadow array -/
 

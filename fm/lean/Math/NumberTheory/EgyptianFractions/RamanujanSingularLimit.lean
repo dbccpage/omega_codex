@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.RamanujanEuler
-import number_theory.egyptian_fractions.ThreePrimeLocalSeries
+import NumberTheory.EgyptianFractions.RamanujanEuler
+import NumberTheory.EgyptianFractions.ThreePrimeLocalSeries
 
 namespace OAI
 noncomputable section

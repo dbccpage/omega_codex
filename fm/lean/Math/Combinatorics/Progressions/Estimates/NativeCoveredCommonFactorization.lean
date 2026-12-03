@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeCorrelatedFactorFamily
-import combinatorics.progressions.polynomial.CommonAnchorPolynomialCorrections
+import Combinatorics.Progressions.Estimates.NativeCorrelatedFactorFamily
+import Combinatorics.Progressions.Polynomial.CommonAnchorPolynomialCorrections
 
 namespace OAI
 

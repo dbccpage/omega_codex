@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.LeafRate
+import Combinatorics.ParityLifts.LeafRate
 
 namespace OAI
 

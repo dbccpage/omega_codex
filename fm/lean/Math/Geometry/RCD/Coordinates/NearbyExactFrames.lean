@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.OverlappingExactFrames
-import geometry.rcd.harmonic.RadialVolumeUnits
-import geometry.rcd.metric.VolumeRigidityInput
+import Geometry.RCD.Coordinates.OverlappingExactFrames
+import Geometry.RCD.Harmonic.RadialVolumeUnits
+import Geometry.RCD.Metric.VolumeRigidityInput
 
 namespace OAI
 

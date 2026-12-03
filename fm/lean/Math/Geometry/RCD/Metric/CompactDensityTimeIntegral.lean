@@ -1,5 +1,5 @@
-import geometry.rcd.heat.KernelDensityTime
-import geometry.rcd.sobolev.CutoffErrorEstimates
+import Geometry.RCD.Heat.KernelDensityTime
+import Geometry.RCD.Sobolev.CutoffErrorEstimates
 
 namespace OAI
 

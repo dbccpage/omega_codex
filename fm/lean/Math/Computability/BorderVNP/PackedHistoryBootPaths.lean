@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryGeometryBranch
-import computability.border_vnp.DiagonalNativeEvalStartup
-import computability.border_vnp.TransmissionStartupArena
+import Computability.BorderVNP.PackedHistoryGeometryBranch
+import Computability.BorderVNP.DiagonalNativeEvalStartup
+import Computability.BorderVNP.TransmissionStartupArena
 
 /-! # Attaching the common-header and branch instructions to the geometry returns -/
 

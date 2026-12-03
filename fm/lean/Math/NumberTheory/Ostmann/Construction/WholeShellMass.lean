@@ -1,5 +1,5 @@
-import number_theory.ostmann.preliminaries.MertensPrimeBands
-import number_theory.ostmann.construction.PrimeLogGrid
+import NumberTheory.Ostmann.Preliminaries.MertensPrimeBands
+import NumberTheory.Ostmann.Construction.PrimeLogGrid
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global_surface.CenterEtaleRestriction
-import algebraic_geometry.resolution.blowups.CanonicalGlobalCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.GlobalSurface.CenterEtaleRestriction
+import AlgebraicGeometry.Resolution.Blowups.CanonicalGlobalCoefficientBound
 
 /-! # Center Naturality -/
 

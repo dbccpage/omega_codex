@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.SectionMaps
+import AlgebraicGeometry.Seshadri.Projective.SectionMaps
 
 namespace OAI
 

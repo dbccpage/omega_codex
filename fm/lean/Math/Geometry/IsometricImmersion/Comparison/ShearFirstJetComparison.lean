@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.pulses.ActualQPulseForcing
+import Geometry.IsometricImmersion.Pulses.ActualQPulseForcing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapCutoffRectangle
+import Geometry.IsometricImmersion.Caps.CapCutoffRectangle
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.FactorVerifierBounds
-import computability.quantum_factoring.NetworkPolyResources
-import computability.quantum_factoring.PolyAt
+import Computability.QuantumFactoring.FactorVerifierBounds
+import Computability.QuantumFactoring.NetworkPolyResources
+import Computability.QuantumFactoring.PolyAt
 
 namespace OAI
 

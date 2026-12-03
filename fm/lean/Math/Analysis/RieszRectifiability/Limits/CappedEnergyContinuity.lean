@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.TestStepApproximation
-import analysis.riesz_rectifiability.kernel.CappedEnergy
+import Analysis.RieszRectifiability.Kernel.TestStepApproximation
+import Analysis.RieszRectifiability.Kernel.CappedEnergy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedLayoutPlan
-import hierarchy.DescentPackedSixBirthTables
+import Hierarchy.DescentPackedLayoutPlan
+import Hierarchy.DescentPackedSixBirthTables
 
 namespace OAI
 /-! # Six births and the shared layout choice on the same matching pages -/

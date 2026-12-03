@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.LowerTopInterior
-import analysis.ancient_flat.regularity.LowerOrderHolder
-import analysis.ancient_flat.geometry.InteriorSchauder
+import Analysis.AncientFlat.Evolution.LowerTopInterior
+import Analysis.AncientFlat.Regularity.LowerOrderHolder
+import Analysis.AncientFlat.Geometry.InteriorSchauder
 
 namespace OAI
 noncomputable section

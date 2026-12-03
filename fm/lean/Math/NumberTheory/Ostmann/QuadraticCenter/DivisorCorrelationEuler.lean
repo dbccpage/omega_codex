@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
-import number_theory.ostmann.supply.SquarefreeEulerBound
+import NumberTheory.Ostmann.Supply.SquarefreeEulerBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.entanglement.ProjectionReal
+import InformationTheory.Entanglement.ProjectionReal
 
 namespace OAI
 

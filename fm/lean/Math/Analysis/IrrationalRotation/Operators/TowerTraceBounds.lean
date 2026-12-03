@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.TowerBlockAlgebras
-import analysis.irrational_rotation.analysis.TowerApproximationBounds
+import Analysis.IrrationalRotation.Operators.TowerBlockAlgebras
+import Analysis.IrrationalRotation.Analysis.TowerApproximationBounds
 
 namespace OAI
 

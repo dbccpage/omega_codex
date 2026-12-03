@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredResetCutPrice
-import hierarchy.DescentCalibratedPrefixPitch
-import hierarchy.DescentNamedProfiledNumbers
-import hierarchy.DescentRegisteredReceiverPurchase
+import Hierarchy.DescentRegisteredResetCutPrice
+import Hierarchy.DescentCalibratedPrefixPitch
+import Hierarchy.DescentNamedProfiledNumbers
+import Hierarchy.DescentRegisteredReceiverPurchase
 
 namespace OAI
 open private source_cap from OAI.Hierarchy.DescentNamedOrdinaryCode

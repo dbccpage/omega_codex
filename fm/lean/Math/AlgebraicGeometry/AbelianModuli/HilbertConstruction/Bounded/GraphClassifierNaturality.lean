@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.EmbeddedMorphismFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.GraphParameterPointEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.EmbeddedMorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.GraphParameterPointEquivalence
 
 /-! # Graph Classifier Naturality -/
 

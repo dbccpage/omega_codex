@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.trace.PureSerre
-import number_theory.padic_hodge.integral_comparison.SerreUnitTrace
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureSerre
+import NumberTheory.PadicHodge.IntegralComparison.SerreUnitTrace
 
 /-! # Mixed Pure Serre Map -/
 

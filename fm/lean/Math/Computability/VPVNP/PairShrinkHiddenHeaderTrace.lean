@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkHiddenInputs
-import computability.vpvnp.CompressorRegisterSetupTrace
-import computability.vpvnp.PairShrinkRoleStages
+import Computability.VPVNP.PairShrinkHiddenInputs
+import Computability.VPVNP.CompressorRegisterSetupTrace
+import Computability.VPVNP.PairShrinkRoleStages
 
 /-!
 # Canonical trace of the hidden-field header

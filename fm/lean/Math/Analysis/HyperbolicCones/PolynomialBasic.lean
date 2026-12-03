@@ -1,6 +1,6 @@
-import analysis.hyperbolic_cones.PolynomialHomogeneous
-import analysis.hyperbolic_cones.PolynomialEvaluation
-import analysis.hyperbolic_cones.MatrixBasic
+import Analysis.HyperbolicCones.PolynomialHomogeneous
+import Analysis.HyperbolicCones.PolynomialEvaluation
+import Analysis.HyperbolicCones.MatrixBasic
 
 namespace OAI
 

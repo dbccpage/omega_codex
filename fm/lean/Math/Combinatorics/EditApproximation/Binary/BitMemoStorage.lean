@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BitMemoSound
-import combinatorics.edit_approximation.geometry.RankedMemoStorage
-import combinatorics.edit_approximation.binary.BinaryMemoSpace
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BitMemoSound
+import Combinatorics.EditApproximation.Geometry.RankedMemoStorage
+import Combinatorics.EditApproximation.Binary.BinaryMemoSpace
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

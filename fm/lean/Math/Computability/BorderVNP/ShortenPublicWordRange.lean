@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPublicPaddedWords
-import computability.border_vnp.ShortenPublicBottomCapacity
-import computability.border_vnp.ShortenPublicSegmentRoundWork
+import Computability.BorderVNP.ShortenPublicPaddedWords
+import Computability.BorderVNP.ShortenPublicBottomCapacity
+import Computability.BorderVNP.ShortenPublicSegmentRoundWork
 
 /-!
 # The actual depth and sorting logarithms of a public stage

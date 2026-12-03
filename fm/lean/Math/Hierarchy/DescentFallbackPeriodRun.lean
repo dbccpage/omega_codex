@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackPeriodInputs
-import hierarchy.DescentPackedPayloadBudget
+import Hierarchy.DescentFallbackPeriodInputs
+import Hierarchy.DescentPackedPayloadBudget
 
 namespace OAI
 /-! # One physical window gather and one common fallback private-menu evaluation -/

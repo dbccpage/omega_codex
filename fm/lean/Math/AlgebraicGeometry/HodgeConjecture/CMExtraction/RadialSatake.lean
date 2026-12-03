@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.ConstantTerm
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeKernel
-import algebraic_geometry.hodge_conjecture.cm_extraction.SatakeParameters
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.ConstantTerm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeKernel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SatakeParameters
 
 /-! # Radial Satake -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.Localization
-import algebraic_geometry.intersection_theory.projection_formula.local.SupportSpectrum
-import algebraic_geometry.intersection_theory.projection_formula.local.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.Localization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SupportSpectrum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.Principal
 
 /-! # Prime Quotient -/
 

@@ -1,4 +1,4 @@
-import analysis.henon_emden.PDEPressure
+import Analysis.HenonEmden.PDEPressure
 
 namespace OAI
 

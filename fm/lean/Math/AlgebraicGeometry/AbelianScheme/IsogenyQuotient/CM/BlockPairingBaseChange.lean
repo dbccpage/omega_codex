@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockPairingValues
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsPerfectKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockPairingValues
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsPerfectKernel
 
 /-! # Block Pairing Base Change -/
 

@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshTotalFibres
-import computability.near_square_root.PhysicalWalshFrontSquareJoint
-import computability.near_square_root.PhysicalWalshCompileXorRoute
+import Computability.NearSquareRoot.PhysicalWalshTotalFibres
+import Computability.NearSquareRoot.PhysicalWalshFrontSquareJoint
+import Computability.NearSquareRoot.PhysicalWalshCompileXorRoute
 
 /-! # Shape-dependent cost bounds for unpriced whole-axis Walsh passes -/
 

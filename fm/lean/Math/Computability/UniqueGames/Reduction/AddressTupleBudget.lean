@@ -1,5 +1,5 @@
-import computability.unique_games.machines.MachineCompositionLemmas
-import computability.unique_games.reduction.AddressTupleBody
+import Computability.UniqueGames.Machines.MachineCompositionLemmas
+import Computability.UniqueGames.Reduction.AddressTupleBody
 
 namespace OAI
 

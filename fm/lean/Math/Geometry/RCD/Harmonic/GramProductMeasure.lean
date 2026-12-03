@@ -1,6 +1,6 @@
-import geometry.rcd.metric.LocalMeasureProduct
-import geometry.rcd.sobolev.MeasureLaplacianAlgebra
-import geometry.rcd.sobolev.FiniteEnergyRepresentatives
+import Geometry.RCD.Metric.LocalMeasureProduct
+import Geometry.RCD.Sobolev.MeasureLaplacianAlgebra
+import Geometry.RCD.Sobolev.FiniteEnergyRepresentatives
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Field.ZMod
-import number_theory.ostmann.construction.ScheduledGiantFactorization
-import number_theory.ostmann.construction.ScheduleAtomSystem
+import NumberTheory.Ostmann.Construction.ScheduledGiantFactorization
+import NumberTheory.Ostmann.Construction.ScheduleAtomSystem
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_gap.FourHighest
-import analysis.laughlin_gap.ThreeBounds
+import Analysis.LaughlinGap.FourHighest
+import Analysis.LaughlinGap.ThreeBounds
 
 namespace OAI
 

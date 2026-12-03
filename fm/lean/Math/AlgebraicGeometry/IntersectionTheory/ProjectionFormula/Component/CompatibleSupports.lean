@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.CompatibleMoving
-import algebraic_geometry.intersection_theory.projection_formula.component.ProperSupportCycles
-import algebraic_geometry.intersection_theory.projection_formula.component.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.CompatibleMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.ProperSupportCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Bilinear
 
 /-! # Compatible Supports -/
 

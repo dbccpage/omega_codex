@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.holder.BanachSpace
+import Geometry.BallPacking.Holder.BanachSpace
 
 namespace OAI
 

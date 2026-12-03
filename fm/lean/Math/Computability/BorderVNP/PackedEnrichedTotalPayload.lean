@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedEnrichedHistoryRecords
-import computability.border_vnp.PackedSelectedRecordRanges
-import computability.border_vnp.ShortenTotalPayload
+import Computability.BorderVNP.PackedEnrichedHistoryRecords
+import Computability.BorderVNP.PackedSelectedRecordRanges
+import Computability.BorderVNP.ShortenTotalPayload
 
 /-! # Total box payload on a true selected shortening history
 

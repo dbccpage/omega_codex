@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ComputedProxyOperands
-import optimization.linear_programming.compression.PowerTapeCombined
+import Optimization.LinearProgramming.Compression.ComputedProxyOperands
+import Optimization.LinearProgramming.Compression.PowerTapeCombined
 
 /-! Product sign for the true computed proxy vector from literal, explicitly constructed
 exponent bits. The native runtime includes the conversion from bits to opcodes. -/

@@ -1,5 +1,5 @@
-import probability.sle.mass.RadonRandomTesting
-import probability.sle.geometry.RandomRestartEvents
+import Probability.SLE.Mass.RadonRandomTesting
+import Probability.SLE.Geometry.RandomRestartEvents
 
 namespace OAI
 

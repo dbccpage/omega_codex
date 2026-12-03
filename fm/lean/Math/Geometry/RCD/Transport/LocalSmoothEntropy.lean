@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactScalarPrimitive
+import Geometry.RCD.Sobolev.CompactScalarPrimitive
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 

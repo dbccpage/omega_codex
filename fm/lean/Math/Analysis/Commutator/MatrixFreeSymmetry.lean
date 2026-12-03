@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixGNSRealCorner
-import analysis.commutator.TracialFreePositionCriterion
+import Analysis.Commutator.MatrixGNSRealCorner
+import Analysis.Commutator.TracialFreePositionCriterion
 
 namespace OAI
 

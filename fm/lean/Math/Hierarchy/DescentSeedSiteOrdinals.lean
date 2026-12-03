@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedSiteIndex
-import hierarchy.DescentInitialPackage
+import Hierarchy.DescentSeedSiteIndex
+import Hierarchy.DescentInitialPackage
 
 namespace OAI
 /-! Finite order and trivalent incidence bounds on the immutable augmented input graph. -/

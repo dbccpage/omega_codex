@@ -1,5 +1,5 @@
-import geometry.rcd.heat.ScaledHeatAveragedGradient
-import geometry.rcd.sobolev.SobolevHamiltonJacobiEndpoints
+import Geometry.RCD.Heat.ScaledHeatAveragedGradient
+import Geometry.RCD.Sobolev.SobolevHamiltonJacobiEndpoints
 
 namespace OAI
 

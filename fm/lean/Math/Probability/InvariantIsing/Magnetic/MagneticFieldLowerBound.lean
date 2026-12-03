@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFieldBias
-import probability.invariant_ising.fields.FieldMajorantGaussian
+import Probability.InvariantIsing.Magnetic.MagneticFieldBias
+import Probability.InvariantIsing.Fields.FieldMajorantGaussian
 
 namespace OAI
 

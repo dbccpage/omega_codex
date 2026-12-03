@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ReopenedPhysicalSplit
-import number_theory.dirichlet_l.descent.FirstGlobalPush
+import NumberTheory.DirichletL.Descent.ReopenedPhysicalSplit
+import NumberTheory.DirichletL.Descent.FirstGlobalPush
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.StretchSelection
-import linear_algebra.spectral_books.StretchLimit
-import linear_algebra.spectral_books.StretchDiagonalControl
-import linear_algebra.spectral_books.SlicePrice
+import LinearAlgebra.SpectralBooks.StretchSelection
+import LinearAlgebra.SpectralBooks.StretchLimit
+import LinearAlgebra.SpectralBooks.StretchDiagonalControl
+import LinearAlgebra.SpectralBooks.SlicePrice
 
 /-! # The ordinary-sum estimate for a diagonal times two private tensors
 

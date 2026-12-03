@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.relative.ProjectiveI
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Relative.ProjectiveI
 
 /-! # Scalar Composition -/
 

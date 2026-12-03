@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PolarizationFactor
-import representation_theory.theta.geometric.PolarizationAutomorphy
-import representation_theory.theta.geometric.AutomorphyBundleMetric
-import representation_theory.theta.geometric.AutomorphyFrameDerivative
-import representation_theory.theta.geometric.PolarizationConnection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PolarizationFactor
+import RepresentationTheory.Theta.Geometric.PolarizationAutomorphy
+import RepresentationTheory.Theta.Geometric.AutomorphyBundleMetric
+import RepresentationTheory.Theta.Geometric.AutomorphyFrameDerivative
+import RepresentationTheory.Theta.Geometric.PolarizationConnection
 
 /-! # Polarization Metric -/
 

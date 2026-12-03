@@ -1,5 +1,5 @@
-import computability.border_vnp.CellFragmentWords
-import computability.border_vnp.CellFieldDecoder
+import Computability.BorderVNP.CellFragmentWords
+import Computability.BorderVNP.CellFieldDecoder
 
 /-! # Decoding the loop trip count on private tapes
 

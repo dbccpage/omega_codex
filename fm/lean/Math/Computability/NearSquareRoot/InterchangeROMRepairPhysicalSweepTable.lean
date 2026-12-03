@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMTableMask
-import computability.near_square_root.InterchangeROMTableTagged
+import Computability.NearSquareRoot.InterchangeROMTableMask
+import Computability.NearSquareRoot.InterchangeROMTableTagged
 
 /-! # The three-way finite table for a spectral sweep
 

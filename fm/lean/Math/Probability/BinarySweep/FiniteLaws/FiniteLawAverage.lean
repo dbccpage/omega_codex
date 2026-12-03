@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.finite_laws.IndependentOperator
+import Probability.BinarySweep.FiniteLaws.IndependentOperator
 
 namespace OAI
 

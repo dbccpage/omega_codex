@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueFourierEntry
+import Computability.BorderVNP.ResidueFourierEntry
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 import Mathlib.Data.Finset.Card
 

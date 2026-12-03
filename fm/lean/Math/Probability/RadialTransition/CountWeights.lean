@@ -1,4 +1,4 @@
-import probability.radial_transition.MacroLower
+import Probability.RadialTransition.MacroLower
 
 namespace OAI
 

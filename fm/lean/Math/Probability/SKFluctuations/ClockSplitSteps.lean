@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ClockMassIntegral
+import Probability.SKFluctuations.ClockMassIntegral
 
 namespace OAI
 

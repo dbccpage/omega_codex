@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.ScalarMultiplier
+import Analysis.IrrationalRotation.Analysis.ScalarMultiplier
 import Mathlib.Topology.Algebra.Module.Spaces.PointwiseConvergenceCLM
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 

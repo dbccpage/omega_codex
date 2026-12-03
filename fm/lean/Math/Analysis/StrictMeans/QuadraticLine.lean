@@ -1,4 +1,4 @@
-import analysis.strict_means.LatticeIndex
+import Analysis.StrictMeans.LatticeIndex
 
 namespace OAI
 

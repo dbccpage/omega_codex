@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.free.InfinityCharts
-import algebraic_geometry.divisors.line_bundles.affine_source.RankCommonOpen
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityCharts
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.RankCommonOpen
 
 /-! # Charts Rank From Open -/
 

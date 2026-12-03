@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.StoredEntry
-import combinatorics.low_space_subset_sum.streams.MeasuredInitialization
-import combinatorics.low_space_subset_sum.streams.MeasuredPivot
-import combinatorics.low_space_subset_sum.separators.SeparatorEncodedCheck
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredEntry
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredInitialization
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredPivot
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorEncodedCheck
 
 namespace OAI
 

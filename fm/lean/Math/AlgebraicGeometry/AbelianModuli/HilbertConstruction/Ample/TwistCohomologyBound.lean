@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.RegularPowerSection
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.TwistEulerPolynomial
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyFiniteDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.RegularPowerSection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.TwistEulerPolynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyFiniteDescent
 
 /-! # Twist Cohomology Bound -/
 

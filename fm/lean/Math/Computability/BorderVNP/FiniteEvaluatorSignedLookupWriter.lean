@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeRouteJointPacket
-import computability.border_vnp.CubeRoutePinnedEntry
-import computability.border_vnp.FiniteEvaluatorSignedLookupPointers
+import Computability.BorderVNP.CubeRouteJointPacket
+import Computability.BorderVNP.CubeRoutePinnedEntry
+import Computability.BorderVNP.FiniteEvaluatorSignedLookupPointers
 
 /-! # Signed field lookup operands at the actual routing writer
 

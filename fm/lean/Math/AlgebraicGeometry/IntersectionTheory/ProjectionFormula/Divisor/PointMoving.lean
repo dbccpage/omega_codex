@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.DivisorPointMoving
-import algebraic_geometry.intersection_theory.projection_formula.component.CycleMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.DivisorPointMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.CycleMaps
 
 /-! # Point Moving -/
 

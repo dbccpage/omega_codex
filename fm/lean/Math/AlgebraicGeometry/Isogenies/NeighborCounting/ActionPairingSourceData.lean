@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ActionBlockPairingIso
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionBlockPairingIso
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Action Pairing Source Data -/
 

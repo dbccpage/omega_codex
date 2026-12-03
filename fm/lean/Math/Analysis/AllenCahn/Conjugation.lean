@@ -1,4 +1,4 @@
-import analysis.allen_cahn.DefectLimits
+import Analysis.AllenCahn.DefectLimits
 
 namespace OAI
 

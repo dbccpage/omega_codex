@@ -1,7 +1,7 @@
-import probability.free_ising.energy.FiniteLeafCovariance
-import probability.free_ising.gibbs.Leaf
-import probability.free_ising.posterior.PathPosteriorResponse
-import probability.free_ising.trees.PathCylinders
+import Probability.FreeIsing.Energy.FiniteLeafCovariance
+import Probability.FreeIsing.Gibbs.Leaf
+import Probability.FreeIsing.Posterior.PathPosteriorResponse
+import Probability.FreeIsing.Trees.PathCylinders
 
 namespace OAI
 

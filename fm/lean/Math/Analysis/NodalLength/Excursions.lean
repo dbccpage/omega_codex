@@ -1,4 +1,4 @@
-import analysis.nodal_length.WitnessPacking
+import Analysis.NodalLength.WitnessPacking
 
 namespace OAI
 

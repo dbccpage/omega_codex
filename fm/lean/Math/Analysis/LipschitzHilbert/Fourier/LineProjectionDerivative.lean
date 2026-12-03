@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineFrequencyProjection
-import analysis.lipschitz_hilbert.fourier.FourierKernelFirstMoment
+import Analysis.LipschitzHilbert.Fourier.LineFrequencyProjection
+import Analysis.LipschitzHilbert.Fourier.FourierKernelFirstMoment
 
 namespace OAI
 

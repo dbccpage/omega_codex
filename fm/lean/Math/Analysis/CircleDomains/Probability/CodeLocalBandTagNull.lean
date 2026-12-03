@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.LawLocalBandTagNull
-import analysis.circle_domains.probability.CodeRealBandTagNull
+import Analysis.CircleDomains.Probability.LawLocalBandTagNull
+import Analysis.CircleDomains.Probability.CodeRealBandTagNull
 
 namespace OAI
 

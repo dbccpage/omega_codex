@@ -1,5 +1,5 @@
-import geometry.projection_volume.FiniteApproximation
-import geometry.projection_volume.PolytopeDefinitions
+import Geometry.ProjectionVolume.FiniteApproximation
+import Geometry.ProjectionVolume.PolytopeDefinitions
 
 namespace OAI
 

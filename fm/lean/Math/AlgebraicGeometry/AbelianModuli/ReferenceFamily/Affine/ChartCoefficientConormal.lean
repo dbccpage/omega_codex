@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.IntrinsicCoefficientPoint
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.IntrinsicCoefficientPoint
 
 /-! # Chart Coefficient Conormal -/
 

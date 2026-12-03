@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.Obstruction
-import geometry.bundle_tests.Normalization
+import AlgebraicTopology.IntegralHomology.Obstruction
+import Geometry.BundleTests.Normalization
 
 namespace OAI
 

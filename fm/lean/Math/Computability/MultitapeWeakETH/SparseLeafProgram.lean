@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.SparseResidue
-import computability.multitape_weak_eth.CountRecovery
+import Computability.MultitapeWeakETH.SparseResidue
+import Computability.MultitapeWeakETH.CountRecovery
 
 /-! # Computing the exact sparse count on a tape with an explicit search allowance -/
 

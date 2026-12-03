@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationPeriodGraph
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationLevel
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationPeriodGraph
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationLevel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicComparison
 
 /-! # Concrete Approximation Comparison -/
 

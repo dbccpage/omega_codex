@@ -1,5 +1,5 @@
-import hierarchy.HistorySelectedSeedSlot
-import hierarchy.TraceReceiverSeedOffset
+import Hierarchy.HistorySelectedSeedSlot
+import Hierarchy.TraceReceiverSeedOffset
 
 namespace OAI
 /-! # Native seed origins agree with the physical pin interval, including its final clip -/

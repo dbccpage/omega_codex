@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.OrdinaryBlockRank
-import algebraic_geometry.isogenies.neighbor_counting.IntegralIntrinsicBlock
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OperatorSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinaryBlockRank
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralIntrinsicBlock
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OperatorSpecification
 
 /-! # Ordinary Source Rank -/
 

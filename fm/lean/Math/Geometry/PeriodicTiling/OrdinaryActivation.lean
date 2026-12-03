@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.OrdinaryModel
-import geometry.periodic_tiling.BlockActivationInverse
+import Geometry.PeriodicTiling.OrdinaryModel
+import Geometry.PeriodicTiling.BlockActivationInverse
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.CanonicalPointProjection
-import algebraic_geometry.cycle_class.thom.projection.SupportEnlargement
-import algebraic_geometry.cycle_class.thom.finite.PointCohomology
+import AlgebraicGeometry.CycleClass.Thom.CanonicalPointProjection
+import AlgebraicGeometry.CycleClass.Thom.Projection.SupportEnlargement
+import AlgebraicGeometry.CycleClass.Thom.Finite.PointCohomology
 
 /-! # Point Projection -/
 

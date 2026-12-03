@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.measure.InlinedFile0
+import Geometry.WeakHessian.Measure.InlinedFile0
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LocalEnergyMap
+import Geometry.RCD.Sobolev.LocalEnergyMap
 
 namespace OAI
 

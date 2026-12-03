@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSelectedPrefix
-import analysis.lipschitz_hilbert.packets.SourcePackedPacketPairing
+import Analysis.LipschitzHilbert.Trees.SourceSelectedPrefix
+import Analysis.LipschitzHilbert.Packets.SourcePackedPacketPairing
 
 namespace OAI
 

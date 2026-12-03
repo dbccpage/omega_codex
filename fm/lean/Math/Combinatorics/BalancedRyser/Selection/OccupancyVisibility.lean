@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.profiles.PoissonProfile
-import combinatorics.balanced_ryser.profiles.PoissonProfile2
-import combinatorics.balanced_ryser.profiles.ProfileVisibilityConcrete
-import combinatorics.balanced_ryser.selection.ProfileOccupancy
+import Combinatorics.BalancedRyser.Profiles.PoissonProfile
+import Combinatorics.BalancedRyser.Profiles.PoissonProfile2
+import Combinatorics.BalancedRyser.Profiles.ProfileVisibilityConcrete
+import Combinatorics.BalancedRyser.Selection.ProfileOccupancy
 
 namespace OAI
 

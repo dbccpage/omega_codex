@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.QuarterFluxIntegrability
+import Analysis.CircleDomains.Rigidity.QuarterFluxIntegrability
 
 namespace OAI
 

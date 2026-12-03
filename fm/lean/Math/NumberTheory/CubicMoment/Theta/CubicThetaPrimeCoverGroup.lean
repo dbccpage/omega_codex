@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeAtkinInvolution
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeAtkinInvolution
 
 namespace OAI
 

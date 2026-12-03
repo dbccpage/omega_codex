@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PolarizedLevelUniversalConditions
-import algebraic_geometry.abelian_moduli.hilbert_construction.PulledBackIsomorphismConstructor
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PolarizedLevelUniversalConditions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PulledBackIsomorphismConstructor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Polarized Level Universal Isomorphism -/
 

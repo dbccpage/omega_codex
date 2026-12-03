@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.PrincipalUnitaryDeterminant
-import representation_theory.theta.geometric.PrincipalFiniteCoordinates
-import representation_theory.theta.geometric.reference.ModuliPoints
+import RepresentationTheory.Theta.Geometric.PrincipalUnitaryDeterminant
+import RepresentationTheory.Theta.Geometric.PrincipalFiniteCoordinates
+import RepresentationTheory.Theta.Geometric.Reference.ModuliPoints
 
 /-! # PEL Finite Matrix -/
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.InverseJetShell
-import measure_theory.falconer.fourier.BaseJetAmplitude
-import measure_theory.falconer.estimates.RegularizationSubpower
+import MeasureTheory.Falconer.Fourier.InverseJetShell
+import MeasureTheory.Falconer.Fourier.BaseJetAmplitude
+import MeasureTheory.Falconer.Estimates.RegularizationSubpower
 
 namespace OAI
 

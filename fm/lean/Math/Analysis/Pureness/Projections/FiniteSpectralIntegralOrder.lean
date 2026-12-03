@@ -1,5 +1,5 @@
-import analysis.pureness.operators.PositiveCutOrder
-import analysis.pureness.projections.FiniteSpectralIntegralBounds
+import Analysis.Pureness.Operators.PositiveCutOrder
+import Analysis.Pureness.Projections.FiniteSpectralIntegralBounds
 
 namespace OAI
 noncomputable section

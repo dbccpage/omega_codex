@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.potential.RowSquareSum
+import Analysis.MatrixSigning.Potential.RowSquareSum
 
 namespace OAI
 

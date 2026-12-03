@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FiniteDispatch
-import analysis.matrix_signing.encoding.BinaryEncoding
+import Analysis.MatrixSigning.Machines.FiniteDispatch
+import Analysis.MatrixSigning.Encoding.BinaryEncoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.TransportMetric
+import RingTheory.BassTrace.TransportMetric
 
 namespace OAI
 

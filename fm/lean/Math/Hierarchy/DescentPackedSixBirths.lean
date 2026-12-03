@@ -1,6 +1,6 @@
-import hierarchy.DescentMatchLaneNumbers
-import hierarchy.DescentPackedMatchChunk
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentMatchLaneNumbers
+import Hierarchy.DescentPackedMatchChunk
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Publish the six new party records from the matcher's actual two output words -/

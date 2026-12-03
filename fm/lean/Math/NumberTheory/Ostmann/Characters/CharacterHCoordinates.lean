@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterScheduleRoles
-import number_theory.ostmann.construction.ScheduledFinalPrimeRanges
+import NumberTheory.Ostmann.Characters.CharacterScheduleRoles
+import NumberTheory.Ostmann.Construction.ScheduledFinalPrimeRanges
 
 namespace OAI
 

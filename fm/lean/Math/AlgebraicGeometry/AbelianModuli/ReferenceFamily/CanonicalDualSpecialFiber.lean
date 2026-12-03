@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.DualReductionTrivialization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.DualReductionTrivialization
 
 /-! # Canonical Dual Special Fiber -/
 

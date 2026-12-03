@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.BitGrouping
+import Combinatorics.ParityLifts.BitGrouping
 
 namespace OAI
 

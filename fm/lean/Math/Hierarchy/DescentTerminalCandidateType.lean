@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalBinReaddress
+import Hierarchy.DescentTerminalBinReaddress
 
 namespace OAI
 /-! # Coordinates of the original chip, paid bits, and complete terminal candidate -/

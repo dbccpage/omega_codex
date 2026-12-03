@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrimeDivisibleDifferenceVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.RigidityPrimeReduction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrimeDivisibleDifferenceVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.RigidityPrimeReduction
 
 /-! # Rigidity Over Closed -/
 

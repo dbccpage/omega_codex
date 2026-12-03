@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldFiniteShiftBounds
-import probability.invariant_ising.fields.FieldAffineMoments
+import Probability.InvariantIsing.Fields.FieldFiniteShiftBounds
+import Probability.InvariantIsing.Fields.FieldAffineMoments
 
 namespace OAI
 

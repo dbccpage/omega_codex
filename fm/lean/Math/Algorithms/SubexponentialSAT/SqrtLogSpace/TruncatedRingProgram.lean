@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRing
-import algorithms.subexponential_sat.sqrt_log_space.StructuredSpace
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramValidity
-import algorithms.subexponential_sat.sqrt_log.MomentsProgramProductBounds
-import algorithms.subexponential_sat.sqrt_log.MomentsReadoutProgramSemantics
-import algorithms.subexponential_sat.sqrt_log.MomentsReadoutProgramBounds
-import algorithms.subexponential_sat.sqrt_log.RingTripleBounds
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRing
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StructuredSpace
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramValidity
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsProgramProductBounds
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsReadoutProgramSemantics
+import Algorithms.SubexponentialSAT.SqrtLog.MomentsReadoutProgramBounds
+import Algorithms.SubexponentialSAT.SqrtLog.RingTripleBounds
 import Mathlib.Tactic.GCongr
 import Mathlib.Tactic.Ring
 

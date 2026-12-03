@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.ActionPostcompositionCodes
+import SetTheory.PartitionPrinciple.Forcing.ActionPostcompositionCodes
 
 namespace OAI
 

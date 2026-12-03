@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.HypergeometricApproximation
+import Combinatorics.BalancedRyser.Probability.HypergeometricApproximation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Assembly
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Assembly
 
 /-! # Assembly Transport -/
 

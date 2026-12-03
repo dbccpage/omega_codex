@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffFamilyContinuity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffFamilyContinuity
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

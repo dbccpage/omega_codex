@@ -1,5 +1,5 @@
-import topology.coarse_assembly.BinaryHilbertSum
-import topology.coarse_assembly.AnalyticKHomology
+import Topology.CoarseAssembly.BinaryHilbertSum
+import Topology.CoarseAssembly.AnalyticKHomology
 
 namespace OAI
 

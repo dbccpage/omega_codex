@@ -1,4 +1,4 @@
-import probability.diluted_spin.HistorySelector
+import Probability.DilutedSpin.HistorySelector
 
 namespace OAI
 

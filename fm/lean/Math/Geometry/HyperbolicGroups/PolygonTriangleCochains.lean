@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.PolygonLiftedCochain
-import geometry.hyperbolic_groups.PolygonCornerPrimitive
+import Geometry.HyperbolicGroups.PolygonLiftedCochain
+import Geometry.HyperbolicGroups.PolygonCornerPrimitive
 
 namespace OAI
 

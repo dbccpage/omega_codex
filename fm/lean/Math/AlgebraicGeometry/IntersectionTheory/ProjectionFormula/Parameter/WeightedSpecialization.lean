@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.IsolatedEuler
-import algebraic_geometry.intersection_theory.projection_formula.parameter.TorOrders
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.IsolatedEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.TorOrders
 
 /-! # Weighted Specialization -/
 

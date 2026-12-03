@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.RequestAlgorithm
+import Optimization.LinearProgramming.Compression.RequestAlgorithm
 
 /-! Passing the concrete rational graph lattice to a lattice-basis reducer, and decoding
 its output without referring to unknown proxy coordinates. -/

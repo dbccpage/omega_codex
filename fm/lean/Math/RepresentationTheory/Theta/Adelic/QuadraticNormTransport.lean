@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.QuadraticNormCharacter
+import RepresentationTheory.Theta.Adelic.QuadraticNormCharacter
 
 /-! # Quadratic Norm Transport -/
 

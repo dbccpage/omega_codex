@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.TotalVariation
-import combinatorics.independent_sets.repetition.Pinsker
+import Combinatorics.IndependentSets.Repetition.TotalVariation
+import Combinatorics.IndependentSets.Repetition.Pinsker
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.AmplificationFairKernel
-import number_theory.joint_dickman.counting.CoefficientProductSupport
+import NumberTheory.JointDickman.Probability.AmplificationFairKernel
+import NumberTheory.JointDickman.Counting.CoefficientProductSupport
 
 namespace OAI
 

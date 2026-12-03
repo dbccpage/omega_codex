@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.pcp.ContextLoad
-import computability.min_uncut.machines.MachineFiniteSequence
+import Computability.MinUncut.PCP.ContextLoad
+import Computability.MinUncut.Machines.MachineFiniteSequence
 
 namespace OAI
 

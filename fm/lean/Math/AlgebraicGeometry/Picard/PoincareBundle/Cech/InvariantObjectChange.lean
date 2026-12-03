@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.cech.AdjunctionChange
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.AdjunctionChange
 
 /-! # Invariant Object Change -/
 

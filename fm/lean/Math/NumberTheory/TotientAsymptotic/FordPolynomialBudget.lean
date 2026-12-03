@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordParameterBounds
-import number_theory.totient_asymptotic.FordLogProduct
+import NumberTheory.TotientAsymptotic.FordParameterBounds
+import NumberTheory.TotientAsymptotic.FordLogProduct
 
 namespace OAI
 

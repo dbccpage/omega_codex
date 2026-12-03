@@ -1,5 +1,5 @@
-import hierarchy.DescentContactDonorFront
-import hierarchy.DescentContactPreROM
+import Hierarchy.DescentContactDonorFront
+import Hierarchy.DescentContactPreROM
 
 namespace OAI
 /-! # Both contact phases read and advance a single physical memory -/

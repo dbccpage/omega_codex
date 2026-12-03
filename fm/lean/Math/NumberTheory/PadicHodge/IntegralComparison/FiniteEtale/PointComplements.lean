@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.PointParameterKernel
-import number_theory.padic_hodge.integral_comparison.SectionIdealPuncturedCover
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.PointParameterKernel
+import NumberTheory.PadicHodge.IntegralComparison.SectionIdealPuncturedCover
 
 /-! # Point Complements -/
 

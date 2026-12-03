@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.Bundles
+import AlgebraicGeometry.DivisorClass.Chern.Line.Bundles
 
 /-! # Frames Frame -/
 

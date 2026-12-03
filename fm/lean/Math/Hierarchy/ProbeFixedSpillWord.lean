@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedFailureEconomy
-import hierarchy.ProbeFixedRepairSlot
-import hierarchy.ProbeFixedStripFunds
+import Hierarchy.ProbeFixedFailureEconomy
+import Hierarchy.ProbeFixedRepairSlot
+import Hierarchy.ProbeFixedStripFunds
 
 namespace OAI
 /-! # Exact unsigned overflow readback and its source-credit bound at a failed attempt -/

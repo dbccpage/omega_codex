@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.sphere.panel.Wave
-import linear_algebra.matrix_exponent.sphere.control.Update
-import linear_algebra.matrix_exponent.sphere.control.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+import LinearAlgebra.MatrixExponent.Sphere.Control.Update
+import LinearAlgebra.MatrixExponent.Sphere.Control.Initial
 
 /-!
 # A fixed number of waves independent of the host size

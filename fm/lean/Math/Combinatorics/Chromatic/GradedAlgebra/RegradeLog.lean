@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.PowerSeriesSplitLeading
-import combinatorics.chromatic.graded_algebra.NoncommSeriesCalculus
-import combinatorics.chromatic.graded_algebra.NonpRegradeFaithful
-import combinatorics.chromatic.graded_algebra.QuantumTorusAlgebra
+import Combinatorics.Chromatic.GradedAlgebra.PowerSeriesSplitLeading
+import Combinatorics.Chromatic.GradedAlgebra.NoncommSeriesCalculus
+import Combinatorics.Chromatic.GradedAlgebra.NonpRegradeFaithful
+import Combinatorics.Chromatic.GradedAlgebra.QuantumTorusAlgebra
 
 namespace OAI
 

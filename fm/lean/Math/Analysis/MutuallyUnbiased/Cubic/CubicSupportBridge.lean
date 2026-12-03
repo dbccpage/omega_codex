@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.cubic.CubicSupport
-import analysis.mutually_unbiased.cubic.CubicMultiplicity
+import Analysis.MutuallyUnbiased.Cubic.CubicSupport
+import Analysis.MutuallyUnbiased.Cubic.CubicMultiplicity
 
 namespace OAI
 

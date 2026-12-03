@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.heat_flow.HodgeHeatWeight
-import geometry.taming_compatibility.hodge.HodgeGammaFubini
-import geometry.taming_compatibility.hodge.HodgePointKernelBounds
+import Geometry.TamingCompatibility.HeatFlow.HodgeHeatWeight
+import Geometry.TamingCompatibility.Hodge.HodgeGammaFubini
+import Geometry.TamingCompatibility.Hodge.HodgePointKernelBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.triangular.construction.NormalizedJets
-import analysis.triangular.construction.DirectWaveJets
+import Analysis.Triangular.Construction.NormalizedJets
+import Analysis.Triangular.Construction.DirectWaveJets
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.PolyZDuality
-import group_theory.polycyclic_recognition.finiteness.FiniteIndexFiniteness
-import group_theory.polycyclic_recognition.finiteness.FreeAbelianDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.PolyZDuality
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteIndexFiniteness
+import GroupTheory.PolycyclicRecognition.Finiteness.FreeAbelianDuality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationDFS
-import computability.vpvnp.PairTerminalFootprint
+import Computability.VPVNP.PairSimulationDFS
+import Computability.VPVNP.PairTerminalFootprint
 
 /-! # External read addresses of the native placement-tree traversal -/
 

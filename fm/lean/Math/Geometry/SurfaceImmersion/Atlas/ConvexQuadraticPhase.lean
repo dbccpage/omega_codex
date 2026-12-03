@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothPhaseChart
-import geometry.immersion.closed_surface.PhaseMean
+import Geometry.SurfaceImmersion.Correction.SmoothPhaseChart
+import Geometry.Immersion.ClosedSurface.PhaseMean
 
 namespace OAI
 

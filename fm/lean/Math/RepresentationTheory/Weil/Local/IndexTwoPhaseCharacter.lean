@@ -1,4 +1,4 @@
-import representation_theory.weil.local.SquareIndexTools
+import RepresentationTheory.Weil.Local.SquareIndexTools
 
 /-! # Index Two Phase Character -/
 

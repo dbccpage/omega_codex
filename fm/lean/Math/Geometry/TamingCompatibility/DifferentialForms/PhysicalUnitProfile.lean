@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.PhysicalProfile
+import Geometry.TamingCompatibility.Functional.PhysicalProfile
 
 namespace OAI
 

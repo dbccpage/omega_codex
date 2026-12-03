@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ComponentThomComparison
-import algebraic_geometry.divisor_class.chern.NormalGeometricTrace
+import AlgebraicGeometry.DivisorClass.Chern.ComponentThomComparison
+import AlgebraicGeometry.DivisorClass.Chern.NormalGeometricTrace
 
 /-! # Orientation Condition -/
 

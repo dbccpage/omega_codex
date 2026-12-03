@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ModularDivisionPrograms
-import algorithms.subexponential_sat.BinaryPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ModularDivisionPrograms
+import Algorithms.SubexponentialSAT.BinaryPrograms
 
 namespace OAI.Algorithms
 

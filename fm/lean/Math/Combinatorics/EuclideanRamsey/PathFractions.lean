@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.FiniteEuclidean
+import Combinatorics.EuclideanRamsey.FiniteEuclidean
 
 namespace OAI
 

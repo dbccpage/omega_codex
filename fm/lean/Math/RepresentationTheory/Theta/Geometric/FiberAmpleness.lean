@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AmpleAffinePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import RepresentationTheory.Theta.Geometric.AmpleAffinePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 
 /-! # Fiber Ampleness -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SubquotientImage
+import AlgebraicGeometry.Divisors.LineBundles.SubquotientImage
 import Mathlib.Algebra.Module.LocalizedModule.Exact
 import Mathlib.RingTheory.Localization.Module
 import Mathlib.RingTheory.Length

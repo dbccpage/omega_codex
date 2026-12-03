@@ -1,7 +1,7 @@
-import algebra.depth_five.ImmOperatorPaths
-import algebra.depth_five.FockPaths
-import algebra.depth_five.ImmBidegree
-import algebra.depth_five.FiniteOperator
+import Algebra.DepthFive.ImmOperatorPaths
+import Algebra.DepthFive.FockPaths
+import Algebra.DepthFive.ImmBidegree
+import Algebra.DepthFive.FiniteOperator
 
 namespace OAI
 

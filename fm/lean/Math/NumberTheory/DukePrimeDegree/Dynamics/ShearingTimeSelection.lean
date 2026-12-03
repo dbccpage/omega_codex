@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.AffineTimeSelection
+import NumberTheory.DukePrimeDegree.Geometry.AffineTimeSelection
 
 namespace OAI
 

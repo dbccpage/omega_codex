@@ -1,6 +1,6 @@
-import three_flat.diagonal.InitialSlotImage
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.Diagonal.InitialSlotImage
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Native initialization of all six columns of the cyclic XOR relay graph -/

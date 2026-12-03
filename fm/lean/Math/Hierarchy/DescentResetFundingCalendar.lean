@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalFundingPrice
-import hierarchy.DescentResetRootPitchRows
-import hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentPhysicalFundingPrice
+import Hierarchy.DescentResetRootPitchRows
+import Hierarchy.DescentNamedResetOutput
 
 namespace OAI
 /-! The physical funding chart at the preceding host order and both actual lane widths. -/

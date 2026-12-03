@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ActualArithmeticMean
+import NumberTheory.JointDickman.Amplification.ActualArithmeticMean
 
 namespace OAI
 

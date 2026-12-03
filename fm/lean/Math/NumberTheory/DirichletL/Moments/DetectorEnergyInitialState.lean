@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.State
-import number_theory.dirichlet_l.moments.DetectorPlainFiberSource
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceFixedIdeal
-import number_theory.dirichlet_l.moments.DetectorDictionaryUniformTests
+import NumberTheory.DirichletL.Energy.State
+import NumberTheory.DirichletL.Moments.DetectorPlainFiberSource
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceFixedIdeal
+import NumberTheory.DirichletL.Moments.DetectorDictionaryUniformTests
 
 namespace OAI
 

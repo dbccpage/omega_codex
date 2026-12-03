@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.RenamedPairNameFamilies
-import set_theory.partition_principle.geometry.GroundNaturalFamilyShift
+import SetTheory.PartitionPrinciple.Forcing.RenamedPairNameFamilies
+import SetTheory.PartitionPrinciple.Geometry.GroundNaturalFamilyShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPublishedPolarRegions
-import group_theory.polycyclic_recognition.algebra.QuotientSectionIndependence
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPublishedPolarRegions
+import GroupTheory.PolycyclicRecognition.Algebra.QuotientSectionIndependence
 
 namespace OAI
 

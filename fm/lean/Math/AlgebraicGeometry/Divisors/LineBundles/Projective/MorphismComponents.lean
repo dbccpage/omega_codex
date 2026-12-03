@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.graph.ProjectionComponents
+import AlgebraicGeometry.Divisors.LineBundles.Graph.ProjectionComponents
 import Mathlib.Topology.Connected.Clopen
 
 /-! # Morphism Components -/

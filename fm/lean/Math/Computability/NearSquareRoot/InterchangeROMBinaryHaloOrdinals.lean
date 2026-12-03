@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMBinaryHaloTypes
-import computability.integer_multiplication.strip.Order
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloTypes
+import Computability.IntegerMultiplication.Strip.Order
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! # Lexicographic addresses for padding the two interchangeable fields -/

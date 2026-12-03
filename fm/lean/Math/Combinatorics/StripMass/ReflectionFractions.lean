@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.MomentGrowth
+import Combinatorics.StripMass.MomentGrowth
 
 namespace OAI
 

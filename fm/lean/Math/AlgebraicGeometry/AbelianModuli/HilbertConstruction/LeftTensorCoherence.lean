@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalenceCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalenceCoherence
 
 /-! # Left Tensor Coherence -/
 

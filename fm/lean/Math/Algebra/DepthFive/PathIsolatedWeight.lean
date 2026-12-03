@@ -1,5 +1,5 @@
-import algebra.depth_five.IsolatedWeight
-import algebra.depth_five.WordSwitches
+import Algebra.DepthFive.IsolatedWeight
+import Algebra.DepthFive.WordSwitches
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ModelOrderSatisfaction
-import computability.degree_rigidity.set_models.ModelPersistentGraph
+import Computability.DegreeRigidity.SetModels.ModelOrderSatisfaction
+import Computability.DegreeRigidity.SetModels.ModelPersistentGraph
 
 namespace OAI
 

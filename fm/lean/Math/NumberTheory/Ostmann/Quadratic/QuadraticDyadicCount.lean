@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Base
-import number_theory.ostmann.quadratic.QuadraticBilinearComparison
+import NumberTheory.Ostmann.Quadratic.QuadraticBilinearComparison
 
 namespace OAI
 

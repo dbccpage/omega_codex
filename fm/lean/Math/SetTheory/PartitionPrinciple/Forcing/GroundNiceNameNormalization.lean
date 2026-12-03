@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.IndexedTupleNames
-import set_theory.partition_principle.geometry.GroundPredenseMeet
+import SetTheory.PartitionPrinciple.Forcing.IndexedTupleNames
+import SetTheory.PartitionPrinciple.Geometry.GroundPredenseMeet
 
 namespace OAI
 

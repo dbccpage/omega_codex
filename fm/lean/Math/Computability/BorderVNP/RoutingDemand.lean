@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingCapacity
+import Computability.BorderVNP.RoutingCapacity
 
 /-!
 # Incidence of shared lists and literal deliveries

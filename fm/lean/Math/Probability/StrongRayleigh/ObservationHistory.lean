@@ -1,4 +1,4 @@
-import probability.strong_rayleigh.PosteriorLimit
+import Probability.StrongRayleigh.PosteriorLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.CutEdges
-import probability.critical_percolation.graph_geometry.FiniteInduced
-import probability.critical_percolation.graph_geometry.UniformGeometry
+import Probability.CriticalPercolation.GraphGeometry.CutEdges
+import Probability.CriticalPercolation.GraphGeometry.FiniteInduced
+import Probability.CriticalPercolation.GraphGeometry.UniformGeometry
 
 namespace OAI
 

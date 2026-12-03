@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.LocalProfileAffinity
+import GroupTheory.PolycyclicRecognition.Analysis.LocalProfileAffinity
 
 namespace OAI
 

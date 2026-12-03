@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.Principal
-import algebraic_geometry.quotients.finite_descent.FlatIntersectionPrincipal
+import AlgebraicGeometry.Quotients.FiniteDescent.Principal
+import AlgebraicGeometry.Quotients.FiniteDescent.FlatIntersectionPrincipal
 import Mathlib.RingTheory.UniqueFactorizationDomain.GCDMonoid
 import Mathlib.RingTheory.Noetherian.UniqueFactorizationDomain
 import Mathlib.RingTheory.AdicCompletion.Noetherian

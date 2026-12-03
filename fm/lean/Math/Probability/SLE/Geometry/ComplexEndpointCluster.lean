@@ -1,4 +1,4 @@
-import probability.sle.geometry.EndpointClusterLimit
+import Probability.SLE.Geometry.EndpointClusterLimit
 import Mathlib.Analysis.Complex.Basic
 
 namespace OAI

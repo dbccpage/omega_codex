@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.ContinuousExtendedCost
-import analysis.irrational_rotation.rotation.ContinuousWeightAssembly
-import analysis.irrational_rotation.analysis.ExtendedExponential
+import Analysis.IrrationalRotation.Model.ContinuousExtendedCost
+import Analysis.IrrationalRotation.Rotation.ContinuousWeightAssembly
+import Analysis.IrrationalRotation.Analysis.ExtendedExponential
 
 namespace OAI
 

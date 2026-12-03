@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumStageIndex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumStageIndex
 import Mathlib.Data.List.Chain
 
 namespace OAI

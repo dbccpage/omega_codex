@@ -1,4 +1,4 @@
-import geometry.nikodym.abstract.Metric
+import Geometry.Nikodym.Abstract.Metric
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
 
 noncomputable section

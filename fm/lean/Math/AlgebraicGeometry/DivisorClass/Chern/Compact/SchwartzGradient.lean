@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.VectorGradientNormalization
-import algebraic_geometry.divisor_class.chern.compact.Adjoint
+import AlgebraicGeometry.DivisorClass.Chern.VectorGradientNormalization
+import AlgebraicGeometry.DivisorClass.Chern.Compact.Adjoint
 
 /-! # Schwartz Gradient -/
 

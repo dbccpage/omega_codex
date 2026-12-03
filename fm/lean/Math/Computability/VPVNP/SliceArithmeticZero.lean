@@ -1,5 +1,5 @@
-import computability.vpvnp.SliceArithmeticRound
-import computability.vpvnp.RAMTapeWordDivision
+import Computability.VPVNP.SliceArithmeticRound
+import Computability.VPVNP.RAMTapeWordDivision
 
 /-!
 # Testing a packed field element for zero

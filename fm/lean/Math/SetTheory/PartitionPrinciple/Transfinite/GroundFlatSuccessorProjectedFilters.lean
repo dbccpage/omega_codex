@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundFlatSuccessorNameGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundFlatSuccessorNameGraphs
 
 namespace OAI
 

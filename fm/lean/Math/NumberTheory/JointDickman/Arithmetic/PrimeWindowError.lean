@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeSitePrefix
-import number_theory.joint_dickman.counting.ShortWindowEnergy
+import NumberTheory.JointDickman.Arithmetic.PrimeSitePrefix
+import NumberTheory.JointDickman.Counting.ShortWindowEnergy
 
 namespace OAI
 

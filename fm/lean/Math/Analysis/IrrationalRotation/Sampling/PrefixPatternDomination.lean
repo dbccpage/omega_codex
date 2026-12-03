@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.PrefixPatternLaw
-import analysis.irrational_rotation.analysis.TriangularMarginals
+import Analysis.IrrationalRotation.Model.PrefixPatternLaw
+import Analysis.IrrationalRotation.Analysis.TriangularMarginals
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 
 namespace OAI

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.ModuleSectionIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionValueAdditive
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.SectionNonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.NonvanishingAddition
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSectionRatioSubring
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.ModuleSectionIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionValueAdditive
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.SectionNonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.NonvanishingAddition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSectionRatioSubring
 
 /-! # Ring Section Basis -/
 

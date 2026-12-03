@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PoissonSpan
+import Geometry.RCD.Sobolev.PoissonSpan
 
 namespace OAI
 

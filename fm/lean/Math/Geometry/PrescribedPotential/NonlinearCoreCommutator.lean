@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearLocalCoordinates
-import geometry.prescribed_potential.NonlinearRemainderStrong
-import geometry.prescribed_potential.PotentialDensityDifferential
-import geometry.prescribed_potential.RealSobolev
+import Geometry.PrescribedPotential.NonlinearLocalCoordinates
+import Geometry.PrescribedPotential.NonlinearRemainderStrong
+import Geometry.PrescribedPotential.PotentialDensityDifferential
+import Geometry.PrescribedPotential.RealSobolev
 
 namespace OAI
 

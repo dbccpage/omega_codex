@@ -1,8 +1,8 @@
-import hierarchy.DescentIntegralSiteLoad
-import hierarchy.DescentNativeHubKeys
-import hierarchy.DescentScaledOccupiedGain
-import hierarchy.DescentNextCoordinates
-import hierarchy.DescentCoalescedRecords
+import Hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentNativeHubKeys
+import Hierarchy.DescentScaledOccupiedGain
+import Hierarchy.DescentNextCoordinates
+import Hierarchy.DescentCoalescedRecords
 
 namespace OAI
 /-! # The actual surviving positions, coordinates and cables of the common subround host -/

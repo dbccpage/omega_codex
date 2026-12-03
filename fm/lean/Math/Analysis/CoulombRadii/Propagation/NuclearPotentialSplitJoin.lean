@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.NuclearPotential
-import analysis.coulomb_radii.field_analysis.CorePerm
+import Analysis.CoulombRadii.Propagation.NuclearPotential
+import Analysis.CoulombRadii.FieldAnalysis.CorePerm
 
 namespace OAI
 

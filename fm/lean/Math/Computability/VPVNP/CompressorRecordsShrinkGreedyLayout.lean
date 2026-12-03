@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordIncidenceLayout
-import computability.vpvnp.CompressorRecordsShrink
-import computability.vpvnp.CompressorRecordGreedyPass
+import Computability.VPVNP.CompressorRecordIncidenceLayout
+import Computability.VPVNP.CompressorRecordsShrink
+import Computability.VPVNP.CompressorRecordGreedyPass
 
 /-!
 # Fresh storage for the shrinking step's color and tag assignments

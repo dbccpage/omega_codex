@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.ScatteringCoefficients
+import NumberTheory.DirichletL.Eisenstein.ScatteringCoefficients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.planar_patch.PlanarPatchPrune
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchPrune
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Fintype.Card

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.adaptive.InputTree
+import Probability.ThorpRouting.Adaptive.InputTree
 
 namespace OAI
 

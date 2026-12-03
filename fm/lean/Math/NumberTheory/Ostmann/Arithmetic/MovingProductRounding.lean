@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingProductPrescribedCutoff
-import number_theory.ostmann.construction.SelectedCellGap
+import NumberTheory.Ostmann.Arithmetic.MovingProductPrescribedCutoff
+import NumberTheory.Ostmann.Construction.SelectedCellGap
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.LimitGroup
+import SetTheory.PartitionPrinciple.Transfinite.LimitGroup
 
 namespace OAI
 

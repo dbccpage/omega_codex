@@ -1,7 +1,7 @@
-import geometry.rcd.sobolev.LipschitzDirectionalIntegral
-import geometry.rcd.harmonic.CompactDifferencePairing
-import geometry.rcd.sobolev.InteriorSmoothTestBounds
-import geometry.rcd.metric.EuclideanBallDensity
+import Geometry.RCD.Sobolev.LipschitzDirectionalIntegral
+import Geometry.RCD.Harmonic.CompactDifferencePairing
+import Geometry.RCD.Sobolev.InteriorSmoothTestBounds
+import Geometry.RCD.Metric.EuclideanBallDensity
 
 namespace OAI
 

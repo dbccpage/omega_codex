@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.Basic
-import computability.vertex_cover.machines.ListGrowing
+import Computability.VertexCover.Basic
+import Computability.VertexCover.Machines.ListGrowing
 
 namespace OAI
 

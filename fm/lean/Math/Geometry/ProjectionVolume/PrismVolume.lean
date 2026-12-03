@@ -1,7 +1,7 @@
-import geometry.projection_volume.ProductReconstruction
-import geometry.projection_volume.FacetLinearImage
-import geometry.projection_volume.SimplexCoordinates
-import geometry.projection_volume.SimplexVolume
+import Geometry.ProjectionVolume.ProductReconstruction
+import Geometry.ProjectionVolume.FacetLinearImage
+import Geometry.ProjectionVolume.SimplexCoordinates
+import Geometry.ProjectionVolume.SimplexVolume
 
 namespace OAI
 

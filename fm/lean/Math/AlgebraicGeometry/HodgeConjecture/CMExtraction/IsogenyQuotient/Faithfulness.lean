@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.QuotientIntrinsic
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.IntrinsicFiberWitness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.QuotientIntrinsic
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.IntrinsicFiberWitness
 
 /-! # Faithfulness -/
 

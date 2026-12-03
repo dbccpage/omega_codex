@@ -1,6 +1,6 @@
-import probability.first_passage.ContiguousWitnesses
-import probability.first_passage.CompanionModel
-import probability.lattice_passage.Geodesic
+import Probability.FirstPassage.ContiguousWitnesses
+import Probability.FirstPassage.CompanionModel
+import Probability.LatticePassage.Geodesic
 
 namespace OAI
 

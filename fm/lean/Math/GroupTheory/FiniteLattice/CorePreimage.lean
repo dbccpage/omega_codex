@@ -1,5 +1,5 @@
-import group_theory.finite_lattice.LeastImage
-import group_theory.finite_lattice.RetainedCore
+import GroupTheory.FiniteLattice.LeastImage
+import GroupTheory.FiniteLattice.RetainedCore
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPressureMeasure
-import mathematical_physics.defocusing_nls.profile.RadialPressureLocalTesting
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureMeasure
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressureLocalTesting
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 
 namespace OAI

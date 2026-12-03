@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralInterpolation
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalOutgoing
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralInterpolation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalOutgoing
 
 namespace OAI
 

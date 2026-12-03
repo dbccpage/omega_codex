@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTControlledFlat
+import Computability.NearSquareRoot.CRTControlledFlat
 
 /-! # Controlled XOR on residue classes within two full-width chunks
 

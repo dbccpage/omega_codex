@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.ActualTubeWeights
-import analysis.affine_bernstein.TubeLinearTransform
+import Analysis.AffineBernstein.ActualTubeWeights
+import Analysis.AffineBernstein.TubeLinearTransform
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.InjectiveCechLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.InjectiveCechLevel
 
 /-! # Injective Global Level -/
 

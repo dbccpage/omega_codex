@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.CarlemanNormalCoordinates
-import mathematical_physics.boltzmann.collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Collision.CarlemanNormalCoordinates
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
 
 namespace OAI
 

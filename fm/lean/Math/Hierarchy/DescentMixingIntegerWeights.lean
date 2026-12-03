@@ -1,5 +1,5 @@
-import hierarchy.DescentIntegerRow
-import hierarchy.DescentMixingTrajectory
+import Hierarchy.DescentIntegerRow
+import Hierarchy.DescentMixingTrajectory
 
 namespace OAI
 /-! # Integral coefficients of the actual coupled level and overflow estimator -/

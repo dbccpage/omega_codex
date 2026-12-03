@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.FieldRounding
-import probability.perceptron.variational.CompactRestorationWitness
-import probability.perceptron.variational.RoundedPairCoefficients
+import Probability.Perceptron.Variational.FieldRounding
+import Probability.Perceptron.Variational.CompactRestorationWitness
+import Probability.Perceptron.Variational.RoundedPairCoefficients
 
 namespace OAI
 

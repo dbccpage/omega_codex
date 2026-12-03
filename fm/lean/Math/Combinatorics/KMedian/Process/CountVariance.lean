@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.QuadraticCount
-import combinatorics.k_median.probability.BernoulliReindex
+import Combinatorics.KMedian.Process.QuadraticCount
+import Combinatorics.KMedian.Probability.BernoulliReindex
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.ruled_covering.EnergyIntegral
+import Geometry.RuledCovering.EnergyIntegral
 
 namespace OAI
 

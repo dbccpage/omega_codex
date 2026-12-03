@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderConstruct
-import analysis.normed.function.holder.banach.Norm
+import Analysis.Normed.Function.Holder.C2HolderConstruct
+import Analysis.Normed.Function.Holder.Banach.Norm
 
 open Set
 open scoped BoundedContinuousFunction

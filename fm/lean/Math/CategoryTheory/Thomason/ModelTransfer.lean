@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.KanQuillen
+import CategoryTheory.Thomason.KanQuillen
 
 namespace OAI
 

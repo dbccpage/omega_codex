@@ -1,5 +1,5 @@
-import analysis.mahler.HemisphereFlux
-import analysis.mahler.SphereRadius
+import Analysis.Mahler.HemisphereFlux
+import Analysis.Mahler.SphereRadius
 
 namespace OAI
 

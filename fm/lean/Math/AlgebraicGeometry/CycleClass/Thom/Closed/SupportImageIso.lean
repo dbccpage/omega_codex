@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.ProperSupport
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ProperSupport
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Support Image Iso -/

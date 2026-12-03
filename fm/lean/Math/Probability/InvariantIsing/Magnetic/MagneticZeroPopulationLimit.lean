@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.ZeroFieldPopulations
+import Probability.InvariantIsing.Fields.ZeroFieldPopulations
 
 namespace OAI
 

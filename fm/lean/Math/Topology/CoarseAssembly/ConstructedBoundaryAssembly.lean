@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.ConcreteIndexSquares
-import topology.coarse_assembly.SeparatedIndexNaturality
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.ConcreteIndexSquares
+import Topology.CoarseAssembly.SeparatedIndexNaturality
 
 namespace OAI
 

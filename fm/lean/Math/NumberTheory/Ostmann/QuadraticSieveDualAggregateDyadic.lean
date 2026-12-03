@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveSquarefreeDyadic
+import NumberTheory.Ostmann.QuadraticSieveSquarefreeDyadic
 
 namespace OAI
 

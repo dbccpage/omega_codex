@@ -1,4 +1,4 @@
-import analysis.daugavet.UpperBounds
+import Analysis.Daugavet.UpperBounds
 
 namespace OAI
 

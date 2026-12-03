@@ -1,4 +1,4 @@
-import linear_algebra.circulant_hadamard.Model
+import LinearAlgebra.CirculantHadamard.Model
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

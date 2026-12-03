@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.ResolutionFunctor
-import number_theory.padic_hodge.integral_comparison.bounded_level.LevelFrameComparison
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.ResolutionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.LevelFrameComparison
 
 /-! # Level Diagram Naturality -/
 

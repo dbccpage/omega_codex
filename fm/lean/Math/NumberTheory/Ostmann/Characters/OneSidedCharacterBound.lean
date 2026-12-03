@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.OneSidedCauchy
-import number_theory.ostmann.zero_density.ProgressionCharacterCancellation
+import NumberTheory.Ostmann.Construction.OneSidedCauchy
+import NumberTheory.Ostmann.ZeroDensity.ProgressionCharacterCancellation
 
 namespace OAI
 

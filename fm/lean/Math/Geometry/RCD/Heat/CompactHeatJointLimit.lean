@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatJointLaw
-import geometry.rcd.metric.CompactFiberProbability
-import geometry.rcd.heat.CompactHeatLawLimits
+import Geometry.RCD.Heat.CompactHeatJointLaw
+import Geometry.RCD.Metric.CompactFiberProbability
+import Geometry.RCD.Heat.CompactHeatLawLimits
 
 namespace OAI
 

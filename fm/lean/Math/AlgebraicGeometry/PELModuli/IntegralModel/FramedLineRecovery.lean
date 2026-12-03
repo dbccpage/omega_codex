@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.OrdinaryFramedDatum
-import algebraic_geometry.pel_moduli.integral_model.line.IsoFromDescent
-import algebraic_geometry.picard.poincare_bundle.ordinary.OverlapPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.OrdinaryFramedDatum
+import AlgebraicGeometry.PELModuli.IntegralModel.Line.IsoFromDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.OverlapPullback
 
 /-! # Framed Line Recovery -/
 

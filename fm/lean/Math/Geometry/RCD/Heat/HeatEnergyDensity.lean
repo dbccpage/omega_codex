@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatGamma
+import Geometry.RCD.Heat.HeatGamma
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PrefixPolicyGeometry
+import MeasureTheory.Falconer.Recursion.PrefixPolicyGeometry
 
 namespace OAI
 

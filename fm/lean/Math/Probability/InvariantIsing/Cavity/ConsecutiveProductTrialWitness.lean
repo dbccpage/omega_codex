@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.ConsecutiveProductWeakConsistency
-import probability.invariant_ising.magnetic.RestrictedFixedMinimumLimit
-import probability.invariant_ising.cavity.CavityGroupPartition
-import probability.invariant_ising.magnetic.RestrictedPhysicalTrialLower
+import Probability.InvariantIsing.Cavity.ConsecutiveProductWeakConsistency
+import Probability.InvariantIsing.Magnetic.RestrictedFixedMinimumLimit
+import Probability.InvariantIsing.Cavity.CavityGroupPartition
+import Probability.InvariantIsing.Magnetic.RestrictedPhysicalTrialLower
 
 namespace OAI
 

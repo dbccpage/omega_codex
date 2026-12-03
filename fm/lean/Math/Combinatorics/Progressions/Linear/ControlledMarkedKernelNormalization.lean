@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PrescribedFastPolynomialFactorization
+import Combinatorics.Progressions.Polynomial.PrescribedFastPolynomialFactorization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.SplitDiagram
-import arithmetic_geometry.models.spreading_out.FiniteFieldComponents
+import ArithmeticGeometry.Models.SpreadingOut.SplitDiagram
+import ArithmeticGeometry.Models.SpreadingOut.FiniteFieldComponents
 
 /-! # Spread Finite Diagram -/
 

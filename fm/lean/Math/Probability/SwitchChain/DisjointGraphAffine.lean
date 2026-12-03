@@ -1,6 +1,6 @@
-import probability.switch_chain.DisjointCrossCellEquiv
-import probability.switch_chain.DisjointEqualityFlags
-import probability.switch_chain.CrossCellAffineComposition
+import Probability.SwitchChain.DisjointCrossCellEquiv
+import Probability.SwitchChain.DisjointEqualityFlags
+import Probability.SwitchChain.CrossCellAffineComposition
 
 namespace OAI
 

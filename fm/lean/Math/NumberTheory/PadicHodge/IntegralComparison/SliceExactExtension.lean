@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.SliceKanComponents
+import NumberTheory.PadicHodge.IntegralComparison.SliceKanComponents
 import Mathlib.CategoryTheory.Sites.Over
 import Mathlib.CategoryTheory.Preadditive.Injective.Preserves
 

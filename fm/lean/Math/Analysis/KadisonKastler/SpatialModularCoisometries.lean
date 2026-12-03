@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SpatialLocalScaling
-import analysis.kadison_kastler.RemoteModularCoisometries
+import Analysis.KadisonKastler.SpatialLocalScaling
+import Analysis.KadisonKastler.RemoteModularCoisometries
 
 namespace OAI
 

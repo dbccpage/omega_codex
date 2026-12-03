@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.MarkEndpointKernel
+import Probability.InvariantIsing.Fields.MarkEndpointKernel
 
 namespace OAI
 

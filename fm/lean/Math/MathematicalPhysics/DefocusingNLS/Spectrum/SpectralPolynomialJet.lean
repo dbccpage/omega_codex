@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularField
-import mathematical_physics.defocusing_nls.profile.RadialExteriorBoundedExpansion
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularField
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorBoundedExpansion
 
 namespace OAI
 

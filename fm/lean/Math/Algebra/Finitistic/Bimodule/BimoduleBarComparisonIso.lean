@@ -1,5 +1,5 @@
-import algebra.finitistic.bimodule.BimoduleBarComparisonMap
-import algebra.finitistic.bimodule.BimoduleAugmentationQuasiIso
+import Algebra.Finitistic.Bimodule.BimoduleBarComparisonMap
+import Algebra.Finitistic.Bimodule.BimoduleAugmentationQuasiIso
 
 namespace OAI
 noncomputable section

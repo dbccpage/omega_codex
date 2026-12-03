@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.FastPhaseBounds
-import geometry.surface_immersion.correction.JetPolynomialScalar
+import Geometry.SurfaceImmersion.Atlas.FastPhaseBounds
+import Geometry.SurfaceImmersion.Correction.JetPolynomialScalar
 
 namespace OAI
 

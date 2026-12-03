@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkInstanceAt
-import geometry.hyperbolic_groups.ConeApexProducer
-import geometry.hyperbolic_groups.WalkTopTurns
-import geometry.hyperbolic_groups.IndexedFanCards
+import Geometry.HyperbolicGroups.WalkInstanceAt
+import Geometry.HyperbolicGroups.ConeApexProducer
+import Geometry.HyperbolicGroups.WalkTopTurns
+import Geometry.HyperbolicGroups.IndexedFanCards
 
 namespace OAI
 

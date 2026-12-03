@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ScalarSectionCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.GlobalModuleGenerators
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.Frames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ScalarSectionCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.GlobalModuleGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.Frames
 
 /-! # Line Bundle Section Cover -/
 

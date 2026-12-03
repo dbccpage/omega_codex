@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ConjugationRadius
-import number_theory.duke_prime_degree.geometry.QuotientNeighborhoods
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationRadius
+import NumberTheory.DukePrimeDegree.Geometry.QuotientNeighborhoods
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPacketNumerals
-import computability.border_vnp.DiagonalFrozenExecutionRange
-import computability.border_vnp.PackedFrozenBundleShape
+import Computability.BorderVNP.DiagonalCalendarPacketNumerals
+import Computability.BorderVNP.DiagonalFrozenExecutionRange
+import Computability.BorderVNP.PackedFrozenBundleShape
 
 /-! # Native scanner bounds for the original bundles of a signed calendar -/
 

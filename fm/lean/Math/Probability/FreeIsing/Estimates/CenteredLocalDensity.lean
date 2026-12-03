@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteCoordinateRepresentation
-import probability.free_ising.spectral.KoopmanInvolutions
+import Probability.FreeIsing.Estimates.FiniteCoordinateRepresentation
+import Probability.FreeIsing.Spectral.KoopmanInvolutions
 
 namespace OAI
 

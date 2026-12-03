@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.CircleFejerKernel
+import Combinatorics.Progressions.Linear.CircleFejerKernel
 
 namespace OAI
 

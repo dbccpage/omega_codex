@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeShellIndex
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.PrimeShellIndex
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

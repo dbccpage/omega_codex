@@ -1,8 +1,8 @@
-import category_theory.thomason.chains.FiniteChainMesh
-import category_theory.thomason.gray.PosetPrismEndpoints
-import category_theory.thomason.simplicial.FixedInternalPathMaps
-import category_theory.thomason.simplicial.LastVertexWeakEquivalence
-import category_theory.thomason.simplicial.PosetSubcomplexHomotopy
+import CategoryTheory.Thomason.Chains.FiniteChainMesh
+import CategoryTheory.Thomason.Gray.PosetPrismEndpoints
+import CategoryTheory.Thomason.Simplicial.FixedInternalPathMaps
+import CategoryTheory.Thomason.Simplicial.LastVertexWeakEquivalence
+import CategoryTheory.Thomason.Simplicial.PosetSubcomplexHomotopy
 
 namespace OAI
 

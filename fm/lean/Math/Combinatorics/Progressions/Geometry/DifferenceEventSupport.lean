@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.DifferenceEventProbability
+import Combinatorics.Progressions.Probability.DifferenceEventProbability
 
 namespace OAI
 

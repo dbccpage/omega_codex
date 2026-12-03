@@ -1,6 +1,6 @@
-import geometry.immersion.closed_surface.OscillatoryModel
-import geometry.immersion.closed_surface.WeightedBounds
-import geometry.immersion.closed_surface.MetricModel
+import Geometry.Immersion.ClosedSurface.OscillatoryModel
+import Geometry.Immersion.ClosedSurface.WeightedBounds
+import Geometry.Immersion.ClosedSurface.MetricModel
 
 namespace OAI
 

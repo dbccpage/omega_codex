@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.CounterpartNormalization
-import number_theory.ostmann.construction.CounterpartNormalizationBoundTemplates
-import number_theory.ostmann.construction.RepeatedPriorBoundsBasic
-import number_theory.ostmann.construction.RepeatedPriorBoundsCenters
+import NumberTheory.Ostmann.Construction.CounterpartNormalization
+import NumberTheory.Ostmann.Construction.CounterpartNormalizationBoundTemplates
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsBasic
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsCenters
 
 namespace OAI
 

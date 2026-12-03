@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.SymmetricVectors
+import Analysis.Quantum.PPTSquare.SymmetricVectors
 
 namespace OAI
 

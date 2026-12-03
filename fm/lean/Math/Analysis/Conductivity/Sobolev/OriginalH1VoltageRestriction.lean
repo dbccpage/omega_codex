@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.C1VoltageApproximation
-import analysis.conductivity.variational.OriginalVoltageRestriction
+import Analysis.Conductivity.Variational.C1VoltageApproximation
+import Analysis.Conductivity.Variational.OriginalVoltageRestriction
 
 namespace OAI
 

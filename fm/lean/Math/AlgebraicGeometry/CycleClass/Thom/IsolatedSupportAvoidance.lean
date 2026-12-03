@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.local.EulerEmpty
+import AlgebraicGeometry.CycleClass.Thom.Local.EulerEmpty
 
 /-! # Isolated Support Avoidance -/
 

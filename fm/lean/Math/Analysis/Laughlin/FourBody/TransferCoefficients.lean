@@ -1,7 +1,7 @@
-import analysis.laughlin.four_body.MiddleLimit
-import analysis.laughlin.four_body.TransferConjugation
-import analysis.laughlin.operators.CopyQuadraticMatrix
-import analysis.laughlin.operators.MatrixMetricError
+import Analysis.Laughlin.FourBody.MiddleLimit
+import Analysis.Laughlin.FourBody.TransferConjugation
+import Analysis.Laughlin.Operators.CopyQuadraticMatrix
+import Analysis.Laughlin.Operators.MatrixMetricError
 
 namespace OAI
 

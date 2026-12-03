@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.CountableVisitNorm
-import analysis.circle_domains.probability.FusionSmallSets
+import Analysis.CircleDomains.Probability.CountableVisitNorm
+import Analysis.CircleDomains.Probability.FusionSmallSets
 
 namespace OAI
 

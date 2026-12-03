@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.ConeData
+import Geometry.HyperbolicGroups.ConeData
 
 /-!
 # Orthogonal axes in the tangent cone

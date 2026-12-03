@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkSelectedCapacity
-import computability.vpvnp.PairTerminalPackedBudget
-import computability.vpvnp.PairShrinkPackedRows
+import Computability.VPVNP.PairShrinkSelectedCapacity
+import Computability.VPVNP.PairTerminalPackedBudget
+import Computability.VPVNP.PairShrinkPackedRows
 
 /-!
 # Shrinking map capacity at the packed directory's physical row end

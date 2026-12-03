@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.CompactUniformIntegralLimit
-import geometry.nodal_sets.elliptic.CompactUniformProducts
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
-import geometry.nodal_sets.elliptic.SmoothJet
+import Geometry.NodalSets.Elliptic.CompactUniformIntegralLimit
+import Geometry.NodalSets.Elliptic.CompactUniformProducts
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Elliptic.SmoothJet
 
 namespace OAI
 

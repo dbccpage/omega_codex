@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.BoundedVelocityIntegral
-import mathematical_physics.boltzmann.collision.ScalarEntropyConvex
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
-import mathematical_physics.boltzmann.compactness.UniformIntegrability
+import MathematicalPhysics.Boltzmann.Branching.BoundedVelocityIntegral
+import MathematicalPhysics.Boltzmann.Collision.ScalarEntropyConvex
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Compactness.UniformIntegrability
 import Mathlib.MeasureTheory.Function.UnifTight
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

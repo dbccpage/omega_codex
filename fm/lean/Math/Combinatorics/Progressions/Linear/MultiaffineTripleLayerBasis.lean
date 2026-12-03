@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.Basis.Prod
-import combinatorics.progressions.linear.RankQuotientHeightBudget
+import Combinatorics.Progressions.Linear.RankQuotientHeightBudget
 
 namespace OAI
 

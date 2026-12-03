@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.analysis.SelectedProjectGaussianLocal
-import computability.min_uncut.analysis.CenteredPointCorrelationPower
-import computability.min_uncut.estimates.SelectedProjectSliceContinuous
+import Computability.MinUncut.Analysis.SelectedProjectGaussianLocal
+import Computability.MinUncut.Analysis.CenteredPointCorrelationPower
+import Computability.MinUncut.Estimates.SelectedProjectSliceContinuous
 
 namespace OAI
 

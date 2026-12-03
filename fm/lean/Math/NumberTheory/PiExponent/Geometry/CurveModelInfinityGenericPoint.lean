@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.geometry.CurveModelFieldEmbedding
-import number_theory.pi_exponent.geometry.CurveModelGenericPoint
+import NumberTheory.PiExponent.Geometry.CurveModelFieldEmbedding
+import NumberTheory.PiExponent.Geometry.CurveModelGenericPoint
 
 namespace OAI
 

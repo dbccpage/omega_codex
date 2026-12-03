@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.module.PushforwardInjective
-import algebraic_geometry.comparison.betti.AugmentedComplexQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.Module.PushforwardInjective
+import AlgebraicGeometry.Comparison.Betti.AugmentedComplexQuasiIso
 import Mathlib.CategoryTheory.Abelian.Injective.Resolution
 
 /-! # Pushforward Resolution -/

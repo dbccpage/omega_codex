@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.PolynomialEvaluation
-import algebraic_geometry.complex_points.analytic.SmoothClosedImmersion
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothClosedImmersion
 import Mathlib.Analysis.Analytic.Polynomial
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Geometry.Manifold.ContMDiff.Constructions

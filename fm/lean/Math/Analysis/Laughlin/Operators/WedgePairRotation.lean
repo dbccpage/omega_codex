@@ -1,6 +1,6 @@
-import analysis.laughlin.pair.CoupledBasis
-import analysis.laughlin.spin.Disjoint
-import analysis.laughlin.spin.Intertwining
+import Analysis.Laughlin.Pair.CoupledBasis
+import Analysis.Laughlin.Spin.Disjoint
+import Analysis.Laughlin.Spin.Intertwining
 
 namespace OAI
 

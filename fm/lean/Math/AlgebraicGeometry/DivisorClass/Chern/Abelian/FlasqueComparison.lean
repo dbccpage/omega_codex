@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.abelian.FlasqueInjectives
-import algebraic_geometry.cycle_class.geometric.FlasqueLowDegree
-import algebraic_geometry.hodge_conjecture.degree_two.ExtensionComparison
-import algebraic_geometry.hodge_conjecture.degree_two.ConeQuasiIso
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.FlasqueInjectives
+import AlgebraicGeometry.CycleClass.Geometric.FlasqueLowDegree
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExtensionComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ConeQuasiIso
 import Mathlib.Algebra.Homology.HomotopyCategory.Plus
 
 /-! # Flasque Comparison -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.amplification.Amplifier
-import combinatorics.k_median.machines.BinaryReindex
+import Combinatorics.KMedian.Amplification.Amplifier
+import Combinatorics.KMedian.Machines.BinaryReindex
 
 namespace OAI
 

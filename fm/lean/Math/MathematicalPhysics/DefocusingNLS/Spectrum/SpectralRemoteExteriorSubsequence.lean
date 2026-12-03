@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteExteriorJets
-import mathematical_physics.defocusing_nls.profile.RadialExteriorCanonicalLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteExteriorJets
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorCanonicalLimit
 
 namespace OAI
 

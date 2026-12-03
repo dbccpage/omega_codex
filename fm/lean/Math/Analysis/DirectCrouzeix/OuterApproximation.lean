@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.ExponentialSupport
+import Analysis.DirectCrouzeix.ExponentialSupport
 
 namespace OAI
 

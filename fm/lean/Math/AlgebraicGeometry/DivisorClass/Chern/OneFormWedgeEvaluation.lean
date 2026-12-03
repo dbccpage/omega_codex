@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.open.ManifoldWedge
+import AlgebraicGeometry.DivisorClass.Chern.Open.ManifoldWedge
 
 /-! # One Form Wedge Evaluation -/
 

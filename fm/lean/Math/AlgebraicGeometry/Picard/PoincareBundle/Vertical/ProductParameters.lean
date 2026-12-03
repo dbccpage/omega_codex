@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.product.ParameterSchemes
+import AlgebraicGeometry.Picard.PoincareBundle.Product.ParameterSchemes
 
 /-! # Product Parameters -/
 

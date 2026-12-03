@@ -1,4 +1,4 @@
-import geometry.translative_covering.RadialIntegral
+import Geometry.TranslativeCovering.RadialIntegral
 
 namespace OAI
 

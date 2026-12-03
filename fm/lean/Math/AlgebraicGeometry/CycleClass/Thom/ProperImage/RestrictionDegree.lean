@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.proper_image.AnalyticRestriction
-import algebraic_geometry.cycle_class.thom.proper_image.ResidueDegree
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicFiberDegree
-import algebraic_geometry.cycle_class.thom.proper_image.SmoothEtaleOpen
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.AnalyticRestriction
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.ResidueDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicFiberDegree
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.SmoothEtaleOpen
 
 /-! # Restriction Degree -/
 

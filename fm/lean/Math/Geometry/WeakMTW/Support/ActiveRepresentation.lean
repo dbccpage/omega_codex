@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.weak_mtw.support.CollisionTangentCoordinates
-import geometry.weak_mtw.support.ActiveGraphLimits
-import geometry.weak_mtw.support.ConvexRepresentation
+import Geometry.WeakMTW.Support.CollisionTangentCoordinates
+import Geometry.WeakMTW.Support.ActiveGraphLimits
+import Geometry.WeakMTW.Support.ConvexRepresentation
 
 namespace OAI
 

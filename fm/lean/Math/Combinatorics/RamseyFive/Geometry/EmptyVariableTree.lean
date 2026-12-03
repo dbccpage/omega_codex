@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.OrientedTreeDomains
+import Combinatorics.RamseyFive.Geometry.OrientedTreeDomains
 
 namespace OAI
 

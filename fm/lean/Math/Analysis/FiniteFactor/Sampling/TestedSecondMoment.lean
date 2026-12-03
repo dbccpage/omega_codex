@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.SecondDensity
+import Analysis.FiniteFactor.Sampling.SecondDensity
 
 namespace OAI
 

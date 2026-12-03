@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.JointCovarianceParameter
-import geometry.surface_immersion.primitive.PeriodicSubspace
+import Geometry.SurfaceImmersion.Geometry.JointCovarianceParameter
+import Geometry.SurfaceImmersion.Primitive.PeriodicSubspace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentCompactedOperandHeaders
+import Hierarchy.DescentCompactedOperandHeaders
 
 namespace OAI
 /-! # Pointer headers at the physical word width -/

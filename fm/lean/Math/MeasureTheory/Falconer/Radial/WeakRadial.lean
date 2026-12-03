@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.SingleScaleWeakRadial
-import measure_theory.falconer.radial.RadialAllRadiusBound
-import measure_theory.falconer.radial.RadialRemoveDiagonal
+import MeasureTheory.Falconer.Radial.SingleScaleWeakRadial
+import MeasureTheory.Falconer.Radial.RadialAllRadiusBound
+import MeasureTheory.Falconer.Radial.RadialRemoveDiagonal
 
 namespace OAI
 

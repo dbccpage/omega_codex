@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.EpochGeometry
-import combinatorics.uniform_k_server.SideParameters
+import Combinatorics.UniformKServer.EpochGeometry
+import Combinatorics.UniformKServer.SideParameters
 
 namespace OAI
 

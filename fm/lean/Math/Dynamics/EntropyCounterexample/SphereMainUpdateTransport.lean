@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.SphereChartLimits
-import dynamics.entropy_counterexample.SpherePerturbation
+import Dynamics.EntropyCounterexample.SphereChartLimits
+import Dynamics.EntropyCounterexample.SpherePerturbation
 
 namespace OAI
 

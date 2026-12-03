@@ -1,5 +1,5 @@
-import analysis.pde.variational.CellIsometry
-import analysis.pde.variational.LocalizedEquation
+import Analysis.PDE.Variational.CellIsometry
+import Analysis.PDE.Variational.LocalizedEquation
 
 open Set _root_.MeasureTheory
 open scoped ContDiff

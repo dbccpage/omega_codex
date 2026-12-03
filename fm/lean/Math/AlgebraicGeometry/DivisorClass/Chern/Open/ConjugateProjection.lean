@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.open.ConjugateForms
-import algebraic_geometry.divisor_class.chern.manifold.OneFormProjection
+import AlgebraicGeometry.DivisorClass.Chern.Open.ConjugateForms
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.OneFormProjection
 
 /-! # Conjugate Projection -/
 

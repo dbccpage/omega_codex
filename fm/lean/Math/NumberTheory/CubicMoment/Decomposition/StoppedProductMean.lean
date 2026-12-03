@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.decomposition.StoppedProductMoment
-import number_theory.cubic_moment.decomposition.StoppedProductCoefficient
-import number_theory.cubic_moment.estimates.WeightedSquarefreeMean
-import number_theory.cubic_moment.estimates.HeightSquareRoot
+import NumberTheory.CubicMoment.Decomposition.StoppedProductMoment
+import NumberTheory.CubicMoment.Decomposition.StoppedProductCoefficient
+import NumberTheory.CubicMoment.Estimates.WeightedSquarefreeMean
+import NumberTheory.CubicMoment.Estimates.HeightSquareRoot
 
 namespace OAI
 

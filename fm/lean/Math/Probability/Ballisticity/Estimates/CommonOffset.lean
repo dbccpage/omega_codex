@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.CommonLayer
-import probability.ballisticity.crossings.FiniteHitOscillation
+import Probability.Ballisticity.Estimates.CommonLayer
+import Probability.Ballisticity.Crossings.FiniteHitOscillation
 
 namespace OAI
 

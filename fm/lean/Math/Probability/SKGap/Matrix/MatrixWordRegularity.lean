@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.MatrixEntryCLM
-import probability.sk_gap.matrix.OpNormDiagonal
+import Probability.SKGap.Matrix.MatrixEntryCLM
+import Probability.SKGap.Matrix.OpNormDiagonal
 
 namespace OAI
 

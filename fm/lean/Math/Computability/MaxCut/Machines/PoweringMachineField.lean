@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.PoweringMachineRelation
-import computability.max_cut.pcp.PoweringRowData
+import Computability.MaxCut.Machines.PoweringMachineRelation
+import Computability.MaxCut.PCP.PoweringRowData
 
 namespace OAI
 

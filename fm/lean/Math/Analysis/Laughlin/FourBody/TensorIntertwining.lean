@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.Copies
-import analysis.laughlin.spin.Disjoint
-import analysis.laughlin.spin.Intertwining
+import Analysis.Laughlin.FourBody.Copies
+import Analysis.Laughlin.Spin.Disjoint
+import Analysis.Laughlin.Spin.Intertwining
 
 namespace OAI
 

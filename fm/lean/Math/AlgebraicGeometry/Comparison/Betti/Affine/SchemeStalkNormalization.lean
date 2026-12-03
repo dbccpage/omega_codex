@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.ConcreteHolomorphicStalkMap
-import algebraic_geometry.comparison.betti.affine.ChartGermMap
-import algebraic_geometry.comparison.betti.affine.OpenSectionEvaluation
-import algebraic_geometry.comparison.betti.holomorphic.GermMaps
+import AlgebraicGeometry.Comparison.Betti.ConcreteHolomorphicStalkMap
+import AlgebraicGeometry.Comparison.Betti.Affine.ChartGermMap
+import AlgebraicGeometry.Comparison.Betti.Affine.OpenSectionEvaluation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.GermMaps
 
 /-! # Scheme Stalk Normalization -/
 

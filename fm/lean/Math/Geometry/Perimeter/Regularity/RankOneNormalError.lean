@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.SmoothSublevelPairingBound
+import Geometry.Perimeter.Regularity.SmoothSublevelPairingBound
 
 namespace OAI
 

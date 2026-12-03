@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapePublicExprComposition
-import computability.vpvnp.RAMTapePublicExprLog
+import Computability.VPVNP.RAMTapePublicExprComposition
+import Computability.VPVNP.RAMTapePublicExprLog
 
 /-! # A fixed finite stack program for every live public operand expression
 

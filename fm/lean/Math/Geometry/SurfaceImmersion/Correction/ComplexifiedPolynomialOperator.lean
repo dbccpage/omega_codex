@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SupportedPolynomialOperator
-import geometry.surface_immersion.geometry.ComplexFirstVariation
+import Geometry.SurfaceImmersion.Correction.SupportedPolynomialOperator
+import Geometry.SurfaceImmersion.Geometry.ComplexFirstVariation
 
 namespace OAI
 

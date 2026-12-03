@@ -1,4 +1,4 @@
-import analysis.strict_means.SmoothMorseIndex
+import Analysis.StrictMeans.SmoothMorseIndex
 
 namespace OAI
 

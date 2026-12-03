@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.MellinApplicationScales
+import NumberTheory.JointDickman.Analysis.MellinApplicationScales
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.RatioEquations
-import algebraic_geometry.hilbert_scheme.presentations.EventualDegreeFlatness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.RatioEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.EventualDegreeFlatness
 
 /-! # Homogeneous Ratios -/
 

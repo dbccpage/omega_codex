@@ -4,11 +4,11 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
-import number_theory.catalan.energy.RealTwoSheetIntegralBound
-import number_theory.catalan.estimates.RealEnergyMajorantExponential
-import number_theory.catalan.first_barrier.BarrierCaseOneGlobalBounds
-import number_theory.catalan.second_barrier.BarrierCaseTwoGlobalBounds
-import number_theory.catalan.second_barrier.BarrierCaseTwoNorm
+import NumberTheory.Catalan.Energy.RealTwoSheetIntegralBound
+import NumberTheory.Catalan.Estimates.RealEnergyMajorantExponential
+import NumberTheory.Catalan.FirstBarrier.BarrierCaseOneGlobalBounds
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoGlobalBounds
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoNorm
 
 namespace OAI
 

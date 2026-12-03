@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsCursor
+import Computability.VPVNP.CompressorRecordsCursor
 
 /-!
 # Installing the scheduler row for the cursor incidence scan

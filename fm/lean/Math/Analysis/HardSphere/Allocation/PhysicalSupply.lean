@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.allocation.GroupJoint
-import analysis.hard_sphere.allocation.TaggedReference
-import analysis.hard_sphere.allocation.NearLift
-import analysis.hard_sphere.allocation.PhysicalTargets
+import Analysis.HardSphere.Allocation.GroupJoint
+import Analysis.HardSphere.Allocation.TaggedReference
+import Analysis.HardSphere.Allocation.NearLift
+import Analysis.HardSphere.Allocation.PhysicalTargets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SourceNormalizedEnergy
+import Analysis.RieszRectifiability.Foundations.SourceNormalizedEnergy
 
 namespace OAI
 

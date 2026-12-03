@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSubtotalInputs
-import computability.border_vnp.CellEmitSequenceCost
-import computability.border_vnp.CellCQFPrimitiveCosts
+import Computability.BorderVNP.CellSubtotalInputs
+import Computability.BorderVNP.CellEmitSequenceCost
+import Computability.BorderVNP.CellCQFPrimitiveCosts
 
 /-! # Aggregate native clock of the reported subtotal pass
 

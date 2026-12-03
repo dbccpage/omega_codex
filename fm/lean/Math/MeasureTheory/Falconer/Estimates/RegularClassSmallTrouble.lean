@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.RegularClassRadialBudget
-import measure_theory.falconer.radial.WeakRadialDeletionBudget
+import MeasureTheory.Falconer.Radial.RegularClassRadialBudget
+import MeasureTheory.Falconer.Radial.WeakRadialDeletionBudget
 
 namespace OAI
 

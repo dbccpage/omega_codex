@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.ExecutionFinalContract
-import algorithms.subexponential_sat.sqrt_log.ExecutionFinalCostCore
-import algorithms.subexponential_sat.sqrt_log.ExecutionFinalCostOuter
-import algorithms.subexponential_sat.sqrt_log.ExecutionClosure
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionFinalContract
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionFinalCostCore
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionFinalCostOuter
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionClosure
 
 namespace OAI.Algorithms
 

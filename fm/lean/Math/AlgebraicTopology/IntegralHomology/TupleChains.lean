@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.SmallChains
+import AlgebraicTopology.IntegralHomology.SmallChains
 import Mathlib.Algebra.Homology.Homotopy
 import Mathlib.Data.Fin.Tuple.Basic
 

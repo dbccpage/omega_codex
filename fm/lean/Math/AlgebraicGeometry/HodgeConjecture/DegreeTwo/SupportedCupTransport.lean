@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairThomProjection
-import algebraic_topology.duality.poincare.CompactSupportHomeomorph
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairThomProjection
+import AlgebraicTopology.Duality.Poincare.CompactSupportHomeomorph
 
 /-! # Supported Cup Transport -/
 

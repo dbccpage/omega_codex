@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ClosedRelationIntermediateValue
-import analysis.circle_domains.topology.ComponentRelationSelection
+import Analysis.CircleDomains.Topology.ClosedRelationIntermediateValue
+import Analysis.CircleDomains.Topology.ComponentRelationSelection
 
 namespace OAI
 

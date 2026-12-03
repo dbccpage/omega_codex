@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.Phase
-import number_theory.totient_asymptotic.CollisionCoordinateEndpoint
-import number_theory.totient_asymptotic.StrictContractionCost
+import NumberTheory.TotientAsymptotic.Phase
+import NumberTheory.TotientAsymptotic.CollisionCoordinateEndpoint
+import NumberTheory.TotientAsymptotic.StrictContractionCost
 
 namespace OAI
 

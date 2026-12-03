@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.classification.ClassificationProducerBoundary
-import probability.critical_percolation.classification.FiniteBGTBridge
+import Probability.CriticalPercolation.Classification.ClassificationProducerBoundary
+import Probability.CriticalPercolation.Classification.FiniteBGTBridge
 
 namespace OAI
 

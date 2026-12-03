@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.AnnularEnlargement
-import analysis.lipschitz_hilbert.packets.AnnularLowerFrame
-import analysis.lipschitz_hilbert.packets.VerticalFrameSynthesis
+import Analysis.LipschitzHilbert.Fourier.AnnularEnlargement
+import Analysis.LipschitzHilbert.Packets.AnnularLowerFrame
+import Analysis.LipschitzHilbert.Packets.VerticalFrameSynthesis
 
 namespace OAI
 

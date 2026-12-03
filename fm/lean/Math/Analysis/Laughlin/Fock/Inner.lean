@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.Adjoint
+import Analysis.Laughlin.Fock.Adjoint
 
 namespace OAI
 

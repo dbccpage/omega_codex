@@ -1,5 +1,5 @@
-import analysis.pureness.projections.FiniteSpectralIntegralRootBounds
-import analysis.pureness.projections.FiniteSpectralIntegralPositivity
+import Analysis.Pureness.Projections.FiniteSpectralIntegralRootBounds
+import Analysis.Pureness.Projections.FiniteSpectralIntegralPositivity
 
 namespace OAI
 noncomputable section

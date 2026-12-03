@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldLikelihoodRatio
+import Probability.InvariantIsing.Fields.FieldLikelihoodRatio
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 

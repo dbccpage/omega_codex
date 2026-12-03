@@ -1,4 +1,4 @@
-import computability.degree_rigidity.representation.GenericSourceTransfer
+import Computability.DegreeRigidity.Representation.GenericSourceTransfer
 
 namespace OAI
 

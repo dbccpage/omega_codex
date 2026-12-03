@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsCursorCapacity
-import computability.vpvnp.CompressorRecordsCursorWords
-import computability.vpvnp.CompressorRecordGreedyInit
+import Computability.VPVNP.CompressorRecordsCursorCapacity
+import Computability.VPVNP.CompressorRecordsCursorWords
+import Computability.VPVNP.CompressorRecordGreedyInit
 
 /-!
 # Level-zero records of the compressor

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StatePreservingSpatial
-import analysis.kadison_kastler.GraphIdentificationIndependence
+import Analysis.KadisonKastler.StatePreservingSpatial
+import Analysis.KadisonKastler.GraphIdentificationIndependence
 
 namespace OAI
 

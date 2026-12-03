@@ -1,4 +1,4 @@
-import probability.signed_sweeps.BinaryNetworks
+import Probability.SignedSweeps.BinaryNetworks
 
 namespace OAI
 

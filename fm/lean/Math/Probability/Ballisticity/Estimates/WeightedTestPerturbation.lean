@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.BoundarySuffixIdentity
+import Probability.Ballisticity.Estimates.BoundarySuffixIdentity
 
 namespace OAI
 

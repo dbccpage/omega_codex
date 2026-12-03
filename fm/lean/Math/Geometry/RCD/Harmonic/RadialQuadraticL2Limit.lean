@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.RadialQuadraticLimit
-import geometry.rcd.harmonic.QuadraticModelValues
+import Geometry.RCD.Harmonic.RadialQuadraticLimit
+import Geometry.RCD.Harmonic.QuadraticModelValues
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.plane_coloring.FullApproximation
+import Geometry.PlaneColoring.FullApproximation
 
 namespace OAI
 

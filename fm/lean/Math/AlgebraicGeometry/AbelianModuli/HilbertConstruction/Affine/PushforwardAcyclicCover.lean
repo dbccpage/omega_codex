@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.PushforwardAllCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictionPushforward
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoverCechAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.PushforwardAllCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictionPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoverCechAcyclicity
 import Mathlib.SetTheory.Cardinal.Order
 
 /-! # Pushforward Acyclic Cover -/

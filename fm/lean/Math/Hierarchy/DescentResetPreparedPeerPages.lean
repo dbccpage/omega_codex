@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPeerGoodInputs
+import Hierarchy.DescentResetPeerGoodInputs
 
 namespace OAI
 /-! # The two private reset pages from the same original numerical inputs -/

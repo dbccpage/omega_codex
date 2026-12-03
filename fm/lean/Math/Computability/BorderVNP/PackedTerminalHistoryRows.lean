@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedBoundary
-import computability.border_vnp.PackedHistoryNormalizedMachine
-import computability.border_vnp.PackedTerminalPhysical
+import Computability.BorderVNP.PackedHistoryNormalizedBoundary
+import Computability.BorderVNP.PackedHistoryNormalizedMachine
+import Computability.BorderVNP.PackedTerminalPhysical
 
 /-! # The route directory of the actual accepted outer history
 

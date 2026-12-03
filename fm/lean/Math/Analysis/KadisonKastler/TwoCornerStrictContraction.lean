@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomiyamaCornerGeometry
+import Analysis.KadisonKastler.TomiyamaCornerGeometry
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order
 
 namespace OAI

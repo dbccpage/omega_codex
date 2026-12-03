@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.stationary.ArrayWindowMarks
-import probability.ballisticity.estimates.BoundedAnchorAverage
+import Probability.Ballisticity.Stationary.ArrayWindowMarks
+import Probability.Ballisticity.Estimates.BoundedAnchorAverage
 
 namespace OAI
 

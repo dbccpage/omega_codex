@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.NullConeFlux
+import Analysis.VlasovMaxwell.Population.NullConeFlux
 
 namespace OAI
 

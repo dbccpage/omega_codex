@@ -3,11 +3,11 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebra.homology.Notation
-import algebraic_topology.support.SectionRestrictionIs
-import algebraic_topology.support.SingularFlasqueOn
-import algebraic_topology.singular.SheafCochainOpenCone
-import algebraic_topology.local_homology.FlattenedSupport
+import Algebra.Homology.Notation
+import AlgebraicTopology.Support.SectionRestrictionIs
+import AlgebraicTopology.Support.SingularFlasqueOn
+import AlgebraicTopology.Singular.SheafCochainOpenCone
+import AlgebraicTopology.LocalHomology.FlattenedSupport
 
 /-! # Singular Section Cohomology -/
 

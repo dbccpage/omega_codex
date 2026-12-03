@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.DyadicProjectionCarleson
-import analysis.lipschitz_hilbert.fourier.LineConvolutionLocal
+import Analysis.LipschitzHilbert.Fourier.DyadicProjectionCarleson
+import Analysis.LipschitzHilbert.Fourier.LineConvolutionLocal
 
 namespace OAI
 

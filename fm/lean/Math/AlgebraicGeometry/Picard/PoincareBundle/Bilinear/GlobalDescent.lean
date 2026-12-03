@@ -1,8 +1,8 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.LineBundles
-import algebraic_geometry.picard.poincare_bundle.bilinear.BilinearPullback
-import algebraic_geometry.picard.poincare_bundle.ordinary.GlobalLineDescent
-import algebraic_geometry.picard.poincare_bundle.cech.InvariantUniversal
-import algebraic_geometry.picard.poincare_bundle.FaithfulPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.BilinearPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Ordinary.GlobalLineDescent
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.InvariantUniversal
+import AlgebraicGeometry.Picard.PoincareBundle.FaithfulPullback
 
 /-! # Global Descent -/
 

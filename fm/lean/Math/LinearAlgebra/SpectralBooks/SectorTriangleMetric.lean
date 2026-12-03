@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.SectorTriangle
-import linear_algebra.spectral_books.SectorQuadratic
-import linear_algebra.spectral_books.NormPatch
+import LinearAlgebra.SpectralBooks.SectorTriangle
+import LinearAlgebra.SpectralBooks.SectorQuadratic
+import LinearAlgebra.SpectralBooks.NormPatch
 
 /-! # The metric of a bounded Euclidean sector, including degenerate sectors -/
 

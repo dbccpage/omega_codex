@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OrderedExtraction
-import combinatorics.ramsey_five.entropy.ClassSelection
+import Combinatorics.RamseyFive.Entropy.OrderedExtraction
+import Combinatorics.RamseyFive.Entropy.ClassSelection
 
 namespace OAI
 

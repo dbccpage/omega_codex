@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketTypedInitializer
-import computability.border_vnp.CellPacketSupplementalNative
+import Computability.BorderVNP.CellPacketTypedInitializer
+import Computability.BorderVNP.CellPacketSupplementalNative
 
 /-! # Combining public geometry records with original-site supplemental checks -/
 

@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.sampling.ProductSamplingTestAlmostSure
-import analysis.irrational_rotation.sampling.ProductIdealSamplingRectangles
-import analysis.irrational_rotation.product.ProductIdealCylinderLimit
-import analysis.irrational_rotation.analysis.SquaredIntegralLp
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTestAlmostSure
+import Analysis.IrrationalRotation.Sampling.ProductIdealSamplingRectangles
+import Analysis.IrrationalRotation.Product.ProductIdealCylinderLimit
+import Analysis.IrrationalRotation.Analysis.SquaredIntegralLp
 
 namespace OAI
 

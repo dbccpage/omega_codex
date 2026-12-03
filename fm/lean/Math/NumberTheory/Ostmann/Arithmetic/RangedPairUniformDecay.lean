@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.RangedPairParameterDecay
+import NumberTheory.Ostmann.Arithmetic.RangedPairParameterDecay
 
 namespace OAI
 

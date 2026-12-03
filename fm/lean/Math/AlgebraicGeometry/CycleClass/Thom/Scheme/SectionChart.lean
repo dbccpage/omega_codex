@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.degree_two.AffineOpenChartDimension
-import algebraic_geometry.cycle_class.thom.scheme.SectionCoordinates
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicParameterDifferential
-import algebraic_geometry.hodge_conjecture.degree_two.SubmersionCoordinates
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.AffineOpenChartDimension
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SectionCoordinates
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicParameterDifferential
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SubmersionCoordinates
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
 
 /-! # Section Chart -/
 

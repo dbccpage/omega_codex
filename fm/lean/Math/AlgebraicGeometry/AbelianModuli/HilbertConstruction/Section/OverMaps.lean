@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.SectionProductSegre
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.ExternalTensorBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectivePrecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.SectionProductSegre
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.ExternalTensorBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectivePrecomposition
 
 /-! # Over Maps -/
 

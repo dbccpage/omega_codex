@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.sobolev.NonlinearLp
+import Analysis.Conductivity.Sobolev.NonlinearLp
 
 namespace OAI
 

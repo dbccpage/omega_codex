@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FiniteGeometricPoints
-import algebraic_geometry.picard.homomorphisms.FrobeniusKernelBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGeometricPoints
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusKernelBaseChange
 
 /-! # Finite Group Maps -/
 

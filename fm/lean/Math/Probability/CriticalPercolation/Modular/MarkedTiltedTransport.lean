@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.modular.TiltedTransportENNReal
-import probability.critical_percolation.product_measure.MonotoneBernoulli
+import Probability.CriticalPercolation.Modular.TiltedTransportENNReal
+import Probability.CriticalPercolation.ProductMeasure.MonotoneBernoulli
 
 namespace OAI
 

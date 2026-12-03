@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.OriginalBulkExpectation
+import NumberTheory.Ostmann.Construction.OriginalBulkExpectation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.EmbeddingHodgeType
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingHodgeType
 
 /-! # Rigidity -/
 

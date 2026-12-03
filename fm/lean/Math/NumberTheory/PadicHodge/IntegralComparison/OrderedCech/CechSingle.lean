@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.single.RowTotal
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Total
-import number_theory.padic_hodge.geometric_comparison.TotalFlip
+import NumberTheory.PadicHodge.IntegralComparison.Single.RowTotal
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Total
+import NumberTheory.PadicHodge.GeometricComparison.TotalFlip
 
 /-! # Cech Single -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.WeaklyEtaleRingHom
+import NumberTheory.PadicHodge.PeriodInvariants.WeaklyEtaleRingHom
 
 /-! # Weakly Etale Affine Iff -/
 

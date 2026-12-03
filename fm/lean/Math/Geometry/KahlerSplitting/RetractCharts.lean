@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.ProjectionImages
+import Geometry.KahlerSplitting.ProjectionImages
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceEnergy
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceReindexPositive
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceEnergy
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceReindexPositive
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensitySeparatedSampling
+import NumberTheory.Ostmann.ZeroDensity.DensitySeparatedSampling
 
 namespace OAI
 

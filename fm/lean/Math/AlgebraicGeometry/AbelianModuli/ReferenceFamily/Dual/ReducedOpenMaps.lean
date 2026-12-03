@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Product
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Product
 
 /-! # Reduced Open Maps -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveLevelOriginalMass
-import analysis.riesz_rectifiability.restart.ActiveRegionStopMassArea
-import analysis.riesz_rectifiability.foundations.GrowthHausdorffDomination
+import Analysis.RieszRectifiability.Restart.ActiveLevelOriginalMass
+import Analysis.RieszRectifiability.Restart.ActiveRegionStopMassArea
+import Analysis.RieszRectifiability.Foundations.GrowthHausdorffDomination
 
 namespace OAI
 

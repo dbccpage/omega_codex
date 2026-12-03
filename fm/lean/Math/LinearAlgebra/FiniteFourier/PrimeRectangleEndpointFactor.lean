@@ -1,7 +1,7 @@
-import linear_algebra.finite_fourier.PrimeEndpointColumnPairs
-import linear_algebra.finite_fourier.PrimeEndpointPrograms
-import linear_algebra.finite_fourier.PrimeEndpointTransport
-import linear_algebra.finite_fourier.PrimeRectangleTransfer
+import LinearAlgebra.FiniteFourier.PrimeEndpointColumnPairs
+import LinearAlgebra.FiniteFourier.PrimeEndpointPrograms
+import LinearAlgebra.FiniteFourier.PrimeEndpointTransport
+import LinearAlgebra.FiniteFourier.PrimeRectangleTransfer
 
 /-! # Free-rectangle factorization in the physical row coordinates
 

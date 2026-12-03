@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.JointSplitProbability
+import NumberTheory.Ostmann.Arithmetic.JointSplitProbability
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalOperandRepackPrice
-import hierarchy.DescentTerminalPointerArchive
+import Hierarchy.DescentTerminalOperandRepackPrice
+import Hierarchy.DescentTerminalPointerArchive
 
 namespace OAI
 /-! # Read each live terminal operand through its actual earlier slot -/

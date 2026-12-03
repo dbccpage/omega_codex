@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorMatrixDates
-import hierarchy.DescentPathPinSpine
+import Hierarchy.DescentExteriorMatrixDates
+import Hierarchy.DescentPathPinSpine
 
 namespace OAI
 /-! # The full exterior matrix word computed from prior selected scalar and GL records -/

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.SmallCompactHeight
-import number_theory.duke_prime_degree.entropy.FiniteLevelFutureLifts
+import NumberTheory.DukePrimeDegree.Geometry.SmallCompactHeight
+import NumberTheory.DukePrimeDegree.Entropy.FiniteLevelFutureLifts
 
 namespace OAI
 

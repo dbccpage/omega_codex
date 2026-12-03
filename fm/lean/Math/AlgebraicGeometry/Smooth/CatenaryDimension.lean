@@ -14,14 +14,14 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_geometry.cycle.SupportEq
-import algebra.ring_theory.TranscendenceDegreeKrullDimension
-import algebraic_geometry.cycle.ComponentDimension
-import algebraic_geometry.complex_point.SmoothCoordinates
-import algebraic_geometry.smooth.DimensionFormula
-import algebraic_geometry.smooth.PointwiseDimension
-import category_theory.concrete_category.Notation
-import algebra.foundations.PolynomialCatenaryT
+import AlgebraicGeometry.Cycle.SupportEq
+import Algebra.RingTheory.TranscendenceDegreeKrullDimension
+import AlgebraicGeometry.Cycle.ComponentDimension
+import AlgebraicGeometry.ComplexPoint.SmoothCoordinates
+import AlgebraicGeometry.Smooth.DimensionFormula
+import AlgebraicGeometry.Smooth.PointwiseDimension
+import CategoryTheory.ConcreteCategory.Notation
+import Algebra.Foundations.PolynomialCatenaryT
 import Mathlib.RingTheory.KrullDimension.Field
 import Mathlib.RingTheory.KrullDimension.Polynomial
 import Mathlib.RingTheory.NoetherNormalization

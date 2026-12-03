@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkPublicCap
+import Computability.BorderVNP.PackedInheritedWorkPublicCap
 
 /-! # Merged physical address room from the expanded public-program budget -/
 

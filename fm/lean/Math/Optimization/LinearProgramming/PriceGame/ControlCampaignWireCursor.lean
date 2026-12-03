@@ -1,7 +1,7 @@
-import optimization.linear_programming.price_game.ControlCampaignWireBounds
-import optimization.linear_programming.price_game.ControlCampaignNative
-import optimization.linear_programming.price_game.ControlWireCombined
-import optimization.linear_programming.price_game.ControlEncodingState
+import Optimization.LinearProgramming.PriceGame.ControlCampaignWireBounds
+import Optimization.LinearProgramming.PriceGame.ControlCampaignNative
+import Optimization.LinearProgramming.PriceGame.ControlWireCombined
+import Optimization.LinearProgramming.PriceGame.ControlEncodingState
 
 /-! Byte bounds for the actual outer cursor, including all retained probe histories. -/
 

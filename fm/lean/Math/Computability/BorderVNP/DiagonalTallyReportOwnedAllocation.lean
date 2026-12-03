@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportAllocatedWrites
-import computability.border_vnp.DiagonalTallyAllocatedReportFrame
-import computability.border_vnp.CubePhysicalOwnedReportSlots
+import Computability.BorderVNP.DiagonalTallyReportAllocatedWrites
+import Computability.BorderVNP.DiagonalTallyAllocatedReportFrame
+import Computability.BorderVNP.CubePhysicalOwnedReportSlots
 
 /-! # Realizing the report reservation bounds from the stable global bundle directory -/
 

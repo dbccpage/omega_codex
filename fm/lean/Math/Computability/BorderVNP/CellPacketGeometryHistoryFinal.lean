@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryHistoryCells
-import computability.border_vnp.CellPacketGeometryFinalDirectory
-import computability.border_vnp.PackedFrozenTapeSections
+import Computability.BorderVNP.CellPacketGeometryHistoryCells
+import Computability.BorderVNP.CellPacketGeometryFinalDirectory
+import Computability.BorderVNP.PackedFrozenTapeSections
 
 /-! # The real cell's stored history and final incidence rows identify its complete directory -/
 

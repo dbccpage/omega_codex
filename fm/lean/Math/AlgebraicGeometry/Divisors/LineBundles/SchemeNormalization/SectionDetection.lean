@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.closed.SupportExceptionalDetection
-import algebraic_geometry.divisors.line_bundles.scheme.OpenPairSupport
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.IntersectionSupport
-import algebraic_geometry.divisors.line_bundles.scheme.SupportSection
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportExceptionalDetection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenPairSupport
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.IntersectionSupport
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportSection
 
 /-! # Section Detection -/
 

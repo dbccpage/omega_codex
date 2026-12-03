@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.Zariski
-import number_theory.arithmetic_groups.lattices.IrreducibleGroup
-import number_theory.arithmetic_groups.lattices.CoordinateIdeal
+import NumberTheory.ArithmeticGroups.Lattices.Zariski
+import NumberTheory.ArithmeticGroups.Lattices.IrreducibleGroup
+import NumberTheory.ArithmeticGroups.Lattices.CoordinateIdeal
 
 /-! # Geometric Irreducibility -/
 

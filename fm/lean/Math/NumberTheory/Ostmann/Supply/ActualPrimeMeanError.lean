@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.ConductorBounds
-import number_theory.ostmann.supply.PrimeMeanIdentity
-import number_theory.ostmann.supply.PrimePowerTransfer
+import NumberTheory.Ostmann.Supply.ConductorBounds
+import NumberTheory.Ostmann.Supply.PrimeMeanIdentity
+import NumberTheory.Ostmann.Supply.PrimePowerTransfer
 
 namespace OAI
 

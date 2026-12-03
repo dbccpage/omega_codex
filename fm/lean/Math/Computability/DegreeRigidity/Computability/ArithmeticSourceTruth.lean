@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticSourceEquation
-import computability.degree_rigidity.computability.ArithmeticGenericDensity
+import Computability.DegreeRigidity.Computability.ArithmeticSourceEquation
+import Computability.DegreeRigidity.Computability.ArithmeticGenericDensity
 
 namespace OAI
 

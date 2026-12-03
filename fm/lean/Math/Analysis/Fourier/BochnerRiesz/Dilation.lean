@@ -1,4 +1,4 @@
-import analysis.fourier.wave.AngularTransform
+import Analysis.Fourier.Wave.AngularTransform
 
 open OAI.Analysis.Fourier.Wave
 

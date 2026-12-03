@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.ArcVertexCoordinates
-import geometry.surface_immersion.geometry.ConnectedOpenPieces
+import Geometry.SurfaceImmersion.Whitney.ArcVertexCoordinates
+import Geometry.SurfaceImmersion.Geometry.ConnectedOpenPieces
 
 namespace OAI
 

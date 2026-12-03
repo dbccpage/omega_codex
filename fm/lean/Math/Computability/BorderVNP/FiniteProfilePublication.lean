@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteProfileRouteSources
-import computability.border_vnp.FiniteProfileArena
-import computability.border_vnp.PackedHistoryDemandPublication
-import computability.border_vnp.CubeISALocalRowPinnedBoot
+import Computability.BorderVNP.FiniteProfileRouteSources
+import Computability.BorderVNP.FiniteProfileArena
+import Computability.BorderVNP.PackedHistoryDemandPublication
+import Computability.BorderVNP.CubeISALocalRowPinnedBoot
 
 /-! # Publishing the real finite candidate's delivery rows after its unique prefix
 

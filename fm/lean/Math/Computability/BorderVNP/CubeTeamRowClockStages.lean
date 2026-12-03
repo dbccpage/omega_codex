@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamRowClockEventually
-import computability.border_vnp.CubeISAOwnedDoubleStage
-import computability.border_vnp.CubeISAOwnedVertexStage
+import Computability.BorderVNP.CubeTeamRowClockEventually
+import Computability.BorderVNP.CubeISAOwnedDoubleStage
+import Computability.BorderVNP.CubeISAOwnedVertexStage
 
 /-! # Identification of the accepted row clock with the assembled native stages -/
 

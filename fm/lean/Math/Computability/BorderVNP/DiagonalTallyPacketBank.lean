@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyPacketLookup
+import Computability.BorderVNP.DiagonalTallyPacketLookup
 
 /-! # Addressing the actual selector, antipodal ends and directed cube edges
 

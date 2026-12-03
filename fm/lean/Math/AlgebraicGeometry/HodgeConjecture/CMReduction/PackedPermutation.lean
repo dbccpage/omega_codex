@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.PackedRegroup
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupPermutation
-import algebraic_geometry.hodge_conjecture.cm_reduction.CanonicalExterior
+import AlgebraicGeometry.HodgeConjecture.CMReduction.PackedRegroup
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupPermutation
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CanonicalExterior
 
 /-! # Packed Permutation -/
 

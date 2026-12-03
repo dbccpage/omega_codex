@@ -1,4 +1,4 @@
-import analysis.rcd_heat.GeodesicMarginalCompact
+import Analysis.RCDHeat.GeodesicMarginalCompact
 
 namespace OAI
 

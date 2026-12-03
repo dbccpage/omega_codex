@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.SpectralSeparation
-import number_theory.dirichlet_l.detector.PhysicalAnalytic
-import number_theory.dirichlet_l.detector.Windows
+import NumberTheory.DirichletL.Detector.SpectralSeparation
+import NumberTheory.DirichletL.Detector.PhysicalAnalytic
+import NumberTheory.DirichletL.Detector.Windows
 
 namespace OAI
 

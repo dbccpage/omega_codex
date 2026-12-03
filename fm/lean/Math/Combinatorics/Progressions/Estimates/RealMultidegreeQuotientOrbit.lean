@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PetalComparisonTree
-import combinatorics.progressions.estimates.PolarizedCoefficientPermutation
+import Combinatorics.Progressions.Estimates.PetalComparisonTree
+import Combinatorics.Progressions.Estimates.PolarizedCoefficientPermutation
 
 namespace OAI
 

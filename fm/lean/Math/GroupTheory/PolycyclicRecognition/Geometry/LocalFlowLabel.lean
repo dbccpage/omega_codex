@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FiniteFlowSlopes
+import GroupTheory.PolycyclicRecognition.Geometry.FiniteFlowSlopes
 import Mathlib.Analysis.Calculus.TangentCone.Real
 
 namespace OAI

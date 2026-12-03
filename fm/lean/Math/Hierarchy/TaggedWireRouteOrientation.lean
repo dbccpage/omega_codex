@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireWalkOrientation
-import hierarchy.TaggedWireChordRouter
+import Hierarchy.TaggedWireWalkOrientation
+import Hierarchy.TaggedWireChordRouter
 
 namespace OAI
 /-! # Reindexing true directed endpoint rows onto their sorted physical chords -/

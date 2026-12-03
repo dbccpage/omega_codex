@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.TestBounds
+import Geometry.CAT0Fillings.Currents.TestBounds
 
 namespace OAI
 

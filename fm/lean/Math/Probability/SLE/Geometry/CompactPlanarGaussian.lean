@@ -1,5 +1,5 @@
-import probability.sle.stochastic.PlanarGaussianMean
-import probability.sle.ClippedCoordinates
+import Probability.SLE.Stochastic.PlanarGaussianMean
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

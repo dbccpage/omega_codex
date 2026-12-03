@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkGuardInit
-import computability.near_square_root.ScheduleChunkWrapper
+import Computability.NearSquareRoot.ScheduleChunkGuardInit
+import Computability.NearSquareRoot.ScheduleChunkWrapper
 
 /-!
 # Standalone initialization of a fenced product candidate

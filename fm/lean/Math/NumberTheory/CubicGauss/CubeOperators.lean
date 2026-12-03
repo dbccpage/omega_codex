@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gauss.Cutoffs
+import NumberTheory.CubicGauss.Cutoffs
 
 namespace OAI
 

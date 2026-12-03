@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.VectorReadBounds
+import Geometry.SurfaceImmersion.Geometry.VectorReadBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralPairingLattices
-import algebraic_geometry.abelian_scheme.tate_comparison.TensorLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralPairingLattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.TensorLattice
 import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 

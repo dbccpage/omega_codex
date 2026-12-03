@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ParticleGradSq
+import Analysis.HardSphere.Geometry.ParticleGradSq
 
 namespace OAI
 

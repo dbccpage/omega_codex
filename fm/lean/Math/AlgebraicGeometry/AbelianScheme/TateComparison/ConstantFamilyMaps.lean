@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FamilyRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianScheme.TateComparison.FamilyRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Constant Family Maps -/
 

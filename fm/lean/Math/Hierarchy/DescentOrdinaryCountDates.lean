@@ -1,6 +1,6 @@
-import hierarchy.DescentChronologicalGrains
-import hierarchy.DescentTerminalEpochCapacity
-import hierarchy.DescentLowCountBook
+import Hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentTerminalEpochCapacity
+import Hierarchy.DescentLowCountBook
 
 namespace OAI
 /-! # Transfer the attained ordinary pair counts in selector order, skipping reset dates -/

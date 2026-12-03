@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.InverseSectionFrames
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.UnitRight
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.InverseSectionFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.UnitRight
 
 /-! # Line Bundle Rational Frames -/
 

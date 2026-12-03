@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorZeroAmplitude
-import probability.invariant_ising.arrays.TensorPerturbationBaseComparison
-import probability.invariant_ising.arrays.TensorContactContinuity
+import Probability.InvariantIsing.Arrays.TensorZeroAmplitude
+import Probability.InvariantIsing.Arrays.TensorPerturbationBaseComparison
+import Probability.InvariantIsing.Arrays.TensorContactContinuity
 
 namespace OAI
 

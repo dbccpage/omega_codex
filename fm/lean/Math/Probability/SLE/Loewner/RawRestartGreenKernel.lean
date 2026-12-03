@@ -1,6 +1,6 @@
-import probability.sle.geometry.CanonicalGreenPast
-import probability.sle.geometry.CanonicalRawTerminal
-import probability.sle.geometry.RestartContinuationKernel
+import Probability.SLE.Geometry.CanonicalGreenPast
+import Probability.SLE.Geometry.CanonicalRawTerminal
+import Probability.SLE.Geometry.RestartContinuationKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.ConcretePredualDuality
-import analysis.kadison_similarity.tracial.PredualGNSNormality
+import Analysis.KadisonSimilarity.Representation.ConcretePredualDuality
+import Analysis.KadisonSimilarity.Tracial.PredualGNSNormality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.BaseChange
-import algebraic_geometry.hilbert_scheme.presentations.ConcreteIdealTensorBoundary
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.ConcreteIdealTensorBoundary
 
 /-! # Base Change Naturality -/
 

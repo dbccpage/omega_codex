@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.OrdinarySourceRank
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockRankTransport
-import algebraic_geometry.isogenies.neighbor_counting.PointDataSpecialization
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.LiftConstruction
+import AlgebraicGeometry.Isogenies.NeighborCounting.OrdinarySourceRank
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockRankTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.PointDataSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.LiftConstruction
 
 /-! # Block Rank -/
 

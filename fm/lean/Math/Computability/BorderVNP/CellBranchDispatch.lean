@@ -1,5 +1,5 @@
-import computability.border_vnp.CellBranchPrimitives
-import computability.border_vnp.CellExpressionCall
+import Computability.BorderVNP.CellBranchPrimitives
+import Computability.BorderVNP.CellExpressionCall
 
 /-! # Fixed private dispatcher for a dynamically encoded equality branch
 

@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightIdentification
+import Dynamics.StandardMap.WeightIdentification
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalCollisionErrorAmplitude
-import number_theory.ostmann.arithmetic.HistoryBulkPrincipalCollisionErrorGuard
-import number_theory.ostmann.arithmetic.HistoryCompensationBiasedKernelSumDrawReference
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalCollisionErrorAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPrincipalCollisionErrorGuard
+import NumberTheory.Ostmann.Arithmetic.HistoryCompensationBiasedKernelSumDrawReference
 
 namespace OAI
 

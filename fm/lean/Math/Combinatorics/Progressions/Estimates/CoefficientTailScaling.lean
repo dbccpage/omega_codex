@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.JointBooleanPolynomialPerturbation
-import combinatorics.progressions.probability.BooleanJetMassBudget
+import Combinatorics.Progressions.Polynomial.JointBooleanPolynomialPerturbation
+import Combinatorics.Progressions.Probability.BooleanJetMassBudget
 
 namespace OAI
 

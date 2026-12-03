@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PuncturedHalfSet
-import algebraic_geometry.divisor_class.chern.axis.Half
+import AlgebraicGeometry.DivisorClass.Chern.PuncturedHalfSet
+import AlgebraicGeometry.DivisorClass.Chern.Axis.Half
 
 /-! # Half Product Maps -/
 

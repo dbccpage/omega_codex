@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.ResidueCycleSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.HomologySupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroCycles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.ResidueCycleSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.HomologySupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroCycles
 
 /-! # Homology Support -/
 

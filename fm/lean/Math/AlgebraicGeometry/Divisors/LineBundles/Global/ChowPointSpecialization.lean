@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.global.SpecializationComparison
-import algebraic_geometry.divisors.line_bundles.PointClassOffGrade
-import algebraic_geometry.divisors.line_bundles.point.CycleDimensionDecomposition
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecializationComparison
+import AlgebraicGeometry.Divisors.LineBundles.PointClassOffGrade
+import AlgebraicGeometry.Divisors.LineBundles.Point.CycleDimensionDecomposition
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Chow Point Specialization -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedNamedPortSave
-import computability.border_vnp.PackedInheritedWorkPortPath
-import computability.border_vnp.PackedInheritedWorkReceipt
+import Computability.BorderVNP.PackedNamedPortSave
+import Computability.BorderVNP.PackedInheritedWorkPortPath
+import Computability.BorderVNP.PackedInheritedWorkReceipt
 
 /-! # The unsorted physical endpoint table in the shared selected-node frame
 

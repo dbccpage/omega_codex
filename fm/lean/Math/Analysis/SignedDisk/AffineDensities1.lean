@@ -1,4 +1,4 @@
-import analysis.signed_disk.DirectionNeighbors1
+import Analysis.SignedDisk.DirectionNeighbors1
 
 namespace OAI
 

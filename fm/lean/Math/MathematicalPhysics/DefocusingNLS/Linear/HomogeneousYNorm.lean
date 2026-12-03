@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousYSpace
-import mathematical_physics.defocusing_nls.linear.LocalizationFourierEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousYSpace
+import MathematicalPhysics.DefocusingNLS.Linear.LocalizationFourierEnergy
 
 namespace OAI
 

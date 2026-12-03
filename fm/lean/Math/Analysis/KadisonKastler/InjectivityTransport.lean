@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.Amenable
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.Amenable
+import Analysis.KadisonKastler.Algebra
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

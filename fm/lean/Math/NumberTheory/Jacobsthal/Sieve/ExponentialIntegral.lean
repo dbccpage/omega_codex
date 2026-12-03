@@ -2,7 +2,7 @@ import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 import Mathlib.Tactic
-import number_theory.jacobsthal.estimates.PVIdentity
+import NumberTheory.Jacobsthal.Estimates.PVIdentity
 
 namespace OAI
 

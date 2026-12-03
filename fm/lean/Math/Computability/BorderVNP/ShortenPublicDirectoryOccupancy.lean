@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicEndpointSegmentInput
+import Computability.BorderVNP.ShortenPublicEndpointSegmentInput
 
 /-! # Physical occupancy alongside the successor segment table
 

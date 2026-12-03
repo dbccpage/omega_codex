@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFullSymmetry
+import Probability.InvariantIsing.Cavity.CavityFullSymmetry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Corner
+import RingTheory.Tachikawa.Corner
 
 namespace OAI
 

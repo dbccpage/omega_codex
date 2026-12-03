@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.Concentration
+import Probability.InvariantIsing.Pressure.Concentration
 
 namespace OAI
 

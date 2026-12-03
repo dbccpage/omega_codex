@@ -1,4 +1,4 @@
-import computability.mean_payoff.Sorting
+import Computability.MeanPayoff.Sorting
 
 namespace OAI
 

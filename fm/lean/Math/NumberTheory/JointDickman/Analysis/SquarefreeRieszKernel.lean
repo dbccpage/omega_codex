@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SquarefreeContourSeries
-import number_theory.joint_dickman.analysis.FractionalContourShift
+import NumberTheory.JointDickman.Analysis.SquarefreeContourSeries
+import NumberTheory.JointDickman.Analysis.FractionalContourShift
 
 namespace OAI
 

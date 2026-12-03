@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.TestActualMoment
-import combinatorics.sharp_ramsey.entropy.TestSecondMomentBase
+import Combinatorics.SharpRamsey.Learning.TestActualMoment
+import Combinatorics.SharpRamsey.Entropy.TestSecondMomentBase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.AffineFamily
+import Analysis.AffineBernstein.AffineFamily
 
 namespace OAI
 

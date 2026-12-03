@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineGridConditionalBMO
-import analysis.lipschitz_hilbert.estimates.MartingaleGeometricTail
+import Analysis.LipschitzHilbert.Trees.LineGridConditionalBMO
+import Analysis.LipschitzHilbert.Estimates.MartingaleGeometricTail
 
 namespace OAI
 

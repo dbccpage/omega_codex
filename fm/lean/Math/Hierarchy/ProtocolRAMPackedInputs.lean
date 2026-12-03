@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTranslatedKey
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.ProbeStageColumnScan
+import Hierarchy.ProtocolRAMTranslatedKey
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProbeStageColumnScan
 
 namespace OAI
 /-! # Word columns for the weighted counter after genuine supergroup remapping -/

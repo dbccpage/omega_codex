@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.TripleTensorPowerIso
-import algebraic_geometry.quotients.finite_descent.TensorPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.PowerStability
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PositiveFormula
+import AlgebraicGeometry.Picard.PoincareBundle.TripleTensorPowerIso
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.PowerStability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PositiveFormula
 
 /-! # Positive Formula Powers -/
 

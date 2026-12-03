@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.UniformBudget
-import combinatorics.progression_coloring.ScalarEntropy
+import Combinatorics.ProgressionColoring.UniformBudget
+import Combinatorics.ProgressionColoring.ScalarEntropy
 
 namespace OAI
 

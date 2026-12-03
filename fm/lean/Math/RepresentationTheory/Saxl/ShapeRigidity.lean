@@ -1,4 +1,4 @@
-import representation_theory.saxl.BandSupport
+import RepresentationTheory.Saxl.BandSupport
 
 namespace OAI
 

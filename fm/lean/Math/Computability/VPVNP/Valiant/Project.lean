@@ -1,6 +1,6 @@
-import computability.vpvnp.PermanentCompleteness
-import computability.vpvnp.PolynomialBounds
-import computability.vpvnp.valiant.ProjectCircuitEquiv
+import Computability.VPVNP.PermanentCompleteness
+import Computability.VPVNP.PolynomialBounds
+import Computability.VPVNP.Valiant.ProjectCircuitEquiv
 
 /-! # Valiant's theorem in the project's exact arithmetic circuit model -/
 

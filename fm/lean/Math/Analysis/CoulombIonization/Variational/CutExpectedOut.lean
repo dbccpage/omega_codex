@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.RadialInside
-import analysis.coulomb_ionization.variational.CutCoreNumber
-import analysis.coulomb_ionization.form_domain.CoreKinetic
+import Analysis.CoulombIonization.RadialBounds.RadialInside
+import Analysis.CoulombIonization.Variational.CutCoreNumber
+import Analysis.CoulombIonization.FormDomain.CoreKinetic
 
 namespace OAI
 

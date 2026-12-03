@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.TransportedManifold
-import group_theory.polycyclic_recognition.algebra.ChartedVectorFieldBracket
+import GroupTheory.PolycyclicRecognition.Geometry.TransportedManifold
+import GroupTheory.PolycyclicRecognition.Algebra.ChartedVectorFieldBracket
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.Incidence
-import topology.artin_groups.harmonic.TieCode
-import topology.artin_groups.harmonic.ResidueHeightZeroVector
+import Topology.ArtinGroups.Harmonic.Incidence
+import Topology.ArtinGroups.Harmonic.TieCode
+import Topology.ArtinGroups.Harmonic.ResidueHeightZeroVector
 
 namespace OAI
 

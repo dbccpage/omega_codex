@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialRiesz
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialRiesz
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.Analytic.Constructions
 import Mathlib.Analysis.SpecificLimits.Normed

@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarAdjointCoordinates
+import Geometry.EinsteinFour.ScalarAdjointCoordinates
 
 namespace OAI
 

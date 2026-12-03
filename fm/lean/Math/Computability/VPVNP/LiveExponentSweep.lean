@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveExponentRAM
-import computability.vpvnp.PrimedScheduleRAM
+import Computability.VPVNP.LiveExponentRAM
+import Computability.VPVNP.PrimedScheduleRAM
 
 /-!
 # Executing a row of the first-half exponent check

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicAdjointFlux
-import algebraic_geometry.complex_multiplication.hodge_comparison.ScalarTestPairing
-import algebraic_geometry.complex_multiplication.hodge_comparison.Smooth
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicAdjointFlux
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ScalarTestPairing
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Smooth
 
 /-! # Holomorphic Codifferential -/
 

@@ -1,8 +1,8 @@
-import computability.near_square_root.KernelScaleIndex
-import computability.near_square_root.KernelScaleRecord
-import computability.near_square_root.KernelScaleSpectator
-import computability.near_square_root.KernelPassMixBanks
-import computability.near_square_root.BoundedProgram
+import Computability.NearSquareRoot.KernelScaleIndex
+import Computability.NearSquareRoot.KernelScaleRecord
+import Computability.NearSquareRoot.KernelScaleSpectator
+import Computability.NearSquareRoot.KernelPassMixBanks
+import Computability.NearSquareRoot.BoundedProgram
 
 /-! # Applying the normalized scale pass to one physical row bank
 

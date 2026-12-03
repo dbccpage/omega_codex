@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.SuffixGrouping
-import measure_theory.falconer.estimates.DyadicTree
+import MeasureTheory.Falconer.Estimates.SuffixGrouping
+import MeasureTheory.Falconer.Estimates.DyadicTree
 
 namespace OAI
 

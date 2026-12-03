@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialRotationFrame
+import Geometry.SurfaceImmersion.Correction.PolynomialRotationFrame
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.dirichlet.EntireJensen
-import number_theory.ostmann.dirichlet.ZetaDerivativePreparation
+import NumberTheory.Ostmann.Dirichlet.EntireJensen
+import NumberTheory.Ostmann.Dirichlet.ZetaDerivativePreparation
 
 namespace OAI
 

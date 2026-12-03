@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SingleCoverWord
+import Probability.Ballisticity.Estimates.SingleCoverWord
 
 namespace OAI
 

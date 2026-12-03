@@ -1,4 +1,4 @@
-import geometry.hyperbolic_groups.CATZero
+import Geometry.HyperbolicGroups.CATZero
 
 /-! Signed translations along an axis in a CAT(0) cone. -/
 

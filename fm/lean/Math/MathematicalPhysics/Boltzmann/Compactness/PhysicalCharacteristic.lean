@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.MildCharacteristics
-import mathematical_physics.boltzmann.approximation.PositiveIntegralPasting
-import mathematical_physics.boltzmann.branching.HotPhysicalSource
+import MathematicalPhysics.Boltzmann.Approximation.MildCharacteristics
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralPasting
+import MathematicalPhysics.Boltzmann.Branching.HotPhysicalSource
 
 namespace OAI
 

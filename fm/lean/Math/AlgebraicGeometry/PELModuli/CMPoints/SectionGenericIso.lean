@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.SpreadReferenceComparison
-import algebraic_geometry.pel_moduli.cm_points.FixedAbelianIsomorphisms
+import AlgebraicGeometry.PELModuli.CMPoints.SpreadReferenceComparison
+import AlgebraicGeometry.PELModuli.CMPoints.FixedAbelianIsomorphisms
 
 /-! # Section Generic Iso -/
 

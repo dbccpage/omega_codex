@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.LocalMoments
-import number_theory.prime_packets.PacketAlgebra
+import NumberTheory.PrimePackets.LocalMoments
+import NumberTheory.PrimePackets.PacketAlgebra
 
 namespace OAI
 

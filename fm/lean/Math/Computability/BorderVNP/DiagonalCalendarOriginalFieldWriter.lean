@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalCalendarOriginalFieldGeometry
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarCommonFrame
-import computability.border_vnp.DiagonalCalendarFundedDirectoryRoom
-import computability.border_vnp.DiagonalIssuedWriterOperand
+import Computability.BorderVNP.DiagonalCalendarOriginalFieldGeometry
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.DiagonalCalendarFundedDirectoryRoom
+import Computability.BorderVNP.DiagonalIssuedWriterOperand
 
 /-! # Native publication and host retention on original issued fields -/
 

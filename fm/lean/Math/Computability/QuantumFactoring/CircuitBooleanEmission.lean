@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.BooleanOracle
-import computability.quantum_factoring.NetworkEmissionModel
-import computability.quantum_factoring.CircuitEmissionModel
+import Computability.QuantumFactoring.BooleanOracle
+import Computability.QuantumFactoring.NetworkEmissionModel
+import Computability.QuantumFactoring.CircuitEmissionModel
 
 namespace OAI
 

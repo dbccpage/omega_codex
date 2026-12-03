@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.deformation.FiniteType
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.FiniteType
 import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
 
 /-! # Transcendence -/

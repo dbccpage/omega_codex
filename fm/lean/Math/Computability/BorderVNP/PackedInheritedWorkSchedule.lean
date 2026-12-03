@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedWorkJointImage
+import Computability.BorderVNP.PackedInheritedWorkJointImage
 
 /-! # The work kernel on the scheduled successor rectangle -/
 

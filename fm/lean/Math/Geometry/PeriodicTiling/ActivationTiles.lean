@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.ActivationOffsets
-import geometry.periodic_tiling.GraphTests
+import Geometry.PeriodicTiling.ActivationOffsets
+import Geometry.PeriodicTiling.GraphTests
 import Mathlib.Tactic.Abel
 
 namespace OAI

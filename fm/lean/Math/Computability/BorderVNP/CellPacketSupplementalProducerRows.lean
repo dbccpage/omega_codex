@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketSupplementalPrepare
-import computability.border_vnp.RoutingISACellControlMemory
-import computability.border_vnp.RoutingISATypedTaskSupplement
+import Computability.BorderVNP.CellPacketSupplementalPrepare
+import Computability.BorderVNP.RoutingISACellControlMemory
+import Computability.BorderVNP.RoutingISATypedTaskSupplement
 
 /-! # Both supplemental input tables name the same actual owned cell -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.MeasuredRadialL2
-import geometry.rcd.sobolev.GammaL2Bound
+import Geometry.RCD.Harmonic.MeasuredRadialL2
+import Geometry.RCD.Sobolev.GammaL2Bound
 
 namespace OAI
 

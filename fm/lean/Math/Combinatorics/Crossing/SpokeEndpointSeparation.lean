@@ -1,5 +1,5 @@
-import combinatorics.crossing.TruncatedSpokeCoordinates
-import combinatorics.crossing.FiniteMovingPoints
+import Combinatorics.Crossing.TruncatedSpokeCoordinates
+import Combinatorics.Crossing.FiniteMovingPoints
 
 namespace OAI
 

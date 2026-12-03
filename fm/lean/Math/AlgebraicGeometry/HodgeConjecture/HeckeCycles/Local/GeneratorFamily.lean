@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.OperatorFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.MaskInsert
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TruncatedLower
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.OperatorFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.MaskInsert
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TruncatedLower
 
 /-! # Generator Family -/
 

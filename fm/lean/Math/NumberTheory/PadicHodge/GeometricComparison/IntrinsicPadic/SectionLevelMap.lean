@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.bounded.OpenSectionLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ResolutionLevelDiagram
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SectionBifunctor
-import number_theory.padic_hodge.geometric_comparison.section.ComplexBifunctorChange
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.OpenSectionLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ResolutionLevelDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SectionBifunctor
+import NumberTheory.PadicHodge.GeometricComparison.Section.ComplexBifunctorChange
 
 /-! # Section Level Map -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.LatticeCell
+import Analysis.PDE.Dirichlet.LatticeCell
 
 open Set Module
 open scoped Topology

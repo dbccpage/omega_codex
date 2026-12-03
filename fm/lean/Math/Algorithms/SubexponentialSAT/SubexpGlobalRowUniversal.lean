@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpGlobalRowInputs
-import algorithms.subexponential_sat.SubexpGlobalRowValues
-import algorithms.subexponential_sat.SubexpGlobalRowPacking
-import algorithms.subexponential_sat.subexp.UniversalRowAssemblyCost
-import algorithms.subexponential_sat.BitProgramSelectedSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpGlobalRowInputs
+import Algorithms.SubexponentialSAT.SubexpGlobalRowValues
+import Algorithms.SubexponentialSAT.SubexpGlobalRowPacking
+import Algorithms.SubexponentialSAT.Subexp.UniversalRowAssemblyCost
+import Algorithms.SubexponentialSAT.BitProgramSelectedSpace
 
 namespace OAI.Algorithms
 

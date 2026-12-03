@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireTerminalOriginal
+import Hierarchy.TaggedWireTerminalOriginal
 
 namespace OAI
 /-! # Physical endpoint anchors after the actual stage-scale width mask -/

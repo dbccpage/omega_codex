@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.LocalizedDerivations
-import geometry.prescribed_potential.RealSobolev
+import Geometry.PrescribedPotential.LocalizedDerivations
+import Geometry.PrescribedPotential.RealSobolev
 
 namespace OAI
 

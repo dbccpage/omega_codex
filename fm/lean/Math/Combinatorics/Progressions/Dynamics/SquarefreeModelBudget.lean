@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RationalPowerHeight
-import combinatorics.progressions.estimates.SquarefreeStructureHeight
-import combinatorics.progressions.sampling.IntegralGridBudget
+import Combinatorics.Progressions.Estimates.RationalPowerHeight
+import Combinatorics.Progressions.Estimates.SquarefreeStructureHeight
+import Combinatorics.Progressions.Sampling.IntegralGridBudget
 
 namespace OAI
 

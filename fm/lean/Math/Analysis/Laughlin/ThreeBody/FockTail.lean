@@ -1,5 +1,5 @@
-import analysis.laughlin.asymptotics.FiniteReindex
-import analysis.laughlin.three_body.ProjectorBound
+import Analysis.Laughlin.Asymptotics.FiniteReindex
+import Analysis.Laughlin.ThreeBody.ProjectorBound
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ConjugationAveragedState
+import Analysis.KadisonKastler.ConjugationAveragedState
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicSelectedFront
+import Computability.BorderVNP.ShortenPublicSelectedFront
 
 /-!
 # Descriptor-linear gate cost of the complete physical selection circuit

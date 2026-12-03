@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortOneStagePorts
-import computability.vpvnp.RAMTapeSortLayerRowsModel
+import Computability.VPVNP.RAMTapeSortOneStagePorts
+import Computability.VPVNP.RAMTapeSortLayerRowsModel
 
 /-! # The incident stream and cost of one physical sorting layer -/
 

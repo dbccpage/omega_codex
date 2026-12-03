@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.Frobenius
+import AlgebraicGeometry.Picard.Homomorphisms.Frobenius
 import Mathlib.AlgebraicGeometry.Morphisms.Integral
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyInjective
 import Mathlib.AlgebraicGeometry.Morphisms.Finite

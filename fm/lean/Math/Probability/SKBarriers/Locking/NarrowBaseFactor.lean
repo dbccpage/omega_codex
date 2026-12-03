@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.locking.NarrowRetainedCommon
-import probability.sk_barriers.locking.NarrowRetainedExpansion
+import Probability.SKBarriers.Locking.NarrowRetainedCommon
+import Probability.SKBarriers.Locking.NarrowRetainedExpansion
 
 namespace OAI
 

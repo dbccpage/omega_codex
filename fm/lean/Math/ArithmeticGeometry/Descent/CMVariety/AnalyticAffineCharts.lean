@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.RegularRelativeCharts
+import ArithmeticGeometry.Descent.CMVariety.RegularRelativeCharts
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 
 /-! # Analytic Affine Charts -/

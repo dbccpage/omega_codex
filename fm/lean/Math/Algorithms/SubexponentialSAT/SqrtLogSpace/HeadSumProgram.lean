@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.Counters
-import algorithms.subexponential_sat.sqrt_log_space.CounterLoops
-import algorithms.subexponential_sat.sqrt_log_space.HeadEvaluationProgram
-import algorithms.subexponential_sat.sqrt_log_space.TruncatedRingProgram
-import algorithms.subexponential_sat.sqrt_log_space.FactorEnvironment
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSBoundarySpace
+import Algorithms.SubexponentialSAT.SqrtLogSpace.Counters
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CounterLoops
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadEvaluationProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.TruncatedRingProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorEnvironment
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSBoundarySpace
 
 /-! The head rescan retains one raw Boolean assignment and a binary countdown.
 The full-key/correction gate is executed for every candidate. Accepted values

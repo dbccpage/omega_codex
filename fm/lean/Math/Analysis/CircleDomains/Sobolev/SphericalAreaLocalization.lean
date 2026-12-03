@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SphereLevels
-import analysis.circle_domains.topology.SmallPhysicalDisks
+import Analysis.CircleDomains.Topology.SphereLevels
+import Analysis.CircleDomains.Topology.SmallPhysicalDisks
 import Mathlib.MeasureTheory.Measure.WithDensity
 
 namespace OAI

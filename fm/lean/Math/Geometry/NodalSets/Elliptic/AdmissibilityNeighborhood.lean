@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationOldData
-import geometry.nodal_sets.persistence.LocalAdmissibilityPersistence
+import Geometry.NodalSets.Elliptic.CorrugationOldData
+import Geometry.NodalSets.Persistence.LocalAdmissibilityPersistence
 
 namespace OAI
 

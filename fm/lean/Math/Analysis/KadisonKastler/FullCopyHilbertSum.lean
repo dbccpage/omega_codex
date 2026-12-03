@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ProperInfiniteProjectionCopies
-import analysis.kadison_kastler.CanonicalMatrixCorner
-import analysis.kadison_kastler.SymmetricSupportTransfer
+import Analysis.KadisonKastler.ProperInfiniteProjectionCopies
+import Analysis.KadisonKastler.CanonicalMatrixCorner
+import Analysis.KadisonKastler.SymmetricSupportTransfer
 
 namespace OAI
 

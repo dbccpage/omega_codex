@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.FrameNormalization
+import AlgebraicGeometry.StableCoordinate.FrameNormalization
 import Mathlib.RingTheory.Polynomial.Nilpotent
 import Mathlib.Algebra.Polynomial.Laurent
 

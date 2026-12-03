@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.UniformBallEnergyTest
-import geometry.rcd.sobolev.SharpLinearEnergyBound
-import geometry.rcd.sobolev.LocalMeanEnergyFactor
+import Geometry.RCD.Sobolev.UniformBallEnergyTest
+import Geometry.RCD.Sobolev.SharpLinearEnergyBound
+import Geometry.RCD.Sobolev.LocalMeanEnergyFactor
 
 namespace OAI
 

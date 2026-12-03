@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SprayProjection
+import Analysis.BiholderTransport.Geodesics.SprayProjection
 
 namespace OAI
 

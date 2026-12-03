@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.MetricJacobian
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.MetricJacobian
 import Mathlib.MeasureTheory.Function.Jacobian
 
 /-! # Metric Integration -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.FixedControlDrop
-import algebraic_geometry.resolution.blowups.curve.IntrinsicStep
+import AlgebraicGeometry.Resolution.Blowups.Affine.FixedControlDrop
+import AlgebraicGeometry.Resolution.Blowups.Curve.IntrinsicStep
 
 /-! # Curve Fixed Control Step -/
 

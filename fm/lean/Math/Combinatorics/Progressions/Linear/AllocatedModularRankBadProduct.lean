@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.AllocatedModularRankActualRead
-import combinatorics.progressions.linear.SmoothCoefficientRankBadProduct
+import Combinatorics.Progressions.Linear.AllocatedModularRankActualRead
+import Combinatorics.Progressions.Linear.SmoothCoefficientRankBadProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.FlatEquationModel
-import algebraic_geometry.hilbert_scheme.presentations.local.FlatPolynomialDescent
-import algebraic_geometry.hilbert_scheme.presentations.CanonicalFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.FlatEquationModel
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.FlatPolynomialDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.CanonicalFiberPolynomial
 
 /-! # Flat Model Polynomial -/
 

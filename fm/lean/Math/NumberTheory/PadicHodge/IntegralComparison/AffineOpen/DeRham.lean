@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import number_theory.padic_hodge.integral_comparison.global.DeRhamCoefficientComplex
-import number_theory.padic_hodge.integral_comparison.etale_zero.OpenSections
-import number_theory.padic_hodge.integral_comparison.bounded.ChartOpenImage
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import NumberTheory.PadicHodge.IntegralComparison.Global.DeRhamCoefficientComplex
+import NumberTheory.PadicHodge.IntegralComparison.EtaleZero.OpenSections
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.ChartOpenImage
 
 /-! # De Rham -/
 

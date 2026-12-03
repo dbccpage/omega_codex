@@ -1,4 +1,4 @@
-import probability.free_ising.posterior.ContinuousObservationHistory
+import Probability.FreeIsing.Posterior.ContinuousObservationHistory
 
 namespace OAI
 

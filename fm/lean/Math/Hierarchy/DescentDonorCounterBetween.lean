@@ -1,6 +1,6 @@
-import hierarchy.DescentMeterIntervalNumbers
-import hierarchy.DescentNamedMeterCode
-import hierarchy.DescentPublicMeterAny
+import Hierarchy.DescentMeterIntervalNumbers
+import Hierarchy.DescentNamedMeterCode
+import Hierarchy.DescentPublicMeterAny
 
 namespace OAI
 /-! # The paid public counter fits between the rotation end and the next native allocation -/

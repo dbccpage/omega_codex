@@ -1,5 +1,5 @@
-import geometry.einstein_four.JacobiSineReference
-import geometry.einstein_four.JacobiCompressionLimit
+import Geometry.EinsteinFour.JacobiSineReference
+import Geometry.EinsteinFour.JacobiCompressionLimit
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFPartitionRepresentation
-import probability.sk_barriers.replicas.PairFinitePressure
-import probability.sk_barriers.hierarchy.TimeChainPressureAlgebra
+import Probability.SKBarriers.Parisi.CDFPartitionRepresentation
+import Probability.SKBarriers.Replicas.PairFinitePressure
+import Probability.SKBarriers.Hierarchy.TimeChainPressureAlgebra
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.adeles.LocalNorms
-import number_theory.adeles.LocalDensity
+import NumberTheory.Adeles.LocalNorms
+import NumberTheory.Adeles.LocalDensity
 
 /-! # Local Integers -/
 

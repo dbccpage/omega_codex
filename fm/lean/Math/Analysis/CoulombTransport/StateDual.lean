@@ -1,4 +1,4 @@
-import analysis.coulomb_transport.StrictMinimum
+import Analysis.CoulombTransport.StrictMinimum
 
 namespace OAI
 

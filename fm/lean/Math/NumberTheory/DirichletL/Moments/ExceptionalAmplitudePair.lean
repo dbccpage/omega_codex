@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AllocatedDetectorAmplitude
-import number_theory.dirichlet_l.moments.ExceptionalAllocationShell
+import NumberTheory.DirichletL.Moments.AllocatedDetectorAmplitude
+import NumberTheory.DirichletL.Moments.ExceptionalAllocationShell
 
 namespace OAI
 

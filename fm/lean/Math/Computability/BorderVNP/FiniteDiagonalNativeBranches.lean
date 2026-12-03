@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteDiagonalBranches
-import computability.border_vnp.DiagonalLayoutFieldContraction
+import Computability.BorderVNP.FiniteDiagonalBranches
+import Computability.BorderVNP.DiagonalLayoutFieldContraction
 
 /-! # Counting the complete tuple of native team traces
 

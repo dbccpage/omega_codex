@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.SmallMajorCoefficient
+import NumberTheory.JointDickman.Counting.SmallMajorCoefficient
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

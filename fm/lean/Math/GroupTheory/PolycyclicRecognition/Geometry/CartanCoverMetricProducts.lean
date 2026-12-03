@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanCoverWordBoxes
-import group_theory.polycyclic_recognition.analysis.MetricChainWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoverWordBoxes
+import GroupTheory.PolycyclicRecognition.Analysis.MetricChainWords
 
 namespace OAI
 

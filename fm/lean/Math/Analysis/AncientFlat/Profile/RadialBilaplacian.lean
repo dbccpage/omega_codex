@@ -1,4 +1,4 @@
-import analysis.ancient_flat.profile.RadialLaplacian
+import Analysis.AncientFlat.Profile.RadialLaplacian
 
 namespace OAI
 noncomputable section

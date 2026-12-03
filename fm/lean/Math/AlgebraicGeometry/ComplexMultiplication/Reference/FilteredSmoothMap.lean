@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.reference.FilteredSmoothInt
-import algebraic_geometry.complex_multiplication.reference.FilteredSmoothSheafMap
-import algebraic_geometry.complex_multiplication.reference.FilteredGlobalClasses
-import algebraic_geometry.complex_multiplication.MonicFactor
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredSmoothInt
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredSmoothSheafMap
+import AlgebraicGeometry.ComplexMultiplication.Reference.FilteredGlobalClasses
+import AlgebraicGeometry.ComplexMultiplication.MonicFactor
 
 /-! # Filtered Smooth Map -/
 

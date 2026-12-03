@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticRealProfile
+import Probability.InvariantIsing.Magnetic.MagneticRealProfile
 import Mathlib.Analysis.Convex.Jensen
 
 namespace OAI

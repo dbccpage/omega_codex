@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import number_theory.padic_hodge.integral_comparison.zero.FrameChartMap
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import NumberTheory.PadicHodge.IntegralComparison.Zero.FrameChartMap
 
 /-! # Section Restriction -/
 

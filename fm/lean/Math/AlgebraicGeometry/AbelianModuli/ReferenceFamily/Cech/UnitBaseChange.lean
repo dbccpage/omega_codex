@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.cech.ModelUnit
-import algebraic_geometry.pel_moduli.integral_model.SectionBaseChange
-import arithmetic_geometry.ordinary_locus.openness.PullbackModuleSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ModelUnit
+import AlgebraicGeometry.PELModuli.IntegralModel.SectionBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.PullbackModuleSections
 
 /-! # Unit Base Change -/
 

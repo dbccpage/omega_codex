@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.ext.ExternalEvaluationTerms
-import algebra.auslander_reiten.tensor.BalancedFourAddExt
+import Algebra.AuslanderReiten.Ext.ExternalEvaluationTerms
+import Algebra.AuslanderReiten.Tensor.BalancedFourAddExt
 
 namespace OAI
 

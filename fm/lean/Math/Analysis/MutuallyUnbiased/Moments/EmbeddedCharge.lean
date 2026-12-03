@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.bases.CompleteFamily
-import analysis.mutually_unbiased.moments.PartitionExpansion
+import Analysis.MutuallyUnbiased.Bases.CompleteFamily
+import Analysis.MutuallyUnbiased.Moments.PartitionExpansion
 
 namespace OAI
 

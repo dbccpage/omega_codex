@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlEncodingBounds
-import optimization.linear_programming.price_game.FixedShareActualAllReplies
+import Optimization.LinearProgramming.PriceGame.ControlEncodingBounds
+import Optimization.LinearProgramming.PriceGame.FixedShareActualAllReplies
 
 /-! The serialized root population produced by the public schedule. The score-moment bound
 comes from returned recursive certificates, and applies to every choice of oracle replies. -/

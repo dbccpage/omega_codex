@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.ProperCoproducts
-import arithmetic_geometry.models.spreading_out.SplitComponentsBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.ProperCoproducts
+import ArithmeticGeometry.Models.SpreadingOut.SplitComponentsBaseChange
 
 /-! # Split Coproducts -/
 

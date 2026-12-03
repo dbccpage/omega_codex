@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshSplitNative
-import three_flat.diagonal.SlotImageViews
+import ThreeFlat.Diagonal.RefreshSplitNative
+import ThreeFlat.Diagonal.SlotImageViews
 
 namespace OAI
 /-! # Refresh inputs decoded from the shared physical stage image -/

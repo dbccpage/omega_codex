@@ -1,6 +1,6 @@
-import probability.sle.loewner.InverseThinCollapse
-import probability.sle.loewner.FutureSlitHeight
-import probability.sle.loewner.MappedFutureRange
+import Probability.SLE.Loewner.InverseThinCollapse
+import Probability.SLE.Loewner.FutureSlitHeight
+import Probability.SLE.Loewner.MappedFutureRange
 
 namespace OAI
 

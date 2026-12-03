@@ -1,4 +1,4 @@
-import analysis.henon_emden.SpatialPressure
+import Analysis.HenonEmden.SpatialPressure
 
 namespace OAI
 

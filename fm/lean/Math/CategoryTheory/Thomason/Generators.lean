@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.SubdivisionFaces
-import category_theory.thomason.SubdivisionWeak
+import CategoryTheory.Thomason.SubdivisionFaces
+import CategoryTheory.Thomason.SubdivisionWeak
 
 namespace OAI
 

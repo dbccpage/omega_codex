@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.ChartTransportHigher
-import geometry.prescribed_potential.GlobalExtension
-import geometry.prescribed_potential.GlobalPartition
+import Geometry.PrescribedPotential.ChartTransportHigher
+import Geometry.PrescribedPotential.GlobalExtension
+import Geometry.PrescribedPotential.GlobalPartition
 
 namespace OAI
 

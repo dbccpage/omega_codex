@@ -1,10 +1,10 @@
-import measure_theory.falconer.estimates.SourceFamily
-import measure_theory.falconer.shells.RegularizationScalarShell
-import measure_theory.falconer.estimates.RegularizationVariation
-import measure_theory.falconer.angular.OriginalCapRemoval
-import measure_theory.falconer.fourier.AssemblyCutoff
-import measure_theory.falconer.shells.AssemblyErrorBound
-import measure_theory.falconer.shells.DecayEndgame
+import MeasureTheory.Falconer.Estimates.SourceFamily
+import MeasureTheory.Falconer.Shells.RegularizationScalarShell
+import MeasureTheory.Falconer.Estimates.RegularizationVariation
+import MeasureTheory.Falconer.Angular.OriginalCapRemoval
+import MeasureTheory.Falconer.Fourier.AssemblyCutoff
+import MeasureTheory.Falconer.Shells.AssemblyErrorBound
+import MeasureTheory.Falconer.Shells.DecayEndgame
 
 namespace OAI
 

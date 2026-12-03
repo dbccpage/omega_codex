@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.nearby_lagrangian.HomogeneousCritical
+import Geometry.NearbyLagrangian.HomogeneousCritical
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.PotentialSupport
-import combinatorics.honeycomb_corridor.EulerRank
+import Combinatorics.HoneycombCorridor.PotentialSupport
+import Combinatorics.HoneycombCorridor.EulerRank
 
 namespace OAI
 

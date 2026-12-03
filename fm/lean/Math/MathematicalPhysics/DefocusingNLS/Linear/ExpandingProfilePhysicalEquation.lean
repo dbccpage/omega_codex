@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProfilePointwise
-import mathematical_physics.defocusing_nls.profile.MovingSobolevEquation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfilePointwise
+import MathematicalPhysics.DefocusingNLS.Profile.MovingSobolevEquation
 
 namespace OAI
 

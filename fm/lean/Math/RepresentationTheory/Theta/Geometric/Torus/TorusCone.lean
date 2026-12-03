@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.torus.TorusImageCharts
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeCharts
+import RepresentationTheory.Theta.Geometric.Torus.TorusImageCharts
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeCharts
 
 /-! # Torus Cone -/
 

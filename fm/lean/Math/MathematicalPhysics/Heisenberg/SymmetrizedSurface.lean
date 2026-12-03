@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CompletionFactor
+import MathematicalPhysics.Heisenberg.CompletionFactor
 
 namespace OAI
 

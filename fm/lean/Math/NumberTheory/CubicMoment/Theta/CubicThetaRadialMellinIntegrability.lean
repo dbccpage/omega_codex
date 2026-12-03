@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaAveragedHeat
+import NumberTheory.CubicMoment.Theta.CubicThetaAveragedHeat
 
 namespace OAI
 

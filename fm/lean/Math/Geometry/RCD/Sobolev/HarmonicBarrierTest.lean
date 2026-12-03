@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.TransversePositivePart
-import geometry.rcd.sobolev.CutoffGamma
+import Geometry.RCD.Harmonic.TransversePositivePart
+import Geometry.RCD.Sobolev.CutoffGamma
 
 namespace OAI
 

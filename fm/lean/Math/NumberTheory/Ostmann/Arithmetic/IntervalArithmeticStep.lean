@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentArithmeticStep
-import number_theory.ostmann.construction.ConstituentIntervalSupport
+import NumberTheory.Ostmann.Construction.ConstituentArithmeticStep
+import NumberTheory.Ostmann.Construction.ConstituentIntervalSupport
 
 namespace OAI
 

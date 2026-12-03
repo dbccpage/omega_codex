@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.analysis.FiniteComparison
+import Combinatorics.KMedian.Analysis.FiniteComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.DistanceQuadraticPathLimit
-import geometry.rcd.coordinates.NearRegularPoissonFamily
+import Geometry.RCD.Harmonic.DistanceQuadraticPathLimit
+import Geometry.RCD.Coordinates.NearRegularPoissonFamily
 
 namespace OAI
 

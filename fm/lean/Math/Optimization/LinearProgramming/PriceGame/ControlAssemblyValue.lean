@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlTrialPackets
+import Optimization.LinearProgramming.PriceGame.ControlTrialPackets
 
 /-! Numeric assembly using the visible frame lengths. The output loops range over
 an actual coordinate row and expert array, so their lengths are bounded on every input. -/

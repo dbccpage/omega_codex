@@ -1,5 +1,5 @@
-import probability.sle.geometry.ClosedHalfPlaneCayley
-import probability.sle.geometry.PuncturedDiskHomeomorph
+import Probability.SLE.Geometry.ClosedHalfPlaneCayley
+import Probability.SLE.Geometry.PuncturedDiskHomeomorph
 
 namespace OAI
 

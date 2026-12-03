@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryGroupSourceSpace
-import combinatorics.edit_approximation.queries.QueryContinuationSpace
-import combinatorics.edit_approximation.binary.BinaryRoundingSpace
-import combinatorics.edit_approximation.binary.BinarySampledSourcePort
+import Combinatorics.EditApproximation.Binary.BinaryGroupSourceSpace
+import Combinatorics.EditApproximation.Queries.QueryContinuationSpace
+import Combinatorics.EditApproximation.Binary.BinaryRoundingSpace
+import Combinatorics.EditApproximation.Binary.BinarySampledSourcePort
 
 namespace OAI
 

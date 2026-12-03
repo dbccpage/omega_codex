@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimeProductIntervalLower
-import number_theory.joint_dickman.counting.CoefficientDyadicBoxes
+import NumberTheory.JointDickman.Arithmetic.PrimeProductIntervalLower
+import NumberTheory.JointDickman.Counting.CoefficientDyadicBoxes
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.LabelCount
+import Combinatorics.SparsestCut.LabelCount
 
 namespace OAI
 

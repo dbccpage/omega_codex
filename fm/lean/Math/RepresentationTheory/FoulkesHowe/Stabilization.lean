@@ -1,8 +1,8 @@
-import representation_theory.foulkes_howe.Model
-import representation_theory.foulkes_howe.LinearCase
-import representation_theory.foulkes_howe.PairingConstruction
-import representation_theory.foulkes_howe.Surjectivity
-import representation_theory.foulkes_howe.ProductVanishing
+import RepresentationTheory.FoulkesHowe.Model
+import RepresentationTheory.FoulkesHowe.LinearCase
+import RepresentationTheory.FoulkesHowe.PairingConstruction
+import RepresentationTheory.FoulkesHowe.Surjectivity
+import RepresentationTheory.FoulkesHowe.ProductVanishing
 
 namespace OAI
 

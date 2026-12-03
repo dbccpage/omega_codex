@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.QuadraticTest
+import Analysis.BiholderTransport.LinearAlgebra.QuadraticTest
 
 namespace OAI
 

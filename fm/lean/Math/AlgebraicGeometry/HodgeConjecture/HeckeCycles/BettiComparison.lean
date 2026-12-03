@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import algebraic_geometry.hodge_conjecture.hecke_cycles.HeckeCharacters
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.HeckeCharacters
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
 
 /-! # Betti Comparison -/
 

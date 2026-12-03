@@ -1,5 +1,5 @@
-import geometry.rcd.transport.PairedPathUniqueness
-import geometry.rcd.transport.PairedSuffixUniqueness
+import Geometry.RCD.Transport.PairedPathUniqueness
+import Geometry.RCD.Transport.PairedSuffixUniqueness
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.Hits
-import combinatorics.ramsey_five.entropy.SequentialLaw
-import combinatorics.ramsey_five.entropy.FinitePiLaw
-import combinatorics.ramsey_five.streams.PermutationCylinder
+import Combinatorics.RamseyFive.Entropy.Hits
+import Combinatorics.RamseyFive.Entropy.SequentialLaw
+import Combinatorics.RamseyFive.Entropy.FinitePiLaw
+import Combinatorics.RamseyFive.Streams.PermutationCylinder
 
 namespace OAI
 

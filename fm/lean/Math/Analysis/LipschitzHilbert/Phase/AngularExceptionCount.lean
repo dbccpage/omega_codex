@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.AngularCountBridge
+import Analysis.LipschitzHilbert.Phase.AngularCountBridge
 
 namespace OAI
 

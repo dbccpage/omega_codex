@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorBlockMetadataRefreshReadback
-import computability.vpvnp.CompressorRefreshPlacementPacket
+import Computability.VPVNP.CompressorBlockMetadataRefreshReadback
+import Computability.VPVNP.CompressorRefreshPlacementPacket
 
 /-!
 # Traversal geometry after the final refresh publications

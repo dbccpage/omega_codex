@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.FirstGaussianCoefficients
-import number_theory.dirichlet_l.energy.FirstHighFourCoefficients
+import NumberTheory.DirichletL.Energy.FirstGaussianCoefficients
+import NumberTheory.DirichletL.Energy.FirstHighFourCoefficients
 
 namespace OAI
 

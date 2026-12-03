@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.TaylorCauchyData
+import Geometry.IsometricImmersion.Taylor.TaylorCauchyData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MatchedConformalEnds
+import Analysis.CircleDomains.Rigidity.MatchedConformalEnds
 
 namespace OAI
 

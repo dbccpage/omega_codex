@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSamplePatternBudget
-import number_theory.ostmann.construction.FiniteProductPrior
-import number_theory.ostmann.arithmetic.ArithmeticLineIntegration
+import NumberTheory.Ostmann.Arithmetic.MovingSamplePatternBudget
+import NumberTheory.Ostmann.Construction.FiniteProductPrior
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLineIntegration
 
 namespace OAI
 

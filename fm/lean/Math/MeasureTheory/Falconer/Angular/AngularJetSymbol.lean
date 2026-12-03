@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.ComplexMaskJets
-import measure_theory.falconer.geometry.AmbientChartBudget
-import measure_theory.falconer.geometry.NormalizedInverseFactors
+import MeasureTheory.Falconer.Fourier.ComplexMaskJets
+import MeasureTheory.Falconer.Geometry.AmbientChartBudget
+import MeasureTheory.Falconer.Geometry.NormalizedInverseFactors
 
 namespace OAI
 

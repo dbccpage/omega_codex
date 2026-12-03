@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.FiniteWordOperationFormulas
-import set_theory.partition_principle.geometry.GroundExternalAlphabetInversion
-import set_theory.partition_principle.geometry.GroundFiniteWordLength
-import set_theory.partition_principle.transfinite.GroundNaturalRecursion
+import SetTheory.PartitionPrinciple.Definability.FiniteWordOperationFormulas
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalAlphabetInversion
+import SetTheory.PartitionPrinciple.Geometry.GroundFiniteWordLength
+import SetTheory.PartitionPrinciple.Transfinite.GroundNaturalRecursion
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.UniformConstituentEnergy
-import number_theory.ostmann.construction.ConstituentSelectedFinalSymmetrization
-import number_theory.ostmann.construction.ScheduledFrequencyBounds
-import number_theory.ostmann.construction.ScheduledRootIndex
+import NumberTheory.Ostmann.Construction.UniformConstituentEnergy
+import NumberTheory.Ostmann.Construction.ConstituentSelectedFinalSymmetrization
+import NumberTheory.Ostmann.Construction.ScheduledFrequencyBounds
+import NumberTheory.Ostmann.Construction.ScheduledRootIndex
 
 namespace OAI
 

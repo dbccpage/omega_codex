@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorMinimumPressure
+import Probability.InvariantIsing.Arrays.TensorMinimumPressure
 
 namespace OAI
 

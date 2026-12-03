@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LowEnergyTail
-import number_theory.cubic_moment.estimates.TailDyads
+import NumberTheory.CubicMoment.Estimates.LowEnergyTail
+import NumberTheory.CubicMoment.Estimates.TailDyads
 
 namespace OAI
 

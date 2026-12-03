@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DiagonalBadPairInverse
-import number_theory.ostmann.construction.DiagonalBadPairInversionComponents
-import number_theory.ostmann.construction.SelectedDiagonalSplit
+import NumberTheory.Ostmann.Construction.DiagonalBadPairInverse
+import NumberTheory.Ostmann.Construction.DiagonalBadPairInversionComponents
+import NumberTheory.Ostmann.Construction.SelectedDiagonalSplit
 
 namespace OAI
 

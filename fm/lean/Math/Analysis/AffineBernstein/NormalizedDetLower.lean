@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.DualDetCompact
+import Analysis.AffineBernstein.DualDetCompact
 
 namespace OAI
 

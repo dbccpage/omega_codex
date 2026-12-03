@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.PopularTopCount
+import Analysis.LipschitzHilbert.Estimates.PopularTopCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormFrameChange
-import analysis.differential_forms.manifold.ChartEquiv
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormFrameChange
+import Analysis.DifferentialForms.Manifold.ChartEquiv
 
 /-! # Smooth One Form Faithful -/
 

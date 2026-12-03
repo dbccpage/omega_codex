@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.geometry.PatternInvariant
+import Combinatorics.IndependentSets.Geometry.PatternInvariant
 
 namespace OAI
 

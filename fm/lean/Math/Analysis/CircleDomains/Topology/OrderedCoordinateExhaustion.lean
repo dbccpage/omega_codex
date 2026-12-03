@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.CountableMarks
+import Analysis.CircleDomains.Selection.CountableMarks
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

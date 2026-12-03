@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.ExpanderRowControl
-import computability.max_cut.pcp.PreprocessingLazyWords
+import Computability.MaxCut.PCP.ExpanderRowControl
+import Computability.MaxCut.PCP.PreprocessingLazyWords
 
 namespace OAI
 

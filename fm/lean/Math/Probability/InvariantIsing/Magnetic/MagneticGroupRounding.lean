@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticGridProjection
+import Probability.InvariantIsing.Magnetic.MagneticGridProjection
 
 namespace OAI
 

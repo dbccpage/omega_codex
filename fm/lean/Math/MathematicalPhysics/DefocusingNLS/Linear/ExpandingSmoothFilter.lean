@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.FourierBoundedMultiplier
-import mathematical_physics.defocusing_nls.linear.SchwartzFourierConvolution
-import mathematical_physics.defocusing_nls.linear.SchwartzLocalConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.FourierBoundedMultiplier
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzFourierConvolution
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzLocalConvolution
 
 namespace OAI
 

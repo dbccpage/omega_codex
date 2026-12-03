@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.DualGauge
-import representation_theory.theta.geometric.dual.GaugeCovariance
+import RepresentationTheory.Theta.Geometric.Local.DualGauge
+import RepresentationTheory.Theta.Geometric.Dual.GaugeCovariance
 
 /-! # Dual Gauge Covariance -/
 

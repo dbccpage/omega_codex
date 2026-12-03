@@ -1,5 +1,5 @@
-import three_flat.ram.StableCompactROMDecode
-import three_flat.ram.StableCompactROMAccess
+import ThreeFlat.RAM.StableCompactROMDecode
+import ThreeFlat.RAM.StableCompactROMAccess
 
 namespace OAI
 /-! # A single native public-memory program for every stable-compaction width -/

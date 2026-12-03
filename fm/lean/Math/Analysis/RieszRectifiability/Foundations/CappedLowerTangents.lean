@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CappedMeasureCompactness
-import analysis.riesz_rectifiability.limits.EventualGlobalLowerLimit
+import Analysis.RieszRectifiability.Limits.CappedMeasureCompactness
+import Analysis.RieszRectifiability.Limits.EventualGlobalLowerLimit
 
 namespace OAI
 

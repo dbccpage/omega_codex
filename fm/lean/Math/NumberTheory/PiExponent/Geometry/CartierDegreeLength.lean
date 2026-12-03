@@ -1,8 +1,8 @@
 import Mathlib
-import number_theory.pi_exponent.approximation.LinePullback
-import number_theory.pi_exponent.cohomology.EulerExact
-import number_theory.pi_exponent.cohomology.FiniteLineEuler
-import number_theory.pi_exponent.geometry.CartierSequence
+import NumberTheory.PiExponent.Approximation.LinePullback
+import NumberTheory.PiExponent.Cohomology.EulerExact
+import NumberTheory.PiExponent.Cohomology.FiniteLineEuler
+import NumberTheory.PiExponent.Geometry.CartierSequence
 
 namespace OAI
 

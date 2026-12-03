@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.ComplexConductor
-import ring_theory.multiplicity.FrobeniusComplexStage
+import RingTheory.Multiplicity.ComplexConductor
+import RingTheory.Multiplicity.FrobeniusComplexStage
 
 namespace OAI
 

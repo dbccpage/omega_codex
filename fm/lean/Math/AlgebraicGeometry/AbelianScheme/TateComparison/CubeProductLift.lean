@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.AffineNeighborhoodTrivial
-import algebraic_geometry.quotients.finite_descent.CubeProductFrames
-import algebraic_geometry.quotients.finite_descent.GroupIrreducibleOf
-import algebraic_geometry.quotients.finite_descent.SchemeSmooth
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineNeighborhoodTrivial
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductFrames
+import AlgebraicGeometry.Quotients.FiniteDescent.GroupIrreducibleOf
+import AlgebraicGeometry.Quotients.FiniteDescent.SchemeSmooth
 
 /-! # Cube Product Lift -/
 

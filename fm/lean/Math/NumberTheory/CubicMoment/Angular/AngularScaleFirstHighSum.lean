@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ScaleFirstHighSum
-import number_theory.cubic_moment.angular.AngularScaleFirstMiddleSum
-import number_theory.cubic_moment.angular.AngularLargeTupleHighSum
+import NumberTheory.CubicMoment.Estimates.ScaleFirstHighSum
+import NumberTheory.CubicMoment.Angular.AngularScaleFirstMiddleSum
+import NumberTheory.CubicMoment.Angular.AngularLargeTupleHighSum
 
 namespace OAI
 

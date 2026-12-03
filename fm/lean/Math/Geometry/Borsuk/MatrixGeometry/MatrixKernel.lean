@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.borsuk.sphere_geometry.SphereMoments
-import geometry.borsuk.sphere_geometry.IntegralLift
-import geometry.borsuk.matrix_geometry.MatrixNorm
+import Geometry.Borsuk.SphereGeometry.SphereMoments
+import Geometry.Borsuk.SphereGeometry.IntegralLift
+import Geometry.Borsuk.MatrixGeometry.MatrixNorm
 
 namespace OAI
 

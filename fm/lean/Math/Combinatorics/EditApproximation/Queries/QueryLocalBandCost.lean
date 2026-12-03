@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QueryLocalBand
-import combinatorics.edit_approximation.queries.QueryLocalSourcesCost
-import combinatorics.edit_approximation.queries.QueryOuterGatherCost
-import combinatorics.edit_approximation.queries.QueryBufferedInputBounds
-import combinatorics.edit_approximation.queries.QueryNumericInteger
+import Combinatorics.EditApproximation.Queries.QueryLocalBand
+import Combinatorics.EditApproximation.Queries.QueryLocalSourcesCost
+import Combinatorics.EditApproximation.Queries.QueryOuterGatherCost
+import Combinatorics.EditApproximation.Queries.QueryBufferedInputBounds
+import Combinatorics.EditApproximation.Queries.QueryNumericInteger
 
 namespace OAI
 

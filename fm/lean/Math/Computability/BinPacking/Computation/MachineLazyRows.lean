@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import computability.bin_packing.computation.PoweringGlobalEnumeration
+import Computability.BinPacking.Computation.PoweringGlobalEnumeration
 
 namespace OAI
 

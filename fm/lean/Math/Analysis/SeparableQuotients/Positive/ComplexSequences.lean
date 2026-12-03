@@ -1,6 +1,6 @@
-import analysis.separable_quotients.positive.ComplexSubspaces
-import analysis.separable_quotients.positive.DualKernels
-import analysis.separable_quotients.positive.ScalarBasis
+import Analysis.SeparableQuotients.Positive.ComplexSubspaces
+import Analysis.SeparableQuotients.Positive.DualKernels
+import Analysis.SeparableQuotients.Positive.ScalarBasis
 
 namespace OAI
 

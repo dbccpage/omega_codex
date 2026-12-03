@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.caps.FractionalDefinitions
-import geometry.cylinder_covering.caps.CompensationEstimates
-import geometry.cylinder_covering.radial.CapCoverage
+import Geometry.CylinderCovering.Caps.FractionalDefinitions
+import Geometry.CylinderCovering.Caps.CompensationEstimates
+import Geometry.CylinderCovering.Radial.CapCoverage
 
 namespace OAI
 

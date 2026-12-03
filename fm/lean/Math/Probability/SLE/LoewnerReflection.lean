@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.LoewnerCharts
+import Probability.SLE.LoewnerCharts
 
 namespace OAI
 

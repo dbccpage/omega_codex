@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRoleWords
-import hierarchy.DescentSliceFields
+import Hierarchy.DescentTerminalRoleWords
+import Hierarchy.DescentSliceFields
 
 namespace OAI
 /-! # Physical scalar roles issued at a genuine seed, ordinary, or reset birth -/

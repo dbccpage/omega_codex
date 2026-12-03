@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.LiftedCoefficientOn
-import algebraic_geometry.crystalline.cohomology.semilinear.HomologyRestriction
-import algebraic_geometry.crystalline.cohomology.RestrictedHomology
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedCoefficientOn
+import AlgebraicGeometry.Crystalline.Cohomology.Semilinear.HomologyRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.RestrictedHomology
 
 /-! # Coefficient Twist Homology Inverse -/
 

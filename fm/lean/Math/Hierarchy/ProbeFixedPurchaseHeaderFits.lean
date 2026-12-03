@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedStockOperands
-import hierarchy.ProbeFixedBornSourceEnd
-import hierarchy.ProtocolRAMDiagnosticFits
-import hierarchy.ProtocolRAMCoreRouteSafe
+import Hierarchy.ProbeFixedStockOperands
+import Hierarchy.ProbeFixedBornSourceEnd
+import Hierarchy.ProtocolRAMDiagnosticFits
+import Hierarchy.ProtocolRAMCoreRouteSafe
 
 namespace OAI
 /-! # Physical endpoint and purchase-key reads on the fixed calendar -/

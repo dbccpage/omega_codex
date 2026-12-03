@@ -1,4 +1,4 @@
-import probability.continuum_transition.PhysicalPressure
+import Probability.ContinuumTransition.PhysicalPressure
 
 namespace OAI
 

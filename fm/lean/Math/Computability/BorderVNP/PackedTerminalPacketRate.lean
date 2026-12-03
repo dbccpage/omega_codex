@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedTerminalPacketCost
-import computability.border_vnp.PackedTerminalShape
-import computability.border_vnp.PackedTerminalProgramRate
+import Computability.BorderVNP.PackedTerminalPacketCost
+import Computability.BorderVNP.PackedTerminalShape
+import Computability.BorderVNP.PackedTerminalProgramRate
 
 /-! # Physical time of the shared terminal packet and routing emitter -/
 

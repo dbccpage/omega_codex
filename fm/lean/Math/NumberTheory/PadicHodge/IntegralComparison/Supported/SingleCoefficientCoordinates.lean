@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientHomologyNaturality
-import number_theory.padic_hodge.integral_comparison.single.FunctorTransformation
-import number_theory.padic_hodge.integral_comparison.affine_principal.InjectiveRestriction
-import number_theory.padic_hodge.integral_comparison.CohomologyConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientHomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Single.FunctorTransformation
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.InjectiveRestriction
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyConcentrationNaturality
 
 /-! # Single Coefficient Coordinates -/
 

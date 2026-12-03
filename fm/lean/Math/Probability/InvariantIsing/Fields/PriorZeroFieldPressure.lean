@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorPerturbationCost
-import probability.invariant_ising.magnetic.RestrictedZeroTreeArrayLaw
-import probability.invariant_ising.magnetic.RestrictedPressure
+import Probability.InvariantIsing.Fields.PriorPerturbationCost
+import Probability.InvariantIsing.Magnetic.RestrictedZeroTreeArrayLaw
+import Probability.InvariantIsing.Magnetic.RestrictedPressure
 
 namespace OAI
 

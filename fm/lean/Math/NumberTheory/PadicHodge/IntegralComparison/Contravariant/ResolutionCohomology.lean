@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionZero
 
 /-! # Resolution Cohomology -/
 

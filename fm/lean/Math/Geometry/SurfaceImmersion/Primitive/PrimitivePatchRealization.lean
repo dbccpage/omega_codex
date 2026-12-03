@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SupportedPrimitivePatch
-import geometry.surface_immersion.primitive.IndependentConstructedCircular
+import Geometry.SurfaceImmersion.Primitive.SupportedPrimitivePatch
+import Geometry.SurfaceImmersion.Primitive.IndependentConstructedCircular
 
 namespace OAI
 

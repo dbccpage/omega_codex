@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialInputTape
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialInputTape
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingFamily
 
 namespace OAI
 

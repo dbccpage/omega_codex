@@ -1,6 +1,6 @@
-import computability.unique_games.analysis.AntecedentCountLemmas
-import computability.unique_games.analysis.BadConvolution
-import computability.unique_games.analysis.FiberEnergyLemmas
+import Computability.UniqueGames.Analysis.AntecedentCountLemmas
+import Computability.UniqueGames.Analysis.BadConvolution
+import Computability.UniqueGames.Analysis.FiberEnergyLemmas
 
 namespace OAI
 

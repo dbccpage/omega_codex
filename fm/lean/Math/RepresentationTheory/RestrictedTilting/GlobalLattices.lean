@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.restricted_tilting.OriginCoordinates
+import RepresentationTheory.RestrictedTilting.OriginCoordinates
 
 namespace OAI
 

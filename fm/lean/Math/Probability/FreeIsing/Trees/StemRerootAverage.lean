@@ -1,6 +1,6 @@
-import probability.free_ising.trees.CutContinuations
-import probability.free_ising.trees.OrbitAverage
-import probability.free_ising.trees.PathRerooting
+import Probability.FreeIsing.Trees.CutContinuations
+import Probability.FreeIsing.Trees.OrbitAverage
+import Probability.FreeIsing.Trees.PathRerooting
 
 namespace OAI
 

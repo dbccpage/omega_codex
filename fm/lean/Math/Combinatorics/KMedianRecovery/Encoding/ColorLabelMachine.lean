@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.CappedFold
-import combinatorics.k_median_recovery.encoding.LabelRange
-import combinatorics.k_median_recovery.recovery.FinImages
-import combinatorics.k_median_recovery.sampling.SeedTensor
+import Combinatorics.KMedianRecovery.Machines.CappedFold
+import Combinatorics.KMedianRecovery.Encoding.LabelRange
+import Combinatorics.KMedianRecovery.Recovery.FinImages
+import Combinatorics.KMedianRecovery.Sampling.SeedTensor
 
 namespace OAI
 

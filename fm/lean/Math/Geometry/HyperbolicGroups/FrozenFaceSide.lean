@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkMultiplicity
-import geometry.hyperbolic_groups.FrozenSideExists
+import Geometry.HyperbolicGroups.WalkMultiplicity
+import Geometry.HyperbolicGroups.FrozenSideExists
 
 namespace OAI
 

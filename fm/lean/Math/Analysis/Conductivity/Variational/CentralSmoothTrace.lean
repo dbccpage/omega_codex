@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.CentralPoincare
-import analysis.conductivity.sobolev.CentralPhysicalTrace
-import analysis.conductivity.variational.CentralVariational
+import Analysis.Conductivity.Sobolev.CentralPoincare
+import Analysis.Conductivity.Sobolev.CentralPhysicalTrace
+import Analysis.Conductivity.Variational.CentralVariational
 
 namespace OAI
 

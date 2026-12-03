@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.elliptic.LocalMatrixGarding
-import geometry.taming_compatibility.hodge.HodgeFrameDifferential
+import Geometry.TamingCompatibility.Elliptic.LocalMatrixGarding
+import Geometry.TamingCompatibility.Hodge.HodgeFrameDifferential
 
 namespace OAI
 

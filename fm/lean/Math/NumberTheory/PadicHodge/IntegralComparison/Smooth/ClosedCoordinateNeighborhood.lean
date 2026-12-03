@@ -1,10 +1,10 @@
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedConormalNeighborhood
-import number_theory.padic_hodge.integral_comparison.closed.AffineNeighborhood
-import number_theory.padic_hodge.integral_comparison.intrinsic.SmoothRelativeRank
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateTransport
-import number_theory.padic_hodge.integral_comparison.etale.CoordinateRank
-import number_theory.padic_hodge.integral_comparison.affine_open.EtaleCoordinates
-import algebraic_geometry.crystalline.cohomology.base.SmoothProperEtaleCover
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedConormalNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Closed.AffineNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.SmoothRelativeRank
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateTransport
+import NumberTheory.PadicHodge.IntegralComparison.Etale.CoordinateRank
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.EtaleCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmoothProperEtaleCover
 
 /-! # Closed Coordinate Neighborhood -/
 

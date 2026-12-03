@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.Family
-import analysis.pde.nonlinear.SegmentPositive
+import Analysis.PDE.Nonlinear.Family
+import Analysis.PDE.Nonlinear.SegmentPositive
 
 /-! Actual real-matrix coefficient family, with its equation and ellipticity. -/
 

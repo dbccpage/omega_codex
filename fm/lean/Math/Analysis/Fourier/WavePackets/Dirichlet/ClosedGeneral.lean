@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.PeriodicDirichlet
-import analysis.pde.dirichlet.closed.Admissible
+import Analysis.Fourier.WavePackets.PeriodicDirichlet
+import Analysis.PDE.Dirichlet.Closed.Admissible
 
 noncomputable section
 

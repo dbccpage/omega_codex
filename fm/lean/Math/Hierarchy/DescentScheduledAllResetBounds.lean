@@ -1,6 +1,6 @@
-import hierarchy.DescentScheduledResetBounds
-import hierarchy.DescentScheduledResetDegrees
-import hierarchy.DescentDatedFiniteRooms
+import Hierarchy.DescentScheduledResetBounds
+import Hierarchy.DescentScheduledResetDegrees
+import Hierarchy.DescentDatedFiniteRooms
 
 namespace OAI
 /-! # A single address exponent for every actual reset of the same native machine -/

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.DerivedQuasiHom
-import number_theory.padic_hodge.geometric_comparison.InverseHom
+import NumberTheory.PadicHodge.GeometricComparison.DerivedQuasiHom
+import NumberTheory.PadicHodge.GeometricComparison.InverseHom
 
 /-! # Derived Quasi Iso Naturality -/
 

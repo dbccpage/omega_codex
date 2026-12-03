@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.ProductCouplingCircle
-import analysis.irrational_rotation.model.ProductSampling
+import Analysis.IrrationalRotation.Model.ProductCouplingCircle
+import Analysis.IrrationalRotation.Model.ProductSampling
 
 namespace OAI
 

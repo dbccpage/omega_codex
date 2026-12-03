@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.FiniteStatistic
+import NumberTheory.Ostmann.Construction.FiniteStatistic
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.SectionGraphNe
-import representation_theory.theta.geometric.FrameCoordinates
-import representation_theory.theta.geometric.complex.PointsDetectSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionGraphNe
+import RepresentationTheory.Theta.Geometric.FrameCoordinates
+import RepresentationTheory.Theta.Geometric.Complex.PointsDetectSections
 
 /-! # Section Graph Regular Coefficients -/
 

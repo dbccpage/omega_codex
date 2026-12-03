@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiGlobalVariation
+import Geometry.RCD.Transport.RenyiGlobalVariation
 
 namespace OAI
 

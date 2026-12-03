@@ -1,4 +1,4 @@
-import hierarchy.DescentMixedRouter
+import Hierarchy.DescentMixedRouter
 
 namespace OAI
 /-! # First segments at merged hubs, including contacts of directory depth zero -/

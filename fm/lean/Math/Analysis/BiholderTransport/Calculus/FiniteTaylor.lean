@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.LowerTaylor
-import analysis.biholder_transport.linear_algebra.SplitEndpointJets
-import analysis.biholder_transport.linear_algebra.PrefixActionJets
+import Analysis.BiholderTransport.LinearAlgebra.LowerTaylor
+import Analysis.BiholderTransport.LinearAlgebra.SplitEndpointJets
+import Analysis.BiholderTransport.LinearAlgebra.PrefixActionJets
 
 namespace OAI
 

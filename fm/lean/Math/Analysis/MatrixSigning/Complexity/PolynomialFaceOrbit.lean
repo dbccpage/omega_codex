@@ -1,11 +1,11 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialMatrixFold
-import analysis.matrix_signing.complexity.PolynomialFamilies
-import analysis.matrix_signing.realization.VarianceRealization
-import analysis.matrix_signing.complexity.StoredBits
-import analysis.matrix_signing.complexity.GlobalCounts
-import analysis.matrix_signing.complexity.PolynomialFaceQuery
-import analysis.matrix_signing.complexity.PolynomialVariance
+import Analysis.MatrixSigning.Complexity.PolynomialMatrixFold
+import Analysis.MatrixSigning.Complexity.PolynomialFamilies
+import Analysis.MatrixSigning.Realization.VarianceRealization
+import Analysis.MatrixSigning.Complexity.StoredBits
+import Analysis.MatrixSigning.Complexity.GlobalCounts
+import Analysis.MatrixSigning.Complexity.PolynomialFaceQuery
+import Analysis.MatrixSigning.Complexity.PolynomialVariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseNormalLift
-import geometry.surface_immersion.atlas.AtlasJetCoordinateRelation
+import Geometry.SurfaceImmersion.Atlas.PhaseNormalLift
+import Geometry.SurfaceImmersion.Atlas.AtlasJetCoordinateRelation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.matching_count.UnaryDivision
+import Computability.MatchingCount.UnaryDivision
 
 namespace OAI
 

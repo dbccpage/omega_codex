@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.LocalBigCellStabilization
+import RepresentationTheory.Hecke.RadialDilation.LocalBigCellStabilization
 
 /-! # Local Weil Smoothness -/
 

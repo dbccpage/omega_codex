@@ -1,7 +1,7 @@
-import algebraic_geometry.quotients.finite_descent.UniversalCech
-import algebraic_geometry.quotients.finite_descent.AxisModel
-import algebraic_geometry.quotients.finite_descent.AffineCoverModel
-import algebraic_geometry.quotients.finite_descent.CechModelBaseChange
+import AlgebraicGeometry.Quotients.FiniteDescent.UniversalCech
+import AlgebraicGeometry.Quotients.FiniteDescent.AxisModel
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCoverModel
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelBaseChange
 
 /-! # Detected Frame -/
 

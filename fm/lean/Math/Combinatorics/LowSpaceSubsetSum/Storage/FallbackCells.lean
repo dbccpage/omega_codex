@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.ExactFallback
+import Combinatorics.LowSpaceSubsetSum.Search.ExactFallback
 
 namespace OAI
 

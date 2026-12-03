@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalIncomingHomotopy
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSections
-import number_theory.padic_hodge.integral_comparison.SectionedIncomingHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalIncomingHomotopy
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSections
+import NumberTheory.PadicHodge.IntegralComparison.SectionedIncomingHomotopy
 
 /-! # Incoming Section Homotopy -/
 

@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.SourceClassical
-import analysis.ancient_flat.regularity.SharpCorrection
-import analysis.ancient_flat.regularity.MildHolder
+import Analysis.AncientFlat.Evolution.SourceClassical
+import Analysis.AncientFlat.Regularity.SharpCorrection
+import Analysis.AncientFlat.Regularity.MildHolder
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCollarMeasure
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialCoreTrace
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2ComplexMultiplier
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCollarMeasure
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialCoreTrace
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2ComplexMultiplier
 
 namespace OAI
 

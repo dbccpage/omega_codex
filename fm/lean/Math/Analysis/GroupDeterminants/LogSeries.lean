@@ -1,4 +1,4 @@
-import analysis.group_determinants.FiniteFields
+import Analysis.GroupDeterminants.FiniteFields
 
 namespace OAI
 

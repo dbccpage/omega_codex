@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.PlanarSliceFourierAngular
+import Analysis.LipschitzHilbert.Phase.PlanarSliceFourierAngular
 import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
 
 namespace OAI

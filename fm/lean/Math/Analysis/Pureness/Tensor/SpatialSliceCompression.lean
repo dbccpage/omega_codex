@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialVectorSlice
+import Analysis.Pureness.Tensor.SpatialVectorSlice
 
 namespace OAI
 noncomputable section

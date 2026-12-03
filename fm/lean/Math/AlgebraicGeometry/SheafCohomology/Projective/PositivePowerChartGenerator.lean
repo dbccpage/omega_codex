@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.PowerFrameSections
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
-import algebraic_geometry.sheaf_cohomology.projective.OpenFrames
-import algebraic_geometry.sheaf_cohomology.projective.RankOneMapCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.PowerFrameSections
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
+import AlgebraicGeometry.SheafCohomology.Projective.OpenFrames
+import AlgebraicGeometry.SheafCohomology.Projective.RankOneMapCoordinates
 
 /-! # Positive Power Chart Generator -/
 

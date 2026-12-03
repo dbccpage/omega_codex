@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordIncidenceLayout
-import computability.vpvnp.CompressorRecordsBundleWords
-import computability.vpvnp.CompressorRecordsShrinkGraph
+import Computability.VPVNP.CompressorRecordIncidenceLayout
+import Computability.VPVNP.CompressorRecordsBundleWords
+import Computability.VPVNP.CompressorRecordsShrinkGraph
 
 /-!
 # Reading the classifier inputs from the two preceding directories

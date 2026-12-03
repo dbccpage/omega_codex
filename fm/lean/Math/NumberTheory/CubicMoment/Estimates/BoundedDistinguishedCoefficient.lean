@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeTupleFiber
-import number_theory.cubic_moment.estimates.BoundedPrimeTuples
+import NumberTheory.CubicMoment.Estimates.PrimeTupleFiber
+import NumberTheory.CubicMoment.Estimates.BoundedPrimeTuples
 
 namespace OAI
 

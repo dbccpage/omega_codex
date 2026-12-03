@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.DirichletPoisson
+import Geometry.RCD.Sobolev.DirichletPoisson
 
 namespace OAI
 

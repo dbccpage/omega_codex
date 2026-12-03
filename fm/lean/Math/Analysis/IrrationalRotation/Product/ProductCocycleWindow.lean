@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CocycleWindowBounds
-import analysis.irrational_rotation.product.ProductCocycle
+import Analysis.IrrationalRotation.Rotation.CocycleWindowBounds
+import Analysis.IrrationalRotation.Product.ProductCocycle
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PathDifferenceBound
+import MeasureTheory.Falconer.Estimates.PathDifferenceBound
 
 namespace OAI
 

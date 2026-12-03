@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.BaseZeroCycleSections
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechWeights
-import algebraic_geometry.sheaf_cohomology.projective.LaurentZeroCycleWeights
+import AlgebraicGeometry.HilbertScheme.Presentations.BaseZeroCycleSections
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechWeights
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentZeroCycleWeights
 
 /-! # Integer Twist Sections -/
 

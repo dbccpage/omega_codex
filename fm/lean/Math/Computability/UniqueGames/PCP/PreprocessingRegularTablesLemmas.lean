@@ -1,7 +1,7 @@
 import Mathlib.Data.List.ProdSigma
-import computability.unique_games.pcp.CloudRoundingLemmas
-import computability.unique_games.pcp.ExpanderRowControlLemmas
-import computability.unique_games.pcp.OverlayLemmas
+import Computability.UniqueGames.PCP.CloudRoundingLemmas
+import Computability.UniqueGames.PCP.ExpanderRowControlLemmas
+import Computability.UniqueGames.PCP.OverlayLemmas
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTControlledReserveAddress
-import computability.near_square_root.CRTControlledReserveCompiler
-import computability.near_square_root.CRTControlledFlatSwapList
-import computability.near_square_root.BoundedProductRight
+import Computability.NearSquareRoot.CRTControlledReserveAddress
+import Computability.NearSquareRoot.CRTControlledReserveCompiler
+import Computability.NearSquareRoot.CRTControlledFlatSwapList
+import Computability.NearSquareRoot.BoundedProductRight
 
 /-! # Running one reserved matching from a shared P192 header
 

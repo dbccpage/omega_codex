@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.blowup.PowerContraction
+import AlgebraicGeometry.Seshadri.Blowup.PowerContraction
 
 namespace OAI
 

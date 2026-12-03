@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.balanced_bounded.CupRefinement
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsProduct
+import NumberTheory.PadicHodge.IntegralComparison.BalancedBounded.CupRefinement
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsProduct
 
 /-! # Cup Cover Independence -/
 

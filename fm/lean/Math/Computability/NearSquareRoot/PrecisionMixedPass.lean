@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionMixed
-import computability.near_square_root.PrecisionGridStream
-import computability.near_square_root.PrecisionProductPass
+import Computability.NearSquareRoot.PrecisionMixed
+import Computability.NearSquareRoot.PrecisionGridStream
+import Computability.NearSquareRoot.PrecisionProductPass
 
 /-! # Time, visited cells and accuracy of a guarded phase application pass
 

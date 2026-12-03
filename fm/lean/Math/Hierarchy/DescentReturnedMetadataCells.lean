@@ -1,5 +1,5 @@
-import hierarchy.DescentReturnedMetadataFromSpans
-import hierarchy.DescentArchiveArityPadding
+import Hierarchy.DescentReturnedMetadataFromSpans
+import Hierarchy.DescentArchiveArityPadding
 
 namespace OAI
 /-! # Both returned node rows and the arity digit on each genuine or vacant node -/

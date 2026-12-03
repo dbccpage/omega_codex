@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.sobolev.LocalPiolaFluxSub
-import analysis.conductivity.geometry.InverseChartPiolaOperator
-import analysis.conductivity.sobolev.LocalPullback
+import Analysis.Conductivity.Sobolev.LocalPiolaFluxSub
+import Analysis.Conductivity.Geometry.InverseChartPiolaOperator
+import Analysis.Conductivity.Sobolev.LocalPullback
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle.SimplePastMesh
+import Probability.SLE.SimplePastMesh
 
 namespace OAI
 

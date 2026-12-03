@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramArithmeticNative
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramLiteralMemory
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramRowMemory
-import algorithms.subexponential_sat.sqrt_log.HashCircuitProgramMeaning
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramArithmeticNative
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramLiteralMemory
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramRowMemory
+import Algorithms.SubexponentialSAT.SqrtLog.HashCircuitProgramMeaning
 
 namespace OAI.Algorithms
 

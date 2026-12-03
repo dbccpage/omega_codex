@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ZeroMatchedReference
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ProjectiveLevel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProjectivePreparedReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ZeroMatchedReference
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ProjectiveLevel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProjectivePreparedReduction
 
 /-! # Projective Ordinary Reference -/
 

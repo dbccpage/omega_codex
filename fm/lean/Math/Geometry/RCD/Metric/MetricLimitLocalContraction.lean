@@ -1,4 +1,4 @@
-import geometry.rcd.transport.MetricLimitMidpointExact
+import Geometry.RCD.Transport.MetricLimitMidpointExact
 
 namespace OAI
 

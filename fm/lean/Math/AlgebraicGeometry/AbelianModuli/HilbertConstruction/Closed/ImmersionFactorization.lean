@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ConditionIdeals
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ConditionIdeals
 
 /-! # Immersion Factorization -/
 

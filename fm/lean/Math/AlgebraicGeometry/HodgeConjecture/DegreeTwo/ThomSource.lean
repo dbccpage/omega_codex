@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RegularThomSourceSections
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedCupSectionCohomology
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSourceResolution
-import algebraic_topology.products.CupCohomologyAlgebra
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularThomSourceSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedCupSectionCohomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSourceResolution
+import AlgebraicTopology.Products.CupCohomologyAlgebra
 
 /-! # Thom Source -/
 

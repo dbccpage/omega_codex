@@ -1,5 +1,5 @@
-import probability.first_passage.BKBitLaw
-import probability.first_passage.BKLimit
+import Probability.FirstPassage.BKBitLaw
+import Probability.FirstPassage.BKLimit
 
 namespace OAI
 

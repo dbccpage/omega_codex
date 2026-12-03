@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.Presentation
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.Presentation
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 
 /-! # Tensor Relations -/

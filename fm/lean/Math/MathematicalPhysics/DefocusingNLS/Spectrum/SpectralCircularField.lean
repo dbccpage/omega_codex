@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPolynomialEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularExistence
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPolynomialEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularExistence
 
 namespace OAI
 

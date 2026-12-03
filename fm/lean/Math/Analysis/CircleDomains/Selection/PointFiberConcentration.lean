@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.ConcentratedCutoffs
-import analysis.circle_domains.rigidity.PriorityPointTrace
+import Analysis.CircleDomains.Topology.ConcentratedCutoffs
+import Analysis.CircleDomains.Rigidity.PriorityPointTrace
 
 namespace OAI
 

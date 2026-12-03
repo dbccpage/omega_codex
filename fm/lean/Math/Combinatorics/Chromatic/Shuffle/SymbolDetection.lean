@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.LeadingIndex
-import combinatorics.chromatic.shuffle.PointEvaluation
+import Combinatorics.Chromatic.Shuffle.LeadingIndex
+import Combinatorics.Chromatic.Shuffle.PointEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tensor.InvariantTensors
-import analysis.kadison_similarity.tracial.TracialMatrixTower
+import Analysis.KadisonSimilarity.Tensor.InvariantTensors
+import Analysis.KadisonSimilarity.Tracial.TracialMatrixTower
 import Mathlib.GroupTheory.Perm.Option
 import Mathlib.Data.Fintype.Option
 

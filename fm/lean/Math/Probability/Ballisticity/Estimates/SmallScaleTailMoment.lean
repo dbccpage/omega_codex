@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ScaledMaxTail
+import Probability.Ballisticity.Estimates.ScaledMaxTail
 
 namespace OAI
 

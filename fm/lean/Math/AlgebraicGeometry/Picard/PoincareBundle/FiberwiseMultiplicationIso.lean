@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.line.FiberIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.bilinear.AlgebraTransport
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.Line.FiberIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.AlgebraTransport
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
 
 /-! # Fiberwise Multiplication Iso -/
 

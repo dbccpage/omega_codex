@@ -1,4 +1,4 @@
-import algebra.homology.DerivedCategoryConeNaturality
+import Algebra.Homology.DerivedCategoryConeNaturality
 import Mathlib.Algebra.Homology.HomotopyCategory.Pretriangulated
 
 /-! # Canonical Kernel Cone Functor -/

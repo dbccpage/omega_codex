@@ -1,5 +1,5 @@
-import probability.sle.loewner.CanonicalInverseHolomorphic
-import probability.sle.geometry.NormalizedMarkedState
+import Probability.SLE.Loewner.CanonicalInverseHolomorphic
+import Probability.SLE.Geometry.NormalizedMarkedState
 
 namespace OAI
 

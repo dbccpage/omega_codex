@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphMomentBounds
+import Analysis.KadisonKastler.GraphMomentBounds
 
 namespace OAI
 

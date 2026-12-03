@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.presentation.FamilyRefinement
-import number_theory.padic_hodge.integral_comparison.frame.TupleRefinement
-import number_theory.padic_hodge.integral_comparison.presentation.ResolutionCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.FamilyRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Frame.TupleRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.ResolutionCoordinates
 
 /-! # Family Refinement Coordinates -/
 

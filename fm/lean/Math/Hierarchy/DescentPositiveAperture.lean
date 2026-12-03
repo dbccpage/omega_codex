@@ -1,4 +1,4 @@
-import hierarchy.DescentWholeItems
+import Hierarchy.DescentWholeItems
 import Mathlib.Data.List.Pairwise
 import Mathlib.Data.List.Forall2
 

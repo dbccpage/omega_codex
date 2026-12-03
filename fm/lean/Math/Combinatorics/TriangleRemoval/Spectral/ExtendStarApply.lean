@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.spectral.StarInclusion
+import Combinatorics.TriangleRemoval.Spectral.StarInclusion
 
 namespace OAI
 

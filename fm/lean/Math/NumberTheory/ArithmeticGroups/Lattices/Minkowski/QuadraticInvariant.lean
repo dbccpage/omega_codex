@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.QuadraticValue
-import number_theory.arithmetic_groups.lattices.archimedean.Quotient
+import NumberTheory.ArithmeticGroups.Lattices.QuadraticValue
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.Quotient
 
 /-! # Quadratic Invariant -/
 

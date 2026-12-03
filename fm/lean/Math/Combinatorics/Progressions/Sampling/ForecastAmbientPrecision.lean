@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ModelTransferPrecision
+import Combinatorics.Progressions.Estimates.ModelTransferPrecision
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalPublishedOwnerWidth
+import Computability.BorderVNP.DiagonalPublishedOwnerWidth
 
 /-! # Native source placement retained together with the issued cell -/
 

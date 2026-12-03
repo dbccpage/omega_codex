@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.Globalization
-import analysis.fourier.local_smoothing.interpolation.Basic
-import analysis.fourier.local_smoothing.interpolation.LocalSmoothingLowFrequency
+import Analysis.Fourier.LocalSmoothing.Globalization
+import Analysis.Fourier.LocalSmoothing.Interpolation.Basic
+import Analysis.Fourier.LocalSmoothing.Interpolation.LocalSmoothingLowFrequency
 
 open _root_.MeasureTheory
 open scoped ENNReal

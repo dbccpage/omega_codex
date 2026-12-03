@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCommonHeaderExtent
-import computability.border_vnp.DiagonalSignedReferenceCalibration
-import computability.border_vnp.DiagonalSignedReferenceFrame
-import computability.border_vnp.DiagonalSignedWriterReceipt
+import Computability.BorderVNP.DiagonalCommonHeaderExtent
+import Computability.BorderVNP.DiagonalSignedReferenceCalibration
+import Computability.BorderVNP.DiagonalSignedReferenceFrame
+import Computability.BorderVNP.DiagonalSignedWriterReceipt
 
 /-! # Preparing the true physical rows of one admissible signed declaration -/
 

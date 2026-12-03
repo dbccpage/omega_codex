@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OpenSupportedCohomologyNormalization
-import algebraic_geometry.complex_multiplication.InjectiveSupportSheafNormalization
+import AlgebraicGeometry.ComplexMultiplication.OpenSupportedCohomologyNormalization
+import AlgebraicGeometry.ComplexMultiplication.InjectiveSupportSheafNormalization
 
 /-! # Relative Unit Class -/
 

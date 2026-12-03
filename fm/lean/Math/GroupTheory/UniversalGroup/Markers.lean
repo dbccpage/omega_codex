@@ -1,4 +1,4 @@
-import group_theory.universal_group.FiniteHNN
+import GroupTheory.UniversalGroup.FiniteHNN
 
 namespace OAI
 

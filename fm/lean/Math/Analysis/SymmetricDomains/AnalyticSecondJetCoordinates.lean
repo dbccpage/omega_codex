@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.FieldSecondJet
+import Analysis.SymmetricDomains.FieldSecondJet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.growth.GraphQuotientGrowth
-import probability.critical_percolation.classification.QualitativeClassificationBoundary
+import Probability.CriticalPercolation.Growth.GraphQuotientGrowth
+import Probability.CriticalPercolation.Classification.QualitativeClassificationBoundary
 
 namespace OAI
 

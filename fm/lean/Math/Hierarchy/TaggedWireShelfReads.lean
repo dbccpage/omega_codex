@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireNamedAperture
-import hierarchy.TaggedWireChordTurns
+import Hierarchy.TaggedWireNamedAperture
+import Hierarchy.TaggedWireChordTurns
 
 namespace OAI
 /-! # Reading the same paid RAM bit on the immutable site shelf and routed matrix -/

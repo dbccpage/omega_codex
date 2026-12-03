@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.FrameTransitionPullback
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameCoordinates
-import representation_theory.theta.geometric.pullback.OpenFrameRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.FrameTransitionPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameCoordinates
+import RepresentationTheory.Theta.Geometric.Pullback.OpenFrameRestriction
 
 /-! # Line Frame Pullback -/
 

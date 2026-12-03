@@ -1,4 +1,4 @@
-import computability.rational_hitting.BinaryDivision
+import Computability.RationalHitting.BinaryDivision
 
 namespace OAI
 

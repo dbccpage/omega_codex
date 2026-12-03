@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.CouplingTables
-import analysis.laughlin_fock.FastTrace
+import Analysis.LaughlinFock.CouplingTables
+import Analysis.LaughlinFock.FastTrace
 
 namespace OAI
 

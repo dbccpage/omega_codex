@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.CubeResidueSupport
+import Combinatorics.Progressions.Lattices.CubeResidueSupport
 
 namespace OAI
 

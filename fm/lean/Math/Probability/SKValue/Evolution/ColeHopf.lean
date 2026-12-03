@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.equations.CubicEnvelopeMean
+import Probability.SKValue.Equations.CubicEnvelopeMean
 
 namespace OAI
 

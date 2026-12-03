@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.ImageCoreJordan
-import analysis.circle_domains.sobolev.SmoothRealSphereMaps
-import analysis.circle_domains.topology.ExteriorSeparation
+import Analysis.CircleDomains.Topology.ImageCoreJordan
+import Analysis.CircleDomains.Sobolev.SmoothRealSphereMaps
+import Analysis.CircleDomains.Topology.ExteriorSeparation
 
 namespace OAI
 

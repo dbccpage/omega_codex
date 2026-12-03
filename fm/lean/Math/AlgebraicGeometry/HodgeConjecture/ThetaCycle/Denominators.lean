@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Extraction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Extraction
 
 /-! # Denominators -/
 

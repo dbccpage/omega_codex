@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.CircuitReindex
-import linear_algebra.finite_fourier.LayerSynchronization
+import LinearAlgebra.FiniteFourier.CircuitReindex
+import LinearAlgebra.FiniteFourier.LayerSynchronization
 
 /-! # Grouping bounded tensor factors into pairs
 

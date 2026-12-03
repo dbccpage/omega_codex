@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.ReciprocityCRT
-import number_theory.dirichlet_l.detector.CubicGaussCRT
-import number_theory.dirichlet_l.detector.CompletedCRTPhase
+import NumberTheory.DirichletL.Detector.ReciprocityCRT
+import NumberTheory.DirichletL.Detector.CubicGaussCRT
+import NumberTheory.DirichletL.Detector.CompletedCRTPhase
 
 namespace OAI
 

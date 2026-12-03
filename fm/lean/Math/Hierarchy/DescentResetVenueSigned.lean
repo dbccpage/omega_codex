@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSignedMemory
-import hierarchy.DescentResetActorPlanes
-import hierarchy.DescentPackedMatchRoster
-import hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentResetSignedMemory
+import Hierarchy.DescentResetActorPlanes
+import Hierarchy.DescentPackedMatchRoster
+import Hierarchy.DescentDatedStageVenue
 
 namespace OAI
 /-! # The physically ranked reset packets in the next stage's compact host order -/

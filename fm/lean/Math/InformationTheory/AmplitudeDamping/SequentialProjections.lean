@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.Model
+import InformationTheory.AmplitudeDamping.Model
 
 namespace OAI
 

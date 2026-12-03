@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.IntegerSparseSieve
-import number_theory.ostmann.construction.TailSieveMasks
+import NumberTheory.Ostmann.Supply.IntegerSparseSieve
+import NumberTheory.Ostmann.Construction.TailSieveMasks
 
 namespace OAI
 

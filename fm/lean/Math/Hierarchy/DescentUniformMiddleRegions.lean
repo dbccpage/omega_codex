@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalMiddleRegions
-import hierarchy.DescentUniformRootLaw
+import Hierarchy.DescentOriginalMiddleRegions
+import Hierarchy.DescentUniformRootLaw
 
 namespace OAI
 /-! # Uniform middle storage over attained reset schedules -/

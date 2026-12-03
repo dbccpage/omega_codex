@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReports
-import computability.border_vnp.RoutingISATableEvents
-import computability.border_vnp.DiagonalTallyReportPublish
-import computability.border_vnp.DiagonalTallyReportHeaderRun
+import Computability.BorderVNP.FiniteEvaluatorPrepareReports
+import Computability.BorderVNP.RoutingISATableEvents
+import Computability.BorderVNP.DiagonalTallyReportPublish
+import Computability.BorderVNP.DiagonalTallyReportHeaderRun
 
 /-! # Native register and memory transitions of finite scalar report preparation -/
 

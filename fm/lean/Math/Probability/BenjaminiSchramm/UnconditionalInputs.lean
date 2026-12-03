@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.CriticalQuarterMoment
-import probability.benjamini_schramm.NonunimodularMomentReduction
-import probability.benjamini_schramm.CombinatorialUnimodularOperator
+import Probability.BenjaminiSchramm.CriticalQuarterMoment
+import Probability.BenjaminiSchramm.NonunimodularMomentReduction
+import Probability.BenjaminiSchramm.CombinatorialUnimodularOperator
 
 namespace OAI
 

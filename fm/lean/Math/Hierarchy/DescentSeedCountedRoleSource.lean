@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedSourceExtent
-import hierarchy.DescentSeedExteriorVote
-import hierarchy.DescentSeedWideBundleRead
+import Hierarchy.DescentSeedSourceExtent
+import Hierarchy.DescentSeedExteriorVote
+import Hierarchy.DescentSeedWideBundleRead
 
 namespace OAI
 /-! # Reading the real original ballot census after the wide validator -/

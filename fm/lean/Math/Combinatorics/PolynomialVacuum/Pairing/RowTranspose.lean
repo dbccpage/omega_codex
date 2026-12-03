@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.RowDuality
+import Combinatorics.PolynomialVacuum.Pairing.RowDuality
 
 namespace OAI
 

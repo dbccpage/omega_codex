@@ -1,8 +1,8 @@
-import analysis.mahler.EuclideanRegularLevels
-import analysis.mahler.EuclideanMassDensity
-import analysis.mahler.ComplexVolume
-import analysis.mahler.ConvexMassReduction
-import analysis.mahler.MassLimit
+import Analysis.Mahler.EuclideanRegularLevels
+import Analysis.Mahler.EuclideanMassDensity
+import Analysis.Mahler.ComplexVolume
+import Analysis.Mahler.ConvexMassReduction
+import Analysis.Mahler.MassLimit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.wl_identification.WordArithmetic
+import Computability.WLIdentification.WordArithmetic
 
 namespace OAI
 

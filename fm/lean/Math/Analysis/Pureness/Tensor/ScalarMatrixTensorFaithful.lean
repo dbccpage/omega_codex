@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.ScalarMatrixTensor
-import analysis.pureness.tensor.CommutingTensorInjective
+import Analysis.Pureness.Tensor.ScalarMatrixTensor
+import Analysis.Pureness.Tensor.CommutingTensorInjective
 
 namespace OAI
 noncomputable section

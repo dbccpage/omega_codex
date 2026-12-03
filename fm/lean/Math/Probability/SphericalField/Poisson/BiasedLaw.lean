@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.poisson.MarkMeasure
-import probability.spherical_field.poisson.Partitions
+import Probability.SphericalField.Poisson.MarkMeasure
+import Probability.SphericalField.Poisson.Partitions
 
 namespace OAI
 

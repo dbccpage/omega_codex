@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.DictionaryCostDefinitions
-import geometry.cylinder_covering.rational.CoordinateDictionary
-import geometry.ruled_covering.Main
+import Geometry.CylinderCovering.Rational.DictionaryCostDefinitions
+import Geometry.CylinderCovering.Rational.CoordinateDictionary
+import Geometry.RuledCovering.Main
 
 namespace OAI
 

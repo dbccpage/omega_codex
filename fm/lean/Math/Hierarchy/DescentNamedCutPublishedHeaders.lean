@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedCutTicketAdmission
-import hierarchy.DescentNamedOrdinaryPublishedHeaders
-import hierarchy.DescentOrdinaryPreparedLimit
+import Hierarchy.DescentNamedCutTicketAdmission
+import Hierarchy.DescentNamedOrdinaryPublishedHeaders
+import Hierarchy.DescentOrdinaryPreparedLimit
 
 namespace OAI
 /-! The thirteen native ordinary ticket headers at a cut of the named branch. -/

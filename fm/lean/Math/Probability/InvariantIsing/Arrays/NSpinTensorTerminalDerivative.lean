@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorPairPaths
-import probability.invariant_ising.pressure.ThermalPressure
+import Probability.InvariantIsing.Arrays.NSpinTensorPairPaths
+import Probability.InvariantIsing.Pressure.ThermalPressure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.TiltedDirectionalMoment
-import probability.sk_barriers.scalar.WindowIntegral
+import Probability.SKBarriers.Scalar.TiltedDirectionalMoment
+import Probability.SKBarriers.Scalar.WindowIntegral
 
 namespace OAI
 

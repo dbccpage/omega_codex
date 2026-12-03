@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FarRebin
-import measure_theory.falconer.recursion.ProfileNear
+import MeasureTheory.Falconer.Estimates.FarRebin
+import MeasureTheory.Falconer.Recursion.ProfileNear
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PullbackAugmentation
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PowerAugmentation
-import algebraic_geometry.picard.homomorphisms.Affine
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PullbackAugmentation
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PowerAugmentation
+import AlgebraicGeometry.Picard.Homomorphisms.Affine
 
 /-! # Affine Frobenius Frames -/
 

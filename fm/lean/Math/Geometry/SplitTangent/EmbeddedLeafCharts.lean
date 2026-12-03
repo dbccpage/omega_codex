@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.EmbeddedHolomorphicAtlas
-import geometry.split_tangent.EmbeddedPlaqueChart
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.LeafRank
-import geometry.split_tangent.Basic
-import geometry.split_tangent.LeafPlaques
+import Geometry.SplitTangent.EmbeddedHolomorphicAtlas
+import Geometry.SplitTangent.EmbeddedPlaqueChart
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.LeafRank
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.LeafPlaques
 
 namespace OAI
 

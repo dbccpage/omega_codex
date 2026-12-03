@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityFiniteContinuity
+import NumberTheory.Ostmann.ZeroDensity.DensityFiniteContinuity
 
 namespace OAI
 

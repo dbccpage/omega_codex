@@ -1,5 +1,5 @@
-import analysis.circle_domains.transfer.ModelExteriorEstimate
-import analysis.circle_domains.transfer.ModelPairWorkingError
+import Analysis.CircleDomains.Transfer.ModelExteriorEstimate
+import Analysis.CircleDomains.Transfer.ModelPairWorkingError
 
 namespace OAI
 

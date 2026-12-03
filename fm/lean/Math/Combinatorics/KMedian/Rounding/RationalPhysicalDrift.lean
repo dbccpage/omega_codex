@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalState
-import combinatorics.k_median.rounding.RationalPhysicalGraphInstance
-import combinatorics.k_median.rounding.RationalPhysicalReplay
-import combinatorics.k_median.sparse.SparseConditionalRoundDrift
+import Combinatorics.KMedian.Process.PhysicalState
+import Combinatorics.KMedian.Rounding.RationalPhysicalGraphInstance
+import Combinatorics.KMedian.Rounding.RationalPhysicalReplay
+import Combinatorics.KMedian.Sparse.SparseConditionalRoundDrift
 
 namespace OAI
 

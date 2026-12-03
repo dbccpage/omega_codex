@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SelectedCompactPressure
-import probability.invariant_ising.spectral.SpectralExcess
+import Probability.InvariantIsing.Spectral.SelectedCompactPressure
+import Probability.InvariantIsing.Spectral.SpectralExcess
 
 namespace OAI
 

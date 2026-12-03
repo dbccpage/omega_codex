@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalTensorBound
-import analysis.conductivity.sobolev.ParentFullEndH1
+import Analysis.Conductivity.Flux.PhysicalTensorBound
+import Analysis.Conductivity.Sobolev.ParentFullEndH1
 
 namespace OAI
 

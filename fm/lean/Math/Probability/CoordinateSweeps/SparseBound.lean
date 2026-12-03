@@ -1,5 +1,5 @@
 import Mathlib
-import probability.coordinate_sweeps.SparseDimension
+import Probability.CoordinateSweeps.SparseDimension
 
 namespace OAI
 

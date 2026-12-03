@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.TransferAcross
-import geometry.smooth_yau.estimates.PreconditionedInverse
-import geometry.smooth_yau.geometry.PinnedMetricJointGradientPair
-import geometry.smooth_yau.smoothness.PinningTensorSpace
-import geometry.smooth_yau.spectrum.ContinuousEigenpairLinearization
-import geometry.smooth_yau.spectrum.CompactPerturbedEigenvectors
-import geometry.smooth_yau.spectrum.TransverseZeroKernel
+import Geometry.SmoothYau.DifferentialEq.TransferAcross
+import Geometry.SmoothYau.Estimates.PreconditionedInverse
+import Geometry.SmoothYau.Geometry.PinnedMetricJointGradientPair
+import Geometry.SmoothYau.Smoothness.PinningTensorSpace
+import Geometry.SmoothYau.Spectrum.ContinuousEigenpairLinearization
+import Geometry.SmoothYau.Spectrum.CompactPerturbedEigenvectors
+import Geometry.SmoothYau.Spectrum.TransverseZeroKernel
 
 namespace OAI
 

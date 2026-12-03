@@ -1,12 +1,12 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.ZMod.Basic
-import combinatorics.progressions.estimates.DeterminantCutoffScale
-import combinatorics.progressions.estimates.FiniteProductDomination
-import combinatorics.progressions.estimates.IndependentFiniteConditioning
-import combinatorics.progressions.estimates.ScalarCubeDomain
-import combinatorics.progressions.geometry.SupportedCubeEquivTransport
-import combinatorics.progressions.probability.BoxCokernelProbability
+import Combinatorics.Progressions.Estimates.DeterminantCutoffScale
+import Combinatorics.Progressions.Estimates.FiniteProductDomination
+import Combinatorics.Progressions.Estimates.IndependentFiniteConditioning
+import Combinatorics.Progressions.Estimates.ScalarCubeDomain
+import Combinatorics.Progressions.Geometry.SupportedCubeEquivTransport
+import Combinatorics.Progressions.Probability.BoxCokernelProbability
 
 namespace OAI
 

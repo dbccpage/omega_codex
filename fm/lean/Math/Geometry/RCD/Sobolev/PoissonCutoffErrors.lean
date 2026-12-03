@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ScaledGammaError
+import Geometry.RCD.Sobolev.ScaledGammaError
 
 namespace OAI
 

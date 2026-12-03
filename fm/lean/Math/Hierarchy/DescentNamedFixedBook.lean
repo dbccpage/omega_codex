@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedBookIssuer
-import hierarchy.DescentNamedPreflightFormat
-import hierarchy.DescentTerminalBookPrimitivePages
+import Hierarchy.DescentNamedBookIssuer
+import Hierarchy.DescentNamedPreflightFormat
+import Hierarchy.DescentTerminalBookPrimitivePages
 
 namespace OAI
 /-! One branch-independent six-book decoder reads the selected endpoint, actor, and source fields. -/

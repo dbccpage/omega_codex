@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Intersection
-import algebraic_topology.cohomology.singular.ChartBalls
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Intersection
+import AlgebraicTopology.Cohomology.Singular.ChartBalls
 import Mathlib.Topology.ShrinkingLemma
 
 /-! # Finite Local Primitives -/

@@ -1,7 +1,7 @@
-import hierarchy.GrassmannAverages
-import hierarchy.GrassmannCube
-import computability.vpvnp.GrassmannRigidityOrbit
-import hierarchy.CubeExclusion
+import Hierarchy.GrassmannAverages
+import Hierarchy.GrassmannCube
+import Computability.VPVNP.GrassmannRigidityOrbit
+import Hierarchy.CubeExclusion
 
 namespace OAI
 /-! # A strict Grassmann inequality from uniform exclusion of a cube -/

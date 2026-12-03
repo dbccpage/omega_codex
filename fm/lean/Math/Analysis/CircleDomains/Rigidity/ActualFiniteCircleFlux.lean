@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.ActualAxialCircleFlux
+import Analysis.CircleDomains.Rigidity.ActualAxialCircleFlux
 
 namespace OAI
 

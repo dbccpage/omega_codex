@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.ProfileCorrection
+import Computability.DirectedFeedback.Games.ProfileCorrection
 
 namespace OAI
 

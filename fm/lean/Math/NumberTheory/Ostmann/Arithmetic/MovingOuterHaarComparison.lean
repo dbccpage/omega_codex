@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOuterResidueComparison
-import number_theory.ostmann.construction.GiantHaarIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingOuterResidueComparison
+import NumberTheory.Ostmann.Construction.GiantHaarIntegral
 
 namespace OAI
 

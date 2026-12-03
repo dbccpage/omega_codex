@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.cech_cone.RefinedReindex
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalConeReindex
-import number_theory.padic_hodge.geometric_comparison.section.DiagonalCech
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.RefinedReindex
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalConeReindex
+import NumberTheory.PadicHodge.GeometricComparison.Section.DiagonalCech
 
 /-! # Diagonal Cech Refined Reindex -/
 

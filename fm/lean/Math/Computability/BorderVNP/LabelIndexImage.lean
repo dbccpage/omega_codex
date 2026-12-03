@@ -1,5 +1,5 @@
-import computability.border_vnp.LabelIndexChains
-import computability.border_vnp.LabelIndexRuns
+import Computability.BorderVNP.LabelIndexChains
+import Computability.BorderVNP.LabelIndexRuns
 
 /-! # Contents of the incidence and data directories reconstructed from public rows -/
 

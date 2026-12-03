@@ -1,5 +1,5 @@
-import algebra.depth_five.ImmFiniteMatrix
-import algebra.depth_five.FirstTraceNonnegative
+import Algebra.DepthFive.ImmFiniteMatrix
+import Algebra.DepthFive.FirstTraceNonnegative
 
 namespace OAI
 

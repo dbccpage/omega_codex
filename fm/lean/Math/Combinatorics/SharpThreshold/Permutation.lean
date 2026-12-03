@@ -1,4 +1,4 @@
-import combinatorics.sharp_threshold.Model
+import Combinatorics.SharpThreshold.Model
 
 namespace OAI
 

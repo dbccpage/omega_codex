@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ProductCandidateWidth
-import measure_theory.falconer.recursion.PrefixMass
+import MeasureTheory.Falconer.Estimates.ProductCandidateWidth
+import MeasureTheory.Falconer.Recursion.PrefixMass
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.sphere.print.Presentation
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.sphere.print.children.Traces
-import linear_algebra.matrix_exponent.assembly.reset.child.Follow
-import linear_algebra.matrix_exponent.sphere.control.Initial
-import linear_algebra.matrix_exponent.sphere.panel.Wave
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Print.Presentation
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Sphere.Print.Children.Traces
+import LinearAlgebra.MatrixExponent.Assembly.Reset.Child.Follow
+import LinearAlgebra.MatrixExponent.Sphere.Control.Initial
+import LinearAlgebra.MatrixExponent.Sphere.Panel.Wave
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
 
 /-! # Addressing child hosts by a parent and a fixed trie slot -/
 

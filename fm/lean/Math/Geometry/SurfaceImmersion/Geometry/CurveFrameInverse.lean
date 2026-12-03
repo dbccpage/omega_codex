@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapStripFrame
+import Geometry.SurfaceImmersion.Whitney.CrosscapStripFrame
 
 namespace OAI
 

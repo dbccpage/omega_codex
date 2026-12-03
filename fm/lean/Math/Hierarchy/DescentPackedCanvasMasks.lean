@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCanvasLift
-import hierarchy.DescentHostMaskCore
+import Hierarchy.DescentPackedCanvasLift
+import Hierarchy.DescentHostMaskCore
 
 namespace OAI
 /-! # Retain the real header and erase ghost depth and gain by the authenticated common-host count -/

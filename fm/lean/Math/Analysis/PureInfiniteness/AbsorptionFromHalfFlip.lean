@@ -1,4 +1,4 @@
-import analysis.nuclearity.NuclearRepresentedQuotient
+import Analysis.Nuclearity.NuclearRepresentedQuotient
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ChartTrueMatrix
-import analysis.biholder_transport.linear_algebra.TrueCenterMatrix
-import analysis.biholder_transport.calculus.TrueCenterGradient
+import Analysis.BiholderTransport.LinearAlgebra.ChartTrueMatrix
+import Analysis.BiholderTransport.LinearAlgebra.TrueCenterMatrix
+import Analysis.BiholderTransport.Calculus.TrueCenterGradient
 
 namespace OAI
 

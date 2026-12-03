@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryTerminalFeeds
-import computability.border_vnp.PackedTerminalAugmentedPins
+import Computability.BorderVNP.CellPacketGeometryTerminalFeeds
+import Computability.BorderVNP.PackedTerminalAugmentedPins
 
 /-! # The single retained terminal execution publishes every actual cell packet -/
 

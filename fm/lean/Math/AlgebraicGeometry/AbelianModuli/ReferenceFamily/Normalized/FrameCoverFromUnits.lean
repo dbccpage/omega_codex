@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoherentGlobalFrameGluing
-import algebraic_geometry.abelian_moduli.reference_family.local.LineFramePullback
-import algebraic_geometry.abelian_moduli.reference_family.normalized.OpenFrameCriterion
-import algebraic_geometry.abelian_moduli.reference_family.dual.NormalizedFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoherentGlobalFrameGluing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.LineFramePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.OpenFrameCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NormalizedFrameCover
 
 /-! # Frame Cover From Units -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ChunkComparisons
+import Algebra.GroupRing.ChunkComparisons
 
 namespace OAI
 

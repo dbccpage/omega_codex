@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedSingleRowModel
+import Computability.BorderVNP.CubeISAOwnedSingleRowModel
 
 /-! # Reading back the singleton banks after an owned row scatter -/
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedStandardIsomorphism
-import analysis.kadison_kastler.CommonPositionTransfer
+import Analysis.KadisonKastler.PublishedStandardIsomorphism
+import Analysis.KadisonKastler.CommonPositionTransfer
 
 namespace OAI
 

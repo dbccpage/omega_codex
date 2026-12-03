@@ -1,5 +1,5 @@
-import probability.gamma_passage.GoodSiteProbability
-import probability.gamma_passage.GoodSitePaths
+import Probability.GammaPassage.GoodSiteProbability
+import Probability.GammaPassage.GoodSitePaths
 
 namespace OAI
 

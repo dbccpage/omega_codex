@@ -1,2 +1,2 @@
-import analysis.hilbert_crouzeix.Calculus
-import analysis.hilbert_crouzeix.Sharpness
+import Analysis.HilbertCrouzeix.Calculus
+import Analysis.HilbertCrouzeix.Sharpness

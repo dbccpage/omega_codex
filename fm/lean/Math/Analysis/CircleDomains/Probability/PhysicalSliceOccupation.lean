@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CompactPhysicalFiberCoarea
-import analysis.circle_domains.probability.PhysicalOccupationCode
+import Analysis.CircleDomains.Sobolev.CompactPhysicalFiberCoarea
+import Analysis.CircleDomains.Probability.PhysicalOccupationCode
 
 namespace OAI
 

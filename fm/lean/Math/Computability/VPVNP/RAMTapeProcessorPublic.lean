@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMTapeSiteFuel
-import computability.vpvnp.RAMTapeSiteLiteral
-import computability.vpvnp.RAMTapeValidatorSetup
-import computability.vpvnp.RAMTapeSuccessorParameters
-import computability.vpvnp.RAMTapeSiteEndpoints
+import Computability.VPVNP.RAMTapeSiteFuel
+import Computability.VPVNP.RAMTapeSiteLiteral
+import Computability.VPVNP.RAMTapeValidatorSetup
+import Computability.VPVNP.RAMTapeSuccessorParameters
+import Computability.VPVNP.RAMTapeSiteEndpoints
 
 /-!
 # Public registers of the fixed site processor

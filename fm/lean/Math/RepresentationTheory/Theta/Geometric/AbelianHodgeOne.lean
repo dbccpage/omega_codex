@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_variety.PureAverage
-import algebraic_geometry.complex_multiplication.hodge_comparison.OneFormProjection
-import algebraic_topology.de_rham.comparison.ProjectivePurePullback
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
-import algebraic_topology.de_rham.comparison.ProjectiveHodgeNaturality
+import AlgebraicGeometry.AbelianVariety.PureAverage
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.OneFormProjection
+import AlgebraicTopology.DeRham.Comparison.ProjectivePurePullback
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
+import AlgebraicTopology.DeRham.Comparison.ProjectiveHodgeNaturality
 
 /-! # Abelian Hodge One -/
 

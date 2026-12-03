@@ -1,5 +1,5 @@
-import analysis.fourier.square_function.LocalSmoothing
-import analysis.fourier.bochner_riesz.LpExtension
+import Analysis.Fourier.SquareFunction.LocalSmoothing
+import Analysis.Fourier.BochnerRiesz.LpExtension
 
 open OAI.Analysis.Fourier.Wave
 

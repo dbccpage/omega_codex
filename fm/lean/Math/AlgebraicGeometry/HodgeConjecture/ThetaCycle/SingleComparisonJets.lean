@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleComparison
-import algebraic_geometry.hodge_conjecture.theta_cycle.ComparisonJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ComparisonJets
 
 /-! # Single Comparison Jets -/
 

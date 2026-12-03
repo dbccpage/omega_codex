@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassCertificate
+import Computability.NearSquareRoot.KernelPassCertificate
 
 /-! # Finite width bound for direct evaluation of normalized templates
 

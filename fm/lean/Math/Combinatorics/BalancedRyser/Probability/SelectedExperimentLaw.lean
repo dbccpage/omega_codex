@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.deletion.SelectedDeletionKernel
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletionKernel
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsFamilyMap
-import topology.coarse_assembly.CountableAdditivity
-import topology.coarse_assembly.ClopenNaturality
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsFamilyMap
+import Topology.CoarseAssembly.CountableAdditivity
+import Topology.CoarseAssembly.ClopenNaturality
 
 namespace OAI
 

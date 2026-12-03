@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.OrderedFactorizations
-import number_theory.totient_asymptotic.ResidualFactorCount
+import NumberTheory.TotientAsymptotic.OrderedFactorizations
+import NumberTheory.TotientAsymptotic.ResidualFactorCount
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.sampling.TreeOptionsMaps
-import combinatorics.matching_count.machines.TreeCertify
-import combinatorics.matching_count.machines.TreeColorRaw
-import combinatorics.matching_count.graphs.TreeSwitchRaw
+import Combinatorics.MatchingCount.Sampling.TreeOptionsMaps
+import Combinatorics.MatchingCount.Machines.TreeCertify
+import Combinatorics.MatchingCount.Machines.TreeColorRaw
+import Combinatorics.MatchingCount.Graphs.TreeSwitchRaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.WeakComparison
-import analysis.coulomb_ionization.field_analysis.PatchWeakPoisson
+import Analysis.CoulombIonization.FormDomain.WeakComparison
+import Analysis.CoulombIonization.FieldAnalysis.PatchWeakPoisson
 
 namespace OAI
 

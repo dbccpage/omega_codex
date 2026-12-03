@@ -1,6 +1,6 @@
-import three_flat.diagonal.TraceBucketRelayExpr
-import three_flat.diagonal.TraceBucketMasks
-import three_flat.diagonal.LaneBucketAddresses
+import ThreeFlat.Diagonal.TraceBucketRelayExpr
+import ThreeFlat.Diagonal.TraceBucketMasks
+import ThreeFlat.Diagonal.LaneBucketAddresses
 
 namespace OAI
 /-! # Mixed-radix offset selection and cursor bits of a physical relay slot -/

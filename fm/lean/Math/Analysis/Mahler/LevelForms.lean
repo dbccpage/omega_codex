@@ -1,5 +1,5 @@
-import analysis.mahler.ExteriorHessian
-import analysis.mahler.NormSquareForm
+import Analysis.Mahler.ExteriorHessian
+import Analysis.Mahler.NormSquareForm
 
 namespace OAI
 

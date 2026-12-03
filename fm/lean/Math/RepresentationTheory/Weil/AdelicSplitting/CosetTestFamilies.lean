@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FiniteLatticeFactors
-import representation_theory.weil.adelic_splitting.FinitePositionInsert
+import RepresentationTheory.Weil.AdelicSplitting.FiniteLatticeFactors
+import RepresentationTheory.Weil.AdelicSplitting.FinitePositionInsert
 
 /-! # Coset Test Families -/
 

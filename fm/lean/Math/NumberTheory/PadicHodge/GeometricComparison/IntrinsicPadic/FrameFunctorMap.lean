@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameFunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameFunctor
 
 /-! # Frame Functor Map -/
 

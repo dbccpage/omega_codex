@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CommonRefilteredFactorsSymbolTransport
-import combinatorics.progressions.geometry.RealChartReindexCoefficients
+import Combinatorics.Progressions.Geometry.CommonRefilteredFactorsSymbolTransport
+import Combinatorics.Progressions.Geometry.RealChartReindexCoefficients
 
 namespace OAI
 

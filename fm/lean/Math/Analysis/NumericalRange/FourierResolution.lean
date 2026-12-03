@@ -1,4 +1,4 @@
-import analysis.numerical_range.MarkovOperator
+import Analysis.NumericalRange.MarkovOperator
 
 namespace OAI
 

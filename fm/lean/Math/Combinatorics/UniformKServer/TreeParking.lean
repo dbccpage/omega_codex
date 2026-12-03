@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.TreeRounding
+import Combinatorics.UniformKServer.TreeRounding
 
 namespace OAI
 

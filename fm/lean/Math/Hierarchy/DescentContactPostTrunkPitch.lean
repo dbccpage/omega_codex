@@ -1,4 +1,4 @@
-import hierarchy.DescentContactPreROM
+import Hierarchy.DescentContactPreROM
 
 namespace OAI
 /-! # Reading post-trunk contact quantities through the retained original sparse pitch table -/

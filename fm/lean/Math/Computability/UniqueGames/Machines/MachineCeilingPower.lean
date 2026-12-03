@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.machines.MachineLemmas
-import computability.unique_games.pcp.OverlayLemmas
-import computability.unique_games.reduction.MachineSubstitution
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.Machines.MachineLemmas
+import Computability.UniqueGames.PCP.OverlayLemmas
+import Computability.UniqueGames.Reduction.MachineSubstitution
 
 namespace OAI
 

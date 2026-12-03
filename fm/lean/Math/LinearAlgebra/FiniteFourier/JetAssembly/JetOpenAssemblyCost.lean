@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ConvolutionEnvelope
-import linear_algebra.finite_fourier.ConvolutionPrimes
+import LinearAlgebra.FiniteFourier.ConvolutionEnvelope
+import LinearAlgebra.FiniteFourier.ConvolutionPrimes
 
 /-! # Cost of the three open products at each split jet point
 

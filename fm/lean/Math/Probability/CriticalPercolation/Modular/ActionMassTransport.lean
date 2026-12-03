@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.modular.ActionOrbitTransport
+import Probability.CriticalPercolation.Modular.ActionOrbitTransport
 
 namespace OAI
 

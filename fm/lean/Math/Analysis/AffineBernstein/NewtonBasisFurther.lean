@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.NewtonBasis
-import analysis.affine_bernstein.BilinearNewton
-import analysis.affine_bernstein.ConjugationNewton
+import Analysis.AffineBernstein.NewtonBasis
+import Analysis.AffineBernstein.BilinearNewton
+import Analysis.AffineBernstein.ConjugationNewton
 
 namespace OAI
 

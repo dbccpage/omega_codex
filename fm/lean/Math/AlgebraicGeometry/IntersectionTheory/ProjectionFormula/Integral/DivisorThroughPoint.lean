@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.stalk.DivisorSupport
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.DivisorSupport
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! # Divisor Through Point -/

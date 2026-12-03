@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PointedMapRepresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompositePointedFieldFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PointedMapRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompositePointedFieldFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismEquality
 
 /-! # Pointed Map Field Faithfulness -/
 

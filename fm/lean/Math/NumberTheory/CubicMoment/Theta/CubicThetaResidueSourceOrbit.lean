@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeFourierOrbit
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeResidueEigenvalue
-import number_theory.cubic_moment.theta.CubicThetaPrimeArithmeticResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeFourierOrbit
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeResidueEigenvalue
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeArithmeticResidue
 
 namespace OAI
 

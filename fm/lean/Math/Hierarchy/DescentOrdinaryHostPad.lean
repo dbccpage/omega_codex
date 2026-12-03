@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPrivateNativePhase
 
 namespace OAI
 /-! # Clip or zero-pad packed prior operand and role banks to the current host rectangle -/

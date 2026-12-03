@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.AdditivePhaseVariation
+import NumberTheory.JointDickman.Amplification.AdditivePhaseVariation
 
 namespace OAI
 

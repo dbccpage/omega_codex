@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.SourceArea
+import Analysis.CircleDomains.Sobolev.SourceArea
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

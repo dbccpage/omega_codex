@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.DiagonalEstimateNormalizationCounts
-import number_theory.ostmann.characters.TemplateDiagonalMatchingWhole
+import NumberTheory.Ostmann.Characters.DiagonalEstimateNormalizationCounts
+import NumberTheory.Ostmann.Characters.TemplateDiagonalMatchingWhole
 
 namespace OAI
 

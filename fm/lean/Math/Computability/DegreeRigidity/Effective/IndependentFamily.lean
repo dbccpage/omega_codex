@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.ConservativeExtension
+import Computability.DegreeRigidity.SetModels.ConservativeExtension
 import Mathlib.Data.Finset.Lattice.Fold
 
 namespace OAI

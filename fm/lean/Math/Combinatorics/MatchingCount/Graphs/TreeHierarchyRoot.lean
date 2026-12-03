@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.graphs.Related2
-import combinatorics.matching_count.machines.TreeBottleneckCorrect
-import combinatorics.matching_count.complexity.TreeCostTactic
+import Combinatorics.MatchingCount.Graphs.Related2
+import Combinatorics.MatchingCount.Machines.TreeBottleneckCorrect
+import Combinatorics.MatchingCount.Complexity.TreeCostTactic
 
 namespace OAI
 

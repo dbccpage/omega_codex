@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupCrossEvaluation
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductGenerator
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupCrossEvaluation
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductGenerator
 
 /-! # Local Product Cup -/
 

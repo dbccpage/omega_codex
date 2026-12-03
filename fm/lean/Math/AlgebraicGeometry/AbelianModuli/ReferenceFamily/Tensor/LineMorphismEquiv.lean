@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.IsoFrameTensorFormula
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IsoFrameTensorFormula
 
 /-! # Line Morphism Equiv -/
 

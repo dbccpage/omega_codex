@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialCollisionDeletion
+import MeasureTheory.Falconer.Radial.RadialCollisionDeletion
 
 namespace OAI
 

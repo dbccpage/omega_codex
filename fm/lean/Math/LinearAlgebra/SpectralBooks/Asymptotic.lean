@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Rank
-import linear_algebra.spectral_books.Scaling
+import LinearAlgebra.SpectralBooks.Rank
+import LinearAlgebra.SpectralBooks.Scaling
 
 /-! # From finite height bounds to arithmetic exponents
 

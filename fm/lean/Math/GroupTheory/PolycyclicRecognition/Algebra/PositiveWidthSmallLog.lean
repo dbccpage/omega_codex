@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.RescaledBasisScaleChange
-import group_theory.polycyclic_recognition.algebra.NilpotentSectionRemainder
-import group_theory.polycyclic_recognition.analysis.SequenceVolumeComparison
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledBasisScaleChange
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentSectionRemainder
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceVolumeComparison
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
 
 namespace OAI
 

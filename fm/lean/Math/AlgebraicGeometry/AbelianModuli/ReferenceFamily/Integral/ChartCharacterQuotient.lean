@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.integral.ChartConormalAction
-import algebraic_geometry.abelian_moduli.reference_family.integral.CharacterQuotient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.ChartConormalAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.CharacterQuotient
 
 /-! # Chart Character Quotient -/
 

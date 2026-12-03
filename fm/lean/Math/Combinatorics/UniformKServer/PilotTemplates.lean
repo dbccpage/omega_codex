@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotEdits
-import combinatorics.uniform_k_server.TierPilot
+import Combinatorics.UniformKServer.PilotEdits
+import Combinatorics.UniformKServer.TierPilot
 
 namespace OAI
 

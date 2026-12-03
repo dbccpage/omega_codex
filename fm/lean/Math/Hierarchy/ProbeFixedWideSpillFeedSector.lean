@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillChartSectors
-import hierarchy.TaggedWireWideGoodsChange
-import hierarchy.ProbeFixedWideSpillMiddleBounds
+import Hierarchy.ProbeFixedWideSpillChartSectors
+import Hierarchy.TaggedWireWideGoodsChange
+import Hierarchy.ProbeFixedWideSpillMiddleBounds
 
 namespace OAI
 /-! # An earlier-live spill occupies its original full goods seat at both kinds of date -/

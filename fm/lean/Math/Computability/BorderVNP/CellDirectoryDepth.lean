@@ -1,6 +1,6 @@
-import computability.border_vnp.CellBoxDepth
-import computability.border_vnp.CellRecordGuardsDepth
-import computability.border_vnp.CellSparseCompiled
+import Computability.BorderVNP.CellBoxDepth
+import Computability.BorderVNP.CellRecordGuardsDepth
+import Computability.BorderVNP.CellSparseCompiled
 
 /-! # A single bounded-depth decoder for complete cell programs
 

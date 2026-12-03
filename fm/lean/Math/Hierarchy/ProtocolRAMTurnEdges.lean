@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnEdgeData
-import hierarchy.ProtocolRAMVisitAdjacency
-import hierarchy.TaggedWireEndpointVisits
+import Hierarchy.ProtocolRAMTurnEdgeData
+import Hierarchy.ProtocolRAMVisitAdjacency
+import Hierarchy.TaggedWireEndpointVisits
 
 namespace OAI
 /-! # The two physical sites used by the native scan on each true CT occurrence -/

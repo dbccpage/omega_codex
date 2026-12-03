@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.SecondaryAsSum
+import Topology.ArtinGroups.Harmonic.SecondaryAsSum
 
 namespace OAI
 

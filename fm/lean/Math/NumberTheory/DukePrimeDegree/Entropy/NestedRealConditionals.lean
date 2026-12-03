@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ConditionalProduct
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalProduct
 
 namespace OAI
 

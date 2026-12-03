@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.fourier.DistanceSincSpectralIdentity
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.fourier.MinimalMask
+import MeasureTheory.Falconer.Fourier.DistanceSincSpectralIdentity
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Fourier.MinimalMask
 
 namespace OAI
 

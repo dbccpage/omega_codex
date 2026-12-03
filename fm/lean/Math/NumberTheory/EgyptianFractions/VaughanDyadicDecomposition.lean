@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.VaughanDyadic
-import number_theory.egyptian_fractions.VaughanDecomposition
-import number_theory.egyptian_fractions.DivisorSquareMean
+import NumberTheory.EgyptianFractions.VaughanDyadic
+import NumberTheory.EgyptianFractions.VaughanDecomposition
+import NumberTheory.EgyptianFractions.DivisorSquareMean
 
 namespace OAI
 noncomputable section

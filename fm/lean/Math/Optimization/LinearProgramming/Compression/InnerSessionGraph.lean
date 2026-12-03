@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.InnerSessionSizes
-import optimization.linear_programming.compression.InnerPackets
+import Optimization.LinearProgramming.Compression.InnerSessionSizes
+import Optimization.LinearProgramming.Compression.InnerPackets
 
 /-! The exact tagged graph output is substituted directly into the caller's affine dot
 product without manufacturing an external oracle answer between the two steps. -/

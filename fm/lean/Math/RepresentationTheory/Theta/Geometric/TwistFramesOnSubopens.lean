@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.OpenFrameScalars
+import RepresentationTheory.Theta.Geometric.OpenFrameScalars
 
 /-! # Twist Frames On Subopens -/
 

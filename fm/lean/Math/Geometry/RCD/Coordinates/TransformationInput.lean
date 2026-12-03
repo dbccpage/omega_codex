@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.TransformedColumns
-import geometry.rcd.metric.NoExtraFactor
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Harmonic.TransformedColumns
+import Geometry.RCD.Metric.NoExtraFactor
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

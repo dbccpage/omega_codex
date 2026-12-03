@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.DirectSystem
+import SetTheory.PartitionPrinciple.Geometry.DirectSystem
 
 namespace OAI
 

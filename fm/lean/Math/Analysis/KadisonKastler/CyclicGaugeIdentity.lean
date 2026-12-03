@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ScalarFrequencySwap
-import analysis.kadison_kastler.CyclicCutSwap
-import analysis.kadison_kastler.FourierSwapIdentity
+import Analysis.KadisonKastler.ScalarFrequencySwap
+import Analysis.KadisonKastler.CyclicCutSwap
+import Analysis.KadisonKastler.FourierSwapIdentity
 
 namespace OAI
 

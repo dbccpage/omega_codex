@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.periodicity.KernelTorsion
+import GroupTheory.PeriodicGroups.Periodicity.KernelTorsion
 
 namespace OAI
 

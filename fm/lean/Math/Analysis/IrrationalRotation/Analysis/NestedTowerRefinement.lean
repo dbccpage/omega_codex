@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.NestedReturnSegments
+import Analysis.IrrationalRotation.Analysis.NestedReturnSegments
 import Mathlib.MeasureTheory.MeasurableSpace.Basic
 import Mathlib.Data.Set.Image
 

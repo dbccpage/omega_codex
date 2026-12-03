@@ -1,6 +1,6 @@
-import optimization.linear_programming.field_transfer.ProxyRange
-import optimization.linear_programming.field_transfer.ProxySign
-import optimization.linear_programming.field_transfer.ProxyMantissa
+import Optimization.LinearProgramming.FieldTransfer.ProxyRange
+import Optimization.LinearProgramming.FieldTransfer.ProxySign
+import Optimization.LinearProgramming.FieldTransfer.ProxyMantissa
 
 /-! The real-input sign oracle in §§3.4 and 8. The construction produces explicit dyadic
 digits for bounded minor logarithms. The logarithm in `denote` appears only in its specification. -/

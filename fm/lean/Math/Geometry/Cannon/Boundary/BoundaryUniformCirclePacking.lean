@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.boundary.BoundaryUniformTriangularGraphs
-import geometry.cannon.plane_topology.BoundaryBallCover
-import geometry.cannon.plane_topology.DevelopedFaces
+import Geometry.Cannon.Boundary.BoundaryUniformTriangularGraphs
+import Geometry.Cannon.PlaneTopology.BoundaryBallCover
+import Geometry.Cannon.PlaneTopology.DevelopedFaces
 
 namespace OAI
 

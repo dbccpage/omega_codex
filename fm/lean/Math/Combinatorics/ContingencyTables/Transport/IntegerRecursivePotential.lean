@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerCorrectionKernel
+import Combinatorics.ContingencyTables.Transport.IntegerCorrectionKernel
 
 namespace OAI
 

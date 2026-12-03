@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELTransport
-import algebraic_geometry.abelian_scheme.tate_comparison.BaseChangeCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.BaseChangeCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # PEL Coherence -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.FiniteFlatIsomorphismLocus
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.FiniteFlatIsomorphismLocus
 import Mathlib.CategoryTheory.Subfunctor.Basic
 
 /-! # Finite Flat Isomorphism Representation -/

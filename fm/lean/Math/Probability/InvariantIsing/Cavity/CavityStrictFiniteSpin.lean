@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteNormalizedSpin
-import probability.invariant_ising.cavity.CavityFiniteExponentLaw
+import Probability.InvariantIsing.Cavity.CavityFiniteNormalizedSpin
+import Probability.InvariantIsing.Cavity.CavityFiniteExponentLaw
 
 namespace OAI
 

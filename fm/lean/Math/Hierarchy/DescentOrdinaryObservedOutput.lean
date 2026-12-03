@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryDateAny
-import hierarchy.DescentDatedObservedWords
+import Hierarchy.DescentDatedOrdinaryDateAny
+import Hierarchy.DescentDatedObservedWords
 
 namespace OAI
 /-! # Pair counts and rotations on the actual final ordinary memory -/

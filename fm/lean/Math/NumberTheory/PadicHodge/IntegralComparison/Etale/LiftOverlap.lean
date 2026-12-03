@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.etale.AffineOpenNilLift
-import number_theory.padic_hodge.integral_comparison.closed.ThickeningOpens
+import NumberTheory.PadicHodge.IntegralComparison.Etale.AffineOpenNilLift
+import NumberTheory.PadicHodge.IntegralComparison.Closed.ThickeningOpens
 
 /-! # Lift Overlap -/
 

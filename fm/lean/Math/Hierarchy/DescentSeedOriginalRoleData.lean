@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedHubTrivalence
-import hierarchy.DescentSeedHistory
-import hierarchy.DescentNativeInput
-import hierarchy.DescentSeedSiteGeometry
+import Hierarchy.DescentSeedHubTrivalence
+import Hierarchy.DescentSeedHistory
+import Hierarchy.DescentNativeInput
+import Hierarchy.DescentSeedSiteGeometry
 
 namespace OAI
 /-! # The primitive census tag of an original vertex or exterior host -/

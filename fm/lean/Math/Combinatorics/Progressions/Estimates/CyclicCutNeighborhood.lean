@@ -1,7 +1,7 @@
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Logic.Equiv.Prod
-import combinatorics.progressions.fourier.GowersFourierMultiplier
-import combinatorics.progressions.lattices.IntegerAbsInterval
+import Combinatorics.Progressions.Fourier.GowersFourierMultiplier
+import Combinatorics.Progressions.Lattices.IntegerAbsInterval
 
 namespace OAI
 

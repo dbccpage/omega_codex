@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.pcp.SelectedProfileBudget
-import computability.max_cut.pcp.CompletedSampling
-import computability.max_cut.machines.AlphabetBudget
+import Computability.MaxCut.PCP.SelectedProfileBudget
+import Computability.MaxCut.PCP.CompletedSampling
+import Computability.MaxCut.Machines.AlphabetBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundOutsideRowNames
-import set_theory.partition_principle.forcing.GroundPrincipalSupportZF
+import SetTheory.PartitionPrinciple.Forcing.GroundOutsideRowNames
+import SetTheory.PartitionPrinciple.Forcing.GroundPrincipalSupportZF
 
 namespace OAI
 

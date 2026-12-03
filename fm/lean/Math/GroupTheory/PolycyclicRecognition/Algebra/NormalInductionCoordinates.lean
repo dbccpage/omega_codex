@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NormalQuotientCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.NormalQuotientCoordinates
 import Mathlib.RepresentationTheory.Induced
 
 namespace OAI

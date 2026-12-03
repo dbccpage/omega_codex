@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCatalystArchiveRun
-import hierarchy.ProtocolRAMNativeReserveFrame
+import Hierarchy.ProtocolRAMCatalystArchiveRun
+import Hierarchy.ProtocolRAMNativeReserveFrame
 
 namespace OAI
 /-! # The final routed decision word of the chronological reserve controller -/

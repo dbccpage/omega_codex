@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.GaussianPoincare
+import Combinatorics.SparsestCut.GaussianPoincare
 
 namespace OAI
 

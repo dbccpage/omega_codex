@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.godement.TotalSections
-import algebraic_geometry.comparison.betti.FlasqueHypercohomology
+import AlgebraicGeometry.Comparison.Betti.Godement.TotalSections
+import AlgebraicGeometry.Comparison.Betti.FlasqueHypercohomology
 
 /-! # Hypercohomology -/
 

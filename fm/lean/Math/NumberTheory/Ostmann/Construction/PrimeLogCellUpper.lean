@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.OrdinaryPrimeIntervals
-import number_theory.ostmann.construction.PrimeCellPartitionConstruction
+import NumberTheory.Ostmann.ZeroDensity.OrdinaryPrimeIntervals
+import NumberTheory.Ostmann.Construction.PrimeCellPartitionConstruction
 
 namespace OAI
 

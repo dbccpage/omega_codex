@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PublishedComplexZeroDensity
-import number_theory.ostmann.zero_density.FiniteLaplaceDensity
+import NumberTheory.Ostmann.ZeroDensity.PublishedComplexZeroDensity
+import NumberTheory.Ostmann.ZeroDensity.FiniteLaplaceDensity
 
 namespace OAI
 

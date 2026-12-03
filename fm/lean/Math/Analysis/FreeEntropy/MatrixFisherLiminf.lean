@@ -1,4 +1,4 @@
-import analysis.free_entropy.FisherLiminf
+import Analysis.FreeEntropy.FisherLiminf
 
 namespace OAI
 

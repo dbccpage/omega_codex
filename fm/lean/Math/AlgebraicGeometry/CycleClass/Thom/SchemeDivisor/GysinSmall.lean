@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.DivisorGysinThom
-import algebraic_geometry.cycle_class.thom.normal_pair.CommonNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.DivisorGysinThom
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.CommonNeighborhood
 
 /-! # Gysin Small -/
 

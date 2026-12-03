@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeLabelISAScan
+import Computability.BorderVNP.CubeLabelISAScan
 
 /-! # Fixed ISA calculation of a cable or delivery bin in §8.1
 

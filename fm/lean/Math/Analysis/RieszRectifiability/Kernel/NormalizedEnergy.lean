@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.NormalPairingEnergy
-import analysis.riesz_rectifiability.kernel.UniformHeightTail
+import Analysis.RieszRectifiability.Kernel.NormalPairingEnergy
+import Analysis.RieszRectifiability.Kernel.UniformHeightTail
 
 namespace OAI
 

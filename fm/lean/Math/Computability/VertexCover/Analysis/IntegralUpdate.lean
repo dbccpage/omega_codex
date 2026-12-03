@@ -1,6 +1,6 @@
 import Mathlib
-import computability.vertex_cover.fourier.SourceOccurrences
-import computability.vertex_cover.analysis.OwnPrivateListsDecoding
+import Computability.VertexCover.Fourier.SourceOccurrences
+import Computability.VertexCover.Analysis.OwnPrivateListsDecoding
 
 namespace OAI
 

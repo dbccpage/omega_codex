@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBFrame
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBFrame
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

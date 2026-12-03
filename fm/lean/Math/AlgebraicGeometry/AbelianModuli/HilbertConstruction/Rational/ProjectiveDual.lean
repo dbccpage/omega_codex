@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.DualFromTranslation
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.AffineDifferenceHomogeneity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.DualFromTranslation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.AffineDifferenceHomogeneity
 
 /-! # Projective Dual -/
 

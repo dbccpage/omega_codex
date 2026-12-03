@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.boundary.Periodization
+import Analysis.PDE.Dirichlet.Rough.Boundary.Periodization
 
 noncomputable section
 open Set Filter Metric

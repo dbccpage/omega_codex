@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.holomorphic.FunctionUnits
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FunctionUnits
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! # Matrix Units -/

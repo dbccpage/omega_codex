@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstSecondPaidLedger
-import number_theory.dirichlet_l.moments.FirstSecondLossParameters
+import NumberTheory.DirichletL.Moments.FirstSecondPaidLedger
+import NumberTheory.DirichletL.Moments.FirstSecondLossParameters
 
 namespace OAI
 

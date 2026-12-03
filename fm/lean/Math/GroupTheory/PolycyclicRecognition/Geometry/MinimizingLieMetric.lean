@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.LieModelMetric
-import group_theory.polycyclic_recognition.analysis.MinimizingMetricChains
+import GroupTheory.PolycyclicRecognition.Geometry.LieModelMetric
+import GroupTheory.PolycyclicRecognition.Analysis.MinimizingMetricChains
 
 namespace OAI
 

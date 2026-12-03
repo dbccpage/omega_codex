@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.InnerHomologyAction
+import GroupTheory.PolycyclicRecognition.Finiteness.InnerHomologyAction
 
 namespace OAI
 

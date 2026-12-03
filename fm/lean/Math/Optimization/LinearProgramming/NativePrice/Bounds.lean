@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! Materialize the declared end of the price packet and test it against the consumed cursor. -/
 namespace OAI

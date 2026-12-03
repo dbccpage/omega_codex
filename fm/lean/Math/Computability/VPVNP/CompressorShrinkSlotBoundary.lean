@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSlotFixedOperands
-import computability.vpvnp.CompressorWindowPrepared
+import Computability.VPVNP.CompressorShrinkSlotFixedOperands
+import Computability.VPVNP.CompressorWindowPrepared
 
 /-! # Control and header addresses protected during a shrinking slot window -/
 

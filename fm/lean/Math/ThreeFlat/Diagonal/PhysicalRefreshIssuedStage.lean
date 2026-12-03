@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalRefreshPreparedStage
+import ThreeFlat.Diagonal.PhysicalRefreshPreparedStage
 
 namespace OAI
 /-! # The issued physical refresh stage and its unique-child certificate -/

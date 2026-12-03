@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_server.Amplification
-import combinatorics.k_server.Ranks
+import Combinatorics.KServer.Amplification
+import Combinatorics.KServer.Ranks
 
 namespace OAI
 

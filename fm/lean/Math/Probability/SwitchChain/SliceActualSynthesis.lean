@@ -1,7 +1,7 @@
-import probability.switch_chain.SliceNormalizedFamily
-import probability.switch_chain.SliceSynthesis
-import probability.switch_chain.SliceGeneratorEquality
-import probability.switch_chain.SliceImageNorm
+import Probability.SwitchChain.SliceNormalizedFamily
+import Probability.SwitchChain.SliceSynthesis
+import Probability.SwitchChain.SliceGeneratorEquality
+import Probability.SwitchChain.SliceImageNorm
 
 namespace OAI
 

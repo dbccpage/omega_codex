@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBatchQueries
-import computability.border_vnp.ParseBatchVertexCodes
-import computability.border_vnp.ParseBooleanPhysical
+import Computability.BorderVNP.ParseBatchQueries
+import Computability.BorderVNP.ParseBatchVertexCodes
+import Computability.BorderVNP.ParseBooleanPhysical
 
 /-!
 # The canonical simultaneous batch realization of the universal coefficient map

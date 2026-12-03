@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.ResolutionExactFunctor
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.ResolutionExactFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 
 /-! # Zero Exact Functor -/
 

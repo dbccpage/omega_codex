@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedExternalPermutation
-import number_theory.ostmann.arithmetic.SymmetrizedPairBound
+import NumberTheory.Ostmann.Characters.MixedExternalPermutation
+import NumberTheory.Ostmann.Arithmetic.SymmetrizedPairBound
 
 namespace OAI
 

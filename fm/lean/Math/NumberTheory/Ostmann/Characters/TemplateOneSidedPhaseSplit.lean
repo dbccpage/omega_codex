@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedPhaseSplitBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhaseSplitBasic
 
 namespace OAI
 

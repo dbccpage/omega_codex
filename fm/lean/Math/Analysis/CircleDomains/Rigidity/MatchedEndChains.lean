@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MatchedImageCores
-import analysis.circle_domains.topology.JordanEndComponents
+import Analysis.CircleDomains.Rigidity.MatchedImageCores
+import Analysis.CircleDomains.Topology.JordanEndComponents
 
 namespace OAI
 

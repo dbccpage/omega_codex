@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighCountInit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighCountInit
 
 /-! Actual high-condition staging uses a fixed local ten-stack footprint.
 The independent physical cap is never identified with a sum of caller words. -/

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.puncture.ReferenceEvaluation
+import Combinatorics.PolynomialVacuum.Puncture.ReferenceEvaluation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointAlgebra
-import probability.switch_chain.PairGeneratorSquare
+import Probability.SwitchChain.DisjointAlgebra
+import Probability.SwitchChain.PairGeneratorSquare
 
 namespace OAI
 

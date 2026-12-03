@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.GlobalFit
+import Analysis.LienardCycles.GlobalFit
 
 namespace OAI
 

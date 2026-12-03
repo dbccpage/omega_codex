@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.semilattice.ChartTotal
-import number_theory.padic_hodge.geometric_comparison.semilattice.LocalConeNaturality
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.ChartTotal
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.LocalConeNaturality
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalFunctor
 
 /-! # Chart Total Naturality -/
 

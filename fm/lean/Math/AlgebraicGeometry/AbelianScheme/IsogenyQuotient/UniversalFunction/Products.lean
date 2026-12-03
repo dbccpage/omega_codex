@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.BaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.BaseChange
 
 /-! # Products -/
 

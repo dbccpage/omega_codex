@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Coprime.Lemmas
-import number_theory.ostmann.quadratic.QuadraticPairKernel
-import number_theory.ostmann.arithmetic.ScaledPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticPairKernel
+import NumberTheory.Ostmann.Arithmetic.ScaledPoisson
 
 namespace OAI
 

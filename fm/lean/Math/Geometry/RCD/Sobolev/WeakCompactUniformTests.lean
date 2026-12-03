@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.LipschitzCompactSubsequence
-import geometry.rcd.sobolev.EverySubsequenceEventual
-import geometry.rcd.coordinates.NormalizedUniformMean
+import Geometry.RCD.Sobolev.LipschitzCompactSubsequence
+import Geometry.RCD.Sobolev.EverySubsequenceEventual
+import Geometry.RCD.Coordinates.NormalizedUniformMean
 import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
 
 namespace OAI

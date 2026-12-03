@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SumPackCut
+import Combinatorics.Chromatic.Shuffle.SumPackCut
 
 namespace OAI
 

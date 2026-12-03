@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ConstructedCovariantTop
-import analysis.lipschitz_hilbert.estimates.TopThreshold
+import Analysis.LipschitzHilbert.Estimates.ConstructedCovariantTop
+import Analysis.LipschitzHilbert.Estimates.TopThreshold
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.NormalBaseProperFiniteness
+import AlgebraicGeometry.FormalGeometry.Completion.NormalBaseProperFiniteness
 
 /-! # Normalization -/
 

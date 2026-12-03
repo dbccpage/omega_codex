@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperFamily
+import Analysis.BernoulliCone.UpperFamily
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalIssuedCandidateReportEmission
-import computability.border_vnp.DiagonalCalendarFundedReportIntervals
-import computability.border_vnp.DiagonalCalendarPlannerSourceSlots
-import computability.border_vnp.DiagonalReportArgumentEmission
-import computability.border_vnp.DiagonalCalendarIssuedCellDirectory
+import Computability.BorderVNP.DiagonalIssuedCandidateReportEmission
+import Computability.BorderVNP.DiagonalCalendarFundedReportIntervals
+import Computability.BorderVNP.DiagonalCalendarPlannerSourceSlots
+import Computability.BorderVNP.DiagonalReportArgumentEmission
+import Computability.BorderVNP.DiagonalCalendarIssuedCellDirectory
 
 /-! # Private argument capacity on one observed report of the selected frozen program -/
 

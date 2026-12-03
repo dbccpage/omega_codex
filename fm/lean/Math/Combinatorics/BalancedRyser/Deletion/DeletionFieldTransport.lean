@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.balanced_ryser.deletion.Deletion
+import Combinatorics.BalancedRyser.Deletion.Deletion
 
 namespace OAI
 

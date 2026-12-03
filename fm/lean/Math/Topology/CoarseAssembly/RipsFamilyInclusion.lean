@@ -1,6 +1,6 @@
-import topology.coarse_assembly.SeparatedFamilyInclusion
-import topology.coarse_assembly.CoefficientInclusion
-import topology.coarse_assembly.ControlledRipsCycles
+import Topology.CoarseAssembly.SeparatedFamilyInclusion
+import Topology.CoarseAssembly.CoefficientInclusion
+import Topology.CoarseAssembly.ControlledRipsCycles
 
 namespace OAI
 

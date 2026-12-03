@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSliceWordRead
-import hierarchy.DescentTerminalSliceShelf
+import Hierarchy.DescentTerminalSliceWordRead
+import Hierarchy.DescentTerminalSliceShelf
 
 namespace OAI
 /-! # The original physical gather and the six printed role banks -/

@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.BettiTransportTop
-import geometry.complex_torus.riemann_projectivity.FormTransportIff
-import algebraic_topology.de_rham.comparison.Projective
+import Geometry.ComplexTorus.RiemannProjectivity.BettiTransportTop
+import Geometry.ComplexTorus.RiemannProjectivity.FormTransportIff
+import AlgebraicTopology.DeRham.Comparison.Projective
 
 /-! # Intrinsic Pure Comparison -/
 

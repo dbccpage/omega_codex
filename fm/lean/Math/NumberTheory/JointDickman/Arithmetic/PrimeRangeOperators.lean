@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.HighLowThinning
+import NumberTheory.JointDickman.Amplification.HighLowThinning
 
 namespace OAI
 

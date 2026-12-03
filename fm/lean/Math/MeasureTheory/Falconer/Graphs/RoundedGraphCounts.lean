@@ -1,4 +1,4 @@
-import measure_theory.falconer.graphs.RoundedProjectionGraph
+import MeasureTheory.Falconer.Graphs.RoundedProjectionGraph
 
 namespace OAI
 

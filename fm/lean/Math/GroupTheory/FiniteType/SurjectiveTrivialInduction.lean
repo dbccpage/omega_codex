@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.ProductFiniteResolutionBeginningOfComplex
+import GroupTheory.FiniteType.ProductFiniteResolutionBeginningOfComplex
 
 namespace OAI
 

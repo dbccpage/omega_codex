@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.Glue
+import Analysis.PDE.Schauder.Calculus.Boundary.Glue
 
 /-! Classical gluing from genuinely one-sided Taylor jets.  Neither side
 is assumed smooth outside its own closed halfspace. -/

@@ -1,4 +1,4 @@
-import analysis.numerical_range.DensityTransport
+import Analysis.NumericalRange.DensityTransport
 
 namespace OAI
 

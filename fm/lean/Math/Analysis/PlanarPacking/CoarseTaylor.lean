@@ -1,5 +1,5 @@
-import analysis.planar_packing.RationalEnvelopes
-import analysis.planar_packing.BernsteinBoxes
+import Analysis.PlanarPacking.RationalEnvelopes
+import Analysis.PlanarPacking.BernsteinBoxes
 
 namespace OAI
 

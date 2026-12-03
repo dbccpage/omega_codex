@@ -1,6 +1,6 @@
-import group_theory.congruence.Parabolic
-import geometry.coboundary.Frames
-import combinatorics.coboundary.Mixing
+import GroupTheory.Congruence.Parabolic
+import Geometry.Coboundary.Frames
+import Combinatorics.Coboundary.Mixing
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import analysis.circle_domains.transfer.ModelPrioritySupport
-import analysis.circle_domains.transfer.ModelPriorityData
-import analysis.circle_domains.topology.ModelFlattenedNeighborhoods
-import analysis.circle_domains.topology.CompactValueFlattening
-import analysis.circle_domains.selection.LocalHeightFlattening
+import Analysis.CircleDomains.Transfer.ModelPrioritySupport
+import Analysis.CircleDomains.Transfer.ModelPriorityData
+import Analysis.CircleDomains.Topology.ModelFlattenedNeighborhoods
+import Analysis.CircleDomains.Topology.CompactValueFlattening
+import Analysis.CircleDomains.Selection.LocalHeightFlattening
 
 namespace OAI
 

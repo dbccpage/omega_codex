@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.c_star_algebras.ApproximateUnitSequence
-import analysis.jiang_su.central_sequences.NormUltrapowerPositive
-import analysis.jiang_su.central_sequences.QuasicentralFinite
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CStarAlgebras.ApproximateUnitSequence
+import Analysis.JiangSu.CentralSequences.NormUltrapowerPositive
+import Analysis.JiangSu.CentralSequences.QuasicentralFinite
 
 namespace OAI
 

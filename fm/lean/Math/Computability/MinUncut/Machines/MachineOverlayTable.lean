@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineRegularTableRuntime
-import computability.min_uncut.machines.MachineOverlayRows
+import Computability.MinUncut.Machines.MachineRegularTableRuntime
+import Computability.MinUncut.Machines.MachineOverlayRows
 
 namespace OAI
 

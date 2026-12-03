@@ -1,4 +1,4 @@
-import three_flat.ram.TickGreedyRow
+import ThreeFlat.RAM.TickGreedyRow
 
 namespace OAI
 /-! # Exact weighted-scheduler register and memory transitions for one item -/

@@ -1,7 +1,7 @@
 import Mathlib
-import probability.log_concave.complexity.CenteringStateBudgetNonneg
-import probability.log_concave.sampling.IdentityOutputEmbedding
-import probability.log_concave.complexity.SingleCellBasisBudget
+import Probability.LogConcave.Complexity.CenteringStateBudgetNonneg
+import Probability.LogConcave.Sampling.IdentityOutputEmbedding
+import Probability.LogConcave.Complexity.SingleCellBasisBudget
 
 namespace OAI
 

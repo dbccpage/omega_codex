@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeRepairPhysical
+import Computability.NearSquareRoot.InterchangeRepairPhysical
 
 /-!
 # Repair on contiguous payloads

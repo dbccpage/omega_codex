@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisSheafificationInverse
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BasisIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisSheafificationInverse
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BasisIsomorphisms
 
 /-! # Basis Sheafification Isomorphism -/
 

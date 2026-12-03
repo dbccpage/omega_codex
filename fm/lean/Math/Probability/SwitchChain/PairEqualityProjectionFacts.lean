@@ -1,5 +1,5 @@
-import probability.switch_chain.PairEqualityProjection
-import probability.switch_chain.PairEqualityErrorLine
+import Probability.SwitchChain.PairEqualityProjection
+import Probability.SwitchChain.PairEqualityErrorLine
 
 namespace OAI
 

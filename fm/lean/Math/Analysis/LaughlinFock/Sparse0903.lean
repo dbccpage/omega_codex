@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.laughlin_fock.PartsTrace
-import analysis.laughlin_fock.Sparse0901
-import analysis.laughlin_fock.Sparse0902
+import Analysis.LaughlinFock.PartsTrace
+import Analysis.LaughlinFock.Sparse0901
+import Analysis.LaughlinFock.Sparse0902
 
 namespace OAI
 

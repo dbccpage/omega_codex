@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsNominal
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationMetadata
-import number_theory.ostmann.construction.CanonicalHistoryProductChoicesPair
-import number_theory.ostmann.construction.CounterpartNormalizationBoundPriors
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsNominal
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationMetadata
+import NumberTheory.Ostmann.Construction.CanonicalHistoryProductChoicesPair
+import NumberTheory.Ostmann.Construction.CounterpartNormalizationBoundPriors
 
 namespace OAI
 

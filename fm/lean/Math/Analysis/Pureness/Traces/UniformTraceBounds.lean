@@ -1,6 +1,6 @@
-import analysis.pureness.traces.TracialStateTopology
-import analysis.pureness.traces.TracialRank
-import analysis.pureness.operators.CompactComparison
+import Analysis.Pureness.Traces.TracialStateTopology
+import Analysis.Pureness.Traces.TracialRank
+import Analysis.Pureness.Operators.CompactComparison
 import Mathlib.Topology.Semicontinuity.Basic
 import Mathlib.Topology.Order.Compact
 

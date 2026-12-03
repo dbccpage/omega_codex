@@ -1,8 +1,8 @@
-import measure_theory.falconer.angular.CircleAngularBins
-import measure_theory.falconer.fourier.InheritedSymbolMeasurability
-import measure_theory.falconer.angular.SmoothRotatedCone
-import measure_theory.falconer.graphs.GraphSignPartition
-import measure_theory.falconer.estimates.DistanceForm
+import MeasureTheory.Falconer.Angular.CircleAngularBins
+import MeasureTheory.Falconer.Fourier.InheritedSymbolMeasurability
+import MeasureTheory.Falconer.Angular.SmoothRotatedCone
+import MeasureTheory.Falconer.Graphs.GraphSignPartition
+import MeasureTheory.Falconer.Estimates.DistanceForm
 
 namespace OAI
 

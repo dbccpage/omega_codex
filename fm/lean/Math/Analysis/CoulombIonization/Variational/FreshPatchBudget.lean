@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SpatialProductFactor
-import analysis.coulomb_ionization.variational.OutRetainedLower
+import Analysis.CoulombIonization.Variational.SpatialProductFactor
+import Analysis.CoulombIonization.Variational.OutRetainedLower
 
 namespace OAI
 

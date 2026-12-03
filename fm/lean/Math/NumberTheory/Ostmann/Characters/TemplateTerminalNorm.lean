@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateConstituentNorm
-import number_theory.ostmann.characters.TemplateTerminalFrequency
-import number_theory.ostmann.characters.TemplateTerminalUnitRoot
+import NumberTheory.Ostmann.Characters.TemplateConstituentNorm
+import NumberTheory.Ostmann.Characters.TemplateTerminalFrequency
+import NumberTheory.Ostmann.Characters.TemplateTerminalUnitRoot
 
 namespace OAI
 

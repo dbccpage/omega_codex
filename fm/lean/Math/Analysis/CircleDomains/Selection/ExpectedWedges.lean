@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.RandomShifts
+import Analysis.CircleDomains.Probability.RandomShifts
 
 namespace OAI
 

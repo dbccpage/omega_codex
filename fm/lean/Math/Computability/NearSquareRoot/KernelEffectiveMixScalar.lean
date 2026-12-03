@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelEffectiveMix
+import Computability.NearSquareRoot.KernelEffectiveMix
 
 /-! # Emitting the one-by-one marked dyadic product -/
 

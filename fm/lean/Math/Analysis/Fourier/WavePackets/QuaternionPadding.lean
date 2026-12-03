@@ -1,6 +1,6 @@
-import analysis.pde.green.FiberHessian
-import analysis.pde.concentration.CovarianceLocal
-import analysis.pde.concentration.packet.Hessian
+import Analysis.PDE.Green.FiberHessian
+import Analysis.PDE.Concentration.CovarianceLocal
+import Analysis.PDE.Concentration.Packet.Hessian
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

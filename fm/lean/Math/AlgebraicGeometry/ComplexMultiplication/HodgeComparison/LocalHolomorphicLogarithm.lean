@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothPeriodMap
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothPeriodMap
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
 
 /-! # Local Holomorphic Logarithm -/

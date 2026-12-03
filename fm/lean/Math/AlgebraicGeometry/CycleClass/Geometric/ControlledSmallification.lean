@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ControlledChainSupport
-import algebraic_geometry.cycle_class.geometric.IteratedSubdivisionHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.ControlledChainSupport
+import AlgebraicGeometry.CycleClass.Geometric.IteratedSubdivisionHomotopy
 
 /-! # Controlled Smallification -/
 

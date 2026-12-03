@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.encoding.MatrixGapInverse
-import computability.max_cut.games.ShortcodeFiberSampling
+import Computability.MaxCut.Encoding.MatrixGapInverse
+import Computability.MaxCut.Games.ShortcodeFiberSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.AtomicFormula
+import Computability.DegreeRigidity.Syntax.AtomicFormula
 
 namespace OAI
 

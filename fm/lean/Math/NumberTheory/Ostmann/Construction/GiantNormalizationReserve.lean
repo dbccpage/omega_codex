@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.GiantNormalizationReserveBasic
-import number_theory.ostmann.construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.GiantNormalizationReserveBasic
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
 
 namespace OAI
 

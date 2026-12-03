@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.angular.CubicCoverDefinitions
-import geometry.cylinder_covering.angular.Margins
-import geometry.cylinder_covering.cubic.LowerGeometry
+import Geometry.CylinderCovering.Angular.CubicCoverDefinitions
+import Geometry.CylinderCovering.Angular.Margins
+import Geometry.CylinderCovering.Cubic.LowerGeometry
 
 namespace OAI
 

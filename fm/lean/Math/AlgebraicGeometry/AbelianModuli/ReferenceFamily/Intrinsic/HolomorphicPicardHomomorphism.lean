@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicTensor
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.HolomorphicTrivialClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.HolomorphicTrivialClass
 
 /-! # Holomorphic Picard Homomorphism -/
 

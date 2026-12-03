@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.FiniteTilt
+import MathematicalPhysics.Heisenberg.FiniteTilt
 
 namespace OAI
 

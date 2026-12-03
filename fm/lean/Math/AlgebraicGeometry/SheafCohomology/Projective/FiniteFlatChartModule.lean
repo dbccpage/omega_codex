@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenSections
-import algebraic_geometry.sheaf_cohomology.projective.AffineChartPullback
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenSections
+import AlgebraicGeometry.SheafCohomology.Projective.AffineChartPullback
 import Mathlib.Algebra.Module.FinitePresentation
 
 /-! # Finite Flat Chart Module -/

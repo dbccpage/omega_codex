@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.RealPhaseChart
-import geometry.surface_immersion.atlas.PhaseChartNormalTransport
-import geometry.surface_immersion.primitive.PrimitiveNormalCoordinates
+import Geometry.SurfaceImmersion.Atlas.RealPhaseChart
+import Geometry.SurfaceImmersion.Atlas.PhaseChartNormalTransport
+import Geometry.SurfaceImmersion.Primitive.PrimitiveNormalCoordinates
 
 namespace OAI
 

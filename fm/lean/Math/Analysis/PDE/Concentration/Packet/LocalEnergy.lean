@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.LocalRegularity
-import analysis.pde.concentration.ActualEnergy
+import Analysis.PDE.Concentration.Packet.LocalRegularity
+import Analysis.PDE.Concentration.ActualEnergy
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

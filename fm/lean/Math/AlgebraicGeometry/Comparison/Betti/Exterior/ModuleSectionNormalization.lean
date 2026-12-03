@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.exterior.ModuleForgetNormalization
-import algebraic_geometry.comparison.betti.AnalytifiedForm
+import AlgebraicGeometry.Comparison.Betti.Exterior.ModuleForgetNormalization
+import AlgebraicGeometry.Comparison.Betti.AnalytifiedForm
 
 /-! # Module Section Normalization -/
 

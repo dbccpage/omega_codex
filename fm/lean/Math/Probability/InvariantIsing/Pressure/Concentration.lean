@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.PressureLipschitz
+import Probability.InvariantIsing.Pressure.PressureLipschitz
 
 namespace OAI
 

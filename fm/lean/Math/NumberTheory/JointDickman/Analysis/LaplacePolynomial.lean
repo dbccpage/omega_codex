@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.LaplaceMonomial
-import number_theory.joint_dickman.analysis.LaplaceIntegrability
-import number_theory.joint_dickman.analysis.LaplaceCutoff
+import NumberTheory.JointDickman.Analysis.LaplaceMonomial
+import NumberTheory.JointDickman.Analysis.LaplaceIntegrability
+import NumberTheory.JointDickman.Analysis.LaplaceCutoff
 import Mathlib.Analysis.Complex.Asymptotics
 
 namespace OAI

@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityTreeLogMeasurability
-import probability.invariant_ising.cavity.CavityCanonicalLogIntegrability
+import Probability.InvariantIsing.Cavity.CavityTreeLogMeasurability
+import Probability.InvariantIsing.Cavity.CavityCanonicalLogIntegrability
 
 namespace OAI
 

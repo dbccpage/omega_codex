@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.matrices.Sandwich2
-import analysis.matrix_signing.matrices.JordanCLM
+import Analysis.MatrixSigning.Matrices.Sandwich2
+import Analysis.MatrixSigning.Matrices.JordanCLM
 
 namespace OAI
 

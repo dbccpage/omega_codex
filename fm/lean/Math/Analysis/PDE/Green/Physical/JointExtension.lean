@@ -1,5 +1,5 @@
-import analysis.pde.green.ParameterExtension
-import analysis.pde.green.physical.Change
+import Analysis.PDE.Green.ParameterExtension
+import Analysis.PDE.Green.Physical.Change
 
 /-! Joint-in-time smooth localization of the rational physical defining
 function on any compact set of admissible complex times. -/

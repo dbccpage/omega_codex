@@ -1,4 +1,4 @@
-import probability.signed_sweeps.SparseBridge
+import Probability.SignedSweeps.SparseBridge
 
 namespace OAI
 

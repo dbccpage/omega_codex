@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactBallNeighborhood
-import algebraic_geometry.hodge_conjecture.theta_cycle.InitialSetup
-import algebraic_geometry.hodge_conjecture.theta_cycle.PureTopCoefficient
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactBallNeighborhood
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.InitialSetup
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PureTopCoefficient
 
 /-! # Concrete Split Ball Forms -/
 

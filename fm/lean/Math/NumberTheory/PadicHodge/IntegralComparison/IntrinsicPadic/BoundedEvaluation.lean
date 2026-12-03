@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.FreeEvaluation
-import number_theory.padic_hodge.integral_comparison.bounded.IncomingChartObject
-import number_theory.padic_hodge.integral_comparison.sheaf.EvaluationObjectIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.FreeEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.IncomingChartObject
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.EvaluationObjectIso
 
 /-! # Bounded Evaluation -/
 

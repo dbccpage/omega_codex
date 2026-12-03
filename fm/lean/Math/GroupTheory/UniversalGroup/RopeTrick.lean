@@ -1,4 +1,4 @@
-import group_theory.universal_group.CentralHNN
+import GroupTheory.UniversalGroup.CentralHNN
 
 namespace OAI
 

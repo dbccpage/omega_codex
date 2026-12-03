@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.UpperUnipotentBlockRetraction
-import number_theory.arithmetic_groups.lattices.weight.ProjectionKernel
+import NumberTheory.ArithmeticGroups.Lattices.UpperUnipotentBlockRetraction
+import NumberTheory.ArithmeticGroups.Lattices.Weight.ProjectionKernel
 
 /-! # Upper Unipotent Block Kernel -/
 

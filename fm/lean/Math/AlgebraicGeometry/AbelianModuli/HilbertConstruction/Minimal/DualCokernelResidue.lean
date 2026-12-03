@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RankOneDualPresentation
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.FirstDifferentialIdeal
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexLastCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RankOneDualPresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.FirstDifferentialIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexLastCokernel
 import Mathlib.Algebra.Category.ModuleCat.Kernels
 
 /-! # Dual Cokernel Residue -/

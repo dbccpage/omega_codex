@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.RectangularCotangent
-import number_theory.pi_exponent.local_algebra.PrimeNormalKernel
+import NumberTheory.PiExponent.Jets.RectangularCotangent
+import NumberTheory.PiExponent.LocalAlgebra.PrimeNormalKernel
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Point
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Point
 
 /-! # Coefficient Points -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumLatticeEncoding
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpecifiedLattice
-import mathematical_physics.continuum_coulomb.reduction.SourceEncodingSize
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumLatticeEncoding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpecifiedLattice
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceEncodingSize
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.SectionCorrection
-import algebraic_geometry.divisor_class.chern.holomorphic.ZeroChartValues
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.SectionCorrection
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ZeroChartValues
 
 /-! # Correction Nonzero -/
 

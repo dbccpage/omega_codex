@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.SingleAdditiveSections
-import number_theory.padic_hodge.integral_comparison.principal.SupportedSurvivor
-import number_theory.padic_hodge.integral_comparison.principal.TerminalScalars
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SingleAdditiveSections
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SupportedSurvivor
+import NumberTheory.PadicHodge.IntegralComparison.Principal.TerminalScalars
 
 /-! # Closed Single Support -/
 

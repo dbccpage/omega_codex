@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointSectionTranslation
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_graph.Bundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointSectionTranslation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareGraph.Bundles
 
 /-! # Point Pairing -/
 

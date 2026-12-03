@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TypeIIIPartialUnitaryExtension
-import analysis.kadison_kastler.FullCopyProjectionCut
-import analysis.kadison_kastler.ProjectionPinchedState
-import analysis.kadison_kastler.CornerStateConjugation
+import Analysis.KadisonKastler.TypeIIIPartialUnitaryExtension
+import Analysis.KadisonKastler.FullCopyProjectionCut
+import Analysis.KadisonKastler.ProjectionPinchedState
+import Analysis.KadisonKastler.CornerStateConjugation
 
 namespace OAI
 

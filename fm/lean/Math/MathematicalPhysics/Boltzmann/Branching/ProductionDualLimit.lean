@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
-import mathematical_physics.boltzmann.compactness.EntropyRegularizationLimit
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Compactness.EntropyRegularizationLimit
 
 namespace OAI
 

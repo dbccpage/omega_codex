@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.HilbertConjugation
+import Analysis.KadisonKastler.HilbertConjugation
 import Mathlib.Analysis.CStarAlgebra.Exponential
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.ExpLog.Basic
 

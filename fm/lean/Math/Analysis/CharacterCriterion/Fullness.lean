@@ -1,4 +1,4 @@
-import analysis.character_criterion.Representations
+import Analysis.CharacterCriterion.Representations
 
 namespace OAI
 

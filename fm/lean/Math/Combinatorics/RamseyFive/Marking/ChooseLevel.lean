@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.State
-import combinatorics.ramsey_five.bounds.UpperSet
+import Combinatorics.RamseyFive.Marking.State
+import Combinatorics.RamseyFive.Bounds.UpperSet
 
 namespace OAI
 

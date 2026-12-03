@@ -1,7 +1,7 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.GroupBranchLaws
-import linear_algebra.matrix_fields.extraction.JointMaskedGoodSelection
-import linear_algebra.matrix_fields.histories.JointScalarOrbitAdmissibility
+import LinearAlgebra.MatrixFields.Entropy.GroupBranchLaws
+import LinearAlgebra.MatrixFields.Extraction.JointMaskedGoodSelection
+import LinearAlgebra.MatrixFields.Histories.JointScalarOrbitAdmissibility
 
 namespace OAI
 

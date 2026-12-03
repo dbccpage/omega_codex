@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ScalarCubeProductRiemannBudget
-import combinatorics.progressions.lattices.WeightedScalarResidueCell
-import combinatorics.progressions.probability.LowerMassWeightNormalization
+import Combinatorics.Progressions.Dynamics.ScalarCubeProductRiemannBudget
+import Combinatorics.Progressions.Lattices.WeightedScalarResidueCell
+import Combinatorics.Progressions.Probability.LowerMassWeightNormalization
 
 namespace OAI
 

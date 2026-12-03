@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.FrobeniusHomologyFinite
-import ring_theory.multiplicity.KoszulFiniteComplexBound
+import RingTheory.Multiplicity.FrobeniusHomologyFinite
+import RingTheory.Multiplicity.KoszulFiniteComplexBound
 
 namespace OAI
 

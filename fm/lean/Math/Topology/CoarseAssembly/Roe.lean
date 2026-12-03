@@ -1,10 +1,10 @@
-import topology.coarse_assembly.Definitions
+import Topology.CoarseAssembly.Definitions
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 import Mathlib.Analysis.Normed.Operator.Compact.Basic
 import Mathlib.Topology.Algebra.NonUnitalStarAlgebra
-import topology.coarse_assembly.Conjugation
-import topology.coarse_assembly.Sandwich
+import Topology.CoarseAssembly.Conjugation
+import Topology.CoarseAssembly.Sandwich
 
 namespace OAI
 

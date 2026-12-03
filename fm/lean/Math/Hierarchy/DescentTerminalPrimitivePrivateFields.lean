@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPrimitiveAny
-import hierarchy.DescentTerminalCountWidthPair
+import Hierarchy.DescentTerminalPrimitiveAny
+import Hierarchy.DescentTerminalCountWidthPair
 
 namespace OAI
 /-! The private count and widths at the actual primitive output are determined by its three live operand banks. -/

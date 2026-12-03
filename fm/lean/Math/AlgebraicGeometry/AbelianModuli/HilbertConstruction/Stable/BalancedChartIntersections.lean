@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedProjectiveOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced_chart.IntersectionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedProjectiveOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BalancedChart.IntersectionMaps
 
 /-! # Balanced Chart Intersections -/
 

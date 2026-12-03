@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.skorokhod.SkorokhodUniqueness
+import Probability.LatticeSurface.Skorokhod.SkorokhodUniqueness
 
 namespace OAI
 

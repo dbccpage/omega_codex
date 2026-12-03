@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.search.UniformFind
-import computability.min_uncut.estimates.UniformAlgebra
-import computability.min_uncut.analysis.UniformCube
+import Computability.MinUncut.Search.UniformFind
+import Computability.MinUncut.Estimates.UniformAlgebra
+import Computability.MinUncut.Analysis.UniformCube
 
 namespace OAI
 

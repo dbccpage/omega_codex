@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISASignedAssembly
-import computability.border_vnp.RoutingISABlockAppend
-import computability.border_vnp.RoutingISACubeArenaPreserve
+import Computability.BorderVNP.RoutingISASignedAssembly
+import Computability.BorderVNP.RoutingISABlockAppend
+import Computability.BorderVNP.RoutingISACubeArenaPreserve
 
 /-! # The two descriptor writers reached by the actual signed schedule -/
 

@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.VisualAmalgamProperties
-import topology.artin_groups.parabolic_intersections.DynamicsEquivalence
+import Topology.ArtinGroups.ParabolicIntersections.VisualAmalgamProperties
+import Topology.ArtinGroups.ParabolicIntersections.DynamicsEquivalence
 
 namespace OAI
 

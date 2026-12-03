@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeBuild
-import combinatorics.matching_count.algorithm.OnlineCoolingSchedule
+import Combinatorics.MatchingCount.Machines.TreeBuild
+import Combinatorics.MatchingCount.Algorithm.OnlineCoolingSchedule
 
 namespace OAI
 

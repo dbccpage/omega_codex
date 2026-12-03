@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTBandParameters
+import NumberTheory.TwoPointCorrelations.MRTBandParameters
 import Mathlib.Data.Fintype.Sets
 
 namespace OAI

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalPackedPrefix
-import computability.vpvnp.PairTerminalVertexFramePacked
-import computability.vpvnp.CompressorCompiledResident
+import Computability.VPVNP.PairTerminalPackedPrefix
+import Computability.VPVNP.PairTerminalVertexFramePacked
+import Computability.VPVNP.CompressorCompiledResident
 
 /-!
 # Reading a compiled pass payload in the current physical vertex memory

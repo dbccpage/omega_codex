@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.SpectralArcResolvents
+import Analysis.KadisonSimilarity.FreeProduct.SpectralArcResolvents
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 
 namespace OAI

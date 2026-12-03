@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.CubicExtCommute
-import algebra.auslander_reiten.tensor.ExternalTensorCubicExt
-import algebra.auslander_reiten.tensor.ExternalTensorCubicComm
+import Algebra.AuslanderReiten.Ext.CubicExtCommute
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCubicExt
+import Algebra.AuslanderReiten.Tensor.ExternalTensorCubicComm
 
 namespace OAI
 

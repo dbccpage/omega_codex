@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CoefficientFiberOrthogonality
-import combinatorics.progressions.estimates.OneSiteResidualFactor
+import Combinatorics.Progressions.Estimates.CoefficientFiberOrthogonality
+import Combinatorics.Progressions.Estimates.OneSiteResidualFactor
 
 namespace OAI
 

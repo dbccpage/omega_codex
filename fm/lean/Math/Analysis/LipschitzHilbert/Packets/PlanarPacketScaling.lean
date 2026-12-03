@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PlanarPacketLocality
+import Analysis.LipschitzHilbert.Packets.PlanarPacketLocality
 
 namespace OAI
 

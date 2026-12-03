@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.NeutralFunctor
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalizableSubgroup
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NeutralFunctor
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalizableSubgroup
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
 
 /-! # Neutral Subgroup -/
 

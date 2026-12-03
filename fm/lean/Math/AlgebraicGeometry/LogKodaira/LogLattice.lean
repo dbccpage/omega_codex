@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.Basic
-import algebraic_geometry.log_kodaira.LatticeBaseChange
+import AlgebraicGeometry.LogKodaira.Basic
+import AlgebraicGeometry.LogKodaira.LatticeBaseChange
 
 namespace OAI
 

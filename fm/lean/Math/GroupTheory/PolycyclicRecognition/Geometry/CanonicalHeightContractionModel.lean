@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalHeightRepresentationModel
-import group_theory.polycyclic_recognition.geometry.RiemannianExponentialInputs
-import group_theory.polycyclic_recognition.geometry.ControlledContraction
-import group_theory.polycyclic_recognition.geometry.ExponentialChartBridge
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeightRepresentationModel
+import GroupTheory.PolycyclicRecognition.Geometry.RiemannianExponentialInputs
+import GroupTheory.PolycyclicRecognition.Geometry.ControlledContraction
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialChartBridge
 
 namespace OAI
 

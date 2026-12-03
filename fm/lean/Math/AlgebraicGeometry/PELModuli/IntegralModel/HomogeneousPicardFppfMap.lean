@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.HomogeneousPicardLocal
+import AlgebraicGeometry.PELModuli.IntegralModel.HomogeneousPicardLocal
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Homogeneous Picard Fppf Map -/

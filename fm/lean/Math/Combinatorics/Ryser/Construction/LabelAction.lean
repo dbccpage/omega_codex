@@ -1,4 +1,4 @@
-import combinatorics.ryser.construction.Hypergraph
+import Combinatorics.Ryser.Construction.Hypergraph
 
 namespace OAI
 

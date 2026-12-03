@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.NormalizedTargetMachine
-import computability.perfect_completeness.reduction.PreliminaryOutputLemmas
+import Computability.PerfectCompleteness.Machines.NormalizedTargetMachine
+import Computability.PerfectCompleteness.Reduction.PreliminaryOutputLemmas
 
 namespace OAI
 

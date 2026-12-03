@@ -1,5 +1,5 @@
-import probability.first_passage.UniformShape
-import probability.first_passage.Translation
+import Probability.FirstPassage.UniformShape
+import Probability.FirstPassage.Translation
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

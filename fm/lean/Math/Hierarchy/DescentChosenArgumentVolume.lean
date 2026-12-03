@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedArgumentVolume
-import hierarchy.DescentIngressFactorPolynomial
+import Hierarchy.DescentNamedArgumentVolume
+import Hierarchy.DescentIngressFactorPolynomial
 
 namespace OAI
 /-! # All public scalar rates of the chosen ordinary argument phase -/

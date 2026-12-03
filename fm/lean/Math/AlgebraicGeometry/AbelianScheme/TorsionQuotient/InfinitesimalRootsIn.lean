@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.AffineLiftingEq
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.AffineLiftingEq
 import Mathlib.Tactic.LinearCombination
 
 /-! # Infinitesimal Roots In -/

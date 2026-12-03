@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedDeckCandidateMoments
-import computability.border_vnp.PackedDeckScoreCost
-import computability.border_vnp.PackedDeckMeanMath
+import Computability.BorderVNP.PackedDeckCandidateMoments
+import Computability.BorderVNP.PackedDeckScoreCost
+import Computability.BorderVNP.PackedDeckMeanMath
 
 /-!
 # Computing the cleared bin means for finite motion candidates

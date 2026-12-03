@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cocycles.TwistedBoundaryData
-import algebra.auslander_reiten.cocycles.CocycleTwist
+import Algebra.AuslanderReiten.Cocycles.TwistedBoundaryData
+import Algebra.AuslanderReiten.Cocycles.CocycleTwist
 import Mathlib.Tactic.Module
 
 namespace OAI

@@ -1,4 +1,4 @@
-import probability.continuum_transition.LocalSupports
+import Probability.ContinuumTransition.LocalSupports
 
 namespace OAI
 

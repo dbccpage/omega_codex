@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderPeriodicity
+import Analysis.Normed.Function.Holder.C2HolderPeriodicity
 
 /-! Periodicity of the genuine stored first derivative, including the
 boundary where differentiability of the zero extension is not assumed. -/

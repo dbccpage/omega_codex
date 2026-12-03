@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.energy.CappedLowStage
-import number_theory.dirichlet_l.energy.NaturalHighStage
-import number_theory.dirichlet_l.energy.NaturalZeroStage
-import number_theory.dirichlet_l.energy.CappedSuccessorPacking
-import number_theory.dirichlet_l.energy.CappedRequests
-import number_theory.dirichlet_l.energy.CappedBandTransport
+import NumberTheory.DirichletL.Energy.CappedLowStage
+import NumberTheory.DirichletL.Energy.NaturalHighStage
+import NumberTheory.DirichletL.Energy.NaturalZeroStage
+import NumberTheory.DirichletL.Energy.CappedSuccessorPacking
+import NumberTheory.DirichletL.Energy.CappedRequests
+import NumberTheory.DirichletL.Energy.CappedBandTransport
 
 namespace OAI
 

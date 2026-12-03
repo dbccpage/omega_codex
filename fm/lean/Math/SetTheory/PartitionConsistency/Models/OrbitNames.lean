@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.construction.DiagramPlacements
-import set_theory.partition_consistency.forcing.ProductNames
+import SetTheory.PartitionConsistency.Construction.DiagramPlacements
+import SetTheory.PartitionConsistency.Forcing.ProductNames
 
 namespace OAI
 

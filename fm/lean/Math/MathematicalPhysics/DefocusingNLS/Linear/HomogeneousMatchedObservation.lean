@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEssentialContraction
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedPrincipal
-import mathematical_physics.defocusing_nls.profile.RadialMatchedProfileBounds
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEssentialContraction
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedPrincipal
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedProfileBounds
 
 namespace OAI
 

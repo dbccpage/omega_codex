@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationShrinkRowAction
-import computability.vpvnp.PairSimulationMapScratchOutside
-import computability.vpvnp.PairShrinkUpdatedBelow
+import Computability.VPVNP.PairSimulationShrinkRowAction
+import Computability.VPVNP.PairSimulationMapScratchOutside
+import Computability.VPVNP.PairShrinkUpdatedBelow
 
 /-!
 # Histogram readback for a shrinking resident row

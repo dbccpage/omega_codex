@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Ideal.Quotient.Defs
 import Mathlib.RingTheory.Length
-import number_theory.siegel_zeros.differentials.DerivativeGeneratorBridge
+import NumberTheory.SiegelZeros.Differentials.DerivativeGeneratorBridge
 
 namespace OAI
 

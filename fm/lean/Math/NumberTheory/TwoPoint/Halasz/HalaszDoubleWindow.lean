@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszDoubleMeanValue
+import NumberTheory.TwoPoint.Halasz.HalaszDoubleMeanValue
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

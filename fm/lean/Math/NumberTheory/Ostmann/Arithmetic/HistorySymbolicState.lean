@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryOccurrenceVariables
-import number_theory.ostmann.arithmetic.HistorySymbolicSlots
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceVariables
+import NumberTheory.Ostmann.Arithmetic.HistorySymbolicSlots
 
 namespace OAI
 

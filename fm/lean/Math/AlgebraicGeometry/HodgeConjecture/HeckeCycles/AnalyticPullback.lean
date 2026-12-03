@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverSmooth
-import algebraic_topology.de_rham.comparison.ProjectiveNaturality
-import algebraic_topology.de_rham.comparison.ProjectivePurePullback
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverSmooth
+import AlgebraicTopology.DeRham.Comparison.ProjectiveNaturality
+import AlgebraicTopology.DeRham.Comparison.ProjectivePurePullback
 
 /-! # Analytic Pullback -/
 

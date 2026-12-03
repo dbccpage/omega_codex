@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.Decomposition
-import algebraic_geometry.complex_multiplication.EmbeddingHodgeType
+import AlgebraicGeometry.ComplexMultiplication.Decomposition
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingHodgeType
 import Mathlib.LinearAlgebra.DirectSum.TensorProduct
 import Mathlib.LinearAlgebra.Finsupp.VectorSpace
 import Mathlib.Algebra.Module.Rat

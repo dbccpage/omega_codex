@@ -1,5 +1,5 @@
-import analysis.pureness.quasitrace.QuasitraceFunctionCarrier
-import analysis.pureness.quasitrace.TwoQuasitraceBounds
+import Analysis.Pureness.Quasitrace.QuasitraceFunctionCarrier
+import Analysis.Pureness.Quasitrace.TwoQuasitraceBounds
 
 namespace OAI
 noncomputable section

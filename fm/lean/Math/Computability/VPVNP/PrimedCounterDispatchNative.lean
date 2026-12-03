@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedCounterDispatch
+import Computability.VPVNP.PrimedCounterDispatch
 
 /-!
 # Native clear, root, visit and comparison calls

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.nilpotent.CentralCommutatorGeneration
+import Probability.CriticalPercolation.Nilpotent.CentralCommutatorGeneration
 
 namespace OAI
 

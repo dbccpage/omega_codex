@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.AveragedKernelPairing
+import NumberTheory.Ostmann.Supply.AveragedKernelPairing
 
 namespace OAI
 

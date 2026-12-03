@@ -1,5 +1,5 @@
-import algebraic_geometry.commuting_derivations.ExtendedLocalization
-import algebraic_geometry.commuting_derivations.ConcreteKernelIntersection
+import AlgebraicGeometry.CommutingDerivations.ExtendedLocalization
+import AlgebraicGeometry.CommutingDerivations.ConcreteKernelIntersection
 
 namespace OAI
 

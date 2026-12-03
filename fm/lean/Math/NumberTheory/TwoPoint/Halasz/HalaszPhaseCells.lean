@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszPhaseTaylor
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseTaylor
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 import Mathlib.Analysis.PSeries
 

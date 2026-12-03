@@ -1,4 +1,4 @@
-import probability.classical_on.FamilyAlgebra
+import Probability.ClassicalON.FamilyAlgebra
 
 namespace OAI
 

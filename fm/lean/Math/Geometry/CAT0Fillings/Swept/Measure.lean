@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.currents.PushMajorant
-import geometry.cat0_fillings.prism.Differential
-import geometry.cat0_fillings.swept.RadialChart
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Currents.PushMajorant
+import Geometry.CAT0Fillings.Prism.Differential
+import Geometry.CAT0Fillings.Swept.RadialChart
 
 namespace OAI
 

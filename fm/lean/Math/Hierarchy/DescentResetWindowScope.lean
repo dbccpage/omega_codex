@@ -1,4 +1,4 @@
-import hierarchy.DescentResetWindowCompare
+import Hierarchy.DescentResetWindowCompare
 
 namespace OAI
 /-! # Signed post-reset windows from the actual weighted incident and peer scans -/

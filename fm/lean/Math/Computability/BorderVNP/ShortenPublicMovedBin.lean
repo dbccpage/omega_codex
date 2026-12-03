@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPreparedLabels
-import computability.border_vnp.CoverPackRowFrame
-import computability.border_vnp.CoverSiteMotionNeighbors
+import Computability.BorderVNP.ShortenPreparedLabels
+import Computability.BorderVNP.CoverPackRowFrame
+import Computability.BorderVNP.CoverSiteMotionNeighbors
 
 /-!
 # Reading the actual sampled bin from a cable's source tile

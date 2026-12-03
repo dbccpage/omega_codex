@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.IntrinsicGreenTesting
+import Geometry.NodalSets.Elliptic.IntrinsicGreenTesting
 
 namespace OAI
 

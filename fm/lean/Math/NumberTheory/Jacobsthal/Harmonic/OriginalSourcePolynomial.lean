@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.estimates.SourceSquareScale
-import number_theory.jacobsthal.estimates.SourceValueSmallness
-import number_theory.jacobsthal.sieve.IntegerSlopeConstruction
+import NumberTheory.Jacobsthal.Estimates.SourceSquareScale
+import NumberTheory.Jacobsthal.Estimates.SourceValueSmallness
+import NumberTheory.Jacobsthal.Sieve.IntegerSlopeConstruction
 
 namespace OAI
 

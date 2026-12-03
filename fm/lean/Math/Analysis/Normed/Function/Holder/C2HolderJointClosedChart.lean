@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderJointClosed
+import Analysis.Normed.Function.Holder.C2HolderJointClosed
 
 /-! Closed-domain joint evaluation in a fixed physical chart. -/
 noncomputable section

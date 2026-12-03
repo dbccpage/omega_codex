@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.InfiniteProducts
-import algebraic_geometry.plane_curves.JetGerms
+import AlgebraicGeometry.PlaneCurves.InfiniteProducts
+import AlgebraicGeometry.PlaneCurves.JetGerms
 
 namespace OAI
 

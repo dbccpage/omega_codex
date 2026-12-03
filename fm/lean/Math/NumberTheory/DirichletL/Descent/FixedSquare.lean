@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.DyadicBlock
-import number_theory.dirichlet_l.descent.MaskedGrid
-import number_theory.dirichlet_l.descent.DivisorSum
+import NumberTheory.DirichletL.Descent.DyadicBlock
+import NumberTheory.DirichletL.Descent.MaskedGrid
+import NumberTheory.DirichletL.Descent.DivisorSum
 
 namespace OAI
 

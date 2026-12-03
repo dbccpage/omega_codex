@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseAcceptance
+import Combinatorics.ContingencyTables.Dense.DenseAcceptance
 
 namespace OAI
 

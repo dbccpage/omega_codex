@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.OpenSupportUnitForget
-import algebraic_geometry.complex_multiplication.CanonicalSheafComparison
+import AlgebraicGeometry.ComplexMultiplication.OpenSupportUnitForget
+import AlgebraicGeometry.ComplexMultiplication.CanonicalSheafComparison
 
 /-! # Open Global Singular Normalization -/
 

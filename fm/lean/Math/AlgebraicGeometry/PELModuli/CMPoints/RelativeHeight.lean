@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.BlockRankBaseChange
-import algebraic_geometry.pel_moduli.cm_points.ComplexBlockRank
-import algebraic_geometry.pel_moduli.cm_points.RelativeBlockFlatness
-import algebraic_geometry.pel_moduli.cm_points.BlockDivisibility
+import AlgebraicGeometry.PELModuli.CMPoints.BlockRankBaseChange
+import AlgebraicGeometry.PELModuli.CMPoints.ComplexBlockRank
+import AlgebraicGeometry.PELModuli.CMPoints.RelativeBlockFlatness
+import AlgebraicGeometry.PELModuli.CMPoints.BlockDivisibility
 
 /-! # Relative Height -/
 

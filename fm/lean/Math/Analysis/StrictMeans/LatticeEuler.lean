@@ -1,4 +1,4 @@
-import analysis.strict_means.IndexEuler
+import Analysis.StrictMeans.IndexEuler
 
 namespace OAI
 

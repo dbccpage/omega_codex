@@ -1,7 +1,7 @@
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.CategoryTheory.Limits.Preorder
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
 
 /-! # Open Products -/
 

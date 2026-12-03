@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FirstCoefficientDimension
-import combinatorics.progressions.estimates.ReducedSymbolDimensions
+import Combinatorics.Progressions.Estimates.FirstCoefficientDimension
+import Combinatorics.Progressions.Estimates.ReducedSymbolDimensions
 
 namespace OAI
 

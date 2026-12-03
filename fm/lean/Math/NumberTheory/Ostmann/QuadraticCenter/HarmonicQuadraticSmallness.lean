@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.DyadicHarmonicBias
+import NumberTheory.Ostmann.Construction.DyadicHarmonicBias
 
 namespace OAI
 

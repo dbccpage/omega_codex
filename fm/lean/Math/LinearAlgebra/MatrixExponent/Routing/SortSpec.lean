@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.tagged.Tags
-import linear_algebra.matrix_exponent.radix.Defs
-import linear_algebra.matrix_exponent.diagram.Permute
+import LinearAlgebra.MatrixExponent.Tagged.Tags
+import LinearAlgebra.MatrixExponent.Radix.Defs
+import LinearAlgebra.MatrixExponent.Diagram.Permute
 
 /-! # The tagged-permutation and stable-sort tensors of Theorem 3.1 -/
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.positive.DerivationNilpotence
+import NumberTheory.ArithmeticGroups.Lattices.Positive.DerivationNilpotence
 
 /-! # Raising Multiplication -/
 

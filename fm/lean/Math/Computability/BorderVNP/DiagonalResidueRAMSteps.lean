@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMAdvice
-import computability.border_vnp.RoutingISARuns
+import Computability.BorderVNP.DiagonalResidueRAMAdvice
+import Computability.BorderVNP.RoutingISARuns
 
 /-!
 # Executing one row of the residue interpreter

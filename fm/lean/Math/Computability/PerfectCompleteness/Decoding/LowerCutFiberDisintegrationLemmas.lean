@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ChildAssemblyProjection
-import computability.perfect_completeness.decoding.LowerCutPairBackground
-import computability.perfect_completeness.decoding.LowerCutPairLemmas
+import Computability.PerfectCompleteness.Decoding.ChildAssemblyProjection
+import Computability.PerfectCompleteness.Decoding.LowerCutPairBackground
+import Computability.PerfectCompleteness.Decoding.LowerCutPairLemmas
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.HarmonicFamilyGeodesicAffine
-import geometry.rcd.transport.BoundedEndpointPlan
+import Geometry.RCD.Transport.HarmonicFamilyGeodesicAffine
+import Geometry.RCD.Transport.BoundedEndpointPlan
 
 namespace OAI
 

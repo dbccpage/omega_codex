@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAScheduleClockReports
-import computability.border_vnp.CellTeamReportCharge
+import Computability.BorderVNP.RoutingISAScheduleClockReports
+import Computability.BorderVNP.CellTeamReportCharge
 
 /-! # Supplemental records and counts after a native report return
 

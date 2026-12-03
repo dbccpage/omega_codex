@@ -1,8 +1,8 @@
-import probability.diluted_spin.CoordinateFiber
-import probability.diluted_spin.DoubledStemProjection
-import probability.diluted_spin.SelectorPolarization
-import probability.diluted_spin.StemCovarianceTransfer
-import probability.diluted_spin.UniversalDictionary
+import Probability.DilutedSpin.CoordinateFiber
+import Probability.DilutedSpin.DoubledStemProjection
+import Probability.DilutedSpin.SelectorPolarization
+import Probability.DilutedSpin.StemCovarianceTransfer
+import Probability.DilutedSpin.UniversalDictionary
 
 namespace OAI
 

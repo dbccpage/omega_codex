@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.projective.Map
+import RepresentationTheory.Theta.Geometric.Projective.Map
 import Mathlib.AlgebraicGeometry.AffineSpace
 
 /-! # Chart Schemes -/

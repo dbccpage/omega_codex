@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.ten_labels.Labels
+import Geometry.Borsuk.TenLabels.Labels
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ext.SourceDimensionShift
+import NumberTheory.PadicHodge.IntegralComparison.Ext.SourceDimensionShift
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Map
 
 /-! # Source Exact Functor Connecting -/

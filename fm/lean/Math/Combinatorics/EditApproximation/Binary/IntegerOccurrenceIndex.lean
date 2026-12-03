@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.IntegerSymbols
-import combinatorics.edit_approximation.geometry.OccurrenceLeaf
-import combinatorics.edit_approximation.numerics.NumericalWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.IntegerSymbols
+import Combinatorics.EditApproximation.Geometry.OccurrenceLeaf
+import Combinatorics.EditApproximation.Numerics.NumericalWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.InvariantProjection
-import analysis.finite_factor.crossed_product.PreparedFactor
+import Analysis.FiniteFactor.CrossedProduct.InvariantProjection
+import Analysis.FiniteFactor.CrossedProduct.PreparedFactor
 
 namespace OAI
 

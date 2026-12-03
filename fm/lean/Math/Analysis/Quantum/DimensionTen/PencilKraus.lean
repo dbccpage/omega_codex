@@ -1,4 +1,4 @@
-import analysis.quantum.dimension_ten.Kraus
+import Analysis.Quantum.DimensionTen.Kraus
 
 namespace OAI
 

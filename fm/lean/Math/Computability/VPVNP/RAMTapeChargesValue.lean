@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeWordSlice
+import Computability.VPVNP.RAMTapeWordSlice
 
 /-!
 # Single-unit arithmetic for binary charge counters

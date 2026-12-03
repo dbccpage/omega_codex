@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedSourceRoom
-import hierarchy.DescentDatedCompactPeerTables
+import Hierarchy.DescentDatedSignedSourceRoom
+import Hierarchy.DescentDatedCompactPeerTables
 
 namespace OAI
 /-! Address bounds for the original mark, compact neighbor and signed output header. -/

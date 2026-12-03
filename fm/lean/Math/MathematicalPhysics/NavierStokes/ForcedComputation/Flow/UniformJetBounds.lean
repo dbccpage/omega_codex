@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingGateJetBounds
-import mathematical_physics.navier_stokes.forced_computation.programs.ResidualExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingGateJetBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ResidualExpressions
 
 namespace OAI
 

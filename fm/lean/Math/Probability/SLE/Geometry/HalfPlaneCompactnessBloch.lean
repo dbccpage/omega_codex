@@ -1,7 +1,7 @@
-import probability.sle.loewner.UnivalentMovingNormalization
-import probability.sle.geometry.HolomorphicFamilyCompactness
-import probability.sle.loewner.UnivalentLocallyUniformLimit
-import probability.sle.geometry.PublishedConformalCompactness
+import Probability.SLE.Loewner.UnivalentMovingNormalization
+import Probability.SLE.Geometry.HolomorphicFamilyCompactness
+import Probability.SLE.Loewner.UnivalentLocallyUniformLimit
+import Probability.SLE.Geometry.PublishedConformalCompactness
 
 namespace OAI
 

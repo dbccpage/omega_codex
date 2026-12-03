@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactHeightEvaluation
-import mathematical_physics.continuum_coulomb.one_particle.CalibratedEvaluationComponents
-import computability.quantum_factoring.BitStackListIndex
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactHeightEvaluation
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CalibratedEvaluationComponents
+import Computability.QuantumFactoring.BitStackListIndex
 
 namespace OAI
 

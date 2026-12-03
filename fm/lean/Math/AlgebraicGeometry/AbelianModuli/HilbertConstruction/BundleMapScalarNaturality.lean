@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.MapSliceComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.MapSliceComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndDescent
 
 /-! # Bundle Map Scalar Naturality -/
 

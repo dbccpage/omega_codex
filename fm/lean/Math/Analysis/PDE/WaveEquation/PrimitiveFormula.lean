@@ -1,5 +1,5 @@
-import analysis.pde.wave_equation.Trigonometric
-import analysis.pde.wave_equation.LowEstimate
+import Analysis.PDE.WaveEquation.Trigonometric
+import Analysis.PDE.WaveEquation.LowEstimate
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,4 +1,4 @@
-import probability.sle.loewner.SlitChartSmallSemicircles
+import Probability.SLE.Loewner.SlitChartSmallSemicircles
 
 namespace OAI
 

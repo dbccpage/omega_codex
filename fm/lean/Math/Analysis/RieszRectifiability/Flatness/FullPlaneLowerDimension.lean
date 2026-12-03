@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.ADCoreMassPacking
-import analysis.riesz_rectifiability.nets.SeparatedEuclideanCover
+import Analysis.RieszRectifiability.Packing.ADCoreMassPacking
+import Analysis.RieszRectifiability.Nets.SeparatedEuclideanCover
 
 namespace OAI
 

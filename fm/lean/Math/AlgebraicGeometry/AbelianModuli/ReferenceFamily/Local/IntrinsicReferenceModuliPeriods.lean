@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.IntrinsicPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic_reference.FiberLevelIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.IntrinsicPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IntrinsicReference.FiberLevelIso
 
 /-! # Intrinsic Reference Moduli Periods -/
 

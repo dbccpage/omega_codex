@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.PowerPairPackingRun
-import optimization.linear_programming.ram.CallableRawTapes
-import optimization.linear_programming.compression.ProxyPrepared
-import optimization.linear_programming.compression.BlockFootprint
+import Optimization.LinearProgramming.Compression.PowerPairPackingRun
+import Optimization.LinearProgramming.RAM.CallableRawTapes
+import Optimization.LinearProgramming.Compression.ProxyPrepared
+import Optimization.LinearProgramming.Compression.BlockFootprint
 
 namespace OAI
 namespace Optimization

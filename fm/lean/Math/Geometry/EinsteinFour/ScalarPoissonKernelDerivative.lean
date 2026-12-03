@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelHelmholtz
+import Geometry.EinsteinFour.ScalarPoissonKernelHelmholtz
 
 namespace OAI
 

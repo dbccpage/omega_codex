@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.SymmetricCoordinateModelCenter
-import algebraic_geometry.resolution.blowups.global.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.SupportedBoundaryCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.SymmetricCoordinateModelCenter
+import AlgebraicGeometry.Resolution.Blowups.Global.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.SupportedBoundaryCenterExtension
 
 /-! # Program Center Pattern -/
 

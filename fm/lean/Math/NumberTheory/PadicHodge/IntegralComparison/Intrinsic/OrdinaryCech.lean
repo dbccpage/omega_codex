@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
-import algebraic_geometry.comparison.betti.module.CechFunctor
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatBoundary
-import algebraic_topology.de_rham.comparison.CechTotalFunctor
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
+import AlgebraicGeometry.Comparison.Betti.Module.CechFunctor
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatBoundary
+import AlgebraicTopology.DeRham.Comparison.CechTotalFunctor
 
 /-! # Ordinary Cech -/
 

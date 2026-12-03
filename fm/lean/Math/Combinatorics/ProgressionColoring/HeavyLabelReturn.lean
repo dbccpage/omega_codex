@@ -1,7 +1,7 @@
-import combinatorics.progression_coloring.LiteralLabelRectangles
-import combinatorics.progression_coloring.LabelFiber
-import combinatorics.progression_coloring.ClosestReturn
-import combinatorics.progression_coloring.CyclicRationalReturn
+import Combinatorics.ProgressionColoring.LiteralLabelRectangles
+import Combinatorics.ProgressionColoring.LabelFiber
+import Combinatorics.ProgressionColoring.ClosestReturn
+import Combinatorics.ProgressionColoring.CyclicRationalReturn
 
 namespace OAI
 

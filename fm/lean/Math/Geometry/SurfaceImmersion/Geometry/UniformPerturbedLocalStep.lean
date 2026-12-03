@@ -1,9 +1,9 @@
-import geometry.surface_immersion.correction.LocalPerturbedMean
-import geometry.surface_immersion.correction.ChartedFreeFamily
-import geometry.surface_immersion.atlas.ChartedUniformSeed
-import geometry.surface_immersion.geometry.UniformLocalQuadraticCancellation
-import geometry.surface_immersion.geometry.PerturbedIncrementEstimate
-import geometry.surface_immersion.atlas.FastPhaseBounds
+import Geometry.SurfaceImmersion.Correction.LocalPerturbedMean
+import Geometry.SurfaceImmersion.Correction.ChartedFreeFamily
+import Geometry.SurfaceImmersion.Atlas.ChartedUniformSeed
+import Geometry.SurfaceImmersion.Geometry.UniformLocalQuadraticCancellation
+import Geometry.SurfaceImmersion.Geometry.PerturbedIncrementEstimate
+import Geometry.SurfaceImmersion.Atlas.FastPhaseBounds
 
 namespace OAI
 

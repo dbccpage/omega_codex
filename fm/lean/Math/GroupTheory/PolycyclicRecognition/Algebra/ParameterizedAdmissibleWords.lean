@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AdmissibleWordOperations
-import group_theory.polycyclic_recognition.algebra.ExpandedSchemeAmplitudes
+import GroupTheory.PolycyclicRecognition.Algebra.AdmissibleWordOperations
+import GroupTheory.PolycyclicRecognition.Algebra.ExpandedSchemeAmplitudes
 
 namespace OAI
 

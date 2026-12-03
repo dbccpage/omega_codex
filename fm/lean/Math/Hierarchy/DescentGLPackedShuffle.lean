@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPackedRoutes
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentGLPackedRoutes
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # A native, packed, two-word shuffle for one selected binary elementary row operation -/

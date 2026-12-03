@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.SecondFibers
-import number_theory.dirichlet_l.descent.InitializationEnergy
+import NumberTheory.DirichletL.Inversion.SecondFibers
+import NumberTheory.DirichletL.Descent.InitializationEnergy
 
 namespace OAI
 

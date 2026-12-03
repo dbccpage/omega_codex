@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.RationalCompletion
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexPeriodAction
-import algebraic_geometry.abelian_scheme.tate_comparison.IntrinsicPELMaps
+import AlgebraicGeometry.AbelianScheme.TateComparison.RationalCompletion
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexPeriodAction
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntrinsicPELMaps
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 
 /-! # Complex Split Equivariance -/

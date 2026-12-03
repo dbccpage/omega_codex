@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.TensorCutoff
-import algebraic_geometry.divisor_class.chern.SquaredRealCutoff
+import AlgebraicGeometry.DivisorClass.Chern.Projective.TensorCutoff
+import AlgebraicGeometry.DivisorClass.Chern.SquaredRealCutoff
 
 /-! # Cutoff Energy -/
 

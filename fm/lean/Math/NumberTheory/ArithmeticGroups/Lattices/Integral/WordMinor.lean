@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.WordMinorNaturality
-import number_theory.arithmetic_groups.lattices.integral.Lie
+import NumberTheory.ArithmeticGroups.Lattices.WordMinorNaturality
+import NumberTheory.ArithmeticGroups.Lattices.Integral.Lie
 
 /-! # Word Minor -/
 

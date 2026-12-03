@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopDilatedTesting
-import analysis.lipschitz_hilbert.estimates.TestingWeakTwo
+import Analysis.LipschitzHilbert.Estimates.TopDilatedTesting
+import Analysis.LipschitzHilbert.Estimates.TestingWeakTwo
 
 namespace OAI
 

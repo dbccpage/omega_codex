@@ -1,4 +1,4 @@
-import combinatorics.discrete_convexity.Model
+import Combinatorics.DiscreteConvexity.Model
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedResiduePairing
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedResiduePairing
 import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
 
 namespace OAI

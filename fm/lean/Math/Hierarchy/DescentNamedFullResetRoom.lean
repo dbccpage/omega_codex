@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarPhysicalResetRoom
-import hierarchy.DescentNamedFinalInputs
-import hierarchy.DescentFundedPreviousBank
+import Hierarchy.DescentCalendarPhysicalResetRoom
+import Hierarchy.DescentNamedFinalInputs
+import Hierarchy.DescentFundedPreviousBank
 
 namespace OAI
 /-! # Native room of the original eight-stage reset emitter and its predecessor archive -/

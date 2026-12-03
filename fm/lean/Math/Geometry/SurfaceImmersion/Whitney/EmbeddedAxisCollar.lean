@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CompactAxisRectangle
-import geometry.surface_immersion.geometry.CompactLocalInjectivity
-import geometry.surface_immersion.geometry.ImmersionLocalInjectivity
+import Geometry.SurfaceImmersion.Geometry.CompactAxisRectangle
+import Geometry.SurfaceImmersion.Geometry.CompactLocalInjectivity
+import Geometry.SurfaceImmersion.Geometry.ImmersionLocalInjectivity
 
 namespace OAI
 

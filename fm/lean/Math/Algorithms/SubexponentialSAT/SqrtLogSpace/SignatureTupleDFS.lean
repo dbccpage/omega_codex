@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.AttainedSignatures
+import Algorithms.SubexponentialSAT.SqrtLogSpace.AttainedSignatures
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring

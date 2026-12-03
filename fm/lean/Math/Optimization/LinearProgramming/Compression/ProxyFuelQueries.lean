@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.ProxyFuel
-import optimization.linear_programming.compression.CommitQueryCost
-import optimization.linear_programming.compression.RequestQueries
-import optimization.linear_programming.compression.AdaptiveRequests
+import Optimization.LinearProgramming.Compression.ProxyFuel
+import Optimization.LinearProgramming.Compression.CommitQueryCost
+import Optimization.LinearProgramming.Compression.RequestQueries
+import Optimization.LinearProgramming.Compression.AdaptiveRequests
 
 /-! The manuscript cutoff dominates every adaptive sign query in both homogeneous rounding
 calls and every bisection comparison. The estimates cover all generator lists at once. -/

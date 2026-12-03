@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.ComposedGammaPairingVariation
+import Geometry.RCD.Sobolev.ComposedGammaPairingVariation
 
 namespace OAI
 

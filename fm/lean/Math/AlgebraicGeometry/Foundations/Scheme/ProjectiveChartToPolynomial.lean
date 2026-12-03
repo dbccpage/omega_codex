@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
-import algebraic_geometry.foundations.scheme.DehomogenizationC
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
+import AlgebraicGeometry.Foundations.Scheme.DehomogenizationC
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Projective Chart To Polynomial -/

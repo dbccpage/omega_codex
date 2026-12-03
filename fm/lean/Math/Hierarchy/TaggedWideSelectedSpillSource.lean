@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFundedSelectedReturn
-import hierarchy.ProbeFixedWideSpillBallotObservation
-import hierarchy.WidthSelectedSpillRegisters
+import Hierarchy.TaggedWideFundedSelectedReturn
+import Hierarchy.ProbeFixedWideSpillBallotObservation
+import Hierarchy.WidthSelectedSpillRegisters
 
 namespace OAI
 /-! # The funded spill registers, original role bank and ROM on the selected return -/

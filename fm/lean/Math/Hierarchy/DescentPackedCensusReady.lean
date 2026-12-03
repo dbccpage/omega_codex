@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedCensusIngress
+import Hierarchy.DescentPackedCensusIngress
 
 namespace OAI
 /-! # Mount the physically computed census on the ordinary chooser -/

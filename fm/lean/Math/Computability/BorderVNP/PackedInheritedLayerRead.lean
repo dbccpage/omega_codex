@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedPieces
-import computability.border_vnp.PackedBankInheritedValue
+import Computability.BorderVNP.PackedInheritedPieces
+import Computability.BorderVNP.PackedBankInheritedValue
 
 /-! # The layer projection reads the exact whole input words of the inherited table
 

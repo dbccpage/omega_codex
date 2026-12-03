@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingSerialize
+import Computability.NearSquareRoot.ScheduleStagingSerialize
 import Mathlib.Computability.Primrec.List
 import Mathlib.Data.List.GetD
 

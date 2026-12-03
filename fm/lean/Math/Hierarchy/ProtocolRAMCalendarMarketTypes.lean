@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPurchaseShelfGeometry
-import hierarchy.ProtocolRAMPrices
-import hierarchy.ProtocolRAMFailureWords
+import Hierarchy.ProtocolRAMPurchaseShelfGeometry
+import Hierarchy.ProtocolRAMPrices
+import Hierarchy.ProtocolRAMFailureWords
 
 namespace OAI
 /-! # Fixed calendar market dimensions and the incoming permutation bank -/

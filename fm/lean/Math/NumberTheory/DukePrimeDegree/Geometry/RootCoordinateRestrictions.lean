@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.ConditionalRectangleProducts
+import NumberTheory.DukePrimeDegree.Entropy.ConditionalRectangleProducts
 
 namespace OAI
 

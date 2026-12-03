@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Sqrt
-import combinatorics.progressions.dynamics.UniformInvariantBudget
-import combinatorics.progressions.linear.NativePrescribedProjection
-import combinatorics.progressions.linear.NativeVerticalTranslateFrame
+import Combinatorics.Progressions.Dynamics.UniformInvariantBudget
+import Combinatorics.Progressions.Linear.NativePrescribedProjection
+import Combinatorics.Progressions.Linear.NativeVerticalTranslateFrame
 
 namespace OAI
 

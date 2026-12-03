@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageC
-import linear_algebra.matrix_multiplication.tensor.TerminalProducts
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageC
+import LinearAlgebra.MatrixMultiplication.Tensor.TerminalProducts
 
 namespace OAI
 

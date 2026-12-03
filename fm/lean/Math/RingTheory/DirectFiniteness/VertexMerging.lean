@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.WeightTransfer
+import RingTheory.DirectFiniteness.WeightTransfer
 
 namespace OAI
 

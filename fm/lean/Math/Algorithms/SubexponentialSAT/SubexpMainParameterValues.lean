@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainInvariant
-import algorithms.subexponential_sat.SubexpMainLayout
-import algorithms.subexponential_sat.SubexpMainAssignmentPorts
-import algorithms.subexponential_sat.ModularArithmetic
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainInvariant
+import Algorithms.SubexponentialSAT.SubexpMainLayout
+import Algorithms.SubexponentialSAT.SubexpMainAssignmentPorts
+import Algorithms.SubexponentialSAT.ModularArithmetic
 
 namespace OAI.Algorithms
 

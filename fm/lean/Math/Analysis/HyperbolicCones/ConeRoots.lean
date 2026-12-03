@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.Hyperbolicity
-import analysis.hyperbolic_cones.LineShift
+import Analysis.HyperbolicCones.Hyperbolicity
+import Analysis.HyperbolicCones.LineShift
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.CriticalLocus
+import AlgebraicGeometry.Seshadri.Bertini.CriticalLocus
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.bounded_hochschild.FixedFactorizationLimits
-import analysis.bounded_hochschild.NormalFactorCandidates
-import analysis.bounded_hochschild.RightAveragingOrbit
+import Analysis.BoundedHochschild.FixedFactorizationLimits
+import Analysis.BoundedHochschild.NormalFactorCandidates
+import Analysis.BoundedHochschild.RightAveragingOrbit
 
 namespace OAI
 

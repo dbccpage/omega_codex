@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.MPTrigonometricPrimitive
+import Probability.InvariantIsing.Gaussian.MPTrigonometricPrimitive
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

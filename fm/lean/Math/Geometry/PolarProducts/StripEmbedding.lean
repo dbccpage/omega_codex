@@ -1,4 +1,4 @@
-import geometry.polar_products.StripMaps
+import Geometry.PolarProducts.StripMaps
 
 namespace OAI
 

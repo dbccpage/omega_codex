@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.capture.Dual
-import analysis.fourier_l_log_l.capture.Curve
+import Analysis.FourierLLogL.Capture.Dual
+import Analysis.FourierLLogL.Capture.Curve
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

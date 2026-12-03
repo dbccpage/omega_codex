@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.FinitePairingCancellation
-import analysis.riesz_rectifiability.rigidity.FiniteFractionalHeightPairing
-import analysis.riesz_rectifiability.kernel.SupportedKernelDecomposition
+import Analysis.RieszRectifiability.Nets.FinitePairingCancellation
+import Analysis.RieszRectifiability.Rigidity.FiniteFractionalHeightPairing
+import Analysis.RieszRectifiability.Kernel.SupportedKernelDecomposition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.cartesian.CapsDefinitions
+import Geometry.CylinderCovering.Cartesian.CapsDefinitions
 
 namespace OAI
 

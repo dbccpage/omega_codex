@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.QuarticSearch
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.QuarticSearch
 
 namespace OAI.Algorithms
 

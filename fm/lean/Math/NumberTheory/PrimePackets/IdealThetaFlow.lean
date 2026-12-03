@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.GaussianMellin
+import NumberTheory.PrimePackets.GaussianMellin
 
 namespace OAI
 

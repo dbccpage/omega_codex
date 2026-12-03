@@ -1,4 +1,4 @@
-import probability.continuum_transition.GridVolume
+import Probability.ContinuumTransition.GridVolume
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Products
+import Analysis.CStarAlgebra.PureInfiniteness.Products
 
 namespace OAI
 

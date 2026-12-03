@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityAffineFamily
-import probability.invariant_ising.cavity.CavityAffineWindows
+import Probability.InvariantIsing.Cavity.CavityAffineFamily
+import Probability.InvariantIsing.Cavity.CavityAffineWindows
 
 namespace OAI
 

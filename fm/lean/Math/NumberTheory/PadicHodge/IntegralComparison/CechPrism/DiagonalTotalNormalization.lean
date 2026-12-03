@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.DiagonalRowNormalization
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.DiagonalRowNormalization
 
 /-! # Diagonal Total Normalization -/
 

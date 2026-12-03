@@ -1,4 +1,4 @@
-import analysis.calculus.current.Cancellation
+import Analysis.Calculus.Current.Cancellation
 
 namespace OAI.Analysis.Calculus.Current
 

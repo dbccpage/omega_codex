@@ -1,4 +1,4 @@
-import probability.continuum_transition.ShellGeometry
+import Probability.ContinuumTransition.ShellGeometry
 
 namespace OAI
 

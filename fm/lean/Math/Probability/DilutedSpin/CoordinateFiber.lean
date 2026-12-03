@@ -1,5 +1,5 @@
-import probability.diluted_spin.AdmissibleInterval
-import probability.diluted_spin.MatrixLeafProjection
+import Probability.DilutedSpin.AdmissibleInterval
+import Probability.DilutedSpin.MatrixLeafProjection
 
 namespace OAI
 

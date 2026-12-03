@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.CDFMassVariation
-import probability.sk_barriers.parisi.CDFMinimizer
+import Probability.SKBarriers.Parisi.CDFMassVariation
+import Probability.SKBarriers.Parisi.CDFMinimizer
 
 namespace OAI
 

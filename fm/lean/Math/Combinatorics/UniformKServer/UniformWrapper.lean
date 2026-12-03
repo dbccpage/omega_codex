@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ConstructorProgram
-import combinatorics.uniform_k_server.TypedStack
+import Combinatorics.UniformKServer.ConstructorProgram
+import Combinatorics.UniformKServer.TypedStack
 
 namespace OAI
 

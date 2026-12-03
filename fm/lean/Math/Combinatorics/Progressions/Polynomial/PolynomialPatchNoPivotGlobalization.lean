@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.KernelProjectionNoPivotGlobalization
-import combinatorics.progressions.nilpotent.PolynomialPatchWeightedChartNiltest
+import Combinatorics.Progressions.Linear.KernelProjectionNoPivotGlobalization
+import Combinatorics.Progressions.Nilpotent.PolynomialPatchWeightedChartNiltest
 
 namespace OAI
 

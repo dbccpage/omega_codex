@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.WeightedRealSplittingFormula
-import representation_theory.theta.adelic.IntrinsicRealCayleyPairing
-import representation_theory.theta.adelic.IntrinsicWeightedSplitting
-import representation_theory.theta.adelic.CircleCoordinateCentralizer
+import RepresentationTheory.Theta.Adelic.WeightedRealSplittingFormula
+import RepresentationTheory.Theta.Adelic.IntrinsicRealCayleyPairing
+import RepresentationTheory.Theta.Adelic.IntrinsicWeightedSplitting
+import RepresentationTheory.Theta.Adelic.CircleCoordinateCentralizer
 
 /-! # Intrinsic Real Weighted Splitting -/
 

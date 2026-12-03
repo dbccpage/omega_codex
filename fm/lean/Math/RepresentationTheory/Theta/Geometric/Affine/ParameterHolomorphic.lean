@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCoordinatesM
-import representation_theory.theta.geometric.family.ChartOpenImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCoordinatesM
+import RepresentationTheory.Theta.Geometric.Family.ChartOpenImage
 
 /-! # Parameter Holomorphic -/
 

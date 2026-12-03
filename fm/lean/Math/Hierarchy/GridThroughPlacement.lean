@@ -1,6 +1,6 @@
-import hierarchy.GridThroughPositions
-import hierarchy.GridThroughPaths
-import hierarchy.GridLensContraction
+import Hierarchy.GridThroughPositions
+import Hierarchy.GridThroughPaths
+import Hierarchy.GridLensContraction
 
 namespace OAI
 /-! # The finite lens placement of an actual through program -/

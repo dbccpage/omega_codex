@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.RestrictedTailSpinKernel
-import probability.invariant_ising.magnetic.RestrictedFieldOrder
+import Probability.InvariantIsing.Magnetic.RestrictedTailSpinKernel
+import Probability.InvariantIsing.Magnetic.RestrictedFieldOrder
 
 namespace OAI
 

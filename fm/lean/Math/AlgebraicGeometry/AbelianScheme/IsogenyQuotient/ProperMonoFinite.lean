@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.FiniteGeometricPoints
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteGeometricPoints
 
 /-! # Proper Mono Finite -/
 

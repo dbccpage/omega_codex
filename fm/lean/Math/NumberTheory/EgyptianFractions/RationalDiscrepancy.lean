@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.CyclicDiscrepancyAutomatic
-import number_theory.egyptian_fractions.RationalCommonModulus
-import number_theory.egyptian_fractions.RationalPhaseCharacter
-import number_theory.egyptian_fractions.FejerExponentialBudget
+import NumberTheory.EgyptianFractions.CyclicDiscrepancyAutomatic
+import NumberTheory.EgyptianFractions.RationalCommonModulus
+import NumberTheory.EgyptianFractions.RationalPhaseCharacter
+import NumberTheory.EgyptianFractions.FejerExponentialBudget
 
 namespace OAI
 noncomputable section

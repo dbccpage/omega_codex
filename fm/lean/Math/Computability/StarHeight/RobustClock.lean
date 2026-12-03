@@ -1,4 +1,4 @@
-import computability.star_height.TagPartitions
+import Computability.StarHeight.TagPartitions
 
 namespace OAI
 

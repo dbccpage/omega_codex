@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.CoreGeometry
-import combinatorics.ramsey_five.marking.TwoScan
+import Combinatorics.RamseyFive.Geometry.CoreGeometry
+import Combinatorics.RamseyFive.Marking.TwoScan
 
 namespace OAI
 

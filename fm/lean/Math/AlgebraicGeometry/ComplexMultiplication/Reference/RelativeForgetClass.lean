@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.ForgetSupportHypercohomology
-import algebraic_geometry.complex_multiplication.OrdinarySingularInjectiveComparison
-import algebraic_geometry.complex_multiplication.reference.RelativeAbsoluteClass
+import AlgebraicGeometry.ComplexMultiplication.ForgetSupportHypercohomology
+import AlgebraicGeometry.ComplexMultiplication.OrdinarySingularInjectiveComparison
+import AlgebraicGeometry.ComplexMultiplication.Reference.RelativeAbsoluteClass
 
 /-! # Relative Forget Class -/
 

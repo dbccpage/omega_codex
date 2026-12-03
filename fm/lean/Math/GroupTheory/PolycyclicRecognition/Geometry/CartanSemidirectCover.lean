@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.geometry.SemidirectProductTopology
-import group_theory.polycyclic_recognition.finiteness.ReducedCohomologyDescent
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.SemidirectProductTopology
+import GroupTheory.PolycyclicRecognition.Finiteness.ReducedCohomologyDescent
 
 namespace OAI
 

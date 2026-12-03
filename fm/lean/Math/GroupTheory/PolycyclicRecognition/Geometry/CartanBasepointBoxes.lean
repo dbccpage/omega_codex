@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanConjugationHeightBound
+import GroupTheory.PolycyclicRecognition.Geometry.CartanConjugationHeightBound
 
 namespace OAI
 

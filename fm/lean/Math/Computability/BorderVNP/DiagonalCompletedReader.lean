@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalChosenFinishReceipt
-import computability.border_vnp.DiagonalPositiveCoreReadback
+import Computability.BorderVNP.DiagonalChosenFinishReceipt
+import Computability.BorderVNP.DiagonalPositiveCoreReadback
 
 /-! # Native team and reader readback on the accepted report candidate -/
 

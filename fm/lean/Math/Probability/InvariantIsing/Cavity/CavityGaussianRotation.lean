@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityFrameRotation
-import probability.invariant_ising.cavity.CavityFiniteGaussian
-import probability.invariant_ising.cavity.CavityFrameMeasurable
-import probability.invariant_ising.haar.MatrixRotation
+import Probability.InvariantIsing.Cavity.CavityFrameRotation
+import Probability.InvariantIsing.Cavity.CavityFiniteGaussian
+import Probability.InvariantIsing.Cavity.CavityFrameMeasurable
+import Probability.InvariantIsing.Haar.MatrixRotation
 
 namespace OAI
 

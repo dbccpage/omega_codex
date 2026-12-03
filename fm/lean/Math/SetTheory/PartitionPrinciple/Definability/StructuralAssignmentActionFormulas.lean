@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.StructuralAssignmentActionGraphs
+import SetTheory.PartitionPrinciple.Forcing.StructuralAssignmentActionGraphs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.SpectralThreshold
+import Analysis.Commutator.SpectralThreshold
 
 namespace OAI
 

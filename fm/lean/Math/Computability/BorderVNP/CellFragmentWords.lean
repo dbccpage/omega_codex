@@ -1,4 +1,4 @@
-import computability.border_vnp.CellFragmentControl
+import Computability.BorderVNP.CellFragmentControl
 
 /-! # Word records inside the sparse generator -/
 

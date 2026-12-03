@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedPlace
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FrobeniusKernelLifts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedPlace
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FrobeniusKernelLifts
 
 /-! # Restricted Place -/
 

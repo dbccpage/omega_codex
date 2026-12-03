@@ -1,6 +1,6 @@
-import number_theory.prime_packets.ConditionalSigmaEntropy
-import number_theory.prime_packets.FutureEntropyIncrements
-import number_theory.prime_packets.FiniteGeneratingObservations
+import NumberTheory.PrimePackets.ConditionalSigmaEntropy
+import NumberTheory.PrimePackets.FutureEntropyIncrements
+import NumberTheory.PrimePackets.FiniteGeneratingObservations
 
 namespace OAI
 

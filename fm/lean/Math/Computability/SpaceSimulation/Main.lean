@@ -1,5 +1,5 @@
-import computability.space_simulation.one_tape.Caps
-import computability.space_simulation.one_tape.Growth
+import Computability.SpaceSimulation.OneTape.Caps
+import Computability.SpaceSimulation.OneTape.Growth
 
 namespace OAI
 

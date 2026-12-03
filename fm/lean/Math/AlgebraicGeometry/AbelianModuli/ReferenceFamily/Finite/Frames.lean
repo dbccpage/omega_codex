@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.level.Cover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Cover
 import Mathlib.Algebra.Group.TypeTags.Hom
 import Mathlib.Tactic
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coordinate.SubspaceTranslation
-import algebraic_geometry.resolution.blowups.affine.IdealChartDescent
-import algebraic_geometry.resolution.blowups.ComplexAffineDifferentialIdeal
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.SubspaceTranslation
+import AlgebraicGeometry.Resolution.Blowups.Affine.IdealChartDescent
+import AlgebraicGeometry.Resolution.Blowups.ComplexAffineDifferentialIdeal
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Subspace Translation Map -/

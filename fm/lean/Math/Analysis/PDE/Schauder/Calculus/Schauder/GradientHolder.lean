@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.CompactLimit
-import analysis.pde.schauder.calculus.schauder.LowerHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.CompactLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.LowerHolder
 
 /-! The lower Hölder jet fields canonically associated to a global C²,α function. -/
 

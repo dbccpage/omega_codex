@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.search.RawRationalArithmetic
-import computability.min_uncut.pcp.Occurrences
+import Computability.MinUncut.Search.RawRationalArithmetic
+import Computability.MinUncut.PCP.Occurrences
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedPolynomialMoments
-import analysis.lipschitz_hilbert.estimates.NeighborhoodGeometric
+import Analysis.LipschitzHilbert.Packets.SourceSupportedPolynomialMoments
+import Analysis.LipschitzHilbert.Estimates.NeighborhoodGeometric
 
 namespace OAI
 

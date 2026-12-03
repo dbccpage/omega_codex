@@ -1,6 +1,6 @@
-import combinatorics.second_neighborhood.GenericRankMatching
-import combinatorics.second_neighborhood.MatrixMapsPolynomial
-import combinatorics.second_neighborhood.Matching
+import Combinatorics.SecondNeighborhood.GenericRankMatching
+import Combinatorics.SecondNeighborhood.MatrixMapsPolynomial
+import Combinatorics.SecondNeighborhood.Matching
 import Mathlib.Data.Fintype.EquivFin
 
 namespace OAI

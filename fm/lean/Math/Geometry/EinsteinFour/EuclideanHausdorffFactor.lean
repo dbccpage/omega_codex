@@ -1,4 +1,4 @@
-import geometry.einstein_four.RiemannianVolume
+import Geometry.EinsteinFour.RiemannianVolume
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 namespace OAI

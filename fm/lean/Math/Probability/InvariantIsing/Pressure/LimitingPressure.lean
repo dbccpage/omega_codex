@@ -1,5 +1,5 @@
-import probability.invariant_ising.pressure.PhysicalPressureMean
-import probability.invariant_ising.pressure.PhysicalPressureConcentration
+import Probability.InvariantIsing.Pressure.PhysicalPressureMean
+import Probability.InvariantIsing.Pressure.PhysicalPressureConcentration
 
 namespace OAI
 

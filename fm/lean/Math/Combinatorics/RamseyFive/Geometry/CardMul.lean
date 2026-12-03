@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.sharp_ramsey.geometry.Weight
-import combinatorics.ramsey_five.geometry.ProjectiveLinePairPacking
-import combinatorics.ramsey_five.probability.SamplingDegree
-import combinatorics.ramsey_five.decoding.PairExpBound
+import Combinatorics.SharpRamsey.Geometry.Weight
+import Combinatorics.RamseyFive.Geometry.ProjectiveLinePairPacking
+import Combinatorics.RamseyFive.Probability.SamplingDegree
+import Combinatorics.RamseyFive.Decoding.PairExpBound
 
 namespace OAI
 

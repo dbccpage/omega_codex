@@ -1,6 +1,6 @@
-import hierarchy.ProbeCoreWalkMount
-import hierarchy.ProbeSiteAddress
-import hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProbeCoreWalkMount
+import Hierarchy.ProbeSiteAddress
+import Hierarchy.ProtocolRAMCatalogueRowFields
 
 namespace OAI
 /-! # Original core and purchased edges mounted from the catalogue -/

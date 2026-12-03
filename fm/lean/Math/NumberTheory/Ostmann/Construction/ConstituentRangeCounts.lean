@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentPairComplexity
-import number_theory.ostmann.construction.WordRootRange
+import NumberTheory.Ostmann.Construction.ConstituentPairComplexity
+import NumberTheory.Ostmann.Construction.WordRootRange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCandidateInnerSourceGain
-import combinatorics.progressions.linear.PreparedFiniteNestedSourceProjectionBudget
+import Combinatorics.Progressions.Estimates.AllocatedCandidateInnerSourceGain
+import Combinatorics.Progressions.Linear.PreparedFiniteNestedSourceProjectionBudget
 
 namespace OAI
 

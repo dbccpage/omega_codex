@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.FieldOperator
-import analysis.irrational_rotation.analysis.StrongFieldMeasurability
+import Analysis.IrrationalRotation.Operators.FieldOperator
+import Analysis.IrrationalRotation.Analysis.StrongFieldMeasurability
 
 namespace OAI
 

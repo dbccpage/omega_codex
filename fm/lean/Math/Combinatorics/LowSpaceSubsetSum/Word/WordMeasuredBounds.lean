@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.word.WordMeasuredDecision
-import combinatorics.low_space_subset_sum.word.WordActionBounds
-import combinatorics.low_space_subset_sum.word.WordExecutionAsymptotics
+import Combinatorics.LowSpaceSubsetSum.Word.WordMeasuredDecision
+import Combinatorics.LowSpaceSubsetSum.Word.WordActionBounds
+import Combinatorics.LowSpaceSubsetSum.Word.WordExecutionAsymptotics
 
 namespace OAI
 

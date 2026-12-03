@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.multiplicity.OneFrames
-import number_theory.arithmetic_groups.Data
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Multiplicity.OneFrames
+import NumberTheory.ArithmeticGroups.Data
 
 /-! # One Trace -/
 

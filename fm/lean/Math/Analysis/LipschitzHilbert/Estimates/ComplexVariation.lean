@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.HilbertVariation
+import Analysis.LipschitzHilbert.Estimates.HilbertVariation
 
 namespace OAI
 

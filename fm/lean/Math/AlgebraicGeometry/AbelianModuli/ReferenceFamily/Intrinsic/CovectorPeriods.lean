@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ComplexPeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CovectorCup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ComplexPeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CovectorCup
 
 /-! # Covector Periods -/
 

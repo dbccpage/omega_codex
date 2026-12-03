@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.projective.Resolution
-import algebraic_geometry.comparison.betti.projective.ModuleGlobal
-import algebraic_geometry.sheaf_cohomology.projective.ComplexPresentationCokernelIso
+import AlgebraicGeometry.Comparison.Betti.Projective.Resolution
+import AlgebraicGeometry.Comparison.Betti.Projective.ModuleGlobal
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexPresentationCokernelIso
 
 /-! # Coherent -/
 

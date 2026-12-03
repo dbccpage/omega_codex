@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.CompletionPolynomialSubpower
+import MeasureTheory.FalconerCompletion.Measures.CompletionPolynomialSubpower
 
 namespace OAI
 

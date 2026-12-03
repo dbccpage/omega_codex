@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.StructuredFrequencyPolynomial
-import number_theory.cubic_moment.estimates.EnlargedNoncubeMass
+import NumberTheory.CubicMoment.Estimates.StructuredFrequencyPolynomial
+import NumberTheory.CubicMoment.Estimates.EnlargedNoncubeMass
 
 namespace OAI
 

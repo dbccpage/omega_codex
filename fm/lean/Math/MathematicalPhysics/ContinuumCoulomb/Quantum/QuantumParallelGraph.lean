@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingGraph
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkCalibration
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkCalibration
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.AwayFaithful
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.AwayFaithful
 
 /-! # Away Rational Equiv -/
 

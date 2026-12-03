@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.LocalizedRepresentative
-import algebraic_geometry.divisor_class.chern.holomorphic.MultiplierReal
-import analysis.hodge_theory.decomposition.ChartReconstructionSmooth
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.LocalizedRepresentative
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.MultiplierReal
+import Analysis.HodgeTheory.Decomposition.ChartReconstructionSmooth
 
 /-! # Real Localized Representative -/
 

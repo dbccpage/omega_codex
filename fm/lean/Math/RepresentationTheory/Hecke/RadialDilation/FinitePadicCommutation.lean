@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FinitePadicOtherPrime
-import representation_theory.hecke.radial_dilation.FinitePrimePadic
+import RepresentationTheory.Hecke.RadialDilation.FinitePadicOtherPrime
+import RepresentationTheory.Hecke.RadialDilation.FinitePrimePadic
 
 /-! # Finite Padic Commutation -/
 

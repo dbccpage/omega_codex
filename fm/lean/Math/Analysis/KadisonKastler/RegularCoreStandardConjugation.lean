@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreConjugateGenerators
-import analysis.kadison_kastler.RegularLocalizationReconstruction
+import Analysis.KadisonKastler.RegularCoreConjugateGenerators
+import Analysis.KadisonKastler.RegularLocalizationReconstruction
 
 namespace OAI
 

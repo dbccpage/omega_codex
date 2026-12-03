@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.SeparatedRips
-import topology.coarse_assembly.RipsCompactSupport
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.SeparatedRips
+import Topology.CoarseAssembly.RipsCompactSupport
 
 namespace OAI
 

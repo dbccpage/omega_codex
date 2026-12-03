@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceSeedBanks
-import three_flat.diagonal.TraceBitNetwork
-import three_flat.ram.RawTickBuilder
-import three_flat.ram.HistoryCompiledRows
+import ThreeFlat.Diagonal.TraceSeedBanks
+import ThreeFlat.Diagonal.TraceBitNetwork
+import ThreeFlat.RAM.RawTickBuilder
+import ThreeFlat.RAM.HistoryCompiledRows
 
 namespace OAI
 /-! # The three actual native H-bucket operand banks after one finite seed procedure -/

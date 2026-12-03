@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingHistoryUniqueness
-import number_theory.ostmann.preliminaries.TransferCauchy
+import NumberTheory.Ostmann.Arithmetic.MovingHistoryUniqueness
+import NumberTheory.Ostmann.Preliminaries.TransferCauchy
 
 namespace OAI
 

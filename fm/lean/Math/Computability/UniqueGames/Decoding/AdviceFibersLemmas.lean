@@ -2,11 +2,11 @@ import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Order.BigOperators.Expect
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.unique_games.analysis.MatrixEnergy
-import computability.unique_games.analysis.MatrixNoiseLemmas
-import computability.unique_games.analysis.MatrixParityRow
-import computability.unique_games.analysis.MatrixRestrictions
-import computability.unique_games.gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Analysis.MatrixEnergy
+import Computability.UniqueGames.Analysis.MatrixNoiseLemmas
+import Computability.UniqueGames.Analysis.MatrixParityRow
+import Computability.UniqueGames.Analysis.MatrixRestrictions
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
 
 namespace OAI
 

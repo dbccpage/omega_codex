@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideDatedGoods
-import hierarchy.ProbeArchiveRowBound
-import hierarchy.ProbeFixedNativeStockRun
-import hierarchy.ProtocolRAMCalendarStockTrials
+import Hierarchy.TaggedWideDatedGoods
+import Hierarchy.ProbeArchiveRowBound
+import Hierarchy.ProbeFixedNativeStockRun
+import Hierarchy.ProtocolRAMCalendarStockTrials
 
 namespace OAI
 /-! # Commodity widths of every original fixed calendar prefix in its final RAM -/

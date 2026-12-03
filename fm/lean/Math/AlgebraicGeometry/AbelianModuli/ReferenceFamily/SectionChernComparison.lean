@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.SectionCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.SectionFrameEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
-import algebraic_geometry.complex_multiplication.hodge_comparison.IntrinsicProjectiveCharts
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveChernCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SectionFrameEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.IntrinsicProjectiveCharts
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveChernCocycle
 
 /-! # Section Chern Comparison -/
 

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.TilingBasic
+import Geometry.PeriodicTiling.TilingBasic
 import Mathlib.Data.Finset.Prod
 import Mathlib.Data.Finset.Union
 import Mathlib.Data.Fintype.BigOperators

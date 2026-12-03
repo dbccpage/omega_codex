@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.AffineSectionsFlat
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.AffineSectionsFlat
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModulePresheaf
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! # Base Line Bundle Sections -/

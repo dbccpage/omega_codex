@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.PolicyGraphRecurrence
-import measure_theory.falconer.graphs.PolicyGraphAtStep
+import MeasureTheory.Falconer.Graphs.PolicyGraphRecurrence
+import MeasureTheory.Falconer.Graphs.PolicyGraphAtStep
 
 namespace OAI
 

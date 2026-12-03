@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.SeparationCoefficients
-import combinatorics.chromatic.shuffle.ShuffleUnits
+import Combinatorics.Chromatic.Shuffle.SeparationCoefficients
+import Combinatorics.Chromatic.Shuffle.ShuffleUnits
 
 namespace OAI
 

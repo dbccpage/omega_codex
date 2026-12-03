@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstructedFixedCharacterPriors
-import number_theory.ostmann.characters.CharacterSelectionScales
+import NumberTheory.Ostmann.Construction.ConstructedFixedCharacterPriors
+import NumberTheory.Ostmann.Characters.CharacterSelectionScales
 
 namespace OAI
 

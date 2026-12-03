@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteMatchedEndpoint
-import mathematical_physics.defocusing_nls.profile.RadialMatchedShellBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteMatchedEndpoint
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedShellBoundary
 
 namespace OAI
 

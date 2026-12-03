@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideSwitchTariff
-import hierarchy.TaggedWideCalendarPrivate
-import hierarchy.TaggedWideWorkspaceTariff
+import Hierarchy.TaggedWideSwitchTariff
+import Hierarchy.TaggedWideCalendarPrivate
+import Hierarchy.TaggedWideWorkspaceTariff
 
 namespace OAI
 /-! # Charging the complete original private equality networks at the funded capacity -/

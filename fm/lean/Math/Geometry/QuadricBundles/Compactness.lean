@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.WeakLimits
+import Geometry.QuadricBundles.WeakLimits
 
 namespace OAI
 

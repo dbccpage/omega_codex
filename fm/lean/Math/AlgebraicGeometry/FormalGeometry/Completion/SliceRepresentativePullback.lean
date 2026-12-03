@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.SliceRepresentativeMaps
+import AlgebraicGeometry.FormalGeometry.Completion.SliceRepresentativeMaps
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Equifibered
 
 /-! # Slice Representative Pullback -/

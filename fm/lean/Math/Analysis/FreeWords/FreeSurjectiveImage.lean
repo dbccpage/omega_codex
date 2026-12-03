@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.ScalarFreeApprox
-import analysis.free_words.SurjectiveExponentialLift
-import analysis.free_words.UnitaryTraceContinuity
+import Analysis.FreeWords.ScalarFreeApprox
+import Analysis.FreeWords.SurjectiveExponentialLift
+import Analysis.FreeWords.UnitaryTraceContinuity
 
 namespace OAI
 

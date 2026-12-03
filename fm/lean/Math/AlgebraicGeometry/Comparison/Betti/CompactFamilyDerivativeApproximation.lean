@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.UniformFamilyPolynomialApproximation
-import algebraic_geometry.comparison.betti.holomorphic.DerivativeApproximation
+import AlgebraicGeometry.Comparison.Betti.UniformFamilyPolynomialApproximation
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DerivativeApproximation
 
 /-! # Compact Family Derivative Approximation -/
 

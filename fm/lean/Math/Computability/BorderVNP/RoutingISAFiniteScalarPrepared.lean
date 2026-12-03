@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAFiniteScalarMemory
-import computability.border_vnp.TeamContractionPaths
+import Computability.BorderVNP.RoutingISAFiniteScalarMemory
+import Computability.BorderVNP.TeamContractionPaths
 
 /-! # Finite-field suffix execution in the actual validator output memory
 

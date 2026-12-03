@@ -1,5 +1,5 @@
-import computability.integer_multiplication.adic.Drive
-import computability.integer_multiplication.loom.Skein
+import Computability.IntegerMultiplication.Adic.Drive
+import Computability.IntegerMultiplication.Loom.Skein
 
 /-! # Canonical payload coordinates and physical row size -/
 

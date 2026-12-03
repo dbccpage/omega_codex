@@ -1,6 +1,6 @@
-import analysis.nonexpansive.BlockBefore
-import analysis.nonexpansive.SwitchingBlocks
-import analysis.nonexpansive.TransmittedSubtreeErrors
+import Analysis.Nonexpansive.BlockBefore
+import Analysis.Nonexpansive.SwitchingBlocks
+import Analysis.Nonexpansive.TransmittedSubtreeErrors
 
 namespace OAI
 

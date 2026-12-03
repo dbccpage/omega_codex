@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.dynamics.HeatBathStationary
-import probability.sk_barriers.dynamics.TVSignBridge
+import Probability.SKBarriers.Dynamics.HeatBathStationary
+import Probability.SKBarriers.Dynamics.TVSignBridge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMGeneratedWrite
-import hierarchy.TraceIntervalScanner
+import Hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.TraceIntervalScanner
 
 namespace OAI
 /-! # Add-only native publication of old and six-party physical venue ordinals -/

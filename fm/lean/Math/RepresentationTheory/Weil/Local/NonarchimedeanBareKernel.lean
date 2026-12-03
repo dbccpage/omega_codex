@@ -1,5 +1,5 @@
-import representation_theory.weil.local.NonarchimedeanOscillatorCharacter
-import representation_theory.weil.local.QuarterTurnKernel
+import RepresentationTheory.Weil.Local.NonarchimedeanOscillatorCharacter
+import RepresentationTheory.Weil.Local.QuarterTurnKernel
 
 /-! # Nonarchimedean Bare Kernel -/
 

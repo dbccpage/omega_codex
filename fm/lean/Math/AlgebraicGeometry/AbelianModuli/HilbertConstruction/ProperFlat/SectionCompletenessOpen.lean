@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ModelSectionCompletenessOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiniteCechModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.AffineCechTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ModelSectionCompletenessOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiniteCechModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.AffineCechTensorIsomorphism
 
 /-! # Section Completeness Open -/
 

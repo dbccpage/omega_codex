@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveEvaluatorRAMSchedule
-import computability.vpvnp.PrimedCounterCallPaths
+import Computability.VPVNP.LiveEvaluatorRAMSchedule
+import Computability.VPVNP.PrimedCounterCallPaths
 
 /-!
 # Native reports of scheduled live evaluator calls

@@ -1,4 +1,4 @@
-import analysis.nodal_length.LogGradients
+import Analysis.NodalLength.LogGradients
 
 namespace OAI
 

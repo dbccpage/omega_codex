@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.MajorTranslationPolynomialSymbolDegree
+import Combinatorics.Progressions.Polynomial.MajorTranslationPolynomialSymbolDegree
 
 namespace OAI
 

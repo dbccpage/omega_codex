@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorShrinkABSliceOperands
-import computability.vpvnp.CompressorBlockABSliceFootprint
-import computability.vpvnp.CompressorBlockGroups
-import computability.vpvnp.CompressorScriptWindow
-import computability.vpvnp.CompressorBlockHeaderPacket
+import Computability.VPVNP.CompressorShrinkABSliceOperands
+import Computability.VPVNP.CompressorBlockABSliceFootprint
+import Computability.VPVNP.CompressorBlockGroups
+import Computability.VPVNP.CompressorScriptWindow
+import Computability.VPVNP.CompressorBlockHeaderPacket
 
 /-!
 # Native AB visits in the fixed shrinking script

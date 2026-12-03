@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.routing.Parameters
-import linear_algebra.matrix_exponent.routing.control.Decor
-import linear_algebra.matrix_exponent.routing.control.Keys
-import linear_algebra.matrix_exponent.transport.System
-import linear_algebra.matrix_exponent.protocol.Wired
-import linear_algebra.matrix_exponent.coloring.Formula
-import linear_algebra.matrix_exponent.protocol.Focus
-import linear_algebra.matrix_exponent.routing.algorithm.Computability
+import LinearAlgebra.MatrixExponent.Routing.Parameters
+import LinearAlgebra.MatrixExponent.Routing.Control.Decor
+import LinearAlgebra.MatrixExponent.Routing.Control.Keys
+import LinearAlgebra.MatrixExponent.Transport.System
+import LinearAlgebra.MatrixExponent.Protocol.Wired
+import LinearAlgebra.MatrixExponent.Coloring.Formula
+import LinearAlgebra.MatrixExponent.Protocol.Focus
+import LinearAlgebra.MatrixExponent.Routing.Algorithm.Computability
 
 /-!
 # Fixed slots for core transports

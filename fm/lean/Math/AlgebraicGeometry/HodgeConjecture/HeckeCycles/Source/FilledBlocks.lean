@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.FilledLocal
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PairedPlaceFibers
-import algebraic_geometry.hodge_conjecture.cm_extraction.LinearMapEvaluation
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralBlockLattice
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.FilledLocal
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PairedPlaceFibers
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LinearMapEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralBlockLattice
 
 /-! # Filled Blocks -/
 

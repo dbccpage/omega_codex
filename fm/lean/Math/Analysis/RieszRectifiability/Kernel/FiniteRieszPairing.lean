@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.TruncationIntegrability
-import analysis.riesz_rectifiability.kernel.RieszPairingIdentification
+import Analysis.RieszRectifiability.Kernel.TruncationIntegrability
+import Analysis.RieszRectifiability.Kernel.RieszPairingIdentification
 
 namespace OAI
 

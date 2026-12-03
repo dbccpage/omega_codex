@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarNetIteration
+import MeasureTheory.Falconer.Geometry.ScalarNetIteration
 
 namespace OAI
 

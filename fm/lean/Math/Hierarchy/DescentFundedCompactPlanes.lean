@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryRasterRun
+import Hierarchy.DescentOrdinaryRasterRun
 
 namespace OAI
 /-! # Compact the two successor quantity planes inside their true native allocations -/

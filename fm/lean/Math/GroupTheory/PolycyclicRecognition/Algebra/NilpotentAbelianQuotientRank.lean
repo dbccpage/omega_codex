@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.PolycyclicQuotientRank
-import group_theory.polycyclic_recognition.algebra.FinitelyGeneratedLift
-import group_theory.polycyclic_recognition.algebra.AbelianSubgroupRank
-import group_theory.polycyclic_recognition.algebra.Nilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicQuotientRank
+import GroupTheory.PolycyclicRecognition.Algebra.FinitelyGeneratedLift
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianSubgroupRank
+import GroupTheory.PolycyclicRecognition.Algebra.Nilpotent
 
 namespace OAI
 

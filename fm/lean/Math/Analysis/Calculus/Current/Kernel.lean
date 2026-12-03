@@ -1,4 +1,4 @@
-import analysis.calculus.current.RegularizedSmooth
+import Analysis.Calculus.Current.RegularizedSmooth
 import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
 
 /-! The normalized Japanese-bracket kernel used for spatial regularization. -/

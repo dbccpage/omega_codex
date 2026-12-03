@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ClosedDiskIntegral
-import analysis.circle_domains.selection.OuterContours
+import Analysis.CircleDomains.Sobolev.ClosedDiskIntegral
+import Analysis.CircleDomains.Selection.OuterContours
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.NormalFamilyInputs
+import Analysis.CircleDomains.Modulus.NormalFamilyInputs
 import Mathlib.Topology.UrysohnsLemma
 import Mathlib.Topology.Compactness.SigmaCompact
 

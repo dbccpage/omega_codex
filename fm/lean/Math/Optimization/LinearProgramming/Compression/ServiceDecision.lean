@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceProgram
-import optimization.linear_programming.compression.ServicePost
+import Optimization.LinearProgramming.Compression.ServiceProgram
+import Optimization.LinearProgramming.Compression.ServicePost
 
 /-! A normal-entry numerical solver is invoked inside the protected public service.
 The callee's complete RAM trace is replayed in the even bank; the data-dependent return

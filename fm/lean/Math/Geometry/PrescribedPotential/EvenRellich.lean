@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.prescribed_potential.CompletedResolvent
-import geometry.prescribed_potential.GlobalRellich
-import geometry.prescribed_potential.HigherMetricOperator
-import geometry.prescribed_potential.HigherResolvent
-import geometry.prescribed_potential.QuantitativeResolvent
+import Geometry.PrescribedPotential.CompletedResolvent
+import Geometry.PrescribedPotential.GlobalRellich
+import Geometry.PrescribedPotential.HigherMetricOperator
+import Geometry.PrescribedPotential.HigherResolvent
+import Geometry.PrescribedPotential.QuantitativeResolvent
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RegularConvolutionOperators
+import Analysis.KadisonKastler.RegularConvolutionOperators
 
 namespace OAI
 

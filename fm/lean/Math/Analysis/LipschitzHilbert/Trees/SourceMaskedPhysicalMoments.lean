@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceMaskedSynthesis
-import analysis.lipschitz_hilbert.trees.SourceMaskedReference
-import analysis.lipschitz_hilbert.trees.SourceMaskGeometry
+import Analysis.LipschitzHilbert.Trees.SourceMaskedSynthesis
+import Analysis.LipschitzHilbert.Trees.SourceMaskedReference
+import Analysis.LipschitzHilbert.Trees.SourceMaskGeometry
 
 namespace OAI
 

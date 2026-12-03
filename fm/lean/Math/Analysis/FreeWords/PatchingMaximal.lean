@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.PartialUnitaryChain
-import analysis.free_words.PartialWords
+import Analysis.FreeWords.PartialUnitaryChain
+import Analysis.FreeWords.PartialWords
 
 namespace OAI
 

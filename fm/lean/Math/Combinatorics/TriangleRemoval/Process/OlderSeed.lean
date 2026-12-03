@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.triangle_removal.embeddings.TriangleGrowth
+import Combinatorics.TriangleRemoval.Embeddings.TriangleGrowth
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import computability.vpvnp.RankCoordinateSelect
-import computability.vpvnp.RankCoordinateCramer
-import computability.vpvnp.RankCoordinateBanks
-import computability.vpvnp.RankCoordinateSubmatrix
-import computability.vpvnp.RankCoordinateReplacement
+import Computability.VPVNP.RankCoordinateSelect
+import Computability.VPVNP.RankCoordinateCramer
+import Computability.VPVNP.RankCoordinateBanks
+import Computability.VPVNP.RankCoordinateSubmatrix
+import Computability.VPVNP.RankCoordinateReplacement
 
 /-! # Physical coefficient readers for the two Cramer minors
 

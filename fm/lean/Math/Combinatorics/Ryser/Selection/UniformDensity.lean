@@ -1,7 +1,7 @@
-import combinatorics.ryser.selection.ChunkDensity
-import combinatorics.ryser.selection.DensityConstants
-import combinatorics.ryser.selection.ChunkPartitionBounds
-import combinatorics.ryser.selection.ChunkTailAsymptotics
+import Combinatorics.Ryser.Selection.ChunkDensity
+import Combinatorics.Ryser.Selection.DensityConstants
+import Combinatorics.Ryser.Selection.ChunkPartitionBounds
+import Combinatorics.Ryser.Selection.ChunkTailAsymptotics
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SurjectiveLocalizationKernel
+import AlgebraicGeometry.Divisors.LineBundles.SurjectiveLocalizationKernel
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Immersion Stalk Kernel -/

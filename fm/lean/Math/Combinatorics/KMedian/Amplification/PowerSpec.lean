@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.amplification.PowerPrograms
+import Combinatorics.KMedian.Amplification.PowerPrograms
 
 namespace OAI
 

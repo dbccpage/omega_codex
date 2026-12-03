@@ -1,6 +1,6 @@
-import three_flat.diagonal.InitialMetadataActual
-import three_flat.diagonal.CursorSeedSites
-import three_flat.ram.NavigationNodeRows
+import ThreeFlat.Diagonal.InitialMetadataActual
+import ThreeFlat.Diagonal.CursorSeedSites
+import ThreeFlat.RAM.NavigationNodeRows
 
 namespace OAI
 /-! # Initial node fields and width rows at their physical addresses -/

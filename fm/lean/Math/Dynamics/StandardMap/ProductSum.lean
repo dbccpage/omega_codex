@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeExist
+import Dynamics.StandardMap.BridgeExist
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.OwnProbabilityTailTiltBarrier
-import analysis.coulomb_ionization.radial_bounds.ShellResidualControl
+import Analysis.CoulombIonization.RadialBounds.OwnProbabilityTailTiltBarrier
+import Analysis.CoulombIonization.RadialBounds.ShellResidualControl
 
 namespace OAI
 

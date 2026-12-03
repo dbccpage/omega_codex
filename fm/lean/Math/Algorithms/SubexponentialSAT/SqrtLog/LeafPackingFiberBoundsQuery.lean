@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafPackingFiberBounds
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryPackingInput
-import algorithms.subexponential_sat.sqrt_log.LeafScopeResourceBounds
-import algorithms.subexponential_sat.sqrt_log.BucketProgramControllerResources
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafPackingFiberBounds
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryPackingInput
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeResourceBounds
+import Algorithms.SubexponentialSAT.SqrtLog.BucketProgramControllerResources
 
 namespace OAI.Algorithms
 

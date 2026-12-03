@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialPhase
-import mathematical_physics.defocusing_nls.profile.RadialGreenOperator
-import mathematical_physics.defocusing_nls.profile.RadialPotentialDifference
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhase
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGreenOperator
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPotentialDifference
 
 namespace OAI
 

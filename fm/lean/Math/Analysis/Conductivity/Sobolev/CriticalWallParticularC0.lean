@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.WallParticularBounds
-import analysis.conductivity.walls.CriticalWallBounds
+import Analysis.Conductivity.Sobolev.WallParticularBounds
+import Analysis.Conductivity.Walls.CriticalWallBounds
 
 namespace OAI
 

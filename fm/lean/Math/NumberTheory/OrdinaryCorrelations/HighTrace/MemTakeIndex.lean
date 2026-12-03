@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.ConnectedSetPath
+import NumberTheory.OrdinaryCorrelations.HighTrace.ConnectedSetPath
 
 namespace OAI
 

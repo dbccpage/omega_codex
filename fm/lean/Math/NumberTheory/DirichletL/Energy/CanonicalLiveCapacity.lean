@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.CanonicalLiveBound
-import number_theory.dirichlet_l.energy.DeletedChildCapacity
+import NumberTheory.DirichletL.Energy.CanonicalLiveBound
+import NumberTheory.DirichletL.Energy.DeletedChildCapacity
 
 namespace OAI
 

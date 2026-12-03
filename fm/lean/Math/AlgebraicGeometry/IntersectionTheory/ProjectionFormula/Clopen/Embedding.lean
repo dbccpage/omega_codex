@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.clopen.Bilinear
-import algebraic_geometry.intersection_theory.projection_formula.general.Component
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DivisorComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Clopen.Bilinear
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.Component
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DivisorComponents
 
 /-! # Embedding -/
 

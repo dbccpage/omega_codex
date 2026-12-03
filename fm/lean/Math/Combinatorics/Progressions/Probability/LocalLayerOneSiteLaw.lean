@@ -1,8 +1,8 @@
 import Mathlib.MeasureTheory.Integral.Pi
-import combinatorics.progressions.estimates.HaarMixedCenter
-import combinatorics.progressions.estimates.NormalizedAmbientTent
-import combinatorics.progressions.fourier.EuclideanJetTorus
-import combinatorics.progressions.fourier.RealQuarterTorusExtension
+import Combinatorics.Progressions.Estimates.HaarMixedCenter
+import Combinatorics.Progressions.Estimates.NormalizedAmbientTent
+import Combinatorics.Progressions.Fourier.EuclideanJetTorus
+import Combinatorics.Progressions.Fourier.RealQuarterTorusExtension
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSixPartyGadget
-import hierarchy.DescentRotorAlphabet
+import Hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentRotorAlphabet
 
 namespace OAI
 /-! # The fixed finite labels shared by the original, newborn, and reset coefficients -/

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Powerset
-import combinatorics.progressions.estimates.BinaryTupleSorting
+import Combinatorics.Progressions.Estimates.BinaryTupleSorting
 
 namespace OAI
 

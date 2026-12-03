@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic_compact.BochnerTestField
-import algebraic_geometry.divisor_class.chern.holomorphic.LaplacianHilbertPair
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerIntegral
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicCompact.BochnerTestField
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LaplacianHilbertPair
 
 /-! # Bochner Test -/
 

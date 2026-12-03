@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.VectorCauchyCutoff
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyCutoff
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-! # Vector Cauchy Local Primitive -/

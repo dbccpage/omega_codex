@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.RadialSobolevMeasurableLimit
-import geometry.rcd.metric.FixedGaugeLocalBounds
-import geometry.rcd.heat.FixedGaugeTimeContinuous
+import Geometry.RCD.Sobolev.RadialSobolevMeasurableLimit
+import Geometry.RCD.Metric.FixedGaugeLocalBounds
+import Geometry.RCD.Heat.FixedGaugeTimeContinuous
 
 namespace OAI
 

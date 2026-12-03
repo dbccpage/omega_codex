@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.FiniteSurfaceCorrectionBounds
-import geometry.surface_immersion.geometry.C1ImmersionApproximation
+import Geometry.SurfaceImmersion.Correction.FiniteSurfaceCorrectionBounds
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionApproximation
 
 namespace OAI
 

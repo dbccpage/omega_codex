@@ -1,10 +1,10 @@
-import linear_algebra.matrix_multiplication.field_parameters.HalfLaws
-import linear_algebra.matrix_multiplication.field_parameters.Entropy
-import linear_algebra.matrix_multiplication.field_parameters.LeafRates
-import linear_algebra.matrix_multiplication.field_history.Priority
-import linear_algebra.matrix_multiplication.field_history.Sums
-import linear_algebra.matrix_multiplication.field_parameters.StageC
-import linear_algebra.matrix_multiplication.joint_extraction.CapacityAlgebra
+import LinearAlgebra.MatrixMultiplication.FieldParameters.HalfLaws
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Entropy
+import LinearAlgebra.MatrixMultiplication.FieldParameters.LeafRates
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Priority
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Sums
+import LinearAlgebra.MatrixMultiplication.FieldParameters.StageC
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CapacityAlgebra
 
 namespace OAI
 

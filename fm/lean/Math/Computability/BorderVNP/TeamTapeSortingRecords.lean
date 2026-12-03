@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamRecords
-import computability.vpvnp.RAMBitTranscript
+import Computability.BorderVNP.TeamRecords
+import Computability.VPVNP.RAMBitTranscript
 
 /-!
 # Sorting physical read/write pairs for team probes

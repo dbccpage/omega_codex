@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.coupling.FreshCrossing
-import probability.ballisticity.crossings.CrossingGapDecay
-import probability.ballisticity.estimates.RapidDecayTail
+import Probability.Ballisticity.Coupling.FreshCrossing
+import Probability.Ballisticity.Crossings.CrossingGapDecay
+import Probability.Ballisticity.Estimates.RapidDecayTail
 
 namespace OAI
 

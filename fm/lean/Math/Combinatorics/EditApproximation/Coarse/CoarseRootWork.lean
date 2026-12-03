@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.coarse.CoarseRootExecution
-import combinatorics.edit_approximation.coarse.CoarseBinaryBitWork
-import combinatorics.edit_approximation.coarse.CoarseWeightSimulation
+import Combinatorics.EditApproximation.Coarse.CoarseRootExecution
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryBitWork
+import Combinatorics.EditApproximation.Coarse.CoarseWeightSimulation
 
 namespace OAI
 

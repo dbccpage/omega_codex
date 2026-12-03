@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.pcp.Target
+import Computability.VertexCover.PCP.Target
 
 namespace OAI
 

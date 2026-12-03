@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.NativeSquarefreeGrids
+import Combinatorics.Progressions.Sampling.NativeSquarefreeGrids
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ChartTopology
-import geometry.rcd.coordinates.TaylorControl
+import Geometry.RCD.Coordinates.ChartTopology
+import Geometry.RCD.Coordinates.TaylorControl
 
 namespace OAI
 

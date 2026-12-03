@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.LocalizedHotMassGrowth
-import mathematical_physics.boltzmann.collision.KernelInvariantOrder
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedHotMassGrowth
+import MathematicalPhysics.Boltzmann.Collision.KernelInvariantOrder
 
 namespace OAI
 

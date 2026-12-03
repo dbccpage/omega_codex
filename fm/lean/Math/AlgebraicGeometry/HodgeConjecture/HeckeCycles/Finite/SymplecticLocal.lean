@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.MatrixPivot
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.MatrixPivot
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Symplectic Local -/
 

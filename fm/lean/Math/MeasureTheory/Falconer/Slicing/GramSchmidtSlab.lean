@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GramSchmidtMeasurable
+import MeasureTheory.Falconer.Slicing.GramSchmidtMeasurable
 
 namespace OAI
 

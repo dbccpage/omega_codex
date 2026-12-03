@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegralLineBundleRestrictions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegralLineBundleRestrictions
 
 /-! # Unit Injectivity -/
 

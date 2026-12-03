@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalSupportedNativeCalls
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalSupportedNativeCalls
 
 /-! # Actual private continuations at the selected calendar clock -/
 

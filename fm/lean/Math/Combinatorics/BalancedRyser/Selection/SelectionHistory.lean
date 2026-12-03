@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.FiniteHistory
-import combinatorics.balanced_ryser.selection.SelectionProcessLaw
+import Combinatorics.BalancedRyser.Probability.FiniteHistory
+import Combinatorics.BalancedRyser.Selection.SelectionProcessLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.TraceBalloonRadii
+import Analysis.CircleDomains.Rigidity.TraceBalloonRadii
 import Mathlib.Topology.Algebra.Order.Field
 
 namespace OAI

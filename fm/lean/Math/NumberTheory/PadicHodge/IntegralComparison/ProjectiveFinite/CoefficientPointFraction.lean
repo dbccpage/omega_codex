@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.FixedCoefficientPointFraction
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.PointCoordinates
-import number_theory.padic_hodge.integral_comparison.finite_coefficient.QuotientAction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.FixedCoefficientPointFraction
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.PointCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FiniteCoefficient.QuotientAction
 
 /-! # Coefficient Point Fraction -/
 

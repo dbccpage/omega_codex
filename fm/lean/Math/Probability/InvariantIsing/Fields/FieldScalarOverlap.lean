@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldScalarChain
+import Probability.InvariantIsing.Fields.FieldScalarChain
 
 namespace OAI
 

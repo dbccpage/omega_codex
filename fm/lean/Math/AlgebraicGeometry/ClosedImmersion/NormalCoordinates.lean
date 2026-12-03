@@ -3,9 +3,9 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.closed_immersion.AnalyticLeftAt
-import algebraic_geometry.complex_point.ClosedImmersion
-import analysis.foundations.SplitDerivativeNormalChart
+import AlgebraicGeometry.ClosedImmersion.AnalyticLeftAt
+import AlgebraicGeometry.ComplexPoint.ClosedImmersion
+import Analysis.Foundations.SplitDerivativeNormalChart
 
 /-! # Normal Coordinates -/
 

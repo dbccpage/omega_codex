@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LocalCrossingChoice
-import geometry.surface_immersion.geometry.FiniteDisjointAdjustment
+import Geometry.SurfaceImmersion.Primitive.LocalCrossingChoice
+import Geometry.SurfaceImmersion.Geometry.FiniteDisjointAdjustment
 
 namespace OAI
 

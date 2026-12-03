@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ResetMinorization
+import Dynamics.ConditionalShuffle.ResetMinorization
 
 namespace OAI
 

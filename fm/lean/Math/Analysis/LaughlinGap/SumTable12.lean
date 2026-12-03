@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.SumTable11
+import Analysis.LaughlinGap.SumTable11
 
 namespace OAI
 

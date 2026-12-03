@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.ConditionalUnitDirection
-import analysis.lipschitz_hilbert.geometry.DirectionDilation
+import Analysis.LipschitzHilbert.Geometry.ConditionalUnitDirection
+import Analysis.LipschitzHilbert.Geometry.DirectionDilation
 
 namespace OAI
 

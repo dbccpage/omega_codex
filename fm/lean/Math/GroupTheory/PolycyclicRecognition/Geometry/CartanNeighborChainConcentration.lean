@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanNeighborSamplingRow
-import group_theory.polycyclic_recognition.geometry.CartanCellTransport
-import group_theory.polycyclic_recognition.analysis.FiniteModeProfileChains
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNeighborSamplingRow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCellTransport
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteModeProfileChains
 
 namespace OAI
 

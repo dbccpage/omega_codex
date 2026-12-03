@@ -1,6 +1,6 @@
-import computability.near_square_root.PrecisionGridDigits
-import computability.integer_multiplication.dusk.Nerve
-import computability.integer_multiplication.strip.Breeze
+import Computability.NearSquareRoot.PrecisionGridDigits
+import Computability.IntegerMultiplication.Dusk.Nerve
+import Computability.IntegerMultiplication.Strip.Breeze
 
 /-!
 # Passing a fixed-point record list to the physical CRT router

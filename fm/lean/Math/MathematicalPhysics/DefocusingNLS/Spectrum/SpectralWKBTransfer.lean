@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBConstruction
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBFrameBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralPerturbedTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBConstruction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBFrameBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPerturbedTransfer
 
 namespace OAI
 

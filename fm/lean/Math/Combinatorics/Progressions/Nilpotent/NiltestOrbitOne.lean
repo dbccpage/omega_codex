@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.BoundedFrequencyKernel
+import Combinatorics.Progressions.Fourier.BoundedFrequencyKernel
 
 namespace OAI
 

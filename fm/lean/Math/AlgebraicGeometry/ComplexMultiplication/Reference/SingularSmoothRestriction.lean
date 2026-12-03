@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.SingularSheafConstants
-import algebraic_geometry.complex_multiplication.reference_smooth.Integration
-import algebraic_geometry.cohomology.SingularComparison
+import AlgebraicGeometry.ComplexMultiplication.SingularSheafConstants
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Integration
+import AlgebraicGeometry.Cohomology.SingularComparison
 
 /-! # Singular Smooth Restriction -/
 

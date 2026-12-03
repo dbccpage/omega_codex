@@ -1,5 +1,5 @@
-import representation_theory.weil.local.LinearIntertwiner
-import representation_theory.weil.local.RealTestSpace
+import RepresentationTheory.Weil.Local.LinearIntertwiner
+import RepresentationTheory.Weil.Local.RealTestSpace
 
 /-! # Quadratic Intertwiner -/
 

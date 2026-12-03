@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticResidueDecomposition
-import number_theory.ostmann.characters.SquarePullbackNorm
+import NumberTheory.Ostmann.Quadratic.QuadraticResidueDecomposition
+import NumberTheory.Ostmann.Characters.SquarePullbackNorm
 
 namespace OAI
 

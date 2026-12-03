@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.moments.CommonExceptionalSource
-import number_theory.dirichlet_l.moments.CommonHeightEnvelope
-import number_theory.dirichlet_l.moments.ExceptionalReflection
-import number_theory.dirichlet_l.hecke.UnitRows
-import number_theory.dirichlet_l.hecke.PrimeScale
+import NumberTheory.DirichletL.Moments.CommonExceptionalSource
+import NumberTheory.DirichletL.Moments.CommonHeightEnvelope
+import NumberTheory.DirichletL.Moments.ExceptionalReflection
+import NumberTheory.DirichletL.Hecke.UnitRows
+import NumberTheory.DirichletL.Hecke.PrimeScale
 
 namespace OAI
 

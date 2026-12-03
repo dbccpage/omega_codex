@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.LieCoordinateHeight
-import combinatorics.progressions.polynomial.PolynomialDensityBudget
-import combinatorics.progressions.polynomial.RationalPolynomialGrid
-import combinatorics.progressions.sampling.ConjugationGridBudget
+import Combinatorics.Progressions.Geometry.LieCoordinateHeight
+import Combinatorics.Progressions.Polynomial.PolynomialDensityBudget
+import Combinatorics.Progressions.Polynomial.RationalPolynomialGrid
+import Combinatorics.Progressions.Sampling.ConjugationGridBudget
 
 namespace OAI
 

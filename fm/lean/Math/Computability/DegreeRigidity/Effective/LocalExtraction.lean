@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.LocalOutcomes
+import Computability.DegreeRigidity.Effective.LocalOutcomes
 
 namespace OAI
 

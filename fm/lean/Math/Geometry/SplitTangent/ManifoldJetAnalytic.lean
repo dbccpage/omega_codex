@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.Basic
-import geometry.split_tangent.TwistedCurveTensor
-import geometry.split_tangent.ManifoldLeafJets
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.TwistedCurveTensor
+import Geometry.SplitTangent.ManifoldLeafJets
 
 namespace OAI
 

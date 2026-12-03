@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.BilinearFourierCoordinates
-import representation_theory.weil.unitary_splitting.UltraNormGaussian
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierCoordinates
+import RepresentationTheory.Weil.UnitarySplitting.UltraNormGaussian
 
 /-! # Norm Gaussian Nonzero -/
 

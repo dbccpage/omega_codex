@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedLatticeData
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationSpectral
-import analysis.lipschitz_hilbert.packets.SourceSupportedConcentrationWeighted
+import Analysis.LipschitzHilbert.Packets.SourceSupportedLatticeData
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationSpectral
+import Analysis.LipschitzHilbert.Packets.SourceSupportedConcentrationWeighted
 
 namespace OAI
 

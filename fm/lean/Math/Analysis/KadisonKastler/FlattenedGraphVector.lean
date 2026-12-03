@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GraphClipping
-import analysis.kadison_kastler.RescaledGraphSignal
+import Analysis.KadisonKastler.GraphClipping
+import Analysis.KadisonKastler.RescaledGraphSignal
 
 namespace OAI
 

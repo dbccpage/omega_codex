@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.LocalSectionDeformationSmooth
-import algebraic_geometry.divisors.line_bundles.LocalizedSectionNormalCone
+import AlgebraicGeometry.Divisors.LineBundles.LocalSectionDeformationSmooth
+import AlgebraicGeometry.Divisors.LineBundles.LocalizedSectionNormalCone
 
 /-! # Localized Section Deformation Smooth -/
 

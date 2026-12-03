@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.counting.CountingModelEnvelope
-import number_theory.joint_dickman.counting.CountingBlockTest
-import number_theory.joint_dickman.counting.SamplingLagModel
-import number_theory.joint_dickman.probability.LatentMassMoments
+import NumberTheory.JointDickman.Counting.CountingModelEnvelope
+import NumberTheory.JointDickman.Counting.CountingBlockTest
+import NumberTheory.JointDickman.Counting.SamplingLagModel
+import NumberTheory.JointDickman.Probability.LatentMassMoments
 
 namespace OAI
 

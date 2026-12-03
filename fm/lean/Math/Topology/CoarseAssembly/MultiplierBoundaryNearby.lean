@@ -1,6 +1,6 @@
-import topology.coarse_assembly.RelativeNearby
-import topology.coarse_assembly.CayleyNormControl
-import topology.coarse_assembly.MultiplierBoundaryClass
+import Topology.CoarseAssembly.RelativeNearby
+import Topology.CoarseAssembly.CayleyNormControl
+import Topology.CoarseAssembly.MultiplierBoundaryClass
 
 namespace OAI
 

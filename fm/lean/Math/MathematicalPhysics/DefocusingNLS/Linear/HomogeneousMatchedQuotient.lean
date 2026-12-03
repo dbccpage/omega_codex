@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingTail
-import mathematical_physics.defocusing_nls.linear.HomogeneousQuotientDecay
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeEquation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingTail
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousQuotientDecay
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeEquation
 
 namespace OAI
 

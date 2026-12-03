@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorObservation
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorProcessorGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorProcessorGeometry
 
 namespace OAI
 

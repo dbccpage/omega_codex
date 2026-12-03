@@ -1,7 +1,7 @@
-import hierarchy.DescentResetExteriorTokens
-import hierarchy.DescentReentryGroupStage
-import hierarchy.DescentOrderedReentryBasic
-import hierarchy.DescentPiecesSiteUnits
+import Hierarchy.DescentResetExteriorTokens
+import Hierarchy.DescentReentryGroupStage
+import Hierarchy.DescentOrderedReentryBasic
+import Hierarchy.DescentPiecesSiteUnits
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.ResetInput

@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertTrace
-import information_theory.entanglement.TraceContractivity
+import InformationTheory.Entanglement.HilbertTrace
+import InformationTheory.Entanglement.TraceContractivity
 
 namespace OAI
 

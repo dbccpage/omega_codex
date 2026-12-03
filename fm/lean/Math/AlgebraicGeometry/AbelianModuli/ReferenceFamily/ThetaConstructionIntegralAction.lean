@@ -1,10 +1,10 @@
-import algebraic_geometry.picard.theta_construction.ConcretePolarizedPeriodModel
-import algebraic_geometry.picard.theta_construction.PositivePeriods
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LinearIntegralAction
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RiemannAdjoints
-import algebraic_geometry.abelian_moduli.reference_family.finite.ComplexFibers
-import representation_theory.theta.geometric.LinePeriodPairing
-import representation_theory.theta.geometric.intrinsic.PoincareDual
+import AlgebraicGeometry.Picard.ThetaConstruction.ConcretePolarizedPeriodModel
+import AlgebraicGeometry.Picard.ThetaConstruction.PositivePeriods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LinearIntegralAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RiemannAdjoints
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.ComplexFibers
+import RepresentationTheory.Theta.Geometric.LinePeriodPairing
+import RepresentationTheory.Theta.Geometric.Intrinsic.PoincareDual
 
 /-! # Theta Construction Integral Action -/
 

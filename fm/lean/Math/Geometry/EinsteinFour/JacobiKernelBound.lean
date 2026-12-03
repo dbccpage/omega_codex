@@ -1,6 +1,6 @@
-import geometry.einstein_four.JacobiCurvatureCap
-import geometry.einstein_four.FlatDirichletNormalizer
-import geometry.einstein_four.DeterminantCompression
+import Geometry.EinsteinFour.JacobiCurvatureCap
+import Geometry.EinsteinFour.FlatDirichletNormalizer
+import Geometry.EinsteinFour.DeterminantCompression
 
 namespace OAI
 

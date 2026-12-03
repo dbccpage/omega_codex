@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualUniversalPrincipalDefs
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTermSelected
-import number_theory.ostmann.arithmetic.HistoryBulkUniversalPatternAggregation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualUniversalPrincipalDefs
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTermSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkUniversalPatternAggregation
 
 namespace OAI
 

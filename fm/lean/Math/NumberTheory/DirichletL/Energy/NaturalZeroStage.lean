@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.ZeroGrowthPhysical
-import number_theory.dirichlet_l.energy.ZeroGrowthSourceControlled
-import number_theory.dirichlet_l.energy.ZeroGrowthContourBounded
-import number_theory.dirichlet_l.energy.StageMonotonicity
+import NumberTheory.DirichletL.Energy.ZeroGrowthPhysical
+import NumberTheory.DirichletL.Energy.ZeroGrowthSourceControlled
+import NumberTheory.DirichletL.Energy.ZeroGrowthContourBounded
+import NumberTheory.DirichletL.Energy.StageMonotonicity
 
 namespace OAI
 

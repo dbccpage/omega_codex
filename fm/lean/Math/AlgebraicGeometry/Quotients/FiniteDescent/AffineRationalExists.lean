@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.AffineRationalOf
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineRationalOf
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Affine Rational Exists -/

@@ -1,5 +1,5 @@
-import analysis.pureness.group_algebra.ReducedFreeGroupUltraEmbedding
-import analysis.pureness.states.OriginalScalarNuclearQuasitrace
+import Analysis.Pureness.GroupAlgebra.ReducedFreeGroupUltraEmbedding
+import Analysis.Pureness.States.OriginalScalarNuclearQuasitrace
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.cubic_gauss.HeckeFunctions
-import number_theory.cubic_gram.EuclideanDomain
+import NumberTheory.CubicGauss.HeckeFunctions
+import NumberTheory.CubicGram.EuclideanDomain
 
 namespace OAI
 

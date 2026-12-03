@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaKloostermanCRT
-import number_theory.cubic_moment.theta.CubicThetaPrimePowerFourier
-import number_theory.cubic_moment.theta.CubicThetaUnitLifting
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanCRT
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimePowerFourier
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitLifting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedBoundaryOperatorLimit
-import mathematical_physics.defocusing_nls.spectrum.SpectralMovingParameterLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedBoundaryOperatorLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralMovingParameterLimit
 
 namespace OAI
 

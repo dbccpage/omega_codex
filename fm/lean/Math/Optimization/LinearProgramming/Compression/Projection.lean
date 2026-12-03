@@ -2,9 +2,9 @@ import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Matrix.Nonsingular
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 import Mathlib.Basic.Real.Basic
-import optimization.linear_programming.compression.ProjectionCramer
-import optimization.linear_programming.farkas.Basic
-import optimization.linear_programming.farkas.Sparse
+import Optimization.LinearProgramming.Compression.ProjectionCramer
+import Optimization.LinearProgramming.Farkas.Basic
+import Optimization.LinearProgramming.Farkas.Sparse
 import Mathlib.Tactic
 
 /-! Projected inequalities and the integer certificates obtained from independent columns. -/

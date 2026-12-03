@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.AveragedOperators
+import Analysis.LaughlinFock.AveragedOperators
 
 namespace OAI
 

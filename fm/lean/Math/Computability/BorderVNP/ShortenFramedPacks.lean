@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenFramedEndpoints
-import computability.border_vnp.ShortenPackCatalogMean
+import Computability.BorderVNP.ShortenFramedEndpoints
+import Computability.BorderVNP.ShortenPackCatalogMean
 
 /-!
 # Canonical placement and actual bin tags of a parallel pack

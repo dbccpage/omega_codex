@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartFrameCoefficient
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialChartInjective
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartFrameCoefficient
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialChartInjective
 
 /-! # Polynomial Section Product Criterion -/
 

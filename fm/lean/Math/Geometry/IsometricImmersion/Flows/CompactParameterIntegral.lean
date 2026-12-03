@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.CoordinateJetNorm
+import Geometry.IsometricImmersion.Calculus.CoordinateJetNorm
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Analysis.Normed.Module.FiniteDimension

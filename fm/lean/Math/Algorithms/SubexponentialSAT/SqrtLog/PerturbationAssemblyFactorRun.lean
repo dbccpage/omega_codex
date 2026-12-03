@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyFactorBounds
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyInputFrame
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyFactorBounds
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyInputFrame
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PhysicalBallMeasuredTests
+import Geometry.RCD.Sobolev.PhysicalBallMeasuredTests
 
 namespace OAI
 

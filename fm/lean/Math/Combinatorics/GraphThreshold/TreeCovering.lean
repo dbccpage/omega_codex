@@ -1,9 +1,9 @@
-import combinatorics.graph_threshold.ProbabilityTreeTrim
-import combinatorics.graph_threshold.CapacityIteration
-import combinatorics.graph_threshold.AdaptiveTrials
-import combinatorics.graph_threshold.TreeReduction
-import combinatorics.graph_threshold.BernoulliMonotonicity
-import combinatorics.graph_threshold.TreePotential
+import Combinatorics.GraphThreshold.ProbabilityTreeTrim
+import Combinatorics.GraphThreshold.CapacityIteration
+import Combinatorics.GraphThreshold.AdaptiveTrials
+import Combinatorics.GraphThreshold.TreeReduction
+import Combinatorics.GraphThreshold.BernoulliMonotonicity
+import Combinatorics.GraphThreshold.TreePotential
 import Mathlib.Tactic
 
 namespace OAI

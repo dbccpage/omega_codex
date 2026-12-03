@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import computability.bin_packing.configurations.ConfigurationLP
+import Computability.BinPacking.Configurations.ConfigurationLP
 
 namespace OAI
 

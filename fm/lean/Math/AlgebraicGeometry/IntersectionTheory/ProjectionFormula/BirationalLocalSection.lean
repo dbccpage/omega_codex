@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.BirationalStalk
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Scheme
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.BirationalStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Scheme
 
 /-! # Birational Local Section -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.BitDriverRows
+import Optimization.LinearProgramming.Lattice.BitDriverRows
 
 /-! A finite-control, explicitly stored continuation for the adaptive maximum-coordinate
 search and the dyadic queries of a single residual probe. Rows are processed in precisely

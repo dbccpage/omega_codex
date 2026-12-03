@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.flux.LinearTensorEllipticity
-import analysis.conductivity.geometry.TorusAffineField
+import Analysis.Conductivity.Flux.LinearTensorEllipticity
+import Analysis.Conductivity.Geometry.TorusAffineField
 
 namespace OAI
 

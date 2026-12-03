@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.TwoStepQuotient
+import AlgebraicGeometry.DivisorClass.Chern.TwoStepQuotient
 
 /-! # Two Step Quotient Naturality -/
 

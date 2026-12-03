@@ -1,4 +1,4 @@
-import probability.invariant_ising.magnetic.MagneticFieldHeightDerivative
+import Probability.InvariantIsing.Magnetic.MagneticFieldHeightDerivative
 
 namespace OAI
 

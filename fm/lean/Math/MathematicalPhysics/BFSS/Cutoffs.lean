@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.CliffordSymbols
+import MathematicalPhysics.BFSS.CliffordSymbols
 
 namespace OAI
 

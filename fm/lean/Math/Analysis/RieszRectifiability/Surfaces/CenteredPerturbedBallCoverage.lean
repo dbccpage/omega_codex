@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.PerturbedBallCoverage
+import Analysis.RieszRectifiability.Surfaces.PerturbedBallCoverage
 
 namespace OAI
 

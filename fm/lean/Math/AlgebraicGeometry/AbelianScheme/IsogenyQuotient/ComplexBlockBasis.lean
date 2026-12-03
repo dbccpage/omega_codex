@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ComplexTateCoordinates
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsFrameLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexBasis
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ComplexTateCoordinates
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsFrameLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexBasis
 
 /-! # Complex Block Basis -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SectionMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SectionMorphism
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Embedding -/

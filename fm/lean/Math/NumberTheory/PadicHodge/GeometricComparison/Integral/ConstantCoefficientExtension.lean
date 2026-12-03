@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.IntegerSheafEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.Integral.IntegerSheafEquivalence
 
 /-! # Constant Coefficient Extension -/
 

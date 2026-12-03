@@ -1,6 +1,6 @@
 import Lean.LibrarySuggestions.Basic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaCandidate
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_geometric.ThetaRestrictionExtraction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaCandidate
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceGeometric.ThetaRestrictionExtraction
 
 /-! # Concrete Restriction -/
 

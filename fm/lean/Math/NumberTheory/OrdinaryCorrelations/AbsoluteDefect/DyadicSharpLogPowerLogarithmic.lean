@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.SharpSmoothingNumeric
-import number_theory.ordinary_correlations.absolute_defect.DyadicGaussianL1Power
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpSmoothingNumeric
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicGaussianL1Power
 
 namespace OAI
 

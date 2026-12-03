@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.learning.PreparedShortRow
+import Combinatorics.SharpRamsey.Learning.PreparedShortRow
 
 namespace OAI
 

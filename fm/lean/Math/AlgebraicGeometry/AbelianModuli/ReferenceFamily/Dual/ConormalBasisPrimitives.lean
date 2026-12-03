@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_affine.ConormalCocycle
-import algebraic_geometry.abelian_moduli.reference_family.dual.ProductPrimitiveCriterion
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualAffine.ConormalCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ProductPrimitiveCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGauge
 
 /-! # Conormal Basis Primitives -/
 

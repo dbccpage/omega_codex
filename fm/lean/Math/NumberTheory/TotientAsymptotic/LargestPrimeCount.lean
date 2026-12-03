@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TupleCounting
+import NumberTheory.TotientAsymptotic.TupleCounting
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.EdmondsKarpDistance
-import combinatorics.contingency_tables.transport.PathAugmentation
+import Combinatorics.ContingencyTables.Transport.EdmondsKarpDistance
+import Combinatorics.ContingencyTables.Transport.PathAugmentation
 
 namespace OAI
 

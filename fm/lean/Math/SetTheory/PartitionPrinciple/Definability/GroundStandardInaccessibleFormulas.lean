@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStandardInaccessible
+import SetTheory.PartitionPrinciple.Transfinite.GroundStandardInaccessible
 
 namespace OAI
 

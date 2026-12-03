@@ -1,7 +1,7 @@
-import optimization.linear_programming.primal_dual.BridgeLayout
-import optimization.linear_programming.primal_dual.GatherPlan
-import optimization.linear_programming.primal_dual.CompactDecoder
-import optimization.linear_programming.ram.EvalWeaken
+import Optimization.LinearProgramming.PrimalDual.BridgeLayout
+import Optimization.LinearProgramming.PrimalDual.GatherPlan
+import Optimization.LinearProgramming.PrimalDual.CompactDecoder
+import Optimization.LinearProgramming.RAM.EvalWeaken
 
 /-! Decode a finite optimum directly from the isolated second feasibility return. -/
 namespace OAI

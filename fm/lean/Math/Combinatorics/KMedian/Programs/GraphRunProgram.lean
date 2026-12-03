@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseIterationHeight
-import combinatorics.k_median.programs.GraphStepProgram
-import combinatorics.k_median.geometry.GraphRunHeight
+import Combinatorics.KMedian.Sparse.SparseIterationHeight
+import Combinatorics.KMedian.Programs.GraphStepProgram
+import Combinatorics.KMedian.Geometry.GraphRunHeight
 
 namespace OAI
 

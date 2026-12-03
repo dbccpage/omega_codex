@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicGaussianCocycle
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicJacobi
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicGaussianCocycle
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicJacobi
 
 /-! # Intrinsic Gaussian Covariance -/
 

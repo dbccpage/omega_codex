@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverAddressCoding
-import computability.border_vnp.CoverMotionProgram
-import computability.vpvnp.VerifierMachineSplice
+import Computability.BorderVNP.CoverAddressCoding
+import Computability.BorderVNP.CoverMotionProgram
+import Computability.VPVNP.VerifierMachineSplice
 
 /-! # Shared Boolean frames for quaternion arithmetic
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ConeIdealTiling
-import group_theory.polycyclic_recognition.analysis.ConeIdealInnerHaar
-import group_theory.polycyclic_recognition.geometry.ExponentialVolumeRatio
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealTiling
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealInnerHaar
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialVolumeRatio
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.CanonicalCutoffWave
-import geometry.smooth_yau.product_metric.FourColumnSmallBall
-import geometry.smooth_yau.spectrum.FiniteWaveAmplitude
+import Geometry.SmoothYau.Estimates.CanonicalCutoffWave
+import Geometry.SmoothYau.ProductMetric.FourColumnSmallBall
+import Geometry.SmoothYau.Spectrum.FiniteWaveAmplitude
 
 namespace OAI
 

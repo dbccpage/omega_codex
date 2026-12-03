@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialEtaPeriod
-import number_theory.ostmann.construction.InitialEtaStateProducts
-import number_theory.ostmann.construction.LevelZeroFrequencyReserveGrowth
+import NumberTheory.Ostmann.Construction.InitialEtaPeriod
+import NumberTheory.Ostmann.Construction.InitialEtaStateProducts
+import NumberTheory.Ostmann.Construction.LevelZeroFrequencyReserveGrowth
 
 namespace OAI
 

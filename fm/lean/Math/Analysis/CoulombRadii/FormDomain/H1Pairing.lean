@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.PotentialAddRsmul
-import analysis.coulomb_radii.spectral_theory.SectorFormBottom
-import analysis.coulomb_radii.form_domain.CoreKinetic
-import analysis.coulomb_radii.form_domain.H1VectorL2
+import Analysis.CoulombRadii.FieldAnalysis.PotentialAddRsmul
+import Analysis.CoulombRadii.SpectralTheory.SectorFormBottom
+import Analysis.CoulombRadii.FormDomain.CoreKinetic
+import Analysis.CoulombRadii.FormDomain.H1VectorL2
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.SphereForms
+import Analysis.Mahler.SphereForms
 import Mathlib.MeasureTheory.Constructions.HaarToSphere
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 

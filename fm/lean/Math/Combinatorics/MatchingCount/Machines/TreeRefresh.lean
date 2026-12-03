@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreeRefreshNumbered
-import combinatorics.matching_count.machines.TreePostRealization
+import Combinatorics.MatchingCount.Machines.TreeRefreshNumbered
+import Combinatorics.MatchingCount.Machines.TreePostRealization
 
 namespace OAI
 

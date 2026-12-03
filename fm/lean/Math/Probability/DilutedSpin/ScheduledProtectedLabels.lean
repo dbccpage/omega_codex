@@ -1,6 +1,6 @@
-import probability.diluted_spin.RegularFrameExtraction
-import probability.diluted_spin.TwoPointLabeling
-import probability.diluted_spin.VertexContinuity
+import Probability.DilutedSpin.RegularFrameExtraction
+import Probability.DilutedSpin.TwoPointLabeling
+import Probability.DilutedSpin.VertexContinuity
 
 namespace OAI
 

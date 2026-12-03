@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.coordinates.ConcreteCubicClasses
-import algebra.auslander_reiten.bar.ModuleBarPositiveModel
-import algebra.auslander_reiten.homology.AEndHomScalar
-import algebra.auslander_reiten.ext.TTensorGeneration
+import Algebra.AuslanderReiten.Coordinates.ConcreteCubicClasses
+import Algebra.AuslanderReiten.Bar.ModuleBarPositiveModel
+import Algebra.AuslanderReiten.Homology.AEndHomScalar
+import Algebra.AuslanderReiten.Ext.TTensorGeneration
 
 namespace OAI
 

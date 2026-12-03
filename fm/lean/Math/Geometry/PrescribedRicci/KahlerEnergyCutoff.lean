@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalSobolev
-import geometry.prescribed_ricci.KahlerEnergyProduct
-import geometry.prescribed_ricci.MongeAmpereEnergy
+import Geometry.PrescribedPotential.GlobalSobolev
+import Geometry.PrescribedRicci.KahlerEnergyProduct
+import Geometry.PrescribedRicci.MongeAmpereEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.nodal_length.Divisors
+import Analysis.NodalLength.Divisors
 
 namespace OAI
 

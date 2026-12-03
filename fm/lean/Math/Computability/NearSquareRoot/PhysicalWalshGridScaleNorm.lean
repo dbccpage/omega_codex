@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshGridMixNorm
-import computability.near_square_root.KernelScaleNorm
-import computability.near_square_root.PhysicalWalshStored
+import Computability.NearSquareRoot.PhysicalWalshGridMixNorm
+import Computability.NearSquareRoot.KernelScaleNorm
+import Computability.NearSquareRoot.PhysicalWalshStored
 
 /-! # Headroom and error for a physical dyadic scaling pass
 

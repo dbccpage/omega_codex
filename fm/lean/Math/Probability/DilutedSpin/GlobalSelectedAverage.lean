@@ -1,8 +1,8 @@
-import probability.diluted_spin.GlobalSelectedError
-import probability.diluted_spin.LabeledColorHistory
-import probability.diluted_spin.MatrixHistory
-import probability.diluted_spin.SplitDepthContinuity
-import probability.diluted_spin.TreeMarkLaw
+import Probability.DilutedSpin.GlobalSelectedError
+import Probability.DilutedSpin.LabeledColorHistory
+import Probability.DilutedSpin.MatrixHistory
+import Probability.DilutedSpin.SplitDepthContinuity
+import Probability.DilutedSpin.TreeMarkLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.Partitions
-import geometry.cat0_fillings.differentiation.Degenerate
+import Geometry.CAT0Fillings.Differentiation.Partitions
+import Geometry.CAT0Fillings.Differentiation.Degenerate
 
 namespace OAI
 

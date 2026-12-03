@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.SourceRankedProgram
+import Combinatorics.EditApproximation.Geometry.SourceRankedProgram
 import Mathlib.Data.Nat.Log
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

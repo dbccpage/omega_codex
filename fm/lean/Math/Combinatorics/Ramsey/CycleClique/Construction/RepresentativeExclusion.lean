@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeCuts
-import combinatorics.ramsey.cycle_clique.construction.RawPermutation
-import combinatorics.ramsey.cycle_clique.construction.ReplacementOptimality
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeCuts
+import Combinatorics.Ramsey.CycleClique.Construction.RawPermutation
+import Combinatorics.Ramsey.CycleClique.Construction.ReplacementOptimality
 
 namespace OAI
 

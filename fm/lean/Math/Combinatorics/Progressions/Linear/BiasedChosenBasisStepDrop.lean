@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BiasedNativeTerminal
+import Combinatorics.Progressions.Estimates.BiasedNativeTerminal
 
 namespace OAI
 

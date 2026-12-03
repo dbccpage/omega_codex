@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.FiveInputsMain
-import measure_theory.falconer.measures.FrostmanDischarge
+import MeasureTheory.Falconer.Estimates.FiveInputsMain
+import MeasureTheory.Falconer.Measures.FrostmanDischarge
 
 namespace OAI
 

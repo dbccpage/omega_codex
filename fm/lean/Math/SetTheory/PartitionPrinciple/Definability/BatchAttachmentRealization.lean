@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundBatchAttachmentGraphs
+import SetTheory.PartitionPrinciple.Definability.GroundBatchAttachmentGraphs
 
 namespace OAI
 

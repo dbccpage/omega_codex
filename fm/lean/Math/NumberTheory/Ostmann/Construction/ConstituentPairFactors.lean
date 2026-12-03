@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentMatchedFourier
-import number_theory.ostmann.construction.FixedPivotTopConditions
+import NumberTheory.Ostmann.Construction.ConstituentMatchedFourier
+import NumberTheory.Ostmann.Construction.FixedPivotTopConditions
 
 namespace OAI
 

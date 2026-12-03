@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.FiberRegularity
+import ArithmeticGeometry.Models.SpreadingOut.FiberRegularity
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Localization.Away.Basic
 

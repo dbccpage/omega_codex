@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeBitRectangles
+import LinearAlgebra.FiniteFourier.PrimeBitRectangles
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
 

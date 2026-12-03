@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.NativeService
-import optimization.linear_programming.bit_ram.FragmentFrame
+import Optimization.LinearProgramming.BitRAM.NativeService
+import Optimization.LinearProgramming.BitRAM.FragmentFrame
 
 /-! Link an actual finite numerical RAM query service inside a binary algorithm. The
 caller proves the service on the requests reachable in that algorithm; the emitted fragment

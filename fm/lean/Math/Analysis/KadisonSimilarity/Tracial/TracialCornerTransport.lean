@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.HaarCornerLetters
-import analysis.kadison_similarity.tracial.TracialHalfProjectionData
+import Analysis.KadisonSimilarity.FreeProduct.HaarCornerLetters
+import Analysis.KadisonSimilarity.Tracial.TracialHalfProjectionData
 
 namespace OAI
 

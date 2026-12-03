@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.cech.ComplexUpNatNormalize
-import algebraic_geometry.sheaf_cohomology.cech.UpNatHorizontalEdge
+import AlgebraicGeometry.SheafCohomology.Cech.ComplexUpNatNormalize
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatHorizontalEdge
 
 /-! # Complex Up Nat Row -/
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.local.RealLevi
-import representation_theory.weil.local.UnitaryInner
+import RepresentationTheory.Weil.Local.RealLevi
+import RepresentationTheory.Weil.Local.UnitaryInner
 
 /-! # Real Oscillator -/
 

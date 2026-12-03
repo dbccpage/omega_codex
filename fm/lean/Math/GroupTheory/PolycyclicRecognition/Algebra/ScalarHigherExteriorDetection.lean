@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.ScalarHigherExteriorProduct
-import group_theory.polycyclic_recognition.algebra.TupleBarDeterminant
-import group_theory.polycyclic_recognition.finiteness.AbelianMultilinearHomology
+import GroupTheory.PolycyclicRecognition.Algebra.ScalarHigherExteriorProduct
+import GroupTheory.PolycyclicRecognition.Algebra.TupleBarDeterminant
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianMultilinearHomology
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 
 namespace OAI

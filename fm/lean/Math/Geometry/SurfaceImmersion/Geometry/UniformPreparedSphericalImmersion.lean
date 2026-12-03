@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.PreparedSphericalImmersion
-import geometry.surface_immersion.atlas.AtlasBackgroundLowerBound
+import Geometry.SurfaceImmersion.Geometry.PreparedSphericalImmersion
+import Geometry.SurfaceImmersion.Atlas.AtlasBackgroundLowerBound
 
 namespace OAI
 

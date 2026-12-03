@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.NormalizedLawCompression
-import geometry.rcd.coordinates.NormalizedProbabilityLaw
-import analysis.rcd_heat.Foundations
+import Geometry.RCD.Coordinates.NormalizedLawCompression
+import Geometry.RCD.Coordinates.NormalizedProbabilityLaw
+import Analysis.RCDHeat.Foundations
 
 namespace OAI
 

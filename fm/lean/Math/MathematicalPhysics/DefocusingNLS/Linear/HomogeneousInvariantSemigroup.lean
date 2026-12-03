@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousFiniteSemigroup
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFiniteSemigroup
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Restrict
 import Mathlib.Analysis.Normed.Operator.Banach
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterLevelPointComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterLevelPointComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismBaseChange
 
 /-! # Geometric Transport Criterion -/
 

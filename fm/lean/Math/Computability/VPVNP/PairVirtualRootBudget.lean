@@ -1,10 +1,10 @@
-import computability.vpvnp.FixedProgramOperandFits
-import computability.vpvnp.LiveCertificateAssembly
-import computability.vpvnp.LiveVirtualPairCursorBoundary
-import computability.vpvnp.PairTerminalVertexPackedThreshold
-import computability.vpvnp.PairTerminalPackedBudget
-import computability.vpvnp.LiveCompressedPairStartupInputs
-import computability.vpvnp.PairNativeGeometry
+import Computability.VPVNP.FixedProgramOperandFits
+import Computability.VPVNP.LiveCertificateAssembly
+import Computability.VPVNP.LiveVirtualPairCursorBoundary
+import Computability.VPVNP.PairTerminalVertexPackedThreshold
+import Computability.VPVNP.PairTerminalPackedBudget
+import Computability.VPVNP.LiveCompressedPairStartupInputs
+import Computability.VPVNP.PairNativeGeometry
 
 /-!
 # The physical root bounds before the selected branch

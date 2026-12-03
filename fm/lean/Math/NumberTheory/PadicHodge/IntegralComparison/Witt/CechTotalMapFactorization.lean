@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.module_cech.TotalMapFactorization
-import number_theory.padic_hodge.integral_comparison.crystalline.ExactRestriction
-import algebraic_geometry.crystalline.cohomology.witt.DividedPowers
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.TotalMapFactorization
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ExactRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.Witt.DividedPowers
 
 /-! # Cech Total Map Factorization -/
 

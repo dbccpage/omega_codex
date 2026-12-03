@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.nonlinear.PhysicalFrameSampling
-import mathematical_physics.defocusing_nls.nonlinear.CutoffModulationTaylor
+import MathematicalPhysics.DefocusingNLS.Nonlinear.PhysicalFrameSampling
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffModulationTaylor
 
 namespace OAI
 

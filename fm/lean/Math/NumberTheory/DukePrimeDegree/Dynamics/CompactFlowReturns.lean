@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.FlowMaximal
+import NumberTheory.DukePrimeDegree.Dynamics.FlowMaximal
 import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
 import Mathlib.MeasureTheory.Measure.Regular
 import Mathlib.Analysis.SpecificLimits.Basic

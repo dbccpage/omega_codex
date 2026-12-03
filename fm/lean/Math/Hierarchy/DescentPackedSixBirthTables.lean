@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedSixBirths
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedSixBirths
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Actual fixed stores for the shared six-party birth lookup -/

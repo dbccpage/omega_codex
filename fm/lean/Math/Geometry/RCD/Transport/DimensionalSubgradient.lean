@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PlanEntropyDerivative
+import Geometry.RCD.Transport.PlanEntropyDerivative
 
 namespace OAI
 

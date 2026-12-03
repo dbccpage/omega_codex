@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.TriangularGraph
-import analysis.affine_bernstein.AmbientStraightening
-import analysis.affine_bernstein.FiniteAreaCover
+import Analysis.AffineBernstein.TriangularGraph
+import Analysis.AffineBernstein.AmbientStraightening
+import Analysis.AffineBernstein.FiniteAreaCover
 
 namespace OAI
 

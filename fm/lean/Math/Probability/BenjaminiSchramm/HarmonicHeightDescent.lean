@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.HarmonicHeightAscent
+import Probability.BenjaminiSchramm.HarmonicHeightAscent
 
 namespace OAI
 

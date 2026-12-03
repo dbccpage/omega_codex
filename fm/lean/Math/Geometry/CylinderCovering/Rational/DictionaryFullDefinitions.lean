@@ -1,9 +1,9 @@
-import geometry.cylinder_covering.rational.TetrahedronGeometryDefinitions
-import geometry.cylinder_covering.rational.UncenteredPotentialDefinitions
-import geometry.cylinder_covering.rational.DictionaryStatementDefinitions
-import geometry.cylinder_covering.rational.UncenteredThresholdDefinitions
-import geometry.cylinder_covering.rational.ProductDefinitions
-import geometry.cylinder_covering.rational.LogarithmicStatementDefinitions
+import Geometry.CylinderCovering.Rational.TetrahedronGeometryDefinitions
+import Geometry.CylinderCovering.Rational.UncenteredPotentialDefinitions
+import Geometry.CylinderCovering.Rational.DictionaryStatementDefinitions
+import Geometry.CylinderCovering.Rational.UncenteredThresholdDefinitions
+import Geometry.CylinderCovering.Rational.ProductDefinitions
+import Geometry.CylinderCovering.Rational.LogarithmicStatementDefinitions
 
 namespace OAI
 

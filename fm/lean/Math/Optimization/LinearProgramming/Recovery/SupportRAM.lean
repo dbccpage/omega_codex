@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.geometry.MinimalSupport
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.Geometry.MinimalSupport
 
 /-! A fixed scalar-RAM loop for the exact ordered coordinate tests in Section 2.  The
 callee reads the *actual* proposed support in a contiguous scalar flag array.  The

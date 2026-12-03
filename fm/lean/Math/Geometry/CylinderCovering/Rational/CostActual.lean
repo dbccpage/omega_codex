@@ -1,9 +1,9 @@
-import geometry.cylinder_covering.rational.RealizationDefinitions
-import geometry.cylinder_covering.rational.EnergyIntegralDefinitions
-import geometry.cylinder_covering.rational.CostExpansion
-import geometry.cylinder_covering.rational.EnergyBounds
-import geometry.cylinder_covering.rational.Domain
-import geometry.cylinder_covering.rational.DomainArea
+import Geometry.CylinderCovering.Rational.RealizationDefinitions
+import Geometry.CylinderCovering.Rational.EnergyIntegralDefinitions
+import Geometry.CylinderCovering.Rational.CostExpansion
+import Geometry.CylinderCovering.Rational.EnergyBounds
+import Geometry.CylinderCovering.Rational.Domain
+import Geometry.CylinderCovering.Rational.DomainArea
 
 namespace OAI
 

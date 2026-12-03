@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.affine.CoverRefinement
-import algebraic_geometry.formal_geometry.completion.pro_etale.DisjointSections
-import number_theory.padic_hodge.geometric_comparison.cohomology.ExtensionSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.CoverRefinement
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.DisjointSections
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.ExtensionSheaf
 
 /-! # Extension Affine Cover -/
 

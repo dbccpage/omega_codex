@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.GlobalPairCube
-import analysis.laughlin.polynomial.LaughlinAntisymmetry
+import Analysis.Laughlin.Operators.GlobalPairCube
+import Analysis.Laughlin.Polynomial.LaughlinAntisymmetry
 
 namespace OAI
 

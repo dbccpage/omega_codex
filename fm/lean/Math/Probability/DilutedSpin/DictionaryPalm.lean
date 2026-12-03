@@ -1,6 +1,6 @@
-import probability.diluted_spin.ExternalRoot
-import probability.diluted_spin.PalmError
-import probability.diluted_spin.ParameterProduct
+import Probability.DilutedSpin.ExternalRoot
+import Probability.DilutedSpin.PalmError
+import Probability.DilutedSpin.ParameterProduct
 
 namespace OAI
 

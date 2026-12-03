@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.finite.Alternative
-import analysis.fourier_l_log_l.finite.Independent
+import Analysis.FourierLLogL.Finite.Alternative
+import Analysis.FourierLLogL.Finite.Independent
 /-! # Noisy sum entropy cost -/
 
 open Set Function Filter

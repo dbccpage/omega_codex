@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

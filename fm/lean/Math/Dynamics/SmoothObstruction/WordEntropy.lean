@@ -1,4 +1,4 @@
-import dynamics.smooth_obstruction.WordHierarchy
+import Dynamics.SmoothObstruction.WordHierarchy
 
 namespace OAI
 

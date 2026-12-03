@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.GlobalProducts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.GlobalProducts
 
 /-! # Product Naturality -/
 

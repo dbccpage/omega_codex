@@ -1,4 +1,4 @@
-import geometry.einstein_four.OrientationCoverCharts
+import Geometry.EinsteinFour.OrientationCoverCharts
 
 namespace OAI
 

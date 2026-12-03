@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalWriterPostRequest
+import Computability.BorderVNP.DiagonalWriterPostRequest
 
 /-! # Bind the selected physical owner in a native post-call proof -/
 

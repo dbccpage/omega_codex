@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.profile.RadialTranslationEigenpair
-import mathematical_physics.defocusing_nls.profile.RadialDerivativeBounded
-import mathematical_physics.defocusing_nls.profile.RadialPhysicalSlopeAsymptotic
-import mathematical_physics.defocusing_nls.profile.RadialSpectralMode
+import MathematicalPhysics.DefocusingNLS.Profile.RadialTranslationEigenpair
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDerivativeBounded
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhysicalSlopeAsymptotic
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSpectralMode
 
 namespace OAI
 

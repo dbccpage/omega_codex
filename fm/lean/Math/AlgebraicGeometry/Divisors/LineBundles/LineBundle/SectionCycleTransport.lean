@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenPullbackCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenPullbackCoefficient
 
 /-! # Section Cycle Transport -/
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.LiveSupport
-import number_theory.dirichlet_l.moments.SourceRow
-import number_theory.dirichlet_l.moments.GaussEnergy
+import NumberTheory.DirichletL.Moments.LiveSupport
+import NumberTheory.DirichletL.Moments.SourceRow
+import NumberTheory.DirichletL.Moments.GaussEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedStockWindow
-import hierarchy.ProbeFixedBirthFees
-import hierarchy.ProbeInstalledActivation
+import Hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProbeFixedBirthFees
+import Hierarchy.ProbeInstalledActivation
 
 namespace OAI
 /-! # Actual purchase census and replay energy in the fixed billed account -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConditionalKernelFiber
-import group_theory.polycyclic_recognition.analysis.CountableMeasureTests
+import GroupTheory.PolycyclicRecognition.Algebra.ConditionalKernelFiber
+import GroupTheory.PolycyclicRecognition.Analysis.CountableMeasureTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszCoprimeComparison
-import number_theory.ostmann.characters.PrimitiveCharacterReduction
+import NumberTheory.Ostmann.ZeroDensity.RieszCoprimeComparison
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterReduction
 
 namespace OAI
 

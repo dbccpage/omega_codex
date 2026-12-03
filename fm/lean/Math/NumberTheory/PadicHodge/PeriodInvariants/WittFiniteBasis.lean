@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.period_invariants.PrincipalAdicLinearCriterion
-import number_theory.padic_hodge.period_invariants.WittAlgebraCompleteness
-import number_theory.padic_hodge.period_invariants.WittCoefficientRegularity
-import number_theory.padic_hodge.period_invariants.AdicFiniteModules
+import NumberTheory.PadicHodge.PeriodInvariants.PrincipalAdicLinearCriterion
+import NumberTheory.PadicHodge.PeriodInvariants.WittAlgebraCompleteness
+import NumberTheory.PadicHodge.PeriodInvariants.WittCoefficientRegularity
+import NumberTheory.PadicHodge.PeriodInvariants.AdicFiniteModules
 
 /-! # Witt Finite Basis -/
 

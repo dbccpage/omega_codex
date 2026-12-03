@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.ShuffleFiltration
-import combinatorics.chromatic.walls.LinearFiltrationBilinear
+import Combinatorics.Chromatic.Walls.ShuffleFiltration
+import Combinatorics.Chromatic.Walls.LinearFiltrationBilinear
 
 namespace OAI
 

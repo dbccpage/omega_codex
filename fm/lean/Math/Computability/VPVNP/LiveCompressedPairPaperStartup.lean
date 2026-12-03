@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveCompressedPairPaperTable
-import computability.vpvnp.CompressorInitialLiveBoundary
-import computability.vpvnp.FixedProgramParameters
-import computability.vpvnp.LiveVirtualPairOccurrence
+import Computability.VPVNP.LiveCompressedPairPaperTable
+import Computability.VPVNP.CompressorInitialLiveBoundary
+import Computability.VPVNP.FixedProgramParameters
+import Computability.VPVNP.LiveVirtualPairOccurrence
 
 /-! # Starting the chosen fixed pair on the live group's memory
 

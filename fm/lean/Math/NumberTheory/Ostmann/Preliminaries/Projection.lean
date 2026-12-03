@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.WeightedCollision
+import NumberTheory.Ostmann.Preliminaries.WeightedCollision
 
 namespace OAI
 

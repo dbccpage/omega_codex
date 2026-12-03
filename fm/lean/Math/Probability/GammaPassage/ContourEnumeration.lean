@@ -1,4 +1,4 @@
-import probability.gamma_passage.ContourLocalization
+import Probability.GammaPassage.ContourLocalization
 
 namespace OAI
 

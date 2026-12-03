@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.symmetric_domains.BoundaryParameterPeakMaximizer
-import analysis.symmetric_domains.PositiveMaximizerFiber
-import analysis.symmetric_domains.PrimeZeroLocusFixed
-import analysis.symmetric_domains.SemialgebraicPolynomialNonzero
+import Analysis.SymmetricDomains.BoundaryParameterPeakMaximizer
+import Analysis.SymmetricDomains.PositiveMaximizerFiber
+import Analysis.SymmetricDomains.PrimeZeroLocusFixed
+import Analysis.SymmetricDomains.SemialgebraicPolynomialNonzero
 
 namespace OAI
 

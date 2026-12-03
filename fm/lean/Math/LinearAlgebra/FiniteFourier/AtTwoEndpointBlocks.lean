@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.AtTwoEndpointWords
+import LinearAlgebra.FiniteFourier.AtTwoEndpointWords
 import Mathlib.LinearAlgebra.Matrix.Block
 
 /-! # Parallel elimination on the fibers of an arbitrary finite partition -/

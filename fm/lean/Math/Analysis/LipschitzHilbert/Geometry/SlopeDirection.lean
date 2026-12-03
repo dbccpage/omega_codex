@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SlopeOrthonormal
+import Analysis.LipschitzHilbert.Estimates.SlopeOrthonormal
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.SafeRadialNormalization
-import geometry.immersion.closed_surface.WeightedBounds
-import geometry.surface_immersion.correction.SmoothingAtlas
+import Geometry.SurfaceImmersion.Geometry.SafeRadialNormalization
+import Geometry.Immersion.ClosedSurface.WeightedBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingAtlas
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.NodeStateBounds
-import computability.quantum_factoring.PolyAt
-import computability.quantum_factoring.PreparationPolynomial
+import Computability.QuantumFactoring.NodeStateBounds
+import Computability.QuantumFactoring.PolyAt
+import Computability.QuantumFactoring.PreparationPolynomial
 
 namespace OAI
 

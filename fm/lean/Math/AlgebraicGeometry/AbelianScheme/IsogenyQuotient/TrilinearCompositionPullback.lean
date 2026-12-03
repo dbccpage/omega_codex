@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TrilinearPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TrilinearPullback
 
 /-! # Trilinear Composition Pullback -/
 

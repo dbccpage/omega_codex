@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.IntegralFiniteEmbedding
-import algebraic_geometry.formal_geometry.completion.FractionBaseChangeDomain
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralFiniteEmbedding
+import AlgebraicGeometry.FormalGeometry.Completion.FractionBaseChangeDomain
 import Mathlib.RingTheory.Unramified.Field
 
 /-! # Integral Generic Finiteness -/

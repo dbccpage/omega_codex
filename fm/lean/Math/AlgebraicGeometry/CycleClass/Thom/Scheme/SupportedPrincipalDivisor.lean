@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.scheme_divisor.Module
-import algebraic_geometry.cycle_class.thom.scheme.FiniteDivisorDetection
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.Module
+import AlgebraicGeometry.CycleClass.Thom.Scheme.FiniteDivisorDetection
 
 /-! # Supported Principal Divisor -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.NormalizedPacketSpectrum
+import Analysis.LipschitzHilbert.Packets.NormalizedPacketSpectrum
 
 namespace OAI
 

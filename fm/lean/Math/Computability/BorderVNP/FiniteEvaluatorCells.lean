@@ -1,7 +1,7 @@
-import computability.border_vnp.FiniteEvaluatorCellWeight
-import computability.border_vnp.FiniteEvaluatorCellCodec
-import computability.border_vnp.FiniteEvaluatorHistories
-import computability.border_vnp.RoutingISAFiniteScalarPrepared
+import Computability.BorderVNP.FiniteEvaluatorCellWeight
+import Computability.BorderVNP.FiniteEvaluatorCellCodec
+import Computability.BorderVNP.FiniteEvaluatorHistories
+import Computability.BorderVNP.RoutingISAFiniteScalarPrepared
 
 /-! # Chronological field contraction of a team's prepared sparse cells
 

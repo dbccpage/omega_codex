@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryFrameAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.DiagonalFrame
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.DiagonalFrame
 
 /-! # Normalized Frame -/
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseIntegerExpansion
-import number_theory.ostmann.zero_density.WeightedSmoothCharacterMean
+import NumberTheory.Ostmann.Characters.SparseIntegerExpansion
+import NumberTheory.Ostmann.ZeroDensity.WeightedSmoothCharacterMean
 
 namespace OAI
 

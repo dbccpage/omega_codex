@@ -1,5 +1,5 @@
-import analysis.pureness.comparison.SpectralMeasure
-import analysis.pureness.comparison.IntegerCuts
+import Analysis.Pureness.Comparison.SpectralMeasure
+import Analysis.Pureness.Comparison.IntegerCuts
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.IteratedTensorExactness
-import algebraic_geometry.quotients.finite_descent.FiberScalar
-import algebraic_geometry.quotients.finite_descent.TensorExtensionQuasi
+import AlgebraicGeometry.PELModuli.IntegralModel.IteratedTensorExactness
+import AlgebraicGeometry.Quotients.FiniteDescent.FiberScalar
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorExtensionQuasi
 import Mathlib.Algebra.Category.ModuleCat.Descent
 
 /-! # Fiber Residue Exactness -/

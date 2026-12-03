@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ThreeBranch
-import combinatorics.ramsey_five.decoding.FreshPublicValidation
+import Combinatorics.RamseyFive.Geometry.ThreeBranch
+import Combinatorics.RamseyFive.Decoding.FreshPublicValidation
 
 namespace OAI
 

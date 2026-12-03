@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.SmoothPrimitiveFamily
-import geometry.surface_immersion.geometry.UniformMetricPathBounds
+import Geometry.SurfaceImmersion.Correction.SmoothPrimitiveFamily
+import Geometry.SurfaceImmersion.Geometry.UniformMetricPathBounds
 
 namespace OAI
 

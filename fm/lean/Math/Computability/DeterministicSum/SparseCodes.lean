@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.NewtonTables
+import Computability.DeterministicSum.NewtonTables
 
 namespace OAI
 

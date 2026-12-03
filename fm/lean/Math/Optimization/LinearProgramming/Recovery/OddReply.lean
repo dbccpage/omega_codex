@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.OddBoundary
+import Optimization.LinearProgramming.Recovery.OddBoundary
 
 /-! A genuine physical price exchange returns the preserved numerical state on
 interruption, and decodes only a successful reply. -/

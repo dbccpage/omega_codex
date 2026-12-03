@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedCanvasTariff
+import Hierarchy.DescentPackedCanvasTariff
 
 namespace OAI
 /-! # Cheap native code and instruction text for the complete reset prelude -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 
 /-! # Pro Etale Is -/

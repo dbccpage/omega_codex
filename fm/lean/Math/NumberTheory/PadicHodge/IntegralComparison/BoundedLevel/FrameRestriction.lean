@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_level.LevelFrameComparison
-import number_theory.padic_hodge.integral_comparison.relative.ResolutionFunctor
-import number_theory.padic_hodge.integral_comparison.relative.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedLevel.LevelFrameComparison
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ResolutionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ComplexRestriction
 
 /-! # Frame Restriction -/
 

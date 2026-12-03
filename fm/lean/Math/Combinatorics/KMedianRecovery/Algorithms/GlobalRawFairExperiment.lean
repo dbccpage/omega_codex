@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.GlobalPolynomialFairExperiment
-import combinatorics.k_median_recovery.recovery.RawRun
+import Combinatorics.KMedianRecovery.Algorithms.GlobalPolynomialFairExperiment
+import Combinatorics.KMedianRecovery.Recovery.RawRun
 
 namespace OAI
 

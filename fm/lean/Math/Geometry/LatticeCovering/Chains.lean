@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Lines
+import Geometry.LatticeCovering.Lines
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ObservedDesignationWeights
+import NumberTheory.TwoPoint.Bounds.ObservedDesignationWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.ActiveProjection
-import algebraic_geometry.hodge_conjecture.cm_extraction.SplitInverseContinuous
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.ActiveProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SplitInverseContinuous
 
 /-! # Active Inverse -/
 

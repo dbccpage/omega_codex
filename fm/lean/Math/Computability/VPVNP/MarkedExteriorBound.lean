@@ -1,5 +1,5 @@
-import computability.vpvnp.ExteriorLevels
-import computability.vpvnp.MarkedSplitBound
+import Computability.VPVNP.ExteriorLevels
+import Computability.VPVNP.MarkedSplitBound
 
 /-! # Finite exterior bound for a marked tensor
 

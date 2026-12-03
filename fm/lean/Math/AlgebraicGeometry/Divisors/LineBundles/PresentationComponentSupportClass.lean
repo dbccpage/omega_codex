@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.scheme.GeometricCycleClass
-import algebraic_geometry.divisors.line_bundles.scheme.GradedOpenClass
-import algebraic_geometry.divisors.line_bundles.projective.PointComponentDimension
-import algebraic_geometry.cycle_class.thom.SeparatedSchemeTopology
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GeometricCycleClass
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedOpenClass
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PointComponentDimension
+import AlgebraicGeometry.CycleClass.Thom.SeparatedSchemeTopology
 
 /-! # Presentation Component Support Class -/
 

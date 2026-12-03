@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxySeries
-import optimization.linear_programming.field_transfer.Execution
+import Optimization.LinearProgramming.Compression.ProxySeries
+import Optimization.LinearProgramming.FieldTransfer.Execution
 
 /-! Fixed-program RAM evaluation of the logarithm truncation and generation of dyadic bits over ordered fields. -/
 

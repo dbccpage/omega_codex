@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.FoliationDifferential
+import Analysis.BernoulliCone.FoliationDifferential
 
 namespace OAI
 

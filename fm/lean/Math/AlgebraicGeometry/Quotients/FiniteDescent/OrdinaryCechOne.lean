@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CechShort
-import algebraic_geometry.quotients.finite_descent.PullbackSectionRestrict
+import AlgebraicGeometry.Quotients.FiniteDescent.CechShort
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackSectionRestrict
 
 /-! # Ordinary Cech One -/
 

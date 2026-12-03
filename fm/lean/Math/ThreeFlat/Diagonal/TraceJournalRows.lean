@@ -1,7 +1,7 @@
-import three_flat.diagonal.TraceArchiveSource
-import three_flat.diagonal.TraceIterationJournal
-import three_flat.diagonal.CursorSeedSites
-import three_flat.diagonal.PhysicalRunRootNumber
+import ThreeFlat.Diagonal.TraceArchiveSource
+import ThreeFlat.Diagonal.TraceIterationJournal
+import ThreeFlat.Diagonal.CursorSeedSites
+import ThreeFlat.Diagonal.PhysicalRunRootNumber
 
 namespace OAI
 /-! # Reading stored node rows and framing the executed stage journal -/

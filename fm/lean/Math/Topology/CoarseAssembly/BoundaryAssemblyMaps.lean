@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.BoundaryGeometry
-import topology.coarse_assembly.KazhdanInput
-import topology.coarse_assembly.BoundaryIndex
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.BoundaryGeometry
+import Topology.CoarseAssembly.KazhdanInput
+import Topology.CoarseAssembly.BoundaryIndex
 
 namespace OAI
 

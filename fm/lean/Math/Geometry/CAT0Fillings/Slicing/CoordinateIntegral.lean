@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Differentiability
-import geometry.cat0_fillings.charts.Jacobian
-import geometry.cat0_fillings.slicing.CoordinateChart
-import geometry.cat0_fillings.slicing.CoordinateDerivative
+import Geometry.CAT0Fillings.Charts.Differentiability
+import Geometry.CAT0Fillings.Charts.Jacobian
+import Geometry.CAT0Fillings.Slicing.CoordinateChart
+import Geometry.CAT0Fillings.Slicing.CoordinateDerivative
 
 namespace OAI
 

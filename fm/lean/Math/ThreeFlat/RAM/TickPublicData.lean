@@ -1,5 +1,5 @@
-import three_flat.ram.TickPrefix
-import three_flat.ram.TickStageSpec
+import ThreeFlat.RAM.TickPrefix
+import ThreeFlat.RAM.TickStageSpec
 
 namespace OAI
 /-! # Public operand allocation for the four linked procedures -/

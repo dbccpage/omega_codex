@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedBulkCoordinates
+import NumberTheory.Ostmann.Construction.SelectedBulkCoordinates
 
 namespace OAI
 

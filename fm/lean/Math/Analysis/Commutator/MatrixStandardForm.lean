@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixGNSUnitary
-import analysis.commutator.MatrixNormalTrace
+import Analysis.Commutator.MatrixGNSUnitary
+import Analysis.Commutator.MatrixNormalTrace
 
 namespace OAI
 

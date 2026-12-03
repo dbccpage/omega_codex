@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.compactness.GradientBounds
+import Geometry.BallPacking.Compactness.GradientBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.CocycleCircleMap
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.CocycleCircleMap
 import Mathlib.Analysis.Convex.PathConnected
 
 namespace OAI

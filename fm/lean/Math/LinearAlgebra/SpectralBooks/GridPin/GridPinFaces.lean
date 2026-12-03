@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.grid_pin.GridPinGeometry
-import linear_algebra.spectral_books.port_graph.RootedMap
+import LinearAlgebra.SpectralBooks.GridPin.GridPinGeometry
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMap
 
 /-! # Sphericity of the rectangular grid
 

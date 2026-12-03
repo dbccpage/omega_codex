@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedGenerator
-import mathematical_physics.defocusing_nls.linear.HomogeneousMatchedSpectralStability
-import mathematical_physics.defocusing_nls.nonlinear.FiniteGeneratorNoJordan
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousMatchedSpectralStability
+import MathematicalPhysics.DefocusingNLS.Nonlinear.FiniteGeneratorNoJordan
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentIssuedQuantityPlanes
-import hierarchy.DescentFundedRosterInput
+import Hierarchy.DescentIssuedQuantityPlanes
+import Hierarchy.DescentFundedRosterInput
 
 namespace OAI
 /-! # Coordinates of every real and vacant funded reset row -/

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortGatherScan
-import computability.vpvnp.RAMSortBlockSlices
+import Computability.VPVNP.RAMTapeSortGatherScan
+import Computability.VPVNP.RAMSortBlockSlices
 
 /-! # Fetching one record from an arbitrary physical sort block
 

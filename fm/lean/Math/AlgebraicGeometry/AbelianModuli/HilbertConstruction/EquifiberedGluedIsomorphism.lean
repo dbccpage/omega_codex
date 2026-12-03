@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.DiagramGluedStructure
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramGluedIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.DiagramGluedStructure
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramGluedIsomorphisms
 
 /-! # Equifibered Glued Isomorphism -/
 

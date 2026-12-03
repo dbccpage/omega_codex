@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.OutwardCapL1
-import probability.ballisticity.entropy.EntropyDecorrelation
+import Probability.Ballisticity.Estimates.OutwardCapL1
+import Probability.Ballisticity.Entropy.EntropyDecorrelation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.FinitePolynomialCancellation
-import geometry.surface_immersion.geometry.SupportedQuadraticFamily
-import geometry.surface_immersion.correction.FreeForcedIncrementIdentity
+import Geometry.SurfaceImmersion.Correction.FinitePolynomialCancellation
+import Geometry.SurfaceImmersion.Geometry.SupportedQuadraticFamily
+import Geometry.SurfaceImmersion.Correction.FreeForcedIncrementIdentity
 
 namespace OAI
 

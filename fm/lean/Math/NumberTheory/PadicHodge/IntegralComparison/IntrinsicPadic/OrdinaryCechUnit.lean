@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.base.SmallDeRhamCechUnit
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.CechFiniteness
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.CechProduct
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.EtaleCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechSliceResolution
+import AlgebraicGeometry.Crystalline.Cohomology.Base.SmallDeRhamCechUnit
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.CechFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.CechProduct
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.EtaleCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechSliceResolution
 
 /-! # Ordinary Cech Unit -/
 

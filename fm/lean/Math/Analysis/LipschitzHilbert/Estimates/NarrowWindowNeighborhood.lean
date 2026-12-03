@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.NarrowBandCutoff
-import analysis.lipschitz_hilbert.fourier.LineProductSpectrum
+import Analysis.LipschitzHilbert.Fourier.NarrowBandCutoff
+import Analysis.LipschitzHilbert.Fourier.LineProductSpectrum
 
 namespace OAI
 

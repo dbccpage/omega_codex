@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.cohomology.PencilCohomology
-import number_theory.pi_exponent.geometry.ProjectiveO1Morphism
-import number_theory.pi_exponent.geometry.ProjectivePencilScalars
-import number_theory.pi_exponent.geometry.ProjectiveSectionsPullback
+import NumberTheory.PiExponent.Cohomology.PencilCohomology
+import NumberTheory.PiExponent.Geometry.ProjectiveO1Morphism
+import NumberTheory.PiExponent.Geometry.ProjectivePencilScalars
+import NumberTheory.PiExponent.Geometry.ProjectiveSectionsPullback
 
 namespace OAI
 

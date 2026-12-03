@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.TwoSupportRelativeCap
-import algebraic_topology.duality.poincare.BinarySmallComplementFunctoriality
-import algebraic_geometry.cycle_class.geometric.RelativeCochainFunctoriality
+import AlgebraicTopology.Duality.Poincare.TwoSupportRelativeCap
+import AlgebraicTopology.Duality.Poincare.BinarySmallComplementFunctoriality
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainFunctoriality
 
 /-! # Support Relative Cap Naturality -/
 

@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.procedure.Counts
-import analysis.fourier_l_log_l.procedure.Memory
+import Analysis.FourierLLogL.Procedure.Counts
+import Analysis.FourierLLogL.Procedure.Memory
 
 /-! # Scoring surviving reference histories. We require evidence at successes only,
 zeroing the score for regular successes without it. -/

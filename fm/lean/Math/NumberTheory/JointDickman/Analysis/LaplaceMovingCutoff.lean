@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.LaplaceCutoff
+import NumberTheory.JointDickman.Analysis.LaplaceCutoff
 
 namespace OAI
 

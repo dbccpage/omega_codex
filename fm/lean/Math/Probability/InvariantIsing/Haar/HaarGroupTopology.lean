@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarCompactness
+import Probability.InvariantIsing.Haar.HaarCompactness
 
 namespace OAI
 

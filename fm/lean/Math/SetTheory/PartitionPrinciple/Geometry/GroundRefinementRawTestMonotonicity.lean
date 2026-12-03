@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundRefinementLevelSingleCodes
-import set_theory.partition_principle.transfinite.GroundStageOneTestEquivalence
+import SetTheory.PartitionPrinciple.Definability.GroundRefinementLevelSingleCodes
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageOneTestEquivalence
 
 namespace OAI
 

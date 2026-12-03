@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.Realization
-import arithmetic_geometry.descent.cm_variety.StandardModuli
+import AlgebraicGeometry.PELModuli.CMPoints.Realization
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
 
 /-! # Descent -/
 

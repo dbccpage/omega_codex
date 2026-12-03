@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstRetainedPhysical
-import number_theory.dirichlet_l.descent.FirstFamilyToSecond
+import NumberTheory.DirichletL.Descent.FirstRetainedPhysical
+import NumberTheory.DirichletL.Descent.FirstFamilyToSecond
 
 namespace OAI
 

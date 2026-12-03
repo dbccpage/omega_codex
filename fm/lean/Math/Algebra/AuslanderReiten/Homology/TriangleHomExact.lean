@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.FullHomLinear
+import Algebra.AuslanderReiten.HomComplex.FullHomLinear
 import Mathlib.CategoryTheory.Triangulated.Pretriangulated
 
 namespace OAI

@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.ContactGeometry
-import geometry.nodal_sets.coefficients.CoefficientLocality
-import geometry.nodal_sets.elliptic.CommonLocalExtension
-import geometry.nodal_sets.waves.WaveCenterJets
+import Geometry.NodalSets.Charts.ContactGeometry
+import Geometry.NodalSets.Coefficients.CoefficientLocality
+import Geometry.NodalSets.Elliptic.CommonLocalExtension
+import Geometry.NodalSets.Waves.WaveCenterJets
 
 namespace OAI
 

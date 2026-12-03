@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.GlobalCoproductCocommutative
-import combinatorics.chromatic.shuffle.UnitalGradeCoproductUnits
+import Combinatorics.Chromatic.Shuffle.GlobalCoproductCocommutative
+import Combinatorics.Chromatic.Shuffle.UnitalGradeCoproductUnits
 
 namespace OAI
 

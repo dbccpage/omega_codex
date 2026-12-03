@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.ThetaQuotients
+import NumberTheory.PadicHodge.WeakAdmissibility.ThetaQuotients
 
 /-! # Primitive Elements -/
 

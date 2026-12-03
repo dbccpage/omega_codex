@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.WideGramSeminormControl
-import number_theory.cubic_moment.estimates.NormDenominatorMellin
+import NumberTheory.CubicMoment.Estimates.WideGramSeminormControl
+import NumberTheory.CubicMoment.Estimates.NormDenominatorMellin
 
 namespace OAI
 

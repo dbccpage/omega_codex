@@ -1,6 +1,6 @@
-import hierarchy.ProbeStageResident
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProbeStageFabric
+import Hierarchy.ProbeStageResident
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProbeStageFabric
 
 namespace OAI
 /-! # Native row operands for the entering, inner and exiting tile stages -/

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.RationalPowerCircuit
+import Computability.QuantumFactoring.RationalPowerCircuit
 
 namespace OAI
 

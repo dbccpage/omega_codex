@@ -1,6 +1,6 @@
-import computability.integer_multiplication.strip.Order
-import computability.integer_multiplication.code.Train
-import computability.integer_multiplication.code.Dup
+import Computability.IntegerMultiplication.Strip.Order
+import Computability.IntegerMultiplication.Code.Train
+import Computability.IntegerMultiplication.Code.Dup
 
 namespace OAI
 namespace Computability

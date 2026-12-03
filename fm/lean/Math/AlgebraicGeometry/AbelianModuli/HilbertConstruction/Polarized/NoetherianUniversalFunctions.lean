@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.NoetherianAffineProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.UniversalGlobalFunctions
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.BaseChangeFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.NoetherianAffineProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.UniversalGlobalFunctions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.BaseChangeFunctions
 
 /-! # Noetherian Universal Functions -/
 

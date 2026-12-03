@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMPrivateLog
-import computability.vpvnp.RAMLocalRun
+import Computability.VPVNP.RAMPrivateLog
+import Computability.VPVNP.RAMLocalRun
 
 /-!
 # Call simulation and log capacity

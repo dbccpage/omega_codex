@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.DisjointPool
-import combinatorics.k_median_recovery.recovery.LeafReplay
-import combinatorics.k_median_recovery.recovery.FiniteCross
+import Combinatorics.KMedianRecovery.Recovery.DisjointPool
+import Combinatorics.KMedianRecovery.Recovery.LeafReplay
+import Combinatorics.KMedianRecovery.Recovery.FiniteCross
 
 namespace OAI
 

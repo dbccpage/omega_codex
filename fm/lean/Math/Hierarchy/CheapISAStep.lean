@@ -1,4 +1,4 @@
-import hierarchy.CheapISACommit
+import Hierarchy.CheapISACommit
 
 namespace OAI
 /-! # One source instruction has a bounded physical execution on the same RAM -/

@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Basic
-import computability.bin_packing.reductions.MachineSubstitution
+import Computability.BinPacking.Reductions.MachineSubstitution
 
 namespace OAI
 

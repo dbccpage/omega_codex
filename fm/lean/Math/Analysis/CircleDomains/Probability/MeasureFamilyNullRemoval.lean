@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.MeasureFamilyNullUnions
+import Analysis.CircleDomains.Probability.MeasureFamilyNullUnions
 import Mathlib.MeasureTheory.Integral.MeanInequalities
 
 namespace OAI

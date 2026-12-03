@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointAbsorption
+import Probability.SLE.Multipoint.MultipointAbsorption
 
 namespace OAI
 

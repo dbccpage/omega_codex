@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.hom_complex.FullHomComparison
+import Algebra.AuslanderReiten.HomComplex.FullHomComparison
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereDifferentialCoordinates
-import geometry.nodal_sets.charts.SphereReferenceMeasureInvariance
+import Geometry.NodalSets.Charts.SphereDifferentialCoordinates
+import Geometry.NodalSets.Charts.SphereReferenceMeasureInvariance
 
 namespace OAI
 

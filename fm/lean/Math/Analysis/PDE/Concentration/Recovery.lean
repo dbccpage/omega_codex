@@ -1,4 +1,4 @@
-import analysis.pde.concentration.Smoothing
+import Analysis.PDE.Concentration.Smoothing
 
 namespace OAI.Analysis.PDE.Concentration
 

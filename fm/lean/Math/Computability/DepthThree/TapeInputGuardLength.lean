@@ -1,6 +1,6 @@
-import computability.depth_three.TapeCopyAdd
-import computability.depth_three.TapeMultiply
-import computability.depth_three.LanguageParameters
+import Computability.DepthThree.TapeCopyAdd
+import Computability.DepthThree.TapeMultiply
+import Computability.DepthThree.LanguageParameters
 import Mathlib.Tactic.Ring
 
 namespace OAI

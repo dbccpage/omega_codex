@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralReplicaProduct
-import probability.invariant_ising.arrays.PathSymbolAEUniqueness
+import Probability.InvariantIsing.Spectral.SpectralReplicaProduct
+import Probability.InvariantIsing.Arrays.PathSymbolAEUniqueness
 
 namespace OAI
 

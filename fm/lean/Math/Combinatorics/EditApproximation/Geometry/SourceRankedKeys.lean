@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RankedMemoKeys
-import combinatorics.edit_approximation.geometry.SourceRankedWork
+import Combinatorics.EditApproximation.Geometry.RankedMemoKeys
+import Combinatorics.EditApproximation.Geometry.SourceRankedWork
 
 namespace OAI
 

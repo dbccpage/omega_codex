@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPhysicalLogIncrement
-import probability.invariant_ising.cavity.CavityProjectorPartition
+import Probability.InvariantIsing.Cavity.CavityPhysicalLogIncrement
+import Probability.InvariantIsing.Cavity.CavityProjectorPartition
 
 namespace OAI
 

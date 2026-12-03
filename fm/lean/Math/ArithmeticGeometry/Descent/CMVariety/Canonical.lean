@@ -1,5 +1,5 @@
-import algebraic_geometry.albanese.HodgeComparisonIs
-import arithmetic_geometry.descent.cm_variety.MarkedActions
+import AlgebraicGeometry.Albanese.HodgeComparisonIs
+import ArithmeticGeometry.Descent.CMVariety.MarkedActions
 
 /-! # Canonical -/
 

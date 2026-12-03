@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.ProductBoxSlice
+import Topology.ArtinGroups.Harmonic.ProductBoxSlice
 
 namespace OAI
 

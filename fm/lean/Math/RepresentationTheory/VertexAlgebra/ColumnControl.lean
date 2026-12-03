@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.ConstrainedSquareBound
+import RepresentationTheory.VertexAlgebra.ConstrainedSquareBound
 
 namespace OAI
 

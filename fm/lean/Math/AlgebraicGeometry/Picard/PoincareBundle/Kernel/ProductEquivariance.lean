@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.Centrality
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.Centrality
 
 /-! # Product Equivariance -/
 

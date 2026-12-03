@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CechTotalFunctor
-import algebraic_topology.cohomology.singular.CechComparison
+import AlgebraicTopology.DeRham.Comparison.CechTotalFunctor
+import AlgebraicTopology.Cohomology.Singular.CechComparison
 
 /-! # Cech -/
 

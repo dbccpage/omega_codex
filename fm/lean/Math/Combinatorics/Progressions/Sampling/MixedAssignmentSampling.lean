@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.FiniteChoiceLeafCoordinates
-import combinatorics.progressions.geometry.MixedReplicatedCoordinates
+import Combinatorics.Progressions.Geometry.FiniteChoiceLeafCoordinates
+import Combinatorics.Progressions.Geometry.MixedReplicatedCoordinates
 
 namespace OAI
 

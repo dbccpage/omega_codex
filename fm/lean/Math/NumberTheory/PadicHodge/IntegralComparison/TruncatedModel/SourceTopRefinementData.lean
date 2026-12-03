@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismSourceRefinementCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismTopEdgeBase
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismSourceRefinementCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismTopEdgeBase
 
 /-! # Source Top Refinement Data -/
 

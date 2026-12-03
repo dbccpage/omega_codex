@@ -1,6 +1,6 @@
-import representation_theory.foulkes_howe.DerivationInjectivity
-import representation_theory.foulkes_howe.PolynomialShift
-import representation_theory.foulkes_howe.BlockWeight
+import RepresentationTheory.FoulkesHowe.DerivationInjectivity
+import RepresentationTheory.FoulkesHowe.PolynomialShift
+import RepresentationTheory.FoulkesHowe.BlockWeight
 
 namespace OAI
 

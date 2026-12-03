@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Finset.Card
 import Mathlib.Order.Interval.Finset.Nat
-import computability.bin_packing.trees.IntegerTreeGeometry
+import Computability.BinPacking.Trees.IntegerTreeGeometry
 
 namespace OAI
 

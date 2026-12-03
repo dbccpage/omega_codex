@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GaussianTriple
+import Analysis.TriangularHilbert.GaussianTriple
 
 namespace OAI
 

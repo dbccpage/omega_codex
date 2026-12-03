@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.CanonicalPoincarePairing
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.PoincareLine
-import algebraic_geometry.picard.poincare_bundle.PolarizationTorsionPairing
-import algebraic_geometry.picard.poincare_bundle.pulled.DiagonalPositivity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupHomAmpleness
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.CanonicalPoincarePairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.PoincareLine
+import AlgebraicGeometry.Picard.PoincareBundle.PolarizationTorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Pulled.DiagonalPositivity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupHomAmpleness
 
 /-! # Quotient Diagonal -/
 

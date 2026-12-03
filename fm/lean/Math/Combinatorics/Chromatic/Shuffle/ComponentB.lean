@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.RestrictionB
-import combinatorics.chromatic.shuffle.EulerForm
+import Combinatorics.Chromatic.Shuffle.RestrictionB
+import Combinatorics.Chromatic.Shuffle.EulerForm
 
 namespace OAI
 

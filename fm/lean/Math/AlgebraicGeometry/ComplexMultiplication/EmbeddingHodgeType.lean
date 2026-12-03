@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.EmbeddingDecomposition
-import algebraic_geometry.complex_multiplication.SignSwitch
+import AlgebraicGeometry.ComplexMultiplication.EmbeddingDecomposition
+import AlgebraicGeometry.ComplexMultiplication.SignSwitch
 import Mathlib.LinearAlgebra.Projection
 
 /-! # Embedding Hodge Type -/

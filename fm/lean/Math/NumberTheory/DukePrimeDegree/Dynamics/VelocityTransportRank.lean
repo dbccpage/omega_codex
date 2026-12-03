@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.KernelVelocityFrames
-import number_theory.duke_prime_degree.dynamics.MeasureStabilizerCovariance
-import number_theory.duke_prime_degree.dynamics.OrbitRationality
+import NumberTheory.DukePrimeDegree.Dynamics.KernelVelocityFrames
+import NumberTheory.DukePrimeDegree.Dynamics.MeasureStabilizerCovariance
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitRationality
 
 namespace OAI
 

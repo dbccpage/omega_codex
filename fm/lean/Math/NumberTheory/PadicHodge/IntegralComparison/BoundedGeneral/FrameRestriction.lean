@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.GeneralFrameComparison
-import number_theory.padic_hodge.integral_comparison.relative.ResolutionFunctor
-import number_theory.padic_hodge.integral_comparison.relative.ComplexRestriction
-import number_theory.padic_hodge.integral_comparison.relative.PostcomposeComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.GeneralFrameComparison
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ResolutionFunctor
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ComplexRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Relative.PostcomposeComplex
 
 /-! # Frame Restriction -/
 

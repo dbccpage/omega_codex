@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.PatternIntegrability
-import combinatorics.balanced_ryser.probability.PatternPrefixSupport
+import Combinatorics.BalancedRyser.Probability.PatternIntegrability
+import Combinatorics.BalancedRyser.Probability.PatternPrefixSupport
 
 namespace OAI
 

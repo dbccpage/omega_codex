@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeBQuestLocal
-import computability.near_square_root.BoundedBranch
-import computability.integer_multiplication.loom.Fare
+import Computability.NearSquareRoot.InterchangeBQuestLocal
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.IntegerMultiplication.Loom.Fare
 
 /-!
 # Resource-bounded oracle bodies for the recursive interchange

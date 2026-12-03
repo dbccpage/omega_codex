@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CountableUnionCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.CountableUnionCohomology
 import Mathlib.Basic.Countable.Defs
 
 namespace OAI

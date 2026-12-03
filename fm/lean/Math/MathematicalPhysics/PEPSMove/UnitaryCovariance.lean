@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.SingularInterpolation
+import MathematicalPhysics.PEPSMove.SingularInterpolation
 
 namespace OAI
 

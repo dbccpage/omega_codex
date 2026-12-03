@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSortReplayRow
-import computability.vpvnp.RAMTapeSortLayerRowsModel
+import Computability.VPVNP.RAMTapeSortReplayRow
+import Computability.VPVNP.RAMTapeSortLayerRowsModel
 
 /-! # One materialized sorting layer agrees with the checked RAM replay
 

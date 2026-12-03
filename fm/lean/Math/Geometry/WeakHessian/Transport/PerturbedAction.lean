@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CheegerEnergyConst
-import geometry.weak_hessian.local_bounds.EnergyIdentification
-import geometry.weak_hessian.entropy.LocalizedFisher
-import geometry.weak_hessian.heat_flow.HeatDiagonal
+import Geometry.WeakHessian.Sobolev.CheegerEnergyConst
+import Geometry.WeakHessian.LocalBounds.EnergyIdentification
+import Geometry.WeakHessian.Entropy.LocalizedFisher
+import Geometry.WeakHessian.HeatFlow.HeatDiagonal
 
 namespace OAI
 

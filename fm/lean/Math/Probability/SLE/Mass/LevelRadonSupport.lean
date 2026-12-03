@@ -1,6 +1,6 @@
-import probability.sle.mass.LevelApproximationSupport
-import probability.sle.mass.LevelRadonExtraction
-import probability.sle.mass.RadonTestLimitProperties
+import Probability.SLE.Mass.LevelApproximationSupport
+import Probability.SLE.Mass.LevelRadonExtraction
+import Probability.SLE.Mass.RadonTestLimitProperties
 
 namespace OAI
 

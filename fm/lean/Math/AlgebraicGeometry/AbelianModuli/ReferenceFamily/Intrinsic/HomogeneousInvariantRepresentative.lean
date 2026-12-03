@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralChernVanishing
-import representation_theory.theta.geometric.ClosedFormPicardZero
-import representation_theory.theta.geometric.AbelianAntiholomorphicInvariant
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralChernVanishing
+import RepresentationTheory.Theta.Geometric.ClosedFormPicardZero
+import RepresentationTheory.Theta.Geometric.AbelianAntiholomorphicInvariant
 
 /-! # Homogeneous Invariant Representative -/
 

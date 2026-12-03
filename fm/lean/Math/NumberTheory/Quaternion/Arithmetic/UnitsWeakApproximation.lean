@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.FiniteScalarDensity
+import NumberTheory.Quaternion.Arithmetic.FiniteScalarDensity
 import Mathlib.Algebra.Algebra.Bilinear
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Topology.Algebra.IsOpenUnits

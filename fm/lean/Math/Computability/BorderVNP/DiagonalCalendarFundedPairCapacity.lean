@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarPairCapacity
-import computability.border_vnp.DiagonalCalendarFundedWriterInputs
-import computability.border_vnp.PackedCableOrderCast
+import Computability.BorderVNP.DiagonalCalendarPairCapacity
+import Computability.BorderVNP.DiagonalCalendarFundedWriterInputs
+import Computability.BorderVNP.PackedCableOrderCast
 
 /-! # Crossing capacity on the cable table used by the funded report -/
 

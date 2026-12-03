@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealDifferentiatedEquation
-import geometry.nodal_sets.elliptic.RealTransportQuadratic
+import Geometry.NodalSets.Elliptic.RealDifferentiatedEquation
+import Geometry.NodalSets.Elliptic.RealTransportQuadratic
 
 namespace OAI
 

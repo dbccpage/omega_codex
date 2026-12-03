@@ -1,4 +1,4 @@
-import analysis.c0_absorption.FiniteShift
+import Analysis.C0Absorption.FiniteShift
 
 namespace OAI
 

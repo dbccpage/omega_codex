@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CubicTaylorRemainder
-import geometry.surface_immersion.correction.SmoothPeriodicCalculus
-import geometry.surface_immersion.geometry.ParameterIntegralDerivatives
+import Geometry.SurfaceImmersion.Geometry.CubicTaylorRemainder
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCalculus
+import Geometry.SurfaceImmersion.Geometry.ParameterIntegralDerivatives
 
 namespace OAI
 

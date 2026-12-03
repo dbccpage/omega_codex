@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.FejerBounds
-import number_theory.egyptian_fractions.FourierSecondMoment
-import number_theory.egyptian_fractions.CyclicSmoothing
+import NumberTheory.EgyptianFractions.FejerBounds
+import NumberTheory.EgyptianFractions.FourierSecondMoment
+import NumberTheory.EgyptianFractions.CyclicSmoothing
 
 namespace OAI
 noncomputable section

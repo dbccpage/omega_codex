@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.LocalUnitPowers
+import NumberTheory.Quaternion.Arithmetic.LocalUnitPowers
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Topology.Algebra.Module.FiniteDimension

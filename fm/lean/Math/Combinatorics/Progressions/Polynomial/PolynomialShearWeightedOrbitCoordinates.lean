@@ -1,5 +1,5 @@
-import combinatorics.progressions.polynomial.PolynomialDerivationIntertwine
-import combinatorics.progressions.polynomial.PolynomialPatchShearOrbit
+import Combinatorics.Progressions.Polynomial.PolynomialDerivationIntertwine
+import Combinatorics.Progressions.Polynomial.PolynomialPatchShearOrbit
 
 namespace OAI
 

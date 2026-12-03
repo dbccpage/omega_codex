@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.WindowTrialAddresses
-import measure_theory.dyadic_avoidance.FixedScaleProbability
-import measure_theory.dyadic_avoidance.ConcreteLabelMeasures
+import MeasureTheory.DyadicAvoidance.WindowTrialAddresses
+import MeasureTheory.DyadicAvoidance.FixedScaleProbability
+import MeasureTheory.DyadicAvoidance.ConcreteLabelMeasures
 
 namespace OAI
 

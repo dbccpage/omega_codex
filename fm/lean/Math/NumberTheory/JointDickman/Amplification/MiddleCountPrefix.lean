@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughMiddleFrequency
-import number_theory.two_point_correlations.MRTCountMask
+import NumberTheory.JointDickman.Arithmetic.RoughMiddleFrequency
+import NumberTheory.TwoPointCorrelations.MRTCountMask
 
 namespace OAI
 

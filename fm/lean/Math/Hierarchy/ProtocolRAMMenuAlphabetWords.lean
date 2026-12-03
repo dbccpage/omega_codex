@@ -1,5 +1,5 @@
-import hierarchy.ProbeStripMenu
-import hierarchy.ProtocolRAMVectorROMTable
+import Hierarchy.ProbeStripMenu
+import Hierarchy.ProtocolRAMVectorROMTable
 
 namespace OAI
 /-! # Public packet recommendation and selector-length words -/

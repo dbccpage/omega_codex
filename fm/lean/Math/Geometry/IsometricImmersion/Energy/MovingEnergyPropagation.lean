@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.SqrtEnergyGronwall
+import Geometry.IsometricImmersion.Energy.SqrtEnergyGronwall
 
 namespace OAI
 

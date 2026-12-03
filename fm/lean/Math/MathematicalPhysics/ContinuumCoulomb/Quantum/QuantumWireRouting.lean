@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumWireGrid
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumWireGrid
 
 namespace OAI
 

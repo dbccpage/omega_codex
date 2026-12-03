@@ -1,4 +1,4 @@
-import geometry.plane_coloring.PaletteTransport
+import Geometry.PlaneColoring.PaletteTransport
 
 namespace OAI
 

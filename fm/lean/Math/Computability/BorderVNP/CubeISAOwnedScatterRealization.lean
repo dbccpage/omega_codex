@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISAOwnedScatterPacket
+import Computability.BorderVNP.CubeISAOwnedScatterPacket
 
 /-! # Recovering demand and supply words from a native scatter realization -/
 

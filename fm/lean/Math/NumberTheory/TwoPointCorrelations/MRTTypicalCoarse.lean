@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.MRTCoarseFactorization
-import number_theory.two_point_correlations.MRTTypicalRamare
+import NumberTheory.TwoPointCorrelations.MRTCoarseFactorization
+import NumberTheory.TwoPointCorrelations.MRTTypicalRamare
 
 namespace OAI
 

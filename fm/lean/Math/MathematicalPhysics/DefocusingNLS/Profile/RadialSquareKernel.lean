@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialIntegralRegularity
-import mathematical_physics.defocusing_nls.profile.RadialSquareEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialIntegralRegularity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSquareEquation
 
 namespace OAI
 

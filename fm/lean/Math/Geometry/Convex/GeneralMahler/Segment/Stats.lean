@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.LayerProof
-import geometry.convex.general_mahler.scalar.Integr
+import Geometry.Convex.GeneralMahler.Scalar.LayerProof
+import Geometry.Convex.GeneralMahler.Scalar.Integr
 
 namespace OAI
 noncomputable section

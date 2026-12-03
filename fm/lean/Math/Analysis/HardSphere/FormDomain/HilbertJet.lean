@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.PermutationPullbackComp
+import Analysis.HardSphere.Comparison.PermutationPullbackComp
 
 namespace OAI
 

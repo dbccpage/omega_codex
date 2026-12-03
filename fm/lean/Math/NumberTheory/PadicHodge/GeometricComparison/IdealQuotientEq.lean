@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.module.IdealQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Module.IdealQuotient
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 import Mathlib.RingTheory.Ideal.Maps
 

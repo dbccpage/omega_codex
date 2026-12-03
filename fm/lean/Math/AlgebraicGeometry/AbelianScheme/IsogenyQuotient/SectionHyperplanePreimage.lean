@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LinearHyperplaneAvoidance
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LinearSectionCombinations
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Preimages
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LinearHyperplaneAvoidance
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LinearSectionCombinations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Preimages
 
 /-! # Section Hyperplane Preimage -/
 

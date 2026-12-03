@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RegularLevelPeriodicParametrization
+import Analysis.CircleDomains.Selection.RegularLevelPeriodicParametrization
 
 namespace OAI
 

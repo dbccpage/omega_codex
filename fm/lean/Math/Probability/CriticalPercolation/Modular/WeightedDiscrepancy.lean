@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.Model
-import probability.critical_percolation.modular.ModularIncidence
-import probability.critical_percolation.modular.ClusterDiscrepancy
+import Probability.CriticalPercolation.Model
+import Probability.CriticalPercolation.Modular.ModularIncidence
+import Probability.CriticalPercolation.Modular.ClusterDiscrepancy
 
 namespace OAI
 

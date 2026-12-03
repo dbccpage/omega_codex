@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.projective.ModuleChartTopDegree
-import algebraic_geometry.divisors.line_bundles.global.SectionProjectiveModuleChart
-import algebraic_geometry.divisors.line_bundles.conormal.InfinityChartIdeal
-import algebraic_geometry.divisors.line_bundles.conormal.CompactificationNoetherian
-import algebraic_geometry.divisors.line_bundles.open.ClosedComplement
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ModuleChartTopDegree
+import AlgebraicGeometry.Divisors.LineBundles.Global.SectionProjectiveModuleChart
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.InfinityChartIdeal
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.CompactificationNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Open.ClosedComplement
 
 /-! # Top Degree -/
 

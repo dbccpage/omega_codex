@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoundedTemplatePaths
-import group_theory.polycyclic_recognition.algebra.MeasurableGeneratorPrefixes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoundedTemplatePaths
+import GroupTheory.PolycyclicRecognition.Algebra.MeasurableGeneratorPrefixes
 
 namespace OAI
 

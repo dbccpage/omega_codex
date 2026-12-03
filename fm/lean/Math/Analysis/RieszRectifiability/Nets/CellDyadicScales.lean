@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.RegularLatticeScales
-import analysis.riesz_rectifiability.foundations.DyadicPropagationRadii
+import Analysis.RieszRectifiability.Nets.RegularLatticeScales
+import Analysis.RieszRectifiability.Foundations.DyadicPropagationRadii
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.OrdinaryCech
-import algebraic_geometry.comparison.betti.analytic.CechIdentification
+import AlgebraicGeometry.Comparison.Betti.Algebraic.OrdinaryCech
+import AlgebraicGeometry.Comparison.Betti.Analytic.CechIdentification
 
 /-! # Concrete Cech -/
 

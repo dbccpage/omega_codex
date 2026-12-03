@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TransitionDerivationLaws
-import algebraic_geometry.abelian_moduli.reference_family.dual.Derivation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TransitionDerivationLaws
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.Derivation
 
 /-! # Tensor Coefficient Naturality -/
 

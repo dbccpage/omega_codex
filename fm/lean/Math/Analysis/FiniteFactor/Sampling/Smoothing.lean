@@ -1,4 +1,4 @@
-import analysis.finite_factor.sampling.KernelTail
+import Analysis.FiniteFactor.Sampling.KernelTail
 
 namespace OAI
 

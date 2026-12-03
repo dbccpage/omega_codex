@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingDerivativeBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingDerivativeBounds
 import Mathlib.Analysis.Calculus.MeanValue
 
 namespace OAI

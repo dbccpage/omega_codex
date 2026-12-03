@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ConeCodimension
-import algebraic_geometry.intersection_theory.projection_formula.Supports
-import algebraic_geometry.intersection_theory.projection_formula.closed.SupportDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ConeCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.SupportDimension
 
 /-! # Proper -/
 

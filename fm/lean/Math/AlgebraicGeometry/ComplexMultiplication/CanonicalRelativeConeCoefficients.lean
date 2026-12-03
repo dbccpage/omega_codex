@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CanonicalKernelConeHomology
-import algebraic_topology.singular.SheafCochainOpenCone
+import AlgebraicGeometry.ComplexMultiplication.CanonicalKernelConeHomology
+import AlgebraicTopology.Singular.SheafCochainOpenCone
 
 /-! # Canonical Relative Cone Coefficients -/
 

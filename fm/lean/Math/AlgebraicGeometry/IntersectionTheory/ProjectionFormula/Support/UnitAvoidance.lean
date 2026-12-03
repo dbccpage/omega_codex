@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.RationalSupportUnits
-import algebraic_geometry.intersection_theory.projection_formula.divisor.PointMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RationalSupportUnits
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.PointMoving
 
 /-! # Unit Avoidance -/
 

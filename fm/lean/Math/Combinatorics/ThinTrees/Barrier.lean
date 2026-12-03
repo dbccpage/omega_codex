@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.PartialFractions
+import Combinatorics.ThinTrees.PartialFractions
 
 namespace OAI
 

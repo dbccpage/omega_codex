@@ -1,4 +1,4 @@
-import analysis.ancient_flat.weighted.WeightedScaling
+import Analysis.AncientFlat.Weighted.WeightedScaling
 
 namespace OAI
 noncomputable section

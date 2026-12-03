@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedProjectedExposure
-import combinatorics.balanced_ryser.local.InjectionExposureMixture
+import Combinatorics.BalancedRyser.Local.AlignedProjectedExposure
+import Combinatorics.BalancedRyser.Local.InjectionExposureMixture
 
 namespace OAI
 

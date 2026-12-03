@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.ExteriorBaseChange
-import algebraic_geometry.complex_multiplication.ExteriorBasisPermutation
-import algebraic_geometry.complex_multiplication.GaloisEmbeddingBasis
+import AlgebraicGeometry.ComplexMultiplication.ExteriorBaseChange
+import AlgebraicGeometry.ComplexMultiplication.ExteriorBasisPermutation
+import AlgebraicGeometry.ComplexMultiplication.GaloisEmbeddingBasis
 
 /-! # Exterior Galois Basis -/
 

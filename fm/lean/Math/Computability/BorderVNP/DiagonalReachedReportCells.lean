@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalArgumentFromReachedTask
-import computability.border_vnp.DiagonalSignedLaunchedCells
+import Computability.BorderVNP.DiagonalArgumentFromReachedTask
+import Computability.BorderVNP.DiagonalSignedLaunchedCells
 
 /-! # Native sparse argument inputs before the report continuation
 

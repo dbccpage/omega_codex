@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.Definitions
-import algebraic_geometry.pel_moduli.integral_model.ProjectiveModelsAlbanese
+import AlgebraicGeometry.PELModuli.IntegralModel.Definitions
+import AlgebraicGeometry.PELModuli.IntegralModel.ProjectiveModelsAlbanese
 
 /-! # Generation -/
 

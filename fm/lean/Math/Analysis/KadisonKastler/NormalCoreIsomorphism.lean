@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.NormalSpatialImplementation
-import analysis.kadison_kastler.SpatialVectorTransport
-import analysis.kadison_kastler.StatePreservingCoreIsomorphism
-import analysis.kadison_kastler.SameSpaceCoreIsomorphism
+import Analysis.KadisonKastler.NormalSpatialImplementation
+import Analysis.KadisonKastler.SpatialVectorTransport
+import Analysis.KadisonKastler.StatePreservingCoreIsomorphism
+import Analysis.KadisonKastler.SameSpaceCoreIsomorphism
 
 namespace OAI
 

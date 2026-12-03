@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireSpillMatrix
-import hierarchy.TaggedWireSpillRouterCongr
-import hierarchy.ProtocolRAMDateSpillDirectory
+import Hierarchy.TaggedWireSpillMatrix
+import Hierarchy.TaggedWireSpillRouterCongr
+import Hierarchy.ProtocolRAMDateSpillDirectory
 
 namespace OAI
 /-! # Entrywise invariance of spill routing off the original mounted core -/

@@ -1,8 +1,8 @@
 import Mathlib.Analysis.Complex.RemovableSingularity
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Topology.Order.Compact
-import algebraic_geometry.plane_curves.SectionBases
-import algebraic_geometry.plane_curves.TorusCharts
+import AlgebraicGeometry.PlaneCurves.SectionBases
+import AlgebraicGeometry.PlaneCurves.TorusCharts
 
 namespace OAI
 

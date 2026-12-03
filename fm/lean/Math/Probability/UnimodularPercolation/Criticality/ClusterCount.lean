@@ -1,8 +1,8 @@
 import Mathlib
-import probability.unimodular_percolation.Main
-import probability.unimodular_percolation.criticality.Connectivity
-import probability.unimodular_percolation.criticality.Ergodicity
-import probability.unimodular_percolation.criticality.FiniteChanges
+import Probability.UnimodularPercolation.Main
+import Probability.UnimodularPercolation.Criticality.Connectivity
+import Probability.UnimodularPercolation.Criticality.Ergodicity
+import Probability.UnimodularPercolation.Criticality.FiniteChanges
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.SharpTensorLayout
-import computability.vpvnp.TensorPowerSharpProjection
+import Computability.VPVNP.SharpTensorLayout
+import Computability.VPVNP.TensorPowerSharpProjection
 
 /-!
 # Tensor-power obstruction at the original exponent

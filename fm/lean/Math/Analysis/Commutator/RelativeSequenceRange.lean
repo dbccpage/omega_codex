@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.TracialSmallCorners
+import Analysis.Commutator.TracialSmallCorners
 
 namespace OAI
 

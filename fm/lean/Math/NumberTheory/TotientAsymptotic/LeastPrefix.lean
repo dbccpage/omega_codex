@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.UniquePrefix
-import number_theory.totient_asymptotic.TupleCandidate
-import number_theory.totient_asymptotic.FilteredComparison
+import NumberTheory.TotientAsymptotic.UniquePrefix
+import NumberTheory.TotientAsymptotic.TupleCandidate
+import NumberTheory.TotientAsymptotic.FilteredComparison
 
 namespace OAI
 

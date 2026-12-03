@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.ProfileScheduleProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileScheduleProgram
 
 namespace OAI
 

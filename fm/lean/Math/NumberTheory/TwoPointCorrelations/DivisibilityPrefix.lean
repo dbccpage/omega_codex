@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.CenterBandExpansion
-import number_theory.two_point_correlations.ShortSumSampling
-import number_theory.two_point_correlations.RoughShiftBoundary
+import NumberTheory.TwoPointCorrelations.CenterBandExpansion
+import NumberTheory.TwoPointCorrelations.ShortSumSampling
+import NumberTheory.TwoPointCorrelations.RoughShiftBoundary
 
 namespace OAI
 

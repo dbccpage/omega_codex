@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.JetPolynomialFullEvaluation
-import geometry.surface_immersion.primitive.LocalPeriodicFamilyAlgebra
+import Geometry.SurfaceImmersion.Correction.JetPolynomialFullEvaluation
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicFamilyAlgebra
 
 namespace OAI
 

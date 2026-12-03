@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarFeasiblePost
-import computability.border_vnp.DiagonalCalendarWriterFinishWindows
-import computability.border_vnp.DiagonalCalendarWriterPostShape
+import Computability.BorderVNP.DiagonalCalendarFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarWriterFinishWindows
+import Computability.BorderVNP.DiagonalCalendarWriterPostShape
 
 /-! # Feasibility of the deployed writer request -/
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeCommonKernel
-import linear_algebra.finite_fourier.PrimeCommonSplit
+import LinearAlgebra.FiniteFourier.PrimeCommonKernel
+import LinearAlgebra.FiniteFourier.PrimeCommonSplit
 
 /-! # Label charts and query coordinates
 

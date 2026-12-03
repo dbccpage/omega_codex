@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarOriginalTeamRuns
-import computability.border_vnp.DiagonalCalendarPrefixTeams
+import Computability.BorderVNP.DiagonalCalendarOriginalTeamRuns
+import Computability.BorderVNP.DiagonalCalendarPrefixTeams
 
 /-! # Original prefix runs on the actual booted frozen-calendar column -/
 

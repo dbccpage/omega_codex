@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeEndpointPairCost
-import linear_algebra.finite_fourier.PrimeEndpointLabelCoordinates
+import LinearAlgebra.FiniteFourier.PrimeEndpointPairCost
+import LinearAlgebra.FiniteFourier.PrimeEndpointLabelCoordinates
 
 /-! # The shared endpoint programs on the physical row
 

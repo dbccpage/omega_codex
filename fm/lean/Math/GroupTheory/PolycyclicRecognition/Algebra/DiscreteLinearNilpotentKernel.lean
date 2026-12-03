@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.DiscreteNilpotentLieGroup
-import group_theory.polycyclic_recognition.algebra.LinearNilpotentKernel
+import GroupTheory.PolycyclicRecognition.Geometry.DiscreteNilpotentLieGroup
+import GroupTheory.PolycyclicRecognition.Algebra.LinearNilpotentKernel
 
 namespace OAI
 

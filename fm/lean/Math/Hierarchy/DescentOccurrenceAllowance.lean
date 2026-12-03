@@ -1,8 +1,8 @@
-import hierarchy.DescentCensusCalendarCapacity
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentPrivateShapeNumbers
-import hierarchy.DescentGrainCalendar
-import hierarchy.DescentGroupStage
+import Hierarchy.DescentCensusCalendarCapacity
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentPrivateShapeNumbers
+import Hierarchy.DescentGrainCalendar
+import Hierarchy.DescentGroupStage
 
 namespace OAI
 /-! # Polynomial local token and physical-port room at every actual grouped occurrence -/

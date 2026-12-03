@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ScaledInitialMap
-import geometry.surface_immersion.correction.PreparedCorrection
-import geometry.surface_immersion.geometry.GlobalInputRecurrence
+import Geometry.SurfaceImmersion.Geometry.ScaledInitialMap
+import Geometry.SurfaceImmersion.Correction.PreparedCorrection
+import Geometry.SurfaceImmersion.Geometry.GlobalInputRecurrence
 
 namespace OAI
 

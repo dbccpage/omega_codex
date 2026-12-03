@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PairedPartitions
-import number_theory.ostmann.characters.TreeLeafIndex
+import NumberTheory.Ostmann.Tree.PairedPartitions
+import NumberTheory.Ostmann.Characters.TreeLeafIndex
 
 namespace OAI
 

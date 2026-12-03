@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_psd.AffineCertificate
-import combinatorics.matching_psd.AffineSlacks
-import combinatorics.matching_psd.TightMatchings
-import combinatorics.matching_psd.NormalizedFactors
+import Combinatorics.MatchingPSD.AffineCertificate
+import Combinatorics.MatchingPSD.AffineSlacks
+import Combinatorics.MatchingPSD.TightMatchings
+import Combinatorics.MatchingPSD.NormalizedFactors
 
 namespace OAI
 

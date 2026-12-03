@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.WideCoprimeMellin
-import number_theory.cubic_moment.estimates.WideGramDecay
+import NumberTheory.CubicMoment.Estimates.WideCoprimeMellin
+import NumberTheory.CubicMoment.Estimates.WideGramDecay
 
 namespace OAI
 

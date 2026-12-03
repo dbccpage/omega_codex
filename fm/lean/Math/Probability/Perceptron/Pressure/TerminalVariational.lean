@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.control.ControlDrift
+import Probability.Perceptron.Control.ControlDrift
 
 namespace OAI
 

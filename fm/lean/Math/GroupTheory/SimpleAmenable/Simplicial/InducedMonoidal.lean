@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.RestrictedMonoidal
+import GroupTheory.SimpleAmenable.Simplicial.RestrictedMonoidal
 
 namespace OAI
 

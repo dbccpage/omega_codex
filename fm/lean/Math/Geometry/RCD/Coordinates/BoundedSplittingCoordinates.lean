@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.QuadraticModelValues
+import Geometry.RCD.Harmonic.QuadraticModelValues
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.angular.Caps
+import Geometry.CylinderCovering.Angular.Caps
 
 namespace OAI
 

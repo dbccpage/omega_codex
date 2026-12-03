@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOperandPipelineTotal
-import hierarchy.DescentDatedOperandHeaderPair
-import hierarchy.DescentDatedOperandNativePreparation
+import Hierarchy.DescentDatedOperandPipelineTotal
+import Hierarchy.DescentDatedOperandHeaderPair
+import Hierarchy.DescentDatedOperandNativePreparation
 
 namespace OAI
 /-! # Every original selector reads only banks physically allocated before it -/

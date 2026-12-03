@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotients
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedCompactKernels
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalOrdinary
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedQuotientUniqueness
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ClassifyingDataIso
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotients
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedCompactKernels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalOrdinary
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedQuotientUniqueness
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ClassifyingDataIso
 
 /-! # Prescribed Frobenius -/
 

@@ -1,4 +1,4 @@
-import geometry.unit_distances.Loci
+import Geometry.UnitDistances.Loci
 
 namespace OAI
 

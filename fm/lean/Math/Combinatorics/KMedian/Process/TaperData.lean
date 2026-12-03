@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.Taper
+import Combinatorics.KMedian.Process.Taper
 
 namespace OAI
 

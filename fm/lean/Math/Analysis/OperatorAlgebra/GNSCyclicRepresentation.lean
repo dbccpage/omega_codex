@@ -1,4 +1,4 @@
-import analysis.operator_algebra.GNSBundledOperators
+import Analysis.OperatorAlgebra.GNSBundledOperators
 
 namespace OAI
 

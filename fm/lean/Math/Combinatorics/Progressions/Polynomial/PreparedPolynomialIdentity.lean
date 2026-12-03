@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparationLogCost
+import Combinatorics.Progressions.Estimates.PreparationLogCost
 
 namespace OAI
 

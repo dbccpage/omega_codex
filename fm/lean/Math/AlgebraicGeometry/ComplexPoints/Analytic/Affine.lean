@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.AffineComplexPoints
+import AlgebraicGeometry.Foundations.Scheme.AffineComplexPoints
 import Mathlib.Topology.Constructions
 import Mathlib.Topology.Separation.Hausdorff
 

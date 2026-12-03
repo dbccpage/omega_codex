@@ -1,7 +1,7 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.DensityPassage
-import probability.memory_precision.SharpGaussian
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.DensityPassage
+import Probability.MemoryPrecision.SharpGaussian
 
 namespace OAI
 

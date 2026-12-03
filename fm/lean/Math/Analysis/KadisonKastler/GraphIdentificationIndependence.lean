@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RescaledGraphAction
-import analysis.kadison_kastler.GraphResolventCompression
+import Analysis.KadisonKastler.RescaledGraphAction
+import Analysis.KadisonKastler.GraphResolventCompression
 
 namespace OAI
 

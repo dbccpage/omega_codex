@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridSeedTape
-import computability.border_vnp.PackedGridCompactRead
+import Computability.BorderVNP.PackedGridSeedTape
+import Computability.BorderVNP.PackedGridCompactRead
 
 /-! # Seed-term survival on the exact native repeated grouped input -/
 

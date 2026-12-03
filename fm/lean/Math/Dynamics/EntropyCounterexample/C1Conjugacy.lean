@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.C1Coordinates
-import dynamics.entropy_counterexample.Conjugacy
+import Dynamics.EntropyCounterexample.C1Coordinates
+import Dynamics.EntropyCounterexample.Conjugacy
 
 namespace OAI
 

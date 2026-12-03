@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.ProfileIntegral
-import geometry.cat0_fillings.mass.Duality
+import Geometry.CAT0Fillings.Slicing.ProfileIntegral
+import Geometry.CAT0Fillings.Mass.Duality
 
 namespace OAI
 

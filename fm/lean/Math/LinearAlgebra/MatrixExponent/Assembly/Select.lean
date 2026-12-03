@@ -1,8 +1,8 @@
-import linear_algebra.matrix_exponent.coloring.Vector
-import linear_algebra.matrix_exponent.diagram.Pad
-import linear_algebra.matrix_exponent.transcript.route.Choices
-import linear_algebra.matrix_exponent.shaving.Defs
-import linear_algebra.matrix_exponent.transcript.Seats
+import LinearAlgebra.MatrixExponent.Coloring.Vector
+import LinearAlgebra.MatrixExponent.Diagram.Pad
+import LinearAlgebra.MatrixExponent.Transcript.Route.Choices
+import LinearAlgebra.MatrixExponent.Shaving.Defs
+import LinearAlgebra.MatrixExponent.Transcript.Seats
 
 section
 /-!

@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixPacking
-import hierarchy.TaggedWidePhysical
+import Hierarchy.TaggedRadixPacking
+import Hierarchy.TaggedWidePhysical
 
 namespace OAI
 /-! # Logarithmic-width tagged approximation from the cofinal routing readout -/

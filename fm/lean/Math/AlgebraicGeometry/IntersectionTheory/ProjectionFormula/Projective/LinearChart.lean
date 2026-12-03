@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 import Mathlib.Data.Matrix.Mul
 

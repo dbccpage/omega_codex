@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeRoute
-import computability.border_vnp.DiagonalNativeExpansionValue
+import Computability.BorderVNP.DiagonalNativeRoute
+import Computability.BorderVNP.DiagonalNativeExpansionValue
 
 /-! # Native argument preparation after the true routing choices
 

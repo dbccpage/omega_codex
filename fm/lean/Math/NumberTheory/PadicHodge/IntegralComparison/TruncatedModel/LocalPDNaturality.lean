@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.LocalPrincipal
-import number_theory.padic_hodge.integral_comparison.bounded_frame.LocalPDMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.LocalPrincipal
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.LocalPDMap
 
 /-! # Local PD Naturality -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.CasimirOperatorPowBound2
-import measure_theory.falconer_completion.sphere.SphereLPolynomial
-import measure_theory.falconer_completion.sphere.SphereShift2
+import MeasureTheory.FalconerCompletion.Estimates.CasimirOperatorPowBound2
+import MeasureTheory.FalconerCompletion.Sphere.SphereLPolynomial
+import MeasureTheory.FalconerCompletion.Sphere.SphereShift2
 
 namespace OAI
 

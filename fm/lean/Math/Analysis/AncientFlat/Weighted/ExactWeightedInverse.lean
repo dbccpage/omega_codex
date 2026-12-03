@@ -1,6 +1,6 @@
-import analysis.ancient_flat.weighted.WeightedPhysicalAncient
-import analysis.ancient_flat.weighted.ExactSourceSpace
-import analysis.ancient_flat.weighted.ExactNormCongr
+import Analysis.AncientFlat.Weighted.WeightedPhysicalAncient
+import Analysis.AncientFlat.Weighted.ExactSourceSpace
+import Analysis.AncientFlat.Weighted.ExactNormCongr
 
 namespace OAI
 noncomputable section

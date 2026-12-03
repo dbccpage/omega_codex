@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.LieTrace
-import number_theory.arithmetic_groups.lattices.DifferentialHullSolvable
-import number_theory.arithmetic_groups.lattices.InvariantMinorPolynomial
+import NumberTheory.ArithmeticGroups.Lattices.LieTrace
+import NumberTheory.ArithmeticGroups.Lattices.DifferentialHullSolvable
+import NumberTheory.ArithmeticGroups.Lattices.InvariantMinorPolynomial
 
 /-! # Invariant Frame Minors -/
 

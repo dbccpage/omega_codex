@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryChildFields
-import hierarchy.DescentSignedRosterWindows
+import Hierarchy.DescentOrdinaryChildFields
+import Hierarchy.DescentSignedRosterWindows
 
 namespace OAI
 /-! # Numeric ordinary successor windows on the actual source-grouped stage -/

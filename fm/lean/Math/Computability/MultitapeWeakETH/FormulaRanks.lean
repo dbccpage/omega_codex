@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.Price
+import Computability.MultitapeWeakETH.Price
 import Mathlib.Data.Fintype.EquivFin
 
 /-! # Naming finite formula objects by a scan of their syntax keys -/

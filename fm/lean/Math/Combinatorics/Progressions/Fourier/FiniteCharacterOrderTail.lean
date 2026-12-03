@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.DenseProductApproximation
-import combinatorics.progressions.fourier.CharacterCoordinateScale
-import combinatorics.progressions.fourier.PrimePowerCharacterScaling
+import Combinatorics.Progressions.Estimates.DenseProductApproximation
+import Combinatorics.Progressions.Fourier.CharacterCoordinateScale
+import Combinatorics.Progressions.Fourier.PrimePowerCharacterScaling
 
 namespace OAI
 

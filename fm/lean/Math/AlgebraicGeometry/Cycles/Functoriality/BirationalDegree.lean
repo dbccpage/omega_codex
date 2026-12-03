@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.UnitCap
-import algebraic_geometry.cycles.functoriality.ResidueDegree
+import AlgebraicGeometry.Cycles.Functoriality.UnitCap
+import AlgebraicGeometry.Cycles.Functoriality.ResidueDegree
 
 /-! # Birational Degree -/
 

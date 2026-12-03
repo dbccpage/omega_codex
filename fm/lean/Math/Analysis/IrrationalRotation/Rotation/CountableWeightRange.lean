@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.irrational_rotation.spectral.PolarStructure
+import Analysis.IrrationalRotation.Spectral.PolarStructure
 
 namespace OAI
 

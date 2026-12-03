@@ -1,5 +1,5 @@
-import computability.degree_rigidity.cohen_forcing.CohenInternalAntichain
-import computability.degree_rigidity.set_models.InternalCountableFiniteUnion
+import Computability.DegreeRigidity.CohenForcing.CohenInternalAntichain
+import Computability.DegreeRigidity.SetModels.InternalCountableFiniteUnion
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.unique_games.decoding.TableKeysGame
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.reduction.RealTargetLemmas
-import computability.unique_games.reduction.TableReduction
+import Computability.UniqueGames.Decoding.TableKeysGame
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Reduction.RealTargetLemmas
+import Computability.UniqueGames.Reduction.TableReduction
 
 namespace OAI
 

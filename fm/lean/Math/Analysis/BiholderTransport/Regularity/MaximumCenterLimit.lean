@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ChartTrueMatrix
-import analysis.biholder_transport.convexity.MovingCenterSemibound
-import analysis.biholder_transport.linear_algebra.BilinearClose
-import analysis.biholder_transport.regularity.MaximumDiagonal
-import analysis.biholder_transport.regularity.MaximumEndpoint
-import analysis.biholder_transport.linear_algebra.MovingFamilyHessian
+import Analysis.BiholderTransport.LinearAlgebra.ChartTrueMatrix
+import Analysis.BiholderTransport.Convexity.MovingCenterSemibound
+import Analysis.BiholderTransport.LinearAlgebra.BilinearClose
+import Analysis.BiholderTransport.Regularity.MaximumDiagonal
+import Analysis.BiholderTransport.Regularity.MaximumEndpoint
+import Analysis.BiholderTransport.LinearAlgebra.MovingFamilyHessian
 
 namespace OAI
 

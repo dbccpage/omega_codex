@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.incidence.AffineProfileExposure
-import combinatorics.balanced_ryser.probability.PermutationExposureMean
+import Combinatorics.BalancedRyser.Incidence.AffineProfileExposure
+import Combinatorics.BalancedRyser.Probability.PermutationExposureMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.IntermediateSupports
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PointAlgebra
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntermediateSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PointAlgebra
 
 /-! # Point Dimension -/
 

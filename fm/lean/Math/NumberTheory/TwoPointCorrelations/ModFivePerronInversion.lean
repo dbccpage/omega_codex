@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveContourKernel
+import NumberTheory.TwoPointCorrelations.ModFiveContourKernel
 
 namespace OAI
 

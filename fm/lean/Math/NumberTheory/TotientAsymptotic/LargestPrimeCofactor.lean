@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.NormalityPrimeRemoval
-import number_theory.totient_asymptotic.AbnormalCofactorMass
-import number_theory.totient_asymptotic.NormalitySize
+import NumberTheory.TotientAsymptotic.NormalityPrimeRemoval
+import NumberTheory.TotientAsymptotic.AbnormalCofactorMass
+import NumberTheory.TotientAsymptotic.NormalitySize
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import analysis.kadison_similarity.free_product.FreeCornerApplication
-import analysis.kadison_similarity.free_product.FreeCompressionDischarge
-import analysis.kadison_similarity.free_product.NormalFreeDihedral
-import analysis.kadison_similarity.tracial.NormalTracialExpectations
-import analysis.kadison_similarity.tracial.TracialGeometrySupport
-import analysis.kadison_similarity.free_product.FreeMatrixExtension
-import analysis.kadison_similarity.tracial.TracialCommutationDischarge
+import Analysis.KadisonSimilarity.FreeProduct.FreeCornerApplication
+import Analysis.KadisonSimilarity.FreeProduct.FreeCompressionDischarge
+import Analysis.KadisonSimilarity.FreeProduct.NormalFreeDihedral
+import Analysis.KadisonSimilarity.Tracial.NormalTracialExpectations
+import Analysis.KadisonSimilarity.Tracial.TracialGeometrySupport
+import Analysis.KadisonSimilarity.FreeProduct.FreeMatrixExtension
+import Analysis.KadisonSimilarity.Tracial.TracialCommutationDischarge
 
 namespace OAI
 

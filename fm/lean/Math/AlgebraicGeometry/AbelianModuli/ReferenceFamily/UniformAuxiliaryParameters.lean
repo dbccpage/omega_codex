@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.GraphHilbertRankRealization
-import algebraic_geometry.abelian_moduli.hilbert_construction.AuxiliaryLevelFrameBounds
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.GraphTorsionSectionDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphIntersectionData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.GraphHilbertRankRealization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AuxiliaryLevelFrameBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.GraphTorsionSectionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphIntersectionData
 
 /-! # Uniform Auxiliary Parameters -/
 

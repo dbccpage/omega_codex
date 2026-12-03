@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledPrefixNamedRate
-import computability.near_square_root.CRTControlledPrefixPrepare
+import Computability.NearSquareRoot.CRTControlledPrefixNamedRate
+import Computability.NearSquareRoot.CRTControlledPrefixPrepare
 
 /-! # Named physical routing under a binary prefix
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Differentiability
-import geometry.cat0_fillings.prism.Differential
-import geometry.cat0_fillings.slicing.EuclideanSplit
+import Geometry.CAT0Fillings.Charts.Differentiability
+import Geometry.CAT0Fillings.Prism.Differential
+import Geometry.CAT0Fillings.Slicing.EuclideanSplit
 
 namespace OAI
 

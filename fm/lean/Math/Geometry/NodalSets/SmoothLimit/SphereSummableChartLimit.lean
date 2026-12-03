@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.coefficients.SphereCoefficientDistanceLaws
-import geometry.nodal_sets.smooth_limit.FiniteJetSummableTailLemmas
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Coefficients.SphereCoefficientDistanceLaws
+import Geometry.NodalSets.SmoothLimit.FiniteJetSummableTailLemmas
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanTerminalCorrections
-import group_theory.polycyclic_recognition.geometry.CartanLiftMultiplicity
-import group_theory.polycyclic_recognition.algebra.TerminalTupleProjection
-import group_theory.polycyclic_recognition.analysis.EventualLiftVolumeCover
+import GroupTheory.PolycyclicRecognition.Geometry.CartanTerminalCorrections
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLiftMultiplicity
+import GroupTheory.PolycyclicRecognition.Algebra.TerminalTupleProjection
+import GroupTheory.PolycyclicRecognition.Analysis.EventualLiftVolumeCover
 
 namespace OAI
 

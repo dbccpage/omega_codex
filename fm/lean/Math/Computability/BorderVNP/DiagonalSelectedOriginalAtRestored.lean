@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalRoutedCoreReadback
-import computability.border_vnp.DiagonalJointBootedSupport
-import computability.border_vnp.DiagonalOriginalPrefixRuns
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalRoutedCoreReadback
+import Computability.BorderVNP.DiagonalJointBootedSupport
+import Computability.BorderVNP.DiagonalOriginalPrefixRuns
 
 /-! # The original physical source run at its restored positive start -/
 

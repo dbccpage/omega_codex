@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.CircuitComposition
-import linear_algebra.finite_fourier.ScalarDescent
+import LinearAlgebra.FiniteFourier.CircuitComposition
+import LinearAlgebra.FiniteFourier.ScalarDescent
 
 /-! # Simulating a binary linear circuit over a finite free coefficient algebra -/
 

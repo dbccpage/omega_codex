@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.PrimeModels
-import algebraic_geometry.pel_moduli.integral_model.AuxiliaryPrimeLevel
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.PrimeModels
+import AlgebraicGeometry.PELModuli.IntegralModel.AuxiliaryPrimeLevel
 
 /-! # Models From Pure Factory -/
 

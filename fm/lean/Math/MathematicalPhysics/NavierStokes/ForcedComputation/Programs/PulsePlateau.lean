@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarSegments
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarSegments
 
 namespace OAI
 

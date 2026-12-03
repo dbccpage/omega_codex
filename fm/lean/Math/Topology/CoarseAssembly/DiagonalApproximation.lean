@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RoeCompactRows
+import Topology.CoarseAssembly.RoeCompactRows
 import Mathlib.Topology.Compactness.Compact
 
 namespace OAI

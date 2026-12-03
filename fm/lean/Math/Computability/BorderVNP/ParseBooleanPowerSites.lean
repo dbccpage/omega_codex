@@ -1,6 +1,6 @@
-import computability.border_vnp.ParseBooleanPhysical
-import computability.border_vnp.DiagonalPowerSites
-import computability.border_vnp.ParseBatchScalarExtension
+import Computability.BorderVNP.ParseBooleanPhysical
+import Computability.BorderVNP.DiagonalPowerSites
+import Computability.BorderVNP.ParseBatchScalarExtension
 
 /-! # Tagged physical unary sites after Boolean input rewiring -/
 

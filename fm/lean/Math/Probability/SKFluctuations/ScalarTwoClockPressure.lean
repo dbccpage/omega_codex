@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.MarkedPairExpectation
+import Probability.SKFluctuations.MarkedPairExpectation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.LeadingTotalDifferential
+import Algebra.Finitistic.Bar.LeadingTotalDifferential
 
 namespace OAI
 open CategoryTheory CategoryTheory.Limits CategoryTheory.Preadditive TensorProduct TrivSqZeroExt

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.SupportCellOverlaps
+import Analysis.RieszRectifiability.Nets.SupportCellOverlaps
 
 namespace OAI
 

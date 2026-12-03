@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.LiftedSectionDifferential
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.SectionComparison
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialComparison
+import AlgebraicGeometry.Crystalline.Cohomology.LiftedSectionDifferential
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.SectionComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialComparison
 
 /-! # Comparison -/
 

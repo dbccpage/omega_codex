@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FejerTest
+import Analysis.Commutator.FejerTest
 
 namespace OAI
 

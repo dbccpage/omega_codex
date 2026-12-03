@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.tracking.CodegreeVertexCount
-import combinatorics.triangle_removal.tracking.PrefixEdgeRadius
+import Combinatorics.TriangleRemoval.Tracking.CodegreeVertexCount
+import Combinatorics.TriangleRemoval.Tracking.PrefixEdgeRadius
 
 namespace OAI
 

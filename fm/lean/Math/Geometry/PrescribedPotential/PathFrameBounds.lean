@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CoordinateBalls
-import geometry.prescribed_potential.FrameCompactBounds
-import geometry.prescribed_potential.MatrixJetDirection
-import geometry.prescribed_potential.PathRicci
+import Geometry.PrescribedPotential.CoordinateBalls
+import Geometry.PrescribedPotential.FrameCompactBounds
+import Geometry.PrescribedPotential.MatrixJetDirection
+import Geometry.PrescribedPotential.PathRicci
 
 namespace OAI
 

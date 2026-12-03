@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.ParameterDerivatives
-import probability.sk_barriers.calculus.ParameterSmooth
+import Probability.SKBarriers.Calculus.ParameterDerivatives
+import Probability.SKBarriers.Calculus.ParameterSmooth
 
 namespace OAI
 

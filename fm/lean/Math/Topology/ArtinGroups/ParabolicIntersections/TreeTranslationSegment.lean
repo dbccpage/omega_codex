@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.TreePeriodicPaths
+import Topology.ArtinGroups.ParabolicIntersections.TreePeriodicPaths
 
 namespace OAI
 

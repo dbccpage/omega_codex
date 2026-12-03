@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.MultiplierSign
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.MultiplierSign
 
 /-! # Scalar Cocycle -/
 

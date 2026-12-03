@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.analysis.PoincareOne
+import Computability.VertexCover.Analysis.PoincareOne
 
 namespace OAI
 

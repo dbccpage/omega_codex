@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedScheduledCutoffs
-import number_theory.ostmann.construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Construction.SelectedScheduledCutoffs
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
 
 namespace OAI
 

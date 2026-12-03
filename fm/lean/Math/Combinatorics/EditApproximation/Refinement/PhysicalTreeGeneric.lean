@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalGenericRegret
-import combinatorics.edit_approximation.refinement.PhysicalTreeRegret
-import combinatorics.edit_approximation.refinement.StageComparisonBad
+import Combinatorics.EditApproximation.Refinement.PhysicalGenericRegret
+import Combinatorics.EditApproximation.Refinement.PhysicalTreeRegret
+import Combinatorics.EditApproximation.Refinement.StageComparisonBad
 
 namespace OAI
 

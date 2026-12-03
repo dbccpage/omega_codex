@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.StackRoutines
-import algorithms.subexponential_sat.ProgramLinking
-import algorithms.subexponential_sat.BitProgramCompile
-import algorithms.subexponential_sat.StructuredCalls
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.StackRoutines
+import Algorithms.SubexponentialSAT.ProgramLinking
+import Algorithms.SubexponentialSAT.BitProgramCompile
+import Algorithms.SubexponentialSAT.StructuredCalls
 
 namespace OAI.Algorithms
 

@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoordinateLaplacian
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedOrbitalResidual
-import mathematical_physics.continuum_coulomb.nuclei.SlabRegularity
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedModeDerivatives
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoordinateLaplacian
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedOrbitalResidual
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabRegularity
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedModeDerivatives
 
 namespace OAI
 

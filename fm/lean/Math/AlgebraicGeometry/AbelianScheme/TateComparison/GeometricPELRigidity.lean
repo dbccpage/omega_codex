@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELAutomorphismDescent
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexFiberRigidity
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFieldModel
-import algebraic_geometry.abelian_scheme.tate_comparison.PELCoherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELAutomorphismDescent
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexFiberRigidity
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFieldModel
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELCoherence
 
 /-! # Geometric PEL Rigidity -/
 

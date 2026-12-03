@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CapHotUndamped
-import mathematical_physics.boltzmann.approximation.MildCharacteristics
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.branching.LinearHotLocalization
+import MathematicalPhysics.Boltzmann.Approximation.CapHotUndamped
+import MathematicalPhysics.Boltzmann.Approximation.MildCharacteristics
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Branching.LinearHotLocalization
 
 namespace OAI
 

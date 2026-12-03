@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveCompressedPairReachable
-import computability.vpvnp.LiveCompressedPairCursorStartup
-import computability.vpvnp.LiveCompressedPairStartupFootprint
+import Computability.VPVNP.LiveCompressedPairReachable
+import Computability.VPVNP.LiveCompressedPairCursorStartup
+import Computability.VPVNP.LiveCompressedPairStartupFootprint
 
 /-! # Exact protected word readback after the eight setup calls and online stage -/
 

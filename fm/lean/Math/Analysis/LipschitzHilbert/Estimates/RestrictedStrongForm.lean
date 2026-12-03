@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AmplitudeEnergy
+import Analysis.LipschitzHilbert.Estimates.AmplitudeEnergy
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Complex

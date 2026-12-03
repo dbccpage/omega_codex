@@ -1,6 +1,6 @@
-import geometry.projection_volume.PolytopeCauchy
-import geometry.projection_volume.EuclideanVolume
-import geometry.projection_volume.FacetAreas
+import Geometry.ProjectionVolume.PolytopeCauchy
+import Geometry.ProjectionVolume.EuclideanVolume
+import Geometry.ProjectionVolume.FacetAreas
 
 namespace OAI
 

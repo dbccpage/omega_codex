@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.SmoothCorrectionSeries
-import number_theory.joint_dickman.arithmetic.PrimeIntervalSums
-import number_theory.joint_dickman.amplification.AuxiliaryScale
+import NumberTheory.JointDickman.Arithmetic.SmoothCorrectionSeries
+import NumberTheory.JointDickman.Arithmetic.PrimeIntervalSums
+import NumberTheory.JointDickman.Amplification.AuxiliaryScale
 
 namespace OAI
 

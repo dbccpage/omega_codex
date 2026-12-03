@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.WeakRestriction
+import Analysis.RieszRectifiability.Limits.WeakRestriction
 
 namespace OAI
 

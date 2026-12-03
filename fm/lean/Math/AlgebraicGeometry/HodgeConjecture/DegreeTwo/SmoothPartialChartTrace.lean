@@ -1,4 +1,4 @@
-import algebraic_topology.duality.poincare.ComplexManifoldTraceDimension
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTraceDimension
 import Mathlib.Geometry.Manifold.ContMDiff.Basic
 
 /-! # Smooth Partial Chart Trace -/

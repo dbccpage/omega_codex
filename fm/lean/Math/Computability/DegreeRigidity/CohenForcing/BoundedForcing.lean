@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.AtomicTruth
-import computability.degree_rigidity.syntax.BoundedRelations
+import Computability.DegreeRigidity.Syntax.AtomicTruth
+import Computability.DegreeRigidity.Syntax.BoundedRelations
 
 namespace OAI
 

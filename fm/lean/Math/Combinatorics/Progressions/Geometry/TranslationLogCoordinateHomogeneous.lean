@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.TranslationLogCoordinateWeightedDegree
+import Combinatorics.Progressions.Polynomial.TranslationLogCoordinateWeightedDegree
 
 namespace OAI
 

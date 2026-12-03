@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.RelativeNormalFunctional
-import analysis.kadison_kastler.ConcreteTraceHilbert
-import analysis.kadison_kastler.StandardTracialPosition
-import analysis.factor_generation.TraceTransport
+import Analysis.KadisonKastler.RelativeNormalFunctional
+import Analysis.KadisonKastler.ConcreteTraceHilbert
+import Analysis.KadisonKastler.StandardTracialPosition
+import Analysis.FactorGeneration.TraceTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.kazhdan_lusztig.Bruhat
+import RepresentationTheory.KazhdanLusztig.Bruhat
 
 namespace OAI
 

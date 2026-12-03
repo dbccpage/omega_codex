@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.MutationDegreeBound
-import combinatorics.chromatic.graded_algebra.RealRootCoordinates
-import combinatorics.chromatic.walls.NamedIndependentRotation
+import Combinatorics.Chromatic.GradedAlgebra.MutationDegreeBound
+import Combinatorics.Chromatic.GradedAlgebra.RealRootCoordinates
+import Combinatorics.Chromatic.Walls.NamedIndependentRotation
 
 namespace OAI
 

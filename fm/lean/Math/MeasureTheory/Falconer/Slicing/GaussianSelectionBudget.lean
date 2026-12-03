@@ -1,6 +1,6 @@
-import measure_theory.falconer.slicing.GaussianSelectPruned
-import measure_theory.falconer.slicing.GaussianPruningLedger
-import measure_theory.falconer.slicing.GaussianControlledIncidence
+import MeasureTheory.Falconer.Slicing.GaussianSelectPruned
+import MeasureTheory.Falconer.Slicing.GaussianPruningLedger
+import MeasureTheory.Falconer.Slicing.GaussianControlledIncidence
 
 namespace OAI
 

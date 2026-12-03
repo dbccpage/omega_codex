@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.RestrictedSubsetEnergy
-import number_theory.ostmann.characters.SparseFiniteContraction
-import number_theory.ostmann.characters.SparseWeightPairAverage
+import NumberTheory.Ostmann.Supply.RestrictedSubsetEnergy
+import NumberTheory.Ostmann.Characters.SparseFiniteContraction
+import NumberTheory.Ostmann.Characters.SparseWeightPairAverage
 
 namespace OAI
 

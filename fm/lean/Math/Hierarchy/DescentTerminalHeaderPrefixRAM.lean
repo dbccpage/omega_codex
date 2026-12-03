@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSumScores
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.ProtocolRAMSumScores
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Cheap native scans carrying one prior word of state -/

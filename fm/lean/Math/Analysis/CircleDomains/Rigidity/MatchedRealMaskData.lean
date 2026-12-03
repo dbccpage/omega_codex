@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MatchedMaskDomain
-import analysis.circle_domains.rigidity.TraceBalloonRealCoordinates
+import Analysis.CircleDomains.Rigidity.MatchedMaskDomain
+import Analysis.CircleDomains.Rigidity.TraceBalloonRealCoordinates
 
 namespace OAI
 

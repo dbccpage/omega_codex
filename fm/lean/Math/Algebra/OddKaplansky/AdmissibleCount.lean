@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.PolynomialGrid
+import Algebra.OddKaplansky.PolynomialGrid
 
 namespace OAI
 

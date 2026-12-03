@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.TupleCochainBoundary
+import AlgebraicGeometry.Comparison.Betti.TupleCochainBoundary
 
 /-! # Supported Tuple Cochain Maps -/
 

@@ -1,5 +1,5 @@
-import analysis.triangular.certificate.WaveIntervals
-import analysis.triangular.envelope.Basic
+import Analysis.Triangular.Certificate.WaveIntervals
+import Analysis.Triangular.Envelope.Basic
 
 namespace OAI
 

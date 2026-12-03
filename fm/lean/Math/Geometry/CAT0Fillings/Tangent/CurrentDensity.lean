@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.chord.NonnegativeMeasure
-import geometry.cat0_fillings.chord.Fubini
-import geometry.cat0_fillings.tangent.Transfer
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Chord.NonnegativeMeasure
+import Geometry.CAT0Fillings.Chord.Fubini
+import Geometry.CAT0Fillings.Tangent.Transfer
 
 namespace OAI
 

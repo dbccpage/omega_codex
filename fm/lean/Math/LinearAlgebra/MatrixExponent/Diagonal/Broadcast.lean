@@ -1,15 +1,15 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Nat.Log
-import linear_algebra.matrix_exponent.diagonal.Replay
-import linear_algebra.matrix_exponent.diagonal.TemplateSize
-import linear_algebra.matrix_exponent.diagonal.Fixing
-import linear_algebra.matrix_exponent.diagonal.Bounds
+import LinearAlgebra.MatrixExponent.Diagonal.Replay
+import LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
+import LinearAlgebra.MatrixExponent.Diagonal.Fixing
+import LinearAlgebra.MatrixExponent.Diagonal.Bounds
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import linear_algebra.matrix_exponent.diagonal.Input
-import linear_algebra.matrix_exponent.tagged.Array
-import linear_algebra.matrix_exponent.transcript.Seats
-import linear_algebra.matrix_exponent.diagram.Present
-import linear_algebra.matrix_exponent.tagged.Reduction
+import LinearAlgebra.MatrixExponent.Diagonal.Input
+import LinearAlgebra.MatrixExponent.Tagged.Array
+import LinearAlgebra.MatrixExponent.Transcript.Seats
+import LinearAlgebra.MatrixExponent.Diagram.Present
+import LinearAlgebra.MatrixExponent.Tagged.Reduction
 
 section
 /-! # Choosing processor, batch, and broadcast lengths -/

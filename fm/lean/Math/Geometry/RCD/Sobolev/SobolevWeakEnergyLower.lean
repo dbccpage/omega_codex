@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BoundedHilbertImageWeak
-import analysis.rcd_heat.ExistingAnalytic
+import Geometry.RCD.Sobolev.BoundedHilbertImageWeak
+import Analysis.RCDHeat.ExistingAnalytic
 
 namespace OAI
 

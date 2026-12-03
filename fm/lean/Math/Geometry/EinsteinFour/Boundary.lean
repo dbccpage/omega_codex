@@ -1,5 +1,5 @@
-import geometry.einstein_four.Potential
-import geometry.einstein_four.Coupling
+import Geometry.EinsteinFour.Potential
+import Geometry.EinsteinFour.Coupling
 
 namespace OAI
 

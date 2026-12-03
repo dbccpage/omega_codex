@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFineView
-import computability.border_vnp.PackedGridExternal
+import Computability.BorderVNP.DiagonalExternalFineView
+import Computability.BorderVNP.PackedGridExternal
 
 /-! # Returning from grouped external words to the original public bits
 

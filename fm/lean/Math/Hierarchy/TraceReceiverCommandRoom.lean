@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverGridWindow
-import hierarchy.TraceReceiverTaskReads
-import hierarchy.TraceReceiverCommands
+import Hierarchy.TraceReceiverGridWindow
+import Hierarchy.TraceReceiverTaskReads
+import Hierarchy.TraceReceiverCommands
 
 namespace OAI
 /-! # Genuine reads of the seven-word receiver command writer -/

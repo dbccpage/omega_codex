@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistoryAssemblyDepth
-import three_flat.diagonal.PhysicalShrinkWordDepth
-import three_flat.diagonal.PhysicalProgramLength
-import three_flat.diagonal.PhysicalWordAssembly
+import ThreeFlat.Diagonal.HistoryAssemblyDepth
+import ThreeFlat.Diagonal.PhysicalShrinkWordDepth
+import ThreeFlat.Diagonal.PhysicalProgramLength
+import ThreeFlat.Diagonal.PhysicalWordAssembly
 
 namespace OAI
 /-! # Depth transport and stage counts for physical word histories -/

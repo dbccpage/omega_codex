@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingProductCommutatorBound
-import mathematical_physics.defocusing_nls.linear.SchwartzTorusSampling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProductCommutatorBound
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzTorusSampling
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.PairingDiagrams
+import Combinatorics.StripMass.PairingDiagrams
 
 namespace OAI
 

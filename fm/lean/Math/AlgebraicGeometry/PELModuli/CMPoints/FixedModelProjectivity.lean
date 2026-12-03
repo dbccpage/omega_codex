@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.cm_points.FixedProjectiveEmbeddingDescent
-import algebraic_geometry.pel_moduli.integral_model.presentations.Parameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpaceBaseChange
-import arithmetic_geometry.ordinary_locus.openness.GroupAmpleBundle
+import AlgebraicGeometry.PELModuli.CMPoints.FixedProjectiveEmbeddingDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Presentations.Parameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpaceBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.GroupAmpleBundle
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Fixed Model Projectivity -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.construction.PrimeConstruction
-import combinatorics.sharp_ramsey.bounds.FromConstruction
+import Combinatorics.SharpRamsey.Construction.PrimeConstruction
+import Combinatorics.SharpRamsey.Bounds.FromConstruction
 
 namespace OAI
 

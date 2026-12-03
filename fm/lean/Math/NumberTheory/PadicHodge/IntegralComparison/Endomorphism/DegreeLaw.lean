@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreeUniqueness
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreeIs
-import number_theory.padic_hodge.integral_comparison.DegreeProductCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreeUniqueness
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreeIs
+import NumberTheory.PadicHodge.IntegralComparison.DegreeProductCoordinates
 
 /-! # Degree Law -/
 

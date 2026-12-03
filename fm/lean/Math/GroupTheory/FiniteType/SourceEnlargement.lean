@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.finite_type.AscendingHNNInnerTwist
-import group_theory.finite_type.IdempotentEnlargement
-import group_theory.finite_type.StageGeometryProperties
+import GroupTheory.FiniteType.AscendingHNNInnerTwist
+import GroupTheory.FiniteType.IdempotentEnlargement
+import GroupTheory.FiniteType.StageGeometryProperties
 
 namespace OAI
 

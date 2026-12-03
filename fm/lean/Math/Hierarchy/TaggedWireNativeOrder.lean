@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSettledLayout
-import hierarchy.ProbeRouteOccurrences
+import Hierarchy.TaggedWireSettledLayout
+import Hierarchy.ProbeRouteOccurrences
 
 namespace OAI
 /-! # Native occurrence order for permanent edges and both settlement directories -/

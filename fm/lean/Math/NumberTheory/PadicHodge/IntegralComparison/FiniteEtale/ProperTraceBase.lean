@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.AdjunctionTrace
-import number_theory.padic_hodge.integral_comparison.finite.MapCoefficientPurity
-import number_theory.padic_hodge.integral_comparison.smooth.ProjectiveFormTrace
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.AdjunctionTrace
+import NumberTheory.PadicHodge.IntegralComparison.Finite.MapCoefficientPurity
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ProjectiveFormTrace
 
 /-! # Proper Trace Base -/
 

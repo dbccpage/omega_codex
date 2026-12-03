@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.MaximalLp
+import Analysis.Fourier.BochnerRiesz.MaximalLp
 
 open OAI.Analysis.Fourier.Wave
 

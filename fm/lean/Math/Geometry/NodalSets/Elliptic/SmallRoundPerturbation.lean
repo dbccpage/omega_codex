@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.PositiveSphereCorrection
-import geometry.nodal_sets.coefficients.SphereCoefficientDistanceLaws
+import Geometry.NodalSets.Coefficients.PositiveSphereCorrection
+import Geometry.NodalSets.Coefficients.SphereCoefficientDistanceLaws
 
 namespace OAI
 

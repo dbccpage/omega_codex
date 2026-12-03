@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateSymmetry
-import analysis.kadison_kastler.TomitaMiddleCore
+import Analysis.KadisonKastler.StateSymmetry
+import Analysis.KadisonKastler.TomitaMiddleCore
 
 namespace OAI
 

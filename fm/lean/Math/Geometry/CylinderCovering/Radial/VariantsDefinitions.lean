@@ -1,9 +1,9 @@
-import geometry.cylinder_covering.radial.VariantsCoreDefinitions
-import geometry.cylinder_covering.footprints.PhysicalConvergenceDefinitions
-import geometry.cylinder_covering.physical.FiniteDefinitions
-import geometry.cylinder_covering.barycentric.FiniteDefinitions
-import geometry.cylinder_covering.caps.FiniteDefinitions
-import geometry.cylinder_covering.physical.PairedDefinitions
+import Geometry.CylinderCovering.Radial.VariantsCoreDefinitions
+import Geometry.CylinderCovering.Footprints.PhysicalConvergenceDefinitions
+import Geometry.CylinderCovering.Physical.FiniteDefinitions
+import Geometry.CylinderCovering.Barycentric.FiniteDefinitions
+import Geometry.CylinderCovering.Caps.FiniteDefinitions
+import Geometry.CylinderCovering.Physical.PairedDefinitions
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.FirstStructure
-import combinatorics.uniform_k_server.KeyEdits
+import Combinatorics.UniformKServer.FirstStructure
+import Combinatorics.UniformKServer.KeyEdits
 
 namespace OAI
 

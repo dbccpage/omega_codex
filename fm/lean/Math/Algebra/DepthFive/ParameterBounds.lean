@@ -1,6 +1,6 @@
-import algebra.depth_five.AnalyticParameters
-import algebra.depth_five.FractionRounding
-import algebra.depth_five.PowerPerturbation
+import Algebra.DepthFive.AnalyticParameters
+import Algebra.DepthFive.FractionRounding
+import Algebra.DepthFive.PowerPerturbation
 
 namespace OAI
 

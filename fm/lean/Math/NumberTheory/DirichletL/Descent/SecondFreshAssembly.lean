@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondSeparatedColumns
-import number_theory.dirichlet_l.descent.SecondFreshMeasure
+import NumberTheory.DirichletL.Descent.SecondSeparatedColumns
+import NumberTheory.DirichletL.Descent.SecondFreshMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallArithmetic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallArithmetic
 
 /-! # Coefficient Intrinsic Arithmetic -/
 

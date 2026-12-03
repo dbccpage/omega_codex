@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarOriginalHeaders
-import hierarchy.DescentCalendarOriginalProbeCoordinates
-import hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentCalendarOriginalHeaders
+import Hierarchy.DescentCalendarOriginalProbeCoordinates
+import Hierarchy.DescentPhysicalResetDateOperands
 
 namespace OAI
 /-! # Original trunk registers at the actor image used by the physical reset date -/

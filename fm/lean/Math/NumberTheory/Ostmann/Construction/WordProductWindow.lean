@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.WordCharacterRemoval
-import number_theory.ostmann.construction.TopWordBinScale
+import NumberTheory.Ostmann.Construction.WordCharacterRemoval
+import NumberTheory.Ostmann.Construction.TopWordBinScale
 
 namespace OAI
 

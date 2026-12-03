@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSMetricPositivity
+import Geometry.Relativity.CKS.CKSMetricPositivity
 
 namespace OAI
 

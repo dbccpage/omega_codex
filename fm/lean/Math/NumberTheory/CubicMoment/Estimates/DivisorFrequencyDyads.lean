@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.DivisorCoefficient
+import NumberTheory.CubicMoment.Estimates.DivisorCoefficient
 
 namespace OAI
 

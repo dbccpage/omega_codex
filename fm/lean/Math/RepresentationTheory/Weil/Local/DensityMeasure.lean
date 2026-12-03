@@ -1,5 +1,5 @@
-import representation_theory.weil.local.UnitaryInner
-import representation_theory.weil.local.ModulationMeasure
+import RepresentationTheory.Weil.Local.UnitaryInner
+import RepresentationTheory.Weil.Local.ModulationMeasure
 
 /-! # Density Measure -/
 

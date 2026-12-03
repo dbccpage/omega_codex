@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.Maps
-import algebraic_geometry.divisors.line_bundles.InfinitesimalCoordinates
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.Maps
+import AlgebraicGeometry.Divisors.LineBundles.InfinitesimalCoordinates
 
 /-! # Cone Injection -/
 

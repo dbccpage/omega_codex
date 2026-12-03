@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.DetectorEnergyInitialState
+import NumberTheory.DirichletL.Moments.DetectorEnergyInitialState
 
 namespace OAI
 

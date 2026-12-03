@@ -1,5 +1,5 @@
-import hierarchy.DescentColonyScan
-import hierarchy.DescentColonyLeaves
+import Hierarchy.DescentColonyScan
+import Hierarchy.DescentColonyLeaves
 
 namespace OAI
 /-! # Enumerating the original colony leaves from the cached split bits -/

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.AffineScaleStabilization
+import GroupTheory.PolycyclicRecognition.Analysis.AffineScaleStabilization
 
 namespace OAI
 

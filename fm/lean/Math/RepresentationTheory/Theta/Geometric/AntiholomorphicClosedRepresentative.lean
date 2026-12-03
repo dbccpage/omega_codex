@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HarmonicOneForms
-import algebraic_geometry.complex_multiplication.hodge_comparison.TwoFormEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HarmonicOneForms
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TwoFormEnergy
 
 /-! # Antiholomorphic Closed Representative -/
 

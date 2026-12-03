@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CompletedOrthogonalSeries
+import Analysis.Pureness.Completion.CompletedOrthogonalSeries
 
 namespace OAI
 noncomputable section

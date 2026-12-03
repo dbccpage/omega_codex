@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Regular
+import Analysis.RotationWeights.Regular
 
 namespace OAI
 

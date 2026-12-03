@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrincipalPresentationTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.PrincipalMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrincipalPresentationTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PrincipalMap
 
 /-! # Principal Coefficient Presentation -/
 

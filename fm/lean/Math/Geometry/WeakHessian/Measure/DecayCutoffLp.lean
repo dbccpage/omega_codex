@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.NormLpSqIntegral
-import geometry.weak_hessian.measure.RadialCutoffLp
+import Geometry.WeakHessian.Calculus.NormLpSqIntegral
+import Geometry.WeakHessian.Measure.RadialCutoffLp
 
 namespace OAI
 

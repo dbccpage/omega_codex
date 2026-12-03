@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.fermion.WickApproximation
-import linear_algebra.spectral_books.fermion.WickContractionForward
-import linear_algebra.spectral_books.fermion.WickContractionReverse
+import LinearAlgebra.SpectralBooks.Fermion.WickApproximation
+import LinearAlgebra.SpectralBooks.Fermion.WickContractionForward
+import LinearAlgebra.SpectralBooks.Fermion.WickContractionReverse
 
 /-! # Pole approximation for a single contraction
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.analysis.CurveComposition
+import Geometry.WeakMTW.Analysis.CurveComposition
 
 namespace OAI
 

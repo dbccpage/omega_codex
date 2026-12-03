@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.RepresentativeSet
-import combinatorics.ramsey_five.entropy.ProductHistory
+import Combinatorics.RamseyFive.Entropy.RepresentativeSet
+import Combinatorics.RamseyFive.Entropy.ProductHistory
 
 namespace OAI
 

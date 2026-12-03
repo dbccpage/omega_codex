@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.sharpness.ModulationWave
-import analysis.fourier.local_smoothing.sharpness.ModulationNonzero
+import Analysis.Fourier.LocalSmoothing.Sharpness.ModulationWave
+import Analysis.Fourier.LocalSmoothing.Sharpness.ModulationNonzero
 
 open OAI.Analysis.Fourier.Wave
 

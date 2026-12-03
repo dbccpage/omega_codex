@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.SheafCoefficientCo
-import number_theory.padic_hodge.integral_comparison.AbelianSheafUniverses
+import NumberTheory.PadicHodge.GeometricComparison.SheafCoefficientCo
+import NumberTheory.PadicHodge.IntegralComparison.AbelianSheafUniverses
 
 /-! # Integer Sheaf -/
 

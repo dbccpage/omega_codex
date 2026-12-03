@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ParameterDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ParameterDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Base Change Comparisons -/
 

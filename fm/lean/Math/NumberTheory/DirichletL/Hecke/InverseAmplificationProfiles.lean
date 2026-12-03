@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.InverseAmplificationEndpoint
-import number_theory.dirichlet_l.hecke.InverseAmplificationConjugation
+import NumberTheory.DirichletL.Hecke.InverseAmplificationEndpoint
+import NumberTheory.DirichletL.Hecke.InverseAmplificationConjugation
 
 namespace OAI
 

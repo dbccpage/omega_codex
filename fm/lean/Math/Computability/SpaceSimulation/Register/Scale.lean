@@ -1,4 +1,4 @@
-import computability.space_simulation.Binary
+import Computability.SpaceSimulation.Binary
 
 namespace OAI
 

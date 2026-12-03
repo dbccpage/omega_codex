@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalWideStep
-import combinatorics.edit_approximation.refinement.PhysicalLocalWarmup
+import Combinatorics.EditApproximation.Geometry.LocalWideStep
+import Combinatorics.EditApproximation.Refinement.PhysicalLocalWarmup
 
 namespace OAI
 

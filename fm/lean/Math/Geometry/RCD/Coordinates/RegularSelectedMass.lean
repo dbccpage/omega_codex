@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularPatchSelection
-import geometry.rcd.coordinates.PatchDirectionalBounds
+import Geometry.RCD.Coordinates.RegularPatchSelection
+import Geometry.RCD.Coordinates.PatchDirectionalBounds
 
 namespace OAI
 

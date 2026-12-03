@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalReceivedLedgerOrder
+import Computability.BorderVNP.CubePhysicalReceivedLedgerOrder
 
 /-! # The native count and use readers that identify a physical path subtotal -/
 

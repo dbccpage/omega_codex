@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.ChartCoefficients
-import algebraic_geometry.comparison.betti.holomorphic.HolomorphicPullback
-import analysis.differential_forms.manifold.FunctionMultiplication
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.ChartCoefficients
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.HolomorphicPullback
+import Analysis.DifferentialForms.Manifold.FunctionMultiplication
 import Mathlib.Geometry.Manifold.Algebra.SmoothFunctions
 
 /-! # Function Multiplication -/

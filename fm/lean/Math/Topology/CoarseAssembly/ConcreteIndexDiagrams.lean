@@ -1,6 +1,6 @@
-import topology.coarse_assembly.ConcreteIndexFamilies
-import topology.coarse_assembly.InclusionFunctoriality
-import topology.coarse_assembly.ComponentInclusion
+import Topology.CoarseAssembly.ConcreteIndexFamilies
+import Topology.CoarseAssembly.InclusionFunctoriality
+import Topology.CoarseAssembly.ComponentInclusion
 
 namespace OAI
 

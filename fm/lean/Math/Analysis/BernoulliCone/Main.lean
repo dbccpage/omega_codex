@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.GlobalMinimizer
+import Analysis.BernoulliCone.GlobalMinimizer
 
 namespace OAI
 

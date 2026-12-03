@@ -1,5 +1,5 @@
 import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
-import linear_algebra.circulant_hadamard.CyclotomicAdjoin
+import LinearAlgebra.CirculantHadamard.CyclotomicAdjoin
 
 namespace OAI
 

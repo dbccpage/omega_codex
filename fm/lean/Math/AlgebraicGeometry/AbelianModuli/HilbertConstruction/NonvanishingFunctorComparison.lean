@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.PullbackCoherence
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.SectionRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.PullbackCoherence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.SectionRestriction
 
 /-! # Nonvanishing Functor Comparison -/
 

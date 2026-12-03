@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.LocalBounds
-import analysis.pde.schauder.calculus.interior.Interpolation
+import Analysis.PDE.Schauder.Calculus.Boundary.LocalBounds
+import Analysis.PDE.Schauder.Calculus.Interior.Interpolation
 
 noncomputable section
 open Set Metric Filter

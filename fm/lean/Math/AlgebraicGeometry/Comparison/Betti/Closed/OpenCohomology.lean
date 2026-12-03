@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.open.ImageRestriction
-import algebraic_geometry.comparison.betti.AdditiveCechImage
-import algebraic_geometry.sheaf_cohomology.cech.VerticalComparison
+import AlgebraicGeometry.Comparison.Betti.Open.ImageRestriction
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechImage
+import AlgebraicGeometry.SheafCohomology.Cech.VerticalComparison
 
 /-! # Open Cohomology -/
 

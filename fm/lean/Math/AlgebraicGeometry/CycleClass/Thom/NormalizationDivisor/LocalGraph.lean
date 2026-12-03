@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_divisor.GraphOpen
-import algebraic_geometry.cycle_class.thom.cycle.EtaleLocalGraphProjection
+import AlgebraicGeometry.CycleClass.Thom.NormalizationDivisor.GraphOpen
+import AlgebraicGeometry.CycleClass.Thom.Cycle.EtaleLocalGraphProjection
 
 /-! # Local Graph -/
 

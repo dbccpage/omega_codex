@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryBatchProgram
-import three_flat.ram.HistoryMotifMaps
+import ThreeFlat.RAM.HistoryBatchProgram
+import ThreeFlat.RAM.HistoryMotifMaps
 
 namespace OAI
 /-! # Generating the three executable commands per operand of an actual motif batch -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAScheduleClockArgumentVisits
-import computability.border_vnp.RoutingISASignedPrepReportTail
+import Computability.BorderVNP.RoutingISAScheduleClockArgumentVisits
+import Computability.BorderVNP.RoutingISASignedPrepReportTail
 
 /-! # Realization of the complete sparse argument builder on physical data -/
 

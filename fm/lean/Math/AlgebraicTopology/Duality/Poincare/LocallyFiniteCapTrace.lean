@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCapTruncation
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteCapHomology
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteScalarRestriction
-import algebraic_topology.duality.poincare.LocallyFiniteCoefficientHomology
-import algebraic_topology.duality.poincare.CapRelativeTrace
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCapTruncation
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteCapHomology
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteScalarRestriction
+import AlgebraicTopology.Duality.Poincare.LocallyFiniteCoefficientHomology
+import AlgebraicTopology.Duality.Poincare.CapRelativeTrace
 
 /-! # Locally Finite Cap Trace -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.projective_chow.GeneratorsOpen
-import algebraic_geometry.divisors.line_bundles.projective_chow.GeneratorsClosed
-import algebraic_geometry.divisors.line_bundles.ChowLocalization
-import algebraic_geometry.divisors.line_bundles.affine_bundle.Localization
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.GeneratorsOpen
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveChow.GeneratorsClosed
+import AlgebraicGeometry.Divisors.LineBundles.ChowLocalization
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.Localization
 
 /-! # Generation Localization -/
 

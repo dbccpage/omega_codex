@@ -1,13 +1,13 @@
 import Mathlib
-import analysis.biholder_transport.volume.OriginalNullSet
-import analysis.biholder_transport.regularity.MaximumSimultaneous
-import analysis.biholder_transport.linear_algebra.FrameDeterminantClosure
-import analysis.biholder_transport.regularity.MaximumSelectionCompact
-import analysis.biholder_transport.regularity.OuterTemplatePrimitive
-import analysis.biholder_transport.regularity.MaximumCenterSign
-import analysis.biholder_transport.regularity.MaximumCenterLower
-import analysis.biholder_transport.regularity.MaximumLowerBound
-import analysis.biholder_transport.calculus.ScalarFamilyBounds
+import Analysis.BiholderTransport.Volume.OriginalNullSet
+import Analysis.BiholderTransport.Regularity.MaximumSimultaneous
+import Analysis.BiholderTransport.LinearAlgebra.FrameDeterminantClosure
+import Analysis.BiholderTransport.Regularity.MaximumSelectionCompact
+import Analysis.BiholderTransport.Regularity.OuterTemplatePrimitive
+import Analysis.BiholderTransport.Regularity.MaximumCenterSign
+import Analysis.BiholderTransport.Regularity.MaximumCenterLower
+import Analysis.BiholderTransport.Regularity.MaximumLowerBound
+import Analysis.BiholderTransport.Calculus.ScalarFamilyBounds
 
 namespace OAI
 

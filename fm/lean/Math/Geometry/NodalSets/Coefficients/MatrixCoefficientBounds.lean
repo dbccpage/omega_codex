@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
-import geometry.nodal_sets.coefficients.MatrixCoefficientMap
+import Geometry.NodalSets.Coefficients.MatrixCoefficientMap
 
 namespace OAI
 

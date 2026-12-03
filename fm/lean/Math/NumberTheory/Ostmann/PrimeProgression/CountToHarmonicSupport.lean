@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.primes.IntervalPrimesDefinition
-import number_theory.ostmann.arithmetic.PrimeProgression
-import number_theory.ostmann.prime_progression.CountToHarmonicAbel
+import NumberTheory.Jacobsthal.Primes.IntervalPrimesDefinition
+import NumberTheory.Ostmann.Arithmetic.PrimeProgression
+import NumberTheory.Ostmann.PrimeProgression.CountToHarmonicAbel
 
 namespace OAI
 

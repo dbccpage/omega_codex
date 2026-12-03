@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeReciprocalNormalizer
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeTrace
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeReciprocalNormalizer
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageInitial
-import hierarchy.ProbeRecordInputs
+import Hierarchy.ProbeStageInitial
+import Hierarchy.ProbeRecordInputs
 
 namespace OAI
 /-! # The native input, advice, scratch and output banks at every depth -/

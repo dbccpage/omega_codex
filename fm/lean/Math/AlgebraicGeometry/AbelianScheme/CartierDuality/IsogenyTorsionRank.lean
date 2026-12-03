@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.IntegralDegree
-import algebraic_geometry.abelian_scheme.cartier_duality.MultiplicationCovers
+import AlgebraicGeometry.AbelianScheme.CartierDuality.IntegralDegree
+import AlgebraicGeometry.AbelianScheme.CartierDuality.MultiplicationCovers
 
 /-! # Isogeny Torsion Rank -/
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.FiniteDomainMeasureRigidity
+import NumberTheory.ArithmeticGroups.Lattices.FiniteDomainMeasureRigidity
 
 /-! # Inverse Haar Translations -/
 

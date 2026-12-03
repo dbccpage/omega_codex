@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineFiniteHeight
-import probability.sle.geometry.MarkedHookLocal
+import Probability.SLE.Gauge.SerpentineFiniteHeight
+import Probability.SLE.Geometry.MarkedHookLocal
 
 namespace OAI
 

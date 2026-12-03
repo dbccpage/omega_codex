@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.affine.CoordinateLocalization
-import number_theory.padic_hodge.geometric_comparison.forms.FunctorLocalization
-import algebraic_geometry.crystalline.cohomology.affine.Cech
+import NumberTheory.PadicHodge.GeometricComparison.Affine.CoordinateLocalization
+import NumberTheory.PadicHodge.GeometricComparison.Forms.FunctorLocalization
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.Cech
 
 /-! # Forms Cech -/
 

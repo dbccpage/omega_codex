@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedFragmentPublication
+import Computability.BorderVNP.DiagonalSignedFragmentPublication
 
 /-! # The fragment input before a signed argument return exists -/
 

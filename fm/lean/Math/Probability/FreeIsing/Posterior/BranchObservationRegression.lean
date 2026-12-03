@@ -1,5 +1,5 @@
-import probability.free_ising.posterior.ChildObservationRegression
-import probability.free_ising.trees.BranchFlipGeometry
+import Probability.FreeIsing.Posterior.ChildObservationRegression
+import Probability.FreeIsing.Trees.BranchFlipGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentNormalizedCalendarPurchase
+import Hierarchy.DescentNormalizedCalendarPurchase
 
 namespace OAI
 /-! The original head grain is positive and its native width is representable

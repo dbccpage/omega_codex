@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.AmplificationLocal
-import number_theory.dirichlet_l.moments.GaussEnergy
-import number_theory.dirichlet_l.detector.PhysicalCRT
+import NumberTheory.DirichletL.Moments.AmplificationLocal
+import NumberTheory.DirichletL.Moments.GaussEnergy
+import NumberTheory.DirichletL.Detector.PhysicalCRT
 
 namespace OAI
 

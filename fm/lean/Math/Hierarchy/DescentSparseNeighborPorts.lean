@@ -1,6 +1,6 @@
-import hierarchy.DescentSparseDirectoryRAM
-import hierarchy.DescentPackedExchange
-import hierarchy.DescentNativeNeighbors
+import Hierarchy.DescentSparseDirectoryRAM
+import Hierarchy.DescentPackedExchange
+import Hierarchy.DescentNativeNeighbors
 
 namespace OAI
 /-! # Reading the previous native adjacency and bounding the local aperture -/

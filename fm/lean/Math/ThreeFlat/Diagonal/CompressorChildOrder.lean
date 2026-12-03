@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorOwnerRows
-import three_flat.diagonal.CompressorBundleCounts
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.CompressorOwnerRows
+import ThreeFlat.Diagonal.CompressorBundleCounts
+import ThreeFlat.Diagonal.CompressorWordEncoding
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

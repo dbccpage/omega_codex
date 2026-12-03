@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingCoefficientRegularity
+import NumberTheory.JointDickman.Counting.CountingCoefficientRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.detector.DetectorExpressions
-import mathematical_physics.navier_stokes.forced_computation.programs.StartupEffective
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.DetectorExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.StartupEffective
 
 namespace OAI
 

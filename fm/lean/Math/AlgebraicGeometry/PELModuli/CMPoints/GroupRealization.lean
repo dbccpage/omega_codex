@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.AbelianModel
-import geometry.complex_torus.riemann_projectivity.IntrinsicComparison
+import Geometry.ComplexTorus.RiemannProjectivity.AbelianModel
+import Geometry.ComplexTorus.RiemannProjectivity.IntrinsicComparison
 
 /-! # Group Realization -/
 

@@ -1,5 +1,5 @@
-import geometry.anticanonical.Product
-import geometry.anticanonical.SectionFamilies
+import Geometry.Anticanonical.Product
+import Geometry.Anticanonical.SectionFamilies
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.RealFlowWindows
+import NumberTheory.DukePrimeDegree.Dynamics.RealFlowWindows
 
 namespace OAI
 

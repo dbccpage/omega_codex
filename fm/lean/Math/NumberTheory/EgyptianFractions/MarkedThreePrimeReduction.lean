@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.MarkedFinalReduction
-import number_theory.egyptian_fractions.RationalSupplyFromThreePrimes
-import number_theory.egyptian_fractions.RationalDivisorSupplyBridge
+import NumberTheory.EgyptianFractions.MarkedFinalReduction
+import NumberTheory.EgyptianFractions.RationalSupplyFromThreePrimes
+import NumberTheory.EgyptianFractions.RationalDivisorSupplyBridge
 
 namespace OAI
 noncomputable section

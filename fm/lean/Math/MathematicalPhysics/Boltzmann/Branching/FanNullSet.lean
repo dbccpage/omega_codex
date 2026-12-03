@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.AnalyticTools
+import MathematicalPhysics.Boltzmann.Collision.AnalyticTools
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 import Mathlib.MeasureTheory.Group.Prod
 import Mathlib.MeasureTheory.Integral.Prod

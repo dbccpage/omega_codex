@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.ComplexOperations
-import algebraic_topology.products.CupGradedCommutativity
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ComplexOperations
+import AlgebraicTopology.Products.CupGradedCommutativity
 
 /-! # Even Algebra -/
 

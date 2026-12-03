@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CompletelyBounded
-import analysis.kadison_kastler.CorrectionBounds
+import Analysis.KadisonKastler.CompletelyBounded
+import Analysis.KadisonKastler.CorrectionBounds
 
 namespace OAI
 

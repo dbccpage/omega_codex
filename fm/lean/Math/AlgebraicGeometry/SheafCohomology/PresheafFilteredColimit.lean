@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.PresheafFilteredColimitGeneral
-import algebraic_geometry.sheaf_cohomology.ClosedImmersionCohomology
+import AlgebraicGeometry.SheafCohomology.PresheafFilteredColimitGeneral
+import AlgebraicGeometry.SheafCohomology.ClosedImmersionCohomology
 
 /-! # Presheaf Filtered Colimit -/
 

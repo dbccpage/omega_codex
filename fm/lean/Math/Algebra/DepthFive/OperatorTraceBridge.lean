@@ -1,4 +1,4 @@
-import algebra.depth_five.TraceExpansion
+import Algebra.DepthFive.TraceExpansion
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.PublishedHilbertInput
-import analysis.lipschitz_hilbert.fourier.PlanarSchwartzSlice
-import analysis.lipschitz_hilbert.estimates.SharpTimeMoment
+import Analysis.LipschitzHilbert.Estimates.PublishedHilbertInput
+import Analysis.LipschitzHilbert.Fourier.PlanarSchwartzSlice
+import Analysis.LipschitzHilbert.Estimates.SharpTimeMoment
 
 namespace OAI
 

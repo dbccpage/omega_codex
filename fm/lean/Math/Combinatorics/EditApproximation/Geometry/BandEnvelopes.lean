@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.BandGuards
+import Combinatorics.EditApproximation.Geometry.BandGuards
 import Mathlib.Data.Int.Log
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

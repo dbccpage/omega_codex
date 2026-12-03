@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.C2HolderNorm
-import analysis.normed.function.holder.C2HolderExt
-import analysis.pde.dirichlet.CoordinateTransport
+import Analysis.Normed.Function.Holder.C2HolderNorm
+import Analysis.Normed.Function.Holder.C2HolderExt
+import Analysis.PDE.Dirichlet.CoordinateTransport
 
 open Set
 open scoped BoundedContinuousFunction

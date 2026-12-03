@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.BatchedProjectedList
-import linear_algebra.finite_fourier.MatrixWire
-import linear_algebra.finite_fourier.TriangleLabelPrice
+import LinearAlgebra.FiniteFourier.BatchedProjectedList
+import LinearAlgebra.FiniteFourier.MatrixWire
+import LinearAlgebra.FiniteFourier.TriangleLabelPrice
 
 /-! # Transport of the vector leg of a list -/
 

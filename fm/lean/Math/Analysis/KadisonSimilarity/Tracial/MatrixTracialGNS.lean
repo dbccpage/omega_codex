@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.GNSTracialGeometry
-import analysis.kadison_similarity.free_product.TracialSymmetryExtraction
+import Analysis.KadisonSimilarity.Tracial.GNSTracialGeometry
+import Analysis.KadisonSimilarity.FreeProduct.TracialSymmetryExtraction
 
 namespace OAI
 

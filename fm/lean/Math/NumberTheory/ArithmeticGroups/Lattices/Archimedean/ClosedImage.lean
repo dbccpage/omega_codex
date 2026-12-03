@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.archimedean.ExteriorAction
-import number_theory.arithmetic_groups.lattices.StabilizerSaturation
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.ExteriorAction
+import NumberTheory.ArithmeticGroups.Lattices.StabilizerSaturation
 
 /-! # Closed Image -/
 

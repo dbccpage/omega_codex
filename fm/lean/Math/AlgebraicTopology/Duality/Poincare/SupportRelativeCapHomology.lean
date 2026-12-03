@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.TwoSupportRelativeCap
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.TwoSupportRelativeCap
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 
 /-! # Support Relative Cap Homology -/
 

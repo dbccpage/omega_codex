@@ -1,4 +1,4 @@
-import combinatorics.expectation_threshold.Basic
+import Combinatorics.ExpectationThreshold.Basic
 import Mathlib.Topology.Algebra.Ring.Real
 import Mathlib.Topology.Order.Compact
 

@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import three_flat.diagonal.TraceBucketRelayExpr
+import ThreeFlat.Diagonal.TraceBucketRelayExpr
 
 namespace OAI
 /-! # Word fits and the exact value of the native initial relay metadata kernel -/

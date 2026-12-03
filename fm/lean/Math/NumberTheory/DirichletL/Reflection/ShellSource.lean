@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.FullDyadic
-import number_theory.dirichlet_l.reflection.PhysicalIntegral
+import NumberTheory.DirichletL.Reflection.FullDyadic
+import NumberTheory.DirichletL.Reflection.PhysicalIntegral
 
 namespace OAI
 

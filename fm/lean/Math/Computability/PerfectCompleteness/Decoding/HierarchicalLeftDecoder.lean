@@ -1,6 +1,6 @@
-import computability.perfect_completeness.algebra.FunctionSpaceLowerRank
-import computability.perfect_completeness.decoding.LeftDecoderKnownRows
-import computability.perfect_completeness.foundations.HierarchicalFrozenTablesLemmas
+import Computability.PerfectCompleteness.Algebra.FunctionSpaceLowerRank
+import Computability.PerfectCompleteness.Decoding.LeftDecoderKnownRows
+import Computability.PerfectCompleteness.Foundations.HierarchicalFrozenTablesLemmas
 
 namespace OAI
 

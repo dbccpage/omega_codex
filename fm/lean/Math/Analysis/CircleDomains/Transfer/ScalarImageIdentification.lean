@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ScalarPointwiseLimit
-import analysis.circle_domains.sobolev.BoundedWeakIdentification
+import Analysis.CircleDomains.Uniformization.ScalarPointwiseLimit
+import Analysis.CircleDomains.Sobolev.BoundedWeakIdentification
 
 namespace OAI
 

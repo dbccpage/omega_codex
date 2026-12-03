@@ -1,5 +1,5 @@
-import analysis.ancient_flat.evolution.SourceC0
-import analysis.ancient_flat.weighted.WeightedSpatial
+import Analysis.AncientFlat.Evolution.SourceC0
+import Analysis.AncientFlat.Weighted.WeightedSpatial
 
 namespace OAI
 noncomputable section

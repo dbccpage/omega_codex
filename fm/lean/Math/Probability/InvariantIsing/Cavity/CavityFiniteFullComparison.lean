@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityFiniteTiltedTail
-import probability.invariant_ising.cavity.CavityTailIntegral
-import probability.invariant_ising.cavity.CavityMovingFullReplicaTight
-import probability.invariant_ising.cavity.CavityLabeledModelNumerator
+import Probability.InvariantIsing.Cavity.CavityFiniteTiltedTail
+import Probability.InvariantIsing.Cavity.CavityTailIntegral
+import Probability.InvariantIsing.Cavity.CavityMovingFullReplicaTight
+import Probability.InvariantIsing.Cavity.CavityLabeledModelNumerator
 
 namespace OAI
 

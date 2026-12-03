@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentNamedAllRegisterMoves
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentNamedAllRegisterMoves
 
 namespace OAI
 /-! # Every actual named prefix has its counted state, public memory and next-date geometry -/

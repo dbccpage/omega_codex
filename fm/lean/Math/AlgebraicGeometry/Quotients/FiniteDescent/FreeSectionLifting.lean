@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.MinimalComparison
+import AlgebraicGeometry.Quotients.FiniteDescent.MinimalComparison
 
 /-! # Free Section Lifting -/
 

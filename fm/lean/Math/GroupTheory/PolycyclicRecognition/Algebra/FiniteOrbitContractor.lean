@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CommutingAscendingBases
+import GroupTheory.PolycyclicRecognition.Algebra.CommutingAscendingBases
 
 namespace OAI
 

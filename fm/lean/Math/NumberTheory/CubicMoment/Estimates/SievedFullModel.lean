@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorFullModel
-import number_theory.cubic_moment.estimates.SieveTruncationScale
+import NumberTheory.CubicMoment.Estimates.DivisorFullModel
+import NumberTheory.CubicMoment.Estimates.SieveTruncationScale
 
 namespace OAI
 

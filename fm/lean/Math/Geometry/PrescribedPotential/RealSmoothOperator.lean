@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.NormalizedPoisson
-import geometry.prescribed_potential.RealSobolev
+import Geometry.PrescribedPotential.NormalizedPoisson
+import Geometry.PrescribedPotential.RealSobolev
 
 namespace OAI
 

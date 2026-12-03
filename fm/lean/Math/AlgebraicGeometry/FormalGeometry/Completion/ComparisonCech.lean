@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.BaseCechCycles
-import algebraic_geometry.formal_geometry.completion.finite.FiniteModelCompletion
+import AlgebraicGeometry.FormalGeometry.Completion.BaseCechCycles
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.FiniteModelCompletion
 
 /-! # Comparison Cech -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.PlaneBoxGrowth
-import analysis.riesz_rectifiability.surfaces.NativeSurfaceArea
-import analysis.riesz_rectifiability.foundations.GlobalLowerDiameter
+import Analysis.RieszRectifiability.Flatness.PlaneBoxGrowth
+import Analysis.RieszRectifiability.Surfaces.NativeSurfaceArea
+import Analysis.RieszRectifiability.Foundations.GlobalLowerDiameter
 
 namespace OAI
 

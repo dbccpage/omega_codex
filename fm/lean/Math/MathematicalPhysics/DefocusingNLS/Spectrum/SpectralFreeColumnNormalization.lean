@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreeSecondColumn
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreeSecondColumn
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.IdealInvariantNiltestBudget
+import Combinatorics.Progressions.Nilpotent.IdealInvariantNiltestBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.pressure.TerminalVariational
+import Probability.Perceptron.Pressure.TerminalVariational
 
 namespace OAI
 

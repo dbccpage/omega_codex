@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.coverage.CoverageTrimming
-import probability.sk_barriers.coverage.CoverageProbability
+import Probability.SKBarriers.Coverage.CoverageTrimming
+import Probability.SKBarriers.Coverage.CoverageProbability
 
 namespace OAI
 

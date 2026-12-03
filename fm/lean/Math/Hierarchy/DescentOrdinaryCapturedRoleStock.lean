@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPrimitiveOrigin
-import hierarchy.DescentRegisteredRoleStock
-import hierarchy.DescentOrdinaryMountedBirth
+import Hierarchy.DescentOrdinaryPrimitiveOrigin
+import Hierarchy.DescentRegisteredRoleStock
+import Hierarchy.DescentOrdinaryMountedBirth
 
 namespace OAI
 /-! The complete outgoing primitive register from the received ordinary inlet and W operands. -/

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.thorp_compatibility.Model
-import probability.thorp_compatibility.EntropyChain
+import Probability.ThorpCompatibility.Model
+import Probability.ThorpCompatibility.EntropyChain
 
 namespace OAI
 

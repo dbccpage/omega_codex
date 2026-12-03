@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.SurfaceIntersectionFormula
+import AlgebraicGeometry.Divisors.LineBundles.SurfaceIntersectionFormula
 import Mathlib.RingTheory.OrderOfVanishing.Basic
 
 /-! # Surface Rational Order Intersection -/

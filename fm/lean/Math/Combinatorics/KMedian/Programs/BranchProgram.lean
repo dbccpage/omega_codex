@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.reduction.BudgetReduction
-import combinatorics.k_median.reduction.ReductionOutcomesProgram
-import combinatorics.k_median.programs.InstanceRoundProgram
-import combinatorics.k_median.binary.BinaryListMapTotal
+import Combinatorics.KMedian.Reduction.BudgetReduction
+import Combinatorics.KMedian.Reduction.ReductionOutcomesProgram
+import Combinatorics.KMedian.Programs.InstanceRoundProgram
+import Combinatorics.KMedian.Binary.BinaryListMapTotal
 
 namespace OAI
 

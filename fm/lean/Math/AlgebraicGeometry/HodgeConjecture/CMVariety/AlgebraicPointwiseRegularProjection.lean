@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicFiniteConeFibers
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicRegularCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConeInverse
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConeSurjectivity
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicFiniteConeFibers
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicRegularCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConeInverse
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConeSurjectivity
 
 /-! # Algebraic Pointwise Regular Projection -/
 

@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.RegularApproximation
+import InformationTheory.QuantumCircuit.RegularApproximation
 
 namespace OAI
 

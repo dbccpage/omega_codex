@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.histories.HistoryRecoveryBudget
+import LinearAlgebra.MatrixFields.Histories.HistoryRecoveryBudget
 
 namespace OAI
 

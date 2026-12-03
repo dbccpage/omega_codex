@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagEndpointTransfer
-import algebraic_geometry.abelian_scheme.tate_comparison.ConvolutionMultiplier
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricSplitFrame
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagEndpointTransfer
+import AlgebraicGeometry.AbelianScheme.TateComparison.ConvolutionMultiplier
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricSplitFrame
 
 /-! # Geometric Convolution -/
 

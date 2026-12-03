@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.FiniteKernelSumBound
-import combinatorics.progressions.linear.ProductANOVATensorChoices
+import Combinatorics.Progressions.Linear.FiniteKernelSumBound
+import Combinatorics.Progressions.Linear.ProductANOVATensorChoices
 
 namespace OAI
 

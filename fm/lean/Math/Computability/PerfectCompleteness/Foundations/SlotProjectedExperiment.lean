@@ -1,5 +1,5 @@
-import computability.perfect_completeness.decoding.CleanDecoderSeedLawLemmas
-import computability.perfect_completeness.foundations.StoppedProjectedExperiment
+import Computability.PerfectCompleteness.Decoding.CleanDecoderSeedLawLemmas
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedExperiment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.PhysicalArchiveRows
 
 namespace OAI
 /-! # Successive archive rows bound every earlier site ordinal -/

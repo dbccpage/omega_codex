@@ -1,9 +1,9 @@
-import analysis.irrational_rotation.model.Product
-import analysis.irrational_rotation.product.ProductWeightBridge
-import analysis.irrational_rotation.product.ProductLogIntegral
-import analysis.irrational_rotation.rotation.FieldWeightedShiftPowers
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
-import analysis.irrational_rotation.product.ProductNorm
+import Analysis.IrrationalRotation.Model.Product
+import Analysis.IrrationalRotation.Product.ProductWeightBridge
+import Analysis.IrrationalRotation.Product.ProductLogIntegral
+import Analysis.IrrationalRotation.Rotation.FieldWeightedShiftPowers
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Product.ProductNorm
 
 namespace OAI
 

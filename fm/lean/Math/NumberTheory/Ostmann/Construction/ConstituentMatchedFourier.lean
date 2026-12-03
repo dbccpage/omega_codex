@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentMatchedCharacter
-import number_theory.ostmann.construction.InsertedConstituentFourier
+import NumberTheory.Ostmann.Construction.ConstituentMatchedCharacter
+import NumberTheory.Ostmann.Construction.InsertedConstituentFourier
 
 namespace OAI
 

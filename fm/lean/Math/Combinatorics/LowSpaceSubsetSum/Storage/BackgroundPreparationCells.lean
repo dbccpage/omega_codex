@@ -1,7 +1,7 @@
-import combinatorics.low_space_subset_sum.storage.IntervalDomainCells
-import combinatorics.low_space_subset_sum.storage.AllocationCells
-import combinatorics.low_space_subset_sum.storage.BackgroundBlockCells
-import combinatorics.low_space_subset_sum.representation.RepresentationBackgroundPreparation
+import Combinatorics.LowSpaceSubsetSum.Storage.IntervalDomainCells
+import Combinatorics.LowSpaceSubsetSum.Storage.AllocationCells
+import Combinatorics.LowSpaceSubsetSum.Storage.BackgroundBlockCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationBackgroundPreparation
 
 namespace OAI
 

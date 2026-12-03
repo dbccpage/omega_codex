@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Scalar
-import geometry.cat0_fillings.prism.Chart
-import geometry.cat0_fillings.prism.Mass
-import geometry.cat0_fillings.currents.ControlledSum
+import Geometry.CAT0Fillings.Charts.Scalar
+import Geometry.CAT0Fillings.Prism.Chart
+import Geometry.CAT0Fillings.Prism.Mass
+import Geometry.CAT0Fillings.Currents.ControlledSum
 
 namespace OAI
 

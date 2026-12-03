@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.FixedJetCircuit
+import LinearAlgebra.FiniteFourier.FixedJetCircuit
 
 /-! # Fixed jet multipliers in operand coordinate order
 

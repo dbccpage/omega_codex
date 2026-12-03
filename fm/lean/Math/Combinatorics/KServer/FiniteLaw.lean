@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_server.CausalRounding
+import Combinatorics.KServer.CausalRounding
 
 namespace OAI
 

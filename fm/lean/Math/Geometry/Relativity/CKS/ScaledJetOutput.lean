@@ -1,4 +1,4 @@
-import geometry.relativity.cks.CKSScaledBounds
+import Geometry.Relativity.CKS.CKSScaledBounds
 
 namespace OAI
 

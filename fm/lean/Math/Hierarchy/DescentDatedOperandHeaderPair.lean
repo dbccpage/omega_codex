@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandOriginalHeads
-import hierarchy.DescentDatedOperandMeasuredRead
+import Hierarchy.DescentDatedOperandOriginalHeads
+import Hierarchy.DescentDatedOperandMeasuredRead
 
 namespace OAI
 /-! # The two actual compact-node dictionaries at an ordinary dated operand -/

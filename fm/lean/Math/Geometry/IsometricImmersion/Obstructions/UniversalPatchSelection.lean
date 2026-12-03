@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.immersions.OrientedHeightPullback
-import geometry.isometric_immersion.obstructions.DiskBoundaryObstruction
+import Geometry.IsometricImmersion.Immersions.OrientedHeightPullback
+import Geometry.IsometricImmersion.Obstructions.DiskBoundaryObstruction
 
 namespace OAI
 

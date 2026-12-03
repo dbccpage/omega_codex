@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.CertifiedExistence
-import number_theory.dirichlet_l.detector.FinalAssemblyCertifiedBands
-import number_theory.dirichlet_l.moments.DetectorPlainSlotProfile
+import NumberTheory.DirichletL.Energy.CertifiedExistence
+import NumberTheory.DirichletL.Detector.FinalAssemblyCertifiedBands
+import NumberTheory.DirichletL.Moments.DetectorPlainSlotProfile
 
 namespace OAI
 

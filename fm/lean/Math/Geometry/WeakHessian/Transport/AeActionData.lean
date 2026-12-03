@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.EvalRealCoe
-import geometry.weak_hessian.local_bounds.AbsolutelyContinuousDistDom
+import Geometry.WeakHessian.LocalBounds.EvalRealCoe
+import Geometry.WeakHessian.LocalBounds.AbsolutelyContinuousDistDom
 
 namespace OAI
 

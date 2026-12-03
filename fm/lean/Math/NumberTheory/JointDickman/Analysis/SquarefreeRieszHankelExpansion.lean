@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeHankelExpansion
-import number_theory.joint_dickman.analysis.SquarefreeRieszLaplaceExpansion
+import NumberTheory.JointDickman.Arithmetic.SquarefreeHankelExpansion
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszLaplaceExpansion
 
 namespace OAI
 

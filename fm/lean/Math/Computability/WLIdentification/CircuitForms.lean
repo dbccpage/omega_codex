@@ -1,4 +1,4 @@
-import computability.wl_identification.CircuitCodes
+import Computability.WLIdentification.CircuitCodes
 
 namespace OAI
 

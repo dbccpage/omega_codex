@@ -1,8 +1,8 @@
-import analysis.factor_generation.AmplificationEncoding
-import analysis.factor_generation.Correlation
-import analysis.factor_generation.MatrixGenerators
-import analysis.factor_generation.PerturbationBounds
-import analysis.factor_generation.RelativeGeneration
+import Analysis.FactorGeneration.AmplificationEncoding
+import Analysis.FactorGeneration.Correlation
+import Analysis.FactorGeneration.MatrixGenerators
+import Analysis.FactorGeneration.PerturbationBounds
+import Analysis.FactorGeneration.RelativeGeneration
 
 namespace OAI
 

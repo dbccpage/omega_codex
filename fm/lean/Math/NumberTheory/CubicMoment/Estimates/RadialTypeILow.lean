@@ -1,10 +1,10 @@
-import number_theory.cubic_moment.transform.MetaplecticSmallLow
-import number_theory.cubic_moment.transform.MetaplecticLargeLow
-import number_theory.cubic_moment.transform.MetaplecticShortModelLow
-import number_theory.cubic_moment.transform.MetaplecticLevelMass
-import number_theory.cubic_moment.transform.MetaplecticInverseSplit
-import number_theory.cubic_moment.transform.MetaplecticAngularOuter
-import number_theory.cubic_moment.transform.MetaplecticRadialLowPower
+import NumberTheory.CubicMoment.Transform.MetaplecticSmallLow
+import NumberTheory.CubicMoment.Transform.MetaplecticLargeLow
+import NumberTheory.CubicMoment.Transform.MetaplecticShortModelLow
+import NumberTheory.CubicMoment.Transform.MetaplecticLevelMass
+import NumberTheory.CubicMoment.Transform.MetaplecticInverseSplit
+import NumberTheory.CubicMoment.Transform.MetaplecticAngularOuter
+import NumberTheory.CubicMoment.Transform.MetaplecticRadialLowPower
 
 namespace OAI
 

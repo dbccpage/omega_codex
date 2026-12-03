@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.FormPurity
-import algebraic_topology.de_rham.comparison.ManifoldDolbeault
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.FormPurity
+import AlgebraicTopology.DeRham.Comparison.ManifoldDolbeault
 
 /-! # Dolbeault Realization -/
 

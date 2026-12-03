@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTableLevelEntry
-import computability.near_square_root.CRTTableStage
+import Computability.NearSquareRoot.CRTTableLevelEntry
+import Computability.NearSquareRoot.CRTTableStage
 
 /-! # Packed level tables acting as the gates of the balanced CRT tree -/
 

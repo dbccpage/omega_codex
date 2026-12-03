@@ -1,4 +1,4 @@
-import dynamics.standard_map.WeightUnit
+import Dynamics.StandardMap.WeightUnit
 
 namespace OAI
 

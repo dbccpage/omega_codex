@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceBalancedBlend
-import analysis.lipschitz_hilbert.phase.GraphPredictionFactor
-import analysis.lipschitz_hilbert.phase.GraphPhasePrediction
+import Analysis.LipschitzHilbert.Trees.SourceBalancedBlend
+import Analysis.LipschitzHilbert.Phase.GraphPredictionFactor
+import Analysis.LipschitzHilbert.Phase.GraphPhasePrediction
 
 namespace OAI
 

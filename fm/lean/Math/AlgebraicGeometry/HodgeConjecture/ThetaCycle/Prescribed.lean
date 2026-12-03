@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.Symplectic
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Symplectic
 
 /-! # Prescribed -/
 

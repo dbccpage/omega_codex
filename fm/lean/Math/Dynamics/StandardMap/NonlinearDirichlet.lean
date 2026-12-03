@@ -1,4 +1,4 @@
-import dynamics.standard_map.BridgeDirichlet
+import Dynamics.StandardMap.BridgeDirichlet
 
 namespace OAI
 

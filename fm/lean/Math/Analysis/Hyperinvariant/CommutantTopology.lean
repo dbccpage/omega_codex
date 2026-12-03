@@ -1,4 +1,4 @@
-import analysis.hyperinvariant.Specification
+import Analysis.Hyperinvariant.Specification
 import Mathlib.Analysis.LocallyConvex.SeparatingDual
 import Mathlib.Analysis.Normed.Operator.Mul
 import Mathlib.Topology.Separation.Hausdorff

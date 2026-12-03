@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionChunkView
-import computability.near_square_root.CRTControlledThree
-import computability.near_square_root.CRTPositionProgramGather
-import computability.near_square_root.InterchangeRectangular
+import Computability.NearSquareRoot.CRTPositionChunkView
+import Computability.NearSquareRoot.CRTControlledThree
+import Computability.NearSquareRoot.CRTPositionProgramGather
+import Computability.NearSquareRoot.InterchangeRectangular
 
 /-! # Exchanging a compiled pair of chunks in the canonical array -/
 

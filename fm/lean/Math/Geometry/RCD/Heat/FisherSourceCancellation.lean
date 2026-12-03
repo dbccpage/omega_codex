@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.BochnerSourceSquare
-import geometry.rcd.sobolev.ReciprocalWeightedTest
+import Geometry.RCD.Sobolev.BochnerSourceSquare
+import Geometry.RCD.Sobolev.ReciprocalWeightedTest
 
 namespace OAI
 

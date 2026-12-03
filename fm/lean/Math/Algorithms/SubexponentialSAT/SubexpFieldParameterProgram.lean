@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.CounterForPrograms
-import algorithms.subexponential_sat.ArithmeticCalls
-import algorithms.subexponential_sat.ModularQuotientPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.CounterForPrograms
+import Algorithms.SubexponentialSAT.ArithmeticCalls
+import Algorithms.SubexponentialSAT.ModularQuotientPrograms
 
 namespace OAI.Algorithms
 

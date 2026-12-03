@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityQuadraticTree
+import Probability.InvariantIsing.Cavity.CavityQuadraticTree
 
 namespace OAI
 

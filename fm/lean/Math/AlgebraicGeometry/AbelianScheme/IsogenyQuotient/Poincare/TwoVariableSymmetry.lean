@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.ScalarDiagonalSymmetry
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.ScalarDiagonalSymmetry
 
 /-! # Two Variable Symmetry -/
 

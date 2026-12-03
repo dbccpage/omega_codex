@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryGroupSetup
-import combinatorics.edit_approximation.binary.BinaryLocalGridWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryGroupSetup
+import Combinatorics.EditApproximation.Binary.BinaryLocalGridWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

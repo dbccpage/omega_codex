@@ -1,4 +1,4 @@
-import analysis.separable_quotients.PathStabilization
+import Analysis.SeparableQuotients.PathStabilization
 
 namespace OAI
 

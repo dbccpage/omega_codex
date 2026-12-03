@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CocycleHorizontalNormalization
-import combinatorics.progressions.estimates.RationalPowerHeight
-import combinatorics.progressions.linear.RealRationalMatrixPiNaturality
+import Combinatorics.Progressions.Estimates.CocycleHorizontalNormalization
+import Combinatorics.Progressions.Estimates.RationalPowerHeight
+import Combinatorics.Progressions.Linear.RealRationalMatrixPiNaturality
 
 namespace OAI
 

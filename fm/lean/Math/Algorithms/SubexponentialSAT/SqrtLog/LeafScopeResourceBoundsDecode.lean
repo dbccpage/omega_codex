@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafScopeResourceBounds
-import algorithms.subexponential_sat.sqrt_log.HashInputProgramCandidate
-import algorithms.subexponential_sat.sqrt_log.HashFamilyPayloadSelect
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafScopeResourceBounds
+import Algorithms.SubexponentialSAT.SqrtLog.HashInputProgramCandidate
+import Algorithms.SubexponentialSAT.SqrtLog.HashFamilyPayloadSelect
 
 namespace OAI.Algorithms
 

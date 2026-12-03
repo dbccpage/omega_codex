@@ -1,6 +1,6 @@
-import computability.border_vnp.CoverFrameCoordinates
-import computability.border_vnp.CoverFramePositionLaw
-import computability.border_vnp.ShortenEpochIdeal
+import Computability.BorderVNP.CoverFrameCoordinates
+import Computability.BorderVNP.CoverFramePositionLaw
+import Computability.BorderVNP.ShortenEpochIdeal
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 
 /-!

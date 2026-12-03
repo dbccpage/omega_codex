@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.CrudeWordCounting
+import NumberTheory.TwoPoint.Bounds.CrudeWordCounting
 
 namespace OAI
 

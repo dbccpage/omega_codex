@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.TargetTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterLevelPointComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismCompositionLaws
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.BaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.GroupDivisionLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.TargetTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterLevelPointComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismCompositionLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.GroupDivisionLocus
 
 /-! # Parameter Pullback -/
 

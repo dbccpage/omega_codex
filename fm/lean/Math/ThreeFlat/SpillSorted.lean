@@ -1,4 +1,4 @@
-import three_flat.concentrator.Greedy
+import ThreeFlat.Concentrator.Greedy
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackComposition
-import algebraic_geometry.picard.poincare_bundle.tensor.UnitPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.UnitPullback
 
 /-! # Structure Unit Composition -/
 

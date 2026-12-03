@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ReductionSpecification
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.KernelLabels
-import algebraic_geometry.isogenies.neighbor_counting.Prerequisites
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ReductionSpecification
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.KernelLabels
+import AlgebraicGeometry.Isogenies.NeighborCounting.Prerequisites
 
 /-! # Counting -/
 

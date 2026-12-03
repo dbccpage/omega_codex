@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateGraphCore
+import NumberTheory.Ostmann.Characters.TemplateGraphCore
 
 namespace OAI
 

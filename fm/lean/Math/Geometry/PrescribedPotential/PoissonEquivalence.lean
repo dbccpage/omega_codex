@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.BoundedPoisson
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.ComplexKernel
-import geometry.prescribed_potential.QuantitativeResolvent
+import Geometry.PrescribedPotential.BoundedPoisson
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.ComplexKernel
+import Geometry.PrescribedPotential.QuantitativeResolvent
 
 namespace OAI
 

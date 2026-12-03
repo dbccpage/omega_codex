@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticActions
-import computability.degree_rigidity.constructibility.PersistenceCriterion
+import Computability.DegreeRigidity.Computability.ArithmeticActions
+import Computability.DegreeRigidity.Constructibility.PersistenceCriterion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ConstituentPairFactors
-import number_theory.ostmann.construction.ScheduledFinalPermutation
+import NumberTheory.Ostmann.Construction.ConstituentPairFactors
+import NumberTheory.Ostmann.Construction.ScheduledFinalPermutation
 
 namespace OAI
 

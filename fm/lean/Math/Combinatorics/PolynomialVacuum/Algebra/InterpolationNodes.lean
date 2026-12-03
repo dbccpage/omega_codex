@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.PrescriptionCollision
-import combinatorics.polynomial_vacuum.algebra.CandidateEndpoints
+import Combinatorics.PolynomialVacuum.Algebra.PrescriptionCollision
+import Combinatorics.PolynomialVacuum.Algebra.CandidateEndpoints
 
 namespace OAI
 

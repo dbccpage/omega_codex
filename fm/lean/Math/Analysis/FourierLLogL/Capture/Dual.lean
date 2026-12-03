@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.capture.Criterion
-import analysis.fourier_l_log_l.plateau.Features
+import Analysis.FourierLLogL.Capture.Criterion
+import Analysis.FourierLLogL.Plateau.Features
 
 open Function Set Filter
 open scoped Topology BigOperators ComplexConjugate

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeUnitPermutation
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeBranchPeriodicity
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeUnitPermutation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeBranchPeriodicity
 
 namespace OAI
 

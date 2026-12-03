@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Rounding
+import Geometry.LatticeCovering.Rounding
 
 namespace OAI
 

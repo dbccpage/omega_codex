@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantMonomialTransformations
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.MonomialFractions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantMonomialTransformations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.MonomialFractions
 
 /-! # Determinant Fractions -/
 

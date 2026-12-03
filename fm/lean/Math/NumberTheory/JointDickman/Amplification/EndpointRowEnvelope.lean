@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.EndpointConditionalMean
-import number_theory.joint_dickman.amplification.IndependentRootMean
+import NumberTheory.JointDickman.Amplification.EndpointConditionalMean
+import NumberTheory.JointDickman.Amplification.IndependentRootMean
 
 namespace OAI
 

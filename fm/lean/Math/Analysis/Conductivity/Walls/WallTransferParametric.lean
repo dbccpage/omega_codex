@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.walls.WallSideMoments
-import analysis.conductivity.variational.ParametricMomentSmall
-import analysis.conductivity.walls.ParametricWallAmplitude
+import Analysis.Conductivity.Walls.WallSideMoments
+import Analysis.Conductivity.Variational.ParametricMomentSmall
+import Analysis.Conductivity.Walls.ParametricWallAmplitude
 
 namespace OAI
 

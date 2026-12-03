@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.EndpointFullArcLaw
-import number_theory.joint_dickman.counting.CoefficientArcErrorScale
-import number_theory.joint_dickman.amplification.GeometricDiscardedArcs
-import number_theory.joint_dickman.amplification.FullSpatialComparison
+import NumberTheory.JointDickman.Amplification.EndpointFullArcLaw
+import NumberTheory.JointDickman.Counting.CoefficientArcErrorScale
+import NumberTheory.JointDickman.Amplification.GeometricDiscardedArcs
+import NumberTheory.JointDickman.Amplification.FullSpatialComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.perimeter.regularity.NeighborhoodPlanes
-import geometry.perimeter.regularity.GraphDerivative
-import geometry.perimeter.regularity.UniformDerivativeContinuity
+import Geometry.Perimeter.Regularity.NeighborhoodPlanes
+import Geometry.Perimeter.Regularity.GraphDerivative
+import Geometry.Perimeter.Regularity.UniformDerivativeContinuity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.cech.Row
-import algebraic_geometry.comparison.betti.godement.TotalOpenSections
+import AlgebraicGeometry.Comparison.Betti.Cech.Row
+import AlgebraicGeometry.Comparison.Betti.Godement.TotalOpenSections
 
 /-! # Cech -/
 

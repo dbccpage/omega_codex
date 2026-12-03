@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateHistoryRootSum
+import NumberTheory.Ostmann.Characters.TemplateHistoryRootSum
 
 namespace OAI
 

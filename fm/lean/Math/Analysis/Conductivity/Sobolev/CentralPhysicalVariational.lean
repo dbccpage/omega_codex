@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.CentralCoercivitySmooth
+import Analysis.Conductivity.Variational.CentralCoercivitySmooth
 
 namespace OAI
 

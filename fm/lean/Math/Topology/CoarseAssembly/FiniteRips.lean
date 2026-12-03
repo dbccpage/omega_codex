@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsPaths
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsPaths
 import Mathlib.Topology.MetricSpace.ProperSpace
 
 namespace OAI

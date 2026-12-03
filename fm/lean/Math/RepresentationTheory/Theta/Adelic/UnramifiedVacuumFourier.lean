@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.RationalFourier
-import representation_theory.weil.adelic_splitting.WeylVacuum
-import representation_theory.theta.adelic.FieldWeylTransport
+import RepresentationTheory.Theta.Adelic.RationalFourier
+import RepresentationTheory.Weil.AdelicSplitting.WeylVacuum
+import RepresentationTheory.Theta.Adelic.FieldWeylTransport
 
 /-! # Unramified Vacuum Fourier -/
 

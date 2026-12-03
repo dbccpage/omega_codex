@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.presentation.FamilyMap
-import number_theory.padic_hodge.integral_comparison.ReductionFrameHomEquiv
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittFrameReduction
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittTupleFlatness
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.LevelMaps
+import NumberTheory.PadicHodge.IntegralComparison.Presentation.FamilyMap
+import NumberTheory.PadicHodge.IntegralComparison.ReductionFrameHomEquiv
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittFrameReduction
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittTupleFlatness
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.LevelMaps
 
 /-! # Witt Presentation Reduction -/
 

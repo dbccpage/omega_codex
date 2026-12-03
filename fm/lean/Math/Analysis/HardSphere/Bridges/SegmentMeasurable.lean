@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.bridges.AffineVolume
+import Analysis.HardSphere.Bridges.AffineVolume
 
 namespace OAI
 

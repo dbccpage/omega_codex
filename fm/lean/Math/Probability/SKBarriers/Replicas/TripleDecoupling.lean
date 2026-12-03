@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.WeightedListBridge
-import probability.sk_barriers.hierarchy.RootCovariance
-import probability.sk_barriers.scalar.ScalarListBounds
-import probability.sk_barriers.replicas.TripleFiniteExpansion
+import Probability.SKBarriers.Hierarchy.WeightedListBridge
+import Probability.SKBarriers.Hierarchy.RootCovariance
+import Probability.SKBarriers.Scalar.ScalarListBounds
+import Probability.SKBarriers.Replicas.TripleFiniteExpansion
 
 namespace OAI
 

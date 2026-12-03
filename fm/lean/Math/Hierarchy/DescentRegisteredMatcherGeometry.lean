@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedSignedReturn
-import hierarchy.DescentRegisteredOrdinaryStep
+import Hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentRegisteredOrdinaryStep
 
 namespace OAI
 /-! # The actual registered matcher has the address shape of its public date. -/

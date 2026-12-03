@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.RegularEulerMultiplicity
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.RegularEulerMultiplicity
 
 /-! # Regular Equation Euler Step -/
 

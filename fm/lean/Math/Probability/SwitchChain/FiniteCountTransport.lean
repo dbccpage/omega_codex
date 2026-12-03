@@ -1,4 +1,4 @@
-import probability.switch_chain.TripleCountGram
+import Probability.SwitchChain.TripleCountGram
 
 namespace OAI
 

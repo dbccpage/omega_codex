@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingCoefficientCompactness
-import mathematical_physics.defocusing_nls.linear.SchwartzProductSampling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingCoefficientCompactness
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzProductSampling
 
 namespace OAI
 

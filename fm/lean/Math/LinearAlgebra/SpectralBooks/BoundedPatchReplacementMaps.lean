@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.chord_graph.ChordStraightening
-import linear_algebra.spectral_books.PortWiring
-import linear_algebra.spectral_books.planar_patch.PlanarPatchRootCost
+import LinearAlgebra.SpectralBooks.ChordGraph.ChordStraightening
+import LinearAlgebra.SpectralBooks.PortWiring
+import LinearAlgebra.SpectralBooks.PlanarPatch.PlanarPatchRootCost
 
 /-! # Uniform straightening maps for a bounded patch
 

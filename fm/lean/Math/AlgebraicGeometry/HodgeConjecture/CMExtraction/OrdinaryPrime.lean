@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OrdinaryModel
-import algebraic_geometry.hodge_conjecture.cm_extraction.PrimeBounds
-import algebraic_geometry.hodge_conjecture.cm_extraction.FixedClosureOrdinaryDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OrdinaryModel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.PrimeBounds
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FixedClosureOrdinaryDensity
 
 /-! # Ordinary Prime -/
 

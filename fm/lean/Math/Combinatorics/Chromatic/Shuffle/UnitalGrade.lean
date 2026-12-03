@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.ShuffleFiltration
-import combinatorics.chromatic.walls.TensorAssociatedGrade
+import Combinatorics.Chromatic.Walls.ShuffleFiltration
+import Combinatorics.Chromatic.Walls.TensorAssociatedGrade
 
 namespace OAI
 

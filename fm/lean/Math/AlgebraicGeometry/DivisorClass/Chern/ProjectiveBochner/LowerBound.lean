@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.projective.GlobalPairCoordinates
-import algebraic_geometry.divisor_class.chern.projective.GluedDivergence
-import algebraic_geometry.divisor_class.chern.holomorphic.BochnerDecomposition
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GlobalPairCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Projective.GluedDivergence
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.BochnerDecomposition
 
 /-! # Lower Bound -/
 

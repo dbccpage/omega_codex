@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantMonoidIsoParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantMonoidIsoParameters
 
 /-! # Constant Monoid Iso Representation -/
 

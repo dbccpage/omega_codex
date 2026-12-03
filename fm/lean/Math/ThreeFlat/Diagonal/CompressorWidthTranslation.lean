@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorShrinkWidthWriter
-import three_flat.diagonal.CompressorDemandROM
-import three_flat.diagonal.ShrinkActualSlots
+import ThreeFlat.Diagonal.CompressorShrinkWidthWriter
+import ThreeFlat.Diagonal.CompressorDemandROM
+import ThreeFlat.Diagonal.ShrinkActualSlots
 
 namespace OAI
 /-! # Lifting the elected rooted supply to the requested physical output lane -/

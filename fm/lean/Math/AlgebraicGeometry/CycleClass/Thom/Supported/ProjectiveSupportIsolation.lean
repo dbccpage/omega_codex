@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.supported.Map
+import AlgebraicGeometry.CycleClass.Thom.Supported.Map
 
 /-! # Projective Support Isolation -/
 

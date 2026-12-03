@@ -1,4 +1,4 @@
-import geometry.rcd.transport.RenyiPerturbation
+import Geometry.RCD.Transport.RenyiPerturbation
 
 namespace OAI
 

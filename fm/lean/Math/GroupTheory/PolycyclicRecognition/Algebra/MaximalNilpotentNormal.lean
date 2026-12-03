@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CommutingSubgroupProduct
+import GroupTheory.PolycyclicRecognition.Algebra.CommutingSubgroupProduct
 import Mathlib.GroupTheory.GroupAction.ConjAct
 
 namespace OAI

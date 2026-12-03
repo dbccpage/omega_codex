@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorFlatRowWorker
-import computability.vpvnp.CompressorSourceWalk
+import Computability.VPVNP.CompressorFlatRowWorker
+import Computability.VPVNP.CompressorSourceWalk
 
 /-!
 # Visiting every bundle in one online calendar stage

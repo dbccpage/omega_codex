@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.DedekindExtension
-import algebraic_geometry.intersection_theory.projection_formula.generic.FiberFields
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DedekindExtension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.FiberFields
 
 /-! # Dedekind Extension -/
 

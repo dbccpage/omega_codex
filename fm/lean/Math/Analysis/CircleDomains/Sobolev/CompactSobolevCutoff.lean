@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PositiveSobolevApproximation
+import Analysis.CircleDomains.Sobolev.PositiveSobolevApproximation
 
 namespace OAI
 

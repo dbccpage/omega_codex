@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.RationalNormalUnitRestriction
-import algebraic_geometry.divisors.line_bundles.point.SupportOpenEvaluation
+import AlgebraicGeometry.Divisors.LineBundles.RationalNormalUnitRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportOpenEvaluation
 
 /-! # Rational Restriction Open Regular -/
 

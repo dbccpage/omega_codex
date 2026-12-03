@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.IntegralGridInputs
-import linear_algebra.spectral_books.BorderCircuit
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
+import LinearAlgebra.SpectralBooks.BorderCircuit
 
 /-! # The minimum integral circuit size for formal polynomial multiplication
 

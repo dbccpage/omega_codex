@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.free_product.TracialEmbeddedWordStructure
-import analysis.kadison_similarity.free_product.TracialHaarWordColumns
-import analysis.kadison_similarity.tracial.TracialAdjointBounds
-import analysis.kadison_similarity.free_product.TracialDihedralEndgame
+import Analysis.KadisonSimilarity.FreeProduct.TracialEmbeddedWordStructure
+import Analysis.KadisonSimilarity.FreeProduct.TracialHaarWordColumns
+import Analysis.KadisonSimilarity.Tracial.TracialAdjointBounds
+import Analysis.KadisonSimilarity.FreeProduct.TracialDihedralEndgame
 
 namespace OAI
 

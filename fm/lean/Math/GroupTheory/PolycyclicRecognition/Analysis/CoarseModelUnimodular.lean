@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.MetricFolnerTransfer
-import group_theory.polycyclic_recognition.analysis.MetricFolnerUnimodular
+import GroupTheory.PolycyclicRecognition.Analysis.MetricFolnerTransfer
+import GroupTheory.PolycyclicRecognition.Analysis.MetricFolnerUnimodular
 
 namespace OAI
 

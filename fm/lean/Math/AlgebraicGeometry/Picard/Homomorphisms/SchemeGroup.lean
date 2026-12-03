@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.TensorAssociativity
-import algebraic_geometry.picard.homomorphisms.LineBundleEvaluation
+import AlgebraicGeometry.Picard.Homomorphisms.TensorAssociativity
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleEvaluation
 
 /-! # Scheme Group -/
 

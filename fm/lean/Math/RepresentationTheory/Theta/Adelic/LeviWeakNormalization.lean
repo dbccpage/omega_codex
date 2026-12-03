@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.LeviWeakIntegral
-import representation_theory.theta.adelic.LocalWeylIntegrability
+import RepresentationTheory.Theta.Adelic.LeviWeakIntegral
+import RepresentationTheory.Theta.Adelic.LocalWeylIntegrability
 
 /-! # Levi Weak Normalization -/
 

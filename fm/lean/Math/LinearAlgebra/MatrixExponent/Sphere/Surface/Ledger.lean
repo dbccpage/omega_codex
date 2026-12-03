@@ -1,9 +1,9 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.sphere.surface.Pull
-import linear_algebra.matrix_exponent.sphere.TableMotion
-import linear_algebra.matrix_exponent.sphere.Seam
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Pull
+import LinearAlgebra.MatrixExponent.Sphere.TableMotion
+import LinearAlgebra.MatrixExponent.Sphere.Seam
 
 section
 /-!

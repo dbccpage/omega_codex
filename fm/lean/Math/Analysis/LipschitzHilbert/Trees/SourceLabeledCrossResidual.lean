@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceLabeledResidualEnvelope
-import analysis.lipschitz_hilbert.trees.SourceLabeledResidualThreshold
+import Analysis.LipschitzHilbert.Trees.SourceLabeledResidualEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceLabeledResidualThreshold
 
 namespace OAI
 

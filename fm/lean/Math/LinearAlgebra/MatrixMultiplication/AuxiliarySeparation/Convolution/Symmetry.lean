@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Symmetrization
-import linear_algebra.matrix_multiplication.auxiliary_separation.convolution.Rank
-import linear_algebra.matrix_multiplication.auxiliary_separation.character.Dot
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.NormalizedProfile
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Symmetrization
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convolution.Rank
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Character.Dot
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.NormalizedProfile
 
 namespace OAI
 

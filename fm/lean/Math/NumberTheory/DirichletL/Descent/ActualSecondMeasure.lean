@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.ActualSecondProfile
-import number_theory.dirichlet_l.descent.ProfileIntegral
+import NumberTheory.DirichletL.Descent.ActualSecondProfile
+import NumberTheory.DirichletL.Descent.ProfileIntegral
 
 namespace OAI
 

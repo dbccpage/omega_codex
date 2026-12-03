@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.PointJets
-import algebraic_geometry.intersection_theory.projection_formula.closed.PointDimension
-import algebraic_geometry.intersection_theory.projection_formula.IndependentLinearCut
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.PointJets
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.PointDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IndependentLinearCut
 
 /-! # Point Jet Coordinates -/
 

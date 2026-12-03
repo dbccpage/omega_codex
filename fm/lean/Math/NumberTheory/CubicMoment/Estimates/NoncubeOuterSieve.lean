@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.OuterCoreBlock
-import number_theory.cubic_moment.estimates.CubicFrequencyMassSplit
-import number_theory.cubic_moment.estimates.PrimePowerSupport
+import NumberTheory.CubicMoment.Estimates.OuterCoreBlock
+import NumberTheory.CubicMoment.Estimates.CubicFrequencyMassSplit
+import NumberTheory.CubicMoment.Estimates.PrimePowerSupport
 
 namespace OAI
 

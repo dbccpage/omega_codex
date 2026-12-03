@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PrimeCellFreezingLog
-import number_theory.ostmann.arithmetic.PrimeProgression
+import NumberTheory.Ostmann.Arithmetic.PrimeCellFreezingLog
+import NumberTheory.Ostmann.Arithmetic.PrimeProgression
 
 namespace OAI
 

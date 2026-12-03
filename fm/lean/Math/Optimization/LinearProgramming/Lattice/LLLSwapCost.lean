@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.LLLSwapNative
+import Optimization.LinearProgramming.Lattice.LLLSwapNative
 import Mathlib.Data.Nat.Size
 
 /-! Integer arithmetic and coefficient-table accesses in the executable native LLL swap. -/

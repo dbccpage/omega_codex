@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OrthantSphereEquator
-import algebraic_topology.cohomology.singular.ChainRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.OrthantSphereEquator
+import AlgebraicTopology.Cohomology.Singular.ChainRepresentatives
 
 /-! # Orthant Sphere Cycle -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphFiberAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphFiberAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
 
 /-! # Ampleness -/
 

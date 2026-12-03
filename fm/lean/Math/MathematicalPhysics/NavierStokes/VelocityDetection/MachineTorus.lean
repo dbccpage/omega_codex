@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.BurstTotalComparisonClass
+import MathematicalPhysics.NavierStokes.VelocityDetection.BurstTotalComparisonClass
 
 namespace OAI
 

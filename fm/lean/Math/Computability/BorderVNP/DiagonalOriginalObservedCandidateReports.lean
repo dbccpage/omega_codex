@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidateAfterOwned
-import computability.border_vnp.DiagonalAdmittedReturnedOwner
+import Computability.BorderVNP.DiagonalCandidateAfterOwned
+import Computability.BorderVNP.DiagonalAdmittedReturnedOwner
 
 /-! # Recovering the actual candidate geometry at an original observed owner -/
 

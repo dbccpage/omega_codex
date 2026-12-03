@@ -1,4 +1,4 @@
-import analysis.henon_emden.AdaptiveCaps
+import Analysis.HenonEmden.AdaptiveCaps
 
 namespace OAI
 

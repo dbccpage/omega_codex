@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.JoinedPhysicalPaths
-import analysis.circle_domains.modulus.InterleavedCollarCost
-import analysis.circle_domains.topology.AllowedPathRestriction
-import analysis.circle_domains.selection.AllowedCountableConcatenation
+import Analysis.CircleDomains.Topology.JoinedPhysicalPaths
+import Analysis.CircleDomains.Modulus.InterleavedCollarCost
+import Analysis.CircleDomains.Topology.AllowedPathRestriction
+import Analysis.CircleDomains.Selection.AllowedCountableConcatenation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.zero_density.CompletedPartialFractionLimit
-import number_theory.ostmann.characters.CharacterDiskIndices
-import number_theory.ostmann.zero_density.RealCharacterZeroConvergence
-import number_theory.ostmann.zero_density.RealZeroReflectionPermutation
+import NumberTheory.Ostmann.ZeroDensity.CompletedPartialFractionLimit
+import NumberTheory.Ostmann.Characters.CharacterDiskIndices
+import NumberTheory.Ostmann.ZeroDensity.RealCharacterZeroConvergence
+import NumberTheory.Ostmann.ZeroDensity.RealZeroReflectionPermutation
 
 namespace OAI
 

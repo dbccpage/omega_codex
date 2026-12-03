@@ -1,7 +1,7 @@
-import hierarchy.DescentChronologicalHeld
-import hierarchy.DescentRawArchiveCounter
-import hierarchy.DescentTerminalObservedExponent
-import hierarchy.DescentChronologicalPrivate
+import Hierarchy.DescentChronologicalHeld
+import Hierarchy.DescentRawArchiveCounter
+import Hierarchy.DescentTerminalObservedExponent
+import Hierarchy.DescentChronologicalPrivate
 
 namespace OAI
 /-! # The actual private-bit register of each retained history branch -/

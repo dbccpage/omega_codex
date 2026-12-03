@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.free_product.FreeWordHilbert
-import analysis.kadison_similarity.representation.DenseFamilyIsometry
-import analysis.kadison_similarity.tensor.TensorPacketDensity
+import Analysis.KadisonSimilarity.FreeProduct.FreeWordHilbert
+import Analysis.KadisonSimilarity.Representation.DenseFamilyIsometry
+import Analysis.KadisonSimilarity.Tensor.TensorPacketDensity
 
 namespace OAI
 

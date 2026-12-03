@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.PrefixMass
+import MeasureTheory.Falconer.Measures.PrefixMass
 
 namespace OAI
 

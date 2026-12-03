@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.global.FrameOverComparison
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.FrameCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.open.FrameTransitionPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Global.FrameOverComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.FrameCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.FrameTransitionPullback
 
 /-! # Frame Transitions -/
 

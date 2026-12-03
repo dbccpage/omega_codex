@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.SpatialDTranslate
-import mathematical_physics.navier_stokes.velocity_detection.TailDifferentiability
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialDTranslate
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailDifferentiability
 
 namespace OAI
 

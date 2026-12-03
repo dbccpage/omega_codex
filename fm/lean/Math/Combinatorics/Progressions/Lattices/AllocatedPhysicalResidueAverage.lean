@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.AllocatedPhysicalPointMixture
-import combinatorics.progressions.probability.WeightedSupportedComplexMixture
+import Combinatorics.Progressions.Probability.AllocatedPhysicalPointMixture
+import Combinatorics.Progressions.Probability.WeightedSupportedComplexMixture
 
 namespace OAI
 

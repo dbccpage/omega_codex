@@ -1,4 +1,4 @@
-import geometry.rcd.transport.PathMeetingSplice
+import Geometry.RCD.Transport.PathMeetingSplice
 import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
 
 namespace OAI

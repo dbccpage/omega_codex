@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTaggedPrivateCells
-import computability.border_vnp.PackedFinalCellFiniteTagged
+import Computability.BorderVNP.DiagonalTaggedPrivateCells
+import Computability.BorderVNP.PackedFinalCellFiniteTagged
 
 /-! # The native cell guard for arbitrary, initially unvalidated raw private bits
 

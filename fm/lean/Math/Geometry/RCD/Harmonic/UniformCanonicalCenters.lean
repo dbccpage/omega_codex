@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.CanonicalDyadicCenters
+import Geometry.RCD.Harmonic.CanonicalDyadicCenters
 
 namespace OAI
 

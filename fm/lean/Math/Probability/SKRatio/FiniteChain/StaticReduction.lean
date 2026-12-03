@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_ratio.dynamics.Assembly
-import probability.sk_ratio.entropy.BadAvoidance
+import Probability.SKRatio.Dynamics.Assembly
+import Probability.SKRatio.Entropy.BadAvoidance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.PolicyGraphStep
-import measure_theory.falconer.estimates.PolicyFarStep
+import MeasureTheory.Falconer.Graphs.PolicyGraphStep
+import MeasureTheory.Falconer.Estimates.PolicyFarStep
 
 namespace OAI
 

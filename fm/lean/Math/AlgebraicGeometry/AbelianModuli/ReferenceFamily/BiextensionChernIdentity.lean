@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ChernClassOperations
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ChernClassOperations
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 
 /-! # Biextension Chern Identity -/
 

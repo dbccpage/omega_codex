@@ -1,9 +1,9 @@
-import algebraic_geometry.quotients.finite_descent.ProperFunctionsEq
-import algebraic_geometry.quotients.finite_descent.ReducedSectionsEq
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.PowerLocus
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.Sections
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.ZeroSections
+import AlgebraicGeometry.Quotients.FiniteDescent.ProperFunctionsEq
+import AlgebraicGeometry.Quotients.FiniteDescent.ReducedSectionsEq
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.PowerLocus
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ZeroSections
 
 /-! # Torsion Line -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.functional.DualEnergyInverse
-import geometry.taming_compatibility.charts.CriticalChartPairing
+import Geometry.TamingCompatibility.Functional.DualEnergyInverse
+import Geometry.TamingCompatibility.Charts.CriticalChartPairing
 
 namespace OAI
 

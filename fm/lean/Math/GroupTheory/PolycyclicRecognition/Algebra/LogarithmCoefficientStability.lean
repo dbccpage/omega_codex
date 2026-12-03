@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.WordCoefficientAgreement
-import group_theory.polycyclic_recognition.algebra.FiniteLogCoefficientBound
+import GroupTheory.PolycyclicRecognition.Algebra.WordCoefficientAgreement
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteLogCoefficientBound
 
 namespace OAI
 

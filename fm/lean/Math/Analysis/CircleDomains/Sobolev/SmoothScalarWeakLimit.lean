@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.WeakPartialPairingLimit
-import analysis.circle_domains.sobolev.SmoothPhysicalPullback
+import Analysis.CircleDomains.Sobolev.WeakPartialPairingLimit
+import Analysis.CircleDomains.Sobolev.SmoothPhysicalPullback
 
 namespace OAI
 

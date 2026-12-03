@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.ProductHigherDolbeault
-import algebraic_geometry.comparison.betti.CoordinateOneFormElimination
-import algebraic_geometry.divisor_class.chern.manifold.DolbeaultCharts
-import analysis.differential_forms.manifold.OpenEquivalence
+import AlgebraicGeometry.Comparison.Betti.ProductHigherDolbeault
+import AlgebraicGeometry.Comparison.Betti.CoordinateOneFormElimination
+import AlgebraicGeometry.DivisorClass.Chern.Manifold.DolbeaultCharts
+import Analysis.DifferentialForms.Manifold.OpenEquivalence
 
 /-! # Product Anti Dolbeault Primitive -/
 

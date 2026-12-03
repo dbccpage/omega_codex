@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.CentralSupportNormalizedRows
-import analysis.bounded_hochschild.InfiniteRepresentedFamilies
+import Analysis.BoundedHochschild.CentralSupportNormalizedRows
+import Analysis.BoundedHochschild.InfiniteRepresentedFamilies
 
 namespace OAI
 

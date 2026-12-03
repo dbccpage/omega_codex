@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredOrdinaryMeterRoom
-import hierarchy.DescentOrdinaryArchiveHeaders
+import Hierarchy.DescentRegisteredOrdinaryMeterRoom
+import Hierarchy.DescentOrdinaryArchiveHeaders
 
 namespace OAI
 /-! The original accepted charge and ballot header precede every ordinary pointer field. -/

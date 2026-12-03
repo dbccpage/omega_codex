@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliMonomial
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourGround
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliMonomial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourGround
 
 namespace OAI
 

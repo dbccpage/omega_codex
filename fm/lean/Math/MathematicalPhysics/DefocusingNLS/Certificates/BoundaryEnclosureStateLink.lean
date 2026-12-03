@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryEnclosureState
-import mathematical_physics.defocusing_nls.certificates.BoundaryPolynomialParity
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryEnclosureState
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryPolynomialParity
 
 namespace OAI
 

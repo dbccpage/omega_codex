@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.ChainPotentialOscillation
-import analysis.circle_domains.topology.ShrinkingJumpNeighborhoods
+import Analysis.CircleDomains.Modulus.ChainPotentialOscillation
+import Analysis.CircleDomains.Topology.ShrinkingJumpNeighborhoods
 
 namespace OAI
 

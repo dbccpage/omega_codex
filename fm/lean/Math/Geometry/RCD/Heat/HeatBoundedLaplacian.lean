@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatTransitionPointwise
-import geometry.rcd.sobolev.GoodLaplacianCutoff
+import Geometry.RCD.Heat.HeatTransitionPointwise
+import Geometry.RCD.Sobolev.GoodLaplacianCutoff
 
 namespace OAI
 

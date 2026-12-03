@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientCutoffRemoval
+import NumberTheory.JointDickman.Counting.CoefficientCutoffRemoval
 
 namespace OAI
 

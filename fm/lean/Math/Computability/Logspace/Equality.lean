@@ -1,5 +1,5 @@
-import computability.logspace.Amplification
-import computability.logspace.UniformEstimator
+import Computability.Logspace.Amplification
+import Computability.Logspace.UniformEstimator
 
 namespace OAI
 

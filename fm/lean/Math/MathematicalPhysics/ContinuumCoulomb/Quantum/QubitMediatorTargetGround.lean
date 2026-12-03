@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QubitMediatorGround
-import mathematical_physics.continuum_coulomb.quantum.QuantumGroundComparison
-import mathematical_physics.continuum_coulomb.one_particle.ThirdOrderScale
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitMediatorGround
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGroundComparison
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ThirdOrderScale
 
 namespace OAI
 

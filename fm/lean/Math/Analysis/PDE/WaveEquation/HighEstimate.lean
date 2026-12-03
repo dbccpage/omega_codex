@@ -1,5 +1,5 @@
-import analysis.pde.wave_equation.VelocityBound
-import analysis.fourier.local_smoothing.TimeReversal
+import Analysis.PDE.WaveEquation.VelocityBound
+import Analysis.Fourier.LocalSmoothing.TimeReversal
 
 open OAI.Analysis.Fourier.Wave
 

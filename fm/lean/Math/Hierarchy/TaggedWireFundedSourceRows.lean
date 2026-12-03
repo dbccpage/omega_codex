@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireFundedDebitDate
-import hierarchy.TaggedWireFundedEarnedDebits
-import hierarchy.TaggedWireFundedElectedDebit
-import hierarchy.TaggedWireMeasuredDemand
-import hierarchy.TaggedWireFundedAttemptRows
+import Hierarchy.TaggedWireFundedDebitDate
+import Hierarchy.TaggedWireFundedEarnedDebits
+import Hierarchy.TaggedWireFundedElectedDebit
+import Hierarchy.TaggedWireMeasuredDemand
+import Hierarchy.TaggedWireFundedAttemptRows
 
 namespace OAI
 /-! # Measured input of every original elected packet, including opposite-radius withdrawals -/

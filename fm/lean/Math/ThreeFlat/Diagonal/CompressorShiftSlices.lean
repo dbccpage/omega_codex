@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorLaneSplit
-import three_flat.diagonal.CompressorWordEncoding
-import three_flat.ram.DescriptorExpr
+import ThreeFlat.Diagonal.CompressorLaneSplit
+import ThreeFlat.Diagonal.CompressorWordEncoding
+import ThreeFlat.RAM.DescriptorExpr
 
 namespace OAI
 /-! # Reading coordinate slices of a single physical XOR-shift word -/

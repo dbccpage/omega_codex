@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.potential.TightComplementarity
-import analysis.matrix_signing.potential.DiagBlock
-import analysis.matrix_signing.arithmetic.Alpha2
+import Analysis.MatrixSigning.Potential.TightComplementarity
+import Analysis.MatrixSigning.Potential.DiagBlock
+import Analysis.MatrixSigning.Arithmetic.Alpha2
 
 namespace OAI
 

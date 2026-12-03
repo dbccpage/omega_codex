@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixCommutant
-import analysis.kadison_kastler.CompletelyPositive
+import Analysis.KadisonKastler.MatrixCommutant
+import Analysis.KadisonKastler.CompletelyPositive
 import Mathlib.Algebra.Star.UnitaryStarAlgAut
 
 namespace OAI

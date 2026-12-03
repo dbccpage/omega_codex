@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstLiveActualStep
-import number_theory.dirichlet_l.descent.FirstSecondHeightCost
+import NumberTheory.DirichletL.Descent.FirstLiveActualStep
+import NumberTheory.DirichletL.Descent.FirstSecondHeightCost
 
 namespace OAI
 

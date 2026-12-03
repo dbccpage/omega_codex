@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalDensity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalAwayCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DenseHomClosure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalDensity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalAwayCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DenseHomClosure
 
 /-! # Intrinsic Active Closure -/
 

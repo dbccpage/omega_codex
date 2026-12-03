@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.SpatialJets
+import Analysis.VlasovMaxwell.Regularity.SpatialJets
 
 namespace OAI
 

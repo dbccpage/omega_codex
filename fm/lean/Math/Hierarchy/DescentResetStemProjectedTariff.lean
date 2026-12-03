@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemProjected
-import hierarchy.DescentResetStemProjectExprTariff
+import Hierarchy.DescentResetStemProjected
+import Hierarchy.DescentResetStemProjectExprTariff
 
 namespace OAI
 /-! # Time and program size of the dated reset-stem issue -/

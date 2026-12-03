@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteDualSystems
+import Combinatorics.HadwigerCounterexample.FiniteDualSystems
 
 namespace OAI
 

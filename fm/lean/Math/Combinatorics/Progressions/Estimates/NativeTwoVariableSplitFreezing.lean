@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ComparisonEquivalenceBudget
-import combinatorics.progressions.nilpotent.NativeFrozenMultidegreeNiltest
-import combinatorics.progressions.polynomial.ZeroDegreeCoordinate
+import Combinatorics.Progressions.Dynamics.ComparisonEquivalenceBudget
+import Combinatorics.Progressions.Nilpotent.NativeFrozenMultidegreeNiltest
+import Combinatorics.Progressions.Polynomial.ZeroDegreeCoordinate
 
 namespace OAI
 

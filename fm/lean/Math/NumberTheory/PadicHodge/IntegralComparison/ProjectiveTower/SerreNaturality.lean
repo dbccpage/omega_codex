@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.Total
-import number_theory.padic_hodge.integral_comparison.projective_tower.CohomologyNaturality
-import number_theory.padic_hodge.integral_comparison.trace.SerreTotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.Total
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.CohomologyNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.SerreTotalNaturality
 
 /-! # Serre Naturality -/
 

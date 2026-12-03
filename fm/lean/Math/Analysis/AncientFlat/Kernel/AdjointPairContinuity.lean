@@ -1,5 +1,5 @@
-import analysis.ancient_flat.kernel.AdjointKernel
-import analysis.ancient_flat.evolution.MovingNorm
+import Analysis.AncientFlat.Kernel.AdjointKernel
+import Analysis.AncientFlat.Evolution.MovingNorm
 
 namespace OAI
 noncomputable section

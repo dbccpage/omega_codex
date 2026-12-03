@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.energy.RectangleSobolev
+import Geometry.IsometricImmersion.Energy.RectangleSobolev
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.Analysis.SpecialFunctions.Sqrt

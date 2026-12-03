@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PrimeMassSplit
-import number_theory.totient_asymptotic.TailHeadCount
+import NumberTheory.TotientAsymptotic.PrimeMassSplit
+import NumberTheory.TotientAsymptotic.TailHeadCount
 
 namespace OAI
 

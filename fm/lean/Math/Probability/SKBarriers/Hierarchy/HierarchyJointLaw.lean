@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyJointMoment
+import Probability.SKBarriers.Hierarchy.HierarchyJointMoment
 
 namespace OAI
 

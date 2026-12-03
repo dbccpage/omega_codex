@@ -1,5 +1,5 @@
-import combinatorics.perfect_matching.EntropyUpper
-import combinatorics.perfect_matching.DyadicEntropy
+import Combinatorics.PerfectMatching.EntropyUpper
+import Combinatorics.PerfectMatching.DyadicEntropy
 
 namespace OAI
 

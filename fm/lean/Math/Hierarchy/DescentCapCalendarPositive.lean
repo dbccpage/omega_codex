@@ -1,4 +1,4 @@
-import hierarchy.DescentFixedMenu
+import Hierarchy.DescentFixedMenu
 
 namespace OAI
 /-! # Every physical capacity multiplier in the ordinary/reset calendar is positive -/

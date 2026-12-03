@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.coarse.CoarseBinaryEvaluation
-import combinatorics.edit_approximation.coarse.CoarseArraySimulation
+import Combinatorics.EditApproximation.Coarse.CoarseBinaryEvaluation
+import Combinatorics.EditApproximation.Coarse.CoarseArraySimulation
 
 namespace OAI
 

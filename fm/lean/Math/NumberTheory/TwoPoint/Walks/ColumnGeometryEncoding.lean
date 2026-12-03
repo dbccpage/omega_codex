@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ColumnForestAssembly
+import NumberTheory.TwoPoint.Walks.ColumnForestAssembly
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SignedHistogramError
-import number_theory.joint_dickman.probability.FiniteHistogramFourier
+import NumberTheory.JointDickman.Probability.SignedHistogramError
+import NumberTheory.JointDickman.Probability.FiniteHistogramFourier
 
 namespace OAI
 

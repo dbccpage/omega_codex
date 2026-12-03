@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.programs.PolynomialConstantBounds
-import mathematical_physics.continuum_coulomb.nuclei.SlabPolynomialResidual
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialConstantBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabPolynomialResidual
 
 namespace OAI
 

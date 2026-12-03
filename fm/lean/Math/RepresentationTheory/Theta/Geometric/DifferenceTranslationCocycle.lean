@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.normalized.DifferenceTranslation
-import representation_theory.theta.geometric.normalized.PullbackComposition
+import RepresentationTheory.Theta.Geometric.Normalized.DifferenceTranslation
+import RepresentationTheory.Theta.Geometric.Normalized.PullbackComposition
 
 /-! # Difference Translation Cocycle -/
 

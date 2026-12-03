@@ -1,8 +1,8 @@
-import measure_theory.falconer.angular.StationaryProductKernel
-import measure_theory.falconer.estimates.ActualTwoPointDerivatives
-import measure_theory.falconer.angular.AngularStationarySpatial
-import measure_theory.falconer.angular.StationaryPairGain
-import measure_theory.falconer.angular.AngularFarStationaryScale
+import MeasureTheory.Falconer.Angular.StationaryProductKernel
+import MeasureTheory.Falconer.Estimates.ActualTwoPointDerivatives
+import MeasureTheory.Falconer.Angular.AngularStationarySpatial
+import MeasureTheory.Falconer.Angular.StationaryPairGain
+import MeasureTheory.Falconer.Angular.AngularFarStationaryScale
 
 namespace OAI
 

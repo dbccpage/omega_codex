@@ -1,4 +1,4 @@
-import analysis.signed_disk.DyadicHats1
+import Analysis.SignedDisk.DyadicHats1
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ProperQuadratic
-import representation_theory.weil.unitary_splitting.QuadraticNorm
+import RepresentationTheory.Weil.UnitarySplitting.ProperQuadratic
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticNorm
 
 /-! # Norm Haar -/
 

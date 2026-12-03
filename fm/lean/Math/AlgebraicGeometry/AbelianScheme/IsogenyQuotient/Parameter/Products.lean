@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupRepresentable
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupRepresentable
 
 /-! # Products -/
 

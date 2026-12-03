@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.KnownExteriorCohomology
-import algebraic_geometry.complex_multiplication.ClassDescent
+import AlgebraicGeometry.ComplexMultiplication.KnownExteriorCohomology
+import AlgebraicGeometry.ComplexMultiplication.ClassDescent
 
 /-! # Geometric Monomial Reduction -/
 

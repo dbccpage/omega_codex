@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.GlueReduced
+import Geometry.ComplexTorus.RiemannProjectivity.GlueReduced
 import Mathlib.Analysis.Normed.Module.Connected
 import Mathlib.Topology.Connected.TotallyDisconnected
 

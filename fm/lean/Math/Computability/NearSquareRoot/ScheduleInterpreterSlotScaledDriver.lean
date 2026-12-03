@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotPhysical
-import computability.near_square_root.ScheduleInterpreterSlotScaledInstall
+import Computability.NearSquareRoot.ScheduleInterpreterSlotPhysical
+import Computability.NearSquareRoot.ScheduleInterpreterSlotScaledInstall
 
 /-! # Packed input and the scaled physical multiplication driver
 

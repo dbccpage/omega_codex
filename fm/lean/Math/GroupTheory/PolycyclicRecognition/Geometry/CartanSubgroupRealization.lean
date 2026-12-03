@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.LieIntegrationInput
-import group_theory.polycyclic_recognition.geometry.TriangularRealizationInput
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
-import group_theory.polycyclic_recognition.geometry.CartanDecomposition
-import group_theory.polycyclic_recognition.geometry.LieIdealNormalityInput
+import GroupTheory.PolycyclicRecognition.Geometry.LieIntegrationInput
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularRealizationInput
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDecomposition
+import GroupTheory.PolycyclicRecognition.Geometry.LieIdealNormalityInput
 
 namespace OAI
 

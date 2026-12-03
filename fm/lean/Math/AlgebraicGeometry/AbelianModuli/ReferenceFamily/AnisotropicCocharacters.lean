@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.CocharacterWeightMatrices
+import NumberTheory.Quaternion.Arithmetic.CocharacterWeightMatrices
 
 /-! # Anisotropic Cocharacters -/
 

@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.weak_infiniteness.CrossUniverseKernelHeredity
-import analysis.weak_infiniteness.CrossUniverseSmallExact
-import analysis.weak_infiniteness.CrossUniverseUniformModels
-import analysis.weak_infiniteness.SmallFree
-import analysis.weak_infiniteness.UniformGap
+import Analysis.WeakInfiniteness.CrossUniverseKernelHeredity
+import Analysis.WeakInfiniteness.CrossUniverseSmallExact
+import Analysis.WeakInfiniteness.CrossUniverseUniformModels
+import Analysis.WeakInfiniteness.SmallFree
+import Analysis.WeakInfiniteness.UniformGap
 
 namespace OAI
 

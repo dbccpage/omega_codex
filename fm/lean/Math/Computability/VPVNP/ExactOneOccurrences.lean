@@ -1,5 +1,5 @@
-import computability.vpvnp.ExactOneFirst
-import computability.vpvnp.ExactOneSize
+import Computability.VPVNP.ExactOneFirst
+import Computability.VPVNP.ExactOneSize
 
 /-!
 # Flattening exact-one literal occurrences for the graph reductions

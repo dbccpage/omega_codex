@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HilbertPairRepresentation
-import analysis.kadison_kastler.KaplanskyDensity
-import analysis.factor_generation.OperatorLimits
+import Analysis.KadisonKastler.HilbertPairRepresentation
+import Analysis.KadisonKastler.KaplanskyDensity
+import Analysis.FactorGeneration.OperatorLimits
 
 namespace OAI
 

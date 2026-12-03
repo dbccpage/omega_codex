@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedScalarLogBounds
-import combinatorics.progressions.estimates.MixedRealPoint
+import Combinatorics.Progressions.Estimates.AllocatedScalarLogBounds
+import Combinatorics.Progressions.Estimates.MixedRealPoint
 
 namespace OAI
 

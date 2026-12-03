@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.CountedRegularBasis
+import Computability.DegreeRigidity.SetModels.CountedRegularBasis
 
 namespace OAI
 

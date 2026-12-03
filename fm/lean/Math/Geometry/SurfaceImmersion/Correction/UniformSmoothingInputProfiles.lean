@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CoupledSmoothing
+import Geometry.SurfaceImmersion.Correction.CoupledSmoothing
 
 namespace OAI
 

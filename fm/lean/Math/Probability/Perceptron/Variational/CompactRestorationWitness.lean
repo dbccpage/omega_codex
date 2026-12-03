@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.LabelPairTestValue
+import Probability.Perceptron.Variational.LabelPairTestValue
 
 namespace OAI
 

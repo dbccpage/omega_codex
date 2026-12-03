@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.AtomicForcing
+import Computability.DegreeRigidity.CohenForcing.AtomicForcing
 
 namespace OAI
 

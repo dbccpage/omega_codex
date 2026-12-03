@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CRTInterpolation
+import NumberTheory.Ostmann.Construction.CRTInterpolation
 
 namespace OAI
 

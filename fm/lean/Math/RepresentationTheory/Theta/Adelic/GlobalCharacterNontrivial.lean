@@ -1,6 +1,6 @@
-import representation_theory.weil.adelic_splitting.CharacterProduct
-import representation_theory.weil.adelic_splitting.ArchimedeanCharacterLattice
-import representation_theory.weil.adelic_splitting.StrongApproximation
+import RepresentationTheory.Weil.AdelicSplitting.CharacterProduct
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCharacterLattice
+import RepresentationTheory.Weil.AdelicSplitting.StrongApproximation
 
 /-! # Global Character Nontrivial -/
 

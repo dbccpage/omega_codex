@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.CandidateRootErrorCap
+import NumberTheory.JointDickman.Amplification.CandidateRootErrorCap
 
 namespace OAI
 

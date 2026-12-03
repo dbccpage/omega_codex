@@ -1,5 +1,5 @@
-import three_flat.diagonal.TracePreparedTape
-import three_flat.diagonal.TraceEndpointSlice
+import ThreeFlat.Diagonal.TracePreparedTape
+import ThreeFlat.Diagonal.TraceEndpointSlice
 
 namespace OAI
 /-! # The actual H header separates into alternating true pins and a public suffix -/

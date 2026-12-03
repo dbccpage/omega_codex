@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.taylor.TaylorResidual
-import geometry.isometric_immersion.darboux.QCoefficientTube
-import geometry.isometric_immersion.metrics.MetricPBundleBounds
+import Geometry.IsometricImmersion.Taylor.TaylorResidual
+import Geometry.IsometricImmersion.Darboux.QCoefficientTube
+import Geometry.IsometricImmersion.Metrics.MetricPBundleBounds
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

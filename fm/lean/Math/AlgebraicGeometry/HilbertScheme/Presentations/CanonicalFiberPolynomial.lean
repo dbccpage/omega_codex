@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.IntrinsicFiberPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.LocalClassification
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.IntrinsicFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.LocalClassification
 
 /-! # Canonical Fiber Polynomial -/
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Restriction
+import Geometry.Hirsch.Restriction
 
 noncomputable section
 

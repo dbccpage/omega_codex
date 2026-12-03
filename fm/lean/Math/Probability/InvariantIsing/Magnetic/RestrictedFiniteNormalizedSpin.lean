@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFiniteModelSpin
-import probability.invariant_ising.magnetic.RestrictedCoordinateOverlap
-import probability.invariant_ising.fields.PriorLabeledSpinObservable
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteModelSpin
+import Probability.InvariantIsing.Magnetic.RestrictedCoordinateOverlap
+import Probability.InvariantIsing.Fields.PriorLabeledSpinObservable
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenEpochCrossingBins
-import computability.border_vnp.ShortenAddressCost
+import Computability.BorderVNP.ShortenEpochCrossingBins
+import Computability.BorderVNP.ShortenAddressCost
 
 /-!
 # Choosing canonical representatives for occupied crossing bins

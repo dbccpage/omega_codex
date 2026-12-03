@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.AlgebraicTensorSpan
-import analysis.weak_infiniteness.TensorCompression
-import analysis.weak_infiniteness.TensorFlip
-import analysis.weak_infiniteness.TensorFunctoriality
+import Analysis.WeakInfiniteness.AlgebraicTensorSpan
+import Analysis.WeakInfiniteness.TensorCompression
+import Analysis.WeakInfiniteness.TensorFlip
+import Analysis.WeakInfiniteness.TensorFunctoriality
 
 namespace OAI
 

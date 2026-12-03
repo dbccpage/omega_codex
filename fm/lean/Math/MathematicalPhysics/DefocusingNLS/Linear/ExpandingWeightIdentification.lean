@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingTransferContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingTransferContinuity
 import Mathlib.Analysis.Normed.Ring.Units
 
 namespace OAI

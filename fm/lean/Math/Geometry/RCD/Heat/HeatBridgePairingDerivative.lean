@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelHeatSpatialSource
+import Geometry.RCD.Heat.KernelHeatSpatialSource
 
 namespace OAI
 

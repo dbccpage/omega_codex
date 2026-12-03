@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.NaturalResidueAverage
-import number_theory.ostmann.zero_density.RestrictedGiantDensity
+import NumberTheory.Ostmann.Supply.NaturalResidueAverage
+import NumberTheory.Ostmann.ZeroDensity.RestrictedGiantDensity
 
 namespace OAI
 

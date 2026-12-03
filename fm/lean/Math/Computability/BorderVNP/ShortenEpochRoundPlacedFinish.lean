@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenEpochRoundFinish
-import computability.border_vnp.ShortenPreparedChildren
-import computability.border_vnp.ShortenEpochPlacedVariance
-import computability.border_vnp.ShortenCatalogFixed
+import Computability.BorderVNP.ShortenEpochRoundFinish
+import Computability.BorderVNP.ShortenPreparedChildren
+import Computability.BorderVNP.ShortenEpochPlacedVariance
+import Computability.BorderVNP.ShortenCatalogFixed
 
 /-!
 # Rounding the last physical node of a shortening epoch

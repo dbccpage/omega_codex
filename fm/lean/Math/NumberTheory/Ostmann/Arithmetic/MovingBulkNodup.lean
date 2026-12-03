@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrozenRegularSupport
-import number_theory.ostmann.arithmetic.BulkSlotPolynomials
+import NumberTheory.Ostmann.Arithmetic.FrozenRegularSupport
+import NumberTheory.Ostmann.Arithmetic.BulkSlotPolynomials
 
 namespace OAI
 

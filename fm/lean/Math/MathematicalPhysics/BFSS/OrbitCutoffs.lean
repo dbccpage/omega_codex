@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.bfss.LocalBounds
+import MathematicalPhysics.BFSS.LocalBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.DominantPathComparison
-import analysis.lipschitz_hilbert.phase.PredictionBlend
+import Analysis.LipschitzHilbert.Phase.DominantPathComparison
+import Analysis.LipschitzHilbert.Phase.PredictionBlend
 
 namespace OAI
 

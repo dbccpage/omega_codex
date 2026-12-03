@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.RescaledProfiles
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProfiles
 import Mathlib.Tactic.Group
 
 namespace OAI

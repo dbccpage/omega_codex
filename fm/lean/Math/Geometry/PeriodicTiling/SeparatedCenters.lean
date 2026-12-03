@@ -1,6 +1,6 @@
-import geometry.periodic_tiling.EuclideanBasic
-import geometry.periodic_tiling.ClosedBoxRounding
-import geometry.periodic_tiling.VoxelMeasure
+import Geometry.PeriodicTiling.EuclideanBasic
+import Geometry.PeriodicTiling.ClosedBoxRounding
+import Geometry.PeriodicTiling.VoxelMeasure
 import Mathlib.MeasureTheory.Measure.AEDisjoint
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith

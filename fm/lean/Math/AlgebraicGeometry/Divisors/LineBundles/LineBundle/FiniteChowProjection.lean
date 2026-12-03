@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.FiniteGlobalProjection
-import algebraic_geometry.divisors.line_bundles.line_bundle.DominantOpenCycle
-import algebraic_geometry.divisors.line_bundles.MorphismRestrictGenericPoint
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
-import algebraic_geometry.divisors.line_bundles.finite.ChowPointClass
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.FiniteGlobalProjection
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DominantOpenCycle
+import AlgebraicGeometry.Divisors.LineBundles.MorphismRestrictGenericPoint
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ChowPointClass
 
 /-! # Finite Chow Projection -/
 

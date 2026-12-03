@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaKloostermanEnergy
-import number_theory.cubic_moment.theta.CubicThetaKloostermanOperator
-import number_theory.cubic_moment.theta.CubicThetaPrimaryInversion
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanEnergy
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryInversion
 
 namespace OAI
 

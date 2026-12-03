@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.FrameClass
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.FrameClass
 
 /-! # Holomorphic Frame Comparison -/
 

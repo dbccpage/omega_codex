@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.AxisSwapEnergy
+import Analysis.CircleDomains.Sobolev.AxisSwapEnergy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharZeroFibers
-import algebraic_geometry.picard.theta_construction.RelativeStalkParameters
-import representation_theory.theta.geometric.CechDimensionComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharZeroFibers
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeStalkParameters
+import RepresentationTheory.Theta.Geometric.CechDimensionComparison
 
 /-! # Zero Picard Equation Bound -/
 

@@ -1,8 +1,8 @@
-import optimization.linear_programming.lattice.BitRoundSemanticCore
-import optimization.linear_programming.lattice.BitRoundWidthEnv
-import optimization.linear_programming.lattice.BitProbeWidthEncoding
-import optimization.linear_programming.lattice.BitRoundPacketSize
-import optimization.linear_programming.lattice.QueryTheorem
+import Optimization.LinearProgramming.Lattice.BitRoundSemanticCore
+import Optimization.LinearProgramming.Lattice.BitRoundWidthEnv
+import Optimization.LinearProgramming.Lattice.BitProbeWidthEncoding
+import Optimization.LinearProgramming.Lattice.BitRoundPacketSize
+import Optimization.LinearProgramming.Lattice.QueryTheorem
 
 /-! Polynomials bounding every physical word and the entire clock of the one
 finite Appendix A machine. The oracle may depend on history, provided each

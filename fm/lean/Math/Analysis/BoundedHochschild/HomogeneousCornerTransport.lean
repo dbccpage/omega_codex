@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.TracialTypeIHomogeneousPiece
-import analysis.bounded_hochschild.CentralTypeIIInheritance
+import Analysis.BoundedHochschild.TracialTypeIHomogeneousPiece
+import Analysis.BoundedHochschild.CentralTypeIIInheritance
 
 namespace OAI
 

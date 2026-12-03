@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.OrderedCoordinates
+import Algebra.OddKaplansky.OrderedCoordinates
 
 namespace OAI
 

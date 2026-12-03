@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DiagonalRowTransfer
+import Combinatorics.Progressions.Estimates.DiagonalRowTransfer
 
 namespace OAI
 

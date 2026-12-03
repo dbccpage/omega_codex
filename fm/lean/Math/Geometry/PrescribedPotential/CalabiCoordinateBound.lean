@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CalabiCoordinateCoercivity
-import geometry.prescribed_potential.CircleRadialCalculus
-import geometry.prescribed_potential.HolomorphicDirection
-import geometry.prescribed_potential.TracePositivity
+import Geometry.PrescribedPotential.CalabiCoordinateCoercivity
+import Geometry.PrescribedPotential.CircleRadialCalculus
+import Geometry.PrescribedPotential.HolomorphicDirection
+import Geometry.PrescribedPotential.TracePositivity
 
 namespace OAI
 

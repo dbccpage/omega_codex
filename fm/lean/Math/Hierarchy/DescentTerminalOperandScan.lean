@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBundleRows
-import hierarchy.DescentTerminalHeaderPrefixRAM
+import Hierarchy.DescentTerminalBundleRows
+import Hierarchy.DescentTerminalHeaderPrefixRAM
 
 namespace OAI
 /-! # Physical live-operand numbering in terminal birth order -/

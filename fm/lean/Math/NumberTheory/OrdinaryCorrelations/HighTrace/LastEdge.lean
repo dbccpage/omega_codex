@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.VertexAt
-import number_theory.ordinary_correlations.high_trace.PrimeOccurrenceInterval
+import NumberTheory.OrdinaryCorrelations.HighTrace.VertexAt
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrimeOccurrenceInterval
 
 namespace OAI
 

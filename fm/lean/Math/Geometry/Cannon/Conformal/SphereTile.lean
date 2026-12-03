@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cannon.plane_topology.ClosedInsideSegment
-import geometry.cannon.plane_topology.Crossing
-import geometry.cannon.plane_topology.CompactifiedFace
-import geometry.cannon.conformal.Sphere
-import geometry.cannon.modulus.ClosedCoverReflTrans
+import Geometry.Cannon.PlaneTopology.ClosedInsideSegment
+import Geometry.Cannon.PlaneTopology.Crossing
+import Geometry.Cannon.PlaneTopology.CompactifiedFace
+import Geometry.Cannon.Conformal.Sphere
+import Geometry.Cannon.Modulus.ClosedCoverReflTrans
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBCommonScale
-import number_theory.cubic_moment.estimates.LogarithmicWeightFamily
+import NumberTheory.CubicMoment.Estimates.SmallBCommonScale
+import NumberTheory.CubicMoment.Estimates.LogarithmicWeightFamily
 
 namespace OAI
 

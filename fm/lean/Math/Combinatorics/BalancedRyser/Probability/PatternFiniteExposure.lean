@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.probability.PatternCenteredAssembly
-import combinatorics.balanced_ryser.probability.PatternSupportCompatibility
-import combinatorics.balanced_ryser.probability.PatternWeightExtensions
+import Combinatorics.BalancedRyser.Probability.PatternCenteredAssembly
+import Combinatorics.BalancedRyser.Probability.PatternSupportCompatibility
+import Combinatorics.BalancedRyser.Probability.PatternWeightExtensions
 
 namespace OAI
 

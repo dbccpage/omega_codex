@@ -1,4 +1,4 @@
-import geometry.rcd.transport.DominatedOptimalPlan
+import Geometry.RCD.Transport.DominatedOptimalPlan
 
 namespace OAI
 

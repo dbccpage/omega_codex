@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteWeightNormalization
-import probability.free_ising.trees.Parents
+import Probability.FreeIsing.Estimates.FiniteWeightNormalization
+import Probability.FreeIsing.Trees.Parents
 
 namespace OAI
 

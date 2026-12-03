@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.Mellin
-import number_theory.ostmann.tree.QuarticWeighted
+import NumberTheory.Ostmann.Tree.Mellin
+import NumberTheory.Ostmann.Tree.QuarticWeighted
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CompactLieLaws
-import group_theory.polycyclic_recognition.algebra.BracketWords
+import GroupTheory.PolycyclicRecognition.Geometry.CompactLieLaws
+import GroupTheory.PolycyclicRecognition.Algebra.BracketWords
 
 namespace OAI
 

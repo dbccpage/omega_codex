@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.DisjointDerivedProduct
-import algebraic_geometry.comparison.betti.closed.DerivedImage
+import AlgebraicGeometry.Comparison.Betti.DisjointDerivedProduct
+import AlgebraicGeometry.Comparison.Betti.Closed.DerivedImage
 
 /-! # Disjoint Derived Adjunction Product -/
 

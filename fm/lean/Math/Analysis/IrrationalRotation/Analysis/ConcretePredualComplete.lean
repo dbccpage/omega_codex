@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.analysis.ConcretePredualRepresentation
-import analysis.irrational_rotation.analysis.ConcretePredualEvaluation
-import analysis.irrational_rotation.analysis.ConcretePredualSeparable
+import Analysis.IrrationalRotation.Analysis.ConcretePredualRepresentation
+import Analysis.IrrationalRotation.Analysis.ConcretePredualEvaluation
+import Analysis.IrrationalRotation.Analysis.ConcretePredualSeparable
 
 namespace OAI
 

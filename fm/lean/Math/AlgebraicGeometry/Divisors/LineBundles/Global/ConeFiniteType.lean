@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.global.DeformationFiniteType
+import AlgebraicGeometry.Divisors.LineBundles.Global.DeformationFiniteType
 
 /-! # Cone Finite Type -/
 

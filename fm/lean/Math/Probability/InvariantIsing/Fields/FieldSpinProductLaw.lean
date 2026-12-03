@@ -1,4 +1,4 @@
-import probability.invariant_ising.core.ProductKernelSampling
+import Probability.InvariantIsing.Core.ProductKernelSampling
 
 namespace OAI
 

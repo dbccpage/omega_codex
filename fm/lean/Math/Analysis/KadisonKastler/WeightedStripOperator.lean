@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.WeightedStripContinuous
-import analysis.kadison_kastler.GraphResolventFunctionalCalculus
-import analysis.kadison_kastler.ResolventContinuousCalculus
+import Analysis.KadisonKastler.WeightedStripContinuous
+import Analysis.KadisonKastler.GraphResolventFunctionalCalculus
+import Analysis.KadisonKastler.ResolventContinuousCalculus
 
 namespace OAI
 

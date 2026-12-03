@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.MinimalDescriptorLength
-import measure_theory.falconer.recursion.PrefixMass
+import MeasureTheory.Falconer.Recursion.MinimalDescriptorLength
+import MeasureTheory.Falconer.Recursion.PrefixMass
 
 namespace OAI
 

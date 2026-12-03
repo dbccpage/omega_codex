@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.group_cohomology.DividedBinomial
+import GroupTheory.GroupCohomology.DividedBinomial
 
 namespace OAI
 

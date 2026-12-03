@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.MatchedHarmonicPrior
-import number_theory.ostmann.construction.TransferHistoryEnergy
+import NumberTheory.Ostmann.Construction.MatchedHarmonicPrior
+import NumberTheory.Ostmann.Construction.TransferHistoryEnergy
 
 namespace OAI
 

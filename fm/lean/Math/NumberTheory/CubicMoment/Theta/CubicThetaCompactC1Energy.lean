@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaCoreDivision
-import number_theory.cubic_moment.theta.CubicThetaCompactInCore
-import number_theory.cubic_moment.theta.CubicThetaC1EnergySums
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreDivision
+import NumberTheory.CubicMoment.Theta.CubicThetaCompactInCore
+import NumberTheory.CubicMoment.Theta.CubicThetaC1EnergySums
 
 namespace OAI
 

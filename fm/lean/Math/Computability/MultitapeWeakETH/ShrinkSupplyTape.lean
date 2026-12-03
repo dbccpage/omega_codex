@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ShrinkSupplyFrame
-import computability.multitape_weak_eth.SliceColumn
-import computability.multitape_weak_eth.SupplyPacket
+import Computability.MultitapeWeakETH.ShrinkSupplyFrame
+import Computability.MultitapeWeakETH.SliceColumn
+import Computability.MultitapeWeakETH.SupplyPacket
 
 /-! # Gathering a surviving supply word from a selected parent packet -/
 

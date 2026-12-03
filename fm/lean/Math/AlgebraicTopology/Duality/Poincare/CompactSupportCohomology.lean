@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_topology.cohomology.singular.RelativeSequence
-import algebraic_topology.cohomology.singular.Coefficients
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicTopology.Cohomology.Singular.RelativeSequence
+import AlgebraicTopology.Cohomology.Singular.Coefficients
 import Mathlib.Algebra.Homology.HomologicalComplexLimits
 import Mathlib.Algebra.Category.ModuleCat.Colimits
 import Mathlib.CategoryTheory.Filtered.Basic

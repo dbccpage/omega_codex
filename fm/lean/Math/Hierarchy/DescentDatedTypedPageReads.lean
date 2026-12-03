@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPageMarks
-import hierarchy.DescentCompactedOperandHeaders
-import hierarchy.DescentDatedPreviousHeaderWords
+import Hierarchy.DescentOrdinaryPageMarks
+import Hierarchy.DescentCompactedOperandHeaders
+import Hierarchy.DescentDatedPreviousHeaderWords
 
 namespace OAI
 /-! # All four measured operand pages in a W gather use the same occupied row and old host -/

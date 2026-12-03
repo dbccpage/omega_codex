@@ -1,6 +1,6 @@
-import hierarchy.DescentTreeGateRefs
-import hierarchy.DescentTreeCellLoad
-import hierarchy.DescentLaneGates
+import Hierarchy.DescentTreeGateRefs
+import Hierarchy.DescentTreeCellLoad
+import Hierarchy.DescentLaneGates
 
 namespace OAI
 /-! # One equality per p-bit item lane in the actual ordered exceptional tree -/

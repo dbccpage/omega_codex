@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CommutingNilpotentWords
-import group_theory.polycyclic_recognition.algebra.ActionDepth
+import GroupTheory.PolycyclicRecognition.Algebra.CommutingNilpotentWords
+import GroupTheory.PolycyclicRecognition.Algebra.ActionDepth
 import Mathlib.Basic.Real.Basic
 
 namespace OAI

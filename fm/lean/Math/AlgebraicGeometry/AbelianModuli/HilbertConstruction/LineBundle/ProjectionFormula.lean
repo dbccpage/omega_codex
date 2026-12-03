@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorPullbackFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.EquivalenceRightAdjointCommutation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorPullbackFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EquivalenceRightAdjointCommutation
 
 /-! # Projection Formula -/
 

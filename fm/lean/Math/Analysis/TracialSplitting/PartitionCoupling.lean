@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.MatrixCoefficients
+import Analysis.TracialSplitting.MatrixCoefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.PrincipalCovers
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Resolution
-import algebraic_geometry.crystalline.cohomology.divided.AffineModuleLocalization
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.PrincipalCovers
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.Divided.AffineModuleLocalization
 
 /-! # Module Localization -/
 

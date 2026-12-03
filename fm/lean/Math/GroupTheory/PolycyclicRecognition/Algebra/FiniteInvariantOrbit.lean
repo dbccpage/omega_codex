@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.ConvexOrbit
+import GroupTheory.PolycyclicRecognition.Analysis.ConvexOrbit
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.InnerProductSpace.Convex
 

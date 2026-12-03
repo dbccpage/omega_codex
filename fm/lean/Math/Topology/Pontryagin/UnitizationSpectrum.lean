@@ -1,4 +1,4 @@
-import topology.pontryagin.Spectrum
+import Topology.Pontryagin.Spectrum
 import Mathlib.Analysis.Normed.Algebra.UnitizationL1
 import Mathlib.Analysis.CStarAlgebra.GelfandDuality
 import Mathlib.Analysis.Normed.Algebra.GelfandFormula

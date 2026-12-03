@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOrdinaryAny
-import hierarchy.DescentPackedOrdinaryFromRows
+import Hierarchy.DescentDatedOrdinaryAny
+import Hierarchy.DescentPackedOrdinaryFromRows
 
 namespace OAI
 /-! # The numbered ordinary chooser fits its public allocation on the original roster -/

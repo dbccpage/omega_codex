@@ -1,9 +1,9 @@
 import Mathlib.Algebra.MvPolynomial.Monad
-import combinatorics.progressions.estimates.LinearCoefficientMap
-import combinatorics.progressions.estimates.ScalarExtensionSubstitution
-import combinatorics.progressions.geometry.WeightedSubstitutionSupport
-import combinatorics.progressions.nilpotent.BCHSubgroupGridExistence
-import combinatorics.progressions.polynomial.ExtendedPolynomialValues
+import Combinatorics.Progressions.Estimates.LinearCoefficientMap
+import Combinatorics.Progressions.Estimates.ScalarExtensionSubstitution
+import Combinatorics.Progressions.Geometry.WeightedSubstitutionSupport
+import Combinatorics.Progressions.Nilpotent.BCHSubgroupGridExistence
+import Combinatorics.Progressions.Polynomial.ExtendedPolynomialValues
 
 namespace OAI
 

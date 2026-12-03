@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.projective.Cube
-import algebraic_geometry.formal_geometry.completion.CubeModification
-import algebraic_geometry.formal_geometry.completion.ChowModificationFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Cube
+import AlgebraicGeometry.FormalGeometry.Completion.CubeModification
+import AlgebraicGeometry.FormalGeometry.Completion.ChowModificationFunctions
 
 /-! # Cube Identity -/
 

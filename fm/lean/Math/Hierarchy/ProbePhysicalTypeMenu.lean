@@ -1,6 +1,6 @@
-import hierarchy.ProbeReportSockets
-import hierarchy.TaggedWideDyadicMenu
-import hierarchy.ProtocolRAMEmit
+import Hierarchy.ProbeReportSockets
+import Hierarchy.TaggedWideDyadicMenu
+import Hierarchy.ProtocolRAMEmit
 
 namespace OAI
 /-! # The occupied dyadic types of the single-scale native probe protocol -/

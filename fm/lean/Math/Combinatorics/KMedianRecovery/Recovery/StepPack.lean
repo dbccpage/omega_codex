@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.StepMachine
+import Combinatorics.KMedianRecovery.Machines.StepMachine
 
 namespace OAI
 

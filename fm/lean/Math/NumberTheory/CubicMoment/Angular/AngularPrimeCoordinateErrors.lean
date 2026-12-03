@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularPrimeCoordinateCollection
-import number_theory.cubic_moment.estimates.PrimeLogCutoffMoments
+import NumberTheory.CubicMoment.Angular.AngularPrimeCoordinateCollection
+import NumberTheory.CubicMoment.Estimates.PrimeLogCutoffMoments
 
 namespace OAI
 

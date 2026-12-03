@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalOrder
-import hierarchy.DescentEdgeTapePrefix
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPhysicalOrder
+import Hierarchy.DescentEdgeTapePrefix
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Physical site IDs from a sparse occupancy directory and an exclusive prefix -/

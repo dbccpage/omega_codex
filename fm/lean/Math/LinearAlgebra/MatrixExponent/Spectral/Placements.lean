@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.spectral.Semiring
-import linear_algebra.matrix_exponent.spectral.Rank
+import LinearAlgebra.MatrixExponent.Spectral.Semiring
+import LinearAlgebra.MatrixExponent.Spectral.Rank
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.RingTheory.Jacobson.Ring
-import linear_algebra.matrix_exponent.spectrum.Extension
-import linear_algebra.matrix_exponent.spectral.Place
-import linear_algebra.matrix_exponent.spectral.Transport
+import LinearAlgebra.MatrixExponent.Spectrum.Extension
+import LinearAlgebra.MatrixExponent.Spectral.Place
+import LinearAlgebra.MatrixExponent.Spectral.Transport
 
 /-!
 # Extending the coefficient field

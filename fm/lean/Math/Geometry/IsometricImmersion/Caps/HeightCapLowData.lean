@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.HeightPrincipalBounds
+import Geometry.IsometricImmersion.Darboux.HeightPrincipalBounds
 
 namespace OAI
 

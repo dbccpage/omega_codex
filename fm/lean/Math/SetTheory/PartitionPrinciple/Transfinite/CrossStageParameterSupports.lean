@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.CrossStageMembershipNameActions
-import set_theory.partition_principle.forcing.GroundNiceNameNormalization
+import SetTheory.PartitionPrinciple.Forcing.CrossStageMembershipNameActions
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceNameNormalization
 
 namespace OAI
 

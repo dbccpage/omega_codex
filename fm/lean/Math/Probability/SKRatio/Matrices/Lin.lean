@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_ratio.matrices.FrobeniusSq
+import Probability.SKRatio.Matrices.FrobeniusSq
 
 namespace OAI
 

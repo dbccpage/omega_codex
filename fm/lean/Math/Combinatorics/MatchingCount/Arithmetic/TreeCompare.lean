@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeNumberOps
+import Combinatorics.MatchingCount.Arithmetic.TreeNumberOps
 
 namespace OAI
 

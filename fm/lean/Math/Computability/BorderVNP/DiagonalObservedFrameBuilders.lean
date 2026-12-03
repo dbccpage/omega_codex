@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalSignedWriterOwnership
+import Computability.BorderVNP.DiagonalSignedWriterOwnership
 
 /-! # Retaining the actual scanner observation of each selected builder -/
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.ChildBlockProjection
-import computability.perfect_completeness.decoding.HierarchicalLeftDecoder
-import computability.perfect_completeness.decoding.RightDecoderLemmas
+import Computability.PerfectCompleteness.Decoding.ChildBlockProjection
+import Computability.PerfectCompleteness.Decoding.HierarchicalLeftDecoder
+import Computability.PerfectCompleteness.Decoding.RightDecoderLemmas
 
 namespace OAI
 

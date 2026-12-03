@@ -1,4 +1,4 @@
-import analysis.strict_means.FamilyDerivatives
+import Analysis.StrictMeans.FamilyDerivatives
 
 namespace OAI
 

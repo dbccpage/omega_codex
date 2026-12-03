@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.SlabSecondMoment
+import Probability.BenjaminiSchramm.SlabSecondMoment
 
 namespace OAI
 

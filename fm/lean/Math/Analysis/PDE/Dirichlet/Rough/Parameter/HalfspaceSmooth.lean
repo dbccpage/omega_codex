@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.NonlinearParameterJetActual
-import analysis.pde.dirichlet.rough.FixedDomainSmooth
+import Analysis.PDE.Dirichlet.NonlinearParameterJetActual
+import Analysis.PDE.Dirichlet.Rough.FixedDomainSmooth
 
 noncomputable section
 open Set

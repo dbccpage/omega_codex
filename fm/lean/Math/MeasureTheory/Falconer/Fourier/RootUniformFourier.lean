@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.RootFourierError
+import MeasureTheory.Falconer.Fourier.RootFourierError
 
 namespace OAI
 

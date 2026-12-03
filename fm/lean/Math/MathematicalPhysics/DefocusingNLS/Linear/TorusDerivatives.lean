@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.SchrodingerTorus
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerTorus
 import Mathlib.Analysis.Calculus.SmoothSeries
 
 namespace OAI

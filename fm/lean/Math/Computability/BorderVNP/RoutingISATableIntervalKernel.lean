@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISATableIntervalImage
+import Computability.BorderVNP.RoutingISATableIntervalImage
 
 /-! # The seven-word transmission scan on the physical instruction table -/
 

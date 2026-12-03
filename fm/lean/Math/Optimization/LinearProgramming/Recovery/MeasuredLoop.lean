@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableControl
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.CallableControl
+import Optimization.LinearProgramming.RAM.Array
 
 /-! A measured ordinary fragment loop. A stop produces a terminal receipt immediately.
 A continuing iteration pays for its guard and jump from the decrease of a source clock. -/

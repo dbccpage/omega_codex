@@ -12,7 +12,7 @@ import Mathlib.Topology.Algebra.GroupWithZero
 import Mathlib.Topology.Algebra.Monoid
 import Mathlib.Topology.Connected.Basic
 import Mathlib.Topology.MetricSpace.ProperSpace
-import algebraic_geometry.plane_curves.MultiplierBundles
+import AlgebraicGeometry.PlaneCurves.MultiplierBundles
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PolynomialLimits
+import MathematicalPhysics.Heisenberg.PolynomialLimits
 
 namespace OAI
 

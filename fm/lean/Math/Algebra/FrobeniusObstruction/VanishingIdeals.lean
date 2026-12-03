@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.CoordinateMaps
-import algebra.frobenius_obstruction.ThreeParameters
+import Algebra.FrobeniusObstruction.CoordinateMaps
+import Algebra.FrobeniusObstruction.ThreeParameters
 
 namespace OAI
 

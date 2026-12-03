@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.WalkMoments
+import Combinatorics.KMedian.Expanders.WalkMoments
 
 namespace OAI
 

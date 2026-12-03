@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELFiniteGroup
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PELPadic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_finite.Product
-import algebraic_geometry.hodge_conjecture.hecke_cycles.RestrictedFillComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELFiniteGroup
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PELPadic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceFinite.Product
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.RestrictedFillComparison
 
 /-! # Filled Local -/
 

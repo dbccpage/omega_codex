@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.InjectiveResolutionSectionExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.CochainExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.InjectiveResolutionSectionExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.CochainExactness
 
 /-! # Acyclic Intersection Columns -/
 

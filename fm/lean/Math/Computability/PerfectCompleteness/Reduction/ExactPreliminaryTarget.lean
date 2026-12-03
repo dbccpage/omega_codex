@@ -1,7 +1,7 @@
-import computability.perfect_completeness.machines.EncodingLemmas
-import computability.perfect_completeness.reduction.CanonicalNamedGame
-import computability.perfect_completeness.reduction.CompletedVisitOrder
-import computability.perfect_completeness.reduction.TargetGameLemmas
+import Computability.PerfectCompleteness.Machines.EncodingLemmas
+import Computability.PerfectCompleteness.Reduction.CanonicalNamedGame
+import Computability.PerfectCompleteness.Reduction.CompletedVisitOrder
+import Computability.PerfectCompleteness.Reduction.TargetGameLemmas
 
 namespace OAI
 

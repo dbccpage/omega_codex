@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.VariationBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.VariationBounds
 
 namespace OAI
 

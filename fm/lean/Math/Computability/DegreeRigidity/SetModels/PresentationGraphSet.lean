@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.InternalPresentationEnumeration
+import Computability.DegreeRigidity.SetModels.InternalPresentationEnumeration
 
 namespace OAI
 

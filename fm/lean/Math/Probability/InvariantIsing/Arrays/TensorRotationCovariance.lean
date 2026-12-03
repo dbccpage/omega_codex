@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.MixedSpectralFeatures
-import probability.invariant_ising.arrays.NSpinTensorCascade
+import Probability.InvariantIsing.Core.MixedSpectralFeatures
+import Probability.InvariantIsing.Arrays.NSpinTensorCascade
 
 namespace OAI
 

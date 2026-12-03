@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseCoupledPreparation
+import Combinatorics.KMedian.Sparse.SparseCoupledPreparation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.BasisAdjointNilpotent
-import group_theory.polycyclic_recognition.algebra.CoordinateConjugation
-import group_theory.polycyclic_recognition.algebra.NilpotentConjugationDecay
+import GroupTheory.PolycyclicRecognition.Geometry.BasisAdjointNilpotent
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateConjugation
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentConjugationDecay
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.GroupPolynomials
-import analysis.weak_infiniteness.UniversalGroupMap
+import Analysis.WeakInfiniteness.GroupPolynomials
+import Analysis.WeakInfiniteness.UniversalGroupMap
 
 namespace OAI
 

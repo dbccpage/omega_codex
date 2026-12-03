@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.SelectedPatchBudget
-import analysis.coulomb_ionization.field_analysis.PatchMassSubmeanBarrier
+import Analysis.CoulombIonization.Variational.SelectedPatchBudget
+import Analysis.CoulombIonization.FieldAnalysis.PatchMassSubmeanBarrier
 
 namespace OAI
 

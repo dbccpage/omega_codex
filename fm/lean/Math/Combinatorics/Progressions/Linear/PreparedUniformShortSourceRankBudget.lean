@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedLateScalarPowerBudget
-import combinatorics.progressions.sampling.PreparedCenteredShortForecastGoodInterface
+import Combinatorics.Progressions.Dynamics.PreparedLateScalarPowerBudget
+import Combinatorics.Progressions.Sampling.PreparedCenteredShortForecastGoodInterface
 
 namespace OAI
 

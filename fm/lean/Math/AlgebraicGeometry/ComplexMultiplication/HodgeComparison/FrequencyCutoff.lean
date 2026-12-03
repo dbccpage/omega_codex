@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Bounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Bounds
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 
 /-! # Frequency Cutoff -/

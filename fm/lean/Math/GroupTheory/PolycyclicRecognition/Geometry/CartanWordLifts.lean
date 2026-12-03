@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.geometry.CartanWordLogarithms
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordLogarithms
 
 namespace OAI
 

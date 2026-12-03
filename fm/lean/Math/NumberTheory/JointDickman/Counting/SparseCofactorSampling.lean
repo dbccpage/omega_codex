@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.SparseIntegerMellin
-import number_theory.two_point_correlations.MRTCofactorMean
+import NumberTheory.JointDickman.Analysis.SparseIntegerMellin
+import NumberTheory.TwoPointCorrelations.MRTCofactorMean
 
 namespace OAI
 

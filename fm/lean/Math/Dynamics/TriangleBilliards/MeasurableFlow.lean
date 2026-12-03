@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.CollisionEscape
+import Dynamics.TriangleBilliards.CollisionEscape
 
 namespace OAI
 

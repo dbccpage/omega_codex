@@ -1,5 +1,5 @@
-import probability.sle.geometry.FirstHeightSupport
-import probability.sle.loewner.ScaleTraceLaw
+import Probability.SLE.Geometry.FirstHeightSupport
+import Probability.SLE.Loewner.ScaleTraceLaw
 
 namespace OAI
 

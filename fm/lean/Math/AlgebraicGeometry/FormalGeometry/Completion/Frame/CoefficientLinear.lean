@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.frame.SectionDetection
-import algebraic_geometry.quotients.finite_descent.OverSection
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SectionDetection
+import AlgebraicGeometry.Quotients.FiniteDescent.OverSection
 
 /-! # Coefficient Linear -/
 

@@ -1,6 +1,6 @@
-import combinatorics.crossing.ReducedCrossingCorners
-import combinatorics.crossing.LocalSegmentTransversality
-import combinatorics.crossing.LocallyTransverseNormalization
+import Combinatorics.Crossing.ReducedCrossingCorners
+import Combinatorics.Crossing.LocalSegmentTransversality
+import Combinatorics.Crossing.LocallyTransverseNormalization
 
 namespace OAI
 

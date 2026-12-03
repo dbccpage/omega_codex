@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.Reduction
-import algebraic_geometry.pel_moduli.integral_model.reduced.ImmersionFactorization
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduction
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.ImmersionFactorization
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Locally Closed Subscheme -/

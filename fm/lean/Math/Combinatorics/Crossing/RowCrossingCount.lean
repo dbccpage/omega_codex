@@ -1,4 +1,4 @@
-import combinatorics.crossing.CrossingIncidence
+import Combinatorics.Crossing.CrossingIncidence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.integer_multiplication.Winds
-import computability.near_square_root.PhaseProgramRelease
+import Computability.IntegerMultiplication.Winds
+import Computability.NearSquareRoot.PhaseProgramRelease
 
 /-!
 # Fixed-program generation of rational-angle phases

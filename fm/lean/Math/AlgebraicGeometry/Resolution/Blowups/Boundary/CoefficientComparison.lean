@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.boundary.CenterComparison
-import algebraic_geometry.resolution.blowups.coefficient.CenterDescent
+import AlgebraicGeometry.Resolution.Blowups.Boundary.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.CenterDescent
 
 /-! # Coefficient Comparison -/
 

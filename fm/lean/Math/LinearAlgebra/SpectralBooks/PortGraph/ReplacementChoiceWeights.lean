@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementChoicePartition
-import linear_algebra.spectral_books.port_graph.ReplacementOldWeight
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldWeight
 
 /-! # Summing the actual term indices chosen on each old map -/
 

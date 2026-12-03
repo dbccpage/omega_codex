@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tracial.TracialUltrapowerActions
-import analysis.kadison_similarity.tracial.GNSTracialGeometry
+import Analysis.KadisonSimilarity.Tracial.TracialUltrapowerActions
+import Analysis.KadisonSimilarity.Tracial.GNSTracialGeometry
 
 namespace OAI
 

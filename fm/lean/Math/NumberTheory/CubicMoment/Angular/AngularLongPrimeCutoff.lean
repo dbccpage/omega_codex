@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularLongPrimeSW
-import number_theory.cubic_moment.estimates.LongPrimeWeights
-import number_theory.cubic_moment.estimates.PrimeExclusionLog
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularLongPrimeSW
+import NumberTheory.CubicMoment.Estimates.LongPrimeWeights
+import NumberTheory.CubicMoment.Estimates.PrimeExclusionLog
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalCountGeometry
-import combinatorics.k_median.process.CountInstantiation
+import Combinatorics.KMedian.Process.PhysicalCountGeometry
+import Combinatorics.KMedian.Process.CountInstantiation
 
 namespace OAI
 

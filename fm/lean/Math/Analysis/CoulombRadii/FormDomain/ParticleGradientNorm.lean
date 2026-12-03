@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.variational.WedgeInsert
+import Analysis.CoulombRadii.Variational.WedgeInsert
 
 namespace OAI
 

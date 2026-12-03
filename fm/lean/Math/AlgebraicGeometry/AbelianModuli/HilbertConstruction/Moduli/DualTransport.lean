@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.DualTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.DualTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
 
 /-! # Dual Transport -/
 

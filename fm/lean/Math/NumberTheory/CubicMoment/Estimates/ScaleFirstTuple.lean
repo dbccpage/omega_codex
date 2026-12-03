@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.DistinguishedScaleRows
-import number_theory.cubic_moment.estimates.LargeTupleFullSupport
+import NumberTheory.CubicMoment.Decomposition.DistinguishedScaleRows
+import NumberTheory.CubicMoment.Estimates.LargeTupleFullSupport
 
 namespace OAI
 

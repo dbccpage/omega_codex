@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.cech.Obj
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Obj
 import Mathlib.Topology.Sheaves.LocalPredicate
 import Mathlib.Topology.Sheaves.Forget
 

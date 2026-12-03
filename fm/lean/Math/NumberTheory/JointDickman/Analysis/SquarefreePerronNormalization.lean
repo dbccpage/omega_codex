@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.analysis.SquarefreePerron
-import number_theory.joint_dickman.analysis.SquarefreePerronBounds
-import number_theory.joint_dickman.analysis.SquarefreeContourIdentification
-import number_theory.joint_dickman.analysis.SquarefreeRieszKernel
+import NumberTheory.JointDickman.Analysis.SquarefreePerron
+import NumberTheory.JointDickman.Analysis.SquarefreePerronBounds
+import NumberTheory.JointDickman.Analysis.SquarefreeContourIdentification
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszKernel
 
 namespace OAI
 

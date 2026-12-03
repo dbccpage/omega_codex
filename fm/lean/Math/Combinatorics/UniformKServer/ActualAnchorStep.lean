@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualAnchorRelease
-import combinatorics.uniform_k_server.ActualAnchorPotential
+import Combinatorics.UniformKServer.ActualAnchorRelease
+import Combinatorics.UniformKServer.ActualAnchorPotential
 
 namespace OAI
 

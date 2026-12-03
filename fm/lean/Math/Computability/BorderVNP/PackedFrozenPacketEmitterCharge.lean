@@ -1,12 +1,12 @@
-import computability.border_vnp.DiagonalChargedFrozenOutput
-import computability.border_vnp.DiagonalNativeGeometryWindow
-import computability.border_vnp.PackedFrozenSeedExecute
-import computability.border_vnp.PackedFrozenNativeSeedInterface
-import computability.border_vnp.PackedTerminalDirectStagedCost
-import computability.border_vnp.PackedSignedBundleGateCost
-import computability.border_vnp.PackedTerminalSignedHeaderDepth
-import computability.border_vnp.PackedFrozenSignedEmitter
-import computability.border_vnp.PackedTerminalSignedGridEmitterCost
+import Computability.BorderVNP.DiagonalChargedFrozenOutput
+import Computability.BorderVNP.DiagonalNativeGeometryWindow
+import Computability.BorderVNP.PackedFrozenSeedExecute
+import Computability.BorderVNP.PackedFrozenNativeSeedInterface
+import Computability.BorderVNP.PackedTerminalDirectStagedCost
+import Computability.BorderVNP.PackedSignedBundleGateCost
+import Computability.BorderVNP.PackedTerminalSignedHeaderDepth
+import Computability.BorderVNP.PackedFrozenSignedEmitter
+import Computability.BorderVNP.PackedTerminalSignedGridEmitterCost
 
 /-! # Cost of the fixed signed emitter before every private verifier input -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.SquareIntrinsicFiberFormula
-import algebraic_geometry.picard.poincare_bundle.vertical.ParameterIntrinsicDescent
+import AlgebraicGeometry.Picard.PoincareBundle.SquareIntrinsicFiberFormula
+import AlgebraicGeometry.Picard.PoincareBundle.Vertical.ParameterIntrinsicDescent
 
 /-! # Parameter Square Data -/
 

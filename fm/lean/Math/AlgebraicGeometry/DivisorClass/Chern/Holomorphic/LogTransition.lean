@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.cech.ClassRefinement
-import algebraic_geometry.divisor_class.chern.holomorphic.TransitionSheaf
-import algebraic_geometry.divisor_class.chern.holomorphic.ChernSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Cech.ClassRefinement
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.TransitionSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ChernSheaf
 
 /-! # Log Transition -/
 

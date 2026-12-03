@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondExceptionalFamily
-import number_theory.dirichlet_l.moments.SecondPhysicalCost
-import number_theory.dirichlet_l.moments.SourceBlockWindows
+import NumberTheory.DirichletL.Moments.SecondExceptionalFamily
+import NumberTheory.DirichletL.Moments.SecondPhysicalCost
+import NumberTheory.DirichletL.Moments.SourceBlockWindows
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.path_selection.SectorBounds
+import Analysis.PathSelection.SectorBounds
 
 namespace OAI
 

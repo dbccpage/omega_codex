@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.PairIntegral
+import Probability.GaussianPropeller.PairIntegral
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.KernelScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.UnramifiedSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.KernelScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.UnramifiedSections
 
 /-! # Kernel Zero Section -/
 

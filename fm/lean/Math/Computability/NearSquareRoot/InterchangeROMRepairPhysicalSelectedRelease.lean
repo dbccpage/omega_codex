@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalRelease
-import computability.near_square_root.InterchangeROMRepairPhysicalSelected
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalActual
-import computability.near_square_root.InterchangeROMStageVerifyCost
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalRelease
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSelected
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalActual
+import Computability.NearSquareRoot.InterchangeROMStageVerifyCost
 
 /-! # Peak space and child-call charges of the complete selected repair program -/
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedUnusedLaw
-import combinatorics.balanced_ryser.probability.RootChildDependence
+import Combinatorics.BalancedRyser.Local.AlignedUnusedLaw
+import Combinatorics.BalancedRyser.Probability.RootChildDependence
 
 namespace OAI
 

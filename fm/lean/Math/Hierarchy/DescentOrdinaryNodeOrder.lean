@@ -1,6 +1,6 @@
-import hierarchy.DescentArchiveRankData
-import hierarchy.DescentRecipeNodeTypes
-import hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentArchiveRankData
+import Hierarchy.DescentRecipeNodeTypes
+import Hierarchy.DescentScheduledBitHistory
 
 namespace OAI
 /-! # Authenticated birth ordinals of selected ordinary recipe nodes

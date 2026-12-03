@@ -1,7 +1,7 @@
-import number_theory.ostmann.construction.CanonicalNode
-import number_theory.ostmann.construction.OffDiagonalFrequencyEstimate
-import number_theory.ostmann.construction.OffDiagonalFrequencyWindows
-import number_theory.ostmann.construction.SourcePositive
+import NumberTheory.Ostmann.Construction.CanonicalNode
+import NumberTheory.Ostmann.Construction.OffDiagonalFrequencyEstimate
+import NumberTheory.Ostmann.Construction.OffDiagonalFrequencyWindows
+import NumberTheory.Ostmann.Construction.SourcePositive
 
 namespace OAI
 

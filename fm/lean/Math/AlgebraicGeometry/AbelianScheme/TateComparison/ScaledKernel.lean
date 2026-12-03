@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelQuotient
-import algebraic_geometry.abelian_scheme.tate_comparison.Lattices
-import algebraic_geometry.abelian_scheme.tate_comparison.Isogeny
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelQuotient
+import AlgebraicGeometry.AbelianScheme.TateComparison.Lattices
+import AlgebraicGeometry.AbelianScheme.TateComparison.Isogeny
 
 /-! # Scaled Kernel -/
 

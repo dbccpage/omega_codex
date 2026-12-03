@@ -1,5 +1,5 @@
-import representation_theory.restricted_tilting.PlaneMatrixTensor
-import representation_theory.restricted_tilting.NumeratorAction
+import RepresentationTheory.RestrictedTilting.PlaneMatrixTensor
+import RepresentationTheory.RestrictedTilting.NumeratorAction
 
 namespace OAI
 

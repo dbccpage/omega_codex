@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedSingleTape
-import computability.border_vnp.DiagonalResidueRAMReplay
+import Computability.BorderVNP.CubeISAOwnedSingleTape
+import Computability.BorderVNP.DiagonalResidueRAMReplay
 
 /-! # Recovering every singleton-row return from its actual private bit tape -/
 

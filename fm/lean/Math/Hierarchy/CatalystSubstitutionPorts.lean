@@ -1,4 +1,4 @@
-import hierarchy.Catalyst
+import Hierarchy.Catalyst
 
 namespace OAI
 /-! # Direction-wise packing of old and replacement catalyst ports -/

@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Cyclic
+import Analysis.InterpolatedFactors.Cyclic
 
 namespace OAI
 

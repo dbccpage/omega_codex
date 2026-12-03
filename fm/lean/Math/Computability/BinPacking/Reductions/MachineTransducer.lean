@@ -1,6 +1,6 @@
 import Mathlib.Data.Finset.Lattice.Fold
-import computability.bin_packing.computation.MachineFiniteAlphabet
-import computability.bin_packing.reductions.MachineReverse
+import Computability.BinPacking.Computation.MachineFiniteAlphabet
+import Computability.BinPacking.Reductions.MachineReverse
 
 namespace OAI
 

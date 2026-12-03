@@ -1,5 +1,5 @@
 import Mathlib
-import mathematical_physics.peps_move.SpectralPhase
+import MathematicalPhysics.PEPSMove.SpectralPhase
 
 namespace OAI
 

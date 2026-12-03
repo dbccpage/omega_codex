@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.ConePicture
-import algebra.group_ring.GraphConePresentation
+import Algebra.GroupRing.ConePicture
+import Algebra.GroupRing.GraphConePresentation
 
 namespace OAI
 

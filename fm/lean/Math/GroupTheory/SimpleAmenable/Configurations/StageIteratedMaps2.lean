@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.IntervalPullback
-import group_theory.simple_amenable.simplicial.StageNerveColimit
+import GroupTheory.SimpleAmenable.Simplicial.IntervalPullback
+import GroupTheory.SimpleAmenable.Simplicial.StageNerveColimit
 
 namespace OAI
 

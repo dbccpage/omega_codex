@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.WeakOperatorFields
-import analysis.kadison_kastler.ScalarOperatorKernel
-import analysis.kadison_kastler.HilbertCoefficientMeasurable
+import Analysis.KadisonKastler.WeakOperatorFields
+import Analysis.KadisonKastler.ScalarOperatorKernel
+import Analysis.KadisonKastler.HilbertCoefficientMeasurable
 
 namespace OAI
 

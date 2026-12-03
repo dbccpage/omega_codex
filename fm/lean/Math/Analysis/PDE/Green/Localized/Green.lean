@@ -1,5 +1,5 @@
-import analysis.pde.green.localized.Divergence
-import analysis.pde.green.Periodicity
+import Analysis.PDE.Green.Localized.Divergence
+import Analysis.PDE.Green.Periodicity
 
 /-! Coordinate-invariant localized divergence and second Green identities. -/
 

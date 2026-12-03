@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteMarginals
-import probability.free_ising.trees.WeightEncoding
+import Probability.FreeIsing.Estimates.FiniteMarginals
+import Probability.FreeIsing.Trees.WeightEncoding
 
 namespace OAI
 

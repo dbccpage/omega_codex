@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.TimeSourceCumulative
-import mathematical_physics.boltzmann.compactness.WeakTimeLocalization
+import MathematicalPhysics.Boltzmann.Branching.TimeSourceCumulative
+import MathematicalPhysics.Boltzmann.Compactness.WeakTimeLocalization
 
 namespace OAI
 

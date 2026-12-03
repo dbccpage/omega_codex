@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactL2Product
-import geometry.nodal_sets.elliptic.RealInteriorWeakProduct
+import Geometry.NodalSets.Elliptic.RealCompactL2Product
+import Geometry.NodalSets.Elliptic.RealInteriorWeakProduct
 
 namespace OAI
 

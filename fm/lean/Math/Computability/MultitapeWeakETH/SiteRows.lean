@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.LaneLookup
+import Computability.MultitapeWeakETH.LaneLookup
 
 /-! # Compiling the endpoint observations of a formula site -/
 

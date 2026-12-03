@@ -1,4 +1,4 @@
-import probability.signed_sweeps.PositiveRootTensor
+import Probability.SignedSweeps.PositiveRootTensor
 
 namespace OAI
 

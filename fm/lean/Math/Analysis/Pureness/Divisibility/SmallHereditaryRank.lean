@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.HereditarySplitting
+import Analysis.Pureness.Divisibility.HereditarySplitting
 
 namespace OAI
 namespace CuntzPureness

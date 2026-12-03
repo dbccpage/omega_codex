@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedWideStockLayout
-import hierarchy.ProbeFixedWideStockSizes
-import hierarchy.ProbeFixedWideFrozenReady
-import hierarchy.ProbeFixedPreparedTests
-import hierarchy.ProbeFixedTrialReady
-import hierarchy.ProbeFixedWidePurchasedBefore
+import Hierarchy.ProbeFixedWideStockLayout
+import Hierarchy.ProbeFixedWideStockSizes
+import Hierarchy.ProbeFixedWideFrozenReady
+import Hierarchy.ProbeFixedPreparedTests
+import Hierarchy.ProbeFixedTrialReady
+import Hierarchy.ProbeFixedWidePurchasedBefore
 
 namespace OAI
 /-! # Stock admission and boundedness along the actual signed calendar -/

@@ -1,4 +1,4 @@
-import analysis.periodic_lattice.MeanBounds
+import Analysis.PeriodicLattice.MeanBounds
 
 namespace OAI
 

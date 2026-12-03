@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandPathPriceNumbers
-import hierarchy.DescentArgumentWordRectangle
+import Hierarchy.DescentOperandPathPriceNumbers
+import Hierarchy.DescentArgumentWordRectangle
 
 namespace OAI
 /-! # Public rectangular costs for the original host paths and the fifteen retained fields -/

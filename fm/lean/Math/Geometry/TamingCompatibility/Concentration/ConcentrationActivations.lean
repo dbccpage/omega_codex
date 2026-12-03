@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.PhysicalConcentrationDensity
-import geometry.taming_compatibility.concentration.ConcentrationGlobalError
-import geometry.taming_compatibility.differential_forms.ScalarBoundaryIntegrals
-import geometry.taming_compatibility.charts.ManifoldBoundaryBounds
+import Geometry.TamingCompatibility.Concentration.PhysicalConcentrationDensity
+import Geometry.TamingCompatibility.Concentration.ConcentrationGlobalError
+import Geometry.TamingCompatibility.DifferentialForms.ScalarBoundaryIntegrals
+import Geometry.TamingCompatibility.Charts.ManifoldBoundaryBounds
 
 namespace OAI
 

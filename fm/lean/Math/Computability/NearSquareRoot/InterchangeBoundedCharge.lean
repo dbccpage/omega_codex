@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeBoundedBeadCore
-import computability.near_square_root.InterchangeBoundedBreeze
+import Computability.NearSquareRoot.InterchangeBoundedBeadCore
+import Computability.NearSquareRoot.InterchangeBoundedBreeze
 
 /-! # Constant-factor changes to rectangular row counts and payloads -/
 

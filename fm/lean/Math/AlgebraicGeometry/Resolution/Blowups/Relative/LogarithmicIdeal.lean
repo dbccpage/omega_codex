@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
-import algebraic_geometry.resolution.blowups.LogarithmicBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.LogarithmicBoundaryReindex
 
 /-! # Logarithmic Ideal -/
 

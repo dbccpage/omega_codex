@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.FiniteChargeSelection
-import analysis.riesz_rectifiability.nets.CapturedCellSeedMass
+import Analysis.RieszRectifiability.Foundations.FiniteChargeSelection
+import Analysis.RieszRectifiability.Nets.CapturedCellSeedMass
 
 namespace OAI
 

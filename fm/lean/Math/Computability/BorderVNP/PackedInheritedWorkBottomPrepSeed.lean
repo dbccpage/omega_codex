@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkSeedFrame
-import computability.border_vnp.PackedHistoryNormalizedGridBirth
+import Computability.BorderVNP.PackedInheritedWorkSeedFrame
+import Computability.BorderVNP.PackedHistoryNormalizedGridBirth
 
 /-! # Width words of the true routed verifier at the grouped seed -/
 

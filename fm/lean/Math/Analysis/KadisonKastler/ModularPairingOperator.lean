@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularPairingProducts
-import analysis.kadison_kastler.TomitaMiddleRange
-import analysis.kadison_kastler.TomitaMiddlePairing
+import Analysis.KadisonKastler.ModularPairingProducts
+import Analysis.KadisonKastler.TomitaMiddleRange
+import Analysis.KadisonKastler.TomitaMiddlePairing
 
 namespace OAI
 

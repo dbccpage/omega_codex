@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.ScalarCoordinateAugmentation
+import Geometry.SurfaceImmersion.Atlas.ScalarCoordinateAugmentation
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 namespace OAI

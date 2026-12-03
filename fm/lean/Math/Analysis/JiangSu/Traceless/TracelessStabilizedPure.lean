@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.matrix_algebras.CornerCompression
-import analysis.jiang_su.traceless.TracelessPureInfiniteness
-import analysis.jiang_su.traceless.TracelessSpatialCorner
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.MatrixAlgebras.CornerCompression
+import Analysis.JiangSu.Traceless.TracelessPureInfiniteness
+import Analysis.JiangSu.Traceless.TracelessSpatialCorner
 
 namespace OAI
 

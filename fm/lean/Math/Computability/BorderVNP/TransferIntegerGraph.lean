@@ -1,8 +1,8 @@
-import computability.vpvnp.CNFNormalization
-import computability.vpvnp.ExactOnePadding
-import computability.vpvnp.HCWeighted
-import computability.vpvnp.PermanentWeighted
-import computability.vpvnp.CompleteFieldDescent
+import Computability.VPVNP.CNFNormalization
+import Computability.VPVNP.ExactOnePadding
+import Computability.VPVNP.HCWeighted
+import Computability.VPVNP.PermanentWeighted
+import Computability.VPVNP.CompleteFieldDescent
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-!

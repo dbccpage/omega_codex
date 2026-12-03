@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.TorusFourierIsometry
+import MathematicalPhysics.DefocusingNLS.Linear.TorusFourierIsometry
 
 namespace OAI
 

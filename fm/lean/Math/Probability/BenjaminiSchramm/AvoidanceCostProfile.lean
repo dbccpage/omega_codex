@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CriticalHeightHit
+import Probability.BenjaminiSchramm.CriticalHeightHit
 
 namespace OAI
 

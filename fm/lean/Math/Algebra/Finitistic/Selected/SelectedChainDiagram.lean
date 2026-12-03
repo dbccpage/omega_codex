@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.ConcreteChainRepresentatives
-import algebra.finitistic.selected.SelectedNativeAction
+import Algebra.Finitistic.Localization.ConcreteChainRepresentatives
+import Algebra.Finitistic.Selected.SelectedNativeAction
 
 namespace OAI
 noncomputable section

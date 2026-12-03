@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.field.PairingReflection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.CanonicalPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAlternating
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ReducedPolarizationAdapter
+import AlgebraicGeometry.Isogenies.NeighborCounting.Field.PairingReflection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.CanonicalPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAlternating
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ReducedPolarizationAdapter
 
 /-! # Canonical Alternation -/
 

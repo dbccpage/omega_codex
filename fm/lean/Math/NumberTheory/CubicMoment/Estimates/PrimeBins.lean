@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.decomposition.StoppingCount
+import NumberTheory.CubicMoment.Decomposition.StoppingCount
 
 namespace OAI
 

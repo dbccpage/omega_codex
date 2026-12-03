@@ -1,7 +1,7 @@
-import computability.loop_matching.Accumulator
-import computability.loop_matching.CountDecomposition
-import computability.loop_matching.ExpandInput
-import computability.matching_count.BinarySolve
+import Computability.LoopMatching.Accumulator
+import Computability.LoopMatching.CountDecomposition
+import Computability.LoopMatching.ExpandInput
+import Computability.MatchingCount.BinarySolve
 
 namespace OAI
 

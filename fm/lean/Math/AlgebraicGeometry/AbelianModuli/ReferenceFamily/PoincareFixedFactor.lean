@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.PoincareFixedComparison
-import algebraic_geometry.abelian_moduli.reference_family.CartesianMixedProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareFixedComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianMixedProduct
 
 /-! # Poincare Fixed Factor -/
 

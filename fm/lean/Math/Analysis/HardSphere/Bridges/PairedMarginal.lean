@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhysicalSuccess
-import analysis.hard_sphere.bridges.LocalReference
+import Analysis.HardSphere.Bridges.PhysicalSuccess
+import Analysis.HardSphere.Bridges.LocalReference
 
 namespace OAI
 

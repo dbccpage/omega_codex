@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePublicSlab
-import hierarchy.TaggedWideSpillHopWords
-import hierarchy.TaggedWideChordAperture
+import Hierarchy.TaggedWirePublicSlab
+import Hierarchy.TaggedWideSpillHopWords
+import Hierarchy.TaggedWideChordAperture
 
 namespace OAI
 /-! # Reading the selected spill bit from the native public role table -/

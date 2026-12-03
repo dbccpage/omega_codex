@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.WeightedCubePlateau
-import combinatorics.progressions.lattices.AffineBlockScale
+import Combinatorics.Progressions.Estimates.WeightedCubePlateau
+import Combinatorics.Progressions.Lattices.AffineBlockScale
 
 namespace OAI
 

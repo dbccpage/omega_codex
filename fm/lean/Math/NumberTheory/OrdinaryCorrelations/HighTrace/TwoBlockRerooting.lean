@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.GateAncestor
+import NumberTheory.OrdinaryCorrelations.HighTrace.GateAncestor
 
 namespace OAI
 

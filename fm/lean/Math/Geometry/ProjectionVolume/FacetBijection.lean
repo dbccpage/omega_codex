@@ -1,6 +1,6 @@
-import geometry.projection_volume.FacetExhaustiveness
-import geometry.projection_volume.FacetUniqueness
-import geometry.projection_volume.ProductFacetFamilies
+import Geometry.ProjectionVolume.FacetExhaustiveness
+import Geometry.ProjectionVolume.FacetUniqueness
+import Geometry.ProjectionVolume.ProductFacetFamilies
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.SmoothSchemeFiberCharts
-import arithmetic_geometry.descent.cm_variety.FiberGroupLaws
+import ArithmeticGeometry.Descent.CMVariety.SmoothSchemeFiberCharts
+import ArithmeticGeometry.Descent.CMVariety.FiberGroupLaws
 
 /-! # Section Fiber Charts -/
 

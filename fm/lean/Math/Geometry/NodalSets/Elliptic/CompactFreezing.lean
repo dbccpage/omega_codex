@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import geometry.nodal_sets.charts.CorrugationFrameBounds
+import Geometry.NodalSets.Charts.CorrugationFrameBounds
 
 namespace OAI
 

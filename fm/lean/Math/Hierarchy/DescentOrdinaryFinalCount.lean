@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOrdinaryCountRoof
-import hierarchy.DescentStageVenueAny
-import hierarchy.DescentPackedMatchChunk
-import hierarchy.DescentDatedVenueBelow
+import Hierarchy.DescentDatedOrdinaryCountRoof
+import Hierarchy.DescentStageVenueAny
+import Hierarchy.DescentPackedMatchChunk
+import Hierarchy.DescentDatedVenueBelow
 
 namespace OAI
 /-! # The final ordinary count from the retained original matcher topology -/

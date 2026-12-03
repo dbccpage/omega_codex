@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.branching.TriangularLinearMap
-import mathematical_physics.boltzmann.collision.AnalyticTools
-import mathematical_physics.boltzmann.collision.AxialFlow
-import mathematical_physics.boltzmann.jets.JetProfiles
+import MathematicalPhysics.Boltzmann.Branching.TriangularLinearMap
+import MathematicalPhysics.Boltzmann.Collision.AnalyticTools
+import MathematicalPhysics.Boltzmann.Collision.AxialFlow
+import MathematicalPhysics.Boltzmann.Jets.JetProfiles
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp

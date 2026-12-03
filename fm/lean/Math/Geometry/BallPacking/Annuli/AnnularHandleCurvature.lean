@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.annuli.SurfaceSuspensionCoefficients
+import Geometry.BallPacking.Annuli.SurfaceSuspensionCoefficients
 
 namespace OAI
 

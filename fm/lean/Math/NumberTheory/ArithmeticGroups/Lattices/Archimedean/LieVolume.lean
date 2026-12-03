@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.lie.CompletionMap
-import number_theory.arithmetic_groups.lattices.AdjointVolume
+import NumberTheory.ArithmeticGroups.Lattices.Lie.CompletionMap
+import NumberTheory.ArithmeticGroups.Lattices.AdjointVolume
 
 /-! # Lie Volume -/
 

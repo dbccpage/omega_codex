@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonFiniteField
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.EvaluationDVR
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluationDVRMap
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonFiniteField
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.EvaluationDVR
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluationDVRMap
 
 /-! # Common Witt Evaluation -/
 

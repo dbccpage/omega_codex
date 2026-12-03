@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.MonotoneShellVariation
+import MeasureTheory.Falconer.Shells.MonotoneShellVariation
 import Mathlib.MeasureTheory.Measure.Sub
 import Mathlib.MeasureTheory.Measure.Real
 import Mathlib.MeasureTheory.Measure.Typeclasses.Finite

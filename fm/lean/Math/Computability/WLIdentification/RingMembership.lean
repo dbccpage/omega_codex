@@ -1,4 +1,4 @@
-import computability.wl_identification.RingCodes
+import Computability.WLIdentification.RingCodes
 
 namespace OAI
 

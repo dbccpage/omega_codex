@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.IntegrableProdConditionalSquare
-import probability.perceptron.variational.EntropicHeat
+import Probability.Perceptron.Variational.IntegrableProdConditionalSquare
+import Probability.Perceptron.Variational.EntropicHeat
 
 namespace OAI
 

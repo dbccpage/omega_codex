@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalMaskNative
-import computability.near_square_root.InterchangeRequestHeader
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalMaskNative
+import Computability.NearSquareRoot.InterchangeRequestHeader
 
 /-! # A computable row-linear price for selected-field mask commands -/
 

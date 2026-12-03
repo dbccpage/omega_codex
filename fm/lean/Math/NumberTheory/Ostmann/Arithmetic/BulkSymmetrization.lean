@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.Perm
 import Mathlib.Data.Fintype.Pi
-import number_theory.ostmann.preliminaries.TransferCauchy
+import NumberTheory.Ostmann.Preliminaries.TransferCauchy
 
 namespace OAI
 

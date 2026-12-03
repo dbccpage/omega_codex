@@ -1,6 +1,6 @@
-import hierarchy.DescentVenueRosterDefinition
-import hierarchy.DescentOrdinaryRosterTransfer
-import hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentVenueRosterDefinition
+import Hierarchy.DescentOrdinaryRosterTransfer
+import Hierarchy.DescentDatedStageVenue
 
 namespace OAI
 /-! # Induction of the actual geometric peer roster across a named ordinary date -/

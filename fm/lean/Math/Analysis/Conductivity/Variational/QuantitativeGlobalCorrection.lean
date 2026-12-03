@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.QuantitativeRegularTransport
+import Analysis.Conductivity.Branching.QuantitativeRegularTransport
 
 namespace OAI
 

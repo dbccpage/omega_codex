@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.TransferCauchy
+import NumberTheory.Ostmann.Preliminaries.TransferCauchy
 
 namespace OAI
 

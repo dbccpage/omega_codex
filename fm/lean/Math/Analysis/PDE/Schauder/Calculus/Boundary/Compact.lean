@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.boundary.Reflection
+import Analysis.PDE.Schauder.Calculus.Boundary.Reflection
 
 /-! Compact support is preserved by flat odd reflection. -/
 

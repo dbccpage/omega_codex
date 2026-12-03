@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.ComplexRieszDifference
-import number_theory.joint_dickman.analysis.SquarefreeCharacterPerron
-import number_theory.joint_dickman.analysis.CharacterPerronIntegrable
+import NumberTheory.JointDickman.Analysis.ComplexRieszDifference
+import NumberTheory.JointDickman.Analysis.SquarefreeCharacterPerron
+import NumberTheory.JointDickman.Analysis.CharacterPerronIntegrable
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.MachineCombinators
-import analysis.matrix_signing.machines.Deterministic
+import Analysis.MatrixSigning.Machines.MachineCombinators
+import Analysis.MatrixSigning.Machines.Deterministic
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ReducedPairingBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.TorsionPairingInclusionSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.ReducedPairingBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.TorsionPairingInclusionSquares
 
 /-! # Block Pairing Base Change -/
 

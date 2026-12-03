@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.SiegelThetaSeries
-import algebraic_geometry.complex_multiplication.SparseGaussianSpanning
+import AlgebraicGeometry.ComplexMultiplication.SiegelThetaSeries
+import AlgebraicGeometry.ComplexMultiplication.SparseGaussianSpanning
 
 /-! # Siegel Theta Spanning -/
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.CyclicBasis
-import analysis.free_words.MatrixReindex
-import analysis.free_words.MatrixSubfactor
+import Analysis.FreeWords.CyclicBasis
+import Analysis.FreeWords.MatrixReindex
+import Analysis.FreeWords.MatrixSubfactor
 
 namespace OAI
 

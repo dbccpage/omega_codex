@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.TypeAffineCompactification
-import algebraic_geometry.abelian_moduli.hilbert_construction.IntegralFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProperProducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.Closure
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Embedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.chow.Embedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.TypeAffineCompactification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IntegralFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProperProducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.Closure
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Embedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chow.Embedding
 
 /-! # Modification -/
 

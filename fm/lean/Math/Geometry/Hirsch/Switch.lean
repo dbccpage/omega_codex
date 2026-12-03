@@ -1,4 +1,4 @@
-import geometry.hirsch.Ledger
+import Geometry.Hirsch.Ledger
 
 noncomputable section
 

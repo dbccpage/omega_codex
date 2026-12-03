@@ -1,4 +1,4 @@
-import hierarchy.DescentResetFieldAssembler
+import Hierarchy.DescentResetFieldAssembler
 
 namespace OAI
 /-! # One scan for the measured reset parent word with its native seven-field live bit -/

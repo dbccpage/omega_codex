@@ -1,8 +1,8 @@
-import number_theory.totient_asymptotic.TerminalSliceCount
-import number_theory.totient_asymptotic.TerminalPrimeGap
-import number_theory.totient_asymptotic.FordSimplexFullRows
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.TerminalSliceCount
+import NumberTheory.TotientAsymptotic.TerminalPrimeGap
+import NumberTheory.TotientAsymptotic.FordSimplexFullRows
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.RenewalInput
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PrincipalCircleRemainder
-import analysis.circle_domains.rigidity.PrincipalCircleFluxLimit
+import Analysis.CircleDomains.Topology.PrincipalCircleRemainder
+import Analysis.CircleDomains.Rigidity.PrincipalCircleFluxLimit
 
 namespace OAI
 

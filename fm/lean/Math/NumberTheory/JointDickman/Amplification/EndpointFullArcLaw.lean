@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.FrozenFullArcIntegral
-import number_theory.joint_dickman.amplification.EndpointFourierReflection
-import number_theory.joint_dickman.probability.SignedChannelMass
+import NumberTheory.JointDickman.Amplification.FrozenFullArcIntegral
+import NumberTheory.JointDickman.Amplification.EndpointFourierReflection
+import NumberTheory.JointDickman.Probability.SignedChannelMass
 
 namespace OAI
 

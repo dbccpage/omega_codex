@@ -1,5 +1,5 @@
-import probability.posterior_replicas.information.ConditionalKL
-import probability.posterior_replicas.information.PiKL
+import Probability.PosteriorReplicas.Information.ConditionalKL
+import Probability.PosteriorReplicas.Information.PiKL
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import linear_algebra.matrix_multiplication.completion.FiniteRealization
-import linear_algebra.matrix_multiplication.tensor.MatrixBalancing
-import linear_algebra.matrix_multiplication.tensor.ComplexWitness
-import linear_algebra.matrix_multiplication.tensor.BaseTensorBudgets
+import LinearAlgebra.MatrixMultiplication.Completion.FiniteRealization
+import LinearAlgebra.MatrixMultiplication.Tensor.MatrixBalancing
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexWitness
+import LinearAlgebra.MatrixMultiplication.Tensor.BaseTensorBudgets
 
 namespace OAI
 

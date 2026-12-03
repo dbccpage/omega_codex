@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Offset
+import Computability.IntegerMultiplication.Packed.Offset
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import probability.signed_sweeps.IndependentNetworks
+import Probability.SignedSweeps.IndependentNetworks
 
 namespace OAI
 

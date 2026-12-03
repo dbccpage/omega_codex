@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapEnvelope
-import number_theory.totient_asymptotic.DyadicValueBounds
+import NumberTheory.TotientAsymptotic.BootstrapEnvelope
+import NumberTheory.TotientAsymptotic.DyadicValueBounds
 
 namespace OAI
 

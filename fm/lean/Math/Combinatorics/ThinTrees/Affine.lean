@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.MixedPolynomial
+import Combinatorics.ThinTrees.MixedPolynomial
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.ProjectiveRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ParameterMapNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.ProjectiveRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ParameterMapNaturality
 
 /-! # Point Naturality -/
 

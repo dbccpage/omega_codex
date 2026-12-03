@@ -1,5 +1,5 @@
-import hierarchy.ProbeStageFastField
-import hierarchy.ProbeStageMaskChoice
+import Hierarchy.ProbeStageFastField
+import Hierarchy.ProbeStageMaskChoice
 
 namespace OAI
 /-! # The physical chunk search returns the greedy candidate-bit index -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.SmoothMeanGraphGeometry
-import analysis.circle_domains.probability.ArcBoundaryMeasure
+import Analysis.CircleDomains.Sobolev.SmoothMeanGraphGeometry
+import Analysis.CircleDomains.Probability.ArcBoundaryMeasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ProxyQueryRAM
-import optimization.linear_programming.ram.CallableWindow
+import Optimization.LinearProgramming.Compression.ProxyQueryRAM
+import Optimization.LinearProgramming.RAM.CallableWindow
 
 /-! Polynomial address windows for initializing and resetting both forms of the proxy-query tape. -/
 namespace OAI

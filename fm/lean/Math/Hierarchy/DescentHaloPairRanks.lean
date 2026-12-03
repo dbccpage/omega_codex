@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloPackedGather
-import hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentHaloRebaseRAM
 
 namespace OAI
 /-! # Cross-donor peer comparison in the receiver’s common eight-hop rack table -/

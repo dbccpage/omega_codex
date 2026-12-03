@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundRefinementLiftedClassGraphs
-import set_theory.partition_principle.geometry.GroundRefinementAssignmentLabelEntries
+import SetTheory.PartitionPrinciple.Definability.GroundRefinementLiftedClassGraphs
+import SetTheory.PartitionPrinciple.Geometry.GroundRefinementAssignmentLabelEntries
 
 namespace OAI
 

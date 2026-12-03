@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PeriodicConvolutionSmoothing
+import NumberTheory.JointDickman.Arithmetic.PeriodicConvolutionSmoothing
 
 namespace OAI
 

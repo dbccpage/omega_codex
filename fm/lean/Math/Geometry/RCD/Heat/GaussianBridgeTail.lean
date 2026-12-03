@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianScaleAbsorption
+import Geometry.RCD.Heat.GaussianScaleAbsorption
 
 namespace OAI
 

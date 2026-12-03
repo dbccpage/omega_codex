@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomCoherence
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomVanishing
-import number_theory.padic_hodge.integral_comparison.module.FiniteTypeQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomCoherence
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomVanishing
+import NumberTheory.PadicHodge.IntegralComparison.Module.FiniteTypeQuotient
 
 /-! # Negative Terms -/
 

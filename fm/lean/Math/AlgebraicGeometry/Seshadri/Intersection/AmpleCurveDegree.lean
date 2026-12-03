@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.CurvePowerDegree
-import algebraic_geometry.seshadri.intersection.CurveDegreePositive
+import AlgebraicGeometry.Seshadri.Intersection.CurvePowerDegree
+import AlgebraicGeometry.Seshadri.Intersection.CurveDegreePositive
 
 namespace OAI
 

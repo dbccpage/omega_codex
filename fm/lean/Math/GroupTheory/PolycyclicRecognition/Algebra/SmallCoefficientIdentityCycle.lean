@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SmallCoefficientTensorAlgebra
-import group_theory.polycyclic_recognition.algebra.NormalizedIdentityConnecting
+import GroupTheory.PolycyclicRecognition.Algebra.SmallCoefficientTensorAlgebra
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedIdentityConnecting
 
 namespace OAI
 

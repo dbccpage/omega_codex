@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Fejer
-import analysis.irrational_rotation.analysis.GeometricAverage
+import Analysis.IrrationalRotation.Model.Fejer
+import Analysis.IrrationalRotation.Analysis.GeometricAverage
 import Mathlib
 
 namespace OAI

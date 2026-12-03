@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.History
-import mathematical_physics.navier_stokes.velocity_detection.TapeCodes
+import MathematicalPhysics.NavierStokes.VelocityDetection.History
+import MathematicalPhysics.NavierStokes.VelocityDetection.TapeCodes
 
 namespace OAI
 

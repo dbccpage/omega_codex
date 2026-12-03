@@ -1,5 +1,5 @@
-import combinatorics.automata.Diagrams
-import combinatorics.automata.Syntactic
+import Combinatorics.Automata.Diagrams
+import Combinatorics.Automata.Syntactic
 
 namespace OAI
 

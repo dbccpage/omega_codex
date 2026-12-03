@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.CompactSobolevHeightModulus
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
-import analysis.circle_domains.sobolev.LocalComplexWitness
+import Analysis.CircleDomains.Sobolev.CompactSobolevHeightModulus
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Sobolev.LocalComplexWitness
 
 namespace OAI
 

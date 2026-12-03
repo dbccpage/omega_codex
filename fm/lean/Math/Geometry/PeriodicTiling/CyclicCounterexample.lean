@@ -1,8 +1,8 @@
-import geometry.periodic_tiling.CommonSolution
-import geometry.periodic_tiling.EncodedSystemObstruction
-import geometry.periodic_tiling.EncodingPrimeSelection
-import geometry.periodic_tiling.CyclicFactorCRT
-import geometry.periodic_tiling.CyclicSystemStacking
+import Geometry.PeriodicTiling.CommonSolution
+import Geometry.PeriodicTiling.EncodedSystemObstruction
+import Geometry.PeriodicTiling.EncodingPrimeSelection
+import Geometry.PeriodicTiling.CyclicFactorCRT
+import Geometry.PeriodicTiling.CyclicSystemStacking
 
 namespace OAI
 

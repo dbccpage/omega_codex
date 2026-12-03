@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.QuotientLocal
-import representation_theory.theta.geometric.reference.Component
-import representation_theory.theta.geometric.ComponentFormFaithfulness
+import RepresentationTheory.Theta.Geometric.Reference.QuotientLocal
+import RepresentationTheory.Theta.Geometric.Reference.Component
+import RepresentationTheory.Theta.Geometric.ComponentFormFaithfulness
 
 /-! # Quotient -/
 

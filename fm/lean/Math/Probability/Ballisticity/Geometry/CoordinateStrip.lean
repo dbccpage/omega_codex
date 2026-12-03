@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.LowerClip
+import Probability.Ballisticity.Estimates.LowerClip
 
 namespace OAI
 

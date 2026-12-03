@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixRawCoveredAppend
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixRawCoveredAppend
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.DiskArea
+import Geometry.KahlerSplitting.DiskArea
 
 namespace OAI
 

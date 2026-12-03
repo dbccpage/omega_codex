@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.ModuleTensorTarget
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.SectionTensorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.ModuleTensorTarget
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.SectionTensorNaturality
 
 /-! # Module Tensor Comparison -/
 

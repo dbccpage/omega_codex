@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.ProfileBoxIndex
-import combinatorics.contingency_tables.transport.ListedIntegerLaw
-import combinatorics.contingency_tables.transport.IntegerLawEmbedding
-import combinatorics.contingency_tables.machines.IntegerMatrixProgram
+import Combinatorics.ContingencyTables.Sampling.ProfileBoxIndex
+import Combinatorics.ContingencyTables.Transport.ListedIntegerLaw
+import Combinatorics.ContingencyTables.Transport.IntegerLawEmbedding
+import Combinatorics.ContingencyTables.Machines.IntegerMatrixProgram
 
 namespace OAI
 

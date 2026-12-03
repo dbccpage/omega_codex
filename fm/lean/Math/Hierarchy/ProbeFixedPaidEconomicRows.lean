@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedStockWindow
-import hierarchy.ProbeFixedCatalystHeaders
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProtocolRAMCalendarStripBuyIdle
-import hierarchy.ProtocolRAMCalendarStripTreeBudget
-import hierarchy.ProtocolRAMPaidEventDirectory
+import Hierarchy.ProbeFixedStockWindow
+import Hierarchy.ProbeFixedCatalystHeaders
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProtocolRAMCalendarStripBuyIdle
+import Hierarchy.ProtocolRAMCalendarStripTreeBudget
+import Hierarchy.ProtocolRAMPaidEventDirectory
 
 namespace OAI
 /-! # Ordinal and parity rows of the installed ordinary and broadcast events -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.DefinedPair
-import algebraic_geometry.intersection_theory.projection_formula.DisjointIncidenceImage
-import algebraic_geometry.intersection_theory.projection_formula.projection.PointIdeal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DefinedPair
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DisjointIncidenceImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projection.PointIdeal
 
 /-! # Point Congruence -/
 

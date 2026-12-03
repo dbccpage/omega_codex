@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.InitialProduct
-import number_theory.dirichlet_l.detector.RawMellinTerm
+import NumberTheory.DirichletL.Detector.InitialProduct
+import NumberTheory.DirichletL.Detector.RawMellinTerm
 
 namespace OAI
 

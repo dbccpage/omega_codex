@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.coefficient.FixedOpenModels
-import algebraic_geometry.pel_moduli.integral_model.coefficient.EventualAffine
-import algebraic_geometry.pel_moduli.integral_model.CompactOpenFinitePresentation
-import algebraic_geometry.pel_moduli.integral_model.open.AffineBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.FixedOpenModels
+import AlgebraicGeometry.PELModuli.IntegralModel.Coefficient.EventualAffine
+import AlgebraicGeometry.PELModuli.IntegralModel.CompactOpenFinitePresentation
+import AlgebraicGeometry.PELModuli.IntegralModel.Open.AffineBaseChange
 
 /-! # Fixed Affine Open -/
 

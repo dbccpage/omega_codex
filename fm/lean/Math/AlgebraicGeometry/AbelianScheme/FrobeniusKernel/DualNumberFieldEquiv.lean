@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.LieRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LieRanks
 
 /-! # Dual Number Field Equiv -/
 

@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.sqrt_log_space.QuerySelectorFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QuerySelectorFrames
 
 /-! The actual conditioned stream never reads, peeks or writes stack895.
 The fixed source-table, factor, head, loader and controller maps are checked

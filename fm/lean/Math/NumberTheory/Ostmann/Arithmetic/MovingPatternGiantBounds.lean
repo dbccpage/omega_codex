@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternModulusRange
-import number_theory.ostmann.arithmetic.MovingPatternBulkBudgets
-import number_theory.ostmann.construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Arithmetic.MovingPatternModulusRange
+import NumberTheory.Ostmann.Arithmetic.MovingPatternBulkBudgets
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
 
 namespace OAI
 

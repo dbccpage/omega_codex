@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.ramsey_five.marking.HighNumerics
-import combinatorics.ramsey_five.decoding.HighRoundNumbers
-import combinatorics.ramsey_five.streams.HighSampleContradiction
-import combinatorics.ramsey_five.entropy.DeletionNumerics
+import Combinatorics.RamseyFive.Marking.HighNumerics
+import Combinatorics.RamseyFive.Decoding.HighRoundNumbers
+import Combinatorics.RamseyFive.Streams.HighSampleContradiction
+import Combinatorics.RamseyFive.Entropy.DeletionNumerics
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FiniteCrosscapCleanup
-import geometry.surface_immersion.whitney.CrosscapGeometricCancellation
+import Geometry.SurfaceImmersion.Whitney.FiniteCrosscapCleanup
+import Geometry.SurfaceImmersion.Whitney.CrosscapGeometricCancellation
 
 namespace OAI
 

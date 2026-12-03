@@ -1,4 +1,4 @@
-import algebra.determinantal.PointBounds
+import Algebra.Determinantal.PointBounds
 
 namespace OAI
 namespace PermanentBorder.Multigraded

@@ -1,5 +1,5 @@
-import hierarchy.DescentStaticTablePages
-import hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedPorts
 
 namespace OAI
 /-! # Selecting the first occupied donor in each packed contact window -/

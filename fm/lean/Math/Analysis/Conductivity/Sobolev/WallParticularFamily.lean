@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.WallSideMoments
+import Analysis.Conductivity.Walls.WallSideMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.uniform_decorations.UniformDecorations
-import linear_algebra.spectral_books.GridRecurrence
+import LinearAlgebra.SpectralBooks.UniformDecorations.UniformDecorations
+import LinearAlgebra.SpectralBooks.GridRecurrence
 
 /-! # Universal map polynomials and the last compression round -/
 

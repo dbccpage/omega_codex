@@ -1,5 +1,5 @@
 import Mathlib.Basic.Complex.BigOperators
-import analysis.mutually_unbiased.moments.MomentSymmetry
+import Analysis.MutuallyUnbiased.Moments.MomentSymmetry
 
 namespace OAI
 

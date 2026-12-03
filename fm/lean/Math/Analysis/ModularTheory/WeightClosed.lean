@@ -1,4 +1,4 @@
-import analysis.modular_theory.WeightGNS
+import Analysis.ModularTheory.WeightGNS
 
 namespace OAI
 

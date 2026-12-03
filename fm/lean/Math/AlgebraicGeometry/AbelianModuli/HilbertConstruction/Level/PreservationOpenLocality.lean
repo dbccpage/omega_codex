@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PullbackPreservationCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservationProperties
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomOpenCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PullbackPreservationCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservationProperties
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomOpenCoverDetection
 
 /-! # Preservation Open Locality -/
 

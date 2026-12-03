@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.TaylorIntegral
-import geometry.nodal_sets.elliptic.SmoothJet
+import Geometry.NodalSets.Elliptic.SmoothJet
 
 namespace OAI
 

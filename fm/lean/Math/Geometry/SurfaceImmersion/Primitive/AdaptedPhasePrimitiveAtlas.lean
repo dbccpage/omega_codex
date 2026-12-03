@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PrescribedAtlasPlateau
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
-import geometry.surface_immersion.atlas.AtlasSupportedWeights
+import Geometry.SurfaceImmersion.Atlas.PrescribedAtlasPlateau
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Atlas.AtlasSupportedWeights
 import Mathlib.Topology.OpenPartialHomeomorph.IsImage
 
 namespace OAI

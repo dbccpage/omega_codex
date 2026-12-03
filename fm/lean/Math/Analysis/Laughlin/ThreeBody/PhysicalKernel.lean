@@ -1,4 +1,4 @@
-import analysis.laughlin.three_body.SpinCovariance
+import Analysis.Laughlin.ThreeBody.SpinCovariance
 
 namespace OAI
 

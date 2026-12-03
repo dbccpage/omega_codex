@@ -1,4 +1,4 @@
-import computability.perfect_completeness.reduction.FixedTarget
+import Computability.PerfectCompleteness.Reduction.FixedTarget
 
 namespace OAI
 

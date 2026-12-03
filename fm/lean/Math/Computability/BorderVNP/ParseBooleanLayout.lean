@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseFanoutBounds
-import computability.border_vnp.ParseBooleanRows
+import Computability.BorderVNP.ParseFanoutBounds
+import Computability.BorderVNP.ParseBooleanRows
 import Mathlib.Data.Fin.VecNotation
 
 /-! # Ternary factors for a shared Boolean circuit and weighted guesses

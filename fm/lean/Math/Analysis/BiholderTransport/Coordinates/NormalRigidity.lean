@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.biholder_transport.volume.RadialCalibration
-import analysis.biholder_transport.coordinates.CoordinateMetricNorm
-import analysis.biholder_transport.coordinates.TangentLift
-import analysis.biholder_transport.cost_geometry.LinearRadialDerivative
-import analysis.biholder_transport.cost_geometry.RadialVelocityMetricEqualities
+import Analysis.BiholderTransport.Volume.RadialCalibration
+import Analysis.BiholderTransport.Coordinates.CoordinateMetricNorm
+import Analysis.BiholderTransport.Coordinates.TangentLift
+import Analysis.BiholderTransport.CostGeometry.LinearRadialDerivative
+import Analysis.BiholderTransport.CostGeometry.RadialVelocityMetricEqualities
 
 namespace OAI
 

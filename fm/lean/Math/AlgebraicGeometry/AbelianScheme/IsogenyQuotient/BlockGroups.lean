@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupFunctor
-import algebraic_geometry.abelian_scheme.isogeny_quotient.EtaleDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupFunctor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.EtaleDetection
 
 /-! # Block Groups -/
 

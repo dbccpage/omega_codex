@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.PolynomialHarmonicFiniteDimensional
+import GroupTheory.PolycyclicRecognition.Analysis.PolynomialHarmonicFiniteDimensional
 
 namespace OAI
 

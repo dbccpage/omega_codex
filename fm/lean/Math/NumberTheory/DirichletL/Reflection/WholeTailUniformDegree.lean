@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.WholeTail
-import number_theory.dirichlet_l.reflection.RowTailUniformDegree
+import NumberTheory.DirichletL.Reflection.WholeTail
+import NumberTheory.DirichletL.Reflection.RowTailUniformDegree
 
 namespace OAI
 

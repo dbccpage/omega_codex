@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.TorusErgodic
+import Analysis.FiniteFactor.CrossedProduct.TorusErgodic
 
 namespace OAI
 

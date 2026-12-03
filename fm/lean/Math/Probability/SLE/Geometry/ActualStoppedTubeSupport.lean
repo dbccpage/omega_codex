@@ -1,5 +1,5 @@
-import probability.sle.geometry.MeasurableBoundaryRestart
-import probability.sle.loewner.FreshTipMapOut
+import Probability.SLE.Geometry.MeasurableBoundaryRestart
+import Probability.SLE.Loewner.FreshTipMapOut
 
 namespace OAI
 

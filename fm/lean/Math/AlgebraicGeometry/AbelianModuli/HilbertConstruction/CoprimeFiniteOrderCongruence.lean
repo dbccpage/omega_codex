@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiniteOrderLinearCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.CoprimeIntegerModuleDivision
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiniteOrderLinearCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoprimeIntegerModuleDivision
 
 /-! # Coprime Finite Order Congruence -/
 

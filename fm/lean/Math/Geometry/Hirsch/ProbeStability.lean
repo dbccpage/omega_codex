@@ -1,5 +1,5 @@
-import geometry.hirsch.Generic
-import geometry.hirsch.Scheduler
+import Geometry.Hirsch.Generic
+import Geometry.Hirsch.Scheduler
 
 noncomputable section
 

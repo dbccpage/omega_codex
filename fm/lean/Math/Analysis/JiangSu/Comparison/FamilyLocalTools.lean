@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.LocalTools
-import analysis.jiang_su.comparison.FamilyExactLocalSupply
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.LocalTools
+import Analysis.JiangSu.Comparison.FamilyExactLocalSupply
 
 namespace OAI
 

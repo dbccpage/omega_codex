@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded_general.FrameRestriction
-import number_theory.padic_hodge.integral_comparison.relative.ResolutionAugmentation
-import number_theory.padic_hodge.integral_comparison.relative.RestrictionAugmentation
-import number_theory.padic_hodge.integral_comparison.relative.PostcomposeAugmentation
-import number_theory.padic_hodge.integral_comparison.AugmentationMapComposition
+import NumberTheory.PadicHodge.IntegralComparison.BoundedGeneral.FrameRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Relative.ResolutionAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Relative.RestrictionAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Relative.PostcomposeAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.AugmentationMapComposition
 
 /-! # Frame Augmentation -/
 

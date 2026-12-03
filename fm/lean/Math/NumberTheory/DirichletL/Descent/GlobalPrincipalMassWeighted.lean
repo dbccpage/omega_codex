@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.GlobalPrincipalMassCount
+import NumberTheory.DirichletL.Descent.GlobalPrincipalMassCount
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFinalTieWork
-import computability.border_vnp.PackedTerminalRoutingFields
-import computability.border_vnp.DiagonalExternalSewFieldFrame
+import Computability.BorderVNP.PackedFinalTieWork
+import Computability.BorderVNP.PackedTerminalRoutingFields
+import Computability.BorderVNP.DiagonalExternalSewFieldFrame
 
 /-! # Live final binding slots on the actual sewn endpoint directory
 

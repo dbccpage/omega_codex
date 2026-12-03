@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.FiniteCornerBridges
-import geometry.surface_immersion.whitney.FiniteCornerWindows
+import Geometry.SurfaceImmersion.Whitney.FiniteCornerBridges
+import Geometry.SurfaceImmersion.Whitney.FiniteCornerWindows
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

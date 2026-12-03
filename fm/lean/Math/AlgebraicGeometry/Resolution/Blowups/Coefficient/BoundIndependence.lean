@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.coefficient.TangentSupport
-import algebraic_geometry.resolution.blowups.TwoTransverseEquationComparison
-import algebraic_geometry.resolution.blowups.smooth.DifferentialHypersurface
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.TangentSupport
+import AlgebraicGeometry.Resolution.Blowups.TwoTransverseEquationComparison
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialHypersurface
 
 /-! # Bound Independence -/
 

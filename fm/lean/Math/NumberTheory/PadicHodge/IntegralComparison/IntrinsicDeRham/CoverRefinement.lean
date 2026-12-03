@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic_de_rham.TopEdgeMap
-import number_theory.padic_hodge.integral_comparison.module_cech.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicDeRham.TopEdgeMap
+import NumberTheory.PadicHodge.IntegralComparison.ModuleCech.CoverRefinement
 
 /-! # Cover Refinement -/
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.sampling.FirstPaperComputedCatalog
+import Combinatorics.ContingencyTables.Sampling.FirstPaperComputedCatalog
 
 namespace OAI
 

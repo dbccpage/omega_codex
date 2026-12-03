@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.pcp.QueriesLemmas
-import computability.unique_games.pcp.RuntimeModel
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.PCP.QueriesLemmas
+import Computability.UniqueGames.PCP.RuntimeModel
 
 namespace OAI
 

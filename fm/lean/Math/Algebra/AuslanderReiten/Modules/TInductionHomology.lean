@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.duality.IdealDualHomology
-import algebra.auslander_reiten.resolutions.TrivialInductionDual
-import algebra.auslander_reiten.homology.ConcentratedNatDerived
-import algebra.auslander_reiten.algebras.TSimple
+import Algebra.AuslanderReiten.Duality.IdealDualHomology
+import Algebra.AuslanderReiten.Resolutions.TrivialInductionDual
+import Algebra.AuslanderReiten.Homology.ConcentratedNatDerived
+import Algebra.AuslanderReiten.Algebras.TSimple
 
 namespace OAI
 

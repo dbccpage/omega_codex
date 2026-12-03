@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.BoundaryContainment
-import algebraic_geometry.cycles.functoriality.CycleProjection
+import AlgebraicGeometry.Cycles.Functoriality.BoundaryContainment
+import AlgebraicGeometry.Cycles.Functoriality.CycleProjection
 
 /-! # Support -/
 

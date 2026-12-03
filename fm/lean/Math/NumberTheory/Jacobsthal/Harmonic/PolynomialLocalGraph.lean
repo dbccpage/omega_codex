@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.RegularImplicitArc
-import number_theory.jacobsthal.partitions.NestedCoordinates
+import NumberTheory.Jacobsthal.Estimates.RegularImplicitArc
+import NumberTheory.Jacobsthal.Partitions.NestedCoordinates
 
 namespace OAI
 

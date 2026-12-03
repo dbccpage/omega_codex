@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.BoundedProductCohomology
-import number_theory.padic_hodge.integral_comparison.crystalline.ResolutionHomologySequence
-import number_theory.padic_hodge.integral_comparison.ShortComplexTransport
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.BoundedProductCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ResolutionHomologySequence
+import NumberTheory.PadicHodge.IntegralComparison.ShortComplexTransport
 
 /-! # Bounded Cohomology Sequence -/
 

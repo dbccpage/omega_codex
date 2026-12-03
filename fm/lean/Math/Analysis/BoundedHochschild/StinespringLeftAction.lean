@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.StinespringBounds
-import analysis.bounded_hochschild.PositiveKernelActions
+import Analysis.BoundedHochschild.StinespringBounds
+import Analysis.BoundedHochschild.PositiveKernelActions
 
 namespace OAI
 

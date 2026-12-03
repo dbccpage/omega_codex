@@ -1,6 +1,6 @@
-import geometry.rcd.heat.FirstOrderHeatEndpoint
-import geometry.rcd.coordinates.NearbyNormalizedPlan
-import geometry.rcd.coordinates.VanishingDiagonalCost
+import Geometry.RCD.Heat.FirstOrderHeatEndpoint
+import Geometry.RCD.Coordinates.NearbyNormalizedPlan
+import Geometry.RCD.Coordinates.VanishingDiagonalCost
 
 namespace OAI
 

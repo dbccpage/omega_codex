@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.segment.Phase
-import geometry.convex.general_mahler.segment.Omega
+import Geometry.Convex.GeneralMahler.Segment.Phase
+import Geometry.Convex.GeneralMahler.Segment.Omega
 
 namespace OAI
 /-! Small angle scale estimates. -/

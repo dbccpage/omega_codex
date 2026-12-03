@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ShiftClose
-import analysis.hard_sphere.operators.Stationary
+import Analysis.HardSphere.Geometry.ShiftClose
+import Analysis.HardSphere.Operators.Stationary
 
 namespace OAI
 

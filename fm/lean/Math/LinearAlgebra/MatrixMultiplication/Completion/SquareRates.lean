@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.completion.FiniteRealization
-import linear_algebra.matrix_multiplication.complex_bounds.SquareWitness
+import LinearAlgebra.MatrixMultiplication.Completion.FiniteRealization
+import LinearAlgebra.MatrixMultiplication.ComplexBounds.SquareWitness
 
 namespace OAI
 

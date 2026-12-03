@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.IntrinsicPullbackScalarExtension
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
-import number_theory.padic_hodge.geometric_comparison.de_rham.IsoFiltrationGeneral
-import number_theory.padic_hodge.geometric_comparison.Betti
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPullbackScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.IsoFiltrationGeneral
+import NumberTheory.PadicHodge.GeometricComparison.Betti
 
 /-! # Abelian Global Filtered Comparisons -/
 

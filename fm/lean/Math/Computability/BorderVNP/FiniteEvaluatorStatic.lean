@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorSequence
+import Computability.BorderVNP.FiniteEvaluatorSequence
 
 /-! # The fetched field factors of a single-routine evaluator stage -/
 

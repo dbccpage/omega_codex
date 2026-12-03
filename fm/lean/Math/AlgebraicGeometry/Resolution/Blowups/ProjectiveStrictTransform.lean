@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.EmbeddedStrictTransform
-import algebraic_geometry.resolution.blowups.AmbientOpenExtension
+import AlgebraicGeometry.Resolution.Blowups.EmbeddedStrictTransform
+import AlgebraicGeometry.Resolution.Blowups.AmbientOpenExtension
 
 /-! # Projective Strict Transform -/
 

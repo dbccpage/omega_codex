@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.Exponent
-import linear_algebra.matrix_multiplication.auxiliary_separation.arithmetic.RankBound
-import linear_algebra.matrix_multiplication.auxiliary_separation.convolution.RankLowerBound
-import linear_algebra.matrix_multiplication.auxiliary_separation.determinant.Bounds
-import linear_algebra.matrix_multiplication.auxiliary_separation.growth.Floor
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.Exponent
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Arithmetic.RankBound
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Convolution.RankLowerBound
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Determinant.Bounds
+import LinearAlgebra.MatrixMultiplication.AuxiliarySeparation.Growth.Floor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedFiniteModelPhysicalExpansion
+import Combinatorics.Progressions.Estimates.AllocatedFiniteModelPhysicalExpansion
 
 namespace OAI
 

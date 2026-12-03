@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.estimates.Density
+import Computability.MaxCut.Estimates.Density
 
 namespace OAI
 

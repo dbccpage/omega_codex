@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.CenteredMatrix
+import Probability.BinarySweep.MatrixBounds.CenteredMatrix
 
 namespace OAI
 

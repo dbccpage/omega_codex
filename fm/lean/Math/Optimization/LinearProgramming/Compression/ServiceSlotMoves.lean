@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Fixed sequences of address instructions used by the generator-slot comparator. -/
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ExceptionalTripleScale
-import number_theory.cubic_moment.estimates.NearFlatGeometry
-import number_theory.cubic_moment.estimates.LargeTupleNearFlatKernel
+import NumberTheory.CubicMoment.Estimates.ExceptionalTripleScale
+import NumberTheory.CubicMoment.Estimates.NearFlatGeometry
+import NumberTheory.CubicMoment.Estimates.LargeTupleNearFlatKernel
 
 namespace OAI
 

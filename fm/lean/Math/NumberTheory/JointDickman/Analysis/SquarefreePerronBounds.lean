@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeLSeriesBounds
-import number_theory.joint_dickman.analysis.RieszDenominatorBounds
+import NumberTheory.JointDickman.Arithmetic.SquarefreeLSeriesBounds
+import NumberTheory.JointDickman.Analysis.RieszDenominatorBounds
 
 namespace OAI
 

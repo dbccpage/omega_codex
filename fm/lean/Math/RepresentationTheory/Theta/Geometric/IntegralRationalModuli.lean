@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.rational.ClearedPeriods
-import representation_theory.theta.geometric.IntegralRationalCompatibility
-import representation_theory.theta.geometric.reference.MarkedChernIsometry
-import representation_theory.theta.geometric.reference.ModuliPoints
-import representation_theory.theta.geometric.rational.Polarization
+import RepresentationTheory.Theta.Geometric.Rational.ClearedPeriods
+import RepresentationTheory.Theta.Geometric.IntegralRationalCompatibility
+import RepresentationTheory.Theta.Geometric.Reference.MarkedChernIsometry
+import RepresentationTheory.Theta.Geometric.Reference.ModuliPoints
+import RepresentationTheory.Theta.Geometric.Rational.Polarization
 
 /-! # Integral Rational Moduli -/
 

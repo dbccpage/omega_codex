@@ -1,4 +1,4 @@
-import hierarchy.TaggedWidePeerOrder
+import Hierarchy.TaggedWidePeerOrder
 
 namespace OAI
 /-! # Every true parallel row contributes once to a shared half-chord aperture -/

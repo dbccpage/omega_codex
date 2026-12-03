@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.NetworkModularEmission
-import computability.quantum_factoring.NetworkSequenceEmission
-import computability.quantum_factoring.EmissionPolynomialUnary
+import Computability.QuantumFactoring.NetworkModularEmission
+import Computability.QuantumFactoring.NetworkSequenceEmission
+import Computability.QuantumFactoring.EmissionPolynomialUnary
 
 namespace OAI
 

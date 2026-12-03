@@ -1,4 +1,4 @@
-import computability.vpvnp.HamiltonianGadget
+import Computability.VPVNP.HamiltonianGadget
 
 /-! # Port neighborhoods of the exact-one Hamiltonian-cycle graph -/
 

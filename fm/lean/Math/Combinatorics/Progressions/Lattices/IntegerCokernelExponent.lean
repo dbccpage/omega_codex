@@ -1,5 +1,5 @@
 import Mathlib.GroupTheory.Exponent
-import combinatorics.progressions.lattices.ResidueRefinedPeriod
+import Combinatorics.Progressions.Lattices.ResidueRefinedPeriod
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.GoodRound
+import Combinatorics.SharpRamsey.Marking.GoodRound
 
 namespace OAI
 

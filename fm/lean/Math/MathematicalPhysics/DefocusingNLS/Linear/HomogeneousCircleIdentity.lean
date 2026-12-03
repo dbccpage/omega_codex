@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousResolventMoments
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousResolventMoments
 
 namespace OAI
 

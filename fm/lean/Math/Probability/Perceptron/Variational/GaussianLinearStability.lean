@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.GaussianMarkRecursion
+import Probability.Perceptron.Variational.GaussianMarkRecursion
 
 namespace OAI
 

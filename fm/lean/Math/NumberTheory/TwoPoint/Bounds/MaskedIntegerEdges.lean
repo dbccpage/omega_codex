@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.IntegerEdgeOperators
-import number_theory.two_point.bounds.MaskedRows
+import NumberTheory.TwoPoint.Bounds.IntegerEdgeOperators
+import NumberTheory.TwoPoint.Bounds.MaskedRows
 
 namespace OAI
 

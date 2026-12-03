@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.modules.FiniteModuleTriangle
-import algebra.auslander_reiten.homology.ShortExactNaturality
+import Algebra.AuslanderReiten.Modules.FiniteModuleTriangle
+import Algebra.AuslanderReiten.Homology.ShortExactNaturality
 
 namespace OAI
 

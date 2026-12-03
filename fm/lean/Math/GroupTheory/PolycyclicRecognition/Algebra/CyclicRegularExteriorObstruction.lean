@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.ExteriorPower.Basic
 import Mathlib.RepresentationTheory.Basic
-import group_theory.polycyclic_recognition.algebra.MonoidRingOrbitSpan
+import GroupTheory.PolycyclicRecognition.Algebra.MonoidRingOrbitSpan
 
 namespace OAI
 

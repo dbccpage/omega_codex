@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRequestedScaleSelection
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleFlatness
-import analysis.riesz_rectifiability.restart.ActiveRegionLimitFlatness
+import Analysis.RieszRectifiability.Restart.ActiveRequestedScaleSelection
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleFlatness
+import Analysis.RieszRectifiability.Restart.ActiveRegionLimitFlatness
 
 namespace OAI
 

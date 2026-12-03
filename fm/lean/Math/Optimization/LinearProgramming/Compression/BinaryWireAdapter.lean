@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.TaggedClock
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.compression.BinaryWireComponents
-import optimization.linear_programming.compression.BinaryWireTags
-import optimization.linear_programming.compression.BinaryPacketParts
+import Optimization.LinearProgramming.Compression.TaggedClock
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.Compression.BinaryWireComponents
+import Optimization.LinearProgramming.Compression.BinaryWireTags
+import Optimization.LinearProgramming.Compression.BinaryPacketParts
 
 namespace OAI
 namespace Optimization

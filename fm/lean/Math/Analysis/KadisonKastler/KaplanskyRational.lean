@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.KaplanskyTransform
+import Analysis.KadisonKastler.KaplanskyTransform
 
 namespace OAI
 

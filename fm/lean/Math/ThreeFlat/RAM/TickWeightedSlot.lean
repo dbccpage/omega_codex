@@ -1,7 +1,7 @@
-import three_flat.ram.TickMountedPins
-import three_flat.ram.HistoryFieldSeed
-import three_flat.ram.TickClearInterpreter
-import three_flat.ram.TickGenerateTable
+import ThreeFlat.RAM.TickMountedPins
+import ThreeFlat.RAM.HistoryFieldSeed
+import ThreeFlat.RAM.TickClearInterpreter
+import ThreeFlat.RAM.TickGenerateTable
 
 namespace OAI
 /-! # Evaluating a compiled slot directly on the mounted physical tick pins -/

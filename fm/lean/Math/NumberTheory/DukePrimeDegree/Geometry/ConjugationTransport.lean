@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.ConjugationRestrictions
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationRestrictions
 
 namespace OAI
 

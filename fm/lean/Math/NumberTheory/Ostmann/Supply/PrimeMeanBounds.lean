@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.FiniteCoverage
-import number_theory.ostmann.supply.PrimeMeanIdentity
+import NumberTheory.Ostmann.Supply.FiniteCoverage
+import NumberTheory.Ostmann.Supply.PrimeMeanIdentity
 
 namespace OAI
 

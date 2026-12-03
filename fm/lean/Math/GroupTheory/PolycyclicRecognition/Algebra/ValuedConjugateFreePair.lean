@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ValuedPowerDominant
+import GroupTheory.PolycyclicRecognition.Algebra.ValuedPowerDominant
 import Mathlib.Algebra.Group.Conj
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.TaggedShorterMaskOR
-import hierarchy.TaggedWideHost
-import hierarchy.TaggedWideReportGrouping
+import Hierarchy.TaggedShorterMaskOR
+import Hierarchy.TaggedWideHost
+import Hierarchy.TaggedWideReportGrouping
 
 namespace OAI
 /-! # The fixed decoded bit plane of all positive terminal ports -/

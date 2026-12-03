@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.Triangle
+import Combinatorics.Ramsey.CycleClique.Construction.Triangle
 import Mathlib.Algebra.Group.Fin.Basic
 
 namespace OAI

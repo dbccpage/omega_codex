@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.evaluation.EvaluatedCoverInitial
-import algebra.auslander_reiten.evaluation.EvaluatedCoverProducts
-import algebra.auslander_reiten.coordinates.FiniteExtSourceComparison
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverInitial
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverProducts
+import Algebra.AuslanderReiten.Coordinates.FiniteExtSourceComparison
 
 namespace OAI
 

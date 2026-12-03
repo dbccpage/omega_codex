@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.IncidenceRouting
+import Computability.MultitapeWeakETH.IncidenceRouting
 
 /-! # Unique Boolean flows through the successive stages of a permutation -/
 

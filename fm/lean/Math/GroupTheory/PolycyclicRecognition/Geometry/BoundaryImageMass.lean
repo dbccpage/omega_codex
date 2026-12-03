@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryVolumeTrace
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryVolumeTrace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.VectorSpectralMeasure
+import Analysis.KadisonSimilarity.Representation.VectorSpectralMeasure
 import Mathlib.MeasureTheory.Function.ContinuousMapDense
 
 namespace OAI

@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.field_construction.ActiveLaws
-import linear_algebra.matrix_multiplication.joint_extraction.CompatibilityScaling
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.ActiveLaws
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CompatibilityScaling
 
 namespace OAI
 

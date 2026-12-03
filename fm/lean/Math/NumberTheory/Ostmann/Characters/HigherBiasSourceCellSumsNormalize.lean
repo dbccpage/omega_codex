@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CyclicGeneration
-import number_theory.ostmann.characters.IntervalLifting
+import NumberTheory.Ostmann.Characters.CyclicGeneration
+import NumberTheory.Ostmann.Characters.IntervalLifting
 
 namespace OAI
 

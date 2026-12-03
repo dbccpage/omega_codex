@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetActorOutput
-import hierarchy.DescentExteriorSnapshotFields
-import hierarchy.DescentResetHubRectangle
+import Hierarchy.DescentPhysicalResetActorOutput
+import Hierarchy.DescentExteriorSnapshotFields
+import Hierarchy.DescentResetHubRectangle
 
 namespace OAI
 /-! # Persistent historical rank directories for the exterior replay -/

@@ -1,7 +1,7 @@
-import number_theory.joint_dickman.amplification.ThreeFormLocalBound
-import number_theory.joint_dickman.amplification.SingularFactor
-import number_theory.joint_dickman.arithmetic.SelectedPrimeOdds
-import number_theory.joint_dickman.amplification.AuxiliaryScale
+import NumberTheory.JointDickman.Amplification.ThreeFormLocalBound
+import NumberTheory.JointDickman.Amplification.SingularFactor
+import NumberTheory.JointDickman.Arithmetic.SelectedPrimeOdds
+import NumberTheory.JointDickman.Amplification.AuxiliaryScale
 
 namespace OAI
 

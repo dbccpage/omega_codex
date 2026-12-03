@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NormalizedTwistSliceVariationPairCorrelation
+import Combinatorics.Progressions.Estimates.NormalizedTwistSliceVariationPairCorrelation
 
 namespace OAI
 

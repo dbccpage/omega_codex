@@ -1,7 +1,7 @@
-import algebra.auslander_reiten.tensor.ExternalTensorRegular
-import algebra.auslander_reiten.algebras.TSocle
-import algebra.auslander_reiten.algebras.TensorFrobenius
-import algebra.auslander_reiten.algebras.SymmetricSocle
+import Algebra.AuslanderReiten.Tensor.ExternalTensorRegular
+import Algebra.AuslanderReiten.Algebras.TSocle
+import Algebra.AuslanderReiten.Algebras.TensorFrobenius
+import Algebra.AuslanderReiten.Algebras.SymmetricSocle
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.ResolutionCohomology
-import number_theory.padic_hodge.integral_comparison.acyclic.ChainRefinement
-import number_theory.padic_hodge.period_invariants.ExtFunctoriality
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ChainRefinement
+import NumberTheory.PadicHodge.PeriodInvariants.ExtFunctoriality
 
 /-! # Resolution Refinement -/
 

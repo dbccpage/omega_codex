@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalNeighborGrains
-import hierarchy.DescentTerminalNeighborCalendar
+import Hierarchy.DescentTerminalNeighborGrains
+import Hierarchy.DescentTerminalNeighborCalendar
 
 namespace OAI
 /-! # The sum of the actual signed cell counters measures an entire canonical host pair -/

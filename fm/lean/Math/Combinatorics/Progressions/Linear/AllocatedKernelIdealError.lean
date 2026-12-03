@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedIdealRefinedPointwise
-import combinatorics.progressions.sampling.AllocatedLongGridCoordinates
+import Combinatorics.Progressions.Estimates.AllocatedIdealRefinedPointwise
+import Combinatorics.Progressions.Sampling.AllocatedLongGridCoordinates
 
 namespace OAI
 

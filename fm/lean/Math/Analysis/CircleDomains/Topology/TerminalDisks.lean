@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.BandLimits
-import analysis.circle_domains.selection.ShiftedStaircase
+import Analysis.CircleDomains.Uniformization.BandLimits
+import Analysis.CircleDomains.Selection.ShiftedStaircase
 import Mathlib.Topology.Separation.DisjointCover
 import Mathlib.Analysis.Normed.Module.RCLike.Real
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.HitEvent
-import probability.critical_percolation.modular.ClusterMassFinite
+import Probability.CriticalPercolation.GraphGeometry.HitEvent
+import Probability.CriticalPercolation.Modular.ClusterMassFinite
 
 namespace OAI
 

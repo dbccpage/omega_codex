@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.ChainProducts
-import group_theory.polycyclic_recognition.analysis.LinearMetricChains
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarInput
+import GroupTheory.PolycyclicRecognition.Analysis.ChainProducts
+import GroupTheory.PolycyclicRecognition.Analysis.LinearMetricChains
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarInput
 
 namespace OAI
 

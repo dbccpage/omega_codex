@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.HarmonicLinearSharp
+import Geometry.RCD.Harmonic.HarmonicLinearSharp
 
 namespace OAI
 

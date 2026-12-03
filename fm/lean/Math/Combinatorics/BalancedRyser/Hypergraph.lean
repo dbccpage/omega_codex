@@ -2,7 +2,7 @@ import Mathlib.Combinatorics.Hypergraph.Basic
 import Mathlib.Data.Finset.Card
 import Mathlib.Data.Finset.Pi
 import Mathlib.Data.Nat.Prime.Defs
-import combinatorics.balanced_ryser.Model
+import Combinatorics.BalancedRyser.Model
 
 namespace OAI
 

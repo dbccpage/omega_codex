@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.C2HolderPeriodicOperator
-import analysis.normed.operator.closed_subspace.Smooth
+import Analysis.PDE.Dirichlet.C2HolderPeriodicOperator
+import Analysis.Normed.Operator.ClosedSubspace.Smooth
 
 open Set Module
 open scoped ContDiff

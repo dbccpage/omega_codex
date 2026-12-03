@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.modules.ATwistedCompleteAction
-import algebra.auslander_reiten.evaluation.ConcreteTensorFiberProjection
-import algebra.auslander_reiten.coordinates.TensorComparisonProjectedRow
+import Algebra.AuslanderReiten.Modules.ATwistedCompleteAction
+import Algebra.AuslanderReiten.Evaluation.ConcreteTensorFiberProjection
+import Algebra.AuslanderReiten.Coordinates.TensorComparisonProjectedRow
 
 namespace OAI
 

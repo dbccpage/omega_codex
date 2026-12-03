@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.ParametricJets
+import MeasureTheory.Falconer.Fourier.ParametricJets
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 
 namespace OAI

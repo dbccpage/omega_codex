@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.NormalAbelianizationQuotient
-import group_theory.polycyclic_recognition.geometry.CharacterHemisphereContraction
-import group_theory.polycyclic_recognition.algebra.PowersModuleAscendingBase
+import GroupTheory.PolycyclicRecognition.Algebra.NormalAbelianizationQuotient
+import GroupTheory.PolycyclicRecognition.Geometry.CharacterHemisphereContraction
+import GroupTheory.PolycyclicRecognition.Algebra.PowersModuleAscendingBase
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialFrameDerivativeMaps
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.PDDerivatives
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialFrameDerivativeMaps
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.PDDerivatives
 
 /-! # Evaluation Derivative -/
 

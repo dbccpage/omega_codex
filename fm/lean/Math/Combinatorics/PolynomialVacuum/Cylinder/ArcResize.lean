@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcSeparation
-import combinatorics.polynomial_vacuum.cylinder.ArcBoundaryValues
-import combinatorics.polynomial_vacuum.cylinder.ArcMajorant
+import Combinatorics.PolynomialVacuum.Cylinder.ArcSeparation
+import Combinatorics.PolynomialVacuum.Cylinder.ArcBoundaryValues
+import Combinatorics.PolynomialVacuum.Cylinder.ArcMajorant
 
 namespace OAI
 

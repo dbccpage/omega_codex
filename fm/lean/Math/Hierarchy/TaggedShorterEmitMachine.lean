@@ -1,5 +1,5 @@
-import hierarchy.TaggedShorterEmitMachineCore
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.TaggedShorterEmitMachineCore
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Cheap machine instructions for the concrete shorter-board emitter -/

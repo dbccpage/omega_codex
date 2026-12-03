@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedActivationDensity
-import hierarchy.ProbeFixedReplayCalibration
-import hierarchy.ProbeFixedDiscrepancyCeilings
+import Hierarchy.ProbeFixedActivationDensity
+import Hierarchy.ProbeFixedReplayCalibration
+import Hierarchy.ProbeFixedDiscrepancyCeilings
 
 namespace OAI
 /-! # The complete activation field of an observed purchase in the physical priced calendar -/

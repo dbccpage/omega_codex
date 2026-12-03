@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.CubeProductLift
-import algebraic_geometry.quotients.finite_descent.GeometricChowModification
-import algebraic_geometry.quotients.finite_descent.ProjectiveModification
-import arithmetic_geometry.models.spreading_out.SmoothGeometricIntegrality
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.Points
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.ProjectivePresentation
+import AlgebraicGeometry.AbelianScheme.TateComparison.CubeProductLift
+import AlgebraicGeometry.Quotients.FiniteDescent.GeometricChowModification
+import AlgebraicGeometry.Quotients.FiniteDescent.ProjectiveModification
+import ArithmeticGeometry.Models.SpreadingOut.SmoothGeometricIntegrality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.Points
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.ProjectivePresentation
 
 /-! # Group Ample -/
 

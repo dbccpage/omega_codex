@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.OrthogonalProjectors
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.OrthogonalProjectors
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Algebra.BigOperators.Group.Finset.Lemmas
 import Mathlib.Algebra.BigOperators.Fin

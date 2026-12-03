@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeRow
-import number_theory.dirichlet_l.hecke.RowNonprincipal
+import NumberTheory.DirichletL.Hecke.PrimeRow
+import NumberTheory.DirichletL.Hecke.RowNonprincipal
 
 namespace OAI
 

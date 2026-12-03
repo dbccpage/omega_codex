@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularSmallPartTransfer
-import number_theory.cubic_moment.estimates.SmallPairParts
-import number_theory.cubic_moment.angular.AngularBalancedFullRows
+import NumberTheory.CubicMoment.Angular.AngularSmallPartTransfer
+import NumberTheory.CubicMoment.Estimates.SmallPairParts
+import NumberTheory.CubicMoment.Angular.AngularBalancedFullRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.c0_absorption.LocalInverse
+import Analysis.C0Absorption.LocalInverse
 
 namespace OAI
 

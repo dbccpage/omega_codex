@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.HistogramBounds
+import Combinatorics.HadwigerCounterexample.HistogramBounds
 
 namespace OAI
 

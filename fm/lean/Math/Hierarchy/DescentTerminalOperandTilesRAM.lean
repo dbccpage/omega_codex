@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalOperandTiles
-import hierarchy.DescentTerminalDenseHeaderRAM
+import Hierarchy.DescentTerminalOperandTiles
+import Hierarchy.DescentTerminalDenseHeaderRAM
 
 namespace OAI
 /-! # Packed terminal operand offsets with two physical passes per local chart -/

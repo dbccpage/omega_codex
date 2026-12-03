@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.IteratedDifferencing
+import NumberTheory.EgyptianFractions.IteratedDifferencing

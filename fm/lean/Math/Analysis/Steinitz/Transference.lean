@@ -1,4 +1,4 @@
-import analysis.steinitz.SigningData
+import Analysis.Steinitz.SigningData
 
 namespace OAI
 

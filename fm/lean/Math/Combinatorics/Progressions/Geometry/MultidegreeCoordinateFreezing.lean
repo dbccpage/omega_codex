@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.WeightedOrbitNormalization
+import Combinatorics.Progressions.Estimates.WeightedOrbitNormalization
 
 namespace OAI
 

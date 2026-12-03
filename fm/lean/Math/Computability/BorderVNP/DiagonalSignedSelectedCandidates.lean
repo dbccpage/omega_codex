@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedCandidateSiteSelection
-import computability.border_vnp.CubeRouteExteriorBootstrap
+import Computability.BorderVNP.DiagonalSignedCandidateSiteSelection
+import Computability.BorderVNP.CubeRouteExteriorBootstrap
 
 /-! # The all-exterior frame from the frozen profile of an eligible signed candidate -/
 

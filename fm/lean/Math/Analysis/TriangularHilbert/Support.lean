@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.MatrixSupport
+import Analysis.TriangularHilbert.MatrixSupport
 
 namespace OAI
 

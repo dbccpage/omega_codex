@@ -1,8 +1,8 @@
-import hierarchy.DescentResetTrunkOriginalHeaders
-import hierarchy.DescentResetStemOriginalSlots
-import hierarchy.DescentResetFieldReceipt
-import hierarchy.DescentRankSheetShapes
-import hierarchy.DescentPhysicalResetDateOperands
+import Hierarchy.DescentResetTrunkOriginalHeaders
+import Hierarchy.DescentResetStemOriginalSlots
+import Hierarchy.DescentResetFieldReceipt
+import Hierarchy.DescentRankSheetShapes
+import Hierarchy.DescentPhysicalResetDateOperands
 
 namespace OAI
 /-! # The recorded stem header in the ranked candidate sheet -/

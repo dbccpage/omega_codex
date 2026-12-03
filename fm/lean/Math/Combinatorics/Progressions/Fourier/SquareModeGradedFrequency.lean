@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CommonNativeSquareFactors
-import combinatorics.progressions.estimates.FastGradedRelativeInvariance
-import combinatorics.progressions.linear.ReducedSquareGradedKernel
+import Combinatorics.Progressions.Estimates.CommonNativeSquareFactors
+import Combinatorics.Progressions.Estimates.FastGradedRelativeInvariance
+import Combinatorics.Progressions.Linear.ReducedSquareGradedKernel
 
 namespace OAI
 

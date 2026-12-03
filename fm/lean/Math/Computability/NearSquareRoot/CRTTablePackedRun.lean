@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTTablePackedLayer
-import computability.near_square_root.CRTTableBenesCertificate
+import Computability.NearSquareRoot.CRTTablePackedLayer
+import Computability.NearSquareRoot.CRTTableBenesCertificate
 
 /-! # The compiled Beneš switches execute a packed CRT shear row -/
 

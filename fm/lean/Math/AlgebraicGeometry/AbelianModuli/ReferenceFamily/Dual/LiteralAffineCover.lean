@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ChartGauge
-import algebraic_geometry.abelian_moduli.reference_family.OverPullbackOpenCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ChartGauge
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.OverPullbackOpenCover
 
 /-! # Literal Affine Cover -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_intrinsic.MarkedAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceIntrinsic.MarkedAction
 
 /-! # Period Map Differential -/
 

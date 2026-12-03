@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.brouwer.Grid
+import Geometry.Convex.GeneralMahler.Brouwer.Grid
 
 namespace OAI
 /-! Brouwer fixed point for the standard simplex. -/

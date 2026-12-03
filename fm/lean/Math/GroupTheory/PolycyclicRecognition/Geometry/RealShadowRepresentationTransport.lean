@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealShadowRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.RealShadowRepresentation
 
 namespace OAI
 

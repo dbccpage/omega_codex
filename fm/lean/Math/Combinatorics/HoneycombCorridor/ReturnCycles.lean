@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.PolygonSize
+import Combinatorics.HoneycombCorridor.PolygonSize
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarPoissonKernelBesselEstimate
+import Geometry.EinsteinFour.ScalarPoissonKernelBesselEstimate
 import Mathlib.Analysis.Normed.Ring.Units
 
 namespace OAI

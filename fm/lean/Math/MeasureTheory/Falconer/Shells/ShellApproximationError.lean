@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.ShellMultipliers
+import MeasureTheory.Falconer.Shells.ShellMultipliers
 
 namespace OAI
 

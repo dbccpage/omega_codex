@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.RefinedSliceResolution
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameCover
-import number_theory.padic_hodge.integral_comparison.truncated_model.CechSheafAugmentationCoordinates
-import number_theory.padic_hodge.geometric_comparison.bounded.CoveringSheafQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.RefinedSliceResolution
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameCover
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CechSheafAugmentationCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.CoveringSheafQuasiIso
 
 /-! # Refined Sheaf Resolution -/
 

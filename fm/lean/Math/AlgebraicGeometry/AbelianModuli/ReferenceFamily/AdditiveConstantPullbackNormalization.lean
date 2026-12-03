@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.abelian.CoefficientPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Abelian.CoefficientPullback
 
 /-! # Additive Constant Pullback Normalization -/
 

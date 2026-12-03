@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.GraphInverse
-import analysis.biholder_transport.regularity.ActiveLimit
-import analysis.biholder_transport.coordinates.GraphCoordinates
+import Analysis.BiholderTransport.Regularity.GraphInverse
+import Analysis.BiholderTransport.Regularity.ActiveLimit
+import Analysis.BiholderTransport.Coordinates.GraphCoordinates
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.algebraic.CoefficientAction
-import algebraic_geometry.comparison.betti.smooth.CochainMap
+import AlgebraicGeometry.Comparison.Betti.Algebraic.CoefficientAction
+import AlgebraicGeometry.Comparison.Betti.Smooth.CochainMap
 
 /-! # Coefficient Linearity -/
 

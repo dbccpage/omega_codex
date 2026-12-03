@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.tangent.LocalChart
-import geometry.cat0_fillings.tangent.Quadratic
+import Geometry.CAT0Fillings.Tangent.LocalChart
+import Geometry.CAT0Fillings.Tangent.Quadratic
 
 namespace OAI
 

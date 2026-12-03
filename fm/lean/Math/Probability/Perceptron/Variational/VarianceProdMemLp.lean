@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.Trial
-import probability.perceptron.pressure.VectorPartition
-import probability.perceptron.interpolation.GibbsReplicaMean
+import Probability.Perceptron.Variational.Trial
+import Probability.Perceptron.Pressure.VectorPartition
+import Probability.Perceptron.Interpolation.GibbsReplicaMean
 
 namespace OAI
 

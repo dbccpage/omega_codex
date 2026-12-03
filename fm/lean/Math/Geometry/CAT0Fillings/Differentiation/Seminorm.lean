@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.Directional
+import Geometry.CAT0Fillings.Differentiation.Directional
 
 namespace OAI
 

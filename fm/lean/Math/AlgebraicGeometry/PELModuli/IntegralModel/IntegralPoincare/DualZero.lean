@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.Space
-import algebraic_geometry.pel_moduli.integral_model.integral_dual.ZeroRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.Space
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralDual.ZeroRelation
 
 /-! # Dual Zero -/
 

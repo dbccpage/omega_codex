@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.WeightedPhaseExtraction
+import NumberTheory.Ostmann.Characters.WeightedPhaseExtraction
 
 namespace OAI
 

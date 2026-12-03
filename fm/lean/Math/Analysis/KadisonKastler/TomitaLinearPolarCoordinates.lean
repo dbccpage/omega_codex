@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TomitaComplementaryRoot
+import Analysis.KadisonKastler.TomitaComplementaryRoot
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.Tor
-import algebraic_geometry.cycle_class.thom.IntersectionGeometry
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Tor
+import AlgebraicGeometry.CycleClass.Thom.IntersectionGeometry
 
 /-! # Tor Finite -/
 

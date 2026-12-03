@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ContactGrid
-import mathematical_physics.continuum_coulomb.reduction.SourceHamiltonian
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactGrid
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourceHamiltonian
 
 namespace OAI
 

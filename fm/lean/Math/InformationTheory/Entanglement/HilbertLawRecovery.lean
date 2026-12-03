@@ -1,5 +1,5 @@
-import information_theory.entanglement.HilbertLawDistance
-import information_theory.entanglement.FiniteLawRecovery
+import InformationTheory.Entanglement.HilbertLawDistance
+import InformationTheory.Entanglement.FiniteLawRecovery
 
 namespace OAI
 

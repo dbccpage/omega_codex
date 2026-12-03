@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryAutoExtras
-import combinatorics.k_median.binary.BinaryFloor
+import Combinatorics.KMedian.Binary.BinaryAutoExtras
+import Combinatorics.KMedian.Binary.BinaryFloor
 
 namespace OAI
 

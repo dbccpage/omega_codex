@@ -7,7 +7,7 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import combinatorics.progression_coloring.CyclicBasic
+import Combinatorics.ProgressionColoring.CyclicBasic
 
 namespace OAI
 

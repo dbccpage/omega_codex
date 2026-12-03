@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.GnomonicTripleKernel
-import measure_theory.falconer.radial.RadialAnglePotential
+import MeasureTheory.Falconer.Angular.GnomonicTripleKernel
+import MeasureTheory.Falconer.Radial.RadialAnglePotential
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityLabeledProjectors
+import Probability.InvariantIsing.Cavity.CavityLabeledProjectors
 
 namespace OAI
 

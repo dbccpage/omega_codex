@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.WeightedPolynomialBounds
+import Geometry.SurfaceImmersion.Correction.WeightedPolynomialBounds
 
 namespace OAI
 

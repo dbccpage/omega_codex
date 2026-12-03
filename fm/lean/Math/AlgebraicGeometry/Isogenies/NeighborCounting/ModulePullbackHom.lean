@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.FramedPullback
+import AlgebraicGeometry.Isogenies.NeighborCounting.FramedPullback
 import Mathlib.CategoryTheory.Sites.Descent.IsPrestack
 
 /-! # Module Pullback Hom -/

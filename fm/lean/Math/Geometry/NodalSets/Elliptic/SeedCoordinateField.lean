@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.FiniteResidualBound
-import geometry.nodal_sets.elliptic.SeedDerivativeBounds
-import geometry.nodal_sets.elliptic.SeedLogExtension
+import Geometry.NodalSets.Coefficients.FiniteResidualBound
+import Geometry.NodalSets.Elliptic.SeedDerivativeBounds
+import Geometry.NodalSets.Elliptic.SeedLogExtension
 
 namespace OAI
 

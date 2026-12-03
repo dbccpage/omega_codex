@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.BinaryMatrices
+import Combinatorics.HadwigerCounterexample.BinaryMatrices
 import Mathlib.LinearAlgebra.Projection
 
 namespace OAI

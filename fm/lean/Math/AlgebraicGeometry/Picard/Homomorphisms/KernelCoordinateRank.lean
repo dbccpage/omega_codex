@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FrobeniusKernelRank
-import algebraic_geometry.picard.homomorphisms.KernelGroup
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusKernelRank
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
 import Mathlib.AlgebraicGeometry.Group.Affine
 
 /-! # Kernel Coordinate Rank -/

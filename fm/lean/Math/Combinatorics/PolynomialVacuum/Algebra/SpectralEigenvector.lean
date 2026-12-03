@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.SpectralAnalytic
+import Combinatorics.PolynomialVacuum.Algebra.SpectralAnalytic
 
 namespace OAI
 

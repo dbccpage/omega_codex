@@ -1,4 +1,4 @@
-import three_flat.diagonal.RefreshPhysicalSlots
+import ThreeFlat.Diagonal.RefreshPhysicalSlots
 
 namespace OAI
 /-! # Per-party endpoint ordinals in the fixed refresh ROM -/

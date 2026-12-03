@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.frames.GradeMaps
-import algebraic_geometry.character_varieties.foundation.ComplementaryPatches
+import AlgebraicGeometry.CharacterVarieties.Frames.GradeMaps
+import AlgebraicGeometry.CharacterVarieties.Foundation.ComplementaryPatches
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularPositiveOperator
-import analysis.kadison_kastler.ModularGraphInvariance
+import Analysis.KadisonKastler.ModularPositiveOperator
+import Analysis.KadisonKastler.ModularGraphInvariance
 
 namespace OAI
 

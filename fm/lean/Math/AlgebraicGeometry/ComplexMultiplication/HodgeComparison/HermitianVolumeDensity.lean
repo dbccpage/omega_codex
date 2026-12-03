@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.RealBasis
-import algebraic_geometry.complex_multiplication.hodge_comparison.AdjointPointPair
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.RealBasis
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.AdjointPointPair
 
 /-! # Hermitian Volume Density -/
 

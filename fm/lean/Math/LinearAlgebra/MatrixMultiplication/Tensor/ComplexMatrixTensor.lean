@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.complex_arithmetic.Complexity
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorBatching
+import LinearAlgebra.MatrixMultiplication.ComplexArithmetic.Complexity
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorBatching
 import Mathlib.Tactic.SplitIfs
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 

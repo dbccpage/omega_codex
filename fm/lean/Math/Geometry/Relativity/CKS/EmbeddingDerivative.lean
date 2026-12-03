@@ -1,6 +1,6 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.LocalConstraints
-import geometry.relativity.cks.VolumeDefinitions
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.LocalConstraints
+import Geometry.Relativity.CKS.VolumeDefinitions
 
 namespace OAI
 

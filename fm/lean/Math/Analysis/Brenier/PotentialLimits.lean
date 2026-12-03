@@ -1,4 +1,4 @@
-import analysis.brenier.ConvexOptimality
+import Analysis.Brenier.ConvexOptimality
 
 namespace OAI
 

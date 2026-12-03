@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationField
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationField
 import Mathlib.RingTheory.Etale.Pi
 
 /-! # Evaluation Field -/

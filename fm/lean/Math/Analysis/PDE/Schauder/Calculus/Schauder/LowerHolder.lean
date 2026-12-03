@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.schauder.HolderPullback
-import analysis.pde.schauder.calculus.schauder.PoissonHolder
+import Analysis.PDE.Schauder.Calculus.Schauder.HolderPullback
+import Analysis.PDE.Schauder.Calculus.Schauder.PoissonHolder
 
 /-! Lower-order Hölder bounds used by the localized equation. -/
 

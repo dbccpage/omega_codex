@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryPeerLifts
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentOrdinaryPeerLifts
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! The coordinate-only successor tables and the true old reachability roster

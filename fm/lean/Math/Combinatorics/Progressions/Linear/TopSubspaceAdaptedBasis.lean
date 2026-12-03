@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LowerStepSquare
-import combinatorics.progressions.linear.BoundedAdaptedBasis
+import Combinatorics.Progressions.Estimates.LowerStepSquare
+import Combinatorics.Progressions.Linear.BoundedAdaptedBasis
 
 namespace OAI
 

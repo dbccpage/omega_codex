@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.DiffuseInfiniteDimensional
+import Analysis.KadisonKastler.DiffuseInfiniteDimensional
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Logic.Equiv.Set
 

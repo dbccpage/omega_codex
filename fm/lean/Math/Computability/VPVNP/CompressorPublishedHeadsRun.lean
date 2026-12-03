@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorBlockHeaderPacket
+import Computability.VPVNP.CompressorBlockHeaderPacket
 
 /-!
 # Native publication of consecutive DFS header words

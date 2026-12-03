@@ -1,4 +1,4 @@
-import combinatorics.progressions.nilpotent.NiltestBasepointNormalization
+import Combinatorics.Progressions.Nilpotent.NiltestBasepointNormalization
 
 namespace OAI
 

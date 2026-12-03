@@ -1,6 +1,6 @@
-import three_flat.ram.TickGenerateTable
-import three_flat.ram.HistoryFactorLibrary
-import three_flat.ram.LiteralTable
+import ThreeFlat.RAM.TickGenerateTable
+import ThreeFlat.RAM.HistoryFactorLibrary
+import ThreeFlat.RAM.LiteralTable
 
 namespace OAI
 /-! # Installing the shared coefficient library from the fixed tick text -/

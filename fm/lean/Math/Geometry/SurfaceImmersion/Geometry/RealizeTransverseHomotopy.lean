@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.SupportedExactCollar
-import geometry.surface_immersion.correction.PrescribedTransverseModel
+import Geometry.SurfaceImmersion.Whitney.SupportedExactCollar
+import Geometry.SurfaceImmersion.Correction.PrescribedTransverseModel
 
 namespace OAI
 

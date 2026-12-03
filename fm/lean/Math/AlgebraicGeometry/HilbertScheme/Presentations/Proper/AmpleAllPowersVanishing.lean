@@ -1,7 +1,7 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.AmplePowerVanishing
-import algebraic_geometry.quotients.finite_descent.LineBundleFree
-import algebraic_geometry.quotients.finite_descent.TensorPower
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorCoherent
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.AmplePowerVanishing
+import AlgebraicGeometry.Quotients.FiniteDescent.LineBundleFree
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPower
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorCoherent
 
 /-! # Ample All Powers Vanishing -/
 

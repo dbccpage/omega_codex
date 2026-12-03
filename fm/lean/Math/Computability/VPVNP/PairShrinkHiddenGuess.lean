@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkHiddenStep
-import computability.vpvnp.PairShrinkHiddenControl
+import Computability.VPVNP.PairShrinkHiddenStep
+import Computability.VPVNP.PairShrinkHiddenControl
 
 /-!
 # Executing the complete absorbed-field row

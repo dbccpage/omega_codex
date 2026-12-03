@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.Corners
-import analysis.bounded_hochschild.RankOneQuantization
+import Analysis.BoundedHochschild.Corners
+import Analysis.BoundedHochschild.RankOneQuantization
 
 namespace OAI
 

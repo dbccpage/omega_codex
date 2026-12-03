@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.line.Bundles
-import algebraic_geometry.foundations.scheme.ProjectiveSpace
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Line.Bundles
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveSpace
 
 /-! # Algebraic Hyperplane Bundle -/
 

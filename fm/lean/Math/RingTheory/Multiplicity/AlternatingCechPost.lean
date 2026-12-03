@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.AlternatingCechAlt
+import RingTheory.Multiplicity.AlternatingCechAlt
 
 namespace OAI
 

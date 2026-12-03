@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.binary.BinaryPredicates
-import combinatorics.k_median.binary.BinaryListSelection
+import Combinatorics.KMedian.Binary.BinaryPredicates
+import Combinatorics.KMedian.Binary.BinaryListSelection
 
 namespace OAI
 

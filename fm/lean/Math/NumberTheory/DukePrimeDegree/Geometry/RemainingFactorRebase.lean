@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.RemainingProductFactor
-import number_theory.duke_prime_degree.geometry.ConjugationReference
+import NumberTheory.DukePrimeDegree.Geometry.RemainingProductFactor
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationReference
 
 namespace OAI
 

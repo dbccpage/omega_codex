@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BandExtraction
-import number_theory.totient_asymptotic.SmoothSuffix
+import NumberTheory.TotientAsymptotic.BandExtraction
+import NumberTheory.TotientAsymptotic.SmoothSuffix
 
 namespace OAI
 

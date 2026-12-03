@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityWeightedMoments
+import Probability.InvariantIsing.Cavity.CavityWeightedMoments
 
 namespace OAI
 

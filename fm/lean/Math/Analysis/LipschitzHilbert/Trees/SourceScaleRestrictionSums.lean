@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceScaleRestriction
-import analysis.lipschitz_hilbert.trees.SourceLongTreeSplit
+import Analysis.LipschitzHilbert.Trees.SourceScaleRestriction
+import Analysis.LipschitzHilbert.Trees.SourceLongTreeSplit
 
 namespace OAI
 

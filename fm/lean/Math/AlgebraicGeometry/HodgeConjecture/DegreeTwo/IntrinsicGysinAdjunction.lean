@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicTopPushforward
-import algebraic_topology.duality.poincare.CompactSupportAnd
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicTopPushforward
+import AlgebraicTopology.Duality.Poincare.CompactSupportAnd
 
 /-! # Intrinsic Gysin Adjunction -/
 

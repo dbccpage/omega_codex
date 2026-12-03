@@ -1,7 +1,7 @@
-import geometry.isometric_immersion.calculus.AffineCovariantHessian
-import geometry.isometric_immersion.curvature.AffineCurvature
-import geometry.isometric_immersion.coordinates.AffinePushforward
-import geometry.isometric_immersion.caps.C8ActualCapEstimate
+import Geometry.IsometricImmersion.Calculus.AffineCovariantHessian
+import Geometry.IsometricImmersion.Curvature.AffineCurvature
+import Geometry.IsometricImmersion.Coordinates.AffinePushforward
+import Geometry.IsometricImmersion.Caps.C8ActualCapEstimate
 import Mathlib.Analysis.Calculus.ContDiff.Basic
 
 namespace OAI

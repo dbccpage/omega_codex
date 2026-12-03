@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedReturnWords
+import Combinatorics.ContingencyTables.Rooted.RootedReturnWords
 
 namespace OAI
 

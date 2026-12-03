@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.TranslationSquare
-import algebraic_geometry.formal_geometry.completion.OppositeTranslations
-import algebraic_geometry.quotients.finite_descent.SymmetricAffine
+import AlgebraicGeometry.FormalGeometry.Completion.TranslationSquare
+import AlgebraicGeometry.FormalGeometry.Completion.OppositeTranslations
+import AlgebraicGeometry.Quotients.FiniteDescent.SymmetricAffine
 
 /-! # Projectivity -/
 

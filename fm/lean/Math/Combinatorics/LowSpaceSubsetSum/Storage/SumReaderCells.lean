@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.streams.MeasuredSumReader
-import combinatorics.low_space_subset_sum.storage.DistinctCountCells
-import combinatorics.low_space_subset_sum.representation.RepresentationInitializationCells
+import Combinatorics.LowSpaceSubsetSum.Streams.MeasuredSumReader
+import Combinatorics.LowSpaceSubsetSum.Storage.DistinctCountCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationInitializationCells
 
 namespace OAI
 

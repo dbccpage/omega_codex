@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ProductPicard
-import algebraic_geometry.formal_geometry.completion.projective.ConstantFamily
-import algebraic_geometry.formal_geometry.completion.GlobalFrameTriviality
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.Chart
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ProductPicard
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.ConstantFamily
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalFrameTriviality
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.Chart
 
 /-! # Product Zero Chart -/
 

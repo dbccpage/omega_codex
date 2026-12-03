@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Module.Submodule.Equiv
-import number_theory.pi_exponent.local_algebra.LocalIntersectionLength
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionLength
 
 namespace OAI
 

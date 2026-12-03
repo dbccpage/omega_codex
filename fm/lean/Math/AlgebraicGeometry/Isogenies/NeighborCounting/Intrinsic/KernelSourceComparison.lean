@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.QuotientComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.MorphismKernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SubgroupTransport
+import AlgebraicGeometry.Isogenies.NeighborCounting.QuotientComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.MorphismKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SubgroupTransport
 
 /-! # Kernel Source Comparison -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.KernelCardinalityCard
+import AlgebraicGeometry.AbelianScheme.TateComparison.KernelCardinalityCard
 import Mathlib.GroupTheory.PGroup
 
 /-! # Polarized Kernel Groups -/

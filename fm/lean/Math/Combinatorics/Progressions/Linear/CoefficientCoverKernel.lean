@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.CoefficientAmbientCoordinates
+import Combinatorics.Progressions.Geometry.CoefficientAmbientCoordinates
 
 namespace OAI
 

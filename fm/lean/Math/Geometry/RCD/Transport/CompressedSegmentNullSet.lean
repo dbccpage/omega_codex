@@ -1,4 +1,4 @@
-import geometry.rcd.transport.CompressedSegmentIntegral
+import Geometry.RCD.Transport.CompressedSegmentIntegral
 
 namespace OAI
 

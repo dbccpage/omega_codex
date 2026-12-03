@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.PencilBlocks
-import analysis.hyperbolic_cones.RescalingBasic
+import Analysis.HyperbolicCones.PencilBlocks
+import Analysis.HyperbolicCones.RescalingBasic
 
 namespace OAI
 

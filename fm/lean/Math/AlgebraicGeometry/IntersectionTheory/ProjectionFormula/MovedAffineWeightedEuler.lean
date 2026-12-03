@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.MovedAffineFiltrationEuler
-import algebraic_geometry.intersection_theory.projection_formula.finite.MultiplicitySum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.MovedAffineFiltrationEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.MultiplicitySum
 
 /-! # Moved Affine Weighted Euler -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarPulseExpressions
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarPulseExpressions
 
 namespace OAI
 

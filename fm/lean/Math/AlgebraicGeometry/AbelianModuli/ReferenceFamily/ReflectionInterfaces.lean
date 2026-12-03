@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.DenseRationalLatticeReflections
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import algebraic_geometry.abelian_moduli.reference_family.complex.HermitianMatrixForm
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DenseRationalLatticeReflections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.HermitianMatrixForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
 
 /-! # Reflection Interfaces -/
 

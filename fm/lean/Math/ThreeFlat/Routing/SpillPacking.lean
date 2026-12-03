@@ -1,4 +1,4 @@
-import three_flat.routing.SpillLinks
+import ThreeFlat.Routing.SpillLinks
 
 namespace OAI
 /-! # Data movement controlled by a deterministic matching

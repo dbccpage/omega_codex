@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTSparseMajorant
-import number_theory.two_point.short_intervals.MRTCofactorMean
+import NumberTheory.TwoPoint.ShortIntervals.MRTSparseMajorant
+import NumberTheory.TwoPoint.ShortIntervals.MRTCofactorMean
 
 namespace OAI
 

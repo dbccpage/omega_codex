@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.form_domain.ExplicitMultiplyGradient
+import Analysis.CoulombRadii.FormDomain.ExplicitMultiplyGradient
 
 namespace OAI
 

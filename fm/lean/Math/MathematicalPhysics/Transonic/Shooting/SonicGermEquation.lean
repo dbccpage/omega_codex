@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.Family
-import mathematical_physics.transonic.shooting.EulerCoordinates
+import MathematicalPhysics.Transonic.Shooting.Family
+import MathematicalPhysics.Transonic.Shooting.EulerCoordinates
 
 namespace OAI
 

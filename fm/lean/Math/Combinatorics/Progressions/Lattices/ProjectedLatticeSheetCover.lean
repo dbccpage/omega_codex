@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.NormalizedLatticeSheet
+import Combinatorics.Progressions.Lattices.NormalizedLatticeSheet
 
 namespace OAI
 

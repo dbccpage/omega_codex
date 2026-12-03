@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.LaplaceBinShort
-import number_theory.joint_dickman.counting.UnitBinEnergy
-import number_theory.joint_dickman.analysis.CoarseLaplaceApproximation
+import NumberTheory.JointDickman.Analysis.LaplaceBinShort
+import NumberTheory.JointDickman.Counting.UnitBinEnergy
+import NumberTheory.JointDickman.Analysis.CoarseLaplaceApproximation
 
 namespace OAI
 

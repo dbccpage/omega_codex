@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSourceReadbackAt
-import computability.border_vnp.DiagonalCalendarFeasiblePost
-import computability.border_vnp.DiagonalCalendarCommonFrame
-import computability.border_vnp.RoutingISAScheduleClockWindows
-import computability.border_vnp.DiagonalOriginalPostWriterFamily
+import Computability.BorderVNP.DiagonalSourceReadbackAt
+import Computability.BorderVNP.DiagonalCalendarFeasiblePost
+import Computability.BorderVNP.DiagonalCalendarCommonFrame
+import Computability.BorderVNP.RoutingISAScheduleClockWindows
+import Computability.BorderVNP.DiagonalOriginalPostWriterFamily
 
 /-! # The deployed physical post operands on an original positive processor prefix -/
 

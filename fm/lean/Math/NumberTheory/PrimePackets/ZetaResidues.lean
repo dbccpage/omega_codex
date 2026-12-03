@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.IntervalGeometry
+import NumberTheory.PrimePackets.IntervalGeometry
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.jet_estimates.TensorTerm
-import probability.log_concave.jet_estimates.JetMaterial
-import probability.log_concave.jet_estimates.Slice
-import probability.log_concave.sampling.MatrixColor
+import Probability.LogConcave.JetEstimates.TensorTerm
+import Probability.LogConcave.JetEstimates.JetMaterial
+import Probability.LogConcave.JetEstimates.Slice
+import Probability.LogConcave.Sampling.MatrixColor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.SurrogateAggregation
+import Combinatorics.HadwigerCounterexample.SurrogateAggregation
 
 namespace OAI
 

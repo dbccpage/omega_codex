@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.ThreeRankNormedSpace
+import Geometry.SmoothYau.Smoothness.ThreeRankNormedSpace
 
 namespace OAI
 

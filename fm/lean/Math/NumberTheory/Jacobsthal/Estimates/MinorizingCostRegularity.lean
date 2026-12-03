@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.FirstHitKernels
+import NumberTheory.Jacobsthal.Probability.FirstHitKernels
 
 namespace OAI
 

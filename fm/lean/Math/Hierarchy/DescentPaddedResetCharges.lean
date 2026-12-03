@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredResetCharges
-import hierarchy.DescentResetHostPadPrice
+import Hierarchy.DescentRegisteredResetCharges
+import Hierarchy.DescentResetHostPadPrice
 
 namespace OAI
 /-! The complete registered reset includes the physical padding of the previous

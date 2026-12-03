@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.VolumeBounds
+import RingTheory.BassTrace.VolumeBounds
 
 namespace OAI
 

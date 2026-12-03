@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepPivot
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepBroadcast
-import computability.near_square_root.InterchangeROMRepairPhysicalSweepTableLanes
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepPivot
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepBroadcast
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalSweepTableLanes
 
 /-! # The compiled one-field spectral operation on packed ground-ring records -/
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.OrdinaryAffineTotal
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryAffineTotal
 
 /-! # Indexed Ordinary Cech -/
 

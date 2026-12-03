@@ -1,8 +1,8 @@
-import algebraic_geometry.hilbert_scheme.presentations.ValuationClosureGeneration
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedTailGeneration
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.QuotientFinitePresentation
-import algebraic_geometry.hilbert_scheme.presentations.projective.Properness
-import algebraic_geometry.hilbert_scheme.presentations.projective.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.ValuationClosureGeneration
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedTailGeneration
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.QuotientFinitePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Properness
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.BaseChange
 
 /-! # Valuation Closure Finite Presentation -/
 

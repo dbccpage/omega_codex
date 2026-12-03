@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.Excision
+import AlgebraicTopology.IntegralHomology.Excision
 
 namespace OAI
 

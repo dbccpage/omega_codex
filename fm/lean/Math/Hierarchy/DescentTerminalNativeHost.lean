@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalNativeWires
-import hierarchy.DescentTerminalTotalHost
+import Hierarchy.DescentTerminalNativeWires
+import Hierarchy.DescentTerminalTotalHost
 
 namespace OAI
 /-! # Fixed homogeneous tagged host for a real RAM program and paid terminal rows -/

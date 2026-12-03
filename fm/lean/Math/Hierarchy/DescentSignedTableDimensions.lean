@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedCableSerial
-import hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentHaloWalkRAM
 
 namespace OAI
 /-! Shared scalar widths of the actual packed formats and numerical ROM. -/

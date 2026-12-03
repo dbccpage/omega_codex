@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.CoefficientSocle
+import Topology.ArtinGroups.Complexes.CoefficientSocle
 
 namespace OAI
 

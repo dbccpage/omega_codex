@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.FiniteSchwartz
-import representation_theory.theta.adelic.SplitComparison
-import representation_theory.theta.adelic.PolarizationLift
+import RepresentationTheory.Theta.Adelic.FiniteSchwartz
+import RepresentationTheory.Theta.Adelic.SplitComparison
+import RepresentationTheory.Theta.Adelic.PolarizationLift
 
 /-! # Split Coordinates -/
 

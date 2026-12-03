@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.IntegralRowReflect
+import Topology.ArtinGroups.Harmonic.IntegralRowReflect
 
 namespace OAI
 

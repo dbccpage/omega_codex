@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.HonestTest
-import computability.max_cut.encoding.Encoding2
+import Computability.MaxCut.PCP.HonestTest
+import Computability.MaxCut.Encoding.Encoding2
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszSingleZeroRectangle
-import number_theory.ostmann.zero_density.CharacterNearZeroSimple
+import NumberTheory.Ostmann.ZeroDensity.RieszSingleZeroRectangle
+import NumberTheory.Ostmann.ZeroDensity.CharacterNearZeroSimple
 
 namespace OAI
 

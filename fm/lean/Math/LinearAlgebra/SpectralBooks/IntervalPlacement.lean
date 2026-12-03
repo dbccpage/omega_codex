@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.ExtensionContraction
-import linear_algebra.spectral_books.site_tensor.ExtensionPlacement
-import linear_algebra.spectral_books.CutSpectrum
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionContraction
+import LinearAlgebra.SpectralBooks.SiteTensor.ExtensionPlacement
+import LinearAlgebra.SpectralBooks.CutSpectrum
 
 /-! # Wire generators for inserting an interval point -/
 

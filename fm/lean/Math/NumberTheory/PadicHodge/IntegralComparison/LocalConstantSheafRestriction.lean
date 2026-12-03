@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.constant.SheafRestriction
-import number_theory.padic_hodge.integral_comparison.incoming.Image
+import NumberTheory.PadicHodge.IntegralComparison.Constant.SheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.Image
 
 /-! # Local Constant Sheaf Restriction -/
 

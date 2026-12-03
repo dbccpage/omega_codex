@@ -1,6 +1,6 @@
-import hierarchy.DescentBoundedWorldHistory
-import hierarchy.DescentWholeGrain
-import hierarchy.DescentOrderedResetRows
+import Hierarchy.DescentBoundedWorldHistory
+import Hierarchy.DescentWholeGrain
+import Hierarchy.DescentOrderedResetRows
 
 namespace OAI
 /-! # Immutable retained inputs through the complete grain decomposition -/

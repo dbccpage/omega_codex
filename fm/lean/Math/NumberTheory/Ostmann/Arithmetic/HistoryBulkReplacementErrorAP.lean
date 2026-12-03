@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementErrorBasic
-import number_theory.ostmann.arithmetic.PrimeCellMeshCounts
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementErrorBasic
+import NumberTheory.Ostmann.Arithmetic.PrimeCellMeshCounts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.regularity.AbsExtend
+import Probability.SKSupport.Regularity.AbsExtend
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticSpectralPopulationLower
-import probability.invariant_ising.magnetic.MagneticPhysicalFieldUpper
+import Probability.InvariantIsing.Magnetic.MagneticSpectralPopulationLower
+import Probability.InvariantIsing.Magnetic.MagneticPhysicalFieldUpper
 
 namespace OAI
 

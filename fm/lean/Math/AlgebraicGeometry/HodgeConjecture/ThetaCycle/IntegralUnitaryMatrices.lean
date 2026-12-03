@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntegralLocalCoefficients
-import representation_theory.theta.adelic.RationalSU
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntegralLocalCoefficients
+import RepresentationTheory.Theta.Adelic.RationalSU
 
 /-! # Integral Unitary Matrices -/
 

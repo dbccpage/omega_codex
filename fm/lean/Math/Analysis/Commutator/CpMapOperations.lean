@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CpCompression
-import analysis.commutator.OperatorSystem
-import analysis.commutator.StinespringDilation
+import Analysis.Commutator.CpCompression
+import Analysis.Commutator.OperatorSystem
+import Analysis.Commutator.StinespringDilation
 
 namespace OAI
 

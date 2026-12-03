@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.OverMorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DiagramSchemes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.OverMorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DiagramSchemes
 
 /-! # Scheme Diagram Recovery -/
 

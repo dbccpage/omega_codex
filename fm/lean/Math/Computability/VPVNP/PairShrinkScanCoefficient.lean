@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkVertexImage
-import computability.vpvnp.PairShrinkGatherClock
-import computability.vpvnp.PairSimulationMapResidentRows
-import computability.vpvnp.PairSimulationMapHandlerClock
-import computability.vpvnp.ShrinkFieldBounds
+import Computability.VPVNP.PairShrinkVertexImage
+import Computability.VPVNP.PairShrinkGatherClock
+import Computability.VPVNP.PairSimulationMapResidentRows
+import Computability.VPVNP.PairSimulationMapHandlerClock
+import Computability.VPVNP.ShrinkFieldBounds
 
 /-! # The fixed coefficient of the installed shrinking map scan -/
 

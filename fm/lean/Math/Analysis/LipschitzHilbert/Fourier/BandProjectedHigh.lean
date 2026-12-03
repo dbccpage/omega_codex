@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinCost
-import analysis.lipschitz_hilbert.fourier.BandMeasurableHigh
+import Analysis.LipschitzHilbert.Fourier.VerticalBinCost
+import Analysis.LipschitzHilbert.Fourier.BandMeasurableHigh
 
 namespace OAI
 

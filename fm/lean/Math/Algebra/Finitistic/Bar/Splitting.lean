@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.Projection
+import Algebra.Finitistic.Bar.Projection
 import Mathlib.Algebra.DirectSum.Module
 
 namespace OAI

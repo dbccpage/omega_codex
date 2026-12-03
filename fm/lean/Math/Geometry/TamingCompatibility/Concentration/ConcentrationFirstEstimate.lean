@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.concentration.ConcentrationQBound
-import geometry.taming_compatibility.concentration.ConcentrationVariationBound
-import geometry.taming_compatibility.differential_forms.SecondPlaneVariation
+import Geometry.TamingCompatibility.Concentration.ConcentrationQBound
+import Geometry.TamingCompatibility.Concentration.ConcentrationVariationBound
+import Geometry.TamingCompatibility.DifferentialForms.SecondPlaneVariation
 
 namespace OAI
 

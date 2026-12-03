@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.SquarefreeCollisionMass
+import NumberTheory.TotientAsymptotic.SquarefreeCollisionMass
 import Mathlib.Algebra.BigOperators.Associated
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 

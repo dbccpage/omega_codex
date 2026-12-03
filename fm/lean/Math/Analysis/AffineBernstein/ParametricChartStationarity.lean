@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.IntegratedParametricStationarity
-import analysis.affine_bernstein.ParametricTransport
+import Analysis.AffineBernstein.IntegratedParametricStationarity
+import Analysis.AffineBernstein.ParametricTransport
 
 namespace OAI
 

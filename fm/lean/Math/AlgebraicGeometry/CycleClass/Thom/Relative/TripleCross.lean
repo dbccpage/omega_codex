@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.AssociativitySupport
-import algebraic_geometry.cycle_class.thom.TripleQuotientHomotopy
+import AlgebraicGeometry.CycleClass.Thom.AssociativitySupport
+import AlgebraicGeometry.CycleClass.Thom.TripleQuotientHomotopy
 
 /-! # Triple Cross -/
 

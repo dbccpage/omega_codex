@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.DirichletMaximum
+import Geometry.RCD.Sobolev.DirichletMaximum
 
 namespace OAI
 

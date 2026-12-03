@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedNamedPortHeaders
 
 /-! # Preserving a grouped exterior-port directory through the minimizing return -/
 

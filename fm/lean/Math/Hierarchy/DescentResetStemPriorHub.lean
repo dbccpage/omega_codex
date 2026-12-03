@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemMaskedPorts
+import Hierarchy.DescentResetStemMaskedPorts
 
 namespace OAI
 /-! # Read only the actual old vertex selected by the occupied reset row -/

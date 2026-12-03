@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CoveredJetAmbientLift
-import combinatorics.progressions.estimates.PhysicalJetIntegralComparison
-import combinatorics.progressions.fourier.AllocatedErrorStandardFourier
+import Combinatorics.Progressions.Estimates.CoveredJetAmbientLift
+import Combinatorics.Progressions.Estimates.PhysicalJetIntegralComparison
+import Combinatorics.Progressions.Fourier.AllocatedErrorStandardFourier
 
 namespace OAI
 

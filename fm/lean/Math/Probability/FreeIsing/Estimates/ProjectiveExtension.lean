@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.CountableProjective
+import Probability.FreeIsing.Estimates.CountableProjective
 
 namespace OAI
 

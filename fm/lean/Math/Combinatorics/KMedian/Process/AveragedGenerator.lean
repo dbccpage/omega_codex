@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.geometry.UniformDrift
-import combinatorics.k_median.process.GeneratorBound
+import Combinatorics.KMedian.Geometry.UniformDrift
+import Combinatorics.KMedian.Process.GeneratorBound
 
 namespace OAI
 

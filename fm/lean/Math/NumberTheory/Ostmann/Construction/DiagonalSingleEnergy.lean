@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SelectedDiagonalEnvironment
+import NumberTheory.Ostmann.Construction.SelectedDiagonalEnvironment
 
 namespace OAI
 

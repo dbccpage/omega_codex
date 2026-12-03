@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.RelativeAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingIsoAnnihilator
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.SubobjectDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PerfectBlocks
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.RelativeAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingIsoAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.SubobjectDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PerfectBlocks
 
 /-! # Image Pairing Transport -/
 

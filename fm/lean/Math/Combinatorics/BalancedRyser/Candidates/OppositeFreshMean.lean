@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.OppositeCases
-import combinatorics.balanced_ryser.candidates.OppositeFreshConditional
+import Combinatorics.BalancedRyser.Candidates.OppositeCases
+import Combinatorics.BalancedRyser.Candidates.OppositeFreshConditional
 
 namespace OAI
 

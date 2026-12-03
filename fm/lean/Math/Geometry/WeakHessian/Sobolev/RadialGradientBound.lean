@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.SobolevFisher
-import geometry.weak_hessian.local_bounds.RadialRoots
+import Geometry.WeakHessian.Entropy.SobolevFisher
+import Geometry.WeakHessian.LocalBounds.RadialRoots
 
 namespace OAI
 

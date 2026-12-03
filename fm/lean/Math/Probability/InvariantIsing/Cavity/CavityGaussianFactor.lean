@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGaussianSpectral
-import probability.invariant_ising.cavity.CavityGaussianFactorAlgebra
+import Probability.InvariantIsing.Cavity.CavityGaussianSpectral
+import Probability.InvariantIsing.Cavity.CavityGaussianFactorAlgebra
 
 namespace OAI
 

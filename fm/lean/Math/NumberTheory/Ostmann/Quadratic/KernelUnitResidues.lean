@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticKernelSeparation
-import number_theory.ostmann.arithmetic.UnitSquareRoots
+import NumberTheory.Ostmann.Quadratic.QuadraticKernelSeparation
+import NumberTheory.Ostmann.Arithmetic.UnitSquareRoots
 
 namespace OAI
 

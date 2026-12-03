@@ -1,4 +1,4 @@
-import number_theory.catalan.polynomial.PalindromicPolynomialFrobenius
+import NumberTheory.Catalan.Polynomial.PalindromicPolynomialFrobenius
 
 namespace OAI
 

@@ -2,9 +2,9 @@ import Lean.Elab.Tactic.Omega
 import Mathlib.Algebra.BigOperators.Expect
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.LinearAlgebra.Dual.Lemmas
-import computability.perfect_completeness.algebra.UniformLinearImage
-import computability.perfect_completeness.foundations.RecursiveSpaceEquivLemmas
-import computability.unique_games.games.FinishBoundsLemmas
+import Computability.PerfectCompleteness.Algebra.UniformLinearImage
+import Computability.PerfectCompleteness.Foundations.RecursiveSpaceEquivLemmas
+import Computability.UniqueGames.Games.FinishBoundsLemmas
 
 namespace OAI
 

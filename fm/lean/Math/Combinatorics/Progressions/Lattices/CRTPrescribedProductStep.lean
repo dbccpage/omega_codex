@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.GCD.BigOperators
-import combinatorics.progressions.polynomial.CRTPolynomialInputAffineLaw
+import Combinatorics.Progressions.Polynomial.CRTPolynomialInputAffineLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.FiniteSupportRefinements
-import analysis.riesz_rectifiability.foundations.NormalizedSetIndicators
+import Analysis.RieszRectifiability.Foundations.FiniteSupportRefinements
+import Analysis.RieszRectifiability.Foundations.NormalizedSetIndicators
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.WeakCompactness
+import Analysis.PDE.Weak.Elliptic.WeakCompactness
 
 noncomputable section
 open Set Filter InnerProductSpace

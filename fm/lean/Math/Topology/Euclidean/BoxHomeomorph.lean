@@ -1,5 +1,5 @@
-import topology.euclidean.BoxBasis
-import topology.euclidean.OpenCoordinateTransport
+import Topology.Euclidean.BoxBasis
+import Topology.Euclidean.OpenCoordinateTransport
 import Mathlib.Order.Interval.Set.IsoIoo
 import Mathlib.Topology.Algebra.Field
 import Mathlib.Topology.Order.MonotoneContinuity

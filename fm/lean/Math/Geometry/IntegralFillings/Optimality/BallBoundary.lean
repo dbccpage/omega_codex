@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.currents.IntegralPush
-import geometry.integral_fillings.optimality.Calibration
+import Geometry.IntegralFillings.Currents.IntegralPush
+import Geometry.IntegralFillings.Optimality.Calibration
 
 namespace OAI
 

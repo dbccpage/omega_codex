@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedRetainedSewingFiber
-import computability.border_vnp.PackedInheritedRowNames
+import Computability.BorderVNP.PackedRetainedSewingFiber
+import Computability.BorderVNP.PackedInheritedRowNames
 
 /-! # Private choices through successive retained site programs
 

@@ -1,4 +1,4 @@
-import analysis.differential_forms.manifold.CovectorAction
+import Analysis.DifferentialForms.Manifold.CovectorAction
 import Mathlib.Tactic.Module
 import Mathlib.Tactic.NormNum
 

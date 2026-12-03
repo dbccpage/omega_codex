@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialScalarProfile
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarProfile
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

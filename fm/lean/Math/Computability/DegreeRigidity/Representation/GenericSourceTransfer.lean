@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.GenericTruth
-import computability.degree_rigidity.representation.GenericFiberIdeal
-import computability.degree_rigidity.representation.SourceIdentity
+import Computability.DegreeRigidity.Representation.GenericTruth
+import Computability.DegreeRigidity.Representation.GenericFiberIdeal
+import Computability.DegreeRigidity.Representation.SourceIdentity
 
 namespace OAI
 

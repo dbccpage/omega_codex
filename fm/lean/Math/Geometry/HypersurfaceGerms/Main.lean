@@ -1,2 +1,2 @@
-import geometry.hypersurface_germs.Construction
-import geometry.hypersurface_germs.Meridian
+import Geometry.HypersurfaceGerms.Construction
+import Geometry.HypersurfaceGerms.Meridian

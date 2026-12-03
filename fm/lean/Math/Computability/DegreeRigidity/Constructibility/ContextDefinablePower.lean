@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.DefSystemCertificate
+import Computability.DegreeRigidity.Constructibility.DefSystemCertificate
 
 namespace OAI
 

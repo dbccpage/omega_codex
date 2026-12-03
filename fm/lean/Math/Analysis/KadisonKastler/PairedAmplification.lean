@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CompleteAmplification
+import Analysis.KadisonKastler.CompleteAmplification
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.PeriodRing
+import NumberTheory.PadicHodge.PeriodInvariants.PeriodRing
 
 /-! # Nontriviality -/
 

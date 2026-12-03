@@ -2,7 +2,7 @@ import Mathlib.Data.Fintype.Card
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
-import computability.unique_games.quadratic.BlockDimension
+import Computability.UniqueGames.Quadratic.BlockDimension
 
 namespace OAI
 

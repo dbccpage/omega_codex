@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.InitialDefectChoices
-import combinatorics.contingency_tables.counting.CompanionInitialization
+import Combinatorics.ContingencyTables.Transport.InitialDefectChoices
+import Combinatorics.ContingencyTables.Counting.CompanionInitialization
 
 namespace OAI
 

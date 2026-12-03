@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.cm_points.ComponentComparison
-import algebraic_geometry.pel_moduli.cm_points.CoordinateRealization
-import algebraic_geometry.pel_moduli.cm_points.EstablishedComponent
+import AlgebraicGeometry.PELModuli.CMPoints.ComponentComparison
+import AlgebraicGeometry.PELModuli.CMPoints.CoordinateRealization
+import AlgebraicGeometry.PELModuli.CMPoints.EstablishedComponent
 
 /-! # Coordinate Fibers -/
 

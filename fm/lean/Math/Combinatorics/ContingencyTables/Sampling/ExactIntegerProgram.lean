@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.sampling.ExactIntegerChoice
-import combinatorics.contingency_tables.machines.ListWordProgram
-import combinatorics.matching_count.complexity.TreePolynomialSums
+import Combinatorics.ContingencyTables.Sampling.ExactIntegerChoice
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
+import Combinatorics.MatchingCount.Complexity.TreePolynomialSums
 
 namespace OAI
 

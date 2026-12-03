@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularizedEntropySecant
-import geometry.rcd.heat.EntropyPowerFirstVariation
+import Geometry.RCD.Coordinates.RegularizedEntropySecant
+import Geometry.RCD.Heat.EntropyPowerFirstVariation
 
 namespace OAI
 

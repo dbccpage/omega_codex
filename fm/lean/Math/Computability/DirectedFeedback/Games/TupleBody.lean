@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.games.GeneratorModel
-import computability.directed_feedback.machines.ContextClear
+import Computability.DirectedFeedback.Games.GeneratorModel
+import Computability.DirectedFeedback.Machines.ContextClear
 
 namespace OAI
 

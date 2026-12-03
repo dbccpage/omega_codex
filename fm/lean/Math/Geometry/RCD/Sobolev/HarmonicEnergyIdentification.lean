@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.HarmonicWeightedEnergyLimit
-import geometry.rcd.metric.PointedWeightedDifference
-import geometry.rcd.sobolev.PhysicalBallMeasuredTests
+import Geometry.RCD.Sobolev.HarmonicWeightedEnergyLimit
+import Geometry.RCD.Metric.PointedWeightedDifference
+import Geometry.RCD.Sobolev.PhysicalBallMeasuredTests
 
 namespace OAI
 

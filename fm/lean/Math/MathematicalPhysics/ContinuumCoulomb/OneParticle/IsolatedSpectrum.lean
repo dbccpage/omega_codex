@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.MovingWells
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronTrial
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.MovingWells
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronTrial
 
 namespace OAI
 

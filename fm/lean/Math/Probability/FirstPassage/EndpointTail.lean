@@ -1,4 +1,4 @@
-import probability.first_passage.GridMeshes
+import Probability.FirstPassage.GridMeshes
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

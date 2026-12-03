@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.pcp.PreprocessingPaddingWords
-import computability.min_uncut.pcp.PreprocessingRegularLoopWords
-import computability.min_uncut.machines.PreprocessingMachineBounds
+import Computability.MinUncut.PCP.PreprocessingPaddingWords
+import Computability.MinUncut.PCP.PreprocessingRegularLoopWords
+import Computability.MinUncut.Machines.PreprocessingMachineBounds
 
 namespace OAI
 

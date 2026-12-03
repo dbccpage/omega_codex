@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.DimensionGrid
-import combinatorics.chromatic.shuffle.SymmetricSpace
-import combinatorics.chromatic.walls.StringStrip
+import Combinatorics.Chromatic.Shuffle.DimensionGrid
+import Combinatorics.Chromatic.Shuffle.SymmetricSpace
+import Combinatorics.Chromatic.Walls.StringStrip
 
 namespace OAI
 

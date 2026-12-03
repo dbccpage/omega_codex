@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.ControlCampaignGuarded
+import Optimization.LinearProgramming.PriceGame.ControlCampaignGuarded
 
 /-! # Intersecting independently verified state predicates on the same execution -/
 namespace OAI

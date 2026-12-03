@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereL2LocalPullback
+import Geometry.NodalSets.Charts.SphereL2LocalPullback
 
 namespace OAI
 

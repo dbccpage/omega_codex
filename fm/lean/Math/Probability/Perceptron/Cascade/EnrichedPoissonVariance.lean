@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.pressure.EnrichedPatternVariance
-import probability.perceptron.cascade.PoissonCountMoments
-import probability.perceptron.variational.CountMixtureVariance
+import Probability.Perceptron.Pressure.EnrichedPatternVariance
+import Probability.Perceptron.Cascade.PoissonCountMoments
+import Probability.Perceptron.Variational.CountMixtureVariance
 
 namespace OAI
 

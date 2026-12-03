@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.LocalPeriodicGlobalization
-import geometry.surface_immersion.primitive.PeriodicFastEvaluation
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.SurfaceImmersion.Primitive.LocalPeriodicGlobalization
+import Geometry.SurfaceImmersion.Primitive.PeriodicFastEvaluation
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 
 namespace OAI
 

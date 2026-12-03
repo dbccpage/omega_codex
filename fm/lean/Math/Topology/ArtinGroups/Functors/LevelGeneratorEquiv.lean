@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.functors.LayerIndexEquiv
-import topology.artin_groups.complexes.LevelArrayComplexMinimal
+import Topology.ArtinGroups.Functors.LayerIndexEquiv
+import Topology.ArtinGroups.Complexes.LevelArrayComplexMinimal
 
 namespace OAI
 

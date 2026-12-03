@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenAddressCost
-import computability.border_vnp.CrossingProfileSize
+import Computability.BorderVNP.ShortenAddressCost
+import Computability.BorderVNP.CrossingProfileSize
 
 /-!
 # Width entering a tile after sewing the selected profile

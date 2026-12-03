@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.SetModelPrimrec
-import computability.degree_rigidity.syntax.BoundedDefinability
-import computability.degree_rigidity.computability.UniformArithmetic
+import Computability.DegreeRigidity.SetModels.SetModelPrimrec
+import Computability.DegreeRigidity.Syntax.BoundedDefinability
+import Computability.DegreeRigidity.Computability.UniformArithmetic
 
 namespace OAI
 

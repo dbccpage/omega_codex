@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsLines
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsBlockBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsLines
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsBlockBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleBaseChange
 
 /-! # Points Chosen Base Change -/
 

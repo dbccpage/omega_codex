@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.amenability.BarrierSignalSystem
+import GroupTheory.SimpleAmenable.Amenability.BarrierSignalSystem
 
 namespace OAI
 

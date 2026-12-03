@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.archimedean.Quotient
-import number_theory.arithmetic_groups.lattices.CosetHomeomorphism
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.Quotient
+import NumberTheory.ArithmeticGroups.Lattices.CosetHomeomorphism
 
 /-! # Standard Embedding -/
 

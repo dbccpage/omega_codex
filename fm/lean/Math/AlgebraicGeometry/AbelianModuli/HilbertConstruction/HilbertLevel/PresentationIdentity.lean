@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PullbackParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PullbackParameter
 
 /-! # Presentation Identity -/
 

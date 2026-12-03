@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FreeDiagonalLeadingSpace
-import analysis.kadison_kastler.FreeDiagonalBlockModel
+import Analysis.KadisonKastler.FreeDiagonalLeadingSpace
+import Analysis.KadisonKastler.FreeDiagonalBlockModel
 
 namespace OAI
 

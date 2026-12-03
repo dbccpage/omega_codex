@@ -1,6 +1,6 @@
-import probability.invariant_ising.gaussian.CountableGaussianComparison
-import probability.ising_perceptron.MonomialGgAtMinimum
-import probability.ising_perceptron.JointGGClosure
+import Probability.InvariantIsing.Gaussian.CountableGaussianComparison
+import Probability.IsingPerceptron.MonomialGgAtMinimum
+import Probability.IsingPerceptron.JointGGClosure
 
 namespace OAI
 

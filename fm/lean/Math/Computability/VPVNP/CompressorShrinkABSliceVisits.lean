@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkABSliceRecipe
-import computability.vpvnp.CompressorShrinkABSliceProgress
-import computability.vpvnp.CompressorFlatRowScan
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.CompressorShrinkABSliceRecipe
+import Computability.VPVNP.CompressorShrinkABSliceProgress
+import Computability.VPVNP.CompressorFlatRowScan
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-! # Native whole-bundle segments of the AB calendar -/
 

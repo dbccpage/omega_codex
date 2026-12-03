@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Module.TransferInstance
-import combinatorics.progressions.linear.DualAdjointAction
-import combinatorics.progressions.nilpotent.BCHConjugationLinear
+import Combinatorics.Progressions.Linear.DualAdjointAction
+import Combinatorics.Progressions.Nilpotent.BCHConjugationLinear
 
 namespace OAI
 

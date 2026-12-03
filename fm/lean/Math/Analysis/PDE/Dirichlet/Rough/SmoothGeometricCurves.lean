@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.GeometricCurves
+import Analysis.PDE.Dirichlet.Rough.GeometricCurves
 
 noncomputable section
 open Set Filter Module

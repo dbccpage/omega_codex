@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedProfileInstall
-import hierarchy.DescentTerminalEpochChart
-import hierarchy.DescentTerminalEpochFlags
+import Hierarchy.DescentPackedProfileInstall
+import Hierarchy.DescentTerminalEpochChart
+import Hierarchy.DescentTerminalEpochFlags
 
 namespace OAI
 /-! # Final sticky failure over the compact profile banks and true reached counters -/

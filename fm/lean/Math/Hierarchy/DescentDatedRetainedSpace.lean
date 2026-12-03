@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedRetainedTicket
-import hierarchy.DescentPhysicalTrunkRoom
-import hierarchy.DescentRankPortPrefixRoom
+import Hierarchy.DescentDatedRetainedTicket
+import Hierarchy.DescentPhysicalTrunkRoom
+import Hierarchy.DescentRankPortPrefixRoom
 
 namespace OAI
 /-! # Live address bounds for both retained reset correction fields -/

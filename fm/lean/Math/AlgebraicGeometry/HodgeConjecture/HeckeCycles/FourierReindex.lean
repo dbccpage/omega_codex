@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReindexMeasure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReindexMeasure
 
 /-! # Fourier Reindex -/
 

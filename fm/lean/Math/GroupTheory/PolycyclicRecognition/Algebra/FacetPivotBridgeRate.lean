@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FacetRootSwitch
-import group_theory.polycyclic_recognition.analysis.SequenceVolumeComparison
+import GroupTheory.PolycyclicRecognition.Geometry.FacetRootSwitch
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceVolumeComparison
 
 namespace OAI
 

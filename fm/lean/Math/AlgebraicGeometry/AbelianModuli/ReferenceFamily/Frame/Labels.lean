@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.frame.Finiteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.GroupIsomorphisms
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
-import algebraic_geometry.abelian_moduli.reference_family.level.Data
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.Finiteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.GroupIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Data
 
 /-! # Labels -/
 

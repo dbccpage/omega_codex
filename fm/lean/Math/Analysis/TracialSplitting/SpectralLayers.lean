@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.ProjectionSampling
+import Analysis.TracialSplitting.ProjectionSampling
 
 namespace OAI
 

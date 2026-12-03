@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.BiasSelectionDeletion
-import number_theory.ostmann.quadratic_center.BiasSelectionTransfer
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionDeletion
+import NumberTheory.Ostmann.QuadraticCenter.BiasSelectionTransfer
 
 namespace OAI
 

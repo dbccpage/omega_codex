@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorSlotBasePass
-import computability.vpvnp.CompressorSlotBaseLookup
-import computability.vpvnp.CompressorSlotOwnerRuns
+import Computability.VPVNP.CompressorSlotBasePass
+import Computability.VPVNP.CompressorSlotBaseLookup
+import Computability.VPVNP.CompressorSlotOwnerRuns
 
 /-!
 # Native scan of packed base arcs

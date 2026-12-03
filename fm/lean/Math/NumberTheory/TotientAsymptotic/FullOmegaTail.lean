@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FullOmegaMoment
-import number_theory.totient_asymptotic.SmallFactorTail
-import number_theory.totient_asymptotic.SmoothCountingSplit
+import NumberTheory.TotientAsymptotic.FullOmegaMoment
+import NumberTheory.TotientAsymptotic.SmallFactorTail
+import NumberTheory.TotientAsymptotic.SmoothCountingSplit
 
 namespace OAI
 

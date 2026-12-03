@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSchedule
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Reading the outputs of disjoint chronological scans -/

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.HausdorffPayment
+import Analysis.CircleDomains.Modulus.HausdorffPayment
 
 namespace OAI
 

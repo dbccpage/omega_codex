@@ -1,7 +1,7 @@
-import hierarchy.DescentScheduledPaddedPages
-import hierarchy.DescentRetainedPanelPresence
-import hierarchy.DescentRetainedPanelRange
-import hierarchy.DescentPackedReadUnique
+import Hierarchy.DescentScheduledPaddedPages
+import Hierarchy.DescentRetainedPanelPresence
+import Hierarchy.DescentRetainedPanelRange
+import Hierarchy.DescentPackedReadUnique
 
 namespace OAI
 /-! # The old registered words inside the scheduled primary donor panel -/

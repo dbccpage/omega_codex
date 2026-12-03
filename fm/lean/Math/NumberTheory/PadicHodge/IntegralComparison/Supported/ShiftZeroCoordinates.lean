@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.single.RowTotalNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Single.RowTotalNaturality
 
 /-! # Shift Zero Coordinates -/
 

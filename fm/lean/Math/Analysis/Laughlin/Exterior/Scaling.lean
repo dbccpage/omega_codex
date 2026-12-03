@@ -1,5 +1,5 @@
-import analysis.laughlin.operators.CAR
-import analysis.laughlin.pair.Conjugation
+import Analysis.Laughlin.Operators.CAR
+import Analysis.Laughlin.Pair.Conjugation
 
 namespace OAI
 

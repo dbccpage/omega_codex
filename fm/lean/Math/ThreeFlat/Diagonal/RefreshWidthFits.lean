@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshWidthWriter
-import three_flat.diagonal.RefreshNativeChoice
+import ThreeFlat.Diagonal.RefreshWidthWriter
+import ThreeFlat.Diagonal.RefreshNativeChoice
 
 namespace OAI
 /-! # Native no-wrap bounds for the refresh output generator -/

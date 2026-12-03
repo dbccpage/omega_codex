@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCellCoordinates
-import hierarchy.DescentTerminalSiblingFrames
+import Hierarchy.DescentTerminalCellCoordinates
+import Hierarchy.DescentTerminalSiblingFrames
 
 namespace OAI
 /-! # Recovering the exact little-endian field in the reached dense venue population -/

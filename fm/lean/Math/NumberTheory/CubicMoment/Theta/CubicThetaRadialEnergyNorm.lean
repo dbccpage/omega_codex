@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialRiesz
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialRiesz
 
 namespace OAI
 

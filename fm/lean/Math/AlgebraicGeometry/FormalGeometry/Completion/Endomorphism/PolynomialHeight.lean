@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.endomorphism.HilbertDifference
-import algebraic_geometry.formal_geometry.completion.NumericalDegreeProperties
-import algebraic_geometry.formal_geometry.completion.PolynomialQuadratic
+import AlgebraicGeometry.FormalGeometry.Completion.Endomorphism.HilbertDifference
+import AlgebraicGeometry.FormalGeometry.Completion.NumericalDegreeProperties
+import AlgebraicGeometry.FormalGeometry.Completion.PolynomialQuadratic
 
 /-! # Polynomial Height -/
 

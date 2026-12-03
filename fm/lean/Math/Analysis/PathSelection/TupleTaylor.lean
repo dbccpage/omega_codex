@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.ClockComposition
-import analysis.path_selection.FilteredExpansions
+import Analysis.PathSelection.ClockComposition
+import Analysis.PathSelection.FilteredExpansions
 
 namespace OAI
 

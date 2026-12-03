@@ -1,5 +1,5 @@
-import computability.degree_rigidity.syntax.SigmaHull
-import computability.degree_rigidity.set_models.CollapseCoding
+import Computability.DegreeRigidity.Syntax.SigmaHull
+import Computability.DegreeRigidity.SetModels.CollapseCoding
 import Mathlib.Data.List.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntegralEvaluation
-import algebraic_topology.fundamental_class.FormPartition
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntegralEvaluation
+import AlgebraicTopology.FundamentalClass.FormPartition
 
 /-! # Unsigned Chart Integral -/
 

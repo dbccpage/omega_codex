@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.TrialMarketDataBounds
-import optimization.linear_programming.price_game.TrialExecutionStep
-import optimization.linear_programming.price_game.TrialQueryGrid
+import Optimization.LinearProgramming.PriceGame.TrialMarketDataBounds
+import Optimization.LinearProgramming.PriceGame.TrialExecutionStep
+import Optimization.LinearProgramming.PriceGame.TrialQueryGrid
 
 namespace OAI
 namespace Optimization

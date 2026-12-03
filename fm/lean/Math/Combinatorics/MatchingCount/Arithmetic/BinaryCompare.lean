@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.BinaryAddition
+import Combinatorics.MatchingCount.Arithmetic.BinaryAddition
 
 namespace OAI
 

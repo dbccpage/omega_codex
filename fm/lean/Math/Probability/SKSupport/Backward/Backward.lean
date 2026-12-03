@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_support.foundations.DerivWithinVarianceHeatWeightExp
+import Probability.SKSupport.Foundations.DerivWithinVarianceHeatWeightExp
 
 namespace OAI
 

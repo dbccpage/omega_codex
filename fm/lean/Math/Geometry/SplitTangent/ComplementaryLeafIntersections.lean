@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.LeafPlaques
-import geometry.split_tangent.AllCompactLeaves
-import geometry.split_tangent.SwappedProductChart
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.LeafPlaques
+import Geometry.SplitTangent.AllCompactLeaves
+import Geometry.SplitTangent.SwappedProductChart
 
 namespace OAI
 

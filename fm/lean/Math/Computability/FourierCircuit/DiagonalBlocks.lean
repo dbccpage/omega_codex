@@ -1,4 +1,4 @@
-import computability.fourier_circuit.SymmetricLaplacian
+import Computability.FourierCircuit.SymmetricLaplacian
 
 namespace OAI
 

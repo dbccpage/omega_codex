@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarThresholdFit
-import hierarchy.ProtocolRAMCalendarStockTrials
+import Hierarchy.ProtocolRAMCalendarThresholdFit
+import Hierarchy.ProtocolRAMCalendarStockTrials
 
 namespace OAI
 /-! # Sign-table addresses in the genuinely stamped trial memory -/

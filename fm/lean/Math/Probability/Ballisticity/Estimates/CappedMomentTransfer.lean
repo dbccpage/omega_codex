@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.stationary.CompactCapTransfer
+import Probability.Ballisticity.Stationary.CompactCapTransfer
 
 namespace OAI
 

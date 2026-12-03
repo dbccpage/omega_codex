@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.sparse.Kernel
-import analysis.fourier.restriction.SphereMass
+import Analysis.Fourier.Restriction.Sparse.Kernel
+import Analysis.Fourier.Restriction.SphereMass
 
 open OAI.Analysis.Fourier.Wave
 

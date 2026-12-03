@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSections
-import number_theory.padic_hodge.geometric_comparison.cech_cone.Restricted
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSections
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.Restricted
 
 /-! # Principal Factorization Data -/
 

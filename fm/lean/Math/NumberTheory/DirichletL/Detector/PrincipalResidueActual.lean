@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PrincipalNormalizer
-import number_theory.dirichlet_l.detector.FiniteProductBounds
+import NumberTheory.DirichletL.Detector.PrincipalNormalizer
+import NumberTheory.DirichletL.Detector.FiniteProductBounds
 
 namespace OAI
 

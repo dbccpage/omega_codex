@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GiantPhase
+import NumberTheory.Ostmann.Construction.GiantPhase
 
 namespace OAI
 

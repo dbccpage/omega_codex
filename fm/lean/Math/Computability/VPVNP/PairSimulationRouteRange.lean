@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationRouteLoop
+import Computability.VPVNP.PairSimulationRouteLoop
 
 /-!
 # Concatenated fixed-width field ranges in the cursor checker

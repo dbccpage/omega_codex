@@ -1,4 +1,4 @@
-import analysis.allen_cahn.Barriers
+import Analysis.AllenCahn.Barriers
 
 namespace OAI
 

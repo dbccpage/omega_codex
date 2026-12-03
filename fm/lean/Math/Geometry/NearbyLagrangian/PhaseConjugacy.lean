@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.TimeMesh
-import geometry.nearby_lagrangian.TameBounds
+import Geometry.NearbyLagrangian.TimeMesh
+import Geometry.NearbyLagrangian.TameBounds
 
 namespace OAI
 

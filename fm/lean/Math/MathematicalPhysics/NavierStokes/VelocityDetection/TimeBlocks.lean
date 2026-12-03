@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.SpatialSlices
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceContDiffPartialDInfty
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicSpace
+import MathematicalPhysics.NavierStokes.VelocityDetection.SpatialSlices
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceContDiffPartialDInfty
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicSpace
 
 namespace OAI
 

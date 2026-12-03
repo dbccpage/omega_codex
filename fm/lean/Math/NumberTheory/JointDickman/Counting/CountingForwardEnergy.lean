@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CountingFeatureRows
+import NumberTheory.JointDickman.Counting.CountingFeatureRows
 
 namespace OAI
 

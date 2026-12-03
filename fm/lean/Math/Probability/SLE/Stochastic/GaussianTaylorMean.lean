@@ -1,4 +1,4 @@
-import probability.sle.BrownianGenerators
+import Probability.SLE.BrownianGenerators
 
 namespace OAI
 

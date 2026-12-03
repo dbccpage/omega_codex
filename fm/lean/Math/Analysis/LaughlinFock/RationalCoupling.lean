@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.OscillatorLimit
+import Analysis.LaughlinFock.OscillatorLimit
 
 namespace OAI
 

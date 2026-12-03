@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.algebra.FirstCupNodeAssembly
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupNodeAssembly
 
 namespace OAI
 

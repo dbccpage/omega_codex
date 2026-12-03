@@ -1,5 +1,5 @@
-import geometry.einstein_four.FlatDirichletNormalizer
-import geometry.einstein_four.ReferenceCompression
+import Geometry.EinsteinFour.FlatDirichletNormalizer
+import Geometry.EinsteinFour.ReferenceCompression
 
 namespace OAI
 

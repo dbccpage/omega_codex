@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.PlainChildEnergy
-import number_theory.dirichlet_l.moments.ExceptionalReflection
+import NumberTheory.DirichletL.Moments.PlainChildEnergy
+import NumberTheory.DirichletL.Moments.ExceptionalReflection
 
 namespace OAI
 

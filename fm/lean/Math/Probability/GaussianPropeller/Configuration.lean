@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.FourCells
+import Probability.GaussianPropeller.FourCells
 
 namespace OAI
 

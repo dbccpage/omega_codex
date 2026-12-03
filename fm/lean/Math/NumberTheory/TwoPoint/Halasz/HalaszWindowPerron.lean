@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszPerronWindowKernel
-import number_theory.two_point.halasz.HalaszUnsmoothing
+import NumberTheory.TwoPoint.Halasz.HalaszPerronWindowKernel
+import NumberTheory.TwoPoint.Halasz.HalaszUnsmoothing
 import Mathlib.Analysis.Normed.Group.FunctionSeries
 
 namespace OAI

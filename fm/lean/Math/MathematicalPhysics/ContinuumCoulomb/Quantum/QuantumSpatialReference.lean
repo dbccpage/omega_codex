@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedModel
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialTerms
-import mathematical_physics.continuum_coulomb.quantum.QuantumReferenceCongestion
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialTerms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumReferenceCongestion
 
 namespace OAI
 

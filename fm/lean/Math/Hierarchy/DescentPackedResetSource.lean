@@ -1,7 +1,7 @@
-import hierarchy.DescentGLPackedRoutes
-import hierarchy.DescentPackedWalshRAM
-import hierarchy.DescentPackedWalshCube
-import hierarchy.DescentPackedRegroup
+import Hierarchy.DescentGLPackedRoutes
+import Hierarchy.DescentPackedWalshRAM
+import Hierarchy.DescentPackedWalshCube
+import Hierarchy.DescentPackedRegroup
 
 namespace OAI
 /-! # Reuse the old packed census words as the physical reset Walsh input -/

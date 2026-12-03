@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharacterWeightedOperators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharacterWeightedOperators
 
 /-! # Character Average Idempotents -/
 

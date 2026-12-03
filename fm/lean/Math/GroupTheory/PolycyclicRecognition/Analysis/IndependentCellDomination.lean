@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.NormalizedCellDomination
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Analysis.NormalizedCellDomination
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

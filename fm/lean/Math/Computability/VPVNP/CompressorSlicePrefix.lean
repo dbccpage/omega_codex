@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSliceRAM
-import computability.vpvnp.RAMChain
+import Computability.VPVNP.CompressorSliceRAM
+import Computability.VPVNP.RAMChain
 
 /-!
 # Native prefix scans for Appendix E

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkGatherImage
-import computability.vpvnp.PairSimulationShrinkGatherSource
+import Computability.VPVNP.PairSimulationShrinkGatherImage
+import Computability.VPVNP.PairSimulationShrinkGatherSource
 
 /-!
 # Entering the selected shrinking party's field gather

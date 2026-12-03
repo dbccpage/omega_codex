@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.Algebraic
-import geometry.complex_ball.Generation
+import NumberTheory.ArithmeticGroups.Lattices.Algebraic
+import Geometry.ComplexBall.Generation
 
 /-! # Polynomial Curves -/
 

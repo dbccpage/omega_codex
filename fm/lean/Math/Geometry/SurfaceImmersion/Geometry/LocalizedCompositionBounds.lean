@@ -1,5 +1,5 @@
-import geometry.immersion.closed_surface.CoordinateBounds
-import geometry.surface_immersion.correction.SmoothingAtlas
+import Geometry.Immersion.ClosedSurface.CoordinateBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingAtlas
 
 namespace OAI
 

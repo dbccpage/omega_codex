@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorStagingSerializeRowsStates
+import Computability.NearSquareRoot.ScheduleGeneratorStagingSerializeRowsStates
 
 /-! # Fixed instruction cases and counter destinations of the staged serializer -/
 

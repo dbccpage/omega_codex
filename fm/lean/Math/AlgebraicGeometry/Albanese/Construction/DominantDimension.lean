@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.OpenFunctionField
-import algebraic_geometry.albanese.construction.GeneratedClosed
+import AlgebraicGeometry.Foundations.Scheme.OpenFunctionField
+import AlgebraicGeometry.Albanese.Construction.GeneratedClosed
 
 /-! # Dominant Dimension -/
 

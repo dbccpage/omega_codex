@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.AmpleQuasiFinitePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationAmpleBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.QuasiProjectiveParameterCuts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleQuasiFinitePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationAmpleBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.QuasiProjectiveParameterCuts
 
 /-! # Quasi Projective Ampleness -/
 

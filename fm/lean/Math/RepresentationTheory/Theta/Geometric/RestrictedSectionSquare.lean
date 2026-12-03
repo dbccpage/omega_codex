@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.GlobalSectionCechPullback
+import AlgebraicGeometry.FormalGeometry.Completion.GlobalSectionCechPullback
 
 /-! # Restricted Section Square -/
 

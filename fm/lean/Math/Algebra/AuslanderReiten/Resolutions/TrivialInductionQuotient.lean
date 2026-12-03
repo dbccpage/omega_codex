@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.resolutions.TrivialInductionComplex
-import algebra.auslander_reiten.modules.InductionAdjunction
-import algebra.auslander_reiten.modules.ModuleRestriction
+import Algebra.AuslanderReiten.Resolutions.TrivialInductionComplex
+import Algebra.AuslanderReiten.Modules.InductionAdjunction
+import Algebra.AuslanderReiten.Modules.ModuleRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledUniformCanvas
-import hierarchy.DescentProfiledUniformIngress
+import Hierarchy.DescentProfiledUniformCanvas
+import Hierarchy.DescentProfiledUniformIngress
 
 namespace OAI
 /-! The selected reset's input and Canvas share the actual prior tape. -/

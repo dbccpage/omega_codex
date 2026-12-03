@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.ComplexScalar
-import analysis.weak_infiniteness.FixedColumns
-import analysis.weak_infiniteness.InnerSubalgebras
+import Analysis.WeakInfiniteness.ComplexScalar
+import Analysis.WeakInfiniteness.FixedColumns
+import Analysis.WeakInfiniteness.InnerSubalgebras
 
 namespace OAI
 

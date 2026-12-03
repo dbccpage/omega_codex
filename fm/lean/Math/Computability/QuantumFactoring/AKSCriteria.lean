@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.PrimalityCorrectness
+import Computability.QuantumFactoring.PrimalityCorrectness
 
 namespace OAI
 

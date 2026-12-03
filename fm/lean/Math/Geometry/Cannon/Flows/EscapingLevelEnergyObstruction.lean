@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.flows.NoVanishingLocalMesh
-import geometry.cannon.energy.ClopenNeighborhoodComponent
+import Geometry.Cannon.Flows.NoVanishingLocalMesh
+import Geometry.Cannon.Energy.ClopenNeighborhoodComponent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.ProductSlopePrincipalValueBound
-import analysis.lipschitz_hilbert.estimates.ShortL2Operator
+import Analysis.LipschitzHilbert.Estimates.ProductSlopePrincipalValueBound
+import Analysis.LipschitzHilbert.Estimates.ShortL2Operator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.MetricTensor
-import analysis.circle_domains.sobolev.FiniteEnergy
+import Analysis.CircleDomains.Sobolev.MetricTensor
+import Analysis.CircleDomains.Sobolev.FiniteEnergy
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Matrix.Normed
 

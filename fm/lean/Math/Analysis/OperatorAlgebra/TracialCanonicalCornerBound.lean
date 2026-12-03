@@ -1,6 +1,6 @@
-import analysis.operator_algebra.TracialCornerCompression
-import analysis.operator_algebra.LpOperatorTensorBound
-import analysis.operator_algebra.CanonicalLpOperations
+import Analysis.OperatorAlgebra.TracialCornerCompression
+import Analysis.OperatorAlgebra.LpOperatorTensorBound
+import Analysis.OperatorAlgebra.CanonicalLpOperations
 
 namespace OAI
 

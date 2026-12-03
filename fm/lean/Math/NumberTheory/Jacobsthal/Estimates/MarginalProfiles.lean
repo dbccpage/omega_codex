@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.MeshStationary
-import number_theory.jacobsthal.primes.PrimeGridGeometry
+import NumberTheory.Jacobsthal.Partitions.MeshStationary
+import NumberTheory.Jacobsthal.Primes.PrimeGridGeometry
 
 namespace OAI
 

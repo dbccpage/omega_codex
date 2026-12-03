@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.OpenComparisonSpan
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.QuotientFiniteType
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyKernelCokernelComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.IsomorphismKernelCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.OpenComparisonSpan
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.QuotientFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyKernelCokernelComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.IsomorphismKernelCokernel
 
 /-! # Cohomology Open Comparison -/
 

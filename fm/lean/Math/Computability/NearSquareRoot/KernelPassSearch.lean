@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassEncoding
-import computability.near_square_root.KernelPassCertificate
+import Computability.NearSquareRoot.KernelPassEncoding
+import Computability.NearSquareRoot.KernelPassCertificate
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Data.Nat.Find
 

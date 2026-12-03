@@ -1,5 +1,5 @@
-import algebraic_topology.kunneth.TensorSimplicialForms
-import algebraic_topology.kunneth.SimplexFormCochain
+import AlgebraicTopology.Kunneth.TensorSimplicialForms
+import AlgebraicTopology.Kunneth.SimplexFormCochain
 
 /-! # Simplex Cup Integral -/
 

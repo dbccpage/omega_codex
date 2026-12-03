@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FpqcPoincareRecovery
-import algebraic_geometry.abelian_moduli.reference_family.PoincareFixedFactor
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FpqcPoincareRecovery
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PoincareFixedFactor
 
 /-! # Fpqc Mixed Poincare Recovery -/
 

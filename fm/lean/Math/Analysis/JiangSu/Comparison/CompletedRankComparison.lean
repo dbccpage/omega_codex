@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.CuntzRankMonotone
-import analysis.jiang_su.comparison.CuntzBasic
-import analysis.jiang_su.c_star_algebras.CompletedHereditaryWeight
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.CuntzRankMonotone
+import Analysis.JiangSu.Comparison.CuntzBasic
+import Analysis.JiangSu.CStarAlgebras.CompletedHereditaryWeight
 
 namespace OAI
 

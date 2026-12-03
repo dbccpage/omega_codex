@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueRootAverageBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueRootAverageBasic
 
 namespace OAI
 

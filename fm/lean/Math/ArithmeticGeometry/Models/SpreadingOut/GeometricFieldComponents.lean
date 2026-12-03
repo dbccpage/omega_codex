@@ -1,8 +1,8 @@
-import arithmetic_geometry.models.spreading_out.TensorDomain
-import arithmetic_geometry.models.spreading_out.Affine
-import arithmetic_geometry.models.spreading_out.OpenOver
-import arithmetic_geometry.models.spreading_out.SmoothComponents
-import arithmetic_geometry.models.FoundationsPullback
+import ArithmeticGeometry.Models.SpreadingOut.TensorDomain
+import ArithmeticGeometry.Models.SpreadingOut.Affine
+import ArithmeticGeometry.Models.SpreadingOut.OpenOver
+import ArithmeticGeometry.Models.SpreadingOut.SmoothComponents
+import ArithmeticGeometry.Models.FoundationsPullback
 import Mathlib.AlgebraicGeometry.Geometrically.Irreducible
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 

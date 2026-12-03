@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RoundCollarPeriod
-import analysis.circle_domains.selection.OffsetRegions
+import Analysis.CircleDomains.Topology.RoundCollarPeriod
+import Analysis.CircleDomains.Selection.OffsetRegions
 
 namespace OAI
 

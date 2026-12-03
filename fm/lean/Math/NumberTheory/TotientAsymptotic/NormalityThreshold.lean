@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalitySmallParameter
+import NumberTheory.TotientAsymptotic.NormalitySmallParameter
 
 namespace OAI
 

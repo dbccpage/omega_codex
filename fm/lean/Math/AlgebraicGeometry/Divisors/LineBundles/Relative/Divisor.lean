@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.relative.CurvePointDimension
-import algebraic_geometry.divisors.line_bundles.GenericFiberEss
-import algebraic_geometry.divisors.line_bundles.FunctionUnit
-import algebraic_geometry.divisors.line_bundles.proper.BirationalPrincipalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CurvePointDimension
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiberEss
+import AlgebraicGeometry.Divisors.LineBundles.FunctionUnit
+import AlgebraicGeometry.Divisors.LineBundles.Proper.BirationalPrincipalDivisor
 
 /-! # Divisor -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFusionBinary
-import computability.border_vnp.CrossingSplitSpecialization
-import computability.border_vnp.CrossingRankMasks
+import Computability.BorderVNP.CrossingFusionBinary
+import Computability.BorderVNP.CrossingSplitSpecialization
+import Computability.BorderVNP.CrossingRankMasks
 
 /-!
 # Expanding a fused side polynomial by its signed local paths

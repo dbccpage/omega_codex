@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ChosenLabels
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ChosenLabels
 
 /-! # CM Points Model Labels -/
 

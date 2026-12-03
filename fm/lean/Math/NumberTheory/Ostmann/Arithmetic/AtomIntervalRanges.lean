@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FullAtomRangeSupport
-import number_theory.ostmann.construction.ConstituentCopiedSupport
+import NumberTheory.Ostmann.Construction.FullAtomRangeSupport
+import NumberTheory.Ostmann.Construction.ConstituentCopiedSupport
 
 namespace OAI
 

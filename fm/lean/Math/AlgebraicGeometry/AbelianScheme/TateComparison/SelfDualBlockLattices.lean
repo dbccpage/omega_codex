@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PairedBlocks
-import algebraic_geometry.abelian_scheme.tate_comparison.Local
+import AlgebraicGeometry.AbelianScheme.TateComparison.PairedBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.Local
 
 /-! # Self Dual Block Lattices -/
 

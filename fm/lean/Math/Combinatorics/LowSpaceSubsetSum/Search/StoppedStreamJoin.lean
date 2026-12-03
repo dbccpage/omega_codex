@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.streams.StreamJoinBounds
+import Combinatorics.LowSpaceSubsetSum.Streams.StreamJoinBounds
 
 namespace OAI
 

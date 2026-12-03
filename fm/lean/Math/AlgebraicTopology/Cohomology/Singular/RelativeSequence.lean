@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Functor
-import algebraic_geometry.cycle_class.geometric.LocalHomology
+import AlgebraicTopology.Cohomology.Singular.Functor
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
 import Mathlib.Algebra.Homology.HomologySequence
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat

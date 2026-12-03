@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.PuncturedLinearHomotopy
-import algebraic_geometry.cycle_class.geometric.ComplexLinearHomotopy
-import algebraic_geometry.cycle_class.geometric.RelativeHomologyExact
+import AlgebraicGeometry.CycleClass.Geometric.PuncturedLinearHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLinearHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.RelativeHomologyExact
 
 /-! # Complex Linear Punctured Homotopy -/
 

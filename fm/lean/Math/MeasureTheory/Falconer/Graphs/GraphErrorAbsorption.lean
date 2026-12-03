@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.LocalizationSum
-import measure_theory.falconer.estimates.NonstationaryPower
+import MeasureTheory.Falconer.Estimates.LocalizationSum
+import MeasureTheory.Falconer.Estimates.NonstationaryPower
 
 namespace OAI
 

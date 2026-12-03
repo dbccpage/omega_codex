@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.diagonal.OpenVector
-import algebraic_geometry.cycle_class.thom.diagonal.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.closed.ImmersionOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.OpenVector
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Closed.ImmersionOpenRestriction
 
 /-! # Open Zero -/
 

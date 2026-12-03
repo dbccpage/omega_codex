@@ -1,5 +1,5 @@
-import representation_theory.weil.local.ComplexFresnelNormalization
-import representation_theory.weil.local.NormalizedFresnel
+import RepresentationTheory.Weil.Local.ComplexFresnelNormalization
+import RepresentationTheory.Weil.Local.NormalizedFresnel
 
 /-! # Complex Weyl -/
 

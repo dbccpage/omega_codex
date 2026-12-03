@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.CurvedCanonicalShiftedHessian
-import geometry.rcd.metric.CurvedShiftedDensity
-import geometry.rcd.coordinates.CurvedHeatRegularSource
-import geometry.rcd.sobolev.ShiftedDensityCutoffBound
-import geometry.rcd.heat.HeatBochnerIdentitySource
+import Geometry.RCD.Sobolev.CurvedCanonicalShiftedHessian
+import Geometry.RCD.Metric.CurvedShiftedDensity
+import Geometry.RCD.Coordinates.CurvedHeatRegularSource
+import Geometry.RCD.Sobolev.ShiftedDensityCutoffBound
+import Geometry.RCD.Heat.HeatBochnerIdentitySource
 
 namespace OAI
 

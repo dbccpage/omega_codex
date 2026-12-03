@@ -1,5 +1,5 @@
-import algebra.modules.ElementaryDivisors
-import algebraic_geometry.abelian_scheme.tate_comparison.Duality
+import Algebra.Modules.ElementaryDivisors
+import AlgebraicGeometry.AbelianScheme.TateComparison.Duality
 
 /-! # Lattices -/
 

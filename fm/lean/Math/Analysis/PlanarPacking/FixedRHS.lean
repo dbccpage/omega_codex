@@ -1,5 +1,5 @@
-import analysis.planar_packing.ContactData
-import analysis.planar_packing.CoupledFull
+import Analysis.PlanarPacking.ContactData
+import Analysis.PlanarPacking.CoupledFull
 
 namespace OAI
 

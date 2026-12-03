@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.SquareIsoFrames
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.PullHom
-import algebraic_geometry.pel_moduli.integral_model.PullbackPointMorphism
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.SquareIsoFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.PullHom
+import AlgebraicGeometry.PELModuli.IntegralModel.PullbackPointMorphism
 
 /-! # Square Transport Hom -/
 

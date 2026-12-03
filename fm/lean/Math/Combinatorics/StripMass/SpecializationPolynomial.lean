@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.CollisionSubstitutions
+import Combinatorics.StripMass.CollisionSubstitutions
 
 namespace OAI
 

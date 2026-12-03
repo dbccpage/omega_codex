@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CellMeanSubsequence
+import Analysis.RieszRectifiability.Limits.CellMeanSubsequence
 
 namespace OAI
 

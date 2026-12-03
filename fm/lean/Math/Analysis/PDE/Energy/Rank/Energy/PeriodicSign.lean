@@ -1,5 +1,5 @@
-import analysis.pde.energy.rank.energy.Sign
-import analysis.pde.dirichlet.periodic.Comparison
+import Analysis.PDE.Energy.Rank.Energy.Sign
+import Analysis.PDE.Dirichlet.Periodic.Comparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Energy

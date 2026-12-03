@@ -1,8 +1,8 @@
-import hierarchy.TraceReceiverOwnerParents
-import three_flat.ram.HistorySelectedInterior
-import three_flat.ram.HistorySelectedFamily
-import three_flat.diagonal.PhysicalIndividualCharge
-import three_flat.diagonal.PhysicalNodeArchiveChargeRun
+import Hierarchy.TraceReceiverOwnerParents
+import ThreeFlat.RAM.HistorySelectedInterior
+import ThreeFlat.RAM.HistorySelectedFamily
+import ThreeFlat.Diagonal.PhysicalIndividualCharge
+import ThreeFlat.Diagonal.PhysicalNodeArchiveChargeRun
 
 namespace OAI
 /-! # Earlier published child caches at a selected physical stage -/

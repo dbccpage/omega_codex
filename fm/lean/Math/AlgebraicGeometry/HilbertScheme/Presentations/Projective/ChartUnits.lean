@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.ChartLineFrames
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.CoordinateLocalizationUnits
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.ChartLineFrames
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.CoordinateLocalizationUnits
 
 /-! # Chart Units -/
 

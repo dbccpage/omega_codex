@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalShrinkWordSpace
+import ThreeFlat.Diagonal.PhysicalShrinkWordSpace
 
 namespace OAI
 /-! # The fixed scalar constants for shrinking are independent of the repetition count -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarPublishSpace
-import computability.border_vnp.DiagonalCalendarPlannerTask
+import Computability.BorderVNP.DiagonalCalendarPublishSpace
+import Computability.BorderVNP.DiagonalCalendarPlannerTask
 
 /-! # Cell capacity on the installed planner's selected history -/
 

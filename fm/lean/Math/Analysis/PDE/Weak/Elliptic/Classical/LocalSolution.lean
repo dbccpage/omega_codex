@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.classical.Solution
+import Analysis.PDE.Weak.Elliptic.Classical.Solution
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

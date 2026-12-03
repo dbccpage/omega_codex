@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.EvaluationDVROrdinaryCoordinates
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.BlockPointComparison
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.ActiveSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.EvaluationDVROrdinaryCoordinates
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.BlockPointComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.ActiveSubspaces
 
 /-! # Active Coordinate Equiv -/
 

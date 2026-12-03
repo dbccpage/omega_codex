@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.OpenPullbackIsomorphismTransport
+import AlgebraicGeometry.HilbertScheme.Presentations.OpenPullbackIsomorphismTransport
 
 /-! # Iterated Pullback Isomorphism -/
 

@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.NormalCochainTransport
-import analysis.bounded_hochschild.MultimodularGenerators
+import Analysis.BoundedHochschild.NormalCochainTransport
+import Analysis.BoundedHochschild.MultimodularGenerators
 
 namespace OAI
 

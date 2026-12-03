@@ -2,7 +2,7 @@ import Mathlib.Algebra.Field.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.tree.BottomPairCoordinates
+import NumberTheory.Ostmann.Tree.BottomPairCoordinates
 
 namespace OAI
 

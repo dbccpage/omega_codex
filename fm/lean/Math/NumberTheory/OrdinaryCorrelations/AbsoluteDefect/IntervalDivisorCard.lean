@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.NatDivRealError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.NatDivRealError
 
 namespace OAI
 

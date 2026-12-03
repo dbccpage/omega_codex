@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.TopBlockMatchingKey
-import topology.artin_groups.coxeter.ArtinCoxeter
+import Topology.ArtinGroups.Harmonic.TopBlockMatchingKey
+import Topology.ArtinGroups.Coxeter.ArtinCoxeter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedNodeChart
-import hierarchy.DescentDatedSeedPublicCode
-import hierarchy.DescentDatedNodeMetadataSeed
+import Hierarchy.DescentSeedNodeChart
+import Hierarchy.DescentDatedSeedPublicCode
+import Hierarchy.DescentDatedNodeMetadataSeed
 
 namespace OAI
 /-! # The public seed constructor and packed previous gate metadata -/

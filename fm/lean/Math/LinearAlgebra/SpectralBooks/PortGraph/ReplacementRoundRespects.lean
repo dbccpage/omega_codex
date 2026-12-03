@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRoundMap
-import linear_algebra.spectral_books.port_graph.ReplacementRoundTransport
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundMap
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRoundTransport
 
 /-! # The forward replacement respects decorated map classes -/
 

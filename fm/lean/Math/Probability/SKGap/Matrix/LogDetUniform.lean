@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_gap.matrix.RankNorm
-import probability.sk_gap.brownian.LogDetMesh
-import probability.sk_gap.stability.LogDetUniformMean
+import Probability.SKGap.Matrix.RankNorm
+import Probability.SKGap.Brownian.LogDetMesh
+import Probability.SKGap.Stability.LogDetUniformMean
 
 namespace OAI
 

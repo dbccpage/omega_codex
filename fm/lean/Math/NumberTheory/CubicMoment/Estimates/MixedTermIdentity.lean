@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TypeIMixedFinite
-import number_theory.cubic_moment.estimates.MixedModelCoprime
-import number_theory.cubic_moment.estimates.DispersionMixedAlgebra
+import NumberTheory.CubicMoment.Estimates.TypeIMixedFinite
+import NumberTheory.CubicMoment.Estimates.MixedModelCoprime
+import NumberTheory.CubicMoment.Estimates.DispersionMixedAlgebra
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.EliminationChain
+import NumberTheory.DukePrimeDegree.Geometry.EliminationChain
 
 namespace OAI
 

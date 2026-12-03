@@ -1,6 +1,6 @@
-import analysis.mahler.SphereVolumeOrientation
-import analysis.mahler.SphereTransport
-import analysis.mahler.FormStokes
+import Analysis.Mahler.SphereVolumeOrientation
+import Analysis.Mahler.SphereTransport
+import Analysis.Mahler.FormStokes
 import Mathlib.Analysis.Calculus.DifferentialForm.Basic
 
 namespace OAI

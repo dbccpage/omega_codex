@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.ConjugationRadius
+import NumberTheory.DukePrimeDegree.Geometry.ConjugationRadius
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkABSliceOperands
-import computability.vpvnp.CompressorScheduledSliceRates
-import computability.vpvnp.CompressorSourceObservableFrame
+import Computability.VPVNP.CompressorShrinkABSliceOperands
+import Computability.VPVNP.CompressorScheduledSliceRates
+import Computability.VPVNP.CompressorSourceObservableFrame
 
 /-!
 # Replay of an admitted AB trace with another clock and header snapshot

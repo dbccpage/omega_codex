@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.ProfileBounds
+import Geometry.CubicTorus.Profiles.ProfileBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedSparseFields
-import computability.border_vnp.DiagonalSourceReportInputs
+import Computability.BorderVNP.DiagonalReturnedSparseFields
+import Computability.BorderVNP.DiagonalSourceReportInputs
 
 /-! # Compact sparse cells launched from the actual selected report inverse -/
 

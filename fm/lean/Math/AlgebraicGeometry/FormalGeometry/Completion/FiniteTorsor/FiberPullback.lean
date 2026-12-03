@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.finite_torsor.TorsorSheaf
+import AlgebraicGeometry.FormalGeometry.Completion.FiniteTorsor.TorsorSheaf
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Defs
 
 /-! # Fiber Pullback -/

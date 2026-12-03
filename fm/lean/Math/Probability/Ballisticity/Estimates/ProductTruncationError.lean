@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.SignedStripTruncation
+import Probability.Ballisticity.Geometry.SignedStripTruncation
 
 namespace OAI
 

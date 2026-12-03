@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.LatticeExponentialSum
+import Analysis.HardSphere.PathBounds.LatticeExponentialSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticShortRowsScale
+import NumberTheory.Ostmann.Quadratic.QuadraticShortRowsScale
 
 namespace OAI
 

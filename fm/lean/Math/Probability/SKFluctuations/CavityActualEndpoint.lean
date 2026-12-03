@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_fluctuations.CavityFactorization
-import probability.sk_fluctuations.CavityRow
-import probability.sk_fluctuations.VarianceTestZeroRoot
+import Probability.SKFluctuations.CavityFactorization
+import Probability.SKFluctuations.CavityRow
+import Probability.SKFluctuations.VarianceTestZeroRoot
 
 namespace OAI
 

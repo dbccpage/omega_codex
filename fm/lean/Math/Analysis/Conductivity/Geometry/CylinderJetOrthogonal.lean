@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.PoissonTraceRate
-import analysis.conductivity.fourier.CylinderModeGreen
+import Analysis.Conductivity.Fourier.PoissonTraceRate
+import Analysis.Conductivity.Fourier.CylinderModeGreen
 
 namespace OAI
 

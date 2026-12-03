@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.TagComponents
+import Analysis.CircleDomains.Topology.TagComponents
 import Mathlib.Data.Finset.Max
 
 namespace OAI

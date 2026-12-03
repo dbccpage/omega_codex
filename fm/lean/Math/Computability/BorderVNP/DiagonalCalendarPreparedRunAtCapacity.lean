@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalSelectedPreparedSourceRequest
-import computability.border_vnp.DiagonalCalendarOriginalSourceFacts
-import computability.border_vnp.DiagonalCalendarOriginalRunConstructor
-import computability.border_vnp.DiagonalCalendarPrefixTeams
-import computability.border_vnp.DiagonalCalendarPreparedNativeNext
+import Computability.BorderVNP.DiagonalSelectedPreparedSourceRequest
+import Computability.BorderVNP.DiagonalCalendarOriginalSourceFacts
+import Computability.BorderVNP.DiagonalCalendarOriginalRunConstructor
+import Computability.BorderVNP.DiagonalCalendarPrefixTeams
+import Computability.BorderVNP.DiagonalCalendarPreparedNativeNext
 
 /-! # The signed run request on the actual prepared calendar inverse -/
 

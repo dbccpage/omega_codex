@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Functor
+import AlgebraicGeometry.AbelianScheme.TateComparison.Functor
 import Mathlib.GroupTheory.QuotientGroup.Basic
 import Mathlib.Algebra.Module.Submodule.Map
 

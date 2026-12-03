@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.PositiveImplicitFamily
-import analysis.pde.schauder.calculus.ImplicitFamilyOpen
+import Analysis.PDE.Schauder.Calculus.PositiveImplicitFamily
+import Analysis.PDE.Schauder.Calculus.ImplicitFamilyOpen
 
 open Set Metric Filter Module
 open scoped Topology ContDiff Matrix.Norms.Elementwise

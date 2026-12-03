@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.ExternalTensor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExternalTensor
 
 /-! # External Tensor Functor -/
 

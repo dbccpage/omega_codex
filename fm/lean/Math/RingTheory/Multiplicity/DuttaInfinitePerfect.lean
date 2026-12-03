@@ -1,6 +1,6 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaEstimateLimit
-import ring_theory.multiplicity.DuttaMinimalEstimate
+import RingTheory.Multiplicity.DuttaEstimateLimit
+import RingTheory.Multiplicity.DuttaMinimalEstimate
 
 namespace OAI
 

@@ -2,16 +2,16 @@ import Mathlib.Data.List.OfFn
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.unique_games.pcp.AlphabetReductionLemmas
-import computability.unique_games.pcp.AlphabetRetractionLemmas
-import computability.unique_games.pcp.AlphabetTableBoundsLemmas
-import computability.unique_games.pcp.FinalConstantsLemmas
-import computability.unique_games.pcp.GraphTables
-import computability.unique_games.pcp.InputLemmas
-import computability.unique_games.pcp.PoweringPortReindexLemmas
-import computability.unique_games.pcp.PoweringTableSemanticsLemmas
-import computability.unique_games.pcp.PreprocessingTablesLemmas
-import computability.unique_games.reduction.BinaryCoordinates
+import Computability.UniqueGames.PCP.AlphabetReductionLemmas
+import Computability.UniqueGames.PCP.AlphabetRetractionLemmas
+import Computability.UniqueGames.PCP.AlphabetTableBoundsLemmas
+import Computability.UniqueGames.PCP.FinalConstantsLemmas
+import Computability.UniqueGames.PCP.GraphTables
+import Computability.UniqueGames.PCP.InputLemmas
+import Computability.UniqueGames.PCP.PoweringPortReindexLemmas
+import Computability.UniqueGames.PCP.PoweringTableSemanticsLemmas
+import Computability.UniqueGames.PCP.PreprocessingTablesLemmas
+import Computability.UniqueGames.Reduction.BinaryCoordinates
 
 namespace OAI
 

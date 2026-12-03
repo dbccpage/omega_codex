@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.CylinderEquations
-import geometry.nearby_lagrangian.SupportedEvolution
+import Geometry.NearbyLagrangian.CylinderEquations
+import Geometry.NearbyLagrangian.SupportedEvolution
 
 namespace OAI
 

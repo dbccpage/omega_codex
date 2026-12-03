@@ -1,9 +1,9 @@
-import optimization.linear_programming.recovery.MaskedDecision
-import optimization.linear_programming.recovery.SupportBundleContext
-import optimization.linear_programming.recovery.SupportContext
-import optimization.linear_programming.ram.CallableWindow
-import optimization.linear_programming.ram.CallableOddCalls
-import optimization.linear_programming.ram.CallableReentrant
+import Optimization.LinearProgramming.Recovery.MaskedDecision
+import Optimization.LinearProgramming.Recovery.SupportBundleContext
+import Optimization.LinearProgramming.Recovery.SupportContext
+import Optimization.LinearProgramming.RAM.CallableWindow
+import Optimization.LinearProgramming.RAM.CallableOddCalls
+import Optimization.LinearProgramming.RAM.CallableReentrant
 
 /-! During the coordinate scan, the immutable opposite basis is immediately before
 the changing flags. Thus every native test receives its complete ordinary input from

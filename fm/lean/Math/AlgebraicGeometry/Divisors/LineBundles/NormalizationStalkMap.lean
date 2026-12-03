@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.NormalizationCharts
-import algebraic_geometry.divisors.line_bundles.integral.ClosureLocalization
-import algebraic_geometry.divisors.line_bundles.LocalizationRationalOrder
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationCharts
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosureLocalization
+import AlgebraicGeometry.Divisors.LineBundles.LocalizationRationalOrder
 
 /-! # Normalization Stalk Map -/
 

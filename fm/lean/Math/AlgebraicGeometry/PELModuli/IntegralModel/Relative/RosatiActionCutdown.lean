@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.RosatiSchemeClassifier
-import algebraic_geometry.pel_moduli.integral_model.RosatiRestriction
-import algebraic_geometry.pel_moduli.integral_model.OverLocusClassification
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.RosatiSchemeClassifier
+import AlgebraicGeometry.PELModuli.IntegralModel.RosatiRestriction
+import AlgebraicGeometry.PELModuli.IntegralModel.OverLocusClassification
 
 /-! # Rosati Action Cutdown -/
 

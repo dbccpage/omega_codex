@@ -1,9 +1,9 @@
-import algebraic_geometry.divisors.line_bundles.ProjectiveDegreeBaseChange
-import algebraic_geometry.divisors.line_bundles.affine_source.DegreeIsoBaseChange
-import algebraic_geometry.divisors.line_bundles.FiniteBasisIteratedEquiv
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Equiv
-import algebraic_geometry.divisors.line_bundles.ZeroModuleProjective
-import algebraic_geometry.divisors.line_bundles.affine_source.ChowIsomorphismDegree
+import AlgebraicGeometry.Divisors.LineBundles.ProjectiveDegreeBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.DegreeIsoBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.FiniteBasisIteratedEquiv
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Equiv
+import AlgebraicGeometry.Divisors.LineBundles.ZeroModuleProjective
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChowIsomorphismDegree
 
 /-! # Projective Degree Base Change -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.EuclideanCompactSupport
-import algebraic_geometry.cycle_class.geometric.CompactSupportCharts
-import algebraic_geometry.cycle_class.geometric.CompactChartCover
-import algebraic_geometry.cycle_class.geometric.FiniteSupportAssembly
+import AlgebraicGeometry.CycleClass.Geometric.EuclideanCompactSupport
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportCharts
+import AlgebraicGeometry.CycleClass.Geometric.CompactChartCover
+import AlgebraicGeometry.CycleClass.Geometric.FiniteSupportAssembly
 
 /-! # Manifold Compact Support -/
 

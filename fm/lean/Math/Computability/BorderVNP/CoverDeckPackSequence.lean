@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeckPackState
+import Computability.BorderVNP.CoverDeckPackState
 
 /-!
 # A sequence of public pack motions

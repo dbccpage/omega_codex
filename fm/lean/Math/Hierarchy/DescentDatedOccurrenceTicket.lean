@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedTicketResidentFlags
-import hierarchy.DescentDatedTicketSockets
-import hierarchy.DescentOrdinaryResidentMark
+import Hierarchy.DescentDatedTicketResidentFlags
+import Hierarchy.DescentDatedTicketSockets
+import Hierarchy.DescentOrdinaryResidentMark
 
 namespace OAI
 /-! # Every chosen socket at an authentic ordinary occurrence has the posted eight-word ticket -/

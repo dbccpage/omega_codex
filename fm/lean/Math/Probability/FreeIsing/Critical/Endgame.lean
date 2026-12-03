@@ -1,6 +1,6 @@
-import probability.free_ising.critical.Reduction
-import probability.free_ising.critical.TimeUniqueness
-import probability.free_ising.estimates.LogInterpolation
+import Probability.FreeIsing.Critical.Reduction
+import Probability.FreeIsing.Critical.TimeUniqueness
+import Probability.FreeIsing.Estimates.LogInterpolation
 
 namespace OAI
 

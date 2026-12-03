@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedCechPullback
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechHomotopy
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedCechPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechHomotopy
 
 /-! # Typed Integral One Coordinates -/
 

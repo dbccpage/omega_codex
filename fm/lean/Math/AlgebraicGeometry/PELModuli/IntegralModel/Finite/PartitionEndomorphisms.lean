@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.PartitionGroupHom
-import algebraic_geometry.pel_moduli.integral_model.EndomorphismEquationBridge
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.PartitionGroupHom
+import AlgebraicGeometry.PELModuli.IntegralModel.EndomorphismEquationBridge
 
 /-! # Partition Endomorphisms -/
 

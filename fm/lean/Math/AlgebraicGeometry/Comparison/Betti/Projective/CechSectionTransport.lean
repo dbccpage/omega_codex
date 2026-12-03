@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.projective_twist.CechCoordinates
-import algebraic_geometry.comparison.betti.AdditiveCechCoverCongr
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechCoordinates
+import AlgebraicGeometry.Comparison.Betti.AdditiveCechCoverCongr
 
 /-! # Cech Section Transport -/
 

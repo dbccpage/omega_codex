@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.SymmetricCoordinateFirstCenter
-import algebraic_geometry.resolution.blowups.etale.SymmetricPrefixIsoTransport
-import algebraic_geometry.resolution.blowups.control_prefix.EtalePullbackExistence
+import AlgebraicGeometry.Resolution.Blowups.SymmetricCoordinateFirstCenter
+import AlgebraicGeometry.Resolution.Blowups.Etale.SymmetricPrefixIsoTransport
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.EtalePullbackExistence
 
 /-! # Symmetric Coordinate Model Center -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCompileSwapLiteral
+import Computability.NearSquareRoot.PhysicalWalshCompileSwapLiteral
 
 /-! # Generating the actual elementary Walsh agenda from runtime parameters -/
 

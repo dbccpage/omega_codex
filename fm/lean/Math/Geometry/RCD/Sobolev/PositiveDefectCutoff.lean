@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.ShiftedBochnerCutoff
-import geometry.rcd.sobolev.DistanceLaplacianInput
+import Geometry.RCD.Sobolev.ShiftedBochnerCutoff
+import Geometry.RCD.Sobolev.DistanceLaplacianInput
 
 namespace OAI
 

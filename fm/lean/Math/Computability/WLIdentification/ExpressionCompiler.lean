@@ -1,4 +1,4 @@
-import computability.wl_identification.WordExpressions
+import Computability.WLIdentification.WordExpressions
 
 namespace OAI
 

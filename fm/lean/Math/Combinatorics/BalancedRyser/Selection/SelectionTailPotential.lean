@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.selection.SelectionCylinder
-import combinatorics.balanced_ryser.selection.SelectionTailCylinder
-import combinatorics.balanced_ryser.selection.SelectionTailNumerics
+import Combinatorics.BalancedRyser.Selection.SelectionCylinder
+import Combinatorics.BalancedRyser.Selection.SelectionTailCylinder
+import Combinatorics.BalancedRyser.Selection.SelectionTailNumerics
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafParametersProgramField
-import algorithms.subexponential_sat.sqrt_log.IdempotentPreparationProgramRepeat
-import algorithms.subexponential_sat.sqrt_log.RingProgramWords
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafParametersProgramField
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentPreparationProgramRepeat
+import Algorithms.SubexponentialSAT.SqrtLog.RingProgramWords
 
 namespace OAI.Algorithms
 

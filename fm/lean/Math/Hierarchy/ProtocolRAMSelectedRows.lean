@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMSelectedTape
-import hierarchy.ProtocolRAMRepairHistogram
+import Hierarchy.ProtocolRAMSelectedTape
+import Hierarchy.ProtocolRAMRepairHistogram
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

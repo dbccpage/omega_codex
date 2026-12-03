@@ -1,5 +1,5 @@
-import algebra.finitistic.ordinary.OrdinaryResolutionQuasiIso
-import algebra.finitistic.ordinary.OrdinaryTensorIdealActions
+import Algebra.Finitistic.Ordinary.OrdinaryResolutionQuasiIso
+import Algebra.Finitistic.Ordinary.OrdinaryTensorIdealActions
 import Mathlib.RingTheory.Flat.Basic
 
 namespace OAI

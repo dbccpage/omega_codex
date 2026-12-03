@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedGaugeEquation
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialRealSourceGauge
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedGaugeEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialRealSourceGauge
 
 namespace OAI
 

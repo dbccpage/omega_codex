@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.energy.WidthInduction
-import number_theory.dirichlet_l.energy.WidthFloor
-import number_theory.dirichlet_l.energy.StageReserveSchedule
-import number_theory.dirichlet_l.energy.BandMonotonicity
+import NumberTheory.DirichletL.Energy.WidthInduction
+import NumberTheory.DirichletL.Energy.WidthFloor
+import NumberTheory.DirichletL.Energy.StageReserveSchedule
+import NumberTheory.DirichletL.Energy.BandMonotonicity
 
 namespace OAI
 

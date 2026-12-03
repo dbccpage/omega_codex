@@ -1,4 +1,4 @@
-import optimization.linear_programming.contract.AppOracleMachine
+import Optimization.LinearProgramming.Contract.AppOracleMachine
 
 /-! Consistency of the newest-first scalar history with the oracle used by the RAM. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.SquareGrid
+import Combinatorics.Hamiltonian.SquareGrid
 
 namespace OAI
 

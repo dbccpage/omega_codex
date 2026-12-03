@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.IndependentCoordinateKernel
-import number_theory.prime_packets.DisintegrationEntropy
+import NumberTheory.DukePrimeDegree.Geometry.IndependentCoordinateKernel
+import NumberTheory.PrimePackets.DisintegrationEntropy
 
 namespace OAI
 

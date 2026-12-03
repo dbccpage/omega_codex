@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundRegularFormulas
+import SetTheory.PartitionPrinciple.Definability.GroundRegularFormulas
 
 namespace OAI
 

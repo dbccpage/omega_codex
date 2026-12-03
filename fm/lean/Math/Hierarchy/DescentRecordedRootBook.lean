@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRootBook
-import hierarchy.DescentRotorReservationSources
+import Hierarchy.DescentPhysicalRootBook
+import Hierarchy.DescentRotorReservationSources
 
 namespace OAI
 /-! # Printed root tables addressed from the actual reset stencil and estimator fields -/

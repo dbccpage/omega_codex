@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.BulkDeletionCost
+import NumberTheory.Ostmann.Arithmetic.BulkDeletionCost
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.SheafHomModule
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafHomModule
 
 /-! # Sheaf Hom Evaluation -/
 

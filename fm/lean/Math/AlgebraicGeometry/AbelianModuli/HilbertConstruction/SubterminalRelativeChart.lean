@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.RepresentableOpenGlueData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.RepresentableOpenGlueData
 import Mathlib.AlgebraicGeometry.Pullbacks
 
 /-! # Subterminal Relative Chart -/

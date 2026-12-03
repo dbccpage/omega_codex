@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CenteredShortCoefficients
+import NumberTheory.JointDickman.Counting.CenteredShortCoefficients
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.relativity.cks.BondiBalance
-import geometry.relativity.cks.TailConstraints
+import Geometry.Relativity.CKS.BondiBalance
+import Geometry.Relativity.CKS.TailConstraints
 
 namespace OAI
 

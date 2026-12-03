@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polynomial.CoordinateChangeEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.EvaluationInvariance
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.CokernelRelabeling
-import algebraic_geometry.abelian_moduli.hilbert_construction.unit.RowLinearEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polynomial.CoordinateChangeEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.EvaluationInvariance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.CokernelRelabeling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Unit.RowLinearEquivalence
 
 /-! # Frame Rank Invariance -/
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorWordRows
+import ThreeFlat.Diagonal.CompressorWordRows
 
 namespace OAI
 /-! # Interpretation of the linked chronological successor-row template -/

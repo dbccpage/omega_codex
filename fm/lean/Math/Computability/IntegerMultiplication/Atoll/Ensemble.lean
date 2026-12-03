@@ -1,4 +1,4 @@
-import computability.integer_multiplication.atoll.Shift
+import Computability.IntegerMultiplication.Atoll.Shift
 
 namespace OAI
 namespace Computability

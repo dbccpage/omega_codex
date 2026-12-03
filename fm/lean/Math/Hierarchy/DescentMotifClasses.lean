@@ -1,5 +1,5 @@
-import hierarchy.DescentSixPartyGadget
-import computability.border_vnp.CrossingNetwork
+import Hierarchy.DescentSixPartyGadget
+import Computability.BorderVNP.CrossingNetwork
 
 namespace OAI
 /-! # The actual partition used to merge motif demand legs and private wires -/

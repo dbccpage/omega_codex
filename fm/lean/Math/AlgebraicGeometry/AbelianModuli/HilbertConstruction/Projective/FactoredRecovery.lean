@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FactoredBaseRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.RingMapBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FactoredBaseRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.RingMapBaseChange
 
 /-! # Factored Recovery -/
 

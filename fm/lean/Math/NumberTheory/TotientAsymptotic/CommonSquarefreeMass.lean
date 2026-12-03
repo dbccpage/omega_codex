@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SquarefreeIntervalMass
-import number_theory.totient_asymptotic.CommonLargestPrime
+import NumberTheory.TotientAsymptotic.SquarefreeIntervalMass
+import NumberTheory.TotientAsymptotic.CommonLargestPrime
 
 namespace OAI
 

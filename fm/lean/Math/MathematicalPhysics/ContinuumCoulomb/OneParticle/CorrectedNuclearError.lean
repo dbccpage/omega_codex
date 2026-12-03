@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.OrthonormalLocalizedModes
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedOrbitalNuclearError
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.OrthonormalLocalizedModes
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedOrbitalNuclearError
 
 namespace OAI
 

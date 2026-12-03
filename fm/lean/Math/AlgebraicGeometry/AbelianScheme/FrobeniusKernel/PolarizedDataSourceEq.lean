@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.pel.Iso
+import AlgebraicGeometry.PELModuli.IntegralModel.PEL.Iso
 
 /-! # Polarized Data Source Eq -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.HyperspaceIncidence
+import Analysis.CircleDomains.Modulus.HyperspaceIncidence
 import Mathlib.MeasureTheory.Constructions.Polish.Basic
 import Mathlib.MeasureTheory.Measure.Prod
 

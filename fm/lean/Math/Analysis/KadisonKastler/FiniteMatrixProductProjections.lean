@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.FiniteMatrixPartitions
-import analysis.kadison_kastler.FiniteBlockTraceLimit
-import analysis.kadison_kastler.TracialSequenceQuotient
-import analysis.kadison_kastler.OrthogonalIdempotentIndependence
+import Analysis.KadisonKastler.FiniteMatrixPartitions
+import Analysis.KadisonKastler.FiniteBlockTraceLimit
+import Analysis.KadisonKastler.TracialSequenceQuotient
+import Analysis.KadisonKastler.OrthogonalIdempotentIndependence
 
 namespace OAI
 

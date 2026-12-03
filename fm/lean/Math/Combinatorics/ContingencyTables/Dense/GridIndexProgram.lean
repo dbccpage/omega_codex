@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.FiniteGridWords
-import combinatorics.contingency_tables.transport.AxisProposalTest
+import Combinatorics.ContingencyTables.Transport.FiniteGridWords
+import Combinatorics.ContingencyTables.Transport.AxisProposalTest
 
 namespace OAI
 

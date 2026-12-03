@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.FixedRadialSource
-import number_theory.dirichlet_l.energy.ZeroComparison
+import NumberTheory.DirichletL.Energy.FixedRadialSource
+import NumberTheory.DirichletL.Energy.ZeroComparison
 
 namespace OAI
 

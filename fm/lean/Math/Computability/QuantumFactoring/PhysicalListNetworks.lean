@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalCompletionOutput
-import computability.quantum_factoring.TensorWiring
-import computability.quantum_factoring.PreparedOracle
-import computability.quantum_factoring.TransitionNetworks
-import computability.quantum_factoring.PhysicalListSlots
+import Computability.QuantumFactoring.PhysicalCompletionOutput
+import Computability.QuantumFactoring.TensorWiring
+import Computability.QuantumFactoring.PreparedOracle
+import Computability.QuantumFactoring.TransitionNetworks
+import Computability.QuantumFactoring.PhysicalListSlots
 
 namespace OAI
 

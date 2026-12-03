@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_functions.DimensionContentMeasure
-import analysis.jiang_su.trace_cone.CuntzDenseMaps
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionFunctions.DimensionContentMeasure
+import Analysis.JiangSu.TraceCone.CuntzDenseMaps
 
 namespace OAI
 

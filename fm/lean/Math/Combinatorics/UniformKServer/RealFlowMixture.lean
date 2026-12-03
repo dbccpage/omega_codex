@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RealFlow
-import combinatorics.uniform_k_server.LawSupport
+import Combinatorics.UniformKServer.RealFlow
+import Combinatorics.UniformKServer.LawSupport
 
 namespace OAI
 

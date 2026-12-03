@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRouteWords
-import hierarchy.DescentTerminalBinPack
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentTerminalRouteWords
+import Hierarchy.DescentTerminalBinPack
+import Hierarchy.ProtocolRAMPortRanks
 import Mathlib.Data.Fintype.Pi
 
 namespace OAI

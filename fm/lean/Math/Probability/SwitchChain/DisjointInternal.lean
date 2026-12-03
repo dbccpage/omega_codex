@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointReconstruct
-import probability.switch_chain.CrossMatrix
+import Probability.SwitchChain.DisjointReconstruct
+import Probability.SwitchChain.CrossMatrix
 
 namespace OAI
 

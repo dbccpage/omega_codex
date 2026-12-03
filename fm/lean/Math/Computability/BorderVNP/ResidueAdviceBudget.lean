@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueAdviceCircuit
+import Computability.BorderVNP.ResidueAdviceCircuit
 
 /-! # Uniform gate bound for the actual arithmetic-branch advice equations
 

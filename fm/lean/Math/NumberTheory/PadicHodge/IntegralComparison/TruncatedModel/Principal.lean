@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFrame
-import number_theory.padic_hodge.integral_comparison.open.CrystallinePDCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.FrameInjective
-import number_theory.padic_hodge.geometric_comparison.ComplexAssemblyPresheaves
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFrame
+import NumberTheory.PadicHodge.IntegralComparison.Open.CrystallinePDCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.FrameInjective
+import NumberTheory.PadicHodge.GeometricComparison.ComplexAssemblyPresheaves
 
 /-! # Principal -/
 

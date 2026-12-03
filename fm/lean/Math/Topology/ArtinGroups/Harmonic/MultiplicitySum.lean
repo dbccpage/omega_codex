@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FrameFamily
-import topology.artin_groups.complexes.FiniteFamilyLevelSupport
-import topology.artin_groups.realizations.FiniteWeightedNatSums
+import Topology.ArtinGroups.Harmonic.FrameFamily
+import Topology.ArtinGroups.Complexes.FiniteFamilyLevelSupport
+import Topology.ArtinGroups.Realizations.FiniteWeightedNatSums
 
 namespace OAI
 

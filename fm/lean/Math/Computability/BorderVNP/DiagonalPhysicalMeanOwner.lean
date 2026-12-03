@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalGreedyTally
-import computability.border_vnp.DiagonalPhysicalAssignments
+import Computability.BorderVNP.CubePhysicalGreedyTally
+import Computability.BorderVNP.DiagonalPhysicalAssignments
 
 /-! # The public cell placement and native owner used for each diagonal path -/
 

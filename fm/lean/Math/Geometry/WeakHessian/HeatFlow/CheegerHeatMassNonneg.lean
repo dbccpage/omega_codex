@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.curvature.DecayWeight
-import geometry.weak_hessian.measure.IntegrableFatouNonneg
+import Geometry.WeakHessian.Curvature.DecayWeight
+import Geometry.WeakHessian.Measure.IntegrableFatouNonneg
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.pde.schauder.calculus.boundary.SchauderLift
-import analysis.pde.schauder.calculus.boundary.EvenHolder
-import analysis.pde.schauder.calculus.boundary.SupportBounds
-import analysis.pde.schauder.boundary.jet.Lift
+import Analysis.PDE.Schauder.Calculus.Boundary.SchauderLift
+import Analysis.PDE.Schauder.Calculus.Boundary.EvenHolder
+import Analysis.PDE.Schauder.Calculus.Boundary.SupportBounds
+import Analysis.PDE.Schauder.Boundary.Jet.Lift
 
 /-! The sharp, unconditional flat-boundary Poisson estimate. The forcing need
 not vanish on the boundary: its actual Hölder trace is lifted first. -/

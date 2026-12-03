@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.periodic.HigherJet
-import analysis.normed.function.holder.banach.Norm
+import Analysis.PDE.Dirichlet.Periodic.HigherJet
+import Analysis.Normed.Function.Holder.Banach.Norm
 
 open Set Metric Module
 noncomputable section

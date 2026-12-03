@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.RowLattice
-import geometry.heilbronn_triangle.IntegralAmbientLattice
+import Geometry.HeilbronnTriangle.RowLattice
+import Geometry.HeilbronnTriangle.IntegralAmbientLattice
 
 namespace OAI
 

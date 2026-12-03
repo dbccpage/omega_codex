@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.caps.CapAreaFormula
+import Geometry.IsometricImmersion.Caps.CapAreaFormula
 
 namespace OAI
 

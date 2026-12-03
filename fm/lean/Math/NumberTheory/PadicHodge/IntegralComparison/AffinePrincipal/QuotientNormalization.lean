@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.closed.QuotientSectionNormalization
-import number_theory.padic_hodge.integral_comparison.affine_principal.Hom
-import number_theory.padic_hodge.integral_comparison.finite.PushforwardCoherence
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import NumberTheory.PadicHodge.IntegralComparison.Closed.QuotientSectionNormalization
+import NumberTheory.PadicHodge.IntegralComparison.AffinePrincipal.Hom
+import NumberTheory.PadicHodge.IntegralComparison.Finite.PushforwardCoherence
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 
 /-! # Quotient Normalization -/
 

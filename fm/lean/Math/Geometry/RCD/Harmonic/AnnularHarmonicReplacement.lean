@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HarmonicReplacementEnergy
-import geometry.rcd.sobolev.UniformAnnularCoercivity
+import Geometry.RCD.Sobolev.HarmonicReplacementEnergy
+import Geometry.RCD.Sobolev.UniformAnnularCoercivity
 
 namespace OAI
 

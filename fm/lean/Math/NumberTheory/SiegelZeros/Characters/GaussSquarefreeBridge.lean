@@ -3,7 +3,7 @@ import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.NormNum
-import number_theory.siegel_zeros.local_algebra.GaussMinimalPolynomial
+import NumberTheory.SiegelZeros.LocalAlgebra.GaussMinimalPolynomial
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineProductHeadersFrameLemmas
-import computability.unique_games.pcp.SourceRuntimeSpace
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineProductHeadersFrameLemmas
+import Computability.UniqueGames.PCP.SourceRuntimeSpace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReindexedSegreEvaluation
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.SegreOver
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReindexedSegreEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.SegreOver
 
 /-! # Standard Graded Map -/
 

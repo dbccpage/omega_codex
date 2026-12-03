@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.PhysicalBatchLaw
+import Combinatorics.KMedian.Process.PhysicalBatchLaw
 
 namespace OAI
 

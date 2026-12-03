@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteScheduleLocalScalarConstruction
+import Combinatorics.Progressions.Estimates.PreparedFiniteScheduleLocalScalarConstruction
 
 namespace OAI
 

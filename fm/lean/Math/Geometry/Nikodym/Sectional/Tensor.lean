@@ -1,6 +1,6 @@
-import geometry.nikodym.sectional.Symmetry
-import geometry.nikodym.sectional.MetricAlgebra
-import geometry.nikodym.sectional.Polarization
+import Geometry.Nikodym.Sectional.Symmetry
+import Geometry.Nikodym.Sectional.MetricAlgebra
+import Geometry.Nikodym.Sectional.Polarization
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.SmoothCoordinateMetric

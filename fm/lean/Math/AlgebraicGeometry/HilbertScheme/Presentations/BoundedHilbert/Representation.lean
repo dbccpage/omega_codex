@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.Data
-import algebraic_geometry.hilbert_scheme.presentations.local.MorphismFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.Data
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.MorphismFactorization
 
 /-! # Representation -/
 

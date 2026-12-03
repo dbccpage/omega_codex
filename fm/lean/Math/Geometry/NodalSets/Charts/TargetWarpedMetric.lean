@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.ImmersionMetric
-import geometry.nodal_sets.elliptic.TargetEmbedding
-import geometry.nodal_sets.elliptic.WarpedAmbientForm
+import Geometry.NodalSets.Charts.ImmersionMetric
+import Geometry.NodalSets.Elliptic.TargetEmbedding
+import Geometry.NodalSets.Elliptic.WarpedAmbientForm
 
 namespace OAI
 

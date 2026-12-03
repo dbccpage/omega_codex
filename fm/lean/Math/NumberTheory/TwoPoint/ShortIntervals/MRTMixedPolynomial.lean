@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMixedMoment
+import NumberTheory.TwoPoint.ShortIntervals.MRTMixedMoment
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentActorDestination
-import hierarchy.DescentOrdinaryHubRows
+import Hierarchy.DescentActorDestination
+import Hierarchy.DescentOrdinaryHubRows
 
 namespace OAI
 /-! # The physical target rack, group and block of every ordinary actor -/

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.MatrixReflection
+import Geometry.Borsuk.MatrixGeometry.MatrixReflection
 
 namespace OAI
 

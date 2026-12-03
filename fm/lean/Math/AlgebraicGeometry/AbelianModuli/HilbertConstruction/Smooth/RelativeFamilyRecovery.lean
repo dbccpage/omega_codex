@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.RelativeUniversality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.ParameterEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.RelativeUniversality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.ParameterEquivalence
 
 /-! # Relative Family Recovery -/
 

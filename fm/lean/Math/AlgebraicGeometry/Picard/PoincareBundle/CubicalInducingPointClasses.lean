@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.InducingClass
-import algebraic_geometry.formal_geometry.completion.SchemePointPicardPairing
+import AlgebraicGeometry.Picard.PoincareBundle.InducingClass
+import AlgebraicGeometry.FormalGeometry.Completion.SchemePointPicardPairing
 
 /-! # Cubical Inducing Point Classes -/
 

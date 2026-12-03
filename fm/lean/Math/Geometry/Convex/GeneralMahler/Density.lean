@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Cone
-import geometry.convex.general_mahler.Growth
+import Geometry.Convex.GeneralMahler.Cone
+import Geometry.Convex.GeneralMahler.Growth
 
 namespace OAI
 /-! The Gaussian integrations in §§02--06: Lebesgue density and

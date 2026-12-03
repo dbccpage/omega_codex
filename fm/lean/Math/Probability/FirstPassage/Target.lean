@@ -1,4 +1,4 @@
-import probability.first_passage.Paths
+import Probability.FirstPassage.Paths
 import Mathlib.Probability.Distributions.Exponential
 import Mathlib.Probability.Independence.Basic
 import Mathlib.Analysis.Calculus.FDeriv.Basic

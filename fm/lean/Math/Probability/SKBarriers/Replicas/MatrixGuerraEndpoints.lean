@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixGuerraKernel
-import probability.sk_barriers.hierarchy.BlockSiteFields
+import Probability.SKBarriers.Replicas.MatrixGuerraKernel
+import Probability.SKBarriers.Hierarchy.BlockSiteFields
 
 namespace OAI
 

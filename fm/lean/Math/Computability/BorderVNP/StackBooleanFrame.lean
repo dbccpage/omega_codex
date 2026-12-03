@@ -1,6 +1,6 @@
-import computability.border_vnp.StackFrameMachine
-import computability.bin_packing.cook_levin.MachineCircuit
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.BorderVNP.StackFrameMachine
+import Computability.BinPacking.CookLevin.MachineCircuit
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-!
 # Shared Boolean frames for deterministic binary stack computations

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.definability.GroundLiftedRowTupleSupports
-import set_theory.partition_principle.definability.GroundSemanticStructuralDataSupport
+import SetTheory.PartitionPrinciple.Definability.GroundLiftedRowTupleSupports
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticStructuralDataSupport
 
 namespace OAI
 

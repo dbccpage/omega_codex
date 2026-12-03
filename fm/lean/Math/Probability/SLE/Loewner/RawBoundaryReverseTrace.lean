@@ -1,5 +1,5 @@
-import probability.sle.loewner.RawBoundaryTraceIdentification
-import probability.sle.loewner.InitialConeFromInterval
+import Probability.SLE.Loewner.RawBoundaryTraceIdentification
+import Probability.SLE.Loewner.InitialConeFromInterval
 
 namespace OAI
 

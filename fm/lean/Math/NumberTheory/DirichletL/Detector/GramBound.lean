@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.GramScaleLoss
+import NumberTheory.DirichletL.Detector.GramScaleLoss
 
 namespace OAI
 

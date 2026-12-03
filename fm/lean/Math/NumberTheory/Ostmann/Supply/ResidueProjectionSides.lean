@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ResidueProjectionScalar
-import number_theory.ostmann.supply.CenteredResidueProjection
+import NumberTheory.Ostmann.Supply.ResidueProjectionScalar
+import NumberTheory.Ostmann.Supply.CenteredResidueProjection
 
 namespace OAI
 

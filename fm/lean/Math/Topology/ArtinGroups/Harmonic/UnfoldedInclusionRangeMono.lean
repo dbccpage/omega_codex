@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.FrameFamilyWeightedLevel
+import Topology.ArtinGroups.Realizations.FrameFamilyWeightedLevel
 
 namespace OAI
 

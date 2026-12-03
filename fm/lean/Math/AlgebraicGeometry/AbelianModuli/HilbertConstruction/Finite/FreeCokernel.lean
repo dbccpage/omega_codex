@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.Kernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.Kernel
 import Mathlib.RingTheory.Finiteness.Basic
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 

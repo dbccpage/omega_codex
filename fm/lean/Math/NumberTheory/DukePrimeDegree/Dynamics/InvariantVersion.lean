@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.LeafLusin
+import NumberTheory.DukePrimeDegree.Geometry.LeafLusin
 
 namespace OAI
 

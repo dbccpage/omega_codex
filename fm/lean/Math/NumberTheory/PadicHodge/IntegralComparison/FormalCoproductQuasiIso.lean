@@ -5,7 +5,7 @@ import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.Functor
 import Mathlib.CategoryTheory.Adjunction.Additive
 import Mathlib.CategoryTheory.Sites.SheafCohomology.Cech
-import number_theory.padic_hodge.integral_comparison.QuasiIsoFunctorIso
+import NumberTheory.PadicHodge.IntegralComparison.QuasiIsoFunctorIso
 
 /-! # Formal Coproduct Quasi Iso -/
 

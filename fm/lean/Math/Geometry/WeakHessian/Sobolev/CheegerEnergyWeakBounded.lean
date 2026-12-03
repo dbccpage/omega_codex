@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CongrAeLeft
-import geometry.weak_hessian.heat_flow.FormGeneratorSymmetric
+import Geometry.WeakHessian.Sobolev.CongrAeLeft
+import Geometry.WeakHessian.HeatFlow.FormGeneratorSymmetric
 
 namespace OAI
 

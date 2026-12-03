@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedLeafCoordinates
-import hierarchy.DescentNamedTerminalLeaf
-import hierarchy.DescentTerminalBranchInputs
+import Hierarchy.DescentNamedLeafCoordinates
+import Hierarchy.DescentNamedTerminalLeaf
+import Hierarchy.DescentTerminalBranchInputs
 
 namespace OAI
 /-! # Actual reached records used by the fixed native terminal leaf -/

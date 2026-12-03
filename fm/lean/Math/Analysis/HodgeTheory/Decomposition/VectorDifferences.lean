@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorTranslations
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceQuotients
+import Analysis.HodgeTheory.Decomposition.VectorTranslations
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceQuotients
 
 /-! # Vector Differences -/
 

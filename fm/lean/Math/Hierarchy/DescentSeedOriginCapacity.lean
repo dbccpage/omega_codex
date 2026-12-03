@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedOriginIdentity
-import hierarchy.DescentDatedStageVenue
+import Hierarchy.DescentSeedOriginIdentity
+import Hierarchy.DescentDatedStageVenue
 
 namespace OAI
 /-! # The physical venue and host capacity under original-world identification -/

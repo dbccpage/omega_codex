@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzMotion
-import computability.border_vnp.ShortenEpochProduct
+import Computability.BorderVNP.CoverLorentzMotion
+import Computability.BorderVNP.ShortenEpochProduct
 
 /-!
 # Placing wires in products of congruence surfaces

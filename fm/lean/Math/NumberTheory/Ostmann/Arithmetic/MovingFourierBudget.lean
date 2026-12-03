@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFourierVariation
-import number_theory.ostmann.arithmetic.ArithmeticErrorRates
+import NumberTheory.Ostmann.Arithmetic.MovingFourierVariation
+import NumberTheory.Ostmann.Arithmetic.ArithmeticErrorRates
 
 namespace OAI
 

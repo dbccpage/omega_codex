@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.InverseLogWeight
-import number_theory.cubic_moment.estimates.PrimeDyadicReconstruction
-import number_theory.cubic_moment.estimates.PrimeDyadicMajorant
-import number_theory.cubic_moment.estimates.FixedAngularHecke
+import NumberTheory.CubicMoment.Estimates.InverseLogWeight
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicReconstruction
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicMajorant
+import NumberTheory.CubicMoment.Estimates.FixedAngularHecke
 
 namespace OAI
 

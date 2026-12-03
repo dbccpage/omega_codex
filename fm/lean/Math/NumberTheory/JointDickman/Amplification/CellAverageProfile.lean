@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RampProfile
+import NumberTheory.JointDickman.Amplification.RampProfile
 
 namespace OAI
 

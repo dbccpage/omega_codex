@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ScalarTerminalPruning
+import MeasureTheory.Falconer.Recursion.ScalarTerminalPruning
 
 namespace OAI
 

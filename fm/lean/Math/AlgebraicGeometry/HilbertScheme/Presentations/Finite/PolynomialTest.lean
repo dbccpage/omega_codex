@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded.GeneratorFunction
+import AlgebraicGeometry.HilbertScheme.Presentations.Bounded.GeneratorFunction
 
 /-! # Polynomial Test -/
 

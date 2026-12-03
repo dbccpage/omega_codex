@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.CorrugationFrozenFrame
+import Geometry.NodalSets.Charts.CorrugationFrozenFrame
 
 namespace OAI
 

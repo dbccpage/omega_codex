@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.cylinder.ArcClassification
-import combinatorics.polynomial_vacuum.cylinder.ArcPool
-import combinatorics.polynomial_vacuum.cylinder.ArcNorm
+import Combinatorics.PolynomialVacuum.Cylinder.ArcClassification
+import Combinatorics.PolynomialVacuum.Cylinder.ArcPool
+import Combinatorics.PolynomialVacuum.Cylinder.ArcNorm
 
 namespace OAI
 

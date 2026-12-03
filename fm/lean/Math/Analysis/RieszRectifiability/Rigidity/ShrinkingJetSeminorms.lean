@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.VanishingJetGrowth
-import analysis.riesz_rectifiability.limits.SchwartzCutoffConvergence
+import Analysis.RieszRectifiability.Rigidity.VanishingJetGrowth
+import Analysis.RieszRectifiability.Limits.SchwartzCutoffConvergence
 
 namespace OAI
 

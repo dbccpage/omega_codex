@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedActorHeaderTariff
-import hierarchy.DescentDatedActorGateTariff
-import hierarchy.DescentResetReceivedVolume
-import hierarchy.DescentResetClippedDatePrice
+import Hierarchy.DescentDatedActorHeaderTariff
+import Hierarchy.DescentDatedActorGateTariff
+import Hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentResetClippedDatePrice
 
 namespace OAI
 /-! The whole native actor classifier, shape census and compact inverse share a single

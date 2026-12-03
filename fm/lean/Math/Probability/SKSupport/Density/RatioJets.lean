@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.parabolic.ForwardConstruction
-import probability.sk_support.moments.BurgersJets
+import Probability.SKSupport.Parabolic.ForwardConstruction
+import Probability.SKSupport.Moments.BurgersJets
 
 namespace OAI
 

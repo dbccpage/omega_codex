@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.TripleGramStability
-import measure_theory.falconer.slicing.OrientedSlice
+import MeasureTheory.Falconer.Estimates.TripleGramStability
+import MeasureTheory.Falconer.Slicing.OrientedSlice
 
 namespace OAI
 

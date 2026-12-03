@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.ThetaToHarmonic
+import NumberTheory.Ostmann.ZeroDensity.ThetaToHarmonic
 
 namespace OAI
 

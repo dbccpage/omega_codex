@@ -1,4 +1,4 @@
-import analysis.modular_recovery.ModularCovariance
+import Analysis.ModularRecovery.ModularCovariance
 
 namespace OAI
 

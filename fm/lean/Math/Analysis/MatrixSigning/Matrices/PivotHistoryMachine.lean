@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.FixedPortRunSpec
-import analysis.matrix_signing.matrices.SavedPivotPacketMachine
+import Analysis.MatrixSigning.Machines.FixedPortRunSpec
+import Analysis.MatrixSigning.Matrices.SavedPivotPacketMachine
 
 namespace OAI
 

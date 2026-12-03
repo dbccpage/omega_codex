@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineActualAngle
-import probability.sle.geometry.MarkedWitnessReflection
+import Probability.SLE.Gauge.SerpentineActualAngle
+import Probability.SLE.Geometry.MarkedWitnessReflection
 
 namespace OAI
 

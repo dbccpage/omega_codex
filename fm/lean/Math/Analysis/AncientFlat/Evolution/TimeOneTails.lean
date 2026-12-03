@@ -1,5 +1,5 @@
-import analysis.ancient_flat.kernel.AdjointPairEstimate
-import analysis.ancient_flat.kernel.KernelMollifier
+import Analysis.AncientFlat.Kernel.AdjointPairEstimate
+import Analysis.AncientFlat.Kernel.KernelMollifier
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.Active
-import number_theory.dirichlet_l.moments.SecondLedger
+import NumberTheory.DirichletL.Moments.Active
+import NumberTheory.DirichletL.Moments.SecondLedger
 
 namespace OAI
 

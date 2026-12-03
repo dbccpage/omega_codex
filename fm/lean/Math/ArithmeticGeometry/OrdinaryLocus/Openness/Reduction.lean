@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.OrdinaryRestriction
-import arithmetic_geometry.ordinary_locus.openness.FiniteFlatNeighborhood
+import ArithmeticGeometry.OrdinaryLocus.Openness.OrdinaryRestriction
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteFlatNeighborhood
 
 /-! # Reduction -/
 

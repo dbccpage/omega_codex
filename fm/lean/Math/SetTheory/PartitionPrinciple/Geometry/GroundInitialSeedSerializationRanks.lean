@@ -1,5 +1,5 @@
-import set_theory.partition_principle.transfinite.GroundInitialMainStage
-import set_theory.partition_principle.transfinite.GroundMainStageInvariant
+import SetTheory.PartitionPrinciple.Transfinite.GroundInitialMainStage
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainStageInvariant
 
 namespace OAI
 

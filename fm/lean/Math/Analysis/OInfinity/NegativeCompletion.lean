@@ -1,4 +1,4 @@
-import analysis.o_infinity.NegativeCorner
+import Analysis.OInfinity.NegativeCorner
 
 namespace OAI
 

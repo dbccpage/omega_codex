@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechConnectingIso
+import RingTheory.Multiplicity.LechConnectingIso
 
 namespace OAI
 

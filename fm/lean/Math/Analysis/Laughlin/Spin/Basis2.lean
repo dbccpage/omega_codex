@@ -1,6 +1,6 @@
-import analysis.laughlin.spin.Basis
-import analysis.laughlin.spin.GenericOrthogonality
-import analysis.laughlin.spin.Intertwining
+import Analysis.Laughlin.Spin.Basis
+import Analysis.Laughlin.Spin.GenericOrthogonality
+import Analysis.Laughlin.Spin.Intertwining
 
 namespace OAI
 

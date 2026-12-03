@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.SquarefreeUnsmoothing
-import number_theory.joint_dickman.analysis.RieszLogTail
-import number_theory.joint_dickman.amplification.LogErrorAllCutoffs
+import NumberTheory.JointDickman.Arithmetic.SquarefreeUnsmoothing
+import NumberTheory.JointDickman.Analysis.RieszLogTail
+import NumberTheory.JointDickman.Amplification.LogErrorAllCutoffs
 
 namespace OAI
 

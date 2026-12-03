@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.Refinement
-import number_theory.padic_hodge.integral_comparison.geometric.AffineHomology
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechQuasiIso
-import algebraic_geometry.sheaf_cohomology.cech.Cochains
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.Refinement
+import NumberTheory.PadicHodge.IntegralComparison.Geometric.AffineHomology
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechQuasiIso
+import AlgebraicGeometry.SheafCohomology.Cech.Cochains
 
 /-! # Coefficient Quasi Iso -/
 

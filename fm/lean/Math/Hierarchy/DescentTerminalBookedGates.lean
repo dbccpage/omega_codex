@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalRouteIssue
-import hierarchy.DescentTerminalBinBookRead
-import hierarchy.DescentTerminalGatePadding
+import Hierarchy.DescentTerminalRouteIssue
+import Hierarchy.DescentTerminalBinBookRead
+import Hierarchy.DescentTerminalGatePadding
 
 namespace OAI
 /-! # Reached gate selectors for the actual bin controls, including every padded row -/

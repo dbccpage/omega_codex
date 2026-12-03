@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.EndFramedPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.ConnectedReducedConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.EndFramedPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.ConnectedReducedConstants
 
 /-! # Fiber Faithfulness -/
 

@@ -1,6 +1,6 @@
 import Lean.Elab.Tactic.Omega
-import algebraic_geometry.plane_curves.AnalyticScaling
-import algebraic_geometry.plane_curves.TaylorMultiplicity
+import AlgebraicGeometry.PlaneCurves.AnalyticScaling
+import AlgebraicGeometry.PlaneCurves.TaylorMultiplicity
 
 namespace OAI
 

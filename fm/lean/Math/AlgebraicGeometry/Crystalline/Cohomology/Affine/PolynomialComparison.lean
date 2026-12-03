@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.affine.PolynomialForms
-import algebraic_geometry.crystalline.cohomology.koszul.TensorMap
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.PolynomialForms
+import AlgebraicGeometry.Crystalline.Cohomology.Koszul.TensorMap
 
 /-! # Polynomial Comparison -/
 

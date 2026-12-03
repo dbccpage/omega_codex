@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.density.GaussianLogDensity
-import probability.sk_support.density.DensityFubini
+import Probability.SKSupport.Density.GaussianLogDensity
+import Probability.SKSupport.Density.DensityFubini
 
 namespace OAI
 

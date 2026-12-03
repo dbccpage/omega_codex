@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshPasses
-import hierarchy.DescentWalshPhysicalRange
+import Hierarchy.DescentPackedWalshPasses
+import Hierarchy.DescentWalshPhysicalRange
 
 namespace OAI
 /-! # Squaring the selected signed Walsh coefficients in place by a short-word dictionary -/

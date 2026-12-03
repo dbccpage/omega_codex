@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Recurse
+import Computability.IntegerMultiplication.Code.Recurse
 
 namespace OAI
 namespace Computability

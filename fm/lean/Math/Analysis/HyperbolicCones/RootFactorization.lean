@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.ConeRoots
-import analysis.hyperbolic_cones.LinePolynomial
+import Analysis.HyperbolicCones.ConeRoots
+import Analysis.HyperbolicCones.LinePolynomial
 
 namespace OAI
 

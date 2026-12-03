@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExternalEvaluatedFreeCoordinate
-import algebra.auslander_reiten.bar.ExternalBarFreePure
-import algebra.auslander_reiten.bar.NativeBarCompositeValues
+import Algebra.AuslanderReiten.Ext.ExternalEvaluatedFreeCoordinate
+import Algebra.AuslanderReiten.Bar.ExternalBarFreePure
+import Algebra.AuslanderReiten.Bar.NativeBarCompositeValues
 
 namespace OAI
 

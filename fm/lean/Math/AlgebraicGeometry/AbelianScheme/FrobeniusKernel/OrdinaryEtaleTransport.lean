@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReducedHeightOneMaps
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Multiplicative
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReducedHeightOneMaps
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Multiplicative
 
 /-! # Ordinary Etale Transport -/
 

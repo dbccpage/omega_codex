@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.RootPatternModel
+import Combinatorics.BalancedRyser.Probability.RootPatternModel
 
 namespace OAI
 

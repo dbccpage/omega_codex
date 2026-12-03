@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyReportWrites
-import computability.border_vnp.DiagonalTallyReportBatchCost
+import Computability.BorderVNP.DiagonalTallyReportWrites
+import Computability.BorderVNP.DiagonalTallyReportBatchCost
 
 /-! # Cursor advances and occupied physical intervals of report preparation -/
 

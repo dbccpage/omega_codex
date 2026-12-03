@@ -1,4 +1,4 @@
-import dynamics.standard_map.TransferCore
+import Dynamics.StandardMap.TransferCore
 
 namespace OAI
 

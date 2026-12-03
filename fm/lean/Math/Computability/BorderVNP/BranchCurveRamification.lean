@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchCurveLaurentOrder
-import computability.border_vnp.ResidueCompletion
+import Computability.BorderVNP.BranchCurveLaurentOrder
+import Computability.BorderVNP.ResidueCompletion
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-!

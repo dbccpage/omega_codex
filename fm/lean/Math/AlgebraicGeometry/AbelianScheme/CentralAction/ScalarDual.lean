@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.central_action.DualFactorization
-import algebraic_geometry.abelian_scheme.central_action.ScalarIsogeny
-import algebraic_geometry.abelian_scheme.central_action.Quotient
-import algebraic_geometry.abelian_scheme.central_action.SideResidues
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualFactorization
+import AlgebraicGeometry.AbelianScheme.CentralAction.ScalarIsogeny
+import AlgebraicGeometry.AbelianScheme.CentralAction.Quotient
+import AlgebraicGeometry.AbelianScheme.CentralAction.SideResidues
 
 /-! # Scalar Dual -/
 

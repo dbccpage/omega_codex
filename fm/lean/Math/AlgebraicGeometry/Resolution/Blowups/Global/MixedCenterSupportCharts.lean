@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.global.MixedCenterCoordinateChart
-import algebraic_geometry.resolution.blowups.SupportedBoundaryCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterCoordinateChart
+import AlgebraicGeometry.Resolution.Blowups.SupportedBoundaryCenterExtension
 
 /-! # Mixed Center Support Charts -/
 

@@ -3,7 +3,7 @@ import Mathlib.Data.Finset.Union
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Sum
 import Mathlib.Basic.Real.Basic
-import combinatorics.balanced_ryser.incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.Affine
 
 namespace OAI
 

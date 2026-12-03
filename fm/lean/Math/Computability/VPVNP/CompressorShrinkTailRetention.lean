@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkScheduledTail
-import computability.vpvnp.CompressorShrinkScheduledRetention
-import computability.vpvnp.CompressorShrinkSliceInterval
-import computability.vpvnp.CompressorCurrentGraph
+import Computability.VPVNP.CompressorShrinkScheduledTail
+import Computability.VPVNP.CompressorShrinkScheduledRetention
+import Computability.VPVNP.CompressorShrinkSliceInterval
+import Computability.VPVNP.CompressorCurrentGraph
 
 /-! # Physical shrinking readbacks after the terminal publication rows
 

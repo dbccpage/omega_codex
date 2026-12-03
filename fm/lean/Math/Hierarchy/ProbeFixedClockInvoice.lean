@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedDirectInvoice
-import hierarchy.ProbeFixedSpillTraversal
+import Hierarchy.ProbeFixedDirectInvoice
+import Hierarchy.ProbeFixedSpillTraversal
 
 namespace OAI
 /-! # The charge at each ordinary or reserve interval on the actual core routes -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSmallHeight
-import group_theory.polycyclic_recognition.finiteness.SequenceVanishingRate
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSmallHeight
+import GroupTheory.PolycyclicRecognition.Finiteness.SequenceVanishingRate
 
 namespace OAI
 

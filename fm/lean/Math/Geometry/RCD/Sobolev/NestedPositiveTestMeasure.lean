@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.PositiveCompactTestMeasure
+import Geometry.RCD.Sobolev.PositiveCompactTestMeasure
 
 namespace OAI
 

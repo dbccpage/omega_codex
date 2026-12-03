@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeGoodPaths
-import analysis.lipschitz_hilbert.trees.SourcePathProduct
+import Analysis.LipschitzHilbert.Trees.SourceTreeGoodPaths
+import Analysis.LipschitzHilbert.Trees.SourcePathProduct
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeLiftOrthogonality
-import number_theory.cubic_moment.theta.CubicThetaNonzeroSpectralResidue
-import number_theory.cubic_moment.theta.CubicThetaGlobalAutomorphicRange
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeLiftOrthogonality
+import NumberTheory.CubicMoment.Theta.CubicThetaNonzeroSpectralResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalAutomorphicRange
 
 namespace OAI
 

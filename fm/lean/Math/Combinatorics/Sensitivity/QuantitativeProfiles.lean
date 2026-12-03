@@ -1,5 +1,5 @@
-import combinatorics.sensitivity.ProfileArithmetic
-import combinatorics.sensitivity.ScalarBounds
+import Combinatorics.Sensitivity.ProfileArithmetic
+import Combinatorics.Sensitivity.ScalarBounds
 
 namespace OAI
 

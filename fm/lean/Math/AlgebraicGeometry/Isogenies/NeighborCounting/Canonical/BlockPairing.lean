@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.PairingValues
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CMPointsBlockComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.PairingValues
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CMPointsBlockComparison
 
 /-! # Block Pairing -/
 

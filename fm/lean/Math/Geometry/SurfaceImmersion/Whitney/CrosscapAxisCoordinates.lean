@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CrosscapAxisCurve
+import Geometry.SurfaceImmersion.Whitney.CrosscapAxisCurve
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.PrimePhasePolynomial
-import number_theory.joint_dickman.arithmetic.PrimeDistanceComparison
-import number_theory.joint_dickman.arithmetic.MertensDischarge
+import NumberTheory.JointDickman.Arithmetic.PrimePhasePolynomial
+import NumberTheory.JointDickman.Arithmetic.PrimeDistanceComparison
+import NumberTheory.JointDickman.Arithmetic.MertensDischarge
 
 namespace OAI
 

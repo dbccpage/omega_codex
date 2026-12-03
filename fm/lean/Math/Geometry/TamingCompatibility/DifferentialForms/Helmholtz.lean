@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.Bessel
+import Geometry.TamingCompatibility.DifferentialForms.Bessel
 
 namespace OAI
 

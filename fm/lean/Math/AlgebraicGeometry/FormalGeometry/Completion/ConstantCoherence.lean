@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.PullbackCoherence
+import AlgebraicGeometry.FormalGeometry.Completion.PullbackCoherence
 
 /-! # Constant Coherence -/
 

@@ -1,9 +1,9 @@
-import number_theory.ostmann.construction.GiantSourceProducer
-import number_theory.ostmann.construction.InitialSourceChoice
-import number_theory.ostmann.construction.NominalCenterSelectionRanges
-import number_theory.ostmann.construction.SourceWindowCoverage
-import number_theory.ostmann.construction.StatisticScale
-import number_theory.ostmann.preliminaries.Sizes
+import NumberTheory.Ostmann.Construction.GiantSourceProducer
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.NominalCenterSelectionRanges
+import NumberTheory.Ostmann.Construction.SourceWindowCoverage
+import NumberTheory.Ostmann.Construction.StatisticScale
+import NumberTheory.Ostmann.Preliminaries.Sizes
 
 namespace OAI
 

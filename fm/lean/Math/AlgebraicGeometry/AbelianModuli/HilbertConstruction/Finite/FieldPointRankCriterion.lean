@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.AlgebraPointRank
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FieldPointCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.AlgebraPointRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FieldPointCoordinates
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Field Point Rank Criterion -/

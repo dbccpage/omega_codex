@@ -1,6 +1,6 @@
-import geometry.nodal_sets.charts.LocalMetricJetContinuityLemmas
-import geometry.nodal_sets.elliptic.CorrugationEnvelopeJets
-import geometry.nodal_sets.elliptic.CorrugationLocalHessian
+import Geometry.NodalSets.Charts.LocalMetricJetContinuityLemmas
+import Geometry.NodalSets.Elliptic.CorrugationEnvelopeJets
+import Geometry.NodalSets.Elliptic.CorrugationLocalHessian
 
 namespace OAI
 

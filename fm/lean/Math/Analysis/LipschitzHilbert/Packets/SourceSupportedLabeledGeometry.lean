@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedLatticeData
-import analysis.lipschitz_hilbert.packets.SourceSelectorConcentrationActive
+import Analysis.LipschitzHilbert.Packets.SourceSupportedLatticeData
+import Analysis.LipschitzHilbert.Packets.SourceSelectorConcentrationActive
 
 namespace OAI
 

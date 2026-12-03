@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeIterationScales
-import number_theory.ostmann.characters.TemplateScheduledBounds
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeIterationScales
+import NumberTheory.Ostmann.Characters.TemplateScheduledBounds
 
 namespace OAI
 

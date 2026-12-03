@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkSurvivingAddress
-import computability.vpvnp.PairShrinkSurvivingPointers
-import computability.vpvnp.PairResidentFrameColumn
+import Computability.VPVNP.PairShrinkSurvivingAddress
+import Computability.VPVNP.PairShrinkSurvivingPointers
+import Computability.VPVNP.PairResidentFrameColumn
 
 /-!
 # Gathering a surviving endpoint into the six-party map buffer

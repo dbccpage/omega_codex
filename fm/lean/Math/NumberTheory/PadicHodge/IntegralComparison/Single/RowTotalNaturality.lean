@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.RowTotal
-import number_theory.padic_hodge.integral_comparison.CohomologyConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Single.RowTotal
+import NumberTheory.PadicHodge.IntegralComparison.CohomologyConcentrationNaturality
 
 /-! # Row Total Naturality -/
 

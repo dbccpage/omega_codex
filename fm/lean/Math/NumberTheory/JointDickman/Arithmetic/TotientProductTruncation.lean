@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.FiniteProductTail
-import number_theory.joint_dickman.probability.SingularSeriesMoments
+import NumberTheory.JointDickman.Amplification.FiniteProductTail
+import NumberTheory.JointDickman.Probability.SingularSeriesMoments
 
 namespace OAI
 

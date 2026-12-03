@@ -1,4 +1,4 @@
-import analysis.finite_factor.coupling.VectorBayes
+import Analysis.FiniteFactor.Coupling.VectorBayes
 
 namespace OAI
 

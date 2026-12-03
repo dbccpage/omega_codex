@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.CyclicPairNiltestDetection
-import combinatorics.progressions.nilpotent.PositiveShiftTestingNiltests
+import Combinatorics.Progressions.Nilpotent.CyclicPairNiltestDetection
+import Combinatorics.Progressions.Nilpotent.PositiveShiftTestingNiltests
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.WeakRadialTotalCost
+import MeasureTheory.Falconer.Radial.WeakRadialTotalCost
 import Mathlib.Order.Interval.Finset.Nat
 
 namespace OAI

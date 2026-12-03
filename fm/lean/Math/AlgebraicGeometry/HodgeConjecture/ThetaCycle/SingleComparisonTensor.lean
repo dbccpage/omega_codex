@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleComparisonJets
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleLineGeometricTensor
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleAdaptedDualSlots
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationGeometricTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleComparisonJets
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleLineGeometricTensor
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleAdaptedDualSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationGeometricTensor
 
 /-! # Single Comparison Tensor -/
 

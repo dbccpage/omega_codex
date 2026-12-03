@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.BoundedBoxConvergence
-import analysis.riesz_rectifiability.limits.LipschitzRepresentativeStrongLimit
-import analysis.riesz_rectifiability.flatness.AmbientAffineHeight
+import Analysis.RieszRectifiability.Limits.BoundedBoxConvergence
+import Analysis.RieszRectifiability.Limits.LipschitzRepresentativeStrongLimit
+import Analysis.RieszRectifiability.Flatness.AmbientAffineHeight
 
 namespace OAI
 

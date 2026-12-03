@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.SetModelFunctionIteration
+import Computability.DegreeRigidity.SetModels.SetModelFunctionIteration
 import Mathlib.Computability.Primrec.Basic
 
 namespace OAI

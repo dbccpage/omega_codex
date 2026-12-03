@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.CacheRows
+import Computability.DeterministicSum.CacheRows
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedOwnerWord
-import hierarchy.DescentPackedReverseMatch
-import hierarchy.DescentNativeDonorROM
+import Hierarchy.DescentPackedOwnerWord
+import Hierarchy.DescentPackedReverseMatch
+import Hierarchy.DescentNativeDonorROM
 
 namespace OAI
 /-! The fixed finite matching query and its old and newborn donor addresses. -/

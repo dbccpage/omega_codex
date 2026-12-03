@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.BoundaryIntegration
-import number_theory.dirichlet_l.hecke.Origin
-import number_theory.dirichlet_l.IdealLogDerivative
+import NumberTheory.DirichletL.Hecke.BoundaryIntegration
+import NumberTheory.DirichletL.Hecke.Origin
+import NumberTheory.DirichletL.IdealLogDerivative
 
 namespace OAI
 

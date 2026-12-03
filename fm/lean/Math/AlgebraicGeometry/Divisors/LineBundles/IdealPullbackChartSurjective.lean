@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.closed.PullbackAffineKernel
-import algebraic_geometry.divisors.line_bundles.scheme.IdealPullbackSections
-import algebraic_geometry.divisors.line_bundles.line_bundle.MorphismCoordinate
+import AlgebraicGeometry.Divisors.LineBundles.Closed.PullbackAffineKernel
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.IdealPullbackSections
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.MorphismCoordinate
 
 /-! # Ideal Pullback Chart Surjective -/
 

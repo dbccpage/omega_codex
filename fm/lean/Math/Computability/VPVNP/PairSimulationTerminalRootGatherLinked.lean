@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalRootGatherCode
+import Computability.VPVNP.PairSimulationTerminalRootGatherCode
 
 /-!
 # Installing the terminal root gather in the vertex image

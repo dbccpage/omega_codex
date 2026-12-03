@@ -1,4 +1,4 @@
-import analysis.separable_quotients.positive.ContinuumMeasure
+import Analysis.SeparableQuotients.Positive.ContinuumMeasure
 
 namespace OAI
 

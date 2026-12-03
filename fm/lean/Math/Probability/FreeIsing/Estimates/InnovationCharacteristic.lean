@@ -1,7 +1,7 @@
-import probability.free_ising.brownian.DriftMoments
-import probability.free_ising.conditioning.InnovationConditionalMoments
-import probability.free_ising.estimates.CharacteristicRecurrence
-import probability.free_ising.martingales.GaussianCriterion
+import Probability.FreeIsing.Brownian.DriftMoments
+import Probability.FreeIsing.Conditioning.InnovationConditionalMoments
+import Probability.FreeIsing.Estimates.CharacteristicRecurrence
+import Probability.FreeIsing.Martingales.GaussianCriterion
 
 namespace OAI
 

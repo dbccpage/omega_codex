@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.Coordinates
+import NumberTheory.DirichletL.Hecke.Coordinates
 
 namespace OAI
 

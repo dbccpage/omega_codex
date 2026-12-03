@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.probability.BernoulliBatches
+import Combinatorics.KMedian.Probability.BernoulliBatches
 
 namespace OAI
 

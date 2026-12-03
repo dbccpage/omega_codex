@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.MinorArcPrimeKernel
+import NumberTheory.TwoPoint.Fourier.MinorArcPrimeKernel
 
 namespace OAI
 

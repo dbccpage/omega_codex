@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.SinglePrime
-import number_theory.padic_hodge.geometric_comparison.first.ZeroQuotient
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.DeRhamOne
+import NumberTheory.PadicHodge.GeometricComparison.SinglePrime
+import NumberTheory.PadicHodge.GeometricComparison.First.ZeroQuotient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.DeRhamOne
 
 /-! # Functions One -/
 

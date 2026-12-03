@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RealWeightPMF
-import combinatorics.progressions.estimates.SplitSmoothProductProfile
+import Combinatorics.Progressions.Estimates.RealWeightPMF
+import Combinatorics.Progressions.Estimates.SplitSmoothProductProfile
 
 namespace OAI
 

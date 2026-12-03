@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanBoxExponents
-import group_theory.polycyclic_recognition.analysis.TemplateSupportDirections
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBoxExponents
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateSupportDirections
 
 namespace OAI
 

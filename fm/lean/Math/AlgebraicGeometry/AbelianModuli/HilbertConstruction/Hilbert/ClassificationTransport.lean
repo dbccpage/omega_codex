@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.UniversalBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.UniversalBaseChange
 
 /-! # Classification Transport -/
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.Descent
-import arithmetic_geometry.models.FoundationsPullback
+import ArithmeticGeometry.Models.Descent
+import ArithmeticGeometry.Models.FoundationsPullback
 
 /-! # Open -/
 

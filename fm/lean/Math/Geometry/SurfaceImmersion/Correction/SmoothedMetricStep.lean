@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.SmoothingMetricCrossBounds
+import Geometry.SurfaceImmersion.Correction.SmoothingMetricCrossBounds
 
 namespace OAI
 

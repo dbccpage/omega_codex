@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CompactReciprocalMultiplier
+import Geometry.RCD.Sobolev.CompactReciprocalMultiplier
 
 namespace OAI
 

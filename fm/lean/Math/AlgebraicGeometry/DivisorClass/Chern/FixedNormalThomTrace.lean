@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.FixedNormalCover
-import algebraic_geometry.hodge_conjecture.degree_two.RegularNormalThomComparison
+import AlgebraicGeometry.DivisorClass.Chern.FixedNormalCover
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularNormalThomComparison
 
 /-! # Fixed Normal Thom Trace -/
 

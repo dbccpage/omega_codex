@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.reference_fiber.PolarizedIso
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.PolarizedIso
 
 /-! # Intrinsic Rational -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPrimaryOriginalRole
-import hierarchy.DescentRetainedPrimitivePadding
-import hierarchy.DescentRetainedRoleOccupancy
+import Hierarchy.DescentPrimaryOriginalRole
+import Hierarchy.DescentRetainedPrimitivePadding
+import Hierarchy.DescentRetainedRoleOccupancy
 
 namespace OAI
 /-! # Previous primitive at the selected low digit, also when the real primary runs out -/

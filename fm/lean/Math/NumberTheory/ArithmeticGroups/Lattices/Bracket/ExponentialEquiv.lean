@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.ChangeDerivative
-import number_theory.arithmetic_groups.lattices.ContinuousBracketConstraints
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.ChangeDerivative
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousBracketConstraints
 
 /-! # Exponential Equiv -/
 

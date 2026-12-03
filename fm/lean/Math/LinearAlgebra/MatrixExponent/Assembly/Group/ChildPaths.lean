@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.assembly.group.Model
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.history.Reads
+import LinearAlgebra.MatrixExponent.Assembly.Group.Model
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.History.Reads
 
 /-! # Local adjacency from slot equality masks and edge flags -/
 

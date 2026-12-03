@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteOptionLabels
+import Combinatorics.HadwigerCounterexample.FiniteOptionLabels
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.split_tangent.BoxTransportBase
-import geometry.split_tangent.Basic
-import geometry.split_tangent.RationalFamilyCover
+import Geometry.SplitTangent.BoxTransportBase
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.RationalFamilyCover
 
 namespace OAI
 

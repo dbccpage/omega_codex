@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DivisorFactorBound
-import number_theory.egyptian_fractions.WeightedBinomial
+import NumberTheory.EgyptianFractions.DivisorFactorBound
+import NumberTheory.EgyptianFractions.WeightedBinomial
 
 namespace OAI
 noncomputable section

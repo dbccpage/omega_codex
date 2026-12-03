@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassRectSum
+import Computability.NearSquareRoot.KernelPassRectSum
 
 /-! # One charged rectangle in a restricted binary template
 

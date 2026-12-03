@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PairCentral
-import probability.signed_sweeps.GroupedDensity
+import Probability.SignedSweeps.PairCentral
+import Probability.SignedSweeps.GroupedDensity
 
 namespace OAI
 

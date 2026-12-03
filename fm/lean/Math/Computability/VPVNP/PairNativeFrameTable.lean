@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMFlow
-import computability.vpvnp.PairNativeFrameReads
+import Computability.VPVNP.PrimedInputRAMFlow
+import Computability.VPVNP.PairNativeFrameReads
 
 /-! # Relocatable instruction rows for installing the terminal geometry frame
 

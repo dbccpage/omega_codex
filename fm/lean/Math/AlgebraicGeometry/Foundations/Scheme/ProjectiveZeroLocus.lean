@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.HomogeneousEvalMap
+import AlgebraicGeometry.Foundations.Scheme.HomogeneousEvalMap
 import Mathlib.LinearAlgebra.Projectivization.Basic
 
 /-! # Projective Zero Locus -/

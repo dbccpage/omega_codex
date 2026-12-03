@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryPeerRows
+import Hierarchy.DescentOrdinaryPeerRows
 
 namespace OAI
 /-! The count published alongside an ordinary adjacency table is the previous

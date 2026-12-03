@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.FilledScalarL2
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Sobolev.FilledScalarL2
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
 
 namespace OAI
 

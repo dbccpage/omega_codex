@@ -1,4 +1,4 @@
-import computability.degree_rigidity.set_models.FiniteClosure
+import Computability.DegreeRigidity.SetModels.FiniteClosure
 
 namespace OAI
 

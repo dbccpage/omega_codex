@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.ConsecutiveProductTrialWitness
-import probability.invariant_ising.cavity.CavityWindowInputs
+import Probability.InvariantIsing.Cavity.ConsecutiveProductTrialWitness
+import Probability.InvariantIsing.Cavity.CavityWindowInputs
 
 namespace OAI
 

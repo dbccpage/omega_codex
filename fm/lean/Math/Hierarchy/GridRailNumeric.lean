@@ -1,4 +1,4 @@
-import hierarchy.GridLensSites
+import Hierarchy.GridLensSites
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.proper_image.Support
-import algebraic_geometry.cycle_class.thom.proper_image.SupportFields
-import algebraic_geometry.cycle_class.thom.proper_image.Reduction
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Support
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.SupportFields
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Reduction
 
 /-! # Dimension Drop -/
 

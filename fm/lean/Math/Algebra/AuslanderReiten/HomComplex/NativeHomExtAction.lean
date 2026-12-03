@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.ext.ExtKunnethMap
-import algebra.auslander_reiten.hom_complex.HomCochainNativeClass
-import algebra.auslander_reiten.resolutions.MapResolutionExtConjugate
+import Algebra.AuslanderReiten.Ext.ExtKunnethMap
+import Algebra.AuslanderReiten.HomComplex.HomCochainNativeClass
+import Algebra.AuslanderReiten.Resolutions.MapResolutionExtConjugate
 
 namespace OAI
 

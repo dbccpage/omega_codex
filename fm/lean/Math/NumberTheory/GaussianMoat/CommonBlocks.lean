@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.Smoothing
+import NumberTheory.GaussianMoat.Smoothing
 
 namespace OAI
 

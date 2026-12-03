@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.section.CupPrincipalLocal
-import algebraic_geometry.cycle_class.thom.section.CupRestriction
-import algebraic_geometry.cycle_class.thom.scheme.OpenSupportDetection
-import algebraic_geometry.cycle_class.thom.BoundedAffineNormalizationGraph
+import AlgebraicGeometry.CycleClass.Thom.Section.CupPrincipalLocal
+import AlgebraicGeometry.CycleClass.Thom.Section.CupRestriction
+import AlgebraicGeometry.CycleClass.Thom.Scheme.OpenSupportDetection
+import AlgebraicGeometry.CycleClass.Thom.BoundedAffineNormalizationGraph
 
 /-! # Cup Principal Detection -/
 

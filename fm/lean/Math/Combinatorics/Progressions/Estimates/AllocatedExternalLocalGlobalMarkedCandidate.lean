@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateOptionJointConclusion
-import combinatorics.progressions.geometry.GlobalMarkedNativeChartResetConditions
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateOptionJointConclusion
+import Combinatorics.Progressions.Geometry.GlobalMarkedNativeChartResetConditions
 
 namespace OAI
 

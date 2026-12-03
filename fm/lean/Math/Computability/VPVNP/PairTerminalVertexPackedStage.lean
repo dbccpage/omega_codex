@@ -1,4 +1,4 @@
-import computability.vpvnp.PairTerminalVertexFramePacked
+import Computability.VPVNP.PairTerminalVertexFramePacked
 
 /-!
 # From the native shared scan to each packed vertex

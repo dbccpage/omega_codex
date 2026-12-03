@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceDropPackets
-import analysis.lipschitz_hilbert.trees.SourceUnsignedSizeMonotone
+import Analysis.LipschitzHilbert.Packets.SourceDropPackets
+import Analysis.LipschitzHilbert.Trees.SourceUnsignedSizeMonotone
 
 namespace OAI
 

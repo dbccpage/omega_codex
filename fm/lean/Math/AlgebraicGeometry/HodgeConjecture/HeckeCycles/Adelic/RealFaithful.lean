@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.RealOperators
-import representation_theory.theta.PoissonAutomorphyFiniteFourier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.RealOperators
+import RepresentationTheory.Theta.PoissonAutomorphyFiniteFourier
 
 /-! # Real Faithful -/
 

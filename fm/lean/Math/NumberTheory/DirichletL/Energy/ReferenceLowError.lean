@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.ReferenceHomogeneousError
-import number_theory.dirichlet_l.moments.RayMaskedFloorCoefficients
+import NumberTheory.DirichletL.Energy.ReferenceHomogeneousError
+import NumberTheory.DirichletL.Moments.RayMaskedFloorCoefficients
 
 namespace OAI
 

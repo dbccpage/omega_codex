@@ -1,8 +1,8 @@
-import category_theory.thomason.simplicial.FinitePosetCoordinates
-import category_theory.thomason.simplicial.SingularCubeNaturality
-import category_theory.thomason.simplicial.SubdivisionFaceImages
-import category_theory.thomason.simplicial.TruncationCongruence
-import category_theory.thomason.simplicial.TruncationQuotientComposition
+import CategoryTheory.Thomason.Simplicial.FinitePosetCoordinates
+import CategoryTheory.Thomason.Simplicial.SingularCubeNaturality
+import CategoryTheory.Thomason.Simplicial.SubdivisionFaceImages
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Simplicial.TruncationQuotientComposition
 import Mathlib.Data.Fintype.Sort
 import Mathlib.Geometry.Convex.ConvexSpace.Barycenter
 import Mathlib.Order.Comparable

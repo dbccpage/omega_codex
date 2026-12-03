@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ExactProfileTransport
-import group_theory.polycyclic_recognition.analysis.DominatedProfileConcentration
+import GroupTheory.PolycyclicRecognition.Analysis.ExactProfileTransport
+import GroupTheory.PolycyclicRecognition.Analysis.DominatedProfileConcentration
 
 namespace OAI
 

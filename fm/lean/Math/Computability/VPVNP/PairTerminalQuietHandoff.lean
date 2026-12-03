@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalBlocks
+import Computability.VPVNP.PairSimulationTerminalBlocks
 
 /-! # Controller validity after a completed physical terminal phase -/
 

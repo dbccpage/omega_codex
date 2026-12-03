@@ -1,4 +1,4 @@
-import hierarchy.DescentResetTraffic
+import Hierarchy.DescentResetTraffic
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

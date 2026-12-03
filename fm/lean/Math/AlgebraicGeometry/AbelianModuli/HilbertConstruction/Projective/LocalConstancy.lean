@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Specialization
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.SpecializationConstancy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Specialization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.SpecializationConstancy
 
 /-! # Local Constancy -/
 

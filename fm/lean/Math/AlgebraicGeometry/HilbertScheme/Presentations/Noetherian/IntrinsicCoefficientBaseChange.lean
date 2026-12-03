@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.IntrinsicFiberPolynomial
-import algebraic_geometry.hilbert_scheme.presentations.saturation.CoefficientComposition
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.IntrinsicFiberPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.CoefficientComposition
 
 /-! # Intrinsic Coefficient Base Change -/
 

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.SubexpVectorEnumeration
-import algorithms.subexponential_sat.StackEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.SubexpVectorEnumeration
+import Algorithms.SubexponentialSAT.StackEncoding
 
 namespace OAI.Algorithms
 

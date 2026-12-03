@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.Finiteness
-import algebraic_geometry.quotients.finite_descent.SourceTrivializationTop
-import algebraic_geometry.quotients.finite_descent.InvariantLocalizationIs
+import AlgebraicGeometry.Quotients.FiniteDescent.Finiteness
+import AlgebraicGeometry.Quotients.FiniteDescent.SourceTrivializationTop
+import AlgebraicGeometry.Quotients.FiniteDescent.InvariantLocalizationIs
 import Mathlib.RingTheory.Finiteness.FinitePresentationLocal
 
 /-! # Flat Finiteness -/

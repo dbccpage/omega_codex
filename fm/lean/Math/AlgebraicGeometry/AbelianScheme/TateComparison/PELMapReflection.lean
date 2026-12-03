@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.DualMapBaseChange
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardAdjoints
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.DualMapBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardAdjoints
 
 /-! # PEL Map Reflection -/
 

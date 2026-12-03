@@ -1,6 +1,6 @@
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.Analysis.InnerProductSpace.Dual
-import geometry.rcd.sobolev.OrthonormalImageSpan
+import Geometry.RCD.Sobolev.OrthonormalImageSpan
 
 namespace OAI
 

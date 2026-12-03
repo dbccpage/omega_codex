@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.ControlledJointGrid
+import Combinatorics.Progressions.Sampling.ControlledJointGrid
 
 namespace OAI
 

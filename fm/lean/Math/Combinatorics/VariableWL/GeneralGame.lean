@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.ExactProjection
+import Combinatorics.VariableWL.ExactProjection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CrossingProjectionBounds
+import Geometry.SurfaceImmersion.Primitive.CrossingProjectionBounds
 
 namespace OAI
 

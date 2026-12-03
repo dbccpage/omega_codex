@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.RingPushoutKernel
+import AlgebraicGeometry.Divisors.LineBundles.RingPushoutKernel
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.BootstrapRealGaussian
-import number_theory.totient_asymptotic.SmallValueGaussian
+import NumberTheory.TotientAsymptotic.BootstrapRealGaussian
+import NumberTheory.TotientAsymptotic.SmallValueGaussian
 
 namespace OAI
 

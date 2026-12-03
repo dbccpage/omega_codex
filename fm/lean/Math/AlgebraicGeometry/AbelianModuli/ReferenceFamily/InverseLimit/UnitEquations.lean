@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.inverse_limit.Units
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InverseLimit.Units
 
 /-! # Unit Equations -/
 

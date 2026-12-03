@@ -1,11 +1,11 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.EtaleDimension
-import algebraic_geometry.seshadri.local_algebra.LocalDimension
-import algebraic_geometry.seshadri.sheaves.PullbackSectionOpenExact
-import algebraic_geometry.seshadri.geometry.EtaleLowerDimension
-import algebraic_geometry.seshadri.divisors.SectionCoefficientOrder
-import algebraic_geometry.seshadri.sheaves.EtaleLineFrame
-import algebraic_geometry.seshadri.geometry.IntegralImage
+import AlgebraicGeometry.Seshadri.Geometry.EtaleDimension
+import AlgebraicGeometry.Seshadri.LocalAlgebra.LocalDimension
+import AlgebraicGeometry.Seshadri.Sheaves.PullbackSectionOpenExact
+import AlgebraicGeometry.Seshadri.Geometry.EtaleLowerDimension
+import AlgebraicGeometry.Seshadri.Divisors.SectionCoefficientOrder
+import AlgebraicGeometry.Seshadri.Sheaves.EtaleLineFrame
+import AlgebraicGeometry.Seshadri.Geometry.IntegralImage
 
 namespace OAI
 

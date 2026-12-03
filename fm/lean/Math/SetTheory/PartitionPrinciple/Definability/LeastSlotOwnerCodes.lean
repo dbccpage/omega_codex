@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.TileStarIncomingCodes
+import SetTheory.PartitionPrinciple.Geometry.TileStarIncomingCodes
 
 namespace OAI
 

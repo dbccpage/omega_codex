@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.AveragedSquareMoment
+import Analysis.LipschitzHilbert.Estimates.AveragedSquareMoment
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

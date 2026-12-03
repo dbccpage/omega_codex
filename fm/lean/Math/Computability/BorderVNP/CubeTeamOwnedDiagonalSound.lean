@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeTeamVertexDirectoryFrame
-import computability.border_vnp.CubeISAOwnedStageInverse
-import computability.border_vnp.RoutingISACallInversion
+import Computability.BorderVNP.CubeTeamVertexDirectoryFrame
+import Computability.BorderVNP.CubeISAOwnedStageInverse
+import Computability.BorderVNP.RoutingISACallInversion
 
 /-! # Reading the actual private choices of an arbitrary returned diagonal role
 

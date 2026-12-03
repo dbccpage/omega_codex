@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorInitialPhysical
-import computability.vpvnp.LiveCompressedPairStartupRun
+import Computability.VPVNP.CompressorInitialPhysical
+import Computability.VPVNP.LiveCompressedPairStartupRun
 
 /-! # Exact startup memory of the physical pair at the cursor prefix -/
 

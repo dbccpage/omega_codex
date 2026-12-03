@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.SpinPriorFieldDerivative
-import probability.invariant_ising.fields.SpinPriorExponential
-import probability.invariant_ising.arrays.TensorFieldDerivativeLaw
+import Probability.InvariantIsing.Fields.SpinPriorFieldDerivative
+import Probability.InvariantIsing.Fields.SpinPriorExponential
+import Probability.InvariantIsing.Arrays.TensorFieldDerivativeLaw
 
 namespace OAI
 

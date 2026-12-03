@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.ExtDimensionShift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.ExtDimensionShift
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.Linear
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.RingTheory.Noetherian.Basic

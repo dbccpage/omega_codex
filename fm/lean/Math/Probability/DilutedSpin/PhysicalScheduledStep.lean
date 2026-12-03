@@ -1,7 +1,7 @@
-import probability.diluted_spin.PhysicalGridMultileaf
-import probability.diluted_spin.RegularPhysicalShift
-import probability.diluted_spin.ScheduledCovariance
-import probability.diluted_spin.ScheduledSingleton
+import Probability.DilutedSpin.PhysicalGridMultileaf
+import Probability.DilutedSpin.RegularPhysicalShift
+import Probability.DilutedSpin.ScheduledCovariance
+import Probability.DilutedSpin.ScheduledSingleton
 
 namespace OAI
 

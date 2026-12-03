@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PointwiseAlgebraicEndomorphism
+import GroupTheory.PolycyclicRecognition.Algebra.PointwiseAlgebraicEndomorphism
 import Mathlib.RingTheory.FiniteType
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 

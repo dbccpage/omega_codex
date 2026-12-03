@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.FormalBlockFamily
-import linear_algebra.spectral_books.PlaneGridContradiction
+import LinearAlgebra.SpectralBooks.FormalBlockFamily
+import LinearAlgebra.SpectralBooks.PlaneGridContradiction
 
 /-! # Composing planar map table circuits
 

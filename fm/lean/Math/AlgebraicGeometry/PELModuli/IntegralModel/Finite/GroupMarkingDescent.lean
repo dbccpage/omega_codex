@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.ParameterDescent
-import algebraic_geometry.abelian_scheme.torsion_quotient.FieldMarkingsOf
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ParameterDescent
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.FieldMarkingsOf
 
 /-! # Group Marking Descent -/
 

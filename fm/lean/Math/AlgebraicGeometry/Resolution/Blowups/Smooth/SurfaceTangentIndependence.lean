@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.curve.CoefficientTangentIndependence
-import algebraic_geometry.resolution.blowups.coefficient.TangentBaseChange
-import algebraic_geometry.resolution.blowups.NormalQuotientDimension
-import algebraic_geometry.resolution.blowups.coefficient.ComponentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Curve.CoefficientTangentIndependence
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.TangentBaseChange
+import AlgebraicGeometry.Resolution.Blowups.NormalQuotientDimension
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.ComponentBaseChange
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Surface Tangent Independence -/

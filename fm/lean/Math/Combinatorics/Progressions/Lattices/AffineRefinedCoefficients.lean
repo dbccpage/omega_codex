@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.SharedFreeCommonProjection
+import Combinatorics.Progressions.Linear.SharedFreeCommonProjection
 
 namespace OAI
 

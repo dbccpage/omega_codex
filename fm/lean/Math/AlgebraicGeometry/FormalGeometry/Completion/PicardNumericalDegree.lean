@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.LineBundleHilbertCoefficients
-import algebraic_geometry.formal_geometry.completion.GeneratedAmpleBundle
+import AlgebraicGeometry.FormalGeometry.Completion.LineBundleHilbertCoefficients
+import AlgebraicGeometry.FormalGeometry.Completion.GeneratedAmpleBundle
 
 /-! # Picard Numerical Degree -/
 

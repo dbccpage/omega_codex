@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.SquarefreeFrequency
-import number_theory.ostmann.characters.TranslatedCharacterPoisson
+import NumberTheory.Ostmann.QuadraticCenter.SquarefreeFrequency
+import NumberTheory.Ostmann.Characters.TranslatedCharacterPoisson
 
 namespace OAI
 

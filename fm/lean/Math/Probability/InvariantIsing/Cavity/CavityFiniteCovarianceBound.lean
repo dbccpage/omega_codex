@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCovariancePartitionBound
-import probability.invariant_ising.cavity.CavityFiniteField
-import probability.invariant_ising.cavity.CavityFieldResidual
+import Probability.InvariantIsing.Cavity.CavityCovariancePartitionBound
+import Probability.InvariantIsing.Cavity.CavityFiniteField
+import Probability.InvariantIsing.Cavity.CavityFieldResidual
 
 namespace OAI
 

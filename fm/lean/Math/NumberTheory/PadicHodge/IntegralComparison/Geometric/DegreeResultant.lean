@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.polynomial.DegreeShift
-import number_theory.padic_hodge.integral_comparison.DeterminantPolynomialResultant
+import NumberTheory.PadicHodge.IntegralComparison.Polynomial.DegreeShift
+import NumberTheory.PadicHodge.IntegralComparison.DeterminantPolynomialResultant
 
 /-! # Degree Resultant -/
 

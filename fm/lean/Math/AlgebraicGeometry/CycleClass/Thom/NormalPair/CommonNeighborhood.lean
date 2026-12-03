@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.SourceNeighborhood
-import algebraic_geometry.cycle_class.geometric.NormalChartPurity
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.SourceNeighborhood
+import AlgebraicGeometry.CycleClass.Geometric.NormalChartPurity
 
 /-! # Common Neighborhood -/
 

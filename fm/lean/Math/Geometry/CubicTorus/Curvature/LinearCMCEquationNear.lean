@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.HolderNear
+import Geometry.CubicTorus.Estimates.HolderNear
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.LaurentMapNaturality
-import combinatorics.chromatic.shuffle.TensorColumnSeriesFiltration
+import Combinatorics.Chromatic.GradedAlgebra.LaurentMapNaturality
+import Combinatorics.Chromatic.Shuffle.TensorColumnSeriesFiltration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.StageTripleHomology
-import group_theory.simple_amenable.simplicial.RestrictedMonoidalTranspose
+import GroupTheory.SimpleAmenable.Simplicial.StageTripleHomology
+import GroupTheory.SimpleAmenable.Simplicial.RestrictedMonoidalTranspose
 
 namespace OAI
 

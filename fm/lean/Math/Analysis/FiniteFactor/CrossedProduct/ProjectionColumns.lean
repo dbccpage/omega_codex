@@ -1,6 +1,6 @@
-import analysis.finite_factor.biased_pairs.RealIdentity
-import analysis.finite_factor.fiber.ProjectionDiagonal
-import analysis.finite_factor.Convolution
+import Analysis.FiniteFactor.BiasedPairs.RealIdentity
+import Analysis.FiniteFactor.Fiber.ProjectionDiagonal
+import Analysis.FiniteFactor.Convolution
 
 namespace OAI
 

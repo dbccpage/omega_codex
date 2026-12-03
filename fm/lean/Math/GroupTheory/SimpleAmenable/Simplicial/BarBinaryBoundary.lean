@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.FirstBarDegreeTwoFinite
-import group_theory.simple_amenable.configurations.FiberBinary
-import group_theory.simple_amenable.homology.FiniteCokernelExtension
+import GroupTheory.SimpleAmenable.Simplicial.FirstBarDegreeTwoFinite
+import GroupTheory.SimpleAmenable.Configurations.FiberBinary
+import GroupTheory.SimpleAmenable.Homology.FiniteCokernelExtension
 
 namespace OAI
 

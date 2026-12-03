@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedInheritedWorkStep
-import computability.border_vnp.PackedHistoryRetainedFrame
+import Computability.BorderVNP.PackedInheritedWorkStep
+import Computability.BorderVNP.PackedHistoryRetainedFrame
 
 /-! # Work-width side output of a shared geometric node
 

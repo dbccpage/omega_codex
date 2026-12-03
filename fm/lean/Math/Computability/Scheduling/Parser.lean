@@ -1,4 +1,4 @@
-import computability.scheduling.OutputCosts
+import Computability.Scheduling.OutputCosts
 
 namespace OAI
 

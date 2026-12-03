@@ -1,4 +1,4 @@
-import analysis.operator_algebra.DensitySpatialRepresentation
+import Analysis.OperatorAlgebra.DensitySpatialRepresentation
 
 namespace OAI
 

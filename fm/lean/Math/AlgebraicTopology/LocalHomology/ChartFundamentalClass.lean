@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.local_homology.ComplexClass
+import AlgebraicTopology.LocalHomology.ComplexClass
 import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
 
 /-! # Chart Fundamental Class -/

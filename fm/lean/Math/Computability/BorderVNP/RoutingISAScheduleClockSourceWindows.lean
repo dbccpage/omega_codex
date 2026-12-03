@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAScheduleClockWindows
+import Computability.BorderVNP.RoutingISAScheduleClockWindows
 
 /-! # Actual source layouts inside the common integer phase windows -/
 

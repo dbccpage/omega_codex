@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeTwoSitePartition
-import combinatorics.progressions.lattices.IntegerOrbitTranslation
+import Combinatorics.Progressions.Estimates.NativeTwoSitePartition
+import Combinatorics.Progressions.Lattices.IntegerOrbitTranslation
 
 namespace OAI
 

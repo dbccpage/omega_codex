@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.RootFluctuationMGF
+import NumberTheory.JointDickman.Amplification.RootFluctuationMGF
 import Mathlib.Analysis.Convex.Jensen
 import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 

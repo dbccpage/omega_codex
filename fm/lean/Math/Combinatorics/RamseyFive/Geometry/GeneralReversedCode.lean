@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.ThreeCoordinateCertified
+import Combinatorics.RamseyFive.Geometry.ThreeCoordinateCertified
 
 namespace OAI
 

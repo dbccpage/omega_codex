@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketReadTags
-import computability.border_vnp.CellPacketBinaryCount
-import computability.border_vnp.CellDirectoryTyped
+import Computability.BorderVNP.CellPacketReadTags
+import Computability.BorderVNP.CellPacketBinaryCount
+import Computability.BorderVNP.CellDirectoryTyped
 
 /-! # Physical decoder from the team packet to the private compiler's typed input
 

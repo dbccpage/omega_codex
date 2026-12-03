@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.IntrinsicExp
+import Geometry.WeakMTW.Geodesics.IntrinsicExp
 
 namespace OAI
 

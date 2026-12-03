@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.MomentRepair
+import Analysis.RieszRectifiability.Kernel.MomentRepair
 
 namespace OAI
 

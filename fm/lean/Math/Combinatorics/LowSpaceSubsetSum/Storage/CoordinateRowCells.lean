@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.MeasuredSortCells
-import combinatorics.low_space_subset_sum.storage.CoordinateRowBuild
+import Combinatorics.LowSpaceSubsetSum.Storage.MeasuredSortCells
+import Combinatorics.LowSpaceSubsetSum.Storage.CoordinateRowBuild
 
 namespace OAI
 

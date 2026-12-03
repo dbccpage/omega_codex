@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.MatrixLinear
-import analysis.hyperbolic_cones.FormPositive
+import Analysis.HyperbolicCones.MatrixLinear
+import Analysis.HyperbolicCones.FormPositive
 
 namespace OAI
 

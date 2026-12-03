@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPairScaledKernelReplacementNonzero
-import number_theory.ostmann.arithmetic.HistoryPairSourceCoordinatesBasic
-import number_theory.ostmann.arithmetic.HistoryRepresentativeSourceSeparationAncestors
-import number_theory.ostmann.construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryPairScaledKernelReplacementNonzero
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceCoordinatesBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryRepresentativeSourceSeparationAncestors
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
 
 namespace OAI
 

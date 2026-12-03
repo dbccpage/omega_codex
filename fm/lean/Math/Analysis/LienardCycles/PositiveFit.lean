@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.FitSmall
+import Analysis.LienardCycles.FitSmall
 
 namespace OAI
 

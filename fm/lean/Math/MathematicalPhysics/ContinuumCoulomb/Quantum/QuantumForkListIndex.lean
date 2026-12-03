@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListPartition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListPartition
 
 namespace OAI
 

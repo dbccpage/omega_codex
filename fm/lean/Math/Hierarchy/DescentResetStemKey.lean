@@ -1,5 +1,5 @@
-import hierarchy.DescentResetStemSample
-import hierarchy.DescentResetStemKeyKernel
+import Hierarchy.DescentResetStemSample
+import Hierarchy.DescentResetStemKeyKernel
 
 namespace OAI
 /-! # A short physical lookup key for an old reset stem -/

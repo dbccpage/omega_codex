@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleGeneratorROMExecute
-import computability.near_square_root.ScheduleGeneratorInputRun
-import computability.near_square_root.ScheduleForever
+import Computability.NearSquareRoot.ScheduleGeneratorROMExecute
+import Computability.NearSquareRoot.ScheduleGeneratorInputRun
+import Computability.NearSquareRoot.ScheduleForever
 
 /-! # Divergence through unary input, code generation and ROM dispatch -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.IIDLowerTail
+import Combinatorics.RamseyFive.Entropy.IIDLowerTail
 
 namespace OAI
 

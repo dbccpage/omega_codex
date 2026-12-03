@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.integral.Nodes
+import LinearAlgebra.MatrixExponent.Integral.Nodes
 
 /-!
 # Composition and costs of straight-line circuits

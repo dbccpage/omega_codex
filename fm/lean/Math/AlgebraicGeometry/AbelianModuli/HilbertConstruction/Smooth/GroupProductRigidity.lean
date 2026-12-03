@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ProductRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ProductRigidity
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Group Product Rigidity -/

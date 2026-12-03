@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFrameAlgebra
+import Probability.InvariantIsing.Cavity.CavityFrameAlgebra
 import Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Measurable
 
 namespace OAI

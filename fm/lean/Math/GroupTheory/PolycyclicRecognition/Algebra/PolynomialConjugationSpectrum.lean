@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ExpandingConjugationWords
+import GroupTheory.PolycyclicRecognition.Algebra.ExpandingConjugationWords
 
 namespace OAI
 

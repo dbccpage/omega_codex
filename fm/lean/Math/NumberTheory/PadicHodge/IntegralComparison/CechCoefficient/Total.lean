@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChangeNaturality
-import algebraic_geometry.crystalline.cohomology.finite.TotalComparison
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChangeNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.TotalComparison
 
 /-! # Total -/
 

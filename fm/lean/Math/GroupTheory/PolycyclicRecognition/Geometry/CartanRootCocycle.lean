@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanCocycleRestriction
-import group_theory.polycyclic_recognition.geometry.CocycleContractingFlow
-import group_theory.polycyclic_recognition.geometry.CartanSupportLegs
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCocycleRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.CocycleContractingFlow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSupportLegs
 
 namespace OAI
 

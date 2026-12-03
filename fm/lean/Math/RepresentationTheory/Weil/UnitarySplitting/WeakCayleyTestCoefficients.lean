@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeakCayleyCoefficients
-import representation_theory.weil.unitary_splitting.BilinearFourierPairing
+import RepresentationTheory.Weil.UnitarySplitting.WeakCayleyCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierPairing
 
 /-! # Weak Cayley Test Coefficients -/
 

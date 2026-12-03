@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanStationaryComparison
-import group_theory.polycyclic_recognition.geometry.CartanMeanFactorization
+import GroupTheory.PolycyclicRecognition.Geometry.CartanStationaryComparison
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeanFactorization
 
 namespace OAI
 

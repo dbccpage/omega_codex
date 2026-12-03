@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.GermMaps
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.GermMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
 
 /-! # Chart Germ Map -/
 

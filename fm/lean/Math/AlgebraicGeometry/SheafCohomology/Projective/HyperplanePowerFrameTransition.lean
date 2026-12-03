@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.PowerFrameTransition
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneFrameTransition
+import AlgebraicGeometry.SheafCohomology.Projective.PowerFrameTransition
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneFrameTransition
 
 /-! # Hyperplane Power Frame Transition -/
 

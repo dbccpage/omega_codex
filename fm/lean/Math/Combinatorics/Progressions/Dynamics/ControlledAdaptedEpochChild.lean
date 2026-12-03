@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.FixedAffineEpochTransition
+import Combinatorics.Progressions.Lattices.FixedAffineEpochTransition
 
 namespace OAI
 

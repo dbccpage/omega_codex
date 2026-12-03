@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimaryConstant
-import number_theory.cubic_moment.theta.CubicThetaUnitLifting
-import number_theory.cubic_moment.theta.CubicThetaRamifiedIdeal
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimaryConstant
+import NumberTheory.CubicMoment.Theta.CubicThetaUnitLifting
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedIdeal
 
 namespace OAI
 

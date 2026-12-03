@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.ParameterSequence
-import geometry.heilbronn_triangle.SampleUpper
-import geometry.heilbronn_triangle.FinalScalingBridge
+import Geometry.HeilbronnTriangle.ParameterSequence
+import Geometry.HeilbronnTriangle.SampleUpper
+import Geometry.HeilbronnTriangle.FinalScalingBridge
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pureness.divisibility.SmallTraceTransfer
-import analysis.pureness.cuntz.ActualSpectralCuts
-import analysis.pureness.divisibility.SourceRankLimit
+import Analysis.Pureness.Divisibility.SmallTraceTransfer
+import Analysis.Pureness.Cuntz.ActualSpectralCuts
+import Analysis.Pureness.Divisibility.SourceRankLimit
 
 namespace OAI
 namespace CuntzPureness

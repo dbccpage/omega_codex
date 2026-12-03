@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.RationalTorusEmbedding
-import combinatorics.chromatic.walls.RationalFiberReciprocal
+import Combinatorics.Chromatic.QuantumTorus.RationalTorusEmbedding
+import Combinatorics.Chromatic.Walls.RationalFiberReciprocal
 
 namespace OAI
 

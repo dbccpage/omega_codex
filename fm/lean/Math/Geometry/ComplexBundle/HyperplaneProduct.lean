@@ -1,5 +1,5 @@
-import geometry.complex_bundle.Hyperplane
-import geometry.complex_bundle.LineStage
+import Geometry.ComplexBundle.Hyperplane
+import Geometry.ComplexBundle.LineStage
 
 namespace OAI
 

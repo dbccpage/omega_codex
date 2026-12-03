@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.FramePullbackUnit
-import algebraic_geometry.abelian_moduli.reference_family.constructed.LineFrameCover
-import algebraic_geometry.abelian_moduli.reference_family.local.LineFramePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.FramePullbackUnit
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Constructed.LineFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.LineFramePullback
 
 /-! # Concrete Frames -/
 

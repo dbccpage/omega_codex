@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.pointed.FlatIdealDescent
-import algebraic_geometry.resolution.blowups.LocalContainmentNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Pointed.FlatIdealDescent
+import AlgebraicGeometry.Resolution.Blowups.LocalContainmentNeighborhood
 import Mathlib.RingTheory.RingHom.Etale
 
 /-! # Center Descent -/

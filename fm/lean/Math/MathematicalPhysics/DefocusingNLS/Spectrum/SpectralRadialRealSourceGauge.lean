@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialSourceGauge
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularSourceGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialSourceGauge
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularSourceGauge
 
 namespace OAI
 

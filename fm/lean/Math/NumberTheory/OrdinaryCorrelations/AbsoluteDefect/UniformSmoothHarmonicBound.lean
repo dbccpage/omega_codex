@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.PrimeParameters
-import number_theory.ordinary_correlations.absolute_defect.HarmonicBlockBound
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrimeParameters
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.HarmonicBlockBound
 
 namespace OAI
 

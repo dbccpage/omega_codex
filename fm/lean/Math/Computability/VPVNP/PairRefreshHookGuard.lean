@@ -1,8 +1,8 @@
-import computability.vpvnp.PairRefreshHookNative
-import computability.vpvnp.PairRefreshGuardLayout
-import computability.vpvnp.PairRefreshHookWrites
-import computability.vpvnp.PairRefreshHookBudget
-import computability.vpvnp.PairDispatchedRowEffects
+import Computability.VPVNP.PairRefreshHookNative
+import Computability.VPVNP.PairRefreshGuardLayout
+import Computability.VPVNP.PairRefreshHookWrites
+import Computability.VPVNP.PairRefreshHookBudget
+import Computability.VPVNP.PairDispatchedRowEffects
 
 /-!
 # The guarded refresh visit at the physical role dispatcher

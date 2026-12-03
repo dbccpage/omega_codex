@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPencilSearch
+import Computability.NearSquareRoot.KernelPencilSearch
 
 /-! # Action of the generated binary query pencil
 

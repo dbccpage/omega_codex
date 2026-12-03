@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
-import group_theory.polycyclic_recognition.analysis.BackwardSwitchProbability
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Analysis.BackwardSwitchProbability
 
 namespace OAI
 

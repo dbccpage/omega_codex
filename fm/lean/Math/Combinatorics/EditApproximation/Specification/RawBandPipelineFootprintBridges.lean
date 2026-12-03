@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.specification.RawBandPipelineBridges
-import combinatorics.edit_approximation.specification.FootprintMain
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Specification.RawBandPipelineBridges
+import Combinatorics.EditApproximation.Specification.FootprintMain
+import Combinatorics.EditApproximation.Definitions
 
 -- Expose the index expressions inside compiler-generated equality transports.
 -- The resulting proof terms are checked by the kernel with the rest of this module.

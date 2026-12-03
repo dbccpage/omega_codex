@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_frame.FamilySections
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalFrameIso
-import number_theory.padic_hodge.geometric_comparison.ConstantComplexF
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.FamilySections
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalFrameIso
+import NumberTheory.PadicHodge.GeometricComparison.ConstantComplexF
 
 /-! # Principal In -/
 

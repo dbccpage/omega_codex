@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.TensorVanishing
-import geometry.split_tangent.BracketIntegrability
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.PositiveTangentCurves
-import geometry.split_tangent.CompactPositiveLeaf
-import geometry.split_tangent.ProjectivePositiveLeaf
+import Geometry.SplitTangent.TensorVanishing
+import Geometry.SplitTangent.BracketIntegrability
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.PositiveTangentCurves
+import Geometry.SplitTangent.CompactPositiveLeaf
+import Geometry.SplitTangent.ProjectivePositiveLeaf
 
 namespace OAI
 

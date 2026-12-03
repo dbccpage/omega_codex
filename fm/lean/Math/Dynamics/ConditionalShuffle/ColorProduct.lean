@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ColorSplit
+import Dynamics.ConditionalShuffle.ColorSplit
 
 namespace OAI
 

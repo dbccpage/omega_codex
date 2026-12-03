@@ -1,4 +1,4 @@
-import group_theory.p_chains.Core
+import GroupTheory.PChains.Core
 import Mathlib.Data.Finset.Sort
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.ExtensionAmplification
-import computability.vpvnp.SpectralStrictComparison
-import computability.vpvnp.SpectralPolynomialBound
-import computability.vpvnp.StarGrowth
+import Computability.VPVNP.ExtensionAmplification
+import Computability.VPVNP.SpectralStrictComparison
+import Computability.VPVNP.SpectralPolynomialBound
+import Computability.VPVNP.StarGrowth
 import Mathlib.Algebra.MvPolynomial.Eval
 
 /-!

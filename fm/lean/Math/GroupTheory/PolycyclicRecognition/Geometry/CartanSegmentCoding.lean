@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanInverseSections
-import group_theory.polycyclic_recognition.geometry.CartanSegmentWordPath
+import GroupTheory.PolycyclicRecognition.Geometry.CartanInverseSections
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSegmentWordPath
 
 namespace OAI
 

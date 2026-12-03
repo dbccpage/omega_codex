@@ -1,6 +1,6 @@
-import computability.vpvnp.MotifConversion
-import computability.vpvnp.PrimedInputRAMFlowLinks
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.MotifConversion
+import Computability.VPVNP.PrimedInputRAMFlowLinks
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Native fixed-table lookups for motif maps

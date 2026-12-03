@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.bounded_open.Sheaves
-import number_theory.padic_hodge.integral_comparison.bounded.SheafInjectives
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransport
-import number_theory.padic_hodge.integral_comparison.sheaf.PresheafSectionComplex
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Sheaves
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.SheafInjectives
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransport
+import NumberTheory.PadicHodge.IntegralComparison.Sheaf.PresheafSectionComplex
 
 /-! # Geometric Resolution -/
 

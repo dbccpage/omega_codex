@@ -1,4 +1,4 @@
-import geometry.rcd.heat.GaussianGridComparison
+import Geometry.RCD.Heat.GaussianGridComparison
 import Mathlib.Analysis.SpecificLimits.Basic
 import Mathlib.Topology.Semicontinuity.Basic
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.FejerBanachApproximation
-import analysis.irrational_rotation.rotation.RotationMeasurable
+import Analysis.IrrationalRotation.Analysis.FejerBanachApproximation
+import Analysis.IrrationalRotation.Rotation.RotationMeasurable
 
 namespace OAI
 

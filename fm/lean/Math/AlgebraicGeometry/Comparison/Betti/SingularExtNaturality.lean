@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.InjectiveExtPullback
-import algebraic_geometry.comparison.betti.SingularInjectiveNaturality
+import AlgebraicGeometry.Comparison.Betti.InjectiveExtPullback
+import AlgebraicGeometry.Comparison.Betti.SingularInjectiveNaturality
 
 /-! # Singular Ext Naturality -/
 

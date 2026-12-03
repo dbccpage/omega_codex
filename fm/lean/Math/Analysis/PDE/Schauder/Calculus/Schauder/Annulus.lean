@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.RadialMoments
+import Analysis.PDE.Schauder.Calculus.Schauder.RadialMoments
 
 /-! Integrability on annuli and radial-weighted second moments. -/
 

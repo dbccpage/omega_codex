@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.UniformScaledRetainedLogBounds
+import Combinatorics.Progressions.Estimates.UniformScaledRetainedLogBounds
 
 namespace OAI
 

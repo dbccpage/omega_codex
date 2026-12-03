@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.CylinderSecants
+import Probability.JammingConcavity.CylinderSecants
 
 namespace OAI
 

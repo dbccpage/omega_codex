@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.analysis.GraphComplete
-import computability.vertex_cover.reduction.ReductionSound
-import computability.vertex_cover.reduction.DenseEncodingBound
+import Computability.VertexCover.Analysis.GraphComplete
+import Computability.VertexCover.Reduction.ReductionSound
+import Computability.VertexCover.Reduction.DenseEncodingBound
 
 namespace OAI
 

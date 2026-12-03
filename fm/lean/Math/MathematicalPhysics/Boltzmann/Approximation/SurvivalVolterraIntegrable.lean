@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.compactness.WeakConservedMarginal
+import MathematicalPhysics.Boltzmann.Compactness.WeakConservedMarginal
 
 namespace OAI
 

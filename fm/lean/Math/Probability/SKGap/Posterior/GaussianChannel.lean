@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.LiteralRegularity
+import Probability.SKGap.Localization.LiteralRegularity
 
 namespace OAI
 

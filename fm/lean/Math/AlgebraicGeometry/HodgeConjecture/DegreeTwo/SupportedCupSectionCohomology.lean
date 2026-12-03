@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GoodShiftComparison
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupShiftSections
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupHomology
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GoodShiftComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupShiftSections
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupHomology
 
 /-! # Supported Cup Section Cohomology -/
 

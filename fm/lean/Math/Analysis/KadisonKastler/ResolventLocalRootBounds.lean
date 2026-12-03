@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ResolventLocalizedMeasure
-import analysis.kadison_kastler.ResolventSqrtCalculus
-import analysis.kadison_kastler.RelativeSquareRootBound
+import Analysis.KadisonKastler.ResolventLocalizedMeasure
+import Analysis.KadisonKastler.ResolventSqrtCalculus
+import Analysis.KadisonKastler.RelativeSquareRootBound
 
 namespace OAI
 

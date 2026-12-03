@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.Analytic
-import analysis.irrational_rotation.model.ContinuityCoboundary
+import Analysis.IrrationalRotation.Model.Analytic
+import Analysis.IrrationalRotation.Model.ContinuityCoboundary
 import Mathlib
 
 namespace OAI

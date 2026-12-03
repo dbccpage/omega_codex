@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.Supported
-import number_theory.padic_hodge.integral_comparison.truncated_model.ResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Supported
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.ResidueClass
 
 /-! # Supported Residue -/
 

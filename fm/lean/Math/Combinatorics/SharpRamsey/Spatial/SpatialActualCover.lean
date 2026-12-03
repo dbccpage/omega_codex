@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.spatial.SpatialHeaderCover
-import combinatorics.sharp_ramsey.spatial.SpatialInputBridge
+import Combinatorics.SharpRamsey.Spatial.SpatialHeaderCover
+import Combinatorics.SharpRamsey.Spatial.SpatialInputBridge
 
 namespace OAI
 

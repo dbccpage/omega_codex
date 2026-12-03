@@ -1,4 +1,4 @@
-import analysis.planar_packing.Cardinal
+import Analysis.PlanarPacking.Cardinal
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv

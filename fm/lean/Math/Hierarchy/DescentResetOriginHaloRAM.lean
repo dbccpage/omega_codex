@@ -1,7 +1,7 @@
-import hierarchy.DescentClosedPeerTable
-import hierarchy.DescentPeerRankFits
-import hierarchy.ProtocolRAMHistogram
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentClosedPeerTable
+import Hierarchy.DescentPeerRankFits
+import Hierarchy.ProtocolRAMHistogram
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Measuring every old source's compact position in the receiver's closed halo -/

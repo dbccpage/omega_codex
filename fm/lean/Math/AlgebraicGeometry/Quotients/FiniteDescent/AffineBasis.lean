@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.AffineGroupoidIs
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineGroupoidIs
 
 /-! # Affine Basis -/
 

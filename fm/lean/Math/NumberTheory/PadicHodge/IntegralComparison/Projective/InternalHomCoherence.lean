@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.projective.InternalHomTwist
-import number_theory.padic_hodge.integral_comparison.SchemeInternalHom
-import number_theory.padic_hodge.integral_comparison.contravariant.CoproductIso
-import number_theory.padic_hodge.integral_comparison.projective.NegativeResolution
+import NumberTheory.PadicHodge.IntegralComparison.Projective.InternalHomTwist
+import NumberTheory.PadicHodge.IntegralComparison.SchemeInternalHom
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.CoproductIso
+import NumberTheory.PadicHodge.IntegralComparison.Projective.NegativeResolution
 
 /-! # Internal Hom Coherence -/
 

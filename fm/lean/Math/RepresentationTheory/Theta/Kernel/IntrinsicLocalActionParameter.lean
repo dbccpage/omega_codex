@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicLocalGaussianAction
-import representation_theory.theta.kernel.IntrinsicFieldActionRecovery
-import representation_theory.theta.kernel.IntrinsicLocalGaussian
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalGaussianAction
+import RepresentationTheory.Theta.Kernel.IntrinsicFieldActionRecovery
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalGaussian
 
 /-! # Intrinsic Local Action Parameter -/
 

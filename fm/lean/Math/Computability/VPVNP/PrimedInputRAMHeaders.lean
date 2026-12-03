@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAM
+import Computability.VPVNP.PrimedInputRAM
 
 /-!
 # Prescribed headers for the auxiliary RAM

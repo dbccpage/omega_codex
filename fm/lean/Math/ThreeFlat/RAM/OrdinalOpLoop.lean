@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryBucketEmitter
-import three_flat.ram.PhysicalProcedure
+import ThreeFlat.RAM.HistoryBucketEmitter
+import ThreeFlat.RAM.PhysicalProcedure
 import Mathlib.Data.ZMod.Defs
 import Mathlib.Data.Fin.VecNotation
 

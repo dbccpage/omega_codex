@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.rational_de_rham.CoverRefinement
-import number_theory.padic_hodge.integral_comparison.integral_de_rham.RationalProduct
+import NumberTheory.PadicHodge.IntegralComparison.RationalDeRham.CoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.IntegralDeRham.RationalProduct
 
 /-! # Cover Product Equiv -/
 

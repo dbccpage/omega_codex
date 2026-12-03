@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorBounds
-import computability.near_square_root.ScheduleGeneratorROMExecute
+import Computability.NearSquareRoot.ScheduleGeneratorBounds
+import Computability.NearSquareRoot.ScheduleGeneratorROMExecute
 
 /-! # One physical generator and interpreter for a family of searched templates -/
 

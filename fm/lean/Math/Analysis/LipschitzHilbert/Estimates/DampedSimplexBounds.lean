@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.phase.DampedSimplexInterpolation
+import Analysis.LipschitzHilbert.Phase.DampedSimplexInterpolation
 
 namespace OAI
 

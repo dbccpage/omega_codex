@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SmoothInverseSine
-import measure_theory.falconer.angular.InheritedCircleRegularity
+import MeasureTheory.Falconer.Angular.SmoothInverseSine
+import MeasureTheory.Falconer.Angular.InheritedCircleRegularity
 
 namespace OAI
 

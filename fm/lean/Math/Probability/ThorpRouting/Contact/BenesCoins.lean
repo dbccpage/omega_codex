@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.contact.AlternatingPerm
+import Probability.ThorpRouting.Contact.AlternatingPerm
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckTower
-import computability.border_vnp.ShortenPhysicalEpoch
+import Computability.BorderVNP.CoverDeckTower
+import Computability.BorderVNP.ShortenPhysicalEpoch
 
 /-!
 # Preparing a finite chain of catalogs and choosing all quotient levels

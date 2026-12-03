@@ -1,7 +1,7 @@
-import probability.gamma_passage.LocalCoordinateDomination
-import probability.gamma_passage.LocalizationProbability
-import probability.gamma_passage.PathSecondMoment
-import probability.gamma_passage.LocalLawTransfer
+import Probability.GammaPassage.LocalCoordinateDomination
+import Probability.GammaPassage.LocalizationProbability
+import Probability.GammaPassage.PathSecondMoment
+import Probability.GammaPassage.LocalLawTransfer
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.MeasureTheory.Function.LpSeminorm.Indicator
 

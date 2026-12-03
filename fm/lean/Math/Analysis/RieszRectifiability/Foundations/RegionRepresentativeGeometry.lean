@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.CappedStopPairScale
+import Analysis.RieszRectifiability.Restart.CappedStopPairScale
 
 namespace OAI
 

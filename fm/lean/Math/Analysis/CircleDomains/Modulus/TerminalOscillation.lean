@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.TerminalDisks
+import Analysis.CircleDomains.Topology.TerminalDisks
 
 namespace OAI
 

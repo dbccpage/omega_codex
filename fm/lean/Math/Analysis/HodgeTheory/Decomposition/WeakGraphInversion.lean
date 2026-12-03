@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactEnergy
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactEnergy
 
 /-! # Weak Graph Inversion -/
 

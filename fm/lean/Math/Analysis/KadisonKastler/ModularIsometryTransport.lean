@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RectangularFunctionalCalculus
-import analysis.kadison_kastler.ModularStrongContinuity
+import Analysis.KadisonKastler.RectangularFunctionalCalculus
+import Analysis.KadisonKastler.ModularStrongContinuity
 
 namespace OAI
 

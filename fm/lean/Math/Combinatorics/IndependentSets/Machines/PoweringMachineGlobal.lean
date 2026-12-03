@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.PoweringMachineOuterLoop
-import combinatorics.independent_sets.machines.PoweringMachineFinish
+import Combinatorics.IndependentSets.Machines.PoweringMachineOuterLoop
+import Combinatorics.IndependentSets.Machines.PoweringMachineFinish
 
 namespace OAI
 

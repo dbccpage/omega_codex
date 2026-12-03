@@ -1,5 +1,5 @@
-import probability.diluted_spin.CompoundSuperposition
-import probability.diluted_spin.InsertionStability
+import Probability.DilutedSpin.CompoundSuperposition
+import Probability.DilutedSpin.InsertionStability
 
 namespace OAI
 

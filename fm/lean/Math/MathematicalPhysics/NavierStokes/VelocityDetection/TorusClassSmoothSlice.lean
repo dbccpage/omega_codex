@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.TorusClassContinuousOnEnergy
+import MathematicalPhysics.NavierStokes.VelocityDetection.TorusClassContinuousOnEnergy
 
 namespace OAI
 

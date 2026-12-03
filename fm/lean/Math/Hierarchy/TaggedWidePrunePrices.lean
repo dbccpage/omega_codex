@@ -1,7 +1,7 @@
-import hierarchy.TaggedWidePruneRoom
-import hierarchy.TaggedWidePruneCodes
-import hierarchy.TaggedWideWindowWidthCap
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.TaggedWidePruneRoom
+import Hierarchy.TaggedWidePruneCodes
+import Hierarchy.TaggedWideWindowWidthCap
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # Word bounds for pruning the signed, settled original rows -/

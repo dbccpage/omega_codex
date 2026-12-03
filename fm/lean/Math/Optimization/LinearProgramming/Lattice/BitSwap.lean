@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.BitGramRead
-import optimization.linear_programming.lattice.BitMatrix
+import Optimization.LinearProgramming.Lattice.BitGramRead
+import Optimization.LinearProgramming.Lattice.BitMatrix
 
 /-! A fixed framed bit-stack implementation of the adjacent integral LLL swap.
 Each trailing coefficient pair is computed from the same input matrix. -/

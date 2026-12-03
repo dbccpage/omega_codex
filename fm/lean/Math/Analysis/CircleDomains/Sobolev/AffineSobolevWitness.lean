@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.WeakGradientAffineRescale
-import analysis.circle_domains.sobolev.AffineLpTransport
-import analysis.kls.sobolev.Witnesses
+import Analysis.CircleDomains.Sobolev.WeakGradientAffineRescale
+import Analysis.CircleDomains.Sobolev.AffineLpTransport
+import Analysis.KLS.Sobolev.Witnesses
 
 namespace OAI
 

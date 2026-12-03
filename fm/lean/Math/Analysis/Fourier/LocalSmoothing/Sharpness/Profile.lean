@@ -1,4 +1,4 @@
-import analysis.fourier.wave_packets.Oscillatory
+import Analysis.Fourier.WavePackets.Oscillatory
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Fourier.RiemannLebesgueLemma
 

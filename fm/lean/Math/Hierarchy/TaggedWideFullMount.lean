@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFullGates
-import hierarchy.TaggedWideMountedPair
+import Hierarchy.TaggedWideFullGates
+import Hierarchy.TaggedWideMountedPair
 
 namespace OAI
 /-! # Mounting and pricing the enlarged dense paid trace on the parent circuit -/

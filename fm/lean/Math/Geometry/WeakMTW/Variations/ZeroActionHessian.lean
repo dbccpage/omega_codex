@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.MinimizerCompactness
-import geometry.weak_mtw.variations.ActionBranch
+import Geometry.WeakMTW.Geodesics.MinimizerCompactness
+import Geometry.WeakMTW.Variations.ActionBranch
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.ShrinkStageEnergy
-import three_flat.diagonal.MotifChosenEnergy
+import ThreeFlat.Diagonal.ShrinkStageEnergy
+import ThreeFlat.Diagonal.MotifChosenEnergy
 
 namespace OAI
 /-! # Uniform additive error for an actual physical shrinking stage -/

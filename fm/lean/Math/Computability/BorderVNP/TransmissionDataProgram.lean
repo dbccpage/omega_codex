@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionDataStep
-import computability.border_vnp.TransmissionCost
+import Computability.BorderVNP.TransmissionDataStep
+import Computability.BorderVNP.TransmissionCost
 
 /-! # Native construction of the initial transmission table from all data demands -/
 

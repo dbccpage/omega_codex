@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.DescentRecurrence
-import number_theory.egyptian_fractions.DescentDecay
+import NumberTheory.EgyptianFractions.DescentRecurrence
+import NumberTheory.EgyptianFractions.DescentDecay
 
 namespace OAI
 noncomputable section

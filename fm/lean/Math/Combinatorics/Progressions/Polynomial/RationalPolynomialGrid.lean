@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialIntegerInputs
+import Combinatorics.Progressions.Polynomial.PolynomialIntegerInputs
 
 namespace OAI
 

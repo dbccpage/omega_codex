@@ -1,5 +1,5 @@
-import probability.free_ising.factors.ContinuousRecovery
-import probability.free_ising.ising.CanonicalDriftRegularity
+import Probability.FreeIsing.Factors.ContinuousRecovery
+import Probability.FreeIsing.Ising.CanonicalDriftRegularity
 
 namespace OAI
 

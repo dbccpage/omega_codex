@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourCross
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourCross
 import Mathlib.Analysis.Matrix.Order
 
 namespace OAI

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.StationaryChartCutoffs
+import MeasureTheory.Falconer.Angular.StationaryChartCutoffs
 
 namespace OAI
 

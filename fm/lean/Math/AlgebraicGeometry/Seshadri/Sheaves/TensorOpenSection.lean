@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.SectionOpens
-import algebraic_geometry.seshadri.sheaves.RestrictTensorMap
-import algebraic_geometry.seshadri.cohomology.MixedLocalExtension
+import AlgebraicGeometry.Seshadri.Sheaves.SectionOpens
+import AlgebraicGeometry.Seshadri.Sheaves.RestrictTensorMap
+import AlgebraicGeometry.Seshadri.Cohomology.MixedLocalExtension
 
 namespace OAI
 

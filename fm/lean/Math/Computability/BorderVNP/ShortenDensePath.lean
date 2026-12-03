@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenDenseTemplates
+import Computability.BorderVNP.ShortenDenseTemplates
 
 /-!
 # Installing a prepared program on the requested public row names

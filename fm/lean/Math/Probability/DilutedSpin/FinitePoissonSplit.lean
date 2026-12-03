@@ -1,5 +1,5 @@
-import probability.diluted_spin.CavityIndex
-import probability.diluted_spin.UpperMoments
+import Probability.DilutedSpin.CavityIndex
+import Probability.DilutedSpin.UpperMoments
 
 namespace OAI
 

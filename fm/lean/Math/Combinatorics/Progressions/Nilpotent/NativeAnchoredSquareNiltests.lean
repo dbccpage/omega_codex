@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NativeAnchoredSquarePartition
-import combinatorics.progressions.nilpotent.NativeSquareNiltest
+import Combinatorics.Progressions.Estimates.NativeAnchoredSquarePartition
+import Combinatorics.Progressions.Nilpotent.NativeSquareNiltest
 
 namespace OAI
 

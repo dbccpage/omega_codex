@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.density.DensityOperators
+import Analysis.HardSphere.Density.DensityOperators
 
 namespace OAI
 

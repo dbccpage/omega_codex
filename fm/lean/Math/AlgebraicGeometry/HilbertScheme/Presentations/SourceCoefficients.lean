@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.proper.FormalCoefficientIdeal
-import algebraic_geometry.hilbert_scheme.presentations.affine.QuotientCoefficientLift
+import AlgebraicGeometry.HilbertScheme.Presentations.Proper.FormalCoefficientIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.QuotientCoefficientLift
 
 /-! # Source Coefficients -/
 

@@ -1,9 +1,9 @@
-import mathematical_physics.boltzmann.branching.DampedEndpointHistories
-import mathematical_physics.boltzmann.branching.EuclideanKineticMap
-import mathematical_physics.boltzmann.branching.MediumStateCollision
-import mathematical_physics.boltzmann.branching.TransportedKernelRestriction
-import mathematical_physics.boltzmann.compactness.PhysicalEvolution
-import mathematical_physics.boltzmann.compactness.PhysicalGlobalRenormalized
+import MathematicalPhysics.Boltzmann.Branching.DampedEndpointHistories
+import MathematicalPhysics.Boltzmann.Branching.EuclideanKineticMap
+import MathematicalPhysics.Boltzmann.Branching.MediumStateCollision
+import MathematicalPhysics.Boltzmann.Branching.TransportedKernelRestriction
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalEvolution
+import MathematicalPhysics.Boltzmann.Compactness.PhysicalGlobalRenormalized
 
 namespace OAI
 

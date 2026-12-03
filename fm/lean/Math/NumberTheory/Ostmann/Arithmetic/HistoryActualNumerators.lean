@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryIntegerFieldBridge
-import number_theory.ostmann.arithmetic.HistoryPatternRows
+import NumberTheory.Ostmann.Arithmetic.HistoryIntegerFieldBridge
+import NumberTheory.Ostmann.Arithmetic.HistoryPatternRows
 
 namespace OAI
 

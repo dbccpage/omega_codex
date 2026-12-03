@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GramFrequencyMass
-import number_theory.dirichlet_l.detector.GramPrefactor
+import NumberTheory.DirichletL.Detector.GramFrequencyMass
+import NumberTheory.DirichletL.Detector.GramPrefactor
 
 namespace OAI
 

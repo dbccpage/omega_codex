@@ -1,4 +1,4 @@
-import computability.border_vnp.LabelIndexImage
+import Computability.BorderVNP.LabelIndexImage
 
 /-! # The per-cell demands and the initial scaled means of the native chooser -/
 

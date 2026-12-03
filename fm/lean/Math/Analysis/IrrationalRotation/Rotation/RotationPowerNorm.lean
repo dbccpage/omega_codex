@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.RotationProducts
-import analysis.irrational_rotation.rotation.Rotation
-import analysis.irrational_rotation.spectral.RotationQuasinilpotent
+import Analysis.IrrationalRotation.Model.RotationProducts
+import Analysis.IrrationalRotation.Rotation.Rotation
+import Analysis.IrrationalRotation.Spectral.RotationQuasinilpotent
 import Mathlib.Analysis.CStarAlgebra.Hom
 import Mathlib.Analysis.CStarAlgebra.ContinuousLinearMap
 

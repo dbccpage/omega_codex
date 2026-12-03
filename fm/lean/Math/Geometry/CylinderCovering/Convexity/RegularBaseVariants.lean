@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.convexity.RegularCounterexamples
-import geometry.cylinder_covering.convexity.CylinderBridge
-import geometry.cylinder_covering.convexity.CompactParallelogramApproximation
+import Geometry.CylinderCovering.Convexity.RegularCounterexamples
+import Geometry.CylinderCovering.Convexity.CylinderBridge
+import Geometry.CylinderCovering.Convexity.CompactParallelogramApproximation
 
 namespace OAI
 

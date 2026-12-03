@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.SmallProfileRepair
-import combinatorics.contingency_tables.sampling.PhysicalContextVariance
+import Combinatorics.ContingencyTables.Sampling.SmallProfileRepair
+import Combinatorics.ContingencyTables.Sampling.PhysicalContextVariance
 
 namespace OAI
 

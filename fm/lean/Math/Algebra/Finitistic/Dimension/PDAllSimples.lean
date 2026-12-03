@@ -1,7 +1,7 @@
-import algebra.finitistic.dimension.PDResidueSemisimple
-import algebra.finitistic.dimension.PDSimpleTensor
-import algebra.finitistic.dimension.PDLowerBound
-import algebra.finitistic.tensor.BalancedTensorMaps
+import Algebra.Finitistic.Dimension.PDResidueSemisimple
+import Algebra.Finitistic.Dimension.PDSimpleTensor
+import Algebra.Finitistic.Dimension.PDLowerBound
+import Algebra.Finitistic.Tensor.BalancedTensorMaps
 
 namespace OAI
 noncomputable section

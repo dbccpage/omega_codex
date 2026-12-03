@@ -1,7 +1,7 @@
-import measure_theory.falconer.recursion.ProfilePacking
-import measure_theory.falconer.geometry.DyadicSeparation
-import measure_theory.falconer.angular.AllDimensionalAngularProfileSum
-import measure_theory.falconer.incidence.AngularTubeCount
+import MeasureTheory.Falconer.Recursion.ProfilePacking
+import MeasureTheory.Falconer.Geometry.DyadicSeparation
+import MeasureTheory.Falconer.Angular.AllDimensionalAngularProfileSum
+import MeasureTheory.Falconer.Incidence.AngularTubeCount
 
 namespace OAI
 

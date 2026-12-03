@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeEq
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeEq
 import Mathlib.Algebra.Module.Submodule.Union
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

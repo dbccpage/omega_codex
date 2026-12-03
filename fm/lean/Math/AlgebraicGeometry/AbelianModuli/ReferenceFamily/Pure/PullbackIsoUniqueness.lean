@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.PullbackRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.IsomorphismUniqueness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.PullbackRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.IsomorphismUniqueness
 
 /-! # Pullback Iso Uniqueness -/
 

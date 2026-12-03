@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.JointMetricDet
-import geometry.smooth_yau.smoothness.ZeroJetProd
+import Geometry.SmoothYau.Smoothness.JointMetricDet
+import Geometry.SmoothYau.Smoothness.ZeroJetProd
 
 namespace OAI
 

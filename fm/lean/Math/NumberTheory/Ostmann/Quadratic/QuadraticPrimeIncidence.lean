@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticRowNorm
-import number_theory.ostmann.preliminaries.PrimeDivisors
+import NumberTheory.Ostmann.Quadratic.QuadraticRowNorm
+import NumberTheory.Ostmann.Preliminaries.PrimeDivisors
 
 namespace OAI
 

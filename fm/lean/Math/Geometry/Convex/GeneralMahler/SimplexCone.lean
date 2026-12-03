@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.Orthant
-import geometry.convex.general_mahler.Lift
+import Geometry.Convex.GeneralMahler.Orthant
+import Geometry.Convex.GeneralMahler.Lift
 
 namespace OAI
 

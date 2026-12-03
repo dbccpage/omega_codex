@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.CodedPartition
+import Combinatorics.PolynomialVacuum.Cylinder.CodedPartition
 
 namespace OAI
 

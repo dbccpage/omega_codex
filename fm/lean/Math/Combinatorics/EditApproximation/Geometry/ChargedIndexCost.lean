@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.RefinementRankCost
+import Combinatorics.EditApproximation.Geometry.RefinementRankCost
 
 namespace OAI
 

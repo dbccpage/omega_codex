@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.MeasureConjugation
-import number_theory.duke_prime_degree.dynamics.MatrixVelocitySpace
+import NumberTheory.DukePrimeDegree.Geometry.MeasureConjugation
+import NumberTheory.DukePrimeDegree.Dynamics.MatrixVelocitySpace
 
 namespace OAI
 

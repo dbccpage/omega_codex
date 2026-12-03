@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.StandardEtaleLiftAlgebra
-import number_theory.padic_hodge.integral_comparison.witt.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.StandardEtaleLiftAlgebra
+import NumberTheory.PadicHodge.IntegralComparison.Witt.Crystalline
 import Mathlib.RingTheory.Polynomial.Basic
 
 /-! # Standard Etale Lift -/

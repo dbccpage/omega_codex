@@ -1,5 +1,5 @@
-import analysis.pure_infiniteness.AbelianizationRelations
-import analysis.pure_infiniteness.CountableUltrapowerSaturation
+import Analysis.PureInfiniteness.AbelianizationRelations
+import Analysis.PureInfiniteness.CountableUltrapowerSaturation
 
 namespace OAI
 

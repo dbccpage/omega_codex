@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechTotal
-import number_theory.padic_hodge.geometric_comparison.semilattice.ChartTotalCoefficient
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechTotal
+import NumberTheory.PadicHodge.GeometricComparison.Semilattice.ChartTotalCoefficient
 
 /-! # Cech Chart Map -/
 

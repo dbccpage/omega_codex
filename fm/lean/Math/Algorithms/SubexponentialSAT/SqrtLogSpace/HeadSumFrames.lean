@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.HeadSumAssembly
-import algorithms.subexponential_sat.sqrt_log_space.CommandStackFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSumAssembly
+import Algorithms.SubexponentialSAT.SqrtLogSpace.CommandStackFrames
 
 /-! Physical frames for the native head rescan. Read-and-restore source words
 are framed at command endpoints. The pair accumulator has the stronger static

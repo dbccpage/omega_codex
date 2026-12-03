@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.complete.CompleteShiftDual
-import algebra.auslander_reiten.cones.CokernelLinearCongr
+import Algebra.AuslanderReiten.Complete.CompleteShiftDual
+import Algebra.AuslanderReiten.Cones.CokernelLinearCongr
 
 namespace OAI
 

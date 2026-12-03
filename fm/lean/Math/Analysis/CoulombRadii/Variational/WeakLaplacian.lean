@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.variational.Axis
+import Analysis.CoulombRadii.Variational.Axis
 
 namespace OAI
 

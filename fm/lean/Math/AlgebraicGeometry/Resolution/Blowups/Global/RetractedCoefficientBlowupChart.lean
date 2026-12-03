@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.FamilyBlowupChart
-import algebraic_geometry.resolution.blowups.retracted.GlobalCenterEquations
-import algebraic_geometry.resolution.blowups.etale_line.RatioRetraction
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.FamilyBlowupChart
+import AlgebraicGeometry.Resolution.Blowups.Retracted.GlobalCenterEquations
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.RatioRetraction
 
 /-! # Retracted Coefficient Blowup Chart -/
 

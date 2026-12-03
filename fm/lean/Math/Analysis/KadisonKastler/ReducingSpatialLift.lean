@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ReducingCommutantCorner
+import Analysis.KadisonKastler.ReducingCommutantCorner
 
 namespace OAI
 

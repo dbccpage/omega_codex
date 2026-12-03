@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.PivotProductFibers
-import number_theory.ostmann.conclusion.BadFraction
+import NumberTheory.Ostmann.Characters.PivotProductFibers
+import NumberTheory.Ostmann.Conclusion.BadFraction
 
 namespace OAI
 

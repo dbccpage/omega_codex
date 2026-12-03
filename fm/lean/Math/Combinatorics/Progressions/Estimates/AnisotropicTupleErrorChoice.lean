@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.SpatialTupleErrorBudget
-import combinatorics.progressions.probability.AllocatedReferenceJetMass
+import Combinatorics.Progressions.Geometry.SpatialTupleErrorBudget
+import Combinatorics.Progressions.Probability.AllocatedReferenceJetMass
 
 namespace OAI
 

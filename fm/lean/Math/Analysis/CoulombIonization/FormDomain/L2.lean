@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Basis
-import analysis.coulomb_ionization.form_domain.WeakDirectionalDerivative
+import Analysis.CoulombIonization.Fermionic.Basis
+import Analysis.CoulombIonization.FormDomain.WeakDirectionalDerivative
 
 namespace OAI
 

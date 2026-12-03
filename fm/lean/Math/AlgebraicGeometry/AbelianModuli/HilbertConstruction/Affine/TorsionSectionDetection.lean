@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EvenGraphEvaluationSplitting
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.FramedSectionEvaluation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EvenGraphEvaluationSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.FramedSectionEvaluation
 
 /-! # Torsion Section Detection -/
 

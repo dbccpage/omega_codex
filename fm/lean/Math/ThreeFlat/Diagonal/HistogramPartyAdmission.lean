@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistogramPortKernel
+import ThreeFlat.Diagonal.HistogramPortKernel
 
 namespace OAI
 /-! # Copy-local admission of the selector fields of a motif party -/

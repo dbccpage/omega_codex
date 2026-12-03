@@ -1,4 +1,4 @@
-import analysis.free_group_factor.RadialCoefficients
+import Analysis.FreeGroupFactor.RadialCoefficients
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.Affine
 
 namespace OAI
 

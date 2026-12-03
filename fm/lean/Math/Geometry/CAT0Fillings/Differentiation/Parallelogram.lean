@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.differentiation.TwoPoint
-import geometry.cat0_fillings.differentiation.Density
-import geometry.cat0_fillings.geometry.Comparison
+import Geometry.CAT0Fillings.Differentiation.TwoPoint
+import Geometry.CAT0Fillings.Differentiation.Density
+import Geometry.CAT0Fillings.Geometry.Comparison
 
 namespace OAI
 

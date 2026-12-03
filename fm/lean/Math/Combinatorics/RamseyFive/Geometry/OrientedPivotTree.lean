@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.GuardedNodeSent
-import combinatorics.ramsey_five.geometry.ConcretePivot
+import Combinatorics.RamseyFive.Geometry.GuardedNodeSent
+import Combinatorics.RamseyFive.Geometry.ConcretePivot
 
 namespace OAI
 

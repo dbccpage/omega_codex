@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.projective.CovectorPair
-import analysis.hodge_theory.decomposition.UnitaryTypes
+import AlgebraicGeometry.DivisorClass.Chern.Projective.CovectorPair
+import Analysis.HodgeTheory.Decomposition.UnitaryTypes
 
 /-! # Unitary Forms -/
 

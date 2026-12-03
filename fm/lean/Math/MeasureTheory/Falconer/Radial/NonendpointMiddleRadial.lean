@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.NonendpointRadialBadDirections
-import measure_theory.falconer.radial.MiddleRadialPruning
-import measure_theory.falconer.radial.HeavyCoverCount
+import MeasureTheory.Falconer.Radial.NonendpointRadialBadDirections
+import MeasureTheory.Falconer.Radial.MiddleRadialPruning
+import MeasureTheory.Falconer.Radial.HeavyCoverCount
 
 namespace OAI
 

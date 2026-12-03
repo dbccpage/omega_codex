@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterTranslations
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterBaseChange
-import algebraic_geometry.picard.homomorphisms.KernelBaseChange
-import algebraic_geometry.picard.poincare_bundle.kernel.Splitting
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterTranslations
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterBaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.KernelBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Splitting
 
 /-! # Kernel Character Base Change -/
 

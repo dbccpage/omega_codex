@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePerronParameters
+import NumberTheory.TwoPoint.Fourier.ModFivePerronParameters
 import Mathlib.Analysis.Real.Sqrt
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CutoffGamma
+import Geometry.RCD.Sobolev.CutoffGamma
 
 namespace OAI
 

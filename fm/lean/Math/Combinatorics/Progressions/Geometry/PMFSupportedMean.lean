@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ShiftedSmoothSelectedMarginal
+import Combinatorics.Progressions.Estimates.ShiftedSmoothSelectedMarginal
 
 namespace OAI
 

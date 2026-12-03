@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.FrameMetric
-import analysis.biholder_transport.coordinates.NormalFrameTaylor
-import analysis.biholder_transport.calculus.JetTranslation
+import Analysis.BiholderTransport.Regularity.FrameMetric
+import Analysis.BiholderTransport.Coordinates.NormalFrameTaylor
+import Analysis.BiholderTransport.Calculus.JetTranslation
 
 namespace OAI
 

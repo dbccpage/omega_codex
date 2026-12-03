@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverPreparation
-import three_flat.ram.HistoryCommandTable
+import Hierarchy.TraceReceiverPreparation
+import ThreeFlat.RAM.HistoryCommandTable
 
 namespace OAI
 /-! # Readback of all three selected prefixes and every task in the native receiver -/

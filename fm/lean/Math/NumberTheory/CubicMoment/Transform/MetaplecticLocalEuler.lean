@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticLocalSeries
-import number_theory.cubic_moment.estimates.SupportedIdealCount
+import NumberTheory.CubicMoment.Transform.MetaplecticLocalSeries
+import NumberTheory.CubicMoment.Estimates.SupportedIdealCount
 
 namespace OAI
 

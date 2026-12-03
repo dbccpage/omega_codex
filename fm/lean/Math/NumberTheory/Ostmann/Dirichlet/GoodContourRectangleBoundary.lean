@@ -1,6 +1,6 @@
-import number_theory.ostmann.dirichlet.ContourMultiplicityPolynomial
-import number_theory.ostmann.dirichlet.GoodContourEdges
-import number_theory.ostmann.dirichlet.SmoothedExplicitRectangle
+import NumberTheory.Ostmann.Dirichlet.ContourMultiplicityPolynomial
+import NumberTheory.Ostmann.Dirichlet.GoodContourEdges
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitRectangle
 
 namespace OAI
 

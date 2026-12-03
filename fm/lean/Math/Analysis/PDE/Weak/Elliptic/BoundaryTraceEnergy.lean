@@ -1,6 +1,6 @@
-import analysis.pde.weak.elliptic.H1
-import analysis.pde.weak.elliptic.Multiplier
-import analysis.pde.variational.Poincare
+import Analysis.PDE.Weak.Elliptic.H1
+import Analysis.PDE.Weak.Elliptic.Multiplier
+import Analysis.PDE.Variational.Poincare
 
 noncomputable section
 open Set _root_.MeasureTheory

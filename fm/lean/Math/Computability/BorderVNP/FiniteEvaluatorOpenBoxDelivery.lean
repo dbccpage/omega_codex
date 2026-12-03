@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorRetainedClockGeometry
-import computability.border_vnp.CellPacketSources
-import computability.border_vnp.CellPacketGeometryOpaqueDelivery
+import Computability.BorderVNP.FiniteEvaluatorRetainedClockGeometry
+import Computability.BorderVNP.CellPacketSources
+import Computability.BorderVNP.CellPacketGeometryOpaqueDelivery
 
 /-! # Retained opaque finite boxes across all four genuine opening passes -/
 

@@ -1,4 +1,4 @@
-import analysis.laughlin.pair.TensorRaise
+import Analysis.Laughlin.Pair.TensorRaise
 
 namespace OAI
 

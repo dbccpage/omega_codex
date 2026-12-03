@@ -1,4 +1,4 @@
-import geometry.projection_volume.SequenceLimits
+import Geometry.ProjectionVolume.SequenceLimits
 
 namespace OAI
 

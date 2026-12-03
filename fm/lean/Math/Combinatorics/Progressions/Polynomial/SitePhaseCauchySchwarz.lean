@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.BoxDifferenceCharacter
-import combinatorics.progressions.geometry.BoxCornerMean
+import Combinatorics.Progressions.Fourier.BoxDifferenceCharacter
+import Combinatorics.Progressions.Geometry.BoxCornerMean
 
 namespace OAI
 

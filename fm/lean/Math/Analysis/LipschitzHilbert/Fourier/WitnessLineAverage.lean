@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.WitnessProjection
+import Analysis.LipschitzHilbert.Fourier.WitnessProjection
 
 namespace OAI
 

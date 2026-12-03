@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshXorForest
-import computability.near_square_root.SynchronizedPermutationSweepEffective
+import Computability.NearSquareRoot.PhysicalWalshXorForest
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffective
 
 /-! # Named commands for the aligned XOR opcode schedule
 

@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.OrdinaryStructure
+import Analysis.BackwardIntertwiners.OrdinaryStructure
 
 namespace OAI
 

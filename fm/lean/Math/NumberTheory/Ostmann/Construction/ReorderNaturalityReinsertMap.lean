@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ReorderNaturalityIndex
-import number_theory.ostmann.construction.TemplateReinsert
+import NumberTheory.Ostmann.Construction.ReorderNaturalityIndex
+import NumberTheory.Ostmann.Construction.TemplateReinsert
 
 namespace OAI
 

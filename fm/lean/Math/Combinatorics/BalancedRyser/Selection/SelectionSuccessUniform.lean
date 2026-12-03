@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.selection.SelectionSuccessBound
-import combinatorics.balanced_ryser.selection.SelectionUniformAssembly
+import Combinatorics.BalancedRyser.Selection.SelectionSuccessBound
+import Combinatorics.BalancedRyser.Selection.SelectionUniformAssembly
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedFrameIndex
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.FrameOpenCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.Nonvanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedFrameIndex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.FrameOpenCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.Nonvanishing
 
 /-! # Frame Coverage -/
 

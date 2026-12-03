@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PoincareEq
-import algebraic_geometry.pel_moduli.integral_model.relative.DualPoincare
-import algebraic_geometry.pel_moduli.integral_model.finite.Actions
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PoincareEq
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.DualPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.Actions
 
 /-! # Dual Endomorphism Additivity -/
 

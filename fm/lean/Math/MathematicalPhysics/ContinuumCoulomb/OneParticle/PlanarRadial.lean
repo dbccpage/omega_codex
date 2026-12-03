@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarHopping
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarHopping
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
 

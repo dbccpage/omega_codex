@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.WordCycles
+import RingTheory.DirectFiniteness.WordCycles
 
 namespace OAI
 

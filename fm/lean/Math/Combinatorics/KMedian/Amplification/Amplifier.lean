@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.amplification.PoweredAlphabet
-import combinatorics.k_median.amplification.PoweringBound
-import combinatorics.k_median.amplification.PoweringConstruction
-import combinatorics.k_median.pcp.GlobalRegularization
+import Combinatorics.KMedian.Amplification.PoweredAlphabet
+import Combinatorics.KMedian.Amplification.PoweringBound
+import Combinatorics.KMedian.Amplification.PoweringConstruction
+import Combinatorics.KMedian.PCP.GlobalRegularization
 
 namespace OAI
 

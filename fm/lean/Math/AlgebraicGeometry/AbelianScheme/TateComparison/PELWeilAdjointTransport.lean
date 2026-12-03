@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELWeilNaturality
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitFrameTransport
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELWeilNaturality
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitFrameTransport
 
 /-! # PEL Weil Adjoint Transport -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Endpoint
+import Analysis.FourierLLogL.Fourier.Endpoint
 /-! # Using period one in real coordinates -/
 
 noncomputable section

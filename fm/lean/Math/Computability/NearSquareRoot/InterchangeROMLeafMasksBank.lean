@@ -1,7 +1,7 @@
-import computability.near_square_root.InterchangeROMLeaf
-import computability.near_square_root.InterchangeBQuestLocal
-import computability.near_square_root.PrecisionCartesian
-import computability.integer_multiplication.code.Iter
+import Computability.NearSquareRoot.InterchangeROMLeaf
+import Computability.NearSquareRoot.InterchangeBQuestLocal
+import Computability.NearSquareRoot.PrecisionCartesian
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Generating the leaf mask queries in lexicographic rank order -/
 

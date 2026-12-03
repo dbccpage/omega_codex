@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.FactorRotationCharacter
+import GroupTheory.PolycyclicRecognition.Geometry.FactorRotationCharacter
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.PrescribedCenterShort
-import number_theory.joint_dickman.counting.PrincipalBinShortDischarge
-import number_theory.joint_dickman.counting.NonprincipalShortDischarge
+import NumberTheory.JointDickman.Counting.PrescribedCenterShort
+import NumberTheory.JointDickman.Counting.PrincipalBinShortDischarge
+import NumberTheory.JointDickman.Counting.NonprincipalShortDischarge
 
 namespace OAI
 

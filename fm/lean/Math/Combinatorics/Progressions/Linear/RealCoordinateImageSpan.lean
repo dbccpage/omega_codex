@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RealCoordinateFunctionals
+import Combinatorics.Progressions.Geometry.RealCoordinateFunctionals
 
 namespace OAI
 

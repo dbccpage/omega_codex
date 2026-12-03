@@ -1,4 +1,4 @@
-import geometry.einstein_four.MatrixSlotOperator
+import Geometry.EinsteinFour.MatrixSlotOperator
 
 namespace OAI
 

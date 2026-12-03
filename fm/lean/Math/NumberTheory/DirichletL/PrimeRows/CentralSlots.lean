@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.HighRowsCentralSelected
-import number_theory.dirichlet_l.prime_rows.SelectedBounds
-import number_theory.dirichlet_l.detector.RayPoolGood
+import NumberTheory.DirichletL.Detector.HighRowsCentralSelected
+import NumberTheory.DirichletL.PrimeRows.SelectedBounds
+import NumberTheory.DirichletL.Detector.RayPoolGood
 
 namespace OAI
 

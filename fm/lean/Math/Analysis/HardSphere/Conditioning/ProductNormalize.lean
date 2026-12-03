@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.conditioning.ProductExpose
+import Analysis.HardSphere.Conditioning.ProductExpose
 
 namespace OAI
 

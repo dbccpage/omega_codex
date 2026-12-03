@@ -1,4 +1,4 @@
-import probability.entangled_games.ExposureErrors
+import Probability.EntangledGames.ExposureErrors
 
 namespace OAI
 

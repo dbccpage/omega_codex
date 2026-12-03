@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ForestPathCounting
+import NumberTheory.TwoPoint.Walks.ForestPathCounting
 
 namespace OAI
 

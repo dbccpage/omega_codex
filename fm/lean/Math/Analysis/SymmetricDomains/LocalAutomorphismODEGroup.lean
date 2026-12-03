@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ProductCurveLocalAutomorphism
+import Analysis.SymmetricDomains.ProductCurveLocalAutomorphism
 
 namespace OAI
 

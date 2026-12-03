@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitGateApproximation
-import number_theory.two_point.bounds.CrudeWordCounting
+import NumberTheory.TwoPoint.Circuits.CircuitGateApproximation
+import NumberTheory.TwoPoint.Bounds.CrudeWordCounting
 
 namespace OAI
 

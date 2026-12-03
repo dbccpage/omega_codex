@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.AbelianNormalExteriorInjection
-import group_theory.polycyclic_recognition.algebra.AbelianNormalFiniteRank
-import group_theory.polycyclic_recognition.algebra.InfiniteFieldExteriorRank
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalExteriorInjection
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianNormalFiniteRank
+import GroupTheory.PolycyclicRecognition.Algebra.InfiniteFieldExteriorRank
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import Mathlib.RingTheory.Finiteness.Descent
 

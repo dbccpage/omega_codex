@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.OccurrenceIndex
-import combinatorics.edit_approximation.geometry.RankedMemoStorage
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.OccurrenceIndex
+import Combinatorics.EditApproximation.Geometry.RankedMemoStorage
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

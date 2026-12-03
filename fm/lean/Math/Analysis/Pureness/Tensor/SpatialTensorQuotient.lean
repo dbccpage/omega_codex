@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.AlgebraicTensorKernel
+import Analysis.Pureness.Tensor.AlgebraicTensorKernel
 
 namespace OAI
 noncomputable section

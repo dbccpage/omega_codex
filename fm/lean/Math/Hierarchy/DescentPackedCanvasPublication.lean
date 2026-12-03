@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedCanvasValues
-import hierarchy.DescentPackedCanvasMasks
+import Hierarchy.DescentPackedCanvasValues
+import Hierarchy.DescentPackedCanvasMasks
 
 namespace OAI
 /-! # Native fixed-size public estimator rectangle, including all ghost sites and port slots -/

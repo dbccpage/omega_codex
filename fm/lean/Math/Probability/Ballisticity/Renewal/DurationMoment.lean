@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.renewal.DurationTail
-import probability.ballisticity.estimates.NaturalTailIntegrable
+import Probability.Ballisticity.Renewal.DurationTail
+import Probability.Ballisticity.Estimates.NaturalTailIntegrable
 
 namespace OAI
 

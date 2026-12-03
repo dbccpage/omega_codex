@@ -1,5 +1,5 @@
-import geometry.complex_ball.IntegralLattice
-import geometry.complex_ball.Levels
+import Geometry.ComplexBall.IntegralLattice
+import Geometry.ComplexBall.Levels
 
 /-! # Congruence -/
 

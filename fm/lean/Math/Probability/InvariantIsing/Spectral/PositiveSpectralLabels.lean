@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralLabelCounts
-import probability.invariant_ising.spectral.FiniteSpectralMeasure
+import Probability.InvariantIsing.Spectral.SpectralLabelCounts
+import Probability.InvariantIsing.Spectral.FiniteSpectralMeasure
 
 namespace OAI
 

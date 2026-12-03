@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.pi_exponent.analysis.AnalyticCollision
-import number_theory.pi_exponent.approximation.RowTranslation
+import NumberTheory.PiExponent.Analysis.AnalyticCollision
+import NumberTheory.PiExponent.Approximation.RowTranslation
 
 namespace OAI
 

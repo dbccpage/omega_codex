@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.HarmonicRepeatedMass
-import number_theory.ostmann.construction.RepeatedTuplePoisson
+import NumberTheory.Ostmann.Construction.HarmonicRepeatedMass
+import NumberTheory.Ostmann.Construction.RepeatedTuplePoisson
 
 namespace OAI
 

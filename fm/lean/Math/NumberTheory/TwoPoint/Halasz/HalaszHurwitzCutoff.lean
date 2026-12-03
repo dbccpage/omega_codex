@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszHurwitzTail
+import NumberTheory.TwoPoint.Halasz.HalaszHurwitzTail
 import PrimeNumberTheoremAnd.Erdos970.ZetaBounds
 
 namespace OAI

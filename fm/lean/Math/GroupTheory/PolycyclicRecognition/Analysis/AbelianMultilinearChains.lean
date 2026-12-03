@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.MultilinearBarBoundary
-import group_theory.polycyclic_recognition.finiteness.AbelianSecondHomologyPairing
+import GroupTheory.PolycyclicRecognition.Geometry.MultilinearBarBoundary
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianSecondHomologyPairing
 
 namespace OAI
 

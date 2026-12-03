@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeDyadicControl
-import number_theory.dirichlet_l.hecke.PrimeDyadicEstimates
+import NumberTheory.DirichletL.Hecke.PrimeDyadicControl
+import NumberTheory.DirichletL.Hecke.PrimeDyadicEstimates
 
 namespace OAI
 

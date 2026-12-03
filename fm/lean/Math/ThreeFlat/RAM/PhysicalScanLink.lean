@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalScanFrame
-import three_flat.ram.ContinuationLink
+import ThreeFlat.RAM.PhysicalScanFrame
+import ThreeFlat.RAM.ContinuationLink
 
 namespace OAI
 /-! # Linking the dense word generator to other finite native instruction tables -/

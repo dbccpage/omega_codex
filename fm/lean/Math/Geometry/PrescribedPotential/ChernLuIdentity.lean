@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.InverseTraceCalculus
-import geometry.prescribed_potential.KaehlerSecondDerivatives
+import Geometry.PrescribedPotential.InverseTraceCalculus
+import Geometry.PrescribedPotential.KaehlerSecondDerivatives
 
 namespace OAI
 

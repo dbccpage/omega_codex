@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteRestrictedAverage
-import probability.invariant_ising.cavity.CavityGaussianRestrictedNumerator
+import Probability.InvariantIsing.Cavity.CavityFiniteRestrictedAverage
+import Probability.InvariantIsing.Cavity.CavityGaussianRestrictedNumerator
 
 namespace OAI
 

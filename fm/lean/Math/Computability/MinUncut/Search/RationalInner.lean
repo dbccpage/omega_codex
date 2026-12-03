@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.HonestBudgets
-import computability.min_uncut.search.RationalBasics
+import Computability.MinUncut.Graphs.HonestBudgets
+import Computability.MinUncut.Search.RationalBasics
 
 namespace OAI
 

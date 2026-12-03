@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarIntervalBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningCentralWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarIntervalBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningCentralWeight
 
 namespace OAI
 

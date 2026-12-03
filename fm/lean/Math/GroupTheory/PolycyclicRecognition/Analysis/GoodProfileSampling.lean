@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.SupportedGoodSetSelection
+import GroupTheory.PolycyclicRecognition.Analysis.SupportedGoodSetSelection
 import Mathlib.Topology.ContinuousMap.Compact
 
 namespace OAI

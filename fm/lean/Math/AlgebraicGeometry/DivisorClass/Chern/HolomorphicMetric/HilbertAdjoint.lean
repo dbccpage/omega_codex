@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_metric.ClosedDolbeault
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicMetric.ClosedDolbeault
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricAdjoint
 import Mathlib.Analysis.InnerProductSpace.LinearPMap
 
 /-! # Hilbert Adjoint -/

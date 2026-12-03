@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedStretch
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedPlanarProgram
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactTimeSupport
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedStretch
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedPlanarProgram
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactTimeSupport
 
 namespace OAI
 

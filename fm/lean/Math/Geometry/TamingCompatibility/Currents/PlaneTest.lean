@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.RationalKernelCompare
-import geometry.taming_compatibility.currents.PlaneMeasure
+import Geometry.TamingCompatibility.DifferentialForms.RationalKernelCompare
+import Geometry.TamingCompatibility.Currents.PlaneMeasure
 
 namespace OAI
 

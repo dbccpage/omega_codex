@@ -1,5 +1,5 @@
-import analysis.mutually_unbiased.matrix.Definitions
-import analysis.mutually_unbiased.certificate.Algebra
+import Analysis.MutuallyUnbiased.Matrix.Definitions
+import Analysis.MutuallyUnbiased.Certificate.Algebra
 
 namespace OAI
 

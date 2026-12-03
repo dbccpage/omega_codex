@@ -1,5 +1,5 @@
-import computability.vpvnp.BalancedCircuit
-import computability.vpvnp.WireSpectrum
+import Computability.VPVNP.BalancedCircuit
+import Computability.VPVNP.WireSpectrum
 
 /-!
 # Spectral cost of the balanced circuit cuts

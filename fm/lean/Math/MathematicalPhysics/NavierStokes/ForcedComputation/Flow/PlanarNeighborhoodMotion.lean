@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarBranchBounds
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarDormantMargin
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedDormantVelocity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarBranchBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarDormantMargin
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedDormantVelocity
 
 namespace OAI
 

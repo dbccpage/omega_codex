@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.SurvivalProbability
-import combinatorics.k_median.sparse.SparsePhysicalBatch
+import Combinatorics.KMedian.Process.SurvivalProbability
+import Combinatorics.KMedian.Sparse.SparsePhysicalBatch
 
 namespace OAI
 

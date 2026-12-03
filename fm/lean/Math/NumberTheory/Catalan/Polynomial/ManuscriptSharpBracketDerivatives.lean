@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.ManuscriptSharpDerivativeBounds
+import NumberTheory.Catalan.Estimates.ManuscriptSharpDerivativeBounds
 
 namespace OAI
 

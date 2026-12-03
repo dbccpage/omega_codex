@@ -1,5 +1,5 @@
-import probability.switch_chain.TripleActualRowBound
-import probability.switch_chain.PairGeneratorSquare
+import Probability.SwitchChain.TripleActualRowBound
+import Probability.SwitchChain.PairGeneratorSquare
 
 namespace OAI
 

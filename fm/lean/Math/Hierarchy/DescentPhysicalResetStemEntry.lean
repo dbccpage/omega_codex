@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetSceneRead
-import hierarchy.DescentResetStemMaskedPorts
+import Hierarchy.DescentPhysicalResetSceneRead
+import Hierarchy.DescentResetStemMaskedPorts
 
 namespace OAI
 /-! # The memory between the paid reset-parent upload and the signed stem scan -/

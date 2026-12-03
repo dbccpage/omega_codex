@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFundedWriterInputs
-import computability.border_vnp.DiagonalFundedOriginalDemandRows
+import Computability.BorderVNP.DiagonalCalendarFundedWriterInputs
+import Computability.BorderVNP.DiagonalFundedOriginalDemandRows
 
 /-! # The original incoming incidences of an emitted calendar report -/
 

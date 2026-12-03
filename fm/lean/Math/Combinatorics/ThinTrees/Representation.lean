@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.TwoSystems
+import Combinatorics.ThinTrees.TwoSystems
 
 namespace OAI
 

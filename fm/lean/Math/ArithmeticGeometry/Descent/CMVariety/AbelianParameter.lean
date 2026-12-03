@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.AbelianParameterComplex
-import arithmetic_geometry.descent.cm_variety.FamilyRigidity
-import arithmetic_geometry.descent.cm_variety.TrivialLevel
-import arithmetic_geometry.descent.cm_variety.LocallyConstantFiber
+import ArithmeticGeometry.Descent.CMVariety.AbelianParameterComplex
+import ArithmeticGeometry.Descent.CMVariety.FamilyRigidity
+import ArithmeticGeometry.Descent.CMVariety.TrivialLevel
+import ArithmeticGeometry.Descent.CMVariety.LocallyConstantFiber
 
 /-! # Abelian Parameter -/
 

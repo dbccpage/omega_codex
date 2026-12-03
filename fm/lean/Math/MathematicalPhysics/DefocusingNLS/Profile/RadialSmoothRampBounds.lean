@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialSmoothRamp
+import MathematicalPhysics.DefocusingNLS.Profile.RadialSmoothRamp
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.limits.CoordinateForm
+import Geometry.SmoothYau.Limits.CoordinateForm
 
 namespace OAI
 

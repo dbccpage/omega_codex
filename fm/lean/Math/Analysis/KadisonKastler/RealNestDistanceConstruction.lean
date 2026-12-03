@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RealNestCompletion
-import analysis.kadison_kastler.PublishedNestDistance
+import Analysis.KadisonKastler.RealNestCompletion
+import Analysis.KadisonKastler.PublishedNestDistance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.ComplexChartOrientation
-import algebraic_geometry.cycle_class.geometric.ClosedBall
+import AlgebraicGeometry.CycleClass.Geometric.ComplexChartOrientation
+import AlgebraicGeometry.CycleClass.Geometric.ClosedBall
 
 /-! # Complex Coordinate Comparison -/
 

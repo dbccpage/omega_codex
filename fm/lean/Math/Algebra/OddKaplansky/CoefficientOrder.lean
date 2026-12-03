@@ -1,4 +1,4 @@
-import algebra.odd_kaplansky.FiniteChoice
+import Algebra.OddKaplansky.FiniteChoice
 
 namespace OAI
 

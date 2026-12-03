@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
-import algebraic_geometry.complex_multiplication.cm.TraceForm
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
+import AlgebraicGeometry.ComplexMultiplication.CM.TraceForm
 
 /-! # Definite Anisotropy -/
 

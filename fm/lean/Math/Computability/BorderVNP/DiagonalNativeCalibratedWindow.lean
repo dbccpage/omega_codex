@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativePhysicalWindow
-import computability.border_vnp.RoutingISAScheduleClockPhases
+import Computability.BorderVNP.DiagonalNativePhysicalWindow
+import Computability.BorderVNP.RoutingISAScheduleClockPhases
 
 /-! # Residual clock from the calibrated §11 evaluator allowance -/
 

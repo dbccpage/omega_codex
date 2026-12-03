@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.slicing.Profiles
+import Geometry.IntegralFillings.Slicing.Profiles
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.port_graph.ReplacementRecordRecovery
-import linear_algebra.spectral_books.port_graph.ReplacementExtraction
-import linear_algebra.spectral_books.port_graph.ReplacementOldRoot
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecordRecovery
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementExtraction
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldRoot
 
 /-! # Re-extraction preserves the exterior wire pairing
 

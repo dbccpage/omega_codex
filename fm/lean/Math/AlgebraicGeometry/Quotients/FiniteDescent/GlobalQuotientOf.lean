@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.QuotientGluingIs
-import algebraic_geometry.quotients.finite_descent.Quotient
+import AlgebraicGeometry.Quotients.FiniteDescent.QuotientGluingIs
+import AlgebraicGeometry.Quotients.FiniteDescent.Quotient
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Global Quotient Of -/

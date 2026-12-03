@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BranchClockGeometry
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarDormantZero
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BranchClockGeometry
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarDormantZero
 
 namespace OAI
 

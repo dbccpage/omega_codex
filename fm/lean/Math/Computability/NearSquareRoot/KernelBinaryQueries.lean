@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassMonomial
-import linear_algebra.finite_fourier.PrimeSpectrumQueries
+import Computability.NearSquareRoot.KernelPassMonomial
+import LinearAlgebra.FiniteFourier.PrimeSpectrumQueries
 
 /-!
 # The binary quadratic queries on a single physical column

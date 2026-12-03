@@ -1,4 +1,4 @@
-import probability.gamma_passage.WitnessEntropy
+import Probability.GammaPassage.WitnessEntropy
 
 namespace OAI
 

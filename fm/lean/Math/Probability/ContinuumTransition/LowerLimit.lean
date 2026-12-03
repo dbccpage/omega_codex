@@ -1,4 +1,4 @@
-import probability.continuum_transition.PackingPressure
+import Probability.ContinuumTransition.PackingPressure
 
 namespace OAI
 

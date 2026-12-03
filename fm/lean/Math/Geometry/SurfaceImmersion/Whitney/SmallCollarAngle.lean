@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.CalibratedJetAngle
+import Geometry.SurfaceImmersion.Primitive.CalibratedJetAngle
 
 namespace OAI
 

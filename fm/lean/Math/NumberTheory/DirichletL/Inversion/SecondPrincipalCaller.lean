@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstToSecond
-import number_theory.dirichlet_l.descent.PrincipalChild
+import NumberTheory.DirichletL.Descent.FirstToSecond
+import NumberTheory.DirichletL.Descent.PrincipalChild
 
 namespace OAI
 

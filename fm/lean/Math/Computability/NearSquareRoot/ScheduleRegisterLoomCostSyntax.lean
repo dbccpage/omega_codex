@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterLoomPayload
-import computability.near_square_root.InterchangeROMTableSpelling
-import computability.near_square_root.ScheduleRegisterTable
+import Computability.NearSquareRoot.ScheduleRegisterLoomPayload
+import Computability.NearSquareRoot.InterchangeROMTableSpelling
+import Computability.NearSquareRoot.ScheduleRegisterTable
 
 /-! # Effective resource coefficients for the packed literal-table instructions -/
 

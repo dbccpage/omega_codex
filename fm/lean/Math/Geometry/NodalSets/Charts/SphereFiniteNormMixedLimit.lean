@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereFiniteNormQuadraticLimit
-import geometry.nodal_sets.charts.SphereFormPolarization
+import Geometry.NodalSets.Charts.SphereFiniteNormQuadraticLimit
+import Geometry.NodalSets.Charts.SphereFormPolarization
 
 namespace OAI
 

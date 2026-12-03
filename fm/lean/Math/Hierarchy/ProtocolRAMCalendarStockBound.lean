@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMCalendarStockBanks
-import hierarchy.ProtocolRAMCalendarPrevious
-import hierarchy.ProtocolRAMPurchaseInventory
-import hierarchy.ProtocolRAMCalendarSegments
-import hierarchy.ProtocolRAMCalendarMarketFrame
+import Hierarchy.ProtocolRAMCalendarStockBanks
+import Hierarchy.ProtocolRAMCalendarPrevious
+import Hierarchy.ProtocolRAMPurchaseInventory
+import Hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProtocolRAMCalendarMarketFrame
 
 namespace OAI
 /-! # Induction over the physical active and saved stock words of the calendar -/

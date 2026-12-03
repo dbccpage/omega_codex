@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.algebra.AbelianCyclicTorsion
-import group_theory.polycyclic_recognition.algebra.FiniteTorsionPowerSubgroup
-import group_theory.polycyclic_recognition.algebra.AbelianCyclicFiniteDimension
-import group_theory.polycyclic_recognition.algebra.VirtualSolvableDimension
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianCyclicTorsion
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteTorsionPowerSubgroup
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianCyclicFiniteDimension
+import GroupTheory.PolycyclicRecognition.Algebra.VirtualSolvableDimension
 
 namespace OAI
 

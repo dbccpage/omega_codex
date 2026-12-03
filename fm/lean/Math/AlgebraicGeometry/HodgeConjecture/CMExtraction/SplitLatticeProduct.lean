@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.TensorEvaluation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.TensorEvaluation
 import Mathlib.LinearAlgebra.Pi
 import Mathlib.Algebra.Algebra.Pi
 

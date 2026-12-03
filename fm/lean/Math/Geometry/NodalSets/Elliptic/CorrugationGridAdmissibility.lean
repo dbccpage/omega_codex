@@ -1,6 +1,6 @@
-import geometry.nodal_sets.coefficients.CoefficientLocality
-import geometry.nodal_sets.elliptic.CorrugationGridProperties
-import geometry.nodal_sets.elliptic.CorrugationLocalAdmissibility
+import Geometry.NodalSets.Coefficients.CoefficientLocality
+import Geometry.NodalSets.Elliptic.CorrugationGridProperties
+import Geometry.NodalSets.Elliptic.CorrugationLocalAdmissibility
 
 namespace OAI
 

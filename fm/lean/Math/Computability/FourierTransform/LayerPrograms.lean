@@ -1,5 +1,5 @@
-import computability.fourier_transform.LayerWords
-import computability.fourier_transform.WordPrograms
+import Computability.FourierTransform.LayerWords
+import Computability.FourierTransform.WordPrograms
 
 namespace OAI
 

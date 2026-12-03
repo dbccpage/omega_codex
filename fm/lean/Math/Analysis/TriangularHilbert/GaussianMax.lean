@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.FiniteAbel
+import Analysis.TriangularHilbert.FiniteAbel
 
 namespace OAI
 

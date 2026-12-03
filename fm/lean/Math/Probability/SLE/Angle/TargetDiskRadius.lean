@@ -1,4 +1,4 @@
-import probability.sle.angle.TargetDiskMap
+import Probability.SLE.Angle.TargetDiskMap
 
 namespace OAI
 

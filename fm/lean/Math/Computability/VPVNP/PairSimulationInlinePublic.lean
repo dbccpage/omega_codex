@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationInlineLiteral
+import Computability.VPVNP.PairSimulationInlineLiteral
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Logic.Equiv.Fin.Basic
 

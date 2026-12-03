@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.taylor.FiniteTaylorComparison
-import geometry.isometric_immersion.darboux.QStripJetControl
+import Geometry.IsometricImmersion.Taylor.FiniteTaylorComparison
+import Geometry.IsometricImmersion.Darboux.QStripJetControl
 
 namespace OAI
 

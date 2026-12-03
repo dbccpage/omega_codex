@@ -1,4 +1,4 @@
-import combinatorics.permanent.Stability
+import Combinatorics.Permanent.Stability
 
 namespace OAI
 

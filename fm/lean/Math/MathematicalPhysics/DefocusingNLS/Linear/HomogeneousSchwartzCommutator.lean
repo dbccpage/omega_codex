@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousCommutatorSplit
-import mathematical_physics.defocusing_nls.linear.HomogeneousEnergyComponents
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousCommutatorSplit
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEnergyComponents
 
 namespace OAI
 

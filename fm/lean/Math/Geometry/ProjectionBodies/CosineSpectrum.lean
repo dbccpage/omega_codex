@@ -1,4 +1,4 @@
-import geometry.projection_bodies.SignCalculus
+import Geometry.ProjectionBodies.SignCalculus
 
 namespace OAI
 

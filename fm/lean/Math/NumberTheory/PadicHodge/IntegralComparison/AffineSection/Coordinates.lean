@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine.CoordinateSections
+import NumberTheory.PadicHodge.IntegralComparison.Affine.CoordinateSections
 import Mathlib.RingTheory.Etale.Basic
 
 /-! # Coordinates -/

@@ -1,6 +1,6 @@
-import probability.diluted_spin.PhysicalCountLaw
-import probability.diluted_spin.QSubtreePotential
-import probability.diluted_spin.TopologyDecay
+import Probability.DilutedSpin.PhysicalCountLaw
+import Probability.DilutedSpin.QSubtreePotential
+import Probability.DilutedSpin.TopologyDecay
 
 namespace OAI
 

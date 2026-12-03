@@ -1,5 +1,5 @@
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Native word passes for the adaptive protocol controller -/

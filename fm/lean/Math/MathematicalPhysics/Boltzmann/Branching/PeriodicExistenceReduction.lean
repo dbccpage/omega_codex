@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.branching.ConditionalMain
-import mathematical_physics.boltzmann.branching.WeakCompactness
-import mathematical_physics.boltzmann.branching.VelocityAveraging
-import mathematical_physics.boltzmann.collision.CarlemanIdentity
-import mathematical_physics.boltzmann.collision.MityaginDischarge
+import MathematicalPhysics.Boltzmann.Branching.ConditionalMain
+import MathematicalPhysics.Boltzmann.Branching.WeakCompactness
+import MathematicalPhysics.Boltzmann.Branching.VelocityAveraging
+import MathematicalPhysics.Boltzmann.Collision.CarlemanIdentity
+import MathematicalPhysics.Boltzmann.Collision.MityaginDischarge
 
 namespace OAI
 

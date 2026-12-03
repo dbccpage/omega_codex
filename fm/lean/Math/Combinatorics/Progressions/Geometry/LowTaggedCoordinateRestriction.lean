@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.StdBasis
-import combinatorics.progressions.polynomial.LowTaggedPolynomialCoordinates
+import Combinatorics.Progressions.Polynomial.LowTaggedPolynomialCoordinates
 
 namespace OAI
 

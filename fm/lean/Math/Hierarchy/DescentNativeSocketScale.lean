@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalNativeLimits
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentResetDigits
+import Hierarchy.DescentTerminalNativeLimits
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentResetDigits
 
 namespace OAI
 /-! # The dyadic external socket count and the true terminal bin height at a native stage -/

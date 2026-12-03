@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ChartLift
-import algebraic_geometry.resolution.blowups.ControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.ChartLift
+import AlgebraicGeometry.Resolution.Blowups.ControlledTransform
 
 /-! # Subcenter Map -/
 

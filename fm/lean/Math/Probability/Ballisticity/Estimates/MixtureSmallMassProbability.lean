@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.geometry.RawMedianTubeSingleSite
+import Probability.Ballisticity.Geometry.RawMedianTubeSingleSite
 
 namespace OAI
 

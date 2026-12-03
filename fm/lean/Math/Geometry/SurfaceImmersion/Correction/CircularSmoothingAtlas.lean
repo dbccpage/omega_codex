@@ -1,7 +1,7 @@
-import geometry.surface_immersion.primitive.CircularFlatBump
-import geometry.immersion.closed_surface.ChartTransition
-import geometry.surface_immersion.correction.SmoothingAtlas
-import geometry.surface_immersion.correction.ManifoldFreeIncrement
+import Geometry.SurfaceImmersion.Primitive.CircularFlatBump
+import Geometry.Immersion.ClosedSurface.ChartTransition
+import Geometry.SurfaceImmersion.Correction.SmoothingAtlas
+import Geometry.SurfaceImmersion.Correction.ManifoldFreeIncrement
 
 namespace OAI
 

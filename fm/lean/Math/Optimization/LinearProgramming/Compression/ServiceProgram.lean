@@ -1,9 +1,9 @@
-import optimization.linear_programming.compression.ServicePrepareProgram
-import optimization.linear_programming.compression.ServiceInspectProgram
-import optimization.linear_programming.compression.ServiceInvoke
-import optimization.linear_programming.compression.ServiceReturn
-import optimization.linear_programming.compression.PhysicalRestartCode
-import optimization.linear_programming.compression.BinaryFramedReturn
+import Optimization.LinearProgramming.Compression.ServicePrepareProgram
+import Optimization.LinearProgramming.Compression.ServiceInspectProgram
+import Optimization.LinearProgramming.Compression.ServiceInvoke
+import Optimization.LinearProgramming.Compression.ServiceReturn
+import Optimization.LinearProgramming.Compression.PhysicalRestartCode
+import Optimization.LinearProgramming.Compression.BinaryFramedReturn
 
 /-! One public serving ROM for the rational and real minor services. The field-specific
 proofs certify this same sequence of literal RAM instructions. -/

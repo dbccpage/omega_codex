@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderComplete
+import Computability.VPVNP.LiveHeaderComplete
 
 /-!
 # Physical input and output exponent words of a nominated pair

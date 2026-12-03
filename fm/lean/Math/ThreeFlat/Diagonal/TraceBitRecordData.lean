@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceStaticRecordData
+import ThreeFlat.Diagonal.TraceStaticRecordData
 
 namespace OAI
 /-! # Address records after fixing the unused bits of each input word -/

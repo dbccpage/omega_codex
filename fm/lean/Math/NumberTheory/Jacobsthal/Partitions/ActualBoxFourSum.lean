@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.primes.TwoPrimeObservableSum
-import number_theory.jacobsthal.sieve.CofactorAllChoiceBounds
+import NumberTheory.Jacobsthal.Primes.TwoPrimeObservableSum
+import NumberTheory.Jacobsthal.Sieve.CofactorAllChoiceBounds
 
 namespace OAI
 

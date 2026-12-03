@@ -1,5 +1,5 @@
-import probability.diluted_spin.FinitePiInjective
-import probability.diluted_spin.ShapeEmbedding
+import Probability.DilutedSpin.FinitePiInjective
+import Probability.DilutedSpin.ShapeEmbedding
 
 namespace OAI
 

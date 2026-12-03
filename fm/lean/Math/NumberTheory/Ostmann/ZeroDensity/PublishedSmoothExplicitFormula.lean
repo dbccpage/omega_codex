@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PublishedComplexZeroDensity
-import number_theory.ostmann.construction.SmoothPrimeMeanTest
+import NumberTheory.Ostmann.ZeroDensity.PublishedComplexZeroDensity
+import NumberTheory.Ostmann.Construction.SmoothPrimeMeanTest
 
 namespace OAI
 

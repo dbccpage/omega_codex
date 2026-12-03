@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.partial_permutation.StandardTableaux
-import representation_theory.partial_permutation.Polytabloids
-import representation_theory.partial_permutation.ColumnRearrangement
+import RepresentationTheory.PartialPermutation.StandardTableaux
+import RepresentationTheory.PartialPermutation.Polytabloids
+import RepresentationTheory.PartialPermutation.ColumnRearrangement
 
 namespace OAI
 

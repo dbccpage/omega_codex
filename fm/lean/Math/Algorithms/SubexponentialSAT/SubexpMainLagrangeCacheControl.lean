@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLagrangeCacheStorage
-import algorithms.subexponential_sat.SubexpLagrangeCacheCleanup
-import algorithms.subexponential_sat.SubexpLagrangeInverseCall
-import algorithms.subexponential_sat.BitProgramCompile
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLagrangeCacheStorage
+import Algorithms.SubexponentialSAT.SubexpLagrangeCacheCleanup
+import Algorithms.SubexponentialSAT.SubexpLagrangeInverseCall
+import Algorithms.SubexponentialSAT.BitProgramCompile
 
 namespace OAI.Algorithms
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.AdicBase
-import algebraic_geometry.crystalline.cohomology.pd.InverseLimit
+import AlgebraicGeometry.Crystalline.Cohomology.AdicBase
+import AlgebraicGeometry.Crystalline.Cohomology.PD.InverseLimit
 
 /-! # Padic Frame -/
 

@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.OrbitCardinality
+import Geometry.HeilbronnTriangle.OrbitCardinality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.StepBounds
+import Combinatorics.ThinTrees.StepBounds
 
 namespace OAI
 

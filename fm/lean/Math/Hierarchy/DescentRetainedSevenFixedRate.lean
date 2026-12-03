@@ -1,4 +1,4 @@
-import hierarchy.DescentRetainedScaledFee
+import Hierarchy.DescentRetainedScaledFee
 
 namespace OAI
 /-! # A common rate before choosing either public calendar parameter -/

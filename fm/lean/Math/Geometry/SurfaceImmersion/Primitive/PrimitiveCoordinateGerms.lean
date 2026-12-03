@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveCoordinateData
-import geometry.surface_immersion.geometry.TensorFrameReadBounds
+import Geometry.SurfaceImmersion.Primitive.PrimitiveCoordinateData
+import Geometry.SurfaceImmersion.Geometry.TensorFrameReadBounds
 
 namespace OAI
 

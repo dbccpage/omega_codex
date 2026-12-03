@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.graphs.CompleteGraphProgram
-import computability.min_uncut.graphs.Graph
+import Computability.MinUncut.Graphs.CompleteGraphProgram
+import Computability.MinUncut.Graphs.Graph
 
 namespace OAI
 

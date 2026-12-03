@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.QuadraticMoment
+import Geometry.Perimeter.Regularity.QuadraticMoment
 
 namespace OAI
 

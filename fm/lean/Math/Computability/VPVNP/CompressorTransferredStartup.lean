@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorCursorFrameTransfers
-import computability.vpvnp.CompressorCalendarArenaTransfers
+import Computability.VPVNP.CompressorCursorFrameTransfers
+import Computability.VPVNP.CompressorCalendarArenaTransfers
 
 /-!
 # All eight startup reports of the compressed pair

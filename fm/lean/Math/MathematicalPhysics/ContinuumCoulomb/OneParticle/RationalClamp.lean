@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.BisectionProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.BisectionProgram
 
 namespace OAI
 

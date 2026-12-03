@@ -1,4 +1,4 @@
-import analysis.littlewood.SamplingEnergy
+import Analysis.Littlewood.SamplingEnergy
 
 namespace OAI
 

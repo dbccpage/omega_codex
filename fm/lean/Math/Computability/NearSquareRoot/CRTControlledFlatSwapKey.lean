@@ -1,6 +1,6 @@
-import computability.near_square_root.CRTControlledFlatGateKey
-import computability.near_square_root.PrecisionWalshWidth
-import computability.integer_multiplication.code.Pace
+import Computability.NearSquareRoot.CRTControlledFlatGateKey
+import Computability.NearSquareRoot.PrecisionWalshWidth
+import Computability.IntegerMultiplication.Code.Pace
 
 /-! # Materializing the headers of a flat swap program -/
 

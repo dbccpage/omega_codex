@@ -1,5 +1,5 @@
-import combinatorics.crossing.NoAdjacentNormalization
-import combinatorics.crossing.LocallyStraightNormalization
+import Combinatorics.Crossing.NoAdjacentNormalization
+import Combinatorics.Crossing.LocallyStraightNormalization
 
 namespace OAI
 

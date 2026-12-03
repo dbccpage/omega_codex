@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.ResidualBudget
+import Analysis.LipschitzHilbert.Trees.ResidualBudget
 
 namespace OAI
 

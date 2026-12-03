@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PreprocessingPaddingOffsets
+import Combinatorics.IndependentSets.Expansion.PreprocessingPaddingOffsets
 
 namespace OAI
 

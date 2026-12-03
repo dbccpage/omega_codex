@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedCandidateCubeWords
-import computability.border_vnp.DiagonalFrozenPaddingControls
-import computability.border_vnp.DiagonalOpenedPacketBody
-import computability.border_vnp.DiagonalSignedPhysicalReportData
+import Computability.BorderVNP.DiagonalSignedCandidateCubeWords
+import Computability.BorderVNP.DiagonalFrozenPaddingControls
+import Computability.BorderVNP.DiagonalOpenedPacketBody
+import Computability.BorderVNP.DiagonalSignedPhysicalReportData
 
 /-! # The original emitted packet on the actual control return -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRegisterSetupTrace
-import computability.vpvnp.PairSimulationPrivateSlices
+import Computability.VPVNP.CompressorRegisterSetupTrace
+import Computability.VPVNP.PairSimulationPrivateSlices
 
 /-!
 # External cells read by operand setup and private slice transfers

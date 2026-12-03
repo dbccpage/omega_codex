@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceCanonicalData
-import number_theory.dirichlet_l.moments.FirstPhysicalSourceWindow
-import number_theory.dirichlet_l.moments.ConjugateWindow
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceCanonicalData
+import NumberTheory.DirichletL.Moments.FirstPhysicalSourceWindow
+import NumberTheory.DirichletL.Moments.ConjugateWindow
 
 namespace OAI
 

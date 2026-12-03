@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.repetition.Reveal
+import Computability.VertexCover.Repetition.Reveal
 
 namespace OAI
 

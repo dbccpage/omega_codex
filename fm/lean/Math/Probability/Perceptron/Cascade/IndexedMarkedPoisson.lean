@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.FocusedShapeProbability
-import probability.perceptron.cascade.IndexedPoisson
-import probability.perceptron.variational.InfinitePiSplit
+import Probability.Perceptron.Variational.FocusedShapeProbability
+import Probability.Perceptron.Cascade.IndexedPoisson
+import Probability.Perceptron.Variational.InfinitePiSplit
 
 namespace OAI
 

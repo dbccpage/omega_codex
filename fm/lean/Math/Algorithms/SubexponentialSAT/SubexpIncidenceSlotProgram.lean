@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.CoreMaskProgram
-import algorithms.subexponential_sat.SubexpIncidencePlanScan
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.WorkspaceCleanupProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.CoreMaskProgram
+import Algorithms.SubexponentialSAT.SubexpIncidencePlanScan
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.WorkspaceCleanupProgram
 
 namespace OAI.Algorithms
 

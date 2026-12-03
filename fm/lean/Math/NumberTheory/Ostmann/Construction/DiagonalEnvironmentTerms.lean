@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CounterpartCutoff
-import number_theory.ostmann.construction.DiagonalCounterpartReindexFinal
+import NumberTheory.Ostmann.Construction.CounterpartCutoff
+import NumberTheory.Ostmann.Construction.DiagonalCounterpartReindexFinal
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedBankRoundModels
-import computability.border_vnp.PackedBankInheritedDenseCharges
-import computability.border_vnp.PackedInheritedParallelValue
-import computability.border_vnp.PackedInheritedDenseValue
+import Computability.BorderVNP.PackedBankRoundModels
+import Computability.BorderVNP.PackedBankInheritedDenseCharges
+import Computability.BorderVNP.PackedInheritedParallelValue
+import Computability.BorderVNP.PackedInheritedDenseValue
 
 /-! # Exact installed sparse sites on a normalized public crossing step
 

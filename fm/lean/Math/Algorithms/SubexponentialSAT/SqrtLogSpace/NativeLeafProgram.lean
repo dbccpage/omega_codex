@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafRun
-import algorithms.subexponential_sat.sqrt_log_space.HighQueryProgram
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafExecution
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafDispatch
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafRun
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighQueryProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafExecution
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafDispatch
 
 /-! One fixed counting leaf, parameterized only by the fixed clause width.
 The actual candidate queries and the separate history-only final query are

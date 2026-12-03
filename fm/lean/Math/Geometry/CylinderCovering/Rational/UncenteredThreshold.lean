@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.rational.UncenteredThresholdDefinitions
-import geometry.cylinder_covering.rational.DictionaryBridge
-import geometry.cylinder_covering.rational.RationalThreshold
+import Geometry.CylinderCovering.Rational.UncenteredThresholdDefinitions
+import Geometry.CylinderCovering.Rational.DictionaryBridge
+import Geometry.CylinderCovering.Rational.RationalThreshold
 
 namespace OAI
 

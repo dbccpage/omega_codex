@@ -1,7 +1,7 @@
-import computability.border_vnp.RoutingISASignedAssembly
-import computability.border_vnp.RoutingISAEvalClock
-import computability.border_vnp.CubeLabelProducerClock
-import computability.border_vnp.CubeGroupWeightClock
+import Computability.BorderVNP.RoutingISASignedAssembly
+import Computability.BorderVNP.RoutingISAEvalClock
+import Computability.BorderVNP.CubeLabelProducerClock
+import Computability.BorderVNP.CubeGroupWeightClock
 
 /-! # Physical clock of the public grouping passes of Section 8
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorDeterministicGroup
-import computability.vpvnp.CompressorScheduledTraceData
+import Computability.VPVNP.CompressorDeterministicGroup
+import Computability.VPVNP.CompressorScheduledTraceData
 
 /-! # Transferring selected source records through a deterministic group
 

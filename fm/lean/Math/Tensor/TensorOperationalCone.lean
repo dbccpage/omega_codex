@@ -1,5 +1,5 @@
-import tensor.TensorConeReconstruction
-import tensor.TensorReachability
+import Tensor.TensorConeReconstruction
+import Tensor.TensorReachability
 
 open Matrix
 open scoped BigOperators Kronecker ComplexOrder

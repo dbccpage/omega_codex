@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.Mobius
+import NumberTheory.DirichletL.CubicSieve.Mobius
 
 namespace OAI
 

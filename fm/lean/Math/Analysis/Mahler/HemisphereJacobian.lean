@@ -1,4 +1,4 @@
-import analysis.mahler.HemisphereChart
+import Analysis.Mahler.HemisphereChart
 
 namespace OAI
 

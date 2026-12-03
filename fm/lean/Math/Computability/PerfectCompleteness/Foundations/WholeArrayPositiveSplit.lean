@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.WholeArrayInteriorExteriorLemmas
-import computability.perfect_completeness.sampling.WholeArrayInteriorHiddenLaw
+import Computability.PerfectCompleteness.Foundations.WholeArrayInteriorExteriorLemmas
+import Computability.PerfectCompleteness.Sampling.WholeArrayInteriorHiddenLaw
 
 namespace OAI
 

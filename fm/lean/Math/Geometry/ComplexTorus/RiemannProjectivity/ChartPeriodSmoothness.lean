@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ConeChartMem
-import geometry.complex_torus.riemann_projectivity.AffineCone
+import Geometry.ComplexTorus.RiemannProjectivity.ConeChartMem
+import Geometry.ComplexTorus.RiemannProjectivity.AffineCone
 
 /-! # Chart Period Smoothness -/
 

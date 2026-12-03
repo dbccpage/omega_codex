@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.angular.AngularLatticeProfile
+import NumberTheory.CubicMoment.Angular.AngularLatticeProfile
 
 namespace OAI
 

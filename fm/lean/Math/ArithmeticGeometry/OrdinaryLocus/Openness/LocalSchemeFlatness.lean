@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.RelativeBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.RelativeBaseChange
 
 /-! # Local Scheme Flatness -/
 

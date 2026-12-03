@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.SharpMasterPotentialBarrier
+import Analysis.CoulombIonization.RadialBounds.SharpMasterPotentialBarrier
 
 namespace OAI
 

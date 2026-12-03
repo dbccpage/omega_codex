@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BaseChangeComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FreeDualBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BaseChangeComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FreeDualBaseChange
 
 /-! # Dual Base Change -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.RegradedHomogeneousLocalizationMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RegradedHomogeneousLocalizationMap
 
 /-! # Homogeneous Local Ring Map -/
 

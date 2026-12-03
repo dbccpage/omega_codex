@@ -10,7 +10,7 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import number_theory.siegel_zeros.selection.RowReplacement
+import NumberTheory.SiegelZeros.Selection.RowReplacement
 
 namespace OAI
 

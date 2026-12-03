@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumNearestProgram
-import mathematical_physics.continuum_coulomb.quantum.QuantumGridLocality
-import computability.quantum_factoring.BitStackBoundedUnary
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumNearestProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumGridLocality
+import Computability.QuantumFactoring.BitStackBoundedUnary
 
 namespace OAI
 

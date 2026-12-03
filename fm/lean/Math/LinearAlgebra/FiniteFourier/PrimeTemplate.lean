@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeKernel
+import LinearAlgebra.FiniteFourier.PrimeKernel
 
 /-! # Compilation of a prime-kernel template
 

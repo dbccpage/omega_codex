@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceSeedWordForm
+import ThreeFlat.Diagonal.TraceSeedWordForm
 
 namespace OAI
 /-! # Exact paired endpoint support of an assembled terminal tensor -/

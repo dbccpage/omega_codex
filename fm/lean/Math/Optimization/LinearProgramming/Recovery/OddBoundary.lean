@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.bit_ram.DispatchResumeFrame
-import optimization.linear_programming.bit_ram.NativeInterrupt
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.BitRAM.DispatchResumeFrame
+import Optimization.LinearProgramming.BitRAM.NativeInterrupt
 
 /-! A source PCG is the odd logical caller. Native numerical memory is framed even
 at low scalar and index scratch addresses throughout every simulated bit instruction. -/

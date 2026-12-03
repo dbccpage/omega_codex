@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.Reflection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.Reflection
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic.Linarith
 

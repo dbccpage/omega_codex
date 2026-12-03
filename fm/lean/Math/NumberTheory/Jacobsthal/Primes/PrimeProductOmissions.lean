@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Totient
-import number_theory.jacobsthal.primes.HighPrimeRemoval
-import number_theory.jacobsthal.sieve.ResidueCountDifference
+import NumberTheory.Jacobsthal.Primes.HighPrimeRemoval
+import NumberTheory.Jacobsthal.Sieve.ResidueCountDifference
 
 namespace OAI
 

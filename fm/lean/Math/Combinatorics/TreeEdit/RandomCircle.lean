@@ -1,5 +1,5 @@
-import combinatorics.tree_edit.CircleSeparation
-import combinatorics.tree_edit.WordOperations
+import Combinatorics.TreeEdit.CircleSeparation
+import Combinatorics.TreeEdit.WordOperations
 
 namespace OAI
 

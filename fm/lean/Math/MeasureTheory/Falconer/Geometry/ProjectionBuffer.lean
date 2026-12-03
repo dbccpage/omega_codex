@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ProjectionGood
+import MeasureTheory.Falconer.Geometry.ProjectionGood
 
 namespace OAI
 

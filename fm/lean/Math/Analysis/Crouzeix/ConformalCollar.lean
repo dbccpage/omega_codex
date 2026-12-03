@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.CollarUnivalence
+import Analysis.Crouzeix.CollarUnivalence
 
 namespace OAI
 

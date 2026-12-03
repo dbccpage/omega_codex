@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.TruncatedMellin
+import NumberTheory.CubicMoment.Estimates.TruncatedMellin
 
 namespace OAI
 

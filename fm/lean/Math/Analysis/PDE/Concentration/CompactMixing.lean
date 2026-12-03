@@ -1,4 +1,4 @@
-import analysis.pde.concentration.BallChain
+import Analysis.PDE.Concentration.BallChain
 
 namespace OAI.Analysis.PDE.Concentration
 

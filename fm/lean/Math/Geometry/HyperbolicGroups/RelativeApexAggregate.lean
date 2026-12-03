@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkApexAggregate
-import geometry.hyperbolic_groups.RelativeTurnTransport
-import geometry.hyperbolic_groups.RelativeRadialBoundary
+import Geometry.HyperbolicGroups.WalkApexAggregate
+import Geometry.HyperbolicGroups.RelativeTurnTransport
+import Geometry.HyperbolicGroups.RelativeRadialBoundary
 
 namespace OAI
 

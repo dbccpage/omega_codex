@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ParameterLineKernel
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.ClassKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ParameterLineKernel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.ClassKernel
 
 /-! # Parameter Deformation Class -/
 

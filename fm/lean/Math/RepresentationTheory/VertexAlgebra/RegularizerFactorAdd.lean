@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.vertex_algebra.ApproximatingFlowDerivative
-import representation_theory.vertex_algebra.CoefficientDifferentiated
+import RepresentationTheory.VertexAlgebra.ApproximatingFlowDerivative
+import RepresentationTheory.VertexAlgebra.CoefficientDifferentiated
 
 namespace OAI
 

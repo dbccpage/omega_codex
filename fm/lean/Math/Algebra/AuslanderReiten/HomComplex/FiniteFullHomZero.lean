@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.SourceStableCoordinates
-import algebra.auslander_reiten.modules.FiniteModuleTriangle
+import Algebra.AuslanderReiten.Stable.SourceStableCoordinates
+import Algebra.AuslanderReiten.Modules.FiniteModuleTriangle
 
 namespace OAI
 

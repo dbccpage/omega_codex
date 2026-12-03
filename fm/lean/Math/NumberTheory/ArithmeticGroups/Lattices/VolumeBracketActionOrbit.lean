@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.bracket.UnitAction
-import number_theory.arithmetic_groups.lattices.UnipotentBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.Bracket.UnitAction
+import NumberTheory.ArithmeticGroups.Lattices.UnipotentBracketGroup
 
 /-! # Volume Bracket Action Orbit -/
 

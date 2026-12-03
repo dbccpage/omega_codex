@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.HaarBounds
+import NumberTheory.PrimePackets.HaarBounds
 
 namespace OAI
 

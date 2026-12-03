@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CartanSemidirectWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSemidirectWords
 
 namespace OAI
 

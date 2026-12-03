@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePlanarSynthesis
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeMaximal
+import Analysis.LipschitzHilbert.Trees.SourcePlanarSynthesis
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeMaximal
 
 namespace OAI
 

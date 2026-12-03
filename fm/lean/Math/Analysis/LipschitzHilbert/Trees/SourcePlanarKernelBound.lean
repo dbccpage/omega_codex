@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceThreeGridPlane
-import analysis.lipschitz_hilbert.trees.SourceKernelIntegral
+import Analysis.LipschitzHilbert.Trees.SourceThreeGridPlane
+import Analysis.LipschitzHilbert.Trees.SourceKernelIntegral
 
 namespace OAI
 

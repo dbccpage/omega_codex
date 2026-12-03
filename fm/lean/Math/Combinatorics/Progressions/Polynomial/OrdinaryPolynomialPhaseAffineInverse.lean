@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ControlledDetectedTranslationBaseBounds
-import combinatorics.progressions.estimates.PreparedFiniteForwardFixedCenterThreshold
-import combinatorics.progressions.polynomial.OrdinaryPhasePairFunctionalBounds
+import Combinatorics.Progressions.Estimates.ControlledDetectedTranslationBaseBounds
+import Combinatorics.Progressions.Estimates.PreparedFiniteForwardFixedCenterThreshold
+import Combinatorics.Progressions.Polynomial.OrdinaryPhasePairFunctionalBounds
 
 namespace OAI
 

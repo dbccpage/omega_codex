@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.OperandSpan
-import computability.vpvnp.CompressorRefreshPayloadHistory
-import computability.vpvnp.CompressorRefreshMapFrameFields
+import Computability.MultitapeWeakETH.OperandSpan
+import Computability.VPVNP.CompressorRefreshPayloadHistory
+import Computability.VPVNP.CompressorRefreshMapFrameFields
 
 /-! # Refresh operand addresses with child and parent on distinct tapes -/
 

@@ -1,5 +1,5 @@
-import computability.fourier_transform.Asymptotics
-import computability.fourier_transform.RegisterBounds
+import Computability.FourierTransform.Asymptotics
+import Computability.FourierTransform.RegisterBounds
 
 namespace OAI
 

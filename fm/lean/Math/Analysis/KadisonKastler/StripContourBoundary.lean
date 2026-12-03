@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StripSineQuotient
-import analysis.kadison_kastler.StripAverageKernel
+import Analysis.KadisonKastler.StripSineQuotient
+import Analysis.KadisonKastler.StripAverageKernel
 
 namespace OAI
 

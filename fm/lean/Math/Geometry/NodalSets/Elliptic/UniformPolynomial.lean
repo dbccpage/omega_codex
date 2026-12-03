@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Group.Bounded
-import geometry.nodal_sets.elliptic.SmoothJet
+import Geometry.NodalSets.Elliptic.SmoothJet
 
 namespace OAI
 

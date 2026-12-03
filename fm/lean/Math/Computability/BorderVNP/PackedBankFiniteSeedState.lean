@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankPublicBottom
-import computability.border_vnp.PackedHistoryNormalizedGrid
-import computability.border_vnp.PackedHistoryOuterPrivateSites
+import Computability.BorderVNP.PackedBankPublicBottom
+import Computability.BorderVNP.PackedHistoryNormalizedGrid
+import Computability.BorderVNP.PackedHistoryOuterPrivateSites
 
 /-! # Initial bank caps on the saved seed state of the outer program -/
 

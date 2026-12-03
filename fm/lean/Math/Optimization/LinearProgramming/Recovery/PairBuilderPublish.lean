@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PairBuilderExport
+import Optimization.LinearProgramming.Recovery.PairBuilderExport
 
 /-! Publish the contiguous two-basis normal input and retain the live LP data. -/
 namespace OAI

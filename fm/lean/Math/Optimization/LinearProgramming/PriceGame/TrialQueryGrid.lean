@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.ComputationIO
-import optimization.linear_programming.price_game.StatesFeedback
-import optimization.linear_programming.price_game.TrialExecutionSchedule
+import Optimization.LinearProgramming.PriceGame.ComputationIO
+import Optimization.LinearProgramming.PriceGame.StatesFeedback
+import Optimization.LinearProgramming.PriceGame.TrialExecutionSchedule
 
 /-! Branchwise invariants for intermediate outputs and query encodings in recursive trials. -/
 

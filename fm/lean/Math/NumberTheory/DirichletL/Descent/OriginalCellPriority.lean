@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.GlobalCanonicalEnergy
-import number_theory.dirichlet_l.inversion.FirstGlobalCaps
+import NumberTheory.DirichletL.Descent.GlobalCanonicalEnergy
+import NumberTheory.DirichletL.Inversion.FirstGlobalCaps
 
 namespace OAI
 

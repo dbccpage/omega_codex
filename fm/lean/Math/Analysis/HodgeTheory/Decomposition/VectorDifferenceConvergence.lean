@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.VectorDifferenceBounds
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceConvergence
+import Analysis.HodgeTheory.Decomposition.VectorDifferenceBounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceConvergence
 
 /-! # Vector Difference Convergence -/
 

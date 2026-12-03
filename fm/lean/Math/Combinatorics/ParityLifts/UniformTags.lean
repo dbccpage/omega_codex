@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.UniformRoles
+import Combinatorics.ParityLifts.UniformRoles
 
 namespace OAI
 

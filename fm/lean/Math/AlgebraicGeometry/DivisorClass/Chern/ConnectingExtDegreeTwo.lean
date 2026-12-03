@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ConnectingResolutionDegreeTwo
-import algebraic_geometry.divisor_class.chern.ConnectingExt
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingResolutionDegreeTwo
+import AlgebraicGeometry.DivisorClass.Chern.ConnectingExt
 
 /-! # Connecting Ext Degree Two -/
 

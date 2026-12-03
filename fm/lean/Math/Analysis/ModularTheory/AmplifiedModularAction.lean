@@ -1,5 +1,5 @@
-import analysis.modular_theory.AmplifiedModularExpectation
-import analysis.operator_algebra.UnitaryMeanRange
+import Analysis.ModularTheory.AmplifiedModularExpectation
+import Analysis.OperatorAlgebra.UnitaryMeanRange
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetDate
-import hierarchy.DescentResetCanvasIngress
-import hierarchy.DescentStageVenueTail
+import Hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentResetCanvasIngress
+import Hierarchy.DescentStageVenueTail
 
 namespace OAI
 /-! The public reset starts on the preceding stage's measured atom and signed-incidence banks. -/

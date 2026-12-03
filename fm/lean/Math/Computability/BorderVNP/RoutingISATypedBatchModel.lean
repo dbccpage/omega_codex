@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketInitializer
-import computability.border_vnp.RoutingISACompactFrame
-import computability.border_vnp.RoutingISARegisterFrame
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.CellPacketInitializer
+import Computability.BorderVNP.RoutingISACompactFrame
+import Computability.BorderVNP.RoutingISARegisterFrame
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-!
 # A public task directory for preparing privately typed cell arguments

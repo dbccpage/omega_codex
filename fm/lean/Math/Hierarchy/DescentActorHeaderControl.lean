@@ -1,6 +1,6 @@
-import hierarchy.DescentResetActorBook
-import hierarchy.DescentResetActorIssued
-import hierarchy.DescentActorHeaderImage
+import Hierarchy.DescentResetActorBook
+import Hierarchy.DescentResetActorIssued
+import Hierarchy.DescentActorHeaderImage
 
 namespace OAI
 /-! # The shared-book scalar and measured base depth for a physical actor opcode -/

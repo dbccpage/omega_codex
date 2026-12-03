@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite.RangeModulo
-import number_theory.padic_hodge.integral_comparison.module.TotalFiltration
+import NumberTheory.PadicHodge.IntegralComparison.Finite.RangeModulo
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalFiltration
 
 /-! # Total Finiteness -/
 

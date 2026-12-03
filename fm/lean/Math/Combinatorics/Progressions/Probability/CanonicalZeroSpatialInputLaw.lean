@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.AllocatedOriginalSampleForecastMeanRiemann
+import Combinatorics.Progressions.Sampling.AllocatedOriginalSampleForecastMeanRiemann
 
 namespace OAI
 

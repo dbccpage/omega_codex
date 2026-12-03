@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.InactiveBinGeometry
+import MeasureTheory.Falconer.Geometry.InactiveBinGeometry
 
 namespace OAI
 

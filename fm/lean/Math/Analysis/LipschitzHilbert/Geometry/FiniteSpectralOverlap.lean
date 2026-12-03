@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.BandOrthogonality
+import Analysis.LipschitzHilbert.Fourier.BandOrthogonality
 
 namespace OAI
 

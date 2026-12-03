@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.Rectangle
+import Combinatorics.Hamiltonian.Rectangle
 
 namespace OAI
 

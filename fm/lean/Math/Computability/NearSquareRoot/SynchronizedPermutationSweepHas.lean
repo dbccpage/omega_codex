@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationActual
-import computability.near_square_root.SynchronizedPermutationSweepGeometry
+import Computability.NearSquareRoot.SynchronizedPermutationActual
+import Computability.NearSquareRoot.SynchronizedPermutationSweepGeometry
 
 /-! # Supplying all guarded-mask parameters from the generated Fourier pass -/
 

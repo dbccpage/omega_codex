@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.ModuleGlobalSectionsForget
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import algebraic_topology.cohomology.singular.LeftExactHomologyComposition
-import algebraic_geometry.sheaf_cohomology.cech.PositiveCycleHomology
+import AlgebraicGeometry.DivisorClass.Chern.ModuleGlobalSectionsForget
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.LeftExactHomologyComposition
+import AlgebraicGeometry.SheafCohomology.Cech.PositiveCycleHomology
 
 /-! # Cochain Forget -/
 

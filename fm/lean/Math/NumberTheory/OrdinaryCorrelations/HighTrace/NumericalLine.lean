@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.high_trace.GeometryRetained
-import number_theory.ordinary_correlations.high_trace.FreeResidues
-import number_theory.ordinary_correlations.high_trace.BoundedLists
+import NumberTheory.OrdinaryCorrelations.HighTrace.GeometryRetained
+import NumberTheory.OrdinaryCorrelations.HighTrace.FreeResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.BoundedLists
 
 namespace OAI
 

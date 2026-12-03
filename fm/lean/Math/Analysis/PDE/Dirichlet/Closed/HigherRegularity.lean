@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.RegularDomainTrace
+import Analysis.PDE.Dirichlet.RegularDomainTrace
 
 open Set Filter
 open scoped Topology BoundedContinuousFunction

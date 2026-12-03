@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.AllCurveDegree
+import AlgebraicGeometry.Seshadri.Intersection.AllCurveDegree
 
 namespace OAI
 

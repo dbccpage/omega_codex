@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GordonGaussianInsertion
+import Probability.InvariantIsing.Gaussian.GordonGaussianInsertion
 
 namespace OAI
 

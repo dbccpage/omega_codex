@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.BinaryFarMass
-import analysis.lipschitz_hilbert.estimates.PopularGroups
+import Analysis.LipschitzHilbert.Geometry.BinaryFarMass
+import Analysis.LipschitzHilbert.Estimates.PopularGroups
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.geometry.CompactLinearLowerBound
-import geometry.surface_immersion.geometry.VectorReadDifferential
-import geometry.surface_immersion.geometry.C1ImmersionApproximation
-import geometry.immersion.closed_surface.AtlasPartition
+import Geometry.SurfaceImmersion.Geometry.CompactLinearLowerBound
+import Geometry.SurfaceImmersion.Geometry.VectorReadDifferential
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionApproximation
+import Geometry.Immersion.ClosedSurface.AtlasPartition
 
 namespace OAI
 

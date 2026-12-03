@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.FrobeniusFinite
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.FrameCoordinates
-import algebraic_geometry.quotients.finite_descent.PullbackScalarsValue
+import AlgebraicGeometry.FormalGeometry.Completion.FrobeniusFinite
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.FrameCoordinates
+import AlgebraicGeometry.Quotients.FiniteDescent.PullbackScalarsValue
 
 /-! # Frobenius Frames -/
 

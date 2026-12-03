@@ -1,4 +1,4 @@
-import geometry.unit_distances.Cross
+import Geometry.UnitDistances.Cross
 
 namespace OAI
 

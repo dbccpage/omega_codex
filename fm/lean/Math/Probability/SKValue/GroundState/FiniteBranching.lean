@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.EmpiricalLog
+import Probability.SKValue.GroundState.EmpiricalLog
 
 namespace OAI
 

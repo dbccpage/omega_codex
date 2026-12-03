@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticPresentation
-import geometry.complex_ball.Congruence
+import Geometry.ComplexBall.ArithmeticPresentation
+import Geometry.ComplexBall.Congruence
 
 /-! # Arithmetic Quotient -/
 

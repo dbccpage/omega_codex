@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.ExponentialCutBoundary
-import number_theory.duke_prime_degree.geometry.TemperedChartRadius
+import NumberTheory.DukePrimeDegree.Geometry.ExponentialCutBoundary
+import NumberTheory.DukePrimeDegree.Geometry.TemperedChartRadius
 
 namespace OAI
 

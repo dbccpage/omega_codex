@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideDatedSheetReads
-import hierarchy.ProbeFixedWideSpillMiddleBounds
+import Hierarchy.ProbeFixedWideDatedSheetReads
+import Hierarchy.ProbeFixedWideSpillMiddleBounds
 
 namespace OAI
 /-! # Physical endpoint and amount sheets for the intermediate dated capped pass -/

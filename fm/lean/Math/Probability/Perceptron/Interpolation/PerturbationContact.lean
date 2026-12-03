@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.interpolation.PerturbationComparison
-import probability.perceptron.sphere.CoordinateContact
-import probability.perceptron.variational.CompactJointMonomials
+import Probability.Perceptron.Interpolation.PerturbationComparison
+import Probability.Perceptron.Sphere.CoordinateContact
+import Probability.Perceptron.Variational.CompactJointMonomials
 
 namespace OAI
 

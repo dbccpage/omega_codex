@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.AdditiveSheafCohomology
-import number_theory.padic_hodge.geometric_comparison.module.InjectiveFlasque
-import algebraic_geometry.sheaf_cohomology.FlasqueVanishing
+import NumberTheory.PadicHodge.GeometricComparison.Integral.AdditiveSheafCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Module.InjectiveFlasque
+import AlgebraicGeometry.SheafCohomology.FlasqueVanishing
 
 /-! # Flasque Vanishing -/
 

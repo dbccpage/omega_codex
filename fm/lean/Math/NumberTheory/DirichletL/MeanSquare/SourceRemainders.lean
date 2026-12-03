@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.mean_square.HighRadialBounds
-import number_theory.dirichlet_l.cubic_sieve.PaddedPassage
+import NumberTheory.DirichletL.MeanSquare.HighRadialBounds
+import NumberTheory.DirichletL.CubicSieve.PaddedPassage
 
 namespace OAI
 

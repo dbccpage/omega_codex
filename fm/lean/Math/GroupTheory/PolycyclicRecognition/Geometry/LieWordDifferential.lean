@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.DynkinWords
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinWords
 import Mathlib.Algebra.Lie.Nilpotent
 import Mathlib.Algebra.Lie.Ideal
 

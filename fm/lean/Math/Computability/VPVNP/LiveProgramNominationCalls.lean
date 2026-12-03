@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveProgramPairStages
-import computability.vpvnp.LiveAuxiliaryStages
-import computability.vpvnp.LiveHeaderProtectedCore
+import Computability.VPVNP.LiveProgramPairStages
+import Computability.VPVNP.LiveAuxiliaryStages
+import Computability.VPVNP.LiveHeaderProtectedCore
 
 /-! # Actual nomination calls in the linked first-half group -/
 

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.UniformGrid
-import probability.free_ising.posterior.FilteringCrossEnergy
+import Probability.FreeIsing.Brownian.UniformGrid
+import Probability.FreeIsing.Posterior.FilteringCrossEnergy
 
 namespace OAI
 

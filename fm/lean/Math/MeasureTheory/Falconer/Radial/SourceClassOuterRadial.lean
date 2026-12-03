@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.OuterRadialCell
-import measure_theory.falconer.geometry.ConditionalCellGeometry
+import MeasureTheory.Falconer.Radial.OuterRadialCell
+import MeasureTheory.Falconer.Geometry.ConditionalCellGeometry
 
 namespace OAI
 

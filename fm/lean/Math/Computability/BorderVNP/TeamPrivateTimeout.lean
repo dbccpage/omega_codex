@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamPrivateValue
+import Computability.BorderVNP.TeamPrivateValue
 
 /-! # A fixed native timer for every private branch
 

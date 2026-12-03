@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.estimates.ActualQWeightedRemainder
-import geometry.isometric_immersion.darboux.QSpatialJets
+import Geometry.IsometricImmersion.Estimates.ActualQWeightedRemainder
+import Geometry.IsometricImmersion.Darboux.QSpatialJets
 
 namespace OAI
 

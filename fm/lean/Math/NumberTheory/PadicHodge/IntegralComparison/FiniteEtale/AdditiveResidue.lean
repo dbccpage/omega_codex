@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.finite_etale.PresheafTraceElements
-import number_theory.padic_hodge.integral_comparison.finite_etale.FiberSectionTrace
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.PresheafTraceElements
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.FiberSectionTrace
 
 /-! # Additive Residue -/
 

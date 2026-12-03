@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalScalarDispatch
-import hierarchy.DescentTerminalScalarInput
-import hierarchy.DescentTerminalScalarHeader
-import hierarchy.DescentTerminalBundleMenu
+import Hierarchy.DescentTerminalScalarDispatch
+import Hierarchy.DescentTerminalScalarInput
+import Hierarchy.DescentTerminalScalarHeader
+import Hierarchy.DescentTerminalBundleMenu
 
 namespace OAI
 /-! # Physical scalar keys for the actual terminal graph and affine histories -/

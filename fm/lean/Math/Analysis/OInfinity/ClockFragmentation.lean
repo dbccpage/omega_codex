@@ -1,5 +1,5 @@
-import analysis.o_infinity.ClockedCancellation
-import analysis.o_infinity.AffineReflectionPath
+import Analysis.OInfinity.ClockedCancellation
+import Analysis.OInfinity.AffineReflectionPath
 
 namespace OAI
 

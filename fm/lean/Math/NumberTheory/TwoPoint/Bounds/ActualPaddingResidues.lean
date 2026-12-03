@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualPaddingWeights
-import number_theory.two_point.bounds.PaddingDegreeTail
-import number_theory.two_point.bounds.PaddingLargeBinCut
+import NumberTheory.TwoPoint.Bounds.ActualPaddingWeights
+import NumberTheory.TwoPoint.Bounds.PaddingDegreeTail
+import NumberTheory.TwoPoint.Bounds.PaddingLargeBinCut
 
 namespace OAI
 

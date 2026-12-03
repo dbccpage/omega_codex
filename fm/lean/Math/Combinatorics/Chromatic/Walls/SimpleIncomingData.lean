@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.GlobalWallPositive
-import combinatorics.chromatic.walls.OffCutJoint
+import Combinatorics.Chromatic.Walls.GlobalWallPositive
+import Combinatorics.Chromatic.Walls.OffCutJoint
 
 namespace OAI
 

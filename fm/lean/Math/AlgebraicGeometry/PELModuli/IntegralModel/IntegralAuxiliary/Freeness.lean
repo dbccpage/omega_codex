@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.integral.RelativeRelabelMaps
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.RelativeRelabelMaps
 
 /-! # Freeness -/
 

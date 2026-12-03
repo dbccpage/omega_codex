@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.StationaryInterpolation
-import geometry.hyperbolic_groups.LocalSegmentTools
+import Geometry.HyperbolicGroups.StationaryInterpolation
+import Geometry.HyperbolicGroups.LocalSegmentTools
 
 namespace OAI
 

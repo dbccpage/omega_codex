@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CubicPrimitiveFourierRows
-import combinatorics.progressions.polynomial.DegreeTwoCrossGowers
+import Combinatorics.Progressions.Fourier.CubicPrimitiveFourierRows
+import Combinatorics.Progressions.Polynomial.DegreeTwoCrossGowers
 
 namespace OAI
 

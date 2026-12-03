@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.CauchyAnnulusInvariance
-import algebraic_geometry.comparison.betti.ParametricCauchyIntegral
+import AlgebraicGeometry.Comparison.Betti.CauchyAnnulusInvariance
+import AlgebraicGeometry.Comparison.Betti.ParametricCauchyIntegral
 
 /-! # Inverted Cauchy Circle -/
 

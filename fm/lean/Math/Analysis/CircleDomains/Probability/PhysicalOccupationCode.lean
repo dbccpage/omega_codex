@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.PhysicalImageOccupation
+import Analysis.CircleDomains.Probability.PhysicalImageOccupation
 import Mathlib.MeasureTheory.Integral.Lebesgue.Map
 import Mathlib.MeasureTheory.Measure.GiryMonad
 

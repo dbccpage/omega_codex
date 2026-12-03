@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.HilbertSumFieldClosure
-import analysis.kadison_kastler.HilbertSumCoordinateAction
-import analysis.kadison_similarity.representation.RepresentationCenterTransport
+import Analysis.KadisonKastler.HilbertSumFieldClosure
+import Analysis.KadisonKastler.HilbertSumCoordinateAction
+import Analysis.KadisonSimilarity.Representation.RepresentationCenterTransport
 
 namespace OAI
 

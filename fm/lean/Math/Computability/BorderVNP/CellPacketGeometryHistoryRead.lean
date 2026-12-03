@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryRecordPositions
-import computability.border_vnp.PackedFrozenTapeRows
+import Computability.BorderVNP.CellPacketGeometryRecordPositions
+import Computability.BorderVNP.PackedFrozenTapeRows
 
 /-! # Recovering complete typed site programs from the actual frozen history image -/
 

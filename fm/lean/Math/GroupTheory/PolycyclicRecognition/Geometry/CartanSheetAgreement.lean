@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanInteriorSwitch
-import group_theory.polycyclic_recognition.analysis.AffineSheetAgreement
-import group_theory.polycyclic_recognition.analysis.RescaledProfiles
+import GroupTheory.PolycyclicRecognition.Geometry.CartanInteriorSwitch
+import GroupTheory.PolycyclicRecognition.Analysis.AffineSheetAgreement
+import GroupTheory.PolycyclicRecognition.Analysis.RescaledProfiles
 
 namespace OAI
 

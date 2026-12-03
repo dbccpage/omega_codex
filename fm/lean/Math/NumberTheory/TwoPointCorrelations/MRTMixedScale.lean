@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.MRTMixedThreshold
+import NumberTheory.TwoPointCorrelations.MRTMixedThreshold
 
 namespace OAI
 

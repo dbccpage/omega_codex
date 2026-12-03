@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawIncidence
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListSpatialPackage
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawIncidence
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListSpatialPackage
 
 namespace OAI
 

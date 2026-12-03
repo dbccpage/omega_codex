@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.FiniteCircleStokes
+import Analysis.CircleDomains.Topology.FiniteCircleStokes
 import Mathlib.Analysis.Calculus.Deriv.Shift
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 

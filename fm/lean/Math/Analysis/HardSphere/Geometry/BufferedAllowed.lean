@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.NormSqIntegral
-import analysis.hard_sphere.comparison.KilledLaplace
-import analysis.hard_sphere.form_domain.DirichletScalarInjective
+import Analysis.HardSphere.Geometry.NormSqIntegral
+import Analysis.HardSphere.Comparison.KilledLaplace
+import Analysis.HardSphere.FormDomain.DirichletScalarInjective
 
 namespace OAI
 

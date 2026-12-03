@@ -1,4 +1,4 @@
-import analysis.o_infinity.NuclearModel
+import Analysis.OInfinity.NuclearModel
 
 namespace OAI
 

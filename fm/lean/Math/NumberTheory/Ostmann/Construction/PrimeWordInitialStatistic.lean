@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialWordLowerBound
-import number_theory.ostmann.construction.WordCharacterStatistic
-import number_theory.ostmann.construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.InitialWordLowerBound
+import NumberTheory.Ostmann.Construction.WordCharacterStatistic
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.degree_rigidity.ordinal_codes.NumericBinding
+import Computability.DegreeRigidity.OrdinalCodes.NumericBinding
 
 namespace OAI
 

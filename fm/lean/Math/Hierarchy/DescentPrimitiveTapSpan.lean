@@ -1,6 +1,6 @@
-import hierarchy.DescentMetadataInputCore
-import hierarchy.DescentBundleLanes
-import hierarchy.DescentLaneGates
+import Hierarchy.DescentMetadataInputCore
+import Hierarchy.DescentBundleLanes
+import Hierarchy.DescentLaneGates
 
 namespace OAI
 /-! # Recognizing a second batched tap input from its physical flattened span fields -/

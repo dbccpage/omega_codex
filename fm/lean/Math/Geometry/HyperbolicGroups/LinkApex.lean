@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.CyclicLink
+import Geometry.HyperbolicGroups.CyclicLink
 
 namespace OAI
 

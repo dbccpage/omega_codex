@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.LayerRegularity
+import MathematicalPhysics.Heisenberg.LayerRegularity
 
 namespace OAI
 

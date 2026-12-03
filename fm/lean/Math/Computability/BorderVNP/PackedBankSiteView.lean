@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCellWireView
-import computability.border_vnp.ShortenPhysicalHookBank
+import Computability.BorderVNP.PackedCellWireView
+import Computability.BorderVNP.ShortenPhysicalHookBank
 
 /-! # Physical word views at the two ends of a sewn cable
 

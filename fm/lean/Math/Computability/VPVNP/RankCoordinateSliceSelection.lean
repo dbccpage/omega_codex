@@ -1,4 +1,4 @@
-import computability.vpvnp.RankCoordinateSliceFieldEquiv
+import Computability.VPVNP.RankCoordinateSliceFieldEquiv
 
 /-! # Greedy minor readers for a live finite-slice query
 

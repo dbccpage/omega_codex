@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.TracialDirectFiniteness
+import Analysis.IrrationalRotation.Operators.TracialDirectFiniteness
 
 namespace OAI
 

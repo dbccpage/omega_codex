@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.FunctionsBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.AlgebraSectionModules
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.FunctionsBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AlgebraSectionModules
 
 /-! # Chart Coefficient Sections -/
 

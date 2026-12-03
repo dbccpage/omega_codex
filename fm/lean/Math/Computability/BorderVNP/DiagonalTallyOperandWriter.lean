@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyOperandExprProof
-import computability.border_vnp.DiagonalTallyRAMTrace
+import Computability.BorderVNP.DiagonalTallyOperandExprProof
+import Computability.BorderVNP.DiagonalTallyRAMTrace
 
 /-! # Writing native operand and reference arrays for each compact report block -/
 

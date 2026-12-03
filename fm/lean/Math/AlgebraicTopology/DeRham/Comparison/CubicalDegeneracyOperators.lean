@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.StokesF
+import AlgebraicTopology.DeRham.Comparison.StokesF
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Cubical Degeneracy Operators -/

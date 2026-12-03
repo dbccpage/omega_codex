@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
-import algebraic_geometry.abelian_scheme.cartier_duality.AffinePullback
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
+import AlgebraicGeometry.AbelianScheme.CartierDuality.AffinePullback
 
 /-! # Multiplicative Block Base Change -/
 

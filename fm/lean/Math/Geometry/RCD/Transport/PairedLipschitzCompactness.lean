@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.CountableLipschitzCompactness
+import Geometry.RCD.Sobolev.CountableLipschitzCompactness
 
 namespace OAI
 

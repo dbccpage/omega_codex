@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.NonzeroTest
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteCoordinates
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.IntegralTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.NonzeroTest
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.IntegralTest
 
 /-! # Good Prime Test -/
 

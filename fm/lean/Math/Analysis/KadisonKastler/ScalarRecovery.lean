@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RecoveryContraction
-import analysis.kadison_kastler.SquareRootCompression
-import analysis.kadison_kastler.ScalarRecoveryBounds
+import Analysis.KadisonKastler.RecoveryContraction
+import Analysis.KadisonKastler.SquareRootCompression
+import Analysis.KadisonKastler.ScalarRecoveryBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.IsogenyKernel
-import algebraic_geometry.quotients.finite_descent.MultiplicationQuotient
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.IsogenyKernel
+import AlgebraicGeometry.Quotients.FiniteDescent.MultiplicationQuotient
 
 /-! # Isogeny Quotient -/
 

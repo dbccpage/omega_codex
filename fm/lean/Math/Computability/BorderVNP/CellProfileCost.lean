@@ -1,5 +1,5 @@
-import computability.border_vnp.CellProfileGenerator
-import computability.border_vnp.CellPrefixCost
+import Computability.BorderVNP.CellProfileGenerator
+import Computability.BorderVNP.CellPrefixCost
 
 /-!
 # Private execution budget of the profile checker

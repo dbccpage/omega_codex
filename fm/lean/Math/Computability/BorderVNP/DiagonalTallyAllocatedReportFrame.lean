@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTallyAllocationRate
-import computability.border_vnp.DiagonalTallyAllocatedCube
+import Computability.BorderVNP.DiagonalTallyAllocationRate
+import Computability.BorderVNP.DiagonalTallyAllocatedCube
 
 /-! # Installing and consuming the concrete report and lookup pointer fields -/
 

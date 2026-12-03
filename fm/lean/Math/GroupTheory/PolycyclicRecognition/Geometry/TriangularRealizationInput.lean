@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ExponentialHeightKernel
-import group_theory.polycyclic_recognition.geometry.LieExponential
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialHeightKernel
+import GroupTheory.PolycyclicRecognition.Geometry.LieExponential
 import Mathlib.AlgebraicTopology.FundamentalGroupoid.SimplyConnected
 
 namespace OAI

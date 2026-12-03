@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.MetricDualBasisForms
-import analysis.hodge_theory.decomposition.ComplexMetric
+import Analysis.HodgeTheory.Decomposition.MetricDualBasisForms
+import Analysis.HodgeTheory.Decomposition.ComplexMetric
 
 /-! # Intrinsic Symbol Adjoint -/
 

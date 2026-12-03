@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PlaceAt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PlaceAt
 
 /-! # Support Places -/
 

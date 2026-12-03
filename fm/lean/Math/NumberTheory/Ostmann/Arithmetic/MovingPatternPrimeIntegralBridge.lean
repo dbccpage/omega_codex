@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternPrimeRelabel
-import number_theory.ostmann.arithmetic.MovingPatternPrimeCRT
-import number_theory.ostmann.arithmetic.MovingSupportedPairHaarComparison
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingPatternPrimeCRT
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedPairHaarComparison
 
 namespace OAI
 

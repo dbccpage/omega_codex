@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshResident
+import Hierarchy.DescentPackedWalshResident
 
 namespace OAI
 /-! # A calendar of immutable reset images occupies one prefix disjoint from all mutable scratch -/

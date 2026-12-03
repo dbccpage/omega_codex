@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.NorthRotation
-import measure_theory.falconer.measures.BorelProductPartition
-import measure_theory.falconer.estimates.Availability
+import MeasureTheory.Falconer.Angular.NorthRotation
+import MeasureTheory.Falconer.Measures.BorelProductPartition
+import MeasureTheory.Falconer.Estimates.Availability
 import Mathlib.Topology.Algebra.ConstMulAction
 
 namespace OAI

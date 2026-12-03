@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveHeaderClaims
-import computability.border_vnp.PackedHistoryGeometryExecute
+import Computability.BorderVNP.DiagonalPositiveHeaderClaims
+import Computability.BorderVNP.PackedHistoryGeometryExecute
 
 /-! # Recovery of the source profile from a genuine positive geometry return -/
 

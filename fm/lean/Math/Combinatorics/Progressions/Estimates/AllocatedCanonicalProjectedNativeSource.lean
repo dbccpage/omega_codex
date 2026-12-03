@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCanonicalSliceConstructedFiniteSource
-import combinatorics.progressions.estimates.AllocatedCanonicalUniformCoarseSource
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalSliceConstructedFiniteSource
+import Combinatorics.Progressions.Estimates.AllocatedCanonicalUniformCoarseSource
 
 namespace OAI
 

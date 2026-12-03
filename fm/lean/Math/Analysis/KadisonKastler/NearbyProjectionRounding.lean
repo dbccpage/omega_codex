@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProjectionPolarRounding
-import analysis.kadison_kastler.CompleteCommutantDistance
+import Analysis.KadisonKastler.ProjectionPolarRounding
+import Analysis.KadisonKastler.CompleteCommutantDistance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.PositiveTimeChain
-import probability.sk_barriers.hierarchy.TimeIncrementBridge
+import Probability.SKBarriers.Scalar.PositiveTimeChain
+import Probability.SKBarriers.Hierarchy.TimeIncrementBridge
 
 namespace OAI
 

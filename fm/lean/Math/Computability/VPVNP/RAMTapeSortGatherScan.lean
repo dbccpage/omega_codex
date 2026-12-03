@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMTapeSortGatherWord
+import Computability.VPVNP.RAMTapeSortGatherWord
 
 /-! # Scanning to a unary record offset
 

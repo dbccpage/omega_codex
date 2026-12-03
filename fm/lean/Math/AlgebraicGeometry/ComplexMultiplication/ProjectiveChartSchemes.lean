@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.ProjectiveChartNaturality
+import AlgebraicGeometry.ComplexMultiplication.ProjectiveChartNaturality
 
 /-! # Projective Chart Schemes -/
 

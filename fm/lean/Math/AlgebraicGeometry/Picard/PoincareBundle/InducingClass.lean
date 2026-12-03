@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.SchemePullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import AlgebraicGeometry.Picard.Homomorphisms.SchemePullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Inducing Class -/
 

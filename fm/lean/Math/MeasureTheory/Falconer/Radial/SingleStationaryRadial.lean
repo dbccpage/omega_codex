@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.SignedRadialKernel
+import MeasureTheory.Falconer.Radial.SignedRadialKernel
 
 namespace OAI
 

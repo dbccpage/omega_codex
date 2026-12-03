@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.lattices.UniformLatticeMetric
+import GroupTheory.PolycyclicRecognition.Lattices.UniformLatticeMetric
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CutoffProductEnergy
-import analysis.rcd_heat.WeightedHilbert
+import Geometry.RCD.Sobolev.CutoffProductEnergy
+import Analysis.RCDHeat.WeightedHilbert
 
 namespace OAI
 

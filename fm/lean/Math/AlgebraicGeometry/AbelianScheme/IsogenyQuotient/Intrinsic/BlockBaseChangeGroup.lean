@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.BlockBaseChangePoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.ParameterBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GroupMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.BlockBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.ParameterBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GroupMaps
 
 /-! # Block Base Change Group -/
 

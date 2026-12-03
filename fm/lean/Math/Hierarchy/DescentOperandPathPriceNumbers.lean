@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentHaloWalkRAM
 
 namespace OAI
 /-! # Word charges for the two original source-path headers -/

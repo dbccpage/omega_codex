@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.PrimeWordPairBound
-import number_theory.ostmann.arithmetic.UnitRangedOriginalPair
+import NumberTheory.Ostmann.Construction.PrimeWordPairBound
+import NumberTheory.Ostmann.Arithmetic.UnitRangedOriginalPair
 
 namespace OAI
 

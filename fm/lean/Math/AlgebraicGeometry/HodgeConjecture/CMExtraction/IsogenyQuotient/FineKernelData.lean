@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IsogenyQuotient
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PELFamily
+import AlgebraicGeometry.AbelianScheme.TateComparison.IsogenyQuotient
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PELFamily
 
 /-! # Fine Kernel Data -/
 

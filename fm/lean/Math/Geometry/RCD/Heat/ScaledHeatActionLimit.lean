@@ -1,4 +1,4 @@
-import geometry.rcd.heat.ScaledHeatAllTimes
+import Geometry.RCD.Heat.ScaledHeatAllTimes
 
 namespace OAI
 

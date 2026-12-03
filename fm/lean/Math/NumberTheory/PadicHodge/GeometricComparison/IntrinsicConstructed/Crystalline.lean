@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralCrystallineRational
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.GenericFiberOne
-import number_theory.padic_hodge.geometric_comparison.SpecialFiberProjectivity
-import number_theory.padic_hodge.geometric_comparison.intrinsic.AbelianReductionSequence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralCrystallineRational
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.GenericFiberOne
+import NumberTheory.PadicHodge.GeometricComparison.SpecialFiberProjectivity
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.AbelianReductionSequence
 
 /-! # Crystalline -/
 

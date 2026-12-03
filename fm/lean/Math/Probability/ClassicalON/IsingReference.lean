@@ -1,4 +1,4 @@
-import probability.classical_on.AmplitudeModular
+import Probability.ClassicalON.AmplitudeModular
 
 namespace OAI
 

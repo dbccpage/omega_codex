@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.TypePullback
-import algebraic_geometry.sheaf_cohomology.projective.FiniteTypeIso
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.TypePullback
+import AlgebraicGeometry.SheafCohomology.Projective.FiniteTypeIso
 
 /-! # Restrict Finite Type -/
 

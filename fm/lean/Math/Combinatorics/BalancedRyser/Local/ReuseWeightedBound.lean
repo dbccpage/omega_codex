@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.ReuseSchedule
-import combinatorics.balanced_ryser.local.ReuseScheduleAggregation
-import combinatorics.balanced_ryser.local.ReuseScore
+import Combinatorics.BalancedRyser.Local.ReuseSchedule
+import Combinatorics.BalancedRyser.Local.ReuseScheduleAggregation
+import Combinatorics.BalancedRyser.Local.ReuseScore
 
 namespace OAI
 

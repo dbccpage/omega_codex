@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.UniformOutgoingCount
+import MathematicalPhysics.DefocusingNLS.Certificates.UniformOutgoingCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.ClosedSupportSections
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedSupportSections
 
 /-! # Support Analytic Detection -/
 

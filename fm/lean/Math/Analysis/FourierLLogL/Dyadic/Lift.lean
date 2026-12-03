@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.dyadic.Grid
+import Analysis.FourierLLogL.Dyadic.Grid
 /-! # Reduction to the finite grid -/
 
 open MeasureTheory Filter Set Function

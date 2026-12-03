@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.ChartLength
-import geometry.weak_mtw.potentials.SmoothEnvelope
+import Geometry.WeakMTW.Coordinates.ChartLength
+import Geometry.WeakMTW.Potentials.SmoothEnvelope
 
 namespace OAI
 

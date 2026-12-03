@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointRegularizer
+import Probability.SLE.Multipoint.MultipointRegularizer
 
 namespace OAI
 

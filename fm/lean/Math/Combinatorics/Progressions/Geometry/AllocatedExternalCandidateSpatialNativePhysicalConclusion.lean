@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedExternalCandidateSpatialNativeOrdinaryTerminal
+import Combinatorics.Progressions.Geometry.AllocatedExternalCandidateSpatialNativeOrdinaryTerminal
 
 namespace OAI
 

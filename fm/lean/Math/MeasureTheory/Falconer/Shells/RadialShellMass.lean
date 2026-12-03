@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.RadialShellMeasure
+import MeasureTheory.Falconer.Radial.RadialShellMeasure
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.NormNum

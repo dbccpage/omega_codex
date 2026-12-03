@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.frame.Normalization
-import algebraic_geometry.formal_geometry.completion.RigidificationScalarNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.Normalization
+import AlgebraicGeometry.FormalGeometry.Completion.RigidificationScalarNaturality
 
 /-! # Normalization Naturality -/
 

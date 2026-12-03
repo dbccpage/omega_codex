@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.smooth_yau.geometry.SymmetricFormsNondegenerate
-import geometry.smooth_yau.nodal_measure.PositiveIntegral
-import geometry.smooth_yau.smoothness.PinningTensorSpace
-import geometry.smooth_yau.spectrum.AnnularOrthogonalTransverseNonzero
-import geometry.smooth_yau.spectrum.ContinuousEigenpairLinearization
+import Geometry.SmoothYau.Geometry.SymmetricFormsNondegenerate
+import Geometry.SmoothYau.NodalMeasure.PositiveIntegral
+import Geometry.SmoothYau.Smoothness.PinningTensorSpace
+import Geometry.SmoothYau.Spectrum.AnnularOrthogonalTransverseNonzero
+import Geometry.SmoothYau.Spectrum.ContinuousEigenpairLinearization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.FiniteLaw
+import Probability.DilutedSpin.FiniteLaw
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalSewVolume
-import computability.border_vnp.DiagonalExternalSewBlockAddress
+import Computability.BorderVNP.DiagonalExternalSewVolume
+import Computability.BorderVNP.DiagonalExternalSewBlockAddress
 
 /-! # Physical partner-rank cables in Proposition 7.2
 

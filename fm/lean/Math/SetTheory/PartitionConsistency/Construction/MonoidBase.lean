@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.algebra.GateTowers
-import set_theory.partition_consistency.algebra.MergerCones
+import SetTheory.PartitionConsistency.Algebra.GateTowers
+import SetTheory.PartitionConsistency.Algebra.MergerCones
 
 namespace OAI
 

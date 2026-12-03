@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.frame.GeometricCechExt
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CupRefinement
-import number_theory.padic_hodge.integral_comparison.bounded.StructureCoordinates
-import number_theory.padic_hodge.integral_comparison.frame_cech.FunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Frame.GeometricCechExt
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CupRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.StructureCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.FunctorCoordinates
 
 /-! # Geometric Cech Coordinates -/
 

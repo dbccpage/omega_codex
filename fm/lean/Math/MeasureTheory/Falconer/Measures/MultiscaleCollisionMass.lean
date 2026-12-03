@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.MultiscaleCapMass
-import measure_theory.falconer.measures.CollisionDensityCharge
+import MeasureTheory.Falconer.Angular.MultiscaleCapMass
+import MeasureTheory.Falconer.Measures.CollisionDensityCharge
 
 namespace OAI
 

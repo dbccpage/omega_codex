@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarArena
-import hierarchy.ProtocolRAMCalendarTailLists
+import Hierarchy.ProtocolRAMCalendarArena
+import Hierarchy.ProtocolRAMCalendarTailLists
 
 namespace OAI
 /-! # Ordinals of archived decisions against the following chronological blocks -/

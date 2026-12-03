@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.EdmondsKarpTrace
+import Combinatorics.ContingencyTables.Transport.EdmondsKarpTrace
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.RingModuleStalkFunctor
+import AlgebraicGeometry.Comparison.Betti.RingModuleStalkFunctor
 
 /-! # Point Module Presheaf -/
 

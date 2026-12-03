@@ -1,4 +1,4 @@
-import three_flat.diagonal.ShrinkNativeInsert
+import ThreeFlat.Diagonal.ShrinkNativeInsert
 
 namespace OAI
 /-! # The numbered native child list of an actual shrinking site -/

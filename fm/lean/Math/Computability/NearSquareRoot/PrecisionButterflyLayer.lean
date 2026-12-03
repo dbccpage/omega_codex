@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionButterfly
-import computability.near_square_root.PrecisionInvSqrtWord
+import Computability.NearSquareRoot.PrecisionButterfly
+import Computability.NearSquareRoot.PrecisionInvSqrtWord
 
 /-! # One normalized Walsh bit with a computed binary scaling constant -/
 

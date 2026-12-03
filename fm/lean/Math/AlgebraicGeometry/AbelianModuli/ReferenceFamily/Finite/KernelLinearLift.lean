@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.LinearDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.LinearDescent
 import Mathlib.Topology.Connected.TotallyDisconnected
 
 /-! # Kernel Linear Lift -/

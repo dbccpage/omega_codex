@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.DecompositionCuts
+import Combinatorics.ParityLifts.DecompositionCuts
 
 namespace OAI
 

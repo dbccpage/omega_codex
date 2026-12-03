@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterPrimeFrequency
-import number_theory.ostmann.construction.WordTransferUniformCoefficient
-import number_theory.ostmann.construction.DyadicPrimeRange
+import NumberTheory.Ostmann.Characters.CharacterPrimeFrequency
+import NumberTheory.Ostmann.Construction.WordTransferUniformCoefficient
+import NumberTheory.Ostmann.Construction.DyadicPrimeRange
 
 namespace OAI
 

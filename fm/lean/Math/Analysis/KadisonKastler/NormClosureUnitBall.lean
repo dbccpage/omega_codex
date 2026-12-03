@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedKaplansky
+import Analysis.KadisonKastler.PublishedKaplansky
 
 namespace OAI
 

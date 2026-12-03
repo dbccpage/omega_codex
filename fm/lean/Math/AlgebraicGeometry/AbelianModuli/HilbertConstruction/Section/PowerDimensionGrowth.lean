@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.TranscendentalPowerIndependence
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonomialComponentCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TranscendentalPowerIndependence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonomialComponentCoordinates
 
 /-! # Power Dimension Growth -/
 

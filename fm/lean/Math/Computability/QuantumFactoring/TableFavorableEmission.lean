@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TableFavorableCount
-import computability.quantum_factoring.ComponentLevelEmission
-import computability.quantum_factoring.DistinctProductEmission
+import Computability.QuantumFactoring.TableFavorableCount
+import Computability.QuantumFactoring.ComponentLevelEmission
+import Computability.QuantumFactoring.DistinctProductEmission
 
 namespace OAI
 

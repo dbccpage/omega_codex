@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RegularLevelArcs
-import analysis.circle_domains.topology.SmallCollarArcs
+import Analysis.CircleDomains.Topology.RegularLevelArcs
+import Analysis.CircleDomains.Topology.SmallCollarArcs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressionHistory
-import computability.vpvnp.CompressorBundleRankedInput
-import computability.vpvnp.CompressorRecordsDemandWidths
+import Computability.VPVNP.CompressionHistory
+import Computability.VPVNP.CompressorBundleRankedInput
+import Computability.VPVNP.CompressorRecordsDemandWidths
 
 /-!
 # Widths and field starts in the shrinking arena

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.FiniteConvolution
-import analysis.irrational_rotation.operators.FiniteConvolutionAlgebra
+import Analysis.IrrationalRotation.Model.FiniteConvolution
+import Analysis.IrrationalRotation.Operators.FiniteConvolutionAlgebra
 
 namespace OAI
 

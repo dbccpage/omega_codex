@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.BaseChange
-import algebraic_geometry.picard.homomorphisms.Kernel
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.BaseChange
+import AlgebraicGeometry.Picard.Homomorphisms.Kernel
 import Mathlib.CategoryTheory.Sites.Subcanonical
 
 /-! # Quotient -/

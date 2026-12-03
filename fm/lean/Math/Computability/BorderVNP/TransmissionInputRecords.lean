@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionInputParser
+import Computability.BorderVNP.TransmissionInputParser
 
 /-! # Physical initialization records emitted from the actual signed contraction tape -/
 

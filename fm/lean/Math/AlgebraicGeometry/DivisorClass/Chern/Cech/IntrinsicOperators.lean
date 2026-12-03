@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.abelian.CechClasses
+import AlgebraicGeometry.DivisorClass.Chern.Abelian.CechClasses
 
 /-! # Intrinsic Operators -/
 

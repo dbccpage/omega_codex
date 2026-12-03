@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.PresentedDiagonalLine
-import representation_theory.theta.geometric.DiagonalBiextensionForm
+import RepresentationTheory.Theta.Geometric.PresentedDiagonalLine
+import RepresentationTheory.Theta.Geometric.DiagonalBiextensionForm
 
 /-! # Presented Diagonal Form -/
 

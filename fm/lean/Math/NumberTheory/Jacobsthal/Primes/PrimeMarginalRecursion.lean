@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.partitions.FiniteBinIntegral
-import number_theory.jacobsthal.partitions.GridWeightComparison
+import NumberTheory.Jacobsthal.Partitions.FiniteBinIntegral
+import NumberTheory.Jacobsthal.Partitions.GridWeightComparison
 
 namespace OAI
 

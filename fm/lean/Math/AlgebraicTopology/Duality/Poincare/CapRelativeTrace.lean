@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.RelativeCapHomologyNaturality
-import algebraic_topology.duality.poincare.CompactMeaning
-import algebraic_geometry.cycle_class.geometric.CompactRelativeTrace
+import AlgebraicTopology.Duality.Poincare.RelativeCapHomologyNaturality
+import AlgebraicTopology.Duality.Poincare.CompactMeaning
+import AlgebraicGeometry.CycleClass.Geometric.CompactRelativeTrace
 
 /-! # Cap Relative Trace -/
 

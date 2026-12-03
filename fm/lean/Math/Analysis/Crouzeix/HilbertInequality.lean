@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.CompleteFinite
+import Analysis.Crouzeix.CompleteFinite
 
 namespace OAI
 

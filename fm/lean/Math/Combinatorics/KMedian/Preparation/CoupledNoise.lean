@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.preparation.CoupledPreparation
-import combinatorics.k_median.preparation.ShortfallByDeviation
-import combinatorics.k_median.preparation.PreparationOldCost
+import Combinatorics.KMedian.Preparation.CoupledPreparation
+import Combinatorics.KMedian.Preparation.ShortfallByDeviation
+import Combinatorics.KMedian.Preparation.PreparationOldCost
 
 namespace OAI
 

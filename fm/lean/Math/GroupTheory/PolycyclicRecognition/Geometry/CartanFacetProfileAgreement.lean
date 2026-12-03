@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.FacetRootSwitch
-import group_theory.polycyclic_recognition.analysis.SublinearSheetLimits
+import GroupTheory.PolycyclicRecognition.Geometry.FacetRootSwitch
+import GroupTheory.PolycyclicRecognition.Analysis.SublinearSheetLimits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.UnitarySemisimple
-import representation_theory.theta.adelic.UnitarySplitPolynomials
-import geometry.complex_ball.PolynomialCurves
-import geometry.complex_ball.Curves
+import RepresentationTheory.Theta.Adelic.UnitarySemisimple
+import RepresentationTheory.Theta.Adelic.UnitarySplitPolynomials
+import Geometry.ComplexBall.PolynomialCurves
+import Geometry.ComplexBall.Curves
 
 /-! # Unitary Connected -/
 

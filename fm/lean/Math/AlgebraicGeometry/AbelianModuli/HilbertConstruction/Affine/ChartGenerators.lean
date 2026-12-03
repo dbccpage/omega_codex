@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectivePresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectivePresentation
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! # Chart Generators -/

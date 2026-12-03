@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CorrectedAggregatePoint
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedAggregateAlgebra
+import NumberTheory.Ostmann.Arithmetic.CorrectedAggregatePoint
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalKernelStageCorrectedAggregateAlgebra
 
 namespace OAI
 

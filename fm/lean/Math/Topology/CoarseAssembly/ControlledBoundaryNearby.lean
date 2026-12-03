@@ -1,5 +1,5 @@
-import topology.coarse_assembly.ControlledRipsCycles
-import topology.coarse_assembly.SeparatedFamilyNearby
+import Topology.CoarseAssembly.ControlledRipsCycles
+import Topology.CoarseAssembly.SeparatedFamilyNearby
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleFinitePresentation
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleFinitePresentation
 import Mathlib.RingTheory.Flat.Localization
 
 /-! # Invertible Sections -/

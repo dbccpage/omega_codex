@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalSparsePlacementEvidence
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
-import computability.border_vnp.DiagonalCalendarReportInventory
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalSparsePlacementEvidence
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalCalendarReportInventory
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
 
 /-! # Physical source placement retained on the original selected history -/
 

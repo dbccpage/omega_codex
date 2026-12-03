@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.coloring.VectorSort
-import linear_algebra.matrix_exponent.routing.Parameters
-import linear_algebra.matrix_exponent.routing.Partitions
+import LinearAlgebra.MatrixExponent.Coloring.VectorSort
+import LinearAlgebra.MatrixExponent.Routing.Parameters
+import LinearAlgebra.MatrixExponent.Routing.Partitions
 import Mathlib.GroupTheory.Perm.ViaEmbedding
 
 /-!

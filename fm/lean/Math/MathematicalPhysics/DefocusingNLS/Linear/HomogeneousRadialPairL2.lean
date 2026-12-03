@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDefectEnergy
-import mathematical_physics.defocusing_nls.linear.HomogeneousFastTail
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDefectEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousFastTail
 
 namespace OAI
 

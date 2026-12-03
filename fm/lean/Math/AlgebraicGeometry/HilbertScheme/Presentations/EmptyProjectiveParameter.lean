@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.Has
+import AlgebraicGeometry.HilbertScheme.Presentations.Has
 import Mathlib.AlgebraicGeometry.Limits
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 

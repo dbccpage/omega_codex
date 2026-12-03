@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.graphs.Incident
-import combinatorics.matching_count.graphs.Height
+import Combinatorics.MatchingCount.Graphs.Incident
+import Combinatorics.MatchingCount.Graphs.Height
 
 namespace OAI
 

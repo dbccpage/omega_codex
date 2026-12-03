@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.ConfigurationReuse
-import combinatorics.balanced_ryser.local.ReuseTower
+import Combinatorics.BalancedRyser.Local.ConfigurationReuse
+import Combinatorics.BalancedRyser.Local.ReuseTower
 
 namespace OAI
 

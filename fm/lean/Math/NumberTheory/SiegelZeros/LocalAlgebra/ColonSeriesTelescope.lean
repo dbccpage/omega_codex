@@ -1,8 +1,8 @@
 import Mathlib.RingTheory.PowerSeries.WellKnown
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
-import number_theory.siegel_zeros.hilbert.HilbertZeroVariables
-import number_theory.siegel_zeros.hilbert.HomogeneousComponentLength
+import NumberTheory.SiegelZeros.Hilbert.HilbertZeroVariables
+import NumberTheory.SiegelZeros.Hilbert.HomogeneousComponentLength
 
 namespace OAI
 

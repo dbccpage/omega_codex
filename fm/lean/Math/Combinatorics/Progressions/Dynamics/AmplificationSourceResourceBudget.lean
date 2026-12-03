@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AmplificationFinalCostGrowth
+import Combinatorics.Progressions.Estimates.AmplificationFinalCostGrowth
 
 namespace OAI
 

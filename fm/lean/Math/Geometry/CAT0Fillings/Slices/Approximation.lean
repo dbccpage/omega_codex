@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.currents.WeightedAction
+import Geometry.CAT0Fillings.Currents.WeightedAction
 
 namespace OAI
 

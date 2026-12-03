@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.fourier.AngularLocalizedMoments
-import analysis.conductivity.flux.TorusBoxFlux
+import Analysis.Conductivity.Fourier.AngularLocalizedMoments
+import Analysis.Conductivity.Flux.TorusBoxFlux
 
 namespace OAI
 

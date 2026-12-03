@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedReferenceFrame
-import computability.border_vnp.CubeScatterReturnedOwnedFamily
+import Computability.BorderVNP.DiagonalSignedReferenceFrame
+import Computability.BorderVNP.CubeScatterReturnedOwnedFamily
 
 /-! # Recovering the canonical writer on a returned ownership scan -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.matrix.WordIncrement
+import Probability.SKGap.Matrix.WordIncrement
 
 namespace OAI
 

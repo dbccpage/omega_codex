@@ -1,4 +1,4 @@
-import probability.classical_on.Model
+import Probability.ClassicalON.Model
 
 namespace OAI
 

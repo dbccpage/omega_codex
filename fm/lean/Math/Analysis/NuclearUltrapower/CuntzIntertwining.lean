@@ -1,4 +1,4 @@
-import analysis.nuclear_ultrapower.CuntzWords
+import Analysis.NuclearUltrapower.CuntzWords
 
 namespace OAI
 

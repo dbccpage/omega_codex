@@ -1,5 +1,5 @@
-import analysis.planar_packing.Entire
-import analysis.planar_packing.BarrierProduct
+import Analysis.PlanarPacking.Entire
+import Analysis.PlanarPacking.BarrierProduct
 
 namespace OAI
 

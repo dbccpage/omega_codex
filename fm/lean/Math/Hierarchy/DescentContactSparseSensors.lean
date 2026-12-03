@@ -1,5 +1,5 @@
-import hierarchy.DescentContactCastInputs
-import hierarchy.DescentContactMaskPeriod
+import Hierarchy.DescentContactCastInputs
+import Hierarchy.DescentContactMaskPeriod
 
 namespace OAI
 /-! # All five inputs of the sparse contact formatter on the attained post-trunk memory -/

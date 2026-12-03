@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.RPCPatternInsertionEvents
+import Probability.JammingConcavity.RPCPatternInsertionEvents
 
 namespace OAI
 

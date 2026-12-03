@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMNativeOccurrenceFormat
-import hierarchy.ProtocolRAMStockCommitPortSources
-import hierarchy.ProtocolRAMOccurrenceHeader
-import hierarchy.ProtocolRAMCommittedTape
-import hierarchy.ProtocolRAMCalendarCommitLayout
+import Hierarchy.ProtocolRAMNativeOccurrenceFormat
+import Hierarchy.ProtocolRAMStockCommitPortSources
+import Hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProtocolRAMCommittedTape
+import Hierarchy.ProtocolRAMCalendarCommitLayout
 
 namespace OAI
 /-! # Physical occurrence-to-ball and port projection for the committed repair tape -/

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.SpectralComponents
+import Combinatorics.StripMass.SpectralComponents
 
 namespace OAI
 

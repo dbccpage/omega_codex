@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.ConcurrentDenominators
-import group_theory.simple_amenable.polygon_geometry.FlagSites
-import group_theory.simple_amenable.arithmetic.QuadraticRectangleCounts
-import group_theory.simple_amenable.amenability.BarrierCells
+import GroupTheory.SimpleAmenable.Arithmetic.ConcurrentDenominators
+import GroupTheory.SimpleAmenable.PolygonGeometry.FlagSites
+import GroupTheory.SimpleAmenable.Arithmetic.QuadraticRectangleCounts
+import GroupTheory.SimpleAmenable.Amenability.BarrierCells
 
 namespace OAI
 

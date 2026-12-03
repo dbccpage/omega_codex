@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalPaddedNodes
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentOriginalPaddedNodes
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # The original node labels in a single padded physical row -/

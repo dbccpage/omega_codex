@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.HierarchyWeights
+import Analysis.LipschitzHilbert.Trees.HierarchyWeights
 import Mathlib.Algebra.BigOperators.Module
 
 namespace OAI

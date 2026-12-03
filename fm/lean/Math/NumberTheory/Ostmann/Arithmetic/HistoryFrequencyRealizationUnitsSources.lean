@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationUnitsDefs
-import number_theory.ostmann.arithmetic.HistorySupportReductionSources
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationUnitsDefs
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionSources
 
 namespace OAI
 

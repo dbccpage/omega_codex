@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionJointLiteral
-import computability.border_vnp.TeamContractionWireScale
-import computability.border_vnp.TeamSiteConsistencyScale
+import Computability.BorderVNP.TransmissionJointLiteral
+import Computability.BorderVNP.TeamContractionWireScale
+import Computability.BorderVNP.TeamSiteConsistencyScale
 
 /-!
 # Fitting the real fixed processor code, public header and interior ports

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.AmbientTupleLabels
-import number_theory.two_point.walks.ProhibitedDensity
-import number_theory.two_point.bounds.MainPaddingTests
+import NumberTheory.TwoPoint.Bounds.AmbientTupleLabels
+import NumberTheory.TwoPoint.Walks.ProhibitedDensity
+import NumberTheory.TwoPoint.Bounds.MainPaddingTests
 
 namespace OAI
 

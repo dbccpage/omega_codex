@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.GammaLeftLine
-import number_theory.cubic_moment.estimates.IdealMellinSeries
-import number_theory.cubic_moment.estimates.MellinHeckeContour
+import NumberTheory.CubicMoment.Estimates.GammaLeftLine
+import NumberTheory.CubicMoment.Estimates.IdealMellinSeries
+import NumberTheory.CubicMoment.Estimates.MellinHeckeContour
 
 namespace OAI
 

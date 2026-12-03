@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.NearAllOrders
-import algebraic_geometry.divisor_class.chern.holomorphic_green.Cutoff
-import algebraic_geometry.complex_multiplication.hodge_comparison.Smooth
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.NearAllOrders
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.Cutoff
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Smooth
 
 /-! # Smooth Coordinates -/
 

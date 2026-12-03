@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneBucketNetwork
-import three_flat.diagonal.LaneCursorReverse
+import ThreeFlat.Diagonal.LaneBucketNetwork
+import ThreeFlat.Diagonal.LaneCursorReverse
 
 namespace OAI
 /-! # Constant-radix physical indices for the initial bucket forest -/

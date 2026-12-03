@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.CoproductSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.CoproductSections
 import Mathlib.CategoryTheory.Preadditive.AdditiveFunctor
 
 /-! # Functor Finite Coproducts -/

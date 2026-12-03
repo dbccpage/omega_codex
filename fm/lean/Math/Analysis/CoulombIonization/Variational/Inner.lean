@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.CorePotentialTower
-import analysis.coulomb_ionization.localization.OrdinaryDensity
-import analysis.coulomb_ionization.field_analysis.InnerExterior
+import Analysis.CoulombIonization.Fermionic.CorePotentialTower
+import Analysis.CoulombIonization.Localization.OrdinaryDensity
+import Analysis.CoulombIonization.FieldAnalysis.InnerExterior
 
 namespace OAI
 

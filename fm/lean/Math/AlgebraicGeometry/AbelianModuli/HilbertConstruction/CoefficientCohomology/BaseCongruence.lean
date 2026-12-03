@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.CohomologyFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.GlobalSectionsPushforward
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.CohomologyFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.GlobalSectionsPushforward
 
 /-! # Base Congruence -/
 

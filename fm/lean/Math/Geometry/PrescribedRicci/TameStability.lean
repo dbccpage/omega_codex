@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.TameLocalInverse
+import Geometry.PrescribedRicci.TameLocalInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSlopeLabels
-import analysis.lipschitz_hilbert.trees.SourceLatticeSpectrum
+import Analysis.LipschitzHilbert.Trees.SourceSlopeLabels
+import Analysis.LipschitzHilbert.Trees.SourceLatticeSpectrum
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

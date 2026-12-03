@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.WeightedUnscaleC1Error
-import analysis.symmetric_domains.IndependentSupportCoercivity
+import Analysis.SymmetricDomains.WeightedUnscaleC1Error
+import Analysis.SymmetricDomains.IndependentSupportCoercivity
 
 namespace OAI
 

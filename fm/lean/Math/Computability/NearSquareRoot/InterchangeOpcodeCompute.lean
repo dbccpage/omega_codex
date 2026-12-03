@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeOpcodeTypes
-import computability.near_square_root.InterchangeOpcodeRat
+import Computability.NearSquareRoot.InterchangeOpcodeTypes
+import Computability.NearSquareRoot.InterchangeOpcodeRat
 
 /-!
 # Primitive-recursive equality test for raw address words

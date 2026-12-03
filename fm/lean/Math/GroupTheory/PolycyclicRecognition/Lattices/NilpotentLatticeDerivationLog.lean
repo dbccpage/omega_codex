@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.AnalyticDerivationAction
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeLinearAction
-import group_theory.polycyclic_recognition.lattices.SmoothRealActionLattice
-import group_theory.polycyclic_recognition.algebra.CyclicPowerIndex
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticDerivationAction
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeLinearAction
+import GroupTheory.PolycyclicRecognition.Lattices.SmoothRealActionLattice
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicPowerIndex
 
 namespace OAI
 

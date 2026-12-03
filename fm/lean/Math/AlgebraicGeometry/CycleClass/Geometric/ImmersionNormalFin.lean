@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.NormalChartPurity
-import algebraic_geometry.cycle_class.geometric.ComplexLocalPurityNaturality
+import AlgebraicGeometry.CycleClass.Geometric.NormalChartPurity
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalPurityNaturality
 
 /-! # Immersion Normal Fin -/
 

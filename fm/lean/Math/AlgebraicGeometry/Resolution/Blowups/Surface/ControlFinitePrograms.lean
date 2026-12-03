@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.surface.ResidualFiniteExistence
-import algebraic_geometry.resolution.blowups.global.DifferentialOrderBound
+import AlgebraicGeometry.Resolution.Blowups.Surface.ResidualFiniteExistence
+import AlgebraicGeometry.Resolution.Blowups.Global.DifferentialOrderBound
 
 /-! # Control Finite Programs -/
 

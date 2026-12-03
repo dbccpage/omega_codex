@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ExceptionalPair
-import number_theory.dirichlet_l.moments.FixedRowMask
+import NumberTheory.DirichletL.Moments.ExceptionalPair
+import NumberTheory.DirichletL.Moments.FixedRowMask
 
 namespace OAI
 

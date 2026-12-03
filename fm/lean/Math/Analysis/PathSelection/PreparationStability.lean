@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.path_selection.JointPreparation
-import analysis.path_selection.PreparationLimits
+import Analysis.PathSelection.JointPreparation
+import Analysis.PathSelection.PreparationLimits
 
 namespace OAI
 

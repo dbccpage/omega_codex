@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Packing
+import Analysis.LpDimension.Packing
 
 namespace OAI
 

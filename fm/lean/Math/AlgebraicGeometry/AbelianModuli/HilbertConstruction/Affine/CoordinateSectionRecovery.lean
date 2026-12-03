@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.CoordinateSectionPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.SectionPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.AbsoluteTwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.CoordinateSectionPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.SectionPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.AbsoluteTwistingBundle
 
 /-! # Coordinate Section Recovery -/
 

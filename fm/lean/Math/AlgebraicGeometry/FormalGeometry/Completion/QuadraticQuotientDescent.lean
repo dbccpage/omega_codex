@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.QuadraticKernelQuotient
-import algebraic_geometry.formal_geometry.completion.finite.ReductionTransport
+import AlgebraicGeometry.FormalGeometry.Completion.QuadraticKernelQuotient
+import AlgebraicGeometry.FormalGeometry.Completion.Finite.ReductionTransport
 import Mathlib.RingTheory.Finiteness.Finsupp
 import Mathlib.GroupTheory.Finiteness
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicSecantError
+import MeasureTheory.Falconer.Estimates.DyadicSecantError
 
 namespace OAI
 

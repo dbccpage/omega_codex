@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.KernelCoefficientLogBudget
+import Combinatorics.Progressions.Linear.KernelCoefficientLogBudget
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyMemory
-import optimization.linear_programming.compression.ProxyReadFootprint
-import optimization.linear_programming.compression.ProxyProgramSpec
+import Optimization.LinearProgramming.Compression.ProxyMemory
+import Optimization.LinearProgramming.Compression.ProxyReadFootprint
+import Optimization.LinearProgramming.Compression.ProxyProgramSpec
 
 /-! Batch-stable bounds for repeated native proxy computations with large caller data. -/
 

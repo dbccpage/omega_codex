@@ -1,6 +1,6 @@
-import hierarchy.HistorySelectedSeedBounds
-import hierarchy.HistorySelectedSeedControl
-import hierarchy.TraceReceiverSeedSlot
+import Hierarchy.HistorySelectedSeedBounds
+import Hierarchy.HistorySelectedSeedControl
+import Hierarchy.TraceReceiverSeedSlot
 
 namespace OAI
 /-! # Constructing the seed arm from its charged numerical archive and recovered original pins -/

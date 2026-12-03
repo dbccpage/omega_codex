@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.NormalizedCMCCharts
+import Geometry.CubicTorus.Profiles.NormalizedCMCCharts
 
 namespace OAI
 

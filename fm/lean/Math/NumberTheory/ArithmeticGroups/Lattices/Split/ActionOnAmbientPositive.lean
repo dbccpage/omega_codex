@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.InvariantSubmoduleEquivalence
-import number_theory.arithmetic_groups.lattices.split.FlowHilbertSymmetry
-import number_theory.arithmetic_groups.lattices.positive.SplitConjugation
+import NumberTheory.ArithmeticGroups.Lattices.InvariantSubmoduleEquivalence
+import NumberTheory.ArithmeticGroups.Lattices.Split.FlowHilbertSymmetry
+import NumberTheory.ArithmeticGroups.Lattices.Positive.SplitConjugation
 
 /-! # Action On Ambient Positive -/
 

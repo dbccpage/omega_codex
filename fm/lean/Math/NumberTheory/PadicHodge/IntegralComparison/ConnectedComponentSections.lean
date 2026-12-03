@@ -1,4 +1,4 @@
-import representation_theory.satake.NoetherianConnectedComponents
+import RepresentationTheory.Satake.NoetherianConnectedComponents
 import Mathlib
 
 /-! # Connected Component Sections -/

@@ -1,6 +1,6 @@
-import optimization.linear_programming.geometry.PostGram
-import optimization.linear_programming.geometry.PostPivotLayout
-import optimization.linear_programming.geometry.UniformGramCore
+import Optimization.LinearProgramming.Geometry.PostGram
+import Optimization.LinearProgramming.Geometry.PostPivotLayout
+import Optimization.LinearProgramming.Geometry.UniformGramCore
 
 /-! The fixed Gram, residual, and Frank–Wolfe instruction block shared by the
 rational scalar-size proof and the ordered-field caller. -/

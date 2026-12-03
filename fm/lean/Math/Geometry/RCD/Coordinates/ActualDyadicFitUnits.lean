@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.ActualDyadicFitStep
-import geometry.rcd.coordinates.DyadicFitVolumeUnits
-import geometry.rcd.metric.VolumeRigidityInput
+import Geometry.RCD.Coordinates.ActualDyadicFitStep
+import Geometry.RCD.Coordinates.DyadicFitVolumeUnits
+import Geometry.RCD.Metric.VolumeRigidityInput
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.FixedSimplexTerminal
-import number_theory.totient_asymptotic.PPTFixedCoordinateValueCount
-import number_theory.totient_asymptotic.UniformPrefactor
-import number_theory.totient_asymptotic.RenewalInput
+import NumberTheory.TotientAsymptotic.FixedSimplexTerminal
+import NumberTheory.TotientAsymptotic.PPTFixedCoordinateValueCount
+import NumberTheory.TotientAsymptotic.UniformPrefactor
+import NumberTheory.TotientAsymptotic.RenewalInput
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.hecke.GeometricParameters
+import RepresentationTheory.Hecke.GeometricParameters
 
 /-! # Theta Arithmetic -/
 

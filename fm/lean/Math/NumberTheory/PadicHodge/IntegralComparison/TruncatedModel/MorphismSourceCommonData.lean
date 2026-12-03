@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.CommonReferenceIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismNewFrameCoordinates
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismCommonIsoCoordinates
-import number_theory.padic_hodge.integral_comparison.witt.ReferenceCechHomology
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.CommonReferenceIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismNewFrameCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismCommonIsoCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Witt.ReferenceCechHomology
 
 /-! # Morphism Source Common Data -/
 

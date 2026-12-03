@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ApproximateBisection
-import computability.quantum_factoring.BitStackRationals
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ApproximateBisection
+import Computability.QuantumFactoring.BitStackRationals
 
 namespace OAI
 

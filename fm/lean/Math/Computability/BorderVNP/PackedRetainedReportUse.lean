@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedRetainedNativeOperand
+import Computability.BorderVNP.PackedRetainedNativeOperand
 
 /-! # Physical use values in the chronological owned report ledger
 

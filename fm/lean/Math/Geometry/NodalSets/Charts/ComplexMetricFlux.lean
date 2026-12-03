@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.AbsolutePiola
-import geometry.nodal_sets.charts.MetricFluxPullback
+import Geometry.NodalSets.Charts.AbsolutePiola
+import Geometry.NodalSets.Charts.MetricFluxPullback
 
 namespace OAI
 

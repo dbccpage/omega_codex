@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.CanonicalFractionWork
-import combinatorics.edit_approximation.binary.UnreducedOptimizer
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.CanonicalFractionWork
+import Combinatorics.EditApproximation.Binary.UnreducedOptimizer
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

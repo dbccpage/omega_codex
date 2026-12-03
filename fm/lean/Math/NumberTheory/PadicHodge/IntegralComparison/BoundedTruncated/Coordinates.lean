@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameProduct
-import number_theory.padic_hodge.integral_comparison.bounded_frame.Symbols
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameProduct
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.Symbols
 
 /-! # Coordinates -/
 

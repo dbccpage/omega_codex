@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.EllipticCaccioppoli
-import geometry.perimeter.regularity.EllipticScaleStep
+import Geometry.Perimeter.Regularity.EllipticCaccioppoli
+import Geometry.Perimeter.Regularity.EllipticScaleStep
 
 namespace OAI
 

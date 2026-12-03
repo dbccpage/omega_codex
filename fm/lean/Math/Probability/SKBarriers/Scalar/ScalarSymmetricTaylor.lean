@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarSusceptibility
-import probability.sk_barriers.gaussian.C1Taylor
+import Probability.SKBarriers.Scalar.ScalarSusceptibility
+import Probability.SKBarriers.Gaussian.C1Taylor
 
 namespace OAI
 

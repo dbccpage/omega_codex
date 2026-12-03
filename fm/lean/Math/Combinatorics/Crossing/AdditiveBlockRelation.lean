@@ -1,5 +1,5 @@
-import combinatorics.crossing.CyclePairing
-import combinatorics.crossing.FourCyclePairing
+import Combinatorics.Crossing.CyclePairing
+import Combinatorics.Crossing.FourCyclePairing
 
 namespace OAI
 

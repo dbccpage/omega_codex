@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.SubalgebraStageFromBase
+import RingTheory.Multiplicity.SubalgebraStageFromBase
 
 namespace OAI
 

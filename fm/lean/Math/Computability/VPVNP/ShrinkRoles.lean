@@ -1,5 +1,5 @@
-import computability.vpvnp.ShrinkMotifGraph
-import computability.vpvnp.SurvivingSlots
+import Computability.VPVNP.ShrinkMotifGraph
+import Computability.VPVNP.SurvivingSlots
 
 /-!
 # Placing the six parties in the two shrinking layouts

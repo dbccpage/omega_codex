@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedProfileArchive
-import hierarchy.DescentPackedProfileRepackNative
+import Hierarchy.DescentPackedProfileArchive
+import Hierarchy.DescentPackedProfileRepackNative
 
 namespace OAI
 /-! # Digits of an original selector shelf at the pitch of an ordinary date -/

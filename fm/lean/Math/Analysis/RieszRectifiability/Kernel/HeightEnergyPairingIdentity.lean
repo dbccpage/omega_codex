@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.RenormalizedFractionalHeightIdentity
-import analysis.riesz_rectifiability.kernel.ComplexInteriorEnergy
+import Analysis.RieszRectifiability.Rigidity.RenormalizedFractionalHeightIdentity
+import Analysis.RieszRectifiability.Kernel.ComplexInteriorEnergy
 
 namespace OAI
 

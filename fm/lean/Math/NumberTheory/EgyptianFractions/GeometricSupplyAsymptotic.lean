@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.GeometricRawDensity
-import number_theory.egyptian_fractions.DescentPolynomialLoss
+import NumberTheory.EgyptianFractions.GeometricRawDensity
+import NumberTheory.EgyptianFractions.DescentPolynomialLoss
 
 namespace OAI
 noncomputable section

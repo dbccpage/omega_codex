@@ -1,5 +1,5 @@
-import analysis.mahler.RawClosedPower
-import analysis.mahler.SourceExteriorDerivative
+import Analysis.Mahler.RawClosedPower
+import Analysis.Mahler.SourceExteriorDerivative
 
 namespace OAI
 

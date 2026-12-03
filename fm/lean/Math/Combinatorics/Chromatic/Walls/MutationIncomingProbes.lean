@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.MutationIncomingFinite
-import combinatorics.chromatic.walls.MutationLogCompletion
+import Combinatorics.Chromatic.Walls.MutationIncomingFinite
+import Combinatorics.Chromatic.Walls.MutationLogCompletion
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import group_theory.simple_amenable.random_fields.PrimitiveCovariance
-import group_theory.simple_amenable.polygon_geometry.SmallControlTransfer
-import group_theory.simple_amenable.central_covers.CoordinateFamilyCompare
-import group_theory.simple_amenable.central_covers.ControlCalculus
+import GroupTheory.SimpleAmenable.RandomFields.PrimitiveCovariance
+import GroupTheory.SimpleAmenable.PolygonGeometry.SmallControlTransfer
+import GroupTheory.SimpleAmenable.CentralCovers.CoordinateFamilyCompare
+import GroupTheory.SimpleAmenable.CentralCovers.ControlCalculus
 
 namespace OAI
 

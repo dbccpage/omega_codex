@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.AffiliatedTransport
-import analysis.irrational_rotation.analysis.UnboundedMultiplier
+import Analysis.IrrationalRotation.Operators.AffiliatedTransport
+import Analysis.IrrationalRotation.Analysis.UnboundedMultiplier
 
 namespace OAI
 

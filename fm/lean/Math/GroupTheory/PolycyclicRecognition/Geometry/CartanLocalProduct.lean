@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.LocalSubmersion
-import group_theory.polycyclic_recognition.geometry.CartanDecomposition
-import group_theory.polycyclic_recognition.geometry.CartanMultiplication
+import GroupTheory.PolycyclicRecognition.Algebra.LocalSubmersion
+import GroupTheory.PolycyclicRecognition.Geometry.CartanDecomposition
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMultiplication
 import Mathlib.Geometry.Manifold.GroupLieAlgebra
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.TriangularNetworkEmission
-import computability.quantum_factoring.TrialControlEmission
-import computability.quantum_factoring.ContinuedFractionEmission
+import Computability.QuantumFactoring.TriangularNetworkEmission
+import Computability.QuantumFactoring.TrialControlEmission
+import Computability.QuantumFactoring.ContinuedFractionEmission
 
 namespace OAI
 

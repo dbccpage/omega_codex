@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CommonPairEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.EquationImage
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.NeighborImages
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.Frobenius
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CommonPairEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.EquationImage
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.NeighborImages
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.Frobenius
 
 /-! # Common Pair Images -/
 

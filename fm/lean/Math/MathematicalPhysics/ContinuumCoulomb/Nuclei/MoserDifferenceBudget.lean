@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.RationalFieldDifferences
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFieldBounds
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.RationalFieldDifferences
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFieldBounds
 
 namespace OAI
 

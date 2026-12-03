@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.Proper
-import algebraic_geometry.hilbert_scheme.presentations.finite.CoordinateProjectivePresentation
-import algebraic_geometry.hilbert_scheme.presentations.DegreeIndexNonempty
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.Proper
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CoordinateProjectivePresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeIndexNonempty
 
 /-! # Projective Presentation -/
 

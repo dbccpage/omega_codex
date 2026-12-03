@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundStructuralFullIndexSize
+import SetTheory.PartitionPrinciple.Transfinite.GroundStructuralFullIndexSize
 
 namespace OAI
 

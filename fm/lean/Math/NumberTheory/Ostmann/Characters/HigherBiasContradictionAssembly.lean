@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasCancellationEndpoints
-import number_theory.ostmann.characters.HigherBiasSource
-import number_theory.ostmann.characters.TemplateSourceTerminalSeparationExponent
+import NumberTheory.Ostmann.Characters.HigherBiasCancellationEndpoints
+import NumberTheory.Ostmann.Characters.HigherBiasSource
+import NumberTheory.Ostmann.Characters.TemplateSourceTerminalSeparationExponent
 
 namespace OAI
 

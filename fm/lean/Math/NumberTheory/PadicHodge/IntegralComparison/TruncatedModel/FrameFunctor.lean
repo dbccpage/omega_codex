@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated.AffineModelFrame
-import number_theory.padic_hodge.integral_comparison.truncated.SmoothFrameMorphism
-import number_theory.padic_hodge.geometric_comparison.crystalline.FramePostcomposition
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.RingExt
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.AffineModelFrame
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SmoothFrameMorphism
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FramePostcomposition
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.RingExt
 
 /-! # Frame Functor -/
 

@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CompactHeatLimitPlanIdentification
-import geometry.rcd.heat.CompactHeatPreservedLawLimit
-import geometry.rcd.transport.CalibratedRCDPlan
+import Geometry.RCD.Heat.CompactHeatLimitPlanIdentification
+import Geometry.RCD.Heat.CompactHeatPreservedLawLimit
+import Geometry.RCD.Transport.CalibratedRCDPlan
 
 namespace OAI
 

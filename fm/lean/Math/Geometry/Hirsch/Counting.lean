@@ -1,4 +1,4 @@
-import geometry.hirsch.Span
+import Geometry.Hirsch.Span
 
 noncomputable section
 

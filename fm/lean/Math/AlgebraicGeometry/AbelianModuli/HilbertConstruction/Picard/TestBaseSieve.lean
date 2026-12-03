@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.HomLocalSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.HomLocalSheaf
 
 /-! # Test Base Sieve -/
 

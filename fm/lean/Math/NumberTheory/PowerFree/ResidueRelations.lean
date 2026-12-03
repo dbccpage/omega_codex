@@ -1,4 +1,4 @@
-import number_theory.power_free.AdaptiveFibres
+import NumberTheory.PowerFree.AdaptiveFibres
 
 namespace OAI
 

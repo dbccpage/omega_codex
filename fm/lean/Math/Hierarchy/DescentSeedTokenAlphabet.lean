@@ -1,4 +1,4 @@
-import hierarchy.DescentSeedTokenNumbers
+import Hierarchy.DescentSeedTokenNumbers
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

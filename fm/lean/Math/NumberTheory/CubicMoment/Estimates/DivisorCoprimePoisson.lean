@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorNoncubeIdentity
-import number_theory.cubic_moment.estimates.DivisorCubeTerm
+import NumberTheory.CubicMoment.Estimates.DivisorNoncubeIdentity
+import NumberTheory.CubicMoment.Estimates.DivisorCubeTerm
 
 namespace OAI
 

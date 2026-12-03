@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.SlotProducts
-import linear_algebra.finite_fourier.PhaseValueLaws
+import LinearAlgebra.FiniteFourier.SlotProducts
+import LinearAlgebra.FiniteFourier.PhaseValueLaws
 
 /-! # The value of the empty matrix tensor power -/
 

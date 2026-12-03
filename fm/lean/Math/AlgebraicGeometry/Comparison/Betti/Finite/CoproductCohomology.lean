@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.finite.ProductCohomology
+import AlgebraicGeometry.Comparison.Betti.Finite.ProductCohomology
 import Mathlib.Topology.Sheaves.AddCommGrpCat
 
 /-! # Coproduct Cohomology -/

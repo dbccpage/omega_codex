@@ -1,8 +1,8 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Tactic.Linarith
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.machines.NormalizationReadMachine
-import computability.unique_games.machines.MachineSubroutineLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Machines.NormalizationReadMachine
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
 
 namespace OAI
 

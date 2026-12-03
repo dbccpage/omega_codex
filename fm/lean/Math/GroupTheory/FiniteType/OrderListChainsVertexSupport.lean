@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.OrderChainsOnSet
+import GroupTheory.FiniteType.OrderChainsOnSet
 
 namespace OAI
 

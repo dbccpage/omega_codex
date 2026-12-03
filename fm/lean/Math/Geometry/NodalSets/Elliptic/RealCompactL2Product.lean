@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealCompactMultiplierLemmas
-import geometry.nodal_sets.elliptic.RealL2ZeroExtension
+import Geometry.NodalSets.Elliptic.RealCompactMultiplierLemmas
+import Geometry.NodalSets.Elliptic.RealL2ZeroExtension
 
 namespace OAI
 

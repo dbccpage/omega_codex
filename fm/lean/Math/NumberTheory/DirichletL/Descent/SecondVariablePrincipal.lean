@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.SecondPrincipalCaller
-import number_theory.dirichlet_l.descent.FirstRetainedFamily
+import NumberTheory.DirichletL.Inversion.SecondPrincipalCaller
+import NumberTheory.DirichletL.Descent.FirstRetainedFamily
 
 namespace OAI
 

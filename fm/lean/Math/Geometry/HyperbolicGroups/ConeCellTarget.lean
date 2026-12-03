@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.MacroWalk
-import geometry.hyperbolic_groups.ConeGraph
-import geometry.hyperbolic_groups.PolygonTarget
-import geometry.hyperbolic_groups.PresentationDisk
+import Geometry.HyperbolicGroups.MacroWalk
+import Geometry.HyperbolicGroups.ConeGraph
+import Geometry.HyperbolicGroups.PolygonTarget
+import Geometry.HyperbolicGroups.PresentationDisk
 
 namespace OAI
 

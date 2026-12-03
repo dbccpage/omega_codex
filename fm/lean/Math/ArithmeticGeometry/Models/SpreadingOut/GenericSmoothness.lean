@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.spreading_out.Fg
-import arithmetic_geometry.models.spreading_out.Affine
-import arithmetic_geometry.models.spreading_out.SmoothShrink
+import ArithmeticGeometry.Models.SpreadingOut.Fg
+import ArithmeticGeometry.Models.SpreadingOut.Affine
+import ArithmeticGeometry.Models.SpreadingOut.SmoothShrink
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Smooth.Locus
 

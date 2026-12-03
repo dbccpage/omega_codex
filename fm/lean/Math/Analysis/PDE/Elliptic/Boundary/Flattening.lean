@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.LevelSet
+import Analysis.PDE.Dirichlet.LevelSet
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 /-! A genuine boundary-flattening chart obtained from the inverse function

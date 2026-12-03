@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CanonicalAmplification
+import Analysis.KadisonKastler.CanonicalAmplification
 import Mathlib.Analysis.Normed.Group.Tannery
 import Mathlib.Topology.Algebra.Module.Basic
 

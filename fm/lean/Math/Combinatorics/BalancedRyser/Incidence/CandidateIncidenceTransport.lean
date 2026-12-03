@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateGlobalLineModel
-import combinatorics.balanced_ryser.candidates.CandidatePrescriptionTransport
+import Combinatorics.BalancedRyser.Candidates.CandidateGlobalLineModel
+import Combinatorics.BalancedRyser.Candidates.CandidatePrescriptionTransport
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereChartEnergyBounds
-import geometry.nodal_sets.charts.SphereEnergyCompletion
-import geometry.nodal_sets.elliptic.RealFinitePositiveBounds
-import geometry.nodal_sets.elliptic.RealPartialJetLinearity
+import Geometry.NodalSets.Charts.SphereChartEnergyBounds
+import Geometry.NodalSets.Charts.SphereEnergyCompletion
+import Geometry.NodalSets.Elliptic.RealFinitePositiveBounds
+import Geometry.NodalSets.Elliptic.RealPartialJetLinearity
 
 namespace OAI
 

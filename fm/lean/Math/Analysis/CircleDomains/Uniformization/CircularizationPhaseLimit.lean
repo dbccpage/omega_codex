@@ -1,8 +1,8 @@
-import analysis.circle_domains.uniformization.CyclicCircularization
-import analysis.circle_domains.uniformization.OmittedLimits
-import analysis.circle_domains.uniformization.HurwitzZeroFreeProof
-import analysis.circle_domains.modulus.NormalizedLimitEquivalence
-import analysis.circle_domains.sobolev.HolomorphicInjOnDerivative
+import Analysis.CircleDomains.Uniformization.CyclicCircularization
+import Analysis.CircleDomains.Uniformization.OmittedLimits
+import Analysis.CircleDomains.Uniformization.HurwitzZeroFreeProof
+import Analysis.CircleDomains.Modulus.NormalizedLimitEquivalence
+import Analysis.CircleDomains.Sobolev.HolomorphicInjOnDerivative
 
 namespace OAI
 

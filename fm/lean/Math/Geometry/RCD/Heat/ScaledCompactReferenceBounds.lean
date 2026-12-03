@@ -1,6 +1,6 @@
-import geometry.rcd.metric.CompactFactorBackwardRatio
-import geometry.rcd.heat.ScaledReferenceError
-import geometry.rcd.heat.ScaledCompactFactorTimeLower
+import Geometry.RCD.Metric.CompactFactorBackwardRatio
+import Geometry.RCD.Heat.ScaledReferenceError
+import Geometry.RCD.Heat.ScaledCompactFactorTimeLower
 
 namespace OAI
 

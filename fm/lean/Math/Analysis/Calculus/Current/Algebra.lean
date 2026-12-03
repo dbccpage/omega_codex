@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.calculus.quaternion.Algebra
+import Analysis.Calculus.Quaternion.Algebra
 
 /-! Algebra of the wave current in `sections/current.tex`.
 

@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.InterpolationDefinitions
+import Combinatorics.HoneycombChords.InterpolationDefinitions
 
 namespace OAI
 

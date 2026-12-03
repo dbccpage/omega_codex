@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.triangle_removal.process.FinishSupportSubset
-import combinatorics.triangle_removal.stability.GridCavityWeightLower
-import combinatorics.triangle_removal.process.AveragedSingletonSurvivalError
+import Combinatorics.TriangleRemoval.Process.FinishSupportSubset
+import Combinatorics.TriangleRemoval.Stability.GridCavityWeightLower
+import Combinatorics.TriangleRemoval.Process.AveragedSingletonSurvivalError
 
 namespace OAI
 

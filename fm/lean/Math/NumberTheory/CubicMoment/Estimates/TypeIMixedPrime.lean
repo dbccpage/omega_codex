@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.TypeIMixedLow
-import number_theory.cubic_moment.estimates.FullPrimeSlice
-import number_theory.cubic_moment.estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Estimates.TypeIMixedLow
+import NumberTheory.CubicMoment.Estimates.FullPrimeSlice
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
 
 namespace OAI
 

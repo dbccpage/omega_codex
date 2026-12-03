@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.RationalPointIdeal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.RationalPointIdeal
 import Mathlib.AlgebraicGeometry.Stalk
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 

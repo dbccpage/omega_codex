@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.DerivationFlowRepresentation
-import group_theory.polycyclic_recognition.geometry.IntrinsicAdjointExponential
+import GroupTheory.PolycyclicRecognition.Geometry.DerivationFlowRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.IntrinsicAdjointExponential
 
 namespace OAI
 

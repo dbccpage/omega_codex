@@ -1,4 +1,4 @@
-import algebraic_topology.de_rham.comparison.DoubleComplexProjections
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexProjections
 
 /-! # Double Complex Differential -/
 

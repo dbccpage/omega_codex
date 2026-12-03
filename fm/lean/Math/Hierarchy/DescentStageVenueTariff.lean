@@ -1,8 +1,8 @@
-import hierarchy.DescentVenueSlabTariff
-import hierarchy.DescentStageVenueTail
-import hierarchy.DescentVenueSlabs
-import hierarchy.DescentOverlapTariff
-import hierarchy.DescentColumnHardware
+import Hierarchy.DescentVenueSlabTariff
+import Hierarchy.DescentStageVenueTail
+import Hierarchy.DescentVenueSlabs
+import Hierarchy.DescentOverlapTariff
+import Hierarchy.DescentColumnHardware
 
 namespace OAI
 /-! # Clock and machine-size invoices for the successor inputs -/

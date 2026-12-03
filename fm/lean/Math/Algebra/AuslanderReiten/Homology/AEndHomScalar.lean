@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.ext.AExtZero
+import Algebra.AuslanderReiten.Ext.AExtZero
 
 namespace OAI
 

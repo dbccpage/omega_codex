@@ -1,10 +1,10 @@
-import geometry.surface_immersion.primitive.IndependentExactPhaseProfiles
-import geometry.surface_immersion.primitive.ExactPhasePrimitiveProfiles
-import geometry.surface_immersion.primitive.PhaseLeadingProfileStability
-import geometry.surface_immersion.primitive.PrimitiveProfileStability
-import geometry.surface_immersion.geometry.ExactGeometricFastFamily
-import geometry.surface_immersion.primitive.PrimitiveMetric
-import geometry.surface_immersion.atlas.AtlasMetricJetMargins
+import Geometry.SurfaceImmersion.Primitive.IndependentExactPhaseProfiles
+import Geometry.SurfaceImmersion.Primitive.ExactPhasePrimitiveProfiles
+import Geometry.SurfaceImmersion.Primitive.PhaseLeadingProfileStability
+import Geometry.SurfaceImmersion.Primitive.PrimitiveProfileStability
+import Geometry.SurfaceImmersion.Geometry.ExactGeometricFastFamily
+import Geometry.SurfaceImmersion.Primitive.PrimitiveMetric
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetMargins
 
 namespace OAI
 

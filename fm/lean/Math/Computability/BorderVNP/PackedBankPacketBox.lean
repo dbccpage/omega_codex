@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBankPacket
-import computability.border_vnp.PackedBankBoxWords
-import computability.border_vnp.PackedBankShift
+import Computability.BorderVNP.PackedBankPacket
+import Computability.BorderVNP.PackedBankBoxWords
+import Computability.BorderVNP.PackedBankShift
 
 /-! # Serialized repeated paid-site boxes
 

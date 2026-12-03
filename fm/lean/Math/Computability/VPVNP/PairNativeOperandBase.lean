@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveProgramPieces
+import Computability.VPVNP.LiveProgramPieces
 import Mathlib.Data.ZMod.Defs
-import computability.vpvnp.PrimedCounterRenameRun
-import computability.vpvnp.RAMTapePublicInputOperands
+import Computability.VPVNP.PrimedCounterRenameRun
+import Computability.VPVNP.RAMTapePublicInputOperands
 
 /-!
 # Native register computation of the compressed pair's static operands

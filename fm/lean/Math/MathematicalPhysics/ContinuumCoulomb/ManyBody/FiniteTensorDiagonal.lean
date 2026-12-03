@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorCross
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorCross
 
 namespace OAI
 

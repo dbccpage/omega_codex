@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.HighAngularSquare
+import MathematicalPhysics.DefocusingNLS.Certificates.HighAngularSquare
 
 namespace OAI
 

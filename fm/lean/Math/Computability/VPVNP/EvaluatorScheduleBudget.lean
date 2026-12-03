@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorChronologicalLoop
-import computability.vpvnp.EvaluatorDigitAction
+import Computability.VPVNP.EvaluatorChronologicalLoop
+import Computability.VPVNP.EvaluatorDigitAction
 
 /-!
 # Time allowance for native radix conversion and the chronological scheduler

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SparsifyProgramInputs
-import algorithms.subexponential_sat.DyadicNodeBudget
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SparsifyProgramInputs
+import Algorithms.SubexponentialSAT.DyadicNodeBudget
 
 namespace OAI.Algorithms
 

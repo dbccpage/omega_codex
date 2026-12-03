@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.integral.upper.Coefficients
-import linear_algebra.matrix_exponent.integral.upper.Separation
-import linear_algebra.matrix_exponent.integral.upper.tensor.Base
-import linear_algebra.matrix_exponent.integral.upper.PolynomialSectors
+import LinearAlgebra.MatrixExponent.Integral.Upper.Coefficients
+import LinearAlgebra.MatrixExponent.Integral.Upper.Separation
+import LinearAlgebra.MatrixExponent.Integral.Upper.Tensor.Base
+import LinearAlgebra.MatrixExponent.Integral.Upper.PolynomialSectors
 import Mathlib.Tactic.FinCases
 
 open OAI.LinearAlgebra.MatrixExponent.Integral OAI.LinearAlgebra.TensorSpectrum

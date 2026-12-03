@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.WeightedBlockSupportScale
+import Combinatorics.Progressions.Geometry.WeightedBlockSupportScale
 
 namespace OAI
 

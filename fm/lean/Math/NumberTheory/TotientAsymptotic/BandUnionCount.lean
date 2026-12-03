@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.NormalBandErrorBound
+import NumberTheory.TotientAsymptotic.NormalBandErrorBound
 
 namespace OAI
 

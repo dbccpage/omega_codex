@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.TwoSidedRadialIntersection
-import measure_theory.falconer.estimates.EndpointOneScale
+import MeasureTheory.Falconer.Radial.TwoSidedRadialIntersection
+import MeasureTheory.Falconer.Estimates.EndpointOneScale
 
 namespace OAI
 

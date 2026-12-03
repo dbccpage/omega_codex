@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.CoordinateProductCap
-import combinatorics.progressions.geometry.UnconditionedSpatialWidthBudget
+import Combinatorics.Progressions.Geometry.CoordinateProductCap
+import Combinatorics.Progressions.Geometry.UnconditionedSpatialWidthBudget
 
 namespace OAI
 

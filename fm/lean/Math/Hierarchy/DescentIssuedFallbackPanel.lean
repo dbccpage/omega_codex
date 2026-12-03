@@ -1,7 +1,7 @@
-import hierarchy.DescentCoarseCoordinates
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentFlattenGroups
-import hierarchy.DescentResetSourceFrame
+import Hierarchy.DescentCoarseCoordinates
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentFlattenGroups
+import Hierarchy.DescentResetSourceFrame
 
 namespace OAI
 /-! # Recovering all arriving grains from a terminal's local phase cells -/

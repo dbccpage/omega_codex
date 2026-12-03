@@ -1,6 +1,6 @@
-import algebraic_topology.duality.poincare.OpenRational
-import algebraic_topology.duality.poincare.CapMayerVietorisConnecting
-import algebraic_geometry.cycle_class.geometric.BinarySmallUnion
+import AlgebraicTopology.Duality.Poincare.OpenRational
+import AlgebraicTopology.Duality.Poincare.CapMayerVietorisConnecting
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallUnion
 
 /-! # Open Mayer Vietoris Components -/
 

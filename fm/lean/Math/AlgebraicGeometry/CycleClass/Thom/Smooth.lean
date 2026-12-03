@@ -1,8 +1,8 @@
-import algebraic_geometry.cycle_class.thom.SmoothImmersion
-import algebraic_geometry.cycle_class.thom.OpenNaturality
-import algebraic_geometry.cycle_class.thom.GeometricTrace
-import algebraic_geometry.cycle_class.thom.ExteriorCupForget
-import algebraic_geometry.cycle_class.thom.cycle.Degree
+import AlgebraicGeometry.CycleClass.Thom.SmoothImmersion
+import AlgebraicGeometry.CycleClass.Thom.OpenNaturality
+import AlgebraicGeometry.CycleClass.Thom.GeometricTrace
+import AlgebraicGeometry.CycleClass.Thom.ExteriorCupForget
+import AlgebraicGeometry.CycleClass.Thom.Cycle.Degree
 
 /-! # Smooth -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalDivisionStages
+import Analysis.MatrixSigning.Arithmetic.RationalDivisionStages
 
 namespace OAI
 

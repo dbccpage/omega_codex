@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceAddressPlan
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.ServiceAddressPlan
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 /-! Native pointer setup and count publication for inserting a scalar record. These
 operations depend only on integer offsets and the scalar RAM. -/

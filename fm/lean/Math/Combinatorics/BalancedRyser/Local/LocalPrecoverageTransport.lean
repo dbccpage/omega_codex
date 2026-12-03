@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.LocalFiberBounds
-import combinatorics.balanced_ryser.local.LocalPrescribedGeometry
+import Combinatorics.BalancedRyser.Local.LocalFiberBounds
+import Combinatorics.BalancedRyser.Local.LocalPrescribedGeometry
 
 namespace OAI
 

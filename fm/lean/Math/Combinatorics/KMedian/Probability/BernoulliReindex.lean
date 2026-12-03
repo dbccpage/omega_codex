@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.probability.BernoulliVariance
+import Combinatorics.KMedian.Probability.BernoulliVariance
 
 namespace OAI
 

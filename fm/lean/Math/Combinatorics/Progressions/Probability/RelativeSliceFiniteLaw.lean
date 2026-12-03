@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FinitePushforwardComplexWeights
-import combinatorics.progressions.estimates.RelativeFiberSlicePatch
-import combinatorics.progressions.estimates.RelativePatchAmplification
+import Combinatorics.Progressions.Estimates.FinitePushforwardComplexWeights
+import Combinatorics.Progressions.Estimates.RelativeFiberSlicePatch
+import Combinatorics.Progressions.Estimates.RelativePatchAmplification
 
 namespace OAI
 

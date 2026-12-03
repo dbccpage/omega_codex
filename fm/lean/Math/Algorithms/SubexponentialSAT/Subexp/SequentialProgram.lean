@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.MinimumProgram
-import algorithms.subexponential_sat.ArrayUpdateLifted
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.MinimumProgram
+import Algorithms.SubexponentialSAT.ArrayUpdateLifted
 
 namespace OAI.Algorithms
 

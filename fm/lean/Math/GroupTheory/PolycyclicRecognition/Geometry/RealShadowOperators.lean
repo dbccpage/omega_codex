@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRealDiagonal
-import group_theory.polycyclic_recognition.geometry.CartanRealShadowSolvable
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRealDiagonal
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRealShadowSolvable
 
 namespace OAI
 

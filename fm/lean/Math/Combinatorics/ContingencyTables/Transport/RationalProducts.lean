@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.FirstSuccess
+import Combinatorics.ContingencyTables.Transport.FirstSuccess
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset

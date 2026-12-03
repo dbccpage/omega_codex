@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.SmoothAffineMaps
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothAffineMaps
 
 /-! # Evaluation Analytic -/
 

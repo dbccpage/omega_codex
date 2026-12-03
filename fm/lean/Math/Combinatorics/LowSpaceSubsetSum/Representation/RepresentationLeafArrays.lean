@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredLeafPreparation
-import combinatorics.low_space_subset_sum.representation.RepresentationPrefixSource
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredLeafPreparation
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationPrefixSource
 
 namespace OAI
 

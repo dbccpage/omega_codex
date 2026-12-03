@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CentralizeContractor
-import group_theory.polycyclic_recognition.algebra.NilpotentContractorEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.CentralizeContractor
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentContractorEndgame
 
 namespace OAI
 

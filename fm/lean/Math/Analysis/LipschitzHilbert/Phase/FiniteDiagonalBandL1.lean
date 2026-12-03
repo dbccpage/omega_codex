@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.AnnularSlopePartition
-import analysis.lipschitz_hilbert.fourier.PartitionedBandFormL1
-import analysis.lipschitz_hilbert.fourier.PartitionedFrequencyL1
+import Analysis.LipschitzHilbert.Fourier.AnnularSlopePartition
+import Analysis.LipschitzHilbert.Fourier.PartitionedBandFormL1
+import Analysis.LipschitzHilbert.Fourier.PartitionedFrequencyL1
 
 namespace OAI
 

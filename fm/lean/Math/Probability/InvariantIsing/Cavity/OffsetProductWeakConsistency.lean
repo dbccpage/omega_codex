@@ -1,9 +1,9 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalFullSpin
-import probability.invariant_ising.magnetic.RestrictedOriginalFullOverlap
-import probability.invariant_ising.cavity.OffsetProductProjection
-import probability.invariant_ising.cavity.OffsetProductTreeSpin
-import probability.invariant_ising.cavity.RepeatedBlockRemainderLimit
-import probability.invariant_ising.magnetic.RestrictedCoordinateAverage
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalFullSpin
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalFullOverlap
+import Probability.InvariantIsing.Cavity.OffsetProductProjection
+import Probability.InvariantIsing.Cavity.OffsetProductTreeSpin
+import Probability.InvariantIsing.Cavity.RepeatedBlockRemainderLimit
+import Probability.InvariantIsing.Magnetic.RestrictedCoordinateAverage
 
 namespace OAI
 

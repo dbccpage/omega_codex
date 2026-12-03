@@ -1,5 +1,5 @@
-import analysis.circle_domains.LengthArea
-import analysis.circle_domains.sobolev.SourceArea
+import Analysis.CircleDomains.LengthArea
+import Analysis.CircleDomains.Sobolev.SourceArea
 
 namespace OAI
 

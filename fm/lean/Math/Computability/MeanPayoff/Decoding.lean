@@ -1,4 +1,4 @@
-import computability.mean_payoff.BitDepth
+import Computability.MeanPayoff.BitDepth
 
 namespace OAI
 

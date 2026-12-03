@@ -1,11 +1,11 @@
-import hierarchy.TraceReceiverProgram
-import hierarchy.TraceReceiverCursor
-import hierarchy.TraceReceiverTaskProgram
-import hierarchy.TraceReceiverOwnerMount
-import hierarchy.GridReceiverTickDirectory
-import hierarchy.GridPinReceiverPrefix
-import hierarchy.TraceReceiverMaskLoop
-import hierarchy.HistorySelectedArchitecture
+import Hierarchy.TraceReceiverProgram
+import Hierarchy.TraceReceiverCursor
+import Hierarchy.TraceReceiverTaskProgram
+import Hierarchy.TraceReceiverOwnerMount
+import Hierarchy.GridReceiverTickDirectory
+import Hierarchy.GridPinReceiverPrefix
+import Hierarchy.TraceReceiverMaskLoop
+import Hierarchy.HistorySelectedArchitecture
 
 namespace OAI
 /-! # The uniform receiver source program in execution order -/

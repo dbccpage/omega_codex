@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTimedArenaChecks
-import computability.border_vnp.TransmissionChosenPhysical
+import Computability.BorderVNP.DiagonalNativeTimedArenaChecks
+import Computability.BorderVNP.TransmissionChosenPhysical
 
 /-! # The broadcast-mode identity on the chosen reader's joint literal itself -/
 

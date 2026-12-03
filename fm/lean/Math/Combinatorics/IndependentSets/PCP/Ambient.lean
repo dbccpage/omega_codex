@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Input
-import combinatorics.independent_sets.machines.MachineCopy
-import combinatorics.independent_sets.pcp.ReadRelation
-import combinatorics.independent_sets.machines.MachineLookupDiscard
-import combinatorics.independent_sets.pcp.Lookup
+import Combinatorics.IndependentSets.PCP.Input
+import Combinatorics.IndependentSets.Machines.MachineCopy
+import Combinatorics.IndependentSets.PCP.ReadRelation
+import Combinatorics.IndependentSets.Machines.MachineLookupDiscard
+import Combinatorics.IndependentSets.PCP.Lookup
 
 namespace OAI
 

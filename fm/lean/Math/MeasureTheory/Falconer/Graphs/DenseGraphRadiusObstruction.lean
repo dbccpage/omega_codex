@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.WeakGraphRadiusObstruction
-import measure_theory.falconer.graphs.DenseGraphParameters
+import MeasureTheory.Falconer.Graphs.WeakGraphRadiusObstruction
+import MeasureTheory.Falconer.Graphs.DenseGraphParameters
 
 namespace OAI
 

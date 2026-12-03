@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.RealProgressionPoints
-import number_theory.jacobsthal.harmonic.HyperbolaFourier
+import NumberTheory.Jacobsthal.Estimates.RealProgressionPoints
+import NumberTheory.Jacobsthal.Harmonic.HyperbolaFourier
 
 namespace OAI
 

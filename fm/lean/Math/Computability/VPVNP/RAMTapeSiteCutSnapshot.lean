@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSiteCutBank
-import computability.vpvnp.RAMTapeVirtualSite
+import Computability.VPVNP.RAMTapeSiteCutBank
+import Computability.VPVNP.RAMTapeVirtualSite
 
 /-!
 # The site controller snapshot furnished by the physical parser

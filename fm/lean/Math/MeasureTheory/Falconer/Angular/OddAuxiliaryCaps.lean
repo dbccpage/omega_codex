@@ -1,7 +1,7 @@
-import measure_theory.falconer.angular.TwoProjectionIntegerCaps
-import measure_theory.falconer.radial.CoarsePlatePreparation
-import measure_theory.falconer.radial.ThinTubeUpgrade
-import measure_theory.falconer.measures.SupportPairFilter
+import MeasureTheory.Falconer.Angular.TwoProjectionIntegerCaps
+import MeasureTheory.Falconer.Radial.CoarsePlatePreparation
+import MeasureTheory.Falconer.Radial.ThinTubeUpgrade
+import MeasureTheory.Falconer.Measures.SupportPairFilter
 
 namespace OAI
 

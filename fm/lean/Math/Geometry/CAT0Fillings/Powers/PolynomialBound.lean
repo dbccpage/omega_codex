@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.powers.EulerMoments
+import Geometry.CAT0Fillings.Powers.EulerMoments
 
 namespace OAI
 

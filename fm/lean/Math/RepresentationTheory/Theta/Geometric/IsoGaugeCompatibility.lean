@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.IsoFrameUnits
-import representation_theory.theta.geometric.OpenRegularFunctionHolomorphic
+import RepresentationTheory.Theta.Geometric.IsoFrameUnits
+import RepresentationTheory.Theta.Geometric.OpenRegularFunctionHolomorphic
 
 /-! # Iso Gauge Compatibility -/
 

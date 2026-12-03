@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.OscillatoryTaylor
-import measure_theory.falconer.angular.QuadraticStationaryIdentity
+import MeasureTheory.Falconer.Fourier.OscillatoryTaylor
+import MeasureTheory.Falconer.Angular.QuadraticStationaryIdentity
 
 namespace OAI
 

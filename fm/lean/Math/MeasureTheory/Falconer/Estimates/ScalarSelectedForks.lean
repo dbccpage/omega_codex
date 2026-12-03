@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarBinaryEmbedding
-import measure_theory.falconer.geometry.ScalarForkGeometry
+import MeasureTheory.Falconer.Estimates.ScalarBinaryEmbedding
+import MeasureTheory.Falconer.Geometry.ScalarForkGeometry
 
 namespace OAI
 

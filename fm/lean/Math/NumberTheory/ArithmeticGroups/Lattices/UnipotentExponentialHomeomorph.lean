@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.positive.UnipotentSplitFlow
-import number_theory.arithmetic_groups.lattices.ContractingInverseContinuity
+import NumberTheory.ArithmeticGroups.Lattices.Positive.UnipotentSplitFlow
+import NumberTheory.ArithmeticGroups.Lattices.ContractingInverseContinuity
 
 /-! # Unipotent Exponential Homeomorph -/
 

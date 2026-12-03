@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.AllKernelSplitMass
+import NumberTheory.Ostmann.QuadraticCenter.AllKernelSplitMass
 
 namespace OAI
 

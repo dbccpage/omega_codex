@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.Basic
-import analysis.affine_bernstein.ConvexLocalLimits
+import Analysis.AffineBernstein.Basic
+import Analysis.AffineBernstein.ConvexLocalLimits
 
 namespace OAI
 

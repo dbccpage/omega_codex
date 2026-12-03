@@ -1,5 +1,5 @@
-import analysis.nuclearity.PureProductRepresentation
-import analysis.nuclearity.ProductPureSeparation
+import Analysis.Nuclearity.PureProductRepresentation
+import Analysis.Nuclearity.ProductPureSeparation
 
 namespace OAI
 

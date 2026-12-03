@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineSchwartzPairing
-import analysis.lipschitz_hilbert.estimates.SmoothCarlesonEnergy
+import Analysis.LipschitzHilbert.Fourier.LineSchwartzPairing
+import Analysis.LipschitzHilbert.Estimates.SmoothCarlesonEnergy
 
 namespace OAI
 

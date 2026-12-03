@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.representation.SimultaneousSymmetrization
+import Analysis.KadisonSimilarity.Representation.SimultaneousSymmetrization
 
 namespace OAI
 

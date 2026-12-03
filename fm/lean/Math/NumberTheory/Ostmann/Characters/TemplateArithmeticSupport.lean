@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateExposureRealizationStep
+import NumberTheory.Ostmann.Characters.TemplateExposureRealizationStep
 
 namespace OAI
 

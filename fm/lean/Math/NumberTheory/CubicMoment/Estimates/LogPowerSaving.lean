@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogarithmicWeightFamily
-import number_theory.cubic_moment.estimates.PowerSavings
+import NumberTheory.CubicMoment.Estimates.LogarithmicWeightFamily
+import NumberTheory.CubicMoment.Estimates.PowerSavings
 
 namespace OAI
 

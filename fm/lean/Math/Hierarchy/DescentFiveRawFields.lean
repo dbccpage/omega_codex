@@ -1,4 +1,4 @@
-import hierarchy.DescentPaddedRawField
+import Hierarchy.DescentPaddedRawField
 
 namespace OAI
 /-! # Five simultaneously resident raw field columns from one fixed, padded native program -/

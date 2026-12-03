@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.Monomorphism
-import algebraic_geometry.hilbert_scheme.presentations.local.MorphismFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.Monomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.Local.MorphismFactorization
 
 /-! # Representation -/
 

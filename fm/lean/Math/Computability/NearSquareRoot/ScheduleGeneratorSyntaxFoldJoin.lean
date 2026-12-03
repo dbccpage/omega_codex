@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxFold
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxFold
 
 /-! # Effective concatenation of P192 programs -/
 

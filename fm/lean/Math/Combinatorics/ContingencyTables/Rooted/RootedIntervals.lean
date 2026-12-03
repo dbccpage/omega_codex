@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedPhysicalCompletion
+import Combinatorics.ContingencyTables.Rooted.RootedPhysicalCompletion
 
 namespace OAI
 

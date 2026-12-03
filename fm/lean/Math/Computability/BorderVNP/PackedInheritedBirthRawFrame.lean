@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedBirthAdjust
+import Computability.BorderVNP.PackedInheritedBirthAdjust
 
 /-! # One shared executable intrinsic operand frame for every seed
 

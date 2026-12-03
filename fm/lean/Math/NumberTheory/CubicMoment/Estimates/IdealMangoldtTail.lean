@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.IdealMangoldtContour
-import number_theory.cubic_moment.estimates.IdealLogDerivativeMajorant
-import number_theory.cubic_moment.estimates.MellinHeightTail
-import number_theory.cubic_moment.estimates.MellinWeightFamily
+import NumberTheory.CubicMoment.Estimates.IdealMangoldtContour
+import NumberTheory.CubicMoment.Estimates.IdealLogDerivativeMajorant
+import NumberTheory.CubicMoment.Estimates.MellinHeightTail
+import NumberTheory.CubicMoment.Estimates.MellinWeightFamily
 
 namespace OAI
 

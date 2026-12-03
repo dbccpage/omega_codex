@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.ComplexFiniteSeparation
+import LinearAlgebra.MatrixFields.Extraction.ComplexFiniteSeparation
 
 namespace OAI
 

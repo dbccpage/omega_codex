@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.FiniteSpecialLinearCorrection
+import NumberTheory.Quaternion.Arithmetic.FiniteSpecialLinearCorrection
 
 /-! # Compact Restricted Boxes -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.machines.ProgramFixedPoint
+import GroupTheory.PeriodicGroups.Machines.ProgramFixedPoint
 
 namespace OAI
 

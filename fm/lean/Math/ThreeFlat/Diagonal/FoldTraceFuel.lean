@@ -1,4 +1,4 @@
-import three_flat.diagonal.HProgramBudget
+import ThreeFlat.Diagonal.HProgramBudget
 
 namespace OAI
 /-! # Numerical charges for the native H evaluator's input preparation -/

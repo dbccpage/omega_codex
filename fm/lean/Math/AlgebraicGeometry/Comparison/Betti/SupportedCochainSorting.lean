@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.SupportedTupleCochainMaps
-import algebraic_geometry.comparison.betti.TupleCochainBoundary
+import AlgebraicGeometry.Comparison.Betti.SupportedTupleCochainMaps
+import AlgebraicGeometry.Comparison.Betti.TupleCochainBoundary
 
 /-! # Supported Cochain Sorting -/
 

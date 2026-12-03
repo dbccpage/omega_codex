@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.interpolation.RestrictedConcentration
+import Probability.SKBarriers.Interpolation.RestrictedConcentration
 
 namespace OAI
 

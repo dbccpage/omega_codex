@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.SeparatingVectorStrongConvergence
+import Analysis.IrrationalRotation.Analysis.SeparatingVectorStrongConvergence
 
 namespace OAI
 

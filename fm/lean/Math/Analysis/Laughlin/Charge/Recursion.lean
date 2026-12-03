@@ -1,5 +1,5 @@
-import analysis.laughlin.charge.Number
-import analysis.laughlin.charge.Comparison
+import Analysis.Laughlin.Charge.Number
+import Analysis.Laughlin.Charge.Comparison
 
 namespace OAI
 

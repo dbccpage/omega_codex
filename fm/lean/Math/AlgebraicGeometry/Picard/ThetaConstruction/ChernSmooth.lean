@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.ChernFrames
-import algebraic_geometry.picard.theta_construction.PeriodModel
-import algebraic_geometry.picard.theta_construction.LocalLog
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectiveLogarithmicCover
+import AlgebraicGeometry.Picard.ThetaConstruction.ChernFrames
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodModel
+import AlgebraicGeometry.Picard.ThetaConstruction.LocalLog
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectiveLogarithmicCover
 
 /-! # Chern Smooth -/
 

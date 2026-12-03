@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.Plancherel
+import RepresentationTheory.PartialPermutation.Plancherel
 
 namespace OAI
 

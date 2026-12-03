@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.disk_maps.CompactEmbeddingIsotopy
+import Geometry.BallPacking.DiskMaps.CompactEmbeddingIsotopy
 
 namespace OAI
 

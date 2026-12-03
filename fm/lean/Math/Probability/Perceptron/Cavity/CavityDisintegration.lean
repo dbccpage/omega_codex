@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.brownian.CountableGaussianField
-import probability.perceptron.variational.GaussianBlock
+import Probability.Perceptron.Brownian.CountableGaussianField
+import Probability.Perceptron.Variational.GaussianBlock
 
 namespace OAI
 

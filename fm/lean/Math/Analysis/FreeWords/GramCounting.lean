@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.PermutationDistance
-import analysis.free_words.TensorGram
+import Analysis.FreeWords.PermutationDistance
+import Analysis.FreeWords.TensorGram
 
 namespace OAI
 

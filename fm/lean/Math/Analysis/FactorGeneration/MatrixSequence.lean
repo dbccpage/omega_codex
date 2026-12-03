@@ -1,4 +1,4 @@
-import analysis.factor_generation.MatrixRefinement
+import Analysis.FactorGeneration.MatrixRefinement
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicCartierSheafSource
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicMultiplicationSheafMaps
-import algebraic_geometry.abelian_scheme.cartier_duality.WeilPairing
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicCartierSheafSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicMultiplicationSheafMaps
+import AlgebraicGeometry.AbelianScheme.CartierDuality.WeilPairing
 
 /-! # Intrinsic Weil Adjoints -/
 

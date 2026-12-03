@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.TwistHom
+import RingTheory.Tachikawa.TwistHom
 
 namespace OAI
 

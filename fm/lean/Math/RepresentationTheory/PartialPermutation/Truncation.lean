@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.RowBounds
+import RepresentationTheory.PartialPermutation.RowBounds
 
 namespace OAI
 

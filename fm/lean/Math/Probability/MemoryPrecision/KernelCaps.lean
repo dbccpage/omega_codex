@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.CubeExperiment
-import probability.memory_precision.KernelEvaluation
-import probability.memory_precision.SphereCaps
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.CubeExperiment
+import Probability.MemoryPrecision.KernelEvaluation
+import Probability.MemoryPrecision.SphereCaps
 
 namespace OAI
 

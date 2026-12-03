@@ -1,6 +1,6 @@
-import hierarchy.DescentNativeInputRow
-import hierarchy.DescentObservedReservations
-import hierarchy.DescentSharedRows
+import Hierarchy.DescentNativeInputRow
+import Hierarchy.DescentObservedReservations
+import Hierarchy.DescentSharedRows
 
 namespace OAI
 /-! # Integer prefix fields for the literal fine terminal and paid rotor input -/

@@ -1,5 +1,5 @@
-import combinatorics.second_neighborhood.AugmentedMatching
-import combinatorics.second_neighborhood.RankBoundFromMinors
+import Combinatorics.SecondNeighborhood.AugmentedMatching
+import Combinatorics.SecondNeighborhood.RankBoundFromMinors
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.criticality.BalancedCycles
+import Probability.CriticalPercolation.Criticality.BalancedCycles
 
 namespace OAI
 

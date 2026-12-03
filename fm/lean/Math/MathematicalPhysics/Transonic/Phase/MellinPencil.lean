@@ -1,4 +1,4 @@
-import mathematical_physics.transonic.phase.SonicLinear
+import MathematicalPhysics.Transonic.Phase.SonicLinear
 
 namespace OAI
 

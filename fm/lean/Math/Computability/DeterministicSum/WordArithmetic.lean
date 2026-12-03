@@ -1,5 +1,5 @@
 import Mathlib
-import computability.deterministic_sum.Structured
+import Computability.DeterministicSum.Structured
 
 namespace OAI
 

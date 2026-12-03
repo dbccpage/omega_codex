@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.operators.BlockedProjectionWindow
-import analysis.irrational_rotation.model.PhaseBlocks
+import Analysis.IrrationalRotation.Operators.BlockedProjectionWindow
+import Analysis.IrrationalRotation.Model.PhaseBlocks
 
 namespace OAI
 

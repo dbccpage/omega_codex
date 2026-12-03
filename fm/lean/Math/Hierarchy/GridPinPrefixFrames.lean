@@ -1,5 +1,5 @@
-import hierarchy.GridPinNativeNatural
-import hierarchy.GridPinLiteralImage
+import Hierarchy.GridPinNativeNatural
+import Hierarchy.GridPinLiteralImage
 
 namespace OAI
 /-! # Memory frames for the three native prefix passes -/

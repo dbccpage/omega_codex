@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedDomain
-import mathematical_physics.defocusing_nls.linear.HomogeneousLaplacianDomain
-import mathematical_physics.defocusing_nls.linear.SemigroupGeneratorEigenvector
-import mathematical_physics.defocusing_nls.profile.RadialGaugeLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedDomain
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLaplacianDomain
+import MathematicalPhysics.DefocusingNLS.Linear.SemigroupGeneratorEigenvector
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGaugeLinearization
 
 namespace OAI
 

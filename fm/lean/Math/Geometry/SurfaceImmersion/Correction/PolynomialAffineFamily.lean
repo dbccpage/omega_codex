@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.MixedJetRegularity
-import geometry.surface_immersion.geometry.MixedJetDerivatives
+import Geometry.SurfaceImmersion.Geometry.MixedJetRegularity
+import Geometry.SurfaceImmersion.Geometry.MixedJetDerivatives
 
 namespace OAI
 

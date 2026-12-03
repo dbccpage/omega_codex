@@ -1,4 +1,4 @@
-import probability.radial_transition.InfiniteBall
+import Probability.RadialTransition.InfiniteBall
 
 namespace OAI
 

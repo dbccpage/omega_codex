@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.LowJetPrefixBounds
-import geometry.surface_immersion.geometry.CompactLocalBounds
-import geometry.immersion.closed_surface.CoordinateBounds
+import Geometry.SurfaceImmersion.Geometry.LowJetPrefixBounds
+import Geometry.SurfaceImmersion.Geometry.CompactLocalBounds
+import Geometry.Immersion.ClosedSurface.CoordinateBounds
 
 namespace OAI
 

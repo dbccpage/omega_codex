@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.RaceBounds
+import Combinatorics.ParityLifts.RaceBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileChildLiteral
-import computability.near_square_root.PhysicalWalshNodeFrames
+import Computability.NearSquareRoot.PhysicalWalshCompileChildLiteral
+import Computability.NearSquareRoot.PhysicalWalshNodeFrames
 
 /-! # Specializing the physical frame descriptor for all template arities
 

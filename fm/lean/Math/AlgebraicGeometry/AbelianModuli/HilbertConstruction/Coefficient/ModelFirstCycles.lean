@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionTensorModelCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.PushforwardModuleComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ResidueSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.DegreeZero
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionTensorModelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.PushforwardModuleComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ResidueSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.DegreeZero
 
 /-! # Model First Cycles -/
 

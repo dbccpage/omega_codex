@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.PolynomialTest
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.PolynomialTest
 
 /-! # Rank Tests -/
 

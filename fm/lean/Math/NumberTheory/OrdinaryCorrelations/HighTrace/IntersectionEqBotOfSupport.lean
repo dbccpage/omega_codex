@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.TwoTermBinomial
+import NumberTheory.OrdinaryCorrelations.HighTrace.TwoTermBinomial
 
 namespace OAI
 

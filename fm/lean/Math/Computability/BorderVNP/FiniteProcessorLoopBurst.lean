@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProcessorLoop
+import Computability.BorderVNP.FiniteProcessorLoop
 
 /-! # The physical burst prefix of a field-valued callback
 

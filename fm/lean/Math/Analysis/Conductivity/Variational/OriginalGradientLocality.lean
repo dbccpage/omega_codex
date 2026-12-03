@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.LocalSmoothWeakDerivative
+import Analysis.Conductivity.Variational.LocalSmoothWeakDerivative
 
 namespace OAI
 

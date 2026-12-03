@@ -1,4 +1,4 @@
-import computability.integer_multiplication.param.Saves
+import Computability.IntegerMultiplication.Param.Saves
 import Mathlib.Data.Nat.Prime.Basic
 
 namespace OAI

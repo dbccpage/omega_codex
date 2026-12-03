@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.SquareKernelIndex
+import NumberTheory.Ostmann.QuadraticCenter.SquareKernelIndex
 
 namespace OAI
 

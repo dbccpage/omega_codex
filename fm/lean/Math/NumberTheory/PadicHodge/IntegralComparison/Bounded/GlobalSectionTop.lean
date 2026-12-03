@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.incoming.GlobalSectionTop
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionGlobal
-import number_theory.padic_hodge.geometric_comparison.bounded.GlobalSectionRestriction
-import number_theory.padic_hodge.geometric_comparison.cech_presheaf.TopCone
+import NumberTheory.PadicHodge.IntegralComparison.Incoming.GlobalSectionTop
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionGlobal
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.GlobalSectionRestriction
+import NumberTheory.PadicHodge.GeometricComparison.CechPresheaf.TopCone
 
 /-! # Global Section Top -/
 

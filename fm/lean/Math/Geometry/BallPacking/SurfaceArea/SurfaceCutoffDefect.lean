@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.surface_area.SurfacePrimitiveOperator
+import Geometry.BallPacking.SurfaceArea.SurfacePrimitiveOperator
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingBorderNetwork
-import computability.border_vnp.CrossingFusionBinary
+import Computability.BorderVNP.CrossingBorderNetwork
+import Computability.BorderVNP.CrossingFusionBinary
 
 /-!
 # Border shortening for the binary-field encoding of the fused sides

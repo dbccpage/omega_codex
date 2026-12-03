@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReductionOpens
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReductionOpens
 
 /-! # Equal Reduction Open Squares -/
 

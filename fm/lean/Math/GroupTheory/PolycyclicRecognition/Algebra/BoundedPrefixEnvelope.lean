@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RescaledBasisChange
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Algebra.RescaledBasisChange
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
 
 namespace OAI
 

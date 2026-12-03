@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CoordinatePullback
-import number_theory.padic_hodge.geometric_comparison.cech.PullbackProjection
-import number_theory.padic_hodge.geometric_comparison.OpenSectionPullback
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CoordinatePullback
+import NumberTheory.PadicHodge.GeometricComparison.Cech.PullbackProjection
+import NumberTheory.PadicHodge.GeometricComparison.OpenSectionPullback
 
 /-! # Coordinate Projection -/
 

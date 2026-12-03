@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCursorPorts
-import computability.vpvnp.RankQueryStackGramInitialization
+import Computability.VPVNP.RankCursorPorts
+import Computability.VPVNP.RankQueryStackGramInitialization
 
 /-! # Supplying a variable row prefix to the determinant interpreter
 

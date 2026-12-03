@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.LineSubstitution
+import NumberTheory.Jacobsthal.Estimates.LineSubstitution
 
 namespace OAI
 

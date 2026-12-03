@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.ArrangementGraph
-import number_theory.ostmann.tree.BadPartitionCounts
+import NumberTheory.Ostmann.Tree.ArrangementGraph
+import NumberTheory.Ostmann.Tree.BadPartitionCounts
 
 namespace OAI
 

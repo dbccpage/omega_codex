@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.FrameClear
+import Optimization.LinearProgramming.RAM.FrameClear
 
 /-! Initialize the even-indexed address registers of an isolated feasibility call.
 The caller keeps its dimensions in odd registers 9 and 11. -/

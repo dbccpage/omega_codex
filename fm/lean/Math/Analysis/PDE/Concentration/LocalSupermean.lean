@@ -1,4 +1,4 @@
-import analysis.pde.concentration.WeightedAverage
+import Analysis.PDE.Concentration.WeightedAverage
 
 namespace OAI.Analysis.PDE.Concentration
 

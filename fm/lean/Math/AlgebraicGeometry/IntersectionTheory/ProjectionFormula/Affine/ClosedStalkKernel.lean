@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.SupportStalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.SupportStalk
 import Mathlib.RingTheory.Localization.Algebra
 
 /-! # Closed Stalk Kernel -/

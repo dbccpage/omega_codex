@@ -1,5 +1,5 @@
-import computability.border_vnp.CellTeamSignedScales
-import computability.border_vnp.CellSparseExteriorTeamCost
+import Computability.BorderVNP.CellTeamSignedScales
+import Computability.BorderVNP.CellSparseExteriorTeamCost
 
 /-! # The rounded team clock for the physical sparse argument path -/
 

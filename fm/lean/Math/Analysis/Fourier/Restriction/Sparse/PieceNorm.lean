@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.sparse.Pieces
+import Analysis.Fourier.Restriction.Sparse.Pieces
 
 open OAI.Analysis.Fourier.Wave
 

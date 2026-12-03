@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.finite_type.FiniteIdempotentDiagrams
-import group_theory.finite_type.ListChainsMapChainComp
+import GroupTheory.FiniteType.FiniteIdempotentDiagrams
+import GroupTheory.FiniteType.ListChainsMapChainComp
 
 namespace OAI
 

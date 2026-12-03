@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.characters.OneSidedScaleGapAsymptotics
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapAsymptotics
 
 namespace OAI
 

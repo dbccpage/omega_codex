@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateSupportRemovalComplex
-import number_theory.ostmann.characters.TemplateSupportRemovalCoordinates
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalComplex
+import NumberTheory.Ostmann.Characters.TemplateSupportRemovalCoordinates
 
 namespace OAI
 

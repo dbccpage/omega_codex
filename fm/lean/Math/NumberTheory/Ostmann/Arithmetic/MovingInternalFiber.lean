@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPairSquareLoss
-import number_theory.ostmann.arithmetic.MovingInternalBaseAverage
-import number_theory.ostmann.construction.ExternalSquareFibers
+import NumberTheory.Ostmann.Arithmetic.MovingPairSquareLoss
+import NumberTheory.Ostmann.Arithmetic.MovingInternalBaseAverage
+import NumberTheory.Ostmann.Construction.ExternalSquareFibers
 
 namespace OAI
 

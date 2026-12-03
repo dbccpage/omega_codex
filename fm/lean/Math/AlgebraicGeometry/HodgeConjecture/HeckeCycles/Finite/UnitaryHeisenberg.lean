@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.UnitarySymplectic
-import algebraic_geometry.hodge_conjecture.hecke_cycles.local.HeisenbergCovariance
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.HeisenbergFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.UnitarySymplectic
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Local.HeisenbergCovariance
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.HeisenbergFamily
 
 /-! # Unitary Heisenberg -/
 

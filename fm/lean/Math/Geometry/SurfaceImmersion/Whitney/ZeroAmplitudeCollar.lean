@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ZeroAmplitudeBoundary
-import geometry.surface_immersion.whitney.BoundaryInvariantCollar
+import Geometry.SurfaceImmersion.Geometry.ZeroAmplitudeBoundary
+import Geometry.SurfaceImmersion.Whitney.BoundaryInvariantCollar
 
 namespace OAI
 

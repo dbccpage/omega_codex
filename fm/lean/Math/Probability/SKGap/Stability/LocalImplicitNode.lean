@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.stability.ImplicitNode
+import Probability.SKGap.Stability.ImplicitNode
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InsertedAtomAssignment
+import NumberTheory.Ostmann.Construction.InsertedAtomAssignment
 
 namespace OAI
 

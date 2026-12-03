@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytic.SheafPullback
-import algebraic_geometry.comparison.betti.ConstantPullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.Analytic.SheafPullback
+import AlgebraicGeometry.Comparison.Betti.ConstantPullbackNormalization
 
 /-! # Augmentation Naturality -/
 

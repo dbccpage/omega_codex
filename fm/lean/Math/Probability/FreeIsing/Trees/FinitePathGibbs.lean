@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FiniteCavity
-import probability.free_ising.estimates.InhomogeneousSpinChain
+import Probability.FreeIsing.Estimates.FiniteCavity
+import Probability.FreeIsing.Estimates.InhomogeneousSpinChain
 
 namespace OAI
 

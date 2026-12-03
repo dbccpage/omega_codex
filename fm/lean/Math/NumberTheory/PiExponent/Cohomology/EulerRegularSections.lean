@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.GeneratorsSectionCover
-import number_theory.pi_exponent.approximation.RegularSectionChoice
-import number_theory.pi_exponent.cohomology.EulerRegularTwists
+import NumberTheory.PiExponent.Approximation.GeneratorsSectionCover
+import NumberTheory.PiExponent.Approximation.RegularSectionChoice
+import NumberTheory.PiExponent.Cohomology.EulerRegularTwists
 
 namespace OAI
 

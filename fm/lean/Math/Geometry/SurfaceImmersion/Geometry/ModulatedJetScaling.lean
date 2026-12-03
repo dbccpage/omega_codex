@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ConjugatedVariationBounds
+import Geometry.SurfaceImmersion.Geometry.ConjugatedVariationBounds
 
 namespace OAI
 

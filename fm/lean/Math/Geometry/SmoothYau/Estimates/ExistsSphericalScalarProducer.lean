@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.ExistsSphericalGlobalQuasimodes
-import geometry.smooth_yau.estimates.EventualProductScalarCorrectionRate
-import geometry.smooth_yau.smoothness.EventuallyPositiveFactorEventualJets
+import Geometry.SmoothYau.DifferentialEq.ExistsSphericalGlobalQuasimodes
+import Geometry.SmoothYau.Estimates.EventualProductScalarCorrectionRate
+import Geometry.SmoothYau.Smoothness.EventuallyPositiveFactorEventualJets
 
 namespace OAI
 

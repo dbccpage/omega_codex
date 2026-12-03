@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.Homogeneity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.SecondAxis
-import algebraic_geometry.picard.homomorphisms.UnbundledDualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.Homogeneity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.SecondAxis
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualData
 
 /-! # Dual Data -/
 

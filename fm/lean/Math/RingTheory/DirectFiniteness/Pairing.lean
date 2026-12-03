@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.TradeGirth
+import RingTheory.DirectFiniteness.TradeGirth
 
 namespace OAI
 

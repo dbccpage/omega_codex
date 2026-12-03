@@ -1,4 +1,4 @@
-import analysis.cotype.WalshExactPairing
+import Analysis.Cotype.WalshExactPairing
 import Mathlib.Algebra.Group.Subgroup.Basic
 
 namespace OAI

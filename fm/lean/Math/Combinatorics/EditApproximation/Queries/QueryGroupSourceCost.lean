@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryGroupSources
-import combinatorics.edit_approximation.queries.QueryGroupSampleCost
-import combinatorics.edit_approximation.queries.QueryCellCost
+import Combinatorics.EditApproximation.Queries.QueryGroupSources
+import Combinatorics.EditApproximation.Queries.QueryGroupSampleCost
+import Combinatorics.EditApproximation.Queries.QueryCellCost
 
 namespace OAI
 

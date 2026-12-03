@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.Evaluation
+import Combinatorics.ParityLifts.Evaluation
 
 namespace OAI
 

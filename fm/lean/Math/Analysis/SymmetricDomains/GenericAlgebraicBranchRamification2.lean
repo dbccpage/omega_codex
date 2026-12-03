@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.GenericAlgebraicBranchRamification
+import Analysis.SymmetricDomains.GenericAlgebraicBranchRamification
 
 namespace OAI
 

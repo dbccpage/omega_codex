@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.ModuleEpiCover
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleEpiCover
 
 /-! # Module Zero Cover -/
 

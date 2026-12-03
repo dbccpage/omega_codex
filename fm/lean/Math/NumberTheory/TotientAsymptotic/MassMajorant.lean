@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.RemainderSplit
-import number_theory.totient_asymptotic.CofactorMass
+import NumberTheory.TotientAsymptotic.RemainderSplit
+import NumberTheory.TotientAsymptotic.CofactorMass
 
 namespace OAI
 

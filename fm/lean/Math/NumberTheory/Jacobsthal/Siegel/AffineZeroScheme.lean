@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.ConeProjectivePoint
-import number_theory.jacobsthal.siegel.LaurentEvalOne
+import NumberTheory.Jacobsthal.Siegel.ConeProjectivePoint
+import NumberTheory.Jacobsthal.Siegel.LaurentEvalOne
 
 namespace OAI
 

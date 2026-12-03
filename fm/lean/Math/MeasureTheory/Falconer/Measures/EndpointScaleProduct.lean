@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.EndpointScaleInputs
-import measure_theory.falconer.estimates.UniformScaleCombination
+import MeasureTheory.Falconer.Estimates.EndpointScaleInputs
+import MeasureTheory.Falconer.Estimates.UniformScaleCombination
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.BinaryRenameMachine
-import computability.perfect_completeness.machines.BinaryTotalInputMachine
-import computability.unique_games.machines.MachineLemmas
+import Computability.PerfectCompleteness.Machines.BinaryRenameMachine
+import Computability.PerfectCompleteness.Machines.BinaryTotalInputMachine
+import Computability.UniqueGames.Machines.MachineLemmas
 
 namespace OAI
 

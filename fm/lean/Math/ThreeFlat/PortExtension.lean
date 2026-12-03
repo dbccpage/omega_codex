@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.Theorem
-import three_flat.PortArcBound
+import LinearAlgebra.SpectralBooks.Theorem
+import ThreeFlat.PortArcBound
 
 namespace OAI
 /-! # Pricing port traffic in spectral metric spaces -/

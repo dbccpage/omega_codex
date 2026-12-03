@@ -1,6 +1,6 @@
-import geometry.singular_homology.SimplexCoordinates
-import geometry.singular_homology.SingularSimplexCircleLift
-import dynamics.entropy_counterexample.CircleDoublingChains
+import Geometry.SingularHomology.SimplexCoordinates
+import Geometry.SingularHomology.SingularSimplexCircleLift
+import Dynamics.EntropyCounterexample.CircleDoublingChains
 
 namespace OAI
 

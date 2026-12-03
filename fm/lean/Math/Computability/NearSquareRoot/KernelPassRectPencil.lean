@@ -1,5 +1,5 @@
-import computability.near_square_root.KernelPassRectFree
-import computability.near_square_root.KernelPassRectCharged
+import Computability.NearSquareRoot.KernelPassRectFree
+import Computability.NearSquareRoot.KernelPassRectCharged
 
 /-! # A single restricted pencil from a signed rectangle decomposition
 

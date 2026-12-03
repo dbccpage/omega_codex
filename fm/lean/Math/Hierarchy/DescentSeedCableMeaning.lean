@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedPanelMeaning
-import hierarchy.DescentTerminalPortChart
+import Hierarchy.DescentSeedPanelMeaning
+import Hierarchy.DescentTerminalPortChart
 
 namespace OAI
 /-! Original edge names in the first occupied grain of a seed cable. -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_frame.GlobalTuples
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.TransitionEquations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenFrame.GlobalTuples
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.TransitionEquations
 
 /-! # Global Compatibility -/
 

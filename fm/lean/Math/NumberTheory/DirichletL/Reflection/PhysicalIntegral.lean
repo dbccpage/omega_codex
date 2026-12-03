@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.CoprimeSource
+import NumberTheory.DirichletL.Reflection.CoprimeSource
 
 namespace OAI
 

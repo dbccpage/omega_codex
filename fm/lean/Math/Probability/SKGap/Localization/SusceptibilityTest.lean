@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.SusceptibilityMiddle
+import Probability.SKGap.Localization.SusceptibilityMiddle
 
 namespace OAI
 

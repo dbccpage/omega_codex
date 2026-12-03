@@ -1,5 +1,5 @@
-import hierarchy.DescentBadBundles
-import hierarchy.DescentContactLinks
+import Hierarchy.DescentBadBundles
+import Hierarchy.DescentContactLinks
 
 namespace OAI
 /-! # Physical widths of both relay trees and the intervening reset contact cable -/

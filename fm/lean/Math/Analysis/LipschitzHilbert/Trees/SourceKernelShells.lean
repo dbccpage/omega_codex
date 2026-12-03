@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceThreeGridMaximal
-import analysis.lipschitz_hilbert.estimates.PolynomialEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceThreeGridMaximal
+import Analysis.LipschitzHilbert.Estimates.PolynomialEnvelope
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 
 namespace OAI

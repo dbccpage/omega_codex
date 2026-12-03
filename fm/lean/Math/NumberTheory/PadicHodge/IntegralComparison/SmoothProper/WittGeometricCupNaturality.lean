@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricCupNaturality
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittGeometricCup
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricCupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittGeometricCup
 
 /-! # Witt Geometric Cup Naturality -/
 

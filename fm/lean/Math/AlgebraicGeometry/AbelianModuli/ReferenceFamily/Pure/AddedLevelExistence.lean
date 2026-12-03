@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.pure.AddedLevelModel
-import algebraic_geometry.abelian_moduli.reference_family.pure.RelativeLevelIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.AddedLevelModel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pure.RelativeLevelIso
 
 /-! # Added Level Existence -/
 

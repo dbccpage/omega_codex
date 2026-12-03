@@ -1,7 +1,7 @@
-import analysis.fourier.square_function.BoundarySquare
-import analysis.fourier.square_function.SmoothRadiusLp
-import analysis.fourier.square_function.square.Dyadic
-import analysis.fourier.bochner_riesz.FiniteFourier
+import Analysis.Fourier.SquareFunction.BoundarySquare
+import Analysis.Fourier.SquareFunction.SmoothRadiusLp
+import Analysis.Fourier.SquareFunction.Square.Dyadic
+import Analysis.Fourier.BochnerRiesz.FiniteFourier
 
 open OAI.Analysis.Fourier.Wave
 

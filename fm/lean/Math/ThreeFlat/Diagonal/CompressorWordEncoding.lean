@@ -1,6 +1,6 @@
-import three_flat.diagonal.LaneCursorRows
-import computability.vpvnp.BitSlotIndex
-import computability.vpvnp.RAMProgram
+import ThreeFlat.Diagonal.LaneCursorRows
+import Computability.VPVNP.BitSlotIndex
+import Computability.VPVNP.RAMProgram
 
 namespace OAI
 /-! # Computing binary tag sums by a single RAM XOR instruction -/

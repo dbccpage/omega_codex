@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.MaskDescent
+import Combinatorics.FiniteCircle.MaskDescent
 
 namespace OAI
 

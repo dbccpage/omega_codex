@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPaidWhole
-import hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMCalendarPaidWhole
+import Hierarchy.ProtocolRAMCalendarPaidSlices
 
 namespace OAI
 /-! # Bytecode price of the actual full calendar and paid terminal width scan -/

@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileLowerBound
-import measure_theory.falconer.recursion.ProfileDecomposition
+import MeasureTheory.Falconer.Recursion.ProfileLowerBound
+import MeasureTheory.Falconer.Recursion.ProfileDecomposition
 
 namespace OAI
 

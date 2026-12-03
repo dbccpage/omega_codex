@@ -1,4 +1,4 @@
-import geometry.rcd.transport.MidpointLengthApproximation
+import Geometry.RCD.Transport.MidpointLengthApproximation
 
 namespace OAI
 

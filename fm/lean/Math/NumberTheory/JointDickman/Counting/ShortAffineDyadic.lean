@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ShortMellinDyadicEnergy
-import number_theory.joint_dickman.analysis.MellinFloorEndpoints
+import NumberTheory.JointDickman.Analysis.ShortMellinDyadicEnergy
+import NumberTheory.JointDickman.Analysis.MellinFloorEndpoints
 
 namespace OAI
 

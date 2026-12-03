@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.BalancedFamily
+import Combinatorics.ContingencyTables.Transport.BalancedFamily
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.ClosedIntegrality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.ClosedIntegrality
 
 /-! # Opposite Translate Open Points -/
 

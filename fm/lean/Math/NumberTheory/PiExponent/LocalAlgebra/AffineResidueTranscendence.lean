@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.LocalRing.ResidueField.Ideal
-import number_theory.pi_exponent.local_algebra.AffineTranscendenceDimension
+import NumberTheory.PiExponent.LocalAlgebra.AffineTranscendenceDimension
 
 namespace OAI
 

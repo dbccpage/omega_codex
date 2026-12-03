@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.Model
-import analysis.matrix_signing.matrices.Space
-import analysis.matrix_signing.potential.Normalizer
+import Analysis.MatrixSigning.Model
+import Analysis.MatrixSigning.Matrices.Space
+import Analysis.MatrixSigning.Potential.Normalizer
 
 namespace OAI
 

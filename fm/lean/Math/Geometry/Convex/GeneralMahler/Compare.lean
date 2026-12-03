@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Beta
+import Geometry.Convex.GeneralMahler.Beta
 
 namespace OAI
 /-! Layer evaluation comparisons (16). -/

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalTallyReportModel
-import computability.border_vnp.DiagonalTallyCountChecked
-import computability.border_vnp.CubePhysicalOperandLedger
+import Computability.BorderVNP.DiagonalTallyReportModel
+import Computability.BorderVNP.DiagonalTallyCountChecked
+import Computability.BorderVNP.CubePhysicalOperandLedger
 
 /-! # The actual descriptor order of a processor's tally scanner
 

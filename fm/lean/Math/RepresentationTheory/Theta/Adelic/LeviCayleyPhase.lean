@@ -1,7 +1,7 @@
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.local.LinearIntertwiner
-import representation_theory.theta.adelic.SplitUnitary
-import representation_theory.weil.local.DeterminantMeasure
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.Local.LinearIntertwiner
+import RepresentationTheory.Theta.Adelic.SplitUnitary
+import RepresentationTheory.Weil.Local.DeterminantMeasure
 
 /-! # Levi Cayley Phase -/
 

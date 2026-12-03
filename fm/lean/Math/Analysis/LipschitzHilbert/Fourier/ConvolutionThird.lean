@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.ConvolutionLayerTail
+import Analysis.LipschitzHilbert.Fourier.ConvolutionLayerTail
 
 namespace OAI
 

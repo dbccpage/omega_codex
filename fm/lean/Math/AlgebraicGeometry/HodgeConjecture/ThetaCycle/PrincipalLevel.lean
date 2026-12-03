@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.PrincipalFiniteLevel
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicUnitarySplitting
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.PrincipalFiniteLevel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicUnitarySplitting
 
 /-! # Principal Level -/
 

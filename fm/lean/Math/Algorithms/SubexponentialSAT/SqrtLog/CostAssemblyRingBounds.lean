@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafRingSetupProgramNative
-import algorithms.subexponential_sat.sqrt_log.IrreducibleSearchBootstrapBounds
-import algorithms.subexponential_sat.sqrt_log.IdempotentProgramCompleteCost
-import algorithms.subexponential_sat.sqrt_log.CostAssemblySerialization
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafRingSetupProgramNative
+import Algorithms.SubexponentialSAT.SqrtLog.IrreducibleSearchBootstrapBounds
+import Algorithms.SubexponentialSAT.SqrtLog.IdempotentProgramCompleteCost
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblySerialization
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle_localization.MeshExponents
-import probability.sle.ClippedCoordinates
+import Probability.SLELocalization.MeshExponents
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

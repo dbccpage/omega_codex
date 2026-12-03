@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.NaturalFixedRaySourceCharacters
-import number_theory.dirichlet_l.moments.HeckeExceptionalEnergy
+import NumberTheory.DirichletL.Moments.NaturalFixedRaySourceCharacters
+import NumberTheory.DirichletL.Moments.HeckeExceptionalEnergy
 
 namespace OAI
 

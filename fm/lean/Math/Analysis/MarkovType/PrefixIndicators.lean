@@ -1,5 +1,5 @@
-import analysis.markov_type.OrderedSequences
-import analysis.markov_type.FiniteCharts
+import Analysis.MarkovType.OrderedSequences
+import Analysis.MarkovType.FiniteCharts
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Data.Finsupp.BigOperators
 import Mathlib.Tactic.Linarith

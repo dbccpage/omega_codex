@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTypeUniformMoments
-import analysis.lipschitz_hilbert.phase.SourceRootPathInterpolation
+import Analysis.LipschitzHilbert.Trees.SourceTypeUniformMoments
+import Analysis.LipschitzHilbert.Phase.SourceRootPathInterpolation
 
 namespace OAI
 

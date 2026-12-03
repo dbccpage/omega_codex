@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralReplicaLaw
-import probability.ising_perceptron.ArrayGeometry
+import Probability.InvariantIsing.Spectral.SpectralReplicaLaw
+import Probability.IsingPerceptron.ArrayGeometry
 
 namespace OAI
 

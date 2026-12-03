@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.Gram
+import Geometry.Convex.GeneralMahler.Linear.Gram
 
 namespace OAI
 /-! §06 weighted Dirichlet inequality. -/

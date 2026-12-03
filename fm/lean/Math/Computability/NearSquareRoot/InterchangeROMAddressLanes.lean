@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMAddressCommand
+import Computability.NearSquareRoot.InterchangeROMAddressCommand
 
 /-! # Stable carry classes on native interchange layouts
 

@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MetricPreimageMidpointVolume
-import geometry.rcd.transport.PointedLocalGeodesic
+import Geometry.RCD.Transport.MetricPreimageMidpointVolume
+import Geometry.RCD.Transport.PointedLocalGeodesic
 
 namespace OAI
 

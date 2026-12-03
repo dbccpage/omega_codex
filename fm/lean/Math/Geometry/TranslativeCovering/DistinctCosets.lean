@@ -1,4 +1,4 @@
-import geometry.translative_covering.PeriodicDensity
+import Geometry.TranslativeCovering.PeriodicDensity
 
 namespace OAI
 

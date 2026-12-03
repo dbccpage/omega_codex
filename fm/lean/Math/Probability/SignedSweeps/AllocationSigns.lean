@@ -1,4 +1,4 @@
-import probability.signed_sweeps.SignedPair
+import Probability.SignedSweeps.SignedPair
 
 namespace OAI
 

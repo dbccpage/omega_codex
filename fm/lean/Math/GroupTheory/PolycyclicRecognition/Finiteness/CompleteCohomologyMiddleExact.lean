@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.HorseshoeProjectiveTowers
+import GroupTheory.PolycyclicRecognition.Finiteness.HorseshoeProjectiveTowers
 
 namespace OAI
 

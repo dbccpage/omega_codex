@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FourierScale
-import number_theory.ostmann.construction.PeriodicPoisson
+import NumberTheory.Ostmann.Construction.FourierScale
+import NumberTheory.Ostmann.Construction.PeriodicPoisson
 
 namespace OAI
 

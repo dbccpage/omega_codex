@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.mixed_cech.CechRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.CechRestriction
 import Mathlib.Topology.Sheaves.SheafCondition.UniqueGluing
 
 /-! # Sheaf Locality -/

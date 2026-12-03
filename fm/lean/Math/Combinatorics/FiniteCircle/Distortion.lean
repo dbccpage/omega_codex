@@ -1,4 +1,4 @@
-import combinatorics.finite_circle.Translations
+import Combinatorics.FiniteCircle.Translations
 
 namespace OAI
 

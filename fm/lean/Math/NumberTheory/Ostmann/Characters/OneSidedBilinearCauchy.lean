@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.OneSidedBounds
+import NumberTheory.Ostmann.Characters.OneSidedBounds
 
 namespace OAI
 

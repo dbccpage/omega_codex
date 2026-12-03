@@ -1,6 +1,6 @@
-import computability.degree_rigidity.cohen_forcing.CohenAntichainFamilySupport
-import computability.degree_rigidity.set_models.InternalPositiveNameFamily
-import computability.degree_rigidity.set_models.InternalNiceName
+import Computability.DegreeRigidity.CohenForcing.CohenAntichainFamilySupport
+import Computability.DegreeRigidity.SetModels.InternalPositiveNameFamily
+import Computability.DegreeRigidity.SetModels.InternalNiceName
 
 namespace OAI
 

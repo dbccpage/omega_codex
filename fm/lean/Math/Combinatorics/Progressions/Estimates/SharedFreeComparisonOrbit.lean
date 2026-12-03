@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.SharedFreeFactorizationFrequency
+import Combinatorics.Progressions.Fourier.SharedFreeFactorizationFrequency
 
 namespace OAI
 

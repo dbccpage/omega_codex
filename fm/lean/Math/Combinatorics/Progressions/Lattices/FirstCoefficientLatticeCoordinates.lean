@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FastCoefficientImage
-import combinatorics.progressions.linear.SortedBasisTriangular
+import Combinatorics.Progressions.Estimates.FastCoefficientImage
+import Combinatorics.Progressions.Linear.SortedBasisTriangular
 
 namespace OAI
 

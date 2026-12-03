@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.UnboundedCaccioppoli
-import geometry.rcd.sobolev.WeakLaplacianDomain
+import Geometry.RCD.Harmonic.UnboundedCaccioppoli
+import Geometry.RCD.Sobolev.WeakLaplacianDomain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GlobalFrameIntegral
-import representation_theory.theta.adelic.IntegralModulus
+import RepresentationTheory.Theta.Adelic.GlobalFrameIntegral
+import RepresentationTheory.Theta.Adelic.IntegralModulus
 
 /-! # Integral Tensor -/
 

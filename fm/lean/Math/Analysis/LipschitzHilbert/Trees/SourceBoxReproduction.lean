@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePlanarVectorReproduction
+import Analysis.LipschitzHilbert.Trees.SourcePlanarVectorReproduction
 
 namespace OAI
 

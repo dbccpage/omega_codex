@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.IntegralPolynomialCurves
-import number_theory.quaternion.arithmetic.SelectedArithmeticProduct
-import number_theory.quaternion.arithmetic.ScalarApproximation
+import NumberTheory.Quaternion.Arithmetic.IntegralPolynomialCurves
+import NumberTheory.Quaternion.Arithmetic.SelectedArithmeticProduct
+import NumberTheory.Quaternion.Arithmetic.ScalarApproximation
 
 /-! # Adelic Polynomial Curves -/
 

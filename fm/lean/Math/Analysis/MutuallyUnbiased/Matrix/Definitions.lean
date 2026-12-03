@@ -6,7 +6,7 @@ import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import analysis.mutually_unbiased.Model
+import Analysis.MutuallyUnbiased.Model
 
 namespace OAI
 

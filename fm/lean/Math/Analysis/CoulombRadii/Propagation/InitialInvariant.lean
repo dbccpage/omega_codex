@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.propagation.PropagationDatumRegularity
-import analysis.coulomb_radii.propagation.InitializationBranch
+import Analysis.CoulombRadii.Propagation.PropagationDatumRegularity
+import Analysis.CoulombRadii.Propagation.InitializationBranch
 
 namespace OAI
 

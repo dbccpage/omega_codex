@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSelectedPacketFormat
-import computability.vpvnp.PairTraversalRootAddress
-import computability.vpvnp.PairSimulationNodeFieldSpace
+import Computability.VPVNP.PairSelectedPacketFormat
+import Computability.VPVNP.PairTraversalRootAddress
+import Computability.VPVNP.PairSimulationNodeFieldSpace
 
 /-!
 # Root and child argument frames of a selected physical vertex

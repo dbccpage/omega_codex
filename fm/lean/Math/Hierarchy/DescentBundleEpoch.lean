@@ -1,7 +1,7 @@
-import hierarchy.DescentOriginalRetainedWorld
-import hierarchy.DescentBundleSchedule
-import hierarchy.DescentBundleReentry
-import hierarchy.DescentEpochGrains
+import Hierarchy.DescentOriginalRetainedWorld
+import Hierarchy.DescentBundleSchedule
+import Hierarchy.DescentBundleReentry
+import Hierarchy.DescentEpochGrains
 
 namespace OAI
 /-! # Complete retained p-wide histories through every ordinary and installed reset epoch -/

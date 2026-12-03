@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_construction.InitialHash
-import linear_algebra.matrix_multiplication.field_construction.InitialState
-import linear_algebra.matrix_multiplication.field_construction.InitialGibbs
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialHash
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialState
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.InitialGibbs
 
 namespace OAI
 

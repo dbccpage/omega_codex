@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.ScalarBlockPruning
+import MeasureTheory.Falconer.Incidence.ScalarBlockPruning
 
 namespace OAI
 

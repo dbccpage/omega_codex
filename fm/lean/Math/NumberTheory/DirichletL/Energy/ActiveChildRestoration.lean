@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.AmplifiedRayDictionary
-import number_theory.dirichlet_l.moments.RadialEligibleEnergy
+import NumberTheory.DirichletL.Energy.AmplifiedRayDictionary
+import NumberTheory.DirichletL.Moments.RadialEligibleEnergy
 
 namespace OAI
 

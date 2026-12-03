@@ -1,4 +1,4 @@
-import analysis.calculus.current.BoundaryGaussian
+import Analysis.Calculus.Current.BoundaryGaussian
 
 /-! Dimension-explicit size estimates for finite positive-frequency currents. -/
 

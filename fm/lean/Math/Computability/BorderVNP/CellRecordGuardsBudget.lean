@@ -1,5 +1,5 @@
-import computability.border_vnp.CellRecordGuards
-import computability.border_vnp.CellProfileBudget
+import Computability.BorderVNP.CellRecordGuards
+import Computability.BorderVNP.CellProfileBudget
 
 /-! # Private instruction budget for a sparse directory's public guards
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportSectionLift
-import algebraic_geometry.hodge_conjecture.degree_two.BinarySmallForgetSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportSectionLift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.BinarySmallForgetSupport
 
 /-! # Binary Small Sheaf Comparison -/
 

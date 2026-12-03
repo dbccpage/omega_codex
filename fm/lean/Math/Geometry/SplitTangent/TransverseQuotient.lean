@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.CompactLeafQuotient
-import geometry.split_tangent.TransverseDiscrete
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.CompactLeafQuotient
+import Geometry.SplitTangent.TransverseDiscrete
 
 namespace OAI
 

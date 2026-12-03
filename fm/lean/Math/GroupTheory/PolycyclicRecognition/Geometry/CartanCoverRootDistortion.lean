@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanCoverGeometry
-import group_theory.polycyclic_recognition.geometry.CartanRootWidths
-import group_theory.polycyclic_recognition.geometry.RootRepresentation
-import group_theory.polycyclic_recognition.geometry.CartanSupportLegs
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCoverGeometry
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRootWidths
+import GroupTheory.PolycyclicRecognition.Geometry.RootRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSupportLegs
 
 namespace OAI
 

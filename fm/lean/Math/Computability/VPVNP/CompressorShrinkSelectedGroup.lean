@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkSelectedTailGroup
-import computability.vpvnp.CompressorShrinkScoreGroup
-import computability.vpvnp.CompressorRecordsShrinkBranch
+import Computability.VPVNP.CompressorShrinkSelectedTailGroup
+import Computability.VPVNP.CompressorShrinkScoreGroup
+import Computability.VPVNP.CompressorRecordsShrinkBranch
 
 /-! # Fourteen selected-geometry visits on each admitted shrinking branch -/
 

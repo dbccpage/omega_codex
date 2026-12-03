@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.ShellTestConvergence
-import measure_theory.falconer.measures.DistributionAbsoluteContinuity
+import MeasureTheory.Falconer.Shells.ShellTestConvergence
+import MeasureTheory.Falconer.Measures.DistributionAbsoluteContinuity
 
 namespace OAI
 

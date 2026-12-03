@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.InversePieceCoarea
-import analysis.circle_domains.selection.RegularMapPieces
-import analysis.circle_domains.sobolev.WeightedCoareaUnion
+import Analysis.CircleDomains.Sobolev.InversePieceCoarea
+import Analysis.CircleDomains.Selection.RegularMapPieces
+import Analysis.CircleDomains.Sobolev.WeightedCoareaUnion
 
 namespace OAI
 

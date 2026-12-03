@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSpillFundedOutlets
-import hierarchy.ProbeFixedWideSpillFundedFields
+import Hierarchy.ProbeFixedWideSpillFundedOutlets
+import Hierarchy.ProbeFixedWideSpillFundedFields
 
 namespace OAI
 /-! # The physical role and absolute offset columns of the selected dated spill -/

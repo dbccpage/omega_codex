@@ -3,7 +3,7 @@ import Mathlib.Basic.Real.Basic
 import Mathlib.SetTheory.Cardinal.Finite
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
-import computability.unique_games.inverse.AffineWitnessLemmas
+import Computability.UniqueGames.Inverse.AffineWitnessLemmas
 
 namespace OAI
 

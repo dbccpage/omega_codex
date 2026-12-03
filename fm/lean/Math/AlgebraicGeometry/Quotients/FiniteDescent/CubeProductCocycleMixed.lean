@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductComponentRestriction
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductComponentRestriction
 
 /-! # Cube Product Cocycle Mixed -/
 

@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideRoleStart
-import hierarchy.ProbeFixedWideEventCode
-import hierarchy.TaggedWireWideSocketDirectory
-import hierarchy.TaggedWireRoleTurnBoard
+import Hierarchy.ProbeFixedWideRoleStart
+import Hierarchy.ProbeFixedWideEventCode
+import Hierarchy.TaggedWireWideSocketDirectory
+import Hierarchy.TaggedWireRoleTurnBoard
 
 namespace OAI
 /-! # The fixed native terminal board at the retained public socket charts -/

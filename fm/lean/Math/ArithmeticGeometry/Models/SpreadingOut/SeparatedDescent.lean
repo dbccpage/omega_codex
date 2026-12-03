@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.ClosedImmersionDescent
+import ArithmeticGeometry.Models.SpreadingOut.ClosedImmersionDescent
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.BinaryProducts
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Products
 

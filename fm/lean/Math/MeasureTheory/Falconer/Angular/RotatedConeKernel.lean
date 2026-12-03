@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.CircleRotation
-import measure_theory.falconer.graphs.GraphConeCutoff
-import measure_theory.falconer.estimates.DistanceFormFubini
+import MeasureTheory.Falconer.Angular.CircleRotation
+import MeasureTheory.Falconer.Graphs.GraphConeCutoff
+import MeasureTheory.Falconer.Estimates.DistanceFormFubini
 
 namespace OAI
 

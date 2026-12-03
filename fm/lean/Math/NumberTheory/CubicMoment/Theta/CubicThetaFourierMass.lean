@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPositiveFourierSmooth
-import number_theory.cubic_moment.theta.CubicThetaFourierProfileGram
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeMassOperator
+import NumberTheory.CubicMoment.Theta.CubicThetaPositiveFourierSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaFourierProfileGram
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeMassOperator
 
 namespace OAI
 

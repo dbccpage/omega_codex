@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.arithmetic.StarkDescent
-import number_theory.duke_prime_degree.arithmetic.StarkScale
-import number_theory.duke_prime_degree.arithmetic.StarkZeros
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkDescent
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkScale
+import NumberTheory.DukePrimeDegree.Arithmetic.StarkZeros
 
 namespace OAI
 

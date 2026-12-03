@@ -1,4 +1,4 @@
-import measure_theory.dyadic_avoidance.PeriodicMeasure
+import MeasureTheory.DyadicAvoidance.PeriodicMeasure
 
 namespace OAI
 

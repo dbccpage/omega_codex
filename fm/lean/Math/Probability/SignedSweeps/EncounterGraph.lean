@@ -1,4 +1,4 @@
-import probability.signed_sweeps.WeightedNoIsolates
+import Probability.SignedSweeps.WeightedNoIsolates
 
 namespace OAI
 

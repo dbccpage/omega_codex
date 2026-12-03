@@ -1,6 +1,6 @@
-import hierarchy.DescentIssuedDonorPayload
-import hierarchy.DescentPrivateHeaderCheap
-import hierarchy.DescentPackedDonorHardware
+import Hierarchy.DescentIssuedDonorPayload
+import Hierarchy.DescentPrivateHeaderCheap
+import Hierarchy.DescentPackedDonorHardware
 
 namespace OAI
 /-! # A physical private-bit register advances at an actual issued ordinary date -/

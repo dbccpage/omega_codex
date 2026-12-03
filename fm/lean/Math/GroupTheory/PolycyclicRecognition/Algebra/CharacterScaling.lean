@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.BadCharacterCompactness
-import group_theory.polycyclic_recognition.algebra.PositiveZeroSums
+import GroupTheory.PolycyclicRecognition.Analysis.BadCharacterCompactness
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveZeroSums
 
 namespace OAI
 

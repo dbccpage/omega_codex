@@ -1,6 +1,6 @@
-import combinatorics.ryser.line_cover.TailNumerics
-import combinatorics.ryser.line_cover.SamplingNumerics
-import combinatorics.ryser.line_cover.FiniteFailureNumerics
+import Combinatorics.Ryser.LineCover.TailNumerics
+import Combinatorics.Ryser.LineCover.SamplingNumerics
+import Combinatorics.Ryser.LineCover.FiniteFailureNumerics
 
 namespace OAI
 

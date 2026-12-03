@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.IntervalInverse
+import Analysis.LienardCycles.IntervalInverse
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.exterior.Localization
-import algebraic_geometry.comparison.betti.exterior.Forms
+import AlgebraicGeometry.Comparison.Betti.Exterior.Localization
+import AlgebraicGeometry.Comparison.Betti.Exterior.Forms
 
 /-! # Localization Naturality -/
 

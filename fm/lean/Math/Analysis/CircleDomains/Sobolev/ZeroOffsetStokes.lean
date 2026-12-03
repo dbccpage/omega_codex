@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.RoundDiskStokes
-import analysis.circle_domains.selection.RoundHoleOffsets
+import Analysis.CircleDomains.Topology.RoundDiskStokes
+import Analysis.CircleDomains.Selection.RoundHoleOffsets
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.inverse.ExponentBounds
+import Probability.GaussianInformation.Inverse.ExponentBounds
 
 namespace OAI
 open MeasureTheory Metric

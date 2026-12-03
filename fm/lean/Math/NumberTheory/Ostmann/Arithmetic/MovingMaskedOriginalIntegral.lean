@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingMaskedEnergyIntegral
-import number_theory.ostmann.arithmetic.MovingTemplateExternalMultiplier
-import number_theory.ostmann.arithmetic.MovingWeightedDiagonalEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingMaskedEnergyIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateExternalMultiplier
+import NumberTheory.Ostmann.Arithmetic.MovingWeightedDiagonalEnergy
 
 namespace OAI
 

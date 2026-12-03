@@ -1,4 +1,4 @@
-import geometry.complex_ball.Generation
+import Geometry.ComplexBall.Generation
 import Mathlib.Topology.Algebra.Group.ClosedSubgroup
 
 /-! # Active Generation -/

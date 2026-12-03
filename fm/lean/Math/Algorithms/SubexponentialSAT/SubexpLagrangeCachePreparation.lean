@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpConvolutionStore
-import algorithms.subexponential_sat.SubexpLinearFactorProgram
-import algorithms.subexponential_sat.subexp.BlockCopyProgram
-import algorithms.subexponential_sat.subexp.TupleProgram
-import algorithms.subexponential_sat.CounterConversions
-import algorithms.subexponential_sat.ProgramStateFrames
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpConvolutionStore
+import Algorithms.SubexponentialSAT.SubexpLinearFactorProgram
+import Algorithms.SubexponentialSAT.Subexp.BlockCopyProgram
+import Algorithms.SubexponentialSAT.Subexp.TupleProgram
+import Algorithms.SubexponentialSAT.CounterConversions
+import Algorithms.SubexponentialSAT.ProgramStateFrames
 
 namespace OAI.Algorithms
 

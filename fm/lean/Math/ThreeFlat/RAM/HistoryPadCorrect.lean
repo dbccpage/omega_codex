@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryPadScan
-import three_flat.ram.HistoryFactorPadding
+import ThreeFlat.RAM.HistoryPadScan
+import ThreeFlat.RAM.HistoryFactorPadding
 
 namespace OAI
 /-! # Compact four-word records emitted by the native padding descriptor -/

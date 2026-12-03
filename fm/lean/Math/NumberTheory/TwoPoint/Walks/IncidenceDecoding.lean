@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.ColumnDecoder
-import number_theory.two_point.walks.ReducedIncidenceWalk
+import NumberTheory.TwoPoint.Walks.ColumnDecoder
+import NumberTheory.TwoPoint.Walks.ReducedIncidenceWalk
 
 namespace OAI
 

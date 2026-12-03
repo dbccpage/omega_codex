@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.CommutingAlgTensorInjective
-import analysis.pureness.tensor.CommutingStarTensor
+import Analysis.Pureness.Tensor.CommutingAlgTensorInjective
+import Analysis.Pureness.Tensor.CommutingStarTensor
 
 namespace OAI
 noncomputable section

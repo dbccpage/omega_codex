@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.BraidTrain
-import combinatorics.polynomial_vacuum.algebra.HomogeneousCupSlide
+import Combinatorics.PolynomialVacuum.Algebra.BraidTrain
+import Combinatorics.PolynomialVacuum.Algebra.HomogeneousCupSlide
 
 namespace OAI
 

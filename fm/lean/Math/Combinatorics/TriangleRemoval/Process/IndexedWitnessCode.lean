@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.SuffixProjection
-import combinatorics.triangle_removal.process.IndexedPatternEdges
+import Combinatorics.TriangleRemoval.Process.SuffixProjection
+import Combinatorics.TriangleRemoval.Process.IndexedPatternEdges
 
 namespace OAI
 

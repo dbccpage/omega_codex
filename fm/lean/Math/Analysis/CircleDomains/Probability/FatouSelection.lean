@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.GoodSample
+import Analysis.CircleDomains.Selection.GoodSample
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 
 namespace OAI

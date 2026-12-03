@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.branching.BluePlan
+import Combinatorics.KMedianRecovery.Branching.BluePlan
 
 namespace OAI
 

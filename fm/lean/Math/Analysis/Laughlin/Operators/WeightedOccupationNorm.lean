@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import analysis.laughlin.pair.EnergyReturn
+import Analysis.Laughlin.Pair.EnergyReturn
 
 namespace OAI
 

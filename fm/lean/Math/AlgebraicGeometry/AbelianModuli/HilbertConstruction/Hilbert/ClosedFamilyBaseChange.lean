@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.FamiliesAtParameterPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.generated.EmbeddedBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.FamiliesAtParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Generated.EmbeddedBaseChange
 
 /-! # Closed Family Base Change -/
 

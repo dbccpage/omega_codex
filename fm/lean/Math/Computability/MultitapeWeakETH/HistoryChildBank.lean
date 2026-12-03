@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.TerminalProgram
-import computability.multitape_weak_eth.HistoryChildren
-import computability.multitape_weak_eth.PlacedMemory
+import Computability.MultitapeWeakETH.TerminalProgram
+import Computability.MultitapeWeakETH.HistoryChildren
+import Computability.MultitapeWeakETH.PlacedMemory
 
 /-! # Reading keyed private child packets from the native chronological row -/
 

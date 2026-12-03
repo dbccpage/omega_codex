@@ -1,7 +1,7 @@
-import hierarchy.DescentArchivedStageGeometry
-import hierarchy.DescentStageVenuePeers
-import hierarchy.DescentDatedPhysicalOrdinary
-import hierarchy.DescentObservedPairDate
+import Hierarchy.DescentArchivedStageGeometry
+import Hierarchy.DescentStageVenuePeers
+import Hierarchy.DescentDatedPhysicalOrdinary
+import Hierarchy.DescentObservedPairDate
 
 namespace OAI
 /-! # Observe the actual elected multiplier and topology on the reached venue memory -/

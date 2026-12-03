@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.ExactFastFamily
-import geometry.surface_immersion.geometry.UniformFastNormalMargin
-import geometry.surface_immersion.atlas.AtlasImmersionGeometry
+import Geometry.SurfaceImmersion.Geometry.ExactFastFamily
+import Geometry.SurfaceImmersion.Geometry.UniformFastNormalMargin
+import Geometry.SurfaceImmersion.Atlas.AtlasImmersionGeometry
 
 namespace OAI
 

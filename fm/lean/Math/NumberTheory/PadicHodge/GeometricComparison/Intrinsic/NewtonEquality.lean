@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic.HalfDimension
-import number_theory.padic_hodge.geometric_comparison.intrinsic.PolynomialWeights
-import number_theory.padic_hodge.geometric_comparison.WeilDeterminantNorm
-import number_theory.padic_hodge.geometric_comparison.intrinsic.HeckeFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.HalfDimension
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.PolynomialWeights
+import NumberTheory.PadicHodge.GeometricComparison.WeilDeterminantNorm
+import NumberTheory.PadicHodge.GeometricComparison.Intrinsic.HeckeFrobenius
 
 /-! # Newton Equality -/
 

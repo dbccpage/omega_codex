@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LowCoprimeDispersion
-import number_theory.cubic_moment.estimates.LowNormScale
-import number_theory.cubic_moment.estimates.SmallBRealLength
+import NumberTheory.CubicMoment.Estimates.LowCoprimeDispersion
+import NumberTheory.CubicMoment.Estimates.LowNormScale
+import NumberTheory.CubicMoment.Estimates.SmallBRealLength
 
 namespace OAI
 noncomputable section

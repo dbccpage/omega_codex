@@ -1,5 +1,5 @@
-import analysis.planar_packing.certificate.WCertificates
-import analysis.planar_packing.MatrixInverse
+import Analysis.PlanarPacking.Certificate.WCertificates
+import Analysis.PlanarPacking.MatrixInverse
 
 namespace OAI
 

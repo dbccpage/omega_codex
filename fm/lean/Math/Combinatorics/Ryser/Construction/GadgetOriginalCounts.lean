@@ -1,5 +1,5 @@
-import combinatorics.ryser.construction.GadgetDefinitions
-import combinatorics.ryser.geometry.AffineJoins
+import Combinatorics.Ryser.Construction.GadgetDefinitions
+import Combinatorics.Ryser.Geometry.AffineJoins
 import Mathlib.Data.Finset.Card
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith

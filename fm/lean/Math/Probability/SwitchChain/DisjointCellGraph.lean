@@ -1,5 +1,5 @@
-import probability.switch_chain.DisjointBlockGraph
-import probability.switch_chain.PairArrayEncoding
+import Probability.SwitchChain.DisjointBlockGraph
+import Probability.SwitchChain.PairArrayEncoding
 
 namespace OAI
 

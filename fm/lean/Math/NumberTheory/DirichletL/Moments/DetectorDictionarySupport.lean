@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.DetectorDictionary
-import number_theory.dirichlet_l.detector.RayPoolGood
+import NumberTheory.DirichletL.Moments.DetectorDictionary
+import NumberTheory.DirichletL.Detector.RayPoolGood
 
 namespace OAI
 

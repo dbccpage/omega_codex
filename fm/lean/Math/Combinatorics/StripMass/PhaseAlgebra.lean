@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.strip_mass.NodalNodes
-import combinatorics.strip_mass.ThreeBoxSplitPolynomial
-import combinatorics.strip_mass.ThreeBoxBraidPolynomial
+import Combinatorics.StripMass.NodalNodes
+import Combinatorics.StripMass.ThreeBoxSplitPolynomial
+import Combinatorics.StripMass.ThreeBoxBraidPolynomial
 
 namespace OAI
 

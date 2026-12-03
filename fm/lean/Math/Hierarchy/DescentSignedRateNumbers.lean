@@ -1,5 +1,5 @@
-import hierarchy.DescentSignedStageRates
-import hierarchy.DescentSelectedDonorRateNumbers
+import Hierarchy.DescentSignedStageRates
+import Hierarchy.DescentSelectedDonorRateNumbers
 
 namespace OAI
 /-! # The two age exponents for the actual signed return procedure -/

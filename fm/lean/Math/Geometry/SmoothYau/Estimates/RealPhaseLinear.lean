@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.spectrum.ContinuousRealQuadraticCoerciveNear
+import Geometry.SmoothYau.Spectrum.ContinuousRealQuadraticCoerciveNear
 
 namespace OAI
 

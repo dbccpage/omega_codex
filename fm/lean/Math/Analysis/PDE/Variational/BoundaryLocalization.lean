@@ -1,5 +1,5 @@
-import analysis.pde.variational.CutoffSupport
-import analysis.pde.variational.BoundaryH1
+import Analysis.PDE.Variational.CutoffSupport
+import Analysis.PDE.Variational.BoundaryH1
 
 open Set _root_.MeasureTheory Filter
 open scoped ContDiff Topology

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.UniformPrimitiveRemainder
-import geometry.surface_immersion.primitive.PeriodicMetricCoordinates
-import geometry.surface_immersion.primitive.LocalAnsatzProfiles
+import Geometry.SurfaceImmersion.Primitive.UniformPrimitiveRemainder
+import Geometry.SurfaceImmersion.Primitive.PeriodicMetricCoordinates
+import Geometry.SurfaceImmersion.Primitive.LocalAnsatzProfiles
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalTreeGeneric
-import combinatorics.edit_approximation.refinement.StageComparisonPrediction
+import Combinatorics.EditApproximation.Refinement.PhysicalTreeGeneric
+import Combinatorics.EditApproximation.Refinement.StageComparisonPrediction
 
 namespace OAI
 

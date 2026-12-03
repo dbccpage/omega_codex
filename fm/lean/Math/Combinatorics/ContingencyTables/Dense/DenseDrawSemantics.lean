@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseDrawProgram
-import combinatorics.contingency_tables.dense.DenseTrialSemantics
-import combinatorics.contingency_tables.dense.DenseBooleanDraw
+import Combinatorics.ContingencyTables.Dense.DenseDrawProgram
+import Combinatorics.ContingencyTables.Dense.DenseTrialSemantics
+import Combinatorics.ContingencyTables.Dense.DenseBooleanDraw
 
 namespace OAI
 

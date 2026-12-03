@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SquareDivisor
-import number_theory.totient_asymptotic.ShiftDivisorMass
+import NumberTheory.TotientAsymptotic.SquareDivisor
+import NumberTheory.TotientAsymptotic.ShiftDivisorMass
 
 namespace OAI
 

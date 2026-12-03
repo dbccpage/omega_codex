@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectivePointSurjective
-import algebraic_geometry.foundations.scheme.ProjectiveVectorScale
+import AlgebraicGeometry.Foundations.Scheme.ProjectivePointSurjective
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveVectorScale
 
 /-! # Point Linear Separation -/
 

@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.AnalyticDilation
-import representation_theory.hecke.SphericalAction
+import RepresentationTheory.Hecke.RadialDilation.AnalyticDilation
+import RepresentationTheory.Hecke.SphericalAction
 
 /-! # Dilation -/
 

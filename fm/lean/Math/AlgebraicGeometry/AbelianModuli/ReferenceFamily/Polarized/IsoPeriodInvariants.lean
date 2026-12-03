@@ -1,11 +1,11 @@
-import algebraic_geometry.abelian_moduli.reference_family.ExactPolarizationPairing
-import algebraic_geometry.abelian_moduli.reference_family.reference.PeriodMaps
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.IntegralMaps
-import representation_theory.theta.geometric.intrinsic.IsoKernelComparison
-import algebraic_geometry.abelian_moduli.reference_family.polarized.ComparisonMarkedLevel
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.NumberFieldAction
-import representation_theory.theta.geometric.rational.CMLinearity
-import representation_theory.theta.geometric.rational.LiftIntertwining
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ExactPolarizationPairing
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PeriodMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.IntegralMaps
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoKernelComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.ComparisonMarkedLevel
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.NumberFieldAction
+import RepresentationTheory.Theta.Geometric.Rational.CMLinearity
+import RepresentationTheory.Theta.Geometric.Rational.LiftIntertwining
 
 /-! # Iso Period Invariants -/
 

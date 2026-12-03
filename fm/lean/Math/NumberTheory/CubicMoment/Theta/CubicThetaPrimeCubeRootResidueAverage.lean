@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootDilationFixed
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootResidueOverlap
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootDilationFixed
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootResidueOverlap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.local.HomologyCoordinates
-import algebraic_geometry.cycle_class.thom.local.ProductHomologyCoefficient
-import algebraic_geometry.cycle_class.thom.relative.CrossNaturality
+import AlgebraicGeometry.CycleClass.Thom.Local.HomologyCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Local.ProductHomologyCoefficient
+import AlgebraicGeometry.CycleClass.Thom.Relative.CrossNaturality
 
 /-! # Product To -/
 

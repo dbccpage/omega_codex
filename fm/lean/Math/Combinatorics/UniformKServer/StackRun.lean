@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.StackSimulation
+import Combinatorics.UniformKServer.StackSimulation
 
 namespace OAI
 

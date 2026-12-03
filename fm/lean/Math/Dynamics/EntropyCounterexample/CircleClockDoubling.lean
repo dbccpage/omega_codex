@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.ClockCharts
-import geometry.singular_homology.HomologyConjugacy
+import Dynamics.EntropyCounterexample.ClockCharts
+import Geometry.SingularHomology.HomologyConjugacy
 
 namespace OAI
 

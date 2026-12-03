@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.StalkMap
-import algebraic_geometry.comparison.betti.NoetherianHolomorphicGerms
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.StalkMap
+import AlgebraicGeometry.Comparison.Betti.NoetherianHolomorphicGerms
 
 /-! # Stalk Germs -/
 

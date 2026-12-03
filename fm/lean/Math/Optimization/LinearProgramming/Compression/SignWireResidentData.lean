@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.SymbolicResidentLayout
-import optimization.linear_programming.ram.Footprint
+import Optimization.LinearProgramming.Compression.SymbolicResidentLayout
+import Optimization.LinearProgramming.RAM.Footprint
 
 /-! Resident numerical data common to first entry and repeated BitRAM callbacks. -/
 namespace OAI

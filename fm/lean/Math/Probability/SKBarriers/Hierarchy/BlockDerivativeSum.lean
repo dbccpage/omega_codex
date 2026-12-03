@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinCoefficientVariation
+import Probability.SKBarriers.SpinGlass.SpinCoefficientVariation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableScopedRun
-import optimization.linear_programming.ram.CallableInvoke
+import Optimization.LinearProgramming.RAM.CallableScopedRun
+import Optimization.LinearProgramming.RAM.CallableInvoke
 
 /-! Invoke a closed numerical ROM on the finite physical region prepared by the
 persistent service. The arbitrary exterior is kept as caller memory. -/

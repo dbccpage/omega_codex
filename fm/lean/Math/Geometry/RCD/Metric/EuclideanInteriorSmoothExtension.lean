@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanWeakHarmonicSmooth
+import Geometry.RCD.Sobolev.EuclideanWeakHarmonicSmooth
 
 namespace OAI
 

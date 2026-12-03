@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.conductivity.flux.PhysicalEndSmoothGreen
-import analysis.conductivity.scalarization.AttachedSplicedConstitution
-import analysis.conductivity.flux.BranchTerminalFluxIntegral
-import analysis.conductivity.fourier.AttachedPeriodicGreen
+import Analysis.Conductivity.Flux.PhysicalEndSmoothGreen
+import Analysis.Conductivity.Scalarization.AttachedSplicedConstitution
+import Analysis.Conductivity.Flux.BranchTerminalFluxIntegral
+import Analysis.Conductivity.Fourier.AttachedPeriodicGreen
 
 namespace OAI
 

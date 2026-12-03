@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.DomainWeight
-import combinatorics.polynomial_vacuum.cylinder.BoundaryCanonical
+import Combinatorics.PolynomialVacuum.Cylinder.DomainWeight
+import Combinatorics.PolynomialVacuum.Cylinder.BoundaryCanonical
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.FixedProductAbsorption
-import analysis.kadison_kastler.ExpectedCentralizer
-import analysis.kadison_kastler.IncreasingMatrixPreparation
-import analysis.kadison_kastler.PublishedModularCoreType
+import Analysis.KadisonKastler.FixedProductAbsorption
+import Analysis.KadisonKastler.ExpectedCentralizer
+import Analysis.KadisonKastler.IncreasingMatrixPreparation
+import Analysis.KadisonKastler.PublishedModularCoreType
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.KernelDifferenceTransport
-import representation_theory.theta.geometric.LocallyTranslatedIsoNaturality
+import RepresentationTheory.Theta.Geometric.KernelDifferenceTransport
+import RepresentationTheory.Theta.Geometric.LocallyTranslatedIsoNaturality
 
 /-! # Kernel Transport Naturality -/
 

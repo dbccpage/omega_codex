@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.transform.MetaplecticCriticalFinite
-import number_theory.cubic_moment.transform.MetaplecticBlockCoefficient
-import number_theory.cubic_moment.transform.MetaplecticDualFinite
+import NumberTheory.CubicMoment.Transform.MetaplecticCriticalFinite
+import NumberTheory.CubicMoment.Transform.MetaplecticBlockCoefficient
+import NumberTheory.CubicMoment.Transform.MetaplecticDualFinite
 
 namespace OAI
 

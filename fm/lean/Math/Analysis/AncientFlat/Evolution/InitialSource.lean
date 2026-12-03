@@ -1,7 +1,7 @@
-import analysis.ancient_flat.evolution.InitialCore
-import analysis.ancient_flat.regularity.HolderExtension
-import analysis.ancient_flat.regularity.HolderProducts
-import analysis.ancient_flat.geometry.InteriorCutoff
+import Analysis.AncientFlat.Evolution.InitialCore
+import Analysis.AncientFlat.Regularity.HolderExtension
+import Analysis.AncientFlat.Regularity.HolderProducts
+import Analysis.AncientFlat.Geometry.InteriorCutoff
 
 namespace OAI
 noncomputable section

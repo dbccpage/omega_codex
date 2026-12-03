@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedPacketData
+import Analysis.LipschitzHilbert.Packets.SourceSupportedPacketData
 
 namespace OAI
 

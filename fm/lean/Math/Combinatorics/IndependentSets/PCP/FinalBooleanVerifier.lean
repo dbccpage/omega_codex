@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.AlphabetGraph
-import combinatorics.independent_sets.pcp.VerifierCNF
+import Combinatorics.IndependentSets.PCP.AlphabetGraph
+import Combinatorics.IndependentSets.PCP.VerifierCNF
 
 namespace OAI
 

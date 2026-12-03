@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialVirialEnergy
-import mathematical_physics.defocusing_nls.profile.RadialWeightedTransport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVirialEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightedTransport
 
 namespace OAI
 

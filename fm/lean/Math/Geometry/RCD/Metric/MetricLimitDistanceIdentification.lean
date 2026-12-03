@@ -1,4 +1,4 @@
-import geometry.rcd.metric.PointedMetricInteriorLift
+import Geometry.RCD.Metric.PointedMetricInteriorLift
 
 namespace OAI
 

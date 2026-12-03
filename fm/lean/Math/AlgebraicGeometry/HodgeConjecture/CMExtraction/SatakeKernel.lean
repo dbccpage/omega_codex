@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeScalarExtension
-import representation_theory.satake.GL3TorusIwasawa
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeScalarExtension
+import RepresentationTheory.Satake.GL3TorusIwasawa
 
 /-! # Satake Kernel -/
 

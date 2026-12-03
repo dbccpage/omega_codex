@@ -1,4 +1,4 @@
-import analysis.markov_type.FourLetters
+import Analysis.MarkovType.FourLetters
 import Mathlib.Data.List.Chain
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Fin

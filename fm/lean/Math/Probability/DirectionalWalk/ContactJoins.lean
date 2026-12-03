@@ -1,4 +1,4 @@
-import probability.directional_walk.JoinedBridges
+import Probability.DirectionalWalk.JoinedBridges
 
 namespace OAI
 

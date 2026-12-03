@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CycleCut
-import number_theory.ostmann.tree.CycleWalk
+import NumberTheory.Ostmann.Tree.CycleCut
+import NumberTheory.Ostmann.Tree.CycleWalk
 
 namespace OAI
 

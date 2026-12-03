@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.Eligible
-import topology.artin_groups.harmonic.CosetExteriorCap
-import topology.artin_groups.harmonic.CosetBelow
+import Topology.ArtinGroups.Harmonic.Eligible
+import Topology.ArtinGroups.Harmonic.CosetExteriorCap
+import Topology.ArtinGroups.Harmonic.CosetBelow
 
 namespace OAI
 

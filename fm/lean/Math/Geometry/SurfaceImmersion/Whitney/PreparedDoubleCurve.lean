@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.CompactifiedDoubleCurve
+import Geometry.SurfaceImmersion.Whitney.CompactifiedDoubleCurve
 
 namespace OAI
 

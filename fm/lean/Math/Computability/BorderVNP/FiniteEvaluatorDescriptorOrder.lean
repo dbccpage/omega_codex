@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryOrderedBuffer
+import Computability.BorderVNP.CellPacketGeometryOrderedBuffer
 
 /-! # The real inverse descriptor-sort ranks respect the physical cell order -/
 

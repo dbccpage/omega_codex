@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.InvariantUnitFamily
-import combinatorics.progressions.polynomial.PolynomialDensityBudget
+import Combinatorics.Progressions.Estimates.InvariantUnitFamily
+import Combinatorics.Progressions.Polynomial.PolynomialDensityBudget
 
 namespace OAI
 

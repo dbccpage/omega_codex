@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedProductTest
-import algebraic_geometry.hodge_conjecture.degree_two.CompactProductTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedProductTest
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactProductTrace
 
 /-! # Normal Coordinate Integration -/
 

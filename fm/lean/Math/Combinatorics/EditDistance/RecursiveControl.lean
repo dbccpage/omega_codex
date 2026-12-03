@@ -1,6 +1,6 @@
-import combinatorics.edit_distance.Families
-import combinatorics.edit_distance.DirectSums
-import combinatorics.edit_distance.Slots
+import Combinatorics.EditDistance.Families
+import Combinatorics.EditDistance.DirectSums
+import Combinatorics.EditDistance.Slots
 
 namespace OAI
 

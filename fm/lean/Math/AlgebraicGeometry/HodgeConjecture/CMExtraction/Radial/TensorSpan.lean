@@ -1,6 +1,6 @@
-import representation_theory.hecke.radial_dilation.TensorCommutant
-import algebraic_geometry.hodge_conjecture.cm_extraction.radial.Compact
-import representation_theory.hecke.radial_dilation.TensorAction
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Radial.Compact
+import RepresentationTheory.Hecke.RadialDilation.TensorAction
 
 /-! # Tensor Span -/
 

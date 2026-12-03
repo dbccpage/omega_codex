@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.SurfaceBallCellCover
+import Analysis.RieszRectifiability.Surfaces.SurfaceBallCellCover
 
 namespace OAI
 

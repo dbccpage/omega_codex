@@ -1,8 +1,8 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.ProdSigma
-import computability.bin_packing.expanders.ExpanderTableEnumeration
-import computability.bin_packing.pcp.RawInitialPredicate
+import Computability.BinPacking.Expanders.ExpanderTableEnumeration
+import Computability.BinPacking.PCP.RawInitialPredicate
 
 namespace OAI
 

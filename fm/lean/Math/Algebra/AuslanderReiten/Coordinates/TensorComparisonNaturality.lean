@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.hom_complex.FullHomNaturality
-import algebra.auslander_reiten.triangular.TriangularComparison
+import Algebra.AuslanderReiten.HomComplex.FullHomNaturality
+import Algebra.AuslanderReiten.Triangular.TriangularComparison
 
 namespace OAI
 

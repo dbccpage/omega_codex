@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.ModulusBoundaryContinuation
+import Analysis.CircleDomains.Reflection.ModulusBoundaryContinuation
 
 namespace OAI
 

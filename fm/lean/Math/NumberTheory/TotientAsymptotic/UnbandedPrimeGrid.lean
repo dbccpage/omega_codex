@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UnbandedCube
-import number_theory.totient_asymptotic.PrimeBoxGeometry
+import NumberTheory.TotientAsymptotic.UnbandedCube
+import NumberTheory.TotientAsymptotic.PrimeBoxGeometry
 
 namespace OAI
 

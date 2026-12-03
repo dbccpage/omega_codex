@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PointedMatrixProduct
+import Analysis.KadisonKastler.PointedMatrixProduct
 import Mathlib.Data.List.Nodup
 
 namespace OAI

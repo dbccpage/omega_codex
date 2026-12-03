@@ -1,4 +1,4 @@
-import analysis.tree_potential.Coordinates
+import Analysis.TreePotential.Coordinates
 
 namespace OAI
 

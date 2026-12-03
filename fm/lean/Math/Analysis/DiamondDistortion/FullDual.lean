@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.LpDual
+import Analysis.DiamondDistortion.LpDual
 
 namespace OAI
 

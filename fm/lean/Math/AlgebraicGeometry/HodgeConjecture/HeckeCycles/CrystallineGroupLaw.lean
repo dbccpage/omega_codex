@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ProductComparisonModel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ExtendingAdditivity
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CrystallineProductIdentity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ProductComparisonModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ExtendingAdditivity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CrystallineProductIdentity
 
 /-! # Crystalline Group Law -/
 

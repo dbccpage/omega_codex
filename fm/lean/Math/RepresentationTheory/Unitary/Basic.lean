@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix.TensorMoment
+import Analysis.Matrix.TensorMoment
 
 namespace OAI
 

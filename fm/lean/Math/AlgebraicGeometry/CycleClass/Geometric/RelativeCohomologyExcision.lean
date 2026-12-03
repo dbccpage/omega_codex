@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.CompactSupportExcision
-import algebraic_geometry.cycle_class.geometric.RelativeCochainTriple
+import AlgebraicTopology.Duality.Poincare.CompactSupportExcision
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCochainTriple
 
 /-! # Relative Cohomology Excision -/
 

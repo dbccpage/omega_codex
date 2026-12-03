@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.SourceRootPathInterpolation
-import analysis.lipschitz_hilbert.trees.SourceCentralRootBudgetAE
-import analysis.lipschitz_hilbert.trees.SourcePolynomialMassLog
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Phase.SourceRootPathInterpolation
+import Analysis.LipschitzHilbert.Trees.SourceCentralRootBudgetAE
+import Analysis.LipschitzHilbert.Trees.SourcePolynomialMassLog
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
 
 namespace OAI
 

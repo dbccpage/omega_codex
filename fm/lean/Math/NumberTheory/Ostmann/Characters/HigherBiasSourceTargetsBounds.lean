@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.HigherBiasSourceTargetsBoundsBasic
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTargetsBoundsBasic
 
 namespace OAI
 

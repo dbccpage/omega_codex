@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.BarrierEventSymmetryBarrier
+import Analysis.CoulombIonization.Localization.BarrierEventSymmetryBarrier
 
 namespace OAI
 

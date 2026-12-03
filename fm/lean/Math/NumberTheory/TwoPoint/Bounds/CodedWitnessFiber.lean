@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.NumericalWitnessEvent
-import number_theory.two_point.bounds.SplitWitnessSum
+import NumberTheory.TwoPoint.Bounds.NumericalWitnessEvent
+import NumberTheory.TwoPoint.Bounds.SplitWitnessSum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.classical_on.ThetaEstimates
+import Probability.ClassicalON.ThetaEstimates
 
 namespace OAI
 

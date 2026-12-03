@@ -1,7 +1,7 @@
-import geometry.perimeter.regularity.EllipticLocalExtension
-import geometry.perimeter.regularity.GeometricHolder
-import geometry.perimeter.regularity.EllipticSecantBounds
-import geometry.perimeter.regularity.LinearDifference
+import Geometry.Perimeter.Regularity.EllipticLocalExtension
+import Geometry.Perimeter.Regularity.GeometricHolder
+import Geometry.Perimeter.Regularity.EllipticSecantBounds
+import Geometry.Perimeter.Regularity.LinearDifference
 
 namespace OAI
 

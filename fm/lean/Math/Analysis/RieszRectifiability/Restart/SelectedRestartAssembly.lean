@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.OriginalADRestartCoverage
-import analysis.riesz_rectifiability.restart.GoodRegionRestartAssembly
+import Analysis.RieszRectifiability.Restart.OriginalADRestartCoverage
+import Analysis.RieszRectifiability.Restart.GoodRegionRestartAssembly
 
 namespace OAI
 

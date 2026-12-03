@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalHeaderPublished
-import hierarchy.DescentTerminalHeaderDraftFrames
+import Hierarchy.DescentTerminalHeaderPublished
+import Hierarchy.DescentTerminalHeaderDraftFrames
 
 namespace OAI
 /-! # Four shared literal columns for the two physically addressed header passes -/

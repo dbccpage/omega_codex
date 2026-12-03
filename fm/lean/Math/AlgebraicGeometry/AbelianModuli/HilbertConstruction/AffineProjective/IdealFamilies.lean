@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.IdealPrecomposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.IdealChartPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.Families
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.IdealPrecomposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.IdealChartPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.Families
 
 /-! # Ideal Families -/
 

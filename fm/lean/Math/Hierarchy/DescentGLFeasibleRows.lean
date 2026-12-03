@@ -1,4 +1,4 @@
-import hierarchy.DescentGLTransitive
+import Hierarchy.DescentGLTransitive
 import Mathlib.LinearAlgebra.Dual.Lemmas
 import Mathlib.LinearAlgebra.StdBasis
 

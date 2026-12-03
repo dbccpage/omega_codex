@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalProjectedOwnedReplay
+import Computability.BorderVNP.DiagonalProjectedOwnedReplay
 
 /-! # Reading the original writer on an observed returned history -/
 

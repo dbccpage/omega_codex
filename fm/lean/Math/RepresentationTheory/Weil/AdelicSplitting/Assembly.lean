@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.CorrectedNormalization
-import representation_theory.weil.adelic_splitting.Rational
+import RepresentationTheory.Weil.AdelicSplitting.CorrectedNormalization
+import RepresentationTheory.Weil.AdelicSplitting.Rational
 
 /-! # Assembly -/
 

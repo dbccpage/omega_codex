@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.FinitePolyhedronDeck
-import geometry.hyperbolic_groups.EdgeChain
+import Geometry.HyperbolicGroups.FinitePolyhedronDeck
+import Geometry.HyperbolicGroups.EdgeChain
 
 namespace OAI
 

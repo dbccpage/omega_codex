@@ -1,7 +1,7 @@
-import computability.perfect_completeness.construction.TreeSourceSpaces
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.reduction.OddListGame
-import computability.perfect_completeness.repetition.SourceAmplification
+import Computability.PerfectCompleteness.Construction.TreeSourceSpaces
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Reduction.OddListGame
+import Computability.PerfectCompleteness.Repetition.SourceAmplification
 
 namespace OAI
 

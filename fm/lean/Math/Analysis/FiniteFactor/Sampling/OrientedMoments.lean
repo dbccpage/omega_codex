@@ -1,5 +1,5 @@
-import analysis.finite_factor.sampling.TestedSelfMoment
-import analysis.finite_factor.orbit_sampling.Moments
+import Analysis.FiniteFactor.Sampling.TestedSelfMoment
+import Analysis.FiniteFactor.OrbitSampling.Moments
 
 namespace OAI
 

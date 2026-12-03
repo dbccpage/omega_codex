@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Factor
-import algorithms.subexponential_sat.TableInterpolation
-import algorithms.subexponential_sat.WeightedSupport
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Factor
+import Algorithms.SubexponentialSAT.TableInterpolation
+import Algorithms.SubexponentialSAT.WeightedSupport
 
 namespace OAI.Algorithms
 

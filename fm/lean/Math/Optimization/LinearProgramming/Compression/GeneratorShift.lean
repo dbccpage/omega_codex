@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.GeneratorMove
-import optimization.linear_programming.compression.ServiceGeneratorTable
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.Compression.GeneratorMove
+import Optimization.LinearProgramming.Compression.ServiceGeneratorTable
+import Optimization.LinearProgramming.RAM.StrideCopy
 
 /-! ## Opening and filling the insertion slot of the persistent generator table -/
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.IntrinsicWeightedLift
-import geometry.nodal_sets.spectral.SphericalSeedEigenfunction
+import Geometry.NodalSets.Elliptic.IntrinsicWeightedLift
+import Geometry.NodalSets.Spectral.SphericalSeedEigenfunction
 
 namespace OAI
 

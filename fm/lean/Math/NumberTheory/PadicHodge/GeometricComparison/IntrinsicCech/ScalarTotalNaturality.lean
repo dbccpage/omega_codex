@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.ScalarNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CoordinateNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.ScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CoordinateNaturality
 
 /-! # Scalar Total Naturality -/
 

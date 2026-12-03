@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialModel
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialModel
 import Mathlib.Order.Interval.Finset.Nat
 
 namespace OAI

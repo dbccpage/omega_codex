@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.picard.GlobalFunctions
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleHomSheaf
-import algebraic_geometry.pel_moduli.integral_model.picard.ModuleLocalFactorization
-import algebraic_geometry.pel_moduli.integral_model.picard.OpenHomComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.GlobalFunctions
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleHomSheaf
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.ModuleLocalFactorization
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.OpenHomComparison
 
 /-! # Open Factorization -/
 

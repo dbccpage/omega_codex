@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
-import algebraic_geometry.crystalline.cohomology.DeRhamGlobalId
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamGlobalId
 import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-! # Cech Complex -/

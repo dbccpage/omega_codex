@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.ArraySum
+import Computability.MinUncut.Estimates.ArraySum
 
 namespace OAI
 

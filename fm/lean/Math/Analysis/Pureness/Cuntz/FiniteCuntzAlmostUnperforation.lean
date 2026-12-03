@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.SharedCuntzBridge
-import analysis.pureness.completion.CompletedCornerRange
+import Analysis.Pureness.Cuntz.SharedCuntzBridge
+import Analysis.Pureness.Completion.CompletedCornerRange
 
 namespace OAI
 noncomputable section

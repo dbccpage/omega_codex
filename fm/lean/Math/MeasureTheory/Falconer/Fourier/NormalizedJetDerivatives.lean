@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.JetDerivativeBounds
+import MeasureTheory.Falconer.Fourier.JetDerivativeBounds
 
 namespace OAI
 

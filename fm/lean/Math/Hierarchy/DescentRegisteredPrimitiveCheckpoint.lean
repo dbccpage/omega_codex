@@ -1,5 +1,5 @@
-import hierarchy.DescentRegisteredPrimitiveFunding
-import hierarchy.DescentRegisteredPrimitiveRooms
+import Hierarchy.DescentRegisteredPrimitiveFunding
+import Hierarchy.DescentRegisteredPrimitiveRooms
 
 namespace OAI
 /-! Available addresses and the issuing stage's complete rectangular read capacities. -/

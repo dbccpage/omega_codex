@@ -1,6 +1,6 @@
-import analysis.finite_factor.sampling.Rectangle
-import analysis.finite_factor.orbit_sampling.Fourier
-import analysis.finite_factor.sampling.Periodization
+import Analysis.FiniteFactor.Sampling.Rectangle
+import Analysis.FiniteFactor.OrbitSampling.Fourier
+import Analysis.FiniteFactor.Sampling.Periodization
 
 namespace OAI
 

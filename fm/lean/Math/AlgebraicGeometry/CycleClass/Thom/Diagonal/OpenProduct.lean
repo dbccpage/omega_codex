@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.diagonal.SupportedProduct
-import algebraic_geometry.cycle_class.thom.diagonal.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.open.CycleSingleThom
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.SupportedProduct
+import AlgebraicGeometry.CycleClass.Thom.Diagonal.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Open.CycleSingleThom
 
 /-! # Open Product -/
 

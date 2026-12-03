@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.Energy
+import MathematicalPhysics.NavierStokes.BalancedTransport.Energy
 
 namespace OAI
 

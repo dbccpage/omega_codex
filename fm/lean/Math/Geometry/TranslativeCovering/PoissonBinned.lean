@@ -1,4 +1,4 @@
-import geometry.translative_covering.BinnedTail
+import Geometry.TranslativeCovering.BinnedTail
 
 namespace OAI
 

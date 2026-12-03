@@ -1,6 +1,6 @@
-import geometry.rcd.transport.TransportPotentialCompactness
-import geometry.rcd.transport.PointedPotentialContact
-import geometry.rcd.transport.BoundedCouplingDual
+import Geometry.RCD.Transport.TransportPotentialCompactness
+import Geometry.RCD.Transport.PointedPotentialContact
+import Geometry.RCD.Transport.BoundedCouplingDual
 
 namespace OAI
 

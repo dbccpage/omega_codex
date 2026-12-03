@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.rational.ThresholdDefinitions
-import geometry.cylinder_covering.rational.ThresholdBounds
-import geometry.cylinder_covering.rational.Inversion
-import geometry.cylinder_covering.rational.Wedge
+import Geometry.CylinderCovering.Rational.ThresholdDefinitions
+import Geometry.CylinderCovering.Rational.ThresholdBounds
+import Geometry.CylinderCovering.Rational.Inversion
+import Geometry.CylinderCovering.Rational.Wedge
 
 namespace OAI
 

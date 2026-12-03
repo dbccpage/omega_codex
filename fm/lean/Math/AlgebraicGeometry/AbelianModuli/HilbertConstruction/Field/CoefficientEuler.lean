@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EulerPullbackIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar.EquivalentDimensions
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.CohomologyRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EulerPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Scalar.EquivalentDimensions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.CohomologyRestriction
 
 /-! # Coefficient Euler -/
 

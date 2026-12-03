@@ -1,4 +1,4 @@
-import linear_algebra.hadamard.Basic
+import LinearAlgebra.Hadamard.Basic
 
 namespace OAI
 

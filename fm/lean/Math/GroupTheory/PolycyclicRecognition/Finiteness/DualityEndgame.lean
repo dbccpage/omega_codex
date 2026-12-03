@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CohomologicalFiniteness
-import group_theory.polycyclic_recognition.analysis.CoarseEquivalence
+import GroupTheory.PolycyclicRecognition.Finiteness.CohomologicalFiniteness
+import GroupTheory.PolycyclicRecognition.Analysis.CoarseEquivalence
 
 namespace OAI
 

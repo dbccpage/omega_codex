@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ExplicitPowerThreshold
+import Geometry.SurfaceImmersion.Geometry.ExplicitPowerThreshold
 
 namespace OAI
 

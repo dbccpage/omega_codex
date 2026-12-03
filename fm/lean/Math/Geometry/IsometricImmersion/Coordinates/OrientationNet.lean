@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.Metric
+import Geometry.IsometricImmersion.Metric
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.Topology.MetricSpace.Pseudo.Basic
 import Mathlib.Tactic.FinCases

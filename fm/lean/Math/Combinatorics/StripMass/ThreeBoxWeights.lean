@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ThreeBoxProfiles
+import Combinatorics.StripMass.ThreeBoxProfiles
 
 namespace OAI
 

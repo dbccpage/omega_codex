@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.open.CoverDimension
-import algebraic_geometry.resolution.blowups.smooth.BlowupDimension
-import algebraic_geometry.resolution.blowups.global_controlled.DifferentialBound
+import AlgebraicGeometry.Resolution.Blowups.Open.CoverDimension
+import AlgebraicGeometry.Resolution.Blowups.Smooth.BlowupDimension
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.DifferentialBound
 
 /-! # Dimension -/
 

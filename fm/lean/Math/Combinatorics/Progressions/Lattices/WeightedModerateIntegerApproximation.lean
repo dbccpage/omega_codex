@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.WeightedCubePlateau
-import combinatorics.progressions.estimates.WeightedRetainedCoefficients
+import Combinatorics.Progressions.Estimates.WeightedCubePlateau
+import Combinatorics.Progressions.Estimates.WeightedRetainedCoefficients
 
 namespace OAI
 

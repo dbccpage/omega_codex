@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_gap.matrix.MatrixEntryCLM
-import probability.sk_gap.gaussian.GaussianProductIntegral
-import probability.sk_gap.matrix.OpNormDiagonal
-import probability.sk_gap.gaussian.GaussianSign
+import Probability.SKGap.Matrix.MatrixEntryCLM
+import Probability.SKGap.Gaussian.GaussianProductIntegral
+import Probability.SKGap.Matrix.OpNormDiagonal
+import Probability.SKGap.Gaussian.GaussianSign
 
 namespace OAI
 

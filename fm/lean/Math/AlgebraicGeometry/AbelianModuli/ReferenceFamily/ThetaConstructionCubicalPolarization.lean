@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.PositivePeriods
-import representation_theory.theta.geometric.intrinsic.CubicalClass
+import AlgebraicGeometry.Picard.ThetaConstruction.PositivePeriods
+import RepresentationTheory.Theta.Geometric.Intrinsic.CubicalClass
 
 /-! # Theta Construction Cubical Polarization -/
 

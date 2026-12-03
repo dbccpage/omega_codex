@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.HorizontalClasses
-import algebraic_geometry.picard.poincare_bundle.MapFromPointProducts
+import AlgebraicGeometry.Picard.PoincareBundle.HorizontalClasses
+import AlgebraicGeometry.Picard.PoincareBundle.MapFromPointProducts
 
 /-! # Homomorphism -/
 

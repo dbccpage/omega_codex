@@ -1,6 +1,6 @@
-import computability.degree_rigidity.set_models.IdealLocality
-import computability.degree_rigidity.constructibility.PersistentRestrictions
-import computability.degree_rigidity.set_models.CountableBound
+import Computability.DegreeRigidity.SetModels.IdealLocality
+import Computability.DegreeRigidity.Constructibility.PersistentRestrictions
+import Computability.DegreeRigidity.SetModels.CountableBound
 
 namespace OAI
 

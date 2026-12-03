@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.DedekindStalkValuation
-import algebraic_geometry.divisors.line_bundles.ValuationExtensionOf
-import algebraic_geometry.divisors.line_bundles.GenericFiberEss
+import AlgebraicGeometry.Divisors.LineBundles.DedekindStalkValuation
+import AlgebraicGeometry.Divisors.LineBundles.ValuationExtensionOf
+import AlgebraicGeometry.Divisors.LineBundles.GenericFiberEss
 
 /-! # Dedekind Extension -/
 

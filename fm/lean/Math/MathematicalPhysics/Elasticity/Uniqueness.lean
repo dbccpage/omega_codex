@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.Rigidity
-import mathematical_physics.elasticity.BoundaryJets
+import MathematicalPhysics.Elasticity.Rigidity
+import MathematicalPhysics.Elasticity.BoundaryJets
 
 namespace OAI
 

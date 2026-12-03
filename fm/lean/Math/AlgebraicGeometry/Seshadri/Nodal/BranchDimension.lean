@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.nodal.NodalBranch
+import AlgebraicGeometry.Seshadri.Nodal.NodalBranch
 
 namespace OAI
 

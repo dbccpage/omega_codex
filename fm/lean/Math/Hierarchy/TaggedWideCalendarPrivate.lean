@@ -1,6 +1,6 @@
-import hierarchy.TaggedWidePrivateOrdinals
-import hierarchy.TaggedWidePadding
-import hierarchy.TaggedWideCalendarLeaf
+import Hierarchy.TaggedWidePrivateOrdinals
+import Hierarchy.TaggedWidePadding
+import Hierarchy.TaggedWideCalendarLeaf
 
 namespace OAI
 /-! # Original private catalogue switches and their two low-width padding guards -/

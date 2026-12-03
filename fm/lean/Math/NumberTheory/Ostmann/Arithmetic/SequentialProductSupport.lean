@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.SequentialSupport
+import NumberTheory.Ostmann.Arithmetic.SequentialSupport
 
 namespace OAI
 

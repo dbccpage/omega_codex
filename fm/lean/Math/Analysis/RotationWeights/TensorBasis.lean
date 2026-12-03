@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Fibers
+import Analysis.RotationWeights.Fibers
 
 namespace OAI
 

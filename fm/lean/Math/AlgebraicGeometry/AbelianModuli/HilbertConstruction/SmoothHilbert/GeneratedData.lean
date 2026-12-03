@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth_hilbert.FamilyDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GeneratedReconstruction
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GenerationBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.IdealBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SmoothHilbert.FamilyDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GeneratedReconstruction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GenerationBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.IdealBaseChange
 
 /-! # Generated Data -/
 

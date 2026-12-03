@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.MeasureRBounds
+import Probability.InvariantIsing.Spectral.MeasureRBounds
 
 namespace OAI
 

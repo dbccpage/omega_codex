@@ -1,7 +1,7 @@
-import hierarchy.TaggedWirePacketShiftedRows
-import hierarchy.TaggedWirePacketNeighbor
-import hierarchy.TaggedWireAggregatePrefix
-import hierarchy.TaggedWirePacketCodes
+import Hierarchy.TaggedWirePacketShiftedRows
+import Hierarchy.TaggedWirePacketNeighbor
+import Hierarchy.TaggedWireAggregatePrefix
+import Hierarchy.TaggedWirePacketCodes
 
 namespace OAI
 /-! # Fixed bounds on gathered chord digits, role numbers and every populated packet field -/

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.CentralCocycleHomology
-import group_theory.polycyclic_recognition.algebra.ExtensionSectionFactor
+import GroupTheory.PolycyclicRecognition.Finiteness.CentralCocycleHomology
+import GroupTheory.PolycyclicRecognition.Algebra.ExtensionSectionFactor
 import Mathlib.GroupTheory.Commutator.Basic
 
 namespace OAI

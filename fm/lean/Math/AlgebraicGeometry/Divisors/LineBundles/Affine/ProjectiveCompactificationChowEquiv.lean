@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.projective.AffineCompactificationChow
-import algebraic_geometry.divisors.line_bundles.affine_bundle.SourceChowComparison
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowSurjective
+import AlgebraicGeometry.Divisors.LineBundles.Projective.AffineCompactificationChow
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.SourceChowComparison
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowSurjective
 
 /-! # Projective Compactification Chow Equiv -/
 

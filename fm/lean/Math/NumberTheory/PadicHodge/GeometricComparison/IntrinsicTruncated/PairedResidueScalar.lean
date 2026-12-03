@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_truncated.PairedScalar
-import number_theory.padic_hodge.integral_comparison.projective_point.ResidueScalarCompatibility
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicTruncated.PairedScalar
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ResidueScalarCompatibility
 
 /-! # Paired Residue Scalar -/
 

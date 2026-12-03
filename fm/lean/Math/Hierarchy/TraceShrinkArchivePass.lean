@@ -1,6 +1,6 @@
-import hierarchy.TraceShrinkRetained
-import three_flat.diagonal.NavigationArchiveVisit
-import three_flat.diagonal.ShrinkCursorColumns
+import Hierarchy.TraceShrinkRetained
+import ThreeFlat.Diagonal.NavigationArchiveVisit
+import ThreeFlat.Diagonal.ShrinkCursorColumns
 
 namespace OAI
 /-! # Chronological raw-bit and graph transition of the native shrink instruction -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SingleKunnethComponent
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeProductEquivalence
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossNonvanishing
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SingleKunnethComponent
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeProductEquivalence
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossNonvanishing
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
 
 /-! # Normal Homology Product -/
 

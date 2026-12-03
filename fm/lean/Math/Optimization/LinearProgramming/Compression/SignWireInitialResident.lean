@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.SignWireInitialResidentTerms
-import optimization.linear_programming.compression.SignWireResidentData
-import optimization.linear_programming.compression.SymbolicWorkspaceAllocator
-import optimization.linear_programming.compression.ProxyDriverMetadata
-import optimization.linear_programming.compression.BlockFootprint
+import Optimization.LinearProgramming.Compression.SignWireInitialResidentTerms
+import Optimization.LinearProgramming.Compression.SignWireResidentData
+import Optimization.LinearProgramming.Compression.SymbolicWorkspaceAllocator
+import Optimization.LinearProgramming.Compression.ProxyDriverMetadata
+import Optimization.LinearProgramming.Compression.BlockFootprint
 
 /-! First entry into the cached numerical comparison service. The ordinary
 caller allocates its own row and both work tapes before the physical scatter. -/

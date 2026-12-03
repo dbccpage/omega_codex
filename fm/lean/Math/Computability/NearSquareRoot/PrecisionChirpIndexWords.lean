@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionChirpRoots
-import computability.integer_multiplication.Winds
+import Computability.NearSquareRoot.PrecisionChirpRoots
+import Computability.IntegerMultiplication.Winds
 
 /-! # Computing complete rows of chirp-root words
 

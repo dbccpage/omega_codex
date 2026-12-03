@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorCalendarTransfers
+import Computability.VPVNP.CompressorCalendarTransfers
 
 /-!
 # Cursor-frame startup across external stage transfers

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.hecke.Logarithmic
-import number_theory.dirichlet_l.hecke.EulerLog
-import number_theory.dirichlet_l.hecke.DeletionReciprocal
+import NumberTheory.DirichletL.Hecke.Logarithmic
+import NumberTheory.DirichletL.Hecke.EulerLog
+import NumberTheory.DirichletL.Hecke.DeletionReciprocal
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.ScalarProductInterpolation
+import MeasureTheory.Falconer.Measures.ScalarProductInterpolation
 
 namespace OAI
 

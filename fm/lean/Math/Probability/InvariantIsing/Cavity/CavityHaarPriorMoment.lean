@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavitySelectedHaarMoment
-import probability.invariant_ising.cavity.CavityHaarNumeratorAverage
+import Probability.InvariantIsing.Cavity.CavitySelectedHaarMoment
+import Probability.InvariantIsing.Cavity.CavityHaarNumeratorAverage
 
 namespace OAI
 

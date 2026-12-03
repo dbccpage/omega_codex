@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.SourceIncrementalPatching
+import Analysis.KadisonSimilarity.Tracial.SourceIncrementalPatching
 
 namespace OAI
 

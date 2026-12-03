@@ -1,4 +1,4 @@
-import combinatorics.variable_wl.BoundedLoop
+import Combinatorics.VariableWL.BoundedLoop
 
 namespace OAI
 

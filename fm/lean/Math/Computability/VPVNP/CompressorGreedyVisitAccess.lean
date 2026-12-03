@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordGreedyInit
-import computability.vpvnp.CompressorFlowFootprint
+import Computability.VPVNP.CompressorRecordGreedyInit
+import Computability.VPVNP.CompressorFlowFootprint
 
 /-!
 # Addresses accessed by the greedy record reader

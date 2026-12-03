@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.CanonicalMap
-import representation_theory.foulkes_howe.Annihilator
+import RepresentationTheory.FoulkesHowe.CanonicalMap
+import RepresentationTheory.FoulkesHowe.Annihilator
 
 namespace OAI
 

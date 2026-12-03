@@ -1,4 +1,4 @@
-import analysis.markov_type.ScalarUltralimit
+import Analysis.MarkovType.ScalarUltralimit
 import Mathlib.Analysis.Normed.Module.Seminorm.Norm
 
 namespace OAI

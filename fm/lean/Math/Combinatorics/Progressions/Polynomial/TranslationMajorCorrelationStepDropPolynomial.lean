@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.TranslationMajorTwistedCorrelationStepDrop
-import combinatorics.progressions.lattices.MajorTranslationIntegerEvaluation
+import Combinatorics.Progressions.Estimates.TranslationMajorTwistedCorrelationStepDrop
+import Combinatorics.Progressions.Lattices.MajorTranslationIntegerEvaluation
 
 namespace OAI
 

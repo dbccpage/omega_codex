@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.FactorBase
-import analysis.free_words.TracialBicommutant
-import analysis.free_words.VariableUltraBall
+import Analysis.FreeWords.FactorBase
+import Analysis.FreeWords.TracialBicommutant
+import Analysis.FreeWords.VariableUltraBall
 
 namespace OAI
 

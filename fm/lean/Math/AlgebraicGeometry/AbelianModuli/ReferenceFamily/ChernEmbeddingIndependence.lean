@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticPullbackTransitions
-import algebraic_geometry.abelian_moduli.reference_family.frame.ChernComparison
-import algebraic_geometry.hodge_conjecture.degree_two.LogarithmicRestriction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticPullbackTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Frame.ChernComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LogarithmicRestriction
 
 /-! # Chern Embedding Independence -/
 

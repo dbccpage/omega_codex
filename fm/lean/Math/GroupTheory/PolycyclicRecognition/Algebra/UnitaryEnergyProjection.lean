@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UnitaryCocycle
-import group_theory.polycyclic_recognition.algebra.CayleyWordLength
+import GroupTheory.PolycyclicRecognition.Algebra.UnitaryCocycle
+import GroupTheory.PolycyclicRecognition.Algebra.CayleyWordLength
 import Mathlib.Analysis.InnerProductSpace.LinearMap
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 

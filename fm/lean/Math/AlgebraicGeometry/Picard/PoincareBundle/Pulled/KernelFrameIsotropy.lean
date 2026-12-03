@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.SquareValues
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.SquareTransverse
-import algebraic_geometry.picard.poincare_bundle.IdentityKernelFrames
-import algebraic_geometry.picard.poincare_bundle.SecondTransverseFrameUnits
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.SquareValues
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.SquareTransverse
+import AlgebraicGeometry.Picard.PoincareBundle.IdentityKernelFrames
+import AlgebraicGeometry.Picard.PoincareBundle.SecondTransverseFrameUnits
 
 /-! # Kernel Frame Isotropy -/
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.ActualMass
-import number_theory.ostmann.preliminaries.CollisionIdentity
-import number_theory.ostmann.preliminaries.PrimeSums
+import NumberTheory.Ostmann.Preliminaries.ActualMass
+import NumberTheory.Ostmann.Preliminaries.CollisionIdentity
+import NumberTheory.Ostmann.Preliminaries.PrimeSums
 
 namespace OAI
 

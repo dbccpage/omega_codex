@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CompactDoublePairs
-import geometry.surface_immersion.whitney.SurfaceQuadraticDoubleChart
+import Geometry.SurfaceImmersion.Whitney.CompactDoublePairs
+import Geometry.SurfaceImmersion.Whitney.SurfaceQuadraticDoubleChart
 
 namespace OAI
 

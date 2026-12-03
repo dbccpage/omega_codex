@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Prime.Infinite
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import analysis.metric_entropy.Parameters
+import Analysis.MetricEntropy.Parameters
 
 namespace OAI
 

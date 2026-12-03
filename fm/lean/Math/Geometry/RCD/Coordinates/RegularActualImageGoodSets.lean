@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularInnerGoodCoordinates
-import geometry.rcd.coordinates.CoarseFineCoordinateDistance
-import geometry.rcd.coordinates.SplittingCoordinateLipschitz
-import geometry.rcd.metric.ApproximationRestriction
+import Geometry.RCD.Coordinates.RegularInnerGoodCoordinates
+import Geometry.RCD.Coordinates.CoarseFineCoordinateDistance
+import Geometry.RCD.Coordinates.SplittingCoordinateLipschitz
+import Geometry.RCD.Metric.ApproximationRestriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.Binomial
-import analysis.laughlin.pair.CoefficientSquare
+import Analysis.Laughlin.Pair.Binomial
+import Analysis.Laughlin.Pair.CoefficientSquare
 
 namespace OAI
 

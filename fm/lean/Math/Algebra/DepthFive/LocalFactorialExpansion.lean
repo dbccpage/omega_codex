@@ -1,5 +1,5 @@
-import algebra.depth_five.FactorialPositive
-import algebra.depth_five.FourPathLocal
+import Algebra.DepthFive.FactorialPositive
+import Algebra.DepthFive.FourPathLocal
 
 namespace OAI
 

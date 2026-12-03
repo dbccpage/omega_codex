@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.CWStageCProducts
-import linear_algebra.matrix_multiplication.field_construction.StageCLaw
-import linear_algebra.matrix_multiplication.field_history.Populations
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.CWStageCProducts
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.StageCLaw
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Populations
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

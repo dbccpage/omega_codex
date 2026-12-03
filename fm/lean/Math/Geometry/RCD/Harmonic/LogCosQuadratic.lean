@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.LogCoshQuadratic
-import geometry.rcd.transport.ReducedDistortionPositive
+import Geometry.RCD.Harmonic.LogCoshQuadratic
+import Geometry.RCD.Transport.ReducedDistortionPositive
 
 namespace OAI
 

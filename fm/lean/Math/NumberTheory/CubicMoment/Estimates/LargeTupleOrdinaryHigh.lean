@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LargeTupleGroupKernel
-import number_theory.cubic_moment.estimates.LargeTuplePieceWitness
-import number_theory.cubic_moment.estimates.FiniteBilinearConstants
+import NumberTheory.CubicMoment.Estimates.LargeTupleGroupKernel
+import NumberTheory.CubicMoment.Estimates.LargeTuplePieceWitness
+import NumberTheory.CubicMoment.Estimates.FiniteBilinearConstants
 
 namespace OAI
 

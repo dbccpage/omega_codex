@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedBoundedTotal
-import number_theory.cubic_moment.decomposition.StoppedCommonCoefficient
-import number_theory.cubic_moment.estimates.SmallBCommonScale
+import NumberTheory.CubicMoment.Decomposition.StoppedBoundedTotal
+import NumberTheory.CubicMoment.Decomposition.StoppedCommonCoefficient
+import NumberTheory.CubicMoment.Estimates.SmallBCommonScale
 
 namespace OAI
 

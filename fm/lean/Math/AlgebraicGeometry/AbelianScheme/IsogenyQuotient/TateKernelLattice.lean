@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TateCokernel
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Preimage
-import algebraic_geometry.abelian_scheme.tate_comparison.Isogeny
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TateCokernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Preimage
+import AlgebraicGeometry.AbelianScheme.TateComparison.Isogeny
 
 /-! # Tate Kernel Lattice -/
 

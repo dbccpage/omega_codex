@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ProtrusionProjection
+import Analysis.CircleDomains.Selection.ProtrusionProjection
 
 namespace OAI
 

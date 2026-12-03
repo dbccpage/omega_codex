@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszModerateCutoff
-import number_theory.two_point.halasz.HalaszExceptionalCofactor
-import number_theory.two_point.halasz.HalaszExceptionalDecay
+import NumberTheory.TwoPoint.Halasz.HalaszModerateCutoff
+import NumberTheory.TwoPoint.Halasz.HalaszExceptionalCofactor
+import NumberTheory.TwoPoint.Halasz.HalaszExceptionalDecay
 
 namespace OAI
 

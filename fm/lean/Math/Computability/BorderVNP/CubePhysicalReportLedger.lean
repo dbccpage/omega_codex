@@ -1,4 +1,4 @@
-import computability.border_vnp.CubePhysicalCellOperandOrder
+import Computability.BorderVNP.CubePhysicalCellOperandOrder
 
 /-! # The complete emitted report and cube descriptor list has the physical path tally
 

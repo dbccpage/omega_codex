@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeTerminal
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSVisit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeTerminal
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSVisit
 
 /-! Physical leaf input facts after the actual terminal dispatcher. The
 number of clauses is bounded using the disjoint selector's occurrence

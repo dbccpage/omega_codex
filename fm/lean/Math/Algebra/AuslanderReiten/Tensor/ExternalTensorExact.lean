@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorForget
-import algebra.auslander_reiten.homology.VectorTensorKunneth
+import Algebra.AuslanderReiten.Tensor.ExternalTensorForget
+import Algebra.AuslanderReiten.Homology.VectorTensorKunneth
 
 namespace OAI
 

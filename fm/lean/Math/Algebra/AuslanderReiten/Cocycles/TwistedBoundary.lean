@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.cocycles.TwistedBoundaryFormula
+import Algebra.AuslanderReiten.Cocycles.TwistedBoundaryFormula
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.BalancedPairs
-import representation_theory.universal_square.band.TwoStrip
-import representation_theory.universal_square.band.TwoPathGeometry
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.BalancedPairs
+import RepresentationTheory.UniversalSquare.Band.TwoStrip
+import RepresentationTheory.UniversalSquare.Band.TwoPathGeometry
 
 namespace OAI
 

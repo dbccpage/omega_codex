@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.CoordinateCutoffDecay
+import NumberTheory.TotientAsymptotic.CoordinateCutoffDecay
 
 namespace OAI
 

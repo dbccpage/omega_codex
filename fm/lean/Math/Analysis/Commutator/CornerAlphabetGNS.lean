@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixGNS
-import analysis.commutator.MatrixUnitaryAlphabet
+import Analysis.Commutator.MatrixGNS
+import Analysis.Commutator.MatrixUnitaryAlphabet
 
 namespace OAI
 

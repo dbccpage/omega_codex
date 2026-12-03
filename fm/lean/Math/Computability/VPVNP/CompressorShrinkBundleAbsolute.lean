@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkBundlePlan
+import Computability.VPVNP.CompressorShrinkBundlePlan
 
 /-!
 # Installing absolute motif identifiers after the width and AB scans

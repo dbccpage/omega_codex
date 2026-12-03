@@ -1,5 +1,5 @@
-import information_theory.boolean_noise.PairEntropy
-import information_theory.soft_channel.CurvatureBounds
+import InformationTheory.BooleanNoise.PairEntropy
+import InformationTheory.SoftChannel.CurvatureBounds
 
 namespace OAI
 

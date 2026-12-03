@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.ConvexCoordinates
+import Analysis.Crouzeix.ConvexCoordinates
 
 namespace OAI
 

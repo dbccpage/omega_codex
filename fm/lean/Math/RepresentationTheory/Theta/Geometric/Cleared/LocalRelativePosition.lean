@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.cleared.LocalInverseLattice
-import representation_theory.theta.geometric.cleared.LocalMatrices
+import RepresentationTheory.Theta.Geometric.Cleared.LocalInverseLattice
+import RepresentationTheory.Theta.Geometric.Cleared.LocalMatrices
 
 /-! # Local Relative Position -/
 

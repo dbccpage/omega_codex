@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.Cover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.Cover
 
 /-! # Common Coordinate Open -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.GeneralReversedCode
+import Combinatorics.RamseyFive.Geometry.GeneralReversedCode
 
 namespace OAI
 

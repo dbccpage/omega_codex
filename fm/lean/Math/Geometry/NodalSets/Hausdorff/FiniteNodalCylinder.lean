@@ -1,4 +1,4 @@
-import geometry.nodal_sets.hausdorff.PhysicalNodalCylinder
+import Geometry.NodalSets.Hausdorff.PhysicalNodalCylinder
 
 namespace OAI
 

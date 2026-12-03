@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.MartingaleMaximalL2
+import Analysis.LipschitzHilbert.Estimates.MartingaleMaximalL2
 import Mathlib.Probability.Martingale.OptionalSampling
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut
 

@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.MajorArcPartition
+import NumberTheory.JointDickman.Amplification.MajorArcPartition
 
 namespace OAI
 

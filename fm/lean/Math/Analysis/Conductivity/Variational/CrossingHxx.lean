@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.Symmetrize
+import Analysis.Conductivity.Variational.Symmetrize
 
 namespace OAI
 

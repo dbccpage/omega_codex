@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SupplySize
-import number_theory.egyptian_fractions.PrimeProductGrowth
+import NumberTheory.EgyptianFractions.SupplySize
+import NumberTheory.EgyptianFractions.PrimeProductGrowth
 
 namespace OAI
 noncomputable section

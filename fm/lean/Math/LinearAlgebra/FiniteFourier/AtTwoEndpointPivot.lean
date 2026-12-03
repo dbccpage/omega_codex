@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.SemilocalPivot
+import LinearAlgebra.FiniteFourier.SemilocalPivot
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 /-! # Semilocal pivot step for the endpoint basis changes

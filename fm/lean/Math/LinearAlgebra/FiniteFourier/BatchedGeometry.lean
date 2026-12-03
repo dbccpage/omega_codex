@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.BatchedDetection
-import linear_algebra.finite_fourier.BatchedScales
+import LinearAlgebra.FiniteFourier.BatchedDetection
+import LinearAlgebra.FiniteFourier.BatchedScales
 
 /-! # The common triangle and rectangle placements for the batch -/
 

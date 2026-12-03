@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.OmissionSeries
+import NumberTheory.Jacobsthal.Estimates.OmissionSeries
 
 namespace OAI
 

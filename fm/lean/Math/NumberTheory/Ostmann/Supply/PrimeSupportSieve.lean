@@ -1,6 +1,6 @@
-import number_theory.ostmann.supply.PrimeSupportEnergy
-import number_theory.ostmann.preliminaries.FullSummandResidues
-import number_theory.ostmann.preliminaries.AdditiveSieveProof
+import NumberTheory.Ostmann.Supply.PrimeSupportEnergy
+import NumberTheory.Ostmann.Preliminaries.FullSummandResidues
+import NumberTheory.Ostmann.Preliminaries.AdditiveSieveProof
 
 namespace OAI
 

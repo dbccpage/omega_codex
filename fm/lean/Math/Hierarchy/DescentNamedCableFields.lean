@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCableSourceFrame
-import hierarchy.DescentTerminalCableWidthReport
+import Hierarchy.DescentTerminalCableSourceFrame
+import Hierarchy.DescentTerminalCableWidthReport
 
 namespace OAI
 /-! The named chronology's retained socket roster, signed wings and frozen width tables feed the physical cable pass. -/

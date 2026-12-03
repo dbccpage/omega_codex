@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPeerRank
-import hierarchy.DescentTerminalPointerBasis
-import hierarchy.DescentTerminalBookCompaction
+import Hierarchy.DescentTerminalPeerRank
+import Hierarchy.DescentTerminalPointerBasis
+import Hierarchy.DescentTerminalBookCompaction
 
 namespace OAI
 /-! # Both coordinates of one fine wire read from measured terminal geometry -/

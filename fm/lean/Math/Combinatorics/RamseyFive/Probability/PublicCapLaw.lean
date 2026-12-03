@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.UniformCutoff
-import combinatorics.ramsey_five.entropy.CapDecoder
-import combinatorics.ramsey_five.entropy.SequentialLaw
+import Combinatorics.RamseyFive.Entropy.UniformCutoff
+import Combinatorics.RamseyFive.Entropy.CapDecoder
+import Combinatorics.RamseyFive.Entropy.SequentialLaw
 
 namespace OAI
 

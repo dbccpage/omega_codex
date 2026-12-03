@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.KernelCoefficientBudget
-import number_theory.ostmann.quadratic_center.KernelCoefficientBudgetSize
-import number_theory.ostmann.quadratic_center.KernelSieveAlgebra
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientBudget
+import NumberTheory.Ostmann.QuadraticCenter.KernelCoefficientBudgetSize
+import NumberTheory.Ostmann.QuadraticCenter.KernelSieveAlgebra
 
 namespace OAI
 

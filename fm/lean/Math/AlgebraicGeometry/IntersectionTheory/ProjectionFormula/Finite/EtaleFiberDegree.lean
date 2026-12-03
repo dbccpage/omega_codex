@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.finite.EtaleDegree
-import algebraic_geometry.intersection_theory.projection_formula.affine.FiberDegree
-import algebraic_geometry.intersection_theory.projection_formula.affine.GenericDegree
-import algebraic_geometry.intersection_theory.projection_formula.smooth.GenericField
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.EtaleDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.FiberDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.GenericDegree
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.GenericField
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialLongScale
-import number_theory.cubic_moment.theta.CubicThetaUniformShort
-import number_theory.cubic_moment.theta.CubicThetaRadialPoleBound
-import number_theory.cubic_moment.transform.MetaplecticNegativeShort
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialLongScale
+import NumberTheory.CubicMoment.Theta.CubicThetaUniformShort
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialPoleBound
+import NumberTheory.CubicMoment.Transform.MetaplecticNegativeShort
 
 namespace OAI
 

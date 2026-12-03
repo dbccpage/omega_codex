@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkIntegralReplacementMain
-import number_theory.ostmann.arithmetic.HistoryBulkPriorReplacementSelected
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementGeometry
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkIntegralReplacementMain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorReplacementSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementGeometry
 
 namespace OAI
 

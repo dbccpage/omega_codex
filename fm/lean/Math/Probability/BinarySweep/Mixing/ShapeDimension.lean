@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.matrix_bounds.FourierTrace
-import probability.binary_sweep.mixing.LongRowDimension
+import Probability.BinarySweep.MatrixBounds.FourierTrace
+import Probability.BinarySweep.Mixing.LongRowDimension
 
 namespace OAI
 

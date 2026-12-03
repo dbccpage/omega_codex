@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.RestrictedInterpolation
+import Analysis.PDE.Elliptic.Boundary.RestrictedInterpolation
 
 /-! Turning a boundary first-order expansion into a quantitative approach
 of the actual gradient, using only an interior derivative Hölder estimate. -/

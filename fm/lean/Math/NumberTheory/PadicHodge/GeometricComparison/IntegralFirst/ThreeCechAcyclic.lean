@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.integral.FiniteAffineCechAcyclic
-import number_theory.padic_hodge.geometric_comparison.first_three.ThreeComplex
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.Terms
-import number_theory.padic_hodge.geometric_comparison.TotalExt
-import number_theory.padic_hodge.geometric_comparison.TruncatedExt
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FiniteAffineCechAcyclic
+import NumberTheory.PadicHodge.GeometricComparison.FirstThree.ThreeComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.Terms
+import NumberTheory.PadicHodge.GeometricComparison.TotalExt
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedExt
 
 /-! # Three Cech Acyclic -/
 

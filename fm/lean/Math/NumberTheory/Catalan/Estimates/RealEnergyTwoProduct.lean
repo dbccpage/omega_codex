@@ -1,4 +1,4 @@
-import number_theory.catalan.energy.RealSheetIntegral
+import NumberTheory.Catalan.Energy.RealSheetIntegral
 
 namespace OAI
 

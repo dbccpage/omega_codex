@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedIssuedValues
-import hierarchy.DescentFundedMixerReturn
+import Hierarchy.DescentFundedIssuedValues
+import Hierarchy.DescentFundedMixerReturn
 
 namespace OAI
 /-! # Reindexing the actual pre-reset paid and signed channels by their retained basis -/

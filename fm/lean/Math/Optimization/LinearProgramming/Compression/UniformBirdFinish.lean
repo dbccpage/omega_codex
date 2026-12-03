@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.UniformBirdCellData
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.UniformBirdCellData
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 namespace OAI
 namespace Optimization

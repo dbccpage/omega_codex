@@ -1,7 +1,7 @@
 import Mathlib.NumberTheory.Harmonic.Bounds
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
-import number_theory.jacobsthal.probability.CouplingEvent
-import number_theory.jacobsthal.sieve.ExponentMarginals
+import NumberTheory.Jacobsthal.Probability.CouplingEvent
+import NumberTheory.Jacobsthal.Sieve.ExponentMarginals
 
 namespace OAI
 

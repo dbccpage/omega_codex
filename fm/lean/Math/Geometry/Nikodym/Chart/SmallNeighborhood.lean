@@ -1,4 +1,4 @@
-import geometry.nikodym.chart.Neighborhood
+import Geometry.Nikodym.Chart.Neighborhood
 
 noncomputable section
 namespace OAI.Geometry.Nikodym.LocalBeltramiChart

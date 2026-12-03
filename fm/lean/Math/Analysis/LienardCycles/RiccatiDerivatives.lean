@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.RiccatiJets
+import Analysis.LienardCycles.RiccatiJets
 
 namespace OAI
 

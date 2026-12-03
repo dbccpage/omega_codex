@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.BarrierTrialMetric
-import analysis.circle_domains.modulus.CodeModulusExtraction
+import Analysis.CircleDomains.Modulus.BarrierTrialMetric
+import Analysis.CircleDomains.Modulus.CodeModulusExtraction
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFlags
-import algebraic_geometry.abelian_scheme.tate_comparison.Cohomology
-import algebraic_geometry.abelian_scheme.tate_comparison.Marking
-import algebraic_geometry.abelian_scheme.tate_comparison.Albanese
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFlags
+import AlgebraicGeometry.AbelianScheme.TateComparison.Cohomology
+import AlgebraicGeometry.AbelianScheme.TateComparison.Marking
+import AlgebraicGeometry.AbelianScheme.TateComparison.Albanese
 
 /-! # Interface -/
 

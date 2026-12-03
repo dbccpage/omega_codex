@@ -1,4 +1,4 @@
-import probability.sle.geometry.ComplexJordanExtension
+import Probability.SLE.Geometry.ComplexJordanExtension
 
 namespace OAI
 

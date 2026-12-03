@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.StoredEncodingCells
-import combinatorics.low_space_subset_sum.representation.RepresentationEmitCells
+import Combinatorics.LowSpaceSubsetSum.Storage.StoredEncodingCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationEmitCells
 
 namespace OAI
 

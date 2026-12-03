@@ -1,4 +1,4 @@
-import number_theory.egyptian_fractions.GeometricCharacterBound
+import NumberTheory.EgyptianFractions.GeometricCharacterBound
 
 namespace OAI
 noncomputable section

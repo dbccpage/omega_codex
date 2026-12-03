@@ -1,4 +1,4 @@
-import probability.diluted_spin.PhysicalIndex
+import Probability.DilutedSpin.PhysicalIndex
 
 namespace OAI
 

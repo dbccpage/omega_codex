@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryProjectiveTensor
+import Algebra.Finitistic.Ordinary.OrdinaryProjectiveTensor
 
 namespace OAI
 noncomputable section

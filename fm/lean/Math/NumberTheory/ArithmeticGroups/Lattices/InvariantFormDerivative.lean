@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.compact.InvariantGram
-import number_theory.arithmetic_groups.lattices.ExponentialIntegration
+import NumberTheory.ArithmeticGroups.Lattices.Compact.InvariantGram
+import NumberTheory.ArithmeticGroups.Lattices.ExponentialIntegration
 
 /-! # Invariant Form Derivative -/
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProbabilityOperatorAlgebra
+import Analysis.KadisonKastler.ProbabilityOperatorAlgebra
 
 namespace OAI
 

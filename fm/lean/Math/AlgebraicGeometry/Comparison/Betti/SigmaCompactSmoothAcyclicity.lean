@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.SigmaCompactGodementExactness
-import algebraic_geometry.comparison.betti.godement.Injective
-import algebraic_geometry.comparison.betti.ConstantSheafSections
-import algebraic_geometry.comparison.betti.InjectiveHomologyExt
+import AlgebraicGeometry.Comparison.Betti.SigmaCompactGodementExactness
+import AlgebraicGeometry.Comparison.Betti.Godement.Injective
+import AlgebraicGeometry.Comparison.Betti.ConstantSheafSections
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomologyExt
 
 /-! # Sigma Compact Smooth Acyclicity -/
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.AlignedUnusedLaw
-import combinatorics.balanced_ryser.local.LocalUsedEventMean
+import Combinatorics.BalancedRyser.Local.AlignedUnusedLaw
+import Combinatorics.BalancedRyser.Local.LocalUsedEventMean
 
 namespace OAI
 

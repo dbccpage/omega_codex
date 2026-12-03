@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.FullTaggedChartCoefficientRange
+import Combinatorics.Progressions.Geometry.FullTaggedChartCoefficientRange
 
 namespace OAI
 

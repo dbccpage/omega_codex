@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Refinement
+import Probability.GaussianReplacement.Refinement
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.ProjectiveChowModification
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationAmpleBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.OverSeparatedBase
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.ProjectiveChowModification
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationAmpleBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.OverSeparatedBase
 
 /-! # Ample Line -/
 

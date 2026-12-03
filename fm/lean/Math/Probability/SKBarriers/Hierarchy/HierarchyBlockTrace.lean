@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.scalar.PrefixAlgebra
-import probability.sk_barriers.hierarchy.CascadeBlockTrace
-import probability.sk_barriers.hierarchy.HierarchyBlocks
+import Probability.SKBarriers.Scalar.PrefixAlgebra
+import Probability.SKBarriers.Hierarchy.CascadeBlockTrace
+import Probability.SKBarriers.Hierarchy.HierarchyBlocks
 
 namespace OAI
 

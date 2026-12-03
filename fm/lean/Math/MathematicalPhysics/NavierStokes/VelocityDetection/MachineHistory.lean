@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.TapeCodes
-import mathematical_physics.navier_stokes.velocity_detection.StacksOptionStep
-import mathematical_physics.navier_stokes.velocity_detection.Prelude
+import MathematicalPhysics.NavierStokes.VelocityDetection.TapeCodes
+import MathematicalPhysics.NavierStokes.VelocityDetection.StacksOptionStep
+import MathematicalPhysics.NavierStokes.VelocityDetection.Prelude
 
 namespace OAI
 

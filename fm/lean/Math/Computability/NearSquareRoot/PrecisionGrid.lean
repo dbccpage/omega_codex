@@ -1,4 +1,4 @@
-import computability.integer_multiplication.grid.Faith
+import Computability.IntegerMultiplication.Grid.Faith
 
 /-!
 # Width and accuracy of complex record multiplication

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GlobalFrameComparison
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.picard.poincare_bundle.line.Comparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GlobalFrameComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Comparison
 
 /-! # Family Zero Frames -/
 

@@ -1,5 +1,5 @@
-import geometry.conjugate_points.Gluing
-import geometry.conjugate_points.Continuation
+import Geometry.ConjugatePoints.Gluing
+import Geometry.ConjugatePoints.Continuation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.BundleSectionAlgebraNaturality
+import AlgebraicGeometry.FormalGeometry.Completion.BundleSectionAlgebraNaturality
 
 /-! # Section Algebra -/
 

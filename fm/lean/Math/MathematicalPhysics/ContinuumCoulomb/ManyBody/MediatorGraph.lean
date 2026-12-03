@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.MediatorParameters
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.MediatorParameters
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

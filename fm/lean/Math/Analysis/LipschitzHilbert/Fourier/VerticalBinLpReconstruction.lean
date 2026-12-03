@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.VerticalBinLpEnergy
-import analysis.lipschitz_hilbert.fourier.VerticalBinReconstruction
+import Analysis.LipschitzHilbert.Fourier.VerticalBinLpEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalBinReconstruction
 
 namespace OAI
 

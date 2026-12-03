@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.InjectiveConormalFinrank
-import analysis.symmetric_domains.GenericTangentComplexNormal
-import analysis.symmetric_domains.ComplexNashNormalGraph
+import Analysis.SymmetricDomains.InjectiveConormalFinrank
+import Analysis.SymmetricDomains.GenericTangentComplexNormal
+import Analysis.SymmetricDomains.ComplexNashNormalGraph
 
 namespace OAI
 

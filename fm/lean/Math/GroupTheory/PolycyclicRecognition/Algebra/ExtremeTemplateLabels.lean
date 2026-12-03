@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ExtremeDirectionLabels
-import group_theory.polycyclic_recognition.algebra.TemplateSymmetries
+import GroupTheory.PolycyclicRecognition.Algebra.ExtremeDirectionLabels
+import GroupTheory.PolycyclicRecognition.Algebra.TemplateSymmetries
 
 namespace OAI
 

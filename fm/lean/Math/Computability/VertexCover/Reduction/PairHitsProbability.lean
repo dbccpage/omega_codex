@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.reduction.CompatibleSingleton
+import Computability.VertexCover.Reduction.CompatibleSingleton
 
 namespace OAI
 

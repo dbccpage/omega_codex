@@ -1,5 +1,5 @@
-import probability.gamma_passage.GridIndependence
-import probability.gamma_passage.OriginEscape
+import Probability.GammaPassage.GridIndependence
+import Probability.GammaPassage.OriginEscape
 
 namespace OAI
 

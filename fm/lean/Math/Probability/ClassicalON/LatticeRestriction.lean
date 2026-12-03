@@ -1,4 +1,4 @@
-import probability.classical_on.LatticeGeometry
+import Probability.ClassicalON.LatticeGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.PlateZoom
-import measure_theory.falconer.estimates.ProjectedCompactPieces
+import MeasureTheory.Falconer.Radial.PlateZoom
+import MeasureTheory.Falconer.Estimates.ProjectedCompactPieces
 
 namespace OAI
 

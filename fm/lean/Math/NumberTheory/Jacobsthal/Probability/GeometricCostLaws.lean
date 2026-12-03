@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.UnmarkedTransform
+import NumberTheory.Jacobsthal.Estimates.UnmarkedTransform
 
 namespace OAI
 

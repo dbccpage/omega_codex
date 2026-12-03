@@ -1,4 +1,4 @@
-import analysis.c_star_algebra.pure_infiniteness.Hereditary
+import Analysis.CStarAlgebra.PureInfiniteness.Hereditary
 
 namespace OAI
 

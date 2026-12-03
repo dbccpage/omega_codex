@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.FamilyTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.FamilyTransport
 
 /-! # Enhancement Family Transport -/
 

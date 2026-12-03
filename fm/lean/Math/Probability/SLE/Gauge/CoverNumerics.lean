@@ -1,4 +1,4 @@
-import probability.sle.gauge.DenseCoverCore
+import Probability.SLE.Gauge.DenseCoverCore
 
 namespace OAI
 

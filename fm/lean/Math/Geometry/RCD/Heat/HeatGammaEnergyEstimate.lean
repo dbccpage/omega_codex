@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatBochnerForm
-import geometry.rcd.sobolev.BochnerEnergyAbsorption
+import Geometry.RCD.Heat.HeatBochnerForm
+import Geometry.RCD.Sobolev.BochnerEnergyAbsorption
 
 namespace OAI
 

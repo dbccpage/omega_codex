@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.MetricConnectionFamilyLemmas
+import Geometry.NodalSets.Charts.MetricConnectionFamilyLemmas
 
 namespace OAI
 

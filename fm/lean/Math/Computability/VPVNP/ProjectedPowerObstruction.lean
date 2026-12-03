@@ -1,5 +1,5 @@
-import computability.vpvnp.BalancedPowerObstruction
-import computability.vpvnp.TensorPowerLengths
+import Computability.VPVNP.BalancedPowerObstruction
+import Computability.VPVNP.TensorPowerLengths
 
 /-!
 # Applying the balanced-cut obstruction to projected powers

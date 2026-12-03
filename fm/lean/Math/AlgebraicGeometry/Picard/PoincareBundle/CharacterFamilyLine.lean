@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.CharacterFamilySquare
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterLineNaturality
-import algebraic_geometry.picard.poincare_bundle.DescentSquareIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.CharacterFamilySquare
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterLineNaturality
+import AlgebraicGeometry.Picard.PoincareBundle.DescentSquareIsomorphisms
 
 /-! # Character Family Line -/
 

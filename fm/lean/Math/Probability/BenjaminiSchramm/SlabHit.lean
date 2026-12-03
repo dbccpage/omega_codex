@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.SlabCrossing
-import probability.benjamini_schramm.EventLeftContinuity
+import Probability.BenjaminiSchramm.SlabCrossing
+import Probability.BenjaminiSchramm.EventLeftContinuity
 
 namespace OAI
 

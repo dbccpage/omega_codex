@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.LocalBohrAlmostPeriodsRelative
+import Combinatorics.Progressions.Fourier.LocalBohrAlmostPeriodsRelative
 
 namespace OAI
 

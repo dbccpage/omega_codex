@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.SurfaceCircularThreshold
-import geometry.surface_immersion.primitive.ClosedIntervalTurns
+import Geometry.SurfaceImmersion.Primitive.SurfaceCircularThreshold
+import Geometry.SurfaceImmersion.Primitive.ClosedIntervalTurns
 
 namespace OAI
 

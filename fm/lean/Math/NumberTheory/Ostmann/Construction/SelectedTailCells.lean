@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailCellWindow
-import number_theory.ostmann.construction.SelectedCellMassRate
+import NumberTheory.Ostmann.Construction.TailCellWindow
+import NumberTheory.Ostmann.Construction.SelectedCellMassRate
 
 namespace OAI
 

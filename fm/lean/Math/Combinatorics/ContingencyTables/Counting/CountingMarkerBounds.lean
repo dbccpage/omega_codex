@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingOracleWordBounds
-import combinatorics.contingency_tables.transport.PowerOfTwoApproximation
+import Combinatorics.ContingencyTables.Counting.CountingOracleWordBounds
+import Combinatorics.ContingencyTables.Transport.PowerOfTwoApproximation
 
 namespace OAI
 

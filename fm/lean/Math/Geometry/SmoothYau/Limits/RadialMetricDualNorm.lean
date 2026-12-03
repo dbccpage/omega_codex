@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ActualRadialCorrugationStrictShift
-import geometry.smooth_yau.smoothness.GlobalPrepDualNorm
+import Geometry.SmoothYau.Estimates.ActualRadialCorrugationStrictShift
+import Geometry.SmoothYau.Smoothness.GlobalPrepDualNorm
 
 namespace OAI
 

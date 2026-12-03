@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.SharpBandUniformHigh
-import analysis.lipschitz_hilbert.fourier.SharpBandScalarEndpoints
-import analysis.lipschitz_hilbert.estimates.RestrictedLogNumerics
+import Analysis.LipschitzHilbert.Fourier.SharpBandUniformHigh
+import Analysis.LipschitzHilbert.Fourier.SharpBandScalarEndpoints
+import Analysis.LipschitzHilbert.Estimates.RestrictedLogNumerics
 
 namespace OAI
 

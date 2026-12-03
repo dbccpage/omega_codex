@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.AtlasPolynomialNearbyCancellation
-import geometry.surface_immersion.atlas.AtlasPhaseStability
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialNearbyCancellation
+import Geometry.SurfaceImmersion.Atlas.AtlasPhaseStability
 
 namespace OAI
 

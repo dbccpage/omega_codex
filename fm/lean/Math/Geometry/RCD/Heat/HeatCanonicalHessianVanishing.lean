@@ -1,8 +1,8 @@
-import geometry.rcd.heat.HeatLocalBochnerMass
-import geometry.rcd.sobolev.CanonicalHessianMassBound
-import geometry.rcd.sobolev.BochnerMeasureFromSource
-import geometry.rcd.heat.HeatGeneratorAmplitude
-import geometry.rcd.harmonic.WeightedDirectionalVanishing
+import Geometry.RCD.Heat.HeatLocalBochnerMass
+import Geometry.RCD.Sobolev.CanonicalHessianMassBound
+import Geometry.RCD.Sobolev.BochnerMeasureFromSource
+import Geometry.RCD.Heat.HeatGeneratorAmplitude
+import Geometry.RCD.Harmonic.WeightedDirectionalVanishing
 
 namespace OAI
 

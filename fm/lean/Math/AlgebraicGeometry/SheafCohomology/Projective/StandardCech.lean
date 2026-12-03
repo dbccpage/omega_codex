@@ -4,10 +4,10 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.CoordinateExtensions
-import algebraic_geometry.sheaf_cohomology.projective.LaurentWeight
-import algebraic_geometry.sheaf_cohomology.projective.ToSpecZero
-import algebraic_geometry.sheaf_cohomology.projective.OrderedBaseCech
+import AlgebraicGeometry.SheafCohomology.Projective.CoordinateExtensions
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentWeight
+import AlgebraicGeometry.SheafCohomology.Projective.ToSpecZero
+import AlgebraicGeometry.SheafCohomology.Projective.OrderedBaseCech
 
 /-! # Standard Cech -/
 

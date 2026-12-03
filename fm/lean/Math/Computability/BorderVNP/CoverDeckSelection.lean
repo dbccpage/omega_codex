@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverDeck
+import Computability.BorderVNP.CoverDeck
 import Mathlib.Data.List.MinMax
 import Mathlib.Tactic.Ring
 

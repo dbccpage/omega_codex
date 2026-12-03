@@ -1,4 +1,4 @@
-import category_theory.thomason.simplicial.PosetSieveNaturality
+import CategoryTheory.Thomason.Simplicial.PosetSieveNaturality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.QuotientFrameNaturalIso
-import number_theory.padic_hodge.geometric_comparison.OrdinaryDeRhamDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.QuotientFrameNaturalIso
+import NumberTheory.PadicHodge.GeometricComparison.OrdinaryDeRhamDiagram
 
 /-! # Reduced De Rham Map -/
 

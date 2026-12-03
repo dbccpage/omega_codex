@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.IsolatedIterationData
+import Topology.ArtinGroups.Harmonic.IsolatedIterationData
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.ComplexQuadraticVariation
-import geometry.surface_immersion.correction.ConjugatedPolynomialOperator
+import Geometry.SurfaceImmersion.Geometry.ComplexQuadraticVariation
+import Geometry.SurfaceImmersion.Correction.ConjugatedPolynomialOperator
 
 namespace OAI
 

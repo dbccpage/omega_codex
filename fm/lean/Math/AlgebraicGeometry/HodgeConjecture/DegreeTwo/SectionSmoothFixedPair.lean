@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SectionSmoothNormalPair
-import algebraic_geometry.hodge_conjecture.degree_two.SmoothNormalReindex
-import algebraic_geometry.cycle_class.geometric.RegularThom
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SectionSmoothNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SmoothNormalReindex
+import AlgebraicGeometry.CycleClass.Geometric.RegularThom
 
 /-! # Section Smooth Fixed Pair -/
 

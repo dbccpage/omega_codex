@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.OneSiteWeightIdentity
-import combinatorics.progressions.fourier.CoefficientFourierTranslation
-import combinatorics.progressions.linear.ProductOneSiteProjectionCap
+import Combinatorics.Progressions.Estimates.OneSiteWeightIdentity
+import Combinatorics.Progressions.Fourier.CoefficientFourierTranslation
+import Combinatorics.Progressions.Linear.ProductOneSiteProjectionCap
 
 namespace OAI
 

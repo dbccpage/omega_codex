@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkCallFields
-import computability.vpvnp.PairShrinkCDFieldAddress
-import computability.vpvnp.CompressorShrinkInputTerms
+import Computability.VPVNP.PairShrinkCallFields
+import Computability.VPVNP.PairShrinkCDFieldAddress
+import Computability.VPVNP.CompressorShrinkInputTerms
 
 /-!
 # Reading the selected shrink map header

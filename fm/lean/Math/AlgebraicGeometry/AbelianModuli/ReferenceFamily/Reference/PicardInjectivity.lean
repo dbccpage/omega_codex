@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.PointDifference
-import algebraic_geometry.abelian_moduli.reference_family.reference.DifferenceDescent
-import representation_theory.theta.geometric.PointPicardClassInjectivity
-import representation_theory.theta.geometric.ReducedPicardParameterInjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PointDifference
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.DifferenceDescent
+import RepresentationTheory.Theta.Geometric.PointPicardClassInjectivity
+import RepresentationTheory.Theta.Geometric.ReducedPicardParameterInjectivity
 
 /-! # Picard Injectivity -/
 

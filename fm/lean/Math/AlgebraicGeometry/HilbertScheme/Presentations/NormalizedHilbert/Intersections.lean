@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized_hilbert.OpenOverlap
+import AlgebraicGeometry.HilbertScheme.Presentations.NormalizedHilbert.OpenOverlap
 
 /-! # Intersections -/
 

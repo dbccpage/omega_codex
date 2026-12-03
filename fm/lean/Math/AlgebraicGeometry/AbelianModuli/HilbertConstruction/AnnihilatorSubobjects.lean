@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coherent.Annihilator
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.QuotientFiniteType
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ImageType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coherent.Annihilator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.QuotientFiniteType
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ImageType
 
 /-! # Annihilator Subobjects -/
 

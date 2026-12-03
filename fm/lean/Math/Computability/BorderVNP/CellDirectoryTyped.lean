@@ -1,6 +1,6 @@
-import computability.border_vnp.CellDirectoryWire
-import computability.quantum_factoring.BitStackListCode
-import computability.quantum_factoring.BitStackSumInjection
+import Computability.BorderVNP.CellDirectoryWire
+import Computability.QuantumFactoring.BitStackListCode
+import Computability.QuantumFactoring.BitStackSumInjection
 
 /-! # Internal typed representation for the fixed private packet translator
 

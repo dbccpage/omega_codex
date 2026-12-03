@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.NestedCollarMeanExclusion
-import analysis.circle_domains.selection.ProtrusionGateGeometry
-import analysis.circle_domains.modulus.NormalizedSourceRepresentative
+import Analysis.CircleDomains.Topology.NestedCollarMeanExclusion
+import Analysis.CircleDomains.Selection.ProtrusionGateGeometry
+import Analysis.CircleDomains.Modulus.NormalizedSourceRepresentative
 
 namespace OAI
 

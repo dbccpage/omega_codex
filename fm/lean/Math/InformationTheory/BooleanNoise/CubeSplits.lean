@@ -1,4 +1,4 @@
-import information_theory.boolean_noise.FiniteNoise
+import InformationTheory.BooleanNoise.FiniteNoise
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Tactic

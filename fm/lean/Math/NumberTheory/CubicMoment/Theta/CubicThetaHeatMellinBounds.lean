@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimitiveHeatDecay
-import number_theory.cubic_moment.theta.CubicThetaRegularHeatPole
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimitiveHeatDecay
+import NumberTheory.CubicMoment.Theta.CubicThetaRegularHeatPole
 
 namespace OAI
 

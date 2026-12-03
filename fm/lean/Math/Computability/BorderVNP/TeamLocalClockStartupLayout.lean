@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamLocalClock
-import computability.border_vnp.TeamLocalClockPC
+import Computability.BorderVNP.TeamLocalClock
+import Computability.BorderVNP.TeamLocalClockPC
 
 /-!
 # Wiring the successor decoder directly into the local processor

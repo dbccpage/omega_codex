@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALengthVerified
+import Computability.BorderVNP.CubeISALengthVerified
 
 /-! # Recovering the advertised minimum and every total from a public return -/
 

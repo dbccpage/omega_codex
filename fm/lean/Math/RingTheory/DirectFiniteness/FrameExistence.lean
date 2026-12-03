@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.DirectionFrame
+import RingTheory.DirectFiniteness.DirectionFrame
 
 namespace OAI
 

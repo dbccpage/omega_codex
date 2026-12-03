@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.DistanceKernelSplitting
-import measure_theory.falconer.angular.RotatedConeKernel
+import MeasureTheory.Falconer.Fourier.DistanceKernelSplitting
+import MeasureTheory.Falconer.Angular.RotatedConeKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeHermiteRows
-import linear_algebra.finite_fourier.PrimeHermiteTable
+import LinearAlgebra.FiniteFourier.PrimeHermiteRows
+import LinearAlgebra.FiniteFourier.PrimeHermiteTable
 
 /-! # Ordinary circuit cost of the full-rate Hermite repair
 

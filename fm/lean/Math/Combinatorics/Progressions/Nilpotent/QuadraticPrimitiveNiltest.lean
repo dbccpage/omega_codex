@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.QuadraticCyclicIntegration
+import Combinatorics.Progressions.Estimates.QuadraticCyclicIntegration
 
 namespace OAI
 

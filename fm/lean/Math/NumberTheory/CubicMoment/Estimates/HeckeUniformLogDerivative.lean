@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.HeckeLogDerivativeBand
+import NumberTheory.CubicMoment.Estimates.HeckeLogDerivativeBand
 
 namespace OAI
 

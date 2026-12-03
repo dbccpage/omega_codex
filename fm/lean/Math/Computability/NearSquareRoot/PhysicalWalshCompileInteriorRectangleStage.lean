@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshCompileInteriorNativeTotal
-import computability.near_square_root.CRTPositionNamedOpcode
+import Computability.NearSquareRoot.PhysicalWalshCompileInteriorNativeTotal
+import Computability.NearSquareRoot.CRTPositionNamedOpcode
 
 /-! # Specializing the native Walsh address stage to a rectangular interchange -/
 

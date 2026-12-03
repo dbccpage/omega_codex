@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.CrossCLM
+import Analysis.VlasovMaxwell.Geometry.CrossCLM
 
 namespace OAI
 

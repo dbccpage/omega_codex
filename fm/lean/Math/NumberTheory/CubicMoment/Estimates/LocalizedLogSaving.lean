@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LocalizedNormalized
-import number_theory.cubic_moment.estimates.SmallBBilinearLog
+import NumberTheory.CubicMoment.Estimates.LocalizedNormalized
+import NumberTheory.CubicMoment.Estimates.SmallBBilinearLog
 
 namespace OAI
 

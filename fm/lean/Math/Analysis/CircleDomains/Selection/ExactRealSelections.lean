@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.RealPresentationTransfer
+import Analysis.CircleDomains.Transfer.RealPresentationTransfer
 import Mathlib.Basic.Denumerable
 
 namespace OAI

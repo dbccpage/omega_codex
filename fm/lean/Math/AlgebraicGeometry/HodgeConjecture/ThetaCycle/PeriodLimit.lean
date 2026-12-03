@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CoordinateProjector
-import algebraic_geometry.hodge_conjecture.theta_cycle.TotalJetRegularity
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CoordinateProjector
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.TotalJetRegularity
 
 /-! # Period Limit -/
 

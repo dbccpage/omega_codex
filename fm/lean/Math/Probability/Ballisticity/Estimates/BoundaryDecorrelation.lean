@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.RealJointPastRestart
+import Probability.Ballisticity.Estimates.RealJointPastRestart
 
 namespace OAI
 

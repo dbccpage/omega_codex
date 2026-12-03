@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.L1LimitLocalization
+import Geometry.RCD.Sobolev.L1LimitLocalization
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

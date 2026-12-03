@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCoverDegree
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCoverDegree
 import Mathlib.Topology.Compactness.Lindelof
 
 namespace OAI

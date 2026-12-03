@@ -1,4 +1,4 @@
-import arithmetic_geometry.descent.cm_variety.RegularSectionCharts
+import ArithmeticGeometry.Descent.CMVariety.RegularSectionCharts
 import Mathlib.Topology.ContinuousOn
 
 /-! # Fiber Slice Charts -/

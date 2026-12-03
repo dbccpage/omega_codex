@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.WeightedGauss
+import NumberTheory.Ostmann.QuadraticCenter.WeightedGauss
 
 namespace OAI
 

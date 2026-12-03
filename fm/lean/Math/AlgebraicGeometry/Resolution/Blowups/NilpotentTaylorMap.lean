@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.TruncatedTaylor
+import AlgebraicGeometry.Resolution.Blowups.TruncatedTaylor
 
 /-! # Nilpotent Taylor Map -/
 

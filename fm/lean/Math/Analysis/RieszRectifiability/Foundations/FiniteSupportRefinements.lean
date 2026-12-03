@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.CleanSupportPartition
+import Analysis.RieszRectifiability.Restart.CleanSupportPartition
 
 namespace OAI
 

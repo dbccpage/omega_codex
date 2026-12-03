@@ -1,4 +1,4 @@
-import probability.signed_sweeps.SpectralCommute
+import Probability.SignedSweeps.SpectralCommute
 
 namespace OAI
 

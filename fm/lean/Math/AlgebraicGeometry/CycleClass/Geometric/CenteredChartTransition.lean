@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.ComplexChartDerivative
+import AlgebraicGeometry.CycleClass.Geometric.ComplexChartDerivative
 import Mathlib.Topology.OpenPartialHomeomorph.Constructions
 import Mathlib.Topology.Algebra.Group.Basic
 

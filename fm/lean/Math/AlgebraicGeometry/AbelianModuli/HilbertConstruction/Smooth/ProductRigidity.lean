@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.connected.ReducedCartesianRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.ReducedFibers
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.SectionFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Connected.ReducedCartesianRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.ReducedFibers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.SectionFibers
 
 /-! # Product Rigidity -/
 

@@ -3,10 +3,10 @@ import Mathlib.Combinatorics.Hall.Finite
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith
-import linear_algebra.matrix_exponent.packing.Suffix
-import linear_algebra.matrix_exponent.spectral.CubeGadget
-import linear_algebra.matrix_exponent.spectral.Packets
-import linear_algebra.matrix_exponent.packing.Frame
+import LinearAlgebra.MatrixExponent.Packing.Suffix
+import LinearAlgebra.MatrixExponent.Spectral.CubeGadget
+import LinearAlgebra.MatrixExponent.Spectral.Packets
+import LinearAlgebra.MatrixExponent.Packing.Frame
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Algebra.Order.Floor.Semiring
 

@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.PhysicalRootMarginal
+import NumberTheory.DukePrimeDegree.Geometry.PhysicalRootMarginal
 
 namespace OAI
 

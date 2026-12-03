@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.ManifoldZeroForms
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.ManifoldZeroForms
 
 /-! # Dolbeault Zero Kernel -/
 

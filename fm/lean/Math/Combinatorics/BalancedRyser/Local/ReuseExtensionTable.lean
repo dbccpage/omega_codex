@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Powerset
-import combinatorics.balanced_ryser.local.ReuseOrdering
+import Combinatorics.BalancedRyser.Local.ReuseOrdering
 
 namespace OAI
 

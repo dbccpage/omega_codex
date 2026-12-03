@@ -1,4 +1,4 @@
-import probability.gamma_passage.CharacteristicLengths
+import Probability.GammaPassage.CharacteristicLengths
 
 namespace OAI
 

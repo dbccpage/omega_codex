@@ -14,9 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.SheafCochain
-import topology.sheaves.StalkExact
-import algebraic_topology.singular.Contractible
+import AlgebraicTopology.Singular.SheafCochain
+import Topology.Sheaves.StalkExact
+import AlgebraicTopology.Singular.Contractible
 import Mathlib.AlgebraicTopology.SimplicialSet.Homology.HomologyZero
 import Mathlib.Topology.Homotopy.TopCat.ZerothHomotopy
 import Mathlib.Topology.Sheaves.Sheafify

@@ -1,5 +1,5 @@
-import probability.sle.geometry.WeightedCompactTerminal
-import probability.sle.geometry.PositiveKernelTests
+import Probability.SLE.Geometry.WeightedCompactTerminal
+import Probability.SLE.Geometry.PositiveKernelTests
 
 namespace OAI
 

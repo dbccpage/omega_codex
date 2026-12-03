@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeCanonicalBoot
-import computability.border_vnp.DiagonalNativePositiveSupport
+import Computability.BorderVNP.DiagonalNativeCanonicalBoot
+import Computability.BorderVNP.DiagonalNativePositiveSupport
 
 /-! # The booted signed evaluator before authenticating its shared exterior
 

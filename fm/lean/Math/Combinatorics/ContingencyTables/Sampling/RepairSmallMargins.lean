@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.RepairLargeMass
-import combinatorics.contingency_tables.sampling.SmallCoordinateSums
+import Combinatorics.ContingencyTables.Sampling.RepairLargeMass
+import Combinatorics.ContingencyTables.Sampling.SmallCoordinateSums
 
 namespace OAI
 

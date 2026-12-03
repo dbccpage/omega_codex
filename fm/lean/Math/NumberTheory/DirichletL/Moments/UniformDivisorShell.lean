@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.ActiveDivisorShell
+import NumberTheory.DirichletL.Moments.ActiveDivisorShell
 
 namespace OAI
 

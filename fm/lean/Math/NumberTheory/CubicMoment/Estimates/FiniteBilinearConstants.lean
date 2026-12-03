@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FiniteMomentSaving
+import NumberTheory.CubicMoment.Estimates.FiniteMomentSaving
 
 namespace OAI
 

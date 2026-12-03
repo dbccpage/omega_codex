@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.NormalizationMachine
-import combinatorics.k_median_recovery.recovery.FinImages
+import Combinatorics.KMedianRecovery.Machines.NormalizationMachine
+import Combinatorics.KMedianRecovery.Recovery.FinImages
 
 namespace OAI
 

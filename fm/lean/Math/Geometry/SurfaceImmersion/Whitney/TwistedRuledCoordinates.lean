@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.ActualRuledTargetTube
+import Geometry.SurfaceImmersion.Whitney.ActualRuledTargetTube
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 namespace OAI

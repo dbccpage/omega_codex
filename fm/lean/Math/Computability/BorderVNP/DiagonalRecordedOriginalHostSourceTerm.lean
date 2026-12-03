@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOriginalHostSiblingArguments
+import Computability.BorderVNP.DiagonalOriginalHostSiblingArguments
 
 /-! # The original report before reading host cells -/
 

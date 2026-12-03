@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaC1L2
-import number_theory.cubic_moment.theta.CubicThetaSmoothingSupport
+import NumberTheory.CubicMoment.Theta.CubicThetaC1L2
+import NumberTheory.CubicMoment.Theta.CubicThetaSmoothingSupport
 
 namespace OAI
 

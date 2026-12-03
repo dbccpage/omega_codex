@@ -1,4 +1,4 @@
-import probability.sle.geometry.RestartHalfPlaneGreen
+import Probability.SLE.Geometry.RestartHalfPlaneGreen
 
 namespace OAI
 

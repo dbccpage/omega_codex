@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PicardMapBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PicardMapBaseChange
 
 /-! # Canonical Dual Base Change -/
 

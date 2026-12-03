@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.SeedDefects
+import NumberTheory.DirichletL.Eisenstein.SeedDefects
 
 namespace OAI
 

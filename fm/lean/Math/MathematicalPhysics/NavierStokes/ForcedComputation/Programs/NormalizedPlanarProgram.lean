@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarTranslation
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarInitialShift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarTranslation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarInitialShift
 
 namespace OAI
 

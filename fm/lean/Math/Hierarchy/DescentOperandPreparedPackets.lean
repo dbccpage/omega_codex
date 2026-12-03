@@ -1,7 +1,7 @@
-import hierarchy.DescentOperandRootPull
-import hierarchy.DescentPreparedRootInputs
-import hierarchy.DescentIssuedFallbackRoot
-import hierarchy.DescentPreparedRotorInputs
+import Hierarchy.DescentOperandRootPull
+import Hierarchy.DescentPreparedRootInputs
+import Hierarchy.DescentIssuedFallbackRoot
+import Hierarchy.DescentPreparedRotorInputs
 
 namespace OAI
 /-! # Relocate the actually prepared original root packet at each successor operand row -/

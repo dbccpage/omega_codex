@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ClearedHistoryBounds
+import NumberTheory.Ostmann.Arithmetic.ClearedHistoryBounds
 
 namespace OAI
 

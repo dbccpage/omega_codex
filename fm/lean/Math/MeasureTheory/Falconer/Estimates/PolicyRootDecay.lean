@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.PolicyWeightedRecursion
+import MeasureTheory.Falconer.Recursion.PolicyWeightedRecursion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.TransitionMatrices
+import Combinatorics.MatchingPSD.TransitionMatrices
 
 namespace OAI
 

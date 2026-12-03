@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.RelativePhaseCancellation
+import Geometry.SurfaceImmersion.Atlas.RelativePhaseCancellation
 
 namespace OAI
 

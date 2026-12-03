@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.reference.CupNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Reference.CupNaturality
 
 /-! # Scalar Cup Naturality -/
 

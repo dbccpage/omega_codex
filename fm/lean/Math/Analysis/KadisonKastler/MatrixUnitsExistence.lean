@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixEmbedding
-import analysis.factor_generation.NormalDimension
+import Analysis.KadisonKastler.MatrixEmbedding
+import Analysis.FactorGeneration.NormalDimension
 
 namespace OAI
 

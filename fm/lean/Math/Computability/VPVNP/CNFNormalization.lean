@@ -1,5 +1,5 @@
-import computability.vpvnp.ExactOneOccurrences
-import computability.vpvnp.HardnessWeights
+import Computability.VPVNP.ExactOneOccurrences
+import Computability.VPVNP.HardnessWeights
 
 /-!
 # Bounding the number of clauses by the number of literals

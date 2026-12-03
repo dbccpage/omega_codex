@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.PointMap
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterClassifierFaithfulness
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded_moduli.ParameterInclusion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.PointMap
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterClassifierFaithfulness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BoundedModuli.ParameterInclusion
 
 /-! # Point Faithfulness -/
 

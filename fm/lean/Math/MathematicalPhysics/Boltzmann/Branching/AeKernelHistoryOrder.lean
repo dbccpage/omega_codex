@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.KernelInvariantPowers
-import mathematical_physics.boltzmann.approximation.PositiveSourceFormula
+import MathematicalPhysics.Boltzmann.Collision.KernelInvariantPowers
+import MathematicalPhysics.Boltzmann.Approximation.PositiveSourceFormula
 import Mathlib.MeasureTheory.Measure.AbsolutelyContinuous
 
 namespace OAI

@@ -1,7 +1,7 @@
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.factors.ObservableWord
-import probability.free_ising.gaussian.BernoulliSpectral
-import probability.free_ising.ising.WalkObstruction
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Factors.ObservableWord
+import Probability.FreeIsing.Gaussian.BernoulliSpectral
+import Probability.FreeIsing.Ising.WalkObstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CoordinateLieBrackets
-import group_theory.polycyclic_recognition.algebra.DynkinWords
+import GroupTheory.PolycyclicRecognition.Geometry.CoordinateLieBrackets
+import GroupTheory.PolycyclicRecognition.Algebra.DynkinWords
 
 namespace OAI
 

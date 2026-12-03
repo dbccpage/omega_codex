@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.Model
+import Analysis.VlasovMaxwell.Model
 
 namespace OAI
 

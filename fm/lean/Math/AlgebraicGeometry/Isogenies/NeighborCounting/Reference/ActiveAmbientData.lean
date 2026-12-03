@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.reference.CoordinateSubspaces
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActiveAmbientData
+import AlgebraicGeometry.Isogenies.NeighborCounting.Reference.CoordinateSubspaces
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActiveAmbientData
 
 /-! # Active Ambient Data -/
 

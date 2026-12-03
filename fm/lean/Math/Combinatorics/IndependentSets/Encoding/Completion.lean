@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.repetition.Basic
-import combinatorics.independent_sets.repetition.ProfileCorrection
-import combinatorics.independent_sets.repetition.Value
+import Combinatorics.IndependentSets.Repetition.Basic
+import Combinatorics.IndependentSets.Repetition.ProfileCorrection
+import Combinatorics.IndependentSets.Repetition.Value
 
 namespace OAI
 

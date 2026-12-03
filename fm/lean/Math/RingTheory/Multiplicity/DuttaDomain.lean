@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.DuttaAlgClosed
+import RingTheory.Multiplicity.DuttaAlgClosed
 
 namespace OAI
 

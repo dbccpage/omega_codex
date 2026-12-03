@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Point
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.Functor
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Point
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.Functor
 
 /-! # Projective Ambient -/
 

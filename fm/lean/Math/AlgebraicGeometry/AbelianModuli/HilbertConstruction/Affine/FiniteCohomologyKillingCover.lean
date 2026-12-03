@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.LocalCohomologyKilling
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.LocalCohomologyKilling
 
 /-! # Finite Cohomology Killing Cover -/
 

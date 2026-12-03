@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularIsometryCorner
-import analysis.kadison_kastler.PositiveReferenceHaagerup
-import analysis.kadison_kastler.PositiveConeFaithfulApproximation
+import Analysis.KadisonKastler.ModularIsometryCorner
+import Analysis.KadisonKastler.PositiveReferenceHaagerup
+import Analysis.KadisonKastler.PositiveConeFaithfulApproximation
 import Mathlib.Analysis.Normed.Module.Normalize
 
 namespace OAI

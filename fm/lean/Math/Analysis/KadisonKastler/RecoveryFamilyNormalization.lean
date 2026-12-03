@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RecoveryRowNormalization
-import analysis.kadison_kastler.RandomizedRMS
+import Analysis.KadisonKastler.RecoveryRowNormalization
+import Analysis.KadisonKastler.RandomizedRMS
 
 namespace OAI
 

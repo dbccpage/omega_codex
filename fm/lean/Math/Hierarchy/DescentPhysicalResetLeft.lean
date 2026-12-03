@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetPrime
-import hierarchy.DescentResetDateStencil
-import hierarchy.DescentRecordedIssuedStencil
+import Hierarchy.DescentPhysicalResetPrime
+import Hierarchy.DescentResetDateStencil
+import Hierarchy.DescentRecordedIssuedStencil
 
 namespace OAI
 /-! # The fixed reset program through the selected rotation and all paid stencil cells -/

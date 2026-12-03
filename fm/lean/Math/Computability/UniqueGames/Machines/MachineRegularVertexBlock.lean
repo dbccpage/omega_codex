@@ -1,7 +1,7 @@
-import computability.unique_games.machines.MachineRegularDummyRow
-import computability.unique_games.machines.MachineRegularInternalRow
-import computability.unique_games.machines.MachineRegularOriginalClean
-import computability.unique_games.pcp.PreprocessingRegularWords
+import Computability.UniqueGames.Machines.MachineRegularDummyRow
+import Computability.UniqueGames.Machines.MachineRegularInternalRow
+import Computability.UniqueGames.Machines.MachineRegularOriginalClean
+import Computability.UniqueGames.PCP.PreprocessingRegularWords
 
 namespace OAI
 

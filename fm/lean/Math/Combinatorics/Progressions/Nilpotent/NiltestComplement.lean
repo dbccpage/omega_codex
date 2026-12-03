@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeEquivalenceTransitivity
+import Combinatorics.Progressions.Estimates.NativeEquivalenceTransitivity
 
 namespace OAI
 

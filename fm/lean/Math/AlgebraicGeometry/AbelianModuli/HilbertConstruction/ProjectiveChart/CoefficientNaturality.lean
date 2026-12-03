@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.OverlapMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoefficientFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.OverlapMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoefficientFunctoriality
 
 /-! # Coefficient Naturality -/
 

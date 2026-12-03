@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.H1
+import Analysis.PDE.Weak.Elliptic.H1
 
 noncomputable section
 open Set _root_.MeasureTheory

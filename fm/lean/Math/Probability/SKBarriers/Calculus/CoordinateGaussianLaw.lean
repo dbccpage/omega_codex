@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyJointMoment
-import probability.sk_barriers.gaussian.FiberGaussian
+import Probability.SKBarriers.Hierarchy.HierarchyJointMoment
+import Probability.SKBarriers.Gaussian.FiberGaussian
 
 namespace OAI
 

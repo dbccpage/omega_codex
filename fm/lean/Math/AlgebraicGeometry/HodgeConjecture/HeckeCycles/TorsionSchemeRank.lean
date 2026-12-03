@@ -1,7 +1,7 @@
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationDegree
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryQuotients
-import algebraic_geometry.abelian_scheme.frobenius_kernel.QuotientDimension
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.TorsionFinite
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationDegree
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryQuotients
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.QuotientDimension
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.TorsionFinite
 
 /-! # Torsion Scheme Rank -/
 

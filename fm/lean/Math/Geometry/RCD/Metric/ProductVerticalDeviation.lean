@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ProductPackingGrid
+import Geometry.RCD.Metric.ProductPackingGrid
 
 namespace OAI
 

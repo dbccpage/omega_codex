@@ -1,5 +1,5 @@
-import hierarchy.DescentResetFrontMenu
-import hierarchy.DescentDatedCandidateSheets
+import Hierarchy.DescentResetFrontMenu
+import Hierarchy.DescentDatedCandidateSheets
 
 namespace OAI
 /-! # Public shapes of all four original directed candidate families -/

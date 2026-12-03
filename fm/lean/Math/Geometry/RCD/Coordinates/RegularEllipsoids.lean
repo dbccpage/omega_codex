@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularWorkingChart
-import geometry.rcd.coordinates.CoordinateEllipsoids
+import Geometry.RCD.Coordinates.RegularWorkingChart
+import Geometry.RCD.Coordinates.CoordinateEllipsoids
 
 namespace OAI
 

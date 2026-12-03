@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.TransverseFiniteFrameCorrection
-import algebraic_geometry.resolution.blowups.JacobianNeighborhood
-import algebraic_geometry.resolution.blowups.smooth.QuotientPairBlowup
+import AlgebraicGeometry.Resolution.Blowups.TransverseFiniteFrameCorrection
+import AlgebraicGeometry.Resolution.Blowups.JacobianNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Smooth.QuotientPairBlowup
 
 /-! # Normal Quotient Frame Blowup -/
 

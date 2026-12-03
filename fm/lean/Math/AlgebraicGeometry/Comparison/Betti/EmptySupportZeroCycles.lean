@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.SupportedZeroCycles
+import AlgebraicGeometry.Comparison.Betti.SupportedZeroCycles
 import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-! # Empty Support Zero Cycles -/

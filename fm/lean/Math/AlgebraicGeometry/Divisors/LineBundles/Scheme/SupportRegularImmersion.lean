@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportedCycleClass
-import algebraic_geometry.cycle_class.thom.scheme.ClosedImmersion
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportedCycleClass
+import AlgebraicGeometry.CycleClass.Thom.Scheme.ClosedImmersion
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
 
 /-! # Support Regular Immersion -/
 

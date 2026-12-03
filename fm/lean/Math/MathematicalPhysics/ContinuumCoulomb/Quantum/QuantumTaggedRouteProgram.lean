@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutingTable
-import mathematical_physics.continuum_coulomb.quantum.QuantumCellCatalogProgram
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutingTable
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCellCatalogProgram
 
 namespace OAI
 

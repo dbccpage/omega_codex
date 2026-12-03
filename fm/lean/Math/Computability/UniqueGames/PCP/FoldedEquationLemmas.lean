@@ -7,8 +7,8 @@ import Mathlib.Data.Rat.Lemmas
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
-import computability.unique_games.reduction.ActualCanonicalLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
+import Computability.UniqueGames.Reduction.ActualCanonicalLemmas
 
 namespace OAI
 

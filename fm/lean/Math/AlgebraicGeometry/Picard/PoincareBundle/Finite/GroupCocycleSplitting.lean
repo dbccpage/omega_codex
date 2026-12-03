@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.SchemeCocycleSplitting
-import algebraic_geometry.picard.poincare_bundle.SchemeCocycleTransport
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeCocycleSplitting
+import AlgebraicGeometry.Picard.PoincareBundle.SchemeCocycleTransport
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
 
 /-! # Group Cocycle Splitting -/
 

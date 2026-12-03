@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalBookCalibration
-import hierarchy.DescentTerminalFormatCalibration
-import hierarchy.DescentEarlyMatrixBudget
-import hierarchy.DescentExteriorTableBits
+import Hierarchy.DescentTerminalBookCalibration
+import Hierarchy.DescentTerminalFormatCalibration
+import Hierarchy.DescentEarlyMatrixBudget
+import Hierarchy.DescentExteriorTableBits
 
 namespace OAI
 namespace Hierarchy.DescentSixParty

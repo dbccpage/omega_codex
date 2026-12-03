@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.CoprimeKernelIso
-import algebraic_geometry.picard.poincare_bundle.kernel.TypeTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.CoprimeKernelIso
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.TypeTransport
 
 /-! # Type Descent -/
 

@@ -1,5 +1,5 @@
-import algebra.determinantal.ConductorDimension
-import algebra.determinantal.InitialForm
+import Algebra.Determinantal.ConductorDimension
+import Algebra.Determinantal.InitialForm
 
 namespace OAI
 

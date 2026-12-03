@@ -1,5 +1,5 @@
-import geometry.rcd.heat.CompactHeatOsmoticVanishing
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Heat.CompactHeatOsmoticVanishing
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

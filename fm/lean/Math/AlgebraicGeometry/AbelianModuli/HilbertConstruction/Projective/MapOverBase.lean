@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.Flatness
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.Flatness
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 
 /-! # Map Over Base -/

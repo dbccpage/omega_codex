@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.ManifoldOpenIntegration
-import analysis.differential_forms.manifold.ComplexSheafCategory
+import AlgebraicTopology.DeRham.Comparison.ManifoldOpenIntegration
+import Analysis.DifferentialForms.Manifold.ComplexSheafCategory
 
 /-! # Integration Sheaf Map -/
 

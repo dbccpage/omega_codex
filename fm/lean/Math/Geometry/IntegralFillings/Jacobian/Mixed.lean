@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.integral_fillings.jacobian.ClosedForms
+import Geometry.IntegralFillings.Jacobian.ClosedForms
 
 namespace OAI
 

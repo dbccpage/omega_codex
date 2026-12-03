@@ -1,4 +1,4 @@
-import combinatorics.clique_free.LocalWalk
+import Combinatorics.CliqueFree.LocalWalk
 
 namespace OAI
 

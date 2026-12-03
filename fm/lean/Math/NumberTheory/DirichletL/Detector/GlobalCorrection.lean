@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.detector.GlobalHolomorphic
-import number_theory.dirichlet_l.detector.HighEulerRational
-import number_theory.dirichlet_l.detector.PrincipalProduct
-import number_theory.dirichlet_l.hecke.Euler
+import NumberTheory.DirichletL.Detector.GlobalHolomorphic
+import NumberTheory.DirichletL.Detector.HighEulerRational
+import NumberTheory.DirichletL.Detector.PrincipalProduct
+import NumberTheory.DirichletL.Hecke.Euler
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.InitialOrientationCall
-import optimization.linear_programming.recovery.InitialOrientationCost
-import optimization.linear_programming.recovery.InitialPairParity
+import Optimization.LinearProgramming.Recovery.InitialOrientationCall
+import Optimization.LinearProgramming.Recovery.InitialOrientationCost
+import Optimization.LinearProgramming.Recovery.InitialPairParity
 
 /-! The first rational LP decision and the physical matrix supplied to every
 later support query. The original LP remains readable throughout. -/

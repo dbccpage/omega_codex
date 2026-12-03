@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.ConnectedEtaleLifts
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.Schemes
+import AlgebraicGeometry.AbelianScheme.CentralAction.ConnectedEtaleLifts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.Schemes
 
 /-! # Etale Cancellation -/
 

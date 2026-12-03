@@ -1,5 +1,5 @@
-import probability.sle.geometry.ScaledMarkedKernel
-import probability.sle.geometry.NormalizedMarkedState
+import Probability.SLE.Geometry.ScaledMarkedKernel
+import Probability.SLE.Geometry.NormalizedMarkedState
 
 namespace OAI
 

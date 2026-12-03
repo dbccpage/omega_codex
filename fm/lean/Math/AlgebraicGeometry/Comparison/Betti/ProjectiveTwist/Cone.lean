@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.laurent.ConeOn
-import algebraic_geometry.comparison.betti.HomogeneousLaurent
-import algebraic_geometry.comparison.betti.holomorphic.DomainCongr
-import algebraic_geometry.comparison.betti.projective_twist.SectionCoordinates
+import AlgebraicGeometry.Comparison.Betti.Laurent.ConeOn
+import AlgebraicGeometry.Comparison.Betti.HomogeneousLaurent
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.DomainCongr
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.SectionCoordinates
 
 /-! # Cone -/
 

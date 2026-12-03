@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMStripColumnPrograms
-import hierarchy.ProtocolRAMStripEdgeIDs
-import hierarchy.ProtocolRAMBoughtSockets
-import hierarchy.ProbePayloadFixedJoins
+import Hierarchy.ProtocolRAMStripColumnPrograms
+import Hierarchy.ProtocolRAMStripEdgeIDs
+import Hierarchy.ProtocolRAMBoughtSockets
+import Hierarchy.ProbePayloadFixedJoins
 
 namespace OAI
 /-! # The three physical horizontal edge kinds on original strip occurrences -/

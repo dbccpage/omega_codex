@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.WordPacking
-import representation_theory.universal_square.support.PartWords
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.WordPacking
+import RepresentationTheory.UniversalSquare.Support.PartWords
 
 namespace OAI
 

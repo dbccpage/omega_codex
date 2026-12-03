@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.IntegerQuotient
-import algebraic_geometry.hilbert_scheme.presentations.cech.SectionMap
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Localization
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.IntegerQuotient
+import AlgebraicGeometry.HilbertScheme.Presentations.Cech.SectionMap
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Localization
 
 /-! # Saturated Cech Augmentation -/
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseAxisProposal
-import combinatorics.contingency_tables.dense.GridMetropolis
+import Combinatorics.ContingencyTables.Dense.DenseAxisProposal
+import Combinatorics.ContingencyTables.Dense.GridMetropolis
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

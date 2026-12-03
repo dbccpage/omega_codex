@@ -8,7 +8,7 @@ import Mathlib.Algebra.Homology.Embedding.ExtendHomology
 import Mathlib.CategoryTheory.Abelian.Injective.Ext
 import Mathlib.CategoryTheory.Abelian.RightDerived
 import Mathlib.CategoryTheory.Sites.GlobalSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.Cohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.Cohomology
 
 /-! # Represented Cochain Sections -/
 

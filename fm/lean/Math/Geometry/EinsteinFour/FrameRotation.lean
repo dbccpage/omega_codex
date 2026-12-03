@@ -1,5 +1,5 @@
-import geometry.einstein_four.FrameBundle
-import geometry.einstein_four.AngularCurvature
+import Geometry.EinsteinFour.FrameBundle
+import Geometry.EinsteinFour.AngularCurvature
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PotentialRectangleACL
+import Analysis.CircleDomains.Sobolev.PotentialRectangleACL
 import Mathlib.MeasureTheory.Function.L2Space
 
 namespace OAI

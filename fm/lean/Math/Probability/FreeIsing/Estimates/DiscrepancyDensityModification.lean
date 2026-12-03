@@ -1,5 +1,5 @@
-import probability.free_ising.energy.DiscrepancyRowEnergy
-import probability.free_ising.estimates.ProgressivePrimitiveFubini
+import Probability.FreeIsing.Energy.DiscrepancyRowEnergy
+import Probability.FreeIsing.Estimates.ProgressivePrimitiveFubini
 
 namespace OAI
 

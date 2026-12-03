@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteSewnTileCovers
-import computability.border_vnp.FiniteSewnFieldDirectory
+import Computability.BorderVNP.FiniteSewnTileCovers
+import Computability.BorderVNP.FiniteSewnFieldDirectory
 
 /-! # Public row charge of the real finite candidate's sewn programs
 

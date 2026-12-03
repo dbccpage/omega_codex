@@ -1,5 +1,5 @@
-import computability.unique_games.decoding.MaskMomentLemmas
-import computability.unique_games.decoding.UpperBound
+import Computability.UniqueGames.Decoding.MaskMomentLemmas
+import Computability.UniqueGames.Decoding.UpperBound
 
 namespace OAI
 

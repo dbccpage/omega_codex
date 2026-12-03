@@ -1,5 +1,5 @@
-import analysis.kls.stein.SteinHessianDefs
-import analysis.kls.sobolev.TestFunctions
+import Analysis.KLS.Stein.SteinHessianDefs
+import Analysis.KLS.Sobolev.TestFunctions
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.Matrix.Normed
 import Mathlib.Analysis.Convex.Deriv

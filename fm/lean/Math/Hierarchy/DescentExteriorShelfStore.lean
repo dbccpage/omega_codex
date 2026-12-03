@@ -1,4 +1,4 @@
-import hierarchy.DescentPublicExteriorRelocation
+import Hierarchy.DescentPublicExteriorRelocation
 
 namespace OAI
 /-! # Addressing the seventeen original exterior shelf banks -/

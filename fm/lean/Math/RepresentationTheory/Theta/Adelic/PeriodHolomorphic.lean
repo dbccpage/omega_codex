@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.PeriodCoordinates
-import algebraic_geometry.hodge_conjecture.theta_cycle.MatrixCalculus
+import RepresentationTheory.Theta.Adelic.PeriodCoordinates
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.MatrixCalculus
 
 /-! # Period Holomorphic -/
 

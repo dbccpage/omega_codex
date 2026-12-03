@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert.ParameterEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Hilbert.ParameterEquivalence
 
 /-! # Parameter Universality -/
 

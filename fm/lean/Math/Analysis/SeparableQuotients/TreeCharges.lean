@@ -1,4 +1,4 @@
-import analysis.separable_quotients.NormingTrees
+import Analysis.SeparableQuotients.NormingTrees
 
 namespace OAI
 

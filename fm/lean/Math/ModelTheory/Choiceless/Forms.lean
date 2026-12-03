@@ -1,4 +1,4 @@
-import model_theory.choiceless.Hereditary
+import ModelTheory.Choiceless.Hereditary
 
 namespace OAI
 

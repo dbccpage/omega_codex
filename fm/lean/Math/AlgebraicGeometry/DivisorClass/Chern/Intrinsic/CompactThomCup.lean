@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.CompactThomStage
-import algebraic_geometry.divisor_class.chern.compact.ThomIntrinsicCup
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.CompactThomStage
+import AlgebraicGeometry.DivisorClass.Chern.Compact.ThomIntrinsicCup
 
 /-! # Compact Thom Cup -/
 

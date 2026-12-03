@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.SmallProxy
+import Optimization.LinearProgramming.Compression.SmallProxy
 
 namespace OAI
 namespace Optimization

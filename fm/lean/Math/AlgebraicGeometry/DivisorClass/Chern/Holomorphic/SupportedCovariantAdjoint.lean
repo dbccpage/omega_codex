@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.LocalCovariantAdjoint
-import algebraic_geometry.divisor_class.chern.holomorphic.SupportedForms
-import analysis.hodge_theory.decomposition.AdjointManifold
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.LocalCovariantAdjoint
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.SupportedForms
+import Analysis.HodgeTheory.Decomposition.AdjointManifold
 
 /-! # Supported Covariant Adjoint -/
 

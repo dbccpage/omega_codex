@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.CopyListEncoding
-import combinatorics.k_median.geometry.RationalNearestCopies
+import Combinatorics.KMedian.Process.CopyListEncoding
+import Combinatorics.KMedian.Geometry.RationalNearestCopies
 
 namespace OAI
 

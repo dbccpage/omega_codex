@@ -1,4 +1,4 @@
-import analysis.free_entropy.SpectralTestFunctions
+import Analysis.FreeEntropy.SpectralTestFunctions
 
 namespace OAI
 

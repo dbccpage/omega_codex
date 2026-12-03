@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.QualitativeShortSums
-import number_theory.two_point.bounds.QualitativeSieveParameters
+import NumberTheory.TwoPoint.Bounds.QualitativeShortSums
+import NumberTheory.TwoPoint.Bounds.QualitativeSieveParameters
 
 namespace OAI
 

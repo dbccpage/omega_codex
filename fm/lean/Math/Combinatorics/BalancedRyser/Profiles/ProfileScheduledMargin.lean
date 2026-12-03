@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.ProfileClassMargin
-import combinatorics.balanced_ryser.profiles.ProfileScheduledMarks
+import Combinatorics.BalancedRyser.Profiles.ProfileClassMargin
+import Combinatorics.BalancedRyser.Profiles.ProfileScheduledMarks
 
 namespace OAI
 

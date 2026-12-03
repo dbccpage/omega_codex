@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.StretchProducts
+import LinearAlgebra.SpectralBooks.StretchProducts
 
 /-! # Additivity of price on product words -/
 

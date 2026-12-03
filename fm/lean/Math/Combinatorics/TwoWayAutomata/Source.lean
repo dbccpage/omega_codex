@@ -1,5 +1,5 @@
-import combinatorics.two_way_automata.Normalization
-import combinatorics.two_way_automata.RelationMonoid
+import Combinatorics.TwoWayAutomata.Normalization
+import Combinatorics.TwoWayAutomata.RelationMonoid
 
 namespace OAI
 

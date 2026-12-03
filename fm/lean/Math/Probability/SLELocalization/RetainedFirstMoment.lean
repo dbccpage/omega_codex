@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sle_localization.FiniteTimeMass
-import probability.sle_localization.MeshExponents
-import probability.sle.ClippedCoordinates
+import Probability.SLELocalization.FiniteTimeMass
+import Probability.SLELocalization.MeshExponents
+import Probability.SLE.ClippedCoordinates
 
 namespace OAI
 

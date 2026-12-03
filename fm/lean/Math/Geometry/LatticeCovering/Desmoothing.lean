@@ -1,4 +1,4 @@
-import geometry.lattice_covering.ProjectionBounds
+import Geometry.LatticeCovering.ProjectionBounds
 
 namespace OAI
 

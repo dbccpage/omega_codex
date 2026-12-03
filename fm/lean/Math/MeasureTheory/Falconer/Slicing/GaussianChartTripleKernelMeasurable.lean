@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianChartTripleAverage
+import MeasureTheory.Falconer.Slicing.GaussianChartTripleAverage
 
 namespace OAI
 

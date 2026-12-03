@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.reference_fiber.FiberLevel
-import representation_theory.theta.geometric.reference_fiber.Action
-import representation_theory.theta.geometric.intrinsic.PolarizedComparisonLevel
-import representation_theory.theta.geometric.DistinctFiberPELComparison
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.FiberLevel
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.Action
+import RepresentationTheory.Theta.Geometric.Intrinsic.PolarizedComparisonLevel
+import RepresentationTheory.Theta.Geometric.DistinctFiberPELComparison
 
 /-! # Moduli Point -/
 

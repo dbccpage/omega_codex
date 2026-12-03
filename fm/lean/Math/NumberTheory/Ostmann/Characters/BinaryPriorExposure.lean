@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.BinaryExposureLeaves
-import number_theory.ostmann.characters.PriorResidueDomination
+import NumberTheory.Ostmann.Characters.BinaryExposureLeaves
+import NumberTheory.Ostmann.Characters.PriorResidueDomination
 
 namespace OAI
 

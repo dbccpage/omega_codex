@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_tower.SerreNaturality
-import number_theory.padic_hodge.integral_comparison.InternalHomConcentrationNaturality
-import number_theory.padic_hodge.integral_comparison.trace.PureSerre
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.SerreNaturality
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomConcentrationNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Trace.PureSerre
 
 /-! # Pure Duality -/
 

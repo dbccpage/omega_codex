@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.PathForest
-import combinatorics.triangle_removal.process.LocalChoiceRank
+import Combinatorics.TriangleRemoval.Process.PathForest
+import Combinatorics.TriangleRemoval.Process.LocalChoiceRank
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelRadonMoments
-import probability.sle.gauge.WeightedMomentIntegration
+import Probability.SLE.Mass.LevelRadonMoments
+import Probability.SLE.Gauge.WeightedMomentIntegration
 
 namespace OAI
 

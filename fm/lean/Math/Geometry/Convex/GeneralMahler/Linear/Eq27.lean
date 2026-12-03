@@ -1,6 +1,6 @@
-import geometry.convex.general_mahler.linear.Comm
-import geometry.convex.general_mahler.linear.Gauss
-import geometry.convex.general_mahler.linear.Nu
+import Geometry.Convex.GeneralMahler.Linear.Comm
+import Geometry.Convex.GeneralMahler.Linear.Gauss
+import Geometry.Convex.GeneralMahler.Linear.Nu
 
 namespace OAI
 /-! §06 final commutator comparison. -/

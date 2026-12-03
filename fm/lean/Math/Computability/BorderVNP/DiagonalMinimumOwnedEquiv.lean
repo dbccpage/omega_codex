@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalOwnedCheckedMinimum
+import Computability.BorderVNP.DiagonalOwnedCheckedMinimum
 
 /-! # The actual owned traversal on the already checked least coordinate -/
 

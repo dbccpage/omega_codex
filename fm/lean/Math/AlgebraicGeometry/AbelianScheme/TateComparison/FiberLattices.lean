@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricLattice
-import algebraic_geometry.abelian_scheme.tate_comparison.FlagComposites
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitBlocks
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricLattice
+import AlgebraicGeometry.AbelianScheme.TateComparison.FlagComposites
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitBlocks
 
 /-! # Fiber Lattices -/
 

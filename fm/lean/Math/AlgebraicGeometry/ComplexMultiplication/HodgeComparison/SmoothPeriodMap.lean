@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPeriodMap
-import algebraic_geometry.complex_multiplication.hodge_comparison.QuotientTangentCoordinates
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPeriodMap
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.QuotientTangentCoordinates
 
 /-! # Smooth Period Map -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.sparse_bounds.SparseReduction
+import Probability.BinarySweep.SparseBounds.SparseReduction
 
 namespace OAI
 

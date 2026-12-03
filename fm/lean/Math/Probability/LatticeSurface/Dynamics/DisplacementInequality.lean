@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.convexity.QuantileTransport
+import Probability.LatticeSurface.Convexity.QuantileTransport
 
 namespace OAI
 

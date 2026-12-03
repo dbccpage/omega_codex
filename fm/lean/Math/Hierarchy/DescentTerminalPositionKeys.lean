@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPositionIssue
-import hierarchy.DescentTerminalEmittedKey
-import hierarchy.DescentTerminalPackedLeafRAM
-import hierarchy.DescentTerminalChronologicalChip
+import Hierarchy.DescentTerminalPositionIssue
+import Hierarchy.DescentTerminalEmittedKey
+import Hierarchy.DescentTerminalPackedLeafRAM
+import Hierarchy.DescentTerminalChronologicalChip
 
 namespace OAI
 /-! # Genuine surviving graph-row keys at the universal static chip address -/

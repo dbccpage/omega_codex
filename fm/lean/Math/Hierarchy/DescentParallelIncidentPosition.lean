@@ -1,5 +1,5 @@
-import hierarchy.DescentParallelBase
-import hierarchy.DescentSharedCableSiblings
+import Hierarchy.DescentParallelBase
+import Hierarchy.DescentSharedCableSiblings
 
 namespace OAI
 /-! # Absolute local incidence slots of all children, including previous tethers -/

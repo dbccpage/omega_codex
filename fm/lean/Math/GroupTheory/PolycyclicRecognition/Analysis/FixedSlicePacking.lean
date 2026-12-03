@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.LowerPacking
+import GroupTheory.PolycyclicRecognition.Analysis.LowerPacking
 import Mathlib.Topology.Maps.Proper.Basic
 
 namespace OAI

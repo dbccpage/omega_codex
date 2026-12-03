@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.geometry.ArrivalDomain
+import Analysis.VlasovMaxwell.Geometry.ArrivalDomain
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceMotionBudget
+import Analysis.LipschitzHilbert.Trees.SourceMotionBudget
 
 namespace OAI
 

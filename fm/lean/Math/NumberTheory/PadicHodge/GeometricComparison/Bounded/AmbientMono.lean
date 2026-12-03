@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.AmbientFaithful
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Site
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.AmbientFaithful
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Site
 
 /-! # Ambient Mono -/
 

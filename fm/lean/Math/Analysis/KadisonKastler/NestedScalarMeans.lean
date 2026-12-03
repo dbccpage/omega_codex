@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundedFamilyCurry
-import analysis.kadison_kastler.ScalarBoundaryMean
+import Analysis.KadisonKastler.BoundedFamilyCurry
+import Analysis.KadisonKastler.ScalarBoundaryMean
 
 namespace OAI
 

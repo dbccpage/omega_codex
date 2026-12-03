@@ -1,1 +1,1 @@
-import number_theory.egyptian_fractions.SecondDifference
+import NumberTheory.EgyptianFractions.SecondDifference

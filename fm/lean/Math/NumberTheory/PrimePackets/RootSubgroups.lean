@@ -1,6 +1,6 @@
 import Mathlib
-import number_theory.prime_packets.AtomMass
-import number_theory.prime_packets.EntropyMixtures
+import NumberTheory.PrimePackets.AtomMass
+import NumberTheory.PrimePackets.EntropyMixtures
 
 namespace OAI
 

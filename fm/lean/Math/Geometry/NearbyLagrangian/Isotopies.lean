@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.HamiltonianFlow
-import geometry.nearby_lagrangian.CotangentModel
+import Geometry.NearbyLagrangian.HamiltonianFlow
+import Geometry.NearbyLagrangian.CotangentModel
 
 namespace OAI
 

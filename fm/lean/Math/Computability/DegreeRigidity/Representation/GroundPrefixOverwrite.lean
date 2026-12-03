@@ -1,5 +1,5 @@
-import computability.degree_rigidity.effective.PrefixSingletonRealization
-import computability.degree_rigidity.cohen_forcing.CohenPrefixOverwrite
+import Computability.DegreeRigidity.Effective.PrefixSingletonRealization
+import Computability.DegreeRigidity.CohenForcing.CohenPrefixOverwrite
 
 namespace OAI
 

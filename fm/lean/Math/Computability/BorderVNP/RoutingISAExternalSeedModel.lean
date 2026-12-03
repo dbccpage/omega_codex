@@ -1,6 +1,6 @@
-import computability.border_vnp.RoutingISAExternalBank
-import computability.border_vnp.RoutingISACompactWriteLoop
-import computability.border_vnp.PackedDirectoryWriter
+import Computability.BorderVNP.RoutingISAExternalBank
+import Computability.BorderVNP.RoutingISACompactWriteLoop
+import Computability.BorderVNP.PackedDirectoryWriter
 
 /-!
 # Seeding the sparse cell descriptor from live boundary words

@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.PhysicalFiniteJets
-import analysis.ancient_flat.evolution.PhysicalFromWindow
-import analysis.ancient_flat.regularity.MovingFourthHolder
+import Analysis.AncientFlat.Regularity.PhysicalFiniteJets
+import Analysis.AncientFlat.Evolution.PhysicalFromWindow
+import Analysis.AncientFlat.Regularity.MovingFourthHolder
 
 namespace OAI
 noncomputable section

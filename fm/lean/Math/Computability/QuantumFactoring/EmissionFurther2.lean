@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.NativeAIGSubProcedure
+import Computability.QuantumFactoring.NativeAIGSubProcedure
 
 namespace OAI
 

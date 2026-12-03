@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.FieldProductComponents
+import AlgebraicGeometry.ComplexMultiplication.FieldProductComponents
 
 /-! # Coordinate Sum -/
 

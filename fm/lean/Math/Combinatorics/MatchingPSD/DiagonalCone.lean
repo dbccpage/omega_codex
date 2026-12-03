@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_psd.PSDCompression
-import combinatorics.matching_psd.PSDTopology
-import combinatorics.matching_psd.MatrixBounds
+import Combinatorics.MatchingPSD.PSDCompression
+import Combinatorics.MatchingPSD.PSDTopology
+import Combinatorics.MatchingPSD.MatrixBounds
 
 namespace OAI
 

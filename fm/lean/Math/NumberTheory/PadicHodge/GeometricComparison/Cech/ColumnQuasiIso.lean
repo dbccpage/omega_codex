@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.module.ProductQuasiIso
-import algebraic_geometry.crystalline.cohomology.cech.CochainLimits
-import number_theory.padic_hodge.integral_comparison.QuasiIsoFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.Module.ProductQuasiIso
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CochainLimits
+import NumberTheory.PadicHodge.IntegralComparison.QuasiIsoFunctorIso
 
 /-! # Column Quasi Iso -/
 

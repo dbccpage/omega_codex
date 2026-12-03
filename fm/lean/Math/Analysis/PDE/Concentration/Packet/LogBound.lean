@@ -1,4 +1,4 @@
-import analysis.pde.concentration.LogarithmicScale
+import Analysis.PDE.Concentration.LogarithmicScale
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

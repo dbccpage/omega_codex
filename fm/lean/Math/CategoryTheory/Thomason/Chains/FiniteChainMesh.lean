@@ -1,10 +1,10 @@
-import category_theory.thomason.GlobularComplexes
-import category_theory.thomason.gray.SimplicialHomotopyWhiskering
-import category_theory.thomason.simplicial.CanonicalExtensionAnodyneHorn
-import category_theory.thomason.simplicial.CanonicalExtensionCartesian
-import category_theory.thomason.simplicial.ConstructedExtensionLocalizer
-import category_theory.thomason.simplicial.SubdivisionWeakLifting
-import category_theory.thomason.transfer.FiniteEmptyAttachmentFibers
+import CategoryTheory.Thomason.GlobularComplexes
+import CategoryTheory.Thomason.Gray.SimplicialHomotopyWhiskering
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionAnodyneHorn
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionCartesian
+import CategoryTheory.Thomason.Simplicial.ConstructedExtensionLocalizer
+import CategoryTheory.Thomason.Simplicial.SubdivisionWeakLifting
+import CategoryTheory.Thomason.Transfer.FiniteEmptyAttachmentFibers
 
 namespace OAI
 

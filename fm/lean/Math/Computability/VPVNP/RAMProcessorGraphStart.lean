@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMProcessorGraphCredit
+import Computability.VPVNP.RAMProcessorGraphCredit
 
 /-!
 # Beginning a charged call in the site graph

@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayTopology
+import Dynamics.StandardMap.ArrayTopology
 
 namespace OAI
 

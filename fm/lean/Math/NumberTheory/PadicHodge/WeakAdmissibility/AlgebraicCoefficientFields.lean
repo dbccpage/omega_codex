@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.CoefficientComparison
+import NumberTheory.PadicHodge.WeakAdmissibility.CoefficientComparison
 
 /-! # Algebraic Coefficient Fields -/
 

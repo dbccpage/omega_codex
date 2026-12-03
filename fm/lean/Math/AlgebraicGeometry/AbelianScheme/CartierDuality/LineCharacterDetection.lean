@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.LineHomDescent
-import algebraic_geometry.picard.homomorphisms.KernelCharacterDetection
-import algebraic_geometry.picard.homomorphisms.CharacterSpan
+import AlgebraicGeometry.AbelianScheme.CartierDuality.LineHomDescent
+import AlgebraicGeometry.Picard.Homomorphisms.KernelCharacterDetection
+import AlgebraicGeometry.Picard.Homomorphisms.CharacterSpan
 
 /-! # Line Character Detection -/
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.MarkerRootIdentity
+import Probability.DilutedSpin.MarkerRootIdentity
 
 namespace OAI
 

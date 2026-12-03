@@ -1,4 +1,4 @@
-import analysis.planar_packing.Quadrature
+import Analysis.PlanarPacking.Quadrature
 
 namespace OAI
 

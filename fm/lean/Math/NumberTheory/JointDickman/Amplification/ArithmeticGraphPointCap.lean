@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.amplification.GraphCandidateDecoding
-import number_theory.joint_dickman.probability.QuotientSiteUnion
-import number_theory.joint_dickman.amplification.CandidateWeightCap
+import NumberTheory.JointDickman.Amplification.GraphCandidateDecoding
+import NumberTheory.JointDickman.Probability.QuotientSiteUnion
+import NumberTheory.JointDickman.Amplification.CandidateWeightCap
 
 namespace OAI
 

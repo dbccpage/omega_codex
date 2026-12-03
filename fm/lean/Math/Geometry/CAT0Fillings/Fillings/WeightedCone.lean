@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.fillings.Attainment
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Fillings.Attainment
 
 namespace OAI
 

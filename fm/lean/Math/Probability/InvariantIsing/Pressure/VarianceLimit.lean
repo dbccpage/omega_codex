@@ -1,4 +1,4 @@
-import probability.ising_perceptron.PartitionPowLe
+import Probability.IsingPerceptron.PartitionPowLe
 
 namespace OAI
 

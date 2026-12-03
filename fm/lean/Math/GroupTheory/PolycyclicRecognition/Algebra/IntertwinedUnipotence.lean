@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.IntertwinedActionWords
+import GroupTheory.PolycyclicRecognition.Algebra.IntertwinedActionWords
 import Mathlib.RingTheory.Nilpotent.Basic
 
 namespace OAI

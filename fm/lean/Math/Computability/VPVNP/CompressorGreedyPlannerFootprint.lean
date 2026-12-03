@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorGreedyVisitWalk
-import computability.vpvnp.CompressorHeaderOperands
+import Computability.VPVNP.CompressorGreedyVisitWalk
+import Computability.VPVNP.CompressorHeaderOperands
 
 /-! # Reads of the six greedy launch recipes
 

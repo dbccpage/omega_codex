@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ConcreteAffineMeshBoundary
+import Combinatorics.Progressions.Lattices.ConcreteAffineMeshBoundary
 
 namespace OAI
 

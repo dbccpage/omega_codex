@@ -1,8 +1,8 @@
-import geometry.nodal_sets.elliptic.CubeControlExpectation
-import geometry.nodal_sets.elliptic.CubeGradientBound
-import geometry.nodal_sets.elliptic.FirstMomentFromSquare
-import geometry.nodal_sets.waves.GaussianGradientSupremum
-import geometry.nodal_sets.waves.GaussianPartialMeasurability
+import Geometry.NodalSets.Elliptic.CubeControlExpectation
+import Geometry.NodalSets.Elliptic.CubeGradientBound
+import Geometry.NodalSets.Elliptic.FirstMomentFromSquare
+import Geometry.NodalSets.Waves.GaussianGradientSupremum
+import Geometry.NodalSets.Waves.GaussianPartialMeasurability
 
 namespace OAI
 

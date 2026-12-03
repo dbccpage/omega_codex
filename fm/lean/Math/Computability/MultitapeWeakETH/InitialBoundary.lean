@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.InitialHeader
-import computability.vpvnp.CompressorCompiledResident
+import Computability.MultitapeWeakETH.InitialHeader
+import Computability.VPVNP.CompressorCompiledResident
 
 /-! # The scheduler's entry memory for a packed formula graph -/
 

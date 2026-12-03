@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.DiagonalSmallResidueNorm
-import number_theory.ostmann.arithmetic.HistorySignedResidueFactorizationBlockDefs
+import NumberTheory.Ostmann.Arithmetic.DiagonalSmallResidueNorm
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResidueFactorizationBlockDefs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalCompleteFields
-import hierarchy.DescentTerminalRolePrefix
-import hierarchy.DescentTerminalPrimitivePublicPair
+import Hierarchy.DescentTerminalCompleteFields
+import Hierarchy.DescentTerminalRolePrefix
+import Hierarchy.DescentTerminalPrimitivePublicPair
 
 namespace OAI
 /-! # Fixed terminal public/operand dispatch followed by the distinct-count and width scans -/

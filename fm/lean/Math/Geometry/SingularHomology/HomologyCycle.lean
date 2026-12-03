@@ -1,4 +1,4 @@
-import dynamics.entropy_counterexample.Definitions
+import Dynamics.EntropyCounterexample.Definitions
 
 namespace OAI
 

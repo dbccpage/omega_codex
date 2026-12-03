@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.VolumeMatrixOperatorLift
-import number_theory.arithmetic_groups.lattices.ambient.OperatorSiegelData
+import NumberTheory.ArithmeticGroups.Lattices.VolumeMatrixOperatorLift
+import NumberTheory.ArithmeticGroups.Lattices.Ambient.OperatorSiegelData
 import Mathlib.LinearAlgebra.UnitaryGroup
 
 /-! # Orthogonal Operator Matrices -/

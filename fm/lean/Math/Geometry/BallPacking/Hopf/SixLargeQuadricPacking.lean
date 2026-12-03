@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.projective.SixLargeCubicPacking
+import Geometry.BallPacking.Projective.SixLargeCubicPacking
 
 namespace OAI
 

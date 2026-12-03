@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.AlphabetReduction
-import computability.max_cut.pcp.UniformRestriction
+import Computability.MaxCut.Machines.AlphabetReduction
+import Computability.MaxCut.PCP.UniformRestriction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.RefreshReadback
-import computability.multitape_weak_eth.RefreshPackets
-import computability.multitape_weak_eth.HistoryCapacity
+import Computability.MultitapeWeakETH.RefreshReadback
+import Computability.MultitapeWeakETH.RefreshPackets
+import Computability.MultitapeWeakETH.HistoryCapacity
 
 /-! # The selected refresh map on the actual retained descriptor memory -/
 

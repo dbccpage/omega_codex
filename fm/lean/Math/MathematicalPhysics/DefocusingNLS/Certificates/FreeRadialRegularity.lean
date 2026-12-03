@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.FreeRadialProfile
+import MathematicalPhysics.DefocusingNLS.Certificates.FreeRadialProfile
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Topology.Order.OrderClosed
 

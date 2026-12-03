@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.Maximal
+import Analysis.Fourier.SquareFunction.Maximal
 
 /-! The actual uncentered Hardy--Littlewood maximal operator used in the
 combining-dilates argument, with its weak bound proved by Vitali covering. -/

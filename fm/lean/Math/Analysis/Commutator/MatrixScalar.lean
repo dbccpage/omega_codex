@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.MatrixFlatten
+import Analysis.Commutator.MatrixFlatten
 
 namespace OAI
 

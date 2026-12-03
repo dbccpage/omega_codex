@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BoundedProfiles
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BoundedProfiles
 
 namespace OAI
 

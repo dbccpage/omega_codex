@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.radial.RiemannDefinitions
+import Geometry.CylinderCovering.Radial.RiemannDefinitions
 
 namespace OAI
 

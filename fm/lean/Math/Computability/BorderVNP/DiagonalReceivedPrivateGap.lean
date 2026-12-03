@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalReceivedReportExtent
-import computability.border_vnp.RoutingISASignedPhysicalRoomParameters
-import computability.border_vnp.PackedFinalCellSupplement
-import computability.border_vnp.CellVisitWidth
+import Computability.BorderVNP.DiagonalReceivedReportExtent
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomParameters
+import Computability.BorderVNP.PackedFinalCellSupplement
+import Computability.BorderVNP.CellVisitWidth
 
 /-! # The immutable source report fits its native private gap and word -/
 

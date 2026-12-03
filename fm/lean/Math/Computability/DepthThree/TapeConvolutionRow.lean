@@ -1,5 +1,5 @@
-import computability.depth_three.TapeConvolutionStep
-import computability.depth_three.TapeNaturalAccess
+import Computability.DepthThree.TapeConvolutionStep
+import Computability.DepthThree.TapeNaturalAccess
 
 namespace OAI
 

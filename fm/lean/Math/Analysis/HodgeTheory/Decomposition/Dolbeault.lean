@@ -1,6 +1,6 @@
-import analysis.hodge_theory.decomposition.Projectors
-import algebraic_topology.de_rham.comparison.ProjectiveComponentPureEquiv
-import algebraic_topology.de_rham.comparison.ManifoldDolbeaultIdentities
+import Analysis.HodgeTheory.Decomposition.Projectors
+import AlgebraicTopology.DeRham.Comparison.ProjectiveComponentPureEquiv
+import AlgebraicTopology.DeRham.Comparison.ManifoldDolbeaultIdentities
 
 /-! # Dolbeault -/
 

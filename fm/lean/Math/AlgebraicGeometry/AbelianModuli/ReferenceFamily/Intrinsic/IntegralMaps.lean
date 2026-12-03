@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Maps
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RationalLattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Maps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RationalLattice
 
 /-! # Integral Maps -/
 

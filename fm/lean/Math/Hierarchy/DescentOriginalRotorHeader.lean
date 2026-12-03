@@ -1,10 +1,10 @@
-import hierarchy.DescentOriginalBoardFields
-import hierarchy.DescentOriginalOperandLocation
-import hierarchy.DescentNamedCableHeaderRoom
-import hierarchy.DescentRegisteredSocketKeys
-import hierarchy.DescentClosedProgramArgument
-import hierarchy.DescentChosenPrivateRotorHeader
-import hierarchy.DescentClosedResetFreshWires
+import Hierarchy.DescentOriginalBoardFields
+import Hierarchy.DescentOriginalOperandLocation
+import Hierarchy.DescentNamedCableHeaderRoom
+import Hierarchy.DescentRegisteredSocketKeys
+import Hierarchy.DescentClosedProgramArgument
+import Hierarchy.DescentChosenPrivateRotorHeader
+import Hierarchy.DescentClosedResetFreshWires
 
 namespace OAI
 /-! # The four actual registered fields of a selected private rotation operand -/

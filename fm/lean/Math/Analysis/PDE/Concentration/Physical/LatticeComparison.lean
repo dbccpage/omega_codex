@@ -1,6 +1,6 @@
-import analysis.pde.concentration.SpatialLatticeCell
-import analysis.pde.concentration.lattice.FiberComparison
-import analysis.pde.green.physical.Comparison
+import Analysis.PDE.Concentration.SpatialLatticeCell
+import Analysis.PDE.Concentration.Lattice.FiberComparison
+import Analysis.PDE.Green.Physical.Comparison
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedPhaseTrial
-import combinatorics.contingency_tables.rooted.RootedTerminalApplication
+import Combinatorics.ContingencyTables.Rooted.RootedPhaseTrial
+import Combinatorics.ContingencyTables.Rooted.RootedTerminalApplication
 
 namespace OAI
 

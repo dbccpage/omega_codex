@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondBlockHarmonicMass
-import number_theory.dirichlet_l.moments.CommonRadicalHarmonicMass
+import NumberTheory.DirichletL.Moments.SecondBlockHarmonicMass
+import NumberTheory.DirichletL.Moments.CommonRadicalHarmonicMass
 
 namespace OAI
 

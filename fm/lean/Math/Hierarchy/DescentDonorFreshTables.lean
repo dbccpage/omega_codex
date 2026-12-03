@@ -1,5 +1,5 @@
-import hierarchy.DescentDonorFreshRAM
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentDonorFreshRAM
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Literal word image and clock for the public per-leaf supply dictionaries -/

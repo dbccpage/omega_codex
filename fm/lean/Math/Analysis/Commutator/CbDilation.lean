@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.PaulsenDilation
+import Analysis.Commutator.PaulsenDilation
 
 namespace OAI
 

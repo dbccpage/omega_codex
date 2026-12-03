@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceShiftSimplex
+import Analysis.LipschitzHilbert.Trees.SourceShiftSimplex
 
 namespace OAI
 

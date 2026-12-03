@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorTokenLedger
-import hierarchy.DescentSeedWorld
+import Hierarchy.DescentExteriorTokenLedger
+import Hierarchy.DescentSeedWorld
 
 namespace OAI
 /-! # The hub equality in each real seed stack has exactly one original external word -/

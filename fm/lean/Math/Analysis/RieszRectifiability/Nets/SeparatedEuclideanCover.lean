@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.SeparatedSupportNets
-import analysis.riesz_rectifiability.packing.EuclideanPackingBound
+import Analysis.RieszRectifiability.Nets.SeparatedSupportNets
+import Analysis.RieszRectifiability.Packing.EuclideanPackingBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingGiantTree
-import number_theory.ostmann.construction.SpectatorProductNorm
+import NumberTheory.Ostmann.Arithmetic.MovingGiantTree
+import NumberTheory.Ostmann.Construction.SpectatorProductNorm
 
 namespace OAI
 

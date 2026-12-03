@@ -5,7 +5,7 @@ import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.Analysis.Normed.Module.RCLike.Extend
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 import Mathlib.Topology.UniformSpace.UniformApproximation
-import analysis.factor_generation.HilbertLimits
+import Analysis.FactorGeneration.HilbertLimits
 
 namespace OAI
 

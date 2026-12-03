@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.ClosedInside
-import geometry.cannon.topology.NoTripleClosedBalls
+import Geometry.Cannon.PlaneTopology.ClosedInside
+import Geometry.Cannon.Topology.NoTripleClosedBalls
 
 namespace OAI
 

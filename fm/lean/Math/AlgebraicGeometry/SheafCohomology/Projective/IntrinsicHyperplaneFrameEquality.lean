@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.HyperplaneFrames
+import AlgebraicGeometry.SheafCohomology.Projective.HyperplaneFrames
 
 /-! # Intrinsic Hyperplane Frame Equality -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.sobolev.BrezisLieb
-import geometry.cat0_fillings.sobolev.CriticalNorm
+import Geometry.CAT0Fillings.Sobolev.BrezisLieb
+import Geometry.CAT0Fillings.Sobolev.CriticalNorm
 
 namespace OAI
 

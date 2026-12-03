@@ -1,6 +1,6 @@
-import computability.vpvnp.PairVertexDispatch
-import computability.vpvnp.PairVertexSelectedReport
-import computability.vpvnp.RAMProcessorReportPrefix
+import Computability.VPVNP.PairVertexDispatch
+import Computability.VPVNP.PairVertexSelectedReport
+import Computability.VPVNP.RAMProcessorReportPrefix
 
 /-!
 # Local row effects under the physical vertex dispatcher

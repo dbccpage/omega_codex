@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.StinespringRepresentation
+import Analysis.BoundedHochschild.StinespringRepresentation
 
 namespace OAI
 

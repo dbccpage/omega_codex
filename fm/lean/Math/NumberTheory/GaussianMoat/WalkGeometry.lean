@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.FiniteLaw
+import NumberTheory.GaussianMoat.FiniteLaw
 
 namespace OAI
 

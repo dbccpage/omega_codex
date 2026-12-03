@@ -1,5 +1,5 @@
-import analysis.pureness.operators.PositiveStateSeparation
-import analysis.pureness.operators.HilbertSumRepresentation
+import Analysis.Pureness.Operators.PositiveStateSeparation
+import Analysis.Pureness.Operators.HilbertSumRepresentation
 
 namespace OAI
 noncomputable section

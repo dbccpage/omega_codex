@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.CycleWeights
+import MathematicalPhysics.Heisenberg.CycleWeights
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileCDFOverlap
-import probability.sk_barriers.scalar.ScalarSusceptibilitySum
+import Probability.SKBarriers.Parisi.QuantileCDFOverlap
+import Probability.SKBarriers.Scalar.ScalarSusceptibilitySum
 
 namespace OAI
 

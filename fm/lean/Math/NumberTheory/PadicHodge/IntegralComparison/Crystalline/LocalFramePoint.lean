@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.RepresentablePointTopology
-import number_theory.padic_hodge.integral_comparison.BigCrystallinePrincipalTopology
-import number_theory.padic_hodge.integral_comparison.crystalline.LocalizationLift
+import NumberTheory.PadicHodge.IntegralComparison.RepresentablePointTopology
+import NumberTheory.PadicHodge.IntegralComparison.BigCrystallinePrincipalTopology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.LocalizationLift
 
 /-! # Local Frame Point -/
 

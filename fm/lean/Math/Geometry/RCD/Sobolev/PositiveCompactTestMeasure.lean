@@ -1,5 +1,5 @@
-import geometry.rcd.metric.BoundedPositiveMeasure
-import geometry.rcd.sobolev.CompactLipschitzTests
+import Geometry.RCD.Metric.BoundedPositiveMeasure
+import Geometry.RCD.Sobolev.CompactLipschitzTests
 
 namespace OAI
 

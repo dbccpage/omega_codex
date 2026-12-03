@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.independent.QuasicoherentKernels
-import number_theory.padic_hodge.integral_comparison.independent.AffineOpenSections
+import NumberTheory.PadicHodge.IntegralComparison.Independent.QuasicoherentKernels
+import NumberTheory.PadicHodge.IntegralComparison.Independent.AffineOpenSections
 import Mathlib.Algebra.Homology.ShortComplex.ExactFunctor
 
 /-! # Module Exact Sections -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.TwoPowerSquares
+import NumberTheory.Ostmann.Arithmetic.TwoPowerSquares
 
 namespace OAI
 

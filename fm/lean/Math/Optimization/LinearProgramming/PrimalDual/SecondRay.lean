@@ -1,7 +1,7 @@
-import optimization.linear_programming.primal_dual.GatherPlan
-import optimization.linear_programming.primal_dual.UnpackFirst
-import optimization.linear_programming.primal_dual.FirstCertificate
-import optimization.linear_programming.ram.EvalWeaken
+import Optimization.LinearProgramming.PrimalDual.GatherPlan
+import Optimization.LinearProgramming.PrimalDual.UnpackFirst
+import Optimization.LinearProgramming.PrimalDual.FirstCertificate
+import Optimization.LinearProgramming.RAM.EvalWeaken
 
 /-! Return from the actual second Farkas call. Four strided scalar copies extract
 both certificate blocks, the objective, and the saved feasible point. -/

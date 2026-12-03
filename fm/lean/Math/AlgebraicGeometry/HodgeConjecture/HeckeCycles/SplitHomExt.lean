@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SplitGroupScheme
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SplitGroupScheme
 
 /-! # Split Hom Ext -/
 

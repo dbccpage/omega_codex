@@ -1,6 +1,6 @@
-import probability.matroid_prophet.Groups
-import probability.matroid_prophet.residual.Statistics
-import probability.matroid_prophet.ProductSplit
+import Probability.MatroidProphet.Groups
+import Probability.MatroidProphet.Residual.Statistics
+import Probability.MatroidProphet.ProductSplit
 
 namespace OAI
 

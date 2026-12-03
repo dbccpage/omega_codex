@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.proper.ReducedFieldNormalization
-import algebraic_geometry.formal_geometry.completion.proper.SmoothToNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ReducedFieldNormalization
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.SmoothToNormalization
 import Mathlib.AlgebraicGeometry.Geometrically.Integral
 
 /-! # Smooth Geometric Integrality -/

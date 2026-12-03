@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OrderedRadialNaturality
-import algebraic_geometry.divisor_class.chern.complex.OrthantGenerator
+import AlgebraicGeometry.DivisorClass.Chern.OrderedRadialNaturality
+import AlgebraicGeometry.DivisorClass.Chern.Complex.OrthantGenerator
 
 /-! # Complex Coordinates -/
 

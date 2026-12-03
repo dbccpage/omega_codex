@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.KernelPairing
-import analysis.lipschitz_hilbert.fourier.SharpKernelL1
-import analysis.lipschitz_hilbert.fourier.ActualCutoffBandHigh
+import Analysis.LipschitzHilbert.Fourier.KernelPairing
+import Analysis.LipschitzHilbert.Fourier.SharpKernelL1
+import Analysis.LipschitzHilbert.Fourier.ActualCutoffBandHigh
 
 namespace OAI
 

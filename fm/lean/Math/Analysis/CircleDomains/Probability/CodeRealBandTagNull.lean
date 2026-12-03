@@ -1,7 +1,7 @@
-import analysis.circle_domains.probability.LawRealBandTagNull
-import analysis.circle_domains.selection.IndependentTagLevel
-import analysis.circle_domains.probability.CodeLawPhysicalOccupation
-import analysis.circle_domains.topology.FreeBandNeighborhoods
+import Analysis.CircleDomains.Probability.LawRealBandTagNull
+import Analysis.CircleDomains.Selection.IndependentTagLevel
+import Analysis.CircleDomains.Probability.CodeLawPhysicalOccupation
+import Analysis.CircleDomains.Topology.FreeBandNeighborhoods
 
 namespace OAI
 

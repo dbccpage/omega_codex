@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.InjectiveAnalyticImage
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ConeNormalization
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.InjectiveAnalyticImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ConeNormalization
 
 /-! # Cone Coordinate Image -/
 

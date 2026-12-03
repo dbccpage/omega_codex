@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedPreparedView
-import computability.border_vnp.CubeScatterTransmissionPayload
+import Computability.BorderVNP.CubeISAOwnedPreparedView
+import Computability.BorderVNP.CubeScatterTransmissionPayload
 
 /-! # True delivered strict-row words at the outer team's native row entry -/
 

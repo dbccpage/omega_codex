@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralSpecialChosenKernel
-import algebraic_geometry.isogenies.neighbor_counting.parameter.SubgroupComparisons
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralSpecialChosenKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.SubgroupComparisons
 
 /-! # Integral Special Active Presentation -/
 

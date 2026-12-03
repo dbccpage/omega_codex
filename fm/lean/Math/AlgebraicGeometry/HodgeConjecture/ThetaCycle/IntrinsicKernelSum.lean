@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.KernelSumHalfRatio
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicComparison
-import algebraic_geometry.hodge_conjecture.theta_cycle.Comparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.KernelSumHalfRatio
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicComparison
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Comparison
 
 /-! # Intrinsic Kernel Sum -/
 

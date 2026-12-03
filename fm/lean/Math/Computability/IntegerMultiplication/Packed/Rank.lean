@@ -1,4 +1,4 @@
-import computability.integer_multiplication.packed.Council
+import Computability.IntegerMultiplication.Packed.Council
 
 namespace OAI
 namespace Computability

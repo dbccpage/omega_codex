@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TwistedSmoothMoment
-import number_theory.cubic_moment.estimates.TwistedMomentLoss
+import NumberTheory.CubicMoment.Estimates.TwistedSmoothMoment
+import NumberTheory.CubicMoment.Estimates.TwistedMomentLoss
 
 namespace OAI
 

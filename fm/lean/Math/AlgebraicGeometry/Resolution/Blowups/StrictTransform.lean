@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.integral.StrictTransform
-import algebraic_geometry.resolution.blowups.ResolutionGeometry
+import AlgebraicGeometry.Resolution.Blowups.Integral.StrictTransform
+import AlgebraicGeometry.Resolution.Blowups.ResolutionGeometry
 
 /-! # Strict Transform -/
 

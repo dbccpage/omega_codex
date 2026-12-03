@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.SentenceInlining
+import Computability.DegreeRigidity.Syntax.SentenceInlining
 
 namespace OAI
 

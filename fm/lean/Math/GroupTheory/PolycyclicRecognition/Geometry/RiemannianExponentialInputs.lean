@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.MinimizingLieMetric
-import group_theory.polycyclic_recognition.geometry.TriangularRealizationInput
+import GroupTheory.PolycyclicRecognition.Geometry.MinimizingLieMetric
+import GroupTheory.PolycyclicRecognition.Geometry.TriangularRealizationInput
 import Mathlib.Geometry.Manifold.ContMDiff.Defs
 
 namespace OAI

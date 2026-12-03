@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.PowerCoordinates
-import algebraic_geometry.crystalline.cohomology.big_crystalline.RelativeForms
-import algebraic_geometry.crystalline.cohomology.pd.RelativeScalarSquare
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.PowerCoordinates
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.RelativeForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.RelativeScalarSquare
 
 /-! # Power Forms -/
 

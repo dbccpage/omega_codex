@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FiniteProfileExceptionalAllocated
-import number_theory.dirichlet_l.moments.AllocatedDetectorAmplitude
+import NumberTheory.DirichletL.Moments.FiniteProfileExceptionalAllocated
+import NumberTheory.DirichletL.Moments.AllocatedDetectorAmplitude
 
 namespace OAI
 noncomputable section

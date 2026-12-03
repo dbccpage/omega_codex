@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.JetAdmissible
-import measure_theory.falconer.fourier.DescriptorJetRemoval
-import measure_theory.falconer.fourier.MaskJetAlgebra
+import MeasureTheory.Falconer.Fourier.JetAdmissible
+import MeasureTheory.Falconer.Fourier.DescriptorJetRemoval
+import MeasureTheory.Falconer.Fourier.MaskJetAlgebra
 
 namespace OAI
 

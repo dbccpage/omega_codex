@@ -1,4 +1,4 @@
-import analysis.markov_type.FiniteGoldstine
+import Analysis.MarkovType.FiniteGoldstine
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.SievedSquarefreeModel
-import number_theory.cubic_moment.estimates.MixedModelLogSaving
-import number_theory.cubic_moment.estimates.TypeIMixedLogSaving
-import number_theory.cubic_moment.estimates.CorrectedSquareTransfer
+import NumberTheory.CubicMoment.Estimates.SievedSquarefreeModel
+import NumberTheory.CubicMoment.Estimates.MixedModelLogSaving
+import NumberTheory.CubicMoment.Estimates.TypeIMixedLogSaving
+import NumberTheory.CubicMoment.Estimates.CorrectedSquareTransfer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.CoordinateLocalizedPrime
-import number_theory.jacobsthal.siegel.ResidueTensorQuotientAlgEquiv
+import NumberTheory.Jacobsthal.Siegel.CoordinateLocalizedPrime
+import NumberTheory.Jacobsthal.Siegel.ResidueTensorQuotientAlgEquiv
 
 namespace OAI
 

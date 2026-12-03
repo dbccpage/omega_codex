@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.estimates.FarEventuallyConstMulRpow
-import measure_theory.falconer_completion.sphere.SphereAxisIntegralConj
+import MeasureTheory.FalconerCompletion.Estimates.FarEventuallyConstMulRpow
+import MeasureTheory.FalconerCompletion.Sphere.SphereAxisIntegralConj
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.decoding.CutProjectionAssembly
-import computability.perfect_completeness.foundations.SourceOddListsLemmas
-import computability.perfect_completeness.repetition.CleanEndpointSlots
+import Computability.PerfectCompleteness.Decoding.CutProjectionAssembly
+import Computability.PerfectCompleteness.Foundations.SourceOddListsLemmas
+import Computability.PerfectCompleteness.Repetition.CleanEndpointSlots
 
 namespace OAI
 

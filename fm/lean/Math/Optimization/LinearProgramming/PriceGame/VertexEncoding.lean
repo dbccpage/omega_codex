@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.StatesMass
+import Optimization.LinearProgramming.PriceGame.StatesMass
 import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! Executable array addresses for the duplicated coordinates of a recursive trial. -/

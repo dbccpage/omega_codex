@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.BoundaryTranslateMass
-import group_theory.polycyclic_recognition.geometry.NilpotentBoundaryAveraging
+import GroupTheory.PolycyclicRecognition.Geometry.BoundaryTranslateMass
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentBoundaryAveraging
 
 namespace OAI
 

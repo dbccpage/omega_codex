@@ -1,5 +1,5 @@
-import geometry.rcd.transport.StrongEntropy
-import geometry.rcd.metric.BoundedDensityLp
+import Geometry.RCD.Transport.StrongEntropy
+import Geometry.RCD.Metric.BoundedDensityLp
 
 namespace OAI
 

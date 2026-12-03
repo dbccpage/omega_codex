@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.localization.CompactTube
-import probability.sk_gap.localization.ScalarClosedIsolation
+import Probability.SKGap.Localization.CompactTube
+import Probability.SKGap.Localization.ScalarClosedIsolation
 
 namespace OAI
 

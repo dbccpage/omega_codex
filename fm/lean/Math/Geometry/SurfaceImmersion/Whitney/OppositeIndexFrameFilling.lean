@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.ShiftedRotationFilling
+import Geometry.SurfaceImmersion.Whitney.ShiftedRotationFilling
 
 namespace OAI
 

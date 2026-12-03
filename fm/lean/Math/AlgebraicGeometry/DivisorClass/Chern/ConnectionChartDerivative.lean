@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.line.ConnectionSymbols
-import algebraic_geometry.divisor_class.chern.AntiOneFormCoordinates
-import algebraic_geometry.divisor_class.chern.open.ConnectionCurvature
-import analysis.hodge_theory.decomposition.EuclideanForms
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionSymbols
+import AlgebraicGeometry.DivisorClass.Chern.AntiOneFormCoordinates
+import AlgebraicGeometry.DivisorClass.Chern.Open.ConnectionCurvature
+import Analysis.HodgeTheory.Decomposition.EuclideanForms
 
 /-! # Connection Chart Derivative -/
 

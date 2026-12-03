@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.CapCoefficientExtraction
-import mathematical_physics.boltzmann.approximation.CapDilationCompactness
-import mathematical_physics.boltzmann.branching.ScaledMassAgreement
-import mathematical_physics.boltzmann.branching.SeparationBoxContainment
-import mathematical_physics.boltzmann.compactness.KineticDilationIntegral
+import MathematicalPhysics.Boltzmann.Approximation.CapCoefficientExtraction
+import MathematicalPhysics.Boltzmann.Approximation.CapDilationCompactness
+import MathematicalPhysics.Boltzmann.Branching.ScaledMassAgreement
+import MathematicalPhysics.Boltzmann.Branching.SeparationBoxContainment
+import MathematicalPhysics.Boltzmann.Compactness.KineticDilationIntegral
 import Mathlib.Order.Filter.Finite
 import Mathlib.Topology.Instances.Real.Lemmas
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReturnedSparseCell
-import computability.border_vnp.DiagonalExternalFragmentSourceWords
+import Computability.BorderVNP.DiagonalReturnedSparseCell
+import Computability.BorderVNP.DiagonalExternalFragmentSourceWords
 
 /-! # The true input prefix of a receiving cell survives every report store -/
 

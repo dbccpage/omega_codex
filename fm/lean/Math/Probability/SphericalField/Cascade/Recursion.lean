@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.cascade.LogFluctuations
+import Probability.SphericalField.Cascade.LogFluctuations
 
 namespace OAI
 

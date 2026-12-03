@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.RationalCoupling
+import Analysis.LaughlinGap.RationalCoupling
 
 namespace OAI
 

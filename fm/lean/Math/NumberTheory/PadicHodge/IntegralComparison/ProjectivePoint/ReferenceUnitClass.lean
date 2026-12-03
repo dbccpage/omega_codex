@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ReferenceTransfer
-import number_theory.padic_hodge.integral_comparison.projective.TotalUnitIntrinsicClass
-import number_theory.padic_hodge.integral_comparison.projective.UnitPureClass
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ReferenceTransfer
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TotalUnitIntrinsicClass
+import NumberTheory.PadicHodge.IntegralComparison.Projective.UnitPureClass
 
 /-! # Reference Unit Class -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedStaging
+import Computability.BorderVNP.PackedInheritedStaging
 
 /-! # Consecutive zero and equality intervals for exterior port sewing
 

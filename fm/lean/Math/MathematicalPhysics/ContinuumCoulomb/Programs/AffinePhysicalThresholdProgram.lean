@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.AffinePhysicalThreshold
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.AffinePhysicalThreshold
 
 namespace OAI
 

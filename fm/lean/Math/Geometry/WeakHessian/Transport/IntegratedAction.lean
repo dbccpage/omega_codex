@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.DensityHamiltonJacobi
-import geometry.weak_hessian.calculus.CompactHopfCurve
+import Geometry.WeakHessian.Entropy.DensityHamiltonJacobi
+import Geometry.WeakHessian.Calculus.CompactHopfCurve
 
 namespace OAI
 

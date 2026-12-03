@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.hardness.ProjectionEncoding
-import combinatorics.k_median.hardness.Reduction
+import Combinatorics.KMedian.Hardness.ProjectionEncoding
+import Combinatorics.KMedian.Hardness.Reduction
 
 namespace OAI
 

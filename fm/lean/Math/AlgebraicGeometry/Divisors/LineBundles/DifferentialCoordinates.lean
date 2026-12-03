@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.DifferentialEtaleCriterion
+import AlgebraicGeometry.Divisors.LineBundles.DifferentialEtaleCriterion
 import Mathlib.RingTheory.Kaehler.Polynomial
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 

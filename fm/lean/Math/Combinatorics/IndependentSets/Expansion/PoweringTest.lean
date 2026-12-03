@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringOpinions
+import Combinatorics.IndependentSets.Expansion.PoweringOpinions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.NormalizedMeshLengths
-import combinatorics.progressions.estimates.SecondaryMeshGeometry
+import Combinatorics.Progressions.Estimates.NormalizedMeshLengths
+import Combinatorics.Progressions.Estimates.SecondaryMeshGeometry
 
 namespace OAI
 

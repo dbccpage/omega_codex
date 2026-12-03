@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.moore.RealOperator
-import linear_algebra.moore.Variation
+import Analysis.PDE.Dirichlet.Moore.RealOperator
+import LinearAlgebra.Moore.Variation
 
 /-! The actual averaged linearization of the Moore determinant. -/
 

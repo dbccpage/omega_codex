@@ -1,15 +1,15 @@
-import analysis.mutually_unbiased.gram_entries.Block5Row0
-import analysis.mutually_unbiased.gram_entries.Block5Row1
-import analysis.mutually_unbiased.gram_entries.Block5Row2
-import analysis.mutually_unbiased.gram_entries.Block5Row3
-import analysis.mutually_unbiased.gram_entries.Block5Row4
-import analysis.mutually_unbiased.gram_entries.Block5Row5
-import analysis.mutually_unbiased.gram_entries.Block5Row6
-import analysis.mutually_unbiased.gram_entries.Block5Row7
-import analysis.mutually_unbiased.gram_entries.Block5Row8
-import analysis.mutually_unbiased.gram_entries.Block5Row9
-import analysis.mutually_unbiased.gram_entries.Block5Row10
-import analysis.mutually_unbiased.gram_entries.Block5Row11
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row0
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row1
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row2
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row3
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row4
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row5
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row6
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row7
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row8
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row9
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row10
+import Analysis.MutuallyUnbiased.GramEntries.Block5Row11
 
 namespace OAI
 

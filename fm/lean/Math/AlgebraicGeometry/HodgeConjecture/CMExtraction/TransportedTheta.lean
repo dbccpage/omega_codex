@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.BasisTransport
-import representation_theory.theta.adelic.DataTheta
-import representation_theory.theta.geometric.LinearTheta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.BasisTransport
+import RepresentationTheory.Theta.Adelic.DataTheta
+import RepresentationTheory.Theta.Geometric.LinearTheta
 
 /-! # Transported Theta -/
 

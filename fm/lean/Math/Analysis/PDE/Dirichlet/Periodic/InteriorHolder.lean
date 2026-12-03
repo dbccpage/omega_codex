@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.CompactInterior
-import analysis.pde.dirichlet.periodic.Ellipticity
+import Analysis.PDE.Dirichlet.CompactInterior
+import Analysis.PDE.Dirichlet.Periodic.Ellipticity
 
 open Set Module
 open scoped Matrix ComplexOrder

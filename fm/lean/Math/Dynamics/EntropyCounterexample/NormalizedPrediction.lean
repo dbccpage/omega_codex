@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.AmbientRetraction
-import dynamics.entropy_counterexample.PredictionDerivative
+import Dynamics.EntropyCounterexample.AmbientRetraction
+import Dynamics.EntropyCounterexample.PredictionDerivative
 
 namespace OAI
 

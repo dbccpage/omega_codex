@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.MaximalFiniteOpen
-import algebraic_geometry.pel_moduli.integral_model.relative.FiniteTargetFibers
+import AlgebraicGeometry.PELModuli.IntegralModel.MaximalFiniteOpen
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.FiniteTargetFibers
 
 /-! # Relative Finite Neighborhood -/
 

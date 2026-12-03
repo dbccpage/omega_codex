@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.currents.BoundedDistribution
-import geometry.taming_compatibility.functional.NormalPatch
-import geometry.taming_compatibility.functional.WeakNormal
+import Geometry.TamingCompatibility.Currents.BoundedDistribution
+import Geometry.TamingCompatibility.Functional.NormalPatch
+import Geometry.TamingCompatibility.Functional.WeakNormal
 
 namespace OAI
 

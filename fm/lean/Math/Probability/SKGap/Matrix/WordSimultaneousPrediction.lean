@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.matrix.WordBiasInduction
-import probability.sk_gap.stability.WordMeanSeminorm
+import Probability.SKGap.Matrix.WordBiasInduction
+import Probability.SKGap.Stability.WordMeanSeminorm
 
 namespace OAI
 

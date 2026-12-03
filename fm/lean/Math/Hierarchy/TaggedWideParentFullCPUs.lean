@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideFullRates
-import hierarchy.TaggedWideHostAdmission
-import hierarchy.TaggedWideInstalledFloors
+import Hierarchy.TaggedWideFullRates
+import Hierarchy.TaggedWideHostAdmission
+import Hierarchy.TaggedWideInstalledFloors
 
 namespace OAI
 /-! # The two native CPU gates, including the dated overflow suffix, with their shared binary input at every sufficiently large parent -/

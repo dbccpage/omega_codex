@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.dimension_drop.DimensionDropFibreGenerators
-import analysis.jiang_su.dimension_drop.DimensionDropEndpointGenerators
-import analysis.jiang_su.dimension_drop.DimensionDropPureFibres
-import analysis.jiang_su.excision.PureStateNorming
-import analysis.jiang_su.c_star_algebras.StarTerms
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.DimensionDrop.DimensionDropFibreGenerators
+import Analysis.JiangSu.DimensionDrop.DimensionDropEndpointGenerators
+import Analysis.JiangSu.DimensionDrop.DimensionDropPureFibres
+import Analysis.JiangSu.Excision.PureStateNorming
+import Analysis.JiangSu.CStarAlgebras.StarTerms
 
 namespace OAI
 

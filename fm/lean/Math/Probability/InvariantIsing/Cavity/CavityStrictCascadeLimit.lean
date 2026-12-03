@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteHeightLimit
-import probability.invariant_ising.cavity.CavityStrictUniformPath
+import Probability.InvariantIsing.Cavity.CavityFiniteHeightLimit
+import Probability.InvariantIsing.Cavity.CavityStrictUniformPath
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RegularCoreMonomials
-import analysis.kadison_kastler.CoreTraceSymmetry
+import Analysis.KadisonKastler.RegularCoreMonomials
+import Analysis.KadisonKastler.CoreTraceSymmetry
 
 namespace OAI
 

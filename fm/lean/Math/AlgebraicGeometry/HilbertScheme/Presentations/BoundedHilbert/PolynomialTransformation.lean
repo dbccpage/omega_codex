@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.PolynomialSubfunctor
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.UniversalPolynomial
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.PolynomialSubfunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.UniversalPolynomial
 
 /-! # Polynomial Transformation -/
 

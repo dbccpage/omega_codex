@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ModelFlattenedAmbientIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubalgebraPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ModelFlattenedAmbientIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubalgebraPullbackComposition
 
 /-! # Ambient Flattened Iso -/
 

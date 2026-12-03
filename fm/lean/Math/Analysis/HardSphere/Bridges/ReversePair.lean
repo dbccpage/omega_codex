@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.bridges.PhysicalSparse
-import analysis.hard_sphere.conditioning.ConditionTransport
+import Analysis.HardSphere.Bridges.PhysicalSparse
+import Analysis.HardSphere.Conditioning.ConditionTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.BumpDecay
-import analysis.fourier.restriction.GramKernel
+import Analysis.Fourier.Restriction.BumpDecay
+import Analysis.Fourier.Restriction.GramKernel
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedValue
-import computability.border_vnp.ShortenPublicParallelNames
+import Computability.BorderVNP.PackedBankInheritedValue
+import Computability.BorderVNP.ShortenPublicParallelNames
 
 /-! # Site-local incidence order in a parallel pack
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.WeylMatrixCoefficients
-import representation_theory.weil.unitary_splitting.FourierUltra
+import RepresentationTheory.Weil.UnitarySplitting.WeylMatrixCoefficients
+import RepresentationTheory.Weil.UnitarySplitting.FourierUltra
 
 /-! # Ultra Weyl Coefficients -/
 

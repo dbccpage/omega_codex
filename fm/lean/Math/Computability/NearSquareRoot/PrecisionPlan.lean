@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshChecked
+import Computability.NearSquareRoot.PhysicalWalshChecked
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Linarith

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningRegularizedWeight
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningRegularizedWeight
 import Mathlib.Topology.Algebra.Order.Field
 
 namespace OAI

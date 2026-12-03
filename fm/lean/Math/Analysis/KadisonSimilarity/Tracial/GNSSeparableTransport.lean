@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.PredualGNSSeparable
+import Analysis.KadisonSimilarity.Tracial.PredualGNSSeparable
 
 namespace OAI
 

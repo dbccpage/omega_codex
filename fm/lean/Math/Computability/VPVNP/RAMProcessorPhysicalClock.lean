@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMProcessorCallInvariant
-import computability.vpvnp.RAMApplications
-import computability.vpvnp.RAMTapeSitePostClock
-import computability.vpvnp.RAMTapeNamed
+import Computability.VPVNP.RAMProcessorCallInvariant
+import Computability.VPVNP.RAMApplications
+import Computability.VPVNP.RAMTapeSitePostClock
+import Computability.VPVNP.RAMTapeNamed
 
 /-!
 # The literal processor clock for the two RAM transcript applications

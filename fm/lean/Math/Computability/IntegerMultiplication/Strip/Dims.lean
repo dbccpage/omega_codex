@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Order
-import computability.integer_multiplication.strip.Lens
+import Computability.IntegerMultiplication.Strip.Order
+import Computability.IntegerMultiplication.Strip.Lens
 
 namespace OAI
 namespace Computability

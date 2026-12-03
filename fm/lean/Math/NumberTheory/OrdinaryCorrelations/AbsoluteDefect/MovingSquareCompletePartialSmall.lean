@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.TriangleEqCutoff
-import number_theory.ordinary_correlations.absolute_defect.SquareBoundedLogSeriesCauchy
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.TriangleEqCutoff
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SquareBoundedLogSeriesCauchy
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ExistsPowerRadius
-import geometry.smooth_yau.smoothness.RoundPowerRadius
-import geometry.smooth_yau.spectrum.PinningFactorGradient
-import geometry.smooth_yau.spectrum.TransverseZeroKernel
+import Geometry.SmoothYau.Estimates.ExistsPowerRadius
+import Geometry.SmoothYau.Smoothness.RoundPowerRadius
+import Geometry.SmoothYau.Spectrum.PinningFactorGradient
+import Geometry.SmoothYau.Spectrum.TransverseZeroKernel
 
 namespace OAI
 

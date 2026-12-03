@@ -1,6 +1,6 @@
 import Mathlib
-import topology.homotopy.CubicalNullity
-import topology.homotopy.OpenCollapse
+import Topology.Homotopy.CubicalNullity
+import Topology.Homotopy.OpenCollapse
 
 namespace OAI
 

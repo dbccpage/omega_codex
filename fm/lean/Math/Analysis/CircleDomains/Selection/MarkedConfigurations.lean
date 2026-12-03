@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.MarkedHitLaws
-import analysis.circle_domains.selection.HitConfigurations
+import Analysis.CircleDomains.Probability.MarkedHitLaws
+import Analysis.CircleDomains.Selection.HitConfigurations
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.AdmittedHighRemoval
-import number_theory.jacobsthal.probability.SubMarkovFlagPowers
+import NumberTheory.Jacobsthal.Estimates.AdmittedHighRemoval
+import NumberTheory.Jacobsthal.Probability.SubMarkovFlagPowers
 
 namespace OAI
 

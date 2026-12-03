@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLNative
-import optimization.linear_programming.lattice.ShortSelectorCore
+import Optimization.LinearProgramming.Lattice.LLLNative
+import Optimization.LinearProgramming.Lattice.ShortSelectorCore
 
 /-! The executable LLL-backed simultaneous approximation selector used by sign rounding. -/
 

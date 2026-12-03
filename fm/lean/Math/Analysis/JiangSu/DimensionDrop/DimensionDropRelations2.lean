@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.CentralMatrix
-import analysis.jiang_su.central_sequences.SigmaOrderZeroLift
-import analysis.jiang_su.matrix_algebras.MatrixDiagonalTrace
-import analysis.jiang_su.nonunital.PropertySI
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.CentralMatrix
+import Analysis.JiangSu.CentralSequences.SigmaOrderZeroLift
+import Analysis.JiangSu.MatrixAlgebras.MatrixDiagonalTrace
+import Analysis.JiangSu.Nonunital.PropertySI
 
 namespace OAI
 

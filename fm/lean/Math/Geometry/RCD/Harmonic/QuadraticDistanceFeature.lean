@@ -1,4 +1,4 @@
-import geometry.rcd.transport.QuadraticGeodesicGeometry
+import Geometry.RCD.Transport.QuadraticGeodesicGeometry
 
 namespace OAI
 

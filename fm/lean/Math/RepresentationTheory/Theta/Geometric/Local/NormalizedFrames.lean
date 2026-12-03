@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.normalized.TranslationFrames
-import representation_theory.theta.geometric.intrinsic.PullbackCoherence
-import representation_theory.theta.geometric.intrinsic.TranslatedRestrictions
+import RepresentationTheory.Theta.Geometric.Normalized.TranslationFrames
+import RepresentationTheory.Theta.Geometric.Intrinsic.PullbackCoherence
+import RepresentationTheory.Theta.Geometric.Intrinsic.TranslatedRestrictions
 
 /-! # Normalized Frames -/
 

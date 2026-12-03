@@ -1,7 +1,7 @@
 import Mathlib
-import computability.max_cut.encoding.InputEncoding
-import computability.max_cut.machines.Runtime
-import computability.max_cut.encoding.NameCompaction
+import Computability.MaxCut.Encoding.InputEncoding
+import Computability.MaxCut.Machines.Runtime
+import Computability.MaxCut.Encoding.NameCompaction
 
 namespace OAI
 

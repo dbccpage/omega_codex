@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.AffineOpenGeometricDomain
-import arithmetic_geometry.models.OpenImmersionStages
+import ArithmeticGeometry.Models.SpreadingOut.AffineOpenGeometricDomain
+import ArithmeticGeometry.Models.OpenImmersionStages
 
 /-! # Good Open -/
 

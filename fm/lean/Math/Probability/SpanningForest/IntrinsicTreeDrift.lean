@@ -1,5 +1,5 @@
-import probability.spanning_forest.GraphTreePosterior
-import probability.spanning_forest.CanonicalDrift
+import Probability.SpanningForest.GraphTreePosterior
+import Probability.SpanningForest.CanonicalDrift
 
 namespace OAI
 

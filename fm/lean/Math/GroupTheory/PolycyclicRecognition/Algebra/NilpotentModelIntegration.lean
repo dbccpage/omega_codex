@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentIntrinsicIntegration
-import group_theory.polycyclic_recognition.algebra.ConstructedNilpotentPublishedInputs
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentIntrinsicIntegration
+import GroupTheory.PolycyclicRecognition.Algebra.ConstructedNilpotentPublishedInputs
 
 namespace OAI
 

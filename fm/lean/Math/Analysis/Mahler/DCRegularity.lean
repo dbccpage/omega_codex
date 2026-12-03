@@ -1,4 +1,4 @@
-import analysis.mahler.DCForms
+import Analysis.Mahler.DCForms
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 namespace OAI

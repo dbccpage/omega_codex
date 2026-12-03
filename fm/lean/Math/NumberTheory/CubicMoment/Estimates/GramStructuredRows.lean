@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.GramMellinTwist
-import number_theory.cubic_moment.estimates.PrimitiveDualConjugation
+import NumberTheory.CubicMoment.Estimates.GramMellinTwist
+import NumberTheory.CubicMoment.Estimates.PrimitiveDualConjugation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkActualPrincipalBlockFamilyOuterBackground
-import number_theory.ostmann.construction.OffDiagonalExpectations
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkActualPrincipalBlockFamilyOuterBackground
+import NumberTheory.Ostmann.Construction.OffDiagonalExpectations
 
 namespace OAI
 

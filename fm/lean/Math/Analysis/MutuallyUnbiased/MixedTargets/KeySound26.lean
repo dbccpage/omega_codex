@@ -1,8 +1,8 @@
-import analysis.mutually_unbiased.mixed_targets.Keys26
-import analysis.mutually_unbiased.mixed_semantics.Canonical22
-import analysis.mutually_unbiased.mixed_semantics.Canonical26
-import analysis.mutually_unbiased.mixed_semantics.Canonical46
-import analysis.mutually_unbiased.mixed_semantics.Canonical314
+import Analysis.MutuallyUnbiased.MixedTargets.Keys26
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical22
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical26
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical46
+import Analysis.MutuallyUnbiased.MixedSemantics.Canonical314
 
 namespace OAI
 

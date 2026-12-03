@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRadialProductGauge
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerNonlinearity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRadialProductGauge
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity
 
 namespace OAI
 

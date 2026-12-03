@@ -1,4 +1,4 @@
-import geometry.heilbronn_triangle.RepeatedLabels
+import Geometry.HeilbronnTriangle.RepeatedLabels
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.signed_sweeps.GroupedCommute
-import probability.signed_sweeps.PairDecomposition
-import probability.signed_sweeps.SignedBlockCoefficients
+import Probability.SignedSweeps.GroupedCommute
+import Probability.SignedSweeps.PairDecomposition
+import Probability.SignedSweeps.SignedBlockCoefficients
 
 namespace OAI
 

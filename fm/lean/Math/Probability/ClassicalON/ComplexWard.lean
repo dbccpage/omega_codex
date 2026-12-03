@@ -1,4 +1,4 @@
-import probability.classical_on.MixedWard
+import Probability.ClassicalON.MixedWard
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedXZTerm
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawCompiler
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliRounding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedXZTerm
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawCompiler
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliRounding
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.scalar.DyadicPenalty
-import probability.sk_barriers.gaussian.LipschitzObservable
-import probability.sk_barriers.scalar.ScalarPathMoment
-import probability.sk_barriers.parisi.CDFZeroSupport
+import Probability.SKBarriers.Scalar.DyadicPenalty
+import Probability.SKBarriers.Gaussian.LipschitzObservable
+import Probability.SKBarriers.Scalar.ScalarPathMoment
+import Probability.SKBarriers.Parisi.CDFZeroSupport
 
 namespace OAI
 

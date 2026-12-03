@@ -1,7 +1,7 @@
-import hierarchy.PhysicalTracePlan
-import three_flat.diagonal.PhysicalRunRootNumber
-import hierarchy.TraceReceiverSeedDimensions
-import hierarchy.TraceReceiverPublishedWork
+import Hierarchy.PhysicalTracePlan
+import ThreeFlat.Diagonal.PhysicalRunRootNumber
+import Hierarchy.TraceReceiverSeedDimensions
+import Hierarchy.TraceReceiverPublishedWork
 
 namespace OAI
 /-! # The real native machine and the work of its numbered terminal sites -/

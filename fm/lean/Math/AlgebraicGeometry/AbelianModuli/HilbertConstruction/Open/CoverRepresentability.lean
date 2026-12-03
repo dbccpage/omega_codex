@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GeneralRestrictedRepresentedCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GeneralRestrictedRepresentedCharts
 import Mathlib.CategoryTheory.ShrinkYoneda
 import Mathlib.CategoryTheory.Sites.SheafOfTypes
 import Mathlib.AlgebraicGeometry.Morphisms.Basic

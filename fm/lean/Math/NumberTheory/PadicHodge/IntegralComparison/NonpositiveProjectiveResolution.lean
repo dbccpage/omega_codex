@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.supported.SupportedRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SupportedRestriction
 import Mathlib.CategoryTheory.Abelian.Projective.Resolution
 
 /-! # Nonpositive Projective Resolution -/

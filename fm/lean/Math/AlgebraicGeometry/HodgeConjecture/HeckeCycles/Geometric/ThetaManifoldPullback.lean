@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodForms
-import representation_theory.theta.geometric.BidegreeCoverReflection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodForms
+import RepresentationTheory.Theta.Geometric.BidegreeCoverReflection
 
 /-! # Theta Manifold Pullback -/
 

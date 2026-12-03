@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Convex.Integral
 import Mathlib.Analysis.Convex.Mul
-import analysis.lipschitz_hilbert.fourier.VerticalNeighborhood
+import Analysis.LipschitzHilbert.Fourier.VerticalNeighborhood
 
 namespace OAI
 

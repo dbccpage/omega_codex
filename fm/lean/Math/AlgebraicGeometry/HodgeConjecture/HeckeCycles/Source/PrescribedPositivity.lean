@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ComplexPairing
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RealStructure
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SiegelGraphPositivity
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ComplexPairing
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RealStructure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SiegelGraphPositivity
 
 /-! # Prescribed Positivity -/
 

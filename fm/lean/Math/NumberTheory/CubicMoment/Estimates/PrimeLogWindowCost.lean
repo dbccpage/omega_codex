@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeLogWindow
+import NumberTheory.CubicMoment.Estimates.PrimeLogWindow
 
 namespace OAI
 

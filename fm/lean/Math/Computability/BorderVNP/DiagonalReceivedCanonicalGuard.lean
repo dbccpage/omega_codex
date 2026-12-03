@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalWiredReturnedReportRows
-import computability.border_vnp.DiagonalCheckedSeedReportRows
+import Computability.BorderVNP.DiagonalWiredReturnedReportRows
+import Computability.BorderVNP.DiagonalCheckedSeedReportRows
 
 /-! # The returning owned cell's full augmented guard on its global row -/
 

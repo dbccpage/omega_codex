@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.PairingAdjoints
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SupportedIntrinsicSubgroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.PairingAdjoints
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SupportedIntrinsicSubgroup
 
 /-! # Perfect Blocks -/
 

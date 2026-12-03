@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.HistoryVisit
-import computability.multitape_weak_eth.WitnessForestCodes
+import Computability.MultitapeWeakETH.HistoryVisit
+import Computability.MultitapeWeakETH.WitnessForestCodes
 
 /-! # Exact source and successor cases of the chronological tape visitor -/
 

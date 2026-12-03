@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramResidualNativeMask
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeNativeReplayBase
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramResidualNativeMask
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeNativeReplayBase
 
 namespace OAI.Algorithms
 

@@ -1,6 +1,6 @@
-import combinatorics.sharp_threshold.FourierDerivative
-import combinatorics.sharp_threshold.BooleanDerivative
-import combinatorics.sharp_threshold.DirichletEnergy
+import Combinatorics.SharpThreshold.FourierDerivative
+import Combinatorics.SharpThreshold.BooleanDerivative
+import Combinatorics.SharpThreshold.DirichletEnergy
 
 namespace OAI
 

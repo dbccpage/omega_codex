@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularLengthPartition
+import MeasureTheory.Falconer.Angular.AngularLengthPartition
 
 namespace OAI
 

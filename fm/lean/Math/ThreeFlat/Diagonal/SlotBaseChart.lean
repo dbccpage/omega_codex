@@ -1,4 +1,4 @@
-import three_flat.diagonal.SlotImage
+import ThreeFlat.Diagonal.SlotImage
 
 namespace OAI
 /-! # Base-vertex charts for graph images retained by a physical history -/

@@ -1,4 +1,4 @@
-import geometry.plane_coloring.DiskExtension
+import Geometry.PlaneColoring.DiskExtension
 
 namespace OAI
 

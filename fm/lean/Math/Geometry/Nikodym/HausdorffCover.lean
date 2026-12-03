@@ -1,6 +1,6 @@
-import geometry.nikodym.HausdorffOccupancy
-import geometry.nikodym.Measurability
-import measure_theory.kakeya.CoverEstimate
+import Geometry.Nikodym.HausdorffOccupancy
+import Geometry.Nikodym.Measurability
+import MeasureTheory.Kakeya.CoverEstimate
 
 open OAI.Analysis.Fourier.Wave
 

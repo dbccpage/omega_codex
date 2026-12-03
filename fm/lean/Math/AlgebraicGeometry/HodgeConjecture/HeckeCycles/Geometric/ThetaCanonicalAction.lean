@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.geometric.ThetaBettiClass
-import algebraic_geometry.hodge_conjecture.cm_extraction.CanonicalActiveEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Geometric.ThetaBettiClass
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CanonicalActiveEquiv
 
 /-! # Theta Canonical Action -/
 

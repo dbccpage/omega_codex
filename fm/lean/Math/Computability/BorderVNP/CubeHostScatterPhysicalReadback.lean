@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeHostScatterPhysicalEnds
-import computability.border_vnp.FiniteEvaluatorCubeOpenSuffix
+import Computability.BorderVNP.CubeHostScatterPhysicalEnds
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenSuffix
 
 /-! # Genuine crossing words after the four native control producers
 

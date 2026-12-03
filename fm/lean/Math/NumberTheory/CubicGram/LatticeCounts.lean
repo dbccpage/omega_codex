@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.cubic_gram.PrimaryNormalization
+import NumberTheory.CubicGram.PrimaryNormalization
 
 namespace OAI
 

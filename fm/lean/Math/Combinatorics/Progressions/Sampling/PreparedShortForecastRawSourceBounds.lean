@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.PreparedCenteredShortForecastGoodInterface
+import Combinatorics.Progressions.Sampling.PreparedCenteredShortForecastGoodInterface
 
 namespace OAI
 

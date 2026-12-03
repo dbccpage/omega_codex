@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCalendarPrefixDebits
+import Hierarchy.ProtocolRAMCalendarPrefixDebits
 
 namespace OAI
 /-! # Physical unused catalyst widths in every dated replay page -/

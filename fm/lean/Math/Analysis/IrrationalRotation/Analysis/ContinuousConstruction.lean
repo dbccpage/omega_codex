@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ContinuousConstruction
-import analysis.irrational_rotation.analysis.ParameterSmoothing
-import analysis.irrational_rotation.analysis.BackgroundTransfer
-import analysis.irrational_rotation.analysis.RelocationSeries
+import Analysis.IrrationalRotation.Model.ContinuousConstruction
+import Analysis.IrrationalRotation.Analysis.ParameterSmoothing
+import Analysis.IrrationalRotation.Analysis.BackgroundTransfer
+import Analysis.IrrationalRotation.Analysis.RelocationSeries
 
 namespace OAI
 

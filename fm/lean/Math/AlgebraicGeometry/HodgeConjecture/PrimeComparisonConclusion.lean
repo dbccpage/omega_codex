@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.ModelComparisonConclusion
-import algebraic_geometry.hodge_conjecture.cm_extraction.Theta
-import algebraic_geometry.hodge_conjecture.cm_extraction.Lattices
+import AlgebraicGeometry.HodgeConjecture.ModelComparisonConclusion
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Theta
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Lattices
 
 /-! # Prime Comparison Conclusion -/
 

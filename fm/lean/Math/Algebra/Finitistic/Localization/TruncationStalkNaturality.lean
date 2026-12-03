@@ -1,5 +1,5 @@
-import algebra.finitistic.localization.TwoDegreeSplitting
-import algebra.finitistic.localization.DiagramEvaluationSquares
+import Algebra.Finitistic.Localization.TwoDegreeSplitting
+import Algebra.Finitistic.Localization.DiagramEvaluationSquares
 
 namespace OAI
 noncomputable section

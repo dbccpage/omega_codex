@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PublishedPrimeCount
+import NumberTheory.TotientAsymptotic.PublishedPrimeCount
 import PrimeNumberTheoremAnd.Wiener
 import Mathlib.Analysis.SpecificLimits.Basic
 

@@ -1,5 +1,5 @@
-import probability.signed_sweeps.GroupedDensity
-import probability.signed_sweeps.BlockPermutations
+import Probability.SignedSweeps.GroupedDensity
+import Probability.SignedSweeps.BlockPermutations
 
 namespace OAI
 

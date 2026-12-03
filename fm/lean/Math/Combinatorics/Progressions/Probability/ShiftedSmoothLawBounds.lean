@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.SmoothSplitSampling
+import Combinatorics.Progressions.Sampling.SmoothSplitSampling
 
 namespace OAI
 

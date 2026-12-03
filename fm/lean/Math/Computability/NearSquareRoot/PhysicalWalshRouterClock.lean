@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshSwapStage
-import computability.near_square_root.PhysicalWalshElementaryPrefix
-import computability.near_square_root.PhysicalWalshNodeEnvelope
-import computability.near_square_root.Asymptotic
+import Computability.NearSquareRoot.PhysicalWalshSwapStage
+import Computability.NearSquareRoot.PhysicalWalshElementaryPrefix
+import Computability.NearSquareRoot.PhysicalWalshNodeEnvelope
+import Computability.NearSquareRoot.Asymptotic
 
 /-! # Paying for Walsh address routing at a recursive node
 

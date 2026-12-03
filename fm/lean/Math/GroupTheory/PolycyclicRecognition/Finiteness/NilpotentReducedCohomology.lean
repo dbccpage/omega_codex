@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.CentralQuotientVanishing
+import GroupTheory.PolycyclicRecognition.Finiteness.CentralQuotientVanishing
 import Mathlib.GroupTheory.Nilpotent
 
 namespace OAI

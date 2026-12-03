@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.NoetherianComponents
-import algebraic_geometry.formal_geometry.completion.proper.ConnectedField
+import AlgebraicGeometry.FormalGeometry.Completion.NoetherianComponents
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ConnectedField
 
 /-! # Fiber Components -/
 

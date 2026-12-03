@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SeedChartOperator
-import geometry.nodal_sets.charts.SphereDifferentialCoordinates
-import geometry.nodal_sets.coefficients.RoundSupportedCorrection
-import geometry.nodal_sets.elliptic.RealCoordinateEllipticLemmas
+import Geometry.NodalSets.Charts.SeedChartOperator
+import Geometry.NodalSets.Charts.SphereDifferentialCoordinates
+import Geometry.NodalSets.Coefficients.RoundSupportedCorrection
+import Geometry.NodalSets.Elliptic.RealCoordinateEllipticLemmas
 
 namespace OAI
 

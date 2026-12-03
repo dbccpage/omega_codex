@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedWidePrintedPairCap
-import hierarchy.ProbeFixedWideForestAperture
-import hierarchy.ProbeFixedWideSpillCases
-import hierarchy.ProbeFixedWideRetainedPrefix
-import hierarchy.ProbePaidEventBounds
-import hierarchy.TaggedWideWorkspaceTariff
+import Hierarchy.ProbeFixedWidePrintedPairCap
+import Hierarchy.ProbeFixedWideForestAperture
+import Hierarchy.ProbeFixedWideSpillCases
+import Hierarchy.ProbeFixedWideRetainedPrefix
+import Hierarchy.ProbePaidEventBounds
+import Hierarchy.TaggedWideWorkspaceTariff
 
 namespace OAI
 /-! # Native paid width per physical edge and calendar event -/

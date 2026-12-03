@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.FinitePairPatchCover
-import geometry.surface_immersion.whitney.CleanSurfacePairs
+import Geometry.SurfaceImmersion.Geometry.FinitePairPatchCover
+import Geometry.SurfaceImmersion.Whitney.CleanSurfacePairs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantCompensationProductBasic
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualSources
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantCompensationProductBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualSources
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TripleTransitionBilinear
-import number_theory.cubic_moment.decomposition.PrimeProductModelMass
+import NumberTheory.CubicMoment.Estimates.TripleTransitionBilinear
+import NumberTheory.CubicMoment.Decomposition.PrimeProductModelMass
 
 namespace OAI
 

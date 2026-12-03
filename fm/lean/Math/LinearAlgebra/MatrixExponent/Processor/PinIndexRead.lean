@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.processor.LocalReceive
-import linear_algebra.matrix_exponent.diagonal.TemplateSize
-import linear_algebra.matrix_exponent.processor.LocalBank
-import linear_algebra.matrix_exponent.processor.vector.Cases
+import LinearAlgebra.MatrixExponent.Processor.LocalReceive
+import LinearAlgebra.MatrixExponent.Diagonal.TemplateSize
+import LinearAlgebra.MatrixExponent.Processor.LocalBank
+import LinearAlgebra.MatrixExponent.Processor.Vector.Cases
 
 /-!
 # A compact index for the old processor inputs

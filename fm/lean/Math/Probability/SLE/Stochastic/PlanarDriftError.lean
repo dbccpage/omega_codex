@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarWienerMoments
+import Probability.SLE.Stochastic.PlanarWienerMoments
 
 namespace OAI
 

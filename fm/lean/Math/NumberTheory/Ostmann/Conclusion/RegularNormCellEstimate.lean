@@ -1,5 +1,5 @@
-import number_theory.ostmann.conclusion.RegularNormCellBounds
-import number_theory.ostmann.conclusion.RegularNormGeneral
+import NumberTheory.Ostmann.Conclusion.RegularNormCellBounds
+import NumberTheory.Ostmann.Conclusion.RegularNormGeneral
 
 namespace OAI
 

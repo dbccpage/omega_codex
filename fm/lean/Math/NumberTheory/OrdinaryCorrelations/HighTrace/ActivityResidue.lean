@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.Test
+import NumberTheory.OrdinaryCorrelations.HighTrace.Test
 
 namespace OAI
 

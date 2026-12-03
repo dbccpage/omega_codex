@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ImmersionDimension
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.ImmersionDimension
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Cycle Restriction -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedTrivalentMenu
-import hierarchy.DescentQuotientHistory
+import Hierarchy.DescentSeedTrivalentMenu
+import Hierarchy.DescentQuotientHistory
 
 namespace OAI
 /-! # Finite boundary patterns at the original trivalent seed sites -/

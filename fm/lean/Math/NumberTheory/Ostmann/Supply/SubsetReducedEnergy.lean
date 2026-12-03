@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ReducedFrequencyEnergy
+import NumberTheory.Ostmann.Arithmetic.ReducedFrequencyEnergy
 
 namespace OAI
 

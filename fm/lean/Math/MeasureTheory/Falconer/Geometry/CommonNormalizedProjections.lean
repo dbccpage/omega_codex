@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.CommonRatioProjections
-import measure_theory.falconer.geometry.ScalarProjectionDoubling
+import MeasureTheory.Falconer.Geometry.CommonRatioProjections
+import MeasureTheory.Falconer.Geometry.ScalarProjectionDoubling
 
 namespace OAI
 

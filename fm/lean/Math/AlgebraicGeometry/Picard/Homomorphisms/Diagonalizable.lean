@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.Kernel
-import algebraic_geometry.picard.homomorphisms.Affine
+import AlgebraicGeometry.Picard.Homomorphisms.Kernel
+import AlgebraicGeometry.Picard.Homomorphisms.Affine
 import Mathlib.AlgebraicGeometry.Group.Affine
 import Mathlib.RingTheory.HopfAlgebra.MonoidAlgebra
 

@@ -1,5 +1,5 @@
-import analysis.fourier.local_smoothing.interpolation.Young
-import analysis.fourier.bessel_potential.Schwartz
+import Analysis.Fourier.LocalSmoothing.Interpolation.Young
+import Analysis.Fourier.BesselPotential.Schwartz
 
 open OAI.Analysis.Fourier.Wave
 

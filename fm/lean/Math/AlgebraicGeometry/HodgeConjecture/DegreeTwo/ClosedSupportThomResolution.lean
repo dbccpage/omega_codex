@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportComparison
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportComparison
 
 /-! # Closed Support Thom Resolution -/
 

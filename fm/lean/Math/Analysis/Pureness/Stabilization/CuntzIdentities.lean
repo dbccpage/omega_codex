@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.FixedCut
+import Analysis.Pureness.Stabilization.FixedCut
 
 namespace OAI
 noncomputable section

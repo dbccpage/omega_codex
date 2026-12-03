@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenEpochRoundRecordTree
-import computability.border_vnp.ShortenStageRecords
-import computability.border_vnp.ShortenSiteProgram
+import Computability.BorderVNP.ShortenEpochRoundRecordTree
+import Computability.BorderVNP.ShortenStageRecords
+import Computability.BorderVNP.ShortenSiteProgram
 
 /-!
 # Installing actual records at every chosen histogram

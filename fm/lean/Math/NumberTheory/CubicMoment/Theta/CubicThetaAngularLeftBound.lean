@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaDirichletBounds
-import number_theory.cubic_moment.theta.CubicThetaAngularGammaEquation
-import number_theory.cubic_moment.transform.MetaplecticGammaRecurrence
+import NumberTheory.CubicMoment.Theta.CubicThetaDirichletBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularGammaEquation
+import NumberTheory.CubicMoment.Transform.MetaplecticGammaRecurrence
 
 namespace OAI
 

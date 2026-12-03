@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.DomainPhysicalPaths
-import analysis.circle_domains.topology.RectifiableSubarcs
-import analysis.circle_domains.modulus.InterleavedCollarCost
+import Analysis.CircleDomains.Topology.DomainPhysicalPaths
+import Analysis.CircleDomains.Topology.RectifiableSubarcs
+import Analysis.CircleDomains.Modulus.InterleavedCollarCost
 
 namespace OAI
 

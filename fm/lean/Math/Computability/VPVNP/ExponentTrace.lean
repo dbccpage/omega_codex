@@ -1,4 +1,4 @@
-import computability.vpvnp.CutSchedule
+import Computability.VPVNP.CutSchedule
 
 /-!
 # Accumulating the nominated production and gadget exponents

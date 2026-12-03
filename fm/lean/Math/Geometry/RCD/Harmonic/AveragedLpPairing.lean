@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatTimeContinuity
+import Geometry.RCD.Heat.HeatTimeContinuity
 
 namespace OAI
 

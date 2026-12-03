@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedMarketLayout
-import hierarchy.ProtocolRAMBootHigh
+import Hierarchy.ProbeFixedMarketLayout
+import Hierarchy.ProtocolRAMBootHigh
 
 namespace OAI
 /-! # Original market pages of the fixed charged bootstrap -/

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.projective.HyperplaneAvoidance
-import algebraic_geometry.seshadri.geometry.CurveFiniteMap
+import AlgebraicGeometry.Seshadri.Projective.HyperplaneAvoidance
+import AlgebraicGeometry.Seshadri.Geometry.CurveFiniteMap
 
 namespace OAI
 

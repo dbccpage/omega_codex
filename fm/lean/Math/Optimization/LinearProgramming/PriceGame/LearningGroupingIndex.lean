@@ -1,5 +1,5 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.price_game.LearningSkeleton
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.PriceGame.LearningSkeleton
 import Mathlib.Data.List.Basic
 import Mathlib.Data.Finset.Sort
 

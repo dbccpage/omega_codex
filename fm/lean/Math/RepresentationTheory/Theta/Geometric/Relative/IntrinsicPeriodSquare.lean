@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.intrinsic.BetweenRationalValues
-import representation_theory.theta.geometric.intrinsic.BetweenCenter
-import representation_theory.theta.geometric.EquivalenceSquares
+import RepresentationTheory.Theta.Geometric.Intrinsic.BetweenRationalValues
+import RepresentationTheory.Theta.Geometric.Intrinsic.BetweenCenter
+import RepresentationTheory.Theta.Geometric.EquivalenceSquares
 
 /-! # Intrinsic Period Square -/
 

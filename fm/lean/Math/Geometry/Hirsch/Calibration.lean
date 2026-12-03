@@ -1,4 +1,4 @@
-import geometry.hirsch.Growth
+import Geometry.Hirsch.Growth
 
 noncomputable section
 

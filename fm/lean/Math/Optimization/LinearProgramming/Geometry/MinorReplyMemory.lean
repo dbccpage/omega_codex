@@ -1,7 +1,7 @@
-import optimization.linear_programming.geometry.BorderProtocol
-import optimization.linear_programming.geometry.OracleSegments
-import optimization.linear_programming.ram.Array
-import optimization.linear_programming.ram.CallableReturn
+import Optimization.LinearProgramming.Geometry.BorderProtocol
+import Optimization.LinearProgramming.Geometry.OracleSegments
+import Optimization.LinearProgramming.RAM.Array
+import Optimization.LinearProgramming.RAM.CallableReturn
 
 /-! Concrete scalar-bank form of the sealed geometric reply, ready for native serialization. -/
 namespace OAI

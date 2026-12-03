@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityRationalWindows
-import probability.invariant_ising.cavity.CavityRationalBaseOrder
-import probability.invariant_ising.cavity.CavityRationalFamily
+import Probability.InvariantIsing.Cavity.CavityRationalWindows
+import Probability.InvariantIsing.Cavity.CavityRationalBaseOrder
+import Probability.InvariantIsing.Cavity.CavityRationalFamily
 
 namespace OAI
 

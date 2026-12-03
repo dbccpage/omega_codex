@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.FractionalProjectionLift
-import number_theory.arithmetic_groups.lattices.BoundedBasis
+import NumberTheory.ArithmeticGroups.Lattices.FractionalProjectionLift
+import NumberTheory.ArithmeticGroups.Lattices.BoundedBasis
 
 /-! # Fractional Basis Lift -/
 

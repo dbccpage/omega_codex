@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.OpenBaseChange
-import arithmetic_geometry.ordinary_locus.openness.FiberDimension
+import ArithmeticGeometry.OrdinaryLocus.Openness.OpenBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberDimension
 
 /-! # Ordinary Restriction -/
 

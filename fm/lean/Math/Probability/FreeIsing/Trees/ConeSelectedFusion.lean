@@ -1,7 +1,7 @@
-import probability.free_ising.cavity.ArtanhFusion
-import probability.free_ising.estimates.SelectedComponentFusion
-import probability.free_ising.posterior.ConePosteriorRegression
-import probability.free_ising.trees.SelectedPathLocality
+import Probability.FreeIsing.Cavity.ArtanhFusion
+import Probability.FreeIsing.Estimates.SelectedComponentFusion
+import Probability.FreeIsing.Posterior.ConePosteriorRegression
+import Probability.FreeIsing.Trees.SelectedPathLocality
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.big_crystalline.FrameMaps
-import algebraic_geometry.crystalline.cohomology.free_relative.PowerNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.BigCrystalline.FrameMaps
+import AlgebraicGeometry.Crystalline.Cohomology.FreeRelative.PowerNaturality
 
 /-! # Power Coordinates -/
 

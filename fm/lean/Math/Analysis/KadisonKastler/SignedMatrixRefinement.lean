@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixAveraging
+import Analysis.KadisonKastler.MatrixAveraging
 
 namespace OAI
 

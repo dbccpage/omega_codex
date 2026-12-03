@@ -1,7 +1,7 @@
-import optimization.linear_programming.compression.RequestGraphTable
-import optimization.linear_programming.lattice.BitClearRows
-import optimization.linear_programming.price_game.ControlRatListSum
-import optimization.linear_programming.price_game.LearningGroupingIndex
+import Optimization.LinearProgramming.Compression.RequestGraphTable
+import Optimization.LinearProgramming.Lattice.BitClearRows
+import Optimization.LinearProgramming.PriceGame.ControlRatListSum
+import Optimization.LinearProgramming.PriceGame.LearningGroupingIndex
 
 /-! Screen the framed rational rows in input order. The binary procedure
 returns the first qualifying index, or the actual row count on failure. -/

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.model.PrefixHybrid
-import analysis.irrational_rotation.sampling.ProductSampling
+import Analysis.IrrationalRotation.Model.PrefixHybrid
+import Analysis.IrrationalRotation.Sampling.ProductSampling
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Topology.ContinuousMap.Compact
 

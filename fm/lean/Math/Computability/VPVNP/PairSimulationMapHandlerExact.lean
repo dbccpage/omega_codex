@@ -1,6 +1,6 @@
-import computability.vpvnp.PairSimulationMapHandlerAction
-import computability.vpvnp.PairSimulationMapHandlerRun
-import computability.vpvnp.PairSimulationMapWrittenExact
+import Computability.VPVNP.PairSimulationMapHandlerAction
+import Computability.VPVNP.PairSimulationMapHandlerRun
+import Computability.VPVNP.PairSimulationMapWrittenExact
 
 /-!
 # Native executions of the deterministic grid and party actions

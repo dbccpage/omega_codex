@@ -1,5 +1,5 @@
-import analysis.triangular.signs.OrdinaryComparison
-import analysis.triangular.signs.ExceptionalComparison
+import Analysis.Triangular.Signs.OrdinaryComparison
+import Analysis.Triangular.Signs.ExceptionalComparison
 
 namespace OAI
 

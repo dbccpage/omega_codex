@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorShrinkAllocatedTables
+import Computability.VPVNP.CompressorShrinkAllocatedTables
 
 /-! # Shrinking slice readbacks after later memory writes
 

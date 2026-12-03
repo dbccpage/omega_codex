@@ -1,5 +1,5 @@
-import dynamics.entropy_counterexample.Definitions
-import dynamics.entropy_counterexample.Assembly
+import Dynamics.EntropyCounterexample.Definitions
+import Dynamics.EntropyCounterexample.Assembly
 
 namespace OAI
 

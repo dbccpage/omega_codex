@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.cohomology.SurfaceBaseCech
-import algebraic_geometry.seshadri.sheaves.PlaneProjectionModule
-import algebraic_geometry.seshadri.cohomology.PlaneCechFinite
+import AlgebraicGeometry.Seshadri.Cohomology.SurfaceBaseCech
+import AlgebraicGeometry.Seshadri.Sheaves.PlaneProjectionModule
+import AlgebraicGeometry.Seshadri.Cohomology.PlaneCechFinite
 
 namespace OAI
 

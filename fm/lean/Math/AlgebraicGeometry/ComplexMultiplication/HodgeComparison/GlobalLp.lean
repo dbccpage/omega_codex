@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.CompactPatchFields
-import algebraic_geometry.complex_multiplication.hodge_comparison.Intersection
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CompactPatchFields
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Intersection
 
 /-! # Global Lp -/
 

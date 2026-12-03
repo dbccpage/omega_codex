@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ComposedGammaPairingVariation
-import geometry.rcd.heat.HeatTailGradient
-import geometry.rcd.coordinates.ShiftedLogarithmJets
+import Geometry.RCD.Sobolev.ComposedGammaPairingVariation
+import Geometry.RCD.Heat.HeatTailGradient
+import Geometry.RCD.Coordinates.ShiftedLogarithmJets
 
 namespace OAI
 

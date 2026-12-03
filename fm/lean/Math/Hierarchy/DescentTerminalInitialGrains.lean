@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalFullPins
+import Hierarchy.DescentTerminalFullPins
 
 namespace OAI
 /-! # True packed selector words in every original chronological shelf -/

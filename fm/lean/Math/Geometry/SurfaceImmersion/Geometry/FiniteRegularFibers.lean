@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.PublishedInputs
+import Geometry.SurfaceImmersion.Geometry.PublishedInputs
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 namespace OAI

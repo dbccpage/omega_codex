@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.ContinuousComparison
-import analysis.normed.function.holder.C2HolderExt
-import analysis.pde.dirichlet.C2HolderQuaternion
-import analysis.pde.dirichlet.closed.Admissible
+import Analysis.PDE.Dirichlet.ContinuousComparison
+import Analysis.Normed.Function.Holder.C2HolderExt
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
+import Analysis.PDE.Dirichlet.Closed.Admissible
 
 open Set Module
 open scoped BoundedContinuousFunction Matrix.Norms.Elementwise ComplexOrder

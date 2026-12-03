@@ -1,6 +1,6 @@
-import computability.unique_games.foundations.Rectangle
-import computability.unique_games.repetition.RoundingPaddingLemmas
-import computability.unique_games.repetition.RoundingSampling
+import Computability.UniqueGames.Foundations.Rectangle
+import Computability.UniqueGames.Repetition.RoundingPaddingLemmas
+import Computability.UniqueGames.Repetition.RoundingSampling
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.sheaves.OpenPullbackUnit
-import algebraic_geometry.seshadri.sheaves.TensorOpenSquare
+import AlgebraicGeometry.Seshadri.Sheaves.OpenPullbackUnit
+import AlgebraicGeometry.Seshadri.Sheaves.TensorOpenSquare
 
 namespace OAI
 

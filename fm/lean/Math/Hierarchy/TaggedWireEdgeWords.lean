@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireSiteMatrix
-import hierarchy.ProbePlacedTerm
+import Hierarchy.TaggedWireSiteMatrix
+import Hierarchy.ProbePlacedTerm
 
 namespace OAI
 /-! # The physical terminal edge-word basis of a prescribed signed contraction -/

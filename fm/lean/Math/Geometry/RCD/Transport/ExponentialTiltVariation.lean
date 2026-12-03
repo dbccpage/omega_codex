@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedExponentialTilt
+import Geometry.RCD.Coordinates.NormalizedExponentialTilt
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 namespace OAI

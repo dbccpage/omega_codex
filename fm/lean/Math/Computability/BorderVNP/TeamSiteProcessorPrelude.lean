@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteProcessorEntry
-import computability.border_vnp.TeamSiteProcessorRoles
+import Computability.BorderVNP.TeamSiteProcessorEntry
+import Computability.BorderVNP.TeamSiteProcessorRoles
 
 /-! # Execution from the raw n-bit input to a signed processor block
 

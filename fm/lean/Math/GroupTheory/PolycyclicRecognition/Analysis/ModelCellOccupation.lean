@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.OccupationTranslation
+import GroupTheory.PolycyclicRecognition.Algebra.OccupationTranslation
 
 namespace OAI
 

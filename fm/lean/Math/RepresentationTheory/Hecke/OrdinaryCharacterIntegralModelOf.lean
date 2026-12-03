@@ -1,5 +1,5 @@
-import representation_theory.hecke.IntegralModel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.Models
+import RepresentationTheory.Hecke.IntegralModel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Models
 
 /-! # Ordinary Character Integral Model Of -/
 

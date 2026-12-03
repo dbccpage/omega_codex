@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkBranchResident
-import computability.vpvnp.CompressorShrinkScoreOperands
-import computability.vpvnp.CompressorBlockABSliceFootprint
+import Computability.VPVNP.CompressorShrinkBranchResident
+import Computability.VPVNP.CompressorShrinkScoreOperands
+import Computability.VPVNP.CompressorBlockABSliceFootprint
 
 /-! # Inputs retained in table zero across the hidden and map publications
 

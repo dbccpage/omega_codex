@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalTiePhysical
-import computability.border_vnp.PackedInheritedExtent
+import Computability.BorderVNP.PackedFinalTiePhysical
+import Computability.BorderVNP.PackedInheritedExtent
 
 /-! # Reading final work prefixes from the returned geometry itself
 

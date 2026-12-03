@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.Basic
+import Combinatorics.Ramsey.CycleClique.Basic
 
 namespace OAI
 

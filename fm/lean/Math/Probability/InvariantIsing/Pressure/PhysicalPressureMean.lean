@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.GeneralSpectralPressure
+import Probability.InvariantIsing.Pressure.GeneralSpectralPressure
 
 namespace OAI
 

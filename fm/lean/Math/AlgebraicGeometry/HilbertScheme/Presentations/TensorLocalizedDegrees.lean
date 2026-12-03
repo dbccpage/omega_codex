@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.TensorModuleLocalization
-import algebraic_geometry.hilbert_scheme.presentations.TensorGradedAction
-import algebraic_geometry.hilbert_scheme.presentations.localized.Grading
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorModuleLocalization
+import AlgebraicGeometry.HilbertScheme.Presentations.TensorGradedAction
+import AlgebraicGeometry.HilbertScheme.Presentations.Localized.Grading
 
 /-! # Tensor Localized Degrees -/
 

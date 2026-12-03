@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.abelian.EndomorphismRing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Abelian.EndomorphismRing
 import Mathlib.Algebra.Module.End
 
 /-! # Endomorphism Point Action -/

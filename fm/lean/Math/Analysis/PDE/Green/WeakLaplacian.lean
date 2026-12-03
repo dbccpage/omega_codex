@@ -1,4 +1,4 @@
-import analysis.pde.green.TimeTest
+import Analysis.PDE.Green.TimeTest
 
 /-! Weak extended-time Laplacian identity for the determinant energy density. -/
 

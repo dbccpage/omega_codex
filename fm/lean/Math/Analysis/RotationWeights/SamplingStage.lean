@@ -1,4 +1,4 @@
-import analysis.rotation_weights.ReturnSamples
+import Analysis.RotationWeights.ReturnSamples
 
 namespace OAI
 

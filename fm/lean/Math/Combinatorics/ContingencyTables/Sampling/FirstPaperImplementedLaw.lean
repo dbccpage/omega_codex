@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.sampling.FirstPaperCompletionComparison
-import combinatorics.contingency_tables.sampling.FirstPaperCompletionLaws
-import combinatorics.contingency_tables.sampling.FirstPaperIdealRejection
-import combinatorics.contingency_tables.transport.FiniteDependentApproximation
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCompletionComparison
+import Combinatorics.ContingencyTables.Sampling.FirstPaperCompletionLaws
+import Combinatorics.ContingencyTables.Sampling.FirstPaperIdealRejection
+import Combinatorics.ContingencyTables.Transport.FiniteDependentApproximation
 
 namespace OAI
 

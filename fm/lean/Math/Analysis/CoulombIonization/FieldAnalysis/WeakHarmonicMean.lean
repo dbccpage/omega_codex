@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.WeakMaximum
+import Analysis.CoulombIonization.FormDomain.WeakMaximum
 
 namespace OAI
 

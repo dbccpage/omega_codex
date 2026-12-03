@@ -1,5 +1,5 @@
-import computability.border_vnp.TransmissionSiteProcessor
-import computability.border_vnp.TeamSiteProcessorRow
+import Computability.BorderVNP.TransmissionSiteProcessor
+import Computability.BorderVNP.TeamSiteProcessorRow
 
 /-! # The signed processor row installed on each physical contraction tape
 

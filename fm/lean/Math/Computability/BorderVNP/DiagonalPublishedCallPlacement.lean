@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReceivedCoreTerminal
-import computability.border_vnp.FiniteEvaluatorReturnedTerminalOperands
+import Computability.BorderVNP.DiagonalReceivedCoreTerminal
+import Computability.BorderVNP.FiniteEvaluatorReturnedTerminalOperands
 
 /-! # Actual sparse placement at every selected global ordinal -/
 

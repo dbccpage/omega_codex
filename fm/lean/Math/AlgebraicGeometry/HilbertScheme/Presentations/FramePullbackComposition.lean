@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.StructureFrameComposition
-import algebraic_geometry.hilbert_scheme.presentations.FrameTransitionPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.AssociativityFusion
+import AlgebraicGeometry.HilbertScheme.Presentations.StructureFrameComposition
+import AlgebraicGeometry.HilbertScheme.Presentations.FrameTransitionPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.AssociativityFusion
 
 /-! # Frame Pullback Composition -/
 

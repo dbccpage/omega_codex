@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.DyadicMeasureClass
+import Analysis.LipschitzHilbert.Estimates.DyadicMeasureClass
 import Mathlib.Analysis.Complex.Basic
 
 namespace OAI

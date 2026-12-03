@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.closed.ComplexImmersion
-import algebraic_geometry.cycle_class.thom.immersion.FixedNormalCover
-import algebraic_geometry.cycle_class.thom.immersion.RegularNormalComparison
+import AlgebraicGeometry.CycleClass.Thom.Closed.ComplexImmersion
+import AlgebraicGeometry.CycleClass.Thom.Immersion.FixedNormalCover
+import AlgebraicGeometry.CycleClass.Thom.Immersion.RegularNormalComparison
 
 /-! # Fixed Normal Comparison -/
 

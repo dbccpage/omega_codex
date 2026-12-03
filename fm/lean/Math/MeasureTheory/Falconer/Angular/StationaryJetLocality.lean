@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.FullCircleStationaryPower
+import MeasureTheory.Falconer.Angular.FullCircleStationaryPower
 
 namespace OAI
 

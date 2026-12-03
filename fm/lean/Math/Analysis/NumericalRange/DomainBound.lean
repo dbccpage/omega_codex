@@ -1,4 +1,4 @@
-import analysis.numerical_range.MetricNorm
+import Analysis.NumericalRange.MetricNorm
 
 namespace OAI
 

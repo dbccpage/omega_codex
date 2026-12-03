@@ -1,6 +1,6 @@
-import hierarchy.DescentSharedCableSiblings
-import hierarchy.DescentOrdinaryDonorOrder
-import hierarchy.DescentRankedWorld
+import Hierarchy.DescentSharedCableSiblings
+import Hierarchy.DescentOrdinaryDonorOrder
+import Hierarchy.DescentRankedWorld
 
 namespace OAI
 /-! # Ordinary normalized sibling serials in the physical next-stage cable order -/

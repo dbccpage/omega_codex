@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RenyiScalarMidpoint
-import geometry.rcd.transport.ReducedChord
+import Geometry.RCD.Transport.RenyiScalarMidpoint
+import Geometry.RCD.Transport.ReducedChord
 
 namespace OAI
 

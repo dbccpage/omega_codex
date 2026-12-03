@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMBinaryHaloMask
-import computability.near_square_root.BoundedBranch
-import computability.near_square_root.ScheduleRegisterSelect
+import Computability.NearSquareRoot.InterchangeROMBinaryHaloMask
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.NearSquareRoot.ScheduleRegisterSelect
 import Batteries.Tactic.OpenPrivate
 
 /-! # Uniform linear-space register commands for five-axis padding and cropping -/

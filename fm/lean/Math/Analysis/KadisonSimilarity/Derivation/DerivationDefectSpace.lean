@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.RectangularDerivations
+import Analysis.KadisonSimilarity.Derivation.RectangularDerivations
 
 namespace OAI
 

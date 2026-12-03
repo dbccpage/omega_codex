@@ -1,4 +1,4 @@
-import algebra.determinantal.Gates
+import Algebra.Determinantal.Gates
 
 namespace OAI
 namespace PermanentBorder.Selector.Gates

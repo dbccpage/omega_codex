@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.Sl
-import algebraic_geometry.hodge_conjecture.cm_extraction.ContragredientRadial
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.Sl
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ContragredientRadial
 
 /-! # Coordinate Dual Hecke -/
 

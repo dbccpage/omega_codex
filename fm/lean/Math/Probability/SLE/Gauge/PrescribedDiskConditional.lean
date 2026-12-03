@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedDiskTestKernel
-import probability.sle.geometry.PastDensityIntegral
+import Probability.SLE.Gauge.PrescribedDiskTestKernel
+import Probability.SLE.Geometry.PastDensityIntegral
 
 namespace OAI
 

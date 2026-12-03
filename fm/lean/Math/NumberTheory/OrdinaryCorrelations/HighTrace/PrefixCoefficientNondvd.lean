@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.DivisorFamily
-import number_theory.ordinary_correlations.high_trace.ExistsNewPrime
-import number_theory.ordinary_correlations.high_trace.LastEdge
-import number_theory.ordinary_correlations.high_trace.ReverseSegment
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.ExistsNewPrime
+import NumberTheory.OrdinaryCorrelations.HighTrace.LastEdge
+import NumberTheory.OrdinaryCorrelations.HighTrace.ReverseSegment
 
 namespace OAI
 

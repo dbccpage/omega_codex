@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkCanonicalJob
-import computability.vpvnp.PairShrinkSelectedCapacity
+import Computability.VPVNP.PairShrinkCanonicalJob
+import Computability.VPVNP.PairShrinkSelectedCapacity
 
 /-!
 # Child and parent packet intervals of a canonical resident shrinking job

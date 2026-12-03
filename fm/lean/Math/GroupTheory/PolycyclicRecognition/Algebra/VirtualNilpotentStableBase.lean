@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.EndomorphismInvariantFiniteIndex
-import group_theory.polycyclic_recognition.algebra.NilpotentPolyZ
+import GroupTheory.PolycyclicRecognition.Algebra.EndomorphismInvariantFiniteIndex
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPolyZ
 
 namespace OAI
 

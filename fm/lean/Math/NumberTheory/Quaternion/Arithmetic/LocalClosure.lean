@@ -1,5 +1,5 @@
-import number_theory.quaternion.arithmetic.CompactQuotientProjection
-import number_theory.quaternion.arithmetic.FiniteIndex
+import NumberTheory.Quaternion.Arithmetic.CompactQuotientProjection
+import NumberTheory.Quaternion.Arithmetic.FiniteIndex
 
 /-! # Local Closure -/
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireHistorySockets
-import hierarchy.TaggedWireNamedAperture
-import hierarchy.TaggedWireCoreMatrix
+import Hierarchy.TaggedWireHistorySockets
+import Hierarchy.TaggedWireNamedAperture
+import Hierarchy.TaggedWireCoreMatrix
 
 namespace OAI
 

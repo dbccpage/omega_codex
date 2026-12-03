@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteConsistencySchedules
+import Computability.BorderVNP.TeamSiteConsistencySchedules
 
 /-!
 # Independent physical end modes force the greedy schedule

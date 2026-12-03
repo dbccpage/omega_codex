@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.DyadicFlatMeasureLimit
-import analysis.riesz_rectifiability.packing.NormalFrameSourceEnergy
+import Analysis.RieszRectifiability.Limits.DyadicFlatMeasureLimit
+import Analysis.RieszRectifiability.Packing.NormalFrameSourceEnergy
 
 namespace OAI
 

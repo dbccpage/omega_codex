@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldHeightFinalOrder
-import probability.invariant_ising.fields.FieldHeightRadialHessian
-import probability.invariant_ising.fields.FieldFiniteSupport
+import Probability.InvariantIsing.Fields.FieldHeightFinalOrder
+import Probability.InvariantIsing.Fields.FieldHeightRadialHessian
+import Probability.InvariantIsing.Fields.FieldFiniteSupport
 
 namespace OAI
 

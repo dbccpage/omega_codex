@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedOperandReal
-import hierarchy.DescentReachedArgumentPointer
+import Hierarchy.DescentDatedSignedOperandReal
+import Hierarchy.DescentReachedArgumentPointer
 
 namespace OAI
 /-! A true signed parent field after the physical deduplicated visit is the

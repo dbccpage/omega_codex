@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StateCentralizerVonNeumann
-import analysis.kadison_kastler.PointedSiteBalance
+import Analysis.KadisonKastler.StateCentralizerVonNeumann
+import Analysis.KadisonKastler.PointedSiteBalance
 
 namespace OAI
 

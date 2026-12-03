@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StandardTracialCommutant
-import analysis.kadison_kastler.TracialOrbitClosed
-import analysis.kadison_kastler.CommonRightProjection
+import Analysis.KadisonKastler.StandardTracialCommutant
+import Analysis.KadisonKastler.TracialOrbitClosed
+import Analysis.KadisonKastler.CommonRightProjection
 
 namespace OAI
 

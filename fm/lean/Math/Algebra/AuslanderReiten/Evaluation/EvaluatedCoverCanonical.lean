@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.EvaluatedCoverCoordinates
+import Algebra.AuslanderReiten.Evaluation.EvaluatedCoverCoordinates
 
 namespace OAI
 

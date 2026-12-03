@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeProcessorPublic
-import computability.vpvnp.RAMTapeSiteRecordWords
+import Computability.VPVNP.RAMTapeProcessorPublic
+import Computability.VPVNP.RAMTapeSiteRecordWords
 
 /-!
 # Preparing the live processor's public bank and initial-record words

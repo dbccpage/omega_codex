@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityContinuousCutoff
-import probability.invariant_ising.cavity.CavityLinearGaussianMoment
+import Probability.InvariantIsing.Cavity.CavityContinuousCutoff
+import Probability.InvariantIsing.Cavity.CavityLinearGaussianMoment
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.WeightedBounds
+import Geometry.Immersion.ClosedSurface.WeightedBounds
 import Mathlib.Analysis.Calculus.IteratedDeriv.WithinZpow
 
 namespace OAI

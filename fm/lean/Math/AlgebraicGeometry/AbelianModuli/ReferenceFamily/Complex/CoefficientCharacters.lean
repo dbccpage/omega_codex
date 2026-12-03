@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientDerivationMapSemilinear
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientDerivationMapSemilinear
 import Mathlib.Basic.Complex.Basic
 
 /-! # Coefficient Characters -/

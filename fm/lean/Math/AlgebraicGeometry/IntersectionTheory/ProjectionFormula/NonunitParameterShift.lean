@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.RationalParameterCharts
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.RationalParameterCharts
 
 /-! # Nonunit Parameter Shift -/
 

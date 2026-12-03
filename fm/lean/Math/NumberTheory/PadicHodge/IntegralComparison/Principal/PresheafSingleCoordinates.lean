@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.SingleFunctorCoordinates
-import number_theory.padic_hodge.integral_comparison.principal.PresheafCover
+import NumberTheory.PadicHodge.IntegralComparison.Cech.SingleFunctorCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.PresheafCover
 
 /-! # Presheaf Single Coordinates -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedBottomReportCursors
-import computability.border_vnp.PackedBottomReportBundle
-import computability.border_vnp.PackedRetainedWork
+import Computability.BorderVNP.PackedBottomReportCursors
+import Computability.BorderVNP.PackedBottomReportBundle
+import Computability.BorderVNP.PackedRetainedWork
 
 /-! # Supplemental use-record endpoints in the actual retained cell slabs
 

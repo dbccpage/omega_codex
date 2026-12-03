@@ -1,5 +1,5 @@
-import hierarchy.DescentClosedLocalRoster
-import hierarchy.DescentPhysicalFallbackPanel
+import Hierarchy.DescentClosedLocalRoster
+import Hierarchy.DescentPhysicalFallbackPanel
 
 namespace OAI
 /-! # The original signed half-stem array at either endpoint of a reset cable -/

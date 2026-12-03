@@ -1,5 +1,5 @@
-import analysis.mahler.StripDifferential
-import analysis.mahler.Jacobian
+import Analysis.Mahler.StripDifferential
+import Analysis.Mahler.Jacobian
 import Mathlib.LinearAlgebra.Determinant
 
 namespace OAI

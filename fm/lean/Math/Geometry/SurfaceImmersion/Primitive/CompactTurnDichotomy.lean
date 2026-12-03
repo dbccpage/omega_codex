@@ -1,4 +1,4 @@
-import geometry.surface_immersion.primitive.LongitudinalCrossing
+import Geometry.SurfaceImmersion.Primitive.LongitudinalCrossing
 
 namespace OAI
 

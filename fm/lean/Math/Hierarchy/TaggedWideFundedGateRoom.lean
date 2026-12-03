@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideProgramGates
-import hierarchy.TaggedWideFundedAnchors
-import hierarchy.ProbePhysicalTypeMenu
+import Hierarchy.TaggedWideProgramGates
+import Hierarchy.TaggedWideFundedAnchors
+import Hierarchy.ProbePhysicalTypeMenu
 
 namespace OAI
 /-! # Observation word and scatter addresses of the genuine paid gate -/

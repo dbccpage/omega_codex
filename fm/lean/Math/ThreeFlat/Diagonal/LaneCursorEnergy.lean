@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneCursorRelay
-import computability.vpvnp.CompressionBudget
+import ThreeFlat.Diagonal.LaneCursorRelay
+import Computability.VPVNP.CompressionBudget
 
 namespace OAI
 /-! # Position count and initial wire energy of the trace cursor -/

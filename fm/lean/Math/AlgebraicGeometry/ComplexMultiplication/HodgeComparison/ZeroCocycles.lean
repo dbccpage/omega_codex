@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import algebraic_topology.cohomology.singular.GlobalSmoothComparison
-import algebraic_topology.de_rham.comparison.SmoothSimplexAugmentation
-import algebraic_topology.de_rham.comparison.SmoothSimplexCochains
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.GlobalSmoothComparison
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexAugmentation
+import AlgebraicTopology.DeRham.Comparison.SmoothSimplexCochains
 
 /-! # Zero Cocycles -/
 

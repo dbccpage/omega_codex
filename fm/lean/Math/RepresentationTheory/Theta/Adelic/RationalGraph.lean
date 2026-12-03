@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.RationalFourier
-import representation_theory.weil.adelic_splitting.RationalGraphPositive
+import RepresentationTheory.Theta.Adelic.RationalFourier
+import RepresentationTheory.Weil.AdelicSplitting.RationalGraphPositive
 
 /-! # Rational Graph -/
 

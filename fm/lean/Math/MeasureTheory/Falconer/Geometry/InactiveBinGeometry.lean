@@ -1,7 +1,7 @@
-import measure_theory.falconer.angular.CircleAngularBins
-import measure_theory.falconer.graphs.GraphDirectionStability
-import measure_theory.falconer.angular.InverseCircleArcLength
-import measure_theory.falconer.geometry.SelectedBinAmplitude
+import MeasureTheory.Falconer.Angular.CircleAngularBins
+import MeasureTheory.Falconer.Graphs.GraphDirectionStability
+import MeasureTheory.Falconer.Angular.InverseCircleArcLength
+import MeasureTheory.Falconer.Geometry.SelectedBinAmplitude
 
 namespace OAI
 

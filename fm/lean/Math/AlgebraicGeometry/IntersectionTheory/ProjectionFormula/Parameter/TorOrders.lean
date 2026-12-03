@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.WeightedEuler
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedTorEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.WeightedEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedTorEuler
 
 /-! # Tor Orders -/
 

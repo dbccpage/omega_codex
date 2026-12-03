@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.JointRationalCompletion
-import number_theory.padic_hodge.weak_admissibility.TensorProductProductFormulas
+import RepresentationTheory.Theta.Geometric.JointRationalCompletion
+import NumberTheory.PadicHodge.WeakAdmissibility.TensorProductProductFormulas
 
 /-! # Trace Coordinates -/
 

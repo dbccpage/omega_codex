@@ -1,4 +1,4 @@
-import probability.sle.geometry.RectangleCauchyBoundary
+import Probability.SLE.Geometry.RectangleCauchyBoundary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.RemoteScalingSequence
-import analysis.kadison_kastler.ScalingAdjointCommutator
+import Analysis.KadisonKastler.RemoteScalingSequence
+import Analysis.KadisonKastler.ScalingAdjointCommutator
 
 namespace OAI
 

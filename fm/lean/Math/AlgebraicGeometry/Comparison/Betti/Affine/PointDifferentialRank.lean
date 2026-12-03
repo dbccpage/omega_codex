@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.SmoothDomainDimension
+import AlgebraicGeometry.Foundations.Scheme.SmoothDomainDimension
 import Mathlib.Basic.Complex.Basic
 
 /-! # Point Differential Rank -/

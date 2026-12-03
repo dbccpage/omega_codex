@@ -1,4 +1,4 @@
-import geometry.polar_products.QuadraticAction
+import Geometry.PolarProducts.QuadraticAction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.finite.GroupMarkingDescent
-import algebraic_geometry.pel_moduli.integral_model.FieldGroupPoints
-import algebraic_geometry.pel_moduli.integral_model.ConstantBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.GroupMarkingDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.FieldGroupPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.ConstantBaseChange
 
 /-! # Constant Subgroups -/
 

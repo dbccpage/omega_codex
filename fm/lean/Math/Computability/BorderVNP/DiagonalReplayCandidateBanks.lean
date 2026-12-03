@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCandidatePublicBank
-import computability.border_vnp.DiagonalSelectedLookupBuilders
+import Computability.BorderVNP.DiagonalCandidatePublicBank
+import Computability.BorderVNP.DiagonalSelectedLookupBuilders
 
 /-! # The original candidate on the returned routing processors -/
 

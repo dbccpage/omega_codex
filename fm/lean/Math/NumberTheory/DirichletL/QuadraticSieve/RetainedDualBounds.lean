@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.quadratic_sieve.PrincipalMajorants
+import NumberTheory.DirichletL.QuadraticSieve.PrincipalMajorants
 
 namespace OAI
 

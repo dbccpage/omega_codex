@@ -1,4 +1,4 @@
-import computability.border_vnp.FragmentRowsState
+import Computability.BorderVNP.FragmentRowsState
 
 /-! # Actual native transition for a sparse cable end -/
 

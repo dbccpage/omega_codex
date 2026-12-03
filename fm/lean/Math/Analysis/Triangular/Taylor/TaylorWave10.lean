@@ -1,10 +1,10 @@
-import analysis.triangular.taylor.TaylorWave100
-import analysis.triangular.taylor.TaylorWave101
-import analysis.triangular.taylor.TaylorWave102
-import analysis.triangular.taylor.TaylorWave103
-import analysis.triangular.taylor.TaylorWave104
-import analysis.triangular.taylor.TaylorWave105
-import analysis.triangular.taylor.TaylorWave106
+import Analysis.Triangular.Taylor.TaylorWave100
+import Analysis.Triangular.Taylor.TaylorWave101
+import Analysis.Triangular.Taylor.TaylorWave102
+import Analysis.Triangular.Taylor.TaylorWave103
+import Analysis.Triangular.Taylor.TaylorWave104
+import Analysis.Triangular.Taylor.TaylorWave105
+import Analysis.Triangular.Taylor.TaylorWave106
 
 namespace OAI
 

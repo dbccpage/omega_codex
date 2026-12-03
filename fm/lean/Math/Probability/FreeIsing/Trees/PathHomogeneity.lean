@@ -1,5 +1,5 @@
-import probability.free_ising.trees.GeodesicPrefix
-import probability.free_ising.trees.RootedTransitivity
+import Probability.FreeIsing.Trees.GeodesicPrefix
+import Probability.FreeIsing.Trees.RootedTransitivity
 
 namespace OAI
 

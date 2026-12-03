@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundDefinableRowAssignmentOrders
-import set_theory.partition_principle.transfinite.GroundDefinableRefinementHistories
+import SetTheory.PartitionPrinciple.Geometry.GroundDefinableRowAssignmentOrders
+import SetTheory.PartitionPrinciple.Transfinite.GroundDefinableRefinementHistories
 
 namespace OAI
 

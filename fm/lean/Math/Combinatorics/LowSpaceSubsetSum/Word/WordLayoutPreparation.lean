@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordSeedPreparedBind
-import combinatorics.low_space_subset_sum.storage.LayoutPreparationCells
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedPreparedBind
+import Combinatorics.LowSpaceSubsetSum.Storage.LayoutPreparationCells
 
 namespace OAI
 

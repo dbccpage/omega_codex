@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ArithmeticTwist
-import number_theory.cubic_moment.estimates.ShortConvolutionExpansion
+import NumberTheory.CubicMoment.Estimates.ArithmeticTwist
+import NumberTheory.CubicMoment.Estimates.ShortConvolutionExpansion
 
 namespace OAI
 

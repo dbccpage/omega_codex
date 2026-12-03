@@ -1,5 +1,5 @@
-import computability.degree_rigidity.representation.AutomorphismName
-import computability.degree_rigidity.representation.GenericIdentity
+import Computability.DegreeRigidity.Representation.AutomorphismName
+import Computability.DegreeRigidity.Representation.GenericIdentity
 
 namespace OAI
 

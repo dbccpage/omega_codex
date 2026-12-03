@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.HilbertBlocks
+import Analysis.LipschitzEquivalence.HilbertBlocks
 
 namespace OAI
 

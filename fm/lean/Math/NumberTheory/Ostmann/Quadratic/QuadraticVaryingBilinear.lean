@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticUniformBilinear
-import number_theory.ostmann.quadratic.QuadraticLogFourierEnvelope
+import NumberTheory.Ostmann.Quadratic.QuadraticUniformBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticLogFourierEnvelope
 
 namespace OAI
 

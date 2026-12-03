@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.EffectiveRelations
+import Computability.DegreeRigidity.Effective.EffectiveRelations
 
 namespace OAI
 

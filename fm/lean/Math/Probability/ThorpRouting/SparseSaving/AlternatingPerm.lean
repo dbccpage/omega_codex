@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.sparse_saving.ParallelFollow
+import Probability.ThorpRouting.SparseSaving.ParallelFollow
 
 namespace OAI
 

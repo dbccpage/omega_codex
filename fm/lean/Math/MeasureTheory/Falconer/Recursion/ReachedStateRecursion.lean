@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.SourceBranchDepth
-import measure_theory.falconer.recursion.BranchRecursionOrder
+import MeasureTheory.Falconer.Recursion.SourceBranchDepth
+import MeasureTheory.Falconer.Recursion.BranchRecursionOrder
 
 namespace OAI
 

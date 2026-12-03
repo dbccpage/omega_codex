@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredResetRegions
-import hierarchy.DescentRegisteredPresenceTariff
-import hierarchy.DescentRegisteredResetPrimitiveRegions
-import hierarchy.DescentRegisteredResetSheets
-import hierarchy.DescentRegisteredMetadataTariff
+import Hierarchy.DescentRegisteredResetRegions
+import Hierarchy.DescentRegisteredPresenceTariff
+import Hierarchy.DescentRegisteredResetPrimitiveRegions
+import Hierarchy.DescentRegisteredResetSheets
+import Hierarchy.DescentRegisteredMetadataTariff
 
 namespace OAI
 /-! Each of the fifteen contributions is taken from the program executed at the

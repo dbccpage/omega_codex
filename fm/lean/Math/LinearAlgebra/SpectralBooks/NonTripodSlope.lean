@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.FacetApproach
+import LinearAlgebra.SpectralBooks.FacetApproach
 import Mathlib.Analysis.Convex.Deriv
 import Mathlib.LinearAlgebra.AffineSpace.Slope
 

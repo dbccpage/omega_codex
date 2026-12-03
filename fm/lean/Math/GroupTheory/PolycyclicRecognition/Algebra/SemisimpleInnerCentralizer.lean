@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SemisimpleInnerFixedRepresentative
+import GroupTheory.PolycyclicRecognition.Algebra.SemisimpleInnerFixedRepresentative
 import Mathlib.GroupTheory.Subgroup.Center
 
 namespace OAI

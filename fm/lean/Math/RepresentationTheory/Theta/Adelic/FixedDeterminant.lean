@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticNormSquareQuotient
-import representation_theory.weil.adelic_splitting.Normalization
+import RepresentationTheory.Theta.Adelic.QuadraticNormSquareQuotient
+import RepresentationTheory.Weil.AdelicSplitting.Normalization
 
 /-! # Fixed Determinant -/
 

@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MarkedReduction
-import number_theory.egyptian_fractions.PrimeProductGrowth
+import NumberTheory.EgyptianFractions.MarkedReduction
+import NumberTheory.EgyptianFractions.PrimeProductGrowth
 
 namespace OAI
 noncomputable section

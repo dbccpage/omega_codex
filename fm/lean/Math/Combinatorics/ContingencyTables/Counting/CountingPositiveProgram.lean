@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingAdaptiveInputProgram
-import combinatorics.contingency_tables.counting.CompanionUniformPhaseWidth
-import combinatorics.contingency_tables.counting.CompanionHistorySize
+import Combinatorics.ContingencyTables.Counting.CountingAdaptiveInputProgram
+import Combinatorics.ContingencyTables.Counting.CompanionUniformPhaseWidth
+import Combinatorics.ContingencyTables.Counting.CompanionHistorySize
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.GeometricIteratedExpansion
-import algebraic_geometry.intersection_theory.projection_formula.TripleSupportEuler
-import algebraic_geometry.intersection_theory.projection_formula.IntrinsicPrincipalDimension
-import algebraic_geometry.intersection_theory.projection_formula.closed.StalkPrime
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.GeometricIteratedExpansion
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.TripleSupportEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntrinsicPrincipalDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.StalkPrime
 
 /-! # Triple Expansion -/
 

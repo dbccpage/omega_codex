@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.modulus.PathCellIndices
+import Geometry.Cannon.Modulus.PathCellIndices
 
 namespace OAI
 

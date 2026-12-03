@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeParametrixLocalWeak
-import geometry.taming_compatibility.hodge.HodgeCompactTimeIntegral
+import Geometry.TamingCompatibility.Hodge.HodgeParametrixLocalWeak
+import Geometry.TamingCompatibility.Hodge.HodgeCompactTimeIntegral
 
 namespace OAI
 

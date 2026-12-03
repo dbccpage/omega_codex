@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.AdjointManifold
+import Analysis.HodgeTheory.Decomposition.AdjointManifold
 
 /-! # Adjoint Algebra -/
 

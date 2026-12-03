@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.AffineModelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.AffineModelRecovery
 
 /-! # Smooth Model -/
 

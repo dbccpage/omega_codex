@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.LinearPhaseBudgets
-import geometry.surface_immersion.correction.CompactChartedMeanData
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseBudgets
+import Geometry.SurfaceImmersion.Correction.CompactChartedMeanData
 
 namespace OAI
 

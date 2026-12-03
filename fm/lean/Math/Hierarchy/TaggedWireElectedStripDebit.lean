@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireStripDebitWire
-import hierarchy.TaggedWireElectedDebitRole
+import Hierarchy.TaggedWireStripDebitWire
+import Hierarchy.TaggedWireElectedDebitRole
 
 namespace OAI
 /-! # The incoming widths of one original elected native strip -/

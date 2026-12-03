@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine.FactoredResidue
-import algebraic_geometry.divisors.line_bundles.affine.PrimeRatioDivisor
-import algebraic_geometry.divisors.line_bundles.branch.EulerEq
+import AlgebraicGeometry.Divisors.LineBundles.Affine.FactoredResidue
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PrimeRatioDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Branch.EulerEq
 
 /-! # Residue Branch Cycle -/
 

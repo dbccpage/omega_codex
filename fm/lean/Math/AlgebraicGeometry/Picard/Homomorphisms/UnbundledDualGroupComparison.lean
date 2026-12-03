@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.DualGroupComparison
-import algebraic_geometry.picard.homomorphisms.UnbundledPolarization
+import AlgebraicGeometry.Picard.Homomorphisms.DualGroupComparison
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledPolarization
 
 /-! # Unbundled Dual Group Comparison -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.NaturalLowStage
-import number_theory.dirichlet_l.energy.CappedRequests
+import NumberTheory.DirichletL.Energy.NaturalLowStage
+import NumberTheory.DirichletL.Energy.CappedRequests
 
 namespace OAI
 

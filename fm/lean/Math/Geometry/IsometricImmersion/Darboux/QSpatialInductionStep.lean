@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.QSpatialSlabData
+import Geometry.IsometricImmersion.Darboux.QSpatialSlabData
 
 namespace OAI
 

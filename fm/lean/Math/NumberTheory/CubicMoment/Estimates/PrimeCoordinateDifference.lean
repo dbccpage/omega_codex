@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeCoordinateCollection
+import NumberTheory.CubicMoment.Estimates.PrimeCoordinateCollection
 
 namespace OAI
 

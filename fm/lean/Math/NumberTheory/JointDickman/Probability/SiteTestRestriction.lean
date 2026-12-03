@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.MaskedSiteMoments
+import NumberTheory.JointDickman.Probability.MaskedSiteMoments
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.GlobalNaturalityCompute
-import algebraic_geometry.complex_multiplication.coefficient.SheafComparison
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.GlobalNaturalityCompute
+import AlgebraicGeometry.ComplexMultiplication.Coefficient.SheafComparison
+import Algebra.Homology.Notation
 
 /-! # Canonical Singular Comparison -/
 

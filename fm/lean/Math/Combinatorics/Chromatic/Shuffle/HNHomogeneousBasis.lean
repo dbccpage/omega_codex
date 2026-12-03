@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNIndependent
-import combinatorics.chromatic.walls.Grade
+import Combinatorics.Chromatic.Shuffle.HNIndependent
+import Combinatorics.Chromatic.Walls.Grade
 
 namespace OAI
 

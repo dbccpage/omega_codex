@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.real.BallPELHecke
-import algebraic_geometry.abelian_moduli.reference_family.ScaledPeriodPELQuotients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Real.BallPELHecke
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ScaledPeriodPELQuotients
 
 /-! # Ball PEL Hecke Quotients -/
 

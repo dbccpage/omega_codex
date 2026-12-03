@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference_fiber.HodgeComparison
-import representation_theory.theta.geometric.FieldMarkingPeriodInvariants
-import representation_theory.theta.geometric.reference.TransportedLattice
+import RepresentationTheory.Theta.Geometric.ReferenceFiber.HodgeComparison
+import RepresentationTheory.Theta.Geometric.FieldMarkingPeriodInvariants
+import RepresentationTheory.Theta.Geometric.Reference.TransportedLattice
 
 /-! # Marking Values -/
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.CubePhysicalPaddingPublic
-import computability.border_vnp.CubePhysicalDeclarationBudget
-import computability.border_vnp.CubePhysicalTally
+import Computability.BorderVNP.CubePhysicalPaddingPublic
+import Computability.BorderVNP.CubePhysicalDeclarationBudget
+import Computability.BorderVNP.CubePhysicalTally
 
 /-! # Publicly selected layouts and physical path tallies
 

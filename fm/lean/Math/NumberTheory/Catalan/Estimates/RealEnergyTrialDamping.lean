@@ -1,5 +1,5 @@
-import number_theory.catalan.energy.BarrierFinitePotentialRat
-import number_theory.catalan.estimates.RealEnergyDiagonal
+import NumberTheory.Catalan.Energy.BarrierFinitePotentialRat
+import NumberTheory.Catalan.Estimates.RealEnergyDiagonal
 
 namespace OAI
 

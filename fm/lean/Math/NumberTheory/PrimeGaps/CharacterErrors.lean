@@ -1,4 +1,4 @@
-import number_theory.prime_gaps.DetectorMoments
+import NumberTheory.PrimeGaps.DetectorMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppingCoefficientShift
-import number_theory.cubic_moment.decomposition.StoppedDyadPartition
+import NumberTheory.CubicMoment.Decomposition.StoppingCoefficientShift
+import NumberTheory.CubicMoment.Decomposition.StoppedDyadPartition
 
 namespace OAI
 

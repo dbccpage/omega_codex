@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.TraceBounds
+import Combinatorics.ContingencyTables.Transport.TraceBounds
 
 namespace OAI
 

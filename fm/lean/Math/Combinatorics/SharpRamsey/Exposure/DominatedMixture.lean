@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.GoodRows
-import combinatorics.sharp_ramsey.exposure.DominatedCoupling
+import Combinatorics.SharpRamsey.Marking.GoodRows
+import Combinatorics.SharpRamsey.Exposure.DominatedCoupling
 
 namespace OAI
 

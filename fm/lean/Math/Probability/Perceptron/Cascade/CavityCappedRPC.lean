@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CavityDiagonalKernel
-import probability.perceptron.cavity.CavityIndexedLog
+import Probability.Perceptron.Cavity.CavityDiagonalKernel
+import Probability.Perceptron.Cavity.CavityIndexedLog
 
 namespace OAI
 

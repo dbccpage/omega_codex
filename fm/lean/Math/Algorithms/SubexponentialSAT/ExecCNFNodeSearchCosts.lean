@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.ExecCNFNodeSearchCorrectness
-import algorithms.subexponential_sat.ExecCNFWidthDriverCosts
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.ExecCNFNodeSearchCorrectness
+import Algorithms.SubexponentialSAT.ExecCNFWidthDriverCosts
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

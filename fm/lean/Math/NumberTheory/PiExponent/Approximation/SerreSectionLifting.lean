@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.cohomology.NoetherianAmpleSerreVanishing
+import NumberTheory.PiExponent.Cohomology.NoetherianAmpleSerreVanishing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sle_localization.DyadicKernels
+import Probability.SLELocalization.DyadicKernels
 
 namespace OAI
 

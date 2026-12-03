@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityTiltedTail
-import probability.invariant_ising.cavity.CavityFullCutoff
+import Probability.InvariantIsing.Cavity.CavityTiltedTail
+import Probability.InvariantIsing.Cavity.CavityFullCutoff
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.StratumLayerNormalPair
-import algebraic_geometry.cycle_class.geometric.GlobalSupportPurity
-import algebraic_topology.duality.poincare.ImmersionLocalPurity
+import AlgebraicGeometry.CycleClass.Geometric.StratumLayerNormalPair
+import AlgebraicGeometry.CycleClass.Geometric.GlobalSupportPurity
+import AlgebraicTopology.Duality.Poincare.ImmersionLocalPurity
 import Mathlib.Topology.Metrizable.Urysohn
 
 /-! # Singular Boundary Purity -/

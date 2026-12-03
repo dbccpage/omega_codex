@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialPerturbationBounds
-import geometry.surface_immersion.atlas.WeightedMultilinearVariations
+import Geometry.SurfaceImmersion.Correction.PolynomialPerturbationBounds
+import Geometry.SurfaceImmersion.Atlas.WeightedMultilinearVariations
 
 namespace OAI
 

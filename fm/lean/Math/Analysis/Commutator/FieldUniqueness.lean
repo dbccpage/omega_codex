@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DecomposableAlgebra
-import analysis.commutator.DecomposableNorm
+import Analysis.Commutator.DecomposableAlgebra
+import Analysis.Commutator.DecomposableNorm
 
 namespace OAI
 

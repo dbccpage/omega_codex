@@ -1,4 +1,4 @@
-import geometry.nikodym.StripLp
+import Geometry.Nikodym.StripLp
 
 open OAI.Analysis.Fourier.Wave
 

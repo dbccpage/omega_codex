@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeSharedRows
+import Computability.BorderVNP.CubeSharedRows
 
 /-! # Native field calculation for the shared record of two distinct groups -/
 

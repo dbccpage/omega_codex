@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.CoreFan
-import geometry.hyperbolic_groups.CoreWordGraph
+import Geometry.HyperbolicGroups.CoreFan
+import Geometry.HyperbolicGroups.CoreWordGraph
 
 namespace OAI
 

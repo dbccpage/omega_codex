@@ -1,4 +1,4 @@
-import hierarchy.GridPinPublisherLayout
+import Hierarchy.GridPinPublisherLayout
 
 namespace OAI
 /-! # Source intervals read by the physical program header -/

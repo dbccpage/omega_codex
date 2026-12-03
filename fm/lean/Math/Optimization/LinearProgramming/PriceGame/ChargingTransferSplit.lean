@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ChargingTransferScores
-import optimization.linear_programming.price_game.ChargingSampling
+import Optimization.LinearProgramming.PriceGame.ChargingTransferScores
+import Optimization.LinearProgramming.PriceGame.ChargingSampling
 
 /-! The exact active local/deeper decomposition of the expert score mass. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_sieve.SquarefreeJacobiCharacter
+import NumberTheory.Ostmann.QuadraticSieve.SquarefreeJacobiCharacter
 
 namespace OAI
 

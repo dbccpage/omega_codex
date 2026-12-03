@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceProduct
-import algebraic_geometry.complex_multiplication.hodge_comparison.GradientSupport
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceProduct
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GradientSupport
 
 /-! # Euclidean Gradient -/
 

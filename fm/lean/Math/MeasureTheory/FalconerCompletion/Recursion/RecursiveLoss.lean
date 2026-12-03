@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.graphs.SuffixDescendants
-import measure_theory.falconer_completion.recursion.RecursiveEnvironment
-import measure_theory.falconer_completion.recursion.RecursiveUnit
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Graphs.SuffixDescendants
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveEnvironment
+import MeasureTheory.FalconerCompletion.Recursion.RecursiveUnit
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.EndomorphismEulerAdditivity
-import number_theory.pi_exponent.local_algebra.LocalIntersectionTransport
+import NumberTheory.PiExponent.Cohomology.EndomorphismEulerAdditivity
+import NumberTheory.PiExponent.LocalAlgebra.LocalIntersectionTransport
 
 namespace OAI
 

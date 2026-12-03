@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNamedPortHeaders
-import computability.border_vnp.PackedFrozenHistoryCapacity
+import Computability.BorderVNP.PackedNamedPortHeaders
+import Computability.BorderVNP.PackedFrozenHistoryCapacity
 
 /-! # Reindexing the native outer port header to the selected epoch's input rectangle -/
 

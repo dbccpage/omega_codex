@@ -1,4 +1,4 @@
-import combinatorics.honeycomb_chords.PositiveFlags
+import Combinatorics.HoneycombChords.PositiveFlags
 
 namespace OAI
 

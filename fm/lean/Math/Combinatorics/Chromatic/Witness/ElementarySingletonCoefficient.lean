@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.histories.GraphCommonHistory
-import combinatorics.chromatic.walls.LaurentFiniteDecorations
+import Combinatorics.Chromatic.Histories.GraphCommonHistory
+import Combinatorics.Chromatic.Walls.LaurentFiniteDecorations
 
 namespace OAI
 

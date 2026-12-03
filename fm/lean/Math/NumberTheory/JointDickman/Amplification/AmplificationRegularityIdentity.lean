@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.DyadicBoxRegularity
-import number_theory.joint_dickman.amplification.AmplificationDyadicIdentity
+import NumberTheory.JointDickman.Amplification.DyadicBoxRegularity
+import NumberTheory.JointDickman.Amplification.AmplificationDyadicIdentity
 
 namespace OAI
 

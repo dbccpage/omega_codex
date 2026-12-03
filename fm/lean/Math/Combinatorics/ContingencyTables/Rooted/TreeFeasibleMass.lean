@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.TreeMarginalEnumeration
+import Combinatorics.ContingencyTables.Rooted.TreeMarginalEnumeration
 
 namespace OAI
 

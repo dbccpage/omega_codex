@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Slab
+import Probability.GaussianReplacement.Slab
 
 namespace OAI
 

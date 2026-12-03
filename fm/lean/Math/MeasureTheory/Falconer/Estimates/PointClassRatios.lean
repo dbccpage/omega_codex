@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.PlanarLeafInjection
-import measure_theory.falconer.incidence.BlockClassRatios
+import MeasureTheory.Falconer.Incidence.PlanarLeafInjection
+import MeasureTheory.Falconer.Incidence.BlockClassRatios
 
 namespace OAI
 

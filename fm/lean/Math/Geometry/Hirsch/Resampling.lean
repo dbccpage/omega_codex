@@ -1,4 +1,4 @@
-import geometry.hirsch.Thinning
+import Geometry.Hirsch.Thinning
 
 noncomputable section
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.BaseChange
+import AlgebraicGeometry.LogKodaira.BaseChange
 
 namespace OAI
 

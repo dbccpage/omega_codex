@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Subgroup
+import AlgebraicGeometry.AbelianScheme.TateComparison.Subgroup
 
 /-! # Pullback Hom Ext -/
 

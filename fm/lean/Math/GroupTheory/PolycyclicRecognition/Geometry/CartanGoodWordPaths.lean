@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanSelectedProfilePaths
-import group_theory.polycyclic_recognition.algebra.GoodFiniteWordVertices
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSelectedProfilePaths
+import GroupTheory.PolycyclicRecognition.Algebra.GoodFiniteWordVertices
 
 namespace OAI
 

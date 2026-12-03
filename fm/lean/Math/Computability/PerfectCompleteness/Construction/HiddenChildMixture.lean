@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.FiniteProduct
-import computability.perfect_completeness.sampling.DensityVariation
+import Computability.PerfectCompleteness.Foundations.FiniteProduct
+import Computability.PerfectCompleteness.Sampling.DensityVariation
 
 namespace OAI
 

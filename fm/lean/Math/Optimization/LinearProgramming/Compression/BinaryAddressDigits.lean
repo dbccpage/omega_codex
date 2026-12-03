@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 import Mathlib.Tactic
 
 /-! # Publishing a scalar bit word into the address-register bank

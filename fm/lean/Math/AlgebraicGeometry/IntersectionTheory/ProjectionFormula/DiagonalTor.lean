@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ExternalTensorAcyclic
-import algebraic_geometry.intersection_theory.projection_formula.tor.ComparisonByPresentations
-import algebraic_geometry.intersection_theory.projection_formula.tor.Annihilator
-import algebraic_geometry.intersection_theory.projection_formula.tor.Euler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExternalTensorAcyclic
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.ComparisonByPresentations
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Annihilator
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.Euler
 
 /-! # Diagonal Tor -/
 

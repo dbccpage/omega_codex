@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PhysicalTopDerivative
+import Analysis.LipschitzHilbert.Packets.PhysicalTopDerivative
 
 namespace OAI
 

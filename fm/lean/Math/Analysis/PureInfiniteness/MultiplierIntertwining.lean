@@ -1,6 +1,6 @@
-import analysis.weak_infiniteness.HalfFlipCriterion
-import analysis.weak_infiniteness.TensorSubalgebras
-import analysis.weak_infiniteness.CrossUniverseTensorLaws
+import Analysis.WeakInfiniteness.HalfFlipCriterion
+import Analysis.WeakInfiniteness.TensorSubalgebras
+import Analysis.WeakInfiniteness.CrossUniverseTensorLaws
 
 namespace OAI
 

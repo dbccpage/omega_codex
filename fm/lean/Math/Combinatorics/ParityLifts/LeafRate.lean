@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.SparseRates
+import Combinatorics.ParityLifts.SparseRates
 
 namespace OAI
 

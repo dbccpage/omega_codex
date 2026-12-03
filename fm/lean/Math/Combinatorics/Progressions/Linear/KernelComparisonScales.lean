@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.CanonicalDetectedScaleInputBudget
-import combinatorics.progressions.dynamics.CoefficientScaleLogBudget
-import combinatorics.progressions.linear.KernelCoefficientLogBudget
+import Combinatorics.Progressions.Dynamics.CanonicalDetectedScaleInputBudget
+import Combinatorics.Progressions.Dynamics.CoefficientScaleLogBudget
+import Combinatorics.Progressions.Linear.KernelCoefficientLogBudget
 
 namespace OAI
 

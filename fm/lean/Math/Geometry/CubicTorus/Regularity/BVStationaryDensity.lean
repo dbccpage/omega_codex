@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cubic_torus.reflection.BVConeSecondaryFlux
-import geometry.cubic_torus.estimates.BVLocalScaling
+import Geometry.CubicTorus.Reflection.BVConeSecondaryFlux
+import Geometry.CubicTorus.Estimates.BVLocalScaling
 
 namespace OAI
 

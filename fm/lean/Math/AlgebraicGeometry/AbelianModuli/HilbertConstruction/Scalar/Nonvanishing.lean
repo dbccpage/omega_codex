@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.frame.FrameRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Frame.FrameRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.Powers
 
 /-! # Nonvanishing -/
 

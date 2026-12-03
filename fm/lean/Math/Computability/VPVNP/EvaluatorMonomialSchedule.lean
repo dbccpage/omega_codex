@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorChronologicalLoop
-import computability.vpvnp.EvaluatorDigitAction
-import computability.vpvnp.EvaluatorScheduleEffects
+import Computability.VPVNP.EvaluatorChronologicalLoop
+import Computability.VPVNP.EvaluatorDigitAction
+import Computability.VPVNP.EvaluatorScheduleEffects
 
 /-! # A fixed stack control for the monomial query schedule
 

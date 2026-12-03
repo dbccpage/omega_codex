@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FordInitialConditions
-import number_theory.totient_asymptotic.FordInitialRecovery
-import number_theory.totient_asymptotic.InitialPrimeCount
+import NumberTheory.TotientAsymptotic.FordInitialConditions
+import NumberTheory.TotientAsymptotic.FordInitialRecovery
+import NumberTheory.TotientAsymptotic.InitialPrimeCount
 
 namespace OAI
 

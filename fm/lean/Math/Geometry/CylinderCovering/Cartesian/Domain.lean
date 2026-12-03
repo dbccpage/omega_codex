@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.cartesian.DomainDefinitions
-import geometry.cylinder_covering.cartesian.Caps
-import geometry.cylinder_covering.footprints.Footprints
+import Geometry.CylinderCovering.Cartesian.DomainDefinitions
+import Geometry.CylinderCovering.Cartesian.Caps
+import Geometry.CylinderCovering.Footprints.Footprints
 
 namespace OAI
 

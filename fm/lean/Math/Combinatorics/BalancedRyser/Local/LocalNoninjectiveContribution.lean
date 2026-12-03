@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignmentNormalization
-import combinatorics.balanced_ryser.local.LocalDirectionAssignments
-import combinatorics.balanced_ryser.local.LocalKernel
+import Combinatorics.BalancedRyser.Local.AlignmentNormalization
+import Combinatorics.BalancedRyser.Local.LocalDirectionAssignments
+import Combinatorics.BalancedRyser.Local.LocalKernel
 
 namespace OAI
 

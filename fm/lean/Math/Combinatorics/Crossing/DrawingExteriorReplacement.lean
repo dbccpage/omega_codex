@@ -1,5 +1,5 @@
-import combinatorics.crossing.RetainedArcDisjointness
-import combinatorics.crossing.SimultaneousExteriorArcs
+import Combinatorics.Crossing.RetainedArcDisjointness
+import Combinatorics.Crossing.SimultaneousExteriorArcs
 
 namespace OAI
 

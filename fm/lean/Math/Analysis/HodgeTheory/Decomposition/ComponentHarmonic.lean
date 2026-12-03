@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.ComponentHarmonicTypes
-import analysis.hodge_theory.decomposition.SmoothHarmonic
+import Analysis.HodgeTheory.Decomposition.ComponentHarmonicTypes
+import Analysis.HodgeTheory.Decomposition.SmoothHarmonic
 
 /-! # Component Harmonic -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.bounded_truncated.FrameDeRhamIso
-import number_theory.padic_hodge.integral_comparison.truncated.AffineModelFrame
-import algebraic_geometry.crystalline.cohomology.base.EtaleSubchartCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.BoundedTruncated.FrameDeRhamIso
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.AffineModelFrame
+import AlgebraicGeometry.Crystalline.Cohomology.Base.EtaleSubchartCoordinates
 
 /-! # Subchart Resolution -/
 

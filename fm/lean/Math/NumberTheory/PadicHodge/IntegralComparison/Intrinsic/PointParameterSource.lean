@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.intrinsic.PointParameterGeometry
+import NumberTheory.PadicHodge.IntegralComparison.Intrinsic.PointParameterGeometry
 
 /-! # Point Parameter Source -/
 

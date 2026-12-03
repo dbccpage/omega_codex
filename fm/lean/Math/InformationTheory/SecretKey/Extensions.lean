@@ -1,4 +1,4 @@
-import information_theory.secret_key.KeyRate
+import InformationTheory.SecretKey.KeyRate
 
 namespace OAI
 

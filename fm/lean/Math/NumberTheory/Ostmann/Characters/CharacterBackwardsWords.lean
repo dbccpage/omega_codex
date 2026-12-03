@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterTargetRanges
-import number_theory.ostmann.characters.CharacterSelectionBudget
+import NumberTheory.Ostmann.Characters.CharacterTargetRanges
+import NumberTheory.Ostmann.Characters.CharacterSelectionBudget
 
 namespace OAI
 

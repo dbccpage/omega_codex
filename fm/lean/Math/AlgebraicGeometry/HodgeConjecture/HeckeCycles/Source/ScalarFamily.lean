@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarTheta
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.ScalarDeterminant
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.MultiplierSign
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarTheta
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.ScalarDeterminant
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.MultiplierSign
 
 /-! # Scalar Family -/
 

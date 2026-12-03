@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.PiTensorMatrices
-import probability.binary_sweep.tensor_bounds.SignedConjugation
+import Probability.BinarySweep.TensorBounds.PiTensorMatrices
+import Probability.BinarySweep.TensorBounds.SignedConjugation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.AreaSurgery
+import RingTheory.BassTrace.AreaSurgery
 
 namespace OAI
 

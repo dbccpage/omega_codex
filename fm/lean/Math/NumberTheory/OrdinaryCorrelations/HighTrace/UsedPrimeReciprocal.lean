@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SourcePolyDivTendsto
-import number_theory.ordinary_correlations.high_trace.FixedIsTagged
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourcePolyDivTendsto
+import NumberTheory.OrdinaryCorrelations.HighTrace.FixedIsTagged
 
 namespace OAI
 

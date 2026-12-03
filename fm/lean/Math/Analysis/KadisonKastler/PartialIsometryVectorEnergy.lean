@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CornerStateWeights
-import analysis.kadison_kastler.SmallVectorSubprojection
-import analysis.kadison_kastler.CentralDefectSelfAdjoint
+import Analysis.KadisonKastler.CornerStateWeights
+import Analysis.KadisonKastler.SmallVectorSubprojection
+import Analysis.KadisonKastler.CentralDefectSelfAdjoint
 
 namespace OAI
 

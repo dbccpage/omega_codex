@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedPreCallSources
-import computability.border_vnp.DiagonalAdmittedPreparedReportRows
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalAdmittedPreparedReportRows
 
 namespace OAI
 namespace Computability

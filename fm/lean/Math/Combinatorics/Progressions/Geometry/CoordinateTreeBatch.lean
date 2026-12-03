@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.RankedCoordinateDecisionTree
+import Combinatorics.Progressions.Linear.RankedCoordinateDecisionTree
 
 namespace OAI
 

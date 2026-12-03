@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceBlockDisintegration
+import Analysis.LipschitzHilbert.Trees.SourceBlockDisintegration
 
 namespace OAI
 

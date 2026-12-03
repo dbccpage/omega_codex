@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.ArithmeticIntegerComparison
-import number_theory.ostmann.arithmetic.InternalLineProbability
+import NumberTheory.Ostmann.Arithmetic.ArithmeticIntegerComparison
+import NumberTheory.Ostmann.Arithmetic.InternalLineProbability
 
 namespace OAI
 

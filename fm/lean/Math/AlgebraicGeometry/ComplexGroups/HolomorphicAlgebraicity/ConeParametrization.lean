@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.CoordinateCone
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ManifoldImage
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.CoordinateCone
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ManifoldImage
 
 /-! # Cone Parametrization -/
 

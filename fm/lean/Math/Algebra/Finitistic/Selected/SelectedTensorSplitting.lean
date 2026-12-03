@@ -1,5 +1,5 @@
-import algebra.finitistic.selected.SelectedCohomologyVanishing
-import algebra.finitistic.localization.TwoDegreeFormalityNaturality
+import Algebra.Finitistic.Selected.SelectedCohomologyVanishing
+import Algebra.Finitistic.Localization.TwoDegreeFormalityNaturality
 
 namespace OAI
 noncomputable section

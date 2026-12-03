@@ -1,5 +1,5 @@
-import optimization.linear_programming.normal_subspace.OuterHeader
-import optimization.linear_programming.ram.CallableOddBase
+import Optimization.LinearProgramming.NormalSubspace.OuterHeader
+import Optimization.LinearProgramming.RAM.CallableOddBase
 
 /-! Dimension-only bounds for the two nested RAM address banks. -/
 namespace OAI

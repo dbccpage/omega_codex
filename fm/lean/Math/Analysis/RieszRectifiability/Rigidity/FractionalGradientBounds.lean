@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalTestDilation
+import Analysis.RieszRectifiability.Rigidity.FractionalTestDilation
 
 namespace OAI
 

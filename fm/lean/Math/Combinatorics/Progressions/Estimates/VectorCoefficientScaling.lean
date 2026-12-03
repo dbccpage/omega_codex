@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.PolynomialKernelValues
+import Combinatorics.Progressions.Polynomial.PolynomialKernelValues
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.hilbert.ClosedAmbientNaturality
-import algebraic_geometry.hilbert_scheme.presentations.ideal.ContainmentParameterFunctor
+import AlgebraicGeometry.HilbertScheme.Presentations.Hilbert.ClosedAmbientNaturality
+import AlgebraicGeometry.HilbertScheme.Presentations.Ideal.ContainmentParameterFunctor
 
 /-! # Ambient Ideal Naturality -/
 

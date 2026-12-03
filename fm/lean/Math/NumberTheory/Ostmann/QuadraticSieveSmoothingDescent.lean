@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveCutoffScales
-import number_theory.ostmann.QuadraticSieveSmoothingDescentOptimized
-import number_theory.ostmann.QuadraticSieveSmoothingDescentSmallScale
+import NumberTheory.Ostmann.QuadraticSieveCutoffScales
+import NumberTheory.Ostmann.QuadraticSieveSmoothingDescentOptimized
+import NumberTheory.Ostmann.QuadraticSieveSmoothingDescentSmallScale
 
 namespace OAI
 

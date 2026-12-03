@@ -1,4 +1,4 @@
-import optimization.linear_programming.lattice.Oracle
+import Optimization.LinearProgramming.Lattice.Oracle
 
 /-! Sign-preserving rounding applied directly to a rational reward or coefficient vector. -/
 

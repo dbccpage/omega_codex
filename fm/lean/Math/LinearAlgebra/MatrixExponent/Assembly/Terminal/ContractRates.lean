@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.assembly.Neighborhood
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.assembly.terminal.DictionaryHeaders
-import linear_algebra.matrix_exponent.assembly.history.BoardPush
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.shipment.Bound
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
+import LinearAlgebra.MatrixExponent.Assembly.History.BoardPush
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
 
 /-!
 # Pairing the two contacts of a terminal wire

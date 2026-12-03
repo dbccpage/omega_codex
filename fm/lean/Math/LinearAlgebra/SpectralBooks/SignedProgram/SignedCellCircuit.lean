@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_program.SignedTapeWindow
-import computability.quantum_factoring.BooleanAlgebra
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedTapeWindow
+import Computability.QuantumFactoring.BooleanAlgebra
 
 /-! # Boolean circuit for a tape-window cell
 

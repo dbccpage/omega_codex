@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardFormScale
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardFormScale
 
 namespace OAI
 

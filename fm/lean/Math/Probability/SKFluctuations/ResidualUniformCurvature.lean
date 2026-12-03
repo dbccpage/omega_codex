@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ResidualRootMoment
+import Probability.SKFluctuations.ResidualRootMoment
 
 namespace OAI
 

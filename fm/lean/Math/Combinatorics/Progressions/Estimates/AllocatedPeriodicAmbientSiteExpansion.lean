@@ -1,7 +1,7 @@
-import combinatorics.progressions.geometry.AllocatedActiveSiteSupport
-import combinatorics.progressions.lattices.ResidueQuarterExtension
-import combinatorics.progressions.sampling.AllocatedFullGridSiteFactors
-import combinatorics.progressions.sampling.ForecastInactiveSlicedFixedProduct
+import Combinatorics.Progressions.Geometry.AllocatedActiveSiteSupport
+import Combinatorics.Progressions.Lattices.ResidueQuarterExtension
+import Combinatorics.Progressions.Sampling.AllocatedFullGridSiteFactors
+import Combinatorics.Progressions.Sampling.ForecastInactiveSlicedFixedProduct
 
 namespace OAI
 

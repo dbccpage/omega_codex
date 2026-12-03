@@ -1,4 +1,4 @@
-import three_flat.ExpanderBasic
+import ThreeFlat.ExpanderBasic
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Card
 

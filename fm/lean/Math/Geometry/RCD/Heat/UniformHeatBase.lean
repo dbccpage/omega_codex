@@ -1,6 +1,6 @@
-import geometry.rcd.heat.DyadicHeatAt
-import geometry.rcd.heat.HeatBaseBounds
-import geometry.rcd.coordinates.DyadicMeanControl
+import Geometry.RCD.Heat.DyadicHeatAt
+import Geometry.RCD.Heat.HeatBaseBounds
+import Geometry.RCD.Coordinates.DyadicMeanControl
 
 namespace OAI
 

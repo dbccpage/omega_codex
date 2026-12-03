@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.ObservableLikelihood
+import Probability.PosteriorReplicas.Information.ObservableLikelihood
 
 namespace OAI
 

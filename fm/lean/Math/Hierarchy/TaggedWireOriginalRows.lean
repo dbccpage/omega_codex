@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireOriginalSocketExpr
-import hierarchy.TaggedWireOriginalTableData
-import hierarchy.TaggedWireRoleSemantics
+import Hierarchy.TaggedWireOriginalSocketExpr
+import Hierarchy.TaggedWireOriginalTableData
+import Hierarchy.TaggedWireRoleSemantics
 
 namespace OAI
 /-! # Resolving every old item of the actual terminal turn chart -/

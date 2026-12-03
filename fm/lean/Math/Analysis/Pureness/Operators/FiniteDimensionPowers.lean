@@ -1,5 +1,5 @@
-import analysis.pureness.projections.FiniteSpectralIntegralScaling
-import analysis.pureness.stabilization.RankBounds
+import Analysis.Pureness.Projections.FiniteSpectralIntegralScaling
+import Analysis.Pureness.Stabilization.RankBounds
 
 namespace OAI
 noncomputable section

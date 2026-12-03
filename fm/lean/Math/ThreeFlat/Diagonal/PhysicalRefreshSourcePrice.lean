@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRefreshChartPrice
-import three_flat.diagonal.PhysicalRefreshPreparedStage
+import ThreeFlat.Diagonal.PhysicalRefreshChartPrice
+import ThreeFlat.Diagonal.PhysicalRefreshPreparedStage
 
 namespace OAI
 /-! # Resources at the numbered source of the selected refresh move -/

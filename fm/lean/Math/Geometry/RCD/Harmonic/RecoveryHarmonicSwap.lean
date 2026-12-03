@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.HarmonicCutoffSwap
-import geometry.rcd.metric.RescaledCompactRepresentative
+import Geometry.RCD.Sobolev.HarmonicCutoffSwap
+import Geometry.RCD.Metric.RescaledCompactRepresentative
 
 namespace OAI
 

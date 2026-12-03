@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PrimeQuery
+import LinearAlgebra.FiniteFourier.PrimeQuery
 import Mathlib.RingTheory.PowerSeries.Binomial
 import Mathlib.Algebra.MvPolynomial.Degrees
 

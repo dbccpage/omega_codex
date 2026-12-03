@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.exterior.BarrierTrace
-import mathematical_physics.transonic.exterior.Weight
+import MathematicalPhysics.Transonic.Exterior.BarrierTrace
+import MathematicalPhysics.Transonic.Exterior.Weight
 
 namespace OAI
 

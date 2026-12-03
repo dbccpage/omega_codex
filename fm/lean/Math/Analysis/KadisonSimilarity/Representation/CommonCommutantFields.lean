@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.representation.CommonSpectralCommutant
-import analysis.kadison_similarity.derivation.DiagonalMatrixNorm
-import analysis.kadison_similarity.tracial.IsometricMatrixExtension
-import analysis.kadison_similarity.representation.ScalarHilbertSeparability
+import Analysis.KadisonSimilarity.Representation.CommonSpectralCommutant
+import Analysis.KadisonSimilarity.Derivation.DiagonalMatrixNorm
+import Analysis.KadisonSimilarity.Tracial.IsometricMatrixExtension
+import Analysis.KadisonSimilarity.Representation.ScalarHilbertSeparability
 
 namespace OAI
 

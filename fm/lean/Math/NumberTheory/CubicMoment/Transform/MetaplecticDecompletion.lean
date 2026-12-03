@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticCompletedSeries
-import number_theory.cubic_moment.transform.MetaplecticEulerInverse
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedSeries
+import NumberTheory.CubicMoment.Transform.MetaplecticEulerInverse
 import Mathlib.Analysis.Complex.RemovableSingularity
 
 namespace OAI

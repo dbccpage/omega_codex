@@ -1,4 +1,4 @@
-import combinatorics.automata.Rank
+import Combinatorics.Automata.Rank
 
 namespace OAI
 

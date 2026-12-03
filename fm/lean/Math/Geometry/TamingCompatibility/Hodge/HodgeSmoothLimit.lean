@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeRegularization
-import geometry.taming_compatibility.hodge.HodgeSmoothCommutation
+import Geometry.TamingCompatibility.Hodge.HodgeRegularization
+import Geometry.TamingCompatibility.Hodge.HodgeSmoothCommutation
 
 namespace OAI
 

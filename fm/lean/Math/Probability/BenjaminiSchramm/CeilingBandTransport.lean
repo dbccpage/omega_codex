@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.NormalizedLayerTransport
-import probability.benjamini_schramm.LayerFrontierGeometry
+import Probability.BenjaminiSchramm.NormalizedLayerTransport
+import Probability.BenjaminiSchramm.LayerFrontierGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.FiniteMetropolis
-import combinatorics.contingency_tables.transport.DyadicAcceptance
-import combinatorics.contingency_tables.transport.IntegerPropagation
+import Combinatorics.ContingencyTables.Transport.FiniteMetropolis
+import Combinatorics.ContingencyTables.Transport.DyadicAcceptance
+import Combinatorics.ContingencyTables.Transport.IntegerPropagation
 
 namespace OAI
 

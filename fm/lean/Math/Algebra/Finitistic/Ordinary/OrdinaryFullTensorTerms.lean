@@ -1,6 +1,6 @@
-import algebra.finitistic.ordinary.OrdinaryTwoSidedTensor
-import algebra.finitistic.ordinary.OrdinaryTensorDifferential
-import algebra.finitistic.ordinary.OrdinaryIntegerResolution
+import Algebra.Finitistic.Ordinary.OrdinaryTwoSidedTensor
+import Algebra.Finitistic.Ordinary.OrdinaryTensorDifferential
+import Algebra.Finitistic.Ordinary.OrdinaryIntegerResolution
 
 namespace OAI
 noncomputable section

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketMiddleFields
-import hierarchy.TaggedWideCalendarPacketMiddle
+import Hierarchy.TaggedWirePacketMiddleFields
+import Hierarchy.TaggedWideCalendarPacketMiddle
 
 namespace OAI
 /-! # Reading the signed party's actual chord and width fields from the packet program -/

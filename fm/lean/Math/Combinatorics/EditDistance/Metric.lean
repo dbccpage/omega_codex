@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.Model
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditDistance.Model
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

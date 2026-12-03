@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed.PairDescent
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.MultiplicationRelation
-import algebraic_geometry.pel_moduli.integral_model.family.QuotientOf
+import AlgebraicGeometry.PELModuli.IntegralModel.Prescribed.PairDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.MultiplicationRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.QuotientOf
 
 /-! # Multiplication Descent -/
 

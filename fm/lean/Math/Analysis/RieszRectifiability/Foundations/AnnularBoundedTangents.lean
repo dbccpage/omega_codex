@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.SmoothAnnularTangentBounds
-import analysis.riesz_rectifiability.flatness.SmoothAnnularHyperplaneTangent
+import Analysis.RieszRectifiability.Foundations.SmoothAnnularTangentBounds
+import Analysis.RieszRectifiability.Flatness.SmoothAnnularHyperplaneTangent
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedExponentCheap
-import hierarchy.DescentLocalPrivateNames
-import hierarchy.DescentTerminalObservedExponent
+import Hierarchy.DescentPackedExponentCheap
+import Hierarchy.DescentLocalPrivateNames
+import Hierarchy.DescentTerminalObservedExponent
 
 namespace OAI
 /-! # The native multiplicity gate on the packed local names of an actual archive -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentSelectedMatchBoard
-import hierarchy.DescentOrdinaryVenueIngressPrior
-import hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentSelectedMatchBoard
+import Hierarchy.DescentOrdinaryVenueIngressPrior
+import Hierarchy.DescentFundedClipChoice
 
 namespace OAI
 /-! # Issue the ordinary actor raster from the very donor board used for both signed ends -/

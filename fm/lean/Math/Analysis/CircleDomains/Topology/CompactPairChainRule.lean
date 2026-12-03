@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PlanarPairCalculus
-import analysis.circle_domains.sobolev.SobolevConformalTransport
-import analysis.circle_domains.sobolev.L2ProductConvergence
+import Analysis.CircleDomains.Topology.PlanarPairCalculus
+import Analysis.CircleDomains.Sobolev.SobolevConformalTransport
+import Analysis.CircleDomains.Sobolev.L2ProductConvergence
 
 namespace OAI
 

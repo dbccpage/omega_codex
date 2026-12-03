@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.IndependentSampling
+import NumberTheory.TwoPoint.Bounds.IndependentSampling
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Data.Rat.Cast.CharZero
 

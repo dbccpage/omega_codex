@@ -1,9 +1,9 @@
-import computability.vpvnp.PairSimulationTerminalFive
-import computability.vpvnp.PairTraversalTerminalBootstrap
-import computability.vpvnp.PairTerminalPrefixWorker
-import computability.vpvnp.PairTraversalControllerCode
-import computability.vpvnp.PairSimulationFinalBitWorker
-import computability.vpvnp.PairVertexSiteSegments
+import Computability.VPVNP.PairSimulationTerminalFive
+import Computability.VPVNP.PairTraversalTerminalBootstrap
+import Computability.VPVNP.PairTerminalPrefixWorker
+import Computability.VPVNP.PairTraversalControllerCode
+import Computability.VPVNP.PairSimulationFinalBitWorker
+import Computability.VPVNP.PairVertexSiteSegments
 
 /-!
 # Terminal program of the compressed pair

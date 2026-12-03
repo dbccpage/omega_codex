@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DisjointCoverAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.PullbackAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DisjointCoverAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.PullbackAmpleness
 import Mathlib.AlgebraicGeometry.Limits
 
 /-! # Base Family Ampleness -/

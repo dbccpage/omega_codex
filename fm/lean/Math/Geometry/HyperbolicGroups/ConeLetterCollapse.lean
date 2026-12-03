@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeCellTarget
-import geometry.hyperbolic_groups.FanRoute
-import geometry.hyperbolic_groups.GraphSubstitution
-import geometry.hyperbolic_groups.SimpleLetterPresentation
+import Geometry.HyperbolicGroups.ConeCellTarget
+import Geometry.HyperbolicGroups.FanRoute
+import Geometry.HyperbolicGroups.GraphSubstitution
+import Geometry.HyperbolicGroups.SimpleLetterPresentation
 
 namespace OAI
 

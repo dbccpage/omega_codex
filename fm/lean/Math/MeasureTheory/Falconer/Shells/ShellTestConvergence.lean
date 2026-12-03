@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SchwartzLpTests
+import MeasureTheory.Falconer.Fourier.SchwartzLpTests
 
 namespace OAI
 

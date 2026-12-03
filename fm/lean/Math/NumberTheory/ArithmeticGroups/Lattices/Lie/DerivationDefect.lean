@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.minkowski.KillingForm
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.KillingForm
 import Mathlib.Algebra.Lie.Derivation.Killing
 
 /-! # Derivation Defect -/

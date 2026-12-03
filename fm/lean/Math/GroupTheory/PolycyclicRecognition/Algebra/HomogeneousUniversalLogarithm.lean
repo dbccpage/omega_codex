@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.WeightedWordLogarithm
-import group_theory.polycyclic_recognition.algebra.HomogeneousWordCoefficients
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedWordLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.HomogeneousWordCoefficients
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.WeakDerivativeSmulL2
-import analysis.coulomb_ionization.form_domain.GradientVector
+import Analysis.CoulombIonization.FormDomain.WeakDerivativeSmulL2
+import Analysis.CoulombIonization.FormDomain.GradientVector
 
 namespace OAI
 

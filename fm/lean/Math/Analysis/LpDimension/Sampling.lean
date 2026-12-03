@@ -1,4 +1,4 @@
-import analysis.lp_dimension.Retractions
+import Analysis.LpDimension.Retractions
 
 namespace OAI
 

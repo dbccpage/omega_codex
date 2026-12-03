@@ -1,4 +1,4 @@
-import probability.radial_transition.WindowLipschitz
+import Probability.RadialTransition.WindowLipschitz
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideTagValidity
-import hierarchy.TaggedWideControlHeight
+import Hierarchy.TaggedWideTagValidity
+import Hierarchy.TaggedWideControlHeight
 
 namespace OAI
 /-! # The real control occurrence list: parent tag validity and all slices of one native memory sort -/

@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.smooth_yau.differential_eq.MfderivReModelTarget
-import geometry.smooth_yau.geometry.LpProductFunctionMetric
-import geometry.smooth_yau.smoothness.TorusAmbient
-import geometry.smooth_yau.spectrum.SphericalSimpleEigenpairOpen
-import geometry.smooth_yau.spectrum.UnitSphereProjection
+import Geometry.SmoothYau.DifferentialEq.MfderivReModelTarget
+import Geometry.SmoothYau.Geometry.LpProductFunctionMetric
+import Geometry.SmoothYau.Smoothness.TorusAmbient
+import Geometry.SmoothYau.Spectrum.SphericalSimpleEigenpairOpen
+import Geometry.SmoothYau.Spectrum.UnitSphereProjection
 
 namespace OAI
 

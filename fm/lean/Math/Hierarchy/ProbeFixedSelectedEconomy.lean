@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedRowEconomy
-import hierarchy.ProbeFixedMountedRates
-import hierarchy.ProbeFixedNativeStrips
-import hierarchy.ProbeFixedFailureEconomy
+import Hierarchy.ProbeFixedRowEconomy
+import Hierarchy.ProbeFixedMountedRates
+import Hierarchy.ProbeFixedNativeStrips
+import Hierarchy.ProbeFixedFailureEconomy
 
 namespace OAI
 /-! # Positive widths, finite quote gains and curvature on the two actual posted tapes -/

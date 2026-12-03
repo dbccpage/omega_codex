@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SemifiniteCornerStability
-import analysis.kadison_kastler.ConjugateFactor
-import analysis.kadison_kastler.FullCornerPreparation
+import Analysis.KadisonKastler.SemifiniteCornerStability
+import Analysis.KadisonKastler.ConjugateFactor
+import Analysis.KadisonKastler.FullCornerPreparation
 
 namespace OAI
 

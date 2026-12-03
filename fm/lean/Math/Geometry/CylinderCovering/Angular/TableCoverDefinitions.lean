@@ -1,8 +1,8 @@
-import geometry.cylinder_covering.angular.TableDefinitions
-import geometry.cylinder_covering.angular.TableGeometryDefinitions
-import geometry.cylinder_covering.angular.OrdinaryCapsDefinitions
-import geometry.cylinder_covering.convexity.SquaredCapDataDefinitions
-import geometry.cylinder_covering.cartesian.CoverDefinitions
+import Geometry.CylinderCovering.Angular.TableDefinitions
+import Geometry.CylinderCovering.Angular.TableGeometryDefinitions
+import Geometry.CylinderCovering.Angular.OrdinaryCapsDefinitions
+import Geometry.CylinderCovering.Convexity.SquaredCapDataDefinitions
+import Geometry.CylinderCovering.Cartesian.CoverDefinitions
 
 namespace OAI
 

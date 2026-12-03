@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLocalizationEnergy
-import mathematical_physics.defocusing_nls.profile.RadianFourierLocalization
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLocalizationEnergy
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierLocalization
 
 namespace OAI
 

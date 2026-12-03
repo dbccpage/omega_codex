@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionTubeLocation
-import analysis.riesz_rectifiability.surfaces.ContinuousPerturbedBallCoverage
+import Analysis.RieszRectifiability.Projections.ProjectionTubeLocation
+import Analysis.RieszRectifiability.Surfaces.ContinuousPerturbedBallCoverage
 
 namespace OAI
 

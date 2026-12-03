@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.analysis.CompactCorrectionLimit
+import NumberTheory.Jacobsthal.Analysis.CompactCorrectionLimit
 
 namespace OAI
 

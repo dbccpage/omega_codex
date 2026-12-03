@@ -1,7 +1,7 @@
-import computability.vpvnp.DiagonalClock
-import computability.vpvnp.LiveProgramAdviceCapacity
-import computability.vpvnp.LiveOutsideBudget
-import computability.vpvnp.LiveWorkspaceCapacity
+import Computability.VPVNP.DiagonalClock
+import Computability.VPVNP.LiveProgramAdviceCapacity
+import Computability.VPVNP.LiveOutsideBudget
+import Computability.VPVNP.LiveWorkspaceCapacity
 
 /-!
 # Joint parameter choices for the live evaluator and the diagonal budget

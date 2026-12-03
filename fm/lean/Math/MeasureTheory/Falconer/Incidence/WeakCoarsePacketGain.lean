@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.CoarsePacketGain
-import measure_theory.falconer.incidence.CoarsePacketParameters
+import MeasureTheory.Falconer.Incidence.CoarsePacketGain
+import MeasureTheory.Falconer.Incidence.CoarsePacketParameters
 
 namespace OAI
 

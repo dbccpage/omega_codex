@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.mixed_boundary.LocalCenterPreservation
-import algebraic_geometry.resolution.blowups.mixed_boundary.LocalOutsideCenter
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.LocalCenterPreservation
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.LocalOutsideCenter
 
 /-! # Admissible Preservation -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.local.RelativeDiagonalIdeal
-import algebraic_geometry.cycle_class.thom.PolynomialTensorBalanceIdeal
+import AlgebraicGeometry.CycleClass.Thom.Local.RelativeDiagonalIdeal
+import AlgebraicGeometry.CycleClass.Thom.PolynomialTensorBalanceIdeal
 import Mathlib.Data.List.OfFn
 import Mathlib.RingTheory.Regular.RegularSequence
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseKernelEnergy
-import number_theory.ostmann.supply.ResidueProjectionScalar
+import NumberTheory.Ostmann.Characters.SparseKernelEnergy
+import NumberTheory.Ostmann.Supply.ResidueProjectionScalar
 
 namespace OAI
 

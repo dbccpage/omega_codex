@@ -1,4 +1,4 @@
-import combinatorics.ramsey.cycle_clique.construction.FiniteAttachments
+import Combinatorics.Ramsey.CycleClique.Construction.FiniteAttachments
 
 namespace OAI
 

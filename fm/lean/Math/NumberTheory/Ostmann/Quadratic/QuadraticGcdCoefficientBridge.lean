@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticGcdReduction
-import number_theory.ostmann.quadratic.QuadraticOffDiagonalBound
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdReduction
+import NumberTheory.Ostmann.Quadratic.QuadraticOffDiagonalBound
 
 namespace OAI
 

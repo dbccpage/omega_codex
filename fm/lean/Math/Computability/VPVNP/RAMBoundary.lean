@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMMemory
+import Computability.VPVNP.RAMMemory
 import Mathlib.Data.List.OfFn
 
 /-!

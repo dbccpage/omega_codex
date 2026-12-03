@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.Nu
+import Geometry.Convex.GeneralMahler.Linear.Nu
 
 namespace OAI
 /-! §06 weighted Dirichlet inequality: in a spectral frame. -/

@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PublishedPrimeCount
-import number_theory.totient_asymptotic.PrefixSize
+import NumberTheory.TotientAsymptotic.PublishedPrimeCount
+import NumberTheory.TotientAsymptotic.PrefixSize
 
 namespace OAI
 

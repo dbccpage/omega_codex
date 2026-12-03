@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.CoherentTwistPresentation
-import number_theory.pi_exponent.approximation.OpenPullbackUnit
-import number_theory.pi_exponent.local_algebra.IdealModule
+import NumberTheory.PiExponent.Approximation.CoherentTwistPresentation
+import NumberTheory.PiExponent.Approximation.OpenPullbackUnit
+import NumberTheory.PiExponent.LocalAlgebra.IdealModule
 
 namespace OAI
 

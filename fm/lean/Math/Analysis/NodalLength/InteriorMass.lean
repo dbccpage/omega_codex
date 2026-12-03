@@ -1,4 +1,4 @@
-import analysis.nodal_length.Isothermal
+import Analysis.NodalLength.Isothermal
 
 namespace OAI
 

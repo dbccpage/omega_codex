@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.joint.CoordinateMembership
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.ActiveChoiceImage
-import algebraic_geometry.isogenies.neighbor_counting.EtaleMembershipDescent
+import AlgebraicGeometry.Isogenies.NeighborCounting.Joint.CoordinateMembership
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.ActiveChoiceImage
+import AlgebraicGeometry.Isogenies.NeighborCounting.EtaleMembershipDescent
 
 /-! # Rational Membership -/
 

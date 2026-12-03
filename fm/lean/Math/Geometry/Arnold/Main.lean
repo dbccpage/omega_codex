@@ -1,4 +1,4 @@
-import geometry.arnold.Degeneracy
+import Geometry.Arnold.Degeneracy
 
 namespace OAI
 

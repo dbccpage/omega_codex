@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISALocalRowFinish
-import computability.border_vnp.CubeISALocalRowFrame
+import Computability.BorderVNP.CubeISALocalRowFinish
+import Computability.BorderVNP.CubeISALocalRowFrame
 
 /-! # Verifying the subtotal of a diagonal symbol row -/
 

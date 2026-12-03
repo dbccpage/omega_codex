@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestBundleTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.normalized.BundleIsoDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoIdentityBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Normalized.BundleIsoDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoIdentityBaseChange
 
 /-! # Class Iso Descent -/
 

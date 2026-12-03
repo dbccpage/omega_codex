@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.fermion.WickReversal
+import LinearAlgebra.SpectralBooks.Fermion.WickReversal
 
 /-! # Signs of Wick contractions under exchange of the blocks -/
 

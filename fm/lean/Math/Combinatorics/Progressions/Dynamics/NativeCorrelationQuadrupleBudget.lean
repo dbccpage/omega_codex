@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeSelectedCorrelators
+import Combinatorics.Progressions.Estimates.NativeSelectedCorrelators
 
 namespace OAI
 

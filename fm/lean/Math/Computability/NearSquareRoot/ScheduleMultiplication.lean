@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleMultiplicationInputs
-import computability.near_square_root.ScheduleMachineRun
-import computability.near_square_root.ScheduleAsymptotic
-import computability.near_square_root.InterchangeSplitCompose
+import Computability.NearSquareRoot.ScheduleMultiplicationInputs
+import Computability.NearSquareRoot.ScheduleMachineRun
+import Computability.NearSquareRoot.ScheduleAsymptotic
+import Computability.NearSquareRoot.InterchangeSplitCompose
 
 /-!
 # Reduction of uniform multiplication to a restartable physical executor

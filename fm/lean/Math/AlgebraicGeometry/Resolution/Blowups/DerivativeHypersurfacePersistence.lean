@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.DifferentialOrder
-import algebraic_geometry.resolution.blowups.PolynomialControlledTransform
+import AlgebraicGeometry.Resolution.Blowups.DifferentialOrder
+import AlgebraicGeometry.Resolution.Blowups.PolynomialControlledTransform
 
 /-! # Derivative Hypersurface Persistence -/
 

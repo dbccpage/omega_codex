@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.LocalCoefficientOperators
+import Analysis.HodgeTheory.Decomposition.LocalCoefficientOperators
 import Mathlib.Algebra.Order.Chebyshev
 
 /-! # Freezing Error -/

@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.BandMeasure
-import analysis.circle_domains.probability.RandomShifts
+import Analysis.CircleDomains.Probability.BandMeasure
+import Analysis.CircleDomains.Probability.RandomShifts
 import Mathlib.GroupTheory.QuotientGroup.ModEq
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.FrobeniusTotal
-import number_theory.padic_hodge.integral_comparison.DeRhamCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.FrobeniusTotal
+import NumberTheory.PadicHodge.IntegralComparison.DeRhamCechTotal
 import Mathlib.RingTheory.Finiteness.Cardinality
 
 /-! # De Rham Finiteness -/

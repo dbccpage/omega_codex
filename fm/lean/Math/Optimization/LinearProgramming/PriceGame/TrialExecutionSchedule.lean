@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Computation
+import Optimization.LinearProgramming.PriceGame.Computation
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! Running an adaptive sequence of finite computations, retaining the transcript of returned values. -/

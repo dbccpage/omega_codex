@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.FieldExtensionReflection
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.PullbackMapEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.FieldExtensionReflection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.PullbackMapEquality
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 

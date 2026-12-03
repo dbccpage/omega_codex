@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.Polar
-import analysis.fourier.local_smoothing.sharpness.RadialAsymptotic
-import analysis.fourier.local_smoothing.sharpness.AnnularPacket
+import Analysis.Fourier.LocalSmoothing.Sharpness.Polar
+import Analysis.Fourier.LocalSmoothing.Sharpness.RadialAsymptotic
+import Analysis.Fourier.LocalSmoothing.Sharpness.AnnularPacket
 
 open OAI.Analysis.Fourier.Wave
 

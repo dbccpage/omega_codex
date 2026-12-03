@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.CenterAlgebra
-import analysis.kadison_similarity.tracial.CentralCStarSource
-import analysis.kadison_similarity.tracial.JointCStarSource
+import Analysis.KadisonKastler.CenterAlgebra
+import Analysis.KadisonSimilarity.Tracial.CentralCStarSource
+import Analysis.KadisonSimilarity.Tracial.JointCStarSource
 
 namespace OAI
 

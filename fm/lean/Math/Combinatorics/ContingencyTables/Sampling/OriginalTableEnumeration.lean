@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.OriginalTableCheck
-import combinatorics.contingency_tables.machines.CompletionEnumerationProgram
+import Combinatorics.ContingencyTables.Sampling.OriginalTableCheck
+import Combinatorics.ContingencyTables.Machines.CompletionEnumerationProgram
 
 namespace OAI
 

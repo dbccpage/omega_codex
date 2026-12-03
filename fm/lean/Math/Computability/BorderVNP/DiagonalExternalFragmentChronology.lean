@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentPlacedOrder
-import computability.border_vnp.DiagonalExternalFragmentCover
+import Computability.BorderVNP.DiagonalExternalFragmentPlacedOrder
+import Computability.BorderVNP.DiagonalExternalFragmentCover
 
 /-! # The stable live-delivery subsequence in each final supplied slab -/
 

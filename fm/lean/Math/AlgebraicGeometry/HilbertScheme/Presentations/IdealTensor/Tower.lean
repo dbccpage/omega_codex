@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ideal_tensor.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.IdealTensor.BaseChange
 
 /-! # Tower -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.BlockPointComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.BlockPointComparison
 
 /-! # Source Group Iso -/
 

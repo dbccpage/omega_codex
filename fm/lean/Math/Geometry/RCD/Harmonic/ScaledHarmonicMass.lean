@@ -1,6 +1,6 @@
-import geometry.rcd.metric.ScaledMassBackground
-import geometry.rcd.sobolev.ResidualBochnerMass
-import geometry.rcd.heat.HeatRegimeBridges
+import Geometry.RCD.Metric.ScaledMassBackground
+import Geometry.RCD.Sobolev.ResidualBochnerMass
+import Geometry.RCD.Heat.HeatRegimeBridges
 
 namespace OAI
 

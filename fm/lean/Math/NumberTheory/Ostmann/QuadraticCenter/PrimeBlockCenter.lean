@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.CompositeCenter
+import NumberTheory.Ostmann.QuadraticCenter.CompositeCenter
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.CornerAlphabetGNS
-import analysis.commutator.StageGeneration
-import analysis.commutator.WeakZeroSelection
+import Analysis.Commutator.CornerAlphabetGNS
+import Analysis.Commutator.StageGeneration
+import Analysis.Commutator.WeakZeroSelection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_variety.InvariantClosed
+import AlgebraicGeometry.AbelianVariety.InvariantClosed
 import Mathlib.Topology.Algebra.Group.Quotient
 import Mathlib.Topology.Connected.LocallyConnected
 import Mathlib.GroupTheory.OrderOfElement

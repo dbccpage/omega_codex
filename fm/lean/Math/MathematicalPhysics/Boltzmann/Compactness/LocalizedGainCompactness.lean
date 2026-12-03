@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.GainSmoothingError
-import mathematical_physics.boltzmann.collision.VelocityCutoffEntropyError
-import mathematical_physics.boltzmann.compactness.StrongCompactPairTests
+import MathematicalPhysics.Boltzmann.Branching.GainSmoothingError
+import MathematicalPhysics.Boltzmann.Collision.VelocityCutoffEntropyError
+import MathematicalPhysics.Boltzmann.Compactness.StrongCompactPairTests
 
 namespace OAI
 

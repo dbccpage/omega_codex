@@ -1,6 +1,6 @@
-import optimization.linear_programming.normal_subspace.Main
-import optimization.linear_programming.price_game.ExtremalSign
-import optimization.linear_programming.compression.ServiceTheorem
+import Optimization.LinearProgramming.NormalSubspace.Main
+import Optimization.LinearProgramming.PriceGame.ExtremalSign
+import Optimization.LinearProgramming.Compression.ServiceTheorem
 
 namespace OAI
 namespace Optimization

@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.ABI
-import algorithms.subexponential_sat.sqrt_log_space.StreamResources
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.DFSVisit
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ABI
+import Algorithms.SubexponentialSAT.SqrtLogSpace.StreamResources
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.DFSVisit
 
 /-! Concrete shared-ABI leaf calls retain the caller storage bound through every
 callee instruction, including its compiled halt/return. Off-leaf caller contents

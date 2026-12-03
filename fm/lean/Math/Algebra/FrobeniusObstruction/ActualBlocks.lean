@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.frobenius_obstruction.BlockPairing
-import algebra.frobenius_obstruction.ParameterLifts
+import Algebra.FrobeniusObstruction.BlockPairing
+import Algebra.FrobeniusObstruction.ParameterLifts
 
 namespace OAI
 

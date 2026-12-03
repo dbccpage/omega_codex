@@ -1,9 +1,9 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.InteriorPolicy
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer_completion.graphs.GraphCapScaleInvCrude
-import measure_theory.falconer_completion.shells.TransportedAngularField
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.InteriorPolicy
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.FalconerCompletion.Graphs.GraphCapScaleInvCrude
+import MeasureTheory.FalconerCompletion.Shells.TransportedAngularField
 
 namespace OAI
 

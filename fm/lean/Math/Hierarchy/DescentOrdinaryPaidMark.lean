@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryMeasuredParents
-import hierarchy.DescentOrdinaryResidentMark
+import Hierarchy.DescentOrdinaryMeasuredParents
+import Hierarchy.DescentOrdinaryResidentMark
 
 namespace OAI
 /-! # The measured ordinary roster retains the original parent's signed mark -/

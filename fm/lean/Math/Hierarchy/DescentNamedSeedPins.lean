@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedSeedChronology
-import hierarchy.DescentPathParticles
-import hierarchy.DescentPinCohorts
+import Hierarchy.DescentNamedSeedChronology
+import Hierarchy.DescentPathParticles
+import Hierarchy.DescentPinCohorts
 
 namespace OAI
 /-! # External pins of the genuinely named physical compiler seed -/

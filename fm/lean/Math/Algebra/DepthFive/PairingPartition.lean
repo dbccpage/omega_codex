@@ -1,4 +1,4 @@
-import algebra.depth_five.RelaxedPaths
+import Algebra.DepthFive.RelaxedPaths
 
 namespace OAI
 

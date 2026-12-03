@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.smooth.AffineDualProduct
-import algebraic_geometry.abelian_moduli.reference_family.dual.NumberSpectrum
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Smooth.AffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NumberSpectrum
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! # Varying Dual Reduction -/

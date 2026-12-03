@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.NestedCutCalculus
+import GroupTheory.SimpleAmenable.PolygonGeometry.NestedCutCalculus
 
 namespace OAI
 

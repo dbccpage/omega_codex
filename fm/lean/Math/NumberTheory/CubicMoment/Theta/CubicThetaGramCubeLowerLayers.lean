@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaKloostermanZeroIndices
-import number_theory.cubic_moment.theta.CubicThetaKloostermanUnitScale
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanZeroIndices
+import NumberTheory.CubicMoment.Theta.CubicThetaKloostermanUnitScale
 
 namespace OAI
 

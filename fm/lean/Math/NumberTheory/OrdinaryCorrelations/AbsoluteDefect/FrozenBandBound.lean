@@ -1,6 +1,6 @@
-import number_theory.ordinary_correlations.absolute_defect.DyadicSubintervalSharpSmall
-import number_theory.ordinary_correlations.absolute_defect.BoxMono
-import number_theory.ordinary_correlations.absolute_defect.FrozenWidthError
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DyadicSubintervalSharpSmall
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.BoxMono
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FrozenWidthError
 
 namespace OAI
 

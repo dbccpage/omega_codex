@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPreflightCalibration
-import hierarchy.DescentTerminalBookBitPrice
-import hierarchy.DescentTerminalRouteInvoice
-import hierarchy.DescentTerminalMaskChannels
+import Hierarchy.DescentTerminalPreflightCalibration
+import Hierarchy.DescentTerminalBookBitPrice
+import Hierarchy.DescentTerminalRouteInvoice
+import Hierarchy.DescentTerminalMaskChannels
 
 namespace OAI
 /-! # Scalar placement uses short archived data; scan counts use only the socket and node capacities -/

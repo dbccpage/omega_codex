@@ -1,5 +1,5 @@
-import combinatorics.progressions.linear.BasisGradedCoordinateBasis
-import combinatorics.progressions.sampling.RationalSpanGrid
+import Combinatorics.Progressions.Linear.BasisGradedCoordinateBasis
+import Combinatorics.Progressions.Sampling.RationalSpanGrid
 
 namespace OAI
 

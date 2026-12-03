@@ -1,4 +1,4 @@
-import hierarchy.DescentBinaryPolynomial
+import Hierarchy.DescentBinaryPolynomial
 
 namespace OAI
 /-! # Canonical positive binary indices for the finite-field multiplier search -/

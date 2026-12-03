@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverDerivative
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DoubleCauchy
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverDerivative
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DoubleCauchy
 
 /-! # Cover Smooth -/
 

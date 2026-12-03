@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorAssociatorValues
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.OpenIsomorphismGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorAssociatorValues
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.OpenIsomorphismGluing
 
 /-! # Associator Gluing -/
 

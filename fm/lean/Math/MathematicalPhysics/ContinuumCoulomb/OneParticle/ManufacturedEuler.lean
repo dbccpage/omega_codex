@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedVelocityEvaluation
-import mathematical_physics.continuum_coulomb.nuclei.MoserNumericalBounds
-import mathematical_physics.continuum_coulomb.nuclei.EulerInitialBox
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedVelocityEvaluation
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.MoserNumericalBounds
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.EulerInitialBox
 
 namespace OAI
 

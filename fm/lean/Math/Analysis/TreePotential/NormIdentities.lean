@@ -1,4 +1,4 @@
-import analysis.tree_potential.UniformProtocols
+import Analysis.TreePotential.UniformProtocols
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.dense.DenseIndexedCounts
-import combinatorics.contingency_tables.machines.TableIndexProgram
-import combinatorics.contingency_tables.dense.DenseReservedWord
+import Combinatorics.ContingencyTables.Dense.DenseIndexedCounts
+import Combinatorics.ContingencyTables.Machines.TableIndexProgram
+import Combinatorics.ContingencyTables.Dense.DenseReservedWord
 
 namespace OAI
 

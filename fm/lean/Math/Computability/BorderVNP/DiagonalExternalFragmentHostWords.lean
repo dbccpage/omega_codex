@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalExternalFragmentSourceWords
-import computability.border_vnp.DiagonalExternalFragmentDestinations
-import computability.border_vnp.CubeHostScatterPhysicalReadback
+import Computability.BorderVNP.DiagonalExternalFragmentSourceWords
+import Computability.BorderVNP.DiagonalExternalFragmentDestinations
+import Computability.BorderVNP.CubeHostScatterPhysicalReadback
 
 /-! # End-bank reads at the canonical supplied addresses of each native host owner -/
 

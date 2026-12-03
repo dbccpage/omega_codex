@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.ChartedEnvelope
+import Geometry.NodalSets.Charts.ChartedEnvelope
 
 namespace OAI
 

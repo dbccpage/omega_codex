@@ -1,9 +1,9 @@
-import geometry.rcd.sobolev.ScalarBochnerConstruction
-import geometry.rcd.sobolev.PoissonHessianFromScalar
-import geometry.rcd.sobolev.PoissonGradientConstruction
-import geometry.rcd.coordinates.CanonicalCoordinateHeatInput
-import geometry.rcd.sobolev.HarmonicGradientFromPoisson
-import geometry.rcd.harmonic.HarmonicMeanConstruction
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Sobolev.PoissonHessianFromScalar
+import Geometry.RCD.Sobolev.PoissonGradientConstruction
+import Geometry.RCD.Coordinates.CanonicalCoordinateHeatInput
+import Geometry.RCD.Sobolev.HarmonicGradientFromPoisson
+import Geometry.RCD.Harmonic.HarmonicMeanConstruction
 
 namespace OAI
 

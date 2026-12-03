@@ -1,4 +1,4 @@
-import combinatorics.square_difference.GateExpansion
+import Combinatorics.SquareDifference.GateExpansion
 
 namespace OAI
 

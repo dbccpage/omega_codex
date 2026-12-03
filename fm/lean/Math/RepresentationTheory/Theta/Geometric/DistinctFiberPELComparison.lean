@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.LieSignature
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.BaseChange
+import RepresentationTheory.Theta.Geometric.Reference.LieSignature
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.BaseChange
 
 /-! # Distinct Fiber PEL Comparison -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.arithmetic.QuadraticRectangleCounts
-import group_theory.simple_amenable.arithmetic.QuadraticTiles
+import GroupTheory.SimpleAmenable.Arithmetic.QuadraticRectangleCounts
+import GroupTheory.SimpleAmenable.Arithmetic.QuadraticTiles
 
 namespace OAI
 

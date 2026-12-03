@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.divisor.SumComparison
-import algebraic_geometry.intersection_theory.projection_formula.divisor.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.SumComparison
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.ChowMoving
 
 /-! # Integral -/
 

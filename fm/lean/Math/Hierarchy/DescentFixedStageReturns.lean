@@ -1,8 +1,8 @@
-import hierarchy.DescentSpectralPurchasedHosts
-import hierarchy.DescentFixedHostOperator
-import hierarchy.DescentStageTerminalRoom
-import hierarchy.DescentStageStartupPrice
-import hierarchy.DescentFixedHostISARoom
+import Hierarchy.DescentSpectralPurchasedHosts
+import Hierarchy.DescentFixedHostOperator
+import Hierarchy.DescentStageTerminalRoom
+import Hierarchy.DescentStageStartupPrice
+import Hierarchy.DescentFixedHostISARoom
 
 namespace OAI
 /-! # The selected circuit at one dyadic height on the fixed rotor -/

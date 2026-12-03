@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpCoefficientInputs
-import algorithms.subexponential_sat.SubexpCoefficientEntries
-import algorithms.subexponential_sat.subexp.CoefficientSearchService
-import algorithms.subexponential_sat.RegisterResetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpCoefficientInputs
+import Algorithms.SubexponentialSAT.SubexpCoefficientEntries
+import Algorithms.SubexponentialSAT.Subexp.CoefficientSearchService
+import Algorithms.SubexponentialSAT.RegisterResetProgram
 
 namespace OAI.Algorithms
 

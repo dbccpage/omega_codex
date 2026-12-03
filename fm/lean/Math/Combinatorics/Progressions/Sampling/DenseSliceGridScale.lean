@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedPrincipalSourceScale
-import combinatorics.progressions.fourier.AllocatedGridSpectrumSize
+import Combinatorics.Progressions.Estimates.AllocatedPrincipalSourceScale
+import Combinatorics.Progressions.Fourier.AllocatedGridSpectrumSize
 
 namespace OAI
 

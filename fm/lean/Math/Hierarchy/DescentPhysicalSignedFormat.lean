@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalSignedLayout
-import hierarchy.DescentDatedSignedBill
+import Hierarchy.DescentPhysicalSignedLayout
+import Hierarchy.DescentDatedSignedBill
 
 namespace OAI
 /-! # Native cost of the issued signed successor -/

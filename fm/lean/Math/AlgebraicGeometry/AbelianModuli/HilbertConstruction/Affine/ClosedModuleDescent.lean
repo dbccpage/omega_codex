@@ -1,8 +1,8 @@
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ModuleDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.GeometricSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.QuasicoherentPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.Image
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ModuleDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.GeometricSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.QuasicoherentPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.Image
 
 /-! # Closed Module Descent -/
 

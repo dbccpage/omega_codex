@@ -1,4 +1,4 @@
-import hierarchy.DescentSixPartyGadget
+import Hierarchy.DescentSixPartyGadget
 
 namespace OAI
 /-! # Open coefficient semantics of a whole batch of common-layout substitutions -/

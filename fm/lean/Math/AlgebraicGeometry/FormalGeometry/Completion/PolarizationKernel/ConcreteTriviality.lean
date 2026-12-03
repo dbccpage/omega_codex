@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.polarization_kernel.KernelSheaf
-import algebraic_geometry.quotients.finite_descent.Seesaw
-import algebraic_geometry.quotients.finite_descent.BaseChanged
+import AlgebraicGeometry.FormalGeometry.Completion.PolarizationKernel.KernelSheaf
+import AlgebraicGeometry.Quotients.FiniteDescent.Seesaw
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseChanged
 
 /-! # Concrete Triviality -/
 

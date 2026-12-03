@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.IntegratedLipschitzControl
-import analysis.coulomb_ionization.field_analysis.SmearTestRecovery
-import analysis.coulomb_ionization.localization.ConditionalSandwich
-import analysis.coulomb_ionization.variational.MasterRecovery
+import Analysis.CoulombIonization.Variational.IntegratedLipschitzControl
+import Analysis.CoulombIonization.FieldAnalysis.SmearTestRecovery
+import Analysis.CoulombIonization.Localization.ConditionalSandwich
+import Analysis.CoulombIonization.Variational.MasterRecovery
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.ram.ChunkRequestExpr
+import ThreeFlat.RAM.ChunkRequestExpr
 import Mathlib.Data.List.OfFn
 
 namespace OAI

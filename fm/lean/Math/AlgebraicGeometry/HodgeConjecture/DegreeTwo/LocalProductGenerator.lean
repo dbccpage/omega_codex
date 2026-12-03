@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCrossNonvanishing
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCrossNonvanishing
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
 
 /-! # Local Product Generator -/
 

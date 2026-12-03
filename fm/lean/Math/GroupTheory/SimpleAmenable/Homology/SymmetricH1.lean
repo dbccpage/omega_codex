@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.PermutationAugmentation
-import group_theory.simple_amenable.configurations.SymmetricStabilizer
+import GroupTheory.SimpleAmenable.Homology.PermutationAugmentation
+import GroupTheory.SimpleAmenable.Configurations.SymmetricStabilizer
 
 namespace OAI
 

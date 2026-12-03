@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.free_product.HaarSymmetrization
+import Analysis.KadisonSimilarity.FreeProduct.HaarSymmetrization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.PlanarMap
+import Algebra.GroupRing.PlanarMap
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Factorization.Basic
 import Mathlib.NumberTheory.SmoothNumbers
-import number_theory.jacobsthal.estimates.ProductRestriction
+import NumberTheory.Jacobsthal.Estimates.ProductRestriction
 
 namespace OAI
 

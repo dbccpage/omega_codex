@@ -1,4 +1,4 @@
-import probability.matroid_prophet.algorithm.Rule
+import Probability.MatroidProphet.Algorithm.Rule
 
 namespace OAI
 

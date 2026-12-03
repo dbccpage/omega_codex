@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.StablePrimeSelection
+import NumberTheory.Ostmann.Construction.StablePrimeSelection
 
 namespace OAI
 

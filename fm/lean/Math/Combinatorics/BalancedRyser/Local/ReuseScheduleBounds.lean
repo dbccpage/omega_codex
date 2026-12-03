@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.Fin
-import combinatorics.balanced_ryser.local.ReuseScheduleAggregation
+import Combinatorics.BalancedRyser.Local.ReuseScheduleAggregation
 
 namespace OAI
 

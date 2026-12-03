@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.ComplexPositiveMasks
-import combinatorics.progressions.estimates.FiniteProductSumEstimate
-import combinatorics.progressions.estimates.MaskedCenteredCounting
+import Combinatorics.Progressions.Estimates.ComplexPositiveMasks
+import Combinatorics.Progressions.Estimates.FiniteProductSumEstimate
+import Combinatorics.Progressions.Estimates.MaskedCenteredCounting
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.probability.CylinderConditioning
-import combinatorics.balanced_ryser.probability.SlotProbability2
-import combinatorics.balanced_ryser.probability.TailEvents
-import combinatorics.balanced_ryser.probability.TailGraphWeights
+import Combinatorics.BalancedRyser.Probability.CylinderConditioning
+import Combinatorics.BalancedRyser.Probability.SlotProbability2
+import Combinatorics.BalancedRyser.Probability.TailEvents
+import Combinatorics.BalancedRyser.Probability.TailGraphWeights
 
 namespace OAI
 

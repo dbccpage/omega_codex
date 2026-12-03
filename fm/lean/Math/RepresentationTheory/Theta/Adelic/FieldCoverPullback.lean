@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.FieldCoverTopology
-import representation_theory.weil.local.FieldOscillator
+import RepresentationTheory.Theta.Adelic.FieldCoverTopology
+import RepresentationTheory.Weil.Local.FieldOscillator
 
 /-! # Field Cover Pullback -/
 

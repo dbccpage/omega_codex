@@ -1,4 +1,4 @@
-import analysis.henon_emden.CapOscillation
+import Analysis.HenonEmden.CapOscillation
 
 namespace OAI
 

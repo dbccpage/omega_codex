@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSelectedRowChecks
-import computability.vpvnp.PairSelectedKernelReaders
+import Computability.VPVNP.PairSelectedRowChecks
+import Computability.VPVNP.PairSelectedKernelReaders
 
 /-!
 # Checking native row roles at their chronological physical level

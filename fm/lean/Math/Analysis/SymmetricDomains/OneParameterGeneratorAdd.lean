@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.LocalAutomorphismODEGroup
-import analysis.symmetric_domains.LocalRealHomExtension
+import Analysis.SymmetricDomains.LocalAutomorphismODEGroup
+import Analysis.SymmetricDomains.LocalRealHomExtension
 
 namespace OAI
 

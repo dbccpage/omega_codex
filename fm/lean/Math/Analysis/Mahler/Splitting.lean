@@ -1,4 +1,4 @@
-import analysis.mahler.Diamonds
+import Analysis.Mahler.Diamonds
 
 namespace OAI
 

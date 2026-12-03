@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.scheme.SupportDetection
+import AlgebraicGeometry.CycleClass.Thom.Scheme.SupportDetection
 
 /-! # Support Exceptional Detection -/
 

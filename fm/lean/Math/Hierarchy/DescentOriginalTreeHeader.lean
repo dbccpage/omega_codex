@@ -1,5 +1,5 @@
-import hierarchy.DescentOriginalSocketHeader
-import hierarchy.DescentObservedTreeSocketKey
+import Hierarchy.DescentOriginalSocketHeader
+import Hierarchy.DescentObservedTreeSocketKey
 
 namespace OAI
 /-! # The four original header fields at every occupied reset tree operand -/

@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.AmplifierExpansion
-import number_theory.ostmann.quadratic_center.PositiveFrequencyDivisor
-import number_theory.ostmann.quadratic_center.RightJacobiMomentReindex
+import NumberTheory.Ostmann.QuadraticCenter.AmplifierExpansion
+import NumberTheory.Ostmann.QuadraticCenter.PositiveFrequencyDivisor
+import NumberTheory.Ostmann.QuadraticCenter.RightJacobiMomentReindex
 
 namespace OAI
 

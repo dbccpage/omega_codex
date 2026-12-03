@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.model.RationalGraphTrimming
-import analysis.irrational_rotation.sampling.CircleCharacterDynamics
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.sampling.CircleSamplingLp
-import analysis.irrational_rotation.sampling.CirclePhaseTails
+import Analysis.IrrationalRotation.Model.RationalGraphTrimming
+import Analysis.IrrationalRotation.Sampling.CircleCharacterDynamics
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Sampling.CircleSamplingLp
+import Analysis.IrrationalRotation.Sampling.CirclePhaseTails
 
 namespace OAI
 

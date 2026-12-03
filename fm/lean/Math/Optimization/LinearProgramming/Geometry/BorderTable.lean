@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.BorderRecord
+import Optimization.LinearProgramming.Geometry.BorderRecord
 
 /-! Sequentially initialize every signed bordered-determinant request. -/
 namespace OAI

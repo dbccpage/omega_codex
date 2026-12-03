@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.CechLocal
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SubchartResolution
-import number_theory.padic_hodge.integral_comparison.acyclic.ToInjectiveQuasiIso
-import number_theory.padic_hodge.integral_comparison.QuasiIsoFunctorIso
-import number_theory.padic_hodge.integral_comparison.intrinsic_padic.SubchartFreeAcyclicity
-import number_theory.padic_hodge.geometric_comparison.QuasiIsoRight
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.CechLocal
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SubchartResolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ToInjectiveQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.QuasiIsoFunctorIso
+import NumberTheory.PadicHodge.IntegralComparison.IntrinsicPadic.SubchartFreeAcyclicity
+import NumberTheory.PadicHodge.GeometricComparison.QuasiIsoRight
 
 /-! # Free Section -/
 

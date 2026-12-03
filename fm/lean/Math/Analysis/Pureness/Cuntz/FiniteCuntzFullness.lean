@@ -1,6 +1,6 @@
-import analysis.pureness.cuntz.FiniteCuntzSums
-import analysis.pureness.cuntz.MatrixSimplicity
-import analysis.pureness.divisibility.Fullness
+import Analysis.Pureness.Cuntz.FiniteCuntzSums
+import Analysis.Pureness.Cuntz.MatrixSimplicity
+import Analysis.Pureness.Divisibility.Fullness
 
 namespace OAI
 noncomputable section

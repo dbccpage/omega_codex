@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.forms.TensorEquivalence
-import number_theory.padic_hodge.geometric_comparison.forms.ScalarMap
+import NumberTheory.PadicHodge.GeometricComparison.Forms.TensorEquivalence
+import NumberTheory.PadicHodge.GeometricComparison.Forms.ScalarMap
 import Mathlib.RingTheory.Flat.Stability
 
 /-! # Scalar Equivalence -/

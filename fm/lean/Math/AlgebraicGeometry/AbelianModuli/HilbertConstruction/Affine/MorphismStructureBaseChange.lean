@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.BaseChangeAffineRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ModuleIsomorphisms
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.BaseChangeAffineRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ModuleIsomorphisms
 
 /-! # Morphism Structure Base Change -/
 

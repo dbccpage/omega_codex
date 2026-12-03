@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSequentialObservation
-import mathematical_physics.defocusing_nls.linear.ExpandingBallScalar
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSequentialObservation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingBallScalar
 
 namespace OAI
 

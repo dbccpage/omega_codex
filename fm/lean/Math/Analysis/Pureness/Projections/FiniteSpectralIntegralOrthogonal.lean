@@ -1,5 +1,5 @@
-import analysis.pureness.projections.FiniteSpectralIntegralPolar
-import analysis.pureness.cuntz.FiniteCuntzSums
+import Analysis.Pureness.Projections.FiniteSpectralIntegralPolar
+import Analysis.Pureness.Cuntz.FiniteCuntzSums
 
 namespace OAI
 noncomputable section

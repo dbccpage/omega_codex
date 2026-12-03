@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeArguments
-import computability.vpvnp.PairSimulationAssembly
-import computability.vpvnp.PairSimulationPrivateSlices
+import Computability.VPVNP.PairNodeArguments
+import Computability.VPVNP.PairSimulationAssembly
+import Computability.VPVNP.PairSimulationPrivateSlices
 
 /-!
 # Reading an old site's descriptor address for a child visit

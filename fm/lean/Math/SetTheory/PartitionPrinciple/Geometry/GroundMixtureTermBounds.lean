@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.OrbitImageFormulas
+import SetTheory.PartitionPrinciple.Definability.OrbitImageFormulas
 
 namespace OAI
 

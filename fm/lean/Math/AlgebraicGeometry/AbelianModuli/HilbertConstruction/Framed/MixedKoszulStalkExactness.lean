@@ -1,9 +1,9 @@
 import Mathlib.AlgebraicGeometry.Noetherian
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.MixedKoszulFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.framed.KoszulGermSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.ModuleStalk
-import algebraic_geometry.abelian_moduli.hilbert_construction.regular.LocalNegativeCochainExactness
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.ComplexLocalExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.MixedKoszulFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Framed.KoszulGermSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.ModuleStalk
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Regular.LocalNegativeCochainExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.ComplexLocalExactness
 
 /-! # Mixed Koszul Stalk Exactness -/
 

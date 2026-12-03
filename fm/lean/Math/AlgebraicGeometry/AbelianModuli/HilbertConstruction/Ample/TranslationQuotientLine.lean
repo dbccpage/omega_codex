@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.TranslationQuotient
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceEq
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.Normalization
-import algebraic_geometry.picard.poincare_bundle.product.Covers
-import algebraic_geometry.picard.poincare_bundle.product.Noetherian
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.TranslationQuotient
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceEq
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.Normalization
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Covers
+import AlgebraicGeometry.Picard.PoincareBundle.Product.Noetherian
 
 /-! # Translation Quotient Line -/
 

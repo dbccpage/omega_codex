@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingCoprimeDescent
+import NumberTheory.Ostmann.Arithmetic.MovingCoprimeDescent
 
 namespace OAI
 

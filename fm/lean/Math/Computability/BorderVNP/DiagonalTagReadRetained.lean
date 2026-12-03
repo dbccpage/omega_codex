@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalTagProgramRead
-import computability.border_vnp.DiagonalSpecializedDenseStep
+import Computability.BorderVNP.DiagonalTagProgramRead
+import Computability.BorderVNP.DiagonalSpecializedDenseStep
 
 /-! # Pointwise tagged birth reads through a true retained crossing site -/
 

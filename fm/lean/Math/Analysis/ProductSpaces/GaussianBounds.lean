@@ -1,4 +1,4 @@
-import analysis.product_spaces.AffineBounds
+import Analysis.ProductSpaces.AffineBounds
 
 namespace OAI
 

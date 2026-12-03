@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneBallAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.TransportedForm
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SourceFixedForm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneBallAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.TransportedForm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SourceFixedForm
 
 /-! # Form Covariance -/
 

@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.MatrixNormal
+import Analysis.InterpolatedFactors.MatrixNormal
 
 namespace OAI
 

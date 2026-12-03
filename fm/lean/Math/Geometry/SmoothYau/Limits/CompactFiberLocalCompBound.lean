@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.NormalFamilyInverseExtension
-import geometry.smooth_yau.smoothness.FamilyInverseFst
-import geometry.smooth_yau.smoothness.UniformJetBoundsFiberComp
+import Geometry.SmoothYau.Estimates.NormalFamilyInverseExtension
+import Geometry.SmoothYau.Smoothness.FamilyInverseFst
+import Geometry.SmoothYau.Smoothness.UniformJetBoundsFiberComp
 
 namespace OAI
 

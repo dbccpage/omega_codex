@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.SharedConditionedPairLawFst
+import Probability.Ballisticity.Estimates.SharedConditionedPairLawFst
 
 namespace OAI
 

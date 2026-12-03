@@ -1,10 +1,10 @@
-import probability.free_ising.conditioning.ComponentConditionalRecursionInputs
-import probability.free_ising.conditioning.SelectedFieldConditionedMoments
-import probability.free_ising.energy.OptionResponseReindex
-import probability.free_ising.energy.UniformResponseMoments
-import probability.free_ising.estimates.ComponentFieldRecursion
-import probability.free_ising.gaussian.ConditionalNoise
-import probability.free_ising.gaussian.Moments
+import Probability.FreeIsing.Conditioning.ComponentConditionalRecursionInputs
+import Probability.FreeIsing.Conditioning.SelectedFieldConditionedMoments
+import Probability.FreeIsing.Energy.OptionResponseReindex
+import Probability.FreeIsing.Energy.UniformResponseMoments
+import Probability.FreeIsing.Estimates.ComponentFieldRecursion
+import Probability.FreeIsing.Gaussian.ConditionalNoise
+import Probability.FreeIsing.Gaussian.Moments
 
 namespace OAI
 

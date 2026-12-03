@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityPhysicalBase
+import Probability.InvariantIsing.Cavity.CavityPhysicalBase
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib.Analysis.InnerProductSpace.PiL2
-import combinatorics.progressions.lattices.DerivativeLatticeDivision
-import combinatorics.progressions.linear.EuclideanVerticalProjection
-import combinatorics.progressions.linear.RationalTagConstraintChartBasis
-import combinatorics.progressions.linear.ScaledBasisNorm
+import Combinatorics.Progressions.Lattices.DerivativeLatticeDivision
+import Combinatorics.Progressions.Linear.EuclideanVerticalProjection
+import Combinatorics.Progressions.Linear.RationalTagConstraintChartBasis
+import Combinatorics.Progressions.Linear.ScaledBasisNorm
 
 namespace OAI
 

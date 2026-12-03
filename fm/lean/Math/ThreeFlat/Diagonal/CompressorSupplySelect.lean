@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorSupplyOrigins
-import three_flat.diagonal.CompressorBitIntervals
+import ThreeFlat.Diagonal.CompressorSupplyOrigins
+import ThreeFlat.Diagonal.CompressorBitIntervals
 
 namespace OAI
 /-! # Port and balanced-copy lookup in the selected supply row -/

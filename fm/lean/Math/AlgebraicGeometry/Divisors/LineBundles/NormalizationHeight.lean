@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.integral.Height
-import algebraic_geometry.divisors.line_bundles.NormalizationCharts
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalNormalization
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Integral.Height
+import AlgebraicGeometry.Divisors.LineBundles.NormalizationCharts
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalNormalization
 
 /-! # Normalization Height -/
 

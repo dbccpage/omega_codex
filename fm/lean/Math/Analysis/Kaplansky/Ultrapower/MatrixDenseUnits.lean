@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.DenseUnits
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.DenseUnits
 import Mathlib.LinearAlgebra.Matrix.Unique
 
 namespace OAI

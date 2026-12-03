@@ -1,6 +1,6 @@
-import combinatorics.port_matching.Extension
-import combinatorics.port_matching.Decoding
-import combinatorics.port_matching.Size
+import Combinatorics.PortMatching.Extension
+import Combinatorics.PortMatching.Decoding
+import Combinatorics.PortMatching.Size
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationBudgetNativeTick
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetNativeTick
 
 /-! # The single native Fourier permutation pass at its selected exponent -/
 

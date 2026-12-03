@@ -1,8 +1,8 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.ChosenBranchTargets
-import algebraic_geometry.hodge_conjecture.hecke_cycles.QuotientKernelTransport
-import algebraic_geometry.hodge_conjecture.hecke_cycles.witt.BranchLabels
-import algebraic_geometry.hodge_conjecture.hecke_cycles.EvaluatedTargetPoint
-import algebraic_geometry.hodge_conjecture.hecke_cycles.neighbor.CountingChosenKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.ChosenBranchTargets
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.QuotientKernelTransport
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Witt.BranchLabels
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.EvaluatedTargetPoint
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Neighbor.CountingChosenKernel
 
 /-! # Branch Targets -/
 

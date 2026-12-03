@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.vertex_algebra.ColumnControl
+import RepresentationTheory.VertexAlgebra.ColumnControl
 
 namespace OAI
 

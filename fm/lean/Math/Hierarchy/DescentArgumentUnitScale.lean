@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryOriginBounds
-import hierarchy.DescentOrdinaryArgumentWidths
-import hierarchy.DescentArgumentWidthArithmetic
+import Hierarchy.DescentOrdinaryOriginBounds
+import Hierarchy.DescentOrdinaryArgumentWidths
+import Hierarchy.DescentArgumentWidthArithmetic
 
 namespace OAI
 /-! # Scalar parameters determining the largest key of the ordinary argument phase -/

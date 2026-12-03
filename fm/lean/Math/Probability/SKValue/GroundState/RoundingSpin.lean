@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.ConstantFatou
+import Probability.SKValue.GroundState.ConstantFatou
 
 namespace OAI
 

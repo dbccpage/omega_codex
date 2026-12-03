@@ -1,5 +1,5 @@
-import analysis.pureness.traces.TraceCyclicCFC
-import analysis.pureness.cuntz.CuntzPolar
+import Analysis.Pureness.Traces.TraceCyclicCFC
+import Analysis.Pureness.Cuntz.CuntzPolar
 
 namespace OAI
 namespace CuntzPureness

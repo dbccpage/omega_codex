@@ -1,4 +1,4 @@
-import computability.wl_identification.BufferedCircuits
+import Computability.WLIdentification.BufferedCircuits
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.reduction.PublishedFlowInput
-import analysis.biholder_transport.calculus.PathCalculus
-import analysis.biholder_transport.calculus.ImplicitNeighborhood
-import analysis.biholder_transport.regularity.UnitTime
+import MathematicalPhysics.ContinuumCoulomb.Reduction.PublishedFlowInput
+import Analysis.BiholderTransport.Calculus.PathCalculus
+import Analysis.BiholderTransport.Calculus.ImplicitNeighborhood
+import Analysis.BiholderTransport.Regularity.UnitTime
 
 namespace OAI
 

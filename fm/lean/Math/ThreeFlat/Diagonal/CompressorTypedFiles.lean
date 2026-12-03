@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPostImage
+import ThreeFlat.Diagonal.CompressorPostImage
 
 namespace OAI
 /-! # Exact source, field and lane ordinals for the three real output scans -/

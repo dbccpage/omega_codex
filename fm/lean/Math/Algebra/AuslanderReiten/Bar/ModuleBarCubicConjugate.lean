@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.resolutions.ResolutionCubicConjugate
-import algebra.auslander_reiten.bar.ModuleBarTensorExt
+import Algebra.AuslanderReiten.Resolutions.ResolutionCubicConjugate
+import Algebra.AuslanderReiten.Bar.ModuleBarTensorExt
 
 namespace OAI
 

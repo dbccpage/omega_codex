@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityLogL1
-import probability.invariant_ising.cavity.CavityCappedLogLimit
-import probability.invariant_ising.cavity.CavityCoefficientError
+import Probability.InvariantIsing.Cavity.CavityLogL1
+import Probability.InvariantIsing.Cavity.CavityCappedLogLimit
+import Probability.InvariantIsing.Cavity.CavityCoefficientError
 
 namespace OAI
 

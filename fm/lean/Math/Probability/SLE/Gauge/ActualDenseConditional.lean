@@ -1,7 +1,7 @@
-import probability.sle.gauge.ActualDenseExtended
-import probability.sle.angle.ActualAngleWarmupExtended
-import probability.sle.geometry.ExtendedMarkedAngle
-import probability.sle.geometry.FiniteCenteredConsistency
+import Probability.SLE.Gauge.ActualDenseExtended
+import Probability.SLE.Angle.ActualAngleWarmupExtended
+import Probability.SLE.Geometry.ExtendedMarkedAngle
+import Probability.SLE.Geometry.FiniteCenteredConsistency
 
 namespace OAI
 

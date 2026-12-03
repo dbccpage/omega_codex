@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.affine.UnitCover
-import algebraic_geometry.formal_geometry.completion.pro_etale.CechSections
-import algebraic_geometry.formal_geometry.completion.affine.SiteValues
-import algebraic_geometry.formal_geometry.completion.DescentSectionsTo
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.UnitCover
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.CechSections
+import AlgebraicGeometry.FormalGeometry.Completion.Affine.SiteValues
+import AlgebraicGeometry.FormalGeometry.Completion.DescentSectionsTo
 
 /-! # Sheaf Descent -/
 

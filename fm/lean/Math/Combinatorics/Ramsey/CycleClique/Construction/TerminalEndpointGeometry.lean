@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalIncrementProfiles
-import combinatorics.ramsey.cycle_clique.construction.RawReplacementProfiles
-import combinatorics.ramsey.cycle_clique.construction.OutsidePathRules
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalIncrementProfiles
+import Combinatorics.Ramsey.CycleClique.Construction.RawReplacementProfiles
+import Combinatorics.Ramsey.CycleClique.Construction.OutsidePathRules
 
 namespace OAI
 

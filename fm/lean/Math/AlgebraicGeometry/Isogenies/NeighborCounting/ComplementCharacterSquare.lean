@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.CartierTorsionSource
-import algebraic_geometry.abelian_scheme.cartier_duality.WeilPairing
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardMonomorphism
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicTorsionSheafFunctor
+import AlgebraicGeometry.Isogenies.NeighborCounting.CartierTorsionSource
+import AlgebraicGeometry.AbelianScheme.CartierDuality.WeilPairing
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardMonomorphism
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicTorsionSheafFunctor
 
 /-! # Complement Character Square -/
 

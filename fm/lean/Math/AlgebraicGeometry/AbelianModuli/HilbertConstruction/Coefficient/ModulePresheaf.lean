@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.global.RingModulePresheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Global.RingModulePresheaf
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRings
 
 /-! # Module Presheaf -/

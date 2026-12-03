@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.DampedSimplexBounds
-import analysis.lipschitz_hilbert.trees.SourceSimplexLp
+import Analysis.LipschitzHilbert.Estimates.DampedSimplexBounds
+import Analysis.LipschitzHilbert.Trees.SourceSimplexLp
 
 namespace OAI
 

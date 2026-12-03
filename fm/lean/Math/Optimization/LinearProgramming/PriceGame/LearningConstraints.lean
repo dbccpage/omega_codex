@@ -1,4 +1,4 @@
-import optimization.linear_programming.price_game.Learning
+import Optimization.LinearProgramming.PriceGame.Learning
 
 /-! # Compiling observations to integer difference constraints -/
 

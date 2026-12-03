@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.projective.Numerics
-import algebraic_geometry.sheaf_cohomology.projective.SerreVanishing
-import algebraic_geometry.sheaf_cohomology.projective.BaseZeroSections
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductSections
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Numerics
+import AlgebraicGeometry.SheafCohomology.Projective.SerreVanishing
+import AlgebraicGeometry.SheafCohomology.Projective.BaseZeroSections
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductSections
 
 /-! # Euler Sections -/
 

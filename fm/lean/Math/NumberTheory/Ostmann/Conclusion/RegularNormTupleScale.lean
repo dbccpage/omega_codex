@@ -1,6 +1,6 @@
-import number_theory.ostmann.conclusion.RegularNormProduct
-import number_theory.ostmann.conclusion.RegularNormScale
-import number_theory.ostmann.conclusion.RegularNormTuple
+import NumberTheory.Ostmann.Conclusion.RegularNormProduct
+import NumberTheory.Ostmann.Conclusion.RegularNormScale
+import NumberTheory.Ostmann.Conclusion.RegularNormTuple
 
 namespace OAI
 

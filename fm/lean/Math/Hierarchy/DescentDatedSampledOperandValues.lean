@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOperandRootSize
-import hierarchy.DescentDatedMaterialPhase
-import hierarchy.DescentDatedSortedBroadcast
-import hierarchy.DescentRootOrderCast
+import Hierarchy.DescentDatedOperandRootSize
+import Hierarchy.DescentDatedMaterialPhase
+import Hierarchy.DescentDatedSortedBroadcast
+import Hierarchy.DescentRootOrderCast
 
 namespace OAI
 /-! # Original signed, prior and newborn words at the physical operand reader -/

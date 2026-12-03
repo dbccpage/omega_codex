@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.CompactSupportDecomposition
-import algebraic_topology.duality.poincare.CompactSupportInsideMaps
+import AlgebraicTopology.Duality.Poincare.CompactSupportDecomposition
+import AlgebraicTopology.Duality.Poincare.CompactSupportInsideMaps
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Biproducts
 import Mathlib.CategoryTheory.Preadditive.FunctorCategory
 

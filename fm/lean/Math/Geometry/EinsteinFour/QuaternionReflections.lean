@@ -1,4 +1,4 @@
-import geometry.einstein_four.AngularClifford
+import Geometry.EinsteinFour.AngularClifford
 import Mathlib.Analysis.InnerProductSpace.Projection.FiniteDimensional
 
 namespace OAI

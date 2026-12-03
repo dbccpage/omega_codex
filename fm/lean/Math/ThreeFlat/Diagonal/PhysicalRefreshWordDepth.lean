@@ -1,7 +1,7 @@
-import three_flat.diagonal.HistoryAssemblyDepth
-import three_flat.diagonal.PhysicalShrinkWordDepth
-import three_flat.diagonal.PhysicalRefreshWords
-import three_flat.diagonal.PhysicalRefreshWordPrice
+import ThreeFlat.Diagonal.HistoryAssemblyDepth
+import ThreeFlat.Diagonal.PhysicalShrinkWordDepth
+import ThreeFlat.Diagonal.PhysicalRefreshWords
+import ThreeFlat.Diagonal.PhysicalRefreshWordPrice
 
 namespace OAI
 /-! # Depth of each elected root of the numbered refresh move -/

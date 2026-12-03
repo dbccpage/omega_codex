@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RoughPhaseEstimate
-import number_theory.joint_dickman.analysis.MellinSieveBudget
+import NumberTheory.JointDickman.Arithmetic.RoughPhaseEstimate
+import NumberTheory.JointDickman.Analysis.MellinSieveBudget
 
 namespace OAI
 

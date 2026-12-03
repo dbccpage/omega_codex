@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SparsifyProgram
-import algorithms.subexponential_sat.sqrt_log.SetupBanks
-import algorithms.subexponential_sat.SubexpOrderedRawSparsify
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SparsifyProgram
+import Algorithms.SubexponentialSAT.SqrtLog.SetupBanks
+import Algorithms.SubexponentialSAT.SubexpOrderedRawSparsify
 
 namespace OAI.Algorithms
 

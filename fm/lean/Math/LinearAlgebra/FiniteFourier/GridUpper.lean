@@ -1,9 +1,9 @@
-import linear_algebra.finite_fourier.FactorCosts
-import linear_algebra.finite_fourier.GridUniform
-import linear_algebra.finite_fourier.GridAssembly
-import linear_algebra.finite_fourier.SmallGridCost
-import linear_algebra.finite_fourier.GroupGridBounds
-import linear_algebra.finite_fourier.IntegralGridInputs
+import LinearAlgebra.FiniteFourier.FactorCosts
+import LinearAlgebra.FiniteFourier.GridUniform
+import LinearAlgebra.FiniteFourier.GridAssembly
+import LinearAlgebra.FiniteFourier.SmallGridCost
+import LinearAlgebra.FiniteFourier.GroupGridBounds
+import LinearAlgebra.FiniteFourier.IntegralGridInputs
 
 /-! # The geometric-grid upper bound from the two companion estimates -/
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PerturbationAssemblyOrigin
-import algorithms.subexponential_sat.subexp.TypeBitProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PerturbationAssemblyOrigin
+import Algorithms.SubexponentialSAT.Subexp.TypeBitProgram
 
 namespace OAI.Algorithms
 

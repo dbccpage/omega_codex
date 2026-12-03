@@ -1,5 +1,5 @@
 import Mathlib.Topology.Sequences
-import geometry.nodal_sets.charts.SphereChartValueMap
+import Geometry.NodalSets.Charts.SphereChartValueMap
 
 namespace OAI
 

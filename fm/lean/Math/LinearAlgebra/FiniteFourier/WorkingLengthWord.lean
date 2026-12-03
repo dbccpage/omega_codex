@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.FiberSynchronization
-import linear_algebra.finite_fourier.GoodGrid
-import linear_algebra.finite_fourier.WorkingGroup
+import LinearAlgebra.FiniteFourier.FiberSynchronization
+import LinearAlgebra.FiniteFourier.GoodGrid
+import LinearAlgebra.FiniteFourier.WorkingGroup
 
 /-! # Fourier words on products of coprime working factors
 

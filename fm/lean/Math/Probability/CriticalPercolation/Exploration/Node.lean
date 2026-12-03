@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.exploration.BitWeight
+import Probability.CriticalPercolation.Exploration.BitWeight
 
 namespace OAI
 

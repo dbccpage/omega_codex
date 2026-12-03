@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.DetCompactBound
-import analysis.affine_bernstein.TangentShiftCalculus
+import Analysis.AffineBernstein.DetCompactBound
+import Analysis.AffineBernstein.TangentShiftCalculus
 
 namespace OAI
 

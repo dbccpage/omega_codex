@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FreeHaarConjugation
-import analysis.kadison_kastler.PopaPosition
+import Analysis.KadisonKastler.FreeHaarConjugation
+import Analysis.KadisonKastler.PopaPosition
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.ResolutionSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.InjectiveVerticalEdge
-import algebraic_geometry.abelian_moduli.hilbert_construction.total_complex.HomologyComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.ResolutionSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.InjectiveVerticalEdge
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TotalComplex.HomologyComparison
 
 /-! # Resolution Horizontal Comparison -/
 

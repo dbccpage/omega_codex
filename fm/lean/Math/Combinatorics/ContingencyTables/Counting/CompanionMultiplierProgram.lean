@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionPhaseCounts
-import combinatorics.matching_count.complexity.TreeFractionCosts
+import Combinatorics.ContingencyTables.Counting.CompanionPhaseCounts
+import Combinatorics.MatchingCount.Complexity.TreeFractionCosts
 
 namespace OAI
 

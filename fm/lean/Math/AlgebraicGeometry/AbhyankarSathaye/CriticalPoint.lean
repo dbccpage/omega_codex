@@ -1,4 +1,4 @@
-import algebraic_geometry.abhyankar_sathaye.Identities
+import AlgebraicGeometry.AbhyankarSathaye.Identities
 import Mathlib.Algebra.MvPolynomial.PDeriv
 import Mathlib.Tactic.NormNum
 

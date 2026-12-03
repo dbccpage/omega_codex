@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.RelativeCechTerms
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeCechTerms
 
 /-! # Relative Cech Faces -/
 

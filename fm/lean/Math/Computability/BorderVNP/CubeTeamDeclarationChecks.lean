@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeISALocalRowChecked
-import computability.border_vnp.CubeTeamOwnedGroups
-import computability.border_vnp.CubeTeamRowVisitAt
-import computability.border_vnp.CubeTeamRowCoverage
+import Computability.BorderVNP.CubeISALocalRowChecked
+import Computability.BorderVNP.CubeTeamOwnedGroups
+import Computability.BorderVNP.CubeTeamRowVisitAt
+import Computability.BorderVNP.CubeTeamRowCoverage
 
 /-! # Declaration entries forced by actual returning owned-role visits -/
 

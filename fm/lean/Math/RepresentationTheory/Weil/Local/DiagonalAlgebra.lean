@@ -1,5 +1,5 @@
-import representation_theory.weil.local.DiagonalQuadratic
-import representation_theory.weil.local.SymmetricSquareLift
+import RepresentationTheory.Weil.Local.DiagonalQuadratic
+import RepresentationTheory.Weil.Local.SymmetricSquareLift
 
 /-! # Diagonal Algebra -/
 

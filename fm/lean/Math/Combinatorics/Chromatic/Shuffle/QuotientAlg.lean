@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.ReynoldsS
-import combinatorics.chromatic.walls.Taylor
+import Combinatorics.Chromatic.Shuffle.ReynoldsS
+import Combinatorics.Chromatic.Walls.Taylor
 
 namespace OAI
 

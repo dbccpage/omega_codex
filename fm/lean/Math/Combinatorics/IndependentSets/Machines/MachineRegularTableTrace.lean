@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.OwnerData
+import Combinatorics.IndependentSets.Machines.OwnerData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PerronSimplex
+import Computability.VPVNP.PerronSimplex
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.Algebra.MvPolynomial.Eval

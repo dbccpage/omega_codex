@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.configurations.PolygonTrajectoryStrata
-import group_theory.simple_amenable.polygon_geometry.PolygonObjectRefinement
+import GroupTheory.SimpleAmenable.Configurations.PolygonTrajectoryStrata
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonObjectRefinement
 
 namespace OAI
 

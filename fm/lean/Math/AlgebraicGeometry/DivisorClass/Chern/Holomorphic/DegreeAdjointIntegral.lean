@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.DegreePointPairs
-import algebraic_geometry.divisor_class.chern.holomorphic.AdjointIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.FormCompletion
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.DegreePointPairs
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.AdjointIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.FormCompletion
 
 /-! # Degree Adjoint Integral -/
 

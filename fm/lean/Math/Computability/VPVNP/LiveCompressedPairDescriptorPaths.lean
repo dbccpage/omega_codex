@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorInitialTraceEquiv
-import computability.vpvnp.CompressorScheduledTraceData
-import computability.vpvnp.LiveCompressedPairWorkspaceFrame
-import computability.vpvnp.LiveCompressedPairReindex
+import Computability.VPVNP.CompressorInitialTraceEquiv
+import Computability.VPVNP.CompressorScheduledTraceData
+import Computability.VPVNP.LiveCompressedPairWorkspaceFrame
+import Computability.VPVNP.LiveCompressedPairReindex
 
 /-! # Physical online descriptor paths from the initial rows and the selected execution
 

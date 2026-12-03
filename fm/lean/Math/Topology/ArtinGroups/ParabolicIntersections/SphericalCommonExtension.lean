@@ -1,7 +1,7 @@
-import topology.artin_groups.parabolic_intersections.ReducedPositiveExtension
-import topology.artin_groups.parabolic_intersections.FoldingGcdInput
-import topology.artin_groups.parabolic_intersections.PointedFamily
-import topology.artin_groups.harmonic.ArtinActionWordArtin
+import Topology.ArtinGroups.ParabolicIntersections.ReducedPositiveExtension
+import Topology.ArtinGroups.ParabolicIntersections.FoldingGcdInput
+import Topology.ArtinGroups.ParabolicIntersections.PointedFamily
+import Topology.ArtinGroups.Harmonic.ArtinActionWordArtin
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.MeasuredCoordinateInput
-import geometry.rcd.harmonic.MetricQuadraticError
-import geometry.rcd.coordinates.MetricDyadicNormalization
+import Geometry.RCD.Coordinates.MeasuredCoordinateInput
+import Geometry.RCD.Harmonic.MetricQuadraticError
+import Geometry.RCD.Coordinates.MetricDyadicNormalization
 
 namespace OAI
 

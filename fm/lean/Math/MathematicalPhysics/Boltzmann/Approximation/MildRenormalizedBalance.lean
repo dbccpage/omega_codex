@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.approximation.MildRenormalization
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
-import mathematical_physics.boltzmann.compactness.L1CurveEquality
-import mathematical_physics.boltzmann.compactness.RenormalizedIntegrability
-import mathematical_physics.boltzmann.compactness.StrongMildRepresentative
-import mathematical_physics.boltzmann.compactness.WeakEntropyMarginal
-import mathematical_physics.boltzmann.jets.TorusTransport
+import MathematicalPhysics.Boltzmann.Approximation.MildRenormalization
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Compactness.L1CurveEquality
+import MathematicalPhysics.Boltzmann.Compactness.RenormalizedIntegrability
+import MathematicalPhysics.Boltzmann.Compactness.StrongMildRepresentative
+import MathematicalPhysics.Boltzmann.Compactness.WeakEntropyMarginal
+import MathematicalPhysics.Boltzmann.Jets.TorusTransport
 
 namespace OAI
 

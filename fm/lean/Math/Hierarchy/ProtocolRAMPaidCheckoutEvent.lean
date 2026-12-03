@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPaidCheckoutRows
-import hierarchy.ProtocolRAMPaidProductFits
-import hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMPaidCheckoutRows
+import Hierarchy.ProtocolRAMPaidProductFits
+import Hierarchy.ProtocolRAMCalendarPaidSlices
 
 namespace OAI
 /-! # Checkout preserves each original transaction at its actual occupied row -/

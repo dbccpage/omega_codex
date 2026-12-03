@@ -1,4 +1,4 @@
-import combinatorics.crossing.ChordPairing
+import Combinatorics.Crossing.ChordPairing
 
 namespace OAI
 

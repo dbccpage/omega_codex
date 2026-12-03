@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreePhysicalLog
-import mathematical_physics.defocusing_nls.profile.RadialFreeUniqueness
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreePhysicalLog
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreeUniqueness
 
 namespace OAI
 

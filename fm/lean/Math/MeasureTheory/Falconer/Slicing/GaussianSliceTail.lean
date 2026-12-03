@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianSliceMass
-import measure_theory.falconer.measures.DensityTruncation
+import MeasureTheory.Falconer.Slicing.GaussianSliceMass
+import MeasureTheory.Falconer.Measures.DensityTruncation
 
 namespace OAI
 

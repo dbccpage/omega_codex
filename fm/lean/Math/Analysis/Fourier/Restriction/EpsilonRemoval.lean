@@ -1,6 +1,6 @@
-import analysis.fourier.restriction.DiscreteEpsilon
-import analysis.fourier.restriction.LatticeExponent
-import analysis.fourier.restriction.LatticeLimit
+import Analysis.Fourier.Restriction.DiscreteEpsilon
+import Analysis.Fourier.Restriction.LatticeExponent
+import Analysis.Fourier.Restriction.LatticeLimit
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundNiceNameGraphs
-import set_theory.partition_principle.geometry.GroundMixtureDensityRecovery
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceNameGraphs
+import SetTheory.PartitionPrinciple.Geometry.GroundMixtureDensityRecovery
 
 namespace OAI
 

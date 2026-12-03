@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.AffinePullback
-import algebraic_geometry.resolution.blowups.global.PointedSmoothCenter
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.AffinePullback
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedSmoothCenter
 
 /-! # Closed Carrier Centers -/
 

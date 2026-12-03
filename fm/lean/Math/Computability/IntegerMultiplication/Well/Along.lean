@@ -1,6 +1,6 @@
-import computability.integer_multiplication.well.Mist
-import computability.integer_multiplication.larch.Stroke
-import computability.integer_multiplication.moira.Cube
+import Computability.IntegerMultiplication.Well.Mist
+import Computability.IntegerMultiplication.Larch.Stroke
+import Computability.IntegerMultiplication.Moira.Cube
 
 namespace OAI
 namespace Computability

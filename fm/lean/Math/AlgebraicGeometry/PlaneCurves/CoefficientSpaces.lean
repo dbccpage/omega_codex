@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Polynomial.Coeff
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.Tactic.Ring
-import algebraic_geometry.plane_curves.Automorphic
+import AlgebraicGeometry.PlaneCurves.Automorphic
 
 namespace OAI
 

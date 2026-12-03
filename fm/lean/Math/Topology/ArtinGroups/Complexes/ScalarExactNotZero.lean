@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.Initial
-import topology.artin_groups.complexes.BasedComplexComplex
-import topology.artin_groups.complexes.TestExact
+import Topology.ArtinGroups.Complexes.Initial
+import Topology.ArtinGroups.Complexes.BasedComplexComplex
+import Topology.ArtinGroups.Complexes.TestExact
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.NewJumpLevel
-import analysis.circle_domains.selection.TrueChainConcatenation
-import analysis.circle_domains.modulus.BarrierJumpLosses
+import Analysis.CircleDomains.Selection.NewJumpLevel
+import Analysis.CircleDomains.Selection.TrueChainConcatenation
+import Analysis.CircleDomains.Modulus.BarrierJumpLosses
 
 namespace OAI
 

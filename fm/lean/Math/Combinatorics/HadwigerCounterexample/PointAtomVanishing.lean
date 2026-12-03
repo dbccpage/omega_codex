@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PolynomialZeroTests
+import Combinatorics.HadwigerCounterexample.PolynomialZeroTests
 
 namespace OAI
 

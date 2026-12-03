@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireDatedResolved
-import hierarchy.ProtocolRAMTurnRawWords
+import Hierarchy.TaggedWireDatedResolved
+import Hierarchy.ProtocolRAMTurnRawWords
 
 namespace OAI
 /-! # Archived original site and role words on earlier-live commodity rows -/

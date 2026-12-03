@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.OrderedAtomGrouping
-import category_theory.thomason.gray.PastingGlobeChains
-import category_theory.thomason.gray.PastingGlobeCylinderAtoms
-import category_theory.thomason.gray.PastingGlobeCylinderPath
+import CategoryTheory.Thomason.Gray.OrderedAtomGrouping
+import CategoryTheory.Thomason.Gray.PastingGlobeChains
+import CategoryTheory.Thomason.Gray.PastingGlobeCylinderAtoms
+import CategoryTheory.Thomason.Gray.PastingGlobeCylinderPath
 
 namespace OAI
 

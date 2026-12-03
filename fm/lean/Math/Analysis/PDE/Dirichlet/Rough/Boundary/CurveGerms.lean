@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.boundary.GermSlices
-import analysis.pde.dirichlet.rough.boundary.ParameterJets
+import Analysis.PDE.Dirichlet.Rough.Boundary.GermSlices
+import Analysis.PDE.Dirichlet.Rough.Boundary.ParameterJets
 
 noncomputable section
 open Set Filter

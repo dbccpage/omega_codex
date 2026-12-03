@@ -1,6 +1,6 @@
-import representation_theory.theta.kernel.IntrinsicCompactPhaseChange
-import representation_theory.theta.kernel.IntrinsicCoordinateAgreement
-import representation_theory.theta.kernel.IntrinsicSymplecticComparison
+import RepresentationTheory.Theta.Kernel.IntrinsicCompactPhaseChange
+import RepresentationTheory.Theta.Kernel.IntrinsicCoordinateAgreement
+import RepresentationTheory.Theta.Kernel.IntrinsicSymplecticComparison
 
 /-! # Intrinsic Compact Symplectic Transport -/
 

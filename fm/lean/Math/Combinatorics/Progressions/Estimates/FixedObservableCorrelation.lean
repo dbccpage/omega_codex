@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.NativeParameterCoverBudget
-import combinatorics.progressions.nilpotent.IdealInvariantNiltestBudget
-import combinatorics.progressions.sampling.NativeGridRightDictionary
+import Combinatorics.Progressions.Dynamics.NativeParameterCoverBudget
+import Combinatorics.Progressions.Nilpotent.IdealInvariantNiltestBudget
+import Combinatorics.Progressions.Sampling.NativeGridRightDictionary
 
 namespace OAI
 

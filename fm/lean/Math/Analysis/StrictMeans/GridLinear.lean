@@ -1,4 +1,4 @@
-import analysis.strict_means.FiniteEuler
+import Analysis.StrictMeans.FiniteEuler
 
 namespace OAI
 

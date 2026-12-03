@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TorsionChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SupportedBlockChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TorsionChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SupportedBlockChoices
 
 /-! # Block Choices -/
 

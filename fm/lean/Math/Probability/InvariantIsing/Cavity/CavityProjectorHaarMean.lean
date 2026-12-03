@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityProjectorCoefficientError
+import Probability.InvariantIsing.Cavity.CavityProjectorCoefficientError
 
 namespace OAI
 

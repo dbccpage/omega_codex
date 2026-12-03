@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LowNominalGeometry
+import NumberTheory.DirichletL.Detector.LowNominalGeometry
 
 namespace OAI
 

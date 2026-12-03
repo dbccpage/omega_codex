@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.principal.CoefficientResidueData
-import number_theory.padic_hodge.integral_comparison.principal_residue.AffineCoordinates
-import number_theory.padic_hodge.integral_comparison.mapped.SingleCoordinates
-import number_theory.padic_hodge.integral_comparison.mapped.SingleEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.Principal.CoefficientResidueData
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.AffineCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.SingleEvaluation
 
 /-! # Coefficient Residue Coordinates -/
 

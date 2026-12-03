@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.PoissonEnergySubsolution
-import geometry.rcd.sobolev.ScalarBochnerConstruction
-import geometry.rcd.sobolev.PoissonHessianFromScalar
+import Geometry.RCD.Sobolev.PoissonEnergySubsolution
+import Geometry.RCD.Sobolev.ScalarBochnerConstruction
+import Geometry.RCD.Sobolev.PoissonHessianFromScalar
 
 namespace OAI
 

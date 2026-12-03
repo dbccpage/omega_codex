@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMeanSquare
+import NumberTheory.TwoPoint.ShortIntervals.MRTMeanSquare
 import Mathlib.Data.Nat.Factors
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Data.Fintype.Perm

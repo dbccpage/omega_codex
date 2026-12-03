@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.GoodPairScores
-import combinatorics.ramsey_five.entropy.WindowReadiness
-import combinatorics.ramsey_five.marking.DomainTransport
-import combinatorics.ramsey_five.marking.HighLowConflict
-import combinatorics.ramsey_five.marking.HighSampleRetention
+import Combinatorics.RamseyFive.Entropy.GoodPairScores
+import Combinatorics.RamseyFive.Entropy.WindowReadiness
+import Combinatorics.RamseyFive.Marking.DomainTransport
+import Combinatorics.RamseyFive.Marking.HighLowConflict
+import Combinatorics.RamseyFive.Marking.HighSampleRetention
 
 namespace OAI
 

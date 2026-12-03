@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.GoodPhaseTargetSplit
-import geometry.surface_immersion.atlas.GoodPhaseSolver
-import geometry.surface_immersion.atlas.PhaseSupportCoordinates
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseTargetSplit
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseSolver
+import Geometry.SurfaceImmersion.Atlas.PhaseSupportCoordinates
 
 namespace OAI
 

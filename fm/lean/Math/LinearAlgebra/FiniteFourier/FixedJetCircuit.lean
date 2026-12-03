@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.JetOpenAssemblyCoordinates
-import linear_algebra.finite_fourier.ConvolutionEnvelope
+import LinearAlgebra.FiniteFourier.JetOpenAssemblyCoordinates
+import LinearAlgebra.FiniteFourier.ConvolutionEnvelope
 
 /-! # Scaling a jet by an arbitrary prescribed jet
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.CMPointsBlockComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicBlockBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.CMPointsBlockComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicBlockBaseChange
 
 /-! # Block Base Change -/
 

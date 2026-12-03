@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.OriginalHighReflectionPower
+import NumberTheory.DirichletL.Energy.OriginalHighReflectionPower
 
 namespace OAI
 

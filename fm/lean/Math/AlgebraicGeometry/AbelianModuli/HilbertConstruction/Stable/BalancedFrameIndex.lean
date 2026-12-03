@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable.BalancedFrameCharts
-import algebraic_geometry.abelian_moduli.hilbert_construction.DeterminantSparsityPreservation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Stable.BalancedFrameCharts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DeterminantSparsityPreservation
 
 /-! # Balanced Frame Index -/
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.approximation.AdmissibleParameters
-import number_theory.pi_exponent.approximation.PersistentWeightComparison
+import NumberTheory.PiExponent.Approximation.AdmissibleParameters
+import NumberTheory.PiExponent.Approximation.PersistentWeightComparison
 
 namespace OAI
 

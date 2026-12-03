@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotCapacity
+import Combinatorics.UniformKServer.PilotCapacity
 
 namespace OAI
 

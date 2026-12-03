@@ -1,8 +1,8 @@
-import geometry.rcd.coordinates.RegularGramEnergy
-import geometry.rcd.coordinates.BoundedRegularLocalization
-import geometry.rcd.sobolev.BochnerSourceLocality
-import geometry.rcd.coordinates.RegularCoreRepresentative
-import geometry.rcd.sobolev.CompactMixedEnergy
+import Geometry.RCD.Coordinates.RegularGramEnergy
+import Geometry.RCD.Coordinates.BoundedRegularLocalization
+import Geometry.RCD.Sobolev.BochnerSourceLocality
+import Geometry.RCD.Coordinates.RegularCoreRepresentative
+import Geometry.RCD.Sobolev.CompactMixedEnergy
 
 namespace OAI
 

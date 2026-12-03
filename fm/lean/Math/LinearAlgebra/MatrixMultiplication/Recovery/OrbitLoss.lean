@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.OrbitCounting
+import LinearAlgebra.MatrixMultiplication.Recovery.OrbitCounting
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.Linarith
 

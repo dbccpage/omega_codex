@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.FiniteNormPadicComparison
-import representation_theory.hecke.radial_dilation.FiniteCompletionNorm
+import RepresentationTheory.Hecke.RadialDilation.FiniteNormPadicComparison
+import RepresentationTheory.Hecke.RadialDilation.FiniteCompletionNorm
 
 /-! # Padic Embedding Mem -/
 

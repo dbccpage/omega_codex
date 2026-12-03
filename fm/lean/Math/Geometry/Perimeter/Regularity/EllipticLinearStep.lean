@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticContinuousComparison
+import Geometry.Perimeter.Regularity.EllipticContinuousComparison
 
 namespace OAI
 

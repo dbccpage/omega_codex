@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.energy.Bands
+import NumberTheory.DirichletL.Energy.Bands
 
 namespace OAI
 

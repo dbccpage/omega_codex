@@ -1,9 +1,9 @@
-import analysis.triangular.certificate.PolytopeInterval
-import analysis.triangular.taylor.TaylorSpectrum
-import analysis.triangular.taylor.TaylorWave00
-import analysis.triangular.taylor.TaylorWave01
-import analysis.triangular.taylor.TaylorWave10
-import analysis.triangular.taylor.TaylorWave11
+import Analysis.Triangular.Certificate.PolytopeInterval
+import Analysis.Triangular.Taylor.TaylorSpectrum
+import Analysis.Triangular.Taylor.TaylorWave00
+import Analysis.Triangular.Taylor.TaylorWave01
+import Analysis.Triangular.Taylor.TaylorWave10
+import Analysis.Triangular.Taylor.TaylorWave11
 
 namespace OAI
 

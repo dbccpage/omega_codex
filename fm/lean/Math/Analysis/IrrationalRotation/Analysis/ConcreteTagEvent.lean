@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.product.OneCoordinateDensity
-import analysis.irrational_rotation.analysis.TruncationEvent
+import Analysis.IrrationalRotation.Product.OneCoordinateDensity
+import Analysis.IrrationalRotation.Analysis.TruncationEvent
 
 namespace OAI
 

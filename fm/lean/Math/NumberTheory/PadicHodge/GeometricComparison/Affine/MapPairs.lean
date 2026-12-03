@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.affine.OpenProducts
+import NumberTheory.PadicHodge.GeometricComparison.Affine.OpenProducts
 
 /-! # Map Pairs -/
 

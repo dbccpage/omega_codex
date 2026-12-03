@@ -1,4 +1,4 @@
-import analysis.o_infinity.CommonCornerShrink
+import Analysis.OInfinity.CommonCornerShrink
 
 namespace OAI
 

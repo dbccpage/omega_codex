@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorOutputRows
-import three_flat.diagonal.CompressorPostKey
+import ThreeFlat.Diagonal.CompressorOutputRows
+import ThreeFlat.Diagonal.CompressorPostKey
 
 namespace OAI
 /-! # Native post-sweeps materialize the selected subdivided physical slot graph -/

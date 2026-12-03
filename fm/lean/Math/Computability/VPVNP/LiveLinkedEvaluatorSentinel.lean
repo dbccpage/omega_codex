@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveLinkedEvaluatorHandoff
-import computability.vpvnp.LiveEvaluatorInitializeStages
+import Computability.VPVNP.LiveLinkedEvaluatorHandoff
+import Computability.VPVNP.LiveEvaluatorInitializeStages
 
 /-!
 # Native control-word writes at evaluator endpoints

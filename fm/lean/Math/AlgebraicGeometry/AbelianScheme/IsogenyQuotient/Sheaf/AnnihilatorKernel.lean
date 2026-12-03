@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.sheaf.AnnihilatorCharacter
-import algebraic_geometry.abelian_scheme.cartier_duality.SheafQuotients
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Sheaf.AnnihilatorCharacter
+import AlgebraicGeometry.AbelianScheme.CartierDuality.SheafQuotients
 
 /-! # Annihilator Kernel -/
 

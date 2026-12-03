@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.EvaluationKernel
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.TensorRepresentatives
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SurjectiveRepresentationDescent
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.EvaluationKernel
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.TensorRepresentatives
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SurjectiveRepresentationDescent
 
 /-! # Function Action -/
 

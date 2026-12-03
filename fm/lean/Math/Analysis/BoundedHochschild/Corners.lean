@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.bounded_hochschild.MatrixSystems
-import analysis.bounded_hochschild.MatrixCommutants
-import analysis.bounded_hochschild.WeakAlgebras
+import Analysis.BoundedHochschild.MatrixSystems
+import Analysis.BoundedHochschild.MatrixCommutants
+import Analysis.BoundedHochschild.WeakAlgebras
 
 namespace OAI
 

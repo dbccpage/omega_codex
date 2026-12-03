@@ -1,6 +1,6 @@
-import analysis.pde.elliptic.boundary.chart.UniformFields
-import analysis.pde.elliptic.boundary.FlatJet
-import analysis.pde.elliptic.boundary.LogExpansion
+import Analysis.PDE.Elliptic.Boundary.Chart.UniformFields
+import Analysis.PDE.Elliptic.Boundary.FlatJet
+import Analysis.PDE.Elliptic.Boundary.LogExpansion
 
 /-! All mixed flat-coordinate Hessian components obey one boundary Hölder
 estimate.  The tangent-field and prescribed-data constants are derived by

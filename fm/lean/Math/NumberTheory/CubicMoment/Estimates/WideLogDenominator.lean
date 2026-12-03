@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.UniformLogDenominator
-import number_theory.cubic_moment.estimates.NormalizedCoordinateMoments
+import NumberTheory.CubicMoment.Estimates.UniformLogDenominator
+import NumberTheory.CubicMoment.Estimates.NormalizedCoordinateMoments
 
 namespace OAI
 

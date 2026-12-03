@@ -1,4 +1,4 @@
-import analysis.lipschitz_equivalence.HilbertBijection
+import Analysis.LipschitzEquivalence.HilbertBijection
 
 namespace OAI
 

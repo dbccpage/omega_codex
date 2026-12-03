@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticContinuationJet
-import probability.invariant_ising.magnetic.MagneticFieldLevels
+import Probability.InvariantIsing.Magnetic.MagneticContinuationJet
+import Probability.InvariantIsing.Magnetic.MagneticFieldLevels
 
 namespace OAI
 

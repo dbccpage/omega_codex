@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.BaseCutoffGlobalFunctions
-import algebraic_geometry.divisor_class.chern.GlobalPairChartIntegral
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.BaseCutoffGlobalFunctions
+import AlgebraicGeometry.DivisorClass.Chern.GlobalPairChartIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
 
 /-! # Base Cutoff Global -/
 

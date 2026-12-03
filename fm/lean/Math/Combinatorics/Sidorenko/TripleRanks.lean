@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.Reduction
+import Combinatorics.Sidorenko.Reduction
 
 namespace OAI
 

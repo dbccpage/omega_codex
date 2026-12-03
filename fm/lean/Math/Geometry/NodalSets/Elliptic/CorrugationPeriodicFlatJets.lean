@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CorrugationPeriodicJets
+import Geometry.NodalSets.Elliptic.CorrugationPeriodicJets
 
 namespace OAI
 

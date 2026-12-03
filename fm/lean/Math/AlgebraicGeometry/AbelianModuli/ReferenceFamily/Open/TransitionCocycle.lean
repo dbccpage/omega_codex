@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.open.UnitCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.regular.TransitionCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.UnitCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.TransitionCocycle
 
 /-! # Transition Cocycle -/
 

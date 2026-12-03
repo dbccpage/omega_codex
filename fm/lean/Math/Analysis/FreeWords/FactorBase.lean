@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.free_words.TraceTransferDefinitions
-import analysis.free_words.UltraTrace
-import analysis.free_words.WeakMeanAlgebra
+import Analysis.FreeWords.TraceTransferDefinitions
+import Analysis.FreeWords.UltraTrace
+import Analysis.FreeWords.WeakMeanAlgebra
 
 namespace OAI
 

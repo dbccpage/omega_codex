@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCubeNetwork
-import computability.border_vnp.DiagonalTallyGather
+import Computability.BorderVNP.DiagonalCubeNetwork
+import Computability.BorderVNP.DiagonalTallyGather
 
 /-!
 # Digit order in the fixed cube table

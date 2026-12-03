@@ -1,5 +1,5 @@
-import hierarchy.DescentCensusFields
-import hierarchy.DescentCensusRowProgram
+import Hierarchy.DescentCensusFields
+import Hierarchy.DescentCensusRowProgram
 
 namespace OAI
 /-! # Straight-line physical programs for the marked census fields -/

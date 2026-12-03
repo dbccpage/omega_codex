@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenPrepFreshCost
-import computability.border_vnp.PackedFrozenPrepCarryBudget
-import computability.border_vnp.PackedFrozenSelectedPre
-import computability.border_vnp.PackedInheritedWorkSelectedPreCost
+import Computability.BorderVNP.PackedFrozenPrepFreshCost
+import Computability.BorderVNP.PackedFrozenPrepCarryBudget
+import Computability.BorderVNP.PackedFrozenSelectedPre
+import Computability.BorderVNP.PackedInheritedWorkSelectedPreCost
 
 /-! # Cost of the actual batched input to each augmented epoch -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Heavy
+import Combinatorics.IndependentSets.Reduction.Heavy
 
 namespace OAI
 

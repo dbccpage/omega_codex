@@ -1,12 +1,12 @@
 import Mathlib
-import geometry.prescribed_ricci.CalabiTensorAlgebra
-import geometry.prescribed_ricci.CalabiTensorMetric
-import geometry.prescribed_ricci.ChernBianchi
-import geometry.prescribed_ricci.ChernPairDifferential
-import geometry.prescribed_ricci.ChernRough
-import geometry.prescribed_ricci.KahlerGradientEnergy
-import geometry.prescribed_ricci.MatrixWirtinger
-import geometry.prescribed_ricci.MatrixWirtingerExtra
+import Geometry.PrescribedRicci.CalabiTensorAlgebra
+import Geometry.PrescribedRicci.CalabiTensorMetric
+import Geometry.PrescribedRicci.ChernBianchi
+import Geometry.PrescribedRicci.ChernPairDifferential
+import Geometry.PrescribedRicci.ChernRough
+import Geometry.PrescribedRicci.KahlerGradientEnergy
+import Geometry.PrescribedRicci.MatrixWirtinger
+import Geometry.PrescribedRicci.MatrixWirtingerExtra
 
 namespace OAI
 

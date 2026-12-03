@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.OverOpenCoverGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.OverOpenCoverGluing
 
 /-! # Test Base Cover -/
 

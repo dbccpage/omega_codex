@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.form_domain.HilbertJet
+import Analysis.HardSphere.FormDomain.HilbertJet
 
 namespace OAI
 

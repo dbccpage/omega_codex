@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowAssociativity
-import algebraic_geometry.intersection_theory.projection_formula.ChowZero
-import algebraic_geometry.intersection_theory.projection_formula.ZeroComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowAssociativity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ChowZero
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ZeroComponents
 
 /-! # Chow Unit -/
 

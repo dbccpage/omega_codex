@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.integral.MapDimension
-import algebraic_geometry.cycle_class.thom.proper_image.IntrinsicFiberDegree
+import AlgebraicGeometry.CycleClass.Thom.Integral.MapDimension
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.IntrinsicFiberDegree
 
 /-! # Intrinsic Finite Surjective -/
 

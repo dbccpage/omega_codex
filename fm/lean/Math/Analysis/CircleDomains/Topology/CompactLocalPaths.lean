@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactPathApproximationStep
-import analysis.circle_domains.topology.IteratedPathApproximation
+import Analysis.CircleDomains.Topology.CompactPathApproximationStep
+import Analysis.CircleDomains.Topology.IteratedPathApproximation
 
 namespace OAI
 

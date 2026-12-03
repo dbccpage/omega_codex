@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.PriorProjectedPair
+import Probability.InvariantIsing.Fields.PriorProjectedPair
 
 namespace OAI
 

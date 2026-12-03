@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnWalk
-import hierarchy.ProbeStageColumnScan
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.ProtocolRAMTurnWalk
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Cooking the predecessor and endpoint-sum columns of the terminal site walk -/

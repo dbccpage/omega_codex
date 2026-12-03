@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryRouteRows
-import computability.border_vnp.CoverDeckProductKey
-import computability.border_vnp.PackedLookup
+import Computability.BorderVNP.PackedHistoryRouteRows
+import Computability.BorderVNP.CoverDeckProductKey
+import Computability.BorderVNP.PackedLookup
 
 /-! # Numbering the actual final cells from the returned integral site routes
 

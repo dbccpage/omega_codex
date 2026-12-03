@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateNativeDate
-import hierarchy.DescentDonorWindow
+import Hierarchy.DescentPrivateNativeDate
+import Hierarchy.DescentDonorWindow
 
 namespace OAI
 /-! # The meter consumes exactly one upstream packed donor window per host and group batch -/

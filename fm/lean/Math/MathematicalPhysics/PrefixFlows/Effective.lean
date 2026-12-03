@@ -1,6 +1,6 @@
 import Mathlib
-import computability.interspersed.Machines
-import mathematical_physics.prefix_flows.Model
+import Computability.Interspersed.Machines
+import MathematicalPhysics.PrefixFlows.Model
 
 namespace OAI
 

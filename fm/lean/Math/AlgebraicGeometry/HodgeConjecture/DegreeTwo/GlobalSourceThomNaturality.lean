@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.SupportedSourceThomNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeTopSupportNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.GlobalSupportedSourceThom
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.SupportedSourceThomNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeTopSupportNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GlobalSupportedSourceThom
 
 /-! # Global Source Thom Naturality -/
 

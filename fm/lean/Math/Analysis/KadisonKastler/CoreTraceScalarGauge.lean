@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CoreTraceScalarBalance
+import Analysis.KadisonKastler.CoreTraceScalarBalance
 
 namespace OAI
 

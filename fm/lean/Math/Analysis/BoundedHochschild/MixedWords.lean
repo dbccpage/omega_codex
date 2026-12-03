@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.PartialUnitaries
-import analysis.bounded_hochschild.ProductTaylor
+import Analysis.BoundedHochschild.PartialUnitaries
+import Analysis.BoundedHochschild.ProductTaylor
 
 namespace OAI
 

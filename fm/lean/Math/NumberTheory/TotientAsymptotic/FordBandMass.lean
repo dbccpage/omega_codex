@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordBandWitness
-import number_theory.totient_asymptotic.CollisionBandMass
+import NumberTheory.TotientAsymptotic.FordBandWitness
+import NumberTheory.TotientAsymptotic.CollisionBandMass
 
 namespace OAI
 

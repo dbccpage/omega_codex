@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaArithmeticModelObservation
-import number_theory.cubic_moment.theta.CubicThetaStripFourierSeparation
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticModelObservation
+import NumberTheory.CubicMoment.Theta.CubicThetaStripFourierSeparation
 
 namespace OAI
 

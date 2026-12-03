@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PhysicalRawCompatibility
+import Analysis.CircleDomains.Selection.PhysicalRawCompatibility
 
 namespace OAI
 

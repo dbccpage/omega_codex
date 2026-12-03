@@ -1,6 +1,6 @@
-import combinatorics.hadwiger_counterexample.QuadraticTesters
-import combinatorics.hadwiger_counterexample.KeyDirections
-import combinatorics.hadwiger_counterexample.SumRankBounds
+import Combinatorics.HadwigerCounterexample.QuadraticTesters
+import Combinatorics.HadwigerCounterexample.KeyDirections
+import Combinatorics.HadwigerCounterexample.SumRankBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialTransitions
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialTransitions
 
 /-! # Polynomial Kernel Recovery -/
 

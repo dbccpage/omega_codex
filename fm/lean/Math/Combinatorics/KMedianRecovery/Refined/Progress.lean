@@ -1,4 +1,4 @@
-import combinatorics.k_median_recovery.refined.Bounds
+import Combinatorics.KMedianRecovery.Refined.Bounds
 
 namespace OAI
 

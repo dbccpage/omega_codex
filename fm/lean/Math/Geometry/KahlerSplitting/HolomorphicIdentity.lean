@@ -1,4 +1,4 @@
-import geometry.kahler_splitting.ProductCharts
+import Geometry.KahlerSplitting.ProductCharts
 
 namespace OAI
 

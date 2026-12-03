@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.spin_glass.SpinParameterMoments
-import probability.sk_barriers.interpolation.SKHamiltonianDerivative
+import Probability.SKBarriers.SpinGlass.SpinParameterMoments
+import Probability.SKBarriers.Interpolation.SKHamiltonianDerivative
 
 namespace OAI
 

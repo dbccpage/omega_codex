@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.CompanionMonomialBoundary
-import algebraic_geometry.resolution.blowups.global.ResidualNeighborhood
-import algebraic_geometry.resolution.blowups.open.AffineBoundaryRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.CompanionMonomialBoundary
+import AlgebraicGeometry.Resolution.Blowups.Global.ResidualNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Open.AffineBoundaryRestriction
 
 /-! # Residual Neighborhood Boundary -/
 

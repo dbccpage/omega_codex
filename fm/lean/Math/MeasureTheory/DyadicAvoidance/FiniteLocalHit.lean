@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.StableRoutingBridge
-import measure_theory.dyadic_avoidance.FiniteLocalPredicate
-import measure_theory.dyadic_avoidance.RoutedSetDensity
+import MeasureTheory.DyadicAvoidance.StableRoutingBridge
+import MeasureTheory.DyadicAvoidance.FiniteLocalPredicate
+import MeasureTheory.DyadicAvoidance.RoutedSetDensity
 
 namespace OAI
 

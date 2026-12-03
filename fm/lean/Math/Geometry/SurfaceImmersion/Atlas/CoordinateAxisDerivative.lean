@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.SourceMapRepresentative
+import Geometry.SurfaceImmersion.Whitney.SourceMapRepresentative
 
 namespace OAI
 

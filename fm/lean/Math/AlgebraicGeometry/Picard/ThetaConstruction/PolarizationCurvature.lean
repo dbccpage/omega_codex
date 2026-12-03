@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.PolarizationMetric
-import representation_theory.theta.geometric.torus.PolarizationCurvature
+import AlgebraicGeometry.Picard.ThetaConstruction.PolarizationMetric
+import RepresentationTheory.Theta.Geometric.Torus.PolarizationCurvature
 
 /-! # Polarization Curvature -/
 

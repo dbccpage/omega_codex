@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.OddPowerNonlinearity
+import MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity
 import Mathlib.Analysis.Complex.Schwarz
 import Mathlib.Analysis.Calculus.ContDiff.RestrictScalars
 import Mathlib.Analysis.Calculus.ContDiff.Basic

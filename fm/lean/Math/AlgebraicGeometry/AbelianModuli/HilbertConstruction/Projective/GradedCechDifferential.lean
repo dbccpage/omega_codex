@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered.GradedCechDifferential
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.CechRestrictionIndexEquality
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.CechCofaces
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ordered.GradedCechDifferential
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.CechRestrictionIndexEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.CechCofaces
 
 /-! # Graded Cech Differential -/
 

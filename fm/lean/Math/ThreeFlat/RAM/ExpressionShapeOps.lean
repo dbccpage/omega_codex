@@ -1,5 +1,5 @@
-import three_flat.ram.ExpressionLiteralBank
-import three_flat.ram.PhysicalPinsExpr
+import ThreeFlat.RAM.ExpressionLiteralBank
+import ThreeFlat.RAM.PhysicalPinsExpr
 
 namespace OAI
 /-! # Instruction shape commutes with native expression composition -/

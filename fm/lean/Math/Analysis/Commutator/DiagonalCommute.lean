@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PointwiseLinearLift
-import analysis.commutator.ScalarIndicator
+import Analysis.Commutator.PointwiseLinearLift
+import Analysis.Commutator.ScalarIndicator
 
 namespace OAI
 

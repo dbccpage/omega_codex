@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormSeries
-import number_theory.cubic_gram.PeriodicPoisson
+import NumberTheory.CubicMoment.Estimates.NormSeries
+import NumberTheory.CubicGram.PeriodicPoisson
 
 namespace OAI
 

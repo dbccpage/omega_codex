@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RandomLinearTransforms
+import Combinatorics.HadwigerCounterexample.RandomLinearTransforms
 
 namespace OAI
 

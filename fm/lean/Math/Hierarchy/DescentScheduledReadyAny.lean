@@ -1,5 +1,5 @@
-import hierarchy.DescentScheduledEntryReady
-import hierarchy.DescentNamedFullResetRoom
+import Hierarchy.DescentScheduledEntryReady
+import Hierarchy.DescentNamedFullResetRoom
 
 namespace OAI
 /-! The calibrated original reset emits the same code and clock on every raw tape. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.jamming_concavity.ParabolicInterior
+import Probability.JammingConcavity.ParabolicInterior
 
 namespace OAI
 

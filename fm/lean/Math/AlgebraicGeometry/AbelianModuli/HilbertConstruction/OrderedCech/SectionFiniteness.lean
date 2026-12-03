@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AugmentationInjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ZeroKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AugmentationInjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ZeroKernel
 
 /-! # Section Finiteness -/
 

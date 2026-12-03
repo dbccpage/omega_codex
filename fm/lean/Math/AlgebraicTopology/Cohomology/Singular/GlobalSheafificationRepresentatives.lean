@@ -1,7 +1,7 @@
-import algebraic_topology.cohomology.singular.SheafQuasiIso
-import algebraic_topology.cohomology.singular.FiniteGermGluing
-import algebraic_topology.de_rham.comparison.SingularPresheaf
-import algebraic_topology.de_rham.comparison.CompactShrinkingCover
+import AlgebraicTopology.Cohomology.Singular.SheafQuasiIso
+import AlgebraicTopology.Cohomology.Singular.FiniteGermGluing
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
+import AlgebraicTopology.DeRham.Comparison.CompactShrinkingCover
 import Mathlib.Topology.Sheaves.LocallySurjective
 
 /-! # Global Sheafification Representatives -/

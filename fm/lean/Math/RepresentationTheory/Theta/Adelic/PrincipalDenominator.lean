@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.PrincipalCoefficientOrder
+import RepresentationTheory.Theta.Adelic.PrincipalCoefficientOrder
 import Mathlib.RingTheory.Algebraic.Integral
 
 /-! # Principal Denominator -/

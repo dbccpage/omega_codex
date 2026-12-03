@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandHeaderStep
-import hierarchy.DescentDatedGatheredHeaderTriplet
+import Hierarchy.DescentDatedOperandHeaderStep
+import Hierarchy.DescentDatedGatheredHeaderTriplet
 
 namespace OAI
 /-! # The original paid prior-header interval contains the old path and rank arrays -/

@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.NativeDescentCanonicalAlg
+import RingTheory.Multiplicity.NativeDescentCanonicalAlg
 
 namespace OAI
 

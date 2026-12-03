@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.TileDilation
-import geometry.periodic_tiling.PlaneLattices
+import Geometry.PeriodicTiling.TileDilation
+import Geometry.PeriodicTiling.PlaneLattices
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Ring.Periodic
 import Mathlib.Analysis.SpecificLimits.Basic

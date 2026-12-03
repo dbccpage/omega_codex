@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.RestrictionRegularRepresentative
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenPullbackCoefficient
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenSquareCoefficient
-import algebraic_geometry.divisors.line_bundles.point.SupportOpenCycle
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.RestrictionRegularRepresentative
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenPullbackCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenSquareCoefficient
+import AlgebraicGeometry.Divisors.LineBundles.Point.SupportOpenCycle
 
 /-! # Restriction Open Coefficient -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.EmptySupportZeroCycles
-import algebraic_geometry.comparison.betti.projective_twist.CechVanishing
+import AlgebraicGeometry.Comparison.Betti.EmptySupportZeroCycles
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.CechVanishing
 
 /-! # Zero Cycles -/
 

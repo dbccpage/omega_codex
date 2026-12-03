@@ -1,5 +1,5 @@
-import hierarchy.FactorThresholds
-import hierarchy.TraceRecordInput
+import Hierarchy.FactorThresholds
+import Hierarchy.TraceRecordInput
 
 namespace OAI
 /-! # Native decoding of the shared threshold bitstring -/

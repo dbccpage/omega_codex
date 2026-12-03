@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Extensions
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.prism.Chart
-import geometry.cat0_fillings.slicing.EuclideanSplit
-import geometry.cat0_fillings.radial.TestBound
-import geometry.cat0_fillings.radial.TotalBound
+import Geometry.CAT0Fillings.Charts.Extensions
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Prism.Chart
+import Geometry.CAT0Fillings.Slicing.EuclideanSplit
+import Geometry.CAT0Fillings.Radial.TestBound
+import Geometry.CAT0Fillings.Radial.TotalBound
 
 namespace OAI
 

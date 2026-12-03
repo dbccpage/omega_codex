@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.IntegralSplitMap
-import algebraic_geometry.formal_geometry.completion.proper.Normalization
+import AlgebraicGeometry.FormalGeometry.Completion.IntegralSplitMap
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.Normalization
 
 /-! # Section Functions -/
 

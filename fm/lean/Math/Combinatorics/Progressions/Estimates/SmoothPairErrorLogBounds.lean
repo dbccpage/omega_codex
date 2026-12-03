@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.JointPivotProfileBudget
-import combinatorics.progressions.lattices.CellResidueCorrelation
-import combinatorics.progressions.sampling.SmoothPairPhysicalGrid
+import Combinatorics.Progressions.Dynamics.JointPivotProfileBudget
+import Combinatorics.Progressions.Lattices.CellResidueCorrelation
+import Combinatorics.Progressions.Sampling.SmoothPairPhysicalGrid
 
 namespace OAI
 

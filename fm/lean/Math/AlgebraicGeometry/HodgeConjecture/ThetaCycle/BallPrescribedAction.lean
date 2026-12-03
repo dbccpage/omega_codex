@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallAmbientPairing
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallAmbientPairing
 
 /-! # Ball Prescribed Action -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.PELModuli
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.Coherence
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELModuli
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.Coherence
 
 /-! # Base Change -/
 

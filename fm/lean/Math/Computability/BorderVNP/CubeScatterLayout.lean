@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterImage
-import computability.border_vnp.DiagonalTallyPacketRecipe
-import computability.border_vnp.CubeISAOwnedVertexModel
+import Computability.BorderVNP.CubeScatterImage
+import Computability.BorderVNP.DiagonalTallyPacketRecipe
+import Computability.BorderVNP.CubeISAOwnedVertexModel
 
 /-! # The scatter layout for an owned side of a physical cube packet
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnitaryFrameAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.FrameProjection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnitaryFrameAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.FrameProjection
 
 /-! # Projective Cotangent -/
 

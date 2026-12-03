@@ -1,4 +1,4 @@
-import analysis.strict_means.AffineAveraging
+import Analysis.StrictMeans.AffineAveraging
 
 namespace OAI
 

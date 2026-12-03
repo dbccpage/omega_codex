@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.LogDetEntropy
+import InformationTheory.AmplitudeDamping.LogDetEntropy
 
 namespace OAI
 

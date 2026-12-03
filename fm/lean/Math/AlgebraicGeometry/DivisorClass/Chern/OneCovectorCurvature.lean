@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.line.CovectorConnectionOperator
+import AlgebraicGeometry.DivisorClass.Chern.Line.CovectorConnectionOperator
 
 /-! # One Covector Curvature -/
 

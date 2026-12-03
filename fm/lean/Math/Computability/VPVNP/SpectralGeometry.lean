@@ -1,4 +1,4 @@
-import computability.vpvnp.Barycenter
+import Computability.VPVNP.Barycenter
 import Mathlib.Analysis.InnerProductSpace.PiL2
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Algebra.Order.Group.MinMax

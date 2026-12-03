@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.LaurentMonomials
+import AlgebraicGeometry.HilbertScheme.Presentations.LaurentMonomials
 import Mathlib.LinearAlgebra.Basis.Basic
 
 /-! # Laurent Basis -/

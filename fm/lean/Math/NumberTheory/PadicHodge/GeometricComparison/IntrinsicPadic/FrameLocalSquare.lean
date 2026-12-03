@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameFunctor
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameRestriction
-import number_theory.padic_hodge.geometric_comparison.PDTruncationCore
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameFunctor
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameRestriction
+import NumberTheory.PadicHodge.GeometricComparison.PDTruncationCore
 
 /-! # Frame Local Square -/
 

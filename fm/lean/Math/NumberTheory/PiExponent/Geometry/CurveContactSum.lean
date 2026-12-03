@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.geometry.CurveParameterFinite
-import number_theory.pi_exponent.geometry.CurveProductFormula
-import number_theory.pi_exponent.geometry.CurveValuationCenter
-import number_theory.pi_exponent.jets.DVRBranchJet
-import number_theory.pi_exponent.polynomials.WeightedPolynomialPole
+import NumberTheory.PiExponent.Geometry.CurveParameterFinite
+import NumberTheory.PiExponent.Geometry.CurveProductFormula
+import NumberTheory.PiExponent.Geometry.CurveValuationCenter
+import NumberTheory.PiExponent.Jets.DVRBranchJet
+import NumberTheory.PiExponent.Polynomials.WeightedPolynomialPole
 
 namespace OAI
 

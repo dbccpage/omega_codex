@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FixedChartTranslation
-import group_theory.polycyclic_recognition.algebra.SuspendedVectorFieldBracket
+import GroupTheory.PolycyclicRecognition.Algebra.FixedChartTranslation
+import GroupTheory.PolycyclicRecognition.Algebra.SuspendedVectorFieldBracket
 
 namespace OAI
 

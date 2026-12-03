@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.StoredFloyd
+import Combinatorics.IndependentSets.Reduction.StoredFloyd
 
 namespace OAI
 

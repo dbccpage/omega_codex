@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialRegularization
-import number_theory.cubic_moment.theta.CubicThetaProjectedFiniteOrder
-import number_theory.cubic_moment.theta.CubicThetaProjectedLineBounds
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialRegularization
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedFiniteOrder
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedLineBounds
 
 namespace OAI
 

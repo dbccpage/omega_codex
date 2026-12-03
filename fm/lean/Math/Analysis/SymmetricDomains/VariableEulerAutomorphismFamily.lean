@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.ConsistentVariableStepsTendsto
+import Analysis.SymmetricDomains.ConsistentVariableStepsTendsto
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.EnumerationPointBounds
-import combinatorics.contingency_tables.sampling.OriginalTableEnumeration
+import Combinatorics.ContingencyTables.Machines.EnumerationPointBounds
+import Combinatorics.ContingencyTables.Sampling.OriginalTableEnumeration
 
 namespace OAI
 

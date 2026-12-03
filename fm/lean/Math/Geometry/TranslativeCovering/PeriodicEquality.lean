@@ -1,4 +1,4 @@
-import geometry.translative_covering.SourceScale
+import Geometry.TranslativeCovering.SourceScale
 
 namespace OAI
 

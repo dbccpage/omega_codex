@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.RegularVolumeConvergence
-import geometry.rcd.metric.PointedCompactness
-import geometry.rcd.metric.ModelVolumeComparison
-import geometry.rcd.metric.VolumeDensity
+import Geometry.RCD.Coordinates.RegularVolumeConvergence
+import Geometry.RCD.Metric.PointedCompactness
+import Geometry.RCD.Metric.ModelVolumeComparison
+import Geometry.RCD.Metric.VolumeDensity
 
 namespace OAI
 

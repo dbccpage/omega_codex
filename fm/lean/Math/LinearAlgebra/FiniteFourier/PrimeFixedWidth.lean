@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.PrimeFullRepair
-import linear_algebra.finite_fourier.PrimeCyclotomicPencil
+import LinearAlgebra.FiniteFourier.PrimeFullRepair
+import LinearAlgebra.FiniteFourier.PrimeCyclotomicPencil
 
 /-! # A common clock width independent of the coefficient ring
 

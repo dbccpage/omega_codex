@@ -1,7 +1,7 @@
-import hierarchy.DescentSeedCensusScan
+import Hierarchy.DescentSeedCensusScan
 
-import hierarchy.DescentSeedCensusWords
-import hierarchy.DescentPackedCensusRAM
+import Hierarchy.DescentSeedCensusWords
+import Hierarchy.DescentPackedCensusRAM
 
 namespace OAI
 /-! # A single fixed packed lookup scan writes all internal primitive seed labels -/

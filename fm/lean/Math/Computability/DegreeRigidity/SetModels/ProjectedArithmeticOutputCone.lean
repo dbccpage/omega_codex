@@ -1,8 +1,8 @@
-import computability.degree_rigidity.set_models.ProjectedArithmeticOutputName
-import computability.degree_rigidity.set_models.FixedArithmeticTailCone
-import computability.degree_rigidity.representation.OwnDegreeExtensionMeaning
-import computability.degree_rigidity.set_models.InternalColumnExtension
-import computability.degree_rigidity.representation.CommonGenericModels
+import Computability.DegreeRigidity.SetModels.ProjectedArithmeticOutputName
+import Computability.DegreeRigidity.SetModels.FixedArithmeticTailCone
+import Computability.DegreeRigidity.Representation.OwnDegreeExtensionMeaning
+import Computability.DegreeRigidity.SetModels.InternalColumnExtension
+import Computability.DegreeRigidity.Representation.CommonGenericModels
 
 namespace OAI
 

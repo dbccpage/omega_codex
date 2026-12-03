@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FieldBaseChangeReduced
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricExt
+import AlgebraicGeometry.AbelianScheme.TateComparison.FieldBaseChangeReduced
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricExt
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Field Geometric Descent -/

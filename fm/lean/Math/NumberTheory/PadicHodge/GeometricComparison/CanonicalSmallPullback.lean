@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.PeriodInvariantsPullbackAdapter
+import NumberTheory.PadicHodge.GeometricComparison.PeriodInvariantsPullbackAdapter
 
 /-! # Canonical Small Pullback -/
 

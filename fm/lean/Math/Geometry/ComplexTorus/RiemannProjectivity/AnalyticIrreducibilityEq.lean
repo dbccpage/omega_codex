@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.IdentityEq
+import Geometry.ComplexTorus.RiemannProjectivity.IdentityEq
 import Mathlib.Topology.Irreducible
 
 /-! # Analytic Irreducibility Eq -/

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatGamma
-import geometry.rcd.sobolev.GammaL2Bound
+import Geometry.RCD.Heat.HeatGamma
+import Geometry.RCD.Sobolev.GammaL2Bound
 
 namespace OAI
 

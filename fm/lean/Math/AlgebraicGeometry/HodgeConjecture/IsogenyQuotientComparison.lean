@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Correspondences
-import algebraic_geometry.hodge_conjecture.PrimeComparisonConclusion
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Correspondences
+import AlgebraicGeometry.HodgeConjecture.PrimeComparisonConclusion
 
 /-! # Isogeny Quotient Comparison -/
 

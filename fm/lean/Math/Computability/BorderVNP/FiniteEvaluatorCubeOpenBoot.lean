@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorCubeOpenReady
-import computability.border_vnp.CubeRouteAllTaskControls
-import computability.border_vnp.CubeRouteProfileDataFrame
+import Computability.BorderVNP.FiniteEvaluatorCubeOpenReady
+import Computability.BorderVNP.CubeRouteAllTaskControls
+import Computability.BorderVNP.CubeRouteProfileDataFrame
 
 /-! # The signed profile and the native private placement supply the open-suffix frame
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarFundedGreedyCoordinates
-import computability.border_vnp.DiagonalCalendarNativeWriterOnOriginal
-import computability.border_vnp.DiagonalReportedFundedOwnership
+import Computability.BorderVNP.DiagonalCalendarFundedGreedyCoordinates
+import Computability.BorderVNP.DiagonalCalendarNativeWriterOnOriginal
+import Computability.BorderVNP.DiagonalReportedFundedOwnership
 
 /-! # The report ownership observed on the original calendar selectors -/
 

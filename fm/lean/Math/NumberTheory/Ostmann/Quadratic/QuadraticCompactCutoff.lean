@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticDensitySum
-import number_theory.ostmann.quadratic.QuadraticSupportCount
+import NumberTheory.Ostmann.Quadratic.QuadraticDensitySum
+import NumberTheory.Ostmann.Quadratic.QuadraticSupportCount
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.feedback.FeedbackSeries
-import linear_algebra.finite_fourier.WeightedTransfer
+import LinearAlgebra.FiniteFourier.Feedback.FeedbackSeries
+import LinearAlgebra.FiniteFourier.WeightedTransfer
 
 /-! # The weighted transfer estimate for a binary feedback system
 

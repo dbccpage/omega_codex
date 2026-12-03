@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.TendstoLintegralNormOfL2
+import Geometry.Perimeter.Regularity.TendstoLintegralNormOfL2
 
 namespace OAI
 

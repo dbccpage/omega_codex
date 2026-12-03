@@ -1,4 +1,4 @@
-import algebraic_geometry.stable_coordinate.CoactionLND
+import AlgebraicGeometry.StableCoordinate.CoactionLND
 
 namespace OAI
 

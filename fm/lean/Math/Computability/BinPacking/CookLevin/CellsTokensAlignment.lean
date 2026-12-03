@@ -1,5 +1,5 @@
-import computability.bin_packing.cook_levin.PaddingCellsMachine
-import computability.bin_packing.cook_levin.PayloadPresenceMachine
+import Computability.BinPacking.CookLevin.PaddingCellsMachine
+import Computability.BinPacking.CookLevin.PayloadPresenceMachine
 
 namespace OAI
 

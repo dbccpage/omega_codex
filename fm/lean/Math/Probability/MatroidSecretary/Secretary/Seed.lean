@@ -1,5 +1,5 @@
-import probability.matroid_secretary.secretary.SeedModel
-import probability.matroid_secretary.secretary.Specification
+import Probability.MatroidSecretary.Secretary.SeedModel
+import Probability.MatroidSecretary.Secretary.Specification
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Probability.Independence.Basic
 

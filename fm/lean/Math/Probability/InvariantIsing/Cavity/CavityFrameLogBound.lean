@@ -1,7 +1,7 @@
-import probability.invariant_ising.cavity.CavityProjectorLog
-import probability.invariant_ising.cavity.CavityLogMeanBound
-import probability.invariant_ising.cavity.CavityProjectionControl
-import probability.invariant_ising.cavity.CavityVanishingPenalty
+import Probability.InvariantIsing.Cavity.CavityProjectorLog
+import Probability.InvariantIsing.Cavity.CavityLogMeanBound
+import Probability.InvariantIsing.Cavity.CavityProjectionControl
+import Probability.InvariantIsing.Cavity.CavityVanishingPenalty
 
 namespace OAI
 

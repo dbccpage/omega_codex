@@ -1,5 +1,5 @@
-import probability.gamma_passage.SurvivalRounding
-import probability.gamma_passage.BKPrimitives
+import Probability.GammaPassage.SurvivalRounding
+import Probability.GammaPassage.BKPrimitives
 
 namespace OAI
 

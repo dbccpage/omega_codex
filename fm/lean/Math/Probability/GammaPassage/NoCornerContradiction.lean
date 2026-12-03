@@ -1,5 +1,5 @@
-import probability.gamma_passage.ActualWitnessScale
-import probability.gamma_passage.LoopErasure
+import Probability.GammaPassage.ActualWitnessScale
+import Probability.GammaPassage.LoopErasure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.BooleanStepAction
-import group_theory.polycyclic_recognition.algebra.SubgroupInductionCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.BooleanStepAction
+import GroupTheory.PolycyclicRecognition.Algebra.SubgroupInductionCoordinates
 import Mathlib.GroupTheory.Finiteness
 
 namespace OAI

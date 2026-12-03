@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.TraceUnitaryClosure
-import analysis.kadison_kastler.UnitaryImageLinearMap
+import Analysis.KadisonKastler.TraceUnitaryClosure
+import Analysis.KadisonKastler.UnitaryImageLinearMap
 
 namespace OAI
 

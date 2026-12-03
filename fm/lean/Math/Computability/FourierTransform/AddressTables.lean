@@ -1,5 +1,5 @@
-import computability.fourier_transform.IntegerPrograms
-import computability.fourier_transform.TensorFibers
+import Computability.FourierTransform.IntegerPrograms
+import Computability.FourierTransform.TensorFibers
 
 namespace OAI
 

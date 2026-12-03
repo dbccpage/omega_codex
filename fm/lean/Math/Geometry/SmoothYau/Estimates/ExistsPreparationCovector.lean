@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.limits.CompactFullProfileMargin
+import Geometry.SmoothYau.Limits.CompactFullProfileMargin
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.PolarApproximation
+import Analysis.FreeWords.PolarApproximation
 
 namespace OAI
 

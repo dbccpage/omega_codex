@@ -1,7 +1,7 @@
-import geometry.heilbronn_triangle.OrbitSampling
-import geometry.heilbronn_triangle.PrimePowerData
-import geometry.heilbronn_triangle.OrbitRowLattice
-import geometry.heilbronn_triangle.LiftedBadEvent
+import Geometry.HeilbronnTriangle.OrbitSampling
+import Geometry.HeilbronnTriangle.PrimePowerData
+import Geometry.HeilbronnTriangle.OrbitRowLattice
+import Geometry.HeilbronnTriangle.LiftedBadEvent
 
 namespace OAI
 

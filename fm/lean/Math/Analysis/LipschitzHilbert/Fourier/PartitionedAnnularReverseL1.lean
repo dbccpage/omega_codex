@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.AnnularPacketGeometry
-import analysis.lipschitz_hilbert.fourier.PartitionedAnnularFormL1
-import analysis.lipschitz_hilbert.fourier.NormalizedSymbolReverseL1
-import analysis.lipschitz_hilbert.estimates.NormalizedProfileBudget
+import Analysis.LipschitzHilbert.Packets.AnnularPacketGeometry
+import Analysis.LipschitzHilbert.Fourier.PartitionedAnnularFormL1
+import Analysis.LipschitzHilbert.Fourier.NormalizedSymbolReverseL1
+import Analysis.LipschitzHilbert.Estimates.NormalizedProfileBudget
 
 namespace OAI
 

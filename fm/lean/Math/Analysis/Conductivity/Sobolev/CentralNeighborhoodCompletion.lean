@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.sobolev.ChildH10Transport
-import analysis.conductivity.branching.CentralJoinCover
+import Analysis.Conductivity.Sobolev.ChildH10Transport
+import Analysis.Conductivity.Branching.CentralJoinCover
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.EndpointBadDirections
-import measure_theory.falconer.radial.RadialBadWitness
-import measure_theory.falconer.radial.RadialSphereBounds
+import MeasureTheory.Falconer.Angular.EndpointBadDirections
+import MeasureTheory.Falconer.Radial.RadialBadWitness
+import MeasureTheory.Falconer.Radial.RadialSphereBounds
 
 namespace OAI
 

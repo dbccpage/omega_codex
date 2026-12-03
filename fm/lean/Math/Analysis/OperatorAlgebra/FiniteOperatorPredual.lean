@@ -1,4 +1,4 @@
-import analysis.nuclearity.TensorCoefficientFunctional
+import Analysis.Nuclearity.TensorCoefficientFunctional
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.Analysis.Normed.Operator.Bilinear

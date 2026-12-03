@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPolynomialMinimum
+import Probability.InvariantIsing.Haar.HaarPolynomialMinimum
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.RankProgram
-import algorithms.subexponential_sat.ProgramEncoding
+import Computability.MultitapeWeakETH.RankProgram
+import Algorithms.SubexponentialSAT.ProgramEncoding
 
 /-! # A polynomial-time tape reader for nested binary frames -/
 

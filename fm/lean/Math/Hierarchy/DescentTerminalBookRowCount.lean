@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalBookROM
-import hierarchy.DescentTerminalBinPack
+import Hierarchy.DescentTerminalBookROM
+import Hierarchy.DescentTerminalBinPack
 
 namespace OAI
 /-! # The occupied row count of a bounded terminal incidence book -/

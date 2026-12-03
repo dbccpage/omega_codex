@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.WeylSynthesis
-import representation_theory.weil.unitary_splitting.CayleyCompositionPhase
-import representation_theory.weil.unitary_splitting.StandardTransvections
+import RepresentationTheory.Weil.UnitarySplitting.WeylSynthesis
+import RepresentationTheory.Weil.UnitarySplitting.CayleyCompositionPhase
+import RepresentationTheory.Weil.UnitarySplitting.StandardTransvections
 
 /-! # Weyl Analysis -/
 

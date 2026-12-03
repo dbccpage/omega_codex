@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.TrilinearRigidity
-import combinatorics.polynomial_vacuum.algebra.QuotientExchange
-import combinatorics.polynomial_vacuum.algebra.CupQuotientBounds
+import Combinatorics.PolynomialVacuum.Algebra.TrilinearRigidity
+import Combinatorics.PolynomialVacuum.Algebra.QuotientExchange
+import Combinatorics.PolynomialVacuum.Algebra.CupQuotientBounds
 
 namespace OAI
 

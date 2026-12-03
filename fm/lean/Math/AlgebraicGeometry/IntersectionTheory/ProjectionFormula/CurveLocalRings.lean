@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.DivisorDimension
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Scheme
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.DivisorDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Scheme
 
 /-! # Curve Local Rings -/
 

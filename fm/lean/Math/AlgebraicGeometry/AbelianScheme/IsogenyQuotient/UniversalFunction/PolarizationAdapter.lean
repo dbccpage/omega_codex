@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.GroupRigidity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PolarizationPoincareComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.RelativePairing
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.GroupRigidity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PolarizationPoincareComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.RelativePairing
 
 /-! # Polarization Adapter -/
 

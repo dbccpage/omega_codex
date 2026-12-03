@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.IntegerMatrixFibers
-import geometry.heilbronn_triangle.IntegerPointLawTriples
-import geometry.heilbronn_triangle.UniformFixedFiberCount
+import Geometry.HeilbronnTriangle.IntegerMatrixFibers
+import Geometry.HeilbronnTriangle.IntegerPointLawTriples
+import Geometry.HeilbronnTriangle.UniformFixedFiberCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.ChallengeDefinitions
+import Analysis.TracialSplitting.ChallengeDefinitions
 
 namespace OAI
 

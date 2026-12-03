@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorGreedyWalkValid
-import computability.vpvnp.CompressorGreedyVisitAccess
-import computability.vpvnp.CompressorLogAccess
-import computability.vpvnp.CompressorGreedyRecordRanges
+import Computability.VPVNP.CompressorGreedyWalkValid
+import Computability.VPVNP.CompressorGreedyVisitAccess
+import Computability.VPVNP.CompressorLogAccess
+import Computability.VPVNP.CompressorGreedyRecordRanges
 
 /-!
 # External memory touched by the greedy readers

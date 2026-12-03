@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionHighScaleLocalArea
+import Analysis.RieszRectifiability.Restart.ActiveRegionHighScaleLocalArea
 
 namespace OAI
 

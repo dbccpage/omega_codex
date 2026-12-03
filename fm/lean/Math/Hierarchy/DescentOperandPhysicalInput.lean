@@ -1,7 +1,7 @@
-import hierarchy.DescentOperandRoleNumbers
-import hierarchy.DescentOperandRouteView
-import hierarchy.DescentOperandArmInverse
-import hierarchy.DescentPhysicalSiteVolume
+import Hierarchy.DescentOperandRoleNumbers
+import Hierarchy.DescentOperandRouteView
+import Hierarchy.DescentOperandArmInverse
+import Hierarchy.DescentPhysicalSiteVolume
 
 namespace OAI
 /-! # Native selectors for old and newly installed scalar operand rows -/

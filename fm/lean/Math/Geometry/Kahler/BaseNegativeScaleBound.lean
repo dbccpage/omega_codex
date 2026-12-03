@@ -1,4 +1,4 @@
-import geometry.kahler.BaseOffPatchMean
+import Geometry.Kahler.BaseOffPatchMean
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.SquareInterval
+import Analysis.MatrixSigning.Optimization.SquareInterval
 
 namespace OAI
 

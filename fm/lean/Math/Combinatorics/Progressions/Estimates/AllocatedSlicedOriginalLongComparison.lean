@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedActualHaarComparison
-import combinatorics.progressions.lattices.AllocatedResidueCoefficientL1
+import Combinatorics.Progressions.Estimates.AllocatedActualHaarComparison
+import Combinatorics.Progressions.Lattices.AllocatedResidueCoefficientL1
 
 namespace OAI
 

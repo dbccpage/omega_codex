@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FlatAffineLocalFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FlatAffineLocalFrame
 
 /-! # Flat Trace Basis -/
 

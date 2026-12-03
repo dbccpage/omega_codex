@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.IntegerInducedCochains
-import group_theory.polycyclic_recognition.algebra.TwistedBilateralSequence
+import GroupTheory.PolycyclicRecognition.Finiteness.IntegerInducedCochains
+import GroupTheory.PolycyclicRecognition.Algebra.TwistedBilateralSequence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.posterior_replicas.information.ReplicaLoss
+import Probability.PosteriorReplicas.Information.ReplicaLoss
 
 namespace OAI
 

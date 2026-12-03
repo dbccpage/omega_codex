@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumUnaryMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumUnaryMatrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedTransfer
-import number_theory.ostmann.construction.SourceFrequencyBounds
+import NumberTheory.Ostmann.Construction.SelectedTransfer
+import NumberTheory.Ostmann.Construction.SourceFrequencyBounds
 
 namespace OAI
 

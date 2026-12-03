@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.periodic_groups.steinberg.BandFactorization
+import GroupTheory.PeriodicGroups.Steinberg.BandFactorization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideFundedCutPins
-import hierarchy.TaggedWidePurchaseTransport
+import Hierarchy.TaggedWideFundedCutPins
+import Hierarchy.TaggedWidePurchaseTransport
 
 namespace OAI
 /-! # The fixed positive-cut pin map in the chronological calendar frame -/

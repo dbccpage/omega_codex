@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.ActualGlobalCoercive
+import Analysis.AffineBernstein.ActualGlobalCoercive
 
 namespace OAI
 

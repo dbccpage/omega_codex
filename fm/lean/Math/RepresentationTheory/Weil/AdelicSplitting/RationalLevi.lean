@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.Rational
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.Rational
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
 
 /-! # Rational Levi -/
 

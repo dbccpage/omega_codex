@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteSewnFieldPortCover
+import Computability.BorderVNP.FiniteSewnFieldPortCover
 
 /-! # Concatenating the per-copy exterior intervals within a grouped port -/
 

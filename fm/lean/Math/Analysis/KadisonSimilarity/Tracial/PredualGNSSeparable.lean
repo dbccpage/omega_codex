@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.PredualGNSNormality
-import analysis.kadison_similarity.representation.SeparableConcretePredual
-import analysis.factor_generation.FunctionalLimits
+import Analysis.KadisonSimilarity.Tracial.PredualGNSNormality
+import Analysis.KadisonSimilarity.Representation.SeparableConcretePredual
+import Analysis.FactorGeneration.FunctionalLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.ram.ProcedureBank
-import three_flat.ram.PhysicalExactRun
+import ThreeFlat.RAM.ProcedureBank
+import ThreeFlat.RAM.PhysicalExactRun
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

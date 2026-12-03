@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedVertexCapacity
-import computability.border_vnp.CubeScatterTrialPrefix
-import computability.border_vnp.CubeScatterSelectorPrefix
+import Computability.BorderVNP.CubeISAOwnedVertexCapacity
+import Computability.BorderVNP.CubeScatterTrialPrefix
+import Computability.BorderVNP.CubeScatterSelectorPrefix
 
 /-! # Reconstructing the physical selector prefix from the native trial reads
 

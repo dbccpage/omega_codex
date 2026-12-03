@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedRadiusFinalLaw
-import probability.sle.gauge.PrescribedRadiusLevels
+import Probability.SLE.Gauge.PrescribedRadiusFinalLaw
+import Probability.SLE.Gauge.PrescribedRadiusLevels
 
 namespace OAI
 

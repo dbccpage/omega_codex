@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.potential.PairHilbert
-import analysis.matrix_signing.matrices.JordanCLM
-import analysis.matrix_signing.potential.SymmetricNormQuadratic
-import analysis.matrix_signing.matrices.SquareScalarBound
+import Analysis.MatrixSigning.Potential.PairHilbert
+import Analysis.MatrixSigning.Matrices.JordanCLM
+import Analysis.MatrixSigning.Potential.SymmetricNormQuadratic
+import Analysis.MatrixSigning.Matrices.SquareScalarBound
 
 namespace OAI
 

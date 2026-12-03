@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.PicardLog
-import algebraic_geometry.abelian_moduli.reference_family.fixed_fiber.LineLogIntrinsicClass
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.PicardLog
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.FixedFiber.LineLogIntrinsicClass
 
 /-! # Picard Pair Class -/
 

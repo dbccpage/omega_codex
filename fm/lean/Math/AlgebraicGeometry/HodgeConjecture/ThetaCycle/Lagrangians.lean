@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallDatum
-import algebraic_geometry.hodge_conjecture.theta_cycle.Places
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import number_theory.arithmetic_groups.Diagonal
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallDatum
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Places
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import NumberTheory.ArithmeticGroups.Diagonal
 
 /-! # Lagrangians -/
 

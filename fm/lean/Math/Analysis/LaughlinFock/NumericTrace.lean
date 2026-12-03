@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.EntryEnumeration
-import analysis.laughlin_fock.TableTrace
+import Analysis.LaughlinFock.EntryEnumeration
+import Analysis.LaughlinFock.TableTrace
 
 namespace OAI
 

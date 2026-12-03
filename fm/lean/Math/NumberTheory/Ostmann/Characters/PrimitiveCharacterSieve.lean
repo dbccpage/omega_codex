@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.PrimitiveGaussFourier
-import number_theory.ostmann.preliminaries.FiniteMatrixDuality
-import number_theory.ostmann.arithmetic.ReducedFrequencyEnergy
+import NumberTheory.Ostmann.Characters.PrimitiveGaussFourier
+import NumberTheory.Ostmann.Preliminaries.FiniteMatrixDuality
+import NumberTheory.Ostmann.Arithmetic.ReducedFrequencyEnergy
 
 namespace OAI
 

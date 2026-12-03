@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryRoutingControls
+import Computability.BorderVNP.PackedHistoryRoutingControls
 
 /-! # The sparse external-argument directory in the geometry output
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Group.Submonoid.BigOperators
 import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.TakeDrop
-import combinatorics.progressions.nilpotent.BCHOrderedReduction
+import Combinatorics.Progressions.Nilpotent.BCHOrderedReduction
 
 namespace OAI
 

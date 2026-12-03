@@ -1,5 +1,5 @@
-import geometry.rcd.transport.MetricLimitMidpointContraction
-import geometry.rcd.metric.ClosedBallMassLimit
+import Geometry.RCD.Transport.MetricLimitMidpointContraction
+import Geometry.RCD.Metric.ClosedBallMassLimit
 
 namespace OAI
 

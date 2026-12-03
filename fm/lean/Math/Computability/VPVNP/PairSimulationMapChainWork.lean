@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationEntryWork
-import computability.vpvnp.CompressionHistory
+import Computability.VPVNP.PairSimulationEntryWork
+import Computability.VPVNP.CompressionHistory
 
 /-!
 # Summing local map checks and leaf runs in a placement history

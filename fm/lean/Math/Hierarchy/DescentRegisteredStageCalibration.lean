@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinarySharedLedger
-import hierarchy.DescentDonorExponentBounds
+import Hierarchy.DescentOrdinarySharedLedger
+import Hierarchy.DescentDonorExponentBounds
 
 namespace OAI
 /-! Choose the public skew and age denominator only after the coefficients of

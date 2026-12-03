@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalChosenSignedCalendar
-import computability.border_vnp.DiagonalLocatedSignedGrid
-import computability.border_vnp.GeometryAdviceCharge
+import Computability.BorderVNP.DiagonalChosenSignedCalendar
+import Computability.BorderVNP.DiagonalLocatedSignedGrid
+import Computability.BorderVNP.GeometryAdviceCharge
 
 /-! # The original signed box length fits its own header -/
 

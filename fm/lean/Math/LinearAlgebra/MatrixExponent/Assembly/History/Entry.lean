@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.assembly.history.Dense
+import LinearAlgebra.MatrixExponent.Assembly.History.Dense
 
 /-!
 # Encoding the active atoms and local wire spans

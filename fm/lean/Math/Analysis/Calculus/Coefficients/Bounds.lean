@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.Compact
+import Analysis.Calculus.Coefficients.Compact
 
 open Set Filter _root_.MeasureTheory Metric
 open scoped Topology ContDiff

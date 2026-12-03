@@ -1,8 +1,8 @@
-import hierarchy.DescentRegisteredSelectorScale
-import hierarchy.DescentFundedOperandDepotCharge
-import hierarchy.DescentFundedOperandPathCharge
-import hierarchy.DescentOperandHeaderBill
-import hierarchy.DescentDatedOperandHeadBill
+import Hierarchy.DescentRegisteredSelectorScale
+import Hierarchy.DescentFundedOperandDepotCharge
+import Hierarchy.DescentFundedOperandPathCharge
+import Hierarchy.DescentOperandHeaderBill
+import Hierarchy.DescentDatedOperandHeadBill
 
 namespace OAI
 /-! # Composition of the original operand access program on the selected registered date -/

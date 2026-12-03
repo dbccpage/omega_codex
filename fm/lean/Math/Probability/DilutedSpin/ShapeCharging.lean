@@ -1,5 +1,5 @@
-import probability.diluted_spin.HistorySelector
-import probability.diluted_spin.ShapeEmbedding
+import Probability.DilutedSpin.HistorySelector
+import Probability.DilutedSpin.ShapeEmbedding
 
 namespace OAI
 

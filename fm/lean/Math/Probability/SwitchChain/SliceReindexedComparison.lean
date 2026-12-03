@@ -1,4 +1,4 @@
-import probability.switch_chain.SliceProjectionComparison
+import Probability.SwitchChain.SliceProjectionComparison
 
 namespace OAI
 

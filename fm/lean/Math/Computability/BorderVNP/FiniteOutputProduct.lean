@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteOutputClock
+import Computability.BorderVNP.FiniteOutputClock
 
 /-! # Local field multipliers in the finite-field processors
 

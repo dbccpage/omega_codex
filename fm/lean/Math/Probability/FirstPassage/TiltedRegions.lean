@@ -1,4 +1,4 @@
-import probability.first_passage.RareFastGeometry
+import Probability.FirstPassage.RareFastGeometry
 
 namespace OAI
 

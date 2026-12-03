@@ -1,6 +1,6 @@
-import representation_theory.vertex_algebra.AlgebraCovariance
-import representation_theory.vertex_algebra.MobiusStandardAction
-import representation_theory.vertex_algebra.ProjectiveTopology
+import RepresentationTheory.VertexAlgebra.AlgebraCovariance
+import RepresentationTheory.VertexAlgebra.MobiusStandardAction
+import RepresentationTheory.VertexAlgebra.ProjectiveTopology
 
 namespace OAI
 

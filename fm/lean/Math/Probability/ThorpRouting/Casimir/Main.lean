@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.casimir.Site
+import Probability.ThorpRouting.Casimir.Site
 
 namespace OAI
 

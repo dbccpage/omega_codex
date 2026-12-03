@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsSheafDetection
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsSheafDetection
 import Mathlib.CategoryTheory.Limits.Shapes.BinaryProducts.ProdComparison
 
 /-! # Covering Objects Product -/

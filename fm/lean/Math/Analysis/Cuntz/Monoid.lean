@@ -1,5 +1,5 @@
-import analysis.cuntz.Comparison
-import analysis.quasitrace.Infiniteness
+import Analysis.Cuntz.Comparison
+import Analysis.Quasitrace.Infiniteness
 import Mathlib.Algebra.Order.Monoid.Defs
 import Mathlib.Analysis.Normed.Ring.Units
 import Mathlib.Order.Antisymmetrization

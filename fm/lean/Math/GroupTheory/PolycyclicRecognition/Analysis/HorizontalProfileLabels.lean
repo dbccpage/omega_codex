@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.MeasurableDerivativeLabels
+import GroupTheory.PolycyclicRecognition.Geometry.MeasurableDerivativeLabels
 
 namespace OAI
 

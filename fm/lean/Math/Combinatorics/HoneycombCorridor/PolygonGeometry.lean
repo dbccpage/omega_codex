@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.honeycomb_corridor.Polygons
+import Combinatorics.HoneycombCorridor.Polygons
 
 namespace OAI
 

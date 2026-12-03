@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedPointerDecode
-import hierarchy.DescentDatedPriorOperand
-import hierarchy.DescentRegisteredOperandFields
+import Hierarchy.DescentDatedPointerDecode
+import Hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentRegisteredOperandFields
 
 namespace OAI
 /-! # Physical source fields and the original seven-column predecessor books -/

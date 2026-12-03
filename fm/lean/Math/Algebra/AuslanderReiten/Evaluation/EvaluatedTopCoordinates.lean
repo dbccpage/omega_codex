@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.evaluation.EvaluatedMiddleCoordinates
+import Algebra.AuslanderReiten.Evaluation.EvaluatedMiddleCoordinates
 
 namespace OAI
 

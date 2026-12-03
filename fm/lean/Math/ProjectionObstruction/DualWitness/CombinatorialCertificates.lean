@@ -1,5 +1,5 @@
 import WitnessedDifference.EmpiricalRepair
-import projection_obstruction.dual_witness.LinearCertificates
+import ProjectionObstruction.DualWitness.LinearCertificates
 
 /-!
   # DualWitness.CombinatorialCertificates

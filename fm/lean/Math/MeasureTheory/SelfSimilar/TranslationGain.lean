@@ -1,4 +1,4 @@
-import measure_theory.self_similar.Boundary
+import MeasureTheory.SelfSimilar.Boundary
 
 namespace OAI
 

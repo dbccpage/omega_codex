@@ -1,5 +1,5 @@
-import combinatorics.sunflower.Control
-import combinatorics.sunflower.Binary
+import Combinatorics.Sunflower.Control
+import Combinatorics.Sunflower.Binary
 
 /-! # Local maps for correcting the binary equality test -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.OperatorConnectionCurvature
-import algebraic_geometry.divisor_class.chern.line.ConnectionSymbols
+import AlgebraicGeometry.DivisorClass.Chern.OperatorConnectionCurvature
+import AlgebraicGeometry.DivisorClass.Chern.Line.ConnectionSymbols
 import Mathlib.Topology.Order.Compact
 
 /-! # Covector Connection Operator -/

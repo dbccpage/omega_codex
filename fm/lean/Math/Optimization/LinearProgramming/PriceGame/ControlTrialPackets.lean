@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlData
-import optimization.linear_programming.price_game.TrialExecution
+import Optimization.LinearProgramming.PriceGame.ControlData
+import Optimization.LinearProgramming.PriceGame.TrialExecution
 
 /-! Concrete numeric phase operations for the resumable trial machine. -/
 

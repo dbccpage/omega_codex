@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.trajectories.EndpointEntryBound
-import probability.binary_sweep.trajectories.SparseOccupancy
+import Probability.BinarySweep.Trajectories.EndpointEntryBound
+import Probability.BinarySweep.Trajectories.SparseOccupancy
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import game_theory.snaky_twenty_one.Model
-import game_theory.snaky_twenty_one.semantics.Game
-import game_theory.snaky_twenty_one.semantics.Geometry
+import GameTheory.SnakyTwentyOne.Model
+import GameTheory.SnakyTwentyOne.Semantics.Game
+import GameTheory.SnakyTwentyOne.Semantics.Geometry
 
 namespace OAI
 

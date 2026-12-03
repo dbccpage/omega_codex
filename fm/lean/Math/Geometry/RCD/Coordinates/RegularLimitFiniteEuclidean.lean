@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RegularLimitInnerProductBall
-import geometry.rcd.metric.ConvexPackingFiniteDimensional
-import geometry.rcd.metric.PointedLimitPacking
+import Geometry.RCD.Coordinates.RegularLimitInnerProductBall
+import Geometry.RCD.Metric.ConvexPackingFiniteDimensional
+import Geometry.RCD.Metric.PointedLimitPacking
 
 namespace OAI
 

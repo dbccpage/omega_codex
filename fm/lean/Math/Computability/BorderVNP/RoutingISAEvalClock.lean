@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISAEvalCoreTicks
-import computability.border_vnp.GeometryAdviceCharge
+import Computability.BorderVNP.RoutingISAEvalCoreTicks
+import Computability.BorderVNP.GeometryAdviceCharge
 
 /-! # Applying the team clock to the linked native passes
 

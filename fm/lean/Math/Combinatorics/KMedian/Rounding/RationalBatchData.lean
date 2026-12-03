@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.CountSource
+import Combinatorics.KMedian.Process.CountSource
 
 namespace OAI
 

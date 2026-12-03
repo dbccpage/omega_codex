@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.AtlasQuadraticBounds
-import geometry.surface_immersion.atlas.CutoffQuadraticBounds
-import geometry.surface_immersion.correction.AtlasCombinedModes
-import geometry.surface_immersion.geometry.ScaledQuadraticTargets
+import Geometry.SurfaceImmersion.Atlas.AtlasQuadraticBounds
+import Geometry.SurfaceImmersion.Atlas.CutoffQuadraticBounds
+import Geometry.SurfaceImmersion.Correction.AtlasCombinedModes
+import Geometry.SurfaceImmersion.Geometry.ScaledQuadraticTargets
 
 namespace OAI
 

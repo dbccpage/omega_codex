@@ -1,5 +1,5 @@
-import probability.strong_rayleigh.InnovationProcessLaw
-import probability.strong_rayleigh.FiniteGaussianCharacteristic
+import Probability.StrongRayleigh.InnovationProcessLaw
+import Probability.StrongRayleigh.FiniteGaussianCharacteristic
 
 namespace OAI
 

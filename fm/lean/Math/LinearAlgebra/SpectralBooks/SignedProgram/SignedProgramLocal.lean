@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramCertificate
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramCertificate
 import Mathlib.Data.List.FinRange
 
 /-! # Local checks for padded transition tables -/

@@ -1,5 +1,5 @@
-import probability.sle.gauge.CanonicalGridLower
-import probability.sle.mass.PositiveTraceMass
+import Probability.SLE.Gauge.CanonicalGridLower
+import Probability.SLE.Mass.PositiveTraceMass
 
 namespace OAI
 

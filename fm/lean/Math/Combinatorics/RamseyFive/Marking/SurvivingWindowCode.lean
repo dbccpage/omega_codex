@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.SurvivingWindows
-import combinatorics.ramsey_five.marking.WindowLevels
-import combinatorics.ramsey_five.entropy.WindowLossAggregation
+import Combinatorics.RamseyFive.Trees.SurvivingWindows
+import Combinatorics.RamseyFive.Marking.WindowLevels
+import Combinatorics.RamseyFive.Entropy.WindowLossAggregation
 
 namespace OAI
 

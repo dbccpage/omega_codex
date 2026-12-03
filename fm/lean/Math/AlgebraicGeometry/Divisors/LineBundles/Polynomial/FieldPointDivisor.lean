@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.affine.PrincipalPrimeDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Affine.PrincipalPrimeDivisor
 import Mathlib.RingTheory.PrincipalIdealDomain
 import Mathlib.Algebra.Polynomial.FieldDivision
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.WindingCech
-import algebraic_geometry.divisor_class.chern.WindingSingular
+import AlgebraicGeometry.DivisorClass.Chern.WindingCech
+import AlgebraicGeometry.DivisorClass.Chern.WindingSingular
 
 /-! # Winding Comparison D -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.sparse.Kernel
+import Analysis.Fourier.Restriction.Sparse.Kernel
 
 open _root_.MeasureTheory Set
 noncomputable section

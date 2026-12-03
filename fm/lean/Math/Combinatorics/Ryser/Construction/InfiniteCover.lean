@@ -1,7 +1,7 @@
-import combinatorics.ryser.construction.ExceptionalCover
-import combinatorics.ryser.construction.ExceptionalBudget
-import combinatorics.ryser.construction.CoverBudget
-import combinatorics.ryser.construction.GadgetConsequences
+import Combinatorics.Ryser.Construction.ExceptionalCover
+import Combinatorics.Ryser.Construction.ExceptionalBudget
+import Combinatorics.Ryser.Construction.CoverBudget
+import Combinatorics.Ryser.Construction.GadgetConsequences
 
 namespace OAI
 

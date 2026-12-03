@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.GraphReciprocal
+import Analysis.KadisonKastler.GraphReciprocal
 
 namespace OAI
 

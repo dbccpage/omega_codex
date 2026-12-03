@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.boundary.Patch
+import Analysis.PDE.Dirichlet.Boundary.Patch
 
 noncomputable section
 namespace OAI.Analysis.PDE.Dirichlet

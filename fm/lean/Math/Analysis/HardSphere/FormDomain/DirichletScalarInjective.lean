@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.cutoffs.SmoothCutoff
+import Analysis.HardSphere.Cutoffs.SmoothCutoff
 
 namespace OAI
 

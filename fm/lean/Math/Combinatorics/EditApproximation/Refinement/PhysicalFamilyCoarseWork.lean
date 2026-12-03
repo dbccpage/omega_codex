@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.refinement.PhysicalFamilyWork
-import combinatorics.edit_approximation.geometry.ChargedRandomCoarseWork
-import combinatorics.edit_approximation.coarse.CoarseFirstRequestCost
-import combinatorics.edit_approximation.geometry.BalancedWidths
-import combinatorics.edit_approximation.refinement.PhysicalCoarseSeedLaw
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyWork
+import Combinatorics.EditApproximation.Geometry.ChargedRandomCoarseWork
+import Combinatorics.EditApproximation.Coarse.CoarseFirstRequestCost
+import Combinatorics.EditApproximation.Geometry.BalancedWidths
+import Combinatorics.EditApproximation.Refinement.PhysicalCoarseSeedLaw
 
 namespace OAI
 

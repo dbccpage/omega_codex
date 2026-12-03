@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.vnp.GadgetEquations
+import LinearAlgebra.SpectralBooks.VNP.GadgetEquations
 
 /-! # The per-block saving available from a fixed profile shape
 

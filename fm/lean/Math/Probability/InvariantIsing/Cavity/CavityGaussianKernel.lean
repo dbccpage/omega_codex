@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianJointTest
+import Probability.InvariantIsing.Cavity.CavityGaussianJointTest
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 
 namespace OAI

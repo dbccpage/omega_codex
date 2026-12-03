@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.BlockOrbit
-import number_theory.duke_prime_degree.dynamics.OrbitBasepoint
-import number_theory.prime_packets.ZetaDerivatives
+import NumberTheory.DukePrimeDegree.Dynamics.BlockOrbit
+import NumberTheory.DukePrimeDegree.Dynamics.OrbitBasepoint
+import NumberTheory.PrimePackets.ZetaDerivatives
 
 namespace OAI
 

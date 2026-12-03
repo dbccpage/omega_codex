@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonPassageNeighborhood
+import Probability.SLE.Gauge.RibbonPassageNeighborhood
 
 namespace OAI
 

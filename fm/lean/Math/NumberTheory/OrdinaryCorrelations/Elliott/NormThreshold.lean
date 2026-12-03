@@ -1,7 +1,7 @@
-import number_theory.ordinary_correlations.high_trace.AvgAdd
-import number_theory.ordinary_correlations.absolute_defect.WeightMean
-import number_theory.ordinary_correlations.absolute_defect.AmplitudeSecondSum
-import number_theory.ordinary_correlations.elliott.TraceMean
+import NumberTheory.OrdinaryCorrelations.HighTrace.AvgAdd
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.WeightMean
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AmplitudeSecondSum
+import NumberTheory.OrdinaryCorrelations.Elliott.TraceMean
 
 namespace OAI
 

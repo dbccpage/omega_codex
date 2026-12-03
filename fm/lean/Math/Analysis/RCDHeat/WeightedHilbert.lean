@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.VolumeComparison2
+import Analysis.RCDHeat.VolumeComparison2
 
 namespace OAI
 

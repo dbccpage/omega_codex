@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterPaddingArenaRoom
-import computability.border_vnp.CubeScatterPaddingPublishedStages
-import computability.border_vnp.RoutingISACubeArenaFields
+import Computability.BorderVNP.CubeScatterPaddingArenaRoom
+import Computability.BorderVNP.CubeScatterPaddingPublishedStages
+import Computability.BorderVNP.RoutingISACubeArenaFields
 
 /-! # Reading the actual joint cube arena's eight padding literals -/
 

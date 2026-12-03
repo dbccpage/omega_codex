@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumFirstUse
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFirstUse
 
 namespace OAI
 

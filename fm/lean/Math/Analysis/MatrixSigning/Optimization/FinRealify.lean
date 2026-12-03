@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RealifyHermitian
-import analysis.matrix_signing.arithmetic.RealifyAdd
-import analysis.matrix_signing.optimization.AffineRealEval
+import Analysis.MatrixSigning.Matrices.RealifyHermitian
+import Analysis.MatrixSigning.Arithmetic.RealifyAdd
+import Analysis.MatrixSigning.Optimization.AffineRealEval
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.SemilocalDivisorNorm
-import algebraic_geometry.intersection_theory.projection_formula.normalization.Divisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SemilocalDivisorNorm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Normalization.Divisor
 
 /-! # Semilocal Normalization -/
 

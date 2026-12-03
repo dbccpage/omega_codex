@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsCompactType
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedComponents
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsCompactType
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedComponents
 
 /-! # Equivariant Compact -/
 

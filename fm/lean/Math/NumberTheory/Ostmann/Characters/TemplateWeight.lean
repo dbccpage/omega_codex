@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterHistoryWeight
-import number_theory.ostmann.characters.TemplateGraphCore
-import number_theory.ostmann.characters.TemplateHistory
+import NumberTheory.Ostmann.Characters.CharacterHistoryWeight
+import NumberTheory.Ostmann.Characters.TemplateGraphCore
+import NumberTheory.Ostmann.Characters.TemplateHistory
 
 namespace OAI
 

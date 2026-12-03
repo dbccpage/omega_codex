@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.ReindexHomology
-import group_theory.simple_amenable.configurations.TrajectoryFaces
-import group_theory.simple_amenable.homology.TrajectoryTensor
+import GroupTheory.SimpleAmenable.Simplicial.ReindexHomology
+import GroupTheory.SimpleAmenable.Configurations.TrajectoryFaces
+import GroupTheory.SimpleAmenable.Homology.TrajectoryTensor
 
 namespace OAI
 

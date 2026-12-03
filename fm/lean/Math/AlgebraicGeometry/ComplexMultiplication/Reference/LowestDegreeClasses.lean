@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.DerivedShiftedLowestDegree
-import algebraic_geometry.complex_multiplication.GlobalNaturality
+import AlgebraicGeometry.ComplexMultiplication.DerivedShiftedLowestDegree
+import AlgebraicGeometry.ComplexMultiplication.GlobalNaturality
 
 /-! # Lowest Degree Classes -/
 

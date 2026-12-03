@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.DyadCount
-import combinatorics.ramsey_five.entropy.HighBudgetPoly
+import Combinatorics.RamseyFive.Geometry.DyadCount
+import Combinatorics.RamseyFive.Entropy.HighBudgetPoly
 
 namespace OAI
 

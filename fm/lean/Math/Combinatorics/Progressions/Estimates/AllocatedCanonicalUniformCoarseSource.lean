@@ -1,6 +1,6 @@
-import combinatorics.progressions.linear.AllocatedCanonicalProjectionBudget
-import combinatorics.progressions.linear.AllocatedCanonicalSlicedConstructedProjection
-import combinatorics.progressions.probability.AllocatedCanonicalSlicedProbabilitySource
+import Combinatorics.Progressions.Linear.AllocatedCanonicalProjectionBudget
+import Combinatorics.Progressions.Linear.AllocatedCanonicalSlicedConstructedProjection
+import Combinatorics.Progressions.Probability.AllocatedCanonicalSlicedProbabilitySource
 
 namespace OAI
 

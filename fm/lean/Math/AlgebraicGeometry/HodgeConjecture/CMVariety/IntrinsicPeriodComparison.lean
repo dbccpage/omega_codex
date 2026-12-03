@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicPeriodManifoldImmersion
-import geometry.complex_torus.riemann_projectivity.ManifoldProjective
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ProjectiveCoordinatesM
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicPeriodManifoldImmersion
+import Geometry.ComplexTorus.RiemannProjectivity.ManifoldProjective
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ProjectiveCoordinatesM
 
 /-! # Intrinsic Period Comparison -/
 

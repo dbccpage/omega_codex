@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.QuantumSectorNearMinimizer
-import analysis.coulomb_ionization.form_domain.LipschitzResidualBase
+import Analysis.CoulombIonization.ThomasFermi.QuantumSectorNearMinimizer
+import Analysis.CoulombIonization.FormDomain.LipschitzResidualBase
 
 namespace OAI
 

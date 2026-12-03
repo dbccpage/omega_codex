@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.CapArea
-import analysis.affine_bernstein.AffineCapGeometry
+import Analysis.AffineBernstein.CapArea
+import Analysis.AffineBernstein.AffineCapGeometry
 
 namespace OAI
 

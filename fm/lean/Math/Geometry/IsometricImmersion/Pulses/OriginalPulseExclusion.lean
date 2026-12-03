@@ -1,8 +1,8 @@
-import geometry.isometric_immersion.comparison.OriginalClassComparisonWithLow
-import geometry.isometric_immersion.comparison.ActualComparisonCoefficientData
-import geometry.isometric_immersion.comparison.ComparisonUpperVelocity
-import geometry.isometric_immersion.comparison.ActualComparisonTestCost
-import geometry.isometric_immersion.pulses.PulseScalarContradiction
+import Geometry.IsometricImmersion.Comparison.OriginalClassComparisonWithLow
+import Geometry.IsometricImmersion.Comparison.ActualComparisonCoefficientData
+import Geometry.IsometricImmersion.Comparison.ComparisonUpperVelocity
+import Geometry.IsometricImmersion.Comparison.ActualComparisonTestCost
+import Geometry.IsometricImmersion.Pulses.PulseScalarContradiction
 
 namespace OAI
 

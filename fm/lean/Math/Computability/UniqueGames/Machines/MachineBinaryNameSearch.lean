@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import computability.unique_games.machines.MachineBinaryNameCompare
+import Computability.UniqueGames.Machines.MachineBinaryNameCompare
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.central_action.TateLattices
+import AlgebraicGeometry.AbelianScheme.CentralAction.TateLattices
 
 /-! # Geometric Kernels -/
 

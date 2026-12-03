@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.GridCubeConstruction
-import linear_algebra.spectral_books.GeodesicExtension
-import linear_algebra.spectral_books.BookFlat
+import LinearAlgebra.SpectralBooks.GridCubeConstruction
+import LinearAlgebra.SpectralBooks.GeodesicExtension
+import LinearAlgebra.SpectralBooks.BookFlat
 
 /-! # The geometric hypotheses for opening two cubes
 

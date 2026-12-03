@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorRegularImage
-import algebraic_geometry.cycle_class.thom.normalization_affine.PrimeGraphRange
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GraphImage
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorRegularImage
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.PrimeGraphRange
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GraphImage
 
 /-! # Divisor Graph Image -/
 

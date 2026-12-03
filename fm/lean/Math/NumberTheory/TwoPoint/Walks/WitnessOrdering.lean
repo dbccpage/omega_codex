@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WitnessSupport
+import NumberTheory.TwoPoint.Walks.WitnessSupport
 import Mathlib.Data.Fin.Tuple.Sort
 
 namespace OAI

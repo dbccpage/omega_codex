@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PlanarGainNumerics
+import MeasureTheory.Falconer.Estimates.PlanarGainNumerics
 
 namespace OAI
 

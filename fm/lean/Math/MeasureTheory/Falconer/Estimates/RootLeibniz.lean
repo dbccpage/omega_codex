@@ -1,6 +1,6 @@
-import measure_theory.falconer.fourier.RootPairSymbols
-import measure_theory.falconer.measures.NormalizedLeibnizAssignment
-import measure_theory.falconer.estimates.InverseLeibniz
+import MeasureTheory.Falconer.Fourier.RootPairSymbols
+import MeasureTheory.Falconer.Measures.NormalizedLeibnizAssignment
+import MeasureTheory.Falconer.Estimates.InverseLeibniz
 
 namespace OAI
 

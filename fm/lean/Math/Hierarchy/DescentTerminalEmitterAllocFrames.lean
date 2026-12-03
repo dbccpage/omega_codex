@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalEmitterAllocation
+import Hierarchy.DescentTerminalEmitterAllocation
 
 namespace OAI
 /-! # Frame and size facts at the actual terminal read/write addresses -/

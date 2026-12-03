@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Cocontinuity
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.SheafExactness
-import algebraic_geometry.crystalline.cohomology.crystalline_frame.Operators
-import algebraic_geometry.crystalline.cohomology.PolynomialSheafResolution
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Cocontinuity
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.SheafExactness
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineFrame.Operators
+import AlgebraicGeometry.Crystalline.Cohomology.PolynomialSheafResolution
 
 /-! # Sheaf Pushforward -/
 

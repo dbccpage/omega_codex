@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.RealRectangularFunctionalCalculus
-import analysis.kadison_kastler.GraphIsometryTransport
-import analysis.kadison_kastler.TomitaPolarResolventSymmetry
+import Analysis.KadisonKastler.RealRectangularFunctionalCalculus
+import Analysis.KadisonKastler.GraphIsometryTransport
+import Analysis.KadisonKastler.TomitaPolarResolventSymmetry
 
 namespace OAI
 

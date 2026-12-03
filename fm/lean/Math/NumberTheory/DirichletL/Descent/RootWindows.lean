@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.WindowFourier
+import NumberTheory.DirichletL.Descent.WindowFourier
 
 namespace OAI
 

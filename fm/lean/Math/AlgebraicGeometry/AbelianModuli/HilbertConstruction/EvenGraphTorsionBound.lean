@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EvenGraphPowerBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.FactorizationBasisEmbedding
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical_graph.PowerTorsionHyperplaneBound
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EvenGraphPowerBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.FactorizationBasisEmbedding
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CanonicalGraph.PowerTorsionHyperplaneBound
 
 /-! # Even Graph Torsion Bound -/
 

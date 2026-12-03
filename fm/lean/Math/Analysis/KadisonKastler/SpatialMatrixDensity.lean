@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.SpatialMatrixImage
-import analysis.kadison_kastler.SpatialStrong
-import analysis.kadison_kastler.PreparedPairCorrection
+import Analysis.KadisonKastler.SpatialMatrixImage
+import Analysis.KadisonKastler.SpatialStrong
+import Analysis.KadisonKastler.PreparedPairCorrection
 
 namespace OAI
 

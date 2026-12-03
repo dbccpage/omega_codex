@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.free.ProjectiveGenerationBaseChange
-import algebraic_geometry.divisors.line_bundles.affine_source.RankCommonOpen
-import algebraic_geometry.divisors.line_bundles.affine_source.ChartsPullback
-import algebraic_geometry.divisors.line_bundles.augmented.BasisSourceCharts
+import AlgebraicGeometry.Divisors.LineBundles.Free.ProjectiveGenerationBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.RankCommonOpen
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChartsPullback
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.BasisSourceCharts
 
 /-! # Projective Chart Generation -/
 

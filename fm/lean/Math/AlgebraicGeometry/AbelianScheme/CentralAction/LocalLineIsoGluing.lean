@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.LineEndScalars
-import algebraic_geometry.quotients.finite_descent.ModuleGluingIs
+import AlgebraicGeometry.AbelianScheme.CentralAction.LineEndScalars
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleGluingIs
 
 /-! # Local Line Iso Gluing -/
 

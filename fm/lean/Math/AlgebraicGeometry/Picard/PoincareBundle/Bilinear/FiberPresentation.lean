@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.FiberComposition
-import algebraic_geometry.picard.poincare_bundle.tensor.CongrMapComparison
-import algebraic_geometry.picard.poincare_bundle.bilinear.Transport
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.FiberComposition
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CongrMapComparison
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Transport
 
 /-! # Fiber Presentation -/
 

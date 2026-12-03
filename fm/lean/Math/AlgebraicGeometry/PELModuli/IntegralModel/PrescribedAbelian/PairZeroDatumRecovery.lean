@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairZeroRecovery
-import algebraic_geometry.pel_moduli.integral_model.line.IsoFromDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairZeroRecovery
+import AlgebraicGeometry.PELModuli.IntegralModel.Line.IsoFromDescent
 
 /-! # Pair Zero Datum Recovery -/
 

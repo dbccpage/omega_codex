@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.TensorEnergy
+import Analysis.CircleDomains.Sobolev.TensorEnergy
 
 namespace OAI
 

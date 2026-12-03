@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.StandardSiegelMatrix
-import number_theory.arithmetic_groups.lattices.LatticeFrameAction
+import NumberTheory.ArithmeticGroups.Lattices.StandardSiegelMatrix
+import NumberTheory.ArithmeticGroups.Lattices.LatticeFrameAction
 
 /-! # Standard Siegel Representatives -/
 

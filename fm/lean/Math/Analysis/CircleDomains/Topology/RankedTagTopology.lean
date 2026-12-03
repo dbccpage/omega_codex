@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.TagPairTopology
-import analysis.circle_domains.selection.RankedTuplePairs
+import Analysis.CircleDomains.Topology.TagPairTopology
+import Analysis.CircleDomains.Selection.RankedTuplePairs
 
 namespace OAI
 

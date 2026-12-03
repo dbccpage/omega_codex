@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.TerminalPathClassification
-import combinatorics.ramsey.cycle_clique.construction.RepresentativeExclusion
+import Combinatorics.Ramsey.CycleClique.Construction.TerminalPathClassification
+import Combinatorics.Ramsey.CycleClique.Construction.RepresentativeExclusion
 
 namespace OAI
 

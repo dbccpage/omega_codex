@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.high_trace.IntegerResidues
-import number_theory.ordinary_correlations.high_trace.PrivateFamily
-import number_theory.ordinary_correlations.high_trace.Splice
-import number_theory.ordinary_correlations.high_trace.Precedes
-import number_theory.ordinary_correlations.high_trace.Symbolic
-import number_theory.ordinary_correlations.high_trace.ActivityResidue
-import number_theory.ordinary_correlations.high_trace.CoordinateEquiv
+import NumberTheory.OrdinaryCorrelations.HighTrace.IntegerResidues
+import NumberTheory.OrdinaryCorrelations.HighTrace.PrivateFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.Splice
+import NumberTheory.OrdinaryCorrelations.HighTrace.Precedes
+import NumberTheory.OrdinaryCorrelations.HighTrace.Symbolic
+import NumberTheory.OrdinaryCorrelations.HighTrace.ActivityResidue
+import NumberTheory.OrdinaryCorrelations.HighTrace.CoordinateEquiv
 
 namespace OAI
 

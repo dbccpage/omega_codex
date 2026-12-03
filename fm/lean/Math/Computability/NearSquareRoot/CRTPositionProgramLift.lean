@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionProgramGates
-import computability.near_square_root.CRTPositionEvaluation
+import Computability.NearSquareRoot.CRTPositionProgramGates
+import Computability.NearSquareRoot.CRTPositionEvaluation
 
 /-! # Running three-chunk programs at the native word width
 

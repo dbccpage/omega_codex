@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.StableGraphBackward
+import MathematicalPhysics.DefocusingNLS.Nonlinear.StableGraphBackward
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

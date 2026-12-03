@@ -1,4 +1,4 @@
-import probability.free_ising.stochastic.SelectedBrownianFieldLaw
+import Probability.FreeIsing.Stochastic.SelectedBrownianFieldLaw
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import hierarchy.DescentIssuedRangeRoom
-import hierarchy.DescentNamedAllRegisterMoves
-import hierarchy.DescentRegisteredGeometry
-import hierarchy.DescentRegisteredProfileMenu
-import hierarchy.DescentRotorSpecOfRates
+import Hierarchy.DescentIssuedRangeRoom
+import Hierarchy.DescentNamedAllRegisterMoves
+import Hierarchy.DescentRegisteredGeometry
+import Hierarchy.DescentRegisteredProfileMenu
+import Hierarchy.DescentRotorSpecOfRates
 
 namespace OAI
 /-! # Operand host capacity on each selected prefix of the profiled calendar -/

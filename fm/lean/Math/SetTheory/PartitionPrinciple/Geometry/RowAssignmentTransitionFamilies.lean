@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.RowAssignmentCutGraphLaws
+import SetTheory.PartitionPrinciple.Definability.RowAssignmentCutGraphLaws
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.finitistic.bar.PatternPrefixCoordinates
-import algebra.finitistic.bar.BarCoordinateNaturality
+import Algebra.Finitistic.Bar.PatternPrefixCoordinates
+import Algebra.Finitistic.Bar.BarCoordinateNaturality
 
 namespace OAI
 open CategoryTheory TensorProduct TrivSqZeroExt

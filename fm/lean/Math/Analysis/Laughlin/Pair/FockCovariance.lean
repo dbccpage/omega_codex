@@ -1,5 +1,5 @@
-import analysis.laughlin.exterior.FamilyCovariance
-import analysis.laughlin.pair.ExteriorRotation
+import Analysis.Laughlin.Exterior.FamilyCovariance
+import Analysis.Laughlin.Pair.ExteriorRotation
 
 namespace OAI
 

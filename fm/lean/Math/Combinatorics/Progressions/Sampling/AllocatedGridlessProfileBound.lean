@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCoveredSiteBuffer
-import combinatorics.progressions.probability.MixedCoveredAbsoluteMass
+import Combinatorics.Progressions.Estimates.AllocatedCoveredSiteBuffer
+import Combinatorics.Progressions.Probability.MixedCoveredAbsoluteMass
 
 namespace OAI
 

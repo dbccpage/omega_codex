@@ -1,4 +1,4 @@
-import category_theory.globular.LinearShape
+import CategoryTheory.Globular.LinearShape
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingPatternOriginalArithmetic
-import number_theory.ostmann.arithmetic.WholeShellGeometry
-import number_theory.ostmann.construction.WholeShellMass
-import number_theory.ostmann.construction.FrozenPrimeDeletions
+import NumberTheory.Ostmann.Arithmetic.MovingPatternOriginalArithmetic
+import NumberTheory.Ostmann.Arithmetic.WholeShellGeometry
+import NumberTheory.Ostmann.Construction.WholeShellMass
+import NumberTheory.Ostmann.Construction.FrozenPrimeDeletions
 
 namespace OAI
 

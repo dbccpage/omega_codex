@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportPurity
-import algebraic_geometry.cycle_class.thom.Degree
-import algebraic_geometry.cycle_class.thom.open.RestrictionTarget
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportPurity
+import AlgebraicGeometry.CycleClass.Thom.Degree
+import AlgebraicGeometry.CycleClass.Thom.Open.RestrictionTarget
 
 /-! # Supported Cycle Class -/
 

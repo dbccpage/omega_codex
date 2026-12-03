@@ -1,4 +1,4 @@
-import probability.classical_on.SmoothBounds
+import Probability.ClassicalON.SmoothBounds
 
 namespace OAI
 

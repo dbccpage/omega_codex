@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.CubicIncidence
+import MeasureTheory.Falconer.Incidence.CubicIncidence
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

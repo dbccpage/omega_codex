@@ -1,7 +1,7 @@
-import computability.border_vnp.CellPacketGeometryFixedReferences
-import computability.border_vnp.CellTeamReportCharge
-import computability.border_vnp.CellPacketGeometryTotals
-import computability.border_vnp.GeometryAdviceCharge
+import Computability.BorderVNP.CellPacketGeometryFixedReferences
+import Computability.BorderVNP.CellTeamReportCharge
+import Computability.BorderVNP.CellPacketGeometryTotals
+import Computability.BorderVNP.GeometryAdviceCharge
 
 /-! # Public words, delivered sites and supplemental bindings of a team
 

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideIndexedCursor
-import hierarchy.TaggedWireFundedRowSchedule
+import Hierarchy.TaggedWideIndexedCursor
+import Hierarchy.TaggedWireFundedRowSchedule
 
 namespace OAI
 /-! # Executed packet and feed operators at an original path index -/

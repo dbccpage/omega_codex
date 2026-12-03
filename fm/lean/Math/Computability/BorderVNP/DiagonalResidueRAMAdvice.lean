@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAM
+import Computability.BorderVNP.DiagonalResidueRAM
 
 /-!
 # Semantics of the three-word gate records

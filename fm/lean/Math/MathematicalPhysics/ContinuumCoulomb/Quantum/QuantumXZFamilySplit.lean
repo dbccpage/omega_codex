@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumXZTerms
-import mathematical_physics.continuum_coulomb.quantum.QuantumFourTensorFullFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumXZTerms
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFourTensorFullFamily
 
 namespace OAI
 

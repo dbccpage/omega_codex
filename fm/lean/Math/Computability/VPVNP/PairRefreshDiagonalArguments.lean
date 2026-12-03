@@ -1,5 +1,5 @@
-import computability.vpvnp.PairRefreshDiagonal
-import computability.vpvnp.CompressorRefreshMapOperands
+import Computability.VPVNP.PairRefreshDiagonal
+import Computability.VPVNP.CompressorRefreshMapOperands
 
 /-!
 # The refresh diagonal checker on the actual node buffers

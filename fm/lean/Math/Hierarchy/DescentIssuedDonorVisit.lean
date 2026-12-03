@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorPublicBanks
-import hierarchy.DescentPrivateDonorDiary
-import hierarchy.DescentDepotResidentRoom
-import hierarchy.DescentPrivateInstalledAny
+import Hierarchy.DescentDonorPublicBanks
+import Hierarchy.DescentPrivateDonorDiary
+import Hierarchy.DescentDepotResidentRoom
+import Hierarchy.DescentPrivateInstalledAny
 
 namespace OAI
 /-! # Concrete donor date from the selected physical packet and its prior banks -/

@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalRankPortPhase
-import hierarchy.DescentPhysicalResetMixedSources
+import Hierarchy.DescentPhysicalRankPortPhase
+import Hierarchy.DescentPhysicalResetMixedSources
 
 namespace OAI
 /-! # Space for the four compact rank ports from the earlier actor and peer directories -/

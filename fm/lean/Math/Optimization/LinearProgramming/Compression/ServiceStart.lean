@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceInit
-import optimization.linear_programming.ram.TapeBits
+import Optimization.LinearProgramming.Compression.ServiceInit
+import Optimization.LinearProgramming.RAM.TapeBits
 
 /-! The fixed initializer at the public input convention. -/
 

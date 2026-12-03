@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingProductFrequency
-import number_theory.ostmann.characters.CharacterPoissonCutoff
+import NumberTheory.Ostmann.Arithmetic.MovingProductFrequency
+import NumberTheory.Ostmann.Characters.CharacterPoissonCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.smooth.SectionDifferentials
-import algebraic_geometry.divisors.line_bundles.conormal.Generators
+import AlgebraicGeometry.Divisors.LineBundles.Smooth.SectionDifferentials
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.Generators
 
 /-! # Section Coordinates -/
 

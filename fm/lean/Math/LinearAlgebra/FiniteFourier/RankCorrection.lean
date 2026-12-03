@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.RankSpecialization
-import linear_algebra.finite_fourier.RationalCoefficientInterpolation
-import linear_algebra.finite_fourier.WeightedCoefficients
+import LinearAlgebra.FiniteFourier.RankSpecialization
+import LinearAlgebra.FiniteFourier.RationalCoefficientInterpolation
+import LinearAlgebra.FiniteFourier.WeightedCoefficients
 
 /-! # Weighted coefficients of the rank correction
 

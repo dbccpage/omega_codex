@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.DiskCrosscutSides
+import Analysis.CircleDomains.Topology.DiskCrosscutSides
 
 namespace OAI
 

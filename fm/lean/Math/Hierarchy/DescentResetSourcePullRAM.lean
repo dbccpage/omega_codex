@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedSumWords
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentPackedSumWords
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Reading an already computed ticket or incidence from its actual transmitting port -/

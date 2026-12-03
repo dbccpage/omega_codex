@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.PhysicalSubtree
-import combinatorics.edit_approximation.refinement.StageTerminal
+import Combinatorics.EditApproximation.Refinement.PhysicalSubtree
+import Combinatorics.EditApproximation.Refinement.StageTerminal
 
 namespace OAI
 

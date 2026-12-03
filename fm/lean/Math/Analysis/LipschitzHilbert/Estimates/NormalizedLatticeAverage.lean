@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.FiniteNormalizedKernelForm
-import analysis.lipschitz_hilbert.packets.JointVectorPacketAverage
+import Analysis.LipschitzHilbert.Fourier.FiniteNormalizedKernelForm
+import Analysis.LipschitzHilbert.Packets.JointVectorPacketAverage
 
 namespace OAI
 

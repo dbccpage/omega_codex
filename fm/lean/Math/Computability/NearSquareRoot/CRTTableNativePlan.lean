@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTTableNativePlanGeometry
-import computability.near_square_root.CRTTablePrepared
-import computability.near_square_root.PermutationLayoutDirectory
-import computability.near_square_root.CRTControlledRowControls
+import Computability.NearSquareRoot.CRTTableNativePlanGeometry
+import Computability.NearSquareRoot.CRTTablePrepared
+import Computability.NearSquareRoot.PermutationLayoutDirectory
+import Computability.NearSquareRoot.CRTControlledRowControls
 
 /-! # Compiling the native masked-XOR directory for a CRT subbatch -/
 

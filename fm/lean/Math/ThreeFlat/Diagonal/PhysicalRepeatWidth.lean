@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalRunWidth
-import three_flat.diagonal.PhysicalBlockWidthCost
+import ThreeFlat.Diagonal.PhysicalRunWidth
+import ThreeFlat.Diagonal.PhysicalBlockWidthCost
 
 namespace OAI
 /-! # Largest individual wire on each repeated physical history -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.OuterPairingLimit
-import analysis.riesz_rectifiability.kernel.HeightPairingRegions
+import Analysis.RieszRectifiability.Limits.OuterPairingLimit
+import Analysis.RieszRectifiability.Kernel.HeightPairingRegions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.JetStateNearFar
-import measure_theory.falconer.measures.FarOriginalSupport
+import MeasureTheory.Falconer.Fourier.JetStateNearFar
+import MeasureTheory.Falconer.Measures.FarOriginalSupport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.NonzeroPartialHomogenizedComparison
-import algebraic_geometry.resolution.blowups.TangentCongruentComparisonRefinement
+import AlgebraicGeometry.Resolution.Blowups.NonzeroPartialHomogenizedComparison
+import AlgebraicGeometry.Resolution.Blowups.TangentCongruentComparisonRefinement
 
 /-! # Nonzero Partial Tangent Comparison -/
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.PerturbationFeatures
+import Probability.InvariantIsing.Arrays.PerturbationFeatures
 
 namespace OAI
 

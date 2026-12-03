@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFinalCellRetainedRows
-import computability.border_vnp.DiagonalSiteTagRead
+import Computability.BorderVNP.PackedFinalCellRetainedRows
+import Computability.BorderVNP.DiagonalSiteTagRead
 
 /-! # Recovering the tagged observation fiber from the checked cell bank -/
 

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootCuspRestriction
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRootHorizontal
-import number_theory.cubic_moment.theta.CubicThetaCuspFourierIntegral
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootCuspRestriction
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRootHorizontal
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspFourierIntegral
 
 namespace OAI
 

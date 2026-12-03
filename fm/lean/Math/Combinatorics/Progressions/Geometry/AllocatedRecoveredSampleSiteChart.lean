@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedAnchoredRecoveredSource
-import combinatorics.progressions.estimates.AllocatedOriginalSampleCongruenceOutput
+import Combinatorics.Progressions.Estimates.AllocatedAnchoredRecoveredSource
+import Combinatorics.Progressions.Estimates.AllocatedOriginalSampleCongruenceOutput
 
 namespace OAI
 

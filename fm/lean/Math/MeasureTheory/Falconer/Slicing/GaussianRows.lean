@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianPairBand
+import MeasureTheory.Falconer.Slicing.GaussianPairBand
 
 namespace OAI
 

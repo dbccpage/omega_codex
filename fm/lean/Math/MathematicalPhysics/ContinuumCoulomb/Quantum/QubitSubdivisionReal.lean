@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumEntryParity
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionLocalFamily
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumEntryParity
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionLocalFamily
 
 namespace OAI
 

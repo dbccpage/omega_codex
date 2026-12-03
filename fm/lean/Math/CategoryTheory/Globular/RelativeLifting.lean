@@ -1,4 +1,4 @@
-import category_theory.globular.Groupoid
+import CategoryTheory.Globular.Groupoid
 
 namespace OAI
 

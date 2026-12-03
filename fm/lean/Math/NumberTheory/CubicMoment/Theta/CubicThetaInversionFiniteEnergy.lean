@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPointC1Section
+import NumberTheory.CubicMoment.Theta.CubicThetaPointC1Section
 
 namespace OAI
 

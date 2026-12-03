@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeRadialResidue
-import number_theory.cubic_moment.theta.CubicThetaLongWindowKernel
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeSelfAdjoint
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeWeakEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeRadialResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaLongWindowKernel
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeSelfAdjoint
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeWeakEquation
 
 namespace OAI
 

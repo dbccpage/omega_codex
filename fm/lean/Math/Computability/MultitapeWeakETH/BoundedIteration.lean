@@ -1,4 +1,4 @@
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Code.Iter
 
 /-! # Iterating a physical step on a bounded family of reachable states -/
 

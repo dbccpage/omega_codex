@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGlobalLocalizationBound
-import number_theory.cubic_moment.theta.CubicThetaLocalRellichValue
+import NumberTheory.CubicMoment.Theta.CubicThetaGlobalLocalizationBound
+import NumberTheory.CubicMoment.Theta.CubicThetaLocalRellichValue
 
 namespace OAI
 

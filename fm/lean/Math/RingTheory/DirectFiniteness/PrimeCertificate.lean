@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.Model
+import RingTheory.DirectFiniteness.Model
 
 namespace OAI
 

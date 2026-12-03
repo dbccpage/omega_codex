@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedSignedWords
-import hierarchy.DescentOrdinaryCompactPeerRank
+import Hierarchy.DescentDatedSignedWords
+import Hierarchy.DescentOrdinaryCompactPeerRank
 
 namespace OAI
 /-! # The compact host peer directory measured by the actual shared prefix -/

@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.log_kodaira.Descent
-import algebraic_geometry.log_kodaira.Blowup
+import AlgebraicGeometry.LogKodaira.Descent
+import AlgebraicGeometry.LogKodaira.Blowup
 
 namespace OAI
 

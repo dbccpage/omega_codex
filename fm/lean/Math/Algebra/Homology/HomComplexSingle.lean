@@ -6,7 +6,7 @@ This file has been modified.
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexSingle
 import Mathlib.Algebra.Homology.Additive
 import Mathlib.CategoryTheory.Preadditive.Yoneda.Basic
-import algebra.homology.Notation
+import Algebra.Homology.Notation
 
 /-! # Hom Complex Single -/
 

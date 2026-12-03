@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 import Mathlib.Analysis.SpecialFunctions.Sqrt
-import geometry.nodal_sets.charts.WeightedCircleMatrix
+import Geometry.NodalSets.Charts.WeightedCircleMatrix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumRawCompiler
-import mathematical_physics.continuum_coulomb.quantum.QuantumRationalDegreeReduction
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRawCompiler
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRationalDegreeReduction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.expanders.PortWalk
+import Combinatorics.KMedian.Expanders.PortWalk
 
 namespace OAI
 

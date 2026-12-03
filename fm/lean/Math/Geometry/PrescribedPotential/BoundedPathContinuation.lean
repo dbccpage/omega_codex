@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.NormalizedPathCompactness
-import geometry.prescribed_potential.SmoothPathOpenness
+import Geometry.PrescribedPotential.NormalizedPathCompactness
+import Geometry.PrescribedPotential.SmoothPathOpenness
 
 namespace OAI
 

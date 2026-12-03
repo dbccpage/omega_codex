@@ -1,10 +1,10 @@
-import number_theory.dirichlet_l.moments.SecondSummedBlock
-import number_theory.dirichlet_l.moments.CommonHeightEnvelope
-import number_theory.dirichlet_l.moments.SourceAbsoluteEnvelope
-import number_theory.dirichlet_l.moments.WholeDivisorShell
-import number_theory.dirichlet_l.moments.SecondMaskedWindow
-import number_theory.dirichlet_l.moments.SecondRadicalColumns
-import number_theory.dirichlet_l.moments.SecondWindowBudget
+import NumberTheory.DirichletL.Moments.SecondSummedBlock
+import NumberTheory.DirichletL.Moments.CommonHeightEnvelope
+import NumberTheory.DirichletL.Moments.SourceAbsoluteEnvelope
+import NumberTheory.DirichletL.Moments.WholeDivisorShell
+import NumberTheory.DirichletL.Moments.SecondMaskedWindow
+import NumberTheory.DirichletL.Moments.SecondRadicalColumns
+import NumberTheory.DirichletL.Moments.SecondWindowBudget
 
 namespace OAI
 

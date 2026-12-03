@@ -1,8 +1,8 @@
-import hierarchy.DescentProfiledOfferInvoice
-import hierarchy.DescentNamedOrdinaryEntryRoom
-import hierarchy.DescentRegisteredSignedSpace
-import hierarchy.DescentRegisteredReturnInvoice
-import hierarchy.DescentNamedSignedUnit
+import Hierarchy.DescentProfiledOfferInvoice
+import Hierarchy.DescentNamedOrdinaryEntryRoom
+import Hierarchy.DescentRegisteredSignedSpace
+import Hierarchy.DescentRegisteredReturnInvoice
+import Hierarchy.DescentNamedSignedUnit
 
 namespace OAI
 /-! The registered material, roster, mark and signed programs paid by an actual ordinary offer. -/

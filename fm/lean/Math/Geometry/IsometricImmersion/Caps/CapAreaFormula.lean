@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.caps.CapJacobian
-import geometry.isometric_immersion.energy.RegionSobolev
-import geometry.isometric_immersion.caps.EllipticGradient
+import Geometry.IsometricImmersion.Caps.CapJacobian
+import Geometry.IsometricImmersion.Energy.RegionSobolev
+import Geometry.IsometricImmersion.Caps.EllipticGradient
 
 namespace OAI
 

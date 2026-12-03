@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.ComplexPacketLowerBound
-import topology.artin_groups.harmonic.ArtinActionWordArtin
-import topology.artin_groups.complexes.LayerSocleDimensionLayer
+import Topology.ArtinGroups.Complexes.ComplexPacketLowerBound
+import Topology.ArtinGroups.Harmonic.ArtinActionWordArtin
+import Topology.ArtinGroups.Complexes.LayerSocleDimensionLayer
 
 namespace OAI
 

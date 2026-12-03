@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.TensorConductor
+import RingTheory.Multiplicity.TensorConductor
 
 namespace OAI
 

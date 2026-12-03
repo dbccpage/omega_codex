@@ -1,6 +1,6 @@
-import probability.sle.geometry.CanonicalDiskPotential
-import probability.sle.angle.TargetNormalizedFiltration
-import probability.sle.angle.TargetLevelTime
+import Probability.SLE.Geometry.CanonicalDiskPotential
+import Probability.SLE.Angle.TargetNormalizedFiltration
+import Probability.SLE.Angle.TargetLevelTime
 
 namespace OAI
 

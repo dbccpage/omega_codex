@@ -1,5 +1,5 @@
-import probability.sle.geometry.CircleRadialFlux
-import probability.sle.geometry.AnnulusPolarIntegral
+import Probability.SLE.Geometry.CircleRadialFlux
+import Probability.SLE.Geometry.AnnulusPolarIntegral
 
 namespace OAI
 

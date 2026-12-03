@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.surfaces.FiniteChartUnionBounds
+import Analysis.RieszRectifiability.Surfaces.FiniteChartUnionBounds
 
 namespace OAI
 

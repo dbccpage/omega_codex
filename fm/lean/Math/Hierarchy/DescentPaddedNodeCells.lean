@@ -1,6 +1,6 @@
-import hierarchy.DescentOriginalPaddedNodes
-import hierarchy.DescentReachedNodeCells
-import hierarchy.DescentPaidResidentCensus
+import Hierarchy.DescentOriginalPaddedNodes
+import Hierarchy.DescentReachedNodeCells
+import Hierarchy.DescentPaidResidentCensus
 
 namespace OAI
 /-! A dated output rectangle may be wider or narrower than the host calendar. Both

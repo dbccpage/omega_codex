@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.ClosedMaximizerRelation
-import analysis.symmetric_domains.LocalMaxGraphParameter
-import analysis.symmetric_domains.CayleyTangentBound
+import Analysis.SymmetricDomains.ClosedMaximizerRelation
+import Analysis.SymmetricDomains.LocalMaxGraphParameter
+import Analysis.SymmetricDomains.CayleyTangentBound
 
 namespace OAI
 

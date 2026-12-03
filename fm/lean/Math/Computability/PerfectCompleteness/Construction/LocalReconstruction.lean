@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.FactoredFunctionsLemmas
-import computability.perfect_completeness.sampling.UniformChildSum
+import Computability.PerfectCompleteness.Construction.FactoredFunctionsLemmas
+import Computability.PerfectCompleteness.Sampling.UniformChildSum
 
 namespace OAI
 

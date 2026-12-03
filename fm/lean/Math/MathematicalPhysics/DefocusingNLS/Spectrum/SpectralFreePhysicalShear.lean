@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalParameter
-import mathematical_physics.defocusing_nls.spectrum.SpectralFreePhysicalSource
-import mathematical_physics.defocusing_nls.spectrum.SpectralCanonicalParameterEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalParameter
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFreePhysicalSource
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCanonicalParameterEquation
 
 namespace OAI
 

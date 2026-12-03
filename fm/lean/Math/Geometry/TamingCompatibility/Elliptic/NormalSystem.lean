@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.functional.NormalSymbol
+import Geometry.TamingCompatibility.Functional.NormalSymbol
 
 namespace OAI
 

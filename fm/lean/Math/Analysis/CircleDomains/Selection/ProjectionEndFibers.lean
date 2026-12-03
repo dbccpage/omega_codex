@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.ProjectionJordanCap
+import Analysis.CircleDomains.Topology.ProjectionJordanCap
 import Mathlib.Topology.Connected.TotallyDisconnected
 
 namespace OAI

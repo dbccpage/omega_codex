@@ -1,5 +1,5 @@
-import analysis.pureness.tensor.SpatialVectorSlice
-import analysis.pureness.tensor.SpatialTensorQuotient
+import Analysis.Pureness.Tensor.SpatialVectorSlice
+import Analysis.Pureness.Tensor.SpatialTensorQuotient
 
 namespace OAI
 noncomputable section

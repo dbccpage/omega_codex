@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.ResidualBochnerMass
-import geometry.rcd.harmonic.PinchingFromProjection
-import geometry.rcd.harmonic.MeanDirectionFromPairings
+import Geometry.RCD.Sobolev.ResidualBochnerMass
+import Geometry.RCD.Harmonic.PinchingFromProjection
+import Geometry.RCD.Harmonic.MeanDirectionFromPairings
 
 namespace OAI
 

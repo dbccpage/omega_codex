@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnRecordEmitter
-import computability.border_vnp.PackedFrozenTerminalRoster
+import Computability.BorderVNP.PackedSewnRecordEmitter
+import Computability.BorderVNP.PackedFrozenTerminalRoster
 
 /-! # The actual appended sewing interval rows in the public chronological tape -/
 

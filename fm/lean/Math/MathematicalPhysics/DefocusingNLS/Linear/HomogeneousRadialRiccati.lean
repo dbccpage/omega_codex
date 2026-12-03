@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousRadialDefect
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousRadialDefect
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.Analysis.Calculus.Deriv.Inv
 

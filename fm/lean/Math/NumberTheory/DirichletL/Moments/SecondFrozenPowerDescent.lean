@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.moments.SecondSourcePowerDescent
-import number_theory.dirichlet_l.moments.SecondFrozenUniformSubset
-import number_theory.dirichlet_l.moments.SecondChildPowerBudget
-import number_theory.dirichlet_l.moments.SourceInputReindex
-import number_theory.dirichlet_l.moments.SecondSourceRemainder
-import number_theory.dirichlet_l.moments.SecondNonexceptionalLiveSource
+import NumberTheory.DirichletL.Moments.SecondSourcePowerDescent
+import NumberTheory.DirichletL.Moments.SecondFrozenUniformSubset
+import NumberTheory.DirichletL.Moments.SecondChildPowerBudget
+import NumberTheory.DirichletL.Moments.SourceInputReindex
+import NumberTheory.DirichletL.Moments.SecondSourceRemainder
+import NumberTheory.DirichletL.Moments.SecondNonexceptionalLiveSource
 
 namespace OAI
 

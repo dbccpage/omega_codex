@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.GeometricTensorSmoothness
-import representation_theory.theta.adelic.GaussianProduct
+import RepresentationTheory.Theta.Adelic.GeometricTensorSmoothness
+import RepresentationTheory.Theta.Adelic.GaussianProduct
 
 /-! # Construction -/
 

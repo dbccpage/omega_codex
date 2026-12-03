@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.dimension.CoefficientProgram
-import algebraic_geometry.resolution.blowups.modeled.UniformCarrierAtlasPrograms
-import algebraic_geometry.resolution.blowups.TerminalIncidenceTraceProgram
-import algebraic_geometry.resolution.blowups.finite.IntegralNormalChartCover
-import algebraic_geometry.resolution.blowups.NormalChartCoefficientNonzero
-import algebraic_geometry.resolution.blowups.global.SequenceCoefficientPersistence
+import AlgebraicGeometry.Resolution.Blowups.Dimension.CoefficientProgram
+import AlgebraicGeometry.Resolution.Blowups.Modeled.UniformCarrierAtlasPrograms
+import AlgebraicGeometry.Resolution.Blowups.TerminalIncidenceTraceProgram
+import AlgebraicGeometry.Resolution.Blowups.Finite.IntegralNormalChartCover
+import AlgebraicGeometry.Resolution.Blowups.NormalChartCoefficientNonzero
+import AlgebraicGeometry.Resolution.Blowups.Global.SequenceCoefficientPersistence
 
 /-! # Dimension Coefficient Programs -/
 

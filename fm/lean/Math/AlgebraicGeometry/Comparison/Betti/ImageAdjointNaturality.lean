@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.ConstantImageSections
-import algebraic_geometry.comparison.betti.HomFunctor
-import algebraic_geometry.comparison.betti.FlasqueHypercohomology
+import AlgebraicGeometry.Comparison.Betti.ConstantImageSections
+import AlgebraicGeometry.Comparison.Betti.HomFunctor
+import AlgebraicGeometry.Comparison.Betti.FlasqueHypercohomology
 
 /-! # Image Adjoint Naturality -/
 

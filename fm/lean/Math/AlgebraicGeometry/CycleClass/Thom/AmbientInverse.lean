@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.open.ImageComplement
-import algebraic_geometry.cycle_class.thom.HolomorphicHomeomorph
+import AlgebraicGeometry.CycleClass.Thom.Open.ImageComplement
+import AlgebraicGeometry.CycleClass.Thom.HolomorphicHomeomorph
 
 /-! # Ambient Inverse -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.BlockSwap
-import analysis.coulomb_ionization.field_analysis.ConditionalFieldIdentity
+import Analysis.CoulombIonization.Variational.BlockSwap
+import Analysis.CoulombIonization.FieldAnalysis.ConditionalFieldIdentity
 
 namespace OAI
 

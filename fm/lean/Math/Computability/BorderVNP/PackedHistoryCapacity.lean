@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedHistoryPhysicalCodec
+import Computability.BorderVNP.PackedHistoryPhysicalCodec
 
 /-! # Restricting adaptive histories to their physical capacity invariant
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.InvariantTensors
+import Analysis.KadisonSimilarity.Tensor.InvariantTensors
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

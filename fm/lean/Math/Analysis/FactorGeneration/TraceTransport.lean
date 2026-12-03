@@ -1,6 +1,6 @@
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Range
-import analysis.factor_generation.SpectralTruncation
-import analysis.factor_generation.TraceHilbert
+import Analysis.FactorGeneration.SpectralTruncation
+import Analysis.FactorGeneration.TraceHilbert
 
 namespace OAI
 

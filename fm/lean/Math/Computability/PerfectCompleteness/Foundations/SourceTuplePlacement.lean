@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.SourceTupleMachine
-import computability.unique_games.machines.MachineCloudPadding
+import Computability.PerfectCompleteness.Machines.SourceTupleMachine
+import Computability.UniqueGames.Machines.MachineCloudPadding
 
 namespace OAI
 

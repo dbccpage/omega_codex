@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.HasDerivWithinAtVectorHeatContinuation
+import Probability.SKFluctuations.HasDerivWithinAtVectorHeatContinuation
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import linear_algebra.matrix_multiplication.field_history.GroupCore
-import linear_algebra.matrix_multiplication.field_groups.OrbitCount
-import linear_algebra.matrix_multiplication.joint_extraction.MaskedAssignment
-import linear_algebra.matrix_multiplication.joint_extraction.CoarseReorder
-import linear_algebra.matrix_multiplication.joint_extraction.PopulationMixedCompatibility
+import LinearAlgebra.MatrixMultiplication.FieldHistory.GroupCore
+import LinearAlgebra.MatrixMultiplication.FieldGroups.OrbitCount
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MaskedAssignment
+import LinearAlgebra.MatrixMultiplication.JointExtraction.CoarseReorder
+import LinearAlgebra.MatrixMultiplication.JointExtraction.PopulationMixedCompatibility
 
 namespace OAI
 

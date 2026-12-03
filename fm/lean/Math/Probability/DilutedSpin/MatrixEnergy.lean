@@ -1,7 +1,7 @@
-import probability.diluted_spin.MatrixConstant
-import probability.diluted_spin.MatrixPair
-import probability.diluted_spin.SingletonRoot
-import probability.diluted_spin.TripleMarginal
+import Probability.DilutedSpin.MatrixConstant
+import Probability.DilutedSpin.MatrixPair
+import Probability.DilutedSpin.SingletonRoot
+import Probability.DilutedSpin.TripleMarginal
 
 namespace OAI
 

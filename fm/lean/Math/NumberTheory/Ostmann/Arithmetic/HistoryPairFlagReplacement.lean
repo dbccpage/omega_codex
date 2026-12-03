@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairRepresentativeVariables
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementFiniteFamily
+import NumberTheory.Ostmann.Arithmetic.HistoryPairRepresentativeVariables
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementFiniteFamily
 
 namespace OAI
 

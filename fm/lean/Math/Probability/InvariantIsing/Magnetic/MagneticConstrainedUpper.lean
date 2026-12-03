@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedSpectrumStepUpper
-import probability.invariant_ising.magnetic.MagneticTrialApproximation
-import probability.invariant_ising.core.TrialGridApproximation
+import Probability.InvariantIsing.Magnetic.RestrictedSpectrumStepUpper
+import Probability.InvariantIsing.Magnetic.MagneticTrialApproximation
+import Probability.InvariantIsing.Core.TrialGridApproximation
 
 namespace OAI
 

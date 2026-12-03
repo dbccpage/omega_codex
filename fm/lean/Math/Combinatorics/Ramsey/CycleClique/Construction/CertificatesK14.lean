@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK14Part000
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK14Part001
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK14Part002
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK14Part003
-import combinatorics.ramsey.cycle_clique.construction.CertificatesK14Part004
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK14Part000
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK14Part001
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK14Part002
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK14Part003
+import Combinatorics.Ramsey.CycleClique.Construction.CertificatesK14Part004

@@ -1,7 +1,7 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.CoordinateEquivalences
-import algebraic_geometry.seshadri.jets.NodalTaylor
-import algebraic_geometry.seshadri.nodal.BranchFaithfulness
+import AlgebraicGeometry.Seshadri.Jets.CoordinateEquivalences
+import AlgebraicGeometry.Seshadri.Jets.NodalTaylor
+import AlgebraicGeometry.Seshadri.Nodal.BranchFaithfulness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveSquareIntegralBoundary
-import number_theory.ostmann.QuadraticSieveSquareIntegralCoefficient
-import number_theory.ostmann.QuadraticSieveSquareIntegralSubstitution
+import NumberTheory.Ostmann.QuadraticSieveSquareIntegralBoundary
+import NumberTheory.Ostmann.QuadraticSieveSquareIntegralCoefficient
+import NumberTheory.Ostmann.QuadraticSieveSquareIntegralSubstitution
 
 namespace OAI
 

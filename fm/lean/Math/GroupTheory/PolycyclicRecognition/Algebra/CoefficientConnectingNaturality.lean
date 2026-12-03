@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.ResolutionCoefficientSequence
+import GroupTheory.PolycyclicRecognition.Finiteness.ResolutionCoefficientSequence
 
 namespace OAI
 

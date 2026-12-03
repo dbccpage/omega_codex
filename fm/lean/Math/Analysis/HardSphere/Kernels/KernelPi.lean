@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.kernels.FiniteKernelPi
+import Analysis.HardSphere.Kernels.FiniteKernelPi
 
 namespace OAI
 

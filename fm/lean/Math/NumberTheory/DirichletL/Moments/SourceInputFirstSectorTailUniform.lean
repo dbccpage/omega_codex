@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SourceInputTailUniform
-import number_theory.dirichlet_l.moments.SourceInputFirstTailUniform
-import number_theory.dirichlet_l.moments.SourceInputFirstSectorTailAggregate
+import NumberTheory.DirichletL.Moments.SourceInputTailUniform
+import NumberTheory.DirichletL.Moments.SourceInputFirstTailUniform
+import NumberTheory.DirichletL.Moments.SourceInputFirstSectorTailAggregate
 
 namespace OAI
 

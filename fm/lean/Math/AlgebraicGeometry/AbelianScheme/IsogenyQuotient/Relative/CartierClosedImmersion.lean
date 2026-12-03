@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.DualData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.DualData
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 /-! # Cartier Closed Immersion -/

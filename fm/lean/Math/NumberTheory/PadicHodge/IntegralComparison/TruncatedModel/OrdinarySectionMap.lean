@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.GlobalDeRham
-import number_theory.padic_hodge.integral_comparison.truncated_model.Principal
-import number_theory.padic_hodge.geometric_comparison.ComplexAssemblyNatural
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.GlobalDeRham
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Principal
+import NumberTheory.PadicHodge.GeometricComparison.ComplexAssemblyNatural
 
 /-! # Ordinary Section Map -/
 

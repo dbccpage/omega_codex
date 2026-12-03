@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.CoordinateMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.RowColumnTransitions
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ProjectiveScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.CoordinateMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.RowColumnTransitions
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ProjectiveScheme
 
 /-! # Chart Projections -/
 

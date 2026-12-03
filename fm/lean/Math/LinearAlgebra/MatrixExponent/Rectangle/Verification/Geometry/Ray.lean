@@ -1,11 +1,11 @@
 import Mathlib.RingTheory.Nullstellensatz
 import Mathlib.Algebra.BigOperators.Fin
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Cuts
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Jacobian
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Cuts
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Jacobian
 import Mathlib.RingTheory.Spectrum.Prime.Chevalley
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
-import linear_algebra.matrix_exponent.rectangle.profile.Root
-import linear_algebra.matrix_exponent.rectangle.multi.Radial
+import LinearAlgebra.MatrixExponent.Rectangle.Profile.Root
+import LinearAlgebra.MatrixExponent.Rectangle.Multi.Radial
 
 universe u
 

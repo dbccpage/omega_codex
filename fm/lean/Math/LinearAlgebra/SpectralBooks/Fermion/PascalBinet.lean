@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.fermion.Pascal
-import probability.spanning_forest.CauchyBinet
+import LinearAlgebra.SpectralBooks.Fermion.Pascal
+import Probability.SpanningForest.CauchyBinet
 
 /-! # Cauchy–Binet factorization of the fermion Gram minors -/
 

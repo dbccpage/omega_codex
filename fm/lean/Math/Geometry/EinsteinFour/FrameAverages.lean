@@ -1,5 +1,5 @@
-import geometry.einstein_four.CurvatureForm
-import geometry.einstein_four.RiemannianVolume
+import Geometry.EinsteinFour.CurvatureForm
+import Geometry.EinsteinFour.RiemannianVolume
 
 namespace OAI
 

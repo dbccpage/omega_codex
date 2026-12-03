@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationReferenceCorrected
-import number_theory.ostmann.arithmetic.HistoryBulkFibreGiantApproximationReferencePlain
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationReferenceCorrected
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreGiantApproximationReferencePlain
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import analysis.markov_type.FailureJTriangular
-import analysis.markov_type.JConvexityReflexivity
-import analysis.markov_type.SequenceL2JConvex
-import analysis.markov_type.FiniteL2CoefficientAdapter
-import analysis.markov_type.FiniteMartingaleDuality
-import analysis.markov_type.FiniteL2IsometryTransport
-import analysis.markov_type.TriangularTransport
-import analysis.markov_type.RenormedGeometry
+import Analysis.MarkovType.FailureJTriangular
+import Analysis.MarkovType.JConvexityReflexivity
+import Analysis.MarkovType.SequenceL2JConvex
+import Analysis.MarkovType.FiniteL2CoefficientAdapter
+import Analysis.MarkovType.FiniteMartingaleDuality
+import Analysis.MarkovType.FiniteL2IsometryTransport
+import Analysis.MarkovType.TriangularTransport
+import Analysis.MarkovType.RenormedGeometry
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.brenier.MapDistance
+import Analysis.Brenier.MapDistance
 
 namespace OAI
 

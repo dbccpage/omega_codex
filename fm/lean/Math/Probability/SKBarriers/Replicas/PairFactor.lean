@@ -1,8 +1,8 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixGuerraEndpoints
-import probability.sk_barriers.replicas.PairBlocks
-import probability.sk_barriers.replicas.PairTerminal
-import probability.sk_barriers.spin_glass.FinitePrefix
+import Probability.SKBarriers.Replicas.MatrixGuerraEndpoints
+import Probability.SKBarriers.Replicas.PairBlocks
+import Probability.SKBarriers.Replicas.PairTerminal
+import Probability.SKBarriers.SpinGlass.FinitePrefix
 
 namespace OAI
 

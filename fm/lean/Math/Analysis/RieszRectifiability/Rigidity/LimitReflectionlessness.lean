@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.LimitReflectionlessTest
-import analysis.riesz_rectifiability.rigidity.ReflectionlessAnnularBounds
+import Analysis.RieszRectifiability.Rigidity.LimitReflectionlessTest
+import Analysis.RieszRectifiability.Rigidity.ReflectionlessAnnularBounds
 
 namespace OAI
 

@@ -9,11 +9,11 @@ import Mathlib.LinearAlgebra.Vandermonde
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions
 import Mathlib.MeasureTheory.Integral.CircleAverage
-import number_theory.catalan.energy.FirstSheetBoundaryMeasure
-import number_theory.catalan.energy.FirstSheetHilbertDeterminant
-import number_theory.catalan.energy.FirstSheetReproducingKernel
-import number_theory.catalan.energy.RealSheetIntegralBound
-import number_theory.catalan.estimates.BlaschkeUniformInterpolation
+import NumberTheory.Catalan.Energy.FirstSheetBoundaryMeasure
+import NumberTheory.Catalan.Energy.FirstSheetHilbertDeterminant
+import NumberTheory.Catalan.Energy.FirstSheetReproducingKernel
+import NumberTheory.Catalan.Energy.RealSheetIntegralBound
+import NumberTheory.Catalan.Estimates.BlaschkeUniformInterpolation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.bar.BarBalancedRaw
-import algebra.auslander_reiten.bar.BarSuffix
-import algebra.auslander_reiten.bar.ModuleBarSuffix
+import Algebra.AuslanderReiten.Bar.BarBalancedRaw
+import Algebra.AuslanderReiten.Bar.BarSuffix
+import Algebra.AuslanderReiten.Bar.ModuleBarSuffix
 
 namespace OAI
 

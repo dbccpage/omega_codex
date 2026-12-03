@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialDirichletLinearity
+import MathematicalPhysics.DefocusingNLS.Profile.RadialDirichletLinearity
 import Mathlib.Topology.ContinuousMap.Bounded.Normed
 
 namespace OAI

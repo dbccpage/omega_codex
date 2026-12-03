@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ThreeGeometricInputs
-import geometry.rcd.coordinates.MeasuredCoordinates
+import Geometry.RCD.Coordinates.ThreeGeometricInputs
+import Geometry.RCD.Coordinates.MeasuredCoordinates
 
 namespace OAI
 

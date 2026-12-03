@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.PolynomialSpan
+import RepresentationTheory.FoulkesSixth.PolynomialSpan
 
 namespace OAI
 

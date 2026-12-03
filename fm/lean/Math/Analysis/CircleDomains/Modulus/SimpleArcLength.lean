@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.HausdorffPayment
-import analysis.circle_domains.probability.PathLengthMeasure
+import Analysis.CircleDomains.Modulus.HausdorffPayment
+import Analysis.CircleDomains.Probability.PathLengthMeasure
 
 namespace OAI
 

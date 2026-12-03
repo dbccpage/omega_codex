@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.assembly.SupportedPerturbations
-import geometry.isometric_immersion.coordinates.AffinePullback
+import Geometry.IsometricImmersion.Assembly.SupportedPerturbations
+import Geometry.IsometricImmersion.Coordinates.AffinePullback
 import Mathlib.Analysis.SpecialFunctions.SmoothTransition
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 import Mathlib.MeasureTheory.Integral.Bochner.Set

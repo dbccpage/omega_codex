@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.AbelianRealSpace
-import group_theory.polycyclic_recognition.algebra.PolynomialModelWords
+import GroupTheory.PolycyclicRecognition.Algebra.AbelianRealSpace
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelWords
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTControlledReserveFactor
-import computability.near_square_root.CRTControlledReserveTile
-import computability.near_square_root.CRTControlledFlatDisjoint
-import computability.near_square_root.SynchronizedBitAddress
+import Computability.NearSquareRoot.CRTControlledReserveFactor
+import Computability.NearSquareRoot.CRTControlledReserveTile
+import Computability.NearSquareRoot.CRTControlledFlatDisjoint
+import Computability.NearSquareRoot.SynchronizedBitAddress
 
 /-! # Physical record addresses for the reserved-position schedule -/
 

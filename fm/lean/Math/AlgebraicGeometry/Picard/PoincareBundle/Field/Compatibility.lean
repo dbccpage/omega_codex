@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.field.GroupRigidity
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
+import AlgebraicGeometry.Picard.PoincareBundle.Field.GroupRigidity
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
 
 /-! # Compatibility -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.AllMixed
-import analysis.pde.dirichlet.periodic.Calculus
+import Analysis.PDE.Dirichlet.AllMixed
+import Analysis.PDE.Dirichlet.Periodic.Calculus
 
 open Set Metric Module
 open scoped Topology ComplexOrder MatrixOrder

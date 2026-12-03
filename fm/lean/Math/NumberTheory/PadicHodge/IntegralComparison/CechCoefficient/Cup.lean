@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.BilinearPairing
-import number_theory.padic_hodge.geometric_comparison.finite.CechCoefficientChange
+import NumberTheory.PadicHodge.IntegralComparison.Cech.BilinearPairing
+import NumberTheory.PadicHodge.GeometricComparison.Finite.CechCoefficientChange
 
 /-! # Cup -/
 

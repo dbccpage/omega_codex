@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshPasses
+import Hierarchy.DescentPackedWalshPasses
 
 namespace OAI
 /-! # The complete Walsh scan on arbitrary incoming rows -/

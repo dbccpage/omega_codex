@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.FlatModuleKanExtension
+import NumberTheory.PadicHodge.IntegralComparison.FlatModuleKanExtension
 
 /-! # Slice Kan Components -/
 

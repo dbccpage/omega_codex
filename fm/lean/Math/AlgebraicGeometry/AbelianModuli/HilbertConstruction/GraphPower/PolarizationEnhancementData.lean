@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Data
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.GraphBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Classes
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Data
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.GraphBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Classes
 
 /-! # Polarization Enhancement Data -/
 

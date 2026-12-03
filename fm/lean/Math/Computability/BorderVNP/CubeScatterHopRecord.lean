@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionAssignedPayload
+import Computability.BorderVNP.TransmissionAssignedPayload
 
 /-! # Inverting a physical relay hop to its nonlocal source record -/
 

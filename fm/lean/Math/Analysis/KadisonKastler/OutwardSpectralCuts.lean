@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SignedSquareThreshold
-import analysis.kadison_kastler.FiniteThresholdEstimate
+import Analysis.KadisonKastler.SignedSquareThreshold
+import Analysis.KadisonKastler.FiniteThresholdEstimate
 
 namespace OAI
 

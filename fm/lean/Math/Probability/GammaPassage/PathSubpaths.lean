@@ -1,5 +1,5 @@
-import probability.gamma_passage.GridVerticalPaths
-import probability.first_passage.Reversal
+import Probability.GammaPassage.GridVerticalPaths
+import Probability.FirstPassage.Reversal
 
 namespace OAI
 

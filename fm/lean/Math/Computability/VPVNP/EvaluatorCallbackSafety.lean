@@ -1,6 +1,6 @@
-import computability.vpvnp.EvaluatorReadInterface
-import computability.vpvnp.RoutineSpace
-import computability.vpvnp.SpaceRunMonotone
+import Computability.VPVNP.EvaluatorReadInterface
+import Computability.VPVNP.RoutineSpace
+import Computability.VPVNP.SpaceRunMonotone
 
 /-!
 # Storage specification of the coordinate-entry readers

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.coxeter.InverseParabolicMinimum
-import topology.artin_groups.coxeter.RightParabolicDecomposition
-import topology.artin_groups.geometry.RootCoeffAltExtension
+import Topology.ArtinGroups.Coxeter.InverseParabolicMinimum
+import Topology.ArtinGroups.Coxeter.RightParabolicDecomposition
+import Topology.ArtinGroups.Geometry.RootCoeffAltExtension
 
 namespace OAI
 

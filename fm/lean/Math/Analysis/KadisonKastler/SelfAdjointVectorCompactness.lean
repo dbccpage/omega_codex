@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WOTDistanceSeparation
+import Analysis.KadisonKastler.WOTDistanceSeparation
 import Mathlib.Analysis.LocallyConvex.WeakSpace
 import Mathlib.Analysis.InnerProductSpace.Dual
 

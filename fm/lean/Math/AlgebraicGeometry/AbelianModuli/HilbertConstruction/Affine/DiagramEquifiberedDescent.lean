@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmbientSquarePullbackDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmbientSquarePullbackDescent
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Equifibered
 import Mathlib.Basic.Finite.Sigma
 

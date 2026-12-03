@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRootReconstruction
+import NumberTheory.Ostmann.Arithmetic.MovingRootReconstruction
 
 namespace OAI
 

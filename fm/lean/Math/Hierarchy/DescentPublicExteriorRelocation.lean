@@ -1,5 +1,5 @@
-import hierarchy.DescentExteriorShelfNumbers
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentExteriorShelfNumbers
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # The seventeen exterior banks and their native copy -/

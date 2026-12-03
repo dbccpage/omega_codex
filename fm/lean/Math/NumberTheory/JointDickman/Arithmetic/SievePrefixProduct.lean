@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.TiltedPrefixMeans
+import NumberTheory.JointDickman.Amplification.TiltedPrefixMeans
 
 namespace OAI
 

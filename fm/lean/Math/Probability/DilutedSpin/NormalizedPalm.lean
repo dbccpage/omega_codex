@@ -1,5 +1,5 @@
-import probability.diluted_spin.DictionaryPalm
-import probability.diluted_spin.ExternalCovariance
+import Probability.DilutedSpin.DictionaryPalm
+import Probability.DilutedSpin.ExternalCovariance
 
 namespace OAI
 

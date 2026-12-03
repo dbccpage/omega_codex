@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityGroupHaarProjection
-import probability.invariant_ising.cavity.CavityGaussianJointTest
+import Probability.InvariantIsing.Cavity.CavityGroupHaarProjection
+import Probability.InvariantIsing.Cavity.CavityGaussianJointTest
 
 namespace OAI
 

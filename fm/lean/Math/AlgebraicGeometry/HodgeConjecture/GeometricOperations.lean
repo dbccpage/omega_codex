@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.GeometricFour
-import algebraic_geometry.hodge_conjecture.cm_reduction.ComplexOperations
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupAppend
-import algebraic_geometry.hodge_conjecture.cm_reduction.CupPermutation
-import algebraic_geometry.hodge_conjecture.cm_reduction.CanonicalExterior
-import algebraic_geometry.complex_multiplication.RealizedHodgeMaps
-import algebraic_topology.kunneth.CupPullbackSingular
+import AlgebraicGeometry.HodgeConjecture.GeometricFour
+import AlgebraicGeometry.HodgeConjecture.CMReduction.ComplexOperations
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupAppend
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CupPermutation
+import AlgebraicGeometry.HodgeConjecture.CMReduction.CanonicalExterior
+import AlgebraicGeometry.ComplexMultiplication.RealizedHodgeMaps
+import AlgebraicTopology.Kunneth.CupPullbackSingular
 
 /-! # Geometric Operations -/
 

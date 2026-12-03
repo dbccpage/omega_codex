@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.closed.SupportImage
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Closed.SupportImage
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Support Restriction -/
 

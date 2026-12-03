@@ -1,6 +1,6 @@
-import geometry.einstein_four.FlatCurvatureDirichlet
-import geometry.einstein_four.FlatDirichletDeterminant
-import geometry.einstein_four.DirichletLeadingPositive
+import Geometry.EinsteinFour.FlatCurvatureDirichlet
+import Geometry.EinsteinFour.FlatDirichletDeterminant
+import Geometry.EinsteinFour.DirichletLeadingPositive
 
 namespace OAI
 

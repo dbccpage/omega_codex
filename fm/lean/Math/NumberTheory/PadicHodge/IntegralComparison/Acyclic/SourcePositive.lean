@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.acyclic.SourceShort
-import number_theory.padic_hodge.integral_comparison.cochain.HomologyTripleNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.SourceShort
+import NumberTheory.PadicHodge.IntegralComparison.Cochain.HomologyTripleNaturality
 
 /-! # Source Positive -/
 

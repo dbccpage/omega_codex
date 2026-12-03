@@ -1,8 +1,8 @@
-import hierarchy.DescentNamedSeedPosition
-import hierarchy.DescentNamedSeedHeadData
-import hierarchy.DescentNamedShellAddress
-import hierarchy.DescentMaximumDegreeQuota
-import hierarchy.DescentPrivateDonorBillNumbers
+import Hierarchy.DescentNamedSeedPosition
+import Hierarchy.DescentNamedSeedHeadData
+import Hierarchy.DescentNamedShellAddress
+import Hierarchy.DescentMaximumDegreeQuota
+import Hierarchy.DescentPrivateDonorBillNumbers
 
 namespace OAI
 /-! # Parameters of the original seed and its first registered date -/

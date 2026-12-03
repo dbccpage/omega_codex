@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_ricci.JetPolynomial
+import Geometry.PrescribedRicci.JetPolynomial
 
 namespace OAI
 

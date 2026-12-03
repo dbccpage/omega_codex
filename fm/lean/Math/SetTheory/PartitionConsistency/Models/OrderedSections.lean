@@ -1,6 +1,6 @@
 import Mathlib
-import set_theory.partition_consistency.models.UniformImages
-import set_theory.partition_consistency.models.OrdinalChoice
+import SetTheory.PartitionConsistency.Models.UniformImages
+import SetTheory.PartitionConsistency.Models.OrdinalChoice
 
 namespace OAI
 

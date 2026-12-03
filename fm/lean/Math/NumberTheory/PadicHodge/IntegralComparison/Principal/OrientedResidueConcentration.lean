@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.principal.ConcentrationSingle
-import number_theory.padic_hodge.integral_comparison.principal_residue.SurvivorData
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechTopNaturality
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ConcentrationSingle
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.SurvivorData
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechTopNaturality
 
 /-! # Oriented Residue Concentration -/
 

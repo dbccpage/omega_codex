@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.NonendpointMiddleRadial
-import measure_theory.falconer.radial.MiddleRadialTransport
-import measure_theory.falconer.radial.RadialZoomPruning
+import MeasureTheory.Falconer.Radial.NonendpointMiddleRadial
+import MeasureTheory.Falconer.Radial.MiddleRadialTransport
+import MeasureTheory.Falconer.Radial.RadialZoomPruning
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.PairSupportedCupIso
-import algebraic_geometry.hodge_conjecture.degree_two.ProductSupportRetraction
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.PairSupportedCupIso
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ProductSupportRetraction
 
 /-! # Slice Detection -/
 

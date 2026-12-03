@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.PullbackFrameUnit
-import algebraic_geometry.comparison.betti.open.PullbackNormalization
+import AlgebraicGeometry.Comparison.Betti.Open.PullbackFrameUnit
+import AlgebraicGeometry.Comparison.Betti.Open.PullbackNormalization
 
 /-! # Holomorphic Frame Unit -/
 

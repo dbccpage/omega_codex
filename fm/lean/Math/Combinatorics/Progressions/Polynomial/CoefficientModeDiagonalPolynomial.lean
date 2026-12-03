@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CoefficientModeLowerTerms
+import Combinatorics.Progressions.Estimates.CoefficientModeLowerTerms
 
 namespace OAI
 

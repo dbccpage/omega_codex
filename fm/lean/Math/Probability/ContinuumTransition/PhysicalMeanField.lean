@@ -1,4 +1,4 @@
-import probability.continuum_transition.TransformAttainment
+import Probability.ContinuumTransition.TransformAttainment
 
 namespace OAI
 

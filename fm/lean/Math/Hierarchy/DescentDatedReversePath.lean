@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloPackedRebase
-import hierarchy.DescentHaloPackedGather
+import Hierarchy.DescentHaloPackedRebase
+import Hierarchy.DescentHaloPackedGather
 
 namespace OAI
 /-! # The native reverse four-hop word is the canonical occupied parent socket -/

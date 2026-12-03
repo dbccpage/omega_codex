@@ -1,7 +1,7 @@
-import computability.near_square_root.FixedCandidateGuard
-import computability.near_square_root.PhysicalWalshPadding
-import computability.near_square_root.PrecisionButterflyFrame
-import computability.near_square_root.PhysicalWalshOddCoordinates
+import Computability.NearSquareRoot.FixedCandidateGuard
+import Computability.NearSquareRoot.PhysicalWalshPadding
+import Computability.NearSquareRoot.PrecisionButterflyFrame
+import Computability.NearSquareRoot.PhysicalWalshOddCoordinates
 
 /-! # Conditional normalized butterfly on the terminal selected bit
 

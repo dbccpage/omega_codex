@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.AlbaneseExtension
-import algebraic_geometry.pel_moduli.integral_model.finite.ArithmeticExtensions
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.AlbaneseExtension
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ArithmeticExtensions
 
 /-! # Arithmetic Albanese -/
 

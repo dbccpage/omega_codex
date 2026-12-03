@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.CutoffEdgeMoment
-import geometry.isometric_immersion.pulses.PulseTemporalParts
-import geometry.isometric_immersion.taylor.TaylorCauchyData
+import Geometry.IsometricImmersion.Pulses.CutoffEdgeMoment
+import Geometry.IsometricImmersion.Pulses.PulseTemporalParts
+import Geometry.IsometricImmersion.Taylor.TaylorCauchyData
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.square_difference.LiftMoments
+import Combinatorics.SquareDifference.LiftMoments
 
 namespace OAI
 

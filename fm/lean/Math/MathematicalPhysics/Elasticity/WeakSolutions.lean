@@ -1,5 +1,5 @@
-import mathematical_physics.elasticity.Restriction
-import mathematical_physics.elasticity.LocalRegularity
+import MathematicalPhysics.Elasticity.Restriction
+import MathematicalPhysics.Elasticity.LocalRegularity
 
 namespace OAI
 

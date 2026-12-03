@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.process.AveragedDrift
+import Combinatorics.KMedian.Process.AveragedDrift
 
 namespace OAI
 

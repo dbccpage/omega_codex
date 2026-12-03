@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.AbsoluteProductMaps
+import AlgebraicGeometry.CycleClass.Thom.AbsoluteProductMaps
 
 /-! # Image Intersection Cup -/
 

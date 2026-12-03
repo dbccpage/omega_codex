@@ -1,4 +1,4 @@
-import analysis.pureness.tensor.SpatialRepresentationIndependence
+import Analysis.Pureness.Tensor.SpatialRepresentationIndependence
 
 namespace OAI
 noncomputable section

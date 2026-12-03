@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.GraphResidueFactors
-import number_theory.joint_dickman.amplification.ActiveVolumeMajorant
+import NumberTheory.JointDickman.Probability.GraphResidueFactors
+import NumberTheory.JointDickman.Amplification.ActiveVolumeMajorant
 
 namespace OAI
 

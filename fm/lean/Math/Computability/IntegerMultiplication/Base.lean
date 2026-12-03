@@ -1,5 +1,5 @@
-import computability.integer_multiplication.loom.Canal
-import computability.integer_multiplication.strip.Narrow
+import Computability.IntegerMultiplication.Loom.Canal
+import Computability.IntegerMultiplication.Strip.Narrow
 
 namespace OAI
 namespace Computability

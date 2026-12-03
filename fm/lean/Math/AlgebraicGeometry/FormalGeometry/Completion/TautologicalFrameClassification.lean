@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.ComposedSectionAssociativity
-import algebraic_geometry.formal_geometry.completion.frame.SchemeUniversalTrivialization
+import AlgebraicGeometry.FormalGeometry.Completion.ComposedSectionAssociativity
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.SchemeUniversalTrivialization
 
 /-! # Tautological Frame Classification -/
 

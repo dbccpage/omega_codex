@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.preparation.DistantAssignments
-import combinatorics.k_median.preparation.NearbyAssignments
+import Combinatorics.KMedian.Preparation.DistantAssignments
+import Combinatorics.KMedian.Preparation.NearbyAssignments
 
 namespace OAI
 

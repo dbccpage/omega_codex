@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.LengthSearch
-import combinatorics.k_median_recovery.recovery.DecisionOps
-import combinatorics.k_median_recovery.machines.BisectionMachine
+import Combinatorics.KMedianRecovery.Recovery.LengthSearch
+import Combinatorics.KMedianRecovery.Recovery.DecisionOps
+import Combinatorics.KMedianRecovery.Machines.BisectionMachine
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.Definitions
+import Topology.CoarseAssembly.Definitions
 import Mathlib.Combinatorics.SimpleGraph.Basic
 import Mathlib.Data.Set.Finite.Lattice
 import Mathlib.Data.Int.Interval

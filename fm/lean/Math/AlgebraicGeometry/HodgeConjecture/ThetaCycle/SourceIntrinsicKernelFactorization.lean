@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicKernel
-import algebraic_geometry.hodge_conjecture.theta_cycle.IntrinsicSourceOneForms
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicKernel
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.IntrinsicSourceOneForms
 
 /-! # Source Intrinsic Kernel Factorization -/
 

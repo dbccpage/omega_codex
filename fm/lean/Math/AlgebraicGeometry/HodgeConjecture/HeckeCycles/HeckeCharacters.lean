@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.complex_multiplication.hodge.MapDescent
+import AlgebraicGeometry.ComplexMultiplication.Hodge.MapDescent
 
 /-! # Hecke Characters -/
 

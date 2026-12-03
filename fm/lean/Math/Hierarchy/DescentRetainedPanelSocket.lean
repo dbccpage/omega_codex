@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedOriginFacts
-import hierarchy.DescentTerminalGrainPrefix
+import Hierarchy.DescentRetainedOriginFacts
+import Hierarchy.DescentTerminalGrainPrefix
 
 namespace OAI
 /-! # Source-preferred original incidence in the signed bytes of a retained panel -/

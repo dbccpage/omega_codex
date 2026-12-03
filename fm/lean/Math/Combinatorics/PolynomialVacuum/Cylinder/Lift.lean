@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.cylinder.Contour
-import combinatorics.honeycomb_corridor.BoundaryArcs
+import Combinatorics.PolynomialVacuum.Cylinder.Contour
+import Combinatorics.HoneycombCorridor.BoundaryArcs
 
 namespace OAI
 

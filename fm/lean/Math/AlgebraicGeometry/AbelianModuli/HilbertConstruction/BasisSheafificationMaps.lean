@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.PresheafModuleBasisMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.PowerSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PresheafModuleBasisMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.PowerSheaf
 
 /-! # Basis Sheafification Maps -/
 

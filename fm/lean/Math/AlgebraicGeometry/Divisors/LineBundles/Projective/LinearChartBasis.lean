@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.CoordinateSectionMap
-import algebraic_geometry.divisors.line_bundles.affine.RegularRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Projective.CoordinateSectionMap
+import AlgebraicGeometry.Divisors.LineBundles.Affine.RegularRestriction
 
 /-! # Linear Chart Basis -/
 

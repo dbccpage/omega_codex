@@ -1,5 +1,5 @@
-import mathematical_physics.transonic.shooting.AxisFamilyC1
-import mathematical_physics.transonic.shooting.FuchsianFamily
+import MathematicalPhysics.Transonic.Shooting.AxisFamilyC1
+import MathematicalPhysics.Transonic.Shooting.FuchsianFamily
 
 namespace OAI
 

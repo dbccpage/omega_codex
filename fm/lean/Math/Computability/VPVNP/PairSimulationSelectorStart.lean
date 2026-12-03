@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorTermRowStart
-import computability.vpvnp.CompressorSelectedTermWorker
-import computability.vpvnp.PairSimulationWorkerCut
+import Computability.VPVNP.CompressorTermRowStart
+import Computability.VPVNP.CompressorSelectedTermWorker
+import Computability.VPVNP.PairSimulationWorkerCut
 
 /-! # Entering the selected motif table in the actual block script
 

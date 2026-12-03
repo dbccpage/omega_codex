@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.segment.Small
-import geometry.convex.general_mahler.segment.Stats
+import Geometry.Convex.GeneralMahler.Segment.Small
+import Geometry.Convex.GeneralMahler.Segment.Stats
 
 namespace OAI
 /-! §08 Short-width budgets. Endpoint deviations. -/

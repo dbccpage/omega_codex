@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.DenseCoefficientRanks
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.FiberFunction
-import algebraic_geometry.hilbert_scheme.presentations.saturation.Polynomial
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DenseCoefficientRanks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.FiberFunction
+import AlgebraicGeometry.HilbertScheme.Presentations.Saturation.Polynomial
 import Mathlib.Topology.Instances.Rat
 
 /-! # Dense Polynomial Descent -/

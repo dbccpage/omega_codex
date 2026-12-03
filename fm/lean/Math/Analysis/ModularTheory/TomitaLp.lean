@@ -1,5 +1,5 @@
-import analysis.modular_theory.TomitaOrbit
-import analysis.modular_theory.WeightMonomials
+import Analysis.ModularTheory.TomitaOrbit
+import Analysis.ModularTheory.WeightMonomials
 
 namespace OAI
 

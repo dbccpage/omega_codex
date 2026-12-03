@@ -1,4 +1,4 @@
-import probability.classical_on.BondMoments
+import Probability.ClassicalON.BondMoments
 
 namespace OAI
 

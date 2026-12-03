@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.InvariantFormsSmooth
-import representation_theory.theta.geometric.InvariantFormsFaithfulness
-import representation_theory.theta.geometric.InvariantHolomorphicDimension
-import algebraic_geometry.abelian_scheme.tate_comparison.GlobalFormFaithfulness
-import algebraic_geometry.hodge_conjecture.cm_extraction.OpenPurity
+import RepresentationTheory.Theta.Geometric.InvariantFormsSmooth
+import RepresentationTheory.Theta.Geometric.InvariantFormsFaithfulness
+import RepresentationTheory.Theta.Geometric.InvariantHolomorphicDimension
+import AlgebraicGeometry.AbelianScheme.TateComparison.GlobalFormFaithfulness
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OpenPurity
 
 /-! # Invariant Forms Realization -/
 

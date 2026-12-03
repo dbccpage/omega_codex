@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.ShrinkingLengthFibers
+import Analysis.CircleDomains.Modulus.ShrinkingLengthFibers
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 

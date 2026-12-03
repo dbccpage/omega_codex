@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.PrimaryNormMultiplicity
-import number_theory.cubic_moment.transform.MetaplecticVoronoi
-import number_theory.cubic_moment.estimates.DispersionAlgebra
+import NumberTheory.CubicMoment.Estimates.PrimaryNormMultiplicity
+import NumberTheory.CubicMoment.Transform.MetaplecticVoronoi
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
 
 namespace OAI
 

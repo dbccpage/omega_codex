@@ -1,6 +1,6 @@
-import number_theory.jacobsthal.conclusions.JacobsthalSourceScale
-import number_theory.jacobsthal.probability.MarkedOccurrenceProbability
-import number_theory.jacobsthal.probability.UncappedCompactEvent
+import NumberTheory.Jacobsthal.Conclusions.JacobsthalSourceScale
+import NumberTheory.Jacobsthal.Probability.MarkedOccurrenceProbability
+import NumberTheory.Jacobsthal.Probability.UncappedCompactEvent
 
 namespace OAI
 

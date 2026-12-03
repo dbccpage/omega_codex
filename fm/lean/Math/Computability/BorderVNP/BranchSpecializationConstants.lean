@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchSpecializationNumberField
+import Computability.BorderVNP.BranchSpecializationNumberField
 import Mathlib.RingTheory.Nullstellensatz
 import Mathlib.Algebra.Algebra.ZMod
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic

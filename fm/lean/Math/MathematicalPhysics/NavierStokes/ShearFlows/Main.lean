@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.shear_flows.Trajectories
-import mathematical_physics.navier_stokes.shear_flows.ClassicalUniqueness
-import mathematical_physics.navier_stokes.shear_flows.ForceEvaluation
+import MathematicalPhysics.NavierStokes.ShearFlows.Trajectories
+import MathematicalPhysics.NavierStokes.ShearFlows.ClassicalUniqueness
+import MathematicalPhysics.NavierStokes.ShearFlows.ForceEvaluation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.HomogeneousWordProjection
+import GroupTheory.PolycyclicRecognition.Algebra.HomogeneousWordProjection
 
 namespace OAI
 

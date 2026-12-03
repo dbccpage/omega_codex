@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.witt.StandardEtaleLift
-import number_theory.padic_hodge.integral_comparison.smooth_witt.DeRham
+import NumberTheory.PadicHodge.IntegralComparison.Witt.StandardEtaleLift
+import NumberTheory.PadicHodge.IntegralComparison.SmoothWitt.DeRham
 
 /-! # Witt Standard Etale Lift -/
 

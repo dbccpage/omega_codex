@@ -1,4 +1,4 @@
-import probability.sle.geometry.PublishedWienerSupport
+import Probability.SLE.Geometry.PublishedWienerSupport
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Independence
 
 namespace OAI

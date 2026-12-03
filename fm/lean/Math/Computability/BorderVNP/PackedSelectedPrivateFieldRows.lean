@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedOuterCompiledFieldRows
-import computability.border_vnp.PackedHistoryNormalizedSelected
+import Computability.BorderVNP.PackedOuterCompiledFieldRows
+import Computability.BorderVNP.PackedHistoryNormalizedSelected
 
 /-! # Coherent private field rows on the selected machine at every outer level
 

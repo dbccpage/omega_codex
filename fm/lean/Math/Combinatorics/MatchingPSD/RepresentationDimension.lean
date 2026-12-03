@@ -1,4 +1,4 @@
-import combinatorics.matching_psd.Pairings
+import Combinatorics.MatchingPSD.Pairings
 
 namespace OAI
 

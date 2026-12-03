@@ -1,4 +1,4 @@
-import analysis.brenier.TriangularRecursion
+import Analysis.Brenier.TriangularRecursion
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.polar_products.TensorCalculus
+import Geometry.PolarProducts.TensorCalculus
 
 namespace OAI
 

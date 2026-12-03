@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.StructureBaseChangeIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.Comparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.StructureBaseChangeIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.Comparison
 
 /-! # Pullback Identification -/
 

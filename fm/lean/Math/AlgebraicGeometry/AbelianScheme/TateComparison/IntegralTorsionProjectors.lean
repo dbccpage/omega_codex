@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.IntegralResidues
-import algebraic_geometry.abelian_scheme.tate_comparison.TorsionBlockSubgroups
+import AlgebraicGeometry.AbelianScheme.TateComparison.IntegralResidues
+import AlgebraicGeometry.AbelianScheme.TateComparison.TorsionBlockSubgroups
 
 /-! # Integral Torsion Projectors -/
 

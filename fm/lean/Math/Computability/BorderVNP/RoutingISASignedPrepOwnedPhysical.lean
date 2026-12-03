@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISASignedPrepOwned
+import Computability.BorderVNP.RoutingISASignedPrepOwned
 
 /-! # Genuine all-team ownership at the output of transmission and the constant installer -/
 

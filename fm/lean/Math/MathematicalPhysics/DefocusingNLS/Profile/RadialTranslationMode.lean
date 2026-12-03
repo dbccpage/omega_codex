@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.CartesianDirectionalCalculus
-import mathematical_physics.defocusing_nls.profile.RadialGaugeLinearization
+import MathematicalPhysics.DefocusingNLS.Profile.CartesianDirectionalCalculus
+import MathematicalPhysics.DefocusingNLS.Profile.RadialGaugeLinearization
 
 namespace OAI
 

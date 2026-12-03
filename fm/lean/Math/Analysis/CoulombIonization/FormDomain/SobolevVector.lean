@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.Multiplier
-import analysis.coulomb_ionization.variational.Slices
+import Analysis.CoulombIonization.Fermionic.Multiplier
+import Analysis.CoulombIonization.Variational.Slices
 
 namespace OAI
 

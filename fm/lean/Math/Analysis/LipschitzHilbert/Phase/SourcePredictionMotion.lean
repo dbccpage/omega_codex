@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.AngularMassMotion
-import analysis.lipschitz_hilbert.trees.SourceMaskMotion
+import Analysis.LipschitzHilbert.Phase.AngularMassMotion
+import Analysis.LipschitzHilbert.Trees.SourceMaskMotion
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import hierarchy.TaggedWireTerminalPhysicalValue
-import hierarchy.TaggedWireEndMuxData
-import hierarchy.TaggedWidePrivateOrdinals
-import hierarchy.TaggedWireTimelineLast
-import hierarchy.TaggedWideHost
-import hierarchy.TaggedWideDataWorkspace
-import hierarchy.TaggedWideTimeOccupancy
+import Hierarchy.TaggedWireTerminalPhysicalValue
+import Hierarchy.TaggedWireEndMuxData
+import Hierarchy.TaggedWidePrivateOrdinals
+import Hierarchy.TaggedWireTimelineLast
+import Hierarchy.TaggedWideHost
+import Hierarchy.TaggedWideDataWorkspace
+import Hierarchy.TaggedWideTimeOccupancy
 
 namespace OAI
 /-! # Fixed physical endpoint of the native paid terminal calendar -/

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDiagonalCoordinates
-import mathematical_physics.defocusing_nls.nonlinear.CutoffCoordinateInverse
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDiagonalCoordinates
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffCoordinateInverse
 
 namespace OAI
 

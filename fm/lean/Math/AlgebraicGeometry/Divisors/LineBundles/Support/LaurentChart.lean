@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.punctured.DeformationCharts
-import algebraic_geometry.divisors.line_bundles.support.Specialization
+import AlgebraicGeometry.Divisors.LineBundles.Punctured.DeformationCharts
+import AlgebraicGeometry.Divisors.LineBundles.Support.Specialization
 
 /-! # Laurent Chart -/
 

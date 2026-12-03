@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedColumnBatch
-import hierarchy.DescentScalarBookReshape
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentScalarBookReshape
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Return the compactor's original donor ordinals to stored successor groups -/

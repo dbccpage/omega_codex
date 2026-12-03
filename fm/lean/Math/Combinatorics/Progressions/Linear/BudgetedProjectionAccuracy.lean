@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.BudgetedGridProjection
+import Combinatorics.Progressions.Sampling.BudgetedGridProjection
 
 namespace OAI
 

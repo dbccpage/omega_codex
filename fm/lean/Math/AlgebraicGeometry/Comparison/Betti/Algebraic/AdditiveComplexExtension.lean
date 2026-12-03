@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.algebraic.HypercohomologyForget
-import algebraic_geometry.comparison.betti.affine.ExteriorAcyclicity
-import algebraic_geometry.comparison.betti.complex.Extension
+import AlgebraicGeometry.Comparison.Betti.Algebraic.HypercohomologyForget
+import AlgebraicGeometry.Comparison.Betti.Affine.ExteriorAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Complex.Extension
 
 /-! # Additive Complex Extension -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.HalaszBandSummation
+import NumberTheory.TwoPointCorrelations.HalaszBandSummation
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 namespace OAI

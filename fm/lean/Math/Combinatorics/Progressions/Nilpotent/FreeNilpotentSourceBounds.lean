@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-import combinatorics.progressions.geometry.EmbeddingCoordinateHeight
-import combinatorics.progressions.linear.FreeLieTruncationKernel
+import Combinatorics.Progressions.Geometry.EmbeddingCoordinateHeight
+import Combinatorics.Progressions.Linear.FreeLieTruncationKernel
 
 namespace OAI
 

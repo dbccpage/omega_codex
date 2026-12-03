@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.FiniteMinorization
+import Dynamics.ConditionalShuffle.FiniteMinorization
 
 namespace OAI
 

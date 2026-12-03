@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.line_bundle.OpenRestriction
-import algebraic_geometry.divisors.line_bundles.line_bundle.DivisorChow
-import algebraic_geometry.divisors.line_bundles.graded.GlobalSpecialization
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.OpenRestriction
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.DivisorChow
+import AlgebraicGeometry.Divisors.LineBundles.Graded.GlobalSpecialization
 
 /-! # Intersection -/
 

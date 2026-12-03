@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.supported.Winding
-import algebraic_geometry.divisor_class.chern.WindingLoop
-import algebraic_geometry.cycle_class.geometric.RationalLocalPurity
-import algebraic_topology.cohomology.singular.Contractible
+import AlgebraicGeometry.DivisorClass.Chern.Supported.Winding
+import AlgebraicGeometry.DivisorClass.Chern.WindingLoop
+import AlgebraicGeometry.CycleClass.Geometric.RationalLocalPurity
+import AlgebraicTopology.Cohomology.Singular.Contractible
 
 /-! # Normal Winding -/
 

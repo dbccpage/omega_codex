@@ -1,4 +1,4 @@
-import computability.matching_count.CappedPower
+import Computability.MatchingCount.CappedPower
 
 namespace OAI
 

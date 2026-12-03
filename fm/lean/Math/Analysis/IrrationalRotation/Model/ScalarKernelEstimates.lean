@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.ScalarSampling
+import Analysis.IrrationalRotation.Model.ScalarSampling
 import Mathlib.Topology.EMetricSpace.BoundedVariation
 
 namespace OAI

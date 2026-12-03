@@ -1,7 +1,7 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.differentials.FinrankDerivationCardTranscendenceBasis
-import number_theory.siegel_zeros.local_algebra.ParameterIdeal
+import NumberTheory.SiegelZeros.Differentials.FinrankDerivationCardTranscendenceBasis
+import NumberTheory.SiegelZeros.LocalAlgebra.ParameterIdeal
 
 namespace OAI
 

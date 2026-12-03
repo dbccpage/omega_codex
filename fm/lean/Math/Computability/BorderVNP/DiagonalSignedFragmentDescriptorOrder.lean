@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedNativePacketSeeds
-import computability.border_vnp.FiniteEvaluatorDescriptorOrder
+import Computability.BorderVNP.DiagonalSignedNativePacketSeeds
+import Computability.BorderVNP.FiniteEvaluatorDescriptorOrder
 
 /-! # Cross-cell descriptor order on the actual fragment return -/
 

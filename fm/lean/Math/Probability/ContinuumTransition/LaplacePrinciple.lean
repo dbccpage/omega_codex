@@ -1,4 +1,4 @@
-import probability.continuum_transition.LaplaceBounds
+import Probability.ContinuumTransition.LaplaceBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.MacaulayReaderWidth
+import Computability.VPVNP.MacaulayReaderWidth
 
 /-! # Uniform budgets for both physical scans and all target operations -/
 

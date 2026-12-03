@@ -1,12 +1,12 @@
-import geometry.rcd.heat.CompactHeatIntrinsicSecondVariation
-import geometry.rcd.sobolev.CanonicalHessianConstantShift
-import geometry.rcd.heat.CompactHeatLocalizedSecondVariation
-import geometry.rcd.heat.CenteredHeatPlanEnergy
-import geometry.rcd.heat.HeatActionBasepoint
-import geometry.rcd.heat.UniformHeatActionRealization
-import geometry.rcd.heat.HeatPlanQuadraticEnergy
-import geometry.rcd.heat.HeatShiftedHessianBound
-import geometry.rcd.harmonic.UniformLocalDifferencePairing
+import Geometry.RCD.Heat.CompactHeatIntrinsicSecondVariation
+import Geometry.RCD.Sobolev.CanonicalHessianConstantShift
+import Geometry.RCD.Heat.CompactHeatLocalizedSecondVariation
+import Geometry.RCD.Heat.CenteredHeatPlanEnergy
+import Geometry.RCD.Heat.HeatActionBasepoint
+import Geometry.RCD.Heat.UniformHeatActionRealization
+import Geometry.RCD.Heat.HeatPlanQuadraticEnergy
+import Geometry.RCD.Heat.HeatShiftedHessianBound
+import Geometry.RCD.Harmonic.UniformLocalDifferencePairing
 
 namespace OAI
 

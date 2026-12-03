@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutRank
-import algorithms.subexponential_sat.sqrt_log.LayoutRankCounts
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutRank
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutRankCounts
 
 namespace OAI.Algorithms
 

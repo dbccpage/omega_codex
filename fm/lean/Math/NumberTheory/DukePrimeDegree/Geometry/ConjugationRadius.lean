@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.QuotientLogProper
+import NumberTheory.DukePrimeDegree.Geometry.QuotientLogProper
 
 namespace OAI
 

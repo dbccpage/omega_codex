@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.counting.CompanionTransitionWidth
-import combinatorics.contingency_tables.counting.CompanionOrderedReturn
-import combinatorics.contingency_tables.counting.CompanionBoundedWalkSemantics
-import combinatorics.contingency_tables.machines.BooleanChunkProgram
+import Combinatorics.ContingencyTables.Counting.CompanionTransitionWidth
+import Combinatorics.ContingencyTables.Counting.CompanionOrderedReturn
+import Combinatorics.ContingencyTables.Counting.CompanionBoundedWalkSemantics
+import Combinatorics.ContingencyTables.Machines.BooleanChunkProgram
 
 namespace OAI
 

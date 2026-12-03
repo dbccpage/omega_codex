@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.relative_cech.ReindexTotal
-import number_theory.padic_hodge.integral_comparison.relative.PresheafCommonRefinement
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.ReindexTotal
+import NumberTheory.PadicHodge.IntegralComparison.Relative.PresheafCommonRefinement
 
 /-! # Reindex -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedLayerPermutationRunDataEffective
-import computability.near_square_root.FixedLayerPermutationRunOrderClock
+import Computability.NearSquareRoot.FixedLayerPermutationRunDataEffective
+import Computability.NearSquareRoot.FixedLayerPermutationRunOrderClock
 
 /-! # The effective Fourier permutation row on all parameter guesses -/
 

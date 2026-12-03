@@ -1,4 +1,4 @@
-import information_theory.soft_channel.Payment
+import InformationTheory.SoftChannel.Payment
 
 namespace OAI
 

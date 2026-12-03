@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.UniformGramProducts
-import optimization.linear_programming.geometry.UniformCopyTable
+import Optimization.LinearProgramming.Geometry.UniformGramProducts
+import Optimization.LinearProgramming.Geometry.UniformCopyTable
 
 /-! Fixed transpose preparation for the uniform Gram product phases. -/
 namespace OAI

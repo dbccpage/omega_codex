@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.recovery.RegularChain
-import combinatorics.k_median_recovery.recovery.CrossEdge
+import Combinatorics.KMedianRecovery.Recovery.RegularChain
+import Combinatorics.KMedianRecovery.Recovery.CrossEdge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryFrequencySplit
-import number_theory.ostmann.characters.TemplateResidueExposure
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencySplit
+import NumberTheory.Ostmann.Characters.TemplateResidueExposure
 
 namespace OAI
 

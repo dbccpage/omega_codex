@@ -1,5 +1,5 @@
-import geometry.surface_immersion.correction.PolynomialRootBounds
-import geometry.surface_immersion.correction.PolynomialBudgetAlgebra
+import Geometry.SurfaceImmersion.Correction.PolynomialRootBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialBudgetAlgebra
 
 namespace OAI
 

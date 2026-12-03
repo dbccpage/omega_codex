@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.augmented_cech.AmbientTotal
-import number_theory.padic_hodge.integral_comparison.relative.SupportedExtension
-import number_theory.padic_hodge.integral_comparison.supported.SectionsOpenEquality
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechRefinementTotal
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.AmbientTotal
+import NumberTheory.PadicHodge.IntegralComparison.Relative.SupportedExtension
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SectionsOpenEquality
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechRefinementTotal
 
 /-! # Cech Ambient Extension -/
 

@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Calculus.ContDiff.FTaylorSeries
-import geometry.nodal_sets.charts.QuadraticChart
+import Geometry.NodalSets.Charts.QuadraticChart
 
 namespace OAI
 

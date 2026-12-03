@@ -1,4 +1,4 @@
-import probability.sle.geometry.ThinCrossingEnergy
+import Probability.SLE.Geometry.ThinCrossingEnergy
 
 namespace OAI
 

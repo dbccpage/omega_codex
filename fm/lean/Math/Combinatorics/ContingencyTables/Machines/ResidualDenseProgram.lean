@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.LargeMarginProgram
-import combinatorics.contingency_tables.dense.DenseCanonicalProgram
+import Combinatorics.ContingencyTables.Rooted.LargeMarginProgram
+import Combinatorics.ContingencyTables.Dense.DenseCanonicalProgram
 
 namespace OAI
 

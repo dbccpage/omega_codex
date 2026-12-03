@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.relative.DiagramComposition
+import NumberTheory.PadicHodge.IntegralComparison.Relative.DiagramComposition
 
 /-! # Resolution Functor -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangeROMColorBatch
+import Computability.NearSquareRoot.InterchangeROMColorBatch
 
 /-! # Typed color masks for the fixed routing command
 

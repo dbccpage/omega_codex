@@ -1,6 +1,6 @@
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.foundations.QuotientTableAgreementLemmas
-import computability.perfect_completeness.machines.CanonicalLabelEncoding
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Foundations.QuotientTableAgreementLemmas
+import Computability.PerfectCompleteness.Machines.CanonicalLabelEncoding
 
 namespace OAI
 

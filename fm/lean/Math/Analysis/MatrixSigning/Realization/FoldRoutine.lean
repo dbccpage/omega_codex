@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.realization.PairRoutine
-import analysis.matrix_signing.realization.FramedMapRoutine
+import Analysis.MatrixSigning.Realization.PairRoutine
+import Analysis.MatrixSigning.Realization.FramedMapRoutine
 
 namespace OAI
 

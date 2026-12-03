@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.QuadraticZero
+import Analysis.LienardCycles.QuadraticZero
 
 namespace OAI
 

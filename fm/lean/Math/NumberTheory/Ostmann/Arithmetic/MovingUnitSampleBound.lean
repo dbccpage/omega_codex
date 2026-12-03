@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingUnitPeriodBound
-import number_theory.ostmann.arithmetic.MovingSmallFrequencyUnits
+import NumberTheory.Ostmann.Arithmetic.MovingUnitPeriodBound
+import NumberTheory.Ostmann.Arithmetic.MovingSmallFrequencyUnits
 
 namespace OAI
 

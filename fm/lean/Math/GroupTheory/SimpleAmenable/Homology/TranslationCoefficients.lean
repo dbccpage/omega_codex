@@ -1,7 +1,7 @@
 import Mathlib
-import group_theory.simple_amenable.homology.PointFiberHomology
-import group_theory.simple_amenable.configurations.TranslationFiber
-import group_theory.simple_amenable.simplicial.TranslationFiberMonoidal
+import GroupTheory.SimpleAmenable.Homology.PointFiberHomology
+import GroupTheory.SimpleAmenable.Configurations.TranslationFiber
+import GroupTheory.SimpleAmenable.Simplicial.TranslationFiberMonoidal
 
 namespace OAI
 

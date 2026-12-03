@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanGenerators
-import group_theory.polycyclic_recognition.geometry.NilpotentFlow
+import GroupTheory.PolycyclicRecognition.Geometry.CartanGenerators
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentFlow
 import Mathlib.Algebra.Lie.Weights.Linear
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalArchiveRows
-import computability.vpvnp.RAMExecution
+import ThreeFlat.Diagonal.PhysicalArchiveRows
+import Computability.VPVNP.RAMExecution
 
 namespace OAI
 /-! # The work column at a terminal physical site and its exact sum -/

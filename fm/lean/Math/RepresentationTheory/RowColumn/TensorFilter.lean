@@ -1,6 +1,6 @@
-import representation_theory.row_column.Sectors
-import linear_algebra.matrix_state.Whitening
-import representation_theory.row_column.Entropy
+import RepresentationTheory.RowColumn.Sectors
+import LinearAlgebra.MatrixState.Whitening
+import RepresentationTheory.RowColumn.Entropy
 
 namespace OAI
 

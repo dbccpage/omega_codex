@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.SingularCoefficientExact
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SingularCoefficientExact
 
 /-! # Singular Coefficient Injection -/
 

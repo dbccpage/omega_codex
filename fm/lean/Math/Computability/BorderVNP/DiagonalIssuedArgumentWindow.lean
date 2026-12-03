@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPinnedSparseReportSource
-import computability.border_vnp.DiagonalPinnedArgumentWindowData
+import Computability.BorderVNP.DiagonalPinnedSparseReportSource
+import Computability.BorderVNP.DiagonalPinnedArgumentWindowData
 
 /-! # The clock and the private report roster on the same attained schedule -/
 

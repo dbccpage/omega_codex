@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineExpanderRowFrames
-import computability.min_uncut.pcp.ExpanderTableEnumeration
+import Computability.MinUncut.Machines.MachineExpanderRowFrames
+import Computability.MinUncut.PCP.ExpanderTableEnumeration
 
 namespace OAI
 

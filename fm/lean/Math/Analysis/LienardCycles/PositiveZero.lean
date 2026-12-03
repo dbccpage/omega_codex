@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.PositiveParabolic
+import Analysis.LienardCycles.PositiveParabolic
 
 namespace OAI
 

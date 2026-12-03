@@ -1,4 +1,4 @@
-import computability.border_vnp.CellPacketGeometryLiveOwners
+import Computability.BorderVNP.CellPacketGeometryLiveOwners
 
 /-! # Charging disjoint real cell packet sections to their global source arrays -/
 

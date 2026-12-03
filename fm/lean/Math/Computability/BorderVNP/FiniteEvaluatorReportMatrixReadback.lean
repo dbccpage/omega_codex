@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorReportMatrices
+import Computability.BorderVNP.FiniteEvaluatorReportMatrices
 
 /-! # Physical readback of the finite report matrices
 

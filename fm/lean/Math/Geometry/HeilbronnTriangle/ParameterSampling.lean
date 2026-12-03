@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.ParameterConclusion
-import geometry.heilbronn_triangle.SharedGeometricAlteration
-import geometry.heilbronn_triangle.FinalSampling
+import Geometry.HeilbronnTriangle.ParameterConclusion
+import Geometry.HeilbronnTriangle.SharedGeometricAlteration
+import Geometry.HeilbronnTriangle.FinalSampling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.fourier.Scale
+import Analysis.FourierLLogL.Fourier.Scale
 /-! # Comparing the Fourier projections to the averaged Haar kernel -/
 
 open MeasureTheory Filter Set Function

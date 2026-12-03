@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.InteriorBallSubset
+import Geometry.CubicTorus.Estimates.InteriorBallSubset
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.noetherian.PolarizationCancellation
-import algebraic_geometry.abelian_scheme.tate_comparison.PELPicardDualMaps
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Noetherian.PolarizationCancellation
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELPicardDualMaps
 
 /-! # Polarization Uniqueness -/
 

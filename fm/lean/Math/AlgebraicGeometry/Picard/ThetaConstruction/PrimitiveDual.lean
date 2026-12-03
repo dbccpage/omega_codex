@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.Relative
-import representation_theory.theta.geometric.intrinsic.PositiveDifference
+import AlgebraicGeometry.Picard.ThetaConstruction.Relative
+import RepresentationTheory.Theta.Geometric.Intrinsic.PositiveDifference
 
 /-! # Primitive Dual -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalWidthRowsAny
-import hierarchy.DescentTerminalWidthRowsScatter
-import hierarchy.DescentPackedZip
+import Hierarchy.DescentTerminalWidthRowsAny
+import Hierarchy.DescentTerminalWidthRowsScatter
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Emit the actual concatenation of all reached width rows in a fixed purchased bank -/

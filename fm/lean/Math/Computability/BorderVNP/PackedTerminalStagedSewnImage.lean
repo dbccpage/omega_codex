@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnGridTerminal
-import computability.border_vnp.PackedTerminalStagedHistorySource
+import Computability.BorderVNP.PackedSewnGridTerminal
+import Computability.BorderVNP.PackedTerminalStagedHistorySource
 
 /-! # Chronological site readback on the same staged bus as the signed packet -/
 

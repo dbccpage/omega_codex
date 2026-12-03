@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.QuartetBlockMoments
+import NumberTheory.Ostmann.Tree.QuartetBlockMoments
 
 namespace OAI
 

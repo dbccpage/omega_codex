@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactLipschitzAmplitude
-import analysis.riesz_rectifiability.foundations.DyadicLipschitzFamily
+import Analysis.RieszRectifiability.Limits.CompactLipschitzAmplitude
+import Analysis.RieszRectifiability.Foundations.DyadicLipschitzFamily
 
 namespace OAI
 

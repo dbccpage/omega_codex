@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.SignedTensor
+import Algebra.FrobeniusObstruction.SignedTensor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryGiantReferenceMeanMetadata
-import number_theory.ostmann.arithmetic.HistorySignedResiduesModulusActualSelected
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantReferenceMeanMetadata
+import NumberTheory.Ostmann.Arithmetic.HistorySignedResiduesModulusActualSelected
 
 namespace OAI
 

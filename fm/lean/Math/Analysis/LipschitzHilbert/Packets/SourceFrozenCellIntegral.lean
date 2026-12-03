@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.SourceFrozenLongInterval
-import analysis.lipschitz_hilbert.trees.SourceLongCellEnergy
+import Analysis.LipschitzHilbert.Packets.SourceFrozenLongInterval
+import Analysis.LipschitzHilbert.Trees.SourceLongCellEnergy
 
 namespace OAI
 

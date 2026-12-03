@@ -1,5 +1,5 @@
-import probability.sle.loewner.RawRestartAdaptation
-import probability.sle.loewner.RawTerminalExhaustion
+import Probability.SLE.Loewner.RawRestartAdaptation
+import Probability.SLE.Loewner.RawTerminalExhaustion
 
 namespace OAI
 

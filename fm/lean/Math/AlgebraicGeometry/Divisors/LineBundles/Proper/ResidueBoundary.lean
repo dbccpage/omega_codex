@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.normal.ResidueDifference
-import algebraic_geometry.divisors.line_bundles.normal.PointResidue
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
-import algebraic_geometry.divisors.line_bundles.RationalDivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Normal.ResidueDifference
+import AlgebraicGeometry.Divisors.LineBundles.Normal.PointResidue
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.RationalDivisorRestriction
 
 /-! # Residue Boundary -/
 

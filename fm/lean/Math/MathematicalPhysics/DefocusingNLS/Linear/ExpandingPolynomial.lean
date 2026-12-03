@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingLinearization
-import mathematical_physics.defocusing_nls.nonlinear.UnitTorusCoefficients
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingLinearization
+import MathematicalPhysics.DefocusingNLS.Nonlinear.UnitTorusCoefficients
 
 namespace OAI
 

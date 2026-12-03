@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRamifiedMass
+import NumberTheory.CubicMoment.Theta.CubicThetaRamifiedMass
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 
 namespace OAI

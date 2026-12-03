@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CompanionInitialMatrixProgram
-import combinatorics.contingency_tables.rooted.RootedStoredEstimate
-import combinatorics.contingency_tables.rooted.RootedForestCatalog
+import Combinatorics.ContingencyTables.Counting.CompanionInitialMatrixProgram
+import Combinatorics.ContingencyTables.Rooted.RootedStoredEstimate
+import Combinatorics.ContingencyTables.Rooted.RootedForestCatalog
 
 namespace OAI
 

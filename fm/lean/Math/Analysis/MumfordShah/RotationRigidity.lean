@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.mumford_shah.LocalFlux
-import analysis.mumford_shah.ArcGraphs
+import Analysis.MumfordShah.LocalFlux
+import Analysis.MumfordShah.ArcGraphs
 
 namespace OAI
 

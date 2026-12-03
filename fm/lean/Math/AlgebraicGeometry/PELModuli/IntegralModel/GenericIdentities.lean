@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.Specialization
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
 import Mathlib.AlgebraicGeometry.Geometrically.Reduced
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 
 /-! # Generic Identities -/
 

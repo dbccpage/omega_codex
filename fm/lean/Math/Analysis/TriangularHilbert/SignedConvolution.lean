@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.SignedExpansion
+import Analysis.TriangularHilbert.SignedExpansion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.PuncturedParametricDbar
-import algebraic_geometry.comparison.betti.pure.VectorCauchy
+import AlgebraicGeometry.Comparison.Betti.PuncturedParametricDbar
+import AlgebraicGeometry.Comparison.Betti.Pure.VectorCauchy
 
 /-! # Coordinate Line Cauchy -/
 

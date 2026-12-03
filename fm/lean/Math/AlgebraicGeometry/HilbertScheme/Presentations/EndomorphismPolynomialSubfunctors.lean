@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.polynomial.TupleSubfunctors
-import algebraic_geometry.hilbert_scheme.presentations.Endomorphisms
+import AlgebraicGeometry.HilbertScheme.Presentations.Polynomial.TupleSubfunctors
+import AlgebraicGeometry.HilbertScheme.Presentations.Endomorphisms
 
 /-! # Endomorphism Polynomial Subfunctors -/
 

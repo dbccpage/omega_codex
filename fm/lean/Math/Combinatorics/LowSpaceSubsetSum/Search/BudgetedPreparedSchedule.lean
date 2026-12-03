@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.search.BudgetedScheduleAccount
-import combinatorics.low_space_subset_sum.search.BudgetedScheduleWatchdog
-import combinatorics.low_space_subset_sum.separators.BudgetedIncidencePreparation
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedScheduleAccount
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedScheduleWatchdog
+import Combinatorics.LowSpaceSubsetSum.Separators.BudgetedIncidencePreparation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.FourierModulation
+import Analysis.KadisonKastler.FourierModulation
 
 namespace OAI
 

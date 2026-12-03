@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingBaseChangeValues
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.TorsionPairingBaseChange
-import algebraic_geometry.picard.poincare_bundle.field.Extension
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingBaseChangeValues
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.TorsionPairingBaseChange
+import AlgebraicGeometry.Picard.PoincareBundle.Field.Extension
 
 /-! # Pairing Reflection -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.process.TaperAllProgram
-import combinatorics.k_median.programs.GraphLawProgram
+import Combinatorics.KMedian.Process.TaperAllProgram
+import Combinatorics.KMedian.Programs.GraphLawProgram
 
 namespace OAI
 

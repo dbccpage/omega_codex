@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.RegularRestrictedShell
-import measure_theory.falconer.estimates.RegularRoot
-import measure_theory.falconer.estimates.OuterParameters
+import MeasureTheory.Falconer.Shells.RegularRestrictedShell
+import MeasureTheory.Falconer.Estimates.RegularRoot
+import MeasureTheory.Falconer.Estimates.OuterParameters
 
 namespace OAI
 

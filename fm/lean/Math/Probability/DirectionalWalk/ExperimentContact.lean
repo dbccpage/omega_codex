@@ -1,4 +1,4 @@
-import probability.directional_walk.RelativeContinuation
+import Probability.DirectionalWalk.RelativeContinuation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.MaxEigenvalue
+import Analysis.HyperbolicCones.MaxEigenvalue
 
 namespace OAI
 

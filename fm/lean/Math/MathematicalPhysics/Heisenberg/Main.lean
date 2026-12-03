@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.SpinAveragedKMS
+import MathematicalPhysics.Heisenberg.SpinAveragedKMS
 
 namespace OAI
 

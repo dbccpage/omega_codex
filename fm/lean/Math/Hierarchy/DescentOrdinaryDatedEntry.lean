@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryBooksAtDate
-import hierarchy.DescentOrdinaryArgumentWidths
-import hierarchy.DescentNamedDonorOutputPorts
+import Hierarchy.DescentOrdinaryBooksAtDate
+import Hierarchy.DescentOrdinaryArgumentWidths
+import Hierarchy.DescentNamedDonorOutputPorts
 
 namespace OAI
 /-! # A receiving program selected from the preceding date's actual registers -/

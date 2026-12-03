@@ -1,4 +1,4 @@
-import analysis.operator_algebra.UnitaryMeanCP
+import Analysis.OperatorAlgebra.UnitaryMeanCP
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 
 namespace OAI

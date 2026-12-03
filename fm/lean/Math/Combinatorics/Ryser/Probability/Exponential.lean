@@ -1,4 +1,4 @@
-import combinatorics.ryser.probability.Finite
+import Combinatorics.Ryser.Probability.Finite
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

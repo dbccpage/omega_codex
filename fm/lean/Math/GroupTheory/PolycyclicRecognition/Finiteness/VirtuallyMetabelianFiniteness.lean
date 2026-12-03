@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.AbelianNormalFinitenessEndgame
-import group_theory.polycyclic_recognition.algebra.FiniteIndexRestriction
-import group_theory.polycyclic_recognition.algebra.VirtualSolvableDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.AbelianNormalFinitenessEndgame
+import GroupTheory.PolycyclicRecognition.Algebra.FiniteIndexRestriction
+import GroupTheory.PolycyclicRecognition.Algebra.VirtualSolvableDimension
 
 namespace OAI
 

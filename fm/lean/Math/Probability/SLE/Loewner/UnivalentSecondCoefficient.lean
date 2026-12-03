@@ -1,5 +1,5 @@
-import probability.sle.loewner.UnivalentRootFactor
-import probability.sle.geometry.RootCoefficientBound
+import Probability.SLE.Loewner.UnivalentRootFactor
+import Probability.SLE.Geometry.RootCoefficientBound
 
 namespace OAI
 

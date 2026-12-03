@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.ChainResolutionOpposite
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionCohomology
+import NumberTheory.PadicHodge.IntegralComparison.ChainResolutionOpposite
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionCohomology
 
 /-! # Chain Cohomology -/
 

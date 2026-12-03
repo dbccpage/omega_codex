@@ -1,5 +1,5 @@
-import analysis.quantum.ppt_square.PencilPoints
-import analysis.quantum.ppt_square.QuadraticEvaluation
+import Analysis.Quantum.PPTSquare.PencilPoints
+import Analysis.Quantum.PPTSquare.QuadraticEvaluation
 
 namespace OAI
 

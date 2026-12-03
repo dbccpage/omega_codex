@@ -1,5 +1,5 @@
-import computability.vpvnp.VerifierMachineSelector
-import computability.vpvnp.VerifierMachineCell
+import Computability.VPVNP.VerifierMachineSelector
+import Computability.VPVNP.VerifierMachineCell
 
 /-!
 # Boolean register transitions for the coefficient machine

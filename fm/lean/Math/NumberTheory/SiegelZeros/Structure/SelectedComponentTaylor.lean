@@ -1,5 +1,5 @@
-import number_theory.siegel_zeros.differentials.DerivativeGeneratorBridge
-import number_theory.siegel_zeros.local_algebra.LocalResidueTaylor
+import NumberTheory.SiegelZeros.Differentials.DerivativeGeneratorBridge
+import NumberTheory.SiegelZeros.LocalAlgebra.LocalResidueTaylor
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.determinantal.SchurDifferentials
+import Algebra.Determinantal.SchurDifferentials
 
 namespace OAI
 

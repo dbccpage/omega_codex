@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ConcreteSmoothGlobalUnit
-import algebraic_topology.cohomology.singular.LocallyZeroCochains
+import AlgebraicGeometry.ComplexMultiplication.ConcreteSmoothGlobalUnit
+import AlgebraicTopology.Cohomology.Singular.LocallyZeroCochains
 
 /-! # Concrete Singular Global Restriction -/
 

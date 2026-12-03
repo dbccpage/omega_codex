@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.probability.PhysicalMarkedRecord
+import NumberTheory.Jacobsthal.Probability.PhysicalMarkedRecord
 
 namespace OAI
 

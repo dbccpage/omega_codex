@@ -1,5 +1,5 @@
-import optimization.linear_programming.geometry.OracleSegments
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.Geometry.OracleSegments
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Fixed control flow for the geometric label call, including the two terminal tags. -/
 namespace OAI

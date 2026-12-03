@@ -1,11 +1,11 @@
 import Mathlib
-import geometry.split_tangent.LeafJetAtlas
-import geometry.split_tangent.Basic
-import geometry.split_tangent.CompactLeafQuotient
-import geometry.split_tangent.GlobalTopologicalProduct
-import geometry.split_tangent.LeafProducts
-import geometry.split_tangent.HolomorphicLeafBasic
-import geometry.split_tangent.RationalVariation
+import Geometry.SplitTangent.LeafJetAtlas
+import Geometry.SplitTangent.Basic
+import Geometry.SplitTangent.CompactLeafQuotient
+import Geometry.SplitTangent.GlobalTopologicalProduct
+import Geometry.SplitTangent.LeafProducts
+import Geometry.SplitTangent.HolomorphicLeafBasic
+import Geometry.SplitTangent.RationalVariation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaProperAction
+import NumberTheory.CubicMoment.Theta.CubicThetaProperAction
 import Mathlib.Topology.Bases
 
 namespace OAI

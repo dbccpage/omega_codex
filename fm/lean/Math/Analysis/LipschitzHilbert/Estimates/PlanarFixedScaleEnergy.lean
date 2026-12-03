@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.WeightedPacketEnergy
-import analysis.lipschitz_hilbert.estimates.SlicedIntegral
+import Analysis.LipschitzHilbert.Packets.WeightedPacketEnergy
+import Analysis.LipschitzHilbert.Estimates.SlicedIntegral
 import Mathlib.MeasureTheory.SpecificCodomains.WithLp
 
 namespace OAI

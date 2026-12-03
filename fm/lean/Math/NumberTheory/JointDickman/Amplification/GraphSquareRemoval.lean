@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.FiniteGraphKernel
-import number_theory.joint_dickman.probability.CutNormTriangle
+import NumberTheory.JointDickman.Probability.FiniteGraphKernel
+import NumberTheory.JointDickman.Probability.CutNormTriangle
 
 namespace OAI
 

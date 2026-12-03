@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.LineBundleIsoGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Iff
+import RepresentationTheory.Theta.Geometric.LineBundleIsoGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Iff
 
 /-! # Disjoint Line Iso Gluing -/
 

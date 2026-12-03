@@ -1,5 +1,5 @@
-import probability.fk_maps.ConditionedTrees
-import probability.fk_maps.RootedLaw
+import Probability.FKMaps.ConditionedTrees
+import Probability.FKMaps.RootedLaw
 
 namespace OAI
 

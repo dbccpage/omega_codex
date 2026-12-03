@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CycleIsomorphismDiffeomorph
-import algebraic_topology.de_rham.comparison.RegularAmbientCohomology
+import AlgebraicTopology.DeRham.Comparison.CycleIsomorphismDiffeomorph
+import AlgebraicTopology.DeRham.Comparison.RegularAmbientCohomology
 
 /-! # Regular Ambient Naturality -/
 

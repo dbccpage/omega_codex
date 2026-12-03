@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.NormalizedCriticalDensity
-import analysis.affine_bernstein.VarianceSeparation
-import analysis.affine_bernstein.EllipticComparison
+import Analysis.AffineBernstein.NormalizedCriticalDensity
+import Analysis.AffineBernstein.VarianceSeparation
+import Analysis.AffineBernstein.EllipticComparison
 
 namespace OAI
 

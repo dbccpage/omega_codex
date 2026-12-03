@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ReconstructionIntegrality
+import NumberTheory.Ostmann.Arithmetic.ReconstructionIntegrality
 
 namespace OAI
 

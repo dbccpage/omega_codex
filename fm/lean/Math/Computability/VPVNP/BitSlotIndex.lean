@@ -1,4 +1,4 @@
-import computability.vpvnp.SlotPacking
+import Computability.VPVNP.SlotPacking
 import Mathlib.Data.Fin.Tuple.Basic
 import Mathlib.Logic.Equiv.Fin.Basic
 

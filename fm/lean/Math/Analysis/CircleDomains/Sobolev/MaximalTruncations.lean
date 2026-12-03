@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.BoundedMaximalL2
+import Analysis.CircleDomains.Sobolev.BoundedMaximalL2
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 

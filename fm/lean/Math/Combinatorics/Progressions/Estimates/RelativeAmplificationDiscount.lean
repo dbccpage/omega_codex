@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.LowDensityAmplification
+import Combinatorics.Progressions.Probability.LowDensityAmplification
 
 namespace OAI
 

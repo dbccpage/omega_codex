@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveDuality
+import NumberTheory.Ostmann.QuadraticSieveDuality
 
 namespace OAI
 

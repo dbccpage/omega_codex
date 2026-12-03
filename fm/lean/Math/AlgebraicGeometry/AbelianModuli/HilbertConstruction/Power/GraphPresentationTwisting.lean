@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.PresentationSectionData
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor_power.Parallelogram
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationAmpleBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TensorPower.Parallelogram
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationAmpleBundle
 
 /-! # Graph Presentation Twisting -/
 

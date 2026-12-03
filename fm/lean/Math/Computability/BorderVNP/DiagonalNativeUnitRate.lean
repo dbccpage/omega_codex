@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeUnitPacket
-import computability.border_vnp.RoutingISATickBudget
-import computability.border_vnp.PackedPotential
+import Computability.BorderVNP.DiagonalNativeUnitPacket
+import Computability.BorderVNP.RoutingISATickBudget
+import Computability.BorderVNP.PackedPotential
 
 /-! # Tick budget for the real unit branch of the signed diagonal evaluator
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPatternWindowGain
-import number_theory.ostmann.arithmetic.MovingSpectatorCost
+import NumberTheory.Ostmann.Arithmetic.MovingPatternWindowGain
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCost
 
 namespace OAI
 

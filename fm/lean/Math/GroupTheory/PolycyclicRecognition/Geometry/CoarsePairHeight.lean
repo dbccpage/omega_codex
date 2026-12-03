@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.LipschitzPairReplacement
-import group_theory.polycyclic_recognition.geometry.NormalizedPairHeightTransfer
+import GroupTheory.PolycyclicRecognition.Analysis.LipschitzPairReplacement
+import GroupTheory.PolycyclicRecognition.Geometry.NormalizedPairHeightTransfer
 
 namespace OAI
 

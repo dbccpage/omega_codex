@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.arithmetic.CandidateExceptionalPrimes
-import number_theory.joint_dickman.arithmetic.RequiredPrimeSubset
-import number_theory.joint_dickman.probability.CandidateRootKernel
+import NumberTheory.JointDickman.Arithmetic.CandidateExceptionalPrimes
+import NumberTheory.JointDickman.Arithmetic.RequiredPrimeSubset
+import NumberTheory.JointDickman.Probability.CandidateRootKernel
 
 namespace OAI
 

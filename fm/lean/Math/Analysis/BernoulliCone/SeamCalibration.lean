@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.FoliationSeam
+import Analysis.BernoulliCone.FoliationSeam
 
 namespace OAI
 

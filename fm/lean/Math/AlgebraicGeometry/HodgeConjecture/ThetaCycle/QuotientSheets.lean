@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CoverSmooth
-import algebraic_geometry.hodge_conjecture.theta_cycle.Cover
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CoverSmooth
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.Cover
 
 /-! # Quotient Sheets -/
 

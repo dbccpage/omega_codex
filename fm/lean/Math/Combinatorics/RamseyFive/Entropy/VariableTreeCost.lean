@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.OrientedTreeCost
-import combinatorics.ramsey_five.geometry.OrientedTreeDomains
+import Combinatorics.RamseyFive.Entropy.OrientedTreeCost
+import Combinatorics.RamseyFive.Geometry.OrientedTreeDomains
 
 namespace OAI
 

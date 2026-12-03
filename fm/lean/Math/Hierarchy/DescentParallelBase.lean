@@ -1,4 +1,4 @@
-import hierarchy.DescentSharedCableSerial
+import Hierarchy.DescentSharedCableSerial
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

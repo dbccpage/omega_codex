@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.UniformOrdinalStageName
-import computability.degree_rigidity.constructibility.UniformDefinedSubsetName
+import Computability.DegreeRigidity.Constructibility.UniformOrdinalStageName
+import Computability.DegreeRigidity.Constructibility.UniformDefinedSubsetName
 
 namespace OAI
 

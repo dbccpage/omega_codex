@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.CommonOpenAlgebra
-import arithmetic_geometry.models.spreading_out.HypersurfaceScalarExtension
+import ArithmeticGeometry.Models.SpreadingOut.CommonOpenAlgebra
+import ArithmeticGeometry.Models.SpreadingOut.HypersurfaceScalarExtension
 import Mathlib.RingTheory.Polynomial.RationalRoot
 import Mathlib.RingTheory.MvPolynomial.Basic
 

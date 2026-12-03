@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.finite.RegularPrincipalSupport
-import algebraic_geometry.divisors.line_bundles.finite.ParentGraphProjection
+import AlgebraicGeometry.Divisors.LineBundles.Finite.RegularPrincipalSupport
+import AlgebraicGeometry.Divisors.LineBundles.Finite.ParentGraphProjection
 
 /-! # Section Common Restriction -/
 

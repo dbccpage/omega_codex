@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.affine.SectionZeroSupport
-import algebraic_geometry.cycle_class.thom.normalization.GraphSectionCup
-import algebraic_geometry.cycle_class.thom.normalization.ParentGraphImage
+import AlgebraicGeometry.CycleClass.Thom.Affine.SectionZeroSupport
+import AlgebraicGeometry.CycleClass.Thom.Normalization.GraphSectionCup
+import AlgebraicGeometry.CycleClass.Thom.Normalization.ParentGraphImage
 
 /-! # Cup -/
 

@@ -1,4 +1,4 @@
-import ring_theory.bass_trace.OrbitAreas
+import RingTheory.BassTrace.OrbitAreas
 
 namespace OAI
 

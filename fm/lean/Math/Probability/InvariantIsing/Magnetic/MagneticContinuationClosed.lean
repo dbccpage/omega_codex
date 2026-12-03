@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticSquareSlabConvex
-import probability.invariant_ising.magnetic.MagneticHeatContinuity
+import Probability.InvariantIsing.Magnetic.MagneticSquareSlabConvex
+import Probability.InvariantIsing.Magnetic.MagneticHeatContinuity
 
 namespace OAI
 

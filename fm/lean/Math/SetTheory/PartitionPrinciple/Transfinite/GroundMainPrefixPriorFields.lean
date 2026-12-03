@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.GroundMainPrefixLimitCoverageGraph
+import SetTheory.PartitionPrinciple.Transfinite.GroundMainPrefixLimitCoverageGraph
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.Diagonal
+import RepresentationTheory.FoulkesSixth.Diagonal
 
 namespace OAI
 

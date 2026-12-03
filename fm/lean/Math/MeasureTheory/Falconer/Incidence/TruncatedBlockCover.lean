@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.TruncatedBlockBall
-import measure_theory.falconer.geometry.LocalPrefixCover
+import MeasureTheory.Falconer.Incidence.TruncatedBlockBall
+import MeasureTheory.Falconer.Geometry.LocalPrefixCover
 
 namespace OAI
 

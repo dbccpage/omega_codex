@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireInstalledFinish
-import hierarchy.TaggedWireTurnStartRead
+import Hierarchy.TaggedWireInstalledFinish
+import Hierarchy.TaggedWireTurnStartRead
 
 namespace OAI
 /-! # Capacity and native word size of all five stored turn fields -/

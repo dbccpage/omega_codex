@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalTreeLaunch
-import computability.quantum_factoring.RetainedNodeFilter
-import computability.quantum_factoring.RetrospectiveTree
+import Computability.QuantumFactoring.PhysicalTreeLaunch
+import Computability.QuantumFactoring.RetainedNodeFilter
+import Computability.QuantumFactoring.RetrospectiveTree
 
 namespace OAI
 

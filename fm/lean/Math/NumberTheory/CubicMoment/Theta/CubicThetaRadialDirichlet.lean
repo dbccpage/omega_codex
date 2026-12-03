@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedRadialPoles
-import number_theory.cubic_moment.theta.CubicThetaAngularGammaEquation
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedRadialPoles
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularGammaEquation
 
 namespace OAI
 

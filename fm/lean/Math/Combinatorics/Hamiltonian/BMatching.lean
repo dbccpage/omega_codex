@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.MinorDuality
+import Combinatorics.Hamiltonian.MinorDuality
 
 namespace OAI
 

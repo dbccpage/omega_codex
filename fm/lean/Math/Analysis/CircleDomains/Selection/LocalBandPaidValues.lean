@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.RealBandPaidValues
+import Analysis.CircleDomains.Selection.RealBandPaidValues
 
 namespace OAI
 

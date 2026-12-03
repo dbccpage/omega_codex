@@ -1,4 +1,4 @@
-import analysis.o_infinity.ClockPolar
+import Analysis.OInfinity.ClockPolar
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.rational_hitting.SignedBinary
+import Computability.RationalHitting.SignedBinary
 
 namespace OAI
 

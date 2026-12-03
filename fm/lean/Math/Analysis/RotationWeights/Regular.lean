@@ -1,4 +1,4 @@
-import analysis.rotation_weights.Model
+import Analysis.RotationWeights.Model
 
 namespace OAI
 

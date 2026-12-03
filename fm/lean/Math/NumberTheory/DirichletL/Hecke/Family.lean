@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.Theta
+import NumberTheory.DirichletL.Hecke.Theta
 import Mathlib.NumberTheory.NumberField.Cyclotomic.Three
 import Mathlib.NumberTheory.MulChar.Lemmas
 import Mathlib.RingTheory.Ideal.Quotient.Operations

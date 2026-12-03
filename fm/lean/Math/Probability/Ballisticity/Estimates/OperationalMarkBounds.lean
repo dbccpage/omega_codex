@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.BadOccupationLimit
-import probability.ballisticity.stationary.ArrayMarkTests
+import Probability.Ballisticity.Estimates.BadOccupationLimit
+import Probability.Ballisticity.Stationary.ArrayMarkTests
 
 namespace OAI
 

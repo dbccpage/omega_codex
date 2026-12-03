@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.CosecantRowSum
-import number_theory.ostmann.quadratic.KernelEigenvalueBound
-import number_theory.ostmann.preliminaries.HermitianNormBound
+import NumberTheory.Ostmann.Preliminaries.CosecantRowSum
+import NumberTheory.Ostmann.Quadratic.KernelEigenvalueBound
+import NumberTheory.Ostmann.Preliminaries.HermitianNormBound
 
 namespace OAI
 

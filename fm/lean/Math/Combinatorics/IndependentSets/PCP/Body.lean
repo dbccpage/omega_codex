@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Ambient
-import combinatorics.independent_sets.pcp.Driver
+import Combinatorics.IndependentSets.PCP.Ambient
+import Combinatorics.IndependentSets.PCP.Driver
 
 namespace OAI
 

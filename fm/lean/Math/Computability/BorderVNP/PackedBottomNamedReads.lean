@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomReportCursors
-import computability.border_vnp.PackedGridReportedUse
+import Computability.BorderVNP.PackedBottomReportCursors
+import Computability.BorderVNP.PackedGridReportedUse
 
 /-! # Physical compact report bits and the original verifier's named uses
 

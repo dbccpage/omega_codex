@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceAngularGridRebase
-import analysis.lipschitz_hilbert.trees.SourceDensityModel
+import Analysis.LipschitzHilbert.Phase.SourceAngularGridRebase
+import Analysis.LipschitzHilbert.Trees.SourceDensityModel
 
 namespace OAI
 

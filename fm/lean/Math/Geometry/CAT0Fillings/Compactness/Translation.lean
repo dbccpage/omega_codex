@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.currents.Basic
-import geometry.cat0_fillings.compactness.Ascoli
-import geometry.cat0_fillings.compactness.Convolution
+import Geometry.CAT0Fillings.Currents.Basic
+import Geometry.CAT0Fillings.Compactness.Ascoli
+import Geometry.CAT0Fillings.Compactness.Convolution
 
 namespace OAI
 

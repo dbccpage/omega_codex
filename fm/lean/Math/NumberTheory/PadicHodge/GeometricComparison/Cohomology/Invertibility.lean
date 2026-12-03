@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cohomology.FrobeniusDefinition
-import number_theory.padic_hodge.geometric_comparison.cohomology.Good
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.FrobeniusDefinition
+import NumberTheory.PadicHodge.GeometricComparison.Cohomology.Good
 
 /-! # Invertibility -/
 

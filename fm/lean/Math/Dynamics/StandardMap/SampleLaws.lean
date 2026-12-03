@@ -1,4 +1,4 @@
-import dynamics.standard_map.RescaledArrays
+import Dynamics.StandardMap.RescaledArrays
 
 namespace OAI
 

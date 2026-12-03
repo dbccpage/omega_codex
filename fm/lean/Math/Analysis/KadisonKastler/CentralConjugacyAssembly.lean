@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedCentralDecomposition
-import analysis.kadison_kastler.NearSeparableGenerators
+import Analysis.KadisonKastler.PublishedCentralDecomposition
+import Analysis.KadisonKastler.NearSeparableGenerators
 
 namespace OAI
 

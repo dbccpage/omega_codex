@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.BoundedScalar
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.BoundedScalar
 
 /-! # Heisenberg Lattice -/
 

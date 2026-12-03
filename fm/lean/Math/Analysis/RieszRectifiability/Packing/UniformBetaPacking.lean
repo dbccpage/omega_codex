@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.riesz_rectifiability.packing.FiniteSeedPacking
-import analysis.riesz_rectifiability.packing.NoFlatDescendantPacking
-import analysis.riesz_rectifiability.flatness.FlatSeedGlobalCharge
-import analysis.riesz_rectifiability.flatness.GlobalFlatSeedSelection
-import analysis.riesz_rectifiability.nets.RelativeCellMass
+import Analysis.RieszRectifiability.Packing.FiniteSeedPacking
+import Analysis.RieszRectifiability.Packing.NoFlatDescendantPacking
+import Analysis.RieszRectifiability.Flatness.FlatSeedGlobalCharge
+import Analysis.RieszRectifiability.Flatness.GlobalFlatSeedSelection
+import Analysis.RieszRectifiability.Nets.RelativeCellMass
 
 namespace OAI
 

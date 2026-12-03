@@ -1,5 +1,5 @@
-import computability.near_square_root.FixedCandidateCRTHalfStageModel
-import computability.near_square_root.FixedCandidateCRTHalfStageBounds
+import Computability.NearSquareRoot.FixedCandidateCRTHalfStageModel
+import Computability.NearSquareRoot.FixedCandidateCRTHalfStageBounds
 
 /-! # One complete native CRT half-stage from its generated guarded batches -/
 

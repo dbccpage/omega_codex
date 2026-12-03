@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaScalarResidue
-import number_theory.cubic_moment.theta.CubicThetaHeightReduction
+import NumberTheory.CubicMoment.Theta.CubicThetaScalarResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaHeightReduction
 
 namespace OAI
 

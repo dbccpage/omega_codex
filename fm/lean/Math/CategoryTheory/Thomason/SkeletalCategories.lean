@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.GlobularComplexes
+import CategoryTheory.Thomason.GlobularComplexes
 
 namespace OAI
 

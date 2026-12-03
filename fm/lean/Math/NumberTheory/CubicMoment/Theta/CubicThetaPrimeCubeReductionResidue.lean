@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeReductionPhase
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeReductionPhase
 
 namespace OAI
 

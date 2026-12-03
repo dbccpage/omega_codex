@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FullAtomTransferWeight
-import number_theory.ostmann.construction.InsertedAtomAssignment
+import NumberTheory.Ostmann.Construction.FullAtomTransferWeight
+import NumberTheory.Ostmann.Construction.InsertedAtomAssignment
 
 namespace OAI
 

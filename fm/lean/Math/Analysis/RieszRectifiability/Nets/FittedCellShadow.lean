@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.projections.ProjectionDiskCoordinates
-import analysis.riesz_rectifiability.projections.ProjectionConditionedRegions
-import analysis.riesz_rectifiability.flatness.ContractedAffineHausdorffPatch
+import Analysis.RieszRectifiability.Projections.ProjectionDiskCoordinates
+import Analysis.RieszRectifiability.Projections.ProjectionConditionedRegions
+import Analysis.RieszRectifiability.Flatness.ContractedAffineHausdorffPatch
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeProbability
-import analysis.lipschitz_hilbert.trees.FiniteGoodPath
+import Analysis.LipschitzHilbert.Trees.SourceTreeProbability
+import Analysis.LipschitzHilbert.Trees.FiniteGoodPath
 
 namespace OAI
 

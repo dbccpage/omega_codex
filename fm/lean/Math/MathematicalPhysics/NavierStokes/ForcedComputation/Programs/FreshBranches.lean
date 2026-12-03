@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FreshMachine
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteRecorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FreshMachine
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteRecorder
 
 namespace OAI
 

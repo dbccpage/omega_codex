@@ -1,5 +1,5 @@
-import hierarchy.DescentScalarPathTableRoom
-import hierarchy.DescentOrdinaryVenueClip
+import Hierarchy.DescentScalarPathTableRoom
+import Hierarchy.DescentOrdinaryVenueClip
 
 namespace OAI
 /-! # All dated path names fit the word used to address their actual return book -/

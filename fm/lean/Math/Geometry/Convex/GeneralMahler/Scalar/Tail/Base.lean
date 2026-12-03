@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.Grid
+import Geometry.Convex.GeneralMahler.Scalar.Grid
 
 namespace OAI
 /-! Tail jets use log coordinate t, denoted y here. This implements D=x∂_x. -/

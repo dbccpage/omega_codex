@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.dynamics.FiniteMarkovPath
-import probability.sk_barriers.scalar.ScalarHierarchyMass
-import probability.sk_barriers.scalar.ScalarSemigroup
+import Probability.SKBarriers.Dynamics.FiniteMarkovPath
+import Probability.SKBarriers.Scalar.ScalarHierarchyMass
+import Probability.SKBarriers.Scalar.ScalarSemigroup
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.localization.DerivedTruncationCohomology
+import Algebra.Finitistic.Localization.DerivedTruncationCohomology
 
 namespace OAI
 noncomputable section

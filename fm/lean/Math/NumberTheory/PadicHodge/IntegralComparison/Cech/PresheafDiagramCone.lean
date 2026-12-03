@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.cech.PresheafDiagramProduct
-import number_theory.padic_hodge.integral_comparison.cech.ComplexDiagramMapLaws
+import NumberTheory.PadicHodge.IntegralComparison.Cech.PresheafDiagramProduct
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexDiagramMapLaws
 
 /-! # Presheaf Diagram Cone -/
 

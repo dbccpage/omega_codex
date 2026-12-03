@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarRatioTransfer
-import measure_theory.falconer.estimates.ScalarScaledCard
+import MeasureTheory.Falconer.Estimates.ScalarRatioTransfer
+import MeasureTheory.Falconer.Estimates.ScalarScaledCard
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.coefficients.IntrinsicDivergenceCoefficients
-import geometry.nodal_sets.elliptic.RealDivergenceLimit
+import Geometry.NodalSets.Coefficients.IntrinsicDivergenceCoefficients
+import Geometry.NodalSets.Elliptic.RealDivergenceLimit
 
 namespace OAI
 

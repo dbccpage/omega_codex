@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.CoverTrace
+import NumberTheory.DirichletL.Eisenstein.CoverTrace
 
 namespace OAI
 

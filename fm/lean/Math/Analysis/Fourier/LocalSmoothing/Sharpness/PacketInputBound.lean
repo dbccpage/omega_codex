@@ -1,4 +1,4 @@
-import analysis.fourier.local_smoothing.sharpness.CriticalNorm
+import Analysis.Fourier.LocalSmoothing.Sharpness.CriticalNorm
 
 open OAI.Analysis.Fourier.Wave
 

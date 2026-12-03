@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceSlottedLattice
-import analysis.lipschitz_hilbert.phase.PlanarSliceFourierAngular
+import Analysis.LipschitzHilbert.Trees.SourceSlottedLattice
+import Analysis.LipschitzHilbert.Phase.PlanarSliceFourierAngular
 
 namespace OAI
 

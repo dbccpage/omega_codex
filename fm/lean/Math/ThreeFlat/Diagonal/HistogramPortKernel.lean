@@ -1,7 +1,7 @@
-import three_flat.diagonal.SelectorPortKernel
-import three_flat.diagonal.MotifDemandPadding
-import three_flat.diagonal.MotifHistogram
-import three_flat.diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.SelectorPortKernel
+import ThreeFlat.Diagonal.MotifDemandPadding
+import ThreeFlat.Diagonal.MotifHistogram
+import ThreeFlat.Diagonal.MotifBinaryPacking
 
 namespace OAI
 /-! # Histogram-indexed kernels for arbitrarily padded motif widths

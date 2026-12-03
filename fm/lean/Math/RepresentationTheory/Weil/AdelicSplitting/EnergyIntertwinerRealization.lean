@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.LocalSurjectivity
-import representation_theory.weil.unitary_splitting.EnergyIntertwinerNormalization
+import RepresentationTheory.Weil.AdelicSplitting.LocalSurjectivity
+import RepresentationTheory.Weil.UnitarySplitting.EnergyIntertwinerNormalization
 
 /-! # Energy Intertwiner Realization -/
 

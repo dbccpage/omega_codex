@@ -1,9 +1,9 @@
-import hierarchy.DescentOriginalPacketTrunk
-import hierarchy.DescentOriginalPacketMeta
-import hierarchy.DescentOriginalCapturedRanks
-import hierarchy.DescentOriginalStemFields
-import hierarchy.DescentOriginalStemPostedRun
-import hierarchy.DescentStemPublishedCoordinates
+import Hierarchy.DescentOriginalPacketTrunk
+import Hierarchy.DescentOriginalPacketMeta
+import Hierarchy.DescentOriginalCapturedRanks
+import Hierarchy.DescentOriginalStemFields
+import Hierarchy.DescentOriginalStemPostedRun
+import Hierarchy.DescentStemPublishedCoordinates
 
 namespace OAI
 /-! # Native rank and signed-window inputs obtained from one selected root packet -/

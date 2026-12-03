@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideBallotWords
-import hierarchy.ProbeFixedPostings
-import hierarchy.ProbeFixedElectionPages
+import Hierarchy.TaggedWideBallotWords
+import Hierarchy.ProbeFixedPostings
+import Hierarchy.ProbeFixedElectionPages
 
 namespace OAI
 /-! # Address bounds for the native ballot code and histogram fields -/

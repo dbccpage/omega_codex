@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.ThirdIsometry
-import analysis.pde.elliptic.boundary.fourth.Tensor
+import Analysis.PDE.Schauder.Calculus.ThirdIsometry
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tensor
 
 noncomputable section
 namespace OAI.Analysis.PDE.Schauder

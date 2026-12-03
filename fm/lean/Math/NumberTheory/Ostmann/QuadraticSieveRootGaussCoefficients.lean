@@ -1,5 +1,5 @@
-import number_theory.ostmann.QuadraticSieveGaussMellin
-import number_theory.ostmann.QuadraticSieveMellinSeparationScale
+import NumberTheory.Ostmann.QuadraticSieveGaussMellin
+import NumberTheory.Ostmann.QuadraticSieveMellinSeparationScale
 
 namespace OAI
 

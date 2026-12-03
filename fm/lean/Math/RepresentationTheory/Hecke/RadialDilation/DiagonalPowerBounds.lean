@@ -1,7 +1,7 @@
-import representation_theory.hecke.radial_dilation.DiagonalUnits
-import representation_theory.hecke.radial_dilation.QuadraticCommutator
-import representation_theory.hecke.radial_dilation.PositionReindex
-import representation_theory.hecke.radial_dilation.SymplecticSwap
+import RepresentationTheory.Hecke.RadialDilation.DiagonalUnits
+import RepresentationTheory.Hecke.RadialDilation.QuadraticCommutator
+import RepresentationTheory.Hecke.RadialDilation.PositionReindex
+import RepresentationTheory.Hecke.RadialDilation.SymplecticSwap
 
 /-! # Diagonal Power Bounds -/
 

@@ -1,4 +1,4 @@
-import group_theory.thompson.InvariantMean
+import GroupTheory.Thompson.InvariantMean
 import Mathlib.Topology.Ultrafilter
 import Mathlib.Topology.Instances.Real.Lemmas
 import Mathlib.Topology.Compactness.Compact

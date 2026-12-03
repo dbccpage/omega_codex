@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.PointRelations
-import algebraic_geometry.hilbert_scheme.presentations.coordinate.GrassmannianBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.PointRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.Coordinate.GrassmannianBaseChange
 import Mathlib.RingTheory.LocalProperties.FinitePresentation
 import Mathlib.RingTheory.Flat.Localization
 

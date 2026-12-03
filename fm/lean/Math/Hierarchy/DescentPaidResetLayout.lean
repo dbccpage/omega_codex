@@ -1,4 +1,4 @@
-import hierarchy.DescentResetPlacementPrice
+import Hierarchy.DescentResetPlacementPrice
 
 namespace OAI
 namespace Hierarchy.DescentColonies

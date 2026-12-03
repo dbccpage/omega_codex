@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.RelativeContiguity
+import CategoryTheory.Thomason.RelativeContiguity
 
 namespace OAI
 

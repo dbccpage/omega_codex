@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FiniteDependentPMFBind
+import Combinatorics.Progressions.Estimates.FiniteDependentPMFBind
 
 namespace OAI
 

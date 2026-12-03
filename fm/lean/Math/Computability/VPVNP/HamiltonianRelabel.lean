@@ -1,5 +1,5 @@
-import computability.vpvnp.Hamiltonian
-import computability.vpvnp.Circuits
+import Computability.VPVNP.Hamiltonian
+import Computability.VPVNP.Circuits
 
 /-!
 # Weighted directed Hamiltonian cycles on a finite vertex type

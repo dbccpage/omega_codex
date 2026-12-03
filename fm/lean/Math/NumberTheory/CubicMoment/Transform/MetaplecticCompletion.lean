@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.ShortMoebiusPolynomials
-import number_theory.cubic_moment.estimates.PrimeToThreeIdeals
-import number_theory.cubic_moment.angular.AngularAlgebra
+import NumberTheory.CubicMoment.Estimates.ShortMoebiusPolynomials
+import NumberTheory.CubicMoment.Estimates.PrimeToThreeIdeals
+import NumberTheory.CubicMoment.Angular.AngularAlgebra
 import Mathlib.RingTheory.MvPowerSeries.Expand
 
 namespace OAI

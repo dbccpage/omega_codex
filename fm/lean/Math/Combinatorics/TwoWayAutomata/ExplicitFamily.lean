@@ -1,4 +1,4 @@
-import combinatorics.two_way_automata.DeterministicBound
+import Combinatorics.TwoWayAutomata.DeterministicBound
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CollisionCellChoice
-import number_theory.ostmann.preliminaries.StableSummandTails
+import NumberTheory.Ostmann.Construction.CollisionCellChoice
+import NumberTheory.Ostmann.Preliminaries.StableSummandTails
 
 namespace OAI
 

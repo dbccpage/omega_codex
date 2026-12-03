@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMPaidWidthCore
+import Hierarchy.ProtocolRAMPaidWidthCore
 
 namespace OAI
 /-! # Replaying paid widths from a preserved archive prefix -/

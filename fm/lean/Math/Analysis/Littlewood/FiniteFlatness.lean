@@ -1,6 +1,6 @@
-import analysis.littlewood.MinimizingFamily
-import measure_theory.integral.BoundedMoments
-import analysis.littlewood.Main
+import Analysis.Littlewood.MinimizingFamily
+import MeasureTheory.Integral.BoundedMoments
+import Analysis.Littlewood.Main
 
 namespace OAI
 

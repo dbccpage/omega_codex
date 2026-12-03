@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.CoordinateBilinearExpansion
-import group_theory.polycyclic_recognition.algebra.NormalizedWordBrackets
+import GroupTheory.PolycyclicRecognition.Algebra.CoordinateBilinearExpansion
+import GroupTheory.PolycyclicRecognition.Algebra.NormalizedWordBrackets
 
 namespace OAI
 

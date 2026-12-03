@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarStripBootSize
-import hierarchy.ProtocolRAMCalendarStripSeen
+import Hierarchy.ProtocolRAMCalendarStripBootSize
+import Hierarchy.ProtocolRAMCalendarStripSeen
 
 namespace OAI
 /-! # The private selector rectangle survives every earlier native calendar event -/

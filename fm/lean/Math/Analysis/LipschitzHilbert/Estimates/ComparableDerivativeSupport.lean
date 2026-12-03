@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineCommutatorDerivative
-import analysis.lipschitz_hilbert.fourier.LineGeometricSchur
+import Analysis.LipschitzHilbert.Fourier.LineCommutatorDerivative
+import Analysis.LipschitzHilbert.Fourier.LineGeometricSchur
 
 namespace OAI
 

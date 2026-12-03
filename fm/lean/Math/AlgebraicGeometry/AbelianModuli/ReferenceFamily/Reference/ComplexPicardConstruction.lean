@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ComplexPicardBijection
-import algebraic_geometry.abelian_moduli.reference_family.reference.PicardMonomorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ComplexPicardBijection
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.PicardMonomorphism
 
 /-! # Complex Picard Construction -/
 

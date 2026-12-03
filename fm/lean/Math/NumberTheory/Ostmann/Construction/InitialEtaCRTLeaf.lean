@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.DecompositionAmplitude
-import number_theory.ostmann.construction.InitialEtaCRTPoisson
-import number_theory.ostmann.construction.InitialEtaCRTSupport
+import NumberTheory.Ostmann.Construction.DecompositionAmplitude
+import NumberTheory.Ostmann.Construction.InitialEtaCRTPoisson
+import NumberTheory.Ostmann.Construction.InitialEtaCRTSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.PhysicalClock
+import MathematicalPhysics.Heisenberg.PhysicalClock
 
 namespace OAI
 

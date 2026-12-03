@@ -1,5 +1,5 @@
-import hierarchy.DescentProfiledOrdinarySignedGuard
-import hierarchy.DescentProfiledOrdinaryUniformAxes
+import Hierarchy.DescentProfiledOrdinarySignedGuard
+import Hierarchy.DescentProfiledOrdinaryUniformAxes
 
 namespace OAI
 /-! # Choosing the signed guard address exponent before the tail and the divisor -/

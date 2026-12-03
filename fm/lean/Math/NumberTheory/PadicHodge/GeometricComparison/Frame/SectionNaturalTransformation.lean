@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.crystalline.FrameComplexFunctor
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.ResolutionFunctor
+import NumberTheory.PadicHodge.GeometricComparison.Crystalline.FrameComplexFunctor
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.ResolutionFunctor
 
 /-! # Section Natural Transformation -/
 

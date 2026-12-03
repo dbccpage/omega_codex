@@ -1,9 +1,9 @@
-import algebraic_geometry.resolution.blowups.ProtectedPatternChart
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonHeads
-import algebraic_geometry.resolution.blowups.control_prefix.ComparisonFactorizationTo
-import algebraic_geometry.resolution.blowups.ideal_sheaf.UnitOpenRestriction
-import algebraic_geometry.resolution.blowups.global.PrincipalBlowup
-import algebraic_geometry.resolution.blowups.global_blowup.OpenComparison
+import AlgebraicGeometry.Resolution.Blowups.ProtectedPatternChart
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonHeads
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.ComparisonFactorizationTo
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.UnitOpenRestriction
+import AlgebraicGeometry.Resolution.Blowups.Global.PrincipalBlowup
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.OpenComparison
 
 /-! # Protected Pattern Chart Step -/
 

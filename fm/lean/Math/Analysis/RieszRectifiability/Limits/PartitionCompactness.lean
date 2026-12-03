@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.ApproximationComparison
+import Analysis.RieszRectifiability.Kernel.ApproximationComparison
 
 namespace OAI
 

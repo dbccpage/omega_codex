@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.DegreeCoordinateRelations
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialKernel
-import algebraic_geometry.hilbert_scheme.presentations.DegreeGeneratedIdeal
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeCoordinateRelations
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialKernel
+import AlgebraicGeometry.HilbertScheme.Presentations.DegreeGeneratedIdeal
 
 /-! # Degree Coordinate Recovery -/
 

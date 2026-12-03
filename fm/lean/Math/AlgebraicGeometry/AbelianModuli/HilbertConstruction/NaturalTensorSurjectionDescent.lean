@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.MapSurjectiveGenerators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.MapSurjectiveGenerators
 
 /-! # Natural Tensor Surjection Descent -/
 

@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.DensePolynomialProgramAdd
-import algorithms.subexponential_sat.sqrt_log.DensePolynomialProgramPorts
-import algorithms.subexponential_sat.sqrt_log.RingScanServiceBasic
-import algorithms.subexponential_sat.sqrt_log.CRTLocalProgramLoops
-import algorithms.subexponential_sat.SubexpConvolutionPairSpec
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.DensePolynomialProgramAdd
+import Algorithms.SubexponentialSAT.SqrtLog.DensePolynomialProgramPorts
+import Algorithms.SubexponentialSAT.SqrtLog.RingScanServiceBasic
+import Algorithms.SubexponentialSAT.SqrtLog.CRTLocalProgramLoops
+import Algorithms.SubexponentialSAT.SubexpConvolutionPairSpec
 
 namespace OAI.Algorithms
 

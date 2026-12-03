@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.interpolation.ArrayTangentConsistency
-import probability.perceptron.cavity.BulkMarkedArray
+import Probability.Perceptron.Interpolation.ArrayTangentConsistency
+import Probability.Perceptron.Cavity.BulkMarkedArray
 
 namespace OAI
 

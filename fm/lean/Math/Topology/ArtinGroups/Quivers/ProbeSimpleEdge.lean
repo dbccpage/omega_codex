@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.coxeter.AltList
-import topology.artin_groups.coxeter.OrdinaryCoxeterMatrix
-import topology.artin_groups.quivers.ProbeVertex
+import Topology.ArtinGroups.Coxeter.AltList
+import Topology.ArtinGroups.Coxeter.OrdinaryCoxeterMatrix
+import Topology.ArtinGroups.Quivers.ProbeVertex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.InactivePrincipalLaw
-import combinatorics.progressions.sampling.PrincipalSamplingScale
+import Combinatorics.Progressions.Probability.InactivePrincipalLaw
+import Combinatorics.Progressions.Sampling.PrincipalSamplingScale
 
 namespace OAI
 

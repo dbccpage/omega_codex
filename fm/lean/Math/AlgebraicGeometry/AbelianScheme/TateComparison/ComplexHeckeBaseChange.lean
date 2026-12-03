@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.ComplexAlbaneseEnd
-import algebraic_geometry.abelian_scheme.tate_comparison.PointedMapNormalization
+import AlgebraicGeometry.AbelianScheme.TateComparison.ComplexAlbaneseEnd
+import AlgebraicGeometry.AbelianScheme.TateComparison.PointedMapNormalization
 
 /-! # Complex Hecke Base Change -/
 

@@ -1,7 +1,7 @@
-import mathematical_physics.defocusing_nls.linear.SchwartzPoissonSummation
-import mathematical_physics.defocusing_nls.linear.SchwartzTorusSampling
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalLocalization
-import mathematical_physics.defocusing_nls.profile.RadianFourierContinuity
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzPoissonSummation
+import MathematicalPhysics.DefocusingNLS.Linear.SchwartzTorusSampling
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalLocalization
+import MathematicalPhysics.DefocusingNLS.Profile.RadianFourierContinuity
 import Mathlib.Analysis.Real.Pi.Bounds
 
 namespace OAI

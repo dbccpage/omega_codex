@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.AnnularCellPairSelection
+import Analysis.RieszRectifiability.Nets.AnnularCellPairSelection
 
 namespace OAI
 

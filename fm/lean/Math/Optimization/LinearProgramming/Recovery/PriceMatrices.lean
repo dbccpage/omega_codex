@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.LabelBuffers
+import Optimization.LinearProgramming.Geometry.LabelBuffers
 
 /-! Retained register headers and row-major values of a marked subspace's two
 complementary matrices, shared by the input initializer and every price request. -/

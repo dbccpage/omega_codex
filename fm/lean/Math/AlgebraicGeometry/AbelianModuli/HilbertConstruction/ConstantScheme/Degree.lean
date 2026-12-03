@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Scheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Scheme
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 import Mathlib.LinearAlgebra.Dimension.Constructions
 

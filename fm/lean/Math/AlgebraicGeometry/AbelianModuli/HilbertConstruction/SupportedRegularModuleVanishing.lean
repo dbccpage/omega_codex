@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ModuleSupportAnnihilation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ModuleSupportAnnihilation
 import Mathlib.RingTheory.Regular.IsSMulRegular
 import Mathlib.LinearAlgebra.TensorProduct.Basic
 

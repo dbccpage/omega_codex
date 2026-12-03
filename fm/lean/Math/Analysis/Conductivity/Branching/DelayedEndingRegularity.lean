@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.AlignedEndingRegularity
+import Analysis.Conductivity.Branching.AlignedEndingRegularity
 
 namespace OAI
 

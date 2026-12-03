@@ -1,4 +1,4 @@
-import algebra.homology.MapExtend
+import Algebra.Homology.MapExtend
 
 /-! # Map Extend Composition -/
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PairAction
-import group_theory.polycyclic_recognition.analysis.ErgodicDecompositionInput
+import GroupTheory.PolycyclicRecognition.Algebra.PairAction
+import GroupTheory.PolycyclicRecognition.Analysis.ErgodicDecompositionInput
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace
 import Mathlib.Topology.Metrizable.Urysohn
 

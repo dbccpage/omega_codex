@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorEquivalence
 import Mathlib.Algebra.Homology.ShortComplex.ShortExact
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Zero
 

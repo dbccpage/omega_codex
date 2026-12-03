@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.CoordinateTransport
+import Computability.DirectedFeedback.Games.CoordinateTransport
 
 namespace OAI
 

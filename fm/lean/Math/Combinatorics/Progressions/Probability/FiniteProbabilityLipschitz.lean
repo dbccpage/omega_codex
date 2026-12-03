@@ -1,8 +1,8 @@
 import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 import Mathlib.MeasureTheory.Integral.Prod
-import combinatorics.progressions.estimates.BufferedSiteExpansion
-import combinatorics.progressions.estimates.ComplexFiniteMeans
-import combinatorics.progressions.geometry.CompactBoxIntegral
+import Combinatorics.Progressions.Estimates.BufferedSiteExpansion
+import Combinatorics.Progressions.Estimates.ComplexFiniteMeans
+import Combinatorics.Progressions.Geometry.CompactBoxIntegral
 
 namespace OAI
 

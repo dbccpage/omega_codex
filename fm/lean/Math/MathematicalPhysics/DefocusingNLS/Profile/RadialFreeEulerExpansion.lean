@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialFreePochhammer
+import MathematicalPhysics.DefocusingNLS.Profile.RadialFreePochhammer
 
 namespace OAI
 

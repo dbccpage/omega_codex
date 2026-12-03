@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.AffineTubeMass
+import Analysis.RieszRectifiability.Flatness.AffineTubeMass
 
 namespace OAI
 

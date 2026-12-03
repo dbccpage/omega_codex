@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.SignedCyclicFunctional
+import Analysis.KadisonKastler.SignedCyclicFunctional
 
 namespace OAI
 

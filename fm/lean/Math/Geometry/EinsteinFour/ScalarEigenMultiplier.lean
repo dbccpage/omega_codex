@@ -1,4 +1,4 @@
-import geometry.einstein_four.ScalarHomogeneousInteger
+import Geometry.EinsteinFour.ScalarHomogeneousInteger
 
 namespace OAI
 

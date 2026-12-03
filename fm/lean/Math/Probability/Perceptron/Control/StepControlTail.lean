@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.control.StepControl
+import Probability.Perceptron.Control.StepControl
 
 namespace OAI
 

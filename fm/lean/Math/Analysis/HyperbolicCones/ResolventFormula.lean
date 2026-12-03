@@ -1,4 +1,4 @@
-import analysis.hyperbolic_cones.ResolventImaginary
+import Analysis.HyperbolicCones.ResolventImaginary
 
 namespace OAI
 

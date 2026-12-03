@@ -1,5 +1,5 @@
-import probability.sle.mass.InverseMassDilation
-import probability.sle.mass.CanonicalMassContinuity
+import Probability.SLE.Mass.InverseMassDilation
+import Probability.SLE.Mass.CanonicalMassContinuity
 
 namespace OAI
 

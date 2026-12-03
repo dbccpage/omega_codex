@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.IndexedHolderApprox
+import Analysis.PDE.Dirichlet.IndexedHolderApprox
 
 open Set Module Filter
 open scoped Topology ContDiff BoundedContinuousFunction

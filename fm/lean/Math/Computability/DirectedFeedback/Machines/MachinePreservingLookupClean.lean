@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.machines.MachineStateEquiv
-import computability.directed_feedback.machines.MachineCloudPadding
+import Computability.DirectedFeedback.Machines.MachineStateEquiv
+import Computability.DirectedFeedback.Machines.MachineCloudPadding
 
 namespace OAI
 

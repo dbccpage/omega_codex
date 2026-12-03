@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleStagingLiteral
-import computability.near_square_root.ScheduleStagingFallbackComparison
-import computability.near_square_root.ScheduleStagingComparisonPositive
-import computability.near_square_root.ScheduleGeneratorStagedFinal
+import Computability.NearSquareRoot.ScheduleStagingLiteral
+import Computability.NearSquareRoot.ScheduleStagingFallbackComparison
+import Computability.NearSquareRoot.ScheduleStagingComparisonPositive
+import Computability.NearSquareRoot.ScheduleGeneratorStagedFinal
 
 /-! # Comparison certificates for the very same indexed programs whose ROMs are emitted -/
 

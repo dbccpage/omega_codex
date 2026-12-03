@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.packet.Fields
-import analysis.pde.schauder.calculus.PhysicalPushback
+import Analysis.Fourier.WavePackets.Packet.Fields
+import Analysis.PDE.Schauder.Calculus.PhysicalPushback
 
 open Set Module
 open scoped ContDiff

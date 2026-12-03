@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMTurnWindow
-import hierarchy.ProtocolRAMTurnChart
-import hierarchy.ProtocolRAMHalfRole
+import Hierarchy.ProtocolRAMTurnWindow
+import Hierarchy.ProtocolRAMTurnChart
+import Hierarchy.ProtocolRAMHalfRole
 
 namespace OAI
 /-! # The public chronological header, floor-halving table and sparse shelf directory -/

@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.CanonicalWordLow
-import topology.artin_groups.harmonic.FusionExpressionAction
-import topology.artin_groups.complexes.PositiveWordActionAppend
+import Topology.ArtinGroups.Complexes.CanonicalWordLow
+import Topology.ArtinGroups.Harmonic.FusionExpressionAction
+import Topology.ArtinGroups.Complexes.PositiveWordActionAppend
 
 namespace OAI
 

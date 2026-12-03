@@ -1,6 +1,6 @@
-import computability.vpvnp.PairShrinkSurvivingOperands
-import computability.vpvnp.CompressorRecordRefreshArgumentAddress
-import computability.vpvnp.CompressorSlotCoreAccess
+import Computability.VPVNP.PairShrinkSurvivingOperands
+import Computability.VPVNP.CompressorRecordRefreshArgumentAddress
+import Computability.VPVNP.CompressorSlotCoreAccess
 
 /-!
 # Inverse slot-table lookup at a surviving subdivision

@@ -1,4 +1,4 @@
-import analysis.cotype.ProjectionGenerator
+import Analysis.Cotype.ProjectionGenerator
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 
 namespace OAI

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.PacketDataFarGram
+import Analysis.LipschitzHilbert.Geometry.PacketDataFarGram
 
 namespace OAI
 

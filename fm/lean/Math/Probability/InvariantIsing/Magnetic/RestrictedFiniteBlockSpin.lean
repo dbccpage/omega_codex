@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityFiniteCovariancePath
-import probability.invariant_ising.magnetic.RestrictedFiniteSpinTest
-import probability.invariant_ising.magnetic.RestrictedRootedBlock
+import Probability.InvariantIsing.Cavity.CavityFiniteCovariancePath
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteSpinTest
+import Probability.InvariantIsing.Magnetic.RestrictedRootedBlock
 
 namespace OAI
 

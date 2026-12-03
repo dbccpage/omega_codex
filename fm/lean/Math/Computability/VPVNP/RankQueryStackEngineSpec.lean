@@ -1,4 +1,4 @@
-import computability.vpvnp.RankQueryStackNativeFrames
+import Computability.VPVNP.RankQueryStackNativeFrames
 
 /-! # Bank conventions at deterministic Schur subroutine boundaries -/
 

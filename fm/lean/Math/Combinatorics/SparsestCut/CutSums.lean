@@ -1,4 +1,4 @@
-import combinatorics.sparsest_cut.FiniteDuality
+import Combinatorics.SparsestCut.FiniteDuality
 
 namespace OAI
 

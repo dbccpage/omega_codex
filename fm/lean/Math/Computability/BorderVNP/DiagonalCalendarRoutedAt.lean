@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalDeployedIssuedAddresses
-import computability.border_vnp.DiagonalSelectedPreCallSources
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalDeployedIssuedAddresses
+import Computability.BorderVNP.DiagonalSelectedPreCallSources
 
 /-! # Routing a parsed pre-call on the installed calendar -/
 

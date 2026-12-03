@@ -1,5 +1,5 @@
-import probability.switch_chain.MatchingCount
-import probability.switch_chain.SwitchFoundations
+import Probability.SwitchChain.MatchingCount
+import Probability.SwitchChain.SwitchFoundations
 
 namespace OAI
 

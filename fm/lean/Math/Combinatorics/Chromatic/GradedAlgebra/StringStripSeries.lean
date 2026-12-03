@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.shuffle.HNThreshold
-import combinatorics.chromatic.quantum_torus.StringStripDimension
+import Combinatorics.Chromatic.Shuffle.HNThreshold
+import Combinatorics.Chromatic.QuantumTorus.StringStripDimension
 
 namespace OAI
 

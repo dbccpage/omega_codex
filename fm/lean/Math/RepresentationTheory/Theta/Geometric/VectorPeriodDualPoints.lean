@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.VectorPeriodDifferential
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualNaturality
+import RepresentationTheory.Theta.Geometric.VectorPeriodDifferential
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualNaturality
 
 /-! # Vector Period Dual Points -/
 

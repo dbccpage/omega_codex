@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.SparseContraction
+import LinearAlgebra.MatrixFields.Certificates.SparseContraction
 
 namespace OAI
 

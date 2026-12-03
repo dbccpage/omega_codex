@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerDifferential
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerDifferential
 
 /-! # Kahler Metric -/
 

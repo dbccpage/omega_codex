@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.HomologyLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomologyLength
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Complex Euler -/

@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.machines.OrderedLists
-import combinatorics.k_median.machines.UnaryPolynomial
-import combinatorics.k_median.projection.Product
-import combinatorics.k_median.projection.Tables
+import Combinatorics.KMedian.Machines.OrderedLists
+import Combinatorics.KMedian.Machines.UnaryPolynomial
+import Combinatorics.KMedian.Projection.Product
+import Combinatorics.KMedian.Projection.Tables
 
 namespace OAI
 

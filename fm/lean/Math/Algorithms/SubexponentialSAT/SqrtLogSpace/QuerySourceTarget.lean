@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.sqrt_log_space.QueryTupleReadoutSemantics
-import algorithms.subexponential_sat.sqrt_log_space.QueryJetSemantics
-import algorithms.subexponential_sat.sqrt_log_space.HeadSourceLocality
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryTupleReadoutSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryJetSemantics
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HeadSourceLocality
 
 /-! The actual colored source products determine the interpolation target.
 This joins the emitted first-occurrence sum to the existing source diagonal

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaJointMajorant
+import NumberTheory.CubicMoment.Theta.CubicThetaJointMajorant
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarMeasuredOwnedColumn
-import computability.border_vnp.DiagonalCalendarIssuedPlacementData
+import Computability.BorderVNP.DiagonalCalendarMeasuredOwnedColumn
+import Computability.BorderVNP.DiagonalCalendarIssuedPlacementData
 
 /-! # Issued private rows on the calendar's measured funded packet -/
 

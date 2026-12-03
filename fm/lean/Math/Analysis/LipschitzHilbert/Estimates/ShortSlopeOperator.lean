@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.KernelAverageEnergy
-import analysis.lipschitz_hilbert.fourier.VerticalSamplingGeometry
+import Analysis.LipschitzHilbert.Fourier.KernelAverageEnergy
+import Analysis.LipschitzHilbert.Fourier.VerticalSamplingGeometry
 
 namespace OAI
 

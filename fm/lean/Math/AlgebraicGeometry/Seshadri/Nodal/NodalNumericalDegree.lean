@@ -1,6 +1,6 @@
 import Mathlib
-import algebraic_geometry.seshadri.nodal.NodalIdealDegree
-import algebraic_geometry.seshadri.intersection.SurfaceQuadraticEuler
+import AlgebraicGeometry.Seshadri.Nodal.NodalIdealDegree
+import AlgebraicGeometry.Seshadri.Intersection.SurfaceQuadraticEuler
 
 namespace OAI
 

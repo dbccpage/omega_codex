@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.infinitesimal.CentralizerEquations
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.CentralizerEquations
 
 /-! # Adjoint Kernel Field Finite -/
 

@@ -1,4 +1,4 @@
-import analysis.mahler.StripVolume
+import Analysis.Mahler.StripVolume
 import Mathlib.MeasureTheory.Measure.Lebesgue.Complex
 
 namespace OAI

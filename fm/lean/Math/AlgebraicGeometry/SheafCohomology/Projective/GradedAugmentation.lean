@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedNakayama
-import algebraic_geometry.sheaf_cohomology.projective.GradedModuleMk
+import AlgebraicGeometry.SheafCohomology.Projective.GradedNakayama
+import AlgebraicGeometry.SheafCohomology.Projective.GradedModuleMk
 
 /-! # Graded Augmentation -/
 

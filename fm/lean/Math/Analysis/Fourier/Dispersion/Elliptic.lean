@@ -1,6 +1,6 @@
-import analysis.fourier.dispersion.Synthesis
-import analysis.fourier.dispersion.Linear
-import analysis.fourier.dispersion.Quadratic
+import Analysis.Fourier.Dispersion.Synthesis
+import Analysis.Fourier.Dispersion.Linear
+import Analysis.Fourier.Dispersion.Quadratic
 
 open OAI.Analysis.Fourier.Wave
 

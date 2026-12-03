@@ -1,6 +1,6 @@
-import analysis.circle_domains.rigidity.PrincipalCircleFlux
-import analysis.circle_domains.rigidity.CircleFluxStability
-import analysis.circle_domains.selection.PrincipalExteriorGerm
+import Analysis.CircleDomains.Rigidity.PrincipalCircleFlux
+import Analysis.CircleDomains.Rigidity.CircleFluxStability
+import Analysis.CircleDomains.Selection.PrincipalExteriorGerm
 
 namespace OAI
 

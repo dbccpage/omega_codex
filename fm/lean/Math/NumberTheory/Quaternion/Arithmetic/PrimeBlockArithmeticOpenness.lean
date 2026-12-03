@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.PrimeBlockProjection
-import number_theory.quaternion.arithmetic.PrimeBlockTangent
-import number_theory.quaternion.arithmetic.PrimeBlockOpenness
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockProjection
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockTangent
+import NumberTheory.Quaternion.Arithmetic.PrimeBlockOpenness
 
 /-! # Prime Block Arithmetic Openness -/
 

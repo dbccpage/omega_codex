@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.BohrNiltestBudget
+import Combinatorics.Progressions.Fourier.BohrNiltestBudget
 
 namespace OAI
 

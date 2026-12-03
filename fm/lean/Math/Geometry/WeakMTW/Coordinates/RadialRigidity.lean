@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_mtw.coordinates.CoordinateGeometry
+import Geometry.WeakMTW.Coordinates.CoordinateGeometry
 
 namespace OAI
 

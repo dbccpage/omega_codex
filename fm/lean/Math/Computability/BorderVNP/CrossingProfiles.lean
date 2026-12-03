@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingIdentity
-import computability.border_vnp.CrossingProfileValue
+import Computability.BorderVNP.CrossingIdentity
+import Computability.BorderVNP.CrossingProfileValue
 
 /-!
 # The shortening rule at every multiplicity

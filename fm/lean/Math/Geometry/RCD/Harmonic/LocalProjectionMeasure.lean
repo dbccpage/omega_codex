@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.ProjectionMeasuredCoordinates
-import geometry.rcd.coordinates.LocalCoordinateExtension
+import Geometry.RCD.Coordinates.ProjectionMeasuredCoordinates
+import Geometry.RCD.Coordinates.LocalCoordinateExtension
 
 namespace OAI
 

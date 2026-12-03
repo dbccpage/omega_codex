@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.MatrixDifferential
-import number_theory.arithmetic_groups.lattices.infinitesimal.Action
+import NumberTheory.ArithmeticGroups.Lattices.MatrixDifferential
+import NumberTheory.ArithmeticGroups.Lattices.Infinitesimal.Action
 
 /-! # Polynomial Conjugation -/
 

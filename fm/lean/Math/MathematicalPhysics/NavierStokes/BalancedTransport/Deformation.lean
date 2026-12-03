@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.balanced_transport.Parking
+import MathematicalPhysics.NavierStokes.BalancedTransport.Parking
 
 namespace OAI
 

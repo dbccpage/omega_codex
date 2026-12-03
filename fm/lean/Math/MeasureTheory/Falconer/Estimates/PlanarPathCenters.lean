@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PrefixCenters
+import MeasureTheory.Falconer.Estimates.PrefixCenters
 
 namespace OAI
 

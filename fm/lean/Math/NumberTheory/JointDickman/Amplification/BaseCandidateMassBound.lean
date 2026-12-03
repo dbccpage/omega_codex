@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.BaseCandidateMass
+import NumberTheory.JointDickman.Amplification.BaseCandidateMass
 
 namespace OAI
 

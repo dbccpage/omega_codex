@@ -1,4 +1,4 @@
-import hierarchy.FlatPrices
+import Hierarchy.FlatPrices
 import Mathlib.Data.Fintype.Option
 
 namespace OAI

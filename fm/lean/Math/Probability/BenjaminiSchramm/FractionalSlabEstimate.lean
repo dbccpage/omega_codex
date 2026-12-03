@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.FractionalSlabTransport
+import Probability.BenjaminiSchramm.FractionalSlabTransport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PriorityInterpolation
+import Analysis.CircleDomains.Selection.PriorityInterpolation
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 import Mathlib.Analysis.Normed.Group.InfiniteSum
 

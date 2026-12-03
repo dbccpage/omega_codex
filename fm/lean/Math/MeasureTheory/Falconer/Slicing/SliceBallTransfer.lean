@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.SliceGeometry
+import MeasureTheory.Falconer.Slicing.SliceGeometry
 
 namespace OAI
 

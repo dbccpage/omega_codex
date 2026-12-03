@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeCorrectionLimit
-import geometry.taming_compatibility.hodge.HodgeSeparatingMass
-import geometry.taming_compatibility.hodge.HodgeAngularPoint
+import Geometry.TamingCompatibility.Hodge.HodgeCorrectionLimit
+import Geometry.TamingCompatibility.Hodge.HodgeSeparatingMass
+import Geometry.TamingCompatibility.Hodge.HodgeAngularPoint
 
 namespace OAI
 

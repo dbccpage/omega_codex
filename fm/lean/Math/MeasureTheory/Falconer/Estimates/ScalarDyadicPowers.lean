@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarWeakScaleParameters
-import measure_theory.falconer.incidence.ScalarWeakBlockProjection
+import MeasureTheory.Falconer.Estimates.ScalarWeakScaleParameters
+import MeasureTheory.Falconer.Incidence.ScalarWeakBlockProjection
 
 namespace OAI
 

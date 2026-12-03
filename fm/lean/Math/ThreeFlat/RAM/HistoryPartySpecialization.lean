@@ -1,9 +1,9 @@
-import three_flat.ram.HistoryPartyTileTable
-import three_flat.ram.HistoryPartyHeader
-import three_flat.ram.HistoryUniversalArchive
-import three_flat.diagonal.HistoryMotifBatchRows
-import three_flat.diagonal.HistoryPartyTrees
-import three_flat.diagonal.MotifNativeCompactors
+import ThreeFlat.RAM.HistoryPartyTileTable
+import ThreeFlat.RAM.HistoryPartyHeader
+import ThreeFlat.RAM.HistoryUniversalArchive
+import ThreeFlat.Diagonal.HistoryMotifBatchRows
+import ThreeFlat.Diagonal.HistoryPartyTrees
+import ThreeFlat.Diagonal.MotifNativeCompactors
 
 namespace OAI
 /-! # Exact dimensions and copy records of the two selected party batches -/

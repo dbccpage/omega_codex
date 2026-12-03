@@ -1,6 +1,6 @@
-import analysis.laughlin.spin.Intertwining
-import analysis.laughlin.spin.Specializations
-import analysis.laughlin.three_body.SpinProjectors
+import Analysis.Laughlin.Spin.Intertwining
+import Analysis.Laughlin.Spin.Specializations
+import Analysis.Laughlin.ThreeBody.SpinProjectors
 
 namespace OAI
 

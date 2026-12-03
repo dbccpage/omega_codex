@@ -1,4 +1,4 @@
-import information_theory.entanglement.ReferenceFilter
+import InformationTheory.Entanglement.ReferenceFilter
 
 namespace OAI
 

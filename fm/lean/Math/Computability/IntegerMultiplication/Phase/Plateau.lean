@@ -1,4 +1,4 @@
-import computability.integer_multiplication.phase.Coast
+import Computability.IntegerMultiplication.Phase.Coast
 
 namespace OAI
 namespace Computability

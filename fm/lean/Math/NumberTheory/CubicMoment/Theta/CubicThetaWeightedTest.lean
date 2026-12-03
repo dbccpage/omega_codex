@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaCoordinateIntegrationByParts
+import NumberTheory.CubicMoment.Theta.CubicThetaCoordinateIntegrationByParts
 import Mathlib.Analysis.Calculus.Deriv.Star
 
 namespace OAI

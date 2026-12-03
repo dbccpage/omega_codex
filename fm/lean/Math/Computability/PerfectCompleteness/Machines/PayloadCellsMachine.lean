@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.InitializationTemplateLemmas
-import computability.perfect_completeness.machines.PayloadPresenceMachine
+import Computability.PerfectCompleteness.Machines.InitializationTemplateLemmas
+import Computability.PerfectCompleteness.Machines.PayloadPresenceMachine
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairActiveReindex
-import number_theory.ostmann.arithmetic.HistoryPairGiantCoordinatesBasic
-import number_theory.ostmann.arithmetic.HistorySignedDecodeXi
+import NumberTheory.Ostmann.Arithmetic.HistoryPairActiveReindex
+import NumberTheory.Ostmann.Arithmetic.HistoryPairGiantCoordinatesBasic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedDecodeXi
 
 namespace OAI
 

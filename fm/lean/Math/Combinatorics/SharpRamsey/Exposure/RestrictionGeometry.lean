@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.RestrictionBudget
+import Combinatorics.SharpRamsey.Exposure.RestrictionBudget
 
 namespace OAI
 

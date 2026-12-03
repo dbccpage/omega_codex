@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.KineticWindowL1
-import mathematical_physics.boltzmann.compactness.WeakTimeSurvival
+import MathematicalPhysics.Boltzmann.Compactness.KineticWindowL1
+import MathematicalPhysics.Boltzmann.Compactness.WeakTimeSurvival
 
 namespace OAI
 

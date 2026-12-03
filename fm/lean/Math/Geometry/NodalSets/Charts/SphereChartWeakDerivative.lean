@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereChartDerivativeMap
-import geometry.nodal_sets.charts.SphereCompactChartTesting
-import geometry.nodal_sets.elliptic.RealCompactMultiplierLemmas
-import geometry.nodal_sets.elliptic.RealCompactTestDerivative
+import Geometry.NodalSets.Charts.SphereChartDerivativeMap
+import Geometry.NodalSets.Charts.SphereCompactChartTesting
+import Geometry.NodalSets.Elliptic.RealCompactMultiplierLemmas
+import Geometry.NodalSets.Elliptic.RealCompactTestDerivative
 
 namespace OAI
 

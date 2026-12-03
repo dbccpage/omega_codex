@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.RankAnnihilation
-import algebraic_geometry.picard.homomorphisms.FiniteHopfPresentation
-import algebraic_geometry.picard.homomorphisms.FiniteFrobeniusTorsion
-import algebraic_geometry.picard.homomorphisms.KernelGroup
-import algebraic_geometry.picard.homomorphisms.FrobeniusKernelBaseChange
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RankAnnihilation
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteHopfPresentation
+import AlgebraicGeometry.Picard.Homomorphisms.FiniteFrobeniusTorsion
+import AlgebraicGeometry.Picard.Homomorphisms.KernelGroup
+import AlgebraicGeometry.Picard.Homomorphisms.FrobeniusKernelBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.FlatRank
 
 /-! # Intrinsic Rank Annihilation -/

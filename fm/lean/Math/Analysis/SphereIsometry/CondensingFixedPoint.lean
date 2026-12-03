@@ -1,6 +1,6 @@
-import analysis.sphere_isometry.CompactConvexFixedPoint
-import analysis.sphere_isometry.CondensingIteration
-import analysis.sphere_isometry.KuratowskiNested
+import Analysis.SphereIsometry.CompactConvexFixedPoint
+import Analysis.SphereIsometry.CondensingIteration
+import Analysis.SphereIsometry.KuratowskiNested
 
 namespace OAI
 

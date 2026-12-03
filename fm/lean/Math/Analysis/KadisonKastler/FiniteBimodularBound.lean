@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.JointRelativeAverages
-import analysis.kadison_kastler.BalancedOrbitFamilies
-import analysis.kadison_kastler.FiniteCovariancePairing
+import Analysis.KadisonKastler.JointRelativeAverages
+import Analysis.KadisonKastler.BalancedOrbitFamilies
+import Analysis.KadisonKastler.FiniteCovariancePairing
 
 namespace OAI
 

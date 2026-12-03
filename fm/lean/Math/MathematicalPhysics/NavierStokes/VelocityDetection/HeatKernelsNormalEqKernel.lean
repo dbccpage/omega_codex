@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.HeatKernelsNormalTwoNeg
+import MathematicalPhysics.NavierStokes.VelocityDetection.HeatKernelsNormalTwoNeg
 
 namespace OAI
 

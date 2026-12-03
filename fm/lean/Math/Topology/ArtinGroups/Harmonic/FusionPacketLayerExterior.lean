@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionSignedPacketExterior
-import topology.artin_groups.complexes.PacketLayerLowerTruncation
-import topology.artin_groups.harmonic.FusionColorWord
-import topology.artin_groups.complexes.PacketTwistTopZero
+import Topology.ArtinGroups.Harmonic.FusionSignedPacketExterior
+import Topology.ArtinGroups.Complexes.PacketLayerLowerTruncation
+import Topology.ArtinGroups.Harmonic.FusionColorWord
+import Topology.ArtinGroups.Complexes.PacketTwistTopZero
 
 namespace OAI
 

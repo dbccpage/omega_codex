@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.affine.BaseTangentTests
-import algebraic_geometry.abelian_moduli.reference_family.complex.BaseMaps
-import algebraic_geometry.abelian_moduli.reference_family.pel.ComplexDualTests
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Affine.BaseTangentTests
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Complex.BaseMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.ComplexDualTests
 
 /-! # Tangent Classifying Maps -/
 

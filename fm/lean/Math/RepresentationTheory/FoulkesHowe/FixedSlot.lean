@@ -1,5 +1,5 @@
-import representation_theory.foulkes_howe.FlattenedSwap
-import representation_theory.foulkes_howe.Multiplication
+import RepresentationTheory.FoulkesHowe.FlattenedSwap
+import RepresentationTheory.FoulkesHowe.Multiplication
 
 namespace OAI
 

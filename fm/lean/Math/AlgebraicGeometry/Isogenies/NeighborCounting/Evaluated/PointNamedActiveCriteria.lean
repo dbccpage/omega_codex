@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.PointActiveCriteria
-import algebraic_geometry.isogenies.neighbor_counting.kernel.FactorSquares
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.PointActiveCriteria
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.FactorSquares
 
 /-! # Point Named Active Criteria -/
 

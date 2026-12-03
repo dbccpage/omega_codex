@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReportArgumentEmission
-import computability.border_vnp.DiagonalIssuedCandidateGeometry
-import computability.border_vnp.DiagonalPrefixFinishCalibration
+import Computability.BorderVNP.DiagonalReportArgumentEmission
+import Computability.BorderVNP.DiagonalIssuedCandidateGeometry
+import Computability.BorderVNP.DiagonalPrefixFinishCalibration
 
 /-! # Constructing the private argument from the issued report and sparse emission -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.InteriorBall
-import analysis.pde.elliptic.boundary.InteriorScale
+import Analysis.PDE.Elliptic.Boundary.InteriorBall
+import Analysis.PDE.Elliptic.Boundary.InteriorScale
 
 /-! Actual interior Hessian oscillation at a fixed fraction of the boundary
 depth. Both the interior ball and its Evans--Krylov bound are derived. -/

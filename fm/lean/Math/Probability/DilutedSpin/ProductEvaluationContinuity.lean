@@ -1,4 +1,4 @@
-import probability.diluted_spin.SizeSpinRoot
+import Probability.DilutedSpin.SizeSpinRoot
 
 namespace OAI
 

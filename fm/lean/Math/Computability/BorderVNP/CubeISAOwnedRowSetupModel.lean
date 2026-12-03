@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedRows
-import computability.border_vnp.RoutingISATableSetup
-import computability.border_vnp.RoutingISAAddressProof
+import Computability.BorderVNP.CubeISAOwnedRows
+import Computability.BorderVNP.RoutingISATableSetup
+import Computability.BorderVNP.RoutingISAAddressProof
 
 /-! # Addressed inputs of the physical cube row iterators -/
 

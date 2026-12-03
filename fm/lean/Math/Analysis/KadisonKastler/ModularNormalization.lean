@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularOrbitCommutant
+import Analysis.KadisonKastler.ModularOrbitCommutant
 
 namespace OAI
 

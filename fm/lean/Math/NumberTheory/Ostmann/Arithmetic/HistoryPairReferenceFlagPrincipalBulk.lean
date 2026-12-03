@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagExpectationSource
-import number_theory.ostmann.conclusion.BulkPositionShape
-import number_theory.ostmann.construction.InitialSourceChoice
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagExpectationSource
+import NumberTheory.Ostmann.Conclusion.BulkPositionShape
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
 
 namespace OAI
 

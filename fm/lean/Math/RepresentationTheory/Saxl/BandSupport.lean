@@ -1,4 +1,4 @@
-import representation_theory.saxl.CyclicSector
+import RepresentationTheory.Saxl.CyclicSector
 
 namespace OAI
 

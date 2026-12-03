@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.estimates.SinglePrimeHeight
-import number_theory.cubic_moment.angular.AngularPrimeProductSmoothedBilinear
-import number_theory.cubic_moment.estimates.SemiprimeRange
-import number_theory.cubic_moment.estimates.SemiprimeFullSupport
-import number_theory.cubic_moment.estimates.CenteredProductSymmetry
+import NumberTheory.CubicMoment.Estimates.SinglePrimeHeight
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductSmoothedBilinear
+import NumberTheory.CubicMoment.Estimates.SemiprimeRange
+import NumberTheory.CubicMoment.Estimates.SemiprimeFullSupport
+import NumberTheory.CubicMoment.Estimates.CenteredProductSymmetry
 
 namespace OAI
 

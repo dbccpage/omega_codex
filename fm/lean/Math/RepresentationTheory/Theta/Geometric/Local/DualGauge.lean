@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.IsoCoefficients
-import representation_theory.theta.geometric.GaugeFirstJet
+import RepresentationTheory.Theta.Geometric.Dual.IsoCoefficients
+import RepresentationTheory.Theta.Geometric.GaugeFirstJet
 
 /-! # Dual Gauge -/
 

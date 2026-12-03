@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.scalar.tail.Base
-import geometry.convex.general_mahler.scalar.Pass
+import Geometry.Convex.GeneralMahler.Scalar.Tail.Base
+import Geometry.Convex.GeneralMahler.Scalar.Pass
 
 namespace OAI
 /-! §07 log domain elementary envelope values. -/

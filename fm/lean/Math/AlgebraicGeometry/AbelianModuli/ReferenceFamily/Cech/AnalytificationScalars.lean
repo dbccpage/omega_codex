@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CechClassScalars
-import algebraic_geometry.abelian_moduli.reference_family.cech.ClassCoefficientNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CechClassScalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.ClassCoefficientNaturality
 
 /-! # Analytification Scalars -/
 

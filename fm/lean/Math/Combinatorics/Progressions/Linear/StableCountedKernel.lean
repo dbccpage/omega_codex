@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.ResidueBaselineBounds
-import combinatorics.progressions.lattices.StableResidueKernelTotal
+import Combinatorics.Progressions.Lattices.ResidueBaselineBounds
+import Combinatorics.Progressions.Lattices.StableResidueKernelTotal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.laurent.MonomialEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.LaurentWeight
+import AlgebraicGeometry.Comparison.Betti.Laurent.MonomialEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.LaurentWeight
 
 /-! # Homogeneous Laurent Monomial Evaluation -/
 

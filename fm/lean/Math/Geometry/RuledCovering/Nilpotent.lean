@@ -1,4 +1,4 @@
-import geometry.ruled_covering.SquareCover
+import Geometry.RuledCovering.SquareCover
 
 namespace OAI
 

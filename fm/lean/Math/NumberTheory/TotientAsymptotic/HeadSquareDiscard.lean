@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.HeadSquareSum
-import number_theory.totient_asymptotic.AllCollisionCount
+import NumberTheory.TotientAsymptotic.HeadSquareSum
+import NumberTheory.TotientAsymptotic.AllCollisionCount
 
 namespace OAI
 

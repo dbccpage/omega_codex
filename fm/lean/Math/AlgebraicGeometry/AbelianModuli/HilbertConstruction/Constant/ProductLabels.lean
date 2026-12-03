@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant_scheme.Product
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.BaseChangeLabels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstantScheme.Product
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.BaseChangeLabels
 
 /-! # Product Labels -/
 

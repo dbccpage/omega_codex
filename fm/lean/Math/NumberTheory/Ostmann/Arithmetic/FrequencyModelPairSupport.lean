@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.FrequencyModelAdaptiveSupport
-import number_theory.ostmann.tree.PairedFrequencyProjection
-import number_theory.ostmann.arithmetic.VariableModulusSupport
+import NumberTheory.Ostmann.Arithmetic.FrequencyModelAdaptiveSupport
+import NumberTheory.Ostmann.Tree.PairedFrequencyProjection
+import NumberTheory.Ostmann.Arithmetic.VariableModulusSupport
 
 namespace OAI
 

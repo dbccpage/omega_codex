@@ -1,5 +1,5 @@
-import computability.border_vnp.FragmentRowsSparseLaunch
-import computability.border_vnp.DiagonalNativeReportBindingReadback
+import Computability.BorderVNP.FragmentRowsSparseLaunch
+import Computability.BorderVNP.DiagonalNativeReportBindingReadback
 
 /-! # Physical signed report rows in the global call directory -/
 

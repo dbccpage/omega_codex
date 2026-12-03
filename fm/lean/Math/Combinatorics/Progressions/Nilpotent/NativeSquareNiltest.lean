@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.NativeSquareOrbit
-import combinatorics.progressions.estimates.NormalizedCommonFamily
-import combinatorics.progressions.estimates.SpecifiedSquareObservable
+import Combinatorics.Progressions.Estimates.NativeSquareOrbit
+import Combinatorics.Progressions.Estimates.NormalizedCommonFamily
+import Combinatorics.Progressions.Estimates.SpecifiedSquareObservable
 
 namespace OAI
 

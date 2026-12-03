@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.candidates.CandidateGeneratorPairFamily
-import combinatorics.balanced_ryser.candidates.CandidatePointFamily
-import combinatorics.balanced_ryser.candidates.CandidateTwoLineFamily
-import combinatorics.balanced_ryser.incidence.CandidateIncidenceProbability
+import Combinatorics.BalancedRyser.Candidates.CandidateGeneratorPairFamily
+import Combinatorics.BalancedRyser.Candidates.CandidatePointFamily
+import Combinatorics.BalancedRyser.Candidates.CandidateTwoLineFamily
+import Combinatorics.BalancedRyser.Incidence.CandidateIncidenceProbability
 
 namespace OAI
 

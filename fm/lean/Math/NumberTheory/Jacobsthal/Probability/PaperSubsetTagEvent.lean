@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.FiniteBoxWordMass
+import NumberTheory.Jacobsthal.Paths.FiniteBoxWordMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubicalMultiplicationIs
-import algebraic_geometry.quotients.finite_descent.PrimeReductionOf
+import AlgebraicGeometry.Quotients.FiniteDescent.CubicalMultiplicationIs
+import AlgebraicGeometry.Quotients.FiniteDescent.PrimeReductionOf
 
 /-! # Cube Reduction -/
 

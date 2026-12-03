@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationTerminalReports
+import Computability.VPVNP.PairSimulationTerminalReports
 
 /-!
 # Projecting a native terminal call onto its original worker

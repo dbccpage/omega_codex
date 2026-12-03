@@ -1,5 +1,5 @@
-import analysis.coulomb_transport.ContactSelection
-import analysis.coulomb_transport.CommonBranches
+import Analysis.CoulombTransport.ContactSelection
+import Analysis.CoulombTransport.CommonBranches
 
 namespace OAI
 

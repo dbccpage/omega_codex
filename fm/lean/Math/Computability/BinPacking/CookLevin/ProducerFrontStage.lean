@@ -1,7 +1,7 @@
-import computability.bin_packing.cook_levin.CellsTokensAlignment
-import computability.bin_packing.cook_levin.CircuitFinish
-import computability.bin_packing.cook_levin.TransitionArena
-import computability.bin_packing.cook_levin.VerifierFront
+import Computability.BinPacking.CookLevin.CellsTokensAlignment
+import Computability.BinPacking.CookLevin.CircuitFinish
+import Computability.BinPacking.CookLevin.TransitionArena
+import Computability.BinPacking.CookLevin.VerifierFront
 
 namespace OAI
 

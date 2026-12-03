@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.one_particle.CoulombPacketTests
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.CoulombPacketTests
 
 namespace OAI
 

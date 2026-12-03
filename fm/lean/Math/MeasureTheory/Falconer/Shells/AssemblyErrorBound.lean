@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RestorationSeries
+import MeasureTheory.Falconer.Estimates.RestorationSeries
 
 namespace OAI
 

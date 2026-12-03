@@ -1,5 +1,5 @@
-import hierarchy.DescentCommonGroups
-import hierarchy.DescentPackMass
+import Hierarchy.DescentCommonGroups
+import Hierarchy.DescentPackMass
 
 namespace OAI
 /-! # Moving the old group digits into the reset block coordinate -/

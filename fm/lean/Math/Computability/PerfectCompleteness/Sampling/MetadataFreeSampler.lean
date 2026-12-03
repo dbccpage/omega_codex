@@ -1,7 +1,7 @@
-import computability.perfect_completeness.foundations.CanonicalEdgesLemmas
-import computability.perfect_completeness.foundations.KeyFiniteness
-import computability.perfect_completeness.foundations.QuotientTableAgreementLemmas
-import computability.perfect_completeness.sampling.PreliminarySampler
+import Computability.PerfectCompleteness.Foundations.CanonicalEdgesLemmas
+import Computability.PerfectCompleteness.Foundations.KeyFiniteness
+import Computability.PerfectCompleteness.Foundations.QuotientTableAgreementLemmas
+import Computability.PerfectCompleteness.Sampling.PreliminarySampler
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.geometry.CartanWeights
-import group_theory.polycyclic_recognition.geometry.ExponentialCoarseMetric
-import group_theory.polycyclic_recognition.analysis.SublinearRayIdentification
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWeights
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialCoarseMetric
+import GroupTheory.PolycyclicRecognition.Analysis.SublinearRayIdentification
 
 namespace OAI
 

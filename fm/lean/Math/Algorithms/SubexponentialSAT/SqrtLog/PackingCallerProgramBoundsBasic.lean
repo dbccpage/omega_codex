@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramCore
-import algorithms.subexponential_sat.sqrt_log.NativePackingBoundsOutput
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyPolynomial
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramCore
+import Algorithms.SubexponentialSAT.SqrtLog.NativePackingBoundsOutput
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyPolynomial
 
 namespace OAI.Algorithms
 

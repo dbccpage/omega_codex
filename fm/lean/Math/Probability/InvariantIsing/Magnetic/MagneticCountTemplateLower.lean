@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticFiniteTemplateLower
-import probability.invariant_ising.fields.PositiveFieldApproximation
+import Probability.InvariantIsing.Magnetic.MagneticFiniteTemplateLower
+import Probability.InvariantIsing.Fields.PositiveFieldApproximation
 
 namespace OAI
 

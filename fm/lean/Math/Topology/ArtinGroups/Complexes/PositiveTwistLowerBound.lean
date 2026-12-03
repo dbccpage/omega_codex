@@ -1,9 +1,9 @@
 import Mathlib
-import topology.artin_groups.complexes.ReducedAmplitudeTwistLevel
-import topology.artin_groups.complexes.TokenShift
-import topology.artin_groups.complexes.Test
-import topology.artin_groups.complexes.UpperBound
-import topology.artin_groups.complexes.LayerVector
+import Topology.ArtinGroups.Complexes.ReducedAmplitudeTwistLevel
+import Topology.ArtinGroups.Complexes.TokenShift
+import Topology.ArtinGroups.Complexes.Test
+import Topology.ArtinGroups.Complexes.UpperBound
+import Topology.ArtinGroups.Complexes.LayerVector
 
 namespace OAI
 

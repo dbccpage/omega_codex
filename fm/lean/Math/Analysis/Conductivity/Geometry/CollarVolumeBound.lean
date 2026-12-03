@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.geometry.BoxIteration
-import analysis.conductivity.geometry.TorusFaceIntegration
-import analysis.conductivity.fourier.AngularIntegratedTrace
+import Analysis.Conductivity.Geometry.BoxIteration
+import Analysis.Conductivity.Geometry.TorusFaceIntegration
+import Analysis.Conductivity.Fourier.AngularIntegratedTrace
 
 namespace OAI
 

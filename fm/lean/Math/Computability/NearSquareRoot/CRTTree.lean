@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Log
-import computability.near_square_root.BoxShape
+import Computability.NearSquareRoot.BoxShape
 import Mathlib.Data.List.Nodup
 import Mathlib.Data.List.Flatten
 

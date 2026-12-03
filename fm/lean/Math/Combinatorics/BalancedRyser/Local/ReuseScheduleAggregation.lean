@@ -1,5 +1,5 @@
 import Mathlib.Data.Fintype.Pi
-import combinatorics.balanced_ryser.local.ReuseExtensionArithmetic
+import Combinatorics.BalancedRyser.Local.ReuseExtensionArithmetic
 
 namespace OAI
 

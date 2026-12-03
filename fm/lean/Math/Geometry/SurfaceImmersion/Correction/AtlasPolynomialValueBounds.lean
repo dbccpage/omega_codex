@@ -1,6 +1,6 @@
-import geometry.surface_immersion.correction.AtlasPolynomialMetric
-import geometry.surface_immersion.atlas.SupportedWeightedSeminorm
-import geometry.immersion.closed_surface.MeanSupport
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialMetric
+import Geometry.SurfaceImmersion.Atlas.SupportedWeightedSeminorm
+import Geometry.Immersion.ClosedSurface.MeanSupport
 
 namespace OAI
 

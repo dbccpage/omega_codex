@@ -1,5 +1,5 @@
-import representation_theory.weil.local.GeneralGaussianCutoff
-import representation_theory.weil.unitary_splitting.DiagonalNormGaussian
+import RepresentationTheory.Weil.Local.GeneralGaussianCutoff
+import RepresentationTheory.Weil.UnitarySplitting.DiagonalNormGaussian
 
 /-! # Unramified Gaussian -/
 

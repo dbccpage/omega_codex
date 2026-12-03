@@ -1,4 +1,4 @@
-import algebra.determinantal.ConductorLocalization
+import Algebra.Determinantal.ConductorLocalization
 
 namespace OAI
 

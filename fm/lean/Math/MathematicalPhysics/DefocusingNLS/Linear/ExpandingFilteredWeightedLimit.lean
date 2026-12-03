@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFilteredWeakLimit
-import mathematical_physics.defocusing_nls.nonlinear.LocalWeightedCompact
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFilteredWeakLimit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.LocalWeightedCompact
 
 namespace OAI
 

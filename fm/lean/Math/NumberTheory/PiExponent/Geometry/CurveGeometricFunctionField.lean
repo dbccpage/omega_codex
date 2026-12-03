@@ -1,7 +1,7 @@
 import Mathlib.RingTheory.Spectrum.Prime.Topology
-import number_theory.pi_exponent.ampleness.AffineFunctionFieldCompatibility
-import number_theory.pi_exponent.geometry.CurveParameterFinite
-import number_theory.pi_exponent.local_algebra.AffineTranscendenceDimension
+import NumberTheory.PiExponent.Ampleness.AffineFunctionFieldCompatibility
+import NumberTheory.PiExponent.Geometry.CurveParameterFinite
+import NumberTheory.PiExponent.LocalAlgebra.AffineTranscendenceDimension
 
 namespace OAI
 

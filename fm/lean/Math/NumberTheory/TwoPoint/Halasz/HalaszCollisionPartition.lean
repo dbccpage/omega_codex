@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszRepeatedCoordinates
-import number_theory.two_point.halasz.HalaszEnergyRestriction
-import number_theory.two_point.halasz.HalaszCollisionAbsorption
+import NumberTheory.TwoPoint.Halasz.HalaszRepeatedCoordinates
+import NumberTheory.TwoPoint.Halasz.HalaszEnergyRestriction
+import NumberTheory.TwoPoint.Halasz.HalaszCollisionAbsorption
 
 namespace OAI
 

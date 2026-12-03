@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.regularity.SpatialJets
-import analysis.vlasov_maxwell.continuation.SlabSmoothBootstrap
-import analysis.vlasov_maxwell.local_pde.SlabRHS
+import Analysis.VlasovMaxwell.Regularity.SpatialJets
+import Analysis.VlasovMaxwell.Continuation.SlabSmoothBootstrap
+import Analysis.VlasovMaxwell.LocalPDE.SlabRHS
 
 namespace OAI
 

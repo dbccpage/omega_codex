@@ -1,6 +1,6 @@
-import hierarchy.DescentRawFieldOps
-import hierarchy.DescentOrdinaryTarget
-import hierarchy.DescentRecordedBranch
+import Hierarchy.DescentRawFieldOps
+import Hierarchy.DescentOrdinaryTarget
+import Hierarchy.DescentRecordedBranch
 
 namespace OAI
 /-! # Every original cable, new demand arm and new supply cable before contraction -/

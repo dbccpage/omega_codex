@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FixedPatternJumpRemoval
-import analysis.circle_domains.selection.JumpBlockCodes
+import Analysis.CircleDomains.Selection.FixedPatternJumpRemoval
+import Analysis.CircleDomains.Selection.JumpBlockCodes
 
 namespace OAI
 

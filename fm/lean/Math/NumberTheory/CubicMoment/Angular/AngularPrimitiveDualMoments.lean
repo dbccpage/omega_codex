@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.RamifiedIdealParts
-import number_theory.cubic_moment.estimates.PrimaryIdealMoments
-import number_theory.cubic_moment.angular.AngularHeckeCharacter
+import NumberTheory.CubicMoment.Estimates.RamifiedIdealParts
+import NumberTheory.CubicMoment.Estimates.PrimaryIdealMoments
+import NumberTheory.CubicMoment.Angular.AngularHeckeCharacter
 
 namespace OAI
 

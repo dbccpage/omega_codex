@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_overgroups.EnlargementEffective
-import group_theory.simple_overgroups.TwoEnlargements
+import GroupTheory.SimpleOvergroups.EnlargementEffective
+import GroupTheory.SimpleOvergroups.TwoEnlargements
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalCandidateAfterOwned
+import Computability.BorderVNP.DiagonalCandidateAfterOwned
 
 /-! # Assemble the report continuation from the issued site and its later owned return -/
 

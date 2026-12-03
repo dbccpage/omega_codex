@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.calculus.HessianCommutator
+import Geometry.IsometricImmersion.Calculus.HessianCommutator
 import Mathlib.Analysis.Calculus.FDeriv.Pow
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Tactic.FinCases

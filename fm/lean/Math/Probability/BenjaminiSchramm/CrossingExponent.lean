@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.CriticalHalfspaceDecay
+import Probability.BenjaminiSchramm.CriticalHalfspaceDecay
 import Mathlib.Analysis.Subadditive
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.unique_games.soundness.ActualCanonicalPullbackLemmas
+import Computability.UniqueGames.Soundness.ActualCanonicalPullbackLemmas
 
 namespace OAI
 

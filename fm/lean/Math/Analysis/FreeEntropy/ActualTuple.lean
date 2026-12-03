@@ -1,4 +1,4 @@
-import analysis.free_entropy.EquidiscreteSignal
+import Analysis.FreeEntropy.EquidiscreteSignal
 
 namespace OAI
 

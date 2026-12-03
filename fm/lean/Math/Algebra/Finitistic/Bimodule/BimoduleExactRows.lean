@@ -1,6 +1,6 @@
-import algebra.finitistic.tensor.BalancedProjectiveLeft
-import algebra.finitistic.bimodule.BimoduleTotalDifferential
-import algebra.finitistic.bimodule.BimoduleTensorAcross
+import Algebra.Finitistic.Tensor.BalancedProjectiveLeft
+import Algebra.Finitistic.Bimodule.BimoduleTotalDifferential
+import Algebra.Finitistic.Bimodule.BimoduleTensorAcross
 
 namespace OAI
 noncomputable section

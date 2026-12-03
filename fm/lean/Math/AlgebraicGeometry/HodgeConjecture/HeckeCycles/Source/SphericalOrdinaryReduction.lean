@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.PrimePreparation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.IntegralOrdinaryReduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReferenceDatum
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ExistentialEnrichment
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.PrimePreparation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.IntegralOrdinaryReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReferenceDatum
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ExistentialEnrichment
 
 /-! # Spherical Ordinary Reduction -/
 

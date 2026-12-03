@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.affine.ProjectiveParameter
-import algebraic_geometry.intersection_theory.projection_formula.SpecStalkAlgebra
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ProjectiveParameter
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SpecStalkAlgebra
 
 /-! # Parameter Comparison -/
 

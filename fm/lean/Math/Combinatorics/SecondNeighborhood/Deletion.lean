@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.ReductionCore
+import Combinatorics.SecondNeighborhood.ReductionCore
 import Mathlib.Tactic.Tauto
 import Lean.Elab.Tactic.Omega
 

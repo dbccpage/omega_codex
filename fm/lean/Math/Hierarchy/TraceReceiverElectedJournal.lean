@@ -1,4 +1,4 @@
-import hierarchy.GridChosenReceiverPrefix
+import Hierarchy.GridChosenReceiverPrefix
 
 namespace OAI
 /-! # One witnessed chronological path through registration and election -/

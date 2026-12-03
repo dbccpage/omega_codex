@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.PhysicalBranchMeasure
+import NumberTheory.DirichletL.Reflection.PhysicalBranchMeasure
 
 namespace OAI
 

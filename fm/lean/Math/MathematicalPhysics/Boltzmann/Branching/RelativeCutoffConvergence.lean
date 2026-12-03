@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.CollisionDissipation
-import mathematical_physics.boltzmann.compactness.PairBoundedTruncation
+import MathematicalPhysics.Boltzmann.Collision.CollisionDissipation
+import MathematicalPhysics.Boltzmann.Compactness.PairBoundedTruncation
 
 namespace OAI
 

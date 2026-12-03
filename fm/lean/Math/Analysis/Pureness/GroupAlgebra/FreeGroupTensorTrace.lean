@@ -1,8 +1,8 @@
-import analysis.pureness.tensor.SpatialPartialNormBounds
-import analysis.pureness.tensor.SpatialCreationVacuum
-import analysis.pureness.operators.PolarIsometryObstruction
-import analysis.pureness.operators.RowContractionPowers
-import analysis.pureness.tensor.SpatialGroupConjugation
+import Analysis.Pureness.Tensor.SpatialPartialNormBounds
+import Analysis.Pureness.Tensor.SpatialCreationVacuum
+import Analysis.Pureness.Operators.PolarIsometryObstruction
+import Analysis.Pureness.Operators.RowContractionPowers
+import Analysis.Pureness.Tensor.SpatialGroupConjugation
 import Mathlib.Analysis.CStarAlgebra.Spectrum
 
 namespace OAI

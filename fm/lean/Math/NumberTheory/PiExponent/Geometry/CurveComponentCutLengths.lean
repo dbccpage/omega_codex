@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.approximation.RegularComponentSection
-import number_theory.pi_exponent.geometry.CurveComponentLocalLengths
-import number_theory.pi_exponent.geometry.CurveComponentZeroPoints
-import number_theory.pi_exponent.geometry.CurveCutQuotient
+import NumberTheory.PiExponent.Approximation.RegularComponentSection
+import NumberTheory.PiExponent.Geometry.CurveComponentLocalLengths
+import NumberTheory.PiExponent.Geometry.CurveComponentZeroPoints
+import NumberTheory.PiExponent.Geometry.CurveCutQuotient
 
 namespace OAI
 

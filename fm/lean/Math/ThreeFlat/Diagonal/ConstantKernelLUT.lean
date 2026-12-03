@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCircuitArray
-import computability.quantum_factoring.BitEncoding
+import ThreeFlat.Diagonal.TraceCircuitArray
+import Computability.QuantumFactoring.BitEncoding
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 namespace OAI

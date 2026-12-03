@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.WeightedJetExpressions
+import Geometry.SurfaceImmersion.Correction.WeightedJetExpressions
 
 namespace OAI
 

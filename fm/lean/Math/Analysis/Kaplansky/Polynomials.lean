@@ -1,4 +1,4 @@
-import analysis.kaplansky.Products
+import Analysis.Kaplansky.Products
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 import Mathlib.Topology.NhdsWithin

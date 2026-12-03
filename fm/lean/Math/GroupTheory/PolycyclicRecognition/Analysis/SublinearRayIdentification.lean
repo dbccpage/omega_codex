@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.GlobalHeight
+import GroupTheory.PolycyclicRecognition.Geometry.GlobalHeight
 
 namespace OAI
 

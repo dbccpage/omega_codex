@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.RectangleLogIntegrals
+import NumberTheory.Ostmann.ZeroDensity.RectangleLogIntegrals
 
 namespace OAI
 

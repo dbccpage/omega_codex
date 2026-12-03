@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeLaurentDifferential
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechHigher
-import algebraic_geometry.sheaf_cohomology.projective.CycleHomologyDesc
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeLaurentDifferential
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechHigher
+import AlgebraicGeometry.SheafCohomology.Projective.CycleHomologyDesc
 
 /-! # Negative Laurent Homology -/
 

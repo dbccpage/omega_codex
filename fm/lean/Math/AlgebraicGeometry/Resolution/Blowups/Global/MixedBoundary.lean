@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.global_boundary.Intersection
-import algebraic_geometry.resolution.blowups.global_controlled.Factorization
-import algebraic_geometry.resolution.blowups.global_blowup.Nonzero
-import algebraic_geometry.resolution.blowups.coordinate.BoundaryTransform
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.Intersection
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.Factorization
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Nonzero
+import AlgebraicGeometry.Resolution.Blowups.Coordinate.BoundaryTransform
 
 /-! # Mixed Boundary -/
 

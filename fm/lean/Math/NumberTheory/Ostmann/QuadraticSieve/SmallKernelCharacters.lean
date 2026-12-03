@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_sieve.SignedKernelCharacter
+import NumberTheory.Ostmann.QuadraticSieve.SignedKernelCharacter
 
 namespace OAI
 

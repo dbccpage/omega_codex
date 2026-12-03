@@ -1,9 +1,9 @@
-import computability.vpvnp.PairShrinkPreparedCall
-import computability.multitape_weak_eth.ShrinkABPlaced
-import computability.multitape_weak_eth.ShrinkCDTape
-import computability.multitape_weak_eth.ShrinkSharedTape
-import computability.multitape_weak_eth.ShrinkSupplyTape
-import computability.vpvnp.PairShrinkRoleMapLabels
+import Computability.VPVNP.PairShrinkPreparedCall
+import Computability.MultitapeWeakETH.ShrinkABPlaced
+import Computability.MultitapeWeakETH.ShrinkCDTape
+import Computability.MultitapeWeakETH.ShrinkSharedTape
+import Computability.MultitapeWeakETH.ShrinkSupplyTape
+import Computability.VPVNP.PairShrinkRoleMapLabels
 
 /-! # A selected resident's physical operand banks and typed local arguments -/
 

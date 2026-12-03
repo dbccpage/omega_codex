@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatDavies
-import geometry.weak_hessian.heat_flow.CheegerHeatContinuous
-import geometry.weak_hessian.local_bounds.WeightedPairing
-import geometry.weak_hessian.local_bounds.RadialRoots
+import Geometry.WeakHessian.HeatFlow.CheegerHeatDavies
+import Geometry.WeakHessian.HeatFlow.CheegerHeatContinuous
+import Geometry.WeakHessian.LocalBounds.WeightedPairing
+import Geometry.WeakHessian.LocalBounds.RadialRoots
 
 namespace OAI
 

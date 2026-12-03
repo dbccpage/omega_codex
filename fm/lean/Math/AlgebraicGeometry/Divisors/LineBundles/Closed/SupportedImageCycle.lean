@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.OpenSupportedCycle
-import algebraic_geometry.divisors.line_bundles.finite.GradedOverPushforward
-import algebraic_geometry.cycle_class.thom.closed.SupportAnalyticImage
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenSupportedCycle
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedOverPushforward
+import AlgebraicGeometry.CycleClass.Thom.Closed.SupportAnalyticImage
 
 /-! # Supported Image Cycle -/
 

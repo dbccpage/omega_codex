@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.LocalHolomorphicComposition
+import AlgebraicGeometry.Comparison.Betti.LocalHolomorphicComposition
 
 /-! # Local Holomorphic Retract -/
 

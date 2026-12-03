@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.InternalHull
-import computability.degree_rigidity.ordinal_codes.RankGraphConstruction
+import Computability.DegreeRigidity.SetModels.InternalHull
+import Computability.DegreeRigidity.OrdinalCodes.RankGraphConstruction
 
 namespace OAI
 

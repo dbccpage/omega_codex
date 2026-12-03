@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.SchemeAbelianCohomology
-import algebraic_geometry.sheaf_cohomology.cech.Comparison
+import ArithmeticGeometry.OrdinaryLocus.Openness.SchemeAbelianCohomology
+import AlgebraicGeometry.SheafCohomology.Cech.Comparison
 
 /-! # Affine Cohomology Comparison -/
 

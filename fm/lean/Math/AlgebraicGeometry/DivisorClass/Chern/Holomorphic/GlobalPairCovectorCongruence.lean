@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.CutoffOne
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.CutoffOne
 
 /-! # Global Pair Covector Congruence -/
 

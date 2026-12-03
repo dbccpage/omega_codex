@@ -1,5 +1,5 @@
-import computability.integer_multiplication.star.Shelf
-import computability.integer_multiplication.fourier.Truncate
+import Computability.IntegerMultiplication.Star.Shelf
+import Computability.IntegerMultiplication.Fourier.Truncate
 
 namespace OAI
 namespace Computability

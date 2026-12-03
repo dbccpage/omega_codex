@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPolarizedSubdivision
-import mathematical_physics.continuum_coulomb.quantum.QubitSubdivisionGadget
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliRounding
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPolarizedSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QubitSubdivisionGadget
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliRounding
 
 namespace OAI
 

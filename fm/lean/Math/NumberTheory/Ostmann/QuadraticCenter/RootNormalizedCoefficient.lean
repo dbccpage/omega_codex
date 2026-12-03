@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.CardinalKernelNorm
+import NumberTheory.Ostmann.Preliminaries.CardinalKernelNorm
 
 namespace OAI
 

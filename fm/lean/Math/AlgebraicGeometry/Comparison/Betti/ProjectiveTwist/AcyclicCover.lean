@@ -1,7 +1,7 @@
-import algebraic_geometry.comparison.betti.projective_twist.IntersectionFrames
-import algebraic_geometry.comparison.betti.open.UnitFrame
-import algebraic_geometry.comparison.betti.projective.IntersectionAcyclicity
-import algebraic_geometry.comparison.betti.complex.Cech
+import AlgebraicGeometry.Comparison.Betti.ProjectiveTwist.IntersectionFrames
+import AlgebraicGeometry.Comparison.Betti.Open.UnitFrame
+import AlgebraicGeometry.Comparison.Betti.Projective.IntersectionAcyclicity
+import AlgebraicGeometry.Comparison.Betti.Complex.Cech
 
 /-! # Acyclic Cover -/
 

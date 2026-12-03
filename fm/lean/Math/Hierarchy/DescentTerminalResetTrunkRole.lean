@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalResetRoleWords
-import hierarchy.DescentResetTerminalNodeFields
+import Hierarchy.DescentTerminalResetRoleWords
+import Hierarchy.DescentResetTerminalNodeFields
 
 namespace OAI
 /-! # The three genuine reset sources of all immutable scalar fields -/

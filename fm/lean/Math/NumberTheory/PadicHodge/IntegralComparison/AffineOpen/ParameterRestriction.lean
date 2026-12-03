@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.DifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DifferentialBasis
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 import Mathlib.RingTheory.Regular.Flat
 

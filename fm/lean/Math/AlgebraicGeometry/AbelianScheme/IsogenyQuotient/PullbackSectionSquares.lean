@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.StructureUnitComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.LineBundles
+import AlgebraicGeometry.Picard.PoincareBundle.StructureUnitComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.LineBundles
 
 /-! # Pullback Section Squares -/
 

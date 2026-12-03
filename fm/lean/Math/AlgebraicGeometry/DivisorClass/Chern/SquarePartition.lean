@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.MetricWeight
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.MetricWeight
 import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-! # Square Partition -/

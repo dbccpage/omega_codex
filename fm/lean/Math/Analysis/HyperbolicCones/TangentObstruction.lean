@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.TangentIdentity
-import analysis.hyperbolic_cones.TangentRigidity
+import Analysis.HyperbolicCones.TangentIdentity
+import Analysis.HyperbolicCones.TangentRigidity
 
 namespace OAI
 

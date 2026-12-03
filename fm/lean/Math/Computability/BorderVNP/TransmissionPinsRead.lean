@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionPinsLayout
+import Computability.BorderVNP.TransmissionPinsLayout
 
 /-! # Native initialization and addressing of the secondary pins -/
 

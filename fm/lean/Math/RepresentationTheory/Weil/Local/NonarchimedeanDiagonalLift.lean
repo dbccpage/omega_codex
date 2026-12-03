@@ -1,5 +1,5 @@
-import representation_theory.weil.local.DiagonalAlgebra
-import representation_theory.weil.local.NormalizedFresnel
+import RepresentationTheory.Weil.Local.DiagonalAlgebra
+import RepresentationTheory.Weil.Local.NormalizedFresnel
 
 /-! # Nonarchimedean Diagonal Lift -/
 

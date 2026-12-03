@@ -1,5 +1,5 @@
 import Mathlib
-import probability.thorp_routing.smoothing.Model
+import Probability.ThorpRouting.Smoothing.Model
 
 namespace OAI
 

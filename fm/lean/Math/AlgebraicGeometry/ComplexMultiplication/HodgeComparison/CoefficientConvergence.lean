@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.LpDominated
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceProduct
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.LpDominated
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceProduct
 
 /-! # Coefficient Convergence -/
 

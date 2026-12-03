@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaShiftedCoefficients
-import number_theory.cubic_moment.theta.CubicThetaHorizontalCoefficient
-import number_theory.cubic_moment.theta.CubicThetaArithmeticTorus
+import NumberTheory.CubicMoment.Theta.CubicThetaShiftedCoefficients
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalCoefficient
+import NumberTheory.CubicMoment.Theta.CubicThetaArithmeticTorus
 
 namespace OAI
 

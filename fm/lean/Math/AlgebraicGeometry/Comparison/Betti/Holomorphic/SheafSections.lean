@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.LocalDescent
-import algebraic_geometry.comparison.betti.holomorphic.SheafComplex
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.LocalDescent
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafComplex
 
 /-! # Sheaf Sections -/
 

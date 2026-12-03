@@ -1,5 +1,5 @@
-import topology.coarse_assembly.UnitalRepresentative
-import topology.coarse_assembly.AmpleRipsFamily
+import Topology.CoarseAssembly.UnitalRepresentative
+import Topology.CoarseAssembly.AmpleRipsFamily
 
 namespace OAI
 

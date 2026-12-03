@@ -1,6 +1,6 @@
-import probability.free_ising.estimates.WeightedOrbitAverage
-import probability.free_ising.ising.CopyGeodesicCorrelations
-import probability.free_ising.ising.CopyPathBounds
+import Probability.FreeIsing.Estimates.WeightedOrbitAverage
+import Probability.FreeIsing.Ising.CopyGeodesicCorrelations
+import Probability.FreeIsing.Ising.CopyPathBounds
 
 namespace OAI
 

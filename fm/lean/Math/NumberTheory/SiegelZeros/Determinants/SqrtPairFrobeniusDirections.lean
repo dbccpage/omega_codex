@@ -1,6 +1,6 @@
 import Mathlib
 import PrimeNumberTheoremAnd.SiegelZeros.HadamardSupport
-import number_theory.siegel_zeros.characters.BiquadraticBasis
+import NumberTheory.SiegelZeros.Characters.BiquadraticBasis
 
 namespace OAI
 

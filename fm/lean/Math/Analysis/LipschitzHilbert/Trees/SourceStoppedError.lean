@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.NestedPerturbation
-import analysis.lipschitz_hilbert.phase.SourcePhaseParameters
+import Analysis.LipschitzHilbert.Estimates.NestedPerturbation
+import Analysis.LipschitzHilbert.Phase.SourcePhaseParameters
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.unique_games.pcp.PreprocessingInternalRows
-import computability.unique_games.pcp.PreprocessingPaddingWords
+import Computability.UniqueGames.PCP.PreprocessingInternalRows
+import Computability.UniqueGames.PCP.PreprocessingPaddingWords
 
 namespace OAI
 

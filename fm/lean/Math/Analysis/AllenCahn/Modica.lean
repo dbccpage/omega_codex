@@ -1,4 +1,4 @@
-import analysis.allen_cahn.Basic
+import Analysis.AllenCahn.Basic
 
 namespace OAI
 

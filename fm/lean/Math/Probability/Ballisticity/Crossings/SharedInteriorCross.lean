@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.GridOccupation
-import probability.ballisticity.crossings.FinitePastCrossBound
+import Probability.Ballisticity.Estimates.GridOccupation
+import Probability.Ballisticity.Crossings.FinitePastCrossBound
 
 namespace OAI
 

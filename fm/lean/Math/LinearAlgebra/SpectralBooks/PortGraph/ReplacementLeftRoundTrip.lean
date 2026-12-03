@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.port_graph.ReplacementOldIso
-import linear_algebra.spectral_books.port_graph.ReplacementRecoveredIso
-import linear_algebra.spectral_books.port_graph.ReplacementChoiceTag
-import linear_algebra.spectral_books.port_graph.ReplacementEncoder
-import linear_algebra.spectral_books.port_graph.ReplacementDecodedChoices
-import linear_algebra.spectral_books.port_graph.ReplacementChoicePartition
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementOldIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementRecoveredIso
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoiceTag
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementEncoder
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementDecodedChoices
+import LinearAlgebra.SpectralBooks.PortGraph.ReplacementChoicePartition
 
 /-! # Decoding a forward replacement recovers the chosen old summand
 

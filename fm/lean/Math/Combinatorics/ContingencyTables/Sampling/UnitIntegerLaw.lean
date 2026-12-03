@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.UnitFiniteLaw
-import combinatorics.contingency_tables.transport.ListedIntegerLaw
+import Combinatorics.ContingencyTables.Sampling.UnitFiniteLaw
+import Combinatorics.ContingencyTables.Transport.ListedIntegerLaw
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.SplitLattice
-import algebraic_geometry.hodge_conjecture.cm_extraction.StandardPadicLattice
-import representation_theory.theta.geometric.Data
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.SplitLattice
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.StandardPadicLattice
+import RepresentationTheory.Theta.Geometric.Data
 
 /-! # Integral Lattice -/
 

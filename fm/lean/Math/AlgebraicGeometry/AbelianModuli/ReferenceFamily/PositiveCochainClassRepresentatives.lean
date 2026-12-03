@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.cech.PositiveCycleHomology
+import AlgebraicGeometry.SheafCohomology.Cech.PositiveCycleHomology
 
 /-! # Positive Cochain Class Representatives -/
 

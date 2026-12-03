@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ActualRotationLieAlgebra
-import group_theory.polycyclic_recognition.geometry.RealShadowRepresentationTransport
+import GroupTheory.PolycyclicRecognition.Geometry.ActualRotationLieAlgebra
+import GroupTheory.PolycyclicRecognition.Geometry.RealShadowRepresentationTransport
 
 namespace OAI
 

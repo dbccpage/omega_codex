@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.HistoryLayout
-import computability.vpvnp.PairVertexLevelSchedule
-import computability.integer_multiplication.staff.Nat
+import Computability.MultitapeWeakETH.HistoryLayout
+import Computability.VPVNP.PairVertexLevelSchedule
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # Selecting a fixed local kernel by its chronological pass ordinal -/
 

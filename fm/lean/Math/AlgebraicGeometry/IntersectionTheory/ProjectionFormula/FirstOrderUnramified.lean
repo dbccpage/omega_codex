@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.JetIdealGenerators
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.JetIdealGenerators
 import Mathlib.RingTheory.Unramified.LocalRing
 
 /-! # First Order Unramified -/

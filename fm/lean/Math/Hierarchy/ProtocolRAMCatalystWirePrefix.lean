@@ -1,4 +1,4 @@
-import hierarchy.ProbeCatalystDatePrefix
+import Hierarchy.ProbeCatalystDatePrefix
 
 namespace OAI
 /-! # Per-owner reserve at an arbitrary prefix of the native debit rows -/

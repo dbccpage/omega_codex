@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Category.ModuleCat.Biproducts
-import algebra.finitistic.rectification.TensorComplex
-import algebra.finitistic.encoding.RelationBasisCoefficients
+import Algebra.Finitistic.Rectification.TensorComplex
+import Algebra.Finitistic.Encoding.RelationBasisCoefficients
 
 namespace OAI
 noncomputable section

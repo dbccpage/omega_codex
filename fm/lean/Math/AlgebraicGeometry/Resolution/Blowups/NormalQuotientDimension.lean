@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.HypersurfaceDimension
+import AlgebraicGeometry.Resolution.Blowups.HypersurfaceDimension
 
 /-! # Normal Quotient Dimension -/
 

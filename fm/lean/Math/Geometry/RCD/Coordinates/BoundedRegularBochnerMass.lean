@@ -1,8 +1,8 @@
-import geometry.rcd.sobolev.BoundedGlobalDimensionalBochner
-import geometry.rcd.sobolev.PositiveSobolevTestMeasure
-import geometry.rcd.sobolev.SobolevTestFunctional
-import geometry.rcd.sobolev.SobolevSourceMassBound
-import geometry.rcd.sobolev.RadialCutoffNorm
+import Geometry.RCD.Sobolev.BoundedGlobalDimensionalBochner
+import Geometry.RCD.Sobolev.PositiveSobolevTestMeasure
+import Geometry.RCD.Sobolev.SobolevTestFunctional
+import Geometry.RCD.Sobolev.SobolevSourceMassBound
+import Geometry.RCD.Sobolev.RadialCutoffNorm
 
 namespace OAI
 

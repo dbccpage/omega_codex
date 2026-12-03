@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.UnitaryAwayTopology
-import algebraic_geometry.hodge_conjecture.cm_extraction.AdmissibleAwayLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.UnitaryAwayTopology
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AdmissibleAwayLevel
 
 /-! # PEL Level -/
 

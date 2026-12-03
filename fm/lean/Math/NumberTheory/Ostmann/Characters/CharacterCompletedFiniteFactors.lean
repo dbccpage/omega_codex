@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CharacterCompletedZeros
-import number_theory.ostmann.zero_density.FiniteAnalyticZeroFactors
+import NumberTheory.Ostmann.ZeroDensity.CharacterCompletedZeros
+import NumberTheory.Ostmann.ZeroDensity.FiniteAnalyticZeroFactors
 
 namespace OAI
 

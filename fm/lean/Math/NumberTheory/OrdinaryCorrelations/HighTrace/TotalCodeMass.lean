@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.FirstSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.FirstSlot
 
 namespace OAI
 

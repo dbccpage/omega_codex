@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.branching.CrossingBlock
+import Analysis.Conductivity.Branching.CrossingBlock
 
 namespace OAI
 

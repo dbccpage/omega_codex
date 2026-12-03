@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.BatchedListTensor
-import linear_algebra.finite_fourier.BatchedDiagonalLimit
+import LinearAlgebra.FiniteFourier.BatchedListTensor
+import LinearAlgebra.FiniteFourier.BatchedDiagonalLimit
 
 /-! # The spectral value of the diagonal blocks of an echelon quotient -/
 

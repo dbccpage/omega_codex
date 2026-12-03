@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.HubbardFermionSpectrum
-import mathematical_physics.continuum_coulomb.many_body.ChargeTransfer
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.HubbardFermionSpectrum
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.ChargeTransfer
 
 namespace OAI
 

@@ -4,11 +4,11 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.cech.InjectiveBicomplex
-import algebraic_geometry.sheaf_cohomology.Exact
-import algebraic_geometry.sheaf_cohomology.cech.DerivedGlobalSections
-import algebraic_geometry.sheaf_cohomology.cech.TopCatRestrict
-import algebraic_geometry.sheaf_cohomology.cech.UpNatVerticalEdge
+import AlgebraicGeometry.SheafCohomology.Cech.InjectiveBicomplex
+import AlgebraicGeometry.SheafCohomology.Exact
+import AlgebraicGeometry.SheafCohomology.Cech.DerivedGlobalSections
+import AlgebraicGeometry.SheafCohomology.Cech.TopCatRestrict
+import AlgebraicGeometry.SheafCohomology.Cech.UpNatVerticalEdge
 
 /-! # Injective Augmentation -/
 

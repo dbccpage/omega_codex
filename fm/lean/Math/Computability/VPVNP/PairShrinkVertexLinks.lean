@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkVertexEntry
+import Computability.VPVNP.PairShrinkVertexEntry
 
 /-!
 # Installed component rows of the actual shrinking image

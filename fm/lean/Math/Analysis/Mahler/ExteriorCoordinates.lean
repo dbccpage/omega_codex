@@ -1,4 +1,4 @@
-import analysis.mahler.BasisContinuousWedge
+import Analysis.Mahler.BasisContinuousWedge
 
 namespace OAI
 

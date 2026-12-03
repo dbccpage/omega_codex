@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Ginibre
-import analysis.fourier_l_log_l.finite.Quadratic
+import Analysis.FourierLLogL.Thermal.Ginibre
+import Analysis.FourierLLogL.Finite.Quadratic
 
 /-! # Comparisons in form order -/
 open Function Set Filter

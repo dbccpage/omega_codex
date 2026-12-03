@@ -1,5 +1,5 @@
-import combinatorics.sunflower.FilterBound
-import combinatorics.sunflower.Correction
+import Combinatorics.Sunflower.FilterBound
+import Combinatorics.Sunflower.Correction
 
 /-! # Alphabet-uniform filtering at a positive diagonal gap -/
 

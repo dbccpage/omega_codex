@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.FourierIsometry
-import number_theory.ostmann.supply.SpectralConcentration
+import NumberTheory.Ostmann.Supply.FourierIsometry
+import NumberTheory.Ostmann.Supply.SpectralConcentration
 
 namespace OAI
 

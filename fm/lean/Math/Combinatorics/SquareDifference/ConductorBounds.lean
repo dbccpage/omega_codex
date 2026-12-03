@@ -1,4 +1,4 @@
-import combinatorics.square_difference.ResidueFourier
+import Combinatorics.SquareDifference.ResidueFourier
 
 namespace OAI
 

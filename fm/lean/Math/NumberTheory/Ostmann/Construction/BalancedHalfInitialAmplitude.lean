@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.BalancedHalfInitialStatistic
-import number_theory.ostmann.construction.InitialCutoffProduct
-import number_theory.ostmann.construction.SupportedRegularInitialAmplitude
+import NumberTheory.Ostmann.Construction.BalancedHalfInitialStatistic
+import NumberTheory.Ostmann.Construction.InitialCutoffProduct
+import NumberTheory.Ostmann.Construction.SupportedRegularInitialAmplitude
 
 namespace OAI
 

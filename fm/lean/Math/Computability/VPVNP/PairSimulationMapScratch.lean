@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapCallRun
-import computability.vpvnp.PairSimulationDFSHooks
+import Computability.VPVNP.PairSimulationMapCallRun
+import Computability.VPVNP.PairSimulationDFSHooks
 
 /-!
 # Exact upper scratch of a successful grouped-map visit

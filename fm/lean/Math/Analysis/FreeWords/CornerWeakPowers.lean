@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.free_words.ConcreteCornerFactor
-import analysis.free_words.ConcreteCornerTrace
-import analysis.free_words.PartialUnitaryAlgebra
-import analysis.free_words.WeakPowers
+import Analysis.FreeWords.ConcreteCornerFactor
+import Analysis.FreeWords.ConcreteCornerTrace
+import Analysis.FreeWords.PartialUnitaryAlgebra
+import Analysis.FreeWords.WeakPowers
 
 namespace OAI
 

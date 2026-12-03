@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.BookPlacement
-import linear_algebra.spectral_books.GridTensorDoubling
-import linear_algebra.spectral_books.site_tensor.GridPrivateFormat
-import linear_algebra.spectral_books.GridDiagonalFormat
+import LinearAlgebra.SpectralBooks.BookPlacement
+import LinearAlgebra.SpectralBooks.GridTensorDoubling
+import LinearAlgebra.SpectralBooks.SiteTensor.GridPrivateFormat
+import LinearAlgebra.SpectralBooks.GridDiagonalFormat
 
 /-! # Applying tensor doubling to the three finite grids
 

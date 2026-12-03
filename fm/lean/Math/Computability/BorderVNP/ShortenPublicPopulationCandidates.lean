@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicPopulationCandidateRows
-import computability.border_vnp.ShortenPublicPopulationBudget
+import Computability.BorderVNP.ShortenPublicPopulationCandidateRows
+import Computability.BorderVNP.ShortenPublicPopulationBudget
 
 /-! # Finite bank of candidate histograms for one pack
 

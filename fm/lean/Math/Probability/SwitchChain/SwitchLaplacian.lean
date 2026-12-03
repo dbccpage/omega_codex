@@ -1,5 +1,5 @@
-import probability.switch_chain.ProposalUniqueness
-import probability.switch_chain.KernelNormalization
+import Probability.SwitchChain.ProposalUniqueness
+import Probability.SwitchChain.KernelNormalization
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.PaddingBinSquare
-import number_theory.two_point.bounds.PaddingTilt
-import number_theory.two_point.walks.RetainedDivisorMass
+import NumberTheory.TwoPoint.Bounds.PaddingBinSquare
+import NumberTheory.TwoPoint.Bounds.PaddingTilt
+import NumberTheory.TwoPoint.Walks.RetainedDivisorMass
 import Mathlib.Data.Fintype.Powerset
 
 namespace OAI

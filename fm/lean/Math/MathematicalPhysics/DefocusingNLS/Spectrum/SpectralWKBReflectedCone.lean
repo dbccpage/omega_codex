@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBReflectedError
-import mathematical_physics.defocusing_nls.spectrum.SpectralWKBInitialCone
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBReflectedError
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWKBInitialCone
 
 namespace OAI
 

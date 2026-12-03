@@ -1,4 +1,4 @@
-import combinatorics.thin_trees.Padding
+import Combinatorics.ThinTrees.Padding
 
 namespace OAI
 

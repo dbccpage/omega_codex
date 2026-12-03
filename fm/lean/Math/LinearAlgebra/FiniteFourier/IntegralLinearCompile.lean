@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.IntegralProgramBuilder
-import linear_algebra.finite_fourier.Circuit
+import LinearAlgebra.FiniteFourier.IntegralProgramBuilder
+import LinearAlgebra.FiniteFourier.Circuit
 
 /-! # Compiling integral binary linear circuits into arithmetic programs
 

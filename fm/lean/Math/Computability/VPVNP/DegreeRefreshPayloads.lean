@@ -1,4 +1,4 @@
-import computability.vpvnp.DegreeRefreshWidths
+import Computability.VPVNP.DegreeRefreshWidths
 import Mathlib.Data.Fintype.BigOperators
 
 /-!

@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxComplete
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxComplete
 
 /-! # Effective families of physical stack machines with an output copy -/
 

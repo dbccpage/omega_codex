@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.CorrespondenceRestriction
-import algebraic_geometry.hodge_conjecture.cm_extraction.ReducedModelComparison
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CorrespondenceRestriction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ReducedModelComparison
 
 /-! # Reduced Correspondence -/
 

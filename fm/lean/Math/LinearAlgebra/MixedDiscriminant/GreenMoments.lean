@@ -1,8 +1,8 @@
-import linear_algebra.mixed_discriminant.Green
-import linear_algebra.mixed_discriminant.Adjacent
-import linear_algebra.moore.rank.mixed.Pairing
-import analysis.pde.energy.rank.energy.Moments
-import analysis.pde.green.RankEnergyCellFaces
+import LinearAlgebra.MixedDiscriminant.Green
+import LinearAlgebra.MixedDiscriminant.Adjacent
+import LinearAlgebra.Moore.Rank.Mixed.Pairing
+import Analysis.PDE.Energy.Rank.Energy.Moments
+import Analysis.PDE.Green.RankEnergyCellFaces
 
 noncomputable section
 open Set Matrix _root_.MeasureTheory

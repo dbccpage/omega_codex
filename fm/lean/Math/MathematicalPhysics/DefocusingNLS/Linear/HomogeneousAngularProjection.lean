@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalC2
-import mathematical_physics.defocusing_nls.linear.HomogeneousPolarL2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalC2
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPolarL2
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 

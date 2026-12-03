@@ -1,7 +1,7 @@
-import analysis.pureness.tensor.SpatialGroupConjugation
-import analysis.pureness.group_algebra.FreeGroupPowersPartition
-import analysis.pureness.group_algebra.PowersAveraging
-import analysis.pureness.operators.UnitaryAverageFunctor
+import Analysis.Pureness.Tensor.SpatialGroupConjugation
+import Analysis.Pureness.GroupAlgebra.FreeGroupPowersPartition
+import Analysis.Pureness.GroupAlgebra.PowersAveraging
+import Analysis.Pureness.Operators.UnitaryAverageFunctor
 
 namespace OAI
 noncomputable section

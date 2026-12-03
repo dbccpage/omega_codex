@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ScalarRectangleDiscrepancy
-import analysis.irrational_rotation.analysis.BVDiscrepancy
+import Analysis.IrrationalRotation.Analysis.ScalarRectangleDiscrepancy
+import Analysis.IrrationalRotation.Analysis.BVDiscrepancy
 
 namespace OAI
 

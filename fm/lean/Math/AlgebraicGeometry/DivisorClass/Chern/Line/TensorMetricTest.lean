@@ -1,8 +1,8 @@
-import algebraic_geometry.divisor_class.chern.line.HessianBilinear
-import algebraic_geometry.divisor_class.chern.line.WeightedMetricDerivative
-import analysis.hodge_theory.decomposition.KoszulSmooth
-import analysis.hodge_theory.decomposition.ConnectionTrace
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicIntegrationByParts
+import AlgebraicGeometry.DivisorClass.Chern.Line.HessianBilinear
+import AlgebraicGeometry.DivisorClass.Chern.Line.WeightedMetricDerivative
+import Analysis.HodgeTheory.Decomposition.KoszulSmooth
+import Analysis.HodgeTheory.Decomposition.ConnectionTrace
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicIntegrationByParts
 
 /-! # Tensor Metric Test -/
 

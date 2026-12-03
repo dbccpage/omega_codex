@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.TransverseHypersurfaceCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Etale.TransverseHypersurfaceCoordinates
 import Mathlib.Algebra.MvPolynomial.Derivation
 
 /-! # Module Derivations -/

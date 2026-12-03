@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.PrimeWordCoefficient
-import number_theory.ostmann.construction.ExpandedPrimeCount
-import number_theory.ostmann.construction.GroupedUnitCoefficient
+import NumberTheory.Ostmann.Construction.PrimeWordCoefficient
+import NumberTheory.Ostmann.Construction.ExpandedPrimeCount
+import NumberTheory.Ostmann.Construction.GroupedUnitCoefficient
 
 namespace OAI
 

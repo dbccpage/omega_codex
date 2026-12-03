@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalCellCoordinates
-import hierarchy.DescentTerminalCohortSize
-import hierarchy.DescentTerminalVertexFieldReads
-import hierarchy.DescentTerminalPositionFrames
+import Hierarchy.DescentTerminalCellCoordinates
+import Hierarchy.DescentTerminalCohortSize
+import Hierarchy.DescentTerminalVertexFieldReads
+import Hierarchy.DescentTerminalPositionFrames
 import Mathlib.Data.Fintype.BigOperators
 
 namespace OAI

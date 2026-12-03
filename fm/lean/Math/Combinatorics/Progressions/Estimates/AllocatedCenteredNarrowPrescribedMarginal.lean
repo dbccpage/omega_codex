@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.AllocatedNarrowPathMarginal
+import Combinatorics.Progressions.Dynamics.AllocatedNarrowPathMarginal
 
 namespace OAI
 

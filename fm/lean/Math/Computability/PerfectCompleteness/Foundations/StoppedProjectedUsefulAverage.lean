@@ -1,4 +1,4 @@
-import computability.perfect_completeness.foundations.StoppedProjectedUsefulEvent
+import Computability.PerfectCompleteness.Foundations.StoppedProjectedUsefulEvent
 
 namespace OAI
 

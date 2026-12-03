@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.spec.ModelVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.ordered_cech.AllDegreeComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Spec.ModelVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OrderedCech.AllDegreeComparison
 
 /-! # Model All Degree Vanishing -/
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialRectangleIntegral
+import MathematicalPhysics.DefocusingNLS.Profile.RadialRectangleIntegral
 import Mathlib.Analysis.Calculus.ContDiff.Deriv
 import Mathlib.Analysis.Calculus.TangentCone.Prod
 

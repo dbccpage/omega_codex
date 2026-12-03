@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.ScalarExtensionKernel
-import algebraic_geometry.formal_geometry.completion.projective.CechKernelRepresentation
-import algebraic_geometry.quotients.finite_descent.CechModelSections
+import AlgebraicGeometry.FormalGeometry.Completion.ScalarExtensionKernel
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.CechKernelRepresentation
+import AlgebraicGeometry.Quotients.FiniteDescent.CechModelSections
 
 /-! # Line Bundle Section Algebra -/
 

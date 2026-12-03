@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.Cuts
+import Analysis.Pureness.Stabilization.Cuts
 import Mathlib.Analysis.CStarAlgebra.ApproximateUnit
 import Mathlib.Tactic.NoncommRing
 

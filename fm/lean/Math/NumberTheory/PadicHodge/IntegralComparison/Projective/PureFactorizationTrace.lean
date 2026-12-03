@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_refinement.Serre
-import number_theory.padic_hodge.integral_comparison.projective.PureTrace
-import number_theory.padic_hodge.integral_comparison.projective_tower.FactorizationCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveRefinement.Serre
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PureTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.FactorizationCoordinates
 
 /-! # Pure Factorization Trace -/
 

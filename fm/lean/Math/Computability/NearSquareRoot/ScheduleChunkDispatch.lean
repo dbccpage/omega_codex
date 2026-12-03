@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleSchoolIO
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleSchoolIO
+import Computability.NearSquareRoot.ShortWordSpace
 
 /-!
 # Finite phase control around a shared stack compiler

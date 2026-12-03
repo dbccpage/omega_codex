@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingCoefficientProgram
-import combinatorics.contingency_tables.counting.ComputedCountingParameters
+import Combinatorics.ContingencyTables.Counting.CountingCoefficientProgram
+import Combinatorics.ContingencyTables.Counting.ComputedCountingParameters
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.BarrierNonlinearBarrier
-import analysis.coulomb_ionization.localization.BarrierConditionalBarrier
+import Analysis.CoulombIonization.FieldAnalysis.BarrierNonlinearBarrier
+import Analysis.CoulombIonization.Localization.BarrierConditionalBarrier
 
 namespace OAI
 

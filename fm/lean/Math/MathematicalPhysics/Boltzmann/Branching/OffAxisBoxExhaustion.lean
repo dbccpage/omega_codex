@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.SeparationBoxContainment
-import mathematical_physics.boltzmann.collision.SheetIntervals
-import mathematical_physics.boltzmann.compactness.NormalizedKernelAction
+import MathematicalPhysics.Boltzmann.Branching.SeparationBoxContainment
+import MathematicalPhysics.Boltzmann.Collision.SheetIntervals
+import MathematicalPhysics.Boltzmann.Compactness.NormalizedKernelAction
 
 namespace OAI
 

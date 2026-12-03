@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationQuery
-import computability.near_square_root.PermutationLayoutBatch
+import Computability.NearSquareRoot.SynchronizedPermutationQuery
+import Computability.NearSquareRoot.PermutationLayoutBatch
 
 /-! # The compiled Fourier switch stage on the original physical address -/
 

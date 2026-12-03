@@ -1,8 +1,8 @@
-import hierarchy.DescentUniformResetVenue
-import hierarchy.DescentOriginalPeerRegions
-import hierarchy.DescentDatedResetVenue
-import hierarchy.DescentNextStagePitch
-import hierarchy.DescentIncomingHosts
+import Hierarchy.DescentUniformResetVenue
+import Hierarchy.DescentOriginalPeerRegions
+import Hierarchy.DescentDatedResetVenue
+import Hierarchy.DescentNextStagePitch
+import Hierarchy.DescentIncomingHosts
 
 namespace OAI
 /-! # Original selected root and receiver pitches pay every lookup in the reached reset venue -/

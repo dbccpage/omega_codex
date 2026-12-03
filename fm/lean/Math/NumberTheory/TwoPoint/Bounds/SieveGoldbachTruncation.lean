@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.SievePrimeSubsets
-import number_theory.two_point.halasz.HalaszPrimeMass
+import NumberTheory.TwoPoint.Bounds.SievePrimeSubsets
+import NumberTheory.TwoPoint.Halasz.HalaszPrimeMass
 
 namespace OAI
 

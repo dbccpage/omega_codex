@@ -1,4 +1,4 @@
-import probability.diluted_spin.QSubtreePotential
+import Probability.DilutedSpin.QSubtreePotential
 
 namespace OAI
 

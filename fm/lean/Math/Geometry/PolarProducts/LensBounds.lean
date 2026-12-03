@@ -1,4 +1,4 @@
-import geometry.polar_products.TipEstimates
+import Geometry.PolarProducts.TipEstimates
 
 namespace OAI
 

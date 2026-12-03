@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.localization.UniformObservationNoiseBarrier
+import Analysis.CoulombIonization.Localization.UniformObservationNoiseBarrier
 
 namespace OAI
 

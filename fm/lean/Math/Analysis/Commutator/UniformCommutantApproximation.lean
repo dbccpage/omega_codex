@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.StableUniversalAssembly
+import Analysis.Commutator.StableUniversalAssembly
 
 namespace OAI
 

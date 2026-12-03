@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireOnlySpillCongr
-import hierarchy.TaggedWireFeedRepartition
-import hierarchy.TaggedWireFeedAction
+import Hierarchy.TaggedWireOnlySpillCongr
+import Hierarchy.TaggedWireFeedRepartition
+import Hierarchy.TaggedWireFeedAction
 
 namespace OAI
 /-! # Rebase a whole feed or a physical post-vote carry onto the genuine spill mount -/

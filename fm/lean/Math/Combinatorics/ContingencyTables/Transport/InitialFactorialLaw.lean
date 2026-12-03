@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.FixedCardinalityMixture
-import combinatorics.contingency_tables.counting.CompanionWarmStart
+import Combinatorics.ContingencyTables.Machines.FixedCardinalityMixture
+import Combinatorics.ContingencyTables.Counting.CompanionWarmStart
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.radial.BRIntegrable
-import analysis.fourier.bochner_riesz.RadiusDilation
+import Analysis.Fourier.Radial.BRIntegrable
+import Analysis.Fourier.BochnerRiesz.RadiusDilation
 
 open OAI.Analysis.Fourier.Wave
 

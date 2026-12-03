@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
-import algebraic_geometry.sheaf_cohomology.projective.GlobalSectionsMono
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.GlobalSectionsMono
 
 /-! # Module Mono -/
 

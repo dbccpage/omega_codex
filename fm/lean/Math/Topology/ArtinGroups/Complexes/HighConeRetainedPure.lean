@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.complexes.PositiveTwistRaisedGenerator
-import topology.artin_groups.complexes.LayerConeEquivalence
-import topology.artin_groups.complexes.HighConeIndex
-import topology.artin_groups.complexes.PositiveConeIndex
+import Topology.ArtinGroups.Complexes.PositiveTwistRaisedGenerator
+import Topology.ArtinGroups.Complexes.LayerConeEquivalence
+import Topology.ArtinGroups.Complexes.HighConeIndex
+import Topology.ArtinGroups.Complexes.PositiveConeIndex
 
 namespace OAI
 

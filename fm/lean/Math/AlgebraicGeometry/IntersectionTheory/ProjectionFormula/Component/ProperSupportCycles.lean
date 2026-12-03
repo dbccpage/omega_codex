@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.SupportCycles
-import algebraic_geometry.intersection_theory.projection_formula.component.CycleMaps
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.SupportCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.CycleMaps
 
 /-! # Proper Support Cycles -/
 

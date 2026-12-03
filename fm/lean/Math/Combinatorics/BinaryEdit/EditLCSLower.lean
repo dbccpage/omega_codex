@@ -1,5 +1,5 @@
-import combinatorics.binary_edit.Model
-import combinatorics.binary_edit.SubsequenceIntersection
+import Combinatorics.BinaryEdit.Model
+import Combinatorics.BinaryEdit.SubsequenceIntersection
 import Mathlib.Tactic
 
 namespace OAI

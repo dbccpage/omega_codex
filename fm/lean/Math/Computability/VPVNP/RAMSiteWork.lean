@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMLocalWork
-import computability.vpvnp.RAMSiteRun
+import Computability.VPVNP.RAMLocalWork
+import Computability.VPVNP.RAMSiteRun
 
 /-!
 # Work of the bucket's private call loop

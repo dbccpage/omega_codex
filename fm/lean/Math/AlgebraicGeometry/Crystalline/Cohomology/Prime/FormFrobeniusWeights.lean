@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.prime.PolynomialFrobeniusWeights
-import algebraic_geometry.crystalline.cohomology.polynomial.FormMonomialBasis
-import algebraic_geometry.crystalline.cohomology.prime.PolynomialCartierProjection
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.PolynomialFrobeniusWeights
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.FormMonomialBasis
+import AlgebraicGeometry.Crystalline.Cohomology.Prime.PolynomialCartierProjection
 
 /-! # Form Frobenius Weights -/
 

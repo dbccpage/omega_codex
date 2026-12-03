@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.geometry.RemainingGroupCenter
-import number_theory.duke_prime_degree.geometry.ProportionalWindowMeasures
-import number_theory.duke_prime_degree.geometry.RootPrefixAmbientGood
+import NumberTheory.DukePrimeDegree.Geometry.RemainingGroupCenter
+import NumberTheory.DukePrimeDegree.Geometry.ProportionalWindowMeasures
+import NumberTheory.DukePrimeDegree.Geometry.RootPrefixAmbientGood
 
 namespace OAI
 

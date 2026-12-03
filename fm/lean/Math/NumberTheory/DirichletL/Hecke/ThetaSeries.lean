@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.Theta
-import number_theory.dirichlet_l.LatticeSummability
+import NumberTheory.DirichletL.Hecke.Theta
+import NumberTheory.DirichletL.LatticeSummability
 
 namespace OAI
 

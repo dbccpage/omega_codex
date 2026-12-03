@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsRankedDirectory
-import computability.vpvnp.CompressorBundleSortedWidths
+import Computability.VPVNP.CompressorRecordsRankedDirectory
+import Computability.VPVNP.CompressorBundleSortedWidths
 
 /-!
 # Reading the ranked shrinking directory in the width scatter

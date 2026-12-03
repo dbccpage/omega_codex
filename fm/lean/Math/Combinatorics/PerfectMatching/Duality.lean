@@ -1,4 +1,4 @@
-import combinatorics.perfect_matching.Optimizer
+import Combinatorics.PerfectMatching.Optimizer
 
 namespace OAI
 

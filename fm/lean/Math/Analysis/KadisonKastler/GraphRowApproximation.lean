@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.UniformGraphComparison
-import analysis.kadison_kastler.SquareCompleteBound
-import analysis.kadison_kastler.FaithfulRepresentation
+import Analysis.KadisonKastler.UniformGraphComparison
+import Analysis.KadisonKastler.SquareCompleteBound
+import Analysis.KadisonKastler.FaithfulRepresentation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.PrincipalLeadingBounds
-import analysis.circle_domains.topology.InverseCircleAnalytic
-import analysis.circle_domains.sobolev.CurveAreaStability
+import Analysis.CircleDomains.Selection.PrincipalLeadingBounds
+import Analysis.CircleDomains.Topology.InverseCircleAnalytic
+import Analysis.CircleDomains.Sobolev.CurveAreaStability
 
 namespace OAI
 

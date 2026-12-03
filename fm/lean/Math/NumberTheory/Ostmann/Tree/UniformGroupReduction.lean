@@ -1,5 +1,5 @@
 import Mathlib.GroupTheory.Coset.Card
-import number_theory.ostmann.arithmetic.SquareRootProbability
+import NumberTheory.Ostmann.Arithmetic.SquareRootProbability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebra.finitistic.bimodule.BimoduleStalkTotal
-import algebra.finitistic.bimodule.BimoduleBarTensorComparison
-import algebra.finitistic.localization.IntegerExtensionFunctor
+import Algebra.Finitistic.Bimodule.BimoduleStalkTotal
+import Algebra.Finitistic.Bimodule.BimoduleBarTensorComparison
+import Algebra.Finitistic.Localization.IntegerExtensionFunctor
 
 namespace OAI
 noncomputable section

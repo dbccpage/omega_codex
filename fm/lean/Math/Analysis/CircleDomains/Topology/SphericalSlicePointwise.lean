@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.SphericalSliceDensity
-import analysis.circle_domains.selection.MeanSlicePointwise
-import analysis.circle_domains.sobolev.LocalDensityIntegrability
+import Analysis.CircleDomains.Probability.SphericalSliceDensity
+import Analysis.CircleDomains.Selection.MeanSlicePointwise
+import Analysis.CircleDomains.Sobolev.LocalDensityIntegrability
 
 namespace OAI
 

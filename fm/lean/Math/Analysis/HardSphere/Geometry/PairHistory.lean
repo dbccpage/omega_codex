@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.Sigma
+import Analysis.HardSphere.Geometry.Sigma
 
 namespace OAI
 

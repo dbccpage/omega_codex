@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.SupportCodimension
-import algebraic_geometry.intersection_theory.projection_formula.component.Image
-import algebraic_geometry.intersection_theory.projection_formula.CurveSupports
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Image
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CurveSupports
 
 /-! # Coheight One Codimension -/
 

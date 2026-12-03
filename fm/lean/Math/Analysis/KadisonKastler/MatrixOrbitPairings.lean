@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.MatrixStateMoments
+import Analysis.KadisonKastler.MatrixStateMoments
 
 namespace OAI
 

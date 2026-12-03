@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveRegionStoppingBallArea
-import analysis.riesz_rectifiability.kernel.NearSupportMassCharge
+import Analysis.RieszRectifiability.Restart.ActiveRegionStoppingBallArea
+import Analysis.RieszRectifiability.Kernel.NearSupportMassCharge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PhaseBounds
+import Combinatorics.SquareDifference.PhaseBounds
 
 namespace OAI
 

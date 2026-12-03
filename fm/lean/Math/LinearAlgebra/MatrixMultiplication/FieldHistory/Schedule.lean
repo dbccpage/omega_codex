@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Populations
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Populations
 
 namespace OAI
 

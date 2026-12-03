@@ -1,4 +1,4 @@
-import algebra.depth_five.AlphaParameters
+import Algebra.DepthFive.AlphaParameters
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.weak_infiniteness.TensorNorm
+import Analysis.WeakInfiniteness.TensorNorm
 
 namespace OAI
 

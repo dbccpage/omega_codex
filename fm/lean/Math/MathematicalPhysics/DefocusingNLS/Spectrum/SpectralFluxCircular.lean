@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxSystem
-import mathematical_physics.defocusing_nls.spectrum.SpectralWeightedCircularEquation
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxSystem
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralWeightedCircularEquation
 
 namespace OAI
 

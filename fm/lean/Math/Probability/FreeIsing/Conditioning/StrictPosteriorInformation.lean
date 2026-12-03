@@ -1,6 +1,6 @@
-import probability.free_ising.gibbs.CovarianceStrictEnergy
-import probability.free_ising.ising.CopyInformationBound
-import probability.free_ising.ising.ObservationFactor
+import Probability.FreeIsing.Gibbs.CovarianceStrictEnergy
+import Probability.FreeIsing.Ising.CopyInformationBound
+import Probability.FreeIsing.Ising.ObservationFactor
 
 namespace OAI
 

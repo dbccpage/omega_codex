@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityGaussianMarkDepth
+import Probability.InvariantIsing.Cavity.CavityGaussianMarkDepth
 
 namespace OAI
 

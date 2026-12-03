@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.AngularStripIntervals
-import measure_theory.falconer.angular.ActualAngularTests
-import measure_theory.falconer.radial.RadialTestNorm
+import MeasureTheory.Falconer.Angular.AngularStripIntervals
+import MeasureTheory.Falconer.Angular.ActualAngularTests
+import MeasureTheory.Falconer.Radial.RadialTestNorm
 import Mathlib.Analysis.Complex.Arg
 
 namespace OAI

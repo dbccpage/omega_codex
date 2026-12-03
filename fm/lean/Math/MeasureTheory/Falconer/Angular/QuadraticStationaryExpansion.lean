@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.SchwartzFourierMoments
+import MeasureTheory.Falconer.Fourier.SchwartzFourierMoments
 
 namespace OAI
 

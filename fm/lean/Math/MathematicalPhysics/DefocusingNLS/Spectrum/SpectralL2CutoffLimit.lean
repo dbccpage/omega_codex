@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralL2Dominated
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralL2Dominated
 
 namespace OAI
 

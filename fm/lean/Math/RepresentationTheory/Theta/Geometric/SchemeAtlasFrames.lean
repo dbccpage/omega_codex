@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.SchemeFrameTransitions
-import representation_theory.theta.geometric.CocyclePointValues
-import algebraic_geometry.abelian_moduli.reference_family.AnalyticFrameTransitions
+import RepresentationTheory.Theta.Geometric.SchemeFrameTransitions
+import RepresentationTheory.Theta.Geometric.CocyclePointValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AnalyticFrameTransitions
 
 /-! # Scheme Atlas Frames -/
 

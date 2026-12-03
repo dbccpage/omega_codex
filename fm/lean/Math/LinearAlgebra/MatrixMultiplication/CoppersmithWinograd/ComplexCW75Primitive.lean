@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCWPrimitiveDegeneration
-import linear_algebra.matrix_multiplication.coppersmith_winograd.ComplexCWOriginalWords
-import linear_algebra.matrix_multiplication.tensor.ComplexElementary
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCWPrimitiveDegeneration
+import LinearAlgebra.MatrixMultiplication.CoppersmithWinograd.ComplexCWOriginalWords
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexElementary
 
 namespace OAI
 

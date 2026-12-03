@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.SupportContextFrame
-import optimization.linear_programming.recovery.SupportFragment
+import Optimization.LinearProgramming.Recovery.SupportContextFrame
+import Optimization.LinearProgramming.Recovery.SupportFragment
 
 /-! The same physical greedy support code with a protected odd-caller context available
 at every recursive decision request, covering the original LP and the fixed opposite basis. -/

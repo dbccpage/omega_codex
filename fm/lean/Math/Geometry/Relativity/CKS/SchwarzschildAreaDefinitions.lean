@@ -1,7 +1,7 @@
-import geometry.relativity.cks.ComparatorDefinitions
-import geometry.relativity.cks.SchwarzschildRoundMetric
-import geometry.relativity.cks.SurfaceScaling
-import geometry.relativity.cks.CutSurface
+import Geometry.Relativity.CKS.ComparatorDefinitions
+import Geometry.Relativity.CKS.SchwarzschildRoundMetric
+import Geometry.Relativity.CKS.SurfaceScaling
+import Geometry.Relativity.CKS.CutSurface
 
 namespace OAI
 

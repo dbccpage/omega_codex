@@ -1,7 +1,7 @@
-import probability.diluted_spin.ActualLowIncrement
-import probability.diluted_spin.ConcreteReservoir
-import probability.diluted_spin.ExternalTaylor
-import probability.diluted_spin.FullRootPalm
+import Probability.DilutedSpin.ActualLowIncrement
+import Probability.DilutedSpin.ConcreteReservoir
+import Probability.DilutedSpin.ExternalTaylor
+import Probability.DilutedSpin.FullRootPalm
 
 namespace OAI
 

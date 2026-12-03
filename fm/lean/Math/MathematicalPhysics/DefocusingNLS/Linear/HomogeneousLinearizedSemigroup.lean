@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearizedRestart
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearizedRestart
 
 namespace OAI
 

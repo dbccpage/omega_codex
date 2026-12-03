@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ControlledTupleMaps
-import group_theory.polycyclic_recognition.algebra.TuplePrism
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledTupleMaps
+import GroupTheory.PolycyclicRecognition.Algebra.TuplePrism
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.LocallyZeroCochains
-import algebraic_topology.cohomology.singular.ParacompactSheafificationRepresentatives
+import AlgebraicTopology.Cohomology.Singular.LocallyZeroCochains
+import AlgebraicTopology.Cohomology.Singular.ParacompactSheafificationRepresentatives
 
 /-! # Paracompact Comparison -/
 

@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.ampleness.AmpleGlobalGeneration
-import number_theory.pi_exponent.approximation.TwistPresentations
-import number_theory.pi_exponent.cohomology.SerreVanishing
+import NumberTheory.PiExponent.Ampleness.AmpleGlobalGeneration
+import NumberTheory.PiExponent.Approximation.TwistPresentations
+import NumberTheory.PiExponent.Cohomology.SerreVanishing
 
 namespace OAI
 

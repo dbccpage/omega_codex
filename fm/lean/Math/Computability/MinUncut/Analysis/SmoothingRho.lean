@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.analysis.GaussNegPreserving
-import computability.min_uncut.estimates.Convolution
+import Computability.MinUncut.Analysis.GaussNegPreserving
+import Computability.MinUncut.Estimates.Convolution
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.LocalBlock
-import number_theory.ostmann.supply.UniformProjection
+import NumberTheory.Ostmann.Supply.LocalBlock
+import NumberTheory.Ostmann.Supply.UniformProjection
 
 namespace OAI
 

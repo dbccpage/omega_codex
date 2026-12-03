@@ -1,4 +1,4 @@
-import hierarchy.DescentOrdinaryFinalLaw
+import Hierarchy.DescentOrdinaryFinalLaw
 
 namespace OAI
 /-! The private alias in an ordinary operand is the least occupied rectangular

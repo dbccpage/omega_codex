@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.SchauderZero
-import analysis.pde.schauder.calculus.schauder.Stability
+import Analysis.PDE.Schauder.Calculus.Boundary.SchauderZero
+import Analysis.PDE.Schauder.Calculus.Schauder.Stability
 
 /-! Reduction of the full flat-boundary estimate to an actual boundary jet lifting. -/
 

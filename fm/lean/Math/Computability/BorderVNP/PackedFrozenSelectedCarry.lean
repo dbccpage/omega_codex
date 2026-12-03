@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenNamedCarry
-import computability.border_vnp.PackedFrozenSelectedMeasures
+import Computability.BorderVNP.PackedFrozenNamedCarry
+import Computability.BorderVNP.PackedFrozenSelectedMeasures
 
 /-! # Uniform cost of the literal carried-tape circuit of a selected round -/
 

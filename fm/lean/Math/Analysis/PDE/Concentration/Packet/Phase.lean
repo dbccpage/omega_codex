@@ -1,5 +1,5 @@
-import analysis.pde.concentration.FourierMultiplier
-import analysis.pde.concentration.packet.Frequency
+import Analysis.PDE.Concentration.FourierMultiplier
+import Analysis.PDE.Concentration.Packet.Frequency
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

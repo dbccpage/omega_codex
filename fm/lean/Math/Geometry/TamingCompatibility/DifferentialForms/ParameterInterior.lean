@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.QuantitativeLocalStep
-import geometry.taming_compatibility.differential_forms.UniformInterior
+import Geometry.TamingCompatibility.Charts.QuantitativeLocalStep
+import Geometry.TamingCompatibility.DifferentialForms.UniformInterior
 
 namespace OAI
 

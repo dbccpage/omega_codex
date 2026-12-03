@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalReplayReportStages
 
 /-! # The issued report data on a measured return of the owned scan -/
 

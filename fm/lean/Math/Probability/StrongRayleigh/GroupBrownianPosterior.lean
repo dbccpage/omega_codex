@@ -1,6 +1,6 @@
-import probability.strong_rayleigh.BrownianObservationSufficiency
-import probability.strong_rayleigh.GroupDriftPosterior
-import probability.strong_rayleigh.FiniteEndpointPosterior
+import Probability.StrongRayleigh.BrownianObservationSufficiency
+import Probability.StrongRayleigh.GroupDriftPosterior
+import Probability.StrongRayleigh.FiniteEndpointPosterior
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullCountCorrection
-import probability.diluted_spin.FullSelectedConcentration
+import Probability.DilutedSpin.FullCountCorrection
+import Probability.DilutedSpin.FullSelectedConcentration
 
 namespace OAI
 

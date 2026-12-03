@@ -1,4 +1,4 @@
-import geometry.kakeya.quadratic.HausdorffProductCover
+import Geometry.Kakeya.Quadratic.HausdorffProductCover
 
 open Set _root_.MeasureTheory Metric
 open scoped ENNReal Topology

@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferentiateFluxEquation
-import algebraic_geometry.complex_multiplication.hodge_comparison.CutoffDifferenceBounds
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothCoefficientDerivatives
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferentiateFluxEquation
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.CutoffDifferenceBounds
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothCoefficientDerivatives
 
 /-! # Comparison Elliptic -/
 

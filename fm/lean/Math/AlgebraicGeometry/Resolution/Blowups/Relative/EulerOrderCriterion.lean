@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.MappedEulerOrderCriterion
-import algebraic_geometry.resolution.blowups.relative.DifferentialBlowup
+import AlgebraicGeometry.Resolution.Blowups.MappedEulerOrderCriterion
+import AlgebraicGeometry.Resolution.Blowups.Relative.DifferentialBlowup
 
 /-! # Euler Order Criterion -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LocallyConstantModuleSheaf
-import algebraic_topology.cohomology.singular.StalkExactness
-import algebraic_topology.cohomology.singular.SheafFlasque
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LocallyConstantModuleSheaf
+import AlgebraicTopology.Cohomology.Singular.StalkExactness
+import AlgebraicTopology.Cohomology.Singular.SheafFlasque
 
 /-! # Coefficient Singular Sheaf Resolution -/
 

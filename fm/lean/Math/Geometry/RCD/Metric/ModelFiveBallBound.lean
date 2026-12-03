@@ -1,4 +1,4 @@
-import geometry.rcd.metric.ModelVolumeComparison
+import Geometry.RCD.Metric.ModelVolumeComparison
 
 namespace OAI
 

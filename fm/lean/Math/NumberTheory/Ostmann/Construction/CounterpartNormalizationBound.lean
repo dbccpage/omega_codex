@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.CounterpartNormalizationBoundPriors
-import number_theory.ostmann.construction.CounterpartNormalizationBoundProduct
+import NumberTheory.Ostmann.Construction.CounterpartNormalizationBoundPriors
+import NumberTheory.Ostmann.Construction.CounterpartNormalizationBoundProduct
 
 namespace OAI
 

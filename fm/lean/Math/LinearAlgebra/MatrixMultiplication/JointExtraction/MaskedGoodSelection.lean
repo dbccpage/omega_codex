@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.joint_extraction.MaskedRates
+import LinearAlgebra.MatrixMultiplication.JointExtraction.MaskedRates
 
 namespace OAI
 

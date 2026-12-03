@@ -1,10 +1,10 @@
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock85
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock86
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock87
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock88
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock89
-import analysis.mutually_unbiased.mixed_targets.OriginalBlock90
-import analysis.mutually_unbiased.mixed_targets.OriginalMerge4
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock85
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock86
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock87
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock88
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock89
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalBlock90
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalMerge4
 
 namespace OAI
 

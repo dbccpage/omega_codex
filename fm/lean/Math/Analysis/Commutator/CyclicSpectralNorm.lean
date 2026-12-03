@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.CyclicSpectralMeasure
+import Analysis.Commutator.CyclicSpectralMeasure
 
 namespace OAI
 

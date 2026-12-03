@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.InversePullback
+import Analysis.PDE.Elliptic.Boundary.InversePullback
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

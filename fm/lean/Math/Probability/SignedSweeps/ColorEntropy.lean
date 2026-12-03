@@ -1,4 +1,4 @@
-import probability.signed_sweeps.OrbitDimension
+import Probability.SignedSweeps.OrbitDimension
 
 namespace OAI
 

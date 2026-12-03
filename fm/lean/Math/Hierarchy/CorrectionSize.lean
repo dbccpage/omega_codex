@@ -1,5 +1,5 @@
-import hierarchy.CorrectionAssembly
-import hierarchy.CorrectionBatch
+import Hierarchy.CorrectionAssembly
+import Hierarchy.CorrectionBatch
 
 namespace OAI
 /-! # Linear total size of the sparse correction network

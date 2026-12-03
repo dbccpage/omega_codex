@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.cm.GeneratorReconstruction
-import algebraic_geometry.pel_moduli.integral_model.UnitMultiplication
-import algebraic_geometry.abelian_moduli.reference_family.ActionData
+import AlgebraicGeometry.PELModuli.IntegralModel.CM.GeneratorReconstruction
+import AlgebraicGeometry.PELModuli.IntegralModel.UnitMultiplication
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ActionData
 
 /-! # Generator Isogeny -/
 

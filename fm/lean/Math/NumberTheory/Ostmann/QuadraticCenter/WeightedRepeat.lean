@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.RepeatAverage
-import number_theory.ostmann.quadratic_center.ThresholdPower
+import NumberTheory.Ostmann.QuadraticCenter.RepeatAverage
+import NumberTheory.Ostmann.QuadraticCenter.ThresholdPower
 
 namespace OAI
 

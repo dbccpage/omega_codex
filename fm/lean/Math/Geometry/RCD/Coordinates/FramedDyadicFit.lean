@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.ActualDyadicFitUnits
+import Geometry.RCD.Coordinates.ActualDyadicFitUnits
 
 namespace OAI
 

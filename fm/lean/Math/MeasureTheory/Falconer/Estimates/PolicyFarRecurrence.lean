@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.PolicyFarCoefficients
-import measure_theory.falconer.fourier.PolicyJetChildren
+import MeasureTheory.Falconer.Estimates.PolicyFarCoefficients
+import MeasureTheory.Falconer.Fourier.PolicyJetChildren
 
 namespace OAI
 

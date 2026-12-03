@@ -1,7 +1,7 @@
-import linear_algebra.circulant_hadamard.OrderSquareEven
-import linear_algebra.circulant_hadamard.TwoAdicDecomposition
-import linear_algebra.circulant_hadamard.OrderProjection
-import linear_algebra.circulant_hadamard.OrderDescent
+import LinearAlgebra.CirculantHadamard.OrderSquareEven
+import LinearAlgebra.CirculantHadamard.TwoAdicDecomposition
+import LinearAlgebra.CirculantHadamard.OrderProjection
+import LinearAlgebra.CirculantHadamard.OrderDescent
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import combinatorics.balanced_ryser.candidates.CandidateBasics
-import combinatorics.balanced_ryser.deletion.DeletionAssignments
-import combinatorics.balanced_ryser.deletion.DeletionCoordinates
-import combinatorics.balanced_ryser.deletion.GeometricDeletionCounting
-import combinatorics.balanced_ryser.deletion.SelectedDeletion
-import combinatorics.balanced_ryser.probability.UniformKernel
+import Combinatorics.BalancedRyser.Candidates.CandidateBasics
+import Combinatorics.BalancedRyser.Deletion.DeletionAssignments
+import Combinatorics.BalancedRyser.Deletion.DeletionCoordinates
+import Combinatorics.BalancedRyser.Deletion.GeometricDeletionCounting
+import Combinatorics.BalancedRyser.Deletion.SelectedDeletion
+import Combinatorics.BalancedRyser.Probability.UniformKernel
 
 namespace OAI
 

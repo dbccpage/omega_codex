@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.TranslationMajorDetectedPotential
-import combinatorics.progressions.polynomial.DetectedTranslationBasePolynomialBounds
+import Combinatorics.Progressions.Dynamics.TranslationMajorDetectedPotential
+import Combinatorics.Progressions.Polynomial.DetectedTranslationBasePolynomialBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeValueExtraction
+import NumberTheory.CubicMoment.Estimates.LargeValueExtraction
 
 namespace OAI
 

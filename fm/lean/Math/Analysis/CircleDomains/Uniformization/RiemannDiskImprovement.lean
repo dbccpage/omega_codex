@@ -1,4 +1,4 @@
-import analysis.circle_domains.uniformization.RiemannRootCompetitor
+import Analysis.CircleDomains.Uniformization.RiemannRootCompetitor
 
 namespace OAI
 

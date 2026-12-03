@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.ScalarCycleNormalization
-import topology.coarse_assembly.LocalCompactPerturbation
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.ScalarCycleNormalization
+import Topology.CoarseAssembly.LocalCompactPerturbation
 
 namespace OAI
 

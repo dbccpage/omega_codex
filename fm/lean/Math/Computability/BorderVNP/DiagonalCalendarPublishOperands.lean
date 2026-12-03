@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarBootChecks
-import computability.border_vnp.DiagonalFrozenPublicationOperands
+import Computability.BorderVNP.DiagonalCalendarBootChecks
+import Computability.BorderVNP.DiagonalFrozenPublicationOperands
 
 /-! # Signed directory-publication operands on the chosen calendar machine -/
 

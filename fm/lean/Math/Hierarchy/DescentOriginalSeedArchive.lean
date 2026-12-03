@@ -1,6 +1,6 @@
-import hierarchy.DescentArchiveRankData
-import hierarchy.DescentSeedNodeOrder
-import hierarchy.DescentHiddenOrder
+import Hierarchy.DescentArchiveRankData
+import Hierarchy.DescentSeedNodeOrder
+import Hierarchy.DescentHiddenOrder
 
 namespace OAI
 /-! # The original coefficient archive and its seed node and private-word orders -/

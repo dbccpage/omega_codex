@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.IncomingSection
+import NumberTheory.PadicHodge.GeometricComparison.IncomingSection
 
 /-! # Section Subsite -/
 

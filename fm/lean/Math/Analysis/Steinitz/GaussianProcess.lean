@@ -1,4 +1,4 @@
-import analysis.steinitz.Predictor
+import Analysis.Steinitz.Predictor
 
 namespace OAI
 

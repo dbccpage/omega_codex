@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.L2Series
+import Analysis.CircleDomains.Sobolev.L2Series
 
 namespace OAI
 

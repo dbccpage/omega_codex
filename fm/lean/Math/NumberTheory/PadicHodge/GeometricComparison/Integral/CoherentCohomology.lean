@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.integral.AdditiveSheafCohomology
-import number_theory.padic_hodge.geometric_comparison.integral.FunctionsSheaf
-import number_theory.padic_hodge.geometric_comparison.ConstantSheaf
-import algebraic_geometry.crystalline.cohomology.ProperCoherentCoefficient
-import number_theory.padic_hodge.integral_comparison.AlgebraSheafScalars
+import NumberTheory.PadicHodge.GeometricComparison.Integral.AdditiveSheafCohomology
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FunctionsSheaf
+import NumberTheory.PadicHodge.GeometricComparison.ConstantSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCoherentCoefficient
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraSheafScalars
 
 /-! # Coherent Cohomology -/
 

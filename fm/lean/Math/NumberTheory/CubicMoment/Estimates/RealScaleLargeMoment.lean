@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeConductorMoment
+import NumberTheory.CubicMoment.Estimates.LargeConductorMoment
 
 namespace OAI
 

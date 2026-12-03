@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.calculus.RnDerivSmul
-import geometry.weak_hessian.entropy.MulLogFenchel
+import Geometry.WeakHessian.Calculus.RnDerivSmul
+import Geometry.WeakHessian.Entropy.MulLogFenchel
 
 namespace OAI
 

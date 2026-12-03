@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingSelectedInitialContradiction
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedInitialContradiction
 
 namespace OAI
 

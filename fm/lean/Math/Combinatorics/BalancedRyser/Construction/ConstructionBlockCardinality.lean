@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.ConfigurationStructure
+import Combinatorics.BalancedRyser.Probability.ConfigurationStructure
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import probability.benjamini_schramm.CriticalSlabProfiles
-import probability.benjamini_schramm.CeilingZeroBand
-import probability.benjamini_schramm.NeighborDegreeBound
+import Probability.BenjaminiSchramm.CriticalSlabProfiles
+import Probability.BenjaminiSchramm.CeilingZeroBand
+import Probability.BenjaminiSchramm.NeighborDegreeBound
 
 namespace OAI
 

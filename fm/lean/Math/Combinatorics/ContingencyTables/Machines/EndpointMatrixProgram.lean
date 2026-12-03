@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.CellMinimumProgram
+import Combinatorics.ContingencyTables.Machines.CellMinimumProgram
 
 namespace OAI
 

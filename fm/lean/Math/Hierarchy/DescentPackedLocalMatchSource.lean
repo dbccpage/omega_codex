@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedLocalMatch
-import hierarchy.DescentSparseRowMap
-import hierarchy.DescentPackSelectionCounters
+import Hierarchy.DescentPackedLocalMatch
+import Hierarchy.DescentSparseRowMap
+import Hierarchy.DescentPackSelectionCounters
 
 namespace OAI
 /-! # Reading the bounded local match table on the actual ordered source packs -/

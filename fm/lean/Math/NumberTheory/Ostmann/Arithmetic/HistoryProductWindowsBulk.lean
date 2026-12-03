@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryProductWindowsSlots
-import number_theory.ostmann.construction.InitialCoordinatesTemplate
+import NumberTheory.Ostmann.Arithmetic.HistoryProductWindowsSlots
+import NumberTheory.Ostmann.Construction.InitialCoordinatesTemplate
 
 namespace OAI
 

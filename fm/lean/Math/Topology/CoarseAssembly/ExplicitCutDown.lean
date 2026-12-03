@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RepresentedCutDown
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RepresentedCutDown
 
 namespace OAI
 

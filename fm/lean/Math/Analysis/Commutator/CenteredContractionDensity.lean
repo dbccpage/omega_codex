@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.TracialConjugation
-import analysis.commutator.TracialL2Tools
+import Analysis.Commutator.TracialConjugation
+import Analysis.Commutator.TracialL2Tools
 
 namespace OAI
 

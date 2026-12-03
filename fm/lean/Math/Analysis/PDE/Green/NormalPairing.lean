@@ -1,5 +1,5 @@
-import analysis.pde.green.SmallGreen
-import analysis.pde.green.GreenAlgebra
+import Analysis.PDE.Green.SmallGreen
+import Analysis.PDE.Green.GreenAlgebra
 
 /-! The real conormal flux equals the quaternionic normal-row pairing. -/
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.TreeDerivatives
+import Probability.DilutedSpin.TreeDerivatives
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.metric.VolumeComparison
+import Geometry.RCD.Metric.VolumeComparison
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
 
 namespace OAI

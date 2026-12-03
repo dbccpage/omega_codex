@@ -1,5 +1,5 @@
-import probability.first_passage.FiniteEdgeEvents
-import probability.first_passage.Localization
+import Probability.FirstPassage.FiniteEdgeEvents
+import Probability.FirstPassage.Localization
 
 namespace OAI
 

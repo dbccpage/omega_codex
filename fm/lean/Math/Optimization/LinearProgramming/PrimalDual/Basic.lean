@@ -1,5 +1,5 @@
-import optimization.linear_programming.primal_dual.Matrix
-import optimization.linear_programming.primal_dual.Ray
+import Optimization.LinearProgramming.PrimalDual.Matrix
+import Optimization.LinearProgramming.PrimalDual.Ray
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.Tactic.Positivity
 

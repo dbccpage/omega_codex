@@ -1,4 +1,4 @@
-import probability.sle.loewner.FutureArcThinCrossing
+import Probability.SLE.Loewner.FutureArcThinCrossing
 
 namespace OAI
 

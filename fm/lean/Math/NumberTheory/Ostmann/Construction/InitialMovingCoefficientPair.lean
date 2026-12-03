@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialMovingOriginalFactor
-import number_theory.ostmann.construction.InitialHalfLogMap
+import NumberTheory.Ostmann.Construction.InitialMovingOriginalFactor
+import NumberTheory.Ostmann.Construction.InitialHalfLogMap
 
 namespace OAI
 

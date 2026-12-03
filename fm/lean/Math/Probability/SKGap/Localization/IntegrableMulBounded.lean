@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.StepMass
+import Probability.SKGap.Localization.StepMass
 
 namespace OAI
 

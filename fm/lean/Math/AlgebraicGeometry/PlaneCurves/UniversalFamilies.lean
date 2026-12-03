@@ -1,5 +1,5 @@
-import algebraic_geometry.plane_curves.MovingConfigurations
-import algebraic_geometry.plane_curves.UniversalReduction
+import AlgebraicGeometry.PlaneCurves.MovingConfigurations
+import AlgebraicGeometry.PlaneCurves.UniversalReduction
 
 namespace OAI
 

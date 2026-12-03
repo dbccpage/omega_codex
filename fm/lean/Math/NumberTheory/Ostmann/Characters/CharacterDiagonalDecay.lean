@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterNonanchorDecay
-import number_theory.ostmann.zero_density.CharacterZeroDiagonal
+import NumberTheory.Ostmann.Characters.CharacterNonanchorDecay
+import NumberTheory.Ostmann.ZeroDensity.CharacterZeroDiagonal
 
 namespace OAI
 

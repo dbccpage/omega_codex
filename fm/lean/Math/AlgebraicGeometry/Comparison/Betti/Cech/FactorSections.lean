@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.sheaf.CechFunctor
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechFunctor
 import Mathlib.CategoryTheory.Sites.GlobalSections
 
 /-! # Factor Sections -/

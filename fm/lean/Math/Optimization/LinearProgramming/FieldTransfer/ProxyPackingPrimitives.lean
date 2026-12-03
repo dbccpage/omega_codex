@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.RAM.Array
 
 /-! The primitive scalar writes used by the symbolic-product operand compactor. -/
 

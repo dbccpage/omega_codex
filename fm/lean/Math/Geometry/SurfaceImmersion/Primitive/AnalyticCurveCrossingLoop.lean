@@ -1,6 +1,6 @@
-import geometry.surface_immersion.primitive.SurfaceCurveCrossingLoop
-import geometry.surface_immersion.primitive.ActualAnalyticProfiledLoop
-import geometry.surface_immersion.primitive.ActualCircularPeriod
+import Geometry.SurfaceImmersion.Primitive.SurfaceCurveCrossingLoop
+import Geometry.SurfaceImmersion.Primitive.ActualAnalyticProfiledLoop
+import Geometry.SurfaceImmersion.Primitive.ActualCircularPeriod
 
 namespace OAI
 

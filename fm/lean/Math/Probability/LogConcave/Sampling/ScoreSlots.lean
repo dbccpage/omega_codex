@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.sampling.NaturalMomentNorm
-import probability.log_concave.sampling.SpatialTensor
-import probability.log_concave.sampling.ScoreAugmented
-import probability.log_concave.tensor_graphs.FieldPosition
+import Probability.LogConcave.Sampling.NaturalMomentNorm
+import Probability.LogConcave.Sampling.SpatialTensor
+import Probability.LogConcave.Sampling.ScoreAugmented
+import Probability.LogConcave.TensorGraphs.FieldPosition
 
 namespace OAI
 

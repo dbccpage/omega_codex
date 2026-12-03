@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterOwnedHostColumns
-import computability.border_vnp.PackedRoutingHeaders
+import Computability.BorderVNP.CubeScatterOwnedHostColumns
+import Computability.BorderVNP.PackedRoutingHeaders
 
 /-! # Original geometry and true cell banks at the returned host memory
 

@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.TupleAlignment
-import combinatorics.balanced_ryser.probability.FiniteUniformConditioning
+import Combinatorics.BalancedRyser.Local.TupleAlignment
+import Combinatorics.BalancedRyser.Probability.FiniteUniformConditioning
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.open.ProductChartCycle
-import algebraic_geometry.divisors.line_bundles.open.ProductChart
-import algebraic_geometry.divisors.line_bundles.scheme.OpenChartDetection
+import AlgebraicGeometry.Divisors.LineBundles.Open.ProductChartCycle
+import AlgebraicGeometry.Divisors.LineBundles.Open.ProductChart
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.OpenChartDetection
 
 /-! # Locally Product Supported Class -/
 

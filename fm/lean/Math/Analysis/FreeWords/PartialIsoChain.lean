@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.free_words.PartialIsoAlgebra
-import analysis.free_words.WeakCompact
+import Analysis.FreeWords.PartialIsoAlgebra
+import Analysis.FreeWords.WeakCompact
 
 namespace OAI
 

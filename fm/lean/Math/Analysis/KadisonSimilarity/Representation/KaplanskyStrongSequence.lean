@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.KaplanskyDischarge
-import analysis.kadison_similarity.representation.FieldWeakClosure
-import analysis.kadison_similarity.representation.IntertwinerExtension
+import Analysis.KadisonSimilarity.Representation.KaplanskyDischarge
+import Analysis.KadisonSimilarity.Representation.FieldWeakClosure
+import Analysis.KadisonSimilarity.Representation.IntertwinerExtension
 
 namespace OAI
 

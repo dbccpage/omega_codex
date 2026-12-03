@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.search.BudgetedJoinExecution
-import combinatorics.low_space_subset_sum.streams.CountedParentJoin
+import Combinatorics.LowSpaceSubsetSum.Search.BudgetedJoinExecution
+import Combinatorics.LowSpaceSubsetSum.Streams.CountedParentJoin
 
 namespace OAI
 

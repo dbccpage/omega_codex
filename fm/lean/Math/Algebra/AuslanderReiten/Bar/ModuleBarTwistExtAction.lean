@@ -1,8 +1,8 @@
-import algebra.auslander_reiten.bar.ModuleBarTwistAction
-import algebra.auslander_reiten.bar.ModuleBarExtTwist
-import algebra.auslander_reiten.bar.ModuleBarCubic
-import algebra.auslander_reiten.ext.CubicExtAction
-import algebra.auslander_reiten.resolutions.ResolutionHomology
+import Algebra.AuslanderReiten.Bar.ModuleBarTwistAction
+import Algebra.AuslanderReiten.Bar.ModuleBarExtTwist
+import Algebra.AuslanderReiten.Bar.ModuleBarCubic
+import Algebra.AuslanderReiten.Ext.CubicExtAction
+import Algebra.AuslanderReiten.Resolutions.ResolutionHomology
 
 namespace OAI
 

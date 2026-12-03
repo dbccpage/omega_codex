@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.KernelBaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.KernelBaseChange
 import Mathlib.RingTheory.Localization.Away.Basic
 
 /-! # Localization Clearing -/

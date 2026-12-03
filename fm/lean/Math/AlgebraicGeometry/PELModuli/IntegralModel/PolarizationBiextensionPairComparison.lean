@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarization.FiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarization.FiberComparison
 
 /-! # Polarization Biextension Pair Comparison -/
 

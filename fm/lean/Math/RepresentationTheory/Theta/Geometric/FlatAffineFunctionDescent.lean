@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.FlatEqualizerCoefficients
-import representation_theory.theta.geometric.AffineChartSectionCoordinates
+import RepresentationTheory.Theta.Geometric.FlatEqualizerCoefficients
+import RepresentationTheory.Theta.Geometric.AffineChartSectionCoordinates
 
 /-! # Flat Affine Function Descent -/
 

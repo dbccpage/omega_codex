@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.FirstOrderMetricLimitIsometry
-import geometry.rcd.harmonic.CenteredFirstOrderMetricCompactness
+import Geometry.RCD.Harmonic.FirstOrderMetricLimitIsometry
+import Geometry.RCD.Harmonic.CenteredFirstOrderMetricCompactness
 
 namespace OAI
 

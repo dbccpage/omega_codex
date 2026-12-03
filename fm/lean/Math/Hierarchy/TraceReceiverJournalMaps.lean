@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverJournalPublication
-import hierarchy.TraceReceiverSelectedMaps
-import hierarchy.TraceReceiverElectedSites
+import Hierarchy.TraceReceiverJournalPublication
+import Hierarchy.TraceReceiverSelectedMaps
+import Hierarchy.TraceReceiverElectedSites
 
 namespace OAI
 /-! # The executable terminal map source of the installed receiving tick -/

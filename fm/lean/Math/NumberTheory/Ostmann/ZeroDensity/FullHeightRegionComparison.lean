@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.FullHeightRealRegion
-import number_theory.ostmann.zero_density.NonquadraticZeroRegion
-import number_theory.ostmann.quadratic.QuadraticCharacterReal
+import NumberTheory.Ostmann.ZeroDensity.FullHeightRealRegion
+import NumberTheory.Ostmann.ZeroDensity.NonquadraticZeroRegion
+import NumberTheory.Ostmann.Quadratic.QuadraticCharacterReal
 
 namespace OAI
 

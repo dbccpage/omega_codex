@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMSuccessor
+import Computability.VPVNP.RAMSuccessor
 
 /-!
 # Composing successive calls of the primed coefficient counter

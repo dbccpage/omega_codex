@@ -1,7 +1,7 @@
 import Mathlib
-import probability.ballisticity.crossings.BoundaryFirstHits
-import probability.ballisticity.walk.BoundaryPathCoordinates
-import probability.ballisticity.estimates.SharedEndpointTests
+import Probability.Ballisticity.Crossings.BoundaryFirstHits
+import Probability.Ballisticity.Walk.BoundaryPathCoordinates
+import Probability.Ballisticity.Estimates.SharedEndpointTests
 
 namespace OAI
 

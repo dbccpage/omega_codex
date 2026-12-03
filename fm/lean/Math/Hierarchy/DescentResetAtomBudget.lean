@@ -1,5 +1,5 @@
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentReentryCommonBlocks
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentReentryCommonBlocks
 
 namespace OAI
 /-! # Pricing each installed reset-table descriptor in its physical address -/

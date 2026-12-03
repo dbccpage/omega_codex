@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteDustCover
+import Analysis.CircleDomains.Selection.FiniteDustCover
 
 namespace OAI
 

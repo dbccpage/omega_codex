@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.dense.DenseFiniteTransition
-import combinatorics.contingency_tables.machines.FiniteFairBits
+import Combinatorics.ContingencyTables.Dense.DenseFiniteTransition
+import Combinatorics.ContingencyTables.Machines.FiniteFairBits
 
 namespace OAI
 

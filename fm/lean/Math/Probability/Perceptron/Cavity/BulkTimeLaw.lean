@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.BulkMarkedSelfConsistency
+import Probability.Perceptron.Cavity.BulkMarkedSelfConsistency
 
 namespace OAI
 

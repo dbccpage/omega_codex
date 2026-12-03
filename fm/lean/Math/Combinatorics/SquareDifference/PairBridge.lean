@@ -1,4 +1,4 @@
-import combinatorics.square_difference.RootModels
+import Combinatorics.SquareDifference.RootModels
 
 namespace OAI
 

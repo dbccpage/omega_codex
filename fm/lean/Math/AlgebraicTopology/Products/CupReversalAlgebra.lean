@@ -1,6 +1,6 @@
-import algebraic_topology.products.Cup
-import algebraic_topology.products.ReversalSigns
-import algebraic_topology.products.SimplexReversal
+import AlgebraicTopology.Products.Cup
+import AlgebraicTopology.Products.ReversalSigns
+import AlgebraicTopology.Products.SimplexReversal
 
 /-! # Cup Reversal Algebra -/
 

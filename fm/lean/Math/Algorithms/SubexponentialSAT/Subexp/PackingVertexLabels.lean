@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GatherProgram
-import algorithms.subexponential_sat.subexp.MatrixProgramSupport
-import algorithms.subexponential_sat.subexp.SelectorMapProgram
-import algorithms.subexponential_sat.subexp.BucketProgram
-import algorithms.subexponential_sat.SubexpPlanAlphabetProgram
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GatherProgram
+import Algorithms.SubexponentialSAT.Subexp.MatrixProgramSupport
+import Algorithms.SubexponentialSAT.Subexp.SelectorMapProgram
+import Algorithms.SubexponentialSAT.Subexp.BucketProgram
+import Algorithms.SubexponentialSAT.SubexpPlanAlphabetProgram
 
 namespace OAI.Algorithms
 

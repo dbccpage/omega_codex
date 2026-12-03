@@ -1,4 +1,4 @@
-import algebraic_topology.integral_homology.AffineAvoidance
+import AlgebraicTopology.IntegralHomology.AffineAvoidance
 
 namespace OAI
 

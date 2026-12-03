@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import number_theory.ostmann.quadratic.QuadraticPairCollision
+import NumberTheory.Ostmann.Quadratic.QuadraticPairCollision
 
 namespace OAI
 

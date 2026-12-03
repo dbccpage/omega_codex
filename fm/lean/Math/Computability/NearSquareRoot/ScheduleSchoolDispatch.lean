@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleSchoolIO
+import Computability.NearSquareRoot.ScheduleSchoolIO
 
 /-!
 # Repeated invocation of compiled schoolbook passes

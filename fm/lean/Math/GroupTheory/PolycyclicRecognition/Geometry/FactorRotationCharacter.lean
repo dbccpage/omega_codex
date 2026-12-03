@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.IntegratedCartanRotations
-import group_theory.polycyclic_recognition.geometry.WeightRotationCharacter
-import group_theory.polycyclic_recognition.geometry.CompactRotationalTwist
+import GroupTheory.PolycyclicRecognition.Geometry.IntegratedCartanRotations
+import GroupTheory.PolycyclicRecognition.Geometry.WeightRotationCharacter
+import GroupTheory.PolycyclicRecognition.Geometry.CompactRotationalTwist
 
 namespace OAI
 

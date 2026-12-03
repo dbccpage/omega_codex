@@ -1,4 +1,4 @@
-import probability.sle.loewner.LoewnerInverseCompactness
+import Probability.SLE.Loewner.LoewnerInverseCompactness
 
 namespace OAI
 

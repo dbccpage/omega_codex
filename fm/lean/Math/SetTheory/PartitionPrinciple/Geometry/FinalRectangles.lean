@@ -1,4 +1,4 @@
-import set_theory.partition_principle.transfinite.FinalRectangleStages
+import SetTheory.PartitionPrinciple.Transfinite.FinalRectangleStages
 
 namespace OAI
 

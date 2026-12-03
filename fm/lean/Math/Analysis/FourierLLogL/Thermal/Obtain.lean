@@ -1,6 +1,6 @@
-import analysis.fourier_l_log_l.thermal.Levels
-import analysis.fourier_l_log_l.thermal.Tilted
-import analysis.fourier_l_log_l.thermal.Shrink
+import Analysis.FourierLLogL.Thermal.Levels
+import Analysis.FourierLLogL.Thermal.Tilted
+import Analysis.FourierLLogL.Thermal.Shrink
 
 /-! # Obtaining the compressed set with available volume -/
 open Function Set Filter

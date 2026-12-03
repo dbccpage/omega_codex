@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealFieldGaussian
-import algebraic_geometry.hodge_conjecture.theta_cycle.RealCharacterNormalization
-import representation_theory.theta.adelic.GaussianProduct
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealFieldGaussian
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.RealCharacterNormalization
+import RepresentationTheory.Theta.Adelic.GaussianProduct
 
 /-! # Intrinsic Gaussian Coordinates -/
 

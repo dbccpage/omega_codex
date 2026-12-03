@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.LogCech
-import algebraic_geometry.divisor_class.chern.cech.Refinement
+import AlgebraicGeometry.DivisorClass.Chern.LogCech
+import AlgebraicGeometry.DivisorClass.Chern.Cech.Refinement
 
 /-! # Period Cochain -/
 

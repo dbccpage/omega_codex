@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeFlatAtlas
-import computability.near_square_root.InterchangeOpcode
+import Computability.NearSquareRoot.InterchangeFlatAtlas
+import Computability.NearSquareRoot.InterchangeOpcode
 
 /-!
 # Decoding verified flat atlas tables

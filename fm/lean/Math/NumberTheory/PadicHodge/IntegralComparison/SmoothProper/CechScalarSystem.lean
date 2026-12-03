@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.smooth_proper.BoundedFiniteness
-import number_theory.padic_hodge.integral_comparison.smooth_proper.WittCechTransitionComposition
-import number_theory.padic_hodge.integral_comparison.ScalarComplexCohomology
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.BoundedFiniteness
+import NumberTheory.PadicHodge.IntegralComparison.SmoothProper.WittCechTransitionComposition
+import NumberTheory.PadicHodge.IntegralComparison.ScalarComplexCohomology
 
 /-! # Cech Scalar System -/
 

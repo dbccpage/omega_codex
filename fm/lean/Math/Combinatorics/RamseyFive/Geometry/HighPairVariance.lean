@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.SubsetMixture
-import combinatorics.ramsey_five.marking.State
-import combinatorics.ramsey_five.entropy.WeightedLowHits
+import Combinatorics.RamseyFive.Entropy.SubsetMixture
+import Combinatorics.RamseyFive.Marking.State
+import Combinatorics.RamseyFive.Entropy.WeightedLowHits
 
 namespace OAI
 

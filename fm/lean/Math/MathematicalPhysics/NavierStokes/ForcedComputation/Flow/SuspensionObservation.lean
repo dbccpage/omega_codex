@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.SuspensionIteration
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarInitialShift
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SuspensionIteration
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarInitialShift
 
 namespace OAI
 

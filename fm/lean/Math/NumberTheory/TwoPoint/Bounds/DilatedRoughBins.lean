@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.DilatedRoughRight
-import number_theory.two_point.bounds.QualitativeRoughBins
+import NumberTheory.TwoPoint.Bounds.DilatedRoughRight
+import NumberTheory.TwoPoint.Bounds.QualitativeRoughBins
 
 namespace OAI
 

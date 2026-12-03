@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.UnipotentCosetIntegral
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeightFibers
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.UnipotentCosetIntegral
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeightFibers
 
 /-! # Unipotent Integrable -/
 

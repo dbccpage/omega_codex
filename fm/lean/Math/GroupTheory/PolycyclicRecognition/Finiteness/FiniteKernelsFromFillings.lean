@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.ControlledFillingsFromResolution
-import group_theory.polycyclic_recognition.analysis.IntegralRepresentationMap
+import GroupTheory.PolycyclicRecognition.Finiteness.ControlledFillingsFromResolution
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralRepresentationMap
 
 namespace OAI
 

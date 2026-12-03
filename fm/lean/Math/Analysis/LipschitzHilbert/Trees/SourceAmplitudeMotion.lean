@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.estimates.WeightedAmplitudeMotion
-import analysis.lipschitz_hilbert.phase.SourceAngularIdentity
-import analysis.lipschitz_hilbert.trees.SourceAmplitudeAssembly
+import Analysis.LipschitzHilbert.Estimates.WeightedAmplitudeMotion
+import Analysis.LipschitzHilbert.Phase.SourceAngularIdentity
+import Analysis.LipschitzHilbert.Trees.SourceAmplitudeAssembly
 
 namespace OAI
 

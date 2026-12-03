@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkHiddenRecipe
-import computability.vpvnp.PairShrinkRolePackedHidden
+import Computability.MultitapeWeakETH.ShrinkHiddenRecipe
+import Computability.VPVNP.PairShrinkRolePackedHidden
 
 /-! # Demand and payload records of a resident shrinking map -/
 

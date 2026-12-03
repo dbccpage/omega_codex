@@ -1,5 +1,5 @@
-import analysis.ancient_flat.geometry.InnerExtensionCore
-import analysis.ancient_flat.regularity.HolderTimeChange
+import Analysis.AncientFlat.Geometry.InnerExtensionCore
+import Analysis.AncientFlat.Regularity.HolderTimeChange
 
 namespace OAI
 noncomputable section

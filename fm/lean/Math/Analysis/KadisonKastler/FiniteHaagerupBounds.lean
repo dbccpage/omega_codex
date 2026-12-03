@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FiniteMatrixBounds
-import analysis.kadison_kastler.Haagerup
+import Analysis.KadisonKastler.FiniteMatrixBounds
+import Analysis.KadisonKastler.Haagerup
 
 namespace OAI
 

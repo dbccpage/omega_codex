@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListActive
-import mathematical_physics.continuum_coulomb.quantum.QuantumListGraph
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListActive
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumListGraph
 
 namespace OAI
 

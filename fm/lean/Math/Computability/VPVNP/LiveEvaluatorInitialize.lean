@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorTail
-import computability.vpvnp.EvaluatorInputBank
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.LiveEvaluatorTail
+import Computability.VPVNP.EvaluatorInputBank
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # Initial and final words of an evaluator group

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanCayley
-import representation_theory.weil.adelic_splitting.ArchimedeanWeylHilbert
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanCayley
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanWeylHilbert
 
 /-! # Archimedean Cayley Isometry -/
 

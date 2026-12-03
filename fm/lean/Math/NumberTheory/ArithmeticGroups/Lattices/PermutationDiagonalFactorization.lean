@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.compact.ExponentialDiagonals
-import number_theory.arithmetic_groups.lattices.PermutationIntertwining
+import NumberTheory.ArithmeticGroups.Lattices.Compact.ExponentialDiagonals
+import NumberTheory.ArithmeticGroups.Lattices.PermutationIntertwining
 
 /-! # Permutation Diagonal Factorization -/
 

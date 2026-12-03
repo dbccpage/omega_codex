@@ -1,5 +1,5 @@
-import hierarchy.DescentRotorWindowScore
-import hierarchy.DescentSignedChartAddress
+import Hierarchy.DescentRotorWindowScore
+import Hierarchy.DescentSignedChartAddress
 
 namespace OAI
 /-! # Recovering the physical good bases and signed fields from compact old-window entries -/

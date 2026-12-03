@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LargeTupleFlatHigh
-import number_theory.cubic_moment.estimates.FlatTripleNegligibleScale
+import NumberTheory.CubicMoment.Estimates.LargeTupleFlatHigh
+import NumberTheory.CubicMoment.Estimates.FlatTripleNegligibleScale
 
 namespace OAI
 

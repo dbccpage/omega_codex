@@ -1,4 +1,4 @@
-import probability.free_ising.estimates.PastCompatibility
+import Probability.FreeIsing.Estimates.PastCompatibility
 
 namespace OAI
 

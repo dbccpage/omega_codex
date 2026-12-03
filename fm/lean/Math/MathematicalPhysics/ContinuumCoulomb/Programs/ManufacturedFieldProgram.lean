@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFieldEvaluation
-import mathematical_physics.continuum_coulomb.programs.CountertermProgram
-import mathematical_physics.continuum_coulomb.programs.PlanarWellProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFieldEvaluation
+import MathematicalPhysics.ContinuumCoulomb.Programs.CountertermProgram
+import MathematicalPhysics.ContinuumCoulomb.Programs.PlanarWellProgram
 
 namespace OAI
 

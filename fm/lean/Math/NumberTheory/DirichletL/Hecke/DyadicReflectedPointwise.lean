@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.DyadicReflectedControl
+import NumberTheory.DirichletL.Hecke.DyadicReflectedControl
 
 namespace OAI
 

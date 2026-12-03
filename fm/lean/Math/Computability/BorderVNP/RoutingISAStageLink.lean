@@ -1,9 +1,9 @@
-import computability.border_vnp.RoutingISAEvaluator
-import computability.border_vnp.RoutingISAExtendedFrame
-import computability.border_vnp.GeometryAdvicePipeline
-import computability.border_vnp.TransmissionDataWriter
-import computability.border_vnp.DiagonalTallyPacketLookup
-import computability.border_vnp.DiagonalTallyMaterialize
+import Computability.BorderVNP.RoutingISAEvaluator
+import Computability.BorderVNP.RoutingISAExtendedFrame
+import Computability.BorderVNP.GeometryAdvicePipeline
+import Computability.BorderVNP.TransmissionDataWriter
+import Computability.BorderVNP.DiagonalTallyPacketLookup
+import Computability.BorderVNP.DiagonalTallyMaterialize
 
 /-! # Physically staged instructions of the signed matrix evaluator
 

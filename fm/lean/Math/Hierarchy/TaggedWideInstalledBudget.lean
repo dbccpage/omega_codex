@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideBothRates
-import hierarchy.TaggedWideInstalledGates
-import hierarchy.TaggedWideWindowAdviceCost
+import Hierarchy.TaggedWideBothRates
+import Hierarchy.TaggedWideInstalledGates
+import Hierarchy.TaggedWideWindowAdviceCost
 
 namespace OAI
 /-! # One absolute word, runtime and program-text budget for the installed CPU pair -/

@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorStoredMasks
-import combinatorics.low_space_subset_sum.separators.SeparatorSamplerCoupling
-import combinatorics.low_space_subset_sum.representation.RepresentationTaskSpace
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorStoredMasks
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationTaskSpace
 
 namespace OAI
 

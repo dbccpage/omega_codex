@@ -1,8 +1,8 @@
-import computability.vpvnp.RAMTapeVirtualSite
-import computability.vpvnp.RAMTapeSiteProcessorPorts
-import computability.vpvnp.CursorIncidentExtension
-import computability.vpvnp.CursorInitialCheck
-import computability.vpvnp.PrimedCounterData
+import Computability.VPVNP.RAMTapeVirtualSite
+import Computability.VPVNP.RAMTapeSiteProcessorPorts
+import Computability.VPVNP.CursorIncidentExtension
+import Computability.VPVNP.CursorInitialCheck
+import Computability.VPVNP.PrimedCounterData
 
 /-!
 # Input stacks of an auxiliary RAM validator in a compression history

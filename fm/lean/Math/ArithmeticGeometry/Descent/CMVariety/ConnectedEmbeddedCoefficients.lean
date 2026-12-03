@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.EmbeddedGoodOpenModels
-import arithmetic_geometry.descent.cm_variety.GroupConnectedSpread
+import ArithmeticGeometry.Descent.CMVariety.EmbeddedGoodOpenModels
+import ArithmeticGeometry.Descent.CMVariety.GroupConnectedSpread
 import Mathlib.Analysis.Complex.Polynomial.Basic
 
 /-! # Connected Embedded Coefficients -/

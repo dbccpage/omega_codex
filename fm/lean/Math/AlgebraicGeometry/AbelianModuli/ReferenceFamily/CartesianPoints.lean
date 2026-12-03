@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CartesianFiberComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CartesianFiberComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Cartesian Points -/
 

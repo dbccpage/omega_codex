@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientEquationsData
-import number_theory.arithmetic_groups.lattices.Algebraic
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
+import NumberTheory.ArithmeticGroups.Lattices.Algebraic
 
 /-! # Arithmetic Quotient Split Unitary -/
 

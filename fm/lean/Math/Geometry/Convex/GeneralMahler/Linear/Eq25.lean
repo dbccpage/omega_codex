@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.linear.Powers
+import Geometry.Convex.GeneralMahler.Linear.Powers
 
 namespace OAI
 /-! Linear field: normalization substitution. -/

@@ -1,6 +1,6 @@
-import algebraic_topology.de_rham.comparison.RadialCurryDerivative
-import algebraic_topology.de_rham.comparison.RadialExteriorIntegral
-import algebraic_topology.de_rham.comparison.RadialFlow
+import AlgebraicTopology.DeRham.Comparison.RadialCurryDerivative
+import AlgebraicTopology.DeRham.Comparison.RadialExteriorIntegral
+import AlgebraicTopology.DeRham.Comparison.RadialFlow
 
 /-! # Radial Homotopy Identity -/
 

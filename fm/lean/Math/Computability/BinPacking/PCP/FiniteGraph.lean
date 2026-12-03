@@ -2,7 +2,7 @@ import Mathlib.Data.Finset.Max
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.NormNum
-import computability.bin_packing.pcp.CloudRounding
+import Computability.BinPacking.PCP.CloudRounding
 
 namespace OAI
 

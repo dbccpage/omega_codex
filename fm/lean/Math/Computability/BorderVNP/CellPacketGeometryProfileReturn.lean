@@ -1,6 +1,6 @@
-import computability.border_vnp.CellPacketGeometryTerminalReturn
-import computability.border_vnp.PackedRetainedProfileImage
-import computability.border_vnp.PackedHistoryReservedPaths
+import Computability.BorderVNP.CellPacketGeometryTerminalReturn
+import Computability.BorderVNP.PackedRetainedProfileImage
+import Computability.BorderVNP.PackedHistoryReservedPaths
 
 /-! # Cell packets and all control words on a complete native profile return -/
 

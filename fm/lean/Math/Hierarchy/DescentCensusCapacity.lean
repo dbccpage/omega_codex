@@ -1,5 +1,5 @@
-import hierarchy.DescentIntegralSiteLoad
-import hierarchy.DescentChosenOccupied
+import Hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentChosenOccupied
 
 namespace OAI
 /-! # Public capacities for the occupied rows of a branch-dependent graph census -/

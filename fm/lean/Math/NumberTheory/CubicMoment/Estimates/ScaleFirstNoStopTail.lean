@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ScaleFirstTailDecompositionRows
-import number_theory.cubic_moment.estimates.UpperNoStopParameters
+import NumberTheory.CubicMoment.Estimates.ScaleFirstTailDecompositionRows
+import NumberTheory.CubicMoment.Estimates.UpperNoStopParameters
 
 namespace OAI
 

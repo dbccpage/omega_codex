@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.DirectedPrisms
+import CategoryTheory.Thomason.DirectedPrisms
 
 namespace OAI
 

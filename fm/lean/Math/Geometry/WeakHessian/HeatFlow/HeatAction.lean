@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.DriftHeatSobolev
-import geometry.weak_hessian.transport.FormAction
+import Geometry.WeakHessian.HeatFlow.DriftHeatSobolev
+import Geometry.WeakHessian.Transport.FormAction
 
 namespace OAI
 

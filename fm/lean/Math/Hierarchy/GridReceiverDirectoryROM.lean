@@ -1,6 +1,6 @@
-import hierarchy.FactorBucketPass
-import hierarchy.GridPassageRAMInit
-import hierarchy.TraceRecordInput
+import Hierarchy.FactorBucketPass
+import Hierarchy.GridPassageRAMInit
+import Hierarchy.TraceRecordInput
 
 namespace OAI
 /-! # Native ROM and memory invariant for the single-tick terminal root directory -/

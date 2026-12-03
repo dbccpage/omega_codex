@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.NormalFrameContinuous
-import geometry.nodal_sets.waves.UniformWaveJet
+import Geometry.NodalSets.Charts.NormalFrameContinuous
+import Geometry.NodalSets.Waves.UniformWaveJet
 
 namespace OAI
 

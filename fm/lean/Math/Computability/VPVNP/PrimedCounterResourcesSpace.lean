@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedInputRAMCapacity
-import computability.vpvnp.PrimedStackRAMMemory
+import Computability.VPVNP.PrimedInputRAMCapacity
+import Computability.VPVNP.PrimedStackRAMMemory
 
 /-!
 # Word addresses for the entire primed parser

@@ -1,6 +1,6 @@
-import hierarchy.DescentSeedNativeCells
-import hierarchy.DescentPackedSeedCensus
-import hierarchy.DescentPackedActorRaster
+import Hierarchy.DescentSeedNativeCells
+import Hierarchy.DescentPackedSeedCensus
+import Hierarchy.DescentPackedActorRaster
 
 namespace OAI
 /-! # A physical occupancy pin for every initial vertex at every old block -/

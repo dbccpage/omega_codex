@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.ComplexCanonicalDeletion
-import number_theory.two_point.bounds.ComplexCenteringSum
-import number_theory.two_point.bounds.ComplexPartialProfiles
-import number_theory.two_point.bounds.CenteredBinIdentity
+import NumberTheory.TwoPoint.Bounds.ComplexCanonicalDeletion
+import NumberTheory.TwoPoint.Bounds.ComplexCenteringSum
+import NumberTheory.TwoPoint.Bounds.ComplexPartialProfiles
+import NumberTheory.TwoPoint.Bounds.CenteredBinIdentity
 
 namespace OAI
 

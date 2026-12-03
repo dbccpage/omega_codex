@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.FinSets
-import combinatorics.k_median_recovery.recovery.CanonicalParents
+import Combinatorics.KMedianRecovery.Encoding.FinSets
+import Combinatorics.KMedianRecovery.Recovery.CanonicalParents
 
 namespace OAI
 

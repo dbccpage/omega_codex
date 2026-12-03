@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RepresentativeStopGeometry
+import NumberTheory.Jacobsthal.Paths.RepresentativeStopGeometry
 
 namespace OAI
 

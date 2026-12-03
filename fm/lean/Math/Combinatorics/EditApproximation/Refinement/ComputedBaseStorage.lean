@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedCoarseCopySpace
-import combinatorics.edit_approximation.refinement.ComputedCoarseHistorySpace
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseCopySpace
+import Combinatorics.EditApproximation.Refinement.ComputedCoarseHistorySpace
 
 namespace OAI
 

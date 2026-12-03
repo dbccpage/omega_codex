@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_variety.ExteriorCohomologyComplexCup
-import algebraic_geometry.abelian_variety.BettiNumbers
+import AlgebraicGeometry.AbelianVariety.ExteriorCohomologyComplexCup
+import AlgebraicGeometry.AbelianVariety.BettiNumbers
 
 /-! # Betti Top Cup -/
 

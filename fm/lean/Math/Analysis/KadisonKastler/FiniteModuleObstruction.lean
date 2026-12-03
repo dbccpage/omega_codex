@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeakModuleDefect
+import Analysis.KadisonKastler.WeakModuleDefect
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

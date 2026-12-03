@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.NormalSubdifferential
-import analysis.biholder_transport.coordinates.MetricLocalGrowth
-import analysis.biholder_transport.regularity.LocalMinStrictGrowth
+import Analysis.BiholderTransport.Coordinates.NormalSubdifferential
+import Analysis.BiholderTransport.Coordinates.MetricLocalGrowth
+import Analysis.BiholderTransport.Regularity.LocalMinStrictGrowth
 
 namespace OAI
 

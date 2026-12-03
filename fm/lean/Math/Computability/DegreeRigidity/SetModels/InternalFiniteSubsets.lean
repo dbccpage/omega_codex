@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.ConstructibleTupleSpace
-import computability.degree_rigidity.set_models.CollapsePrefixAbsolute
+import Computability.DegreeRigidity.Constructibility.ConstructibleTupleSpace
+import Computability.DegreeRigidity.SetModels.CollapsePrefixAbsolute
 
 namespace OAI
 

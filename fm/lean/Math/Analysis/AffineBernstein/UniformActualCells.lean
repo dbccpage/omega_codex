@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.NormalizedSigma
-import analysis.affine_bernstein.NormalizedSigmaTransport
+import Analysis.AffineBernstein.NormalizedSigma
+import Analysis.AffineBernstein.NormalizedSigmaTransport
 
 namespace OAI
 

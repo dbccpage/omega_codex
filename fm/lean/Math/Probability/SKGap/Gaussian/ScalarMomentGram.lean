@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.entropy.WeightedScalarMoments
-import probability.sk_gap.localization.EmpiricalLaw
+import Probability.SKGap.Entropy.WeightedScalarMoments
+import Probability.SKGap.Localization.EmpiricalLaw
 
 namespace OAI
 

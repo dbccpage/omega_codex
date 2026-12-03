@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ArithmeticGraphPointCap
+import NumberTheory.JointDickman.Amplification.ArithmeticGraphPointCap
 
 namespace OAI
 

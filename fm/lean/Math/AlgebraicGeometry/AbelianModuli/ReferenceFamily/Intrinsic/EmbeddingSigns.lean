@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.EmbeddingChernMatrix
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.PeriodPolarization
-import algebraic_geometry.abelian_moduli.reference_family.ComponentUniformization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.EmbeddingChernMatrix
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.PeriodPolarization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ComponentUniformization
 
 /-! # Embedding Signs -/
 

@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.cylinder.SystemMerge
+import Combinatorics.PolynomialVacuum.Cylinder.SystemMerge
 
 namespace OAI
 

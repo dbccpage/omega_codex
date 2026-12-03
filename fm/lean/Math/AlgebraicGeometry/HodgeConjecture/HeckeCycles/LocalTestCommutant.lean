@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PadicCharacter
-import representation_theory.hecke.radial_dilation.PrimeTestOperators
-import representation_theory.hecke.radial_dilation.TensorCommutant
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PadicCharacter
+import RepresentationTheory.Hecke.RadialDilation.PrimeTestOperators
+import RepresentationTheory.Hecke.RadialDilation.TensorCommutant
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Local Test Commutant -/
 

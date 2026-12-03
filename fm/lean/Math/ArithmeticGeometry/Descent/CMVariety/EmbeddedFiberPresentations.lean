@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.EmbeddedAbelianVarieties
-import arithmetic_geometry.descent.cm_variety.StandardModuli
-import arithmetic_geometry.descent.cm_variety.PulledBackPresentations
+import AlgebraicGeometry.PELModuli.IntegralModel.EmbeddedAbelianVarieties
+import ArithmeticGeometry.Descent.CMVariety.StandardModuli
+import ArithmeticGeometry.Descent.CMVariety.PulledBackPresentations
 
 /-! # Embedded Fiber Presentations -/
 

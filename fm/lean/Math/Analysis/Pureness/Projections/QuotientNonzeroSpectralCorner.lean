@@ -1,4 +1,4 @@
-import analysis.pureness.quasitrace.QuasitraceQuotientSpectralProducts
+import Analysis.Pureness.Quasitrace.QuasitraceQuotientSpectralProducts
 import Mathlib.Analysis.CStarAlgebra.Projection
 
 namespace OAI

@@ -1,7 +1,7 @@
-import representation_theory.foulkes_howe.FirstCounts
-import representation_theory.foulkes_howe.FlattenedForm
-import representation_theory.foulkes_howe.MultilinearPolynomial
-import representation_theory.foulkes_howe.SlotDerivative
+import RepresentationTheory.FoulkesHowe.FirstCounts
+import RepresentationTheory.FoulkesHowe.FlattenedForm
+import RepresentationTheory.FoulkesHowe.MultilinearPolynomial
+import RepresentationTheory.FoulkesHowe.SlotDerivative
 
 namespace OAI
 

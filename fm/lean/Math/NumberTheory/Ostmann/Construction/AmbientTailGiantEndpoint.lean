@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SmoothGiantAmbientPrior
-import number_theory.ostmann.construction.TailGiantEndpointStatistic
+import NumberTheory.Ostmann.Construction.SmoothGiantAmbientPrior
+import NumberTheory.Ostmann.Construction.TailGiantEndpointStatistic
 
 namespace OAI
 

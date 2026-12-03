@@ -1,4 +1,4 @@
-import number_theory.single_fold.FunctionalCompiler
+import NumberTheory.SingleFold.FunctionalCompiler
 
 namespace OAI
 

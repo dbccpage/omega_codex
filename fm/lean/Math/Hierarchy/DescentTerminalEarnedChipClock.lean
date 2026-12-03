@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalEndgameInvoice
-import hierarchy.DescentTerminalEarnedRates
+import Hierarchy.DescentTerminalEndgameInvoice
+import Hierarchy.DescentTerminalEarnedRates
 
 namespace OAI
 /-! # Terminal CPU and its chip on the actual issued shell and opcode width -/

@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.PlacementDiagonal
-import linear_algebra.spectral_books.MaskDiagonalPrice
-import linear_algebra.spectral_books.RawLogPrice
-import linear_algebra.spectral_books.SpectralDiagonal
+import LinearAlgebra.SpectralBooks.PlacementDiagonal
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.RawLogPrice
+import LinearAlgebra.SpectralBooks.SpectralDiagonal
 
 /-! # Monotonicity under adjoining sites
 

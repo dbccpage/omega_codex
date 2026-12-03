@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TopPrimeSupport
-import number_theory.ostmann.construction.ExpandedScheduledTemplate
+import NumberTheory.Ostmann.Construction.TopPrimeSupport
+import NumberTheory.Ostmann.Construction.ExpandedScheduledTemplate
 
 namespace OAI
 

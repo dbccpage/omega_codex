@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateCopiedCodesPermutation
+import NumberTheory.Ostmann.Characters.DiagonalEstimateCopiedCodesPermutation
 
 namespace OAI
 

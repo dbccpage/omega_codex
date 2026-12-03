@@ -1,4 +1,4 @@
-import group_theory.kervaire.HaarCurrents
+import GroupTheory.Kervaire.HaarCurrents
 
 namespace OAI
 

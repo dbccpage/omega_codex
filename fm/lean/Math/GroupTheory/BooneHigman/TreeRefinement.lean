@@ -1,4 +1,4 @@
-import group_theory.boone_higman.FinitePresentation
+import GroupTheory.BooneHigman.FinitePresentation
 
 namespace OAI
 

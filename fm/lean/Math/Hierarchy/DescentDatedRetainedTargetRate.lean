@@ -1,5 +1,5 @@
-import hierarchy.DescentRetainedTargetPlacementChart
-import hierarchy.DescentDatedRetainedPlacementRate
+import Hierarchy.DescentRetainedTargetPlacementChart
+import Hierarchy.DescentDatedRetainedPlacementRate
 
 namespace OAI
 /-! # Address bound for the common shape-indexed retained placement lookup -/

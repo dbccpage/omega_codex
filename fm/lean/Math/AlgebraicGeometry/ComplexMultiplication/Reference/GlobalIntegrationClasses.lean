@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ConcreteSmoothGlobalUnit
-import algebraic_geometry.complex_multiplication.reference.GlobalFormMaps
+import AlgebraicGeometry.ComplexMultiplication.ConcreteSmoothGlobalUnit
+import AlgebraicGeometry.ComplexMultiplication.Reference.GlobalFormMaps
 
 /-! # Global Integration Classes -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.fixed.ReductionFramePullback
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Scalars
-import algebraic_geometry.abelian_moduli.reference_family.dual.NormalizedFrameCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Fixed.ReductionFramePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Scalars
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NormalizedFrameCover
 
 /-! # Scalar Frame Pullback -/
 

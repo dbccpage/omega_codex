@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.gluing.ContourSites
+import Probability.CriticalPercolation.Gluing.ContourSites
 
 namespace OAI
 

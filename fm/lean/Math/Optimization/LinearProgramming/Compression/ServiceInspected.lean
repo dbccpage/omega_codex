@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.ServiceState
-import optimization.linear_programming.compression.ServiceTableOrder
+import Optimization.LinearProgramming.Compression.ServiceState
+import Optimization.LinearProgramming.Compression.ServiceTableOrder
 
 /-! The physical generator table immediately after inspection of a requested minor. -/
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.FourierSmoothing
+import NumberTheory.CubicMoment.Estimates.FourierSmoothing
 
 namespace OAI
 

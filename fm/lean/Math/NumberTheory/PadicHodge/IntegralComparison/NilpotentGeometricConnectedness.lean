@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.NilpotentFiberAmpleness
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentFiberAmpleness
 import Mathlib.AlgebraicGeometry.Geometrically.Connected
 
 /-! # Nilpotent Geometric Connectedness -/

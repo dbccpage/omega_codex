@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.MarkedEndgame
-import number_theory.egyptian_fractions.MarkedBudget
+import NumberTheory.EgyptianFractions.MarkedEndgame
+import NumberTheory.EgyptianFractions.MarkedBudget
 
 namespace OAI
 noncomputable section

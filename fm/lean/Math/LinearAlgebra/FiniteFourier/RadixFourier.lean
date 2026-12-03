@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.GeometricMatrix
+import LinearAlgebra.FiniteFourier.GeometricMatrix
 import Mathlib.LinearAlgebra.Matrix.Kronecker
 import Mathlib.Tactic.Ring
 import Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots

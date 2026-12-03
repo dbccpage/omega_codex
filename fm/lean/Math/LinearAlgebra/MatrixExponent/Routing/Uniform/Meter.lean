@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.routing.uniform.Tables
+import LinearAlgebra.MatrixExponent.Routing.Uniform.Tables
 
 /-!
 # Metered execution of the numeric queries

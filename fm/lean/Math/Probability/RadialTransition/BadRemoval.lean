@@ -1,4 +1,4 @@
-import probability.radial_transition.FreeClusterCover
+import Probability.RadialTransition.FreeClusterCover
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentInstalledLaneRange
-import hierarchy.DescentBatchedNodeOrder
-import hierarchy.DescentTreeLaneAddresses
+import Hierarchy.DescentInstalledLaneRange
+import Hierarchy.DescentBatchedNodeOrder
+import Hierarchy.DescentTreeLaneAddresses
 
 namespace OAI
 /-! # The exception gate in its actual signed bank and physical node order -/

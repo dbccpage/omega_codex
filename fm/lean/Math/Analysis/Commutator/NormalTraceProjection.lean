@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DiffuseProjection
-import analysis.commutator.StandardTrace
+import Analysis.Commutator.DiffuseProjection
+import Analysis.Commutator.StandardTrace
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.FiniteIsingGaussianEnergy
-import probability.free_ising.posterior.GaussianEnergyIntegral
+import Probability.FreeIsing.Gaussian.FiniteIsingGaussianEnergy
+import Probability.FreeIsing.Posterior.GaussianEnergyIntegral
 
 namespace OAI
 

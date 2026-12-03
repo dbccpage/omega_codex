@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.LocalContainedHypersurfaceCenter
-import algebraic_geometry.resolution.blowups.TransverseBoundaryAdjoin
-import algebraic_geometry.resolution.blowups.mixed_boundary.AdmissiblePreservation
+import AlgebraicGeometry.Resolution.Blowups.LocalContainedHypersurfaceCenter
+import AlgebraicGeometry.Resolution.Blowups.TransverseBoundaryAdjoin
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.AdmissiblePreservation
 
 /-! # Contained Hypersurface Boundary Blowup -/
 

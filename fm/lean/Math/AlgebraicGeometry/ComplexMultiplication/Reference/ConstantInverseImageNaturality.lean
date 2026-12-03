@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantSheafNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantSheafNaturality
 
 /-! # Constant Inverse Image Naturality -/
 

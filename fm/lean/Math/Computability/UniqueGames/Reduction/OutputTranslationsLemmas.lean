@@ -1,8 +1,8 @@
-import computability.unique_games.machines.MachineSubroutineLemmas
-import computability.unique_games.reduction.CanonicalBodyTemplateLemmas
-import computability.unique_games.reduction.EncodingLemmas
-import computability.unique_games.reduction.OuterCompletenessLemmas
-import computability.unique_games.reduction.RealTargetLemmas
+import Computability.UniqueGames.Machines.MachineSubroutineLemmas
+import Computability.UniqueGames.Reduction.CanonicalBodyTemplateLemmas
+import Computability.UniqueGames.Reduction.EncodingLemmas
+import Computability.UniqueGames.Reduction.OuterCompletenessLemmas
+import Computability.UniqueGames.Reduction.RealTargetLemmas
 
 namespace OAI
 

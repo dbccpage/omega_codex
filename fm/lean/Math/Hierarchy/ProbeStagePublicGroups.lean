@@ -1,5 +1,5 @@
-import hierarchy.ProbeAdvisedPurchase
-import hierarchy.ProbeStageReadback
+import Hierarchy.ProbeAdvisedPurchase
+import Hierarchy.ProbeStageReadback
 
 namespace OAI
 /-! # Fixed group addresses on the actual native stage columns -/

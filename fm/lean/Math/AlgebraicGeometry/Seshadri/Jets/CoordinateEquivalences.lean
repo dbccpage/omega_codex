@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.jets.LocalQuotients
+import AlgebraicGeometry.Seshadri.Jets.LocalQuotients
 
 namespace OAI
 

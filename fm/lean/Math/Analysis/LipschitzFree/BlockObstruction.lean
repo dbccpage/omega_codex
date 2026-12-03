@@ -1,6 +1,6 @@
-import analysis.lipschitz_free.Parameters
-import analysis.lipschitz_free.ScalarTests
-import analysis.lipschitz_free.GraphSequence
+import Analysis.LipschitzFree.Parameters
+import Analysis.LipschitzFree.ScalarTests
+import Analysis.LipschitzFree.GraphSequence
 
 namespace OAI
 

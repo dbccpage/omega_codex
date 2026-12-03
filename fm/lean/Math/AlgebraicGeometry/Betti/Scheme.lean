@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_points.analytic.SchemePointHomeomorphs
-import algebraic_geometry.betti.Affine
-import algebraic_topology.cohomology.singular.RationalComplex
+import AlgebraicGeometry.ComplexPoints.Analytic.SchemePointHomeomorphs
+import AlgebraicGeometry.Betti.Affine
+import AlgebraicTopology.Cohomology.Singular.RationalComplex
 
 /-! # Scheme -/
 

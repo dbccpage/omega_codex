@@ -1,4 +1,4 @@
-import analysis.factor_generation.LocalPatches
+import Analysis.FactorGeneration.LocalPatches
 
 namespace OAI
 

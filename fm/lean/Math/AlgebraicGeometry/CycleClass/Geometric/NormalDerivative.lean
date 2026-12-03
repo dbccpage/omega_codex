@@ -1,6 +1,6 @@
 import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
-import algebraic_geometry.cycle_class.geometric.ComplexNormalBlock
-import algebraic_geometry.cycle_class.geometric.NormalPlaneNeighborhood
+import AlgebraicGeometry.CycleClass.Geometric.ComplexNormalBlock
+import AlgebraicGeometry.CycleClass.Geometric.NormalPlaneNeighborhood
 import Mathlib.Analysis.Calculus.FDeriv.Prod
 import Mathlib.Analysis.Calculus.FDeriv.Congr
 import Mathlib.Analysis.Calculus.FDeriv.OfCompLeft

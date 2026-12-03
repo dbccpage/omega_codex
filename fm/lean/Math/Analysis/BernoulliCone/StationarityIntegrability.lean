@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.HalfspaceEnergy
+import Analysis.BernoulliCone.HalfspaceEnergy
 
 namespace OAI
 

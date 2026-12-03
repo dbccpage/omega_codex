@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAddress
-import computability.near_square_root.InterchangeBQuestResolve
+import Computability.NearSquareRoot.InterchangeROMAddress
+import Computability.NearSquareRoot.InterchangeBQuestResolve
 
 /-! # A single pivot descriptor kernel and its recursive command
 

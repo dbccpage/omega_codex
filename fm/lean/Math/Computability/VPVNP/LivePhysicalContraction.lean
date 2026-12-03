@@ -1,6 +1,6 @@
-import computability.vpvnp.ChainModeProduct
-import computability.vpvnp.GroupContraction
-import computability.vpvnp.LiveIncomingPadding
+import Computability.VPVNP.ChainModeProduct
+import Computability.VPVNP.GroupContraction
+import Computability.VPVNP.LiveIncomingPadding
 
 /-! # The integer count from the physical live program
 

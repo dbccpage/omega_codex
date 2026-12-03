@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.optimization.ValueDimension
+import Analysis.MatrixSigning.Optimization.ValueDimension
 
 namespace OAI
 

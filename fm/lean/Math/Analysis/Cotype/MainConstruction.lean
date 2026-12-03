@@ -1,6 +1,6 @@
-import analysis.cotype.IdentityWalshDecay
-import analysis.cotype.FiniteCotypeBounds
-import analysis.cotype.ParameterChoice
+import Analysis.Cotype.IdentityWalshDecay
+import Analysis.Cotype.FiniteCotypeBounds
+import Analysis.Cotype.ParameterChoice
 
 namespace OAI
 

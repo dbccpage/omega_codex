@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.counting.CountingPositiveSemantics
-import combinatorics.contingency_tables.counting.CountingAmplifiedLaw
-import combinatorics.contingency_tables.counting.CountingBranchBudgetBound
+import Combinatorics.ContingencyTables.Counting.CountingPositiveSemantics
+import Combinatorics.ContingencyTables.Counting.CountingAmplifiedLaw
+import Combinatorics.ContingencyTables.Counting.CountingBranchBudgetBound
 
 namespace OAI
 

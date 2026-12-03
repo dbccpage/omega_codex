@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.analysis.FieldMultiplierCutoff
-import analysis.irrational_rotation.rotation.RotationMeasurable
-import analysis.irrational_rotation.rotation.RotationTransfer
-import analysis.irrational_rotation.rotation.RotationTrace
-import analysis.irrational_rotation.operators.AffiliatedTraceCutoffs
+import Analysis.IrrationalRotation.Analysis.FieldMultiplierCutoff
+import Analysis.IrrationalRotation.Rotation.RotationMeasurable
+import Analysis.IrrationalRotation.Rotation.RotationTransfer
+import Analysis.IrrationalRotation.Rotation.RotationTrace
+import Analysis.IrrationalRotation.Operators.AffiliatedTraceCutoffs
 
 namespace OAI
 

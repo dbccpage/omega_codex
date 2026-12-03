@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPublicCountRAM
-import hierarchy.DescentTerminalGrainStreams
-import hierarchy.DescentTerminalDenseHeaderBoot
+import Hierarchy.DescentTerminalPublicCountRAM
+import Hierarchy.DescentTerminalGrainStreams
+import Hierarchy.DescentTerminalDenseHeaderBoot
 
 namespace OAI
 /-! # Reached public grain counts issue the entire padded exterior-width bank -/

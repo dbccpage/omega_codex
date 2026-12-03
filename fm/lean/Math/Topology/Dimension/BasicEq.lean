@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import topology.dimension.Basic
-import topology.foundations.KrullDimension
+import Topology.Dimension.Basic
+import Topology.Foundations.KrullDimension
 
 /-! # Basic Eq -/
 

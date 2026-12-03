@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.GenericActiveCoordinateData
-import algebraic_geometry.isogenies.neighbor_counting.SplitKernelParameterComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ConstantScheme
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.Scheme
+import AlgebraicGeometry.Isogenies.NeighborCounting.GenericActiveCoordinateData
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitKernelParameterComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ConstantScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.Scheme
 
 /-! # Coordinate Kernel Detection -/
 

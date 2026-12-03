@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.SimplexFixedPoint
+import Analysis.SphereIsometry.SimplexFixedPoint
 import Mathlib.Analysis.Convex.Combination
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Topology.MetricSpace.Pseudo.Basic

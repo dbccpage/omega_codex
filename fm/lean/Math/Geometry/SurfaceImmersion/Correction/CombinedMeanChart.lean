@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.CombinedMeanMajorants
+import Geometry.SurfaceImmersion.Correction.CombinedMeanMajorants
 
 namespace OAI
 

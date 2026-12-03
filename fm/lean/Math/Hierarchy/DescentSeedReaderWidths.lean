@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedChosenLayoutCore
-import hierarchy.DescentSignedCableFields
+import Hierarchy.DescentSeedChosenLayoutCore
+import Hierarchy.DescentSignedCableFields
 
 namespace OAI
 /-! # Word room for the first actual signed and operand readers -/

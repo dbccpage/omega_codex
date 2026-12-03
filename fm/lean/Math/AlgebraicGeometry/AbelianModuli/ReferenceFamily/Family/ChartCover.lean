@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.family.IsoLabels
-import representation_theory.theta.geometric.CountableKernelCharts
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Family.IsoLabels
+import RepresentationTheory.Theta.Geometric.CountableKernelCharts
 
 /-! # Chart Cover -/
 

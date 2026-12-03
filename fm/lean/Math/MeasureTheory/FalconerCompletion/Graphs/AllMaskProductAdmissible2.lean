@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.NormIteratedFDerivSmoothStar
-import measure_theory.falconer_completion.graphs.SymbolFiniteProductDerivative2
-import measure_theory.falconer_completion.shells.WeightedMaskTransform
+import MeasureTheory.FalconerCompletion.Graphs.NormIteratedFDerivSmoothStar
+import MeasureTheory.FalconerCompletion.Graphs.SymbolFiniteProductDerivative2
+import MeasureTheory.FalconerCompletion.Shells.WeightedMaskTransform
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.geometry.LineClosedUnit
+import AlgebraicGeometry.Seshadri.Geometry.LineClosedUnit
 
 namespace OAI
 

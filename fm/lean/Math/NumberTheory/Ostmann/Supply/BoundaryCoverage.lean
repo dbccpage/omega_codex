@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.BoundaryCoverageScale
+import NumberTheory.Ostmann.Supply.BoundaryCoverageScale
 
 namespace OAI
 

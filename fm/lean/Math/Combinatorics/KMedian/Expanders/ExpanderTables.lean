@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.expanders.ExpanderStep
-import combinatorics.k_median.machines.RotationBounds
-import combinatorics.k_median.machines.RotationExt
+import Combinatorics.KMedian.Expanders.ExpanderStep
+import Combinatorics.KMedian.Machines.RotationBounds
+import Combinatorics.KMedian.Machines.RotationExt
 
 namespace OAI
 

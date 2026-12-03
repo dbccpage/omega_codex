@@ -1,4 +1,4 @@
-import analysis.character_criterion.FunctionalCalculus
+import Analysis.CharacterCriterion.FunctionalCalculus
 
 namespace OAI
 

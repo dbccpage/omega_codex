@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.ordinary_correlations.absolute_defect.GoodBox
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.GoodBox
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.affine_bernstein.NormalizedFamilyDet
-import analysis.affine_bernstein.WeightedPoincare
-import analysis.affine_bernstein.LogVariance
+import Analysis.AffineBernstein.NormalizedFamilyDet
+import Analysis.AffineBernstein.WeightedPoincare
+import Analysis.AffineBernstein.LogVariance
 
 namespace OAI
 

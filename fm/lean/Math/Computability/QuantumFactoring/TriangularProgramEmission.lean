@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.CleanPermutationEmission
-import computability.quantum_factoring.TriangularNetworkEmission
+import Computability.QuantumFactoring.CleanPermutationEmission
+import Computability.QuantumFactoring.TriangularNetworkEmission
 
 namespace OAI
 

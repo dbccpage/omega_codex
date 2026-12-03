@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceScaleCutoff
-import number_theory.ostmann.characters.HigherBiasSourceScaleUniform
-import number_theory.ostmann.characters.HigherBiasSourceTypicalMass
+import NumberTheory.Ostmann.Characters.HigherBiasSourceScaleCutoff
+import NumberTheory.Ostmann.Characters.HigherBiasSourceScaleUniform
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTypicalMass
 
 namespace OAI
 

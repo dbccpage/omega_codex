@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshOriginLevelRead
-import computability.vpvnp.PairRefreshOriginLevelGeometry
-import computability.vpvnp.PairRefreshHookEmission
+import Computability.VPVNP.PairRefreshOriginLevelRead
+import Computability.VPVNP.PairRefreshOriginLevelGeometry
+import Computability.VPVNP.PairRefreshHookEmission
 
 /-! # Histogram and frontier effects of the selected refresh occurrence -/
 

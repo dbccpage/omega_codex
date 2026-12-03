@@ -1,8 +1,8 @@
 import Mathlib
-import probability.coordinate_sweeps.Transition
-import representation_theory.placement.Chart
-import analysis.matrix.BlockCycles
-import probability.coordinate_sweeps.Decomposition
+import Probability.CoordinateSweeps.Transition
+import RepresentationTheory.Placement.Chart
+import Analysis.Matrix.BlockCycles
+import Probability.CoordinateSweeps.Decomposition
 
 namespace OAI
 

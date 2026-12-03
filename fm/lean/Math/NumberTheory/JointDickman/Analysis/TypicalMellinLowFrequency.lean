@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.MellinLowFrequencyEnergy
-import number_theory.joint_dickman.amplification.CanonicalTypicalDensity
+import NumberTheory.JointDickman.Analysis.MellinLowFrequencyEnergy
+import NumberTheory.JointDickman.Amplification.CanonicalTypicalDensity
 
 namespace OAI
 

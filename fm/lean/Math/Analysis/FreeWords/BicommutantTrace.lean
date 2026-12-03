@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.Bicommutant
+import Analysis.FreeWords.Bicommutant
 
 namespace OAI
 

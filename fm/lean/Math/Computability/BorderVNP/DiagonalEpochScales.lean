@@ -1,9 +1,9 @@
-import computability.border_vnp.DiagonalFixedCube
-import computability.border_vnp.PackedBankInheritedDenseEpochs
-import computability.border_vnp.ShortenDenseSiteEpoch
-import computability.border_vnp.ShortenEpochRoundDenseExecutionRecords
-import computability.border_vnp.ShortenPublicPaddedCapacity
-import computability.border_vnp.ShortenPublicScheduleLevels
+import Computability.BorderVNP.DiagonalFixedCube
+import Computability.BorderVNP.PackedBankInheritedDenseEpochs
+import Computability.BorderVNP.ShortenDenseSiteEpoch
+import Computability.BorderVNP.ShortenEpochRoundDenseExecutionRecords
+import Computability.BorderVNP.ShortenPublicPaddedCapacity
+import Computability.BorderVNP.ShortenPublicScheduleLevels
 
 /-! # Choosing the two epoch exponents for the calibrated public schedule
 

@@ -1,6 +1,6 @@
-import probability.diluted_spin.ActualNegligible
-import probability.diluted_spin.CompleteShapeSelection
-import probability.diluted_spin.PhysicalPairEnergy
+import Probability.DilutedSpin.ActualNegligible
+import Probability.DilutedSpin.CompleteShapeSelection
+import Probability.DilutedSpin.PhysicalPairEnergy
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsPointSourceComparison
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointsGeometricPointScalars
-import algebraic_geometry.abelian_scheme.frobenius_kernel.LieFieldTransport
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ActionDataLieTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsPointSourceComparison
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointsGeometricPointScalars
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.LieFieldTransport
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ActionDataLieTransport
 
 /-! # Points Point Lie Ranks -/
 

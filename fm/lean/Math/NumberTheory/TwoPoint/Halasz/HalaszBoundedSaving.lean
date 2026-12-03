@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogPolynomialSaving
+import NumberTheory.TwoPoint.Halasz.HalaszLogPolynomialSaving
 
 namespace OAI
 

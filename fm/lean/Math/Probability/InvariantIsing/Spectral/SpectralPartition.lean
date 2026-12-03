@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorArrayGeometry
+import Probability.InvariantIsing.Arrays.TensorArrayGeometry
 
 namespace OAI
 

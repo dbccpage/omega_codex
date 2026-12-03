@@ -1,4 +1,4 @@
-import geometry.nikodym.IntrinsicChartVolume
+import Geometry.Nikodym.IntrinsicChartVolume
 
 noncomputable section
 open Set _root_.MeasureTheory

@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideRoleSheetRun
-import hierarchy.TaggedWideScatterOrder
+import Hierarchy.TaggedWideRoleSheetRun
+import Hierarchy.TaggedWideScatterOrder
 
 namespace OAI
 /-! # Each sparse width, ordinal and peer scan in the literal dated program -/

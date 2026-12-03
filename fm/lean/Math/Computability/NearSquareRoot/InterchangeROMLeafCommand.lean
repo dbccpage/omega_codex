@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMLeafMasks
-import computability.near_square_root.CRTControlledFlatSwaps
-import computability.near_square_root.BoundedProgramForget
+import Computability.NearSquareRoot.InterchangeROMLeafMasks
+import Computability.NearSquareRoot.CRTControlledFlatSwaps
+import Computability.NearSquareRoot.BoundedProgramForget
 
 /-! # A common physical leaf command for all radix and width parameters -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.AffineImprovementTransfer
-import geometry.rcd.coordinates.LocalCoordinateExtension
+import Geometry.RCD.Harmonic.AffineImprovementTransfer
+import Geometry.RCD.Coordinates.LocalCoordinateExtension
 
 namespace OAI
 

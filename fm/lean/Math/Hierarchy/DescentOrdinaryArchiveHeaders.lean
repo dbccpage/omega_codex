@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOrdinaryRangeExit
-import hierarchy.DescentReachedArgumentHeaderRoom
-import hierarchy.DescentRegisterArchiveValues
+import Hierarchy.DescentDatedOrdinaryRangeExit
+import Hierarchy.DescentReachedArgumentHeaderRoom
+import Hierarchy.DescentRegisterArchiveValues
 
 namespace OAI
 /-! # Four immutable pointer headers at the returned ordinary register -/

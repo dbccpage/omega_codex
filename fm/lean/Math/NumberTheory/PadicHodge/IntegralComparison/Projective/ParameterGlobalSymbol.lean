@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective.ParameterGlobalCoordinates
-import number_theory.padic_hodge.integral_comparison.projective.ParameterAdjunctionSymbol
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ParameterGlobalCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ParameterAdjunctionSymbol
 
 /-! # Parameter Global Symbol -/
 

@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.analysis.LiteralAnalyticSummand
-import number_theory.pi_exponent.analysis.TranslationCountLimit
+import NumberTheory.PiExponent.Analysis.LiteralAnalyticSummand
+import NumberTheory.PiExponent.Analysis.TranslationCountLimit
 
 namespace OAI
 

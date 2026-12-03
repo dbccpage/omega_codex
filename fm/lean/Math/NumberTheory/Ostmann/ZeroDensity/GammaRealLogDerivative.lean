@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Gamma.Deligne
-import number_theory.ostmann.zero_density.GammaContourBounds
+import NumberTheory.Ostmann.ZeroDensity.GammaContourBounds
 
 namespace OAI
 

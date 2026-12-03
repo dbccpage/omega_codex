@@ -1,5 +1,5 @@
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.MapBijective
-import algebraic_geometry.abelian_moduli.hilbert_construction.SchemeIsomorphismAdditiveSheaves
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SchemeIsomorphismAdditiveSheaves
 
 /-! # Scheme Isomorphism Cohomology -/
 

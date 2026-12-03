@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.InverseErrorBound
+import GroupTheory.PolycyclicRecognition.Algebra.InverseErrorBound
 
 namespace OAI
 

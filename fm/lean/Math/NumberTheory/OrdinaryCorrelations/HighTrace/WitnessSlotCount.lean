@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.UnselectedCard
-import number_theory.ordinary_correlations.high_trace.WitnessTestDescriptor
+import NumberTheory.OrdinaryCorrelations.HighTrace.UnselectedCard
+import NumberTheory.OrdinaryCorrelations.HighTrace.WitnessTestDescriptor
 
 namespace OAI
 

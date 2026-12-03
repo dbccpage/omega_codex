@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.Sections
-import algebraic_geometry.abelian_moduli.hilbert_construction.IsoCoefficientSectionBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.power_embedding.SourceIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.Sections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IsoCoefficientSectionBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PowerEmbedding.SourceIsomorphism
 
 /-! # Embedding Source Transport -/
 

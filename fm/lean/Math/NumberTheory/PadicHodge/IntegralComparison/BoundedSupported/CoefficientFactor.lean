@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_supported.Cech
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientFactor
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSupported.Cech
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientFactor
 
 /-! # Coefficient Factor -/
 

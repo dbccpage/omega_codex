@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedConvolution
-import computability.near_square_root.SynchronizedPadding
+import Computability.NearSquareRoot.SynchronizedConvolution
+import Computability.NearSquareRoot.SynchronizedPadding
 
 /-! # The synchronized padded transform realizes residue-box convolution
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.DataC2
-import analysis.pde.dirichlet.EllipticData
-import analysis.pde.dirichlet.SublevelClosure
+import Analysis.PDE.Dirichlet.DataC2
+import Analysis.PDE.Dirichlet.EllipticData
+import Analysis.PDE.Dirichlet.SublevelClosure
 
 open Set
 open scoped Matrix ComplexOrder Matrix.Norms.Elementwise

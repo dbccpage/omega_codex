@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.integral_fillings.charts.Differentiability
-import geometry.integral_fillings.charts.Jacobian
+import Geometry.IntegralFillings.Charts.Differentiability
+import Geometry.IntegralFillings.Charts.Jacobian
 
 namespace OAI
 

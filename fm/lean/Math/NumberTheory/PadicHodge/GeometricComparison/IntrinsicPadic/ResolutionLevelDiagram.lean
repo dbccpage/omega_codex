@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded.LevelSheafNaturality
-import number_theory.padic_hodge.geometric_comparison.bounded.LevelSheafDiagramMap
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PadicResolutionDiagram
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LevelSheafNaturality
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LevelSheafDiagramMap
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PadicResolutionDiagram
 
 /-! # Resolution Level Diagram -/
 

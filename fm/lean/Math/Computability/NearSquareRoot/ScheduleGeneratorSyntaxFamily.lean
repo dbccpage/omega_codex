@@ -1,7 +1,7 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPackEffective
-import computability.near_square_root.ScheduleGeneratorSyntaxCompleteEffective
-import computability.near_square_root.ScheduleGeneratorSyntaxPaddingEffective
-import computability.near_square_root.ScheduleGeneratorSyntaxRelease
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackEffective
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxCompleteEffective
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPaddingEffective
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxRelease
 
 /-! # Physical machines and transition tables of a register-bounded program family -/
 

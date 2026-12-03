@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockLatticeCosets
-import algebraic_geometry.abelian_scheme.isogeny_quotient.TypedLatticeChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockLatticeCosets
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.TypedLatticeChoices
 
 /-! # Block Hecke Choices -/
 

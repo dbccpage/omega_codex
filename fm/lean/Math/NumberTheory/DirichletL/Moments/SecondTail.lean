@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondWholeKernel
-import number_theory.dirichlet_l.moments.SectorLocalization
+import NumberTheory.DirichletL.Moments.SecondWholeKernel
+import NumberTheory.DirichletL.Moments.SectorLocalization
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.DiamondGraph
+import Analysis.DiamondDistortion.DiamondGraph
 
 namespace OAI
 

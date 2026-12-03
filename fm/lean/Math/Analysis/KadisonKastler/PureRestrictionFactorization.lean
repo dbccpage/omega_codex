@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PureCommutingCompression
+import Analysis.KadisonKastler.PureCommutingCompression
 
 namespace OAI
 

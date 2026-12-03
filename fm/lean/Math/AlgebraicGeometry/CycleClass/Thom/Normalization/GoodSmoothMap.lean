@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.normalization.Open
-import algebraic_geometry.cycle_class.thom.normalization.PrincipalBoundary
-import algebraic_geometry.cycle_class.thom.proper_image.Open
-import algebraic_geometry.cycle_class.thom.normalization.AmbientTopology
+import AlgebraicGeometry.CycleClass.Thom.Normalization.Open
+import AlgebraicGeometry.CycleClass.Thom.Normalization.PrincipalBoundary
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.Open
+import AlgebraicGeometry.CycleClass.Thom.Normalization.AmbientTopology
 
 /-! # Good Smooth Map -/
 

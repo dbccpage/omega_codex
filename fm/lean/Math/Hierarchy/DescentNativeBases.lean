@@ -1,6 +1,6 @@
-import hierarchy.DescentBaseDepth
-import hierarchy.DescentBaseVariance
-import hierarchy.DescentBaseReservations
+import Hierarchy.DescentBaseDepth
+import Hierarchy.DescentBaseVariance
+import Hierarchy.DescentBaseReservations
 import Mathlib.Data.Nat.Log
 
 namespace OAI

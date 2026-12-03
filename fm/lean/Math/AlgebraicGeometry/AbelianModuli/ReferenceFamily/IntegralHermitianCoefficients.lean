@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.local.ReflectionCongruence
-import algebraic_geometry.abelian_moduli.reference_family.PrimeIntegralLocalization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Local.ReflectionCongruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PrimeIntegralLocalization
 
 /-! # Integral Hermitian Coefficients -/
 

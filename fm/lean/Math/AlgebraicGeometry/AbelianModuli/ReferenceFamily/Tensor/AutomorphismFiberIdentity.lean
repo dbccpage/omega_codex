@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.SpecialFiberCoordinates
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReductionFixedMorphisms
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.SpecialFiberCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReductionFixedMorphisms
 
 /-! # Automorphism Fiber Identity -/
 

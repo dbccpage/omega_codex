@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.SampleEqualityPatterns
-import number_theory.ostmann.arithmetic.MovingSlotRelabel
+import NumberTheory.Ostmann.Tree.SampleEqualityPatterns
+import NumberTheory.Ostmann.Arithmetic.MovingSlotRelabel
 
 namespace OAI
 

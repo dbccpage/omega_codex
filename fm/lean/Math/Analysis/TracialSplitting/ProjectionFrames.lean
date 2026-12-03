@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.ScalarCompression
+import Analysis.TracialSplitting.ScalarCompression
 
 namespace OAI
 

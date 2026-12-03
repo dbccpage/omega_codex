@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.foundation.BoundaryReordering
+import AlgebraicGeometry.CharacterVarieties.Foundation.BoundaryReordering
 
 namespace OAI
 

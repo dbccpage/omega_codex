@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalReaderInputs
-import computability.border_vnp.ResidueStagedRates
-import computability.border_vnp.ResidueGeometricReader
+import Computability.BorderVNP.DiagonalReaderInputs
+import Computability.BorderVNP.ResidueStagedRates
+import Computability.BorderVNP.ResidueGeometricReader
 
 /-! # The same residue pin and native reader at a selected signed branch
 

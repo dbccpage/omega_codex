@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.gaussian.DensityJump
-import probability.sk_value.evolution.HeatDuality
+import Probability.SKValue.Gaussian.DensityJump
+import Probability.SKValue.Evolution.HeatDuality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.quantum_circuit.Propagation
+import InformationTheory.QuantumCircuit.Propagation
 
 namespace OAI
 

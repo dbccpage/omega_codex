@@ -1,4 +1,4 @@
-import probability.fk_maps.ExcursionKernel
+import Probability.FKMaps.ExcursionKernel
 
 namespace OAI
 

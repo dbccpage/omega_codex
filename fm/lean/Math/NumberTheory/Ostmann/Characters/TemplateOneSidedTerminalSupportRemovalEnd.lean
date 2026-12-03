@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationTerminalSourceCore
-import number_theory.ostmann.characters.TemplateOneSidedTerminalSupportRemovalLiteral
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationTerminalSourceCore
+import NumberTheory.Ostmann.Characters.TemplateOneSidedTerminalSupportRemovalLiteral
 
 namespace OAI
 

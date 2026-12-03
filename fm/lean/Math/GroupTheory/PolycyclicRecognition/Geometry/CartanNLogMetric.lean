@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanNMetric
-import group_theory.polycyclic_recognition.analysis.LogarithmicBoxScale
+import GroupTheory.PolycyclicRecognition.Geometry.CartanNMetric
+import GroupTheory.PolycyclicRecognition.Analysis.LogarithmicBoxScale
 
 namespace OAI
 

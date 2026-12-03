@@ -1,9 +1,9 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionComplex
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.ReductionSections
-import number_theory.padic_hodge.geometric_comparison.integral.GlobalDifferential
-import number_theory.padic_hodge.geometric_comparison.SheafificationSectionSurjective
-import number_theory.padic_hodge.geometric_comparison.ConnectiveSectionOn
-import number_theory.padic_hodge.geometric_comparison.integral.DeRhamZero
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionComplex
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.ReductionSections
+import NumberTheory.PadicHodge.GeometricComparison.Integral.GlobalDifferential
+import NumberTheory.PadicHodge.GeometricComparison.SheafificationSectionSurjective
+import NumberTheory.PadicHodge.GeometricComparison.ConnectiveSectionOn
+import NumberTheory.PadicHodge.GeometricComparison.Integral.DeRhamZero
 
 /-! # Reduction Zero -/
 

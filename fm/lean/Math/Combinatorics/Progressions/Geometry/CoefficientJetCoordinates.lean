@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.MixedBooleanSiteValues
-import combinatorics.progressions.fourier.EuclideanCoefficientTorus
+import Combinatorics.Progressions.Estimates.MixedBooleanSiteValues
+import Combinatorics.Progressions.Fourier.EuclideanCoefficientTorus
 
 namespace OAI
 

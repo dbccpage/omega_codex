@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.RelativeModel
-import computability.degree_rigidity.constructibility.UniformHierarchyStage
+import Computability.DegreeRigidity.Constructibility.RelativeModel
+import Computability.DegreeRigidity.Constructibility.UniformHierarchyStage
 
 namespace OAI
 

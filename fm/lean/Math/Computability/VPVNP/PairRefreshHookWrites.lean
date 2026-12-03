@@ -1,6 +1,6 @@
-import computability.vpvnp.PairRefreshHookSite
-import computability.vpvnp.PairRefreshTraversalQuiet
-import computability.vpvnp.PairRefreshVertexInputWrites
+import Computability.VPVNP.PairRefreshHookSite
+import Computability.VPVNP.PairRefreshTraversalQuiet
+import Computability.VPVNP.PairRefreshVertexInputWrites
 
 /-! # The accepted refresh hook leaves external RAM intact
 

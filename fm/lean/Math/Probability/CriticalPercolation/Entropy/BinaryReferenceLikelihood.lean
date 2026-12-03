@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.entropy.RecursiveLikelihood
-import probability.critical_percolation.entropy.BinaryLikelihood
+import Probability.CriticalPercolation.Entropy.RecursiveLikelihood
+import Probability.CriticalPercolation.Entropy.BinaryLikelihood
 
 namespace OAI
 

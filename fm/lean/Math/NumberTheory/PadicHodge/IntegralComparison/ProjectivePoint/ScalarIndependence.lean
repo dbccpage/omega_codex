@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarFrameValue
-import number_theory.padic_hodge.integral_comparison.projective_point.AmbientCoordinates
-import number_theory.padic_hodge.integral_comparison.projective.PrincipalFrameNormalization
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarFrameValue
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.AmbientCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.PrincipalFrameNormalization
 
 /-! # Scalar Independence -/
 

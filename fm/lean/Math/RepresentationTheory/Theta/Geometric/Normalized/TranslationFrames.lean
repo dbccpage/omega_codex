@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.TranslatedLineIsoPullback
-import representation_theory.theta.geometric.pullback.SquareFrames
+import RepresentationTheory.Theta.Geometric.TranslatedLineIsoPullback
+import RepresentationTheory.Theta.Geometric.Pullback.SquareFrames
 
 /-! # Translation Frames -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.FiberGeneration
-import algebraic_geometry.pel_moduli.cm_points.Models
-import arithmetic_geometry.ordinary_locus.openness.FiberDimensionCharts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.FiberGeneration
+import AlgebraicGeometry.PELModuli.CMPoints.Models
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberDimensionCharts
 
 /-! # Residue Point -/
 

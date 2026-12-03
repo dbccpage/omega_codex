@@ -1,4 +1,4 @@
-import analysis.pureness.group_algebra.WordAncestorFactorization
+import Analysis.Pureness.GroupAlgebra.WordAncestorFactorization
 
 namespace OAI
 noncomputable section

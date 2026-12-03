@@ -1,4 +1,4 @@
-import analysis.pureness.completion.CStarAlgebraNorm
+import Analysis.Pureness.Completion.CStarAlgebraNorm
 import Mathlib.Algebra.Star.TensorProduct
 
 namespace OAI

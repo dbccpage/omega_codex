@@ -1,7 +1,7 @@
-import computability.border_vnp.ModelGroundImage
-import computability.border_vnp.SignedFamily
-import linear_algebra.finite_fourier.companion_border.CompanionBorderCircuit
-import linear_algebra.spectral_books.TreeGridCompression
+import Computability.BorderVNP.ModelGroundImage
+import Computability.BorderVNP.SignedFamily
+import LinearAlgebra.FiniteFourier.CompanionBorder.CompanionBorderCircuit
+import LinearAlgebra.SpectralBooks.TreeGridCompression
 
 /-! # The companion degree-component lower bound on the Fourier circuit model
 

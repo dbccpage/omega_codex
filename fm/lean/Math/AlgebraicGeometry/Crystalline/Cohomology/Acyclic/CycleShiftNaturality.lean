@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.AugmentedResolution
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionShift
-import number_theory.padic_hodge.integral_comparison.ext.ConnectingNaturality
+import AlgebraicGeometry.Crystalline.Cohomology.AugmentedResolution
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionShift
+import NumberTheory.PadicHodge.IntegralComparison.Ext.ConnectingNaturality
 
 /-! # Cycle Shift Naturality -/
 

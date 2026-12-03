@@ -1,6 +1,6 @@
-import computability.vpvnp.CursorIncidentExtension
-import computability.vpvnp.RAMSiteInput
-import computability.vpvnp.PairedFamily
+import Computability.VPVNP.CursorIncidentExtension
+import Computability.VPVNP.RAMSiteInput
+import Computability.VPVNP.PairedFamily
 
 /-!
 # Universal coefficients at routed processor sites

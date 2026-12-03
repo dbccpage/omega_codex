@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.MarketBitStackTable
-import optimization.linear_programming.price_game.MarketGrid
+import Optimization.LinearProgramming.PriceGame.MarketBitStackTable
+import Optimization.LinearProgramming.PriceGame.MarketGrid
 
 /-! The deployed bit-stack Bellman table serializes precisely the finite-quiver witnesses
 of the rational market proof, including tie order and the identifiers of each chosen arc. -/

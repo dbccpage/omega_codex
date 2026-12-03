@@ -1,8 +1,8 @@
-import representation_theory.theta.geometric.FieldMarkingHodgeComparison
-import representation_theory.theta.geometric.reference_universal.MarkingKernel
-import representation_theory.theta.geometric.reference.TransportedKernel
-import representation_theory.theta.geometric.reference.TransportedPolarization
-import representation_theory.theta.geometric.universal.DistinguishedRank
+import RepresentationTheory.Theta.Geometric.FieldMarkingHodgeComparison
+import RepresentationTheory.Theta.Geometric.ReferenceUniversal.MarkingKernel
+import RepresentationTheory.Theta.Geometric.Reference.TransportedKernel
+import RepresentationTheory.Theta.Geometric.Reference.TransportedPolarization
+import RepresentationTheory.Theta.Geometric.Universal.DistinguishedRank
 
 /-! # Hodge Comparison -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.IntermediateUniformLipschitz
-import geometry.weak_mtw.potentials.IntermediateAtlas
+import Geometry.WeakMTW.Potentials.IntermediateUniformLipschitz
+import Geometry.WeakMTW.Potentials.IntermediateAtlas
 
 namespace OAI
 

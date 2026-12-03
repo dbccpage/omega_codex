@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaFiniteEnergyPairing
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeDerivativeAdjoint
+import NumberTheory.CubicMoment.Theta.CubicThetaFiniteEnergyPairing
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeDerivativeAdjoint
 
 namespace OAI
 

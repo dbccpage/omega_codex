@@ -1,5 +1,5 @@
-import computability.vpvnp.JointScalarCore
-import computability.vpvnp.JointScalarMotifCircuit
+import Computability.VPVNP.JointScalarCore
+import Computability.VPVNP.JointScalarMotifCircuit
 
 /-!
 # The advised signed scalar checker

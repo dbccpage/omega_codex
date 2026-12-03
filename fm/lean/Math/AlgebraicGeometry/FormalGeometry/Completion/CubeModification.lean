@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeProductFrames
-import algebraic_geometry.formal_geometry.completion.product.PicardDescent
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeProductFrames
+import AlgebraicGeometry.FormalGeometry.Completion.Product.PicardDescent
 
 /-! # Cube Modification -/
 

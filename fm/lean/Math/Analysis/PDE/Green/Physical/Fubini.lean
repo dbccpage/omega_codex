@@ -1,5 +1,5 @@
-import analysis.pde.green.ProductVolume
-import analysis.pde.green.physical.Periodic
+import Analysis.PDE.Green.ProductVolume
+import Analysis.PDE.Green.Physical.Periodic
 
 /-! Identification of the real-coordinate fiber volume with the physical
 periodic real / complex spatial volume. -/

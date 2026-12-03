@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumChosenSlots
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrdinalSlots
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumChosenSlots
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrdinalSlots
 
 namespace OAI
 

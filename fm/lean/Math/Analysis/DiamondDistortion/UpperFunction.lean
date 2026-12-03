@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.EquivalentNorm
+import Analysis.DiamondDistortion.EquivalentNorm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.egyptian_fractions.RawDensityUpper
-import number_theory.egyptian_fractions.ResidueLevels
-import number_theory.egyptian_fractions.CeilResidue
-import number_theory.egyptian_fractions.TerminalFiniteBudget
+import NumberTheory.EgyptianFractions.RawDensityUpper
+import NumberTheory.EgyptianFractions.ResidueLevels
+import NumberTheory.EgyptianFractions.CeilResidue
+import NumberTheory.EgyptianFractions.TerminalFiniteBudget
 
 namespace OAI
 noncomputable section

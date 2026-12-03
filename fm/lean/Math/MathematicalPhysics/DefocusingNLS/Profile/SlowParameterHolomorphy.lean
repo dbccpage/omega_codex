@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowParameterDomination
-import mathematical_physics.defocusing_nls.profile.SlowParameterKernel
+import MathematicalPhysics.DefocusingNLS.Profile.SlowParameterDomination
+import MathematicalPhysics.DefocusingNLS.Profile.SlowParameterKernel
 
 namespace OAI
 

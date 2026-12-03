@@ -1,4 +1,4 @@
-import probability.sle.geometry.HarmonicTailMaximum
+import Probability.SLE.Geometry.HarmonicTailMaximum
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.CategoryHasExt
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.CategoryHasExt
 import Mathlib.Algebra.Homology.DerivedCategory.Ext.EnoughInjectives
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 

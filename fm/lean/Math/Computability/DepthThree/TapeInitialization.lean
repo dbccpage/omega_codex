@@ -1,5 +1,5 @@
-import computability.depth_three.TapeMultiProgram
-import computability.depth_three.TapeWordRewind
+import Computability.DepthThree.TapeMultiProgram
+import Computability.DepthThree.TapeWordRewind
 import Lean.Elab.Tactic.Omega
 
 namespace OAI

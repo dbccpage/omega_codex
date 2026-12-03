@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.MatrixClassifyingEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.MatrixClassifyingEquations
 
 /-! # Matrix Overlap -/
 

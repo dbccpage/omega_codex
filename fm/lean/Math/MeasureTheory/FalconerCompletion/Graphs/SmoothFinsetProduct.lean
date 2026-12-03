@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.angular.AngularOperator
+import MeasureTheory.FalconerCompletion.Angular.AngularOperator
 
 namespace OAI
 

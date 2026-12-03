@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.MontelCutoffFamily
+import Analysis.CircleDomains.Topology.MontelCutoffFamily
 import Mathlib.Topology.UniformSpace.Ascoli
 import Mathlib.Topology.UniformSpace.CompleteSeparated
 import Mathlib.Topology.Sequences

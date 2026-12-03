@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionReflection
+import Computability.NearSquareRoot.CRTPositionReflection
 import Mathlib.Data.Fintype.Prod
 import Mathlib.Logic.Equiv.Fin.Basic
 

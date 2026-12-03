@@ -1,4 +1,4 @@
-import mathematical_physics.alternating_flow.FieldPrograms
+import MathematicalPhysics.AlternatingFlow.FieldPrograms
 
 namespace OAI
 

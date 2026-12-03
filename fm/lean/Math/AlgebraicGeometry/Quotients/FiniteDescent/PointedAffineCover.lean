@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.AffineCover
+import AlgebraicGeometry.Quotients.FiniteDescent.AffineCover
 import Mathlib.Order.ULift
 
 /-! # Pointed Affine Cover -/

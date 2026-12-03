@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.AxisAnchorFamily
-import group_theory.simple_amenable.central_covers.SectorDifferenceRange
+import GroupTheory.SimpleAmenable.PolygonGeometry.AxisAnchorFamily
+import GroupTheory.SimpleAmenable.CentralCovers.SectorDifferenceRange
 
 namespace OAI
 

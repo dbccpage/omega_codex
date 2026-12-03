@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ActualAmplitude
-import number_theory.ostmann.construction.ExactGroupScalar
-import number_theory.ostmann.construction.FavorableGiant
+import NumberTheory.Ostmann.Construction.ActualAmplitude
+import NumberTheory.Ostmann.Construction.ExactGroupScalar
+import NumberTheory.Ostmann.Construction.FavorableGiant
 
 namespace OAI
 

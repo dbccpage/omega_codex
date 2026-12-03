@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.DegreeFamilyModels
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.PolynomialCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.DegreeFamilyModels
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.PolynomialCoefficients
 
 /-! # Coefficient Models -/
 

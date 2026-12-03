@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.GeometricFrameCocycle
-import representation_theory.theta.adelic.GeometricGaussians
-import representation_theory.theta.adelic.CovariantOrbit
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.GeometricFrameCocycle
+import RepresentationTheory.Theta.Adelic.GeometricGaussians
+import RepresentationTheory.Theta.Adelic.CovariantOrbit
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Tensor Orbit Setoid -/
 

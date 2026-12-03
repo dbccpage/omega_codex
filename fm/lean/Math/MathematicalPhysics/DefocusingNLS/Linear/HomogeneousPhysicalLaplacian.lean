@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalFourierJets
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalFourierJets
 
 namespace OAI
 

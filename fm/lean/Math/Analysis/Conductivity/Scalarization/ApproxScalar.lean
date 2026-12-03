@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.ScalarRelationLpStrongClosed
-import analysis.conductivity.variational.DenseWeakStrongContinuityPoints
+import Analysis.Conductivity.Scalarization.ScalarRelationLpStrongClosed
+import Analysis.Conductivity.Variational.DenseWeakStrongContinuityPoints
 
 namespace OAI
 

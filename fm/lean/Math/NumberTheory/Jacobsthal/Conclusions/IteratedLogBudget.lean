@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.conclusions.IteratedLogScales
+import NumberTheory.Jacobsthal.Conclusions.IteratedLogScales
 
 namespace OAI
 

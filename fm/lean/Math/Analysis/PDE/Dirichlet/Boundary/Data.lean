@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.RigidBoundary
+import Analysis.PDE.Dirichlet.RigidBoundary
 
 open Set Filter
 open scoped Topology

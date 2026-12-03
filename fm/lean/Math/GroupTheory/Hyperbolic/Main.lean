@@ -1,4 +1,4 @@
-import group_theory.hyperbolic.Hyperbolicity
+import GroupTheory.Hyperbolic.Hyperbolicity
 
 namespace OAI
 

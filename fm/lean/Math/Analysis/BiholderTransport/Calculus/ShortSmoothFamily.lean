@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.calculus.PartialDerivatives
+import Analysis.BiholderTransport.Calculus.PartialDerivatives
 
 namespace OAI
 

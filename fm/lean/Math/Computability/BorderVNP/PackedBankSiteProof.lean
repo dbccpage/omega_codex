@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankPacketProfiles
+import Computability.BorderVNP.PackedBankPacketProfiles
 
 /-! # Unique staging of the physical origin and terminal packets
 

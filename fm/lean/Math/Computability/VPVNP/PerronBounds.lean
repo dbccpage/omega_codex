@@ -1,6 +1,6 @@
-import computability.vpvnp.PerronSimplex
-import computability.vpvnp.LogBounds
-import computability.vpvnp.MacaulayRows
+import Computability.VPVNP.PerronSimplex
+import Computability.VPVNP.LogBounds
+import Computability.VPVNP.MacaulayRows
 
 /-!
 # Bit lengths of Perron degrees and Macaulay dimensions

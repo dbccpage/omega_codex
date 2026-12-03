@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameLevelNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.PrincipalComplex
-import number_theory.padic_hodge.geometric_comparison.bounded.LevelUnderlyingDiagram
-import number_theory.padic_hodge.geometric_comparison.PrincipalFrameNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameLevelNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.PrincipalComplex
+import NumberTheory.PadicHodge.GeometricComparison.Bounded.LevelUnderlyingDiagram
+import NumberTheory.PadicHodge.GeometricComparison.PrincipalFrameNaturality
 
 /-! # Frame Level Complex Map -/
 

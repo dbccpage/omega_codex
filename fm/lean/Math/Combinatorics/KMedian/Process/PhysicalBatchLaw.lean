@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.probability.BernoulliBatches
-import combinatorics.k_median.probability.FiniteKernels
+import Combinatorics.KMedian.Probability.BernoulliBatches
+import Combinatorics.KMedian.Probability.FiniteKernels
 
 namespace OAI
 

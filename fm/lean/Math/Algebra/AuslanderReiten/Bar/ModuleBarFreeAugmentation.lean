@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.bar.ModuleBarFreeCoordinate
+import Algebra.AuslanderReiten.Bar.ModuleBarFreeCoordinate
 
 namespace OAI
 

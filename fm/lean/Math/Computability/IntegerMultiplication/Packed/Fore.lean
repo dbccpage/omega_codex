@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Index
-import computability.integer_multiplication.packed.Badger
+import Computability.IntegerMultiplication.Strip.Index
+import Computability.IntegerMultiplication.Packed.Badger
 
 namespace OAI
 namespace Computability

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.MvPolynomial.PDeriv
-import combinatorics.progressions.nilpotent.NiltestBasepointNormalization
-import combinatorics.progressions.polynomial.MajorTranslationPolynomialSymbolDegree
+import Combinatorics.Progressions.Nilpotent.NiltestBasepointNormalization
+import Combinatorics.Progressions.Polynomial.MajorTranslationPolynomialSymbolDegree
 
 namespace OAI
 

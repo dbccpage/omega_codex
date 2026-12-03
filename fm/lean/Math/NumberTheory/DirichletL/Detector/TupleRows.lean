@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.TupleMellin
-import number_theory.dirichlet_l.detector.TupleProducts
+import NumberTheory.DirichletL.Detector.TupleMellin
+import NumberTheory.DirichletL.Detector.TupleProducts
 
 namespace OAI
 

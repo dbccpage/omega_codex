@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszLeftEstimate
-import number_theory.ostmann.zero_density.RieszHorizontalEstimate
+import NumberTheory.Ostmann.ZeroDensity.RieszLeftEstimate
+import NumberTheory.Ostmann.ZeroDensity.RieszHorizontalEstimate
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.PreprocessingRegularBounds
-import computability.max_cut.estimates.Basic
+import Computability.MaxCut.PCP.PreprocessingRegularBounds
+import Computability.MaxCut.Estimates.Basic
 
 namespace OAI
 

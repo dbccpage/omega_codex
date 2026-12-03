@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrink
-import computability.vpvnp.SlotBundleNumbering
+import Computability.VPVNP.CompressorRecordsShrink
+import Computability.VPVNP.SlotBundleNumbering
 
 /-!
 # Bundle addresses and relative sorting keys from physical source ports

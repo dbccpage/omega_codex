@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.PushforwardBaseComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.SheafBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.PushforwardBaseComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.SheafBaseChange
 
 /-! # Base Change Equivariance -/
 

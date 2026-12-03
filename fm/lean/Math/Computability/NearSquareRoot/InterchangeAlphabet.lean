@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeTable
-import computability.near_square_root.KernelSwapRepair
-import computability.integer_multiplication.bits.Word
+import Computability.NearSquareRoot.InterchangeTable
+import Computability.NearSquareRoot.KernelSwapRepair
+import Computability.IntegerMultiplication.Bits.Word
 
 /-!
 # A fixed bit encoding for the repair alphabet

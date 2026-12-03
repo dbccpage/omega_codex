@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.LocalImplementer
+import RepresentationTheory.VertexAlgebra.LocalImplementer
 
 namespace OAI
 

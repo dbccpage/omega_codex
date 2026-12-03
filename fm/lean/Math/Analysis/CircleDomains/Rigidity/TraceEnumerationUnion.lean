@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.CountableTraceEnumeration
+import Analysis.CircleDomains.Rigidity.CountableTraceEnumeration
 
 namespace OAI
 

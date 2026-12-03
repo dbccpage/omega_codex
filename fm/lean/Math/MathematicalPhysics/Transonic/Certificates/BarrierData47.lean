@@ -1,7 +1,7 @@
-import mathematical_physics.transonic.certificates.Jet47
-import mathematical_physics.transonic.exterior.BarrierWeights
-import mathematical_physics.transonic.exterior.BarrierCoeff
-import mathematical_physics.transonic.exterior.FastRange
+import MathematicalPhysics.Transonic.Certificates.Jet47
+import MathematicalPhysics.Transonic.Exterior.BarrierWeights
+import MathematicalPhysics.Transonic.Exterior.BarrierCoeff
+import MathematicalPhysics.Transonic.Exterior.FastRange
 
 namespace OAI
 

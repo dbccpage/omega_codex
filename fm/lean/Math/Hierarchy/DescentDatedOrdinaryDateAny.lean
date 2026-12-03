@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedPublicOrdinaryCode
-import hierarchy.DescentPublicDonorAny
-import hierarchy.DescentPublicMeterAny
-import hierarchy.DescentDatedOrdinaryFrame
+import Hierarchy.DescentDatedPublicOrdinaryCode
+import Hierarchy.DescentPublicDonorAny
+import Hierarchy.DescentPublicMeterAny
+import Hierarchy.DescentDatedOrdinaryFrame
 
 namespace OAI
 /-! # The complete ordinary date on an arbitrary original ballot -/

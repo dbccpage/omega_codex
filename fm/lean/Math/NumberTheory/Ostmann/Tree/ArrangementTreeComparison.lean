@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ArrangementProducts
-import number_theory.ostmann.characters.TreeComparison
+import NumberTheory.Ostmann.Construction.ArrangementProducts
+import NumberTheory.Ostmann.Characters.TreeComparison
 
 namespace OAI
 

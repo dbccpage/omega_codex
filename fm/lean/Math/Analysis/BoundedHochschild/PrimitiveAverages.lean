@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.CochainAverages
-import analysis.bounded_hochschild.Liouville
+import Analysis.BoundedHochschild.CochainAverages
+import Analysis.BoundedHochschild.Liouville
 
 namespace OAI
 

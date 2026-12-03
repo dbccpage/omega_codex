@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.Frobenius
-import number_theory.padic_hodge.integral_comparison.global.FrobeniusGeometry
+import AlgebraicGeometry.FormalGeometry.Completion.Frobenius
+import NumberTheory.PadicHodge.IntegralComparison.Global.FrobeniusGeometry
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! # Infinitesimal -/

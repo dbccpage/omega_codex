@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.FixedNormalCover
-import algebraic_geometry.cycle_class.thom.regular.NormalComparison
+import AlgebraicGeometry.CycleClass.Thom.FixedNormalCover
+import AlgebraicGeometry.CycleClass.Thom.Regular.NormalComparison
 
 /-! # Fixed Normal Comparison -/
 

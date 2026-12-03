@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.PriorReplicaAverage
-import probability.invariant_ising.fields.PriorTensorMinimum
-import probability.invariant_ising.pressure.RandomBoundedDerivative
+import Probability.InvariantIsing.Fields.PriorReplicaAverage
+import Probability.InvariantIsing.Fields.PriorTensorMinimum
+import Probability.InvariantIsing.Pressure.RandomBoundedDerivative
 
 namespace OAI
 

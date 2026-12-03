@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.TransportComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.TransportComposition
 
 /-! # Iso Conjugation -/
 

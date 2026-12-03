@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.Classification
-import algebraic_geometry.group_schemes.LikeCharacters
+import AlgebraicGeometry.GroupSchemes.Classification
+import AlgebraicGeometry.GroupSchemes.LikeCharacters
 import Mathlib.Algebra.CharP.Reduced
 
 /-! # Height One Counts -/

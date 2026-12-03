@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.PrincipalDifferentialSmoothness
-import algebraic_geometry.resolution.blowups.smooth.RegularHypersurfaceNormal
-import algebraic_geometry.resolution.blowups.smooth.DifferentialMap
+import AlgebraicGeometry.Resolution.Blowups.PrincipalDifferentialSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Smooth.RegularHypersurfaceNormal
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialMap
 
 /-! # Principal Differential Criterion -/
 

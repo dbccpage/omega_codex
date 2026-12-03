@@ -1,4 +1,4 @@
-import combinatorics.crossing.TwoTriangleBasis
+import Combinatorics.Crossing.TwoTriangleBasis
 import Mathlib.Data.Finset.Sort
 
 namespace OAI

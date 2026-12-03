@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyMatching
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.FamilyCoverEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyMatching
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.FamilyCoverEquality
 
 /-! # Family Open Gluing -/
 

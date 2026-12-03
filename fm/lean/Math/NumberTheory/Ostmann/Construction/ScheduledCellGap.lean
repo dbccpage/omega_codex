@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledCellSteps
-import number_theory.ostmann.construction.SelectedCellGap
+import NumberTheory.Ostmann.Construction.ScheduledCellSteps
+import NumberTheory.Ostmann.Construction.SelectedCellGap
 
 namespace OAI
 

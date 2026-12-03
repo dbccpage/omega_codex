@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistCechFinite
-import algebraic_geometry.sheaf_cohomology.projective.HomologyEulerBoundary
+import AlgebraicGeometry.SheafCohomology.Projective.TwistCechFinite
+import AlgebraicGeometry.SheafCohomology.Projective.HomologyEulerBoundary
 
 /-! # Euler -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.weak.elliptic.GlobalProduct
+import Analysis.PDE.Weak.Elliptic.GlobalProduct
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

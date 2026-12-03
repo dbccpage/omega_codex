@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_points.analytic.ImmersionNormalForm
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionNormalForm
 import Mathlib.Analysis.Calculus.ImplicitContDiff
 
 /-! # Vector Submersion Coordinates -/

@@ -1,5 +1,5 @@
-import probability.spanning_forest.IntrinsicTreeDrift
-import probability.spanning_forest.USTPosteriorResponse
+import Probability.SpanningForest.IntrinsicTreeDrift
+import Probability.SpanningForest.USTPosteriorResponse
 
 namespace OAI
 

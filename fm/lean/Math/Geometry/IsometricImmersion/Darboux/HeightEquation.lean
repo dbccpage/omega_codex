@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.curvature.GaussEquation
-import geometry.isometric_immersion.immersions.HeightNorm
+import Geometry.IsometricImmersion.Curvature.GaussEquation
+import Geometry.IsometricImmersion.Immersions.HeightNorm
 import Mathlib.Tactic.Linarith
 
 namespace OAI

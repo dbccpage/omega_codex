@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import number_theory.ostmann.Section07SmoothPartitionDerivative
+import NumberTheory.Ostmann.Section07SmoothPartitionDerivative
 
 namespace OAI
 

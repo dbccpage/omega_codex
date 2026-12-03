@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.OmissionPartition
+import NumberTheory.Jacobsthal.Partitions.OmissionPartition
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import computability.vpvnp.PairShrinkCanonicalSite
-import computability.vpvnp.PairShrinkRoleMapStart
-import computability.vpvnp.PairShrinkPackedPackets
-import computability.vpvnp.PairShrinkRoleChildTyped
-import computability.vpvnp.PairShrinkSiteSources
-import computability.vpvnp.PairShrinkVertexPlacement
+import Computability.VPVNP.PairShrinkCanonicalSite
+import Computability.VPVNP.PairShrinkRoleMapStart
+import Computability.VPVNP.PairShrinkPackedPackets
+import Computability.VPVNP.PairShrinkRoleChildTyped
+import Computability.VPVNP.PairShrinkSiteSources
+import Computability.VPVNP.PairShrinkVertexPlacement
 
 /-!
 # Published inputs for one canonical shrinking visit

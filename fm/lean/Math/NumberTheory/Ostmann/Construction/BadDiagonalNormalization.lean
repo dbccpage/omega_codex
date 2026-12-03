@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.SmallDepthMatchingCount
-import number_theory.ostmann.construction.ScheduledHarmonicNormalization
+import NumberTheory.Ostmann.Tree.SmallDepthMatchingCount
+import NumberTheory.Ostmann.Construction.ScheduledHarmonicNormalization
 
 namespace OAI
 

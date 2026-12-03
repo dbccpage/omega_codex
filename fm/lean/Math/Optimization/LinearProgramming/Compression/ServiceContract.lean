@@ -1,8 +1,8 @@
-import optimization.linear_programming.oracle_spec.NativeAll
-import optimization.linear_programming.compression.ServiceState
-import optimization.linear_programming.compression.ProcessRefinement
-import optimization.linear_programming.compression.ReplyBits
-import optimization.linear_programming.ram.RAMPolynomial
+import Optimization.LinearProgramming.OracleSpec.NativeAll
+import Optimization.LinearProgramming.Compression.ServiceState
+import Optimization.LinearProgramming.Compression.ProcessRefinement
+import Optimization.LinearProgramming.Compression.ReplyBits
+import Optimization.LinearProgramming.RAM.RAMPolynomial
 
 /-! Derive the sealed on-demand contract from one physical request transition. The only
 implementation input is the costed trace of an actual finite service program. The

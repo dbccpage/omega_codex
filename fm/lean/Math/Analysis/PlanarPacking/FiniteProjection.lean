@@ -1,5 +1,5 @@
-import analysis.planar_packing.FiniteCoordinates
-import analysis.planar_packing.Indices
+import Analysis.PlanarPacking.FiniteCoordinates
+import Analysis.PlanarPacking.Indices
 
 namespace OAI
 

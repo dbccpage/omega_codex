@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.SubobjectMiddleLowerBound
+import Topology.ArtinGroups.Complexes.SubobjectMiddleLowerBound
 
 namespace OAI
 

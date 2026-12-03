@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ClassDetection
-import algebraic_geometry.formal_geometry.completion.rigidified.QuotientDescent
-import algebraic_geometry.formal_geometry.completion.product.LineNormalization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ClassDetection
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.QuotientDescent
+import AlgebraicGeometry.FormalGeometry.Completion.Product.LineNormalization
 
 /-! # Image Line -/
 

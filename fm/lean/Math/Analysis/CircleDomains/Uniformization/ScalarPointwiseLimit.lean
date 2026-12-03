@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.ActualInverseConvergence
-import analysis.circle_domains.uniformization.ScalarLimitWitness
+import Analysis.CircleDomains.Uniformization.ActualInverseConvergence
+import Analysis.CircleDomains.Uniformization.ScalarLimitWitness
 
 namespace OAI
 

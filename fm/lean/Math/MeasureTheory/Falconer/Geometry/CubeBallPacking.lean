@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.DyadicCenters
+import MeasureTheory.Falconer.Estimates.DyadicCenters
 
 namespace OAI
 

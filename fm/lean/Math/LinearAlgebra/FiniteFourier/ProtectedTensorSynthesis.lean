@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.SynchronizedKernelCost
-import linear_algebra.finite_fourier.BoundedEliminationUnits
-import linear_algebra.finite_fourier.IntegralTensorRecovery
+import LinearAlgebra.FiniteFourier.SynchronizedKernelCost
+import LinearAlgebra.FiniteFourier.BoundedEliminationUnits
+import LinearAlgebra.FiniteFourier.IntegralTensorRecovery
 
 /-! # Uniform tensor circuits from protected local transvections
 

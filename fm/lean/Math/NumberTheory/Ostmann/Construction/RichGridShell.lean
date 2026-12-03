@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PrimeRichBlock
+import NumberTheory.Ostmann.Construction.PrimeRichBlock
 
 namespace OAI
 

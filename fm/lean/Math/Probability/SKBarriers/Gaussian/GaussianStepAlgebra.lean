@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.CascadeBlockLaw
+import Probability.SKBarriers.Hierarchy.CascadeBlockLaw
 
 namespace OAI
 

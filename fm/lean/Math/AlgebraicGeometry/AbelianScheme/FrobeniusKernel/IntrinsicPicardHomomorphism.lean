@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledDualGroup
-import algebraic_geometry.picard.homomorphisms.UnbundledDualPullback
-import algebraic_geometry.abelian_scheme.frobenius_kernel.RepresentedGroups
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualGroup
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledDualPullback
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.RepresentedGroups
 
 /-! # Intrinsic Picard Homomorphism -/
 

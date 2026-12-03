@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialOriginalSigning
-import combinatorics.thin_trees.signing.FormSigning
-import combinatorics.thin_trees.signing.GramRealization
+import Analysis.MatrixSigning.Complexity.PolynomialOriginalSigning
+import Combinatorics.ThinTrees.Signing.FormSigning
+import Combinatorics.ThinTrees.Signing.GramRealization
 
 namespace OAI
 

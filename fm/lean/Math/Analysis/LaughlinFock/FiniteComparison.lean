@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.laughlin_fock.NullComponents
-import analysis.laughlin_fock.RelativeTransfer
+import Analysis.LaughlinFock.NullComponents
+import Analysis.LaughlinFock.RelativeTransfer
 
 namespace OAI
 

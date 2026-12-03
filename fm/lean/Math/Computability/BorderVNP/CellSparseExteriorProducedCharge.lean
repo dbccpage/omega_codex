@@ -1,5 +1,5 @@
-import computability.border_vnp.CellSparseExteriorSupplementalCost
-import computability.border_vnp.CellSparseExteriorTeamCost
+import Computability.BorderVNP.CellSparseExteriorSupplementalCost
+import Computability.BorderVNP.CellSparseExteriorTeamCost
 
 /-! # Native charge for the produced tasks with compressed exterior inputs
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingMatchedCorrelationPatterns
-import number_theory.ostmann.arithmetic.ArithmeticGoodPatternRate
+import NumberTheory.Ostmann.Arithmetic.MovingMatchedCorrelationPatterns
+import NumberTheory.Ostmann.Arithmetic.ArithmeticGoodPatternRate
 
 namespace OAI
 

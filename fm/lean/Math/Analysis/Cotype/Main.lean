@@ -1,7 +1,7 @@
-import analysis.cotype.CoefficientPowerGap
-import analysis.cotype.KConvexCoordinateCriterion
-import analysis.cotype.APNontrivialType
-import analysis.cotype.TypeExtrapolation
+import Analysis.Cotype.CoefficientPowerGap
+import Analysis.Cotype.KConvexCoordinateCriterion
+import Analysis.Cotype.APNontrivialType
+import Analysis.Cotype.TypeExtrapolation
 
 namespace OAI
 

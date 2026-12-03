@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.trees.SourceAssignedParentVertexIntegral
-import analysis.lipschitz_hilbert.trees.SourceVertexPlaneParameters
-import analysis.lipschitz_hilbert.trees.SourceSharedGoodPath
-import analysis.lipschitz_hilbert.trees.SourceAssignedTubeEnvelope
-import analysis.lipschitz_hilbert.trees.SourceGoodPathBudget
+import Analysis.LipschitzHilbert.Trees.SourceAssignedParentVertexIntegral
+import Analysis.LipschitzHilbert.Trees.SourceVertexPlaneParameters
+import Analysis.LipschitzHilbert.Trees.SourceSharedGoodPath
+import Analysis.LipschitzHilbert.Trees.SourceAssignedTubeEnvelope
+import Analysis.LipschitzHilbert.Trees.SourceGoodPathBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.arithmetic.SubfieldOrders
-import number_theory.duke_prime_degree.arithmetic.CyclicGluing
+import NumberTheory.DukePrimeDegree.Arithmetic.SubfieldOrders
+import NumberTheory.DukePrimeDegree.Arithmetic.CyclicGluing
 
 namespace OAI
 

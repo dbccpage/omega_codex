@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldScalarComposition
+import Probability.InvariantIsing.Fields.FieldScalarComposition
 
 namespace OAI
 

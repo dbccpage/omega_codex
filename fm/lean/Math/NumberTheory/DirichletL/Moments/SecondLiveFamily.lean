@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondLiveBlock
-import number_theory.dirichlet_l.moments.SecondBlockSupport
-import number_theory.dirichlet_l.moments.SecondReducedPredicate
+import NumberTheory.DirichletL.Moments.SecondLiveBlock
+import NumberTheory.DirichletL.Moments.SecondBlockSupport
+import NumberTheory.DirichletL.Moments.SecondReducedPredicate
 
 namespace OAI
 

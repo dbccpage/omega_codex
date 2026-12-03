@@ -1,5 +1,5 @@
-import hierarchy.DescentPathPinSpine
-import hierarchy.DescentNormalizedEpochs
+import Hierarchy.DescentPathPinSpine
+import Hierarchy.DescentNormalizedEpochs
 
 namespace OAI
 /-! # Exterior coordinates of each original pin in one true final execution -/

@@ -1,4 +1,4 @@
-import geometry.periodic_tiling.PeriodicVolumeMass
+import Geometry.PeriodicTiling.PeriodicVolumeMass
 import Mathlib.Tactic.Tauto
 
 namespace OAI

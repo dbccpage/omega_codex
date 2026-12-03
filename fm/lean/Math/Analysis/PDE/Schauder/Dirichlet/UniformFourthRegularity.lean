@@ -1,6 +1,6 @@
-import analysis.pde.schauder.dirichlet.PathInteriorFourth
-import analysis.pde.schauder.dirichlet.PathFourthBoundary
-import analysis.pde.dirichlet.uniform.FourthLocal
+import Analysis.PDE.Schauder.Dirichlet.PathInteriorFourth
+import Analysis.PDE.Schauder.Dirichlet.PathFourthBoundary
+import Analysis.PDE.Dirichlet.Uniform.FourthLocal
 
 noncomputable section
 open Set Module

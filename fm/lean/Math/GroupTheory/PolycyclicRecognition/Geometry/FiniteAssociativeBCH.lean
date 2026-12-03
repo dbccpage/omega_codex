@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentUniversalLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentUniversalLogarithm
 
 namespace OAI
 

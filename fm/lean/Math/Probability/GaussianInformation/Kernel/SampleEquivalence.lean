@@ -1,5 +1,5 @@
 import Mathlib
-import probability.gaussian_information.kernel.SampleLaw
+import Probability.GaussianInformation.Kernel.SampleLaw
 
 namespace OAI
 open MeasureTheory ProbabilityTheory Metric Set

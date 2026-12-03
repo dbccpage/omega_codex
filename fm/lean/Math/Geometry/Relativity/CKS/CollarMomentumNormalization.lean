@@ -1,5 +1,5 @@
-import geometry.relativity.cks.FoliationCurvatureOperator
-import geometry.relativity.cks.MixedJetCalculus
+import Geometry.Relativity.CKS.FoliationCurvatureOperator
+import Geometry.Relativity.CKS.MixedJetCalculus
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ActiveStateVectors
-import number_theory.two_point.bounds.EventualResidueComparison
+import NumberTheory.TwoPoint.Bounds.ActiveStateVectors
+import NumberTheory.TwoPoint.Bounds.EventualResidueComparison
 
 namespace OAI
 

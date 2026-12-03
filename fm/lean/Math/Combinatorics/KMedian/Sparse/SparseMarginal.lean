@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparsePhysicalBatch
+import Combinatorics.KMedian.Sparse.SparsePhysicalBatch
 
 namespace OAI
 

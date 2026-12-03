@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LineConjugationBound
+import Analysis.LipschitzHilbert.Fourier.LineConjugationBound
 
 namespace OAI
 

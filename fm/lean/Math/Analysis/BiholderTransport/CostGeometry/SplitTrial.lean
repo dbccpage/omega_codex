@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.ActualRadial
-import analysis.biholder_transport.linear_algebra.SchurEnvelope
-import analysis.biholder_transport.coordinates.SplitPairing
-import analysis.biholder_transport.volume.DiagonalKernel
+import Analysis.BiholderTransport.LinearAlgebra.ActualRadial
+import Analysis.BiholderTransport.LinearAlgebra.SchurEnvelope
+import Analysis.BiholderTransport.Coordinates.SplitPairing
+import Analysis.BiholderTransport.Volume.DiagonalKernel
 
 namespace OAI
 

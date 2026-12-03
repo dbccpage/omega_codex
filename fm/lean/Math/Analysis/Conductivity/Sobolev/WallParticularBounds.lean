@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.WallHomogeneous
+import Analysis.Conductivity.Walls.WallHomogeneous
 
 namespace OAI
 

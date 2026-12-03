@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.TubeCombination
-import analysis.affine_bernstein.NormalizedCaps
+import Analysis.AffineBernstein.TubeCombination
+import Analysis.AffineBernstein.NormalizedCaps
 
 namespace OAI
 

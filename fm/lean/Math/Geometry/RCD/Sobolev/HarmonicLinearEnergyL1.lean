@@ -1,7 +1,7 @@
-import geometry.rcd.harmonic.HarmonicLinearWeightedDefect
-import geometry.rcd.harmonic.WeightedCoreConvergence
-import geometry.rcd.metric.MeasuredAnnularMass
-import geometry.rcd.sobolev.MeasuredRadialCutoff
+import Geometry.RCD.Harmonic.HarmonicLinearWeightedDefect
+import Geometry.RCD.Harmonic.WeightedCoreConvergence
+import Geometry.RCD.Metric.MeasuredAnnularMass
+import Geometry.RCD.Sobolev.MeasuredRadialCutoff
 
 namespace OAI
 

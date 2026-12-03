@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryCompression
+import Algebra.Finitistic.Ordinary.OrdinaryCompression
 import Mathlib.Algebra.Algebra.Opposite
 
 namespace OAI

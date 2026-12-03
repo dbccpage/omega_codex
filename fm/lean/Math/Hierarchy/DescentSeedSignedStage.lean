@@ -1,9 +1,9 @@
-import hierarchy.DescentSeedCableRanks
-import hierarchy.DescentSeedSignedChart
-import hierarchy.DescentHostRosterOrder
-import hierarchy.DescentDatedVenueSources
-import hierarchy.DescentGroupStage
-import hierarchy.ProtocolRAMPortRanks
+import Hierarchy.DescentSeedCableRanks
+import Hierarchy.DescentSeedSignedChart
+import Hierarchy.DescentHostRosterOrder
+import Hierarchy.DescentDatedVenueSources
+import Hierarchy.DescentGroupStage
+import Hierarchy.ProtocolRAMPortRanks
 
 namespace OAI
 /-! Original cable and peer fields agree with the first physical signed group-stage panel. -/

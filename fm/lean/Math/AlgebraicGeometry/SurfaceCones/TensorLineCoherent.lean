@@ -1,4 +1,4 @@
-import algebraic_geometry.surface_cones.CoherentClosedFunctor
+import AlgebraicGeometry.SurfaceCones.CoherentClosedFunctor
 
 namespace OAI
 

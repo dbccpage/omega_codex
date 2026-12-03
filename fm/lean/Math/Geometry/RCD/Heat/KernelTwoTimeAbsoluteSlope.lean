@@ -1,4 +1,4 @@
-import geometry.rcd.heat.KernelTwoTimeSlope
+import Geometry.RCD.Heat.KernelTwoTimeSlope
 
 namespace OAI
 

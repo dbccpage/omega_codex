@@ -1,5 +1,5 @@
-import algebraic_topology.integral_homology.GraphNormalization
-import geometry.complex_bundle.Tensor
+import AlgebraicTopology.IntegralHomology.GraphNormalization
+import Geometry.ComplexBundle.Tensor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.arithmetic.ComplexArithmeticGrowth
-import linear_algebra.matrix_fields.arithmetic.RecursiveBlockPrograms
+import LinearAlgebra.MatrixFields.Arithmetic.ComplexArithmeticGrowth
+import LinearAlgebra.MatrixFields.Arithmetic.RecursiveBlockPrograms
 
 namespace OAI
 

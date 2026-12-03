@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPreparedBundleRows
-import computability.border_vnp.DiagonalPhysicalSparseReportRead
+import Computability.BorderVNP.DiagonalPreparedBundleRows
+import Computability.BorderVNP.DiagonalPhysicalSparseReportRead
 
 /-! # Recovering each returned sparse tail width on the local report owner scan -/
 

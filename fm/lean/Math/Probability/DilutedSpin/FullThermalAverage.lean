@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullSelectedThermal
-import probability.diluted_spin.TripleMarginal
+import Probability.DilutedSpin.FullSelectedThermal
+import Probability.DilutedSpin.TripleMarginal
 
 namespace OAI
 

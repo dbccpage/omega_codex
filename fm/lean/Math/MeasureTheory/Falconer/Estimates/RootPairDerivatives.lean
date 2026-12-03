@@ -1,4 +1,4 @@
-import measure_theory.falconer.shells.RootEndpointData
+import MeasureTheory.Falconer.Shells.RootEndpointData
 
 namespace OAI
 

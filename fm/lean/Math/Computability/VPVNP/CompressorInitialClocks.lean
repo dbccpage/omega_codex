@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockClock
-import computability.vpvnp.LiveCompressedPairHandoff
-import computability.vpvnp.LiveCompressedPairSourceCaps
+import Computability.VPVNP.CompressorBlockClock
+import Computability.VPVNP.LiveCompressedPairHandoff
+import Computability.VPVNP.LiveCompressedPairSourceCaps
 
 /-! # The block program's source clock within the live pair clock
 

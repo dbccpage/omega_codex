@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumTimeCongestion
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumTimeCongestion
 
 namespace OAI
 

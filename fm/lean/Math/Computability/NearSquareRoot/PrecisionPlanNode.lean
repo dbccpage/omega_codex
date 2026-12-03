@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionPlan
-import computability.near_square_root.PhysicalWalshNodeGuard
-import computability.near_square_root.PhysicalWalshGridMixNorm
-import computability.near_square_root.KernelScaleNorm
+import Computability.NearSquareRoot.PrecisionPlan
+import Computability.NearSquareRoot.PhysicalWalshNodeGuard
+import Computability.NearSquareRoot.PhysicalWalshGridMixNorm
+import Computability.NearSquareRoot.KernelScaleNorm
 
 /-! # The ideal row operations corresponding to the recursive evaluator
 

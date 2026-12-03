@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.SubgroupInductionDimension
-import group_theory.polycyclic_recognition.algebra.RingTraceProjectivity
+import GroupTheory.PolycyclicRecognition.Finiteness.SubgroupInductionDimension
+import GroupTheory.PolycyclicRecognition.Algebra.RingTraceProjectivity
 import Mathlib.GroupTheory.Index
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.FractionRestriction
-import algebraic_geometry.intersection_theory.projection_formula.support.LocalFraction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FractionRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.LocalFraction
 
 /-! # Fraction Identity -/
 

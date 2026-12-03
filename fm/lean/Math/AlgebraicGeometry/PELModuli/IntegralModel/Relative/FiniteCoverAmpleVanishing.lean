@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.AmpleAllVanishing
-import algebraic_geometry.quotients.finite_descent.TensorPullback
-import algebraic_geometry.sheaf_cohomology.cech.VerticalComparison
+import AlgebraicGeometry.PELModuli.IntegralModel.AmpleAllVanishing
+import AlgebraicGeometry.Quotients.FiniteDescent.TensorPullback
+import AlgebraicGeometry.SheafCohomology.Cech.VerticalComparison
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 
 /-! # Finite Cover Ample Vanishing -/

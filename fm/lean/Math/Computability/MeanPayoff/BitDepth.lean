@@ -1,4 +1,4 @@
-import computability.mean_payoff.InputSize
+import Computability.MeanPayoff.InputSize
 
 namespace OAI
 

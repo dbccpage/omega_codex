@@ -1,6 +1,6 @@
-import number_theory.two_point.bounds.ActualPaddingIntegerBounds
-import number_theory.two_point.bounds.CoordinateProjection
-import number_theory.two_point.bounds.NonnegativeProgressionAverage
+import NumberTheory.TwoPoint.Bounds.ActualPaddingIntegerBounds
+import NumberTheory.TwoPoint.Bounds.CoordinateProjection
+import NumberTheory.TwoPoint.Bounds.NonnegativeProgressionAverage
 
 namespace OAI
 

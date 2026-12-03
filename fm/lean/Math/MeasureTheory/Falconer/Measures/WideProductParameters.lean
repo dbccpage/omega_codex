@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.RegularProductParameters
+import MeasureTheory.Falconer.Measures.RegularProductParameters
 
 namespace OAI
 

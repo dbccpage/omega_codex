@@ -1,5 +1,5 @@
-import geometry.rcd.heat.GaussianHeatInput
-import geometry.rcd.heat.AveragedHeatSource
+import Geometry.RCD.Heat.GaussianHeatInput
+import Geometry.RCD.Heat.AveragedHeatSource
 
 namespace OAI
 

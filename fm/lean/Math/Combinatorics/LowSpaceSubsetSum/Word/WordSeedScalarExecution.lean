@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.word.WordSeedMeasuredRejection
-import combinatorics.low_space_subset_sum.word.WordSeedPrimitives
-import combinatorics.low_space_subset_sum.word.WordSeedPrimeTestExecution
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedMeasuredRejection
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedPrimitives
+import Combinatorics.LowSpaceSubsetSum.Word.WordSeedPrimeTestExecution
 
 namespace OAI
 

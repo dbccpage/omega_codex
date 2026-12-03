@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.AlgebraicTranslation
-import representation_theory.theta.geometric.torus.Derivative
-import algebraic_geometry.complex_points.analytic.IntrinsicSmoothSchemeMaps
+import RepresentationTheory.Theta.Geometric.AlgebraicTranslation
+import RepresentationTheory.Theta.Geometric.Torus.Derivative
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicSmoothSchemeMaps
 
 /-! # Vector Period Differential -/
 

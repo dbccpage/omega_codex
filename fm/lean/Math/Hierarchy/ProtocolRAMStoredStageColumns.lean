@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMColumnDirectory
-import hierarchy.ProtocolRAMStripColumnInputs
-import hierarchy.ProtocolRAMCoreCatalogueOperands
-import hierarchy.ProbePositiveSiteRows
+import Hierarchy.ProtocolRAMColumnDirectory
+import Hierarchy.ProtocolRAMStripColumnInputs
+import Hierarchy.ProtocolRAMCoreCatalogueOperands
+import Hierarchy.ProbePositiveSiteRows
 
 namespace OAI
 /-! # Runtime conversion of a tile, side, and stage into a global column -/

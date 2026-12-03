@@ -1,17 +1,17 @@
-import three_flat.diagonal.HistoryMotifTariffRefreshExecution
-import three_flat.diagonal.PhysicalVisitRates
-import three_flat.diagonal.PhysicalEndLevel
-import three_flat.diagonal.TraceSeedEntryFrame
-import three_flat.diagonal.PhysicalTypedAdmission
-import three_flat.diagonal.NavigationDescendantWork
-import three_flat.diagonal.PhysicalSelectedWork
-import three_flat.ram.HistoryWordStepRun
-import three_flat.diagonal.NativeNavigationAdmission
-import three_flat.ram.NativeVisitFrame
-import three_flat.ram.HistorySelectedFrame
-import three_flat.ram.HistoryStageResources
-import three_flat.ram.HistorySelectedFamily
-import three_flat.ram.TickLedgerTerminal
+import ThreeFlat.Diagonal.HistoryMotifTariffRefreshExecution
+import ThreeFlat.Diagonal.PhysicalVisitRates
+import ThreeFlat.Diagonal.PhysicalEndLevel
+import ThreeFlat.Diagonal.TraceSeedEntryFrame
+import ThreeFlat.Diagonal.PhysicalTypedAdmission
+import ThreeFlat.Diagonal.NavigationDescendantWork
+import ThreeFlat.Diagonal.PhysicalSelectedWork
+import ThreeFlat.RAM.HistoryWordStepRun
+import ThreeFlat.Diagonal.NativeNavigationAdmission
+import ThreeFlat.RAM.NativeVisitFrame
+import ThreeFlat.RAM.HistorySelectedFrame
+import ThreeFlat.RAM.HistoryStageResources
+import ThreeFlat.RAM.HistorySelectedFamily
+import ThreeFlat.RAM.TickLedgerTerminal
 
 namespace OAI
 set_option quotPrecheck false

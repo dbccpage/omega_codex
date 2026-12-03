@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.DiagonalizableTangentEquiv
-import algebraic_geometry.hodge_conjecture.hecke_cycles.BlockTangentCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.DiagonalizableTangentEquiv
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.BlockTangentCoordinates
 
 /-! # Tangent Rank -/
 

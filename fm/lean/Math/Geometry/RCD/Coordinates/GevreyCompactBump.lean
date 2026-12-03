@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.GevreyExpGlue
-import geometry.rcd.coordinates.FrozenJetTransport
+import Geometry.RCD.Coordinates.GevreyExpGlue
+import Geometry.RCD.Coordinates.FrozenJetTransport
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 namespace OAI

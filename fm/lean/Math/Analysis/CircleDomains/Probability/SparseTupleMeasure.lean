@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.SparseTags
-import analysis.circle_domains.probability.DelayedTupleMeasure
+import Analysis.CircleDomains.Selection.SparseTags
+import Analysis.CircleDomains.Probability.DelayedTupleMeasure
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

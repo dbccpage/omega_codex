@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.FreshReplicaKernel
-import probability.perceptron.cavity.FreshThermalLaw
+import Probability.Perceptron.Cavity.FreshReplicaKernel
+import Probability.Perceptron.Cavity.FreshThermalLaw
 
 namespace OAI
 

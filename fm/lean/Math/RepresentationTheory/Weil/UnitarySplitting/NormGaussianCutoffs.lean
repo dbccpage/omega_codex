@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.GaussianCutoff
-import representation_theory.weil.unitary_splitting.NormGaussianNonzero
+import RepresentationTheory.Weil.UnitarySplitting.GaussianCutoff
+import RepresentationTheory.Weil.UnitarySplitting.NormGaussianNonzero
 
 /-! # Norm Gaussian Cutoffs -/
 

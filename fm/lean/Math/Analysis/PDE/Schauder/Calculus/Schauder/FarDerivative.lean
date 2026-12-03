@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.FarConvolution
+import Analysis.PDE.Schauder.Calculus.Schauder.FarConvolution
 
 /-! The exponent-preserving derivative estimate for the far convolution. -/
 

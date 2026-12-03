@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMDisjointPassReads
-import hierarchy.DescentStaticWordCheap
-import hierarchy.DescentPackedZip
+import Hierarchy.ProtocolRAMDisjointPassReads
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentPackedZip
 
 namespace OAI
 /-! # Publishing an arbitrary family directly in the full rectangular original-word shelf -/

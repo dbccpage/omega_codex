@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.selection.SupportThreshold
+import Combinatorics.SharpRamsey.Selection.SupportThreshold
 
 namespace OAI
 

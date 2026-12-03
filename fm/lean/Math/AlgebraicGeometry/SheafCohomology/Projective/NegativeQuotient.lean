@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistMaps
-import algebraic_geometry.sheaf_cohomology.projective.ModuleEpiCover
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistMaps
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleEpiCover
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Negative Quotient -/
 

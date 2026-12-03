@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.proper.TorLength
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.TorLength
 
 /-! # Isolated Support Cover -/
 

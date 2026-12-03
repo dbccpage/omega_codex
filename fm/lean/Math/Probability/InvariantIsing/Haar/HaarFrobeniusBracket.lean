@@ -1,4 +1,4 @@
-import probability.invariant_ising.haar.HaarPlaneCasimir
+import Probability.InvariantIsing.Haar.HaarPlaneCasimir
 
 namespace OAI
 

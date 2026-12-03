@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.analysis.ScalarEndpointKernelBounds
-import analysis.irrational_rotation.product.ProductTailTrimming
+import Analysis.IrrationalRotation.Analysis.ScalarEndpointKernelBounds
+import Analysis.IrrationalRotation.Product.ProductTailTrimming
 
 namespace OAI
 

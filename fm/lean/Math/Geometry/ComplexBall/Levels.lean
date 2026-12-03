@@ -1,5 +1,5 @@
-import geometry.complex_ball.ArithmeticQuotientEquationsData
-import number_theory.arithmetic_groups.Lattice
+import Geometry.ComplexBall.ArithmeticQuotientEquationsData
+import NumberTheory.ArithmeticGroups.Lattice
 
 /-! # Levels -/
 

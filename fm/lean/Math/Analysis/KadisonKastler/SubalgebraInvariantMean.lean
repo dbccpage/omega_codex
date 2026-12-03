@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.InvariantOperatorMean
-import analysis.kadison_kastler.Algebra
+import Analysis.KadisonKastler.InvariantOperatorMean
+import Analysis.KadisonKastler.Algebra
 
 namespace OAI
 

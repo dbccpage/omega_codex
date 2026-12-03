@@ -1,5 +1,5 @@
-import computability.vpvnp.PrimedStackRAMChildren
-import computability.vpvnp.PrimedCounterVisit
+import Computability.VPVNP.PrimedStackRAMChildren
+import Computability.VPVNP.PrimedCounterVisit
 
 /-!
 # Memory represented at each node visit

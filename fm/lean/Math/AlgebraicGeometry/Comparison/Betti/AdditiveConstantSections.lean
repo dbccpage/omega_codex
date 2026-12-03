@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.AdditiveConstantExt
-import algebraic_geometry.comparison.betti.acyclic.HomDerived
+import AlgebraicGeometry.Comparison.Betti.AdditiveConstantExt
+import AlgebraicGeometry.Comparison.Betti.Acyclic.HomDerived
 
 /-! # Additive Constant Sections -/
 

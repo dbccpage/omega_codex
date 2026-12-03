@@ -1,4 +1,4 @@
-import group_theory.kervaire.PhaseFaithfulness
+import GroupTheory.Kervaire.PhaseFaithfulness
 
 namespace OAI
 

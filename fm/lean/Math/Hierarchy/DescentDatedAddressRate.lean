@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedAddressBook
+import Hierarchy.DescentDatedAddressBook
 import Mathlib.Order.Filter.AtTopBot.Basic
 
 namespace OAI

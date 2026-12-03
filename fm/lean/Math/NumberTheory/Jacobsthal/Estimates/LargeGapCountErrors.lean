@@ -1,7 +1,7 @@
 import Mathlib
-import number_theory.jacobsthal.paths.WordIntervalGeometry
-import number_theory.jacobsthal.sieve.LiteralModulusEnvelope
-import number_theory.jacobsthal.sieve.ReferenceExponentialTail
+import NumberTheory.Jacobsthal.Paths.WordIntervalGeometry
+import NumberTheory.Jacobsthal.Sieve.LiteralModulusEnvelope
+import NumberTheory.Jacobsthal.Sieve.ReferenceExponentialTail
 
 namespace OAI
 

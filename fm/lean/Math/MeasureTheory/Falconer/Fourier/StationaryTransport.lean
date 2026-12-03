@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.QuadraticStationary
+import MeasureTheory.Falconer.Fourier.QuadraticStationary
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 namespace OAI

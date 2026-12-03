@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarPrimaryDonorWords
-import hierarchy.DescentScheduledVenueOld
+import Hierarchy.DescentCalendarPrimaryDonorWords
+import Hierarchy.DescentScheduledVenueOld
 
 namespace OAI
 /-! # The registered previous donor census, pointer and range fields together -/

@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.CompletedOrderSlots
-import computability.quantum_factoring.TransitionWords
-import computability.quantum_factoring.ProvidedSplits
+import Computability.QuantumFactoring.CompletedOrderSlots
+import Computability.QuantumFactoring.TransitionWords
+import Computability.QuantumFactoring.ProvidedSplits
 
 namespace OAI
 

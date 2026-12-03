@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UnperturbedSolverRestrictedDomain
-import geometry.surface_immersion.correction.UniformLinearChartedMeanData
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverRestrictedDomain
+import Geometry.SurfaceImmersion.Correction.UniformLinearChartedMeanData
 
 namespace OAI
 

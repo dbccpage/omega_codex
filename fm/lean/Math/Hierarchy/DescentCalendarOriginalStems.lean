@@ -1,7 +1,7 @@
-import hierarchy.DescentStemCalendarRegister
-import hierarchy.DescentCalendarOriginalPeers
-import hierarchy.DescentPhysicalCalendarStem
-import hierarchy.DescentCalendarStemActorRegisters
+import Hierarchy.DescentStemCalendarRegister
+import Hierarchy.DescentCalendarOriginalPeers
+import Hierarchy.DescentPhysicalCalendarStem
+import Hierarchy.DescentCalendarStemActorRegisters
 
 namespace OAI
 /-! # The seven stem fields read at the original chronological reset date -/

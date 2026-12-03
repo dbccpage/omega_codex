@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.HotGainReduction
+import MathematicalPhysics.Boltzmann.Branching.HotGainReduction
 
 namespace OAI
 

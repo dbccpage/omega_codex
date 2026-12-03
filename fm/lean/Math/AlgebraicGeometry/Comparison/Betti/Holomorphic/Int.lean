@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.SheafFactorization
-import algebraic_geometry.comparison.betti.ExtensionCoherence
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SheafFactorization
+import AlgebraicGeometry.Comparison.Betti.ExtensionCoherence
 
 /-! # Int -/
 

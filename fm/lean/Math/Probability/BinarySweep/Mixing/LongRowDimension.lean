@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.mixing.BinaryContraction
+import Probability.BinarySweep.Mixing.BinaryContraction
 
 namespace OAI
 

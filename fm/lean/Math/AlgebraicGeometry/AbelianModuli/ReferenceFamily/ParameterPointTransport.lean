@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.parameter.TestComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Parameter.TestComparison
 
 /-! # Parameter Point Transport -/
 

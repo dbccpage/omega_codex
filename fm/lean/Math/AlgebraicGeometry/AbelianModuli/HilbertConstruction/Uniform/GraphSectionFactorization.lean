@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.FactorizationSpans
-import algebraic_geometry.abelian_moduli.hilbert_construction.uniform.GraphSectionMultiplication
-import algebraic_geometry.abelian_moduli.hilbert_construction.iterated.Powers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.FactorizationSpans
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Uniform.GraphSectionMultiplication
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Iterated.Powers
 
 /-! # Graph Section Factorization -/
 

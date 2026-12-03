@@ -1,9 +1,9 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalDataLog
-import computability.quantum_factoring.RationalPowerCircuit
-import computability.quantum_factoring.CompletionPredicateCircuit
-import computability.quantum_factoring.RetainedTable
-import computability.quantum_factoring.RetainedTotient
+import Computability.QuantumFactoring.PhysicalDataLog
+import Computability.QuantumFactoring.RationalPowerCircuit
+import Computability.QuantumFactoring.CompletionPredicateCircuit
+import Computability.QuantumFactoring.RetainedTable
+import Computability.QuantumFactoring.RetainedTotient
 
 namespace OAI
 

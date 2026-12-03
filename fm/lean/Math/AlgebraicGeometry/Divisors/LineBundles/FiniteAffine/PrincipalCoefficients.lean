@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.OpenChart
-import algebraic_geometry.divisors.line_bundles.GenericFieldComposition
-import algebraic_geometry.divisors.line_bundles.open.ImmersionNoetherian
-import algebraic_geometry.cycle_class.thom.open.Principal
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.OpenChart
+import AlgebraicGeometry.Divisors.LineBundles.GenericFieldComposition
+import AlgebraicGeometry.Divisors.LineBundles.Open.ImmersionNoetherian
+import AlgebraicGeometry.CycleClass.Thom.Open.Principal
 
 /-! # Principal Coefficients -/
 

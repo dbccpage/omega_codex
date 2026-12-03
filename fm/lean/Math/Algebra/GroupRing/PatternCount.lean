@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.MatchingGraphs
+import Algebra.GroupRing.MatchingGraphs
 
 namespace OAI
 

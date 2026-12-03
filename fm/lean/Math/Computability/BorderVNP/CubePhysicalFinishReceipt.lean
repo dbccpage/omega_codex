@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveFinishInput
-import computability.border_vnp.CubePhysicalSignedClaim
+import Computability.BorderVNP.DiagonalPositiveFinishInput
+import Computability.BorderVNP.CubePhysicalSignedClaim
 
 /-! # The signed finish receipt for the parsed header of a physical path -/
 

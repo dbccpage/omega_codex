@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.RationalAwayTopology
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source.QuaternionClosure
-import algebraic_geometry.hodge_conjecture.cm_extraction.RotatedActiveDensity
-import algebraic_geometry.hodge_conjecture.cm_extraction.InducedProductCompatibility
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.RationalAwayTopology
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Source.QuaternionClosure
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RotatedActiveDensity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.InducedProductCompatibility
 
 /-! # Rational Density -/
 

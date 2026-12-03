@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusManifold
-import analysis.differential_forms.manifold.Derivative
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusManifold
+import Analysis.DifferentialForms.Manifold.Derivative
 
 /-! # Torus Real Manifold -/
 

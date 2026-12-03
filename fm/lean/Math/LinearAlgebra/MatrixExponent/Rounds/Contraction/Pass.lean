@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.assembly.attachment.Carry
-import linear_algebra.matrix_exponent.assembly.shipment.Bound
-import linear_algebra.matrix_exponent.rounds.contraction.reset.Label
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.assembly.freeze_input.Retain
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.batch_descent.trail.Compact
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Carry
+import LinearAlgebra.MatrixExponent.Assembly.Shipment.Bound
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Reset.Label
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Retain
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.BatchDescent.Trail.Compact
 
 /-! # Transferring the exterior after a change of host or station -/
 

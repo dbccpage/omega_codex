@@ -1,4 +1,4 @@
-import dynamics.three_torus.ControlledBlocks
+import Dynamics.ThreeTorus.ControlledBlocks
 
 namespace OAI
 

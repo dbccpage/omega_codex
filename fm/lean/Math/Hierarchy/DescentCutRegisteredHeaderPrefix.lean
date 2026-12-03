@@ -1,6 +1,6 @@
-import hierarchy.DescentCutRegisteredHeaderAxes
-import hierarchy.DescentSelectedStoredGeometry
-import hierarchy.DescentReachedOriginTransport
+import Hierarchy.DescentCutRegisteredHeaderAxes
+import Hierarchy.DescentSelectedStoredGeometry
+import Hierarchy.DescentReachedOriginTransport
 
 namespace OAI
 /-! Acquired native W prefixes at the actual operand and mouth source pages. -/

@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.volterra.VolterraDifferentiation
+import Geometry.IsometricImmersion.Volterra.VolterraDifferentiation
 import Mathlib.Tactic.Abel
 
 namespace OAI

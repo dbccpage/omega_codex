@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.skorokhod.SkorokhodDriverEstimate
-import probability.lattice_surface.skorokhod.SkorokhodDriverVariation
+import Probability.LatticeSurface.Skorokhod.SkorokhodDriverEstimate
+import Probability.LatticeSurface.Skorokhod.SkorokhodDriverVariation
 
 namespace OAI
 

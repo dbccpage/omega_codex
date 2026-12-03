@@ -1,4 +1,4 @@
-import probability.diluted_spin.SimultaneousShift
+import Probability.DilutedSpin.SimultaneousShift
 
 namespace OAI
 

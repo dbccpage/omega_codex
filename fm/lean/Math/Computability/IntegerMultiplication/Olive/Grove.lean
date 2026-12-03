@@ -1,4 +1,4 @@
-import computability.integer_multiplication.olive.Pawn
+import Computability.IntegerMultiplication.Olive.Pawn
 
 namespace OAI
 namespace Computability

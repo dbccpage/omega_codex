@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PositiveConeSelfDual
-import analysis.kadison_kastler.PositiveConeStateEstimate
+import Analysis.KadisonKastler.PositiveConeSelfDual
+import Analysis.KadisonKastler.PositiveConeStateEstimate
 
 namespace OAI
 

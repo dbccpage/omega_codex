@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.BorelSymbols
-import measure_theory.falconer.fourier.AllDimensionalSpatialFourierIntegration
+import MeasureTheory.Falconer.Fourier.BorelSymbols
+import MeasureTheory.Falconer.Fourier.AllDimensionalSpatialFourierIntegration
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentProfiledOrdinaryBookRooms
-import hierarchy.DescentRegisteredProfileExtent
-import hierarchy.DescentMatcherCensusRoom
-import hierarchy.DescentDatedFiniteRooms
+import Hierarchy.DescentProfiledOrdinaryBookRooms
+import Hierarchy.DescentRegisteredProfileExtent
+import Hierarchy.DescentMatcherCensusRoom
+import Hierarchy.DescentDatedFiniteRooms
 
 namespace OAI
 /-! # The profile, ordinary matcher and final registered shelves on one offered cut -/

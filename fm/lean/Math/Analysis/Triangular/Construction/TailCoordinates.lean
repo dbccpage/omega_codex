@@ -1,5 +1,5 @@
-import analysis.triangular.construction.SpectralProduct
-import analysis.triangular.construction.FiniteCoordinates
+import Analysis.Triangular.Construction.SpectralProduct
+import Analysis.Triangular.Construction.FiniteCoordinates
 
 namespace OAI
 

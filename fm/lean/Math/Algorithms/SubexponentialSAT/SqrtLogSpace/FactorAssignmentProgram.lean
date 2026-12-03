@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.sqrt_log_space.FactorArithmeticProgram
-import algorithms.subexponential_sat.sqrt_log_space.FactorTableProgram
-import algorithms.subexponential_sat.sqrt_log_space.FactorCacheProgram
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorDispatchFrame
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorID
-import algorithms.subexponential_sat.sqrt_log.LeafProgramExpansionForward
-import algorithms.subexponential_sat.sqrt_log.LeafProgramFactorServicesBase
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorArithmeticProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorTableProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.FactorCacheProgram
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorDispatchFrame
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorID
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramExpansionForward
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramFactorServicesBase
 
 /-! The accepted-assignment factor product uses the original finite-ring
 indicator and clause programs after the concrete specialized table producer.

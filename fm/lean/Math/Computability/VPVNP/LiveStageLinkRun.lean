@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveStageLink
-import computability.vpvnp.RAMChain
-import computability.vpvnp.RAMRecords
+import Computability.VPVNP.LiveStageLink
+import Computability.VPVNP.RAMChain
+import Computability.VPVNP.RAMRecords
 import Mathlib.Tactic.FinCases
 
 /-!

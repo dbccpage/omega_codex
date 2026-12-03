@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.central_action.PoweredQuotients
-import algebraic_geometry.abelian_scheme.central_action.DualQuotientPolarization
-import algebraic_geometry.abelian_scheme.central_action.ScalarDual
-import algebraic_geometry.abelian_scheme.central_action.QuotientPoincarePullback
+import AlgebraicGeometry.AbelianScheme.CentralAction.PoweredQuotients
+import AlgebraicGeometry.AbelianScheme.CentralAction.DualQuotientPolarization
+import AlgebraicGeometry.AbelianScheme.CentralAction.ScalarDual
+import AlgebraicGeometry.AbelianScheme.CentralAction.QuotientPoincarePullback
 
 /-! # Powered Dual Quotients -/
 

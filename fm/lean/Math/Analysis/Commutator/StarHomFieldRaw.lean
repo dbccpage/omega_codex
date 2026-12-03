@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.AddField
-import analysis.commutator.DiagonalCommute
-import analysis.commutator.FieldAdjoint
-import analysis.commutator.FieldUniqueness
+import Analysis.Commutator.AddField
+import Analysis.Commutator.DiagonalCommute
+import Analysis.Commutator.FieldAdjoint
+import Analysis.Commutator.FieldUniqueness
 
 namespace OAI
 

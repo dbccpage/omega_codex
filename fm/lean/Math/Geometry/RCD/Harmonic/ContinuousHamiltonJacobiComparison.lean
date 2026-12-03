@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.TimeAveragePairing
+import Geometry.RCD.Harmonic.TimeAveragePairing
 
 namespace OAI
 

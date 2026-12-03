@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenHookCellBank
+import Computability.BorderVNP.ShortenHookCellBank
 
 /-!
 # The two local staging checks on every sewn seed hook

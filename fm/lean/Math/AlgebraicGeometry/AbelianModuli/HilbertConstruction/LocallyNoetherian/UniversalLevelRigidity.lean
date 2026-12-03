@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.UniversalLevelRigidity
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.HomOpenCoverDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.BaseSquareEquivalence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.UniversalLevelRigidity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.HomOpenCoverDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.BaseSquareEquivalence
 
 /-! # Universal Level Rigidity -/
 

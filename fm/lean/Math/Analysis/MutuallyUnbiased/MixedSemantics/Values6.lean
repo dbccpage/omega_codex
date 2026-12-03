@@ -1,4 +1,4 @@
-import analysis.mutually_unbiased.mixed_semantics.Code
+import Analysis.MutuallyUnbiased.MixedSemantics.Code
 
 namespace OAI
 

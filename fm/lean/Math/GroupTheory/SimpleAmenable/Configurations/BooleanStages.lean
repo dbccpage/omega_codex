@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.polygon_geometry.PolygonDiagramRefinement
-import group_theory.simple_amenable.configurations.TrajectoryLabels
+import GroupTheory.SimpleAmenable.PolygonGeometry.PolygonDiagramRefinement
+import GroupTheory.SimpleAmenable.Configurations.TrajectoryLabels
 
 namespace OAI
 

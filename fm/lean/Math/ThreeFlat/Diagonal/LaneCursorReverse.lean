@@ -1,4 +1,4 @@
-import three_flat.diagonal.LaneCursorCanonical
+import ThreeFlat.Diagonal.LaneCursorCanonical
 
 namespace OAI
 /-! # Decoding an outgoing reservation from one receiving cell -/

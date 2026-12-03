@@ -1,5 +1,5 @@
-import probability.spanning_forest.BrownianBridge
-import probability.spanning_forest.PosteriorIndependentExtension
+import Probability.SpanningForest.BrownianBridge
+import Probability.SpanningForest.PosteriorIndependentExtension
 
 namespace OAI
 

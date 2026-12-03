@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.IsoOpenChart
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubterminalOpenChartsCover
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.LocalRepresentability
-import algebraic_geometry.abelian_moduli.hilbert_construction.locally_noetherian.FamilyLevelIsoSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.IsoOpenChart
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubterminalOpenChartsCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.LocalRepresentability
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LocallyNoetherian.FamilyLevelIsoSheaf
 
 /-! # Fine Iso Scheme -/
 

@@ -1,4 +1,4 @@
-import probability.diluted_spin.ActualTreeSelector
+import Probability.DilutedSpin.ActualTreeSelector
 
 namespace OAI
 

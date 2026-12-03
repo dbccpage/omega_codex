@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.PositiveTupleWeight
-import number_theory.totient_asymptotic.WeightedCoefficient
+import NumberTheory.TotientAsymptotic.PositiveTupleWeight
+import NumberTheory.TotientAsymptotic.WeightedCoefficient
 
 namespace OAI
 

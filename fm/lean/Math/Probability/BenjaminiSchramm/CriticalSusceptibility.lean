@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.GhostCritical
+import Probability.BenjaminiSchramm.GhostCritical
 
 namespace OAI
 

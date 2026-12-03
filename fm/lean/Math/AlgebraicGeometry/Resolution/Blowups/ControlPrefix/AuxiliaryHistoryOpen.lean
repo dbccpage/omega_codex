@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.control_prefix.LogarithmicHistory
-import algebraic_geometry.resolution.blowups.WholePrefixAuxiliaryTransport
-import algebraic_geometry.resolution.blowups.global.ClearedHistoryNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.LogarithmicHistory
+import AlgebraicGeometry.Resolution.Blowups.WholePrefixAuxiliaryTransport
+import AlgebraicGeometry.Resolution.Blowups.Global.ClearedHistoryNeighborhood
 
 /-! # Auxiliary History Open -/
 

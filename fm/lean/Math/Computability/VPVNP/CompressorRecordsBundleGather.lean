@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordsBundleLists
-import computability.vpvnp.CompressorRecordsBundleRank
-import computability.vpvnp.CompressorBundleKeyMaterialization
+import Computability.VPVNP.CompressorRecordsBundleLists
+import Computability.VPVNP.CompressorRecordsBundleRank
+import Computability.VPVNP.CompressorBundleKeyMaterialization
 
 /-!
 # Recovering the two bundle numberings from the classified arc directory

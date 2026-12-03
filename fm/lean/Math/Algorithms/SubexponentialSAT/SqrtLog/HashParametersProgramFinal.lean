@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.HashParametersProgramLog
-import algorithms.subexponential_sat.sqrt_log.HashSelectTermination
-import algorithms.subexponential_sat.SubexpSetupStorageCost
-import algorithms.subexponential_sat.SubexpSetupFrames
-import algorithms.subexponential_sat.sqrt_log.ExecutionHashInputs
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.HashParametersProgramLog
+import Algorithms.SubexponentialSAT.SqrtLog.HashSelectTermination
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.SubexpSetupFrames
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionHashInputs
 
 namespace OAI.Algorithms
 

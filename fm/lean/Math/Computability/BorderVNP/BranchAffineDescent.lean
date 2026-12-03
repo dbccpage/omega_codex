@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchAffineRows
+import Computability.BorderVNP.BranchAffineRows
 
 /-! # The equations over the finite advice field
 

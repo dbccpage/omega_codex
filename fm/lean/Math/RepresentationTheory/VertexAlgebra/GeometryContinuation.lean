@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.Foundations
+import RepresentationTheory.VertexAlgebra.Foundations
 
 namespace OAI
 

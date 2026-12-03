@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.component.Principal
-import algebraic_geometry.intersection_theory.projection_formula.Supports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Component.Principal
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Supports
 
 /-! # Bilinear -/
 

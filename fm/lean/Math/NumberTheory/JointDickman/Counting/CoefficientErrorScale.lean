@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.MaskedCoefficientErrors
-import number_theory.joint_dickman.amplification.ConditionedRootErrorLimit
+import NumberTheory.JointDickman.Counting.MaskedCoefficientErrors
+import NumberTheory.JointDickman.Amplification.ConditionedRootErrorLimit
 
 namespace OAI
 

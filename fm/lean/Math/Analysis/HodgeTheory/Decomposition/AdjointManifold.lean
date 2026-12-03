@@ -1,9 +1,9 @@
-import analysis.hodge_theory.decomposition.LocalAdjointForm
-import analysis.hodge_theory.decomposition.SupportedCoordinates
-import analysis.hodge_theory.decomposition.LocalMetric
-import analysis.hodge_theory.decomposition.ChartIntegral
-import analysis.differential_forms.manifold.SupportedExtension
-import analysis.differential_forms.manifold.FinitePartition
+import Analysis.HodgeTheory.Decomposition.LocalAdjointForm
+import Analysis.HodgeTheory.Decomposition.SupportedCoordinates
+import Analysis.HodgeTheory.Decomposition.LocalMetric
+import Analysis.HodgeTheory.Decomposition.ChartIntegral
+import Analysis.DifferentialForms.Manifold.SupportedExtension
+import Analysis.DifferentialForms.Manifold.FinitePartition
 
 /-! # Adjoint Manifold -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.LocalSmoothLogarithm
-import geometry.rcd.sobolev.GammaL2Bound
+import Geometry.RCD.Heat.LocalSmoothLogarithm
+import Geometry.RCD.Sobolev.GammaL2Bound
 import Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp
 
 namespace OAI

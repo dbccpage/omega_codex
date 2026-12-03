@@ -1,5 +1,5 @@
-import probability.cube_shuffle.PairRouting
-import probability.cube_shuffle.ParallelLayers
+import Probability.CubeShuffle.PairRouting
+import Probability.CubeShuffle.ParallelLayers
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.ClosureSplitting
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ChosenCharacters
-import representation_theory.hecke.radial_dilation.Cm
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ClosureSplitting
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ChosenCharacters
+import RepresentationTheory.Hecke.RadialDilation.Cm
 
 /-! # Parameters -/
 

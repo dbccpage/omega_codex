@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.LocalSupportSpectrum
-import algebraic_geometry.cycle_class.thom.tor_algebra.FiniteLength
-import algebraic_geometry.cycle_class.thom.intersection.Supports
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.LocalSupportSpectrum
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FiniteLength
+import AlgebraicGeometry.CycleClass.Thom.Intersection.Supports
 
 /-! # Tor Length -/
 

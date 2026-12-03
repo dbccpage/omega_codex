@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.ErrorLimit
-import analysis.laughlin.spin.Specializations
+import Analysis.Laughlin.FourBody.ErrorLimit
+import Analysis.Laughlin.Spin.Specializations
 
 namespace OAI
 

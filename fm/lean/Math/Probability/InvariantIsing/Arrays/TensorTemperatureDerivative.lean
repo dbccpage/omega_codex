@@ -1,6 +1,6 @@
-import probability.invariant_ising.arrays.TensorTemperatureCGF
-import probability.invariant_ising.arrays.TensorFieldDerivativeIntegrability
-import probability.invariant_ising.pressure.ThermalPressure
+import Probability.InvariantIsing.Arrays.TensorTemperatureCGF
+import Probability.InvariantIsing.Arrays.TensorFieldDerivativeIntegrability
+import Probability.InvariantIsing.Pressure.ThermalPressure
 
 namespace OAI
 

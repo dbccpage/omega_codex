@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.RepresentativeCosts
+import Analysis.VlasovMaxwell.Population.RepresentativeCosts
 
 namespace OAI
 

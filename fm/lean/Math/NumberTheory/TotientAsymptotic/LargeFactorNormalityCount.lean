@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.LargestPrimeCofactor
-import number_theory.totient_asymptotic.CofactorSieveCutoff
+import NumberTheory.TotientAsymptotic.LargestPrimeCofactor
+import NumberTheory.TotientAsymptotic.CofactorSieveCutoff
 
 namespace OAI
 

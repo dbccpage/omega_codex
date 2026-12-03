@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.ConeTangentF
-import geometry.complex_torus.riemann_projectivity.BranchCoefficientsAt
+import Geometry.ComplexTorus.RiemannProjectivity.ConeTangentF
+import Geometry.ComplexTorus.RiemannProjectivity.BranchCoefficientsAt
 
 /-! # Cone Inverse Of -/
 

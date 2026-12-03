@@ -1,4 +1,4 @@
-import representation_theory.weil.local.NonarchimedeanFourier
+import RepresentationTheory.Weil.Local.NonarchimedeanFourier
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 
 /-! # Limits -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.CompatibleReducedKernels
-import algebraic_geometry.quotients.finite_descent.ModuleTensor
-import algebraic_geometry.quotients.finite_descent.CochainZero
+import AlgebraicGeometry.FormalGeometry.Completion.CompatibleReducedKernels
+import AlgebraicGeometry.Quotients.FiniteDescent.ModuleTensor
+import AlgebraicGeometry.Quotients.FiniteDescent.CochainZero
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 import Mathlib.Algebra.Homology.QuasiIso
 

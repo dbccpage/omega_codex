@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.period_invariants.WeakAdmissibilityBridge
-import number_theory.padic_hodge.period_invariants.CompletionMaps
-import number_theory.padic_hodge.weak_admissibility.Logarithm
+import NumberTheory.PadicHodge.PeriodInvariants.WeakAdmissibilityBridge
+import NumberTheory.PadicHodge.PeriodInvariants.CompletionMaps
+import NumberTheory.PadicHodge.WeakAdmissibility.Logarithm
 
 /-! # Cyclotomic -/
 

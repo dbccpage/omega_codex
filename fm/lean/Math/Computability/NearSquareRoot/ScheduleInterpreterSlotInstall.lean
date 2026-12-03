@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleInterpreterSlotInstallCells
-import computability.near_square_root.ScheduleInterpreterSlotInstallPhase
-import computability.near_square_root.InterchangeSplitCompose
+import Computability.NearSquareRoot.ScheduleInterpreterSlotInstallCells
+import Computability.NearSquareRoot.ScheduleInterpreterSlotInstallPhase
+import Computability.NearSquareRoot.InterchangeSplitCompose
 
 /-!
 # Installing a symmetric fence on every raw tape

@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.Basic
-import combinatorics.progression_coloring.CyclicBasic
+import Combinatorics.ProgressionColoring.Basic
+import Combinatorics.ProgressionColoring.CyclicBasic
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Nat.Find

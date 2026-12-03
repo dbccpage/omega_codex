@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.LaminarChains
+import Analysis.LipschitzHilbert.Estimates.LaminarChains
 import Mathlib.Algebra.BigOperators.Pi
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 

@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicRegularityAt
-import geometry.complex_torus.riemann_projectivity.Fin
-import algebraic_geometry.complex_points.analytic.ImmersionNormalForm
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicRegularityAt
+import Geometry.ComplexTorus.RiemannProjectivity.Fin
+import AlgebraicGeometry.ComplexPoints.Analytic.ImmersionNormalForm
 
 /-! # Image Charts In -/
 

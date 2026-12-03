@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.Model
+import Analysis.SphereIsometry.Model
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring

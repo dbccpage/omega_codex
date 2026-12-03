@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTransportFactors
-import number_theory.ostmann.arithmetic.HistoryBulkFixedReferenceTransportInteger
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTransportFactors
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFixedReferenceTransportInteger
 
 namespace OAI
 

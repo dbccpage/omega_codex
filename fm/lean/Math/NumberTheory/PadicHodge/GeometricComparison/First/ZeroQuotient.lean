@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.TruncationBoundsGE
+import NumberTheory.PadicHodge.GeometricComparison.TruncationBoundsGE
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 import Mathlib.Algebra.Homology.Single
 

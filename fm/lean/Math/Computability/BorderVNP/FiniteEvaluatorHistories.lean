@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorSequence
-import computability.border_vnp.DiagonalNativeCallState
+import Computability.BorderVNP.FiniteEvaluatorSequence
+import Computability.BorderVNP.DiagonalNativeCallState
 
 /-! # Native histories after a deterministic field-valued continuation -/
 

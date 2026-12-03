@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeROMAffineModulus
-import computability.integer_multiplication.carry.Square
+import Computability.NearSquareRoot.InterchangeROMAffineModulus
+import Computability.IntegerMultiplication.Carry.Square
 import Mathlib.Data.Nat.Log
 
 /-! # Choosing the positive native field width from a binary packet header

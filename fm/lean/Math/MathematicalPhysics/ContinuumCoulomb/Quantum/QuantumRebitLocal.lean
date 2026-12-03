@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumScalarFaithful
-import mathematical_physics.continuum_coulomb.quantum.QuantumScalarReindex
-import mathematical_physics.continuum_coulomb.quantum.QuantumOrderedCoefficient
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumScalarFaithful
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumScalarReindex
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumOrderedCoefficient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.DualOverlapTransition
+import AlgebraicGeometry.SheafCohomology.Projective.DualOverlapTransition
 
 /-! # Dual Frame Transition -/
 

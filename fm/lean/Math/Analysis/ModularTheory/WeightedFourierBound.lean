@@ -1,4 +1,4 @@
-import analysis.modular_theory.WeightedFourierLimit
+import Analysis.ModularTheory.WeightedFourierLimit
 
 namespace OAI
 

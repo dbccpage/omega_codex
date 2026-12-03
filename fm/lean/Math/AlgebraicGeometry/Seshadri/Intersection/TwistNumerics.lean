@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.intersection.QuadraticSequence
+import AlgebraicGeometry.Seshadri.Intersection.QuadraticSequence
 
 namespace OAI
 

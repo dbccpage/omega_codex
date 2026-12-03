@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.LogarithmName
-import mathematical_physics.navier_stokes.forced_computation.programs.Reparametrization
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.LogarithmName
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.Reparametrization
 
 namespace OAI
 

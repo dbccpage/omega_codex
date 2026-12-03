@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.middle.Poly
+import Geometry.Convex.GeneralMahler.Middle.Poly
 
 namespace OAI
 /-! Fval equals actual spectral budget. -/

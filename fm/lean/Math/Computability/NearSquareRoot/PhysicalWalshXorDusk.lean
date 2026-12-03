@@ -1,7 +1,7 @@
-import computability.near_square_root.PhysicalWalshXorGate
-import computability.near_square_root.PhysicalWalshXorFrames
-import computability.near_square_root.PhysicalWalshXorWindow
-import computability.near_square_root.PhysicalWalshSwapCodec
+import Computability.NearSquareRoot.PhysicalWalshXorGate
+import Computability.NearSquareRoot.PhysicalWalshXorFrames
+import Computability.NearSquareRoot.PhysicalWalshXorWindow
+import Computability.NearSquareRoot.PhysicalWalshSwapCodec
 
 /-! # An aligned XOR on the original flat tape of fixed-point records -/
 

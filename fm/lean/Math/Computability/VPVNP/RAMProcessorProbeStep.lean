@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.RAMProcessorGraphProbe
-import computability.vpvnp.RAMProcessorGraphProbeEmit
-import computability.vpvnp.RAMProcessorGraphCredit
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.RAMProcessorGraphProbe
+import Computability.VPVNP.RAMProcessorGraphProbeEmit
+import Computability.VPVNP.RAMProcessorGraphCredit
 
 /-!
 # Executing one charged probe inside the physical call

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_line.FormPair
-import algebraic_geometry.divisor_class.chern.projective.OpenFormMetric
-import algebraic_geometry.divisor_class.chern.SmoothScalarForm
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicLine.FormPair
+import AlgebraicGeometry.DivisorClass.Chern.Projective.OpenFormMetric
+import AlgebraicGeometry.DivisorClass.Chern.SmoothScalarForm
 
 /-! # Form Metric -/
 

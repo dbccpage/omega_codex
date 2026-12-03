@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.EtaleSections
-import number_theory.padic_hodge.integral_comparison.global_function.WittFactor
-import number_theory.padic_hodge.integral_comparison.global.Crystalline
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.EtaleSections
+import NumberTheory.PadicHodge.IntegralComparison.GlobalFunction.WittFactor
+import NumberTheory.PadicHodge.IntegralComparison.Global.Crystalline
 
 /-! # Global Function Constants -/
 

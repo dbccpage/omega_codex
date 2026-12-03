@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.DyadicFlatEnergyLimit
-import analysis.riesz_rectifiability.limits.NormalCommonAffineStrongLimit
+import Analysis.RieszRectifiability.Limits.DyadicFlatEnergyLimit
+import Analysis.RieszRectifiability.Limits.NormalCommonAffineStrongLimit
 
 namespace OAI
 

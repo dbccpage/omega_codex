@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle.FundamentalClass
+import AlgebraicGeometry.Cycle.FundamentalClass
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Cycle Class Map -/

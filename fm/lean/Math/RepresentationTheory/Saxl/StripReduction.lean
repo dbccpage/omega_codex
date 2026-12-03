@@ -1,4 +1,4 @@
-import representation_theory.saxl.DominatedSupport
+import RepresentationTheory.Saxl.DominatedSupport
 
 namespace OAI
 

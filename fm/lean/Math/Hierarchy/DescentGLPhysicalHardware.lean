@@ -1,5 +1,5 @@
-import hierarchy.DescentGLPhysicalTrajectory
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentGLPhysicalTrajectory
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Permitted instructions and storage of the compiled physical mixing program -/

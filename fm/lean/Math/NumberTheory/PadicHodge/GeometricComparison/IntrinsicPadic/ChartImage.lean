@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.AffineFrame
-import number_theory.padic_hodge.geometric_comparison.affine.BaseChangeCover
-import number_theory.padic_hodge.integral_comparison.affine_open.SectionBase
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.AffineFrame
+import NumberTheory.PadicHodge.GeometricComparison.Affine.BaseChangeCover
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.SectionBase
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
 
 /-! # Chart Image -/
 

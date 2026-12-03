@@ -1,6 +1,6 @@
-import linear_algebra.matrix_multiplication.field_groups.AssignmentCore
-import linear_algebra.matrix_multiplication.field_groups.SourceSupport
-import linear_algebra.matrix_multiplication.field_groups.CompatibilityTransfer
+import LinearAlgebra.MatrixMultiplication.FieldGroups.AssignmentCore
+import LinearAlgebra.MatrixMultiplication.FieldGroups.SourceSupport
+import LinearAlgebra.MatrixMultiplication.FieldGroups.CompatibilityTransfer
 
 namespace OAI
 

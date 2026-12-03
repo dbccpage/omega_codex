@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.II1Dixmier
-import analysis.kadison_kastler.TypeICyclicDixmier
-import analysis.kadison_kastler.TypeIFactorStability
-import analysis.kadison_kastler.FiniteOperatorAlgebra
+import Analysis.KadisonKastler.II1Dixmier
+import Analysis.KadisonKastler.TypeICyclicDixmier
+import Analysis.KadisonKastler.TypeIFactorStability
+import Analysis.KadisonKastler.FiniteOperatorAlgebra
 
 namespace OAI
 

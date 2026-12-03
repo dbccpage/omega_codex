@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetainedQuarterFilter
-import computability.quantum_factoring.ZeroOutside
+import Computability.QuantumFactoring.RetainedQuarterFilter
+import Computability.QuantumFactoring.ZeroOutside
 
 namespace OAI
 

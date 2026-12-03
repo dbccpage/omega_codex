@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.BinnedWordNorm
-import number_theory.ostmann.construction.TopWordBinScale
+import NumberTheory.Ostmann.Construction.BinnedWordNorm
+import NumberTheory.Ostmann.Construction.TopWordBinScale
 
 namespace OAI
 

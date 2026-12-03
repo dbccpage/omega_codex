@@ -1,4 +1,4 @@
-import algebra.formal_group.honda.Classification
+import Algebra.FormalGroup.Honda.Classification
 
 namespace OAI
 

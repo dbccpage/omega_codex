@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
-import geometry.rcd.coordinates.RadialFitCoordinates
-import geometry.rcd.harmonic.ColumnRepresentatives
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Coordinates.RadialFitCoordinates
+import Geometry.RCD.Harmonic.ColumnRepresentatives
 
 namespace OAI
 

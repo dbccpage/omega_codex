@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.TruncatedModePairing
+import NumberTheory.Ostmann.Tree.TruncatedModePairing
 
 namespace OAI
 

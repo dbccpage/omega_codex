@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanMeasurableTemplateCoding
-import group_theory.polycyclic_recognition.analysis.MeasurableGeneratorChain
-import group_theory.polycyclic_recognition.algebra.DominatedWordPrefixes
+import GroupTheory.PolycyclicRecognition.Geometry.CartanMeasurableTemplateCoding
+import GroupTheory.PolycyclicRecognition.Analysis.MeasurableGeneratorChain
+import GroupTheory.PolycyclicRecognition.Algebra.DominatedWordPrefixes
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 
 namespace OAI

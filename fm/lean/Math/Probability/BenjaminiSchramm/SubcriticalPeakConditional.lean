@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.PeakConditionalLayers
+import Probability.BenjaminiSchramm.PeakConditionalLayers
 
 namespace OAI
 

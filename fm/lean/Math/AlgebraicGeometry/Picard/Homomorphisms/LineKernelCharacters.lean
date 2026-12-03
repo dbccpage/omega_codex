@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.LineKernelCocycle
-import algebraic_geometry.picard.homomorphisms.ScalarCharacters
+import AlgebraicGeometry.Picard.Homomorphisms.LineKernelCocycle
+import AlgebraicGeometry.Picard.Homomorphisms.ScalarCharacters
 
 /-! # Line Kernel Characters -/
 

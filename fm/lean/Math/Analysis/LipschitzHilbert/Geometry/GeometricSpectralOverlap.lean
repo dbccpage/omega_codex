@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.FiniteSpectralOverlap
+import Analysis.LipschitzHilbert.Geometry.FiniteSpectralOverlap
 
 namespace OAI
 

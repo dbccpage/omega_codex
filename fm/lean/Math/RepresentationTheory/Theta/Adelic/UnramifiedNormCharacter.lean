@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.QuadraticLocalGaussian
-import representation_theory.theta.adelic.UnramifiedGaussian
+import RepresentationTheory.Theta.Adelic.QuadraticLocalGaussian
+import RepresentationTheory.Theta.Adelic.UnramifiedGaussian
 
 /-! # Unramified Norm Character -/
 

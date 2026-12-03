@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.comparison.Affinity
+import Analysis.HardSphere.Comparison.Affinity
 
 namespace OAI
 

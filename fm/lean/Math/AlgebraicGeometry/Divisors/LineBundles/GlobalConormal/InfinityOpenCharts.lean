@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.global_conormal.InfinityRankAtPoint
-import algebraic_geometry.divisors.line_bundles.free.ChartsOpenBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.GlobalConormal.InfinityRankAtPoint
+import AlgebraicGeometry.Divisors.LineBundles.Free.ChartsOpenBaseChange
 
 /-! # Infinity Open Charts -/
 

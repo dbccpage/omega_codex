@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.BookConstruction
-import linear_algebra.spectral_books.BookDilationPrices
+import LinearAlgebra.SpectralBooks.BookConstruction
+import LinearAlgebra.SpectralBooks.BookDilationPrices
 
 /-! # Spectral placement prices on the planar book
 

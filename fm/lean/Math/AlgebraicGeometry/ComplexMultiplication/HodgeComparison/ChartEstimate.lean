@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.ChartCutoffDerivative
-import algebraic_geometry.complex_multiplication.hodge_comparison.SmoothEstimate
-import algebraic_geometry.complex_multiplication.hodge_comparison.GlobalSobolevGraph
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ChartCutoffDerivative
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.SmoothEstimate
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.GlobalSobolevGraph
 
 /-! # Chart Estimate -/
 

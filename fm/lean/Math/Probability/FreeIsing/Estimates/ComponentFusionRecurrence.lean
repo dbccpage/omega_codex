@@ -1,11 +1,11 @@
-import probability.free_ising.conditioning.ComponentInformationUpper
-import probability.free_ising.conditioning.FiniteObservationInformation
-import probability.free_ising.conditioning.NoisyBranchConditionalLaw
-import probability.free_ising.critical.Information
-import probability.free_ising.estimates.ThresholdArithmetic
-import probability.free_ising.posterior.ComponentObservationDecomposition
-import probability.free_ising.posterior.ComponentObservationIndependence
-import probability.free_ising.posterior.ComponentObservationRegression
+import Probability.FreeIsing.Conditioning.ComponentInformationUpper
+import Probability.FreeIsing.Conditioning.FiniteObservationInformation
+import Probability.FreeIsing.Conditioning.NoisyBranchConditionalLaw
+import Probability.FreeIsing.Critical.Information
+import Probability.FreeIsing.Estimates.ThresholdArithmetic
+import Probability.FreeIsing.Posterior.ComponentObservationDecomposition
+import Probability.FreeIsing.Posterior.ComponentObservationIndependence
+import Probability.FreeIsing.Posterior.ComponentObservationRegression
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.IdealVonMangoldt
-import number_theory.cubic_moment.estimates.PublishedHecke
+import NumberTheory.CubicMoment.Estimates.IdealVonMangoldt
+import NumberTheory.CubicMoment.Estimates.PublishedHecke
 
 namespace OAI
 

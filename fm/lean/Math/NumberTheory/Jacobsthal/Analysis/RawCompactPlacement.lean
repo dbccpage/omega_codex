@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RawFullHitIncreasing
+import NumberTheory.Jacobsthal.Paths.RawFullHitIncreasing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentNumberedFallbackNode
+import Hierarchy.DescentNumberedFallbackNode
 
 namespace OAI
 /-! # The first operand of an installed exceptional gate at its root -/

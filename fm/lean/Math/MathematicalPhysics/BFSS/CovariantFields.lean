@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.bfss.StabilizerProfiles
-import mathematical_physics.bfss.EnergyLimits
+import MathematicalPhysics.BFSS.StabilizerProfiles
+import MathematicalPhysics.BFSS.EnergyLimits
 
 namespace OAI
 

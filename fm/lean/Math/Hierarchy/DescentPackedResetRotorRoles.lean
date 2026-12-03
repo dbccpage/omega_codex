@@ -1,7 +1,7 @@
-import hierarchy.DescentGoodBaseMatrix
-import hierarchy.DescentCanonicalScalars
-import hierarchy.DescentPackedFieldGather
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentGoodBaseMatrix
+import Hierarchy.DescentCanonicalScalars
+import Hierarchy.DescentPackedFieldGather
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Actual scheduled rotor roles from the traffic matrix and layer count -/

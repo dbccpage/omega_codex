@@ -1,4 +1,4 @@
-import analysis.o_infinity.JointWordCycle
+import Analysis.OInfinity.JointWordCycle
 
 namespace OAI
 

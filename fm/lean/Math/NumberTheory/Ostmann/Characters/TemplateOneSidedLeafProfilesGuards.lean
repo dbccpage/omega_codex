@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCanonical
-import number_theory.ostmann.characters.TemplateOneSidedLeafProfiles
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCanonical
+import NumberTheory.Ostmann.Characters.TemplateOneSidedLeafProfiles
 
 namespace OAI
 

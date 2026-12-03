@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.Cell
+import Probability.Ballisticity.Estimates.Cell
 
 namespace OAI
 

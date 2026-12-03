@@ -1,5 +1,5 @@
-import hierarchy.ProbeSelectorShelf
-import hierarchy.ProbeBroadcastSignedSite
+import Hierarchy.ProbeSelectorShelf
+import Hierarchy.ProbeBroadcastSignedSite
 
 namespace OAI
 /-! # Data-independent signed site wiring reads the real exposed counter bank -/

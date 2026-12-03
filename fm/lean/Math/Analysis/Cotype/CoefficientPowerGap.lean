@@ -1,6 +1,6 @@
-import analysis.cotype.SectorResolvent
-import analysis.cotype.VerticalTimeCoefficient
-import analysis.cotype.FiniteContour
+import Analysis.Cotype.SectorResolvent
+import Analysis.Cotype.VerticalTimeCoefficient
+import Analysis.Cotype.FiniteContour
 
 namespace OAI
 

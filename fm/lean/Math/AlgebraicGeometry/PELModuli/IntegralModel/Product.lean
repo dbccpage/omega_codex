@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.Components
-import algebraic_topology.cohomology.singular.Contractible
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.PELModuli.IntegralModel.Components
+import AlgebraicTopology.Cohomology.Singular.Contractible
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Product -/
 

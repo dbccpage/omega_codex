@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRoutedAt
-import computability.border_vnp.DiagonalSelectedBareReportCut
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalSelectedBareReportCut
 
 /-! # The assigned native report on the original calendar route -/
 

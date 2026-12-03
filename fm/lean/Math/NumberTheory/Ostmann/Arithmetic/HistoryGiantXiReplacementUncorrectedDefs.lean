@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryGiantXiPriorReplacement
-import number_theory.ostmann.arithmetic.HistoryPrincipalIntegralAverage
-import number_theory.ostmann.arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
+import NumberTheory.Ostmann.Arithmetic.HistoryGiantXiPriorReplacement
+import NumberTheory.Ostmann.Arithmetic.HistoryPrincipalIntegralAverage
+import NumberTheory.Ostmann.Arithmetic.HistorySelectedPairDerivativeBoundsAmplitude
 
 namespace OAI
 

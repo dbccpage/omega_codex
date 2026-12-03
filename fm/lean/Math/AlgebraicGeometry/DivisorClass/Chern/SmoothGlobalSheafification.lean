@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.ModuleGlobalSectionsForget
-import algebraic_geometry.divisor_class.chern.rational.SmoothSheafComparison
+import AlgebraicGeometry.DivisorClass.Chern.ModuleGlobalSectionsForget
+import AlgebraicGeometry.DivisorClass.Chern.Rational.SmoothSheafComparison
 
 /-! # Smooth Global Sheafification -/
 

@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.boolean_choice.SignedBooleanVerifier
-import linear_algebra.spectral_books.boolean_choice.BooleanNetworkChoiceTable
-import linear_algebra.spectral_books.IndependentSetHardness
+import LinearAlgebra.SpectralBooks.BooleanChoice.SignedBooleanVerifier
+import LinearAlgebra.SpectralBooks.BooleanChoice.BooleanNetworkChoiceTable
+import LinearAlgebra.SpectralBooks.IndependentSetHardness
 
 /-! # Signed Boolean verifier circuits give hard independent-set grids -/
 

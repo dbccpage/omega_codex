@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeValueSubsequence
+import NumberTheory.CubicMoment.Estimates.LargeValueSubsequence
 
 namespace OAI
 

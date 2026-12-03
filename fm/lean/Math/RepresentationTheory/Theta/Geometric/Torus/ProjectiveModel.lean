@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.torus.TorusAlgebraicPeriodCone
-import geometry.complex_torus.riemann_projectivity.ExactProjective
-import representation_theory.theta.geometric.torus.TorusProjectiveIrreducibility
+import RepresentationTheory.Theta.Geometric.Torus.TorusAlgebraicPeriodCone
+import Geometry.ComplexTorus.RiemannProjectivity.ExactProjective
+import RepresentationTheory.Theta.Geometric.Torus.TorusProjectiveIrreducibility
 
 /-! # Projective Model -/
 

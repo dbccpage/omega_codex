@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RepeatRemovalAsymptotics
+import NumberTheory.Ostmann.Construction.RepeatRemovalAsymptotics
 
 namespace OAI
 

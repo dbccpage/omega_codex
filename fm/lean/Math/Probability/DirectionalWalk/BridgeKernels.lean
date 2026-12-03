@@ -1,4 +1,4 @@
-import probability.directional_walk.RenewalFactorization
+import Probability.DirectionalWalk.RenewalFactorization
 
 namespace OAI
 

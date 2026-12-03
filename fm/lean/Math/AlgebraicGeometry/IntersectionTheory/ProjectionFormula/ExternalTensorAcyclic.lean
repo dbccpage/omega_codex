@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.ExternalTensorRankOne
-import algebraic_geometry.intersection_theory.projection_formula.DiagonalTensorNaturality
-import algebraic_geometry.intersection_theory.projection_formula.AdditiveFreeVanishing
-import algebraic_geometry.intersection_theory.projection_formula.tor.ExactSequence
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ExternalTensorRankOne
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DiagonalTensorNaturality
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.AdditiveFreeVanishing
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Tor.ExactSequence
 
 /-! # External Tensor Acyclic -/
 

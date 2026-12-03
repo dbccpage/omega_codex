@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinarySignedWindows
-import hierarchy.DescentResetWindowTail
+import Hierarchy.DescentOrdinarySignedWindows
+import Hierarchy.DescentResetWindowTail
 
 namespace OAI
 /-! A single public ordinary program counts all three local positions before

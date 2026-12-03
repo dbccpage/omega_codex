@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedFrozenEnrichedPacketGeometry
-import computability.border_vnp.PackedFrozenPreparedPacket
+import Computability.BorderVNP.PackedFrozenEnrichedPacketGeometry
+import Computability.BorderVNP.PackedFrozenPreparedPacket
 
 /-! # Complete descriptor inverse ranks and extent on an original frozen history -/
 

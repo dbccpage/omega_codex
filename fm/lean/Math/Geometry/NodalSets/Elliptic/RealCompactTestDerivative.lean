@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.CompactFluxGreen
+import Geometry.NodalSets.Elliptic.CompactFluxGreen
 
 namespace OAI
 

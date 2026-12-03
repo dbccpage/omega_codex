@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.homology.IntegralTransgressionFinite
+import GroupTheory.SimpleAmenable.Homology.IntegralTransgressionFinite
 
 namespace OAI
 

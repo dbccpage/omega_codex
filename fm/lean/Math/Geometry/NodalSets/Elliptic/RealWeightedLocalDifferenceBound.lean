@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealLocalWeakDifferenceQuadratic
-import geometry.nodal_sets.elliptic.RealLocalizedDifferenceIdentity
+import Geometry.NodalSets.Elliptic.RealLocalWeakDifferenceQuadratic
+import Geometry.NodalSets.Elliptic.RealLocalizedDifferenceIdentity
 
 namespace OAI
 

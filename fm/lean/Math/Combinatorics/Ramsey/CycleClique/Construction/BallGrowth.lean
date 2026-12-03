@@ -1,5 +1,5 @@
-import combinatorics.ramsey.cycle_clique.construction.BallSeparation
-import combinatorics.ramsey.cycle_clique.construction.Reduction
+import Combinatorics.Ramsey.CycleClique.Construction.BallSeparation
+import Combinatorics.Ramsey.CycleClique.Construction.Reduction
 
 namespace OAI
 

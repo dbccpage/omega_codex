@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.ModEq
-import combinatorics.progressions.fourier.CharacterCoordinateScale
+import Combinatorics.Progressions.Fourier.CharacterCoordinateScale
 
 namespace OAI
 

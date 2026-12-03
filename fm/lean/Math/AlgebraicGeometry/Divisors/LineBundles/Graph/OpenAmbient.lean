@@ -1,4 +1,4 @@
-import algebraic_geometry.foundations.scheme.ClosedProjective
+import AlgebraicGeometry.Foundations.Scheme.ClosedProjective
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 

@@ -1,6 +1,6 @@
-import geometry.cylinder_covering.ruled.LogarithmicLocalDefinitions
-import geometry.cylinder_covering.ruled.LocalEndpoint
-import geometry.cylinder_covering.ruled.Remainder
+import Geometry.CylinderCovering.Ruled.LogarithmicLocalDefinitions
+import Geometry.CylinderCovering.Ruled.LocalEndpoint
+import Geometry.CylinderCovering.Ruled.Remainder
 
 namespace OAI
 

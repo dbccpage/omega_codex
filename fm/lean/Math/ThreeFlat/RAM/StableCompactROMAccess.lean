@@ -1,4 +1,4 @@
-import three_flat.ram.StableCompactProgram
+import ThreeFlat.RAM.StableCompactProgram
 
 namespace OAI
 /-! # Fixed row-major address arithmetic for three-word template ROM entries -/

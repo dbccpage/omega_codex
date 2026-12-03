@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.affine_bernstein.SmoothCoefficients
+import Analysis.AffineBernstein.SmoothCoefficients
 
 namespace OAI
 

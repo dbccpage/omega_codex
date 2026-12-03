@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryPinMap
-import hierarchy.DescentScheduledBitHistory
-import hierarchy.DescentGroupStageNames
+import Hierarchy.DescentOrdinaryPinMap
+import Hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentGroupStageNames
 
 namespace OAI
 /-! # The exact surviving grouped pins of the chosen ordinary branch -/

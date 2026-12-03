@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ProfileEndpointBound
+import MeasureTheory.Falconer.Recursion.ProfileEndpointBound
 
 namespace OAI
 

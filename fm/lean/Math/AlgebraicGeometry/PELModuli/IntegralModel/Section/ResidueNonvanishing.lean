@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.NonvanishingBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
-import algebraic_geometry.quotients.finite_descent.TrivialBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.NonvanishingBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
+import AlgebraicGeometry.Quotients.FiniteDescent.TrivialBundle
 
 /-! # Residue Nonvanishing -/
 

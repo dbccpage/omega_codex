@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.representations.IsotypicMoment
-import probability.binary_sweep.matrix_bounds.SchattenBasic
+import Probability.BinarySweep.Representations.IsotypicMoment
+import Probability.BinarySweep.MatrixBounds.SchattenBasic
 
 namespace OAI
 

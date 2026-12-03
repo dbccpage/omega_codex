@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.SpecialKernelPresentations
-import algebraic_geometry.isogenies.neighbor_counting.ResidueGraphSpecialization
+import AlgebraicGeometry.Isogenies.NeighborCounting.SpecialKernelPresentations
+import AlgebraicGeometry.Isogenies.NeighborCounting.ResidueGraphSpecialization
 
 /-! # Ordinary Coordinate Special Kernels -/
 

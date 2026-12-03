@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.holomorphic.GlobalFrameForms
-import algebraic_geometry.divisor_class.chern.projective_line.MetricOperator
-import algebraic_geometry.divisor_class.chern.holomorphic.VariableMetricIntegral
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.GlobalFrameForms
+import AlgebraicGeometry.DivisorClass.Chern.ProjectiveLine.MetricOperator
+import AlgebraicGeometry.DivisorClass.Chern.Holomorphic.VariableMetricIntegral
 
 /-! # Weighted Chart Pairs -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentExteriorCalendarTableData
+import Hierarchy.DescentExteriorCalendarTableData
 
-import hierarchy.DescentExteriorMatrixRegister
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentExteriorMatrixRegister
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.FieldKoopmanDiagonal
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Rotation.FieldKoopmanDiagonal
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticCutField
+import Geometry.Perimeter.Regularity.EllipticCutField
 
 namespace OAI
 

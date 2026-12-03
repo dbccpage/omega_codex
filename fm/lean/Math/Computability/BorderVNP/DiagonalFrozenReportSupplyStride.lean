@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalFrozenSignedPostWindows
-import computability.border_vnp.DiagonalTallyReportCost
-import computability.border_vnp.PackedBundleGroups
+import Computability.BorderVNP.DiagonalFrozenSignedPostWindows
+import Computability.BorderVNP.DiagonalTallyReportCost
+import Computability.BorderVNP.PackedBundleGroups
 
 /-! # The returned source word and real report tail fit a single frozen cell bank -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondPhysicalWindow
-import number_theory.dirichlet_l.moments.DyadicCount
+import NumberTheory.DirichletL.Moments.SecondPhysicalWindow
+import NumberTheory.DirichletL.Moments.DyadicCount
 
 namespace OAI
 

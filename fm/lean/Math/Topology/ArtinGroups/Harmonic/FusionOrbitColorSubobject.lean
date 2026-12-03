@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionSubobjectCartanInequality
+import Topology.ArtinGroups.Harmonic.FusionSubobjectCartanInequality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.FinitePrefixBallBound
+import MeasureTheory.Falconer.Geometry.FinitePrefixBallBound
 
 namespace OAI
 

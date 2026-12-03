@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.homogeneous.FamilyEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.IdentityBaseEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Homogeneous.FamilyEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.IdentityBaseEuler
 
 /-! # Bundle Euler -/
 

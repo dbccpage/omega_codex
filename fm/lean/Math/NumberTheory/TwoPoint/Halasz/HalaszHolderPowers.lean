@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszMomentInterpolation
+import NumberTheory.TwoPoint.Halasz.HalaszMomentInterpolation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.NormalizedEmbeddingCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.PrescribedFrameCoverage
-import algebraic_geometry.abelian_moduli.hilbert_construction.balanced.FramePointBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.NormalizedEmbeddingCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.PrescribedFrameCoverage
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Balanced.FramePointBaseChange
 
 /-! # Pullback Coordinate Coverage -/
 

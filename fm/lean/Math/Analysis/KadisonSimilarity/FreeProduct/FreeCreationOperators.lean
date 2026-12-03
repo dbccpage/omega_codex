@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreeHeadCoordinates
-import analysis.kadison_similarity.free_product.LeadingWordGeometry
+import Analysis.KadisonSimilarity.FreeProduct.FreeHeadCoordinates
+import Analysis.KadisonSimilarity.FreeProduct.LeadingWordGeometry
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycles.functoriality.AffineGenericRank
-import algebraic_geometry.cycles.functoriality.AffineFiberDegree
-import algebraic_geometry.cycles.functoriality.IntrinsicEtale
+import AlgebraicGeometry.Cycles.Functoriality.AffineGenericRank
+import AlgebraicGeometry.Cycles.Functoriality.AffineFiberDegree
+import AlgebraicGeometry.Cycles.Functoriality.IntrinsicEtale
 
 /-! # Intrinsic Fiber Degree -/
 

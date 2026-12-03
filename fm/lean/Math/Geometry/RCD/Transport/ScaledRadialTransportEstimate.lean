@@ -1,6 +1,6 @@
-import geometry.rcd.transport.RadialTransportEulerIdentity
-import geometry.rcd.transport.ScaledRadialTransportGeometry
-import geometry.rcd.transport.WeightedTransportEnergy
+import Geometry.RCD.Transport.RadialTransportEulerIdentity
+import Geometry.RCD.Transport.ScaledRadialTransportGeometry
+import Geometry.RCD.Transport.WeightedTransportEnergy
 
 namespace OAI
 

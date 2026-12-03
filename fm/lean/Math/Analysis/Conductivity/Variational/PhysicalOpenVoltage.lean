@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalAttachedWeakPDE
-import analysis.conductivity.branching.PhysicalBlockRepresentative
-import analysis.conductivity.flux.PhysicalSplicedGreen
-import analysis.conductivity.sobolev.OriginalPairVoltage
-import analysis.conductivity.flux.PhysicalVoltageFlux
+import Analysis.Conductivity.Branching.PhysicalAttachedWeakPDE
+import Analysis.Conductivity.Branching.PhysicalBlockRepresentative
+import Analysis.Conductivity.Flux.PhysicalSplicedGreen
+import Analysis.Conductivity.Sobolev.OriginalPairVoltage
+import Analysis.Conductivity.Flux.PhysicalVoltageFlux
 
 namespace OAI
 

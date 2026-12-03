@@ -1,4 +1,4 @@
-import combinatorics.ryser.selection.AnalyticalLimits
+import Combinatorics.Ryser.Selection.AnalyticalLimits
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Tactic.NormNum
 

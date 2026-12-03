@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.positivity.Nonnegative
-import probability.spherical_field.positivity.Arrays
+import Probability.SphericalField.Positivity.Nonnegative
+import Probability.SphericalField.Positivity.Arrays
 
 namespace OAI
 

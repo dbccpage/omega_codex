@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.FiniteModuleOfIntegralAction
-import group_theory.polycyclic_recognition.algebra.ExteriorScalarDifference
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteModuleOfIntegralAction
+import GroupTheory.PolycyclicRecognition.Algebra.ExteriorScalarDifference
 
 namespace OAI
 

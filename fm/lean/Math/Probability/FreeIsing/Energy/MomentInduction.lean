@@ -1,4 +1,4 @@
-import probability.free_ising.energy.MomentCombinatorics
+import Probability.FreeIsing.Energy.MomentCombinatorics
 
 namespace OAI
 

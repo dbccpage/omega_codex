@@ -1,5 +1,5 @@
-import geometry.hirsch.Admissibility
-import geometry.hirsch.Crossing
+import Geometry.Hirsch.Admissibility
+import Geometry.Hirsch.Crossing
 
 noncomputable section
 

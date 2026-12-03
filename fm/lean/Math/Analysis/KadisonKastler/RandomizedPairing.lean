@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.FinitePhases
-import analysis.kadison_kastler.QuadraticBounds
+import Analysis.KadisonKastler.FinitePhases
+import Analysis.KadisonKastler.QuadraticBounds
 import Mathlib.Algebra.Order.BigOperators.Expect
 
 namespace OAI

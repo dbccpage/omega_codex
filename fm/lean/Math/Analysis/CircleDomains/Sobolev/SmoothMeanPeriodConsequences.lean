@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.SmoothMeanPeriodData
-import analysis.circle_domains.modulus.MeanPeriodBudget
-import analysis.circle_domains.selection.MeanPeriodCompatibility
+import Analysis.CircleDomains.Sobolev.SmoothMeanPeriodData
+import Analysis.CircleDomains.Modulus.MeanPeriodBudget
+import Analysis.CircleDomains.Selection.MeanPeriodCompatibility
 
 namespace OAI
 

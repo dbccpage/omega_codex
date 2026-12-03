@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.BoundaryTrace
-import analysis.pde.weak.boundary.H1Chart
+import Analysis.PDE.Weak.Elliptic.BoundaryTrace
+import Analysis.PDE.Weak.Boundary.H1Chart
 
 noncomputable section
 open Set _root_.MeasureTheory Filter

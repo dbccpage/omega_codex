@@ -1,7 +1,7 @@
-import analysis.kadison_kastler.TwoStateMatrixState
-import analysis.kadison_kastler.ModularAlgebraAutomorphism
-import analysis.kadison_kastler.ModularSpectralConstruction
-import analysis.kadison_kastler.MatrixFixedCorners
+import Analysis.KadisonKastler.TwoStateMatrixState
+import Analysis.KadisonKastler.ModularAlgebraAutomorphism
+import Analysis.KadisonKastler.ModularSpectralConstruction
+import Analysis.KadisonKastler.MatrixFixedCorners
 
 namespace OAI
 

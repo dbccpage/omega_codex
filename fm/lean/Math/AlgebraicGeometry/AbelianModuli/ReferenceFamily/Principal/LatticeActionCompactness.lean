@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.Groups
-import representation_theory.theta.geometric.LatticeRestrictionAction
-import number_theory.arithmetic_groups.lattices.compact.Cover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Groups
+import RepresentationTheory.Theta.Geometric.LatticeRestrictionAction
+import NumberTheory.ArithmeticGroups.Lattices.Compact.Cover
 
 /-! # Lattice Action Compactness -/
 

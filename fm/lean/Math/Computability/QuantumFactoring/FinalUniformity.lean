@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.RetainedTreeEmission
-import computability.quantum_factoring.QuarterRetentionEmission
+import Computability.QuantumFactoring.RetainedTreeEmission
+import Computability.QuantumFactoring.QuarterRetentionEmission
 
 namespace OAI
 

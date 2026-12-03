@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.form_domain.UnboundedSpectrum
+import Analysis.CoulombIonization.FormDomain.UnboundedSpectrum
 
 namespace OAI
 

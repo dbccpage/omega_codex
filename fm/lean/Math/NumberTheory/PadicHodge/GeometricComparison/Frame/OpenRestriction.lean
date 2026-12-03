@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.frame.OpenCombined
+import NumberTheory.PadicHodge.GeometricComparison.Frame.OpenCombined
 
 /-! # Open Restriction -/
 

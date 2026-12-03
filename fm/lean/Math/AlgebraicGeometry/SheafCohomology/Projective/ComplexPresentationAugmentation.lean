@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.ComplexMinimalResolution
-import algebraic_geometry.sheaf_cohomology.projective.PresentationGradedModule
-import algebraic_geometry.sheaf_cohomology.projective.GradedQuotientLift
+import AlgebraicGeometry.SheafCohomology.Projective.ComplexMinimalResolution
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationGradedModule
+import AlgebraicGeometry.SheafCohomology.Projective.GradedQuotientLift
 
 /-! # Complex Presentation Augmentation -/
 

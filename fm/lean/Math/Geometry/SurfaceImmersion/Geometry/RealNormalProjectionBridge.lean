@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.SphericalJets
-import geometry.immersion.closed_surface.SecondForms
-import geometry.immersion.closed_surface.ChartModel
+import Geometry.SurfaceImmersion.Geometry.SphericalJets
+import Geometry.Immersion.ClosedSurface.SecondForms
+import Geometry.Immersion.ClosedSurface.ChartModel
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CoprimeFiniteOrderCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.AutomorphismFiniteOrder
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.UnitCongruence
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.HomTorsionFree
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoprimeFiniteOrderCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.AutomorphismFiniteOrder
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.UnitCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.HomTorsionFree
 
 /-! # Coprime Unit Congruence -/
 

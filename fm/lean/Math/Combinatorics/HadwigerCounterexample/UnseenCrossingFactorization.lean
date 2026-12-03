@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FourCornerMasks
+import Combinatorics.HadwigerCounterexample.FourCornerMasks
 
 namespace OAI
 

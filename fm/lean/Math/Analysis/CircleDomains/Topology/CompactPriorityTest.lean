@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.CompactSourceCutoff
-import analysis.circle_domains.transfer.ModelHorizontalApproximation
+import Analysis.CircleDomains.Topology.CompactSourceCutoff
+import Analysis.CircleDomains.Transfer.ModelHorizontalApproximation
 
 namespace OAI
 

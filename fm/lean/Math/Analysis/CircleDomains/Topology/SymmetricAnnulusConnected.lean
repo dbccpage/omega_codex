@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.SymmetricCircleAnnulus
+import Analysis.CircleDomains.Topology.SymmetricCircleAnnulus
 import Mathlib.Analysis.Normed.Module.Connected
 
 namespace OAI

@@ -1,6 +1,6 @@
-import representation_theory.weil.local.NonarchimedeanFourier
-import representation_theory.weil.local.NonarchimedeanNorm
-import representation_theory.weil.local.RealCover
+import RepresentationTheory.Weil.Local.NonarchimedeanFourier
+import RepresentationTheory.Weil.Local.NonarchimedeanNorm
+import RepresentationTheory.Weil.Local.RealCover
 
 /-! # Nonarchimedean Cover -/
 

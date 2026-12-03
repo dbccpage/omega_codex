@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SymbolicHistory
+import NumberTheory.Ostmann.Characters.SymbolicHistory
 
 namespace OAI
 

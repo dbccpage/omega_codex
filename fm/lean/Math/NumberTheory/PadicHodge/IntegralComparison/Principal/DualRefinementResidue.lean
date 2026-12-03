@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal.DualRefinementMap
-import number_theory.padic_hodge.integral_comparison.principal.IntrinsicDualCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Principal.DualRefinementMap
+import NumberTheory.PadicHodge.IntegralComparison.Principal.IntrinsicDualCoordinates
 
 /-! # Dual Refinement Residue -/
 

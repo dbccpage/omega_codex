@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.CornerSymmetrization
-import analysis.commutator.FreeSymmetrization
-import analysis.commutator.NormalTraceProjection
-import analysis.commutator.TracialVectorSubalgebra
+import Analysis.Commutator.CornerSymmetrization
+import Analysis.Commutator.FreeSymmetrization
+import Analysis.Commutator.NormalTraceProjection
+import Analysis.Commutator.TracialVectorSubalgebra
 
 namespace OAI
 

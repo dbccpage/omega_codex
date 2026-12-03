@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SmoothGiantLiveSupport
-import number_theory.ostmann.arithmetic.MovingTemplateAmplitude
+import NumberTheory.Ostmann.Construction.SmoothGiantLiveSupport
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateAmplitude
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.finiteness.FinsuppCohomology
-import group_theory.polycyclic_recognition.finiteness.FiniteDimensionCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FinsuppCohomology
+import GroupTheory.PolycyclicRecognition.Finiteness.FiniteDimensionCohomology
 import Mathlib.RepresentationTheory.Homological.GroupCohomology.LongExactSequence
 
 namespace OAI

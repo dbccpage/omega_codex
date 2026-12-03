@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.SpinFiniteCoverMean
+import Probability.InvariantIsing.Fields.SpinFiniteCoverMean
 
 namespace OAI
 

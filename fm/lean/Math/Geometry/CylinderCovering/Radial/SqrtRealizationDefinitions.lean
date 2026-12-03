@@ -1,5 +1,5 @@
-import geometry.cylinder_covering.radial.SqrtCapDefinitions
-import geometry.cylinder_covering.radial.FinitePairDefinitions
+import Geometry.CylinderCovering.Radial.SqrtCapDefinitions
+import Geometry.CylinderCovering.Radial.FinitePairDefinitions
 
 namespace OAI
 

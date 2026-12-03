@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PointedWordReduction
-import analysis.factor_generation.MatrixRefinement
+import Analysis.KadisonKastler.PointedWordReduction
+import Analysis.FactorGeneration.MatrixRefinement
 
 namespace OAI
 

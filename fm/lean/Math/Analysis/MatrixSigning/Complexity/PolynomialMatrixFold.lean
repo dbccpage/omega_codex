@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialArrays
-import analysis.matrix_signing.realization.PencilArrayRealization
+import Analysis.MatrixSigning.Complexity.PolynomialArrays
+import Analysis.MatrixSigning.Realization.PencilArrayRealization
 
 namespace OAI
 

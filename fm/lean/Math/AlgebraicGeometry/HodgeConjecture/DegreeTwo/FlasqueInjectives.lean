@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.GodementEmbedding
-import algebraic_geometry.hodge_conjecture.degree_two.FlasqueSectionCokernels
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.GodementEmbedding
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.FlasqueSectionCokernels
 
 /-! # Flasque Injectives -/
 

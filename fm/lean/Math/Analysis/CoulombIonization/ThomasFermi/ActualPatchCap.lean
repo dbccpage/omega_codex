@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfReactionCoefficient
-import analysis.coulomb_ionization.thomas_fermi.TFNonradialCap
-import analysis.coulomb_ionization.thomas_fermi.ConditionalPatchPDE
-import analysis.coulomb_ionization.variational.PatchContinuity
+import Analysis.CoulombIonization.ThomasFermi.TfReactionCoefficient
+import Analysis.CoulombIonization.ThomasFermi.TFNonradialCap
+import Analysis.CoulombIonization.ThomasFermi.ConditionalPatchPDE
+import Analysis.CoulombIonization.Variational.PatchContinuity
 
 namespace OAI
 

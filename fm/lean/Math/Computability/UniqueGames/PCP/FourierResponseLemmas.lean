@@ -1,5 +1,5 @@
-import computability.unique_games.foundations.ValueLemmas
-import computability.unique_games.pcp.SourceNoiseParameterLemmas
+import Computability.UniqueGames.Foundations.ValueLemmas
+import Computability.UniqueGames.PCP.SourceNoiseParameterLemmas
 
 namespace OAI
 

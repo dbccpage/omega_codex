@@ -1,5 +1,5 @@
-import geometry.einstein_four.Jacobi
-import geometry.einstein_four.ReferenceCompression
+import Geometry.EinsteinFour.Jacobi
+import Geometry.EinsteinFour.ReferenceCompression
 import Mathlib.Analysis.Matrix.Order
 
 namespace OAI

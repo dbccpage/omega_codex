@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyExponentialMoment
-import probability.sk_barriers.scalar.ScalarLevelRepresentation
-import probability.sk_barriers.gaussian.FiberLipschitzTent
+import Probability.SKBarriers.Hierarchy.HierarchyExponentialMoment
+import Probability.SKBarriers.Scalar.ScalarLevelRepresentation
+import Probability.SKBarriers.Gaussian.FiberLipschitzTent
 
 namespace OAI
 

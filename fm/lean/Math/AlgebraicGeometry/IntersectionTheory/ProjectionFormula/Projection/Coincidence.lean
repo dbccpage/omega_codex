@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.PartialPairs
-import algebraic_geometry.intersection_theory.projection_formula.CoincidenceClosedPointTest
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PartialPairs
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.CoincidenceClosedPointTest
 
 /-! # Coincidence -/
 

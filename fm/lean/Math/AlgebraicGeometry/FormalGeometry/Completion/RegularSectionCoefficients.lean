@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.frame.CoefficientLinear
-import algebraic_geometry.formal_geometry.completion.RegularLinearCombination
-import algebraic_geometry.sheaf_cohomology.projective.Quasicoherent
+import AlgebraicGeometry.FormalGeometry.Completion.Frame.CoefficientLinear
+import AlgebraicGeometry.FormalGeometry.Completion.RegularLinearCombination
+import AlgebraicGeometry.SheafCohomology.Projective.Quasicoherent
 
 /-! # Regular Section Coefficients -/
 

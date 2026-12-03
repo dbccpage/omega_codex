@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.entropy.RootPrefixFutureMass
+import NumberTheory.DukePrimeDegree.Entropy.RootPrefixFutureMass
 
 namespace OAI
 

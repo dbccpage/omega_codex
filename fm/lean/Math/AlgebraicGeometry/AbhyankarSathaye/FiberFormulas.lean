@@ -1,4 +1,4 @@
-import algebraic_geometry.abhyankar_sathaye.Fiber
+import AlgebraicGeometry.AbhyankarSathaye.Fiber
 
 namespace OAI
 

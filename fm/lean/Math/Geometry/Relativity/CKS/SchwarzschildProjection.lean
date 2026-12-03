@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CutSurface
-import geometry.relativity.cks.EmbeddingOpenInterior
+import Geometry.Relativity.CKS.CutSurface
+import Geometry.Relativity.CKS.EmbeddingOpenInterior
 
 namespace OAI
 

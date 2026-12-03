@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.Stability
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.RelativeQuotient
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LieRank
-import algebraic_geometry.abelian_moduli.reference_family.pel.Objects
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.Stability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.RelativeQuotient
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LieRank
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PEL.Objects
 
 /-! # Action -/
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.GaussianGramEdges
-import probability.invariant_ising.gaussian.GaussianGramUniformIntegrability
+import Probability.InvariantIsing.Gaussian.GaussianGramEdges
+import Probability.InvariantIsing.Gaussian.GaussianGramUniformIntegrability
 
 namespace OAI
 

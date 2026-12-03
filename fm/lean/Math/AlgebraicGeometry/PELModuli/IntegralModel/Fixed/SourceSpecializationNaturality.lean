@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.fixed.SourceEnlargement
+import AlgebraicGeometry.PELModuli.IntegralModel.Fixed.SourceEnlargement
 
 /-! # Source Specialization Naturality -/
 

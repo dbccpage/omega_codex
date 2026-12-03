@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorEquivalence
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorEquivalence
 
 /-! # Invertible Right Tensor Map -/
 

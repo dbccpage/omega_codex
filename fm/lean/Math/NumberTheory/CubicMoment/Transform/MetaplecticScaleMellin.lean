@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.MellinScaleSeries
-import number_theory.cubic_moment.transform.MetaplecticCompletedSeries
+import NumberTheory.CubicMoment.Estimates.MellinScaleSeries
+import NumberTheory.CubicMoment.Transform.MetaplecticCompletedSeries
 
 namespace OAI
 

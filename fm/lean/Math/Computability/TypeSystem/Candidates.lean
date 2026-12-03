@@ -1,4 +1,4 @@
-import computability.type_system.Contexts
+import Computability.TypeSystem.Contexts
 
 namespace OAI
 

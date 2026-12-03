@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.SparsePrimeFamilyCard
+import NumberTheory.Ostmann.Characters.SparsePrimeFamilyCard
 
 namespace OAI
 

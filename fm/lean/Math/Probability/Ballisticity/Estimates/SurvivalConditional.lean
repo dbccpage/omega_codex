@@ -1,8 +1,8 @@
 import Mathlib
-import probability.ballisticity.stationary.EpisodeGlobalRetention
-import probability.ballisticity.stationary.EpisodeNumber
-import probability.ballisticity.stationary.StationaryWindowEntropy
-import probability.ballisticity.stationary.ArraySurvival
+import Probability.Ballisticity.Stationary.EpisodeGlobalRetention
+import Probability.Ballisticity.Stationary.EpisodeNumber
+import Probability.Ballisticity.Stationary.StationaryWindowEntropy
+import Probability.Ballisticity.Stationary.ArraySurvival
 
 namespace OAI
 

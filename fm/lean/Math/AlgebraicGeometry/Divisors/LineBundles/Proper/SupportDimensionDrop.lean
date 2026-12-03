@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.proper.PointSupport
-import algebraic_geometry.divisors.line_bundles.relative.PrincipalDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Proper.PointSupport
+import AlgebraicGeometry.Divisors.LineBundles.Relative.PrincipalDivisor
 
 /-! # Support Dimension Drop -/
 

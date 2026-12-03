@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.games.JointHintBound
+import Computability.MinUncut.Games.JointHintBound
 
 namespace OAI
 

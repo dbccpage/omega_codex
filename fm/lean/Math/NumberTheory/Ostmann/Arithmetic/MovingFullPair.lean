@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingFullSpectator
-import number_theory.ostmann.arithmetic.SampledSpectatorComparison
+import NumberTheory.Ostmann.Arithmetic.MovingFullSpectator
+import NumberTheory.Ostmann.Arithmetic.SampledSpectatorComparison
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.PolynomialMatrixCurves
-import number_theory.quaternion.arithmetic.PolynomialCurveGroupPoints
-import number_theory.quaternion.arithmetic.FiniteIndex
+import NumberTheory.Quaternion.Arithmetic.PolynomialMatrixCurves
+import NumberTheory.Quaternion.Arithmetic.PolynomialCurveGroupPoints
+import NumberTheory.Quaternion.Arithmetic.FiniteIndex
 
 /-! # Unipotent One Parameter -/
 

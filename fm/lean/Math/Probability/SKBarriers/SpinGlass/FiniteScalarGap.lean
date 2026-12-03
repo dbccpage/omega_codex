@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.parisi.QuantileLipschitz
+import Probability.SKBarriers.Parisi.QuantileLipschitz
 
 namespace OAI
 

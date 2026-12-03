@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondDeletedMovingMass
-import number_theory.dirichlet_l.descent.PhysicalExponents
+import NumberTheory.DirichletL.Descent.SecondDeletedMovingMass
+import NumberTheory.DirichletL.Descent.PhysicalExponents
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.exposure.FreshBlockBudgets
+import Combinatorics.SharpRamsey.Exposure.FreshBlockBudgets
 
 namespace OAI
 

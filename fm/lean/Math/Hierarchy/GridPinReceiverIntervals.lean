@@ -1,6 +1,6 @@
-import three_flat.ram.PhysicalExactRun
-import hierarchy.GridPinNativeLoops
-import hierarchy.GridPinAddressImage
+import ThreeFlat.RAM.PhysicalExactRun
+import Hierarchy.GridPinNativeLoops
+import Hierarchy.GridPinAddressImage
 
 namespace OAI
 /-! The receiver extracts the in-tick address of each active original bit interval.

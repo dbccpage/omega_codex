@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.AxisDirectionJet
+import Geometry.SurfaceImmersion.Geometry.AxisDirectionJet
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 namespace OAI

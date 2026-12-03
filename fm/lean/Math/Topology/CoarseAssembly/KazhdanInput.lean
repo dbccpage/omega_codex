@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.AveragingPropagation
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.AveragingPropagation
 
 namespace OAI
 

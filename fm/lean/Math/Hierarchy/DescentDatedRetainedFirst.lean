@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryRetainedParentRanks
-import hierarchy.DescentParentFilterRoster
+import Hierarchy.DescentOrdinaryRetainedParentRanks
+import Hierarchy.DescentParentFilterRoster
 
 namespace OAI
 /-! # The selected old donor column and the first serial at each surviving cable end -/

@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.EulerVectorPrograms
+import MathematicalPhysics.ContinuumCoulomb.Programs.EulerVectorPrograms
 
 namespace OAI
 

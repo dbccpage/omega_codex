@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.PrimeMatchingSupport
-import number_theory.ostmann.construction.ScheduledBulkMatchingCount
-import number_theory.ostmann.construction.FiniteEnumeration
+import NumberTheory.Ostmann.Construction.PrimeMatchingSupport
+import NumberTheory.Ostmann.Construction.ScheduledBulkMatchingCount
+import NumberTheory.Ostmann.Construction.FiniteEnumeration
 
 namespace OAI
 

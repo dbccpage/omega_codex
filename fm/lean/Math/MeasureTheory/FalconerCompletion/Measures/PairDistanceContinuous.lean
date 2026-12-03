@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.measures.MaskedPushforwardDeficit
+import MeasureTheory.FalconerCompletion.Measures.MaskedPushforwardDeficit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Harmonic.PointedRadialDistance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.group_schemes.EtaleCyclic
+import AlgebraicGeometry.GroupSchemes.EtaleCyclic
 
 /-! # Etale Generators -/
 

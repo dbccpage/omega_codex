@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.principal.SectionPresheaf
+import NumberTheory.PadicHodge.IntegralComparison.Principal.SectionPresheaf
 import Mathlib.RingTheory.TensorProduct.Basic
 
 /-! # Line Frame -/

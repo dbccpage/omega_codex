@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.trees.SourceTreeCellDensity
-import analysis.lipschitz_hilbert.trees.SourceBoxReproduction
-import analysis.lipschitz_hilbert.geometry.SourceWhitneyPacking
+import Analysis.LipschitzHilbert.Trees.SourceTreeCellDensity
+import Analysis.LipschitzHilbert.Trees.SourceBoxReproduction
+import Analysis.LipschitzHilbert.Geometry.SourceWhitneyPacking
 
 namespace OAI
 

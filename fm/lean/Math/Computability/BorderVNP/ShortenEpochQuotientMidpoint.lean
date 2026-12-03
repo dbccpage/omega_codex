@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverLorentzProduct
-import computability.border_vnp.ShortenEpochSegments
+import Computability.BorderVNP.CoverLorentzProduct
+import Computability.BorderVNP.ShortenEpochSegments
 
 /-! # Midpoints of actual quotient wires -/
 

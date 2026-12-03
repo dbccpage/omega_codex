@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.FunctionNetwork
+import LinearAlgebra.MatrixExponent.FunctionNetwork
 import Mathlib.Data.Prod.Lex
 
 /-!

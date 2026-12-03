@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PairAction
-import group_theory.polycyclic_recognition.analysis.BasedImagePaths
+import GroupTheory.PolycyclicRecognition.Algebra.PairAction
+import GroupTheory.PolycyclicRecognition.Analysis.BasedImagePaths
 
 namespace OAI
 

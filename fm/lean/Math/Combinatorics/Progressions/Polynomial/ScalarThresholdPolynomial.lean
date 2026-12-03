@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ScalarMeshCoefficientBudget
+import Combinatorics.Progressions.Dynamics.ScalarMeshCoefficientBudget
 
 namespace OAI
 

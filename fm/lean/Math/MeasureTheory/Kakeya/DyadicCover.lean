@@ -1,5 +1,5 @@
-import measure_theory.kakeya.LineOccupancy
-import measure_theory.kakeya.Maximal
+import MeasureTheory.Kakeya.LineOccupancy
+import MeasureTheory.Kakeya.Maximal
 import Mathlib.Analysis.SpecificLimits.Basic
 
 open OAI.Analysis.Fourier.Wave

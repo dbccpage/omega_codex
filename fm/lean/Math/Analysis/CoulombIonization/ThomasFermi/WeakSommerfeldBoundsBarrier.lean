@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.PuncturedGreenBarrier
+import Analysis.CoulombIonization.FieldAnalysis.PuncturedGreenBarrier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.SheafMaps
-import algebraic_geometry.picard.homomorphisms.TensorFunctors
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.SheafMaps
+import AlgebraicGeometry.Picard.Homomorphisms.TensorFunctors
 
 /-! # Congr Map Comparison -/
 

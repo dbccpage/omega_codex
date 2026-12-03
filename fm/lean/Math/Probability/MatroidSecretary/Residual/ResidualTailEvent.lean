@@ -1,5 +1,5 @@
-import probability.matroid_secretary.residual.ResidualTailExact
-import probability.matroid_prophet.Main
+import Probability.MatroidSecretary.Residual.ResidualTailExact
+import Probability.MatroidProphet.Main
 
 namespace OAI
 

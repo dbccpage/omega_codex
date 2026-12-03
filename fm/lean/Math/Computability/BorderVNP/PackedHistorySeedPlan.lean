@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryRealizedSchedule
-import computability.border_vnp.PackedHistorySeedWord
-import computability.border_vnp.PackedHistoryNormalizedGrid
+import Computability.BorderVNP.PackedHistoryRealizedSchedule
+import Computability.BorderVNP.PackedHistorySeedWord
+import Computability.BorderVNP.PackedHistoryNormalizedGrid
 
 /-! # The complete geometric history on the actual repeated private grid -/
 

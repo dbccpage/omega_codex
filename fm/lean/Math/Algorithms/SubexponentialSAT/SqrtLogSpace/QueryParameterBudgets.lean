@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.sqrt_log_space.ResourceBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryModelBudgets
-import algorithms.subexponential_sat.sqrt_log_space.QueryScopeBudgets
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesOrigin
-import algorithms.subexponential_sat.sqrt_log.ProducedQueryResourcesScalars
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyParameterValues
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ResourceBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryModelBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryScopeBudgets
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesOrigin
+import Algorithms.SubexponentialSAT.SqrtLog.ProducedQueryResourcesScalars
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyParameterValues
 
 /-! Uniform input-polynomial numeric caps for every actually produced query.
 These bounds quantify over every physical padding, while physical word-length

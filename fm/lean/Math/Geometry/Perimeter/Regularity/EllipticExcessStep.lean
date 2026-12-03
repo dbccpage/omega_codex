@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.EllipticLinearStep
+import Geometry.Perimeter.Regularity.EllipticLinearStep
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityDyadicPartition
+import NumberTheory.Ostmann.ZeroDensity.DensityDyadicPartition
 
 namespace OAI
 

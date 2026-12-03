@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FinCases
-import three_flat.ram.TraceSuffixOracle
-import three_flat.ram.PhysicalRawTape
+import ThreeFlat.RAM.TraceSuffixOracle
+import ThreeFlat.RAM.PhysicalRawTape
 
 namespace OAI
 /-! # Exact default record after the finite table of a prepared H header -/

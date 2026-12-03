@@ -1,4 +1,4 @@
-import analysis.integral_means.Koebe
+import Analysis.IntegralMeans.Koebe
 
 namespace OAI
 

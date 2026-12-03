@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.WeightedWordSubstitution
+import GroupTheory.PolycyclicRecognition.Geometry.WeightedWordSubstitution
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.binary_edit.UnequalCounting
-import combinatorics.binary_edit.CodeTrimming
-import combinatorics.binary_edit.MatchingSegments
+import Combinatorics.BinaryEdit.UnequalCounting
+import Combinatorics.BinaryEdit.CodeTrimming
+import Combinatorics.BinaryEdit.MatchingSegments
 
 namespace OAI
 

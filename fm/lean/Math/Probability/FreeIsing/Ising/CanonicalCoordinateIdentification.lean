@@ -1,8 +1,8 @@
-import probability.free_ising.brownian.CoefficientApproximationIdentification
-import probability.free_ising.brownian.IntegralTransport
-import probability.free_ising.ising.CanonicalCovariancePullback
-import probability.free_ising.ising.CoordinateCompletion
-import probability.free_ising.ising.ObservationIndependence
+import Probability.FreeIsing.Brownian.CoefficientApproximationIdentification
+import Probability.FreeIsing.Brownian.IntegralTransport
+import Probability.FreeIsing.Ising.CanonicalCovariancePullback
+import Probability.FreeIsing.Ising.CoordinateCompletion
+import Probability.FreeIsing.Ising.ObservationIndependence
 
 namespace OAI
 

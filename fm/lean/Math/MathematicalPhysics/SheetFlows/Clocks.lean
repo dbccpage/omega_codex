@@ -1,6 +1,6 @@
 import Mathlib
-import mathematical_physics.sheet_flows.DirectForce
-import mathematical_physics.sheet_flows.Profiles
+import MathematicalPhysics.SheetFlows.DirectForce
+import MathematicalPhysics.SheetFlows.Profiles
 
 namespace OAI
 

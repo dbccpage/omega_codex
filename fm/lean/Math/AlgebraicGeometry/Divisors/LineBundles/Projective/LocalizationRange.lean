@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.projective.PrincipalLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Projective.PrincipalLocalization
 
 /-! # Localization Range -/
 

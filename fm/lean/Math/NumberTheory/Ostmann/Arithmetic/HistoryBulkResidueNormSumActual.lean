@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryBulkResidueNormSumBounds
-import number_theory.ostmann.arithmetic.HistoryFrequencyRealizationCanonical
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkResidueNormSumBounds
+import NumberTheory.Ostmann.Arithmetic.HistoryFrequencyRealizationCanonical
 
 namespace OAI
 

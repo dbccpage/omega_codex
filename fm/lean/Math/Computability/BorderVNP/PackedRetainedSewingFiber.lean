@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteSewnFieldStaging
-import computability.border_vnp.PackedInheritedObservationFiber
+import Computability.BorderVNP.FiniteSewnFieldStaging
+import Computability.BorderVNP.PackedInheritedObservationFiber
 
 /-! # Complete observation fibers of the sparse zero-or-copy exterior sewing stage
 

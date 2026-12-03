@@ -1,7 +1,7 @@
-import computability.border_vnp.TeamSiteProcessorRoles
-import computability.border_vnp.TeamSiteBudget
-import computability.border_vnp.TeamSiteProcessorSort
-import computability.border_vnp.TeamLocalClockStartupExact
+import Computability.BorderVNP.TeamSiteProcessorRoles
+import Computability.BorderVNP.TeamSiteBudget
+import Computability.BorderVNP.TeamSiteProcessorSort
+import Computability.BorderVNP.TeamLocalClockStartupExact
 
 /-! # Clock for an entire physical team processor
 

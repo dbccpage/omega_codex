@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.ScaledCoordinates
-import geometry.rcd.harmonic.AffineChange
-import geometry.rcd.harmonic.RescaledRadialFunction
+import Geometry.RCD.Coordinates.ScaledCoordinates
+import Geometry.RCD.Harmonic.AffineChange
+import Geometry.RCD.Harmonic.RescaledRadialFunction
 
 namespace OAI
 

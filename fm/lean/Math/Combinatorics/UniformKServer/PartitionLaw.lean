@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.PartitionTree
+import Combinatorics.UniformKServer.PartitionTree
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_gap.gaussian.GaussianCompactTailRate
-import probability.sk_gap.localization.ScalarRelativeIsolation
-import probability.sk_gap.stability.ConditionalStability
-import probability.sk_gap.localization.ConditionalWeight
-import probability.sk_gap.entropy.WeightedRateAssembly
+import Probability.SKGap.Gaussian.GaussianCompactTailRate
+import Probability.SKGap.Localization.ScalarRelativeIsolation
+import Probability.SKGap.Stability.ConditionalStability
+import Probability.SKGap.Localization.ConditionalWeight
+import Probability.SKGap.Entropy.WeightedRateAssembly
 
 namespace OAI
 

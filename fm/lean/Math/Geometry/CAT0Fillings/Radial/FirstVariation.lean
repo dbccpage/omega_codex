@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.radial.WholeMass
-import geometry.cat0_fillings.radial.SeriesDerivative
+import Geometry.CAT0Fillings.Radial.WholeMass
+import Geometry.CAT0Fillings.Radial.SeriesDerivative
 
 namespace OAI
 

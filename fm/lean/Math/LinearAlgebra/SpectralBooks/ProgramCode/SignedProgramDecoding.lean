@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SignedWitness
+import LinearAlgebra.SpectralBooks.SignedWitness
 
 /-! # Canonical framed programs
 

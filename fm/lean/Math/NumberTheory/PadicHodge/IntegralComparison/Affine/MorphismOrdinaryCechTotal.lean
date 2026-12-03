@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.MorphismOrdinaryCechCoordinates
-import number_theory.padic_hodge.geometric_comparison.functor.TripleSquare
+import NumberTheory.PadicHodge.IntegralComparison.Affine.MorphismOrdinaryCechCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.Functor.TripleSquare
 
 /-! # Morphism Ordinary Cech Total -/
 

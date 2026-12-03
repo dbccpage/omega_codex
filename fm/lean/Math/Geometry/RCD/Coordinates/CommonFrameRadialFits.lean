@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.RebasedRadialFits
-import geometry.rcd.coordinates.RadialFitRestriction
-import geometry.rcd.harmonic.CenteredAffineDifference
+import Geometry.RCD.Coordinates.RebasedRadialFits
+import Geometry.RCD.Coordinates.RadialFitRestriction
+import Geometry.RCD.Harmonic.CenteredAffineDifference
 
 namespace OAI
 

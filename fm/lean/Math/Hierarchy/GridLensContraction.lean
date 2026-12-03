@@ -1,6 +1,6 @@
-import hierarchy.GridLensWiring
-import hierarchy.GridLensWireBudget
-import hierarchy.CorrectionBenchmark
+import Hierarchy.GridLensWiring
+import Hierarchy.GridLensWireBudget
+import Hierarchy.CorrectionBenchmark
 
 namespace OAI
 /-! # Discounted price of a mounted grid contraction -/

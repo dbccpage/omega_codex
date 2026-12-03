@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedOperandNarrowRead
+import Hierarchy.DescentDatedOperandNarrowRead
 
 namespace OAI
 /-! # Executing both narrow families from the same original retentive halo directory -/

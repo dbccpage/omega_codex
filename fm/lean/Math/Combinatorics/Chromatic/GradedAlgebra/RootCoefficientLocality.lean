@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RootSectionHalfspace
+import Combinatorics.Chromatic.GradedAlgebra.RootSectionHalfspace
 
 namespace OAI
 

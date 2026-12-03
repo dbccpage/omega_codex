@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.PlanarPatchRecordExtract
-import linear_algebra.spectral_books.port_graph.CompleteMapLabelsViews
+import LinearAlgebra.SpectralBooks.PortGraph.PlanarPatchRecordExtract
+import LinearAlgebra.SpectralBooks.PortGraph.CompleteMapLabelsViews
 
 /-! # Verification of the extracted patch records -/
 

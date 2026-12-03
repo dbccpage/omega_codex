@@ -1,5 +1,5 @@
-import analysis.planar_endpoint.information.Entropy
-import analysis.planar_endpoint.information.EntropyLaws
+import Analysis.PlanarEndpoint.Information.Entropy
+import Analysis.PlanarEndpoint.Information.EntropyLaws
 
 namespace OAI
 

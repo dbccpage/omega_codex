@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.estimates.GrowingFarTail
-import number_theory.jacobsthal.partitions.SuccessfulTailTransport
+import NumberTheory.Jacobsthal.Estimates.GrowingFarTail
+import NumberTheory.Jacobsthal.Partitions.SuccessfulTailTransport
 
 namespace OAI
 

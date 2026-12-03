@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.intrinsic.FamilyFrames
+import RepresentationTheory.Theta.Geometric.Intrinsic.FamilyFrames
 
 /-! # Chart Open Image -/
 

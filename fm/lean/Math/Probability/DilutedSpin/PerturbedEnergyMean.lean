@@ -1,5 +1,5 @@
-import probability.diluted_spin.InsertionPoint
-import probability.diluted_spin.PhysicalCountLaw
+import Probability.DilutedSpin.InsertionPoint
+import Probability.DilutedSpin.PhysicalCountLaw
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.pde.wave_equation.SobolevHigh
+import Analysis.PDE.WaveEquation.SobolevHigh
 
 open OAI.Analysis.Fourier.Wave
 

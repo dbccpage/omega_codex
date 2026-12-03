@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialPhysicalScaling
-import mathematical_physics.defocusing_nls.profile.RadialMatchedBoundary
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPhysicalScaling
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedBoundary
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonCoordinateGeometry
-import probability.sle.geometry.RobustTransverseCrossing
+import Probability.SLE.Gauge.RibbonCoordinateGeometry
+import Probability.SLE.Geometry.RobustTransverseCrossing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.CommitProgram
-import optimization.linear_programming.lattice.OracleQuerySize
+import Optimization.LinearProgramming.Compression.CommitProgram
+import Optimization.LinearProgramming.Lattice.OracleQuerySize
 
 /-! ## Sizes of the affine comparisons issued by an actual commitment
 

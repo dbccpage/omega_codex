@@ -1,5 +1,5 @@
-import probability.gamma_passage.HighDensityOriented
-import probability.gamma_passage.RareFastEvents
+import Probability.GammaPassage.HighDensityOriented
+import Probability.GammaPassage.RareFastEvents
 
 namespace OAI
 

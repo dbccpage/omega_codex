@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticGaussBilinear
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussBilinear
 
 namespace OAI
 

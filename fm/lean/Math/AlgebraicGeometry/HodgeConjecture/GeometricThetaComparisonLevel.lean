@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.LevelProjection
-import algebraic_geometry.hodge_conjecture.IntrinsicGeometricThetaComparison
-import representation_theory.hecke.IntrinsicDatum
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.FiniteCoordinates
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.LevelProjection
+import AlgebraicGeometry.HodgeConjecture.IntrinsicGeometricThetaComparison
+import RepresentationTheory.Hecke.IntrinsicDatum
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.FiniteCoordinates
 
 /-! # Geometric Theta Comparison Level -/
 

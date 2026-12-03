@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.TorusOddCommutator
+import MathematicalPhysics.DefocusingNLS.Linear.TorusOddCommutator
 
 namespace OAI
 

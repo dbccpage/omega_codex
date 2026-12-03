@@ -1,4 +1,4 @@
-import computability.vpvnp.Classes
+import Computability.VPVNP.Classes
 
 /-! # Specializing the selected monomials at a Boolean witness
 

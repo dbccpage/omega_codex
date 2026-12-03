@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.ForcingProjection
+import Computability.DegreeRigidity.CohenForcing.ForcingProjection
 
 namespace OAI
 

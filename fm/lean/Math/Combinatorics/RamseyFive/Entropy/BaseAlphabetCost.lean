@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.UniformCutoff
-import combinatorics.ramsey_five.entropy.SubsetEncoding
+import Combinatorics.RamseyFive.Entropy.UniformCutoff
+import Combinatorics.RamseyFive.Entropy.SubsetEncoding
 
 namespace OAI
 

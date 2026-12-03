@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.CompletedDiskGrowthRate
-import number_theory.ostmann.zero_density.LogDerivativeDiskOscillation
+import NumberTheory.Ostmann.ZeroDensity.CompletedDiskGrowthRate
+import NumberTheory.Ostmann.ZeroDensity.LogDerivativeDiskOscillation
 
 namespace OAI
 

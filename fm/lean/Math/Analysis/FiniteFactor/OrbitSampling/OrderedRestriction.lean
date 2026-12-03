@@ -1,5 +1,5 @@
-import analysis.finite_factor.orbit_sampling.Cube
-import analysis.finite_factor.orbit_sampling.WeightedTail
+import Analysis.FiniteFactor.OrbitSampling.Cube
+import Analysis.FiniteFactor.OrbitSampling.WeightedTail
 
 namespace OAI
 

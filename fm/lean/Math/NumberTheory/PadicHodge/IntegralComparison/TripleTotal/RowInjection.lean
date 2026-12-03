@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.triple_total.RowCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.TripleTotal.RowCoordinates
 
 /-! # Row Injection -/
 

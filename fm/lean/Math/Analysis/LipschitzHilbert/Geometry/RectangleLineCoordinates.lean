@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.NearRectangleLine
-import analysis.lipschitz_hilbert.estimates.PositiveAuxiliaryAverages
+import Analysis.LipschitzHilbert.Geometry.NearRectangleLine
+import Analysis.LipschitzHilbert.Estimates.PositiveAuxiliaryAverages
 
 namespace OAI
 

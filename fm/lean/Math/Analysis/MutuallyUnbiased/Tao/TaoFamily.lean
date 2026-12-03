@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.bases.CompleteFamily
-import analysis.mutually_unbiased.matrix.Equivalence
-import analysis.mutually_unbiased.cubic.CubicPositivity
-import analysis.mutually_unbiased.tao.TaoTarget
+import Analysis.MutuallyUnbiased.Bases.CompleteFamily
+import Analysis.MutuallyUnbiased.Matrix.Equivalence
+import Analysis.MutuallyUnbiased.Cubic.CubicPositivity
+import Analysis.MutuallyUnbiased.Tao.TaoTarget
 
 namespace OAI
 

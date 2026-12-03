@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.PhysicalFiniteEndingData
-import analysis.conductivity.variational.CentralCorrectedRepresentative
+import Analysis.Conductivity.Branching.PhysicalFiniteEndingData
+import Analysis.Conductivity.Variational.CentralCorrectedRepresentative
 
 namespace OAI
 

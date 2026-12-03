@@ -1,7 +1,7 @@
-import analysis.laughlin.four_body.GramCompute
-import analysis.laughlin.four_body.Matrix
-import analysis.laughlin.four_body.MatrixCompute
-import analysis.laughlin.four_body.RowBridge
+import Analysis.Laughlin.FourBody.GramCompute
+import Analysis.Laughlin.FourBody.Matrix
+import Analysis.Laughlin.FourBody.MatrixCompute
+import Analysis.Laughlin.FourBody.RowBridge
 
 namespace OAI
 

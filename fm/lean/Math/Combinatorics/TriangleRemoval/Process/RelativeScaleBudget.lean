@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.probability.HistoryLawPathSupport
-import combinatorics.triangle_removal.process.RelativeSafeCopyIncrement
+import Combinatorics.TriangleRemoval.Probability.HistoryLawPathSupport
+import Combinatorics.TriangleRemoval.Process.RelativeSafeCopyIncrement
 
 namespace OAI
 

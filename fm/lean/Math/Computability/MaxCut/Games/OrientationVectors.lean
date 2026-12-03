@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.Concatenation
+import Computability.MaxCut.Games.Concatenation
 
 namespace OAI
 

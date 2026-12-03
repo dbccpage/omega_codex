@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundSymmetricCollection
-import set_theory.partition_principle.transfinite.GroundOrdinalOrderCodes
+import SetTheory.PartitionPrinciple.Forcing.GroundSymmetricCollection
+import SetTheory.PartitionPrinciple.Transfinite.GroundOrdinalOrderCodes
 
 namespace OAI
 

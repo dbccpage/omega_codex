@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveCoefficientsId
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Naturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveCoefficientsId
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Naturality
 
 /-! # Projective Chart Coefficients -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyWeightedIncrement
-import probability.sk_barriers.scalar.ScalarEarlyMoment
+import Probability.SKBarriers.Hierarchy.HierarchyWeightedIncrement
+import Probability.SKBarriers.Scalar.ScalarEarlyMoment
 
 namespace OAI
 

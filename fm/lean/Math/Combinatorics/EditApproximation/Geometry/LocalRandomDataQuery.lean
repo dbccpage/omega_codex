@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.LocalRandomSourceQuery
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.LocalRandomSourceQuery
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

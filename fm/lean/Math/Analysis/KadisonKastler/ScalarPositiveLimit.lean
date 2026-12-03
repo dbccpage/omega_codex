@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ScalarWeakLimit
-import analysis.kadison_kastler.ScalarShiftCesaro
+import Analysis.KadisonKastler.ScalarWeakLimit
+import Analysis.KadisonKastler.ScalarShiftCesaro
 
 namespace OAI
 

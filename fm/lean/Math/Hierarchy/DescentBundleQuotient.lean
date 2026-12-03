@@ -1,5 +1,5 @@
-import hierarchy.DescentBundleCombine
-import hierarchy.DescentBitQuotient
+import Hierarchy.DescentBundleCombine
+import Hierarchy.DescentBitQuotient
 
 namespace OAI
 /-! # Each newly contracted cable keeps the same aligned payload and digit -/

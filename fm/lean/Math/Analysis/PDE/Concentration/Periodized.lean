@@ -1,5 +1,5 @@
-import analysis.pde.concentration.Smoothing
-import analysis.fourier.wave_packets.Poisson
+import Analysis.PDE.Concentration.Smoothing
+import Analysis.Fourier.WavePackets.Poisson
 
 namespace OAI.Analysis.PDE.Concentration
 

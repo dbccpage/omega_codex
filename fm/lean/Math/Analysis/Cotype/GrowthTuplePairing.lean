@@ -1,5 +1,5 @@
-import analysis.cotype.FrameLifts
-import analysis.cotype.CompactMomentAssembly
+import Analysis.Cotype.FrameLifts
+import Analysis.Cotype.CompactMomentAssembly
 
 namespace OAI
 

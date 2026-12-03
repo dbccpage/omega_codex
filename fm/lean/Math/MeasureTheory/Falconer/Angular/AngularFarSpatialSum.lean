@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.AngularCellSpatialIntegral
-import measure_theory.falconer.angular.AngularRestrictedIntegralSum
+import MeasureTheory.Falconer.Angular.AngularCellSpatialIntegral
+import MeasureTheory.Falconer.Angular.AngularRestrictedIntegralSum
 
 namespace OAI
 

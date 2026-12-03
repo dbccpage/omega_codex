@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.FiniteCompactTests
+import Analysis.CircleDomains.Topology.FiniteCompactTests
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

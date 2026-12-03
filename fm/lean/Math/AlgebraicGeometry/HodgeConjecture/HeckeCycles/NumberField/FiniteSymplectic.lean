@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.Vacuum
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Weil.AdelicSplitting.Vacuum
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 
 /-! # Finite Symplectic -/
 

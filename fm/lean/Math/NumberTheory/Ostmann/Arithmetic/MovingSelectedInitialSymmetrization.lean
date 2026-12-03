@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingSelectedTemplateEnergy
-import number_theory.ostmann.arithmetic.MovingSelectedTemplateHalfLogGood
-import number_theory.ostmann.construction.InitialMovingSymmetrizedEnergy
-import number_theory.ostmann.arithmetic.MovingCompactEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedTemplateEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedTemplateHalfLogGood
+import NumberTheory.Ostmann.Construction.InitialMovingSymmetrizedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingCompactEnergy
 
 namespace OAI
 

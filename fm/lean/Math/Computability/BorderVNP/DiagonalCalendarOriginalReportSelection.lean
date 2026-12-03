@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarOriginalSelectionWriter
-import computability.border_vnp.DiagonalCalendarRegisteredSiteOperator
-import computability.border_vnp.DiagonalCalendarRouteInputsOnOriginalReports
+import Computability.BorderVNP.DiagonalCalendarOriginalSelectionWriter
+import Computability.BorderVNP.DiagonalCalendarRegisteredSiteOperator
+import Computability.BorderVNP.DiagonalCalendarRouteInputsOnOriginalReports
 
 /-! # The published writer selected by the earlier lookup reports -/
 

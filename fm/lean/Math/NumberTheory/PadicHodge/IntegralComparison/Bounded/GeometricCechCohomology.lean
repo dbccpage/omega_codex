@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricResolutionCech
-import number_theory.padic_hodge.integral_comparison.bounded.GeometricCechCoordinates
-import number_theory.padic_hodge.integral_comparison.frame_cech.CoefficientNaturality
-import number_theory.padic_hodge.integral_comparison.bounded_frame.CechCohomology
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricResolutionCech
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.GeometricCechCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.FrameCech.CoefficientNaturality
+import NumberTheory.PadicHodge.IntegralComparison.BoundedFrame.CechCohomology
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
 
 /-! # Geometric Cech Cohomology -/
 

@@ -1,4 +1,4 @@
-import topology.coarse_assembly.NegativeProjection
+import Topology.CoarseAssembly.NegativeProjection
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unitary
 import Mathlib.Analysis.Complex.Circle
 

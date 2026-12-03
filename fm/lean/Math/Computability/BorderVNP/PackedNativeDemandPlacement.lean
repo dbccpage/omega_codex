@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedNativeDemandRows
+import Computability.BorderVNP.PackedNativeDemandRows
 
 /-! # Reference bank of a sewn history's delivered words -/
 

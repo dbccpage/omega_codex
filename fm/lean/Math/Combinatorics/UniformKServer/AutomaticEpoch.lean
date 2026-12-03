@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.AutomaticTable
-import combinatorics.uniform_k_server.EpochExpectation
+import Combinatorics.UniformKServer.AutomaticTable
+import Combinatorics.UniformKServer.EpochExpectation
 
 namespace OAI
 

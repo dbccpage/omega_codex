@@ -1,6 +1,6 @@
-import number_theory.siegel_zeros.characters.CharacterFrobenius
-import number_theory.siegel_zeros.characters.ExceptionalConductor
-import number_theory.siegel_zeros.characters.GaussSquarefreeBridge
+import NumberTheory.SiegelZeros.Characters.CharacterFrobenius
+import NumberTheory.SiegelZeros.Characters.ExceptionalConductor
+import NumberTheory.SiegelZeros.Characters.GaussSquarefreeBridge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.AdelicDiagonalizerDefinitions
+import NumberTheory.PrimePackets.AdelicDiagonalizerDefinitions
 
 namespace OAI
 

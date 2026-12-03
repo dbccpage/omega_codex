@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyOperandRead
+import Computability.BorderVNP.DiagonalTallyOperandRead
 
 /-! # Reindexing an accepted private count into the absolute external report bank -/
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.ErrorLimit
-import analysis.laughlin.four_body.RadicalCancellation
+import Analysis.Laughlin.FourBody.ErrorLimit
+import Analysis.Laughlin.FourBody.RadicalCancellation
 
 namespace OAI
 

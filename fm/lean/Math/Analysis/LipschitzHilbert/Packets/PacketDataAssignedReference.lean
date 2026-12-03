@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedTopSelector
-import analysis.lipschitz_hilbert.packets.PacketDataReferenceCross
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedTopSelector
+import Analysis.LipschitzHilbert.Packets.PacketDataReferenceCross
 
 namespace OAI
 

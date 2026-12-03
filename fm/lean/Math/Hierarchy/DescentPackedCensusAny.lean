@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedCensusIngress
+import Hierarchy.DescentPackedCensusIngress
 
 namespace OAI
 /-! # Fixed census execution time for arbitrary preceding RAM words -/

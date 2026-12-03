@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldCouplingExtension
-import probability.invariant_ising.magnetic.MagneticFiniteLawExtension
-import probability.invariant_ising.fields.RationalFieldLaw
+import Probability.InvariantIsing.Fields.FieldCouplingExtension
+import Probability.InvariantIsing.Magnetic.MagneticFiniteLawExtension
+import Probability.InvariantIsing.Fields.RationalFieldLaw
 
 namespace OAI
 

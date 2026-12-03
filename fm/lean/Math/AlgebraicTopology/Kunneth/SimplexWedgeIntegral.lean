@@ -1,6 +1,6 @@
-import algebraic_topology.kunneth.TensorSimplicialForms
-import algebraic_topology.kunneth.RestrictedWedgeNaturality
-import algebraic_topology.kunneth.RestrictedSimplexIntegration
+import AlgebraicTopology.Kunneth.TensorSimplicialForms
+import AlgebraicTopology.Kunneth.RestrictedWedgeNaturality
+import AlgebraicTopology.Kunneth.RestrictedSimplexIntegration
 
 /-! # Simplex Wedge Integral -/
 

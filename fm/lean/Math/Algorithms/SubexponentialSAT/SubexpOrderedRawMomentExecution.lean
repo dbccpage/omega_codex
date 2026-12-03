@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpOrderedRawScheduledCollector
-import algorithms.subexponential_sat.SubexpOrderedRawScheduledOutput
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpOrderedRawScheduledCollector
+import Algorithms.SubexponentialSAT.SubexpOrderedRawScheduledOutput
 
 namespace OAI.Algorithms
 

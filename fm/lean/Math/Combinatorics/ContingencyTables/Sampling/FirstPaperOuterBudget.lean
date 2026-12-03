@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.Parameters
+import Combinatorics.ContingencyTables.Parameters
 import Mathlib.Analysis.SpecialFunctions.Exp
 
 namespace OAI

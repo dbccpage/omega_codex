@@ -1,5 +1,5 @@
-import analysis.laughlin.exterior.SpinAction
-import analysis.laughlin.operators.PositiveFockLift
+import Analysis.Laughlin.Exterior.SpinAction
+import Analysis.Laughlin.Operators.PositiveFockLift
 
 namespace OAI
 

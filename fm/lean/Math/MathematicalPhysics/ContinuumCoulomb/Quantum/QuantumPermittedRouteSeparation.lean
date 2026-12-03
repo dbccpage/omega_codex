@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCorridorSeparation
-import mathematical_physics.continuum_coulomb.quantum.QuantumMergedEndpointPairs
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCorridorSeparation
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMergedEndpointPairs
 
 namespace OAI
 

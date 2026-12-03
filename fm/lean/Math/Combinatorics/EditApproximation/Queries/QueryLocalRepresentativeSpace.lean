@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.queries.QueryEligibilitySpace
-import combinatorics.edit_approximation.binary.BinaryWideSpace
-import combinatorics.edit_approximation.binary.BinaryRepresentativeReads
-import combinatorics.edit_approximation.binary.BinaryCellSpace
-import combinatorics.edit_approximation.binary.BinaryCellReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryEligibilitySpace
+import Combinatorics.EditApproximation.Binary.BinaryWideSpace
+import Combinatorics.EditApproximation.Binary.BinaryRepresentativeReads
+import Combinatorics.EditApproximation.Binary.BinaryCellSpace
+import Combinatorics.EditApproximation.Binary.BinaryCellReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.OmegaDiscardDecay
+import NumberTheory.TotientAsymptotic.OmegaDiscardDecay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenSignedTask
+import Computability.BorderVNP.DiagonalFrozenSignedTask
 
 /-! # The scheduled and deployed signed evaluator have the same task layout -/
 

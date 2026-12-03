@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.PartitionErrorSum
+import Analysis.CircleDomains.Sobolev.PartitionErrorSum
 
 namespace OAI
 

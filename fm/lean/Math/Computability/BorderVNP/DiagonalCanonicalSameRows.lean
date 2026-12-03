@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalGuardedReportTransport
+import Computability.BorderVNP.DiagonalGuardedReportTransport
 
 /-! # Reindexing the canonical reports of the addressed unchecked candidate -/
 

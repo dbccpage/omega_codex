@@ -1,5 +1,5 @@
-import geometry.convex.general_mahler.SimplexCone
-import geometry.convex.general_mahler.Santalo
+import Geometry.Convex.GeneralMahler.SimplexCone
+import Geometry.Convex.GeneralMahler.Santalo
 
 namespace OAI
 /-! Simplex direction of equality, solved by sending the cone to an orthant. -/

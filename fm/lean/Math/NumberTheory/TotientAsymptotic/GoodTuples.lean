@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.WitnessCollision
-import number_theory.totient_asymptotic.ResidualCutoff
-import number_theory.totient_asymptotic.CollisionIndices
-import number_theory.totient_asymptotic.TupleCounting
+import NumberTheory.TotientAsymptotic.WitnessCollision
+import NumberTheory.TotientAsymptotic.ResidualCutoff
+import NumberTheory.TotientAsymptotic.CollisionIndices
+import NumberTheory.TotientAsymptotic.TupleCounting
 
 namespace OAI
 

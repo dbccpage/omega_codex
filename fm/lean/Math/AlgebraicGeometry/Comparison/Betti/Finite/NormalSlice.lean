@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.ParameterFinCoordinateGerms
+import AlgebraicGeometry.Comparison.Betti.ParameterFinCoordinateGerms
 
 /-! # Normal Slice -/
 

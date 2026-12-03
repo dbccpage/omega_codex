@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.machines.TreePortion
+import Combinatorics.MatchingCount.Machines.TreePortion
 
 namespace OAI
 

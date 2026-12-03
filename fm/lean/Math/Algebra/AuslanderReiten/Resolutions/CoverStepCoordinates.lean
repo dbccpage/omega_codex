@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.resolutions.CoverFullHomAction
+import Algebra.AuslanderReiten.Resolutions.CoverFullHomAction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.CompactConfigurations
+import Analysis.BiholderTransport.Coordinates.CompactConfigurations
 
 namespace OAI
 

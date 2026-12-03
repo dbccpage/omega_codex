@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.FreeLawUnique
-import probability.free_ising.spins.Flip
+import Probability.FreeIsing.Estimates.FreeLawUnique
+import Probability.FreeIsing.Spins.Flip
 
 namespace OAI
 

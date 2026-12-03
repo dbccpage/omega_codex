@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.LoopDensityParameter
-import geometry.surface_immersion.primitive.PeriodicBumpAverage
+import Geometry.SurfaceImmersion.Primitive.LoopDensityParameter
+import Geometry.SurfaceImmersion.Primitive.PeriodicBumpAverage
 
 namespace OAI
 

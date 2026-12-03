@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.relative.StandardEtaleCover
-import number_theory.padic_hodge.integral_comparison.finite.StandardEtaleLift
-import number_theory.padic_hodge.integral_comparison.NilpotentAffineSections
-import number_theory.padic_hodge.integral_comparison.NilpotentOpenRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Relative.StandardEtaleCover
+import NumberTheory.PadicHodge.IntegralComparison.Finite.StandardEtaleLift
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentAffineSections
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentOpenRestriction
 
 /-! # Lift Charts -/
 

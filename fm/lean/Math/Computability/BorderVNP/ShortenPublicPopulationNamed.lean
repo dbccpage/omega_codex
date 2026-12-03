@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenPublicPopulationBatch
+import Computability.BorderVNP.ShortenPublicPopulationBatch
 
 /-! # Histogram at the geometric pack's original factor names
 

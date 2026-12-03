@@ -1,4 +1,4 @@
-import analysis.planar_packing.RationalBounds
+import Analysis.PlanarPacking.RationalBounds
 
 namespace OAI
 

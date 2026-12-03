@@ -1,4 +1,4 @@
-import computability.near_square_root.SynchronizedPermutationBudget
+import Computability.NearSquareRoot.SynchronizedPermutationBudget
 
 /-! # Eventual batch layouts for the coprime Fourier box -/
 

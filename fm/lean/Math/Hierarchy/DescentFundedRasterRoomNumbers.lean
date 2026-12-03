@@ -1,4 +1,4 @@
-import hierarchy.DescentFundedClipNumbers
+import Hierarchy.DescentFundedClipNumbers
 
 namespace OAI
 /-! # All address widths of the clipped paid and activity rasters -/

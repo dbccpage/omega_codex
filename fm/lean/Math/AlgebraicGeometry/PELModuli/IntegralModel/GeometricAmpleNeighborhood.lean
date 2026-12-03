@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.FlatAmpleDescent
-import algebraic_geometry.pel_moduli.integral_model.proper.FlatAmpleNeighborhood
+import AlgebraicGeometry.PELModuli.IntegralModel.FlatAmpleDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.FlatAmpleNeighborhood
 
 /-! # Geometric Ample Neighborhood -/
 

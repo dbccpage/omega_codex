@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DyadicTree
-import measure_theory.falconer.fourier.EndpointTransform
+import MeasureTheory.Falconer.Estimates.DyadicTree
+import MeasureTheory.Falconer.Fourier.EndpointTransform
 
 namespace OAI
 

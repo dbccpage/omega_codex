@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.Representatives
-import algebraic_topology.cohomology.singular.Functor
+import AlgebraicTopology.Cohomology.Singular.Representatives
+import AlgebraicTopology.Cohomology.Singular.Functor
 
 /-! # Representatives Naturality -/
 

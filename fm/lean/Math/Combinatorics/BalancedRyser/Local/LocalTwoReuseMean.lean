@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.local.LocalTwoReuseAssembly
+import Combinatorics.BalancedRyser.Local.LocalTwoReuseAssembly
 
 namespace OAI
 

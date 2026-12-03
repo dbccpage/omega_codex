@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.fourier_extension.RadialMeasure
-import analysis.fourier_extension.L2Fourier
+import Analysis.FourierExtension.RadialMeasure
+import Analysis.FourierExtension.L2Fourier
 
 namespace OAI
 

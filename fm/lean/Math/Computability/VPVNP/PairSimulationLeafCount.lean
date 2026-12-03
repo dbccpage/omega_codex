@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationLeafValidation
-import computability.vpvnp.RAMProcessorChoiceCount
+import Computability.VPVNP.PairSimulationLeafValidation
+import Computability.VPVNP.RAMProcessorChoiceCount
 
 /-! # The exact path count of the virtual validator on independent half-wires -/
 

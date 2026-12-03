@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.PhysicalRawIntegral
-import number_theory.dirichlet_l.detector.RawArithmetic
+import NumberTheory.DirichletL.Detector.PhysicalRawIntegral
+import NumberTheory.DirichletL.Detector.RawArithmetic
 
 namespace OAI
 

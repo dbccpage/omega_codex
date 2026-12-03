@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModuleVanishingSupport
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.AnnihilatorLocalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModuleVanishingSupport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.AnnihilatorLocalization
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
 /-! # Annihilator -/

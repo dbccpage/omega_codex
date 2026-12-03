@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Field.ZMod
-import number_theory.ostmann.construction.TransferHistoryUniqueness
-import number_theory.ostmann.characters.TreeCoordinates
+import NumberTheory.Ostmann.Construction.TransferHistoryUniqueness
+import NumberTheory.Ostmann.Characters.TreeCoordinates
 
 namespace OAI
 

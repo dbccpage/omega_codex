@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanRayFactorContraction
-import group_theory.polycyclic_recognition.geometry.ExponentialAutomorphismTopology
+import GroupTheory.PolycyclicRecognition.Geometry.CartanRayFactorContraction
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialAutomorphismTopology
 
 namespace OAI
 

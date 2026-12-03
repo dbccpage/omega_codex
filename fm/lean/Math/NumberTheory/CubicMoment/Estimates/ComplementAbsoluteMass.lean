@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ComplementAbsoluteWeight
-import number_theory.cubic_moment.decomposition.StoppedComplementMass
+import NumberTheory.CubicMoment.Estimates.ComplementAbsoluteWeight
+import NumberTheory.CubicMoment.Decomposition.StoppedComplementMass
 
 namespace OAI
 

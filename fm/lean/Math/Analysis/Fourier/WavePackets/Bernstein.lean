@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.AngularGrid
-import analysis.pde.concentration.PeriodicNorm
+import Analysis.Fourier.WavePackets.AngularGrid
+import Analysis.PDE.Concentration.PeriodicNorm
 
 open OAI.Analysis.Fourier.Wave
 

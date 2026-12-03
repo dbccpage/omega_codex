@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledFlatSwaps
-import computability.near_square_root.BoundedIndexedSweep
+import Computability.NearSquareRoot.CRTControlledFlatSwaps
+import Computability.NearSquareRoot.BoundedIndexedSweep
 
 /-! # Bounded linear-space iteration of supplied two-position exchanges -/
 

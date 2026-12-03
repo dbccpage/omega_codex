@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatPointwiseTwoTimeDual
+import Geometry.RCD.Heat.HeatPointwiseTwoTimeDual
 
 namespace OAI
 

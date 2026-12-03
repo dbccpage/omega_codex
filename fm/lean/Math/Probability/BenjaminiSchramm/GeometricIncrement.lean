@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.UpwardFractionalSlabProfile
+import Probability.BenjaminiSchramm.UpwardFractionalSlabProfile
 
 namespace OAI
 

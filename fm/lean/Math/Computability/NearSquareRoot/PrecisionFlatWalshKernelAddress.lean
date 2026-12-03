@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelScaleLayout
+import Computability.NearSquareRoot.KernelScaleLayout
 import Mathlib.Data.Fin.Rev
 import Mathlib.Data.Nat.Bitwise
 import Mathlib.Logic.Equiv.Fin.Basic

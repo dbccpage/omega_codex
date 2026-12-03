@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.ResidueSqrtSplit
+import NumberTheory.Jacobsthal.Sieve.ResidueSqrtSplit
 
 namespace OAI
 

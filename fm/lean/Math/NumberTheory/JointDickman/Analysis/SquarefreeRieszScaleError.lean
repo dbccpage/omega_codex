@@ -1,8 +1,8 @@
-import number_theory.joint_dickman.analysis.SquarefreeRieszContourError
-import number_theory.joint_dickman.analysis.SquarefreeRieszLeftBound
-import number_theory.joint_dickman.analysis.SquarefreeRieszHorizontalBound
-import number_theory.joint_dickman.analysis.PerronScaleGeometry
-import number_theory.joint_dickman.analysis.SquarefreeRieszPerronLocal
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszContourError
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszLeftBound
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszHorizontalBound
+import NumberTheory.JointDickman.Analysis.PerronScaleGeometry
+import NumberTheory.JointDickman.Analysis.SquarefreeRieszPerronLocal
 
 namespace OAI
 

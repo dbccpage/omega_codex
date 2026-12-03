@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.ScalarClosedSupport
-import algebraic_geometry.cycle_class.geometric.SupportStalkVanishes
+import AlgebraicGeometry.ComplexMultiplication.ScalarClosedSupport
+import AlgebraicGeometry.CycleClass.Geometric.SupportStalkVanishes
 
 /-! # Scalar Supported -/
 

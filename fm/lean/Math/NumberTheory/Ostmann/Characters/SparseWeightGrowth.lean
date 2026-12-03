@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.SparseWeightUniformBound
-import number_theory.ostmann.characters.SparseConductorCutoff
+import NumberTheory.Ostmann.Characters.SparseWeightUniformBound
+import NumberTheory.Ostmann.Characters.SparseConductorCutoff
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalSignedCorePacketOwners
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalSignedCorePacketOwners
 
 /-! # The greedy team owner on the selected calendar’s native cell roster -/
 

@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Linarith
-import computability.vpvnp.CursorFieldOffsets
-import computability.vpvnp.PrimedCounterGuessWord
+import Computability.VPVNP.CursorFieldOffsets
+import Computability.VPVNP.PrimedCounterGuessWord
 
 /-!
 # Initial private registers for copying the virtual validator's incident vector

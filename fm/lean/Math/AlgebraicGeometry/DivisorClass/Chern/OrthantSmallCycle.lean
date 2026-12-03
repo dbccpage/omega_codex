@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.OrthantBoundaryRepresentatives
-import algebraic_topology.cohomology.singular.EvaluationNaturality
-import algebraic_topology.duality.poincare.ConnectingRepresentatives
+import AlgebraicGeometry.DivisorClass.Chern.OrthantBoundaryRepresentatives
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.ConnectingRepresentatives
 import Mathlib.Algebra.Homology.HomologicalComplexBiprod
 
 /-! # Orthant Small Cycle -/

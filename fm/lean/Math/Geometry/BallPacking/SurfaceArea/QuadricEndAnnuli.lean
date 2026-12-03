@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.toric.CubicRadialFamilyExtension
+import Geometry.BallPacking.Toric.CubicRadialFamilyExtension
 
 namespace OAI
 

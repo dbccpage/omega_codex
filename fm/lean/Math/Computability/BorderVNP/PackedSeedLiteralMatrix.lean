@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGridSeedWordsFit
-import computability.border_vnp.DiagonalExternalSewNumericName
-import computability.border_vnp.ResidueParseReindex
+import Computability.BorderVNP.PackedGridSeedWordsFit
+import Computability.BorderVNP.DiagonalExternalSewNumericName
+import Computability.BorderVNP.ResidueParseReindex
 
 /-! # Original private descriptions on the row-major signed directory -/
 

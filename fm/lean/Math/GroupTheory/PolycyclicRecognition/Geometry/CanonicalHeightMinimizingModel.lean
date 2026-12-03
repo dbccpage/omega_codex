@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CanonicalHeightMetricChoice
-import group_theory.polycyclic_recognition.geometry.MinimizingLieMetric
+import GroupTheory.PolycyclicRecognition.Geometry.CanonicalHeightMetricChoice
+import GroupTheory.PolycyclicRecognition.Geometry.MinimizingLieMetric
 
 namespace OAI
 

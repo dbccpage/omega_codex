@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.calculus.HessianAlgebra
-import probability.sk_barriers.calculus.ParameterProducts
+import Probability.SKBarriers.Calculus.HessianAlgebra
+import Probability.SKBarriers.Calculus.ParameterProducts
 
 namespace OAI
 

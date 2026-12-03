@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.SmoothCech
-import algebraic_topology.de_rham.comparison.PartitionFormOperators
+import AlgebraicTopology.DeRham.Comparison.SmoothCech
+import AlgebraicTopology.DeRham.Comparison.PartitionFormOperators
 
 /-! # Smooth Cech Partition -/
 

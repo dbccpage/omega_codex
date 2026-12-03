@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_dual.FrameIso
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.FrameIndependence
-import algebraic_geometry.abelian_moduli.reference_family.pullback.FrameIsoTransitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedDual.FrameIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.FrameIndependence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Pullback.FrameIsoTransitions
 
 /-! # Iso Invariance -/
 

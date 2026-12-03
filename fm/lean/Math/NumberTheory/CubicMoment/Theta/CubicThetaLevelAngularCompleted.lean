@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaLevelAngularMellin
-import number_theory.cubic_moment.theta.CubicThetaAngularAdditiveMellin
-import number_theory.cubic_moment.estimates.ThetaMellinAngularFunctional
+import NumberTheory.CubicMoment.Theta.CubicThetaLevelAngularMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularAdditiveMellin
+import NumberTheory.CubicMoment.Estimates.ThetaMellinAngularFunctional
 
 namespace OAI
 

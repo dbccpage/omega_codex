@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueSignedBranch
+import Computability.BorderVNP.ResidueSignedBranch
 
 /-!
 # Contradiction at the completed arithmetic branch

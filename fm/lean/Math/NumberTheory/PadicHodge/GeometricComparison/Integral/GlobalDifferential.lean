@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.integral.FunctionsSheaf
+import NumberTheory.PadicHodge.GeometricComparison.Integral.FunctionsSheaf
 
 /-! # Global Differential -/
 

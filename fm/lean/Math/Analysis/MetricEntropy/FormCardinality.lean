@@ -1,5 +1,5 @@
-import analysis.metric_entropy.SymmetricForms
-import analysis.metric_entropy.FormDimension
+import Analysis.MetricEntropy.SymmetricForms
+import Analysis.MetricEntropy.FormDimension
 import Mathlib.SetTheory.Cardinal.Finite
 
 namespace OAI

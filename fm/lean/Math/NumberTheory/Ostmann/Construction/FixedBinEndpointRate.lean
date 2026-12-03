@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.InitialEndpointRate
+import NumberTheory.Ostmann.Construction.InitialEndpointRate
 
 namespace OAI
 

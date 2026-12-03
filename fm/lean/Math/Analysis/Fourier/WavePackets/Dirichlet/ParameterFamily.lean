@@ -1,8 +1,8 @@
-import analysis.fourier.wave_packets.dirichlet.ParameterBase
-import analysis.pde.schauder.calculus.parameter.Inverse
-import analysis.pde.dirichlet.UnconditionalLinear
-import analysis.fourier.wave_packets.dirichlet.Inverse
-import analysis.pde.schauder.calculus.PositiveImplicitFamilyOpen
+import Analysis.Fourier.WavePackets.Dirichlet.ParameterBase
+import Analysis.PDE.Schauder.Calculus.Parameter.Inverse
+import Analysis.PDE.Dirichlet.UnconditionalLinear
+import Analysis.Fourier.WavePackets.Dirichlet.Inverse
+import Analysis.PDE.Schauder.Calculus.PositiveImplicitFamilyOpen
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

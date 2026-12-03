@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineFrameSquareComparison
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.TorsionParameterLine
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineFrameSquareComparison
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.TorsionParameterLine
 
 /-! # Parameter Scalar Swap -/
 

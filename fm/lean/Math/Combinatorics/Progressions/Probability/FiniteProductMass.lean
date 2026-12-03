@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RelativeFiberSlicePatch
+import Combinatorics.Progressions.Estimates.RelativeFiberSlicePatch
 
 namespace OAI
 

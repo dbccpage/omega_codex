@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.ZeroTraceExtension
+import Analysis.CircleDomains.Rigidity.ZeroTraceExtension
 
 namespace OAI
 

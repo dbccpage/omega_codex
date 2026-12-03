@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.principal.ChartEuler
-import algebraic_geometry.intersection_theory.projection_formula.affine.PrincipalComponentSum
-import algebraic_geometry.intersection_theory.projection_formula.affine.ChartGerm
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ChartEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.PrincipalComponentSum
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Affine.ChartGerm
 
 /-! # Chart Component Sum -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.Rescaling
-import analysis.coulomb_radii.propagation.RetainedGoodEvent
+import Analysis.CoulombRadii.ThomasFermi.Rescaling
+import Analysis.CoulombRadii.Propagation.RetainedGoodEvent
 
 namespace OAI
 

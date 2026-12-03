@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.positive.ExponentialDerivative
-import number_theory.arithmetic_groups.lattices.bilinear.PreservingCurveTangent
-import number_theory.arithmetic_groups.lattices.ClosedSubmoduleCurveTangent
+import NumberTheory.ArithmeticGroups.Lattices.Positive.ExponentialDerivative
+import NumberTheory.ArithmeticGroups.Lattices.Bilinear.PreservingCurveTangent
+import NumberTheory.ArithmeticGroups.Lattices.ClosedSubmoduleCurveTangent
 
 /-! # Translated Tangent -/
 

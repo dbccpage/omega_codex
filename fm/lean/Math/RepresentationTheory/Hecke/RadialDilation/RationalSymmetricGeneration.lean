@@ -1,4 +1,4 @@
-import representation_theory.hecke.radial_dilation.QuadraticCommutator
+import RepresentationTheory.Hecke.RadialDilation.QuadraticCommutator
 
 /-! # Rational Symmetric Generation -/
 

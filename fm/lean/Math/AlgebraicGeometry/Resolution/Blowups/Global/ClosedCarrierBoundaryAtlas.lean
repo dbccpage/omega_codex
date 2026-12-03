@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.MonomialBoundaryAtlas
-import algebraic_geometry.resolution.blowups.boundary.TransverseCoordinateFiber
-import algebraic_geometry.resolution.blowups.boundary.Schedule
+import AlgebraicGeometry.Resolution.Blowups.Global.MonomialBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.Boundary.TransverseCoordinateFiber
+import AlgebraicGeometry.Resolution.Blowups.Boundary.Schedule
 
 /-! # Closed Carrier Boundary Atlas -/
 

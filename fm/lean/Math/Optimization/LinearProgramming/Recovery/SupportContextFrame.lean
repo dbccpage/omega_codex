@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.SupportRAM
+import Optimization.LinearProgramming.Recovery.SupportRAM
 
 /-! Exact caller frame of the actual support-vector edits, independent of the callback
 and of the numbers held in the protected matrix/tape region. -/

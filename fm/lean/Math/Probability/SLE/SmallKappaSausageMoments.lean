@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sle.RetainedSeedMoments
-import probability.sle.SimpleTails
+import Probability.SLE.RetainedSeedMoments
+import Probability.SLE.SimpleTails
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalTimeBound
-import mathematical_physics.defocusing_nls.linear.ExpandingProfileUniformBound
-import mathematical_physics.defocusing_nls.linear.ExpandingNonprincipalEnergy
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalTimeBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingProfileUniformBound
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonprincipalEnergy
 
 namespace OAI
 

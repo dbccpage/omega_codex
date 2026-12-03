@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.projective.TwistShiftedMapSections
-import algebraic_geometry.sheaf_cohomology.projective.TensorFunctorSectionEvaluation
-import algebraic_geometry.sheaf_cohomology.projective.ModuleCompositionEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.TwistShiftedMapSections
+import AlgebraicGeometry.SheafCohomology.Projective.TensorFunctorSectionEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.ModuleCompositionEvaluation
 
 /-! # Twist Shifted Map Evaluation -/
 

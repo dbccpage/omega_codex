@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.BootstrapMeshBounds
+import MathematicalPhysics.Heisenberg.BootstrapMeshBounds
 
 namespace OAI
 

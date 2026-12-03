@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialExteriorTailEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExteriorTailEquation
 import Mathlib.Topology.ContinuousMap.Bounded.Star
 import Mathlib.Analysis.Calculus.Deriv.Star
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.LocusPullbackFromAmbient
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.IntersectionMaps
-import algebraic_geometry.abelian_moduli.hilbert_construction.GluedRankChartIntersections
+import AlgebraicGeometry.HilbertScheme.Presentations.LocusPullbackFromAmbient
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.IntersectionMaps
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GluedRankChartIntersections
 
 /-! # Chart Pullbacks -/
 

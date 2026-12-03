@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMBoughtCatalogueBoot
-import hierarchy.ProtocolRAMCoreCataloguePaid
+import Hierarchy.ProtocolRAMBoughtCatalogueBoot
+import Hierarchy.ProtocolRAMCoreCataloguePaid
 
 namespace OAI
 /-! # The chronological paid source retains every fixed endpoint directory -/

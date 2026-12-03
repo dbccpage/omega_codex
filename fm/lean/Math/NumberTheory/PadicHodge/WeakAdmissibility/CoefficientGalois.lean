@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.AlgebraicCoefficientFields
-import number_theory.padic_hodge.weak_admissibility.DeRhamField
+import NumberTheory.PadicHodge.WeakAdmissibility.AlgebraicCoefficientFields
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamField
 
 /-! # Coefficient Galois -/
 

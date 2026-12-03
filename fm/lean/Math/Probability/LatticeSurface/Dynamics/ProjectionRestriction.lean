@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ProjectionMesh
+import Probability.LatticeSurface.Dynamics.ProjectionMesh
 
 namespace OAI
 

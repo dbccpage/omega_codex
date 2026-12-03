@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousLinearization
-import mathematical_physics.defocusing_nls.linear.HomogeneousDuhamelRestart
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousLinearization
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDuhamelRestart
 
 namespace OAI
 

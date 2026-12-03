@@ -1,6 +1,6 @@
-import probability.invariant_ising.magnetic.RestrictedFiniteSpinTest
-import probability.invariant_ising.cavity.CavityFiniteOriginalIntegrability
-import probability.invariant_ising.fields.PriorLabeledModelSpin
+import Probability.InvariantIsing.Magnetic.RestrictedFiniteSpinTest
+import Probability.InvariantIsing.Cavity.CavityFiniteOriginalIntegrability
+import Probability.InvariantIsing.Fields.PriorLabeledModelSpin
 
 namespace OAI
 

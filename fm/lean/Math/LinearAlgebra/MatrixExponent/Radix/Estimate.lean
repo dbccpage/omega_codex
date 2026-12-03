@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.radix.Budget
+import LinearAlgebra.MatrixExponent.Radix.Budget
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!

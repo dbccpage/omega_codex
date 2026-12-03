@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.rotation.CircleParameterBlocks
-import analysis.irrational_rotation.couplings.CouplingMarginalBounds
+import Analysis.IrrationalRotation.Rotation.CircleParameterBlocks
+import Analysis.IrrationalRotation.Couplings.CouplingMarginalBounds
 
 namespace OAI
 

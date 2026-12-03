@@ -1,4 +1,4 @@
-import probability.gaussian_replacement.Density
+import Probability.GaussianReplacement.Density
 
 namespace OAI
 

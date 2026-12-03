@@ -1,5 +1,5 @@
-import hierarchy.DescentDatePopulation
-import hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentDatePopulation
+import Hierarchy.DescentOrdinaryDatedEntry
 
 namespace OAI
 /-! # The host and group axes of the actual registered ordinary sections -/

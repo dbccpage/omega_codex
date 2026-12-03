@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.CollarAlternationProbability
-import analysis.circle_domains.probability.LastEntryCircleLaw
-import analysis.circle_domains.selection.UncountableChoice
+import Analysis.CircleDomains.Probability.CollarAlternationProbability
+import Analysis.CircleDomains.Probability.LastEntryCircleLaw
+import Analysis.CircleDomains.Selection.UncountableChoice
 
 namespace OAI
 

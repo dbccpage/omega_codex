@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.GramDefect
-import geometry.rcd.coordinates.BoundedSplittingCoordinates
+import Geometry.RCD.Harmonic.GramDefect
+import Geometry.RCD.Coordinates.BoundedSplittingCoordinates
 
 namespace OAI
 

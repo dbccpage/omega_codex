@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.PacketMoments
+import NumberTheory.PrimePackets.PacketMoments
 
 namespace OAI
 

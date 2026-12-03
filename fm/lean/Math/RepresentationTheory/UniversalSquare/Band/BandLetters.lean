@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.band.BandSeeds
-import representation_theory.universal_square.band.BandSplit
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Band.BandSeeds
+import RepresentationTheory.UniversalSquare.Band.BandSplit
 
 namespace OAI
 

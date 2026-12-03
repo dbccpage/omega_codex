@@ -1,4 +1,4 @@
-import optimization.linear_programming.geometry.PivotRAM
+import Optimization.LinearProgramming.Geometry.PivotRAM
 
 /-! Exact correspondence between the RAM winner index and the adaptive pivot query. -/
 namespace OAI

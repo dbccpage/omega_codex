@@ -1,6 +1,6 @@
-import probability.gamma_passage.MeanNorm
-import probability.gamma_passage.MeanSwap
-import probability.gamma_passage.AnalyticCore
+import Probability.GammaPassage.MeanNorm
+import Probability.GammaPassage.MeanSwap
+import Probability.GammaPassage.AnalyticCore
 
 namespace OAI
 

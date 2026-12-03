@@ -1,5 +1,5 @@
-import algebraic_geometry.group_schemes.Cartier
-import algebraic_geometry.group_schemes.LocalObstruction
+import AlgebraicGeometry.GroupSchemes.Cartier
+import AlgebraicGeometry.GroupSchemes.LocalObstruction
 
 /-! # Dual Points -/
 

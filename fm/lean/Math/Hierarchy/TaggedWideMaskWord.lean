@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideSwitchTariff
-import hierarchy.TaggedWideWidthRoom
+import Hierarchy.TaggedWideSwitchTariff
+import Hierarchy.TaggedWideWidthRoom
 
 namespace OAI
 /-! # Eventual word widths for the actual paid mask and history columns -/

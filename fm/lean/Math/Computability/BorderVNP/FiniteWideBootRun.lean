@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteWideBoot
-import computability.border_vnp.GeometryAdviceLiteral
-import computability.border_vnp.RoutingISAExtendedFrame
+import Computability.BorderVNP.FiniteWideBoot
+import Computability.BorderVNP.GeometryAdviceLiteral
+import Computability.BorderVNP.RoutingISAExtendedFrame
 
 /-! # Native installation of the finite-field extended frame at all batch sizes
 

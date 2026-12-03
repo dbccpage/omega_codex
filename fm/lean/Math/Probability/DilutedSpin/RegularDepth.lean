@@ -1,5 +1,5 @@
-import probability.diluted_spin.JointRootLaw
-import probability.diluted_spin.SpinRootData
+import Probability.DilutedSpin.JointRootLaw
+import Probability.DilutedSpin.SpinRootData
 
 namespace OAI
 

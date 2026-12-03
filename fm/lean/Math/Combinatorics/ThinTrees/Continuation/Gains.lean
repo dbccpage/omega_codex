@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.PartitionLocalConnectivity
-import combinatorics.thin_trees.continuation.Ramp
+import Combinatorics.ThinTrees.Continuation.PartitionLocalConnectivity
+import Combinatorics.ThinTrees.Continuation.Ramp
 
 namespace OAI
 

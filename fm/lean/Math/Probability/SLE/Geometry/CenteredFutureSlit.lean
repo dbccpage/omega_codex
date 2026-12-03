@@ -1,5 +1,5 @@
-import probability.sle.loewner.MappedFutureSimple
-import probability.sle.loewner.SlitSegmentParameter
+import Probability.SLE.Loewner.MappedFutureSimple
+import Probability.SLE.Loewner.SlitSegmentParameter
 
 namespace OAI
 

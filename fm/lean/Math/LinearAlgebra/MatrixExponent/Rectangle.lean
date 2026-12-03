@@ -1,10 +1,10 @@
-import linear_algebra.matrix_exponent.rectangle.face.Contact
-import linear_algebra.matrix_exponent.rectangle.threshold.Square
-import linear_algebra.matrix_exponent.rectangle.Dual
-import linear_algebra.matrix_exponent.rectangle.speedup.Strict
-import linear_algebra.matrix_exponent.rectangle.interior.Convert
-import linear_algebra.matrix_exponent.rectangle.sparse.Entropy
-import linear_algebra.matrix_exponent.rectangle.verification.Lower
+import LinearAlgebra.MatrixExponent.Rectangle.Face.Contact
+import LinearAlgebra.MatrixExponent.Rectangle.Threshold.Square
+import LinearAlgebra.MatrixExponent.Rectangle.Dual
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Strict
+import LinearAlgebra.MatrixExponent.Rectangle.Interior.Convert
+import LinearAlgebra.MatrixExponent.Rectangle.Sparse.Entropy
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Lower
 
 /-!
 # Rectangular matrix multiplication over arbitrary fields

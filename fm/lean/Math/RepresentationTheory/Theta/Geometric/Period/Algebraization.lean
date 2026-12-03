@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.period.Lattice
-import representation_theory.theta.geometric.torus.AlgebraicAction
+import RepresentationTheory.Theta.Geometric.Period.Lattice
+import RepresentationTheory.Theta.Geometric.Torus.AlgebraicAction
 
 /-! # Algebraization -/
 

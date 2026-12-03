@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.open.AffineOrderApproximation
-import algebraic_geometry.divisors.line_bundles.projective.FiniteAffine
+import AlgebraicGeometry.Divisors.LineBundles.Open.AffineOrderApproximation
+import AlgebraicGeometry.Divisors.LineBundles.Projective.FiniteAffine
 
 /-! # Common Affine Order Approximation -/
 

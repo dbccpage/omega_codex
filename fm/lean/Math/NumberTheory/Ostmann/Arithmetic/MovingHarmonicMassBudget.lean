@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Choose.Bounds
-import number_theory.ostmann.arithmetic.MovingRegularTemplate
-import number_theory.ostmann.construction.BadMatchingHarmonicBudget
+import NumberTheory.Ostmann.Arithmetic.MovingRegularTemplate
+import NumberTheory.Ostmann.Construction.BadMatchingHarmonicBudget
 
 namespace OAI
 

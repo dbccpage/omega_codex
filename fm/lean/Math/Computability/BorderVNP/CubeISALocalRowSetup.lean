@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeISALocalRowAddress
+import Computability.BorderVNP.CubeISALocalRowAddress
 
 /-! # Complete physical setup for verifying one owned cube declaration row -/
 

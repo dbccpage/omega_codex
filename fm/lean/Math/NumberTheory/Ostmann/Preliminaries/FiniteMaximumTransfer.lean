@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.FiniteMomentPerturbation
+import NumberTheory.Ostmann.Preliminaries.FiniteMomentPerturbation
 
 namespace OAI
 

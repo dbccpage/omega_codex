@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.JetEnergyUniform
+import Geometry.PrescribedPotential.JetEnergyUniform
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.fixed_density.OrderedConfigurationCounting
+import Combinatorics.Progressions.FixedDensity.OrderedConfigurationCounting
 
 namespace OAI
 

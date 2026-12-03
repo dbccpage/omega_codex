@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.taylor.ChainResidual
+import Geometry.IsometricImmersion.Taylor.ChainResidual
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 
 namespace OAI

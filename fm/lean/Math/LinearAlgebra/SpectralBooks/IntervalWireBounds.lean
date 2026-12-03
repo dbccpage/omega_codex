@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.IntervalGenerators
-import linear_algebra.spectral_books.OldSiteContraction
-import linear_algebra.spectral_books.DiagonalContraction
+import LinearAlgebra.SpectralBooks.SiteTensor.IntervalGenerators
+import LinearAlgebra.SpectralBooks.OldSiteContraction
+import LinearAlgebra.SpectralBooks.DiagonalContraction
 
 /-! # Removing old factors and full diagonals from the interpolation bound
 

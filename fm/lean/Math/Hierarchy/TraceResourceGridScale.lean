@@ -1,5 +1,5 @@
-import hierarchy.TraceResourceClock
-import hierarchy.TraceResourcePlacement
+import Hierarchy.TraceResourceClock
+import Hierarchy.TraceResourcePlacement
 
 namespace OAI
 /-! # A common numerical layout for either evaluator's registration passes -/

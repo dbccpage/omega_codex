@@ -1,4 +1,4 @@
-import hierarchy.ProbeFixedNativeBoards
+import Hierarchy.ProbeFixedNativeBoards
 
 namespace OAI
 /-! # The two catalyst reads of the mounted fixed program -/

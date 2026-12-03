@@ -1,4 +1,4 @@
-import geometry.projection_volume.SimplexCoordinates
+import Geometry.ProjectionVolume.SimplexCoordinates
 import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
 import Mathlib.MeasureTheory.Constructions.Pi
 

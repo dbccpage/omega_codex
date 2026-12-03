@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.TestProducts
-import algebraic_geometry.hodge_conjecture.hecke_cycles.number_field.IntegralComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.PureFunctionExt
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FunctionAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.TestProducts
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.NumberField.IntegralComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.PureFunctionExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FunctionAction
 
 /-! # Function Unitarity -/
 

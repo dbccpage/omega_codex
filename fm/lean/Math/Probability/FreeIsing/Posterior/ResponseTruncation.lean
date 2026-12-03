@@ -1,6 +1,6 @@
-import probability.free_ising.energy.NormalizedResponseEnergy
-import probability.free_ising.posterior.VarianceTruncation
-import probability.free_ising.stochastic.StrictBrownianResponseEnergy
+import Probability.FreeIsing.Energy.NormalizedResponseEnergy
+import Probability.FreeIsing.Posterior.VarianceTruncation
+import Probability.FreeIsing.Stochastic.StrictBrownianResponseEnergy
 
 namespace OAI
 

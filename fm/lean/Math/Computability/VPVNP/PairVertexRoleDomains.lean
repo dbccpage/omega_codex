@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSelectedPacketFormat
-import computability.vpvnp.PairVertexFrameData
+import Computability.VPVNP.PairSelectedPacketFormat
+import Computability.VPVNP.PairVertexFrameData
 
 /-!
 # Physical domains at the three vertex entries

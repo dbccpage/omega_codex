@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Normed.Group.Tannery
-import analysis.laughlin.asymptotics.Limit
+import Analysis.Laughlin.Asymptotics.Limit
 
 namespace OAI
 

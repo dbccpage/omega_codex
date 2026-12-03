@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.Bits
-import combinatorics.independent_sets.fourier.Walsh
+import Combinatorics.IndependentSets.Reduction.Bits
+import Combinatorics.IndependentSets.Fourier.Walsh
 
 namespace OAI
 

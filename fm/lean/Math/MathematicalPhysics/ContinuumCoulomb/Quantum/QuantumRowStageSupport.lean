@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumSweepCircuit
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSweepCircuit
 
 namespace OAI
 

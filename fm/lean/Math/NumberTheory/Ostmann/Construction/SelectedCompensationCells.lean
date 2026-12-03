@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedTailCells
-import number_theory.ostmann.arithmetic.MovingProtectedTarget
+import NumberTheory.Ostmann.Construction.SelectedTailCells
+import NumberTheory.Ostmann.Arithmetic.MovingProtectedTarget
 
 namespace OAI
 

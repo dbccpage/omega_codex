@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.shear_flows.ClassicalUniqueness
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneCutoffLimit
+import MathematicalPhysics.NavierStokes.ShearFlows.ClassicalUniqueness
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneCutoffLimit
 
 namespace OAI
 

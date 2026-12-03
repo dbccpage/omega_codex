@@ -1,4 +1,4 @@
-import number_theory.gaussian_moat.SignedResidues
+import NumberTheory.GaussianMoat.SignedResidues
 
 namespace OAI
 

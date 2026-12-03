@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRawRefinementStageWitnesses
+import SetTheory.PartitionPrinciple.Forcing.GroundRawRefinementStageWitnesses
 
 namespace OAI
 

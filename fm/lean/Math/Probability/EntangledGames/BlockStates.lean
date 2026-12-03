@@ -1,4 +1,4 @@
-import probability.entangled_games.ExposureChain
+import Probability.EntangledGames.ExposureChain
 
 namespace OAI
 

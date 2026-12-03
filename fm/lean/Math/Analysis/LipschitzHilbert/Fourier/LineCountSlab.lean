@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LineCounting
-import analysis.lipschitz_hilbert.estimates.SectionMeasure
+import Analysis.LipschitzHilbert.Fourier.LineCounting
+import Analysis.LipschitzHilbert.Estimates.SectionMeasure
 
 namespace OAI
 

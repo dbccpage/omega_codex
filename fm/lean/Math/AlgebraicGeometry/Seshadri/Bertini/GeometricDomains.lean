@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.bertini.Derivations
+import AlgebraicGeometry.Seshadri.Bertini.Derivations
 
 namespace OAI
 

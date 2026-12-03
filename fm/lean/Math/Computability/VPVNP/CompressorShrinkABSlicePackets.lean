@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorShrinkABSliceWindow
-import computability.vpvnp.CompressorWindowPackets
-import computability.vpvnp.CompressorGreedyPlannerFootprint
-import computability.vpvnp.CompressorSourceScanned
+import Computability.VPVNP.CompressorShrinkABSliceWindow
+import Computability.VPVNP.CompressorWindowPackets
+import Computability.VPVNP.CompressorGreedyPlannerFootprint
+import Computability.VPVNP.CompressorSourceScanned
 
 /-!
 # Checked and prepared AB packets at their actual block ordinals

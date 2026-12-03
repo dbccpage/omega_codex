@@ -1,5 +1,5 @@
-import analysis.pde.weak.elliptic.Coefficient
-import analysis.pde.weak.elliptic.TestEnergy
+import Analysis.PDE.Weak.Elliptic.Coefficient
+import Analysis.PDE.Weak.Elliptic.TestEnergy
 
 noncomputable section
 open Set _root_.MeasureTheory Filter InnerProductSpace

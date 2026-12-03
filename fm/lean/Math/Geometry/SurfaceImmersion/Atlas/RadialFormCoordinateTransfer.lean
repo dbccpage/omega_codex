@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalSecondFormNaturality
-import geometry.surface_immersion.atlas.CenteredAtlasDifferentials
+import Geometry.SurfaceImmersion.Geometry.LocalSecondFormNaturality
+import Geometry.SurfaceImmersion.Atlas.CenteredAtlasDifferentials
 
 namespace OAI
 

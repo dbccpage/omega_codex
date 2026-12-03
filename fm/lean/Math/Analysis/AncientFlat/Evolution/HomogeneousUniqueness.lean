@@ -1,5 +1,5 @@
-import analysis.ancient_flat.energy.EnergyEquation
-import analysis.ancient_flat.energy.EnergyGronwall
+import Analysis.AncientFlat.Energy.EnergyEquation
+import Analysis.AncientFlat.Energy.EnergyGronwall
 
 namespace OAI
 noncomputable section

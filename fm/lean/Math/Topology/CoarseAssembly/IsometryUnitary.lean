@@ -1,5 +1,5 @@
-import topology.coarse_assembly.IsometryDilation
-import topology.coarse_assembly.RelativeTwoDiagonal
+import Topology.CoarseAssembly.IsometryDilation
+import Topology.CoarseAssembly.RelativeTwoDiagonal
 
 namespace OAI
 

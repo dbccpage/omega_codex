@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.DyadicTail
-import number_theory.dirichlet_l.inversion.KernelSourceUniform
+import NumberTheory.DirichletL.Reflection.DyadicTail
+import NumberTheory.DirichletL.Inversion.KernelSourceUniform
 
 namespace OAI
 

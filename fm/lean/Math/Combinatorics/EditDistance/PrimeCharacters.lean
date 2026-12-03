@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.FourierCharacters
+import Combinatorics.EditDistance.FourierCharacters
 
 namespace OAI
 

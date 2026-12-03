@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalNativeCorePaths
-import computability.border_vnp.CubePhysicalReturnedCellRead
-import computability.border_vnp.DiagonalNativeNumbering
+import Computability.BorderVNP.DiagonalNativeCorePaths
+import Computability.BorderVNP.CubePhysicalReturnedCellRead
+import Computability.BorderVNP.DiagonalNativeNumbering
 
 /-! # Scalar identifiers counted on a returning assigned signed path -/
 

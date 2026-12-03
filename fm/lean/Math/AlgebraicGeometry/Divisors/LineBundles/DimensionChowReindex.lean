@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.point.ChowTransport
+import AlgebraicGeometry.Divisors.LineBundles.Point.ChowTransport
 
 /-! # Dimension Chow Reindex -/
 

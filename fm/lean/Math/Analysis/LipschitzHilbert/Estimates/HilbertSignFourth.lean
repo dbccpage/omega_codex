@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.HardyPairL4
-import analysis.lipschitz_hilbert.fourier.HilbertFiniteSymbol
+import Analysis.LipschitzHilbert.Estimates.HardyPairL4
+import Analysis.LipschitzHilbert.Fourier.HilbertFiniteSymbol
 
 namespace OAI
 

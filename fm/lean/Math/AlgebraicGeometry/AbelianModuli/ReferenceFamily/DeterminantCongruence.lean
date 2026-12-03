@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.UnitaryDeterminant
-import number_theory.arithmetic_groups.Congruence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UnitaryDeterminant
+import NumberTheory.ArithmeticGroups.Congruence
 
 /-! # Determinant Congruence -/
 

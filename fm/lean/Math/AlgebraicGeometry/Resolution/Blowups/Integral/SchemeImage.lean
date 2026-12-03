@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ClosedTransformProjectivity
+import AlgebraicGeometry.Resolution.Blowups.ClosedTransformProjectivity
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 

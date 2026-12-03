@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RepresentativeWindowTransport
+import Combinatorics.Progressions.Geometry.RepresentativeWindowTransport
 
 namespace OAI
 

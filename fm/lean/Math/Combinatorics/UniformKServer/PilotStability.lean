@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.PilotRelocation
-import combinatorics.uniform_k_server.PilotScales
+import Combinatorics.UniformKServer.PilotRelocation
+import Combinatorics.UniformKServer.PilotScales
 
 namespace OAI
 

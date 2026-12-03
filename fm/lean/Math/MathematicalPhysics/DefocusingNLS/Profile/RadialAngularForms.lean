@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialAngularTransport
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAngularTransport
 
 namespace OAI
 

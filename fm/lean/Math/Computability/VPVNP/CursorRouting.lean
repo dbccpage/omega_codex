@@ -1,4 +1,4 @@
-import computability.vpvnp.RAMPathCount
+import Computability.VPVNP.RAMPathCount
 import Mathlib.Data.LawfulXor.Equiv
 
 /-!

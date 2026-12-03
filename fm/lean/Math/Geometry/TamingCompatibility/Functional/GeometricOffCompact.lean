@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.functional.RadialEnergyDual
-import geometry.taming_compatibility.functional.CompactUniformBound
-import geometry.taming_compatibility.differential_forms.HermitianCombinedForms
+import Geometry.TamingCompatibility.Functional.RadialEnergyDual
+import Geometry.TamingCompatibility.Functional.CompactUniformBound
+import Geometry.TamingCompatibility.DifferentialForms.HermitianCombinedForms
 
 namespace OAI
 

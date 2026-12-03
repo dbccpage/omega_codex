@@ -1,6 +1,6 @@
-import computability.multitape_weak_eth.ReplayProgram
-import computability.multitape_weak_eth.DescriptorReplay
-import computability.multitape_weak_eth.GridProgram
+import Computability.MultitapeWeakETH.ReplayProgram
+import Computability.MultitapeWeakETH.DescriptorReplay
+import Computability.MultitapeWeakETH.GridProgram
 
 /-! # The sparse formula descriptor program on the variable-count decision tapes -/
 

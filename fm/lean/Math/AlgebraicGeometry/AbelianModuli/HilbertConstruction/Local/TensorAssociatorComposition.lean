@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TensorAssociator
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TensorAssociator
 
 /-! # Tensor Associator Composition -/
 

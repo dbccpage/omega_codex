@@ -1,4 +1,4 @@
-import analysis.free_entropy.BlockEnsembleLower
+import Analysis.FreeEntropy.BlockEnsembleLower
 
 namespace OAI
 

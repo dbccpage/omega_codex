@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListPartition
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListMatrix
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListPartition
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListMatrix
 
 namespace OAI
 

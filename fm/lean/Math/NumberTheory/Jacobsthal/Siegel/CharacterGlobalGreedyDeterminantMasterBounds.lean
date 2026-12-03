@@ -1,9 +1,9 @@
 import Mathlib
 import PrimeNumberTheoremAnd.Erdos970.HadamardSupport
-import number_theory.jacobsthal.siegel.CharacterGlobalGreedyDeterminantFullLocalBounds
-import number_theory.jacobsthal.siegel.GlobalRectanglePivotBounds
-import number_theory.jacobsthal.siegel.InvariantJetLinearMap
-import number_theory.jacobsthal.siegel.NormalizedMasterBound
+import NumberTheory.Jacobsthal.Siegel.CharacterGlobalGreedyDeterminantFullLocalBounds
+import NumberTheory.Jacobsthal.Siegel.GlobalRectanglePivotBounds
+import NumberTheory.Jacobsthal.Siegel.InvariantJetLinearMap
+import NumberTheory.Jacobsthal.Siegel.NormalizedMasterBound
 
 namespace OAI
 

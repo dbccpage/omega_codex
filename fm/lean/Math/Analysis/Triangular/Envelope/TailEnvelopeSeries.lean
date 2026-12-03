@@ -1,7 +1,7 @@
-import analysis.triangular.schwartz.SpectralCLM
-import analysis.triangular.envelope.JetEnvelopeAnalytic
-import analysis.triangular.construction.TailEnumeration
-import analysis.triangular.envelope.EnvelopeSumsBase
+import Analysis.Triangular.Schwartz.SpectralCLM
+import Analysis.Triangular.Envelope.JetEnvelopeAnalytic
+import Analysis.Triangular.Construction.TailEnumeration
+import Analysis.Triangular.Envelope.EnvelopeSumsBase
 
 namespace OAI
 

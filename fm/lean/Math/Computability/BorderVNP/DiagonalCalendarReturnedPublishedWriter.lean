@@ -1,10 +1,10 @@
-import computability.border_vnp.DiagonalCalendarPhysicalLookup
-import computability.border_vnp.DiagonalPublishedWriterApplication
-import computability.border_vnp.DiagonalRecordedGeometryTerm
-import computability.border_vnp.DiagonalCalendarPlannerPostAtSource
-import computability.border_vnp.DiagonalSelectedLookupProjections
-import computability.border_vnp.DiagonalIssuedEnumerations
-import computability.border_vnp.DiagonalCalendarHeaderBoot
+import Computability.BorderVNP.DiagonalCalendarPhysicalLookup
+import Computability.BorderVNP.DiagonalPublishedWriterApplication
+import Computability.BorderVNP.DiagonalRecordedGeometryTerm
+import Computability.BorderVNP.DiagonalCalendarPlannerPostAtSource
+import Computability.BorderVNP.DiagonalSelectedLookupProjections
+import Computability.BorderVNP.DiagonalIssuedEnumerations
+import Computability.BorderVNP.DiagonalCalendarHeaderBoot
 
 /-! # The physical writer of a returned calendar candidate
 

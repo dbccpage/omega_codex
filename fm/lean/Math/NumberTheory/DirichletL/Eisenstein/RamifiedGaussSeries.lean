@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.GaussFactorization
+import NumberTheory.DirichletL.Eisenstein.GaussFactorization
 
 namespace OAI
 

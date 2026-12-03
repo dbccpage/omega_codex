@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PortTables
-import combinatorics.independent_sets.expansion.Finite2
-import combinatorics.independent_sets.expansion.PreprocessingLevels
+import Combinatorics.IndependentSets.Expansion.PortTables
+import Combinatorics.IndependentSets.Expansion.Finite2
+import Combinatorics.IndependentSets.Expansion.PreprocessingLevels
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentOperandStateCodec
-import hierarchy.DescentStaticTablePages
+import Hierarchy.DescentOperandStateCodec
+import Hierarchy.DescentStaticTablePages
 
 namespace OAI
 /-! # Four shared name lookups and the three adjacent span pages of a dated operand shelf -/

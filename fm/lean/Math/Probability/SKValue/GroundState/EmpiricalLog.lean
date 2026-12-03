@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_value.ground_state.GumbelMax
+import Probability.SKValue.GroundState.GumbelMax
 
 namespace OAI
 

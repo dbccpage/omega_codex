@@ -1,4 +1,4 @@
-import probability.sle.mass.RadonTestLimitProperties
+import Probability.SLE.Mass.RadonTestLimitProperties
 import Mathlib.Topology.Instances.Rat
 import Mathlib.Topology.DenseEmbedding
 

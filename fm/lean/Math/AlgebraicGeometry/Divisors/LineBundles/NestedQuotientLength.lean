@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.ExactSequenceLength
-import algebraic_geometry.divisors.line_bundles.SubquotientImage
+import AlgebraicGeometry.Divisors.LineBundles.ExactSequenceLength
+import AlgebraicGeometry.Divisors.LineBundles.SubquotientImage
 
 /-! # Nested Quotient Length -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.LocalSummation
+import NumberTheory.DirichletL.Detector.LocalSummation
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.IntrinsicDerivativeConjugation
-import arithmetic_geometry.descent.cm_variety.ComplexChartTangents
-import arithmetic_geometry.descent.cm_variety.ChartPeriodLattice
-import arithmetic_geometry.descent.cm_variety.MarkedAbelianPeriods
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicDerivativeConjugation
+import ArithmeticGeometry.Descent.CMVariety.ComplexChartTangents
+import ArithmeticGeometry.Descent.CMVariety.ChartPeriodLattice
+import ArithmeticGeometry.Descent.CMVariety.MarkedAbelianPeriods
 import Mathlib.Algebra.Module.Submodule.Equiv
 
 /-! # Presented Chart Periods -/

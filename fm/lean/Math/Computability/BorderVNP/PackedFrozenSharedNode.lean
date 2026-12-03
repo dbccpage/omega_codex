@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenOldFields
-import computability.border_vnp.PackedFrozenNamedCarry
-import computability.border_vnp.PackedFrozenOperands
+import Computability.BorderVNP.PackedFrozenOldFields
+import Computability.BorderVNP.PackedFrozenNamedCarry
+import Computability.BorderVNP.PackedFrozenOperands
 
 /-! # One native node for geometry, work, clipped intervals and the complete row tape
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.CMCore
-import algebraic_geometry.complex_multiplication.CohomologyBaseChange
+import AlgebraicGeometry.ComplexMultiplication.CMCore
+import AlgebraicGeometry.ComplexMultiplication.CohomologyBaseChange
 
 /-! # Comparison -/
 

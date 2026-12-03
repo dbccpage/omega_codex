@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostField
-import probability.benjamini_schramm.PeakComparison
+import Probability.BenjaminiSchramm.GhostField
+import Probability.BenjaminiSchramm.PeakComparison
 
 namespace OAI
 

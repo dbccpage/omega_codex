@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.MachineCylinder
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicMild
-import mathematical_physics.navier_stokes.velocity_detection.PeriodicSpaceRestrictLApply
+import MathematicalPhysics.NavierStokes.VelocityDetection.MachineCylinder
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicMild
+import MathematicalPhysics.NavierStokes.VelocityDetection.PeriodicSpaceRestrictLApply
 
 namespace OAI
 

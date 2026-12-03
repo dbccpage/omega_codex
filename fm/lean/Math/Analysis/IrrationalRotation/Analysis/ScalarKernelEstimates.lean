@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.model.ScalarKernelEstimates
-import analysis.irrational_rotation.analysis.ScalarEndpointKernelBounds
-import analysis.irrational_rotation.sampling.ScalarSamplingJensen
-import analysis.irrational_rotation.sampling.ScalarSamplingEndpointVariation
+import Analysis.IrrationalRotation.Model.ScalarKernelEstimates
+import Analysis.IrrationalRotation.Analysis.ScalarEndpointKernelBounds
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingJensen
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingEndpointVariation
 
 namespace OAI
 

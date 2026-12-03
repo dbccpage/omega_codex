@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.UnbundledGroup
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.Data
+import AlgebraicGeometry.Picard.Homomorphisms.UnbundledGroup
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.Data
 
 /-! # Unbundled Dual Data -/
 

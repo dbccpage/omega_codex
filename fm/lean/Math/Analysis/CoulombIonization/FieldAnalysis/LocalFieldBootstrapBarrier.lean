@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.LocalHistoryWeightsBarrier
+import Analysis.CoulombIonization.RadialBounds.LocalHistoryWeightsBarrier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkControl
-import computability.near_square_root.ScheduleChunkPhases
+import Computability.NearSquareRoot.ScheduleChunkControl
+import Computability.NearSquareRoot.ScheduleChunkPhases
 
 /-!
 # Peak heights in the physical chunk controller

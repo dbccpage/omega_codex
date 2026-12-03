@@ -1,7 +1,7 @@
-import combinatorics.progressions.linear.CoordinateProjectionBounds
-import combinatorics.progressions.linear.RescaledLieBasis
-import combinatorics.progressions.nilpotent.RationalBCHProducts
-import combinatorics.progressions.polynomial.RankPolynomialFactorization
+import Combinatorics.Progressions.Linear.CoordinateProjectionBounds
+import Combinatorics.Progressions.Linear.RescaledLieBasis
+import Combinatorics.Progressions.Nilpotent.RationalBCHProducts
+import Combinatorics.Progressions.Polynomial.RankPolynomialFactorization
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.TotalCoefficientComposition
-import number_theory.padic_hodge.geometric_comparison.TruncatedFunctorIso
-import number_theory.padic_hodge.geometric_comparison.ExactHomology
-import number_theory.padic_hodge.integral_comparison.InverseCoordinateHomology
-import algebraic_geometry.comparison.betti.finite.TotalFunctor
+import NumberTheory.PadicHodge.GeometricComparison.TotalCoefficientComposition
+import NumberTheory.PadicHodge.GeometricComparison.TruncatedFunctorIso
+import NumberTheory.PadicHodge.GeometricComparison.ExactHomology
+import NumberTheory.PadicHodge.IntegralComparison.InverseCoordinateHomology
+import AlgebraicGeometry.Comparison.Betti.Finite.TotalFunctor
 
 /-! # Natural Total Coefficient -/
 

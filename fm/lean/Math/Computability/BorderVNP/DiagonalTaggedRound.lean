@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSeedTags
-import computability.border_vnp.PackedDenseNames
+import Computability.BorderVNP.DiagonalSeedTags
+import Computability.BorderVNP.PackedDenseNames
 
 /-! # Actual public pool splitting and simultaneous profile insertion on tagged boxes -/
 

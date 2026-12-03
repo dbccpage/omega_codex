@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.PairedFrequencyActualBudgetBasic
+import NumberTheory.Ostmann.Arithmetic.PairedFrequencyActualBudgetBasic
 
 namespace OAI
 

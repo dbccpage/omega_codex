@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingReducedOuterComparison
-import number_theory.ostmann.arithmetic.MovingReducedPageAverage
+import NumberTheory.Ostmann.Arithmetic.MovingReducedOuterComparison
+import NumberTheory.Ostmann.Arithmetic.MovingReducedPageAverage
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPeerChronology
-import hierarchy.DescentTerminalNeighborVolume
+import Hierarchy.DescentTerminalPeerChronology
+import Hierarchy.DescentTerminalNeighborVolume
 
 namespace OAI
 /-! # Recover the source-order key at either printed wing, including self loops -/

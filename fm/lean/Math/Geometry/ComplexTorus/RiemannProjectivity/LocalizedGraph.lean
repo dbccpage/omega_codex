@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.GraphGermsOn
-import geometry.complex_torus.riemann_projectivity.SmoothKernelQuotientLocal
+import Geometry.ComplexTorus.RiemannProjectivity.GraphGermsOn
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothKernelQuotientLocal
 
 /-! # Localized Graph -/
 

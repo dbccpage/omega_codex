@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.supported.SectionsExcision
-import number_theory.padic_hodge.integral_comparison.bounded_open.FlasqueComplex
+import NumberTheory.PadicHodge.IntegralComparison.Supported.SectionsExcision
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.FlasqueComplex
 
 /-! # Sections -/
 

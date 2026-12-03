@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cannon.plane_topology.InteriorBallCover
-import geometry.cannon.circle_packing.OpenEuclideanFan
-import geometry.cannon.planar_graphs.CutOrder
+import Geometry.Cannon.PlaneTopology.InteriorBallCover
+import Geometry.Cannon.CirclePacking.OpenEuclideanFan
+import Geometry.Cannon.PlanarGraphs.CutOrder
 
 namespace OAI
 

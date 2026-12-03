@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.NativeProductVerticalization
+import Combinatorics.Progressions.Estimates.NativeProductVerticalization
 
 namespace OAI
 

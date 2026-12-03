@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAExternalSeedRead
+import Computability.BorderVNP.RoutingISAExternalSeedRead
 
 /-! # Native seed-prefix execution and memory image -/
 

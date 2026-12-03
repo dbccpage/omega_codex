@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.PositiveQuadraticWitness
-import number_theory.ostmann.quadratic_center.SmallPositiveQuadratic
+import NumberTheory.Ostmann.QuadraticCenter.PositiveQuadraticWitness
+import NumberTheory.Ostmann.QuadraticCenter.SmallPositiveQuadratic
 
 namespace OAI
 

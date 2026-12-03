@@ -1,5 +1,5 @@
-import number_theory.two_point.walks.RetainedComplexBlock
-import number_theory.two_point.walks.RetainedEdgeRows
+import NumberTheory.TwoPoint.Walks.RetainedComplexBlock
+import NumberTheory.TwoPoint.Walks.RetainedEdgeRows
 
 namespace OAI
 

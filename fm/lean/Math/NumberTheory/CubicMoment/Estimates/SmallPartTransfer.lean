@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallPartGeometry
-import number_theory.cubic_moment.estimates.LogSmallTwist
+import NumberTheory.CubicMoment.Estimates.SmallPartGeometry
+import NumberTheory.CubicMoment.Estimates.LogSmallTwist
 
 namespace OAI
 

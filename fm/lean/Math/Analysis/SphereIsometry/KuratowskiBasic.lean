@@ -1,4 +1,4 @@
-import analysis.sphere_isometry.DiameterBounds
+import Analysis.SphereIsometry.DiameterBounds
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Order.ConditionallyCompleteLattice.Basic
 import Mathlib.Tactic.Linarith

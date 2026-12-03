@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.TangentBracket
+import NumberTheory.Quaternion.Arithmetic.TangentBracket
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
 /-! # Matrix Scalar Restriction -/

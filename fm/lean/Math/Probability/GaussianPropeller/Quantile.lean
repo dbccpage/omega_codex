@@ -1,4 +1,4 @@
-import probability.gaussian_propeller.HeatConvolution
+import Probability.GaussianPropeller.HeatConvolution
 
 namespace OAI
 

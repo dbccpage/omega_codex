@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.compactness.PeriodicSourceBound
-import mathematical_physics.boltzmann.jets.TorusChart
+import MathematicalPhysics.Boltzmann.Compactness.PeriodicSourceBound
+import MathematicalPhysics.Boltzmann.Jets.TorusChart
 
 namespace OAI
 

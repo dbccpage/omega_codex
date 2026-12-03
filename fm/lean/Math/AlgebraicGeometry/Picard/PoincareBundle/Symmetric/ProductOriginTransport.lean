@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.FrameProducts
-import algebraic_geometry.picard.poincare_bundle.line.IsoRatios
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.FrameProducts
+import AlgebraicGeometry.Picard.PoincareBundle.Line.IsoRatios
 
 /-! # Product Origin Transport -/
 

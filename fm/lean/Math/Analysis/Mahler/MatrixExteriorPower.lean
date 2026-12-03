@@ -1,4 +1,4 @@
-import analysis.mahler.NormExteriorPower
+import Analysis.Mahler.NormExteriorPower
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
 namespace OAI

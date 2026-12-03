@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldGaussianTransformLaw
-import probability.invariant_ising.fields.FieldSpinLinear
+import Probability.InvariantIsing.Fields.FieldGaussianTransformLaw
+import Probability.InvariantIsing.Fields.FieldSpinLinear
 import Mathlib.MeasureTheory.Group.IntegralConvolution
 
 namespace OAI

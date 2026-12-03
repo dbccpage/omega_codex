@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.ActiveScaleBallSelection
-import analysis.riesz_rectifiability.restart.ActiveRegionPositiveScaleProjectionCharts
-import analysis.riesz_rectifiability.surfaces.ChartNormalCone
-import analysis.riesz_rectifiability.flatness.GreedyAffineAnchors
+import Analysis.RieszRectifiability.Restart.ActiveScaleBallSelection
+import Analysis.RieszRectifiability.Restart.ActiveRegionPositiveScaleProjectionCharts
+import Analysis.RieszRectifiability.Surfaces.ChartNormalCone
+import Analysis.RieszRectifiability.Flatness.GreedyAffineAnchors
 
 namespace OAI
 

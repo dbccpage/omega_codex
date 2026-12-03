@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeSourceUnitsNorms
-import number_theory.ostmann.characters.TemplateAmplitudeSourceUnitsSplit
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeSourceUnitsNorms
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeSourceUnitsSplit
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.EtaleDescentLocal
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EtaleDescentLocal
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Group Descent Is -/

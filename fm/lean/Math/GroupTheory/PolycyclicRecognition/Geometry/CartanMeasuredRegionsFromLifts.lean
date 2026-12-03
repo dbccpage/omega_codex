@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.analysis.MeasuredRegionsFromCoordinates
-import group_theory.polycyclic_recognition.analysis.MeasuredProbeRegions
-import group_theory.polycyclic_recognition.analysis.ProbeRestrictionComposition
+import GroupTheory.PolycyclicRecognition.Analysis.MeasuredRegionsFromCoordinates
+import GroupTheory.PolycyclicRecognition.Analysis.MeasuredProbeRegions
+import GroupTheory.PolycyclicRecognition.Analysis.ProbeRestrictionComposition
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Lean.Elab.Tactic.Omega
 import Mathlib.Data.List.Induction
-import computability.bin_packing.computation.MachineHorner
-import computability.bin_packing.packing.FractionWidth
-import computability.bin_packing.packing.K4Graph
-import computability.bin_packing.reductions.BinaryTokenMachine
+import Computability.BinPacking.Computation.MachineHorner
+import Computability.BinPacking.Packing.FractionWidth
+import Computability.BinPacking.Packing.K4Graph
+import Computability.BinPacking.Reductions.BinaryTokenMachine
 
 namespace OAI
 

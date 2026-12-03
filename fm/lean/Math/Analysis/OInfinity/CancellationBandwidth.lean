@@ -1,4 +1,4 @@
-import analysis.o_infinity.CornerContractionPath
+import Analysis.OInfinity.CornerContractionPath
 
 namespace OAI
 

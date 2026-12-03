@@ -1,5 +1,5 @@
-import computability.border_vnp.CubePhysicalOperandLedger
-import computability.border_vnp.CubePhysicalAlignedClaims
+import Computability.BorderVNP.CubePhysicalOperandLedger
+import Computability.BorderVNP.CubePhysicalAlignedClaims
 
 /-! # The length-aligned native subtotal program serializes the physical path's monomial data
 

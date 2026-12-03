@@ -1,4 +1,4 @@
-import algebra.depth_five.BinomialRatios
+import Algebra.DepthFive.BinomialRatios
 
 namespace OAI
 

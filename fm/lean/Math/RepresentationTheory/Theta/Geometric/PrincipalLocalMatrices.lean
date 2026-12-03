@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.local.MatrixLattice
+import RepresentationTheory.Theta.Geometric.Local.MatrixLattice
 
 /-! # Principal Local Matrices -/
 

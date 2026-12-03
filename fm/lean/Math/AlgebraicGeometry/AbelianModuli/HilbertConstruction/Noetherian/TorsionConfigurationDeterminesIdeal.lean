@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.noetherian.TorsionSectionDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.EmbeddedTorsionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Noetherian.TorsionSectionDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.EmbeddedTorsionDetection
 
 /-! # Torsion Configuration Determines Ideal -/
 

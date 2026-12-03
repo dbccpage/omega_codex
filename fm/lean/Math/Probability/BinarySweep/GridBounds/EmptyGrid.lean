@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.analytic.ComplexGrid
-import probability.binary_sweep.conditional.MomentOperatorBound
-import probability.binary_sweep.conditional.MainMomentInterface
+import Probability.BinarySweep.Analytic.ComplexGrid
+import Probability.BinarySweep.Conditional.MomentOperatorBound
+import Probability.BinarySweep.Conditional.MainMomentInterface
 
 namespace OAI
 

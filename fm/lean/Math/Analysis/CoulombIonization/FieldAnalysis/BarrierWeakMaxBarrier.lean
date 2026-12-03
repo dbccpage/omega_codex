@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.variational.CoulombTestCharge
-import analysis.coulomb_ionization.radial_bounds.BarrierSmoothMaxBarrier
+import Analysis.CoulombIonization.Variational.CoulombTestCharge
+import Analysis.CoulombIonization.RadialBounds.BarrierSmoothMaxBarrier
 
 namespace OAI
 

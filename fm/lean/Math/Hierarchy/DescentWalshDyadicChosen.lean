@@ -1,6 +1,6 @@
-import hierarchy.DescentWalshLaneMedian
-import hierarchy.DescentWalshDyadicBudget
-import hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentWalshLaneMedian
+import Hierarchy.DescentWalshDyadicBudget
+import Hierarchy.DescentPackedWalshPrice
 
 namespace OAI
 /-! # The fee of the installed power-of-two batch widths at every score precision -/

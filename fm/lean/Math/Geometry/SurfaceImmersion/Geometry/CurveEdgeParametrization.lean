@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CurveEdgeWitness
-import geometry.surface_immersion.atlas.LineChartEndpointObstruction
+import Geometry.SurfaceImmersion.Geometry.CurveEdgeWitness
+import Geometry.SurfaceImmersion.Atlas.LineChartEndpointObstruction
 
 namespace OAI
 

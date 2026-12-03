@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingRestoredPrimeLaws
+import NumberTheory.Ostmann.Arithmetic.MovingRestoredPrimeLaws
 
 namespace OAI
 

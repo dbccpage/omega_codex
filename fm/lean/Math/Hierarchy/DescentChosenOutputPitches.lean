@@ -1,5 +1,5 @@
-import hierarchy.DescentChosenRegisteredDate
-import hierarchy.DescentRegisteredPrimitiveFunding
+import Hierarchy.DescentChosenRegisteredDate
+import Hierarchy.DescentRegisteredPrimitiveFunding
 
 namespace OAI
 /-! # Independently paid physical role and operand return buses on a selected ordinary date -/

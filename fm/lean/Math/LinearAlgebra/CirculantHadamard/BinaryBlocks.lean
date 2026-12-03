@@ -1,6 +1,6 @@
-import linear_algebra.circulant_hadamard.Basic
-import linear_algebra.circulant_hadamard.CyclicRing
-import linear_algebra.circulant_hadamard.CyclicPolynomial
+import LinearAlgebra.CirculantHadamard.Basic
+import LinearAlgebra.CirculantHadamard.CyclicRing
+import LinearAlgebra.CirculantHadamard.CyclicPolynomial
 import Mathlib.Data.Nat.Prime.Basic
 import Mathlib.Basic.Complex.Basic
 import Mathlib.Tactic.FinCases

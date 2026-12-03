@@ -1,4 +1,4 @@
-import computability.vpvnp.StructuredStackClock
+import Computability.VPVNP.StructuredStackClock
 
 /-!
 # Bounding all branches of a structured stack program

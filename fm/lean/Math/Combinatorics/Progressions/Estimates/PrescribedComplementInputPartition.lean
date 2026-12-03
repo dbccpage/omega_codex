@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PrescribedCoveredInputPartition
+import Combinatorics.Progressions.Estimates.PrescribedCoveredInputPartition
 
 namespace OAI
 

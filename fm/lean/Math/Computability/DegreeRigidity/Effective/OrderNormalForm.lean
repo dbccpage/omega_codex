@@ -1,4 +1,4 @@
-import computability.degree_rigidity.syntax.CertificateMatrix
+import Computability.DegreeRigidity.Syntax.CertificateMatrix
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.fourier_l_log_l.compress.Schedule
-import analysis.fourier_l_log_l.compress.Phase
-import analysis.fourier_l_log_l.compress.Low
+import Analysis.FourierLLogL.Compress.Schedule
+import Analysis.FourierLLogL.Compress.Phase
+import Analysis.FourierLLogL.Compress.Low
 
 open Function Filter Set
 open scoped BigOperators

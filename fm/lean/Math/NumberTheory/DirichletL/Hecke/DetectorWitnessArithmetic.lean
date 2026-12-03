@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.hecke.Euler
+import NumberTheory.DirichletL.Hecke.Euler
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.fourier.SpatialFourierTests
-import measure_theory.falconer.graphs.SourceSpatialEnergy
+import MeasureTheory.Falconer.Fourier.SpatialFourierTests
+import MeasureTheory.Falconer.Graphs.SourceSpatialEnergy
 
 namespace OAI
 

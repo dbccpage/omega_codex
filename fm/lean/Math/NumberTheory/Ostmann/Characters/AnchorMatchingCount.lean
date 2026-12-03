@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import number_theory.ostmann.characters.AnchorPairCode
-import number_theory.ostmann.tree.PartitionMatching
+import NumberTheory.Ostmann.Characters.AnchorPairCode
+import NumberTheory.Ostmann.Tree.PartitionMatching
 
 namespace OAI
 

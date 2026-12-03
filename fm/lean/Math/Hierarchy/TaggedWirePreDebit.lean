@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedStockConservation
-import hierarchy.TaggedWireFixedGoodsChange
+import Hierarchy.ProbeFixedStockConservation
+import Hierarchy.TaggedWireFixedGoodsChange
 
 namespace OAI
 /-! # Funding each measured debit using the preceding native stock word -/

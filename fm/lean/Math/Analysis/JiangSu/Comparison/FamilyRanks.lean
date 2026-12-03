@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.Ranks
-import analysis.jiang_su.nonunital.Hereditary
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.Ranks
+import Analysis.JiangSu.Nonunital.Hereditary
 
 namespace OAI
 

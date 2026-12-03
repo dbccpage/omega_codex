@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.encoding.WireAppend
-import analysis.matrix_signing.machines.FixedCopySpec
-import analysis.matrix_signing.matrices.MatrixReadProgram
+import Analysis.MatrixSigning.Encoding.WireAppend
+import Analysis.MatrixSigning.Machines.FixedCopySpec
+import Analysis.MatrixSigning.Matrices.MatrixReadProgram
 
 namespace OAI
 

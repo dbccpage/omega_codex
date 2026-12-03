@@ -1,5 +1,5 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.EllipseMesh
+import Probability.CriticalPercolation.GraphGeometry.EllipseMesh
 
 namespace OAI
 

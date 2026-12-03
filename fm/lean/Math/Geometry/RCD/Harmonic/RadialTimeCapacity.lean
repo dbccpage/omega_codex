@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RadialTimeCompression
-import geometry.rcd.coordinates.Proper
+import Geometry.RCD.Transport.RadialTimeCompression
+import Geometry.RCD.Coordinates.Proper
 
 namespace OAI
 

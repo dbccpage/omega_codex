@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.CombinedQuadraticTargetBounds
-import geometry.surface_immersion.correction.PolynomialInputNorm
+import Geometry.SurfaceImmersion.Geometry.CombinedQuadraticTargetBounds
+import Geometry.SurfaceImmersion.Correction.PolynomialInputNorm
 
 namespace OAI
 

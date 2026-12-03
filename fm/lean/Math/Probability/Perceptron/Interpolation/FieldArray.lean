@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.variational.FieldDerivative
+import Probability.Perceptron.Variational.FieldDerivative
 
 namespace OAI
 

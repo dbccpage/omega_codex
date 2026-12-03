@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.TemplateOneSidedCancellationCoreData
+import NumberTheory.Ostmann.Characters.TemplateOneSidedCancellationCoreData
 
 namespace OAI
 

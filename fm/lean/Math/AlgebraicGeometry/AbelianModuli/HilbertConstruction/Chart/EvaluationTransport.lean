@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Generators
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.Naturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Generators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.Naturality
 
 /-! # Evaluation Transport -/
 

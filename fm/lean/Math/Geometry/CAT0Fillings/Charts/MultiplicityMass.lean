@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.Model
-import geometry.cat0_fillings.charts.DensityPush
-import geometry.cat0_fillings.charts.LinearMass
-import geometry.cat0_fillings.currents.MassBounds
+import Geometry.CAT0Fillings.Model
+import Geometry.CAT0Fillings.Charts.DensityPush
+import Geometry.CAT0Fillings.Charts.LinearMass
+import Geometry.CAT0Fillings.Currents.MassBounds
 
 namespace OAI
 

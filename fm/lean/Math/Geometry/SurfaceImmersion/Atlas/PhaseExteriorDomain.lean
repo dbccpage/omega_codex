@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SurfacePhaseCharts
-import geometry.surface_immersion.geometry.CurveSecondFields
+import Geometry.SurfaceImmersion.Atlas.SurfacePhaseCharts
+import Geometry.SurfaceImmersion.Geometry.CurveSecondFields
 
 namespace OAI
 

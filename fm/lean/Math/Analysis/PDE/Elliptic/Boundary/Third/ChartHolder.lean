@@ -1,7 +1,7 @@
-import analysis.pde.elliptic.boundary.third.ComposeTensor
-import analysis.normed.function.holder.boundary.ChartJets
-import analysis.normed.function.holder.boundary.HolderPullback
-import analysis.normed.function.holder.boundary.FixedHolder
+import Analysis.PDE.Elliptic.Boundary.Third.ComposeTensor
+import Analysis.Normed.Function.Holder.Boundary.ChartJets
+import Analysis.Normed.Function.Holder.Boundary.HolderPullback
+import Analysis.Normed.Function.Holder.Boundary.FixedHolder
 
 /-! Uniform transport of the actual third derivative through a fixed
 smooth boundary chart. The coefficient of the unknown third-jet norm is

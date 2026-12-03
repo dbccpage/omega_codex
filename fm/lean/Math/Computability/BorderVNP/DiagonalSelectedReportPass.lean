@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSelectedReportBounds
-import computability.border_vnp.DiagonalScheduledCorePassing
+import Computability.BorderVNP.DiagonalSelectedReportBounds
+import Computability.BorderVNP.DiagonalScheduledCorePassing
 
 /-! # Checked private rows of a surviving selected signed path -/
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleGeneratorTM2
-import computability.near_square_root.ShortWordSpace
+import Computability.NearSquareRoot.ScheduleGeneratorTM2
+import Computability.NearSquareRoot.ShortWordSpace
 import Mathlib.Computability.TuringMachine.ToPartrec
 
 /-!

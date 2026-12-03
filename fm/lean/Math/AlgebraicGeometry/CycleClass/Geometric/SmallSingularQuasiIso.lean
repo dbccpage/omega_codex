@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.EventuallySmall
-import algebraic_geometry.cycle_class.geometric.SmallSubdivisionHomotopy
-import algebraic_geometry.cycle_class.geometric.BinarySmallInclusion
+import AlgebraicGeometry.CycleClass.Geometric.EventuallySmall
+import AlgebraicGeometry.CycleClass.Geometric.SmallSubdivisionHomotopy
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallInclusion
 
 /-! # Small Singular Quasi Iso -/
 

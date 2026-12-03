@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PointedParameters
-import number_theory.padic_hodge.integral_comparison.AlgebraEquivRegularSequence
-import number_theory.padic_hodge.integral_comparison.AlgebraEquivDifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PointedParameters
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraEquivRegularSequence
+import NumberTheory.PadicHodge.IntegralComparison.AlgebraEquivDifferentialBasis
 
 /-! # Pointed Parameter Geometry -/
 

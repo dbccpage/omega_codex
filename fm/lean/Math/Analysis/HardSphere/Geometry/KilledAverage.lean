@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.geometry.NormSqLpIntegral
-import analysis.hard_sphere.orbitals.StrongContractionLimitDense
-import analysis.hard_sphere.bridges.WienerStart
+import Analysis.HardSphere.Geometry.NormSqLpIntegral
+import Analysis.HardSphere.Orbitals.StrongContractionLimitDense
+import Analysis.HardSphere.Bridges.WienerStart
 
 namespace OAI
 

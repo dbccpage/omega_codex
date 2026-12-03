@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.thermal.Stretch
-import analysis.fourier_l_log_l.thermal.Flat
+import Analysis.FourierLLogL.Thermal.Stretch
+import Analysis.FourierLLogL.Thermal.Flat
 
 /-! # Update records and validity -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.DenseCorrelationPairs
+import Combinatorics.Progressions.Estimates.DenseCorrelationPairs
 
 namespace OAI
 

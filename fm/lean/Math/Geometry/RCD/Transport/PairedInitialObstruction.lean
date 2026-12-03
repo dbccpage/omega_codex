@@ -1,7 +1,7 @@
-import geometry.rcd.transport.CompressedEvaluationInverse
-import geometry.rcd.transport.ObservableSubplans
-import geometry.rcd.transport.InitialEntropyObstruction
-import geometry.rcd.coordinates.NormalizedSubplanData
+import Geometry.RCD.Transport.CompressedEvaluationInverse
+import Geometry.RCD.Transport.ObservableSubplans
+import Geometry.RCD.Transport.InitialEntropyObstruction
+import Geometry.RCD.Coordinates.NormalizedSubplanData
 
 namespace OAI
 

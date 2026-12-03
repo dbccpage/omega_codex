@@ -1,4 +1,4 @@
-import measure_theory.falconer.recursion.ThreeIntervalProduct
+import MeasureTheory.Falconer.Recursion.ThreeIntervalProduct
 import Mathlib.Tactic.IntervalCases
 
 namespace OAI

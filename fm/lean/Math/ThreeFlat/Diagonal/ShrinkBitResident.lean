@@ -1,6 +1,6 @@
-import three_flat.diagonal.ShrinkBitLookup
-import three_flat.diagonal.CompressorResidentInput
-import three_flat.diagonal.CompressorSupplyPhysicalRead
+import ThreeFlat.Diagonal.ShrinkBitLookup
+import ThreeFlat.Diagonal.CompressorResidentInput
+import ThreeFlat.Diagonal.CompressorSupplyPhysicalRead
 
 namespace OAI
 /-! # Relocating a live shrink stage to an occupied site's geometry registers -/

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistoryPairVariableBAverageError
-import number_theory.ostmann.arithmetic.HistoryPairVariableBAverageNonzero
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBAverageError
+import NumberTheory.Ostmann.Arithmetic.HistoryPairVariableBAverageNonzero
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.cartier.IdealEquation
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IdealEquation
 
 /-! # Ideal Subopen Equation -/
 

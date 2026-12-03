@@ -1,7 +1,7 @@
-import computability.near_square_root.PrecisionLayers
-import computability.near_square_root.PhysicalWalshPieceExecution
-import computability.near_square_root.PhysicalWalshPieceIdeal
-import computability.near_square_root.PrecisionNodeChild
+import Computability.NearSquareRoot.PrecisionLayers
+import Computability.NearSquareRoot.PhysicalWalshPieceExecution
+import Computability.NearSquareRoot.PhysicalWalshPieceIdeal
+import Computability.NearSquareRoot.PrecisionNodeChild
 
 /-! # Rounding along the generated list of even Walsh pieces
 

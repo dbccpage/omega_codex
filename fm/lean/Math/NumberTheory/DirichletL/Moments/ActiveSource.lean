@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.SecondLocalization
+import NumberTheory.DirichletL.Moments.SecondLocalization
 
 namespace OAI
 

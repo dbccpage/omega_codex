@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.HomogenizedPolynomialSection
-import combinatorics.chromatic.histories.LocalHistoryFormula
+import Combinatorics.Chromatic.GradedAlgebra.HomogenizedPolynomialSection
+import Combinatorics.Chromatic.Histories.LocalHistoryFormula
 
 namespace OAI
 

@@ -1,11 +1,11 @@
-import number_theory.dirichlet_l.energy.CanonicalErrorPaid
-import number_theory.dirichlet_l.energy.ChildEnvelopeFitting
-import number_theory.dirichlet_l.moments.FirstAmplifiedPaidReserve
-import number_theory.dirichlet_l.energy.CanonicalMainPaid
-import number_theory.dirichlet_l.energy.CanonicalNestedReference
-import number_theory.dirichlet_l.energy.ActiveChildRestoration
-import number_theory.dirichlet_l.moments.FirstAmplifiedPaidAdmission
-import number_theory.dirichlet_l.energy.AmplifiedRayDictionary
+import NumberTheory.DirichletL.Energy.CanonicalErrorPaid
+import NumberTheory.DirichletL.Energy.ChildEnvelopeFitting
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPaidReserve
+import NumberTheory.DirichletL.Energy.CanonicalMainPaid
+import NumberTheory.DirichletL.Energy.CanonicalNestedReference
+import NumberTheory.DirichletL.Energy.ActiveChildRestoration
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPaidAdmission
+import NumberTheory.DirichletL.Energy.AmplifiedRayDictionary
 
 namespace OAI
 

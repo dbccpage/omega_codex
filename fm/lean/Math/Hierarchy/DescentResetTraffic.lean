@@ -1,6 +1,6 @@
-import hierarchy.DescentIntegralSiteLoad
-import hierarchy.DescentResetPlacement
-import hierarchy.DescentPackMass
+import Hierarchy.DescentIntegralSiteLoad
+import Hierarchy.DescentResetPlacement
+import Hierarchy.DescentPackMass
 
 namespace OAI
 /-! # Measured symmetric old-core traffic for both sides of the real reset -/

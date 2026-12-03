@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.canonical.QuotientSectionMorphism
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionDataBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph.PresentationSectionData
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.PresentationAmpleBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Canonical.QuotientSectionMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionDataBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Graph.PresentationSectionData
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.PresentationAmpleBundle
 
 /-! # Coordinate Section Data -/
 

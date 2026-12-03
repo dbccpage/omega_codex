@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.ResidueFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.ModelResidueLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.TrivialFieldSectionDimension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.ResidueFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.ModelResidueLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TrivialFieldSectionDimension
 
 /-! # Minimal Rank -/
 

@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveZeroTerms
+import NumberTheory.TwoPointCorrelations.ModFiveZeroTerms
 
 namespace OAI
 

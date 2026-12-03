@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.flows.NonautonomousManifoldFlow
+import Geometry.BallPacking.Flows.NonautonomousManifoldFlow
 
 namespace OAI
 

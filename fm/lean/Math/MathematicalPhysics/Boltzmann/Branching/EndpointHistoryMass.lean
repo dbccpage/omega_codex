@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.CentralRetainedLimit
-import mathematical_physics.boltzmann.branching.DampedEndpointHistories
-import mathematical_physics.boltzmann.compactness.LocalizedBlockComparison
+import MathematicalPhysics.Boltzmann.Branching.CentralRetainedLimit
+import MathematicalPhysics.Boltzmann.Branching.DampedEndpointHistories
+import MathematicalPhysics.Boltzmann.Compactness.LocalizedBlockComparison
 import Mathlib.Topology.MetricSpace.Sequences
 
 namespace OAI

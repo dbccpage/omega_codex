@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberPointEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberPointEquality
 
 /-! # Fiber Point Transport Naturality -/
 

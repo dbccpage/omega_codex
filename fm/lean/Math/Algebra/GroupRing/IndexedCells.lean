@@ -1,6 +1,6 @@
 import Mathlib
-import algebra.group_ring.GraphConeCW
-import algebra.group_ring.DiskHomotopy
+import Algebra.GroupRing.GraphConeCW
+import Algebra.GroupRing.DiskHomotopy
 
 namespace OAI
 

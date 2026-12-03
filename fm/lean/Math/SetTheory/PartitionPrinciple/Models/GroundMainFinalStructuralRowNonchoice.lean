@@ -1,5 +1,5 @@
-import set_theory.partition_principle.geometry.GroundInternalNoChooserConsequences
-import set_theory.partition_principle.geometry.GroundMainFinalStructuralRowNoChooser
+import SetTheory.PartitionPrinciple.Geometry.GroundInternalNoChooserConsequences
+import SetTheory.PartitionPrinciple.Geometry.GroundMainFinalStructuralRowNoChooser
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveVirtualPairHistograms
+import Computability.VPVNP.LiveVirtualPairHistograms
 
 /-! # The physical auxiliary header fits the virtual processor bank -/
 

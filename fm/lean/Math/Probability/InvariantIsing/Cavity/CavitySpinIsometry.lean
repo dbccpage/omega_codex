@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralPermutation
-import probability.invariant_ising.cavity.CavityActualCovariance
+import Probability.InvariantIsing.Spectral.SpectralPermutation
+import Probability.InvariantIsing.Cavity.CavityActualCovariance
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPrimitiveSpace
-import hierarchy.DescentStaticWordCheap
+import Hierarchy.DescentTerminalPrimitiveSpace
+import Hierarchy.DescentStaticWordCheap
 
 namespace OAI
 /-! # Installing three finite public columns before the dated program -/

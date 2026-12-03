@@ -1,5 +1,5 @@
-import hierarchy.DescentContactSenderTicket
-import hierarchy.DescentSenderRootStencil
+import Hierarchy.DescentContactSenderTicket
+import Hierarchy.DescentSenderRootStencil
 
 namespace OAI
 /-! # Single-pass issue of the public contact's true portable sender ticket -/

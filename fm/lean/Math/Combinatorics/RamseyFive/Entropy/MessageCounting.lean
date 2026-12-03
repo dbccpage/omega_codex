@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.TreeWeights
+import Combinatorics.RamseyFive.Entropy.TreeWeights
 
 namespace OAI
 

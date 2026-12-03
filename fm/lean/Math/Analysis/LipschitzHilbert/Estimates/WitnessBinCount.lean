@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.ReferenceLineCount
-import analysis.lipschitz_hilbert.estimates.CompactWitness
+import Analysis.LipschitzHilbert.Fourier.ReferenceLineCount
+import Analysis.LipschitzHilbert.Estimates.CompactWitness
 
 namespace OAI
 

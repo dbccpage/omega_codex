@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.regularity.WeightedPerimeter
+import Geometry.CubicTorus.Regularity.WeightedPerimeter
 
 namespace OAI
 

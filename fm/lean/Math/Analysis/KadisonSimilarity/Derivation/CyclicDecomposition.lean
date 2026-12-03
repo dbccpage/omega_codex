@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.derivation.CyclicSummandColumns
-import analysis.kadison_similarity.derivation.CyclicFactorization
-import analysis.kadison_similarity.tracial.FullColumnTheorem
+import Analysis.KadisonSimilarity.Derivation.CyclicSummandColumns
+import Analysis.KadisonSimilarity.Derivation.CyclicFactorization
+import Analysis.KadisonSimilarity.Tracial.FullColumnTheorem
 import Mathlib.Data.Set.Pairwise.Chain
 import Mathlib.Order.Zorn
 

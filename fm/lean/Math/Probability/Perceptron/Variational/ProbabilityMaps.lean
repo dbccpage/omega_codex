@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.cavity.ContinuousCavityProfile
+import Probability.Perceptron.Cavity.ContinuousCavityProfile
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.HeatMetricSpeed
+import Analysis.RCDHeat.HeatMetricSpeed
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.vpvnp.PairNodeChildScan
-import computability.vpvnp.RAMProcessorReportPrefix
-import computability.vpvnp.PrimedInputRAMFlowEval
+import Computability.VPVNP.PairNodeChildScan
+import Computability.VPVNP.RAMProcessorReportPrefix
+import Computability.VPVNP.PrimedInputRAMFlowEval
 
 /-!
 # Work of the child argument scan

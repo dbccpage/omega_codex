@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.CenteredDomain
-import combinatorics.thin_trees.Restriction
+import Combinatorics.ThinTrees.Continuation.CenteredDomain
+import Combinatorics.ThinTrees.Restriction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.recovered.OrdinaryDatum
-import algebraic_geometry.picard.poincare_bundle.recovered.FiberTransport
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.OrdinaryDatum
+import AlgebraicGeometry.Picard.PoincareBundle.Recovered.FiberTransport
 
 /-! # Recovered Fibers -/
 

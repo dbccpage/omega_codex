@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.ExtensionCircuit
-import linear_algebra.finite_fourier.ProtectedCircuit
+import LinearAlgebra.FiniteFourier.ExtensionCircuit
+import LinearAlgebra.FiniteFourier.ProtectedCircuit
 import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
 
 /-! # Descent from the cyclotomic orders of the integral tensor compiler

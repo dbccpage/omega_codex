@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.CompactThreePerfect
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallPerfect
-import algebraic_geometry.hodge_conjecture.theta_cycle.UnitaryBasisCoordinates
-import representation_theory.theta.adelic.BallGeometryData
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.CompactThreePerfect
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallPerfect
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.UnitaryBasisCoordinates
+import RepresentationTheory.Theta.Adelic.BallGeometryData
 
 /-! # Archimedean Unitary Perfect -/
 

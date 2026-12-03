@@ -1,5 +1,5 @@
-import information_theory.quantum_circuit.RetainedRegularity
-import information_theory.quantum_circuit.PruningConstruction
+import InformationTheory.QuantumCircuit.RetainedRegularity
+import InformationTheory.QuantumCircuit.PruningConstruction
 
 namespace OAI
 

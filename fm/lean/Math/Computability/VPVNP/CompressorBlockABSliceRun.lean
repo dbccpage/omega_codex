@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorBlockSlices
-import computability.vpvnp.CompressorShrinkABSliceCalendar
-import computability.vpvnp.CompressorShrinkInputTerms
+import Computability.VPVNP.CompressorBlockSlices
+import Computability.VPVNP.CompressorShrinkABSliceCalendar
+import Computability.VPVNP.CompressorShrinkInputTerms
 
 /-!
 # AB interval scans in the block's physical address space

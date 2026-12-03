@@ -1,4 +1,4 @@
-import analysis.pde.schauder.calculus.schauder.PrincipalValue
+import Analysis.PDE.Schauder.Calculus.Schauder.PrincipalValue
 
 /-! A nonsharp Hölder estimate for the compensated singular integral.
 This intermediate estimate loses half the exponent; it does not assert the sharp Schauder bound.

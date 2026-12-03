@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.SchedulePairwiseReplay
+import NumberTheory.Ostmann.Construction.SchedulePairwiseReplay
 
 namespace OAI
 

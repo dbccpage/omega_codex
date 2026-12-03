@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.numerical_dimension.BirationalExtension
+import AlgebraicGeometry.NumericalDimension.BirationalExtension
 
 namespace OAI
 

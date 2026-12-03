@@ -16,7 +16,7 @@ limitations under the License.
 This file has been modified.
 -/
 
-import hodge_conjecture_cm_abelian_varieties.hodge_conjecture.lemmas.algebraic_geometry.cohomology.SingularSheafComparison
+import HodgeConjectureCMAbelianVarieties.HodgeConjecture.Lemmas.AlgebraicGeometry.Cohomology.SingularSheafComparison
 
 namespace OAI.AlgebraicTopology.Singular.SheafCochainResolution
 

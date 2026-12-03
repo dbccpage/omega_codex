@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.LiteralAffineCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.LiteralAffineCover
 import Mathlib.AlgebraicGeometry.Gluing
 
 /-! # Reduced Cover Hom Ext -/

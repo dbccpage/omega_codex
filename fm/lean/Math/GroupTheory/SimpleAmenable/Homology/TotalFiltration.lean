@@ -1,6 +1,6 @@
 import Mathlib
-import group_theory.simple_amenable.homology.ConcreteHomology
-import group_theory.simple_amenable.homology.TotalProjection
+import GroupTheory.SimpleAmenable.Homology.ConcreteHomology
+import GroupTheory.SimpleAmenable.Homology.TotalProjection
 
 namespace OAI
 

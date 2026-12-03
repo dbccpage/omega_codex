@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.CodeSetupOuterCostPolynomial
-import algorithms.subexponential_sat.sqrt_log.CodeParametersProgramBudget
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgramCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.CodeSetupOuterCostPolynomial
+import Algorithms.SubexponentialSAT.SqrtLog.CodeParametersProgramBudget
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgramCost
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Slots
+import Geometry.Hirsch.Slots
 
 noncomputable section
 

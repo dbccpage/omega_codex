@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.DualFunctor
-import algebraic_geometry.abelian_moduli.hilbert_construction.ShortComplexEndpointHomotopy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.DualFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ShortComplexEndpointHomotopy
 
 /-! # Short Complex Homotopy -/
 

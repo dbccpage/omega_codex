@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.FiniteAngularSquare
+import MeasureTheory.Falconer.Angular.FiniteAngularSquare
 
 namespace OAI
 

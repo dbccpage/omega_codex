@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.period_invariants.ExactComplexQuasiIso
+import NumberTheory.PadicHodge.PeriodInvariants.ExactComplexQuasiIso
 import Mathlib.Algebra.Homology.HomotopyCategory.DegreewiseSplit
 import Mathlib.Algebra.Homology.HomotopyCategory.MappingCocone
 import Mathlib.Algebra.Homology.HomotopyCategory.ShiftSequence

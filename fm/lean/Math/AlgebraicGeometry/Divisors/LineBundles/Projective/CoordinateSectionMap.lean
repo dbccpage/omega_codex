@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Basic
-import algebraic_geometry.divisors.line_bundles.graded.ChartRegular
-import algebraic_geometry.divisors.line_bundles.RegularRingEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Graded.ChartRegular
+import AlgebraicGeometry.Divisors.LineBundles.RegularRingEquiv
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 
 /-! # Coordinate Section Map -/

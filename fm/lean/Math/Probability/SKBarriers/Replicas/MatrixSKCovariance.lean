@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.interpolation.QuenchedEndpoint
-import probability.sk_barriers.replicas.MatrixCovarianceAlgebra
+import Probability.SKBarriers.Interpolation.QuenchedEndpoint
+import Probability.SKBarriers.Replicas.MatrixCovarianceAlgebra
 
 namespace OAI
 

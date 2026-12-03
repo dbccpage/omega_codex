@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszUnitRenormalization
-import number_theory.two_point.halasz.HalaszGeneralTwist
+import NumberTheory.TwoPoint.Halasz.HalaszUnitRenormalization
+import NumberTheory.TwoPoint.Halasz.HalaszGeneralTwist
 
 namespace OAI
 

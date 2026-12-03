@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedInheritedProfileEmit
+import Computability.BorderVNP.PackedInheritedProfileEmit
 
 /-! # Complete immutable terminal packet on the genuine shared population pass
 

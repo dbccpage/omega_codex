@@ -3,9 +3,9 @@ import Mathlib.Tactic.Abel
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Tactic.FinCases
-import hierarchy.TaggedShorterCheapCPU
-import three_flat.ram.OrdinalOpLoop
-import three_flat.ram.PhysicalExactRun
+import Hierarchy.TaggedShorterCheapCPU
+import ThreeFlat.RAM.OrdinalOpLoop
+import ThreeFlat.RAM.PhysicalExactRun
 
 namespace OAI
 /-! # Adding a tape of weighted occurrences to installed edge loads -/

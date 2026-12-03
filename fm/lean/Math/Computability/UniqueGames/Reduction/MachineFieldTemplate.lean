@@ -1,6 +1,6 @@
 import Mathlib.Data.List.TakeDrop
 import Mathlib.Tactic.DeriveFintype
-import computability.unique_games.machines.MachineTransducerCopy
+import Computability.UniqueGames.Machines.MachineTransducerCopy
 
 namespace OAI
 

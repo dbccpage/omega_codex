@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.sqrt_log_space.disjoint_reuse.SparseDFSProgram
-import algorithms.subexponential_sat.ProgramLogic
+import Algorithms.SubexponentialSAT.SqrtLogSpace.DisjointReuse.SparseDFSProgram
+import Algorithms.SubexponentialSAT.ProgramLogic
 
 /-! Resource bounds for the actual outer DFS commands.
 

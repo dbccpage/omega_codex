@@ -1,4 +1,4 @@
-import combinatorics.square_difference.IntervalTruncation
+import Combinatorics.SquareDifference.IntervalTruncation
 
 namespace OAI
 

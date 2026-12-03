@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleChunkSetup
-import computability.near_square_root.ScheduleSchoolIO
+import Computability.NearSquareRoot.ScheduleChunkSetup
+import Computability.NearSquareRoot.ScheduleSchoolIO
 
 /-!
 # Fixed register programs for the fenced product controller

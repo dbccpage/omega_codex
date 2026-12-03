@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.StratumIntegralActionAmbient
-import algebraic_geometry.abelian_moduli.reference_family.finite.StratumActionAssembly
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StratumIntegralActionAmbient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.StratumActionAssembly
 
 /-! # Integral Action Ambient -/
 

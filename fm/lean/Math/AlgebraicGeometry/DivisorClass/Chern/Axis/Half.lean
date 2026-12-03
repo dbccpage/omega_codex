@@ -1,7 +1,7 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.divisor_class.chern.PlaneHalfFillings
-import algebraic_geometry.divisor_class.chern.axis.ProductEquator
-import algebraic_geometry.divisor_class.chern.OrthantBoundaryRepresentatives
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.DivisorClass.Chern.PlaneHalfFillings
+import AlgebraicGeometry.DivisorClass.Chern.Axis.ProductEquator
+import AlgebraicGeometry.DivisorClass.Chern.OrthantBoundaryRepresentatives
 
 /-! # Half -/
 

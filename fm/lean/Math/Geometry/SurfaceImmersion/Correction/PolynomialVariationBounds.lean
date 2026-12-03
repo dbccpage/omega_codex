@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.WeightedMixedJets
-import geometry.surface_immersion.geometry.MixedJetDerivatives
-import geometry.surface_immersion.geometry.MixedJetHomogeneity
+import Geometry.SurfaceImmersion.Atlas.WeightedMixedJets
+import Geometry.SurfaceImmersion.Geometry.MixedJetDerivatives
+import Geometry.SurfaceImmersion.Geometry.MixedJetHomogeneity
 
 namespace OAI
 

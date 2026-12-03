@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RegularizedCycle
-import topology.coarse_assembly.UnrestrictedBoundedHomotopy
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RegularizedCycle
+import Topology.CoarseAssembly.UnrestrictedBoundedHomotopy
 
 namespace OAI
 

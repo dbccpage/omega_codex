@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Pebbles
+import Computability.WeisfeilerLeman.Pebbles
 
 namespace OAI
 

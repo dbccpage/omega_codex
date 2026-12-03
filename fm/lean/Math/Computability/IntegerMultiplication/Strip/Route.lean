@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Tag
+import Computability.IntegerMultiplication.Strip.Tag
 
 namespace OAI
 namespace Computability

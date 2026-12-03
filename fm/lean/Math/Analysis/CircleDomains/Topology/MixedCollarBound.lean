@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.MixedCircuitRetention
-import analysis.circle_domains.topology.JordanBoundaryBound
-import analysis.circle_domains.modulus.NormalizedUniformBounds
+import Analysis.CircleDomains.Selection.MixedCircuitRetention
+import Analysis.CircleDomains.Topology.JordanBoundaryBound
+import Analysis.CircleDomains.Modulus.NormalizedUniformBounds
 
 namespace OAI
 

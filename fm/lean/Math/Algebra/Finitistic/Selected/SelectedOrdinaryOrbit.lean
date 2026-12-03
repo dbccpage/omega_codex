@@ -1,9 +1,9 @@
-import algebra.finitistic.bimodule.BimoduleShiftedPresentation
-import algebra.finitistic.ordinary.OrdinaryFirstDerivedRetraction
-import algebra.finitistic.ordinary.OrdinaryDerivedIterates
-import algebra.finitistic.selected.SelectedShiftedRealization
-import algebra.finitistic.selected.SelectedBarPowers
-import algebra.finitistic.iteration.FunctorObjectIteration
+import Algebra.Finitistic.Bimodule.BimoduleShiftedPresentation
+import Algebra.Finitistic.Ordinary.OrdinaryFirstDerivedRetraction
+import Algebra.Finitistic.Ordinary.OrdinaryDerivedIterates
+import Algebra.Finitistic.Selected.SelectedShiftedRealization
+import Algebra.Finitistic.Selected.SelectedBarPowers
+import Algebra.Finitistic.Iteration.FunctorObjectIteration
 
 namespace OAI
 noncomputable section

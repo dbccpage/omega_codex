@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.allocation.PhysicalTaggedDensity
-import analysis.hard_sphere.allocation.PhysicalObservedMixture
-import analysis.hard_sphere.conditioning.RetainedObservation
+import Analysis.HardSphere.Allocation.PhysicalTaggedDensity
+import Analysis.HardSphere.Allocation.PhysicalObservedMixture
+import Analysis.HardSphere.Conditioning.RetainedObservation
 
 namespace OAI
 

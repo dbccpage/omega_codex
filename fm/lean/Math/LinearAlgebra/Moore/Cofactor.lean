@@ -1,4 +1,4 @@
-import linear_algebra.moore.Boundary
+import LinearAlgebra.Moore.Boundary
 
 /-! A genuine quaternionic Hermitian cofactor matrix representing the first
 variation, and its positivity on the closed positive cone. -/

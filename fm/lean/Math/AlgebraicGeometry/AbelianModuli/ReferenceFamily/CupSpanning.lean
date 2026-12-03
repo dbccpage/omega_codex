@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_variety.CupGeneration
+import AlgebraicGeometry.AbelianVariety.CupGeneration
 
 /-! # Cup Spanning -/
 

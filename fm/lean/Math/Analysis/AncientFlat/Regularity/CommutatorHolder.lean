@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.CommutatorJets
-import analysis.ancient_flat.geometry.InteriorCore
+import Analysis.AncientFlat.Regularity.CommutatorJets
+import Analysis.AncientFlat.Geometry.InteriorCore
 
 namespace OAI
 noncomputable section

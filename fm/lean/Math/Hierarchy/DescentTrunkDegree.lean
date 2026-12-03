@@ -1,4 +1,4 @@
-import hierarchy.DescentResetTrunks
+import Hierarchy.DescentResetTrunks
 import Mathlib.Data.Finset.Option
 
 namespace OAI

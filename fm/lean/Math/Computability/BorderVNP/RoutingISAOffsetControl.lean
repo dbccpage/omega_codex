@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISAOffsetMemory
+import Computability.BorderVNP.RoutingISAOffsetMemory
 
 /-! # Native cursor operations and the terminal store of an oriented leg -/
 

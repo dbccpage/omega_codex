@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.HalfProductChain
-import algebraic_geometry.divisor_class.chern.PlaneDiskBoundary
-import algebraic_geometry.divisor_class.chern.OrderedRadialNaturality
+import AlgebraicGeometry.DivisorClass.Chern.HalfProductChain
+import AlgebraicGeometry.DivisorClass.Chern.PlaneDiskBoundary
+import AlgebraicGeometry.DivisorClass.Chern.OrderedRadialNaturality
 
 /-! # Plane Product To -/
 

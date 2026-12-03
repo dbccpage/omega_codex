@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.sieve.ResidueCountDifference
+import NumberTheory.Jacobsthal.Sieve.ResidueCountDifference
 
 namespace OAI
 

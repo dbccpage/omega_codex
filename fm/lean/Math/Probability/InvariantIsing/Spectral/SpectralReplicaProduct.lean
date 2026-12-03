@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.SpectralBoundedSynchronization
-import probability.invariant_ising.arrays.QuantileReplicaProduct
+import Probability.InvariantIsing.Spectral.SpectralBoundedSynchronization
+import Probability.InvariantIsing.Arrays.QuantileReplicaProduct
 
 namespace OAI
 

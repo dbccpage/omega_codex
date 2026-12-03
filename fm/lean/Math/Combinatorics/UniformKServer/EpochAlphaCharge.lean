@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.AlphaPrepared
-import combinatorics.uniform_k_server.EpochAlphaStatic
+import Combinatorics.UniformKServer.AlphaPrepared
+import Combinatorics.UniformKServer.EpochAlphaStatic
 
 namespace OAI
 

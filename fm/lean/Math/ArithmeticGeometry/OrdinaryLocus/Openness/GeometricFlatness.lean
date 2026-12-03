@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LocalFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.LocalFlatness
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.LinearAlgebra.Basis.VectorSpace
 

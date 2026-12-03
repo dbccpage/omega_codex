@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.PreterminalVisits
+import Analysis.CircleDomains.Selection.PreterminalVisits
 import Mathlib.MeasureTheory.Measure.GiryMonad
 
 namespace OAI

@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSpillControlFields
-import hierarchy.TaggedWideSignedEndpointReads
-import hierarchy.ProtocolRAMDateSpillControlRoom
+import Hierarchy.ProbeFixedWideSpillControlFields
+import Hierarchy.TaggedWideSignedEndpointReads
+import Hierarchy.ProtocolRAMDateSpillControlRoom
 
 namespace OAI
 /-! # The signed before/preclip control words on the retained physical heap -/

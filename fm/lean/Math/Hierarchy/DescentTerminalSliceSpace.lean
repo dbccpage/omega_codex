@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalSliceMachine
-import hierarchy.DescentTerminalDatedSliceWidth
-import hierarchy.DescentDyadicSpan
+import Hierarchy.DescentTerminalSliceMachine
+import Hierarchy.DescentTerminalDatedSliceWidth
+import Hierarchy.DescentDyadicSpan
 
 namespace OAI
 /-! # Physical start, end, and tariff of the six normalized role banks -/

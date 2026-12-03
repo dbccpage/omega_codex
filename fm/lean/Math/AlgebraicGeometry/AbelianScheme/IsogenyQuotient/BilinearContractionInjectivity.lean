@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.bilinear.Contraction
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.Contraction
 
 /-! # Bilinear Contraction Injectivity -/
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ChainExecution
-import computability.multitape_weak_eth.BoundedSweep
+import Computability.MultitapeWeakETH.ChainExecution
+import Computability.MultitapeWeakETH.BoundedSweep
 
 /-! # Polynomial tape time for deterministic replay of a full candidate history -/
 

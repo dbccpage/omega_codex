@@ -1,6 +1,6 @@
-import analysis.markov_type.Renormed
-import analysis.markov_type.JConvexityBasic
-import analysis.markov_type.UniformSmoothNonsquare
+import Analysis.MarkovType.Renormed
+import Analysis.MarkovType.JConvexityBasic
+import Analysis.MarkovType.UniformSmoothNonsquare
 
 namespace OAI
 

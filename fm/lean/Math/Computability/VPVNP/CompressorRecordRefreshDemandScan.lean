@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshNewSlots
-import computability.vpvnp.DegreeRefreshPass
-import computability.vpvnp.CompressorChoicePreparation
+import Computability.VPVNP.CompressorRecordRefreshNewSlots
+import Computability.VPVNP.DegreeRefreshPass
+import Computability.VPVNP.CompressorChoicePreparation
 
 /-!
 # Dense demand vectors for the degree-refresh term reader

@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.Deriv.Pow
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.DistLEIntegral
 import Mathlib.Topology.Order.Compact
-import geometry.nodal_sets.elliptic.AnchoredIntervalBound
+import Geometry.NodalSets.Elliptic.AnchoredIntervalBound
 
 namespace OAI
 

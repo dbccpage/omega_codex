@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_support.control.ExpectedControlPayoff
-import probability.sk_support.control.GridBridge
+import Probability.SKSupport.Control.ExpectedControlPayoff
+import Probability.SKSupport.Control.GridBridge
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.WeightedIntervalMass
+import NumberTheory.Ostmann.Arithmetic.WeightedIntervalMass
 
 namespace OAI
 

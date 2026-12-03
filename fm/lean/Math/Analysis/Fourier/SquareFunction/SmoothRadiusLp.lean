@@ -1,9 +1,9 @@
-import analysis.fourier.square_function.SmoothRadiusL2
-import analysis.fourier.square_function.RemainderSpectral
-import analysis.fourier.square_function.LittlewoodPaley
-import analysis.fourier.square_function.CountableSquare
-import analysis.fourier.wave_packets.SmoothRadiusDecay
-import analysis.fourier.bochner_riesz.SchwartzKernel
+import Analysis.Fourier.SquareFunction.SmoothRadiusL2
+import Analysis.Fourier.SquareFunction.RemainderSpectral
+import Analysis.Fourier.SquareFunction.LittlewoodPaley
+import Analysis.Fourier.SquareFunction.CountableSquare
+import Analysis.Fourier.WavePackets.SmoothRadiusDecay
+import Analysis.Fourier.BochnerRiesz.SchwartzKernel
 
 open OAI.Analysis.Fourier.Wave
 

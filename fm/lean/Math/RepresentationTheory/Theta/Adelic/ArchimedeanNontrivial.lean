@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.RationalCharacterPairing
+import RepresentationTheory.Theta.Adelic.RationalCharacterPairing
 
 /-! # Archimedean Nontrivial -/
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.LocalizedScalarShell
-import measure_theory.falconer.shells.ScalarShellError
+import MeasureTheory.Falconer.Shells.LocalizedScalarShell
+import MeasureTheory.Falconer.Shells.ScalarShellError
 
 namespace OAI
 

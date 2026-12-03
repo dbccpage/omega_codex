@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedROM
-import hierarchy.TaggedWideDatedNeighborReads
-import hierarchy.ProtocolRAMCalendarMesh
+import Hierarchy.TaggedWideDatedROM
+import Hierarchy.TaggedWideDatedNeighborReads
+import Hierarchy.ProtocolRAMCalendarMesh
 
 namespace OAI
 /-! # Bounds for the original dyadically indexed role banks at an elected ballot -/

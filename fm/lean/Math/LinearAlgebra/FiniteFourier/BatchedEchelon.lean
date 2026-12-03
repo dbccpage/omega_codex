@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.BatchedQuotient
+import LinearAlgebra.FiniteFourier.BatchedQuotient
 import Mathlib.LinearAlgebra.Projection
 
 /-! # Echelon representatives of a shared row quotient -/

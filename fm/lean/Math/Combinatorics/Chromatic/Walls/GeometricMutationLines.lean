@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.WallRegrade
-import combinatorics.chromatic.quantum_torus.GeometricMutation
+import Combinatorics.Chromatic.Walls.WallRegrade
+import Combinatorics.Chromatic.QuantumTorus.GeometricMutation
 
 namespace OAI
 

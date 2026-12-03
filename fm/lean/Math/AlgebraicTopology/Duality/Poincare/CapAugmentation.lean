@@ -1,7 +1,7 @@
-import algebraic_topology.duality.poincare.ComplexManifoldCap
-import algebraic_topology.duality.poincare.EuclideanCompactCohomology
-import algebraic_topology.cohomology.singular.CubicalTriangulationComparison
-import algebraic_topology.products.Cup
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldCap
+import AlgebraicTopology.Duality.Poincare.EuclideanCompactCohomology
+import AlgebraicTopology.Cohomology.Singular.CubicalTriangulationComparison
+import AlgebraicTopology.Products.Cup
 
 /-! # Cap Augmentation -/
 

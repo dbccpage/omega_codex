@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingSelectedTemplateEnergy
-import number_theory.ostmann.arithmetic.MovingSelectedTemplateLogGood
-import number_theory.ostmann.arithmetic.MovingTemplateLogSymmetrizedEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedTemplateEnergy
+import NumberTheory.Ostmann.Arithmetic.MovingSelectedTemplateLogGood
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateLogSymmetrizedEnergy
 
 namespace OAI
 

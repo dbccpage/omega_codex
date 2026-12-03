@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.WeightedShift
+import Analysis.IrrationalRotation.Model.WeightedShift
 import Mathlib.Tactic
 
 namespace OAI

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeConjugation
-import number_theory.cubic_moment.theta.CubicThetaComplexPointMeasure
-import number_theory.cubic_moment.theta.CubicThetaAutomorphicSections
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeConjugation
+import NumberTheory.CubicMoment.Theta.CubicThetaComplexPointMeasure
+import NumberTheory.CubicMoment.Theta.CubicThetaAutomorphicSections
 
 namespace OAI
 

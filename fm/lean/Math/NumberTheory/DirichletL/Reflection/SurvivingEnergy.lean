@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.FilteredMeasure
+import NumberTheory.DirichletL.Reflection.FilteredMeasure
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.arithmetic.Programs
+import LinearAlgebra.MatrixMultiplication.Arithmetic.Programs
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.EquivFin
 

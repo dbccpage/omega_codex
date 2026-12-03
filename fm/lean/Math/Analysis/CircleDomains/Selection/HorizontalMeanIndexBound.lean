@@ -1,6 +1,6 @@
-import analysis.circle_domains.transfer.TransportedMeanIndex
-import analysis.circle_domains.sobolev.PlanarSliceIntegrals
-import analysis.circle_domains.sobolev.LipschitzIntervalPaths
+import Analysis.CircleDomains.Transfer.TransportedMeanIndex
+import Analysis.CircleDomains.Sobolev.PlanarSliceIntegrals
+import Analysis.CircleDomains.Sobolev.LipschitzIntervalPaths
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.ClosedGeometricPoint
-import arithmetic_geometry.ordinary_locus.openness.FieldMultiplicationFlat
+import ArithmeticGeometry.OrdinaryLocus.Openness.ClosedGeometricPoint
+import ArithmeticGeometry.OrdinaryLocus.Openness.FieldMultiplicationFlat
 
 /-! # Torsion Generic Count -/
 

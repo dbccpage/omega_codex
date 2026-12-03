@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingOriginalGiantWeight
-import number_theory.ostmann.arithmetic.MovingSlotRelabel
+import NumberTheory.Ostmann.Arithmetic.MovingOriginalGiantWeight
+import NumberTheory.Ostmann.Arithmetic.MovingSlotRelabel
 
 namespace OAI
 

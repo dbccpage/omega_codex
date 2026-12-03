@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.cat0_fillings.powers.PolynomialBound
-import geometry.cat0_fillings.radial.ClosedInequality
-import geometry.cat0_fillings.radial.Extension
+import Geometry.CAT0Fillings.Powers.PolynomialBound
+import Geometry.CAT0Fillings.Radial.ClosedInequality
+import Geometry.CAT0Fillings.Radial.Extension
 
 namespace OAI
 

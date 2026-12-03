@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.TangentSlopeLinearization
+import Geometry.SurfaceImmersion.Geometry.TangentSlopeLinearization
 
 namespace OAI
 

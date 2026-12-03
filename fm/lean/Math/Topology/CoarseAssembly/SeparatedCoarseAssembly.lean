@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.SeparatedIndexCoarsening
-import topology.coarse_assembly.Assembly
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.SeparatedIndexCoarsening
+import Topology.CoarseAssembly.Assembly
 
 namespace OAI
 

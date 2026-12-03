@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.profile.RadialStationaryReconstruction
+import MathematicalPhysics.DefocusingNLS.Profile.RadialStationaryReconstruction
 
 namespace OAI
 

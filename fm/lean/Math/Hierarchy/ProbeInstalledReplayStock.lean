@@ -1,7 +1,7 @@
-import hierarchy.ProbeInstalledPurchaseWords
-import hierarchy.ProbeStripQuoteStock
-import hierarchy.ProtocolRAMCalendarLiveAccounts
-import hierarchy.ProtocolRAMCalendarScalarHistory
+import Hierarchy.ProbeInstalledPurchaseWords
+import Hierarchy.ProbeStripQuoteStock
+import Hierarchy.ProtocolRAMCalendarLiveAccounts
+import Hierarchy.ProtocolRAMCalendarScalarHistory
 
 namespace OAI
 /-! # Input-derived chronological quote words at a paid reserve correction -/

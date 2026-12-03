@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TateComparisonPointEquation
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PointSpecializationFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TateComparisonPointEquation
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PointSpecializationFormula
 
 /-! # Tate Comparison Point Evaluation -/
 

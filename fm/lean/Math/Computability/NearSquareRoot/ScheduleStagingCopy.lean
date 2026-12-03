@@ -1,4 +1,4 @@
-import computability.near_square_root.ShortWordStack
+import Computability.NearSquareRoot.ShortWordStack
 
 /-!
 # Turning a staged request into physical input and output tapes

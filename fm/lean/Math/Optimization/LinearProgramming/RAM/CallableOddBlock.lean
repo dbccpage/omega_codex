@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableOddMemory
+import Optimization.LinearProgramming.RAM.CallableOddMemory
 
 /-! Simulation of a complete structured caller over the odd address and scalar registers.
 The unmodified even-register callee can be linked to native service blocks. -/

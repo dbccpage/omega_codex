@@ -1,4 +1,4 @@
-import probability.sle.stochastic.PlanarSamplingGrid
+import Probability.SLE.Stochastic.PlanarSamplingGrid
 
 namespace OAI
 

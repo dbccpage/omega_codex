@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.normal.CubicToricAmbient
+import Geometry.BallPacking.Normal.CubicToricAmbient
 
 namespace OAI
 

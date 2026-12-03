@@ -1,6 +1,6 @@
-import probability.diluted_spin.CompoundSuperposition
-import probability.diluted_spin.FullSelectedRegularity
-import probability.diluted_spin.ParameterRate
+import Probability.DilutedSpin.CompoundSuperposition
+import Probability.DilutedSpin.FullSelectedRegularity
+import Probability.DilutedSpin.ParameterRate
 
 namespace OAI
 

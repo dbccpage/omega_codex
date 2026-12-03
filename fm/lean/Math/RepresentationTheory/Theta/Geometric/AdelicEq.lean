@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.No
+import RepresentationTheory.Theta.Geometric.No
 
 /-! # Adelic Eq -/
 

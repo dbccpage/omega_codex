@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.SurfacePrimeEuler
-import algebraic_geometry.intersection_theory.projection_formula.divisor.Stalk
-import algebraic_geometry.intersection_theory.projection_formula.local.PrincipalLeft
-import algebraic_geometry.intersection_theory.projection_formula.smooth.StalkDimension
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.SurfacePrimeEuler
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Divisor.Stalk
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.PrincipalLeft
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.StalkDimension
 
 /-! # Divisor Euler -/
 

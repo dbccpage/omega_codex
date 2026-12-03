@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NormalizedCoordinateMoments
+import NumberTheory.CubicMoment.Estimates.NormalizedCoordinateMoments
 
 namespace OAI
 

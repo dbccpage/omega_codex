@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.OuterSievePowers
+import NumberTheory.CubicMoment.Estimates.OuterSievePowers
 
 namespace OAI
 

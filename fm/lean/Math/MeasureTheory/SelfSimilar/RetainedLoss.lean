@@ -1,4 +1,4 @@
-import measure_theory.self_similar.EntropyBudget
+import MeasureTheory.SelfSimilar.EntropyBudget
 
 namespace OAI
 

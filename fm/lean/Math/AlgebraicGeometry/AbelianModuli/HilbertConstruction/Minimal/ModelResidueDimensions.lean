@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.minimal.ModelTensorKoszulComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.scalar_koszul.ResidueCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Minimal.ModelTensorKoszulComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ScalarKoszul.ResidueCohomology
 
 /-! # Model Residue Dimensions -/
 

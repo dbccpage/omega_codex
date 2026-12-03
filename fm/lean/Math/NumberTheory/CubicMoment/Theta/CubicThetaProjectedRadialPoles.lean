@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaProjectedRadial
+import NumberTheory.CubicMoment.Theta.CubicThetaProjectedRadial
 import Mathlib.Analysis.Meromorphic.Basic
 
 namespace OAI

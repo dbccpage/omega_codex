@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.TopCup
-import algebraic_topology.products.CupGradedCommutativity
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.TopCup
+import AlgebraicTopology.Products.CupGradedCommutativity
 
 /-! # Top Alternating -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.matching_count.sampling.LadderL
-import combinatorics.matching_count.graphs.MatchingMap
+import Combinatorics.MatchingCount.Sampling.LadderL
+import Combinatorics.MatchingCount.Graphs.MatchingMap
 
 namespace OAI
 

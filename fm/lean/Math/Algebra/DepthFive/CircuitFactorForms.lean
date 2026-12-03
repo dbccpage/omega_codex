@@ -1,6 +1,6 @@
-import algebra.depth_five.CircuitDegreeBounds
-import algebra.depth_five.Homogeneity
-import algebra.depth_five.ProductNormalization
+import Algebra.DepthFive.CircuitDegreeBounds
+import Algebra.DepthFive.Homogeneity
+import Algebra.DepthFive.ProductNormalization
 
 namespace OAI
 

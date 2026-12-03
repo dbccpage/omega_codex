@@ -1,4 +1,4 @@
-import analysis.numerical_range.HerglotzReflection
+import Analysis.NumericalRange.HerglotzReflection
 
 namespace OAI
 

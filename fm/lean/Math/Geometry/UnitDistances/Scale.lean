@@ -1,4 +1,4 @@
-import geometry.unit_distances.Quantization
+import Geometry.UnitDistances.Quantization
 
 namespace OAI
 

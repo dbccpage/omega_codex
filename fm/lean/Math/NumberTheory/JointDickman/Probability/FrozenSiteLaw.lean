@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.SiteGoodEvent
+import NumberTheory.JointDickman.Probability.SiteGoodEvent
 
 namespace OAI
 

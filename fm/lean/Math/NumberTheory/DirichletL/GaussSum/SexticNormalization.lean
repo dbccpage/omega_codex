@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.CubicNormalization
+import NumberTheory.DirichletL.GaussSum.CubicNormalization
 
 namespace OAI
 

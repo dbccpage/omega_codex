@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.SparseBaseCodes
+import Analysis.CircleDomains.Selection.SparseBaseCodes
 import Mathlib.MeasureTheory.Measure.FiniteMeasure
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.bases.Transitions
-import analysis.mutually_unbiased.fourier.ChargeDecomposition
-import analysis.mutually_unbiased.moments.DifferentMatrices
+import Analysis.MutuallyUnbiased.Bases.Transitions
+import Analysis.MutuallyUnbiased.Fourier.ChargeDecomposition
+import Analysis.MutuallyUnbiased.Moments.DifferentMatrices
 
 namespace OAI
 

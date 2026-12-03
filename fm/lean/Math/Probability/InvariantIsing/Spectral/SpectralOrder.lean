@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralCovariance
+import Probability.InvariantIsing.Spectral.SpectralCovariance
 
 namespace OAI
 

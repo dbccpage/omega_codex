@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.borsuk.simplicial.FineCrossMapMesh
+import Geometry.Borsuk.Simplicial.FineCrossMapMesh
 
 namespace OAI
 

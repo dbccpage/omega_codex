@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.RadialGaussTail
-import number_theory.cubic_moment.estimates.RadialPrimeTailReduction
-import number_theory.cubic_moment.estimates.PrimeDyadicComparison
-import number_theory.cubic_moment.estimates.ModelPartialSummation
+import NumberTheory.CubicMoment.Estimates.RadialGaussTail
+import NumberTheory.CubicMoment.Estimates.RadialPrimeTailReduction
+import NumberTheory.CubicMoment.Estimates.PrimeDyadicComparison
+import NumberTheory.CubicMoment.Estimates.ModelPartialSummation
 
 namespace OAI
 

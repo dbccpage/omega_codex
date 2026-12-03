@@ -1,4 +1,4 @@
-import analysis.o_infinity.MaskedShift
+import Analysis.OInfinity.MaskedShift
 
 namespace OAI
 

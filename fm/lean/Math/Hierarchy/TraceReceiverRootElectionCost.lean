@@ -1,6 +1,6 @@
-import hierarchy.TraceReceiverRunCost
-import hierarchy.TraceReceiverVisitTariff
-import hierarchy.TraceResourceComposite
+import Hierarchy.TraceReceiverRunCost
+import Hierarchy.TraceReceiverVisitTariff
+import Hierarchy.TraceResourceComposite
 
 namespace OAI
 /-! # Charging the native selected loop to the exact scheduler fiber -/

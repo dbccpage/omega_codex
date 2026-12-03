@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.path_bounds.VisitCounts
-import analysis.hard_sphere.path_bounds.CertificateUnion
+import Analysis.HardSphere.PathBounds.VisitCounts
+import Analysis.HardSphere.PathBounds.CertificateUnion
 
 namespace OAI
 

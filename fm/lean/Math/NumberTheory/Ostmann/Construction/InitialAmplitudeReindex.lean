@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InitialGuardedExpectation
-import number_theory.ostmann.construction.DirectedPhaseReindex
+import NumberTheory.Ostmann.Construction.InitialGuardedExpectation
+import NumberTheory.Ostmann.Construction.DirectedPhaseReindex
 
 namespace OAI
 

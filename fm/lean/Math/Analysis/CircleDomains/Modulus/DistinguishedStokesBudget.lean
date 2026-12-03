@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.StokesBudget
+import Analysis.CircleDomains.Modulus.StokesBudget
 
 namespace OAI
 

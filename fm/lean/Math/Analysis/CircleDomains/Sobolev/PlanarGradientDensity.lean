@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.DiskLinePayment
+import Analysis.CircleDomains.Modulus.DiskLinePayment
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 import Mathlib.MeasureTheory.Function.L2Space
 

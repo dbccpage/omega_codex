@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.semigroup.SemigroupNodes18
-import representation_theory.universal_square.semigroup.SemigroupNodes15
-import representation_theory.universal_square.semigroup.SemigroupNodes16
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Semigroup.SemigroupNodes18
+import RepresentationTheory.UniversalSquare.Semigroup.SemigroupNodes15
+import RepresentationTheory.UniversalSquare.Semigroup.SemigroupNodes16
 
 namespace OAI
 

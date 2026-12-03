@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.NormalizedPicardInjection
-import algebraic_geometry.pel_moduli.integral_model.DualPoincareBaseChange
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.NormalizedPicardInjection
+import AlgebraicGeometry.PELModuli.IntegralModel.DualPoincareBaseChange
 
 /-! # Dual Poincare -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.energy.ClopenNeighborhoodComponent
+import Geometry.Cannon.Energy.ClopenNeighborhoodComponent
 
 namespace OAI
 

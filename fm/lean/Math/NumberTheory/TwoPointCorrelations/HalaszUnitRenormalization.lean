@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszPhaseSum
-import number_theory.two_point_correlations.HalaszUnitMean
+import NumberTheory.TwoPointCorrelations.HalaszPhaseSum
+import NumberTheory.TwoPointCorrelations.HalaszUnitMean
 
 namespace OAI
 

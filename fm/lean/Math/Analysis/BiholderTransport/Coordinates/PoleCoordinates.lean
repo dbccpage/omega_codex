@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.calculus.HopfGradient
+import Analysis.BiholderTransport.Calculus.HopfGradient
 
 namespace OAI
 

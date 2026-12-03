@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.PeriodProjectionNaturality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.NumberFieldAction
-import algebraic_geometry.abelian_moduli.reference_family.integral.RosatiExtension
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodProjectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.NumberFieldAction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Integral.RosatiExtension
 
 /-! # Period Field Action -/
 

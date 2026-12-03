@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.RestrictedOriginalHaarLimit
-import probability.invariant_ising.cavity.CavityUniformTreeLimit
-import probability.invariant_ising.magnetic.RestrictedOriginalTreeRegular
-import probability.invariant_ising.magnetic.RestrictedTreeRegular
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalHaarLimit
+import Probability.InvariantIsing.Cavity.CavityUniformTreeLimit
+import Probability.InvariantIsing.Magnetic.RestrictedOriginalTreeRegular
+import Probability.InvariantIsing.Magnetic.RestrictedTreeRegular
 
 namespace OAI
 

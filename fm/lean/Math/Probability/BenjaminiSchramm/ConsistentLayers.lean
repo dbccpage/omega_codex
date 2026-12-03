@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.NormalizedLayerTransport
+import Probability.BenjaminiSchramm.NormalizedLayerTransport
 
 namespace OAI
 

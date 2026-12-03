@@ -1,4 +1,4 @@
-import hierarchy.DescentSignedPrefix
+import Hierarchy.DescentSignedPrefix
 
 namespace OAI
 /-! The public tariffs count every emitted scan and actual native

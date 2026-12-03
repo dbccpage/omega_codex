@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalPreviousFieldFrame
-import hierarchy.DescentPhysicalResetDateOutput
+import Hierarchy.DescentPhysicalPreviousFieldFrame
+import Hierarchy.DescentPhysicalResetDateOutput
 
 namespace OAI
 /-! The signed successor rows from the dated rank scan survive the operand book

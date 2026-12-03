@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.archimedean.LieContinuity
-import number_theory.arithmetic_groups.lattices.archimedean.AdjointKernel
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.LieContinuity
+import NumberTheory.ArithmeticGroups.Lattices.Archimedean.AdjointKernel
 
 /-! # Adjoint Matrix Topology -/
 

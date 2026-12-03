@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeSpacePaths
-import computability.vpvnp.VerifierMachineSimulation
+import Computability.VPVNP.RAMTapeSpacePaths
+import Computability.VPVNP.VerifierMachineSimulation
 
 /-!
 # Head displacement of a literal compiled table on a choice string

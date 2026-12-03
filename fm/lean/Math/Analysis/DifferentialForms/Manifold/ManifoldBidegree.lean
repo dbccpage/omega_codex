@@ -1,5 +1,5 @@
-import analysis.differential_forms.manifold.Algebra
-import analysis.differential_forms.manifold.Bidegree
+import Analysis.DifferentialForms.Manifold.Algebra
+import Analysis.DifferentialForms.Manifold.Bidegree
 
 /-! # Manifold Bidegree -/
 

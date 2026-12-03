@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.ModularNormalization
-import analysis.kadison_kastler.ConstructedModularData
-import analysis.kadison_kastler.HilbertConjugation
+import Analysis.KadisonKastler.ModularNormalization
+import Analysis.KadisonKastler.ConstructedModularData
+import Analysis.KadisonKastler.HilbertConjugation
 
 namespace OAI
 

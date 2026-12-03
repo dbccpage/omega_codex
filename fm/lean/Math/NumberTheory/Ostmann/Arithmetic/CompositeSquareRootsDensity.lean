@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.CompositeSquareRootsLCM
-import number_theory.ostmann.arithmetic.DivisorGrowthTotient
+import NumberTheory.Ostmann.Arithmetic.CompositeSquareRootsLCM
+import NumberTheory.Ostmann.Arithmetic.DivisorGrowthTotient
 
 namespace OAI
 

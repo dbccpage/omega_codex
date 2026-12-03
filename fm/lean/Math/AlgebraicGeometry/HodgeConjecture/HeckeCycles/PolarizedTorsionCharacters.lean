@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalTorsionCharacters
-import algebraic_geometry.hodge_conjecture.hecke_cycles.CharacterCoordinates
-import algebraic_geometry.hodge_conjecture.hecke_cycles.TorsionKernelGroupIso
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.TorsionCoordinates
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalTorsionCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.CharacterCoordinates
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.TorsionKernelGroupIso
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.TorsionCoordinates
 
 /-! # Polarized Torsion Characters -/
 

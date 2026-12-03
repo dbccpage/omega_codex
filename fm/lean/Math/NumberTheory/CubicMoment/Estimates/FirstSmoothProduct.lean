@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmoothShortMoments
-import number_theory.cubic_moment.estimates.DominantFirstFactor
+import NumberTheory.CubicMoment.Estimates.SmoothShortMoments
+import NumberTheory.CubicMoment.Estimates.DominantFirstFactor
 
 namespace OAI
 

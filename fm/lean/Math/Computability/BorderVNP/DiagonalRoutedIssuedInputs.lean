@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalIssuedPrefixInputs
+import Computability.BorderVNP.DiagonalIssuedPrefixInputs
 
 /-! # Native sources on the actual restored broadcast, pins and reports -/
 

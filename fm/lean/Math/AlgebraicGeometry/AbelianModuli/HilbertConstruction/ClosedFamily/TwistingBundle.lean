@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_twisting.TwistingRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed_family.HomogeneousCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveTwisting.TwistingRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFamily.HomogeneousCoordinates
 
 /-! # Twisting Bundle -/
 

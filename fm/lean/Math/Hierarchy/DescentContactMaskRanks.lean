@@ -1,5 +1,5 @@
-import hierarchy.DescentContactPackedRank
-import hierarchy.DescentPhysicalMixedCapture
+import Hierarchy.DescentContactPackedRank
+import Hierarchy.DescentPhysicalMixedCapture
 
 namespace OAI
 /-! The rank fields in the actual nine-input emitter are the three five-input directory lookups. -/

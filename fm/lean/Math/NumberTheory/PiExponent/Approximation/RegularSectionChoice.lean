@@ -1,8 +1,8 @@
-import number_theory.pi_exponent.approximation.RegularSectionMono
-import number_theory.pi_exponent.approximation.IntegralLineSections
-import number_theory.pi_exponent.cohomology.CurveEuler
-import number_theory.pi_exponent.geometry.LineBundleProduct
-import number_theory.pi_exponent.local_algebra.AssociatedPrimeAvoidance
+import NumberTheory.PiExponent.Approximation.RegularSectionMono
+import NumberTheory.PiExponent.Approximation.IntegralLineSections
+import NumberTheory.PiExponent.Cohomology.CurveEuler
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
+import NumberTheory.PiExponent.LocalAlgebra.AssociatedPrimeAvoidance
 
 namespace OAI
 

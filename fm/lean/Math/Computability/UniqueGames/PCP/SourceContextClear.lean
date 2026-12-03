@@ -1,8 +1,8 @@
 import Mathlib.Data.List.FinRange
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.MachineDrainManyLemmas
-import computability.unique_games.pcp.SourceContextLoad
+import Computability.UniqueGames.Machines.MachineDrainManyLemmas
+import Computability.UniqueGames.PCP.SourceContextLoad
 
 namespace OAI
 

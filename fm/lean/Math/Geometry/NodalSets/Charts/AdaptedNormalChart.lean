@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.AdaptedMetricFrame
-import geometry.nodal_sets.spectral.NormalOrthonormalChart
+import Geometry.NodalSets.Charts.AdaptedMetricFrame
+import Geometry.NodalSets.Spectral.NormalOrthonormalChart
 
 namespace OAI
 

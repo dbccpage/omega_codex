@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.Joint
-import linear_algebra.spectral_books.PlacedDiagonal
+import LinearAlgebra.SpectralBooks.SiteTensor.Joint
+import LinearAlgebra.SpectralBooks.PlacedDiagonal
 
 /-! # Joint convexity of placed binary diagonals
 

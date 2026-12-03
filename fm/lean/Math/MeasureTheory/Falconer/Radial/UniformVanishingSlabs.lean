@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.VanishingSlabs
+import MeasureTheory.Falconer.Radial.VanishingSlabs
 import Mathlib.Topology.MetricSpace.ProperSpace
 
 namespace OAI

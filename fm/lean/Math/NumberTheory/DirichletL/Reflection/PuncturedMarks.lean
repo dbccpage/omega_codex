@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.PunctureAbsorption
+import NumberTheory.DirichletL.Reflection.PunctureAbsorption
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.PhysicalExitPenalty
-import analysis.circle_domains.probability.CodeLawMixtures
+import Analysis.CircleDomains.Selection.PhysicalExitPenalty
+import Analysis.CircleDomains.Probability.CodeLawMixtures
 
 namespace OAI
 

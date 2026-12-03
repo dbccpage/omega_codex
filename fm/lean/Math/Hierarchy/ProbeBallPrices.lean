@@ -1,4 +1,4 @@
-import hierarchy.ProbeInducedBall
+import Hierarchy.ProbeInducedBall
 
 namespace OAI
 /-! # Local price tests on the physical commodity, catalyst, core, and purchased wires -/

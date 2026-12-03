@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarAbsoluteNumbers
-import hierarchy.DescentOriginalResetBounds
-import hierarchy.DescentScheduledEntranceRoom
+import Hierarchy.DescentCalendarAbsoluteNumbers
+import Hierarchy.DescentOriginalResetBounds
+import Hierarchy.DescentScheduledEntranceRoom
 
 namespace OAI
 /-! The register, archive and lookup inequalities attained at one physical reset. -/

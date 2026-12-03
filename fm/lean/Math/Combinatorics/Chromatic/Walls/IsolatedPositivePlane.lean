@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.chromatic.walls.RayIncomingIdentification
-import combinatorics.chromatic.graded_algebra.TruncatedPrecisionClosure
-import combinatorics.chromatic.walls.OrderedRootReordering
-import combinatorics.chromatic.walls.DegreeIsolatedReordering
-import combinatorics.chromatic.graded_algebra.Strict
+import Combinatorics.Chromatic.Walls.RayIncomingIdentification
+import Combinatorics.Chromatic.GradedAlgebra.TruncatedPrecisionClosure
+import Combinatorics.Chromatic.Walls.OrderedRootReordering
+import Combinatorics.Chromatic.Walls.DegreeIsolatedReordering
+import Combinatorics.Chromatic.GradedAlgebra.Strict
 
 namespace OAI
 

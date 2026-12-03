@@ -1,4 +1,4 @@
-import computability.rational_hitting.QuantumMatrices
+import Computability.RationalHitting.QuantumMatrices
 
 namespace OAI
 

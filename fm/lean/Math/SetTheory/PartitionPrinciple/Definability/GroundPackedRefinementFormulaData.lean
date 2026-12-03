@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundDefinableRefinementNameGraphs
+import SetTheory.PartitionPrinciple.Forcing.GroundDefinableRefinementNameGraphs
 
 namespace OAI
 

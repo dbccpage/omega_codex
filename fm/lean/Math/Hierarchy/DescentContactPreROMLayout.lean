@@ -1,8 +1,8 @@
-import hierarchy.DescentContactProbeBook
-import hierarchy.DescentContactProbePitch
-import hierarchy.DescentContactProbeRead
-import hierarchy.DescentReservedProbeInputs
-import hierarchy.DescentResetCandidateDate
+import Hierarchy.DescentContactProbeBook
+import Hierarchy.DescentContactProbePitch
+import Hierarchy.DescentContactProbeRead
+import Hierarchy.DescentReservedProbeInputs
+import Hierarchy.DescentResetCandidateDate
 
 namespace OAI
 /-! # Physical address range of the raw public-contact marker before the peer ROM -/

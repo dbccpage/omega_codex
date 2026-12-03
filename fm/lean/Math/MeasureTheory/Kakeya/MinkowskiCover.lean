@@ -1,5 +1,5 @@
-import measure_theory.kakeya.MinkowskiDefinitions
-import measure_theory.kakeya.DirectionNets
+import MeasureTheory.Kakeya.MinkowskiDefinitions
+import MeasureTheory.Kakeya.DirectionNets
 
 open OAI.Analysis.Fourier.Wave
 

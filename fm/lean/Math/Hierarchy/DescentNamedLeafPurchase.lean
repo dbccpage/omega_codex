@@ -1,7 +1,7 @@
-import hierarchy.DescentTerminalPublicRows
-import hierarchy.DescentNamedNormalizedChart
-import hierarchy.DescentNamedNativeCaps
-import hierarchy.DescentTerminalIntegralFrontier
+import Hierarchy.DescentTerminalPublicRows
+import Hierarchy.DescentNamedNormalizedChart
+import Hierarchy.DescentNamedNativeCaps
+import Hierarchy.DescentTerminalIntegralFrontier
 
 namespace OAI
 /-! # The common row purchase for the physically named normalized histories -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentResetGateCalls
-import hierarchy.DescentRecipeFootprint
-import hierarchy.DescentBoundedBitHistory
+import Hierarchy.DescentResetGateCalls
+import Hierarchy.DescentRecipeFootprint
+import Hierarchy.DescentBoundedBitHistory
 
 namespace OAI
 /-! # Bit-addressed scalar requests on finite physical boundary ports -/

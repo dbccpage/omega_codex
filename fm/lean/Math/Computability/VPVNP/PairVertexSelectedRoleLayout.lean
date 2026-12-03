@@ -1,4 +1,4 @@
-import computability.vpvnp.PairVertexRootEntry
+import Computability.VPVNP.PairVertexRootEntry
 
 /-! # The selected argument region and role bank in the current site memory -/
 

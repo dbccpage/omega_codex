@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedMatchPrepareIssued
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedMatchPrepareIssued
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # Exact literal ROM initialization for the packed matching predecessor -/

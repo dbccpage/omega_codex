@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.BinarySmallInclusion
-import algebraic_geometry.cycle_class.geometric.SmallSingularQuasiIso
+import AlgebraicGeometry.CycleClass.Geometric.BinarySmallInclusion
+import AlgebraicGeometry.CycleClass.Geometric.SmallSingularQuasiIso
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Kernels
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 

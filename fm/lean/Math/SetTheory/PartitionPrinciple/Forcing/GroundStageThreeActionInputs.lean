@@ -1,5 +1,5 @@
-import set_theory.partition_principle.forcing.GroundFlatSuccessorNameGraphs
-import set_theory.partition_principle.transfinite.GroundStageThreeAssignmentFamilies
+import SetTheory.PartitionPrinciple.Forcing.GroundFlatSuccessorNameGraphs
+import SetTheory.PartitionPrinciple.Transfinite.GroundStageThreeAssignmentFamilies
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.InheritedMasks
+import LinearAlgebra.MatrixMultiplication.Recovery.InheritedMasks
 import Mathlib.Algebra.BigOperators.Field
 
 namespace OAI

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ShiftedProductTestError
-import combinatorics.progressions.lattices.AffineCubeCoveredProjection
+import Combinatorics.Progressions.Estimates.ShiftedProductTestError
+import Combinatorics.Progressions.Lattices.AffineCubeCoveredProjection
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeFrame
-import computability.near_square_root.InterchangeLeaf
+import Computability.NearSquareRoot.InterchangeFrame
+import Computability.NearSquareRoot.InterchangeLeaf
 
 /-! # Physical composition of the leading, middle, and trailing interchanges -/
 

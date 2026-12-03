@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.smooth.CechAnalyticCoordinates
-import number_theory.padic_hodge.integral_comparison.global.SmoothCohomologyCup
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.CechAnalyticCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Global.SmoothCohomologyCup
 
 /-! # Global Cech Product -/
 

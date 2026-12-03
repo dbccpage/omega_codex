@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalEndLocalLipschitz
-import analysis.conductivity.sobolev.CompactLipschitzH1
+import Analysis.Conductivity.Variational.PhysicalEndLocalLipschitz
+import Analysis.Conductivity.Sobolev.CompactLipschitzH1
 
 namespace OAI
 

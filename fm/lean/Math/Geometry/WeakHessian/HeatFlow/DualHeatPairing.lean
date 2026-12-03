@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CompactHeatPairing
+import Geometry.WeakHessian.HeatFlow.CompactHeatPairing
 
 namespace OAI
 

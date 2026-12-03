@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.Diagonal
-import analysis.biholder_transport.cost_geometry.SplitEndpoint
-import analysis.biholder_transport.linear_algebra.JoinCongruence
-import analysis.biholder_transport.coordinates.UniformLog
+import Analysis.BiholderTransport.LinearAlgebra.Diagonal
+import Analysis.BiholderTransport.CostGeometry.SplitEndpoint
+import Analysis.BiholderTransport.LinearAlgebra.JoinCongruence
+import Analysis.BiholderTransport.Coordinates.UniformLog
 
 namespace OAI
 

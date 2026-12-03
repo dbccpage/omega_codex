@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularFrameGeometry
-import geometry.rcd.coordinates.OpenCoordinates
+import Geometry.RCD.Coordinates.RegularFrameGeometry
+import Geometry.RCD.Coordinates.OpenCoordinates
 
 namespace OAI
 

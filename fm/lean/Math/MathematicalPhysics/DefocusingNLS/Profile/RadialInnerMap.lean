@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialScalarProfile
-import mathematical_physics.defocusing_nls.profile.RadialScalarComparison
-import mathematical_physics.defocusing_nls.profile.RadialVelocityBounds
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarProfile
+import MathematicalPhysics.DefocusingNLS.Profile.RadialScalarComparison
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVelocityBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.quivers.TestTransform
-import topology.artin_groups.complexes.InverseTwistIndex
+import Topology.ArtinGroups.Quivers.TestTransform
+import Topology.ArtinGroups.Complexes.InverseTwistIndex
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.surface_immersion.whitney.InteriorRulingSupport
-import geometry.surface_immersion.whitney.NarrowedRulingBounds
-import geometry.surface_immersion.geometry.SupportedRegularChange
-import geometry.surface_immersion.whitney.NarrowedRulingJets
+import Geometry.SurfaceImmersion.Whitney.InteriorRulingSupport
+import Geometry.SurfaceImmersion.Whitney.NarrowedRulingBounds
+import Geometry.SurfaceImmersion.Geometry.SupportedRegularChange
+import Geometry.SurfaceImmersion.Whitney.NarrowedRulingJets
 
 namespace OAI
 

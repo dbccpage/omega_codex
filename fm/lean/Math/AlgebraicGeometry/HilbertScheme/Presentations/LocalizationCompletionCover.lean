@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.flat.ProductModules
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ProductModules
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import Mathlib.RingTheory.Localization.Away.Basic

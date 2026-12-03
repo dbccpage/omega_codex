@@ -1,6 +1,6 @@
-import probability.switch_chain.PermutationPathComparison
-import probability.switch_chain.PermutationFactors
-import probability.switch_chain.SlicePermutationAction
+import Probability.SwitchChain.PermutationPathComparison
+import Probability.SwitchChain.PermutationFactors
+import Probability.SwitchChain.SlicePermutationAction
 
 namespace OAI
 

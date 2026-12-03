@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.LocalizedRieszPairingBounds
-import analysis.riesz_rectifiability.kernel.CappedBilinearError
+import Analysis.RieszRectifiability.Kernel.LocalizedRieszPairingBounds
+import Analysis.RieszRectifiability.Kernel.CappedBilinearError
 
 namespace OAI
 

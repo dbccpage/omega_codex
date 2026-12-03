@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.TestPicardBundleIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.RepresentingIsoPoints
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PointNormalization
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.TestPicardBundleIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.RepresentingIsoPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PointNormalization
 
 /-! # Canonical Dual Poincare -/
 

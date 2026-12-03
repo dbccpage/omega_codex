@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.open.UnitFrame
+import AlgebraicGeometry.Comparison.Betti.Open.UnitFrame
 
 /-! # Frame Section Restriction -/
 

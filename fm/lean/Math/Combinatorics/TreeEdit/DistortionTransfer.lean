@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.FiniteFourier
+import Combinatorics.TreeEdit.FiniteFourier
 
 namespace OAI
 

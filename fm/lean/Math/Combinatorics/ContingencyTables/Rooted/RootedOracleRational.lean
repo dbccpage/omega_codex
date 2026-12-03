@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.RootedOracleCorrection
-import combinatorics.contingency_tables.rooted.RootedPenaltyProgram
+import Combinatorics.ContingencyTables.Rooted.RootedOracleCorrection
+import Combinatorics.ContingencyTables.Rooted.RootedPenaltyProgram
 
 namespace OAI
 

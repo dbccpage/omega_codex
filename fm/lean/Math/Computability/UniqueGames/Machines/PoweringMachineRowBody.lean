@@ -1,7 +1,7 @@
-import computability.unique_games.machines.PoweringGlobalEnumerationLemmas
-import computability.unique_games.machines.PoweringMasterState
-import computability.unique_games.machines.PoweringPlanBudget
-import computability.unique_games.pcp.PoweringTablesLemmas
+import Computability.UniqueGames.Machines.PoweringGlobalEnumerationLemmas
+import Computability.UniqueGames.Machines.PoweringMasterState
+import Computability.UniqueGames.Machines.PoweringPlanBudget
+import Computability.UniqueGames.PCP.PoweringTablesLemmas
 
 namespace OAI
 

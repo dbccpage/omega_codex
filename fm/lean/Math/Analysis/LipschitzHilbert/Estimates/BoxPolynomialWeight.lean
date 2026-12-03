@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.LocalizedAnnularVariation
+import Analysis.LipschitzHilbert.Fourier.LocalizedAnnularVariation
 
 namespace OAI
 

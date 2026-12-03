@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstExceptionalPrefactor
-import number_theory.dirichlet_l.moments.FirstNonexceptionalPrefactor
+import NumberTheory.DirichletL.Moments.FirstExceptionalPrefactor
+import NumberTheory.DirichletL.Moments.FirstNonexceptionalPrefactor
 
 namespace OAI
 

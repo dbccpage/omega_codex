@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.ReflectionTailMass
-import number_theory.dirichlet_l.moments.ReflectedTruncation
-import number_theory.dirichlet_l.moments.TwistedReflection
+import NumberTheory.DirichletL.Moments.ReflectionTailMass
+import NumberTheory.DirichletL.Moments.ReflectedTruncation
+import NumberTheory.DirichletL.Moments.TwistedReflection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.sle.gauge.PrescribedBatchClock
+import Probability.SLE.Gauge.PrescribedBatchClock
 
 namespace OAI
 

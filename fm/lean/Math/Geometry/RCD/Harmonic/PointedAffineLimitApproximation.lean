@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.PointedAffineValueLimit
-import geometry.rcd.metric.PointedIsometricPerturbation
-import geometry.rcd.coordinates.SplittingApproximation
+import Geometry.RCD.Harmonic.PointedAffineValueLimit
+import Geometry.RCD.Metric.PointedIsometricPerturbation
+import Geometry.RCD.Coordinates.SplittingApproximation
 
 namespace OAI
 

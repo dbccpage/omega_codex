@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.SpatialEstimates
-import analysis.vlasov_maxwell.population.SelectedRemainder
+import Analysis.VlasovMaxwell.Population.SpatialEstimates
+import Analysis.VlasovMaxwell.Population.SelectedRemainder
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.laughlin.pair.Orthonormality
-import analysis.laughlin.pair.TensorBoundary
-import analysis.laughlin.spin.LadderMatrix
+import Analysis.Laughlin.Pair.Orthonormality
+import Analysis.Laughlin.Pair.TensorBoundary
+import Analysis.Laughlin.Spin.LadderMatrix
 
 namespace OAI
 

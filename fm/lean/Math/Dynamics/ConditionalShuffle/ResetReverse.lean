@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.ResetPartial
+import Dynamics.ConditionalShuffle.ResetPartial
 
 namespace OAI
 

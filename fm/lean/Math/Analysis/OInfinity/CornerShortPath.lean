@@ -1,4 +1,4 @@
-import analysis.o_infinity.CornerStabilization
+import Analysis.OInfinity.CornerStabilization
 
 namespace OAI
 

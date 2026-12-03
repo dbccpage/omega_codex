@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTControlledFlatSwapKey
-import computability.near_square_root.CRTControlledFlatSwapSchedule
+import Computability.NearSquareRoot.CRTControlledFlatSwapKey
+import Computability.NearSquareRoot.CRTControlledFlatSwapSchedule
 
 /-! # Executing a list of flat-address position exchanges from one compact table -/
 

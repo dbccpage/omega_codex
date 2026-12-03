@@ -1,5 +1,5 @@
-import analysis.calculus.current.Strong
-import analysis.calculus.quaternion.CurrentOperations
+import Analysis.Calculus.Current.Strong
+import Analysis.Calculus.Quaternion.CurrentOperations
 
 /-! The current's separate real/imaginary derivatives as genuine joint derivatives. -/
 

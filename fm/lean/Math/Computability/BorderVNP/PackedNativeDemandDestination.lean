@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedNativeDemandRows
+import Computability.BorderVNP.PackedNativeDemandRows
 
 /-! # Both placement words at each original opaque descriptor or live field -/
 

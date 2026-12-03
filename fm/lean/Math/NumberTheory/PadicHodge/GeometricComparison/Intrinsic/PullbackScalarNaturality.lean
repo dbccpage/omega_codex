@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.IntrinsicPullbackScalarExtension
-import number_theory.padic_hodge.geometric_comparison.QuasiCompactScalarNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPullbackScalarExtension
+import NumberTheory.PadicHodge.GeometricComparison.QuasiCompactScalarNaturality
 
 /-! # Pullback Scalar Naturality -/
 

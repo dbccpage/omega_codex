@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseWeights
+import Combinatorics.ContingencyTables.Dense.DenseWeights
 import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.parameters.GroupSelectionParameters
+import LinearAlgebra.MatrixFields.Parameters.GroupSelectionParameters
 
 namespace OAI
 

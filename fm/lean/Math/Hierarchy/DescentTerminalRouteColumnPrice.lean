@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalRouteSources
-import hierarchy.DescentTerminalBookWeights
+import Hierarchy.DescentTerminalRouteSources
+import Hierarchy.DescentTerminalBookWeights
 import Mathlib.Tactic.FinCases
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingPrimeAverages
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeAverages
 
 namespace OAI
 

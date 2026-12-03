@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.local.ProductCoefficientOne
-import algebraic_geometry.hodge_conjecture.degree_two.ExteriorCupNaturality
-import algebraic_geometry.hodge_conjecture.degree_two.NormalPairProductSupport
+import AlgebraicGeometry.CycleClass.Thom.Local.ProductCoefficientOne
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExteriorCupNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.NormalPairProductSupport
 
 /-! # Product -/
 

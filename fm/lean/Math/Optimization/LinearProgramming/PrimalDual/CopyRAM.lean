@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Loops
-import optimization.linear_programming.ram.RAMCount
+import Optimization.LinearProgramming.RAM.Loops
+import Optimization.LinearProgramming.RAM.RAMCount
 
 /-! Constant-instruction streaming copy with direct scalar scratch register zero.
 Copying forward permits source address zero; copying backward permits destination

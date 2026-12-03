@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.FiniteUnitaryPrimitives
+import Analysis.BoundedHochschild.FiniteUnitaryPrimitives
 
 namespace OAI
 

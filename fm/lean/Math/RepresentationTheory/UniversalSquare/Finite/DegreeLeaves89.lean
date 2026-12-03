@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.support.UnionRowChecker
-import representation_theory.universal_square.finite.DegreePlans89
-import representation_theory.universal_square.finite.DegreeUnionData89
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Support.UnionRowChecker
+import RepresentationTheory.UniversalSquare.Finite.DegreePlans89
+import RepresentationTheory.UniversalSquare.Finite.DegreeUnionData89
 
 namespace OAI
 

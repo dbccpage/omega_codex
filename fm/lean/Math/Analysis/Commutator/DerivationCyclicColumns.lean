@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.CbDerivationQuantitative
-import analysis.commutator.CyclicDecomposition
+import Analysis.Commutator.CbDerivationQuantitative
+import Analysis.Commutator.CyclicDecomposition
 
 namespace OAI
 

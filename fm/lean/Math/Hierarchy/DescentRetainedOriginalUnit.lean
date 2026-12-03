@@ -1,7 +1,7 @@
-import hierarchy.DescentCalendarLiveOperand
-import hierarchy.DescentRetainedFoundGrain
-import hierarchy.DescentRetainedRelayFee
-import hierarchy.DescentResetTrunkMeta
+import Hierarchy.DescentCalendarLiveOperand
+import Hierarchy.DescentRetainedFoundGrain
+import Hierarchy.DescentRetainedRelayFee
+import Hierarchy.DescentResetTrunkMeta
 
 namespace OAI
 /-! # The paid stem or trunk unit belonging to a genuine retained original grain -/

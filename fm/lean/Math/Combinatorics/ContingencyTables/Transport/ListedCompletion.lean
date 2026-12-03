@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.transport.TableMarginTransport
-import combinatorics.contingency_tables.rooted.LargeMarginReference
-import combinatorics.contingency_tables.transport.CompletionFibreEquiv
-import combinatorics.contingency_tables.transport.ReferenceCompletionBounds
+import Combinatorics.ContingencyTables.Transport.TableMarginTransport
+import Combinatorics.ContingencyTables.Rooted.LargeMarginReference
+import Combinatorics.ContingencyTables.Transport.CompletionFibreEquiv
+import Combinatorics.ContingencyTables.Transport.ReferenceCompletionBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.RectangleCupEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.regular.TripleSumCocycles
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.RectangleCupEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.TripleSumCocycles
 
 /-! # Rectangle Mixed Cup Sum -/
 

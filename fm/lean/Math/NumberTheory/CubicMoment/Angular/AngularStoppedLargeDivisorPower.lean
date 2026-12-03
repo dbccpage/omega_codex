@@ -1,9 +1,9 @@
-import number_theory.cubic_moment.angular.AngularStoppedCharacterRows
-import number_theory.cubic_moment.angular.AngularStoppedLargeDivisorMass
-import number_theory.cubic_moment.angular.AngularStoppedMellinRows
-import number_theory.cubic_moment.decomposition.StoppedLargeDivisorPower
-import number_theory.cubic_moment.decomposition.StoppedLargeDivisorMass
-import number_theory.cubic_moment.decomposition.StoppedDivisorPowers
+import NumberTheory.CubicMoment.Angular.AngularStoppedCharacterRows
+import NumberTheory.CubicMoment.Angular.AngularStoppedLargeDivisorMass
+import NumberTheory.CubicMoment.Angular.AngularStoppedMellinRows
+import NumberTheory.CubicMoment.Decomposition.StoppedLargeDivisorPower
+import NumberTheory.CubicMoment.Decomposition.StoppedLargeDivisorMass
+import NumberTheory.CubicMoment.Decomposition.StoppedDivisorPowers
 
 namespace OAI
 

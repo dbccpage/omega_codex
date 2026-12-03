@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.SourceLengthGe
-import number_theory.ordinary_correlations.high_trace.ReturnCountLe
+import NumberTheory.OrdinaryCorrelations.HighTrace.SourceLengthGe
+import NumberTheory.OrdinaryCorrelations.HighTrace.ReturnCountLe
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.HierarchicalProjectedSliceLemmas
-import computability.perfect_completeness.reduction.FixedComparisonErrorsLemmas
+import Computability.PerfectCompleteness.Foundations.HierarchicalProjectedSliceLemmas
+import Computability.PerfectCompleteness.Reduction.FixedComparisonErrorsLemmas
 
 namespace OAI
 

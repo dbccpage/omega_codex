@@ -1,5 +1,5 @@
-import mathematical_physics.alternating_flow.EnergyUniqueness
-import mathematical_physics.alternating_flow.DerivativeBounds
+import MathematicalPhysics.AlternatingFlow.EnergyUniqueness
+import MathematicalPhysics.AlternatingFlow.DerivativeBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.probability.ArcNullImage
+import Analysis.CircleDomains.Probability.ArcNullImage
 import Mathlib.Topology.UnitInterval
 import Mathlib.Topology.Order.IntermediateValue
 

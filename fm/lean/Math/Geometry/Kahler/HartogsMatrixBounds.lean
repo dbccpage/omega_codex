@@ -1,4 +1,4 @@
-import geometry.kahler.HartogsModelBridge
+import Geometry.Kahler.HartogsModelBridge
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatDirectionApproximation
-import geometry.rcd.heat.BoundedHeatHessianL1Limit
+import Geometry.RCD.Heat.HeatDirectionApproximation
+import Geometry.RCD.Heat.BoundedHeatHessianL1Limit
 
 namespace OAI
 

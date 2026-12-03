@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeOuter
-import algorithms.subexponential_sat.sqrt_log_space.ResourceBudgets
-import algorithms.subexponential_sat.sqrt_log.ExecutionFinalCostAlgebra
-import algorithms.subexponential_sat.sqrt_log_space.QueryStreamBudgets
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeOuter
+import Algorithms.SubexponentialSAT.SqrtLogSpace.ResourceBudgets
+import Algorithms.SubexponentialSAT.SqrtLog.ExecutionFinalCostAlgebra
+import Algorithms.SubexponentialSAT.SqrtLogSpace.QueryStreamBudgets
 
 /-! The exact large-entry arithmetic join: paid canonical frontend, fixed
 cutoff test, actual setup, disjoint DFS, full-word positivity and factor-seven

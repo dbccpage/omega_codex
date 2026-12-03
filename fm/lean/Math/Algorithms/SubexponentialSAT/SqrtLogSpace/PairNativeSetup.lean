@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.sqrt_log_space.HighIncidenceProgram
-import algorithms.subexponential_sat.ProgramStateFrames
-import algorithms.subexponential_sat.SubexpSetupStorageCost
-import algorithms.subexponential_sat.UnaryForPrograms
+import Algorithms.SubexponentialSAT.SqrtLogSpace.HighIncidenceProgram
+import Algorithms.SubexponentialSAT.ProgramStateFrames
+import Algorithms.SubexponentialSAT.SubexpSetupStorageCost
+import Algorithms.SubexponentialSAT.UnaryForPrograms
 
 /-! Physical pair traversal initialization and ambient-mask expansion. The
 five low scratch ports325..329 are reclaimed before the caller returns; the

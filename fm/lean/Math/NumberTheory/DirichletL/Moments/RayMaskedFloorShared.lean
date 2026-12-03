@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.RayMaskedFloorNatural
-import number_theory.dirichlet_l.moments.RayMaskedFloorCoefficients
-import number_theory.dirichlet_l.moments.PlainPositiveEnergy
-import number_theory.dirichlet_l.moments.AllocatedNaturalRadial
+import NumberTheory.DirichletL.Moments.RayMaskedFloorNatural
+import NumberTheory.DirichletL.Moments.RayMaskedFloorCoefficients
+import NumberTheory.DirichletL.Moments.PlainPositiveEnergy
+import NumberTheory.DirichletL.Moments.AllocatedNaturalRadial
 
 namespace OAI
 

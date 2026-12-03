@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSeedBounds
-import hierarchy.DescentTerminalPackedSeedFlags
-import hierarchy.DescentAtomSchedule
-import hierarchy.DescentPrivateHeaderCheap
-import hierarchy.ProtocolRAMSumScoresCheap
+import Hierarchy.DescentDatedSeedBounds
+import Hierarchy.DescentTerminalPackedSeedFlags
+import Hierarchy.DescentAtomSchedule
+import Hierarchy.DescentPrivateHeaderCheap
+import Hierarchy.ProtocolRAMSumScoresCheap
 
 namespace OAI
 /-! # The native original seed checksum, constructor and private-header clearance -/

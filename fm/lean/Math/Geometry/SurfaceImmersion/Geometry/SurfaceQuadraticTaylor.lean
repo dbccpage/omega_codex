@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.FlatSecondJetBounds
+import Geometry.SurfaceImmersion.Geometry.FlatSecondJetBounds
 
 namespace OAI
 

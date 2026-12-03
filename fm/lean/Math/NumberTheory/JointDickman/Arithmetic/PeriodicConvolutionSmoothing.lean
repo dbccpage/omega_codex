@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.FiniteConvolutionShift
+import NumberTheory.JointDickman.Counting.FiniteConvolutionShift
 
 namespace OAI
 

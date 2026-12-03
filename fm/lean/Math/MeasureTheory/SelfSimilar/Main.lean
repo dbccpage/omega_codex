@@ -1,4 +1,4 @@
-import measure_theory.self_similar.EntropyGap
+import MeasureTheory.SelfSimilar.EntropyGap
 
 namespace OAI
 

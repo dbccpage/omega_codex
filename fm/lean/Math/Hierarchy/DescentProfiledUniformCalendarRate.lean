@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedProfiledCalendarRate
-import hierarchy.DescentProfiledUniformCeilingSum
+import Hierarchy.DescentNamedProfiledCalendarRate
+import Hierarchy.DescentProfiledUniformCeilingSum
 
 namespace OAI
 /-! The maximum of the two native address exponents can be taken before

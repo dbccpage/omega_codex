@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.simple_amenable.simplicial.ResolutionAugmentation
+import GroupTheory.SimpleAmenable.Simplicial.ResolutionAugmentation
 
 namespace OAI
 

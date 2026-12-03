@@ -1,5 +1,5 @@
-import geometry.relativity.cks.SurfaceMapDerivative
-import geometry.relativity.cks.WeightedArea
+import Geometry.Relativity.CKS.SurfaceMapDerivative
+import Geometry.Relativity.CKS.WeightedArea
 
 namespace OAI
 

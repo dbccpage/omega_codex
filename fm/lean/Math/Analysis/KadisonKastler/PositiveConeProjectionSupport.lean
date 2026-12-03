@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ModularPositiveReal
-import analysis.kadison_kastler.ConjugateVectorSupport
+import Analysis.KadisonKastler.ModularPositiveReal
+import Analysis.KadisonKastler.ConjugateVectorSupport
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.tree_potential.FreeRoot
+import Analysis.TreePotential.FreeRoot
 
 namespace OAI
 

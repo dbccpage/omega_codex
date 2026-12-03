@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.LieTreeMultidegree
-import combinatorics.progressions.polynomial.ExtendedPolynomialValues
+import Combinatorics.Progressions.Estimates.LieTreeMultidegree
+import Combinatorics.Progressions.Polynomial.ExtendedPolynomialValues
 
 namespace OAI
 

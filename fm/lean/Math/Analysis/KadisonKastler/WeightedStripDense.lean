@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.WeightedStripCenter
+import Analysis.KadisonKastler.WeightedStripCenter
 
 namespace OAI
 

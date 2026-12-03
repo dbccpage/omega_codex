@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.embedded.PullbackIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Embedded.PullbackIdentity
 
 /-! # Pullback Composition -/
 

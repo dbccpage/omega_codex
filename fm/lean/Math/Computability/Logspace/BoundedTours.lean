@@ -1,5 +1,5 @@
-import computability.logspace.ContourPrograms
-import computability.logspace.DyadicArithmetic
+import Computability.Logspace.ContourPrograms
+import Computability.Logspace.DyadicArithmetic
 
 namespace OAI
 

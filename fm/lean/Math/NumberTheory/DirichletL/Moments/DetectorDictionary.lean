@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.SlotNormalization
-import number_theory.dirichlet_l.moments.PrimeSlotShift
-import number_theory.dirichlet_l.hecke.DetectorCoefficientTransfer
-import number_theory.dirichlet_l.hecke.InverseAmplificationProfiles
+import NumberTheory.DirichletL.Moments.SlotNormalization
+import NumberTheory.DirichletL.Moments.PrimeSlotShift
+import NumberTheory.DirichletL.Hecke.DetectorCoefficientTransfer
+import NumberTheory.DirichletL.Hecke.InverseAmplificationProfiles
 
 namespace OAI
 

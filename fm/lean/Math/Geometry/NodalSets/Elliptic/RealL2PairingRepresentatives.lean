@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealL2DifferenceLimit
+import Geometry.NodalSets.Elliptic.RealL2DifferenceLimit
 
 namespace OAI
 

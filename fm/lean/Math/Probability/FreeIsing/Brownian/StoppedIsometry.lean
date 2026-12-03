@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.ContinuousIntegral
-import probability.free_ising.martingales.StoppedEnergyRiemann
+import Probability.FreeIsing.Brownian.ContinuousIntegral
+import Probability.FreeIsing.Martingales.StoppedEnergyRiemann
 
 namespace OAI
 

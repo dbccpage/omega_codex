@@ -1,4 +1,4 @@
-import topology.coarse_assembly.WindingHomotopy
+import Topology.CoarseAssembly.WindingHomotopy
 
 namespace OAI
 

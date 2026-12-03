@@ -1,9 +1,9 @@
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentOrdinaryPaletteRead
-import hierarchy.DescentOrdinaryOriginReshape
-import hierarchy.DescentOrdinaryRoleRetile
-import hierarchy.DescentOrdinaryRefsShape
-import hierarchy.DescentScalarHaloPortROM
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentOrdinaryPaletteRead
+import Hierarchy.DescentOrdinaryOriginReshape
+import Hierarchy.DescentOrdinaryRoleRetile
+import Hierarchy.DescentOrdinaryRefsShape
+import Hierarchy.DescentScalarHaloPortROM
 
 namespace OAI
 /-! The absolute ordinary primitive archive allocated after the predecessor and newborn books. -/

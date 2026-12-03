@@ -1,4 +1,4 @@
-import hierarchy.DescentResetControlPortRead
+import Hierarchy.DescentResetControlPortRead
 
 namespace OAI
 /-! # The four compact receiver registers are masked separately in each group -/

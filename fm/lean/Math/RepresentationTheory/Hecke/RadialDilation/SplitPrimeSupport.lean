@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.PadicEmbeddingPrimeInjective
-import representation_theory.hecke.radial_dilation.GeometricSplitScalar
+import RepresentationTheory.Hecke.RadialDilation.PadicEmbeddingPrimeInjective
+import RepresentationTheory.Hecke.RadialDilation.GeometricSplitScalar
 
 /-! # Split Prime Support -/
 

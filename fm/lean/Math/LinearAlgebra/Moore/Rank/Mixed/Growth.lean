@@ -1,5 +1,5 @@
-import linear_algebra.moore.rank.mixed.Binomial
-import linear_algebra.moore.MooreRankGrowth
+import LinearAlgebra.Moore.Rank.Mixed.Binomial
+import LinearAlgebra.Moore.MooreRankGrowth
 
 noncomputable section
 namespace OAI.LinearAlgebra.Moore

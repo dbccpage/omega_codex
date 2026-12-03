@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.PlanarConjugacy
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderObservation
-import mathematical_physics.navier_stokes.forced_computation.programs.RecorderLoader
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.PlanarConjugacy
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderObservation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.RecorderLoader
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.ColumnChunks
+import NumberTheory.TwoPoint.Walks.ColumnChunks
 
 namespace OAI
 

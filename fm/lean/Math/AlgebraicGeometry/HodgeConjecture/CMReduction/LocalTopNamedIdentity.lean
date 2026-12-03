@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_reduction.LocalRegroupWithAmple
-import algebraic_geometry.hodge_conjecture.cm_reduction.BridgeVectorNames
+import AlgebraicGeometry.HodgeConjecture.CMReduction.LocalRegroupWithAmple
+import AlgebraicGeometry.HodgeConjecture.CMReduction.BridgeVectorNames
 
 /-! # Local Top Named Identity -/
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedNativeCalendar
+import Hierarchy.DescentDatedNativeCalendar
 
 namespace OAI
 /-! # One attained rotation word per physical date -/

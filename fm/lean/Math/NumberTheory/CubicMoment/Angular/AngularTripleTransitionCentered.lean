@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.angular.AngularPrimeProductCentered
-import number_theory.cubic_moment.angular.AngularTripleTransitionBilinear
-import number_theory.cubic_moment.angular.AngularPrimeProductModelMass
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductCentered
+import NumberTheory.CubicMoment.Angular.AngularTripleTransitionBilinear
+import NumberTheory.CubicMoment.Angular.AngularPrimeProductModelMass
 
 namespace OAI
 

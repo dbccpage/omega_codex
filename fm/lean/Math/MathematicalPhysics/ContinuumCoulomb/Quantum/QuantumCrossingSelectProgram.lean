@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumCrossingListLayer
-import mathematical_physics.continuum_coulomb.quantum.QuantumFiniteMembership
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumCrossingListLayer
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumFiniteMembership
 
 namespace OAI
 

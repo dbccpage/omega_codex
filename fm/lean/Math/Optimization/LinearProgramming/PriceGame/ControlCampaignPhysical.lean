@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignInner
-import optimization.linear_programming.price_game.ControlPhysicalPhase
+import Optimization.LinearProgramming.PriceGame.ControlCampaignInner
+import Optimization.LinearProgramming.PriceGame.ControlPhysicalPhase
 
 /-! # Exact physical transition along every executed source campaign instruction -/
 namespace OAI

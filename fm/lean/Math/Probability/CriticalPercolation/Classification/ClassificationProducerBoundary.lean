@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.criticality.CompactDiscreteQuotient
-import probability.critical_percolation.graph_topology.TopologicalClassificationBoundary
-import probability.critical_percolation.graph_topology.CompactOrbitKernel
+import Probability.CriticalPercolation.Criticality.CompactDiscreteQuotient
+import Probability.CriticalPercolation.GraphTopology.TopologicalClassificationBoundary
+import Probability.CriticalPercolation.GraphTopology.CompactOrbitKernel
 
 namespace OAI
 

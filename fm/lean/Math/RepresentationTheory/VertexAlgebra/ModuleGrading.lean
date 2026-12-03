@@ -1,4 +1,4 @@
-import representation_theory.vertex_algebra.ModuleModeAlgebra
+import RepresentationTheory.VertexAlgebra.ModuleModeAlgebra
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPortRouteData
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedNodes
-import mathematical_physics.continuum_coulomb.quantum.QuantumBufferedSharedEdge
-import mathematical_physics.continuum_coulomb.quantum.QuantumRoutedSubdivision
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPortRouteData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedNodes
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumBufferedSharedEdge
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumRoutedSubdivision
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.SubsetPartition
-import number_theory.joint_dickman.amplification.AmplificationScaleSum
+import NumberTheory.JointDickman.Amplification.SubsetPartition
+import NumberTheory.JointDickman.Amplification.AmplificationScaleSum
 
 namespace OAI
 

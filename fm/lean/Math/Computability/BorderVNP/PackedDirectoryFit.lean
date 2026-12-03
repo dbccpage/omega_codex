@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedDirectoryEval
+import Computability.BorderVNP.PackedDirectoryEval
 
 /-! # Public word-fit tests for the compact delivery directory -/
 

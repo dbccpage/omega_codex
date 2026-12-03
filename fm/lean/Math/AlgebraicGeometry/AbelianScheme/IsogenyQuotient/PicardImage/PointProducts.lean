@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageMultiplication
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageHomogeneity
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedHomogeneousEvaluation
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageMultiplication
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageHomogeneity
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedHomogeneousEvaluation
 
 /-! # Point Products -/
 

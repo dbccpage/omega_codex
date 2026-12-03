@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSignedGlobalSparseLaunch
-import computability.border_vnp.DiagonalProducedArgumentCells
-import computability.border_vnp.RoutingISASparseReportSources
+import Computability.BorderVNP.DiagonalSignedGlobalSparseLaunch
+import Computability.BorderVNP.DiagonalProducedArgumentCells
+import Computability.BorderVNP.RoutingISASparseReportSources
 
 /-! # The actual signed fragment rows in the native report and cell clock -/
 

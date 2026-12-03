@@ -1,4 +1,4 @@
-import representation_theory.weil.adelic_splitting.ArchimedeanAdeles
+import RepresentationTheory.Weil.AdelicSplitting.ArchimedeanAdeles
 
 /-! # Local Compact -/
 

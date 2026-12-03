@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.CentralExtensionTransgression
-import group_theory.polycyclic_recognition.algebra.GroupExtensionFactorSystem
-import group_theory.polycyclic_recognition.finiteness.FirstHomologyAbelianizationNaturality
+import GroupTheory.PolycyclicRecognition.Algebra.CentralExtensionTransgression
+import GroupTheory.PolycyclicRecognition.Algebra.GroupExtensionFactorSystem
+import GroupTheory.PolycyclicRecognition.Finiteness.FirstHomologyAbelianizationNaturality
 
 namespace OAI
 

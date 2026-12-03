@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.PairTensorCompression
-import mathematical_physics.continuum_coulomb.many_body.WeightedSpinOrbitals
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.PairTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.WeightedSpinOrbitals
 
 namespace OAI
 

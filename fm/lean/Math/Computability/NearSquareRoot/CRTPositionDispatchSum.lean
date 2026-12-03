@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionNativeOp
-import computability.near_square_root.CRTControlledSizes
-import computability.integer_multiplication.strip.Steps
-import computability.integer_multiplication.staff.Nat
+import Computability.NearSquareRoot.CRTPositionNativeOp
+import Computability.NearSquareRoot.CRTControlledSizes
+import Computability.IntegerMultiplication.Strip.Steps
+import Computability.IntegerMultiplication.Staff.Nat
 
 /-! # Uniform branching on a finite position program opcode -/
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.MatrixFlatExtension
+import NumberTheory.ArithmeticGroups.Lattices.MatrixFlatExtension
 
 /-! # Rational Subspace Density -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.IntegerPMFNormalizedSource
-import combinatorics.progressions.probability.FiniteFiberLawSupport
+import Combinatorics.Progressions.Lattices.IntegerPMFNormalizedSource
+import Combinatorics.Progressions.Probability.FiniteFiberLawSupport
 
 namespace OAI
 

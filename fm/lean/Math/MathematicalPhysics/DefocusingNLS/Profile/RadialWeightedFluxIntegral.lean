@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialWeightedFlux
-import mathematical_physics.defocusing_nls.profile.RadialVelocityEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialWeightedFlux
+import MathematicalPhysics.DefocusingNLS.Profile.RadialVelocityEquation
 
 namespace OAI
 

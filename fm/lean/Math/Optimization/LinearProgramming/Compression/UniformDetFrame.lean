@@ -1,6 +1,6 @@
-import optimization.linear_programming.ram.UniformFootprint
-import optimization.linear_programming.compression.UniformDet
-import optimization.linear_programming.compression.UniformBirdCell
+import Optimization.LinearProgramming.RAM.UniformFootprint
+import Optimization.LinearProgramming.Compression.UniformDet
+import Optimization.LinearProgramming.Compression.UniformBirdCell
 
 namespace OAI
 namespace Optimization

@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LongPrimeSaving
-import number_theory.cubic_moment.estimates.LargestPrimeSelection
-import number_theory.cubic_moment.estimates.PrimeNormEndpoints
+import NumberTheory.CubicMoment.Estimates.LongPrimeSaving
+import NumberTheory.CubicMoment.Estimates.LargestPrimeSelection
+import NumberTheory.CubicMoment.Estimates.PrimeNormEndpoints
 
 namespace OAI
 

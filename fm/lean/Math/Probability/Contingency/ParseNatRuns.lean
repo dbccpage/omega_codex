@@ -1,5 +1,5 @@
 import Mathlib
-import probability.contingency.StackSequence
+import Probability.Contingency.StackSequence
 
 namespace OAI
 

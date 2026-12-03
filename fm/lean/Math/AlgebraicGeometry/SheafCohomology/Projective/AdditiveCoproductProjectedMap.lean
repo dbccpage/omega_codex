@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.AdditiveCoproductMatrix
+import AlgebraicGeometry.SheafCohomology.Projective.AdditiveCoproductMatrix
 
 /-! # Additive Coproduct Projected Map -/
 

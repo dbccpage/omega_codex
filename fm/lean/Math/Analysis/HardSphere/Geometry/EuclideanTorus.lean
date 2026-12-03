@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.Profile
-import analysis.hard_sphere.geometry.SelectedEnergyAddCompl
+import Analysis.HardSphere.Orbitals.Profile
+import Analysis.HardSphere.Geometry.SelectedEnergyAddCompl
 
 namespace OAI
 

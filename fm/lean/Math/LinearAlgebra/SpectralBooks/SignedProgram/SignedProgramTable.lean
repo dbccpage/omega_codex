@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.SignedWitness
+import LinearAlgebra.SpectralBooks.SignedWitness
 import Mathlib.Data.Fintype.Pi
 
 /-! # Bounded transition tables for the signed universal machine -/

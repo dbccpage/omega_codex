@@ -1,5 +1,5 @@
 import Mathlib.Analysis.Complex.Basic
-import number_theory.ostmann.arithmetic.ArithmeticLifts
+import NumberTheory.Ostmann.Arithmetic.ArithmeticLifts
 
 namespace OAI
 

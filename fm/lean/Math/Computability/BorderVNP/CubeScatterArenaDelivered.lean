@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeScatterArenaAllocation
-import computability.border_vnp.CubeScatterDeliveredStart
-import computability.border_vnp.CubeScatterScheduledDeclaration
+import Computability.BorderVNP.CubeScatterArenaAllocation
+import Computability.BorderVNP.CubeScatterDeliveredStart
+import Computability.BorderVNP.CubeScatterScheduledDeclaration
 
 /-! # The delivered declaration and row streams at the actual owned scanner's ABI -/
 

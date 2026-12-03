@@ -1,5 +1,5 @@
-import computability.integer_multiplication.moira.Pass
-import computability.integer_multiplication.bureau.Sure
+import Computability.IntegerMultiplication.Moira.Pass
+import Computability.IntegerMultiplication.Bureau.Sure
 
 namespace OAI
 namespace Computability

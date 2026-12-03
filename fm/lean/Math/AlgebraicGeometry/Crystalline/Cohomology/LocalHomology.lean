@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.LocalPrimitives
+import AlgebraicGeometry.Crystalline.Cohomology.LocalPrimitives
 
 /-! # Local Homology -/
 

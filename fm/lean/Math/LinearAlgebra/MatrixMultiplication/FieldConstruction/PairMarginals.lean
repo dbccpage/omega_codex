@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_construction.NativeLaws
+import LinearAlgebra.MatrixMultiplication.FieldConstruction.NativeLaws
 
 namespace OAI
 

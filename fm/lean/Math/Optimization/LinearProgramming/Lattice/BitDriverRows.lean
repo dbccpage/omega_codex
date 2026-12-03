@@ -1,6 +1,6 @@
-import optimization.linear_programming.lattice.BitTables
-import optimization.linear_programming.lattice.BitProbeTypes
-import optimization.linear_programming.lattice.Bisection
+import Optimization.LinearProgramming.Lattice.BitTables
+import Optimization.LinearProgramming.Lattice.BitProbeTypes
+import Optimization.LinearProgramming.Lattice.Bisection
 
 /-! Pure binary instructions for forming and orienting every emitted integral row. -/
 

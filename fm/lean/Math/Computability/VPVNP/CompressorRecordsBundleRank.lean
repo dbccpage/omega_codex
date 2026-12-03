@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordSlots
-import computability.vpvnp.SlotBundleNumbering
+import Computability.VPVNP.CompressorRecordSlots
+import Computability.VPVNP.SlotBundleNumbering
 
 /-!
 # Ranks of the CD pieces and the old thick wires in an absolute bundle

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.cm.Polarization
-import algebraic_geometry.complex_multiplication.ExteriorSignReduction
+import AlgebraicGeometry.ComplexMultiplication.CM.Polarization
+import AlgebraicGeometry.ComplexMultiplication.ExteriorSignReduction
 
 /-! # Galois CM Type -/
 

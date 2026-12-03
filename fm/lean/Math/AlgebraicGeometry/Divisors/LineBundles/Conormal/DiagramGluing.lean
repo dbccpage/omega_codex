@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.SymmetricDiagram
-import algebraic_geometry.divisors.line_bundles.conormal.SymmetricLocalization
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SymmetricDiagram
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SymmetricLocalization
 
 /-! # Diagram Gluing -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.finite.UnitaryInverse
-import algebraic_geometry.hodge_conjecture.cm_extraction.RestrictedControlledContinuity
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Finite.UnitaryInverse
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.RestrictedControlledContinuity
 
 /-! # Unitary Homeomorph -/
 

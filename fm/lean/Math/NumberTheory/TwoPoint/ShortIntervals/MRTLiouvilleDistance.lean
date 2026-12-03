@@ -1,6 +1,6 @@
-import number_theory.two_point.Basic
-import number_theory.two_point.short_intervals.MRTSmoothDistance
-import number_theory.two_point.short_intervals.MRTPrimeTailMass
+import NumberTheory.TwoPoint.Basic
+import NumberTheory.TwoPoint.ShortIntervals.MRTSmoothDistance
+import NumberTheory.TwoPoint.ShortIntervals.MRTPrimeTailMass
 
 namespace OAI
 

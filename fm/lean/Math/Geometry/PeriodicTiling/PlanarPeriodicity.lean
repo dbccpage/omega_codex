@@ -1,7 +1,7 @@
-import geometry.periodic_tiling.WeakPeriodicity
-import geometry.periodic_tiling.PeriodicPartGrouping
-import geometry.periodic_tiling.ComponentTargets
-import geometry.periodic_tiling.PeriodicRegion
+import Geometry.PeriodicTiling.WeakPeriodicity
+import Geometry.PeriodicTiling.PeriodicPartGrouping
+import Geometry.PeriodicTiling.ComponentTargets
+import Geometry.PeriodicTiling.PeriodicRegion
 
 namespace OAI
 

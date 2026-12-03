@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.CuntzOrder
-import analysis.jiang_su.nonunital.MatrixDiagonal
-import analysis.jiang_su.nonunital.Stabilization
-import analysis.jiang_su.comparison.FamilyRanks
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.CuntzOrder
+import Analysis.JiangSu.Nonunital.MatrixDiagonal
+import Analysis.JiangSu.Nonunital.Stabilization
+import Analysis.JiangSu.Comparison.FamilyRanks
 
 namespace OAI
 

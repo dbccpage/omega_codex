@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_barriers.scalar.PrefixAlgebra
-import probability.sk_barriers.gaussian.AffineMomentCalculus
+import Probability.SKBarriers.Scalar.PrefixAlgebra
+import Probability.SKBarriers.Gaussian.AffineMomentCalculus
 
 namespace OAI
 

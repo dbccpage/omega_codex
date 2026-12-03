@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.SphereIndexedFrameConsistency
-import geometry.nodal_sets.spectral.CompactEigenframeCardBound
+import Geometry.NodalSets.Charts.SphereIndexedFrameConsistency
+import Geometry.NodalSets.Spectral.CompactEigenframeCardBound
 
 namespace OAI
 

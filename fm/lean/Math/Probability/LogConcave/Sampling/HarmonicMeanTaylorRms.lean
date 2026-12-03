@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.analysis.CenteringPotential
-import probability.log_concave.dynamics.JointHarmonicFlow
+import Probability.LogConcave.Analysis.CenteringPotential
+import Probability.LogConcave.Dynamics.JointHarmonicFlow
 
 namespace OAI
 

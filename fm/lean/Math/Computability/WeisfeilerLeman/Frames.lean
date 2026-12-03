@@ -1,4 +1,4 @@
-import computability.weisfeiler_leman.Wrapping
+import Computability.WeisfeilerLeman.Wrapping
 
 namespace OAI
 

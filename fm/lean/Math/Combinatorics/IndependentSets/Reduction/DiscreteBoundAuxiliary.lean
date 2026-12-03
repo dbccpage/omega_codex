@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.FullAbsorptionSquare
+import Combinatorics.IndependentSets.Reduction.FullAbsorptionSquare
 
 namespace OAI
 

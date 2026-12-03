@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.RationalHeight
-import combinatorics.progressions.estimates.TruncatedSeries
-import combinatorics.progressions.linear.LieWordProjection
+import Combinatorics.Progressions.Estimates.RationalHeight
+import Combinatorics.Progressions.Estimates.TruncatedSeries
+import Combinatorics.Progressions.Linear.LieWordProjection
 
 namespace OAI
 

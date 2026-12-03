@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.AffineProductRank
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryBlocks
+import AlgebraicGeometry.Isogenies.NeighborCounting.AffineProductRank
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryBlocks
 
 /-! # Ordinary Block Rank -/
 

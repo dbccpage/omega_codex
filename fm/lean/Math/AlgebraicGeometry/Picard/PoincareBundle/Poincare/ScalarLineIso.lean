@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.poincare.ScalarClasses
-import algebraic_geometry.picard.poincare_bundle.FirstBiextensionFactor
+import AlgebraicGeometry.Picard.PoincareBundle.Poincare.ScalarClasses
+import AlgebraicGeometry.Picard.PoincareBundle.FirstBiextensionFactor
 
 /-! # Scalar Line Iso -/
 

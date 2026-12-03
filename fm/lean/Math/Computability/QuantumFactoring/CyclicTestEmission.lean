@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.CyclicPowerEmission
+import Computability.QuantumFactoring.CyclicPowerEmission
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ComponentProduct
-import algebraic_geometry.cycle_class.thom.integral.ProductSupport
-import algebraic_geometry.cycle_class.thom.GradedProductSupport
+import AlgebraicGeometry.CycleClass.Thom.ComponentProduct
+import AlgebraicGeometry.CycleClass.Thom.Integral.ProductSupport
+import AlgebraicGeometry.CycleClass.Thom.GradedProductSupport
 
 /-! # Component Product Supports -/
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.SegmentWeights
+import Analysis.LipschitzHilbert.Estimates.SegmentWeights
 
 namespace OAI
 

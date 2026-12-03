@@ -1,7 +1,7 @@
-import algebraic_topology.de_rham.comparison.EuclideanFormCech
-import algebraic_topology.de_rham.comparison.CechTotal
-import algebraic_topology.de_rham.comparison.ConvexSimplexIntegration
-import algebraic_topology.de_rham.comparison.IntegrationEvaluation
+import AlgebraicTopology.DeRham.Comparison.EuclideanFormCech
+import AlgebraicTopology.DeRham.Comparison.CechTotal
+import AlgebraicTopology.DeRham.Comparison.ConvexSimplexIntegration
+import AlgebraicTopology.DeRham.Comparison.IntegrationEvaluation
 
 /-! # Euclidean Integration Descent -/
 

@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.FrozenNorms
+import Geometry.RCD.Coordinates.FrozenNorms
 
 namespace OAI
 

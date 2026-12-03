@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementErrorAP
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementErrorCells
-import number_theory.ostmann.arithmetic.HistoryBulkReplacementErrorVariation
-import number_theory.ostmann.arithmetic.HistoryBulkRestorationError
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementErrorAP
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementErrorCells
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkReplacementErrorVariation
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkRestorationError
 
 namespace OAI
 

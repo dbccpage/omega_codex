@@ -1,4 +1,4 @@
-import computability.integer_multiplication.strip.Pastry
+import Computability.IntegerMultiplication.Strip.Pastry
 
 namespace OAI
 namespace Computability

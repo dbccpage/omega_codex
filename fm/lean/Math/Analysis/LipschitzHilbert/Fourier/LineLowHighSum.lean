@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.fourier.LineLowHighSpectrum
-import analysis.lipschitz_hilbert.fourier.LineAnnularSum
-import analysis.lipschitz_hilbert.trees.DyadicLineGrid
+import Analysis.LipschitzHilbert.Fourier.LineLowHighSpectrum
+import Analysis.LipschitzHilbert.Fourier.LineAnnularSum
+import Analysis.LipschitzHilbert.Trees.DyadicLineGrid
 
 namespace OAI
 

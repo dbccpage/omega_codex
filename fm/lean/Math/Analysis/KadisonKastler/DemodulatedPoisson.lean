@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MeasurablePoisson
-import analysis.kadison_kastler.PoissonBoundaryContinuity
+import Analysis.KadisonKastler.MeasurablePoisson
+import Analysis.KadisonKastler.PoissonBoundaryContinuity
 
 namespace OAI
 

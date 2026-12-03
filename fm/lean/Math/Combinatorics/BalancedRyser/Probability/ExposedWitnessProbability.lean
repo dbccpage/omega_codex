@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateExposedWitness
-import combinatorics.balanced_ryser.probability.FreshTupleConstraints
+import Combinatorics.BalancedRyser.Candidates.CandidateExposedWitness
+import Combinatorics.BalancedRyser.Probability.FreshTupleConstraints
 
 namespace OAI
 

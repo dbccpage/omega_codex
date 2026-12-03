@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedBallotHeader
+import Hierarchy.DescentPackedBallotHeader
 
 namespace OAI
 /-! # The machine address width and the packed seed's data width -/

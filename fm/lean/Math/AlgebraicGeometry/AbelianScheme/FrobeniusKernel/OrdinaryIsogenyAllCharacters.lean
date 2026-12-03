@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.OrdinaryIsogenyLieRanks
-import algebraic_geometry.abelian_scheme.frobenius_kernel.SplitResidueCharacters
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.OrdinaryIsogenyLieRanks
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.SplitResidueCharacters
 
 /-! # Ordinary Isogeny All Characters -/
 

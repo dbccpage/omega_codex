@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.ProductPeriodTorus
-import representation_theory.theta.geometric.AlgebraicAction
-import algebraic_geometry.albanese.construction.SegreClosed
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicProductMaps
+import RepresentationTheory.Theta.Geometric.ProductPeriodTorus
+import RepresentationTheory.Theta.Geometric.AlgebraicAction
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicProductMaps
 
 /-! # Product Period -/
 

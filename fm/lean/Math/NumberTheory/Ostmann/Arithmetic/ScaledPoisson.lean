@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import number_theory.ostmann.characters.TranslatedCharacterPoisson
+import NumberTheory.Ostmann.Characters.TranslatedCharacterPoisson
 
 namespace OAI
 

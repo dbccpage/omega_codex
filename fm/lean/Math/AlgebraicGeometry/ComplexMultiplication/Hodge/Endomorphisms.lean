@@ -1,7 +1,7 @@
-import algebraic_geometry.complex_multiplication.CMComparisonTo
-import algebraic_geometry.complex_multiplication.DiagonalAction
-import algebraic_geometry.complex_multiplication.FiltrationEndomorphisms
-import algebra.homology.Notation
+import AlgebraicGeometry.ComplexMultiplication.CMComparisonTo
+import AlgebraicGeometry.ComplexMultiplication.DiagonalAction
+import AlgebraicGeometry.ComplexMultiplication.FiltrationEndomorphisms
+import Algebra.Homology.Notation
 
 /-! # Endomorphisms -/
 

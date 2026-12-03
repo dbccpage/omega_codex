@@ -1,6 +1,6 @@
-import combinatorics.progressions.fourier.AllocatedCorrelatedModerateSpectrum
-import combinatorics.progressions.probability.CorrelatedModeratePointMass
-import combinatorics.progressions.sampling.AllocatedNaturalGridPoint
+import Combinatorics.Progressions.Fourier.AllocatedCorrelatedModerateSpectrum
+import Combinatorics.Progressions.Probability.CorrelatedModeratePointMass
+import Combinatorics.Progressions.Sampling.AllocatedNaturalGridPoint
 
 namespace OAI
 

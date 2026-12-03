@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.install.Products
+import LinearAlgebra.MatrixExponent.Install.Products
 
 /-!
 # Selecting a network by a fixed number of control bits

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.foundations.DyadicPropagationRadii
+import Analysis.RieszRectifiability.Foundations.DyadicPropagationRadii
 
 namespace OAI
 

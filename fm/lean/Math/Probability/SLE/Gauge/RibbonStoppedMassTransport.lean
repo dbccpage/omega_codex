@@ -1,5 +1,5 @@
-import probability.sle.gauge.RibbonPrefixTransport
-import probability.sle.gauge.RibbonStepSuccess
+import Probability.SLE.Gauge.RibbonPrefixTransport
+import Probability.SLE.Gauge.RibbonStepSuccess
 
 namespace OAI
 

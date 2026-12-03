@@ -1,10 +1,10 @@
-import mathematical_physics.boltzmann.approximation.CapColdAverages
-import mathematical_physics.boltzmann.approximation.CapDilationCompactness
-import mathematical_physics.boltzmann.approximation.CapHotUndamped
-import mathematical_physics.boltzmann.approximation.SubcapColdControl
-import mathematical_physics.boltzmann.compactness.WeakL1Operations
-import mathematical_physics.boltzmann.jets.ColdGaussianFamily
-import mathematical_physics.boltzmann.jets.PeriodicJetFamilies
+import MathematicalPhysics.Boltzmann.Approximation.CapColdAverages
+import MathematicalPhysics.Boltzmann.Approximation.CapDilationCompactness
+import MathematicalPhysics.Boltzmann.Approximation.CapHotUndamped
+import MathematicalPhysics.Boltzmann.Approximation.SubcapColdControl
+import MathematicalPhysics.Boltzmann.Compactness.WeakL1Operations
+import MathematicalPhysics.Boltzmann.Jets.ColdGaussianFamily
+import MathematicalPhysics.Boltzmann.Jets.PeriodicJetFamilies
 
 namespace OAI
 

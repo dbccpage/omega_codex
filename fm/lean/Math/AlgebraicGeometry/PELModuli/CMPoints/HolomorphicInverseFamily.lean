@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.HolomorphicParameterIntegral
-import algebraic_geometry.pel_moduli.cm_points.RadialLogarithm
+import AlgebraicGeometry.PELModuli.CMPoints.HolomorphicParameterIntegral
+import AlgebraicGeometry.PELModuli.CMPoints.RadialLogarithm
 import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-! # Holomorphic Inverse Family -/

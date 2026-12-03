@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.RegularAlternatives
-import number_theory.joint_dickman.amplification.TiltedAdditionRate
+import NumberTheory.JointDickman.Amplification.RegularAlternatives
+import NumberTheory.JointDickman.Amplification.TiltedAdditionRate
 
 namespace OAI
 

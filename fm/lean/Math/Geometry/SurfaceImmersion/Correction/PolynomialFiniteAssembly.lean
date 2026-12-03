@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.CoordinateTaylorIdentity
-import geometry.surface_immersion.correction.JetPolynomialScalar
+import Geometry.SurfaceImmersion.Atlas.CoordinateTaylorIdentity
+import Geometry.SurfaceImmersion.Correction.JetPolynomialScalar
 
 namespace OAI
 

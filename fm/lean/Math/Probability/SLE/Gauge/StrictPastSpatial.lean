@@ -1,5 +1,5 @@
-import probability.sle.gauge.StrictPastExpectation
-import probability.sle.geometry.GreenCompactDecay
+import Probability.SLE.Gauge.StrictPastExpectation
+import Probability.SLE.Geometry.GreenCompactDecay
 
 namespace OAI
 

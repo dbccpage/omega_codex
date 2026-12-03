@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeChartCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.OfLEChartSections
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistHomSections
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialSectionProductCriterion
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeChartCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.OfLEChartSections
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistHomSections
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialSectionProductCriterion
 
 /-! # Negative Twist Hom Chart -/
 

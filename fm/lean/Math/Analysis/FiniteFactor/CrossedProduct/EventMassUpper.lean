@@ -1,4 +1,4 @@
-import analysis.finite_factor.crossed_product.EventExpectation
+import Analysis.FiniteFactor.CrossedProduct.EventExpectation
 
 namespace OAI
 

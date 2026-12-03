@@ -1,5 +1,5 @@
-import geometry.heilbronn_triangle.AuxiliaryAffineWeights
-import geometry.heilbronn_triangle.SmallDeterminantReduction
+import Geometry.HeilbronnTriangle.AuxiliaryAffineWeights
+import Geometry.HeilbronnTriangle.SmallDeterminantReduction
 
 namespace OAI
 

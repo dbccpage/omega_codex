@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.koszul.RefinedResidueClass
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechSingleTopCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Koszul.RefinedResidueClass
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechSingleTopCoordinates
 
 /-! # Refined Residue Single Coordinates -/
 

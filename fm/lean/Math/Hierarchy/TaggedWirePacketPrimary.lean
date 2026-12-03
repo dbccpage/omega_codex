@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketScan
-import hierarchy.TaggedWirePacketFaces
+import Hierarchy.TaggedWirePacketScan
+import Hierarchy.TaggedWirePacketFaces
 
 namespace OAI
 /-! # Actual primary/mate menu expressions for ordinary, retained, tree, and catalyst wires -/

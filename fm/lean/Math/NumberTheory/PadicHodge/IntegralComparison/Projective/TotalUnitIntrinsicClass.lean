@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.projective.TotalUnitCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Projective.TotalUnitCoordinates
 
 /-! # Total Unit Intrinsic Class -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.phase.SourceMarkedPrediction
-import analysis.lipschitz_hilbert.trees.SourceReverseBlocks
+import Analysis.LipschitzHilbert.Phase.SourceMarkedPrediction
+import Analysis.LipschitzHilbert.Trees.SourceReverseBlocks
 
 namespace OAI
 

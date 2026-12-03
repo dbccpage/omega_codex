@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.TranslationShearCoordinateSeries
-import combinatorics.progressions.polynomial.TranslationParameterPolynomialPacking
+import Combinatorics.Progressions.Geometry.TranslationShearCoordinateSeries
+import Combinatorics.Progressions.Polynomial.TranslationParameterPolynomialPacking
 
 namespace OAI
 

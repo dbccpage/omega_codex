@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Chris Birkbeck
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.PresheafPullbackCompMonoidal
-import algebraic_geometry.sheaf_cohomology.projective.PullbackTensorObj
-import algebraic_geometry.sheaf_cohomology.projective.PullbackCompositionMate
+import AlgebraicGeometry.SheafCohomology.Projective.PresheafPullbackCompMonoidal
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackTensorObj
+import AlgebraicGeometry.SheafCohomology.Projective.PullbackCompositionMate
 
 /-! # Pullback Comp Monoidal -/
 

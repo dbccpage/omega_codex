@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.UnramifiedEquationFlatness
+import RepresentationTheory.Theta.Geometric.UnramifiedEquationFlatness
 import Mathlib.RingTheory.LocalRing.Quotient
 import Mathlib.AlgebraicGeometry.Morphisms.FormallyUnramified
 import Mathlib.AlgebraicGeometry.Morphisms.Flat

@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.NilpotentPolynomialRepresentation
-import group_theory.polycyclic_recognition.algebra.NilpotentMatrixProducts
-import group_theory.polycyclic_recognition.geometry.AnalyticNilpotentExponential
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentPolynomialRepresentation
+import GroupTheory.PolycyclicRecognition.Algebra.NilpotentMatrixProducts
+import GroupTheory.PolycyclicRecognition.Geometry.AnalyticNilpotentExponential
 
 namespace OAI
 

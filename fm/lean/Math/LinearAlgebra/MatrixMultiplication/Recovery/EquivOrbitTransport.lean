@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.recovery.OrbitCounting
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixMultiplication.Recovery.OrbitCounting
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 
 namespace OAI
 

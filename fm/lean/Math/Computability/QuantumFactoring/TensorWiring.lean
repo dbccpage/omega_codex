@@ -1,5 +1,5 @@
 import Mathlib
-import computability.quantum_factoring.TensorPreparation
+import Computability.QuantumFactoring.TensorPreparation
 
 namespace OAI
 

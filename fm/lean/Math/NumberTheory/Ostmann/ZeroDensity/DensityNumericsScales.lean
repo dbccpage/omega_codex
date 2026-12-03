@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensityNumericsBasic
-import number_theory.ostmann.zero_density.DetectorLength
-import number_theory.ostmann.zero_density.DyadicDetector
+import NumberTheory.Ostmann.ZeroDensity.DensityNumericsBasic
+import NumberTheory.Ostmann.ZeroDensity.DetectorLength
+import NumberTheory.Ostmann.ZeroDensity.DyadicDetector
 
 namespace OAI
 

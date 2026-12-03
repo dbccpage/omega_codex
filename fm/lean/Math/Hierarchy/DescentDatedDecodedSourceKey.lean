@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedMeasuredTicketRows
-import hierarchy.DescentDatedOperandTagRead
-import hierarchy.DescentDatedTicketWords
-import hierarchy.DescentDatedTicketResolve
+import Hierarchy.DescentDatedMeasuredTicketRows
+import Hierarchy.DescentDatedOperandTagRead
+import Hierarchy.DescentDatedTicketWords
+import Hierarchy.DescentDatedTicketResolve
 
 namespace OAI
 /-! The measured ticket and the preceding pointer decoded at the selected row. -/

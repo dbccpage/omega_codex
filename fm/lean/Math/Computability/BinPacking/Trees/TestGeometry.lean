@@ -1,6 +1,6 @@
 import Mathlib.Order.Interval.Set.Disjoint
-import computability.bin_packing.inventory.InventoryScores
-import computability.bin_packing.packing.CoordinateOrder
+import Computability.BinPacking.Inventory.InventoryScores
+import Computability.BinPacking.Packing.CoordinateOrder
 
 namespace OAI
 

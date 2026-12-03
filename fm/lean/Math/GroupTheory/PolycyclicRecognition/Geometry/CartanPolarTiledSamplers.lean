@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanPolarFixedSection
-import group_theory.polycyclic_recognition.geometry.CartanPolarFlowTiling
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarFixedSection
+import GroupTheory.PolycyclicRecognition.Geometry.CartanPolarFlowTiling
 
 namespace OAI
 

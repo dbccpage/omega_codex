@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.EndomorphismOrbitDifference
+import AlgebraicGeometry.SheafCohomology.Projective.EndomorphismOrbitDifference
 import Mathlib.RingTheory.Polynomial.Pochhammer
 import Mathlib.Algebra.Polynomial.BigOperators
 import Mathlib.RingTheory.Nilpotent.Defs

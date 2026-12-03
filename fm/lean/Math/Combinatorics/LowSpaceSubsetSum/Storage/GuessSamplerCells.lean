@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.SamplerPiCells
-import combinatorics.low_space_subset_sum.counting.GuessArrayExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.SamplerPiCells
+import Combinatorics.LowSpaceSubsetSum.Counting.GuessArrayExecution
 
 namespace OAI
 

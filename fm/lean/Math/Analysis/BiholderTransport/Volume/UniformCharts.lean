@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.coordinates.Charts
-import analysis.biholder_transport.volume.ChartJacobianBounds
+import Analysis.BiholderTransport.Coordinates.Charts
+import Analysis.BiholderTransport.Volume.ChartJacobianBounds
 
 namespace OAI
 

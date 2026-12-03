@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.RigidMotion
-import linear_algebra.moore.Outer
+import Analysis.PDE.Dirichlet.RigidMotion
+import LinearAlgebra.Moore.Outer
 
 open scoped Matrix
 

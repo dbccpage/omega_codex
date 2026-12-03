@@ -1,9 +1,9 @@
-import linear_algebra.spectral_books.Dual
-import linear_algebra.spectral_books.Midpoint
-import linear_algebra.spectral_books.Norm
-import linear_algebra.spectral_books.NormPatch
-import linear_algebra.spectral_books.SectorRays
-import linear_algebra.spectral_books.Shorten
+import LinearAlgebra.SpectralBooks.Dual
+import LinearAlgebra.SpectralBooks.Midpoint
+import LinearAlgebra.SpectralBooks.Norm
+import LinearAlgebra.SpectralBooks.NormPatch
+import LinearAlgebra.SpectralBooks.SectorRays
+import LinearAlgebra.SpectralBooks.Shorten
 
 /-! # From shifted crossing costs to spectral curvature
 

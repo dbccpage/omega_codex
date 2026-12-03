@@ -1,4 +1,4 @@
-import analysis.character_criterion.GeneralSystem
+import Analysis.CharacterCriterion.GeneralSystem
 
 namespace OAI
 

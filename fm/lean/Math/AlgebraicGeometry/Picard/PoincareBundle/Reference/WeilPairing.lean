@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.BundledDual
-import algebraic_geometry.picard.poincare_bundle.WeilCanonicalTorsionPairing
-import algebraic_geometry.picard.poincare_bundle.reference.PairingIndependence
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.BundledDual
+import AlgebraicGeometry.Picard.PoincareBundle.WeilCanonicalTorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Reference.PairingIndependence
 
 /-! # Weil Pairing -/
 

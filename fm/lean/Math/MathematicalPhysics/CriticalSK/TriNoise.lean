@@ -1,4 +1,4 @@
-import mathematical_physics.critical_sk.BlockEnergy
+import MathematicalPhysics.CriticalSK.BlockEnergy
 
 namespace OAI
 

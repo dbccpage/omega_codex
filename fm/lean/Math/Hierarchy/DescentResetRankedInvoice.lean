@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRankedWindows
-import hierarchy.DescentNextSignedAll
-import hierarchy.DescentResetWindowTail
+import Hierarchy.DescentResetRankedWindows
+import Hierarchy.DescentNextSignedAll
+import Hierarchy.DescentResetWindowTail
 
 namespace OAI
 /-! # Numerical work and hardware charges of measured reset prefix and signed passes -/

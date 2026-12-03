@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRemoteOutgoingEstimate
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRemoteOutgoingEstimate
 
 namespace OAI
 

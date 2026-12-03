@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.screening.ScaledTest
+import Analysis.CoulombRadii.Screening.ScaledTest
 
 namespace OAI
 

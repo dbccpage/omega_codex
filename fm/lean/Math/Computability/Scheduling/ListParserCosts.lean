@@ -1,4 +1,4 @@
-import computability.scheduling.ReaderCosts
+import Computability.Scheduling.ReaderCosts
 
 namespace OAI
 

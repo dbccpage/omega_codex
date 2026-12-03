@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeCoarseFeatures
+import NumberTheory.JointDickman.Arithmetic.PrimeCoarseFeatures
 
 namespace OAI
 

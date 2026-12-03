@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryMemo
-import combinatorics.edit_approximation.refinement.ComputedRetainedValues
+import Combinatorics.EditApproximation.Refinement.ComputedQueryMemo
+import Combinatorics.EditApproximation.Refinement.ComputedRetainedValues
 
 namespace OAI
 

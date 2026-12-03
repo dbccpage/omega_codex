@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.StripContourBounds
-import analysis.kadison_kastler.StripContourRectangle
+import Analysis.KadisonKastler.StripContourBounds
+import Analysis.KadisonKastler.StripContourRectangle
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 
 namespace OAI

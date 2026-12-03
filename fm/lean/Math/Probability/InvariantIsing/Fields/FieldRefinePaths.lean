@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldRefineMagnetization
-import probability.invariant_ising.fields.FieldFiniteDomain
-import probability.invariant_ising.cavity.CavityFiniteDeficit
+import Probability.InvariantIsing.Fields.FieldRefineMagnetization
+import Probability.InvariantIsing.Fields.FieldFiniteDomain
+import Probability.InvariantIsing.Cavity.CavityFiniteDeficit
 
 namespace OAI
 

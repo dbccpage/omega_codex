@@ -1,4 +1,4 @@
-import linear_algebra.matrix_exponent.coloring.Formula
+import LinearAlgebra.MatrixExponent.Coloring.Formula
 
 /-!
 # Three-stage routing on a packed product

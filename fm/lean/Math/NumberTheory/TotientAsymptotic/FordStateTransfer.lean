@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordBandMass
-import number_theory.totient_asymptotic.BandStateMass
+import NumberTheory.TotientAsymptotic.FordBandMass
+import NumberTheory.TotientAsymptotic.BandStateMass
 
 namespace OAI
 

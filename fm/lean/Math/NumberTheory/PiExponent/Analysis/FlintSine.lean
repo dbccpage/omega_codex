@@ -3,7 +3,7 @@ import Mathlib.Analysis.Real.Pi.Irrational
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 import Mathlib.Topology.Algebra.InfiniteSum.ENNReal
 import Mathlib.Topology.Algebra.InfiniteSum.Real
-import number_theory.pi_exponent.analysis.FlintHills
+import NumberTheory.PiExponent.Analysis.FlintHills
 
 namespace OAI
 

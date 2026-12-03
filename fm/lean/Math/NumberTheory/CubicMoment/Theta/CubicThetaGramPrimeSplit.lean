@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaGramPrimeSquareFilter
-import number_theory.cubic_moment.theta.CubicThetaGramSinglePrime
+import NumberTheory.CubicMoment.Theta.CubicThetaGramPrimeSquareFilter
+import NumberTheory.CubicMoment.Theta.CubicThetaGramSinglePrime
 
 namespace OAI
 

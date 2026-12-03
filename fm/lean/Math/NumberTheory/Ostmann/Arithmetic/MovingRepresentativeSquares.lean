@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingOccurrenceSquares
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceSquares
 
 namespace OAI
 

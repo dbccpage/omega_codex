@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineGridPoincare
-import analysis.lipschitz_hilbert.estimates.MeanOscillation
+import Analysis.LipschitzHilbert.Trees.LineGridPoincare
+import Analysis.LipschitzHilbert.Estimates.MeanOscillation
 
 namespace OAI
 

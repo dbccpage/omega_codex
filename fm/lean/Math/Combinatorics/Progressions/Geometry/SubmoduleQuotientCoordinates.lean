@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.QuotientProjectionCoordinates
+import Combinatorics.Progressions.Linear.QuotientProjectionCoordinates
 
 namespace OAI
 

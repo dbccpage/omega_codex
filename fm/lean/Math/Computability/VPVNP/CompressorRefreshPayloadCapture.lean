@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressorRefreshPayloadHistory
-import computability.vpvnp.CompressorRefreshPayloadSpace
-import computability.vpvnp.CompressorRefreshCoreBuild
-import computability.vpvnp.CompressorRefreshCopyGroup
-import computability.vpvnp.CompressorRefreshPlacementResults
+import Computability.VPVNP.CompressorRefreshPayloadHistory
+import Computability.VPVNP.CompressorRefreshPayloadSpace
+import Computability.VPVNP.CompressorRefreshCoreBuild
+import Computability.VPVNP.CompressorRefreshCopyGroup
+import Computability.VPVNP.CompressorRefreshPlacementResults
 
 /-!
 # Capturing the selected refresh in its final packet memory

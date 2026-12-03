@@ -1,5 +1,5 @@
-import hierarchy.Classes
-import computability.vpvnp.valiant.Project
+import Hierarchy.Classes
+import Computability.VPVNP.Valiant.Project
 
 namespace OAI
 namespace Hierarchy

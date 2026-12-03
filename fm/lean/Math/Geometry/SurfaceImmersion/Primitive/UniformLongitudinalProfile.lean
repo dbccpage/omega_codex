@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.CoefficientJetBounds
-import geometry.surface_immersion.primitive.LongitudinalCoefficientProfile
-import geometry.surface_immersion.correction.SurfaceMeanPolynomial
+import Geometry.SurfaceImmersion.Geometry.CoefficientJetBounds
+import Geometry.SurfaceImmersion.Primitive.LongitudinalCoefficientProfile
+import Geometry.SurfaceImmersion.Correction.SurfaceMeanPolynomial
 
 namespace OAI
 

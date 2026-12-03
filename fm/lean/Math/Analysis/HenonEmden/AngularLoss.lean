@@ -1,4 +1,4 @@
-import analysis.henon_emden.AngularMeasurability
+import Analysis.HenonEmden.AngularMeasurability
 
 namespace OAI
 

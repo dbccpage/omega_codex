@@ -1,6 +1,6 @@
-import measure_theory.falconer.radial.FarRadialIntegral
-import measure_theory.falconer.fourier.JetStateFarExpansion
-import measure_theory.falconer.shells.PositiveSuffix
+import MeasureTheory.Falconer.Radial.FarRadialIntegral
+import MeasureTheory.Falconer.Fourier.JetStateFarExpansion
+import MeasureTheory.Falconer.Shells.PositiveSuffix
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceAddressRecord
-import three_flat.ram.TraceWordBound
+import ThreeFlat.Diagonal.TraceAddressRecord
+import ThreeFlat.RAM.TraceWordBound
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

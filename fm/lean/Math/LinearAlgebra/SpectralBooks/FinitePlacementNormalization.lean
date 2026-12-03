@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
-import linear_algebra.spectral_books.SubsetNormalizedPoint
-import linear_algebra.spectral_books.CutSpectrum
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+import LinearAlgebra.SpectralBooks.SubsetNormalizedPoint
+import LinearAlgebra.SpectralBooks.CutSpectrum
 
 /-! # Normalization of prices along finite placements
 

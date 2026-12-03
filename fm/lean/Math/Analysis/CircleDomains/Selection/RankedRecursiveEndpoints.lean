@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.CountableUnavailableLevelEndpoints
-import analysis.circle_domains.selection.RankedDiffuseIntersections
+import Analysis.CircleDomains.Selection.CountableUnavailableLevelEndpoints
+import Analysis.CircleDomains.Selection.RankedDiffuseIntersections
 
 namespace OAI
 

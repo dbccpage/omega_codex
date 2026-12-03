@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.MulticolorTypes
-import algorithms.subexponential_sat.TypeDistribution
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.MulticolorTypes
+import Algorithms.SubexponentialSAT.TypeDistribution
 
 namespace OAI.Algorithms
 

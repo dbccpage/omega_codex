@@ -1,5 +1,5 @@
-import group_theory.thompson.UniformPL
-import group_theory.thompson.AffineGridArithmetic
+import GroupTheory.Thompson.UniformPL
+import GroupTheory.Thompson.AffineGridArithmetic
 import Mathlib.Data.Finset.Lattice.Fold
 import Mathlib.Tactic.Choose
 

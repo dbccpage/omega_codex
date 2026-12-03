@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.sqrt_log_space.NativeCode
-import algorithms.subexponential_sat.sqrt_log_space.NativeLeafSetup
-import algorithms.subexponential_sat.sqrt_log.LeafOuterProgramStage
-import algorithms.subexponential_sat.sqrt_log.CodeRowsProgram
-import algorithms.subexponential_sat.sqrt_log_space.SparseCodeRows
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCode
+import Algorithms.SubexponentialSAT.SqrtLogSpace.NativeLeafSetup
+import Algorithms.SubexponentialSAT.SqrtLog.LeafOuterProgramStage
+import Algorithms.SubexponentialSAT.SqrtLog.CodeRowsProgram
+import Algorithms.SubexponentialSAT.SqrtLogSpace.SparseCodeRows
 
 namespace OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.NativeCodeAssembly
 

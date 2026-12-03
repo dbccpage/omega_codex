@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.NamedReturnProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.SpecIsoProjections
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.Products
-import algebraic_geometry.abelian_moduli.hilbert_construction.product.ParameterProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NamedReturnProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.SpecIsoProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.Products
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Product.ParameterProjections
 
 /-! # Product Coefficient Map -/
 

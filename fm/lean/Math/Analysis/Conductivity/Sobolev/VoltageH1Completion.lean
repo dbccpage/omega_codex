@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.scalarization.ScalarizationAffineLimit
+import Analysis.Conductivity.Scalarization.ScalarizationAffineLimit
 
 namespace OAI
 

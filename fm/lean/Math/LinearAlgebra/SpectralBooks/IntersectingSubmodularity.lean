@@ -1,10 +1,10 @@
-import linear_algebra.spectral_books.IncrementEmbedding
-import linear_algebra.spectral_books.IncrementFieldTransfer
-import linear_algebra.spectral_books.IncrementLimit
-import linear_algebra.spectral_books.IncrementRestriction
-import linear_algebra.spectral_books.MaskDiagonalPrice
-import linear_algebra.spectral_books.PlacementDiagonal
-import linear_algebra.spectral_books.SpectralSublevels
+import LinearAlgebra.SpectralBooks.IncrementEmbedding
+import LinearAlgebra.SpectralBooks.IncrementFieldTransfer
+import LinearAlgebra.SpectralBooks.IncrementLimit
+import LinearAlgebra.SpectralBooks.IncrementRestriction
+import LinearAlgebra.SpectralBooks.MaskDiagonalPrice
+import LinearAlgebra.SpectralBooks.PlacementDiagonal
+import LinearAlgebra.SpectralBooks.SpectralSublevels
 
 /-! # Intersecting submodularity at a spectral placement
 

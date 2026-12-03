@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.ForwardHermitianForm
+import MathematicalPhysics.DefocusingNLS.Certificates.ForwardHermitianForm
 import Mathlib.Algebra.Polynomial.Degree.Lemmas
 
 namespace OAI

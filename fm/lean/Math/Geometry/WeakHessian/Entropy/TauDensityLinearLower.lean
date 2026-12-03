@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.entropy.AcBoundedRenyiGaps
-import geometry.weak_hessian.local_bounds.SigmaCoeffExpLower
+import Geometry.WeakHessian.Entropy.AcBoundedRenyiGaps
+import Geometry.WeakHessian.LocalBounds.SigmaCoeffExpLower
 
 namespace OAI
 

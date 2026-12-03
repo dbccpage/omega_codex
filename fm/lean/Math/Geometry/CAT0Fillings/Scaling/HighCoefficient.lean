@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cat0_fillings.euler.NormalizedContradiction
-import geometry.cat0_fillings.scaling.Extremal
+import Geometry.CAT0Fillings.Euler.NormalizedContradiction
+import Geometry.CAT0Fillings.Scaling.Extremal
 
 namespace OAI
 

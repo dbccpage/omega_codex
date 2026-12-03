@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryCode
+import ThreeFlat.Diagonal.HistoryCode
 import Mathlib.Data.List.OfFn
 
 namespace OAI

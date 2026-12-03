@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBottomRetainedReports
-import computability.border_vnp.PackedGridOwnerBank
+import Computability.BorderVNP.PackedBottomRetainedReports
+import Computability.BorderVNP.PackedGridOwnerBank
 
 /-! # Fine wire reads in an installed, retained original box
 

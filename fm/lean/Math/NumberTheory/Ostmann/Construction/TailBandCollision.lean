@@ -1,4 +1,4 @@
-import number_theory.ostmann.supply.TailSieveParameters
+import NumberTheory.Ostmann.Supply.TailSieveParameters
 
 namespace OAI
 

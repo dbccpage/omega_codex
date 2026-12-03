@@ -1,5 +1,5 @@
 import Mathlib.Tactic
-import number_theory.pi_exponent.local_algebra.KoszulFiniteFree
+import NumberTheory.PiExponent.LocalAlgebra.KoszulFiniteFree
 
 namespace OAI
 

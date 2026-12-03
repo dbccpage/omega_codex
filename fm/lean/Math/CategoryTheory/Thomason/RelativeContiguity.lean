@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.PosetalReduction
-import category_theory.thomason.SimplicialApproximation
+import CategoryTheory.Thomason.PosetalReduction
+import CategoryTheory.Thomason.SimplicialApproximation
 
 namespace OAI
 

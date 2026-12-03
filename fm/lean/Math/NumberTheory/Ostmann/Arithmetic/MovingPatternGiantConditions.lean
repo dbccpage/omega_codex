@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternGiantBounds
-import number_theory.ostmann.arithmetic.MovingPatternGiantSupport
-import number_theory.ostmann.arithmetic.MovingPatternUniformBudget
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantBounds
+import NumberTheory.Ostmann.Arithmetic.MovingPatternGiantSupport
+import NumberTheory.Ostmann.Arithmetic.MovingPatternUniformBudget
 
 namespace OAI
 

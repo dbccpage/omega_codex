@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.algebra.RationalUniversalLogarithm
-import group_theory.polycyclic_recognition.algebra.OrderedPowerWords
-import group_theory.polycyclic_recognition.algebra.OrderedProductSums
+import GroupTheory.PolycyclicRecognition.Algebra.RationalUniversalLogarithm
+import GroupTheory.PolycyclicRecognition.Algebra.OrderedPowerWords
+import GroupTheory.PolycyclicRecognition.Algebra.OrderedProductSums
 import Mathlib.Tactic.NormNum
 
 namespace OAI

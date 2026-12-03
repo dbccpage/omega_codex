@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.DickmanMoments
+import NumberTheory.Jacobsthal.Renewal.DickmanMoments
 
 namespace OAI
 

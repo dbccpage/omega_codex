@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedFixedCommonCover
-import combinatorics.progressions.sampling.AllocatedFullGridCoefficientBudget
+import Combinatorics.Progressions.Estimates.AllocatedFixedCommonCover
+import Combinatorics.Progressions.Sampling.AllocatedFullGridCoefficientBudget
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.nodal_sets.charts.SphereDifferenceTestLiteral
-import geometry.nodal_sets.charts.SphereSquareDifferenceTestBound
-import geometry.nodal_sets.charts.SphereWeightedGradientBound
-import geometry.nodal_sets.elliptic.RealDifferenceEnergyBound
+import Geometry.NodalSets.Charts.SphereDifferenceTestLiteral
+import Geometry.NodalSets.Charts.SphereSquareDifferenceTestBound
+import Geometry.NodalSets.Charts.SphereWeightedGradientBound
+import Geometry.NodalSets.Elliptic.RealDifferenceEnergyBound
 
 namespace OAI
 

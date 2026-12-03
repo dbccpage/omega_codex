@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedBirthRoleBound
-import hierarchy.DescentDatedOriginalMouthStamp
+import Hierarchy.DescentDatedBirthRoleBound
+import Hierarchy.DescentDatedOriginalMouthStamp
 
 namespace OAI
 /-! # The measured W tag bounds the role used by the actual registered resolver -/

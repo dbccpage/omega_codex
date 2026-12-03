@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
-import geometry.nodal_sets.elliptic.SphericalSeed
+import Geometry.NodalSets.Elliptic.SphericalSeed
 
 namespace OAI
 

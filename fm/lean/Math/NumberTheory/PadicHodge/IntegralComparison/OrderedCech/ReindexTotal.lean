@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.Reindex
-import number_theory.padic_hodge.integral_comparison.cech.ComplexBaseChange
-import number_theory.padic_hodge.integral_comparison.ordered_cech.TotalProjection
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.Reindex
+import NumberTheory.PadicHodge.IntegralComparison.Cech.ComplexBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.TotalProjection
 
 /-! # Reindex Total -/
 

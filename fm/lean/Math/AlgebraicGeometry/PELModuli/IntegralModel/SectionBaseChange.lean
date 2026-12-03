@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.CechPullbackSectionNormalization
-import algebraic_geometry.pel_moduli.integral_model.scalar.KernelMap
-import algebraic_geometry.quotients.finite_descent.GlobalModel
-import algebraic_geometry.quotients.finite_descent.ModelOneTensor
+import AlgebraicGeometry.PELModuli.IntegralModel.CechPullbackSectionNormalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Scalar.KernelMap
+import AlgebraicGeometry.Quotients.FiniteDescent.GlobalModel
+import AlgebraicGeometry.Quotients.FiniteDescent.ModelOneTensor
 
 /-! # Section Base Change -/
 

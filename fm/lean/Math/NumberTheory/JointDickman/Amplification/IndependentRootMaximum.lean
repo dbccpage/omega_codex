@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.FiniteExponentialMaximum
+import NumberTheory.JointDickman.Amplification.FiniteExponentialMaximum
 
 namespace OAI
 

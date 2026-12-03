@@ -1,5 +1,5 @@
-import probability.free_ising.energy.FiniteIsingEnergyLimit
-import probability.free_ising.estimates.ProgressivePrimitive
+import Probability.FreeIsing.Energy.FiniteIsingEnergyLimit
+import Probability.FreeIsing.Estimates.ProgressivePrimitive
 
 namespace OAI
 

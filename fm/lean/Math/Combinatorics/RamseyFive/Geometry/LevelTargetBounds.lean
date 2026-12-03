@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.TargetCaps
-import combinatorics.ramsey_five.trees.TargetTrims
-import combinatorics.ramsey_five.entropy.TargetAverage
+import Combinatorics.RamseyFive.Geometry.TargetCaps
+import Combinatorics.RamseyFive.Trees.TargetTrims
+import Combinatorics.RamseyFive.Entropy.TargetAverage
 
 namespace OAI
 

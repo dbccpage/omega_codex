@@ -1,6 +1,6 @@
-import optimization.linear_programming.price_game.MomentLocal
-import optimization.linear_programming.price_game.MomentThreshold
-import optimization.linear_programming.price_game.MomentConstants
+import Optimization.LinearProgramming.PriceGame.MomentLocal
+import Optimization.LinearProgramming.PriceGame.MomentThreshold
+import Optimization.LinearProgramming.PriceGame.MomentConstants
 
 namespace OAI
 namespace Optimization

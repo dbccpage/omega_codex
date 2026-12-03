@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.gaussian.StdGaussianMgfLipschitz
+import Probability.SKGap.Gaussian.StdGaussianMgfLipschitz
 
 namespace OAI
 

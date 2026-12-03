@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.similarity.KirchbergConjugation
+import Analysis.KadisonSimilarity.Similarity.KirchbergConjugation
 import Mathlib.Analysis.CStarAlgebra.Hom
 
 namespace OAI

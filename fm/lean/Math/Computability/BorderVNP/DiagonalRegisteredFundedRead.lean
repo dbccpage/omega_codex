@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarReturnedMarkers
-import computability.border_vnp.DiagonalTallyReportAllocatedWrites
+import Computability.BorderVNP.DiagonalCalendarReturnedMarkers
+import Computability.BorderVNP.DiagonalTallyReportAllocatedWrites
 
 /-! # Selecting the funded reader on the bank that received the report -/
 

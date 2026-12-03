@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsRun
-import computability.border_vnp.DiagonalTallyReportBatch
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsRun
+import Computability.BorderVNP.DiagonalTallyReportBatch
 
 /-! # Complete traversal and exact tape replay of native finite report preparation -/
 

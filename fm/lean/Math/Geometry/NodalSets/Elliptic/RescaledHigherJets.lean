@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.AffineRescalingJets
-import geometry.nodal_sets.elliptic.RescaledPhaseDefect
+import Geometry.NodalSets.Elliptic.AffineRescalingJets
+import Geometry.NodalSets.Elliptic.RescaledPhaseDefect
 
 namespace OAI
 

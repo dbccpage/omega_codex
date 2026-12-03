@@ -1,4 +1,4 @@
-import geometry.einstein_four.FlatDirichletGreen
+import Geometry.EinsteinFour.FlatDirichletGreen
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

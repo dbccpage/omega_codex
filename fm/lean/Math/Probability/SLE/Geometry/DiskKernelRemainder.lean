@@ -1,4 +1,4 @@
-import probability.sle.geometry.PositiveRealDiskEstimate
+import Probability.SLE.Geometry.PositiveRealDiskEstimate
 
 namespace OAI
 

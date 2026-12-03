@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ListTransition
-import computability.quantum_factoring.FavorableSplit
+import Computability.QuantumFactoring.ListTransition
+import Computability.QuantumFactoring.FavorableSplit
 
 namespace OAI
 

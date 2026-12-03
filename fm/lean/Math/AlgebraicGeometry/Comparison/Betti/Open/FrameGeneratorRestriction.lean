@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.FrameGeneratorCoordinates
-import algebraic_geometry.sheaf_cohomology.projective.Dual
+import AlgebraicGeometry.Comparison.Betti.FrameGeneratorCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.Dual
 
 /-! # Frame Generator Restriction -/
 

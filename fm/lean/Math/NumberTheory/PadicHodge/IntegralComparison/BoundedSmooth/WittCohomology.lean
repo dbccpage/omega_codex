@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_smooth.WittAcyclicTerms
-import number_theory.padic_hodge.integral_comparison.acyclic.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.BoundedSmooth.WittAcyclicTerms
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.ResolutionZero
 
 /-! # Witt Cohomology -/
 

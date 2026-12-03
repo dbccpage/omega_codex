@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HilbertSumFieldAction
-import analysis.kadison_kastler.CentralBlockDecomposition
+import Analysis.KadisonKastler.HilbertSumFieldAction
+import Analysis.KadisonKastler.CentralBlockDecomposition
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.FiltrationIntegral
-import probability.free_ising.brownian.SpatialIntegral
+import Probability.FreeIsing.Brownian.FiltrationIntegral
+import Probability.FreeIsing.Brownian.SpatialIntegral
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalFrozenPostReportWords
-import computability.border_vnp.RoutingISASignedPrepRange
-import computability.border_vnp.RoutingISASignedPrepReports
-import computability.border_vnp.PackedTerminalSignedGridEmitterCost
+import Computability.BorderVNP.DiagonalFrozenPostReportWords
+import Computability.BorderVNP.RoutingISASignedPrepRange
+import Computability.BorderVNP.RoutingISASignedPrepReports
+import Computability.BorderVNP.PackedTerminalSignedGridEmitterCost
 
 /-! # The issued report frame on the original frozen signed publisher -/
 

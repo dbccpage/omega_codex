@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.ScalarGrading
-import algebraic_geometry.divisors.line_bundles.symmetric.LocalizationMap
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.ScalarGrading
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.LocalizationMap
 import Mathlib.RingTheory.Localization.Module
 
 /-! # Localization -/

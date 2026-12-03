@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.PerturbationWeights
+import Probability.InvariantIsing.Arrays.PerturbationWeights
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
 import Mathlib.Analysis.Convex.Deriv
 

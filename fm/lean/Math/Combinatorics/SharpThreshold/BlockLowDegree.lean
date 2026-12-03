@@ -1,10 +1,10 @@
-import combinatorics.sharp_threshold.Model
-import combinatorics.sharp_threshold.FourierBasis
-import combinatorics.sharp_threshold.RestrictionInfluence
-import combinatorics.sharp_threshold.BlockInfluence
-import combinatorics.sharp_threshold.GraphRestrictionInfluence
-import combinatorics.sharp_threshold.RestrictionMassSubtype
-import combinatorics.sharp_threshold.LowDegree
+import Combinatorics.SharpThreshold.Model
+import Combinatorics.SharpThreshold.FourierBasis
+import Combinatorics.SharpThreshold.RestrictionInfluence
+import Combinatorics.SharpThreshold.BlockInfluence
+import Combinatorics.SharpThreshold.GraphRestrictionInfluence
+import Combinatorics.SharpThreshold.RestrictionMassSubtype
+import Combinatorics.SharpThreshold.LowDegree
 
 namespace OAI
 

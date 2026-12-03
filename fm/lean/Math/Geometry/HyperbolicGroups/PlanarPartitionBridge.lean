@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.RelativePartition
-import geometry.hyperbolic_groups.PictureVertexCut
-import geometry.hyperbolic_groups.SeparatorCutoff
+import Geometry.HyperbolicGroups.RelativePartition
+import Geometry.HyperbolicGroups.PictureVertexCut
+import Geometry.HyperbolicGroups.SeparatorCutoff
 
 namespace OAI
 

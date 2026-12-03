@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.WordSegments
+import NumberTheory.TwoPoint.Walks.WordSegments
 import Mathlib.Data.Nat.Squarefree
 
 namespace OAI

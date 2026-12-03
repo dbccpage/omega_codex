@@ -1,5 +1,5 @@
-import geometry.rcd.transport.ResolvedSubplanCompression
-import geometry.rcd.transport.BoundedPlanEntropyChord
+import Geometry.RCD.Transport.ResolvedSubplanCompression
+import Geometry.RCD.Transport.BoundedPlanEntropyChord
 
 namespace OAI
 

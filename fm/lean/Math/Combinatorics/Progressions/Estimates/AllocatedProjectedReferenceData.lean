@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.AllocatedFixedProjectedFourier
+import Combinatorics.Progressions.Fourier.AllocatedFixedProjectedFourier
 
 namespace OAI
 

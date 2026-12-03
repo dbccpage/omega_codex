@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.coulomb_radii.thomas_fermi.InverseDensityError
-import analysis.coulomb_radii.radial_bounds.PhysicalBarrierData
-import analysis.coulomb_radii.propagation.RetainedGoodEvent
-import analysis.coulomb_radii.limit_theory.NeutralCountControl
+import Analysis.CoulombRadii.ThomasFermi.InverseDensityError
+import Analysis.CoulombRadii.RadialBounds.PhysicalBarrierData
+import Analysis.CoulombRadii.Propagation.RetainedGoodEvent
+import Analysis.CoulombRadii.LimitTheory.NeutralCountControl
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.depth_three.TapeParameterSearch
-import computability.depth_three.TapeDivideFive
+import Computability.DepthThree.TapeParameterSearch
+import Computability.DepthThree.TapeDivideFive
 import Mathlib.Tactic.FinCases
 
 namespace OAI

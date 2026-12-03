@@ -1,13 +1,13 @@
-import mathematical_physics.boltzmann.approximation.CapDilationScales
-import mathematical_physics.boltzmann.approximation.CappedDensitySequence
-import mathematical_physics.boltzmann.branching.OuterTightness
-import mathematical_physics.boltzmann.branching.RawPairCompactness
-import mathematical_physics.boltzmann.branching.RebuiltHotCapBound
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
-import mathematical_physics.boltzmann.jets.GeometricColdSource
-import mathematical_physics.boltzmann.jets.GeometricMesh
-import mathematical_physics.boltzmann.jets.JetFamilyBounds
-import mathematical_physics.boltzmann.jets.SpatialDilationAE
+import MathematicalPhysics.Boltzmann.Approximation.CapDilationScales
+import MathematicalPhysics.Boltzmann.Approximation.CappedDensitySequence
+import MathematicalPhysics.Boltzmann.Branching.OuterTightness
+import MathematicalPhysics.Boltzmann.Branching.RawPairCompactness
+import MathematicalPhysics.Boltzmann.Branching.RebuiltHotCapBound
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.GeometricColdSource
+import MathematicalPhysics.Boltzmann.Jets.GeometricMesh
+import MathematicalPhysics.Boltzmann.Jets.JetFamilyBounds
+import MathematicalPhysics.Boltzmann.Jets.SpatialDilationAE
 
 namespace OAI
 

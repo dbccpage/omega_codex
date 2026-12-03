@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.CotangentCovariance
-import algebraic_geometry.hodge_conjecture.cm_extraction.ThetaLiftKernel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.CotangentCovariance
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.ThetaLiftKernel
 
 /-! # Cotangent Class -/
 

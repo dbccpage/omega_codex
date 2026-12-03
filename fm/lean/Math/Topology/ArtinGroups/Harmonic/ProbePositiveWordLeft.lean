@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FiniteArtinPositiveLeft
-import topology.artin_groups.harmonic.InitialProbe
-import topology.artin_groups.harmonic.ProbeFixedDiagonal
+import Topology.ArtinGroups.Harmonic.FiniteArtinPositiveLeft
+import Topology.ArtinGroups.Harmonic.InitialProbe
+import Topology.ArtinGroups.Harmonic.ProbeFixedDiagonal
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.picard.homomorphisms.Frobenius
+import AlgebraicGeometry.Picard.Homomorphisms.Frobenius
 
 /-! # Frobenius Geometry -/
 

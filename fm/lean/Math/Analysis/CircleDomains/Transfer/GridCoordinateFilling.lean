@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.BoundaryGridAvoidance
+import Analysis.CircleDomains.Topology.BoundaryGridAvoidance
 
 namespace OAI
 

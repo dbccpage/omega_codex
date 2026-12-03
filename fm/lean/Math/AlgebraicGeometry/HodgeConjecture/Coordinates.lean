@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.GaloisCMType
-import algebraic_geometry.complex_multiplication.CMKnownResults
+import AlgebraicGeometry.ComplexMultiplication.GaloisCMType
+import AlgebraicGeometry.ComplexMultiplication.CMKnownResults
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Coordinates -/

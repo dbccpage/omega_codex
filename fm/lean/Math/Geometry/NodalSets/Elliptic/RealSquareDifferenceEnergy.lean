@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealSquareCutoffEnergy
+import Geometry.NodalSets.Elliptic.RealSquareCutoffEnergy
 
 namespace OAI
 

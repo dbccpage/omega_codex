@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ArithmeticPatternErrorRate
+import NumberTheory.Ostmann.Arithmetic.ArithmeticPatternErrorRate
 
 namespace OAI
 

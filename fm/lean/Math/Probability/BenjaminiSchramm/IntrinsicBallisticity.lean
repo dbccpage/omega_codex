@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.IntrinsicConnectionAverage
-import probability.benjamini_schramm.ExponentialDecay
+import Probability.BenjaminiSchramm.IntrinsicConnectionAverage
+import Probability.BenjaminiSchramm.ExponentialDecay
 
 namespace OAI
 

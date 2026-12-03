@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.MarkedLocal
-import number_theory.dirichlet_l.prime_rows.Euler
+import NumberTheory.DirichletL.PrimeRows.MarkedLocal
+import NumberTheory.DirichletL.PrimeRows.Euler
 
 namespace OAI
 

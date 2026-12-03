@@ -1,6 +1,6 @@
-import combinatorics.low_space_subset_sum.separators.SeparatorParameterExecution
-import combinatorics.low_space_subset_sum.storage.ComputedFuelCells
-import combinatorics.low_space_subset_sum.storage.MixerParameterCells
+import Combinatorics.LowSpaceSubsetSum.Separators.SeparatorParameterExecution
+import Combinatorics.LowSpaceSubsetSum.Storage.ComputedFuelCells
+import Combinatorics.LowSpaceSubsetSum.Storage.MixerParameterCells
 
 namespace OAI
 

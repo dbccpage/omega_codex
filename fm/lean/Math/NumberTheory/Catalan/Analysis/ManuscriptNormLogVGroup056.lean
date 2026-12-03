@@ -1,5 +1,5 @@
-import number_theory.catalan.analysis.ManuscriptNormLogReality
-import number_theory.catalan.polynomial.ManuscriptRationalIntervals
+import NumberTheory.Catalan.Analysis.ManuscriptNormLogReality
+import NumberTheory.Catalan.Polynomial.ManuscriptRationalIntervals
 
 namespace OAI
 

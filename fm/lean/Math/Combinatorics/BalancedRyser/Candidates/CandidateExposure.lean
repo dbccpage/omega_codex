@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.local.GlobalPartialAlignment
-import combinatorics.balanced_ryser.probability.GeneratorEnumeration
+import Combinatorics.BalancedRyser.Local.GlobalPartialAlignment
+import Combinatorics.BalancedRyser.Probability.GeneratorEnumeration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.DimensionBalance
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ScalarExtensionKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.ProjectiveKernelOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.DimensionBalance
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ScalarExtensionKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.ProjectiveKernelOpen
 
 /-! # One Dimension Open -/
 

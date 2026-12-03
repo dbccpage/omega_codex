@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingFreeStep
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingFreeStep
 
 namespace OAI
 

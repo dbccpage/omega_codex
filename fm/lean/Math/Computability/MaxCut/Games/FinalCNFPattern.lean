@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.pcp.FinalBooleanVerifier
+import Computability.MaxCut.PCP.FinalBooleanVerifier
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.sle.loewner.ReverseConeContraction
-import probability.sle.loewner.ReverseLongContraction
+import Probability.SLE.Loewner.ReverseConeContraction
+import Probability.SLE.Loewner.ReverseLongContraction
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.sampling.ScalarSamplingVariation
+import Analysis.IrrationalRotation.Sampling.ScalarSamplingVariation
 import Mathlib.MeasureTheory.Function.Floor
 import Mathlib.MeasureTheory.Integral.Prod
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic

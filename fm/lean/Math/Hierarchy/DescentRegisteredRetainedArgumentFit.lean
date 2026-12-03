@@ -1,6 +1,6 @@
-import hierarchy.DescentDatePortArchiveWidths
-import hierarchy.DescentSeedInitialArgumentCapacity
-import hierarchy.DescentRetainedOperandCounts
+import Hierarchy.DescentDatePortArchiveWidths
+import Hierarchy.DescentSeedInitialArgumentCapacity
+import Hierarchy.DescentRetainedOperandCounts
 
 namespace OAI
 /-! The argument count on an actual registered cut occupies one operand digit. -/

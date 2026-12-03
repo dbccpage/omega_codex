@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.MildCharacteristics
-import mathematical_physics.boltzmann.approximation.PositiveIntegralBound
-import mathematical_physics.boltzmann.branching.ClippedColdFiniteLimit
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Approximation.MildCharacteristics
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralBound
+import MathematicalPhysics.Boltzmann.Branching.ClippedColdFiniteLimit
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
 
 namespace OAI
 

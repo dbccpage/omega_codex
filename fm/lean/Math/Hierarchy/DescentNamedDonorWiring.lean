@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalOriginalDonorDirectory
-import hierarchy.DescentCalendarOriginalDonorSeen
+import Hierarchy.DescentPhysicalOriginalDonorDirectory
+import Hierarchy.DescentCalendarOriginalDonorSeen
 
 namespace OAI
 /-! Transport of the three authentic sensor columns from the physical date to the geometric row names. -/

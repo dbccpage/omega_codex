@@ -1,7 +1,7 @@
 import Mathlib.Data.Set.Finite.Basic
-import computability.perfect_completeness.algebra.MatrixInverseConstantsLemmas
-import computability.perfect_completeness.decoding.TwoResponseCollisionLemmas
-import computability.perfect_completeness.foundations.CoordinateReplacementLemmas
+import Computability.PerfectCompleteness.Algebra.MatrixInverseConstantsLemmas
+import Computability.PerfectCompleteness.Decoding.TwoResponseCollisionLemmas
+import Computability.PerfectCompleteness.Foundations.CoordinateReplacementLemmas
 
 namespace OAI
 

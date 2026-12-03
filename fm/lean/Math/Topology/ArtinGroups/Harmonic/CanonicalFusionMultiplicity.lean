@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.FusionOrbitMultiplicity
-import topology.artin_groups.harmonic.CanonicalFusionLowCount
-import topology.artin_groups.complexes.TotalVectorLayer
+import Topology.ArtinGroups.Harmonic.FusionOrbitMultiplicity
+import Topology.ArtinGroups.Harmonic.CanonicalFusionLowCount
+import Topology.ArtinGroups.Complexes.TotalVectorLayer
 
 namespace OAI
 

@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedResetDateInputs
-import hierarchy.DescentDatedPublicQueryRoom
-import hierarchy.DescentDateTaggedOrdinals
-import hierarchy.DescentCapturedActorEvent
-import hierarchy.DescentNamedOperandRequests
-import hierarchy.DescentNamedReachedCandidates
+import Hierarchy.DescentNamedResetDateInputs
+import Hierarchy.DescentDatedPublicQueryRoom
+import Hierarchy.DescentDateTaggedOrdinals
+import Hierarchy.DescentCapturedActorEvent
+import Hierarchy.DescentNamedOperandRequests
+import Hierarchy.DescentNamedReachedCandidates
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.PhysicalReset

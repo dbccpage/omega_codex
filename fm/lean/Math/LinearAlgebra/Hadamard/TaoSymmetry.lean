@@ -1,4 +1,4 @@
-import linear_algebra.hadamard.TaoExponents
+import LinearAlgebra.Hadamard.TaoExponents
 
 namespace OAI
 

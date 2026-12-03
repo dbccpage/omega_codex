@@ -1,9 +1,9 @@
-import computability.vpvnp.CompressorShrinkScheduledResidents
-import computability.vpvnp.CompressorShrinkTablesPhysical
-import computability.vpvnp.CompressorShrinkABSliceGroup
-import computability.vpvnp.CompressorShrinkSurvivingPackets
-import computability.vpvnp.CompressorShrinkSlotPhysicalGroup
-import computability.vpvnp.CompressorShrinkScheduledRetention
+import Computability.VPVNP.CompressorShrinkScheduledResidents
+import Computability.VPVNP.CompressorShrinkTablesPhysical
+import Computability.VPVNP.CompressorShrinkABSliceGroup
+import Computability.VPVNP.CompressorShrinkSurvivingPackets
+import Computability.VPVNP.CompressorShrinkSlotPhysicalGroup
+import Computability.VPVNP.CompressorShrinkScheduledRetention
 
 /-! # The four post-selection groups of a physical shrinking substep
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.InterchangePayloadCompiler
+import Computability.NearSquareRoot.InterchangePayloadCompiler
 
 /-!
 # A template row for recursive packed records

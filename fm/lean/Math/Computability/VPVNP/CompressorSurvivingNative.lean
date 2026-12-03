@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorScatterCall
-import computability.vpvnp.CompressorRecordsBlockPlanner
-import computability.vpvnp.CompressorShrinkSliceSweep
+import Computability.VPVNP.CompressorScatterCall
+import Computability.VPVNP.CompressorRecordsBlockPlanner
+import Computability.VPVNP.CompressorShrinkSliceSweep
 
 /-!
 # A fixed native surviving-slice visit for one subdivision

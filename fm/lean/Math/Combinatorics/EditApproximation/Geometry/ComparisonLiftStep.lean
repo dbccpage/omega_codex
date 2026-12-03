@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.geometry.ComparisonLiftBounds
+import Combinatorics.EditApproximation.Geometry.ComparisonLiftBounds
 
 namespace OAI
 

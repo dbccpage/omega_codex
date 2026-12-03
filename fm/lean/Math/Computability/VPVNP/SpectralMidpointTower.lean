@@ -1,6 +1,6 @@
-import computability.vpvnp.SplitWireExtension
-import computability.vpvnp.WireGeodesic
-import computability.vpvnp.MidpointUnion
+import Computability.VPVNP.SplitWireExtension
+import Computability.VPVNP.WireGeodesic
+import Computability.VPVNP.MidpointUnion
 import Mathlib.Data.Nat.Pairing
 import Mathlib.Logic.Equiv.List
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.relative.PELActionFunctorDescent
-import algebraic_geometry.abelian_moduli.reference_family.AtlasCoverValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Relative.PELActionFunctorDescent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AtlasCoverValues
 
 /-! # Atlas Universal Value -/
 

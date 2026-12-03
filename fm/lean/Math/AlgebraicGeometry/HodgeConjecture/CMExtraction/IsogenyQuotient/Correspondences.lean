@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.IntrinsicClassification
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Realization
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.Labels
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.MultisetTransport
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.IntrinsicClassification
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Realization
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.Labels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.MultisetTransport
 
 /-! # Correspondences -/
 

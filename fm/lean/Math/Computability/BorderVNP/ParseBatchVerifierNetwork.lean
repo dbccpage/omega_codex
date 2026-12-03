@@ -1,7 +1,7 @@
-import computability.border_vnp.ParseBatchVerifierJoined
-import computability.border_vnp.ParseBatchVerifierWeightedSum
-import computability.border_vnp.ParseBatchVerifierBudget
-import computability.border_vnp.ParseBooleanNetwork
+import Computability.BorderVNP.ParseBatchVerifierJoined
+import Computability.BorderVNP.ParseBatchVerifierWeightedSum
+import Computability.BorderVNP.ParseBatchVerifierBudget
+import Computability.BorderVNP.ParseBooleanNetwork
 
 /-!
 # The batched query network and its near-linear cost

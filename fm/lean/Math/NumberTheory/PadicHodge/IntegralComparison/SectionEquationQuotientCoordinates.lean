@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.SectionEquationQuotient
-import number_theory.padic_hodge.integral_comparison.principal.OrientedResidue
+import NumberTheory.PadicHodge.IntegralComparison.SectionEquationQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedResidue
 
 /-! # Section Equation Quotient Coordinates -/
 

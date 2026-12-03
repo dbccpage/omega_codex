@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.derivation.TracialCornerCyclicity
+import Analysis.KadisonSimilarity.Derivation.TracialCornerCyclicity
 import Mathlib.Analysis.CStarAlgebra.GelfandNaimarkSegal
 
 namespace OAI

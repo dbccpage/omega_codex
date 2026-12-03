@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketGeometryOpaqueSlots
-import computability.border_vnp.CellPacketGeometryHistoryTables
+import Computability.BorderVNP.CellPacketGeometryOpaqueSlots
+import Computability.BorderVNP.CellPacketGeometryHistoryTables
 
 /-! # Reading original description addresses from the shared terminal table
 

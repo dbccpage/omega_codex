@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CappedNormalizedComparison
-import combinatorics.progressions.probability.TranslatedSelectedOneSiteLaw
+import Combinatorics.Progressions.Estimates.CappedNormalizedComparison
+import Combinatorics.Progressions.Probability.TranslatedSelectedOneSiteLaw
 
 namespace OAI
 

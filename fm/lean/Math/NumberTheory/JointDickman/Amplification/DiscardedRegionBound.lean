@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.EndpointFourierMoments
+import NumberTheory.JointDickman.Probability.EndpointFourierMoments
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 
 namespace OAI

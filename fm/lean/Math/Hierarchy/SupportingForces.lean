@@ -1,4 +1,4 @@
-import hierarchy.FlatPrices
+import Hierarchy.FlatPrices
 import Mathlib.Analysis.Convex.Cone.Extension
 import Mathlib.Analysis.InnerProductSpace.Dual
 import Mathlib.Analysis.Normed.Module.FiniteDimension

@@ -1,4 +1,4 @@
-import geometry.ruled_covering.Nilpotent
+import Geometry.RuledCovering.Nilpotent
 
 namespace OAI
 

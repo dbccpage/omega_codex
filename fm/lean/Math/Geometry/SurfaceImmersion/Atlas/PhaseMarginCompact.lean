@@ -1,7 +1,7 @@
-import geometry.surface_immersion.atlas.NoncriticalPhaseBudgets
-import geometry.surface_immersion.atlas.GoodPhaseNeighborhood
-import geometry.immersion.closed_surface.DenominatorBounds
-import geometry.surface_immersion.atlas.RestrictedPhasePartition
+import Geometry.SurfaceImmersion.Atlas.NoncriticalPhaseBudgets
+import Geometry.SurfaceImmersion.Atlas.GoodPhaseNeighborhood
+import Geometry.Immersion.ClosedSurface.DenominatorBounds
+import Geometry.SurfaceImmersion.Atlas.RestrictedPhasePartition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.modular_recovery.StrongIntegrals
+import Analysis.ModularRecovery.StrongIntegrals
 import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 
 namespace OAI

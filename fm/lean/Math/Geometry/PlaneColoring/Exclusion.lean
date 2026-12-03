@@ -1,4 +1,4 @@
-import geometry.plane_coloring.AngularBoundary
+import Geometry.PlaneColoring.AngularBoundary
 
 namespace OAI
 

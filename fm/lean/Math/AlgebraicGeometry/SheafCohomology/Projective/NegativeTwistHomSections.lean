@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.NegativeTwistHomPolynomials
-import algebraic_geometry.sheaf_cohomology.projective.HomSectionEquivEvaluation
+import AlgebraicGeometry.SheafCohomology.Projective.NegativeTwistHomPolynomials
+import AlgebraicGeometry.SheafCohomology.Projective.HomSectionEquivEvaluation
 
 /-! # Negative Twist Hom Sections -/
 

@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralPasting
-import mathematical_physics.boltzmann.branching.HotCollisionDecomposition
-import mathematical_physics.boltzmann.branching.WeightedHotRegularity
-import mathematical_physics.boltzmann.branching.WeightedJetSolutions
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralPasting
+import MathematicalPhysics.Boltzmann.Branching.HotCollisionDecomposition
+import MathematicalPhysics.Boltzmann.Branching.WeightedHotRegularity
+import MathematicalPhysics.Boltzmann.Branching.WeightedJetSolutions
 
 namespace OAI
 

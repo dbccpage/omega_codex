@@ -1,4 +1,4 @@
-import hierarchy.ProbeScore
+import Hierarchy.ProbeScore
 
 namespace OAI
 /-! # Paying for an entire family of tile-disjoint probe purchases -/

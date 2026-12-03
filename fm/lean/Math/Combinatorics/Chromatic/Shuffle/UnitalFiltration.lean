@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.walls.BraidingFiltration
-import combinatorics.chromatic.shuffle.Restriction
+import Combinatorics.Chromatic.Walls.BraidingFiltration
+import Combinatorics.Chromatic.Shuffle.Restriction
 
 namespace OAI
 

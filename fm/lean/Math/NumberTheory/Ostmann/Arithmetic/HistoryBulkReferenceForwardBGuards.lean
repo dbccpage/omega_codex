@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedNumeratorsDivisibility
-import number_theory.ostmann.arithmetic.HistorySupportReductionLocal
+import NumberTheory.Ostmann.Arithmetic.HistorySignedNumeratorsDivisibility
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionLocal
 
 namespace OAI
 

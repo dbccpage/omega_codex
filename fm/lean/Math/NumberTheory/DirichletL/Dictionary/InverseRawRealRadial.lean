@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.dictionary.InverseRawRadial
+import NumberTheory.DirichletL.Dictionary.InverseRawRadial
 
 namespace OAI
 

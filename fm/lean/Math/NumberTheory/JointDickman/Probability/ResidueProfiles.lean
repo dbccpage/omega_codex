@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.ResidueHilbert
+import NumberTheory.JointDickman.Probability.ResidueHilbert
 
 namespace OAI
 

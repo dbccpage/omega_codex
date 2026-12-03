@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.NormalLinearPast
+import Probability.Ballisticity.Estimates.NormalLinearPast
 
 namespace OAI
 

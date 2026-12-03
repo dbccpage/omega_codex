@@ -1,5 +1,5 @@
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import computability.perfect_completeness.sampling.WholeArraySampler
+import Computability.PerfectCompleteness.Sampling.WholeArraySampler
 
 namespace OAI
 

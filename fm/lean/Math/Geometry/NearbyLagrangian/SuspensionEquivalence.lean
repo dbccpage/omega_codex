@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.nearby_lagrangian.QuadraticStability
-import topology.homotopy.ConeHomotopy
+import Geometry.NearbyLagrangian.QuadraticStability
+import Topology.Homotopy.ConeHomotopy
 
 namespace OAI
 

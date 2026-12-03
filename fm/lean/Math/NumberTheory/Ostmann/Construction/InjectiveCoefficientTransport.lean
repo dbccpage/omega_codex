@@ -1,5 +1,5 @@
 import Mathlib.Data.Finset.Option
-import number_theory.ostmann.characters.PrimitiveCharacterReduction
+import NumberTheory.Ostmann.Characters.PrimitiveCharacterReduction
 
 namespace OAI
 

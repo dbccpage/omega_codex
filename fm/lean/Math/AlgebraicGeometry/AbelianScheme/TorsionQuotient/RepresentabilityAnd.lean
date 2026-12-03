@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.ClassifyingMap
-import algebraic_geometry.abelian_scheme.torsion_quotient.Subgroups
-import algebraic_geometry.abelian_scheme.torsion_quotient.Etale
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.ClassifyingMap
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Subgroups
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Etale
 
 /-! # Representability And -/
 

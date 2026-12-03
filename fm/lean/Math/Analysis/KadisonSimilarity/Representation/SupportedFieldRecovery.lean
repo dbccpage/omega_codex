@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.representation.BoundedMeasurableField
-import analysis.kadison_similarity.representation.IntertwinerExtension
-import analysis.kadison_similarity.representation.ProjectionRankOne
+import Analysis.KadisonSimilarity.Representation.BoundedMeasurableField
+import Analysis.KadisonSimilarity.Representation.IntertwinerExtension
+import Analysis.KadisonSimilarity.Representation.ProjectionRankOne
 
 namespace OAI
 

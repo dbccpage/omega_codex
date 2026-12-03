@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.matrices.GaussianSupport
-import probability.sk_ratio.matrices.GOERegression
-import probability.sk_ratio.gaussian.Planted
+import Probability.SKRatio.Matrices.GaussianSupport
+import Probability.SKRatio.Matrices.GOERegression
+import Probability.SKRatio.Gaussian.Planted
 
 namespace OAI
 

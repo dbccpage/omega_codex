@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.Delta
+import RingTheory.Tachikawa.Delta
 
 namespace OAI
 

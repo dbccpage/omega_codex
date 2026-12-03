@@ -1,7 +1,7 @@
-import category_theory.thomason.gray.DirectedGlobeFaces
-import category_theory.thomason.gray.GlobePastingDensity
-import category_theory.thomason.gray.RightCylinderPrism
-import category_theory.thomason.gray.StrictAbelianization
+import CategoryTheory.Thomason.Gray.DirectedGlobeFaces
+import CategoryTheory.Thomason.Gray.GlobePastingDensity
+import CategoryTheory.Thomason.Gray.RightCylinderPrism
+import CategoryTheory.Thomason.Gray.StrictAbelianization
 import Mathlib.CategoryTheory.Functor.KanExtension.Adjunction
 import Mathlib.CategoryTheory.Functor.KanExtension.Dense
 import Mathlib.CategoryTheory.Functor.KanExtension.Preserves

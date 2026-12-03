@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.LineSamplingPath
-import analysis.lipschitz_hilbert.fourier.LineLpDerivative
+import Analysis.LipschitzHilbert.Trees.LineSamplingPath
+import Analysis.LipschitzHilbert.Fourier.LineLpDerivative
 
 namespace OAI
 

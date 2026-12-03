@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.MetadataFreeTapeLemmas
-import computability.perfect_completeness.sampling.SamplerCardinalityLemmas
+import Computability.PerfectCompleteness.Machines.MetadataFreeTapeLemmas
+import Computability.PerfectCompleteness.Sampling.SamplerCardinalityLemmas
 
 namespace OAI
 

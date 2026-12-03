@@ -1,6 +1,6 @@
-import hierarchy.GridAdmissionContinuation
-import hierarchy.GridPhysicalEmission
-import hierarchy.GridRegisteredIssuedRoom
+import Hierarchy.GridAdmissionContinuation
+import Hierarchy.GridPhysicalEmission
+import Hierarchy.GridRegisteredIssuedRoom
 
 namespace OAI
 /-! # The native computation from a selected input to the grid controller's pin banks -/

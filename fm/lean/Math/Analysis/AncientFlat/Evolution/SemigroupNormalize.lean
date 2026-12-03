@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.AncientMild
+import Analysis.AncientFlat.Evolution.AncientMild
 
 namespace OAI
 noncomputable section

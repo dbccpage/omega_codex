@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ConditionalRecognition
-import group_theory.polycyclic_recognition.analysis.FiniteWordMetric
+import GroupTheory.PolycyclicRecognition.Algebra.ConditionalRecognition
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteWordMetric
 
 namespace OAI
 

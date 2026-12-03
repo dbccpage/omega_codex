@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.SourceNeighborhood
-import algebraic_geometry.cycle_class.thom.immersion.IntersectionCoordinates
-import algebraic_geometry.cycle_class.thom.open.ClosedImmersionComposition
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.SourceNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Immersion.IntersectionCoordinates
+import AlgebraicGeometry.CycleClass.Thom.Open.ClosedImmersionComposition
 
 /-! # Nested Normal Neighborhood -/
 

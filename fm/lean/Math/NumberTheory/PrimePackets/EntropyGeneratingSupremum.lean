@@ -1,4 +1,4 @@
-import number_theory.prime_packets.GeneratingObservationEntropy
+import NumberTheory.PrimePackets.GeneratingObservationEntropy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.slicing.GaussianMomentWeights
+import MeasureTheory.Falconer.Slicing.GaussianMomentWeights
 
 namespace OAI
 

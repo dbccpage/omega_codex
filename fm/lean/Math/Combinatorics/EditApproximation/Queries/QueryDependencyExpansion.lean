@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.RankedMemoWork
-import combinatorics.edit_approximation.geometry.DependencyExpansion
+import Combinatorics.EditApproximation.Geometry.RankedMemoWork
+import Combinatorics.EditApproximation.Geometry.DependencyExpansion
 
 namespace OAI
 

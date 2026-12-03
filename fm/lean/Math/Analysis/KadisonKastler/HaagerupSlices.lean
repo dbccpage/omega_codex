@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HaagerupCochains
-import analysis.kadison_kastler.ScalarAmplification
+import Analysis.KadisonKastler.HaagerupCochains
+import Analysis.KadisonKastler.ScalarAmplification
 
 namespace OAI
 

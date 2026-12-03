@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.PathExponent
-import analysis.pde.dirichlet.fourth.TangentSolver
+import Analysis.PDE.Dirichlet.Fourth.PathExponent
+import Analysis.PDE.Dirichlet.Fourth.TangentSolver
 
 /-! Uniform true fourth-order tangential jets, obtained without a fourth-order
 Hölder hypothesis on the solution. -/

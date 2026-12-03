@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.MeasurableAngularJets
-import measure_theory.falconer.angular.AngularOriginalFarPartition
-import measure_theory.falconer.radial.RadialFailureMass
+import MeasureTheory.Falconer.Angular.MeasurableAngularJets
+import MeasureTheory.Falconer.Angular.AngularOriginalFarPartition
+import MeasureTheory.Falconer.Radial.RadialFailureMass
 
 namespace OAI
 

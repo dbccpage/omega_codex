@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FiniteTransfer
-import number_theory.ostmann.construction.GiantCellPriorIdentity
+import NumberTheory.Ostmann.Construction.FiniteTransfer
+import NumberTheory.Ostmann.Construction.GiantCellPriorIdentity
 
 namespace OAI
 

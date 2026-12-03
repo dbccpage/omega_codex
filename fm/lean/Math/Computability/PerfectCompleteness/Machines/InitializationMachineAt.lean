@@ -1,5 +1,5 @@
-import computability.perfect_completeness.machines.InitializationMachine
-import computability.perfect_completeness.machines.OrClosure
+import Computability.PerfectCompleteness.Machines.InitializationMachine
+import Computability.PerfectCompleteness.Machines.OrClosure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.CubicNumeratorCharacter
-import number_theory.cubic_moment.angular.AngularHeckeCharacter
+import NumberTheory.CubicMoment.Estimates.CubicNumeratorCharacter
+import NumberTheory.CubicMoment.Angular.AngularHeckeCharacter
 
 namespace OAI
 

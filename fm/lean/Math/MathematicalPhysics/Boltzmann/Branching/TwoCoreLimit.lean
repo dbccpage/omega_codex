@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.approximation.PositiveVolterra
-import mathematical_physics.boltzmann.branching.SecondCoreOffBands
-import mathematical_physics.boltzmann.jets.CoreDensityTranslation
+import MathematicalPhysics.Boltzmann.Approximation.PositiveVolterra
+import MathematicalPhysics.Boltzmann.Branching.SecondCoreOffBands
+import MathematicalPhysics.Boltzmann.Jets.CoreDensityTranslation
 import Mathlib.MeasureTheory.Integral.Lebesgue.Add
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.Topology.Instances.ENNReal.Lemmas

@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.Faithfulness
-import arithmetic_geometry.descent.cm_variety.MarkedActions
+import ArithmeticGeometry.Descent.CMVariety.Faithfulness
+import ArithmeticGeometry.Descent.CMVariety.MarkedActions
 
 /-! # Integral Marked Maps -/
 

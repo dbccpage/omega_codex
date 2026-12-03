@@ -1,5 +1,5 @@
-import representation_theory.row_column.LineStates
-import linear_algebra.matrix_state.Postselection
+import RepresentationTheory.RowColumn.LineStates
+import LinearAlgebra.MatrixState.Postselection
 
 namespace OAI
 

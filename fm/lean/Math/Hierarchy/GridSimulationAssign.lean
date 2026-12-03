@@ -1,7 +1,7 @@
-import hierarchy.GridSelfHeader
-import hierarchy.GridPinArenaSlices
-import hierarchy.FactorThresholdInput
-import hierarchy.FactorAssignmentCompiler
+import Hierarchy.GridSelfHeader
+import Hierarchy.GridPinArenaSlices
+import Hierarchy.FactorThresholdInput
+import Hierarchy.FactorAssignmentCompiler
 
 namespace OAI
 /-! # Native allocation following the retained trace's resource scan -/

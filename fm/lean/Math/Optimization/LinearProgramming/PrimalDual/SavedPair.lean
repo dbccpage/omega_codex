@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.Code
-import optimization.linear_programming.primal_dual.Layout
+import Optimization.LinearProgramming.RAM.Code
+import Optimization.LinearProgramming.PrimalDual.Layout
 
 /-! The saved objective and primal point in the first and second oracle return layouts. -/
 

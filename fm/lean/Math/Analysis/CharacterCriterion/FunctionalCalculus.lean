@@ -1,4 +1,4 @@
-import analysis.character_criterion.OrderZeroPair
+import Analysis.CharacterCriterion.OrderZeroPair
 
 namespace OAI
 

@@ -1,10 +1,10 @@
-import analysis.planar_endpoint.AnnularCutoff
-import analysis.planar_endpoint.DyadicGraph
-import analysis.planar_endpoint.Fourier
-import analysis.planar_endpoint.GraphDual
-import analysis.planar_endpoint.GraphLocalization
-import analysis.planar_endpoint.GraphTree
-import analysis.planar_endpoint.TimeSeparation
+import Analysis.PlanarEndpoint.AnnularCutoff
+import Analysis.PlanarEndpoint.DyadicGraph
+import Analysis.PlanarEndpoint.Fourier
+import Analysis.PlanarEndpoint.GraphDual
+import Analysis.PlanarEndpoint.GraphLocalization
+import Analysis.PlanarEndpoint.GraphTree
+import Analysis.PlanarEndpoint.TimeSeparation
 
 namespace OAI
 

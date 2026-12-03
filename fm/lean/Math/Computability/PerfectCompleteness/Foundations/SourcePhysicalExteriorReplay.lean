@@ -1,5 +1,5 @@
-import computability.perfect_completeness.foundations.SourcePhysicalExteriorSwap
-import computability.perfect_completeness.machines.SourcePhysicalTapeLaw
+import Computability.PerfectCompleteness.Foundations.SourcePhysicalExteriorSwap
+import Computability.PerfectCompleteness.Machines.SourcePhysicalTapeLaw
 
 namespace OAI
 

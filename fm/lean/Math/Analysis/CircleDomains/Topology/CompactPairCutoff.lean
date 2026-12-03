@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.LocalPairChainWitness
-import analysis.circle_domains.sobolev.CompactWeakDerivativeIntegral
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Sobolev.LocalPairChainWitness
+import Analysis.CircleDomains.Sobolev.CompactWeakDerivativeIntegral
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
 
 namespace OAI
 

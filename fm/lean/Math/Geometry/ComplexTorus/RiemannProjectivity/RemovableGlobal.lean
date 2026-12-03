@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.LocalBounded
-import geometry.complex_torus.riemann_projectivity.HolomorphicZero
-import algebraic_geometry.complex_points.analytic.LinearImmersionComplement
+import Geometry.ComplexTorus.RiemannProjectivity.LocalBounded
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicZero
+import AlgebraicGeometry.ComplexPoints.Analytic.LinearImmersionComplement
 
 /-! # Removable Global -/
 

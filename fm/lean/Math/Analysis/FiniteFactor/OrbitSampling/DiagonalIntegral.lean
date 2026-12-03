@@ -1,4 +1,4 @@
-import analysis.finite_factor.orbit_sampling.DiagonalLimit
+import Analysis.FiniteFactor.OrbitSampling.DiagonalLimit
 
 namespace OAI
 

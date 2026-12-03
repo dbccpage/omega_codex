@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.ChartImage
-import number_theory.padic_hodge.integral_comparison.open.SmoothWittFrame
-import number_theory.padic_hodge.integral_comparison.bounded.PrincipalCovers
-import number_theory.padic_hodge.integral_comparison.principal.OpenCover
-import number_theory.padic_hodge.integral_comparison.CoveringObjectsSheafDetection
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.ChartImage
+import NumberTheory.PadicHodge.IntegralComparison.Open.SmoothWittFrame
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.PrincipalCovers
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OpenCover
+import NumberTheory.PadicHodge.IntegralComparison.CoveringObjectsSheafDetection
 
 /-! # Frame Cover -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.FixedPrincipalCoefficientSpectrum
-import combinatorics.progressions.lattices.OriginalKernelResidueRetained
+import Combinatorics.Progressions.Fourier.FixedPrincipalCoefficientSpectrum
+import Combinatorics.Progressions.Lattices.OriginalKernelResidueRetained
 
 namespace OAI
 

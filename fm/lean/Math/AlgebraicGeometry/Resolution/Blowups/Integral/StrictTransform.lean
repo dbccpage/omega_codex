@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.integral.SchemeImage
-import algebraic_geometry.resolution.blowups.locally.ClosedImageRestriction
-import algebraic_geometry.resolution.blowups.open.InverseRestriction
+import AlgebraicGeometry.Resolution.Blowups.Integral.SchemeImage
+import AlgebraicGeometry.Resolution.Blowups.Locally.ClosedImageRestriction
+import AlgebraicGeometry.Resolution.Blowups.Open.InverseRestriction
 
 /-! # Strict Transform -/
 

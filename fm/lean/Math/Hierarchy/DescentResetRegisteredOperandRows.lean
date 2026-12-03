@@ -1,5 +1,5 @@
-import hierarchy.DescentResetIssuedRange
-import hierarchy.DescentDatedRangeRegisters
+import Hierarchy.DescentResetIssuedRange
+import Hierarchy.DescentDatedRangeRegisters
 
 namespace OAI
 /-! # The complete seven-page operand store at the original reset return -/

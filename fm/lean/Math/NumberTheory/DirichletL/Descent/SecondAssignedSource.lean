@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondCanonicalSplit
-import number_theory.dirichlet_l.descent.SlotAssignments
+import NumberTheory.DirichletL.Descent.SecondCanonicalSplit
+import NumberTheory.DirichletL.Descent.SlotAssignments
 
 namespace OAI
 

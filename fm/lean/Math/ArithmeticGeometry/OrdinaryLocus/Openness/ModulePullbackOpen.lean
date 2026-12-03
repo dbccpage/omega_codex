@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleOpenBaseChange
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleOpenBaseChange
 
 /-! # Module Pullback Open -/
 

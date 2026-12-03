@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.TorusRealManifold
-import geometry.complex_torus.riemann_projectivity.HolomorphicAlgebraizationGraph
-import algebraic_geometry.hodge_conjecture.cm_variety.IntrinsicPeriodComparison
-import algebraic_geometry.albanese.construction.SegreClosed
+import AlgebraicGeometry.HodgeConjecture.CMVariety.TorusRealManifold
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicAlgebraizationGraph
+import AlgebraicGeometry.HodgeConjecture.CMVariety.IntrinsicPeriodComparison
+import AlgebraicGeometry.Albanese.Construction.SegreClosed
 import Mathlib.Geometry.Manifold.MFDeriv.SpecificFunctions
 
 /-! # Torus Operations -/

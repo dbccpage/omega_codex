@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.smooth.CochainMap
-import algebraic_geometry.comparison.betti.smooth.FormNaturality
-import analysis.differential_forms.manifold.ManifoldDeRhamPullback
+import AlgebraicGeometry.Comparison.Betti.Smooth.CochainMap
+import AlgebraicGeometry.Comparison.Betti.Smooth.FormNaturality
+import Analysis.DifferentialForms.Manifold.ManifoldDeRhamPullback
 
 /-! # Cochain Naturality -/
 

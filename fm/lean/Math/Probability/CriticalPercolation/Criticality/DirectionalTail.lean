@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.OpenGraphIso
-import probability.critical_percolation.product_measure.TailProduct
-import probability.critical_percolation.clusters.InfiniteUniqueness
-import probability.critical_percolation.graph_geometry.InfiniteEventSubsetHit
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
+import Probability.CriticalPercolation.ProductMeasure.TailProduct
+import Probability.CriticalPercolation.Clusters.InfiniteUniqueness
+import Probability.CriticalPercolation.GraphGeometry.InfiniteEventSubsetHit
 
 namespace OAI
 

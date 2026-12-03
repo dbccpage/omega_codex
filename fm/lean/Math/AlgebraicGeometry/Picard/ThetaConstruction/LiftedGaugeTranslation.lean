@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.theta_construction.PeriodLiftDisplacements
-import algebraic_geometry.picard.theta_construction.DualTranslationTrivialization
-import algebraic_geometry.abelian_moduli.reference_family.holomorphic.GlobalGluing
+import AlgebraicGeometry.Picard.ThetaConstruction.PeriodLiftDisplacements
+import AlgebraicGeometry.Picard.ThetaConstruction.DualTranslationTrivialization
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Holomorphic.GlobalGluing
 
 /-! # Lifted Gauge Translation -/
 

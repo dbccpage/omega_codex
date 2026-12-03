@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.FiniteEventUnion
-import combinatorics.progressions.estimates.FiniteProductWitness
-import combinatorics.progressions.estimates.FiniteReciprocalTenthTail
+import Combinatorics.Progressions.Estimates.FiniteEventUnion
+import Combinatorics.Progressions.Estimates.FiniteProductWitness
+import Combinatorics.Progressions.Estimates.FiniteReciprocalTenthTail
 
 namespace OAI
 

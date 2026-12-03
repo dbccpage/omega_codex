@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationMoments
-import combinatorics.k_median.probability.NegativeStars
-import combinatorics.k_median.rounding.ExactRounding
+import Combinatorics.KMedian.Preparation.PreparationMoments
+import Combinatorics.KMedian.Probability.NegativeStars
+import Combinatorics.KMedian.Rounding.ExactRounding
 
 namespace OAI
 

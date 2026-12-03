@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemLiveDescriptor
+import Hierarchy.DescentResetStemLiveDescriptor
 
 namespace OAI
 /-! # The concrete stem instruction schedule runs on every input tape -/

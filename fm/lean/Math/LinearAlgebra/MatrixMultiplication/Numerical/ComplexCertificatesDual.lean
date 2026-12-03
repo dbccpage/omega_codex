@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.numerical.ComplexCertificatesLog
-import linear_algebra.matrix_multiplication.duality.WitnessArithmetic
+import LinearAlgebra.MatrixMultiplication.Numerical.ComplexCertificatesLog
+import LinearAlgebra.MatrixMultiplication.Duality.WitnessArithmetic
 
 namespace OAI
 

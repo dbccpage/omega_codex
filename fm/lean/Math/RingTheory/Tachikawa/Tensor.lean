@@ -1,4 +1,4 @@
-import ring_theory.tachikawa.CompleteResolution
+import RingTheory.Tachikawa.CompleteResolution
 
 namespace OAI
 

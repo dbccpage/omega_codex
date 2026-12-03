@@ -1,4 +1,4 @@
-import number_theory.ostmann.characters.DiagonalEstimateSupportRemovalPhaseDefs
+import NumberTheory.Ostmann.Characters.DiagonalEstimateSupportRemovalPhaseDefs
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPins
-import computability.border_vnp.ResidueEntryFieldGuess
-import computability.vpvnp.LiveHeaderBits
-import computability.quantum_factoring.BitNumbers
+import Computability.BorderVNP.DiagonalPins
+import Computability.BorderVNP.ResidueEntryFieldGuess
+import Computability.VPVNP.LiveHeaderBits
+import Computability.QuantumFactoring.BitNumbers
 
 /-!
 # Checked bit guard for padded residue pins

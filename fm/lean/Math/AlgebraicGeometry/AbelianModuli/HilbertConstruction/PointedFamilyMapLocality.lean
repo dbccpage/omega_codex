@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.family.MorphismSheaf
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismCompositionLaws
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.UniversalPointedHomomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Family.MorphismSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismCompositionLaws
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.UniversalPointedHomomorphism
 
 /-! # Pointed Family Map Locality -/
 

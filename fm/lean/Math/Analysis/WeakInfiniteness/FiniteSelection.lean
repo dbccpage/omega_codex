@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.weak_infiniteness.CoreSelection
-import analysis.weak_infiniteness.FiniteCoupling
-import analysis.weak_infiniteness.LocalCommon
-import analysis.weak_infiniteness.PrimitiveCompactness
+import Analysis.WeakInfiniteness.CoreSelection
+import Analysis.WeakInfiniteness.FiniteCoupling
+import Analysis.WeakInfiniteness.LocalCommon
+import Analysis.WeakInfiniteness.PrimitiveCompactness
 
 namespace OAI
 

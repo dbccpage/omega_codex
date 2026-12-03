@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.coherent.HilbertFiltration
-import algebraic_geometry.sheaf_cohomology.projective.ClosedGlobalGeneration
-import algebraic_geometry.sheaf_cohomology.projective.FilteredEndomorphismDifference
-import algebraic_geometry.quotients.finite_descent.MonoidalLine
+import NumberTheory.PadicHodge.IntegralComparison.Coherent.HilbertFiltration
+import AlgebraicGeometry.SheafCohomology.Projective.ClosedGlobalGeneration
+import AlgebraicGeometry.SheafCohomology.Projective.FilteredEndomorphismDifference
+import AlgebraicGeometry.Quotients.FiniteDescent.MonoidalLine
 
 /-! # Tensor Nilpotence -/
 

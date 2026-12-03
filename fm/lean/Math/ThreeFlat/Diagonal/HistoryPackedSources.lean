@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryPortBit
-import three_flat.bit_network.PinMap
+import ThreeFlat.Diagonal.HistoryPortBit
+import ThreeFlat.BitNetwork.PinMap
 
 namespace OAI
 /-! # Physical tick pin addresses in the inherited local order -/

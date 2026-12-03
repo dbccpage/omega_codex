@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.FieldBaseChangePoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.FieldBaseChangePoints
 
 /-! # Divisible Field Base Change -/
 

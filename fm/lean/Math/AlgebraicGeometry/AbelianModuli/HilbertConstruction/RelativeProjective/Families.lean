@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative_projective.Pullbacks
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.ClosedFamilies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.RelativeProjective.Pullbacks
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.ClosedFamilies
 
 /-! # Families -/
 

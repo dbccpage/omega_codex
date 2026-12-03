@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.LocalMajorSliceSites
+import Combinatorics.Progressions.Estimates.LocalMajorSliceSites
 
 namespace OAI
 

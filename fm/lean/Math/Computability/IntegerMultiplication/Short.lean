@@ -1,4 +1,4 @@
-import computability.integer_multiplication.Binary
+import Computability.IntegerMultiplication.Binary
 
 namespace OAI
 namespace Computability

@@ -1,8 +1,8 @@
-import combinatorics.edit_approximation.queries.QuerySourceWork
-import combinatorics.edit_approximation.queries.QueryGroupSourceCost
-import combinatorics.edit_approximation.queries.QueryOnlineKeyCost
-import combinatorics.edit_approximation.queries.QueryOnlineRangeCost
-import combinatorics.edit_approximation.queries.QueryScopedSourceCost
+import Combinatorics.EditApproximation.Queries.QuerySourceWork
+import Combinatorics.EditApproximation.Queries.QueryGroupSourceCost
+import Combinatorics.EditApproximation.Queries.QueryOnlineKeyCost
+import Combinatorics.EditApproximation.Queries.QueryOnlineRangeCost
+import Combinatorics.EditApproximation.Queries.QueryScopedSourceCost
 
 namespace OAI
 

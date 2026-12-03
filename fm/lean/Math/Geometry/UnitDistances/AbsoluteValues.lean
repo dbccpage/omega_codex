@@ -1,4 +1,4 @@
-import geometry.unit_distances.Sequence
+import Geometry.UnitDistances.Sequence
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.GnomonicPairGram
+import MeasureTheory.Falconer.Angular.GnomonicPairGram
 import Mathlib.Analysis.Normed.Module.Normalize
 
 namespace OAI

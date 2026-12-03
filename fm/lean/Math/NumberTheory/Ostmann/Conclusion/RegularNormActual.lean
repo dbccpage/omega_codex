@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.RegularNormPriors
+import NumberTheory.Ostmann.Conclusion.RegularNormPriors
 
 namespace OAI
 

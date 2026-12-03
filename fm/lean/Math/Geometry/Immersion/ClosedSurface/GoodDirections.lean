@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.RealModes
+import Geometry.Immersion.ClosedSurface.RealModes
 
 namespace OAI
 

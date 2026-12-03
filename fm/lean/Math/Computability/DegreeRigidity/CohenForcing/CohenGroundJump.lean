@@ -1,7 +1,7 @@
-import computability.degree_rigidity.cohen_forcing.CohenEffectiveGeneric
-import computability.degree_rigidity.cohen_forcing.CohenColumnPrefixGeneric
-import computability.degree_rigidity.set_models.ModelRealOperations
-import computability.degree_rigidity.constructibility.RelativeCohenJump
+import Computability.DegreeRigidity.CohenForcing.CohenEffectiveGeneric
+import Computability.DegreeRigidity.CohenForcing.CohenColumnPrefixGeneric
+import Computability.DegreeRigidity.SetModels.ModelRealOperations
+import Computability.DegreeRigidity.Constructibility.RelativeCohenJump
 
 namespace OAI
 

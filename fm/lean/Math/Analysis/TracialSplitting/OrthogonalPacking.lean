@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.WeightedFamilies
+import Analysis.TracialSplitting.WeightedFamilies
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SparsifyProgramNode
-import algorithms.subexponential_sat.ExecSparsifyTraversalCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SparsifyProgramNode
+import Algorithms.SubexponentialSAT.ExecSparsifyTraversalCost
 
 namespace OAI.Algorithms
 

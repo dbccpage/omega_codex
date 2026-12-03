@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.TruncatedPrimeHyperbola
+import NumberTheory.JointDickman.Arithmetic.TruncatedPrimeHyperbola
 
 namespace OAI
 

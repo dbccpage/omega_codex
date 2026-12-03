@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.arithmetic.RationalCompareDeterministic
-import analysis.matrix_signing.machines.CleanupDeterministic
+import Analysis.MatrixSigning.Arithmetic.RationalCompareDeterministic
+import Analysis.MatrixSigning.Machines.CleanupDeterministic
 
 namespace OAI
 

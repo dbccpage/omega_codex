@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.normalized.PolynomialIdealRingMap
-import algebraic_geometry.hilbert_scheme.presentations.SingleDegreeIdealReconstruction
-import algebraic_geometry.hilbert_scheme.presentations.uniform.FamilyGeneration
+import AlgebraicGeometry.HilbertScheme.Presentations.Normalized.PolynomialIdealRingMap
+import AlgebraicGeometry.HilbertScheme.Presentations.SingleDegreeIdealReconstruction
+import AlgebraicGeometry.HilbertScheme.Presentations.Uniform.FamilyGeneration
 
 /-! # Noetherian Ideal Recovery -/
 

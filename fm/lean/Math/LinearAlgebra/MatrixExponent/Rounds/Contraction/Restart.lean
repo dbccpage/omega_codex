@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.assembly.freeze_input.Cost
-import linear_algebra.matrix_exponent.rounds.contraction.Pass
-import linear_algebra.matrix_exponent.rounds.recovery.Run
+import LinearAlgebra.MatrixExponent.Assembly.FreezeInput.Cost
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
+import LinearAlgebra.MatrixExponent.Rounds.Recovery.Run
 
 /-! # Admission fits the three boundary budgets -/
 

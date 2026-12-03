@@ -1,4 +1,4 @@
-import combinatorics.matching_count.machines.OnlineControl
+import Combinatorics.MatchingCount.Machines.OnlineControl
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.SquashCover
-import measure_theory.falconer.estimates.SeparatedThinning
+import MeasureTheory.Falconer.Geometry.SquashCover
+import MeasureTheory.Falconer.Estimates.SeparatedThinning
 
 namespace OAI
 

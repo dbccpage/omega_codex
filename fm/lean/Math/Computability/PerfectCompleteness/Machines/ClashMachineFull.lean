@@ -1,6 +1,6 @@
-import computability.perfect_completeness.machines.ClashMachine
-import computability.perfect_completeness.machines.OrClosure
-import computability.unique_games.machines.MachineLookupDiscard
+import Computability.PerfectCompleteness.Machines.ClashMachine
+import Computability.PerfectCompleteness.Machines.OrClosure
+import Computability.UniqueGames.Machines.MachineLookupDiscard
 
 namespace OAI
 

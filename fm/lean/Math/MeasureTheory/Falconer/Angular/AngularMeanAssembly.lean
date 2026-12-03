@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.AngularProfileSum
+import MeasureTheory.Falconer.Angular.AngularProfileSum
 
 namespace OAI
 

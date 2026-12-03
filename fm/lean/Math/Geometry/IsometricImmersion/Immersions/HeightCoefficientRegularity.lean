@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.flows.FlowHeightCoefficients
+import Geometry.IsometricImmersion.Flows.FlowHeightCoefficients
 
 namespace OAI
 

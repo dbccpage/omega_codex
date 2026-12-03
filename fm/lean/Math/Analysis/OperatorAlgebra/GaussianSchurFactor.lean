@@ -1,5 +1,5 @@
-import analysis.operator_algebra.SmallTimeOperatorAverage
-import analysis.modular_recovery.SpectralCalculus
+import Analysis.OperatorAlgebra.SmallTimeOperatorAverage
+import Analysis.ModularRecovery.SpectralCalculus
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

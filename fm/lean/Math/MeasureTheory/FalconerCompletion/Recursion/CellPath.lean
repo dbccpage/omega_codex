@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.BlockDepth
+import MeasureTheory.FalconerCompletion.Recursion.BlockDepth
 
 namespace OAI
 

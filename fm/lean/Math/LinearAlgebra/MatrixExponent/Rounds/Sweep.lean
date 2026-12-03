@@ -1,9 +1,9 @@
-import linear_algebra.matrix_exponent.assembly.Select
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.assembly.terminal.DictionaryHeaders
-import linear_algebra.matrix_exponent.assembly.Hold
-import linear_algebra.matrix_exponent.assembly.template.Sweep
-import linear_algebra.matrix_exponent.assembly.attachment.Apply
+import LinearAlgebra.MatrixExponent.Assembly.Select
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Terminal.DictionaryHeaders
+import LinearAlgebra.MatrixExponent.Assembly.Hold
+import LinearAlgebra.MatrixExponent.Assembly.Template.Sweep
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
 
 section
 /-! # Joining stages with their own arity and table budgets -/

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.descent.CompleteMarkedPool
+import NumberTheory.DirichletL.Descent.CompleteMarkedPool
 
 namespace OAI
 

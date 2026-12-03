@@ -1,4 +1,4 @@
-import topology.coarse_assembly.RipsProperEmbedding
+import Topology.CoarseAssembly.RipsProperEmbedding
 
 namespace OAI
 

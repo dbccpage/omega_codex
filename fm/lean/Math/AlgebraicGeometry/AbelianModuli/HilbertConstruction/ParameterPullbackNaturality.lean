@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.single.ParameterFunctoriality
-import algebraic_geometry.abelian_moduli.hilbert_construction.cartesian.OverIsoNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Single.ParameterFunctoriality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cartesian.OverIsoNaturality
 
 /-! # Parameter Pullback Naturality -/
 

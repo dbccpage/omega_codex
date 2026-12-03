@@ -1,4 +1,4 @@
-import computability.degree_rigidity.constructibility.PersistentCountability
+import Computability.DegreeRigidity.Constructibility.PersistentCountability
 
 namespace OAI
 

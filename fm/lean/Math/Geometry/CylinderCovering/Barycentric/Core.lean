@@ -1,7 +1,7 @@
-import geometry.cylinder_covering.barycentric.CoreDefinitions
-import geometry.cylinder_covering.barycentric.Coverage
-import geometry.cylinder_covering.barycentric.SweepCompact
-import geometry.cylinder_covering.barycentric.Cost
+import Geometry.CylinderCovering.Barycentric.CoreDefinitions
+import Geometry.CylinderCovering.Barycentric.Coverage
+import Geometry.CylinderCovering.Barycentric.SweepCompact
+import Geometry.CylinderCovering.Barycentric.Cost
 
 namespace OAI
 

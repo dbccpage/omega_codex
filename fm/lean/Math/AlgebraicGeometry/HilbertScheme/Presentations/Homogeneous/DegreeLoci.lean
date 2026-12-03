@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.homogeneous.DegreeCokernel
-import algebraic_geometry.hilbert_scheme.presentations.finite.LocusIntersections
-import algebraic_geometry.hilbert_scheme.presentations.matrix_rank.QuasiCompact
+import AlgebraicGeometry.HilbertScheme.Presentations.Homogeneous.DegreeCokernel
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.LocusIntersections
+import AlgebraicGeometry.HilbertScheme.Presentations.MatrixRank.QuasiCompact
 
 /-! # Degree Loci -/
 

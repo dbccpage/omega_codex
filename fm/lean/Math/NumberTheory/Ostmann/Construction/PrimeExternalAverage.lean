@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.MixedBoundedPhaseStatistic
-import number_theory.ostmann.construction.GiantCoprimeIntervals
+import NumberTheory.Ostmann.Characters.MixedBoundedPhaseStatistic
+import NumberTheory.Ostmann.Construction.GiantCoprimeIntervals
 
 namespace OAI
 

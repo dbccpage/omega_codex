@@ -1,6 +1,6 @@
-import measure_theory.falconer.shells.HighShellFourierError
-import measure_theory.falconer.geometry.SeparatedSpatialDistanceForm
-import measure_theory.falconer.graphs.ParentRetainedEnergy
+import MeasureTheory.Falconer.Shells.HighShellFourierError
+import MeasureTheory.Falconer.Geometry.SeparatedSpatialDistanceForm
+import MeasureTheory.Falconer.Graphs.ParentRetainedEnergy
 
 namespace OAI
 

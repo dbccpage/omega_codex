@@ -2,7 +2,7 @@
 Copyright (c) 2026 OpenAI. All rights reserved.
 Authors: OpenAI
 -/
-import combinatorics.sparsest_cut.WeightReplacement
+import Combinatorics.SparsestCut.WeightReplacement
 import Mathlib.Algebra.BigOperators.Field
 import Mathlib.Algebra.Order.Archimedean.Real.Basic
 import Mathlib.Algebra.Order.Floor.Semiring

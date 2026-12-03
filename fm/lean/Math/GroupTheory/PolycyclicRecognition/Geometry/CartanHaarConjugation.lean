@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanJacobian
-import group_theory.polycyclic_recognition.geometry.CartanActualConjugation
-import group_theory.polycyclic_recognition.analysis.NilpotentHaarAutomorphisms
+import GroupTheory.PolycyclicRecognition.Geometry.CartanJacobian
+import GroupTheory.PolycyclicRecognition.Geometry.CartanActualConjugation
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentHaarAutomorphisms
 
 namespace OAI
 

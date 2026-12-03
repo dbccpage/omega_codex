@@ -1,4 +1,4 @@
-import probability.spanning_forest.GaussianLikelihood
+import Probability.SpanningForest.GaussianLikelihood
 
 namespace OAI
 

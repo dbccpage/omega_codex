@@ -1,7 +1,7 @@
-import geometry.surface_immersion.correction.InputPolynomialQuadraticCancellation
-import geometry.surface_immersion.correction.AtlasPolynomialAmplitudeBounds
-import geometry.surface_immersion.correction.AtlasGlobalPolynomialMean
-import geometry.surface_immersion.atlas.AtlasAmplitudeSupport
+import Geometry.SurfaceImmersion.Correction.InputPolynomialQuadraticCancellation
+import Geometry.SurfaceImmersion.Correction.AtlasPolynomialAmplitudeBounds
+import Geometry.SurfaceImmersion.Correction.AtlasGlobalPolynomialMean
+import Geometry.SurfaceImmersion.Atlas.AtlasAmplitudeSupport
 
 namespace OAI
 

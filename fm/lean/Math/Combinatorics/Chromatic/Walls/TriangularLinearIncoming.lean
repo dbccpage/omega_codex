@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RootCoefficientLocality
-import combinatorics.chromatic.walls.TriangularIncoming
-import combinatorics.chromatic.quantum_torus.IndependentElement
+import Combinatorics.Chromatic.GradedAlgebra.RootCoefficientLocality
+import Combinatorics.Chromatic.Walls.TriangularIncoming
+import Combinatorics.Chromatic.QuantumTorus.IndependentElement
 
 namespace OAI
 

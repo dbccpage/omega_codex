@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicForm
-import mathematical_physics.defocusing_nls.spectrum.SpectralCoerciveRestriction
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicForm
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCoerciveRestriction
 
 namespace OAI
 

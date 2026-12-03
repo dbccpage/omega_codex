@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.pcp.BinaryOccurrenceRename
+import Computability.BinPacking.PCP.BinaryOccurrenceRename
 
 namespace OAI
 

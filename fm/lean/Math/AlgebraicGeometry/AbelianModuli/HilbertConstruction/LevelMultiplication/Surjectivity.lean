@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level_multiplication.FieldSurjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LevelMultiplication.FieldSurjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Multiplication.BaseChange
 
 /-! # Surjectivity -/
 

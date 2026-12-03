@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.entropy.PredecessorWordEntropy
-import number_theory.duke_prime_degree.entropy.CountableFutureMap
+import NumberTheory.DukePrimeDegree.Entropy.PredecessorWordEntropy
+import NumberTheory.DukePrimeDegree.Entropy.CountableFutureMap
 
 namespace OAI
 

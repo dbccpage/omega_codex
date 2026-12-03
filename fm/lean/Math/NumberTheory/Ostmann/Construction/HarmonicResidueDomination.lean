@@ -1,7 +1,7 @@
 import Mathlib.Data.Nat.Log
-import number_theory.ostmann.arithmetic.ResiduePopulationCount
-import number_theory.ostmann.construction.HarmonicWordPriors
-import number_theory.ostmann.construction.FiniteCellPrior
+import NumberTheory.Ostmann.Arithmetic.ResiduePopulationCount
+import NumberTheory.Ostmann.Construction.HarmonicWordPriors
+import NumberTheory.Ostmann.Construction.FiniteCellPrior
 
 namespace OAI
 

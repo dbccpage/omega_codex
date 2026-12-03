@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.CoefficientCommonExtension
-import algebraic_geometry.hilbert_scheme.presentations.finite.MaximalIdealDescent
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.CoefficientCommonExtension
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.MaximalIdealDescent
 
 /-! # Chart Obstruction Descent -/
 

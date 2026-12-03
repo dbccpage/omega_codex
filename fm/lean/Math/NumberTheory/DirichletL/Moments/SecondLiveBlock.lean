@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.SecondBlockAggregate
-import number_theory.dirichlet_l.moments.SecondRetainedWidth
+import NumberTheory.DirichletL.Moments.SecondBlockAggregate
+import NumberTheory.DirichletL.Moments.SecondRetainedWidth
 
 namespace OAI
 

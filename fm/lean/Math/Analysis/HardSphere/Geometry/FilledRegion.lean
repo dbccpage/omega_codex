@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.hard_sphere.orbitals.Chi
-import analysis.hard_sphere.geometry.DiscreteTorus
-import analysis.hard_sphere.geometry.BadComponent
+import Analysis.HardSphere.Orbitals.Chi
+import Analysis.HardSphere.Geometry.DiscreteTorus
+import Analysis.HardSphere.Geometry.BadComponent
 
 namespace OAI
 

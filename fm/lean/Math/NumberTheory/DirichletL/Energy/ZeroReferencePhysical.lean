@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.ZeroReferenceLive
-import number_theory.dirichlet_l.energy.FixedRadialReduction
-import number_theory.dirichlet_l.energy.PhysicalEntry
+import NumberTheory.DirichletL.Energy.ZeroReferenceLive
+import NumberTheory.DirichletL.Energy.FixedRadialReduction
+import NumberTheory.DirichletL.Energy.PhysicalEntry
 
 namespace OAI
 

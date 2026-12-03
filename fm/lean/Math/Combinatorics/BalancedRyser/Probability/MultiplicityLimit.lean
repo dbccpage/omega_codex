@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.deletion.RobustDeletionAssembly
-import combinatorics.balanced_ryser.incidence.AffineProfileIncidence
-import combinatorics.balanced_ryser.profiles.Profile
-import combinatorics.balanced_ryser.profiles.ProfileCompactness
+import Combinatorics.BalancedRyser.Deletion.RobustDeletionAssembly
+import Combinatorics.BalancedRyser.Incidence.AffineProfileIncidence
+import Combinatorics.BalancedRyser.Profiles.Profile
+import Combinatorics.BalancedRyser.Profiles.ProfileCompactness
 
 namespace OAI
 

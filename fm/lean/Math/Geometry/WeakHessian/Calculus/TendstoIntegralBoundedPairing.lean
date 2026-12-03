@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatEntropyDissipation
-import geometry.weak_hessian.entropy.LogAddTwoSqrt
-import geometry.weak_hessian.local_bounds.SqrtWeighted
-import geometry.weak_hessian.heat_flow.CheegerScaledResolventNonneg
+import Geometry.WeakHessian.HeatFlow.CheegerHeatEntropyDissipation
+import Geometry.WeakHessian.Entropy.LogAddTwoSqrt
+import Geometry.WeakHessian.LocalBounds.SqrtWeighted
+import Geometry.WeakHessian.HeatFlow.CheegerScaledResolventNonneg
 
 namespace OAI
 

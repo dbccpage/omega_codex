@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialMeanDifference
+import Geometry.SurfaceImmersion.Correction.PolynomialMeanDifference
 
 namespace OAI
 

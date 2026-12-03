@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitHeckeChoices
-import algebraic_geometry.abelian_scheme.isogeny_quotient.CorrespondenceFibers
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitHeckeChoices
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CorrespondenceFibers
 
 /-! # Choice Multisets -/
 

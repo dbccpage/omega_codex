@@ -1,4 +1,4 @@
-import computability.depth_three.FiniteProbability
+import Computability.DepthThree.FiniteProbability
 import Mathlib.Data.Finset.Max
 import Mathlib.Tactic.Linarith
 

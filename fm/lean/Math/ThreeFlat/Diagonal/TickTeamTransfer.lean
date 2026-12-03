@@ -1,5 +1,5 @@
-import three_flat.diagonal.TickPins
-import three_flat.diagonal.TickAuxProjection
+import ThreeFlat.Diagonal.TickPins
+import ThreeFlat.Diagonal.TickAuxProjection
 import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 namespace OAI

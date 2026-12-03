@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonRadialPointwise
+import NumberTheory.DirichletL.Moments.CommonRadialPointwise
 
 namespace OAI
 

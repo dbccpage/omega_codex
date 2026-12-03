@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.EnvelopingBalancedProjective
-import algebra.auslander_reiten.stable.StableHom
+import Algebra.AuslanderReiten.Tensor.EnvelopingBalancedProjective
+import Algebra.AuslanderReiten.Stable.StableHom
 import Mathlib.Algebra.Category.ModuleCat.Algebra
 
 namespace OAI

@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.FiniteBallBounds
-import measure_theory.falconer.recursion.TruncatedScalarPotential
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Recursion.TruncatedScalarPotential
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 
 namespace OAI

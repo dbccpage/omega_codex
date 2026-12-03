@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.Model
+import Analysis.LiebThirring.Model
 
 namespace OAI
 

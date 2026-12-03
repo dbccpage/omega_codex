@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.necessity.FramedCompactness
+import Geometry.BallPacking.Necessity.FramedCompactness
 
 namespace OAI
 

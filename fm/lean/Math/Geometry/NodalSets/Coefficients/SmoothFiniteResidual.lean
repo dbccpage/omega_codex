@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.UniformTransportPolynomial
-import geometry.nodal_sets.waves.SmoothWaveOperator
+import Geometry.NodalSets.Elliptic.UniformTransportPolynomial
+import Geometry.NodalSets.Waves.SmoothWaveOperator
 
 namespace OAI
 

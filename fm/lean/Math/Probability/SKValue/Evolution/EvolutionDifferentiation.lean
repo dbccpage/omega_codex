@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.evolution.SmoothEvolution
-import probability.sk_value.evolution.EvolveStrips
-import probability.sk_value.equations.ParametricChain
+import Probability.SKValue.Evolution.SmoothEvolution
+import Probability.SKValue.Evolution.EvolveStrips
+import Probability.SKValue.Equations.ParametricChain
 
 namespace OAI
 

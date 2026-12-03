@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.walk.OutwardCanonicalRows
+import Probability.Ballisticity.Walk.OutwardCanonicalRows
 
 namespace OAI
 

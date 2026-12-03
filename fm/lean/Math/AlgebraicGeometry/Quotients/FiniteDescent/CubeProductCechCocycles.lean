@@ -1,5 +1,5 @@
-import algebraic_geometry.quotients.finite_descent.CubeRectangleCech
-import algebraic_geometry.quotients.finite_descent.CubeOpenCechCocycles
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeRectangleCech
+import AlgebraicGeometry.Quotients.FiniteDescent.CubeOpenCechCocycles
 
 /-! # Cube Product Cech Cocycles -/
 

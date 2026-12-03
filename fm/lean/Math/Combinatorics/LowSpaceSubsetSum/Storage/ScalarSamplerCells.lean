@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.SamplerProductCells
-import combinatorics.low_space_subset_sum.representation.RepresentationScalarDraws
+import Combinatorics.LowSpaceSubsetSum.Storage.SamplerProductCells
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationScalarDraws
 
 namespace OAI
 

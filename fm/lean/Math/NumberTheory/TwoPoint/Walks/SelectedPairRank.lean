@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.HighRankMinor
+import NumberTheory.TwoPoint.Walks.HighRankMinor
 
 namespace OAI
 

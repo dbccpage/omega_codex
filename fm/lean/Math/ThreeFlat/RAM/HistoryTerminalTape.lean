@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryFinalCopy
-import three_flat.ram.TickSelectedPins
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.HistoryFinalCopy
+import ThreeFlat.RAM.TickSelectedPins
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Generating the selected root's live edge and endpoint pin map -/

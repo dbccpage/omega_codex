@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.RefinementValidityCodes
+import SetTheory.PartitionPrinciple.Definability.RefinementValidityCodes
 
 namespace OAI
 

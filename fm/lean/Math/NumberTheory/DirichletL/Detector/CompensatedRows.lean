@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.InitialRows
-import number_theory.dirichlet_l.detector.TupleKernel
+import NumberTheory.DirichletL.Detector.InitialRows
+import NumberTheory.DirichletL.Detector.TupleKernel
 
 namespace OAI
 

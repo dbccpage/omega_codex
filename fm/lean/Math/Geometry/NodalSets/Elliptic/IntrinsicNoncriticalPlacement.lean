@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.PlacedEnvelopeDomains
-import geometry.nodal_sets.elliptic.SeedNoncriticalPlacement
+import Geometry.NodalSets.Elliptic.PlacedEnvelopeDomains
+import Geometry.NodalSets.Elliptic.SeedNoncriticalPlacement
 
 namespace OAI
 

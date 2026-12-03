@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.CallableBootOps
+import Optimization.LinearProgramming.RAM.CallableBootOps
 
 /-! Clear the even address slots above the fixed control registers. -/
 namespace OAI

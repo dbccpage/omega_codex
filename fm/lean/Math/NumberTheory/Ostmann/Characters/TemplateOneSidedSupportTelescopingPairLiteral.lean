@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.TemplateOneSidedBudgetSampled
-import number_theory.ostmann.characters.TemplateOneSidedSupportTelescopingActual
-import number_theory.ostmann.characters.TemplateOneSidedSupportTelescopingPairWeight
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetSampled
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTelescopingActual
+import NumberTheory.Ostmann.Characters.TemplateOneSidedSupportTelescopingPairWeight
 
 namespace OAI
 

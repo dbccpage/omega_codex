@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.AllCharacterDecorrelation
-import number_theory.ostmann.construction.TailBandBalance
+import NumberTheory.Ostmann.Characters.AllCharacterDecorrelation
+import NumberTheory.Ostmann.Construction.TailBandBalance
 
 namespace OAI
 

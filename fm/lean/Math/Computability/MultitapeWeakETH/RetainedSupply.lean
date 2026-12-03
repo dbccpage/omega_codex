@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShiftLaw
-import computability.multitape_weak_eth.Balance
+import Computability.MultitapeWeakETH.ShiftLaw
+import Computability.MultitapeWeakETH.Balance
 
 /-! # Averaging field-slice entropy over every folded shift -/
 

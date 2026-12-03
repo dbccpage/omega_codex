@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.cuntz_semigroup.CuntzRescaling
-import analysis.jiang_su.cuntz_semigroup.FiniteCuntzOrthogonal
-import analysis.jiang_su.comparison.ContinuousSupportComparison
-import analysis.jiang_su.cuntz_semigroup.PositiveCutOrder
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CuntzSemigroup.CuntzRescaling
+import Analysis.JiangSu.CuntzSemigroup.FiniteCuntzOrthogonal
+import Analysis.JiangSu.Comparison.ContinuousSupportComparison
+import Analysis.JiangSu.CuntzSemigroup.PositiveCutOrder
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.ControlledPrescribedMarkedNativeFactorization
+import Combinatorics.Progressions.Estimates.ControlledPrescribedMarkedNativeFactorization
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSignedSewnWidth
-import computability.border_vnp.DiagonalSignedSewnCellLoads
-import computability.border_vnp.PackedOriginalDescriptionRows
-import computability.border_vnp.DiagonalExternalFreeGroups
+import Computability.BorderVNP.DiagonalSignedSewnWidth
+import Computability.BorderVNP.DiagonalSignedSewnCellLoads
+import Computability.BorderVNP.PackedOriginalDescriptionRows
+import Computability.BorderVNP.DiagonalExternalFreeGroups
 
 /-! # The signed history's actual receiving cells and native label budget -/
 

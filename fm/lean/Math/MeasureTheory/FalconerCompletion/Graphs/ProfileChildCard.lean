@@ -1,5 +1,5 @@
 import Mathlib
-import measure_theory.falconer_completion.recursion.ExistsFarSeparationPower
+import MeasureTheory.FalconerCompletion.Recursion.ExistsFarSeparationPower
 
 namespace OAI
 

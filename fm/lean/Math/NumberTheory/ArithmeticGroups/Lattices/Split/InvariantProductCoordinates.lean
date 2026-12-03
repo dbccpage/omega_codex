@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.split.InvariantComplement
-import number_theory.arithmetic_groups.lattices.weight.RaisingProductCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Split.InvariantComplement
+import NumberTheory.ArithmeticGroups.Lattices.Weight.RaisingProductCoordinates
 
 /-! # Invariant Product Coordinates -/
 

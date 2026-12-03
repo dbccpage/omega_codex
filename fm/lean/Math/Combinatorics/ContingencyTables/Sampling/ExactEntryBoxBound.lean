@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.transport.ResidualBoxScale
-import combinatorics.contingency_tables.transport.TabulationPreparationBounds
+import Combinatorics.ContingencyTables.Transport.ResidualBoxScale
+import Combinatorics.ContingencyTables.Transport.TabulationPreparationBounds
 
 namespace OAI
 

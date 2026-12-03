@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPrimeAverages
-import number_theory.ostmann.arithmetic.FrozenArithmeticNorm
+import NumberTheory.Ostmann.Arithmetic.MovingPrimeAverages
+import NumberTheory.Ostmann.Arithmetic.FrozenArithmeticNorm
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryReductionSpace
-import combinatorics.edit_approximation.binary.BinaryOptimizerSpace
-import combinatorics.edit_approximation.binary.BinaryEnvelopeReads
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryReductionSpace
+import Combinatorics.EditApproximation.Binary.BinaryOptimizerSpace
+import Combinatorics.EditApproximation.Binary.BinaryEnvelopeReads
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

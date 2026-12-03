@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SourceBatch
-import number_theory.dirichlet_l.hecke.DetectorAmplitudeFirst
+import NumberTheory.DirichletL.Detector.SourceBatch
+import NumberTheory.DirichletL.Hecke.DetectorAmplitudeFirst
 
 namespace OAI
 

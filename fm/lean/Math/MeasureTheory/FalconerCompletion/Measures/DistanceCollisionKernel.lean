@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.fourier.BinKernel
-import measure_theory.falconer_completion.estimates.FarScaledLength
-import measure_theory.falconer_completion.graphs.DiagonalBinMassLe
-import measure_theory.falconer_completion.sphere.SphereSupportedRapid
+import MeasureTheory.Falconer.Fourier.BinKernel
+import MeasureTheory.FalconerCompletion.Estimates.FarScaledLength
+import MeasureTheory.FalconerCompletion.Graphs.DiagonalBinMassLe
+import MeasureTheory.FalconerCompletion.Sphere.SphereSupportedRapid
 
 namespace OAI
 

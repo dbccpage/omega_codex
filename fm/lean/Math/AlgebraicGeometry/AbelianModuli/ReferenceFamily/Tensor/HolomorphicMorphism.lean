@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.tensor.MorphismCoefficient
-import algebraic_geometry.abelian_moduli.reference_family.LineMorphismTensorCoordinates
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Tensor.MorphismCoefficient
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineMorphismTensorCoordinates
 
 /-! # Holomorphic Morphism -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.etale.Cycles
-import algebraic_geometry.intersection_theory.projection_formula.finite.Moving
-import algebraic_geometry.intersection_theory.projection_formula.smooth.DimensionDrop
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Etale.Cycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.Moving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Smooth.DimensionDrop
 
 /-! # Moving -/
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.DensityMollifierMean
+import NumberTheory.Ostmann.ZeroDensity.DensityMollifierMean
 
 namespace OAI
 

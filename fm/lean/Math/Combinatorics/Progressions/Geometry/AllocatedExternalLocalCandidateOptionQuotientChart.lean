@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedExternalCandidateAdaptedOptionQuotientFactors
-import combinatorics.progressions.polynomial.RealPolynomialGroupMapChart
+import Combinatorics.Progressions.Estimates.AllocatedExternalCandidateAdaptedOptionQuotientFactors
+import Combinatorics.Progressions.Polynomial.RealPolynomialGroupMapChart
 
 namespace OAI
 

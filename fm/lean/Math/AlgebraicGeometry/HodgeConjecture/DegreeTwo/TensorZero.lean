@@ -1,4 +1,4 @@
-import algebraic_topology.kunneth.CohomologyTensorNe
+import AlgebraicTopology.Kunneth.CohomologyTensorNe
 
 /-! # Tensor Zero -/
 

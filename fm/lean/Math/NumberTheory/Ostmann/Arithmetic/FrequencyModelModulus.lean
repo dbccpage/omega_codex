@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.FrequencyModelPairSupport
-import number_theory.ostmann.arithmetic.MovingFrequencyModulus
+import NumberTheory.Ostmann.Arithmetic.FrequencyModelPairSupport
+import NumberTheory.Ostmann.Arithmetic.MovingFrequencyModulus
 
 namespace OAI
 

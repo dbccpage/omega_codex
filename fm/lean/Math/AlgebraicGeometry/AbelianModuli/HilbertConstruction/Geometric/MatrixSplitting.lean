@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberwiseMatrixSplitting
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberwiseMatrixSplitting
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-! # Matrix Splitting -/

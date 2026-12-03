@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.PlaneComponentRelation
-import analysis.circle_domains.rigidity.CorrespondenceMaskPlateau
-import analysis.circle_domains.rigidity.TraceBalloonSystem
+import Analysis.CircleDomains.Topology.PlaneComponentRelation
+import Analysis.CircleDomains.Rigidity.CorrespondenceMaskPlateau
+import Analysis.CircleDomains.Rigidity.TraceBalloonSystem
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_topology.duality.poincare.SupportRelativeCap
-import algebraic_topology.duality.poincare.CompactSupportColimit
-import algebraic_topology.duality.poincare.CompactSupportExcision
-import algebraic_geometry.cycle_class.geometric.CompactSupportAssembly
-import algebraic_topology.products.CapCompatibility
+import AlgebraicTopology.Duality.Poincare.SupportRelativeCap
+import AlgebraicTopology.Duality.Poincare.CompactSupportColimit
+import AlgebraicTopology.Duality.Poincare.CompactSupportExcision
+import AlgebraicGeometry.CycleClass.Geometric.CompactSupportAssembly
+import AlgebraicTopology.Products.CapCompatibility
 
 /-! # Support Cap Naturality -/
 

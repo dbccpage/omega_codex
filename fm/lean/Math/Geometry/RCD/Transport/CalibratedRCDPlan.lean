@@ -1,4 +1,4 @@
-import geometry.rcd.heat.OptimalHeatPlanCalibration
+import Geometry.RCD.Heat.OptimalHeatPlanCalibration
 
 namespace OAI
 

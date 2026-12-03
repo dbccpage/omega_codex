@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.FixedCompactReversedU0To7
+import NumberTheory.Catalan.Estimates.FixedCompactReversedU0To7
 
 namespace OAI
 

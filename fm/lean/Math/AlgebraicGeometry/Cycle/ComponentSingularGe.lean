@@ -3,8 +3,8 @@ Copyright 2026 The Formal Conjectures Authors.
 Released under Apache 2.0 license as described in the file LICENSE.
 This file has been modified.
 -/
-import algebraic_geometry.cycle.ComponentSingularClosedFiltration
-import category_theory.concrete_category.Notation
+import AlgebraicGeometry.Cycle.ComponentSingularClosedFiltration
+import CategoryTheory.ConcreteCategory.Notation
 
 /-! # Component Singular Ge -/
 

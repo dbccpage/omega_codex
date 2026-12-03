@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleInterpreterSlotInitial
-import computability.near_square_root.ScheduleInterpreterSlotInstall
+import Computability.NearSquareRoot.ScheduleInterpreterSlotInitial
+import Computability.NearSquareRoot.ScheduleInterpreterSlotInstall
 
 /-! # The fixed packed-input prelude for the uniform multiplication driver
 

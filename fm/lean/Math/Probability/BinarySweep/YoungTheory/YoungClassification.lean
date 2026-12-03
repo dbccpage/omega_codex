@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.young_theory.YoungFinite
-import probability.binary_sweep.representations.CharacterComplete
+import Probability.BinarySweep.YoungTheory.YoungFinite
+import Probability.BinarySweep.Representations.CharacterComplete
 
 namespace OAI
 

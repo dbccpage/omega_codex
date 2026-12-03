@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorSemilinear
-import algebra.auslander_reiten.tensor.ExternalTensorDifferential
+import Algebra.AuslanderReiten.Tensor.ExternalTensorSemilinear
+import Algebra.AuslanderReiten.Tensor.ExternalTensorDifferential
 
 namespace OAI
 

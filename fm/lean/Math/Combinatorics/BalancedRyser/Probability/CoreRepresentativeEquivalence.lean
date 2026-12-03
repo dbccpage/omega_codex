@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.CoreRepresentatives
+import Combinatorics.BalancedRyser.Probability.CoreRepresentatives
 
 namespace OAI
 

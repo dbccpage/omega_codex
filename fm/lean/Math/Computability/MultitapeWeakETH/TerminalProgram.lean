@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.TerminalBanks
-import computability.near_square_root.PrecisionPlacedSlot
+import Computability.MultitapeWeakETH.TerminalBanks
+import Computability.NearSquareRoot.PrecisionPlacedSlot
 
 /-! # A physical candidate for the outer and shared-wire searches -/
 

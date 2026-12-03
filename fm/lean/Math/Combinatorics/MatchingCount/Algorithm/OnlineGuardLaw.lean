@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.tapes.GuardBits
-import combinatorics.matching_count.algorithm.OnlineGuard
-import combinatorics.matching_count.algorithm.OnlineTrialLaw
+import Combinatorics.MatchingCount.Tapes.GuardBits
+import Combinatorics.MatchingCount.Algorithm.OnlineGuard
+import Combinatorics.MatchingCount.Algorithm.OnlineTrialLaw
 
 namespace OAI
 

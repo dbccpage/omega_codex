@@ -1,4 +1,4 @@
-import analysis.interpolated_factors.Rerouting
+import Analysis.InterpolatedFactors.Rerouting
 
 namespace OAI
 

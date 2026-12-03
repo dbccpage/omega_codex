@@ -1,5 +1,5 @@
-import computability.near_square_root.BoxScale
-import computability.integer_multiplication.carry.Figure
+import Computability.NearSquareRoot.BoxScale
+import Computability.IntegerMultiplication.Carry.Figure
 
 /-! # Computing the axis search parameters from a unary address width
 

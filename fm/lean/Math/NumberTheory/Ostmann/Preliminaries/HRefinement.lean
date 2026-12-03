@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.HBootstrap
+import NumberTheory.Ostmann.Preliminaries.HBootstrap
 
 namespace OAI
 

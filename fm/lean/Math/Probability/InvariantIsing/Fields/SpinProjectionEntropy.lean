@@ -1,5 +1,5 @@
-import probability.invariant_ising.core.FinitePushforwardEntropy
-import probability.invariant_ising.fields.SpinHammingBall
+import Probability.InvariantIsing.Core.FinitePushforwardEntropy
+import Probability.InvariantIsing.Fields.SpinHammingBall
 
 namespace OAI
 

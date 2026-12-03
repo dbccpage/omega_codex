@@ -1,5 +1,5 @@
-import computability.border_vnp.CoverDeckDigitRead
-import computability.border_vnp.PackedDeckScoreCost
+import Computability.BorderVNP.CoverDeckDigitRead
+import Computability.BorderVNP.PackedDeckScoreCost
 
 /-!
 # Bit costs of conditional digit selection on the product cover

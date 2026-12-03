@@ -1,4 +1,4 @@
-import analysis.fourier.bochner_riesz.PositiveTime
+import Analysis.Fourier.BochnerRiesz.PositiveTime
 
 open OAI.Analysis.Fourier.Wave
 

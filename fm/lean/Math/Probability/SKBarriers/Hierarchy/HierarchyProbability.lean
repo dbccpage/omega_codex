@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.hierarchy.HierarchyBlockTrace
+import Probability.SKBarriers.Hierarchy.HierarchyBlockTrace
 
 namespace OAI
 

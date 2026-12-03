@@ -1,8 +1,8 @@
-import representation_theory.foulkes_howe.FirstPolynomial
-import representation_theory.foulkes_howe.BlockInjectivity
-import representation_theory.foulkes_howe.BackwardCancellation
-import representation_theory.foulkes_howe.TransferDerivative
-import representation_theory.foulkes_howe.TransferEndpoints
+import RepresentationTheory.FoulkesHowe.FirstPolynomial
+import RepresentationTheory.FoulkesHowe.BlockInjectivity
+import RepresentationTheory.FoulkesHowe.BackwardCancellation
+import RepresentationTheory.FoulkesHowe.TransferDerivative
+import RepresentationTheory.FoulkesHowe.TransferEndpoints
 
 namespace OAI
 

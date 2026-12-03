@@ -1,10 +1,10 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicFiniteConeFibers
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicPeriodCoordinateEquations
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConePolynomialEquations
-import geometry.complex_torus.riemann_projectivity.GlobalEquation
-import geometry.complex_torus.riemann_projectivity.AnalyticCone
-import algebraic_geometry.hodge_conjecture.cm_variety.AlgebraicConeSurjectivity
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicFiniteConeFibers
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicPeriodCoordinateEquations
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConePolynomialEquations
+import Geometry.ComplexTorus.RiemannProjectivity.GlobalEquation
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticCone
+import AlgebraicGeometry.HodgeConjecture.CMVariety.AlgebraicConeSurjectivity
 
 /-! # Period Coordinates -/
 

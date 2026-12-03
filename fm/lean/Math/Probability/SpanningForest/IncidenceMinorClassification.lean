@@ -1,7 +1,7 @@
-import probability.spanning_forest.ReducedLaplacian
-import probability.spanning_forest.IncidenceUnimodular
-import probability.spanning_forest.DisconnectedIncidence
-import probability.spanning_forest.WeightedCauchyBinet
+import Probability.SpanningForest.ReducedLaplacian
+import Probability.SpanningForest.IncidenceUnimodular
+import Probability.SpanningForest.DisconnectedIncidence
+import Probability.SpanningForest.WeightedCauchyBinet
 
 namespace OAI
 

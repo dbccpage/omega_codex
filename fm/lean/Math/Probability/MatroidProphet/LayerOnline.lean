@@ -1,5 +1,5 @@
-import probability.matroid_prophet.Rounding
-import probability.matroid_prophet.LayerGreedy
+import Probability.MatroidProphet.Rounding
+import Probability.MatroidProphet.LayerGreedy
 
 namespace OAI
 

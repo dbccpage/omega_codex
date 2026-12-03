@@ -1,5 +1,5 @@
-import computability.border_vnp.BranchFiniteCuts
-import computability.border_vnp.BranchSpecializationParse
+import Computability.BorderVNP.BranchFiniteCuts
+import Computability.BorderVNP.BranchSpecializationParse
 
 /-!
 # The actual degree-component coefficient table for the branch construction

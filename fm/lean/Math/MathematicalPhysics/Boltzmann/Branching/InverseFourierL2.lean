@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.collision.FourierL2Identification
+import MathematicalPhysics.Boltzmann.Collision.FourierL2Identification
 
 namespace OAI
 

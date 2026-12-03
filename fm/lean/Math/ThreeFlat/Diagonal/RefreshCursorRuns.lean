@@ -1,5 +1,5 @@
-import three_flat.diagonal.RefreshCursorTime
-import three_flat.diagonal.RefreshRecordCursor
+import ThreeFlat.Diagonal.RefreshCursorTime
+import ThreeFlat.Diagonal.RefreshRecordCursor
 
 namespace OAI
 /-! # All native refresh calls fit from the canonical chronological allocator -/

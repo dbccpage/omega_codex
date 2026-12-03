@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeISAOwnedVertexEmit
-import computability.border_vnp.CubeISAOwnedPacketRank
-import computability.border_vnp.CubeISAOwnedPacketCount
+import Computability.BorderVNP.CubeISAOwnedVertexEmit
+import Computability.BorderVNP.CubeISAOwnedPacketRank
+import Computability.BorderVNP.CubeISAOwnedPacketCount
 
 /-! # The packed directory after each owned packet trial
 

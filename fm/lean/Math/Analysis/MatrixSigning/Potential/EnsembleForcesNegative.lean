@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.potential.StatePsi
-import analysis.matrix_signing.potential.DerivLine
+import Analysis.MatrixSigning.Potential.StatePsi
+import Analysis.MatrixSigning.Potential.DerivLine
 
 namespace OAI
 

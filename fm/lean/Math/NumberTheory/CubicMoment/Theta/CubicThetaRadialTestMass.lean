@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaCuspFourierNormalization
-import number_theory.cubic_moment.theta.CubicThetaHeatScaling
+import NumberTheory.CubicMoment.Theta.CubicThetaCuspFourierNormalization
+import NumberTheory.CubicMoment.Theta.CubicThetaHeatScaling
 
 namespace OAI
 

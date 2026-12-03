@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.CharacterSelectionBudget
-import number_theory.ostmann.construction.InitialGapRate
+import NumberTheory.Ostmann.Characters.CharacterSelectionBudget
+import NumberTheory.Ostmann.Construction.InitialGapRate
 
 namespace OAI
 

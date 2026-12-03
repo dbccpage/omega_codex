@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.support.HigherAvoidance
-import algebraic_geometry.intersection_theory.projection_formula.LocalizedFixedFiltration
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Support.HigherAvoidance
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.LocalizedFixedFiltration
 
 /-! # Filtration Avoidance -/
 

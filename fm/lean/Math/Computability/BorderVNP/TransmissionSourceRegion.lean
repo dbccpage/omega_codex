@@ -1,4 +1,4 @@
-import computability.border_vnp.TransmissionSiteStrings
+import Computability.BorderVNP.TransmissionSiteStrings
 
 /-! # Every populated literal or pin source is in its initialized processor array -/
 

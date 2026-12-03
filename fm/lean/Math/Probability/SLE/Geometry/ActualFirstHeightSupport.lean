@@ -1,6 +1,6 @@
-import probability.sle.stochastic.BrownianFiniteSmallBall
-import probability.sle.loewner.SmallDriverRise
-import probability.sle.geometry.FirstHeightSupport
+import Probability.SLE.Stochastic.BrownianFiniteSmallBall
+import Probability.SLE.Loewner.SmallDriverRise
+import Probability.SLE.Geometry.FirstHeightSupport
 
 namespace OAI
 

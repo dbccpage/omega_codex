@@ -1,5 +1,5 @@
-import analysis.nonexpansive.CompactMapSemigroup
-import analysis.nonexpansive.TailMaps
+import Analysis.Nonexpansive.CompactMapSemigroup
+import Analysis.Nonexpansive.TailMaps
 
 namespace OAI
 

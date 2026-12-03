@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.CanonicalPairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.KernelBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.canonical.StandardWeilIsotropy
-import algebraic_geometry.picard.poincare_bundle.geometric.WeilIsotropy
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.CanonicalPairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.KernelBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Canonical.StandardWeilIsotropy
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.WeilIsotropy
 
 /-! # Canonical Isotropy Base Change -/
 

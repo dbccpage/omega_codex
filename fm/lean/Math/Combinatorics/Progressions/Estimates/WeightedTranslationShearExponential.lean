@@ -1,5 +1,5 @@
-import combinatorics.progressions.nilpotent.BCHQuotientLocalIsometry
-import combinatorics.progressions.polynomial.PolynomialShearRealGroup
+import Combinatorics.Progressions.Nilpotent.BCHQuotientLocalIsometry
+import Combinatorics.Progressions.Polynomial.PolynomialShearRealGroup
 
 namespace OAI
 

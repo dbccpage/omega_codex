@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.VectorLatticeModel
-import group_theory.polycyclic_recognition.algebra.PolycyclicTorsionFree
+import GroupTheory.PolycyclicRecognition.Lattices.VectorLatticeModel
+import GroupTheory.PolycyclicRecognition.Algebra.PolycyclicTorsionFree
 
 namespace OAI
 

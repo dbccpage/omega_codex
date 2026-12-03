@@ -1,4 +1,4 @@
-import analysis.modular_recovery.StrongLimits
+import Analysis.ModularRecovery.StrongLimits
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixStageGNSGeneration
-import analysis.commutator.VectorFreeGeneration
+import Analysis.Commutator.MatrixStageGNSGeneration
+import Analysis.Commutator.VectorFreeGeneration
 
 namespace OAI
 

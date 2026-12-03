@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.JetDissipation
-import geometry.prescribed_potential.JetEnergyCoercivity
-import geometry.prescribed_potential.RealFrameScalar
+import Geometry.PrescribedPotential.JetDissipation
+import Geometry.PrescribedPotential.JetEnergyCoercivity
+import Geometry.PrescribedPotential.RealFrameScalar
 
 namespace OAI
 

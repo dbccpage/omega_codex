@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.acyclic.HomologyDataSource
-import algebraic_geometry.crystalline.cohomology.acyclic.CycleShiftSource
-import number_theory.padic_hodge.integral_comparison.acyclic.Resolution
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.HomologyDataSource
+import AlgebraicGeometry.Crystalline.Cohomology.Acyclic.CycleShiftSource
+import NumberTheory.PadicHodge.IntegralComparison.Acyclic.Resolution
 
 /-! # Resolution Source -/
 

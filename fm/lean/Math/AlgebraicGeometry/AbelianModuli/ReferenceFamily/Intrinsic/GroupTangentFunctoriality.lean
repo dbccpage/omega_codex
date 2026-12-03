@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupConormalMap
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupConormalMap
 
 /-! # Group Tangent Functoriality -/
 

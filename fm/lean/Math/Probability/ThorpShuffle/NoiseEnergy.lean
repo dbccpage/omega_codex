@@ -1,4 +1,4 @@
-import probability.thorp_shuffle.HalfHistories
+import Probability.ThorpShuffle.HalfHistories
 
 namespace OAI
 

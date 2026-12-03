@@ -1,5 +1,5 @@
-import number_theory.catalan.determinants.FixedCompactRow48
-import number_theory.catalan.estimates.PalindromicBlockInverse
+import NumberTheory.Catalan.Determinants.FixedCompactRow48
+import NumberTheory.Catalan.Estimates.PalindromicBlockInverse
 
 namespace OAI
 

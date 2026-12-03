@@ -1,9 +1,9 @@
-import number_theory.pi_exponent.approximation.FramedPullback
-import number_theory.pi_exponent.approximation.IntegralLineSections
-import number_theory.pi_exponent.approximation.LinePullback
-import number_theory.pi_exponent.geometry.CurveLocalAssociativity
-import number_theory.pi_exponent.geometry.LineBundleProduct
-import number_theory.pi_exponent.geometry.ReducedComponentStalk
+import NumberTheory.PiExponent.Approximation.FramedPullback
+import NumberTheory.PiExponent.Approximation.IntegralLineSections
+import NumberTheory.PiExponent.Approximation.LinePullback
+import NumberTheory.PiExponent.Geometry.CurveLocalAssociativity
+import NumberTheory.PiExponent.Geometry.LineBundleProduct
+import NumberTheory.PiExponent.Geometry.ReducedComponentStalk
 
 namespace OAI
 

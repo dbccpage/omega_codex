@@ -1,4 +1,4 @@
-import probability.signed_sweeps.TupleRealization
+import Probability.SignedSweeps.TupleRealization
 
 namespace OAI
 

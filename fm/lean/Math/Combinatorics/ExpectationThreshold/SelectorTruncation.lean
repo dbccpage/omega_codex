@@ -1,5 +1,5 @@
-import combinatorics.expectation_threshold.SelectorTruncationCompact
-import combinatorics.expectation_threshold.SelectorTruncationSlope
+import Combinatorics.ExpectationThreshold.SelectorTruncationCompact
+import Combinatorics.ExpectationThreshold.SelectorTruncationSlope
 
 namespace OAI
 

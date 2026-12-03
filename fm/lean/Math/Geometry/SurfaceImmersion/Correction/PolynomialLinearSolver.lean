@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.UnperturbedSolverFromBounds
-import geometry.surface_immersion.atlas.LinearPhaseDerivativeBounds
+import Geometry.SurfaceImmersion.Geometry.UnperturbedSolverFromBounds
+import Geometry.SurfaceImmersion.Atlas.LinearPhaseDerivativeBounds
 
 namespace OAI
 

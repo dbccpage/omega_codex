@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.detector.CentralBranchProduct
-import number_theory.dirichlet_l.detector.CentralRepeatedSubset
-import number_theory.dirichlet_l.prime_rows.CentralSlotSum
+import NumberTheory.DirichletL.Detector.CentralBranchProduct
+import NumberTheory.DirichletL.Detector.CentralRepeatedSubset
+import NumberTheory.DirichletL.PrimeRows.CentralSlotSum
 
 namespace OAI
 

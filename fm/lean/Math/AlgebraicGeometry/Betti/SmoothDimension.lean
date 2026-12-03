@@ -1,4 +1,4 @@
-import algebraic_geometry.betti.AffineDimension
+import AlgebraicGeometry.Betti.AffineDimension
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! # Smooth Dimension -/

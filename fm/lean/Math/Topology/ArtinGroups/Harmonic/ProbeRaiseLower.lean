@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.harmonic.CappedCandidate
-import topology.artin_groups.harmonic.ProbeCoreTermNonpos
-import topology.artin_groups.harmonic.WordArtinSubtypeMem
+import Topology.ArtinGroups.Harmonic.CappedCandidate
+import Topology.ArtinGroups.Harmonic.ProbeCoreTermNonpos
+import Topology.ArtinGroups.Harmonic.WordArtinSubtypeMem
 
 namespace OAI
 

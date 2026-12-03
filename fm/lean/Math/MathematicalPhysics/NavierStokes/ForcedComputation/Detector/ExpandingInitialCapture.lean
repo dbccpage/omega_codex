@@ -1,7 +1,7 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneUnitImpulse
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneWeightedEvolution
-import mathematical_physics.navier_stokes.forced_computation.detector.ExpandingMovingCutoff
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneIntegralBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneUnitImpulse
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneWeightedEvolution
+import MathematicalPhysics.NavierStokes.ForcedComputation.Detector.ExpandingMovingCutoff
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneIntegralBounds
 
 namespace OAI
 

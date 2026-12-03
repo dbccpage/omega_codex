@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.DensityValues
-import number_theory.ostmann.tree.QuartetSameBound
+import NumberTheory.Ostmann.Tree.DensityValues
+import NumberTheory.Ostmann.Tree.QuartetSameBound
 
 namespace OAI
 

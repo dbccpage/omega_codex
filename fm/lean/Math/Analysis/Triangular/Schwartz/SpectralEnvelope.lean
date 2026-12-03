@@ -1,6 +1,6 @@
-import analysis.triangular.auxiliary.IntegralBounds
-import analysis.triangular.envelope.EnvelopeBoxes
-import analysis.triangular.schwartz.SpectralCLM
+import Analysis.Triangular.Auxiliary.IntegralBounds
+import Analysis.Triangular.Envelope.EnvelopeBoxes
+import Analysis.Triangular.Schwartz.SpectralCLM
 
 namespace OAI
 

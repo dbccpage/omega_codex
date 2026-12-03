@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DetectedTranslationNormalizedLogBounds
-import combinatorics.progressions.sampling.WeightedTranslationProjectionGridBudget
+import Combinatorics.Progressions.Estimates.DetectedTranslationNormalizedLogBounds
+import Combinatorics.Progressions.Sampling.WeightedTranslationProjectionGridBudget
 
 namespace OAI
 

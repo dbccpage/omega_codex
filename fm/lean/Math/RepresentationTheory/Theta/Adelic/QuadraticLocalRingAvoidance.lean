@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.QuadraticFiniteAvoidance
+import RepresentationTheory.Theta.Adelic.QuadraticFiniteAvoidance
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
 /-! # Quadratic Local Ring Avoidance -/

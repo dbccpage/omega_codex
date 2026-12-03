@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.FiberFlatCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FiberFlatCriterion
 
 /-! # Cycles Nakayama -/
 

@@ -1,4 +1,4 @@
-import analysis.mahler.AngularFibers
+import Analysis.Mahler.AngularFibers
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.fourier.CrossRowCharacterDifference
-import combinatorics.progressions.fourier.StepOneFamilyFourier
+import Combinatorics.Progressions.Fourier.CrossRowCharacterDifference
+import Combinatorics.Progressions.Fourier.StepOneFamilyFourier
 
 namespace OAI
 

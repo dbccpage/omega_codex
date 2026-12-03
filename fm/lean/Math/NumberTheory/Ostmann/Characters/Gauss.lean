@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.Basic
-import number_theory.ostmann.supply.Fourier
+import NumberTheory.Ostmann.Characters.Basic
+import NumberTheory.Ostmann.Supply.Fourier
 
 namespace OAI
 

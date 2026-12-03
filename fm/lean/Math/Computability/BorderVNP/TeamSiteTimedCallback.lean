@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamSiteTimedOrdinary
-import computability.border_vnp.TeamSiteTimedPrivateCallback
-import computability.border_vnp.TeamSiteTimedReplay
+import Computability.BorderVNP.TeamSiteTimedOrdinary
+import Computability.BorderVNP.TeamSiteTimedPrivateCallback
+import Computability.BorderVNP.TeamSiteTimedReplay
 
 /-! # Complete charged callbacks at the true native timeout -/
 

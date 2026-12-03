@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.charts.Extensions
-import geometry.cat0_fillings.currents.Pushforward
-import geometry.cat0_fillings.currents.PushMajorant
-import geometry.cat0_fillings.radial.TestBound
+import Geometry.CAT0Fillings.Charts.Extensions
+import Geometry.CAT0Fillings.Currents.Pushforward
+import Geometry.CAT0Fillings.Currents.PushMajorant
+import Geometry.CAT0Fillings.Radial.TestBound
 
 namespace OAI
 

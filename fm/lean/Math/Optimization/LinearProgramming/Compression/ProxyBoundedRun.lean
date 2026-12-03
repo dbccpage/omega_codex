@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.ProxyRelocation
-import optimization.linear_programming.compression.ProxyRegisterBits
-import optimization.linear_programming.compression.ProxySeriesCost
+import Optimization.LinearProgramming.Compression.ProxyRelocation
+import Optimization.LinearProgramming.Compression.ProxyRegisterBits
+import Optimization.LinearProgramming.Compression.ProxySeriesCost
 
 /-! Composition and relocation of rational execution segments with verified
 bounds on all intermediate registers. -/

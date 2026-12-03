@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.family.MarkedPolarization
-import representation_theory.theta.geometric.MarkedPolarizationIsometry
-import algebraic_geometry.abelian_moduli.reference_family.RosatiBaseChange
+import RepresentationTheory.Theta.Geometric.Family.MarkedPolarization
+import RepresentationTheory.Theta.Geometric.MarkedPolarizationIsometry
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RosatiBaseChange
 
 /-! # Hermitian Transport -/
 

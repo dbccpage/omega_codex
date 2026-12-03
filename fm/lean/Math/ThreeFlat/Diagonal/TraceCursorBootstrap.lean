@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceCursorState
-import three_flat.ram.InitialRelayBootstrap
+import ThreeFlat.Diagonal.TraceCursorState
+import ThreeFlat.RAM.InitialRelayBootstrap
 
 namespace OAI
 /-! # The seed native procedure establishes the block's numbered cursor state -/

@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedTagCompaction
-import hierarchy.DescentDatedRegisteredPointerRows
-import hierarchy.DescentDatedBooksTagPages
+import Hierarchy.DescentPackedTagCompaction
+import Hierarchy.DescentDatedRegisteredPointerRows
+import Hierarchy.DescentDatedBooksTagPages
 
 namespace OAI
 /-! The first physical operand page alone determines whether a packed W input has a legal tag. -/

@@ -1,4 +1,4 @@
-import number_theory.two_point.circuits.CircuitEncoding
+import NumberTheory.TwoPoint.Circuits.CircuitEncoding
 
 namespace OAI
 

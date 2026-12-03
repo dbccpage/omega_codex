@@ -1,5 +1,5 @@
-import hierarchy.DescentPublicOrdinaryMachine
-import hierarchy.DescentNamedOrdinaryBarePlan
+import Hierarchy.DescentPublicOrdinaryMachine
+import Hierarchy.DescentNamedOrdinaryBarePlan
 
 namespace OAI
 /-! # A single ordinary instruction stream on every issued cut at this age -/

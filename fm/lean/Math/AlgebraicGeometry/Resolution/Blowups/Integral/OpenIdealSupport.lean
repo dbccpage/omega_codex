@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.global_blowup.Local
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Local
 
 /-! # Open Ideal Support -/
 

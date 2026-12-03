@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.grassmann.ParameterNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Grassmann.ParameterNaturality
 
 /-! # Parameter Naturality -/
 

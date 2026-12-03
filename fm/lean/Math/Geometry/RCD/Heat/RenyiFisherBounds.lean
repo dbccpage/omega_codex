@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.LogDensityGradient
+import Geometry.RCD.Sobolev.LogDensityGradient
 
 namespace OAI
 

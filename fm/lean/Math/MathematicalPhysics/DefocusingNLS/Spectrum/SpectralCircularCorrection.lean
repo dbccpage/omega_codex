@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCircularFieldBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCircularFieldBound
 
 namespace OAI
 

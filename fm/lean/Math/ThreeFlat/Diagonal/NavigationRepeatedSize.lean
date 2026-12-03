@@ -1,7 +1,7 @@
-import three_flat.ram.PhysicalProcedureSize
-import three_flat.diagonal.NavigationBody
-import three_flat.diagonal.RefreshStageWork
-import three_flat.diagonal.ShrinkRowScan
+import ThreeFlat.RAM.PhysicalProcedureSize
+import ThreeFlat.Diagonal.NavigationBody
+import ThreeFlat.Diagonal.RefreshStageWork
+import ThreeFlat.Diagonal.ShrinkRowScan
 
 namespace OAI
 /-! # Uniform hardware size of one native repeated shrink-and-refresh block -/

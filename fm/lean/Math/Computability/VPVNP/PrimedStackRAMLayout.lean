@@ -1,4 +1,4 @@
-import computability.vpvnp.GrammarLabels
+import Computability.VPVNP.GrammarLabels
 import Mathlib.Algebra.BigOperators.Intervals
 import Mathlib.Logic.Equiv.Fin.Basic
 

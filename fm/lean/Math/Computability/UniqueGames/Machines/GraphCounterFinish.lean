@@ -1,5 +1,5 @@
 import Mathlib.Tactic.FinCases
-import computability.unique_games.machines.GraphCounterModel
+import Computability.UniqueGames.Machines.GraphCounterModel
 
 namespace OAI
 

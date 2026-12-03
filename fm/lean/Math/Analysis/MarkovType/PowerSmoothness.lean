@@ -1,5 +1,5 @@
-import analysis.markov_type.ScalarPowerRemainder
-import analysis.markov_type.FiniteSmoothMoments
+import Analysis.MarkovType.ScalarPowerRemainder
+import Analysis.MarkovType.FiniteSmoothMoments
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Tactic.Abel
 import Mathlib.Tactic.FieldSimp

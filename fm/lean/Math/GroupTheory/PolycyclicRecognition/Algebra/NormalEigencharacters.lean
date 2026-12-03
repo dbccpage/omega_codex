@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.CommonEigenvectors
+import GroupTheory.PolycyclicRecognition.Algebra.CommonEigenvectors
 import Mathlib.GroupTheory.GroupAction.ConjAct
 import Mathlib.GroupTheory.GroupAction.Quotient
 import Mathlib.GroupTheory.Index

@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SetupParameter
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SetupParameter
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

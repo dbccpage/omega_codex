@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PairedCompletion
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.Models
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PairedCompletion
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.Models
 
 /-! # Good Prime -/
 

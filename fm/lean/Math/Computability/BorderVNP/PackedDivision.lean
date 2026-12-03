@@ -1,5 +1,5 @@
-import computability.border_vnp.StackFrameCodec
-import computability.border_vnp.CoverMotionProgram
+import Computability.BorderVNP.StackFrameCodec
+import Computability.BorderVNP.CoverMotionProgram
 
 /-! # Public integer divisions for shortening pools
 

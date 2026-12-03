@@ -1,5 +1,5 @@
-import analysis.metric_entropy.SupportPolar
-import analysis.metric_entropy.CoveringNumber
+import Analysis.MetricEntropy.SupportPolar
+import Analysis.MetricEntropy.CoveringNumber
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic.Linarith
 

@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.projective.BaseChange
-import representation_theory.theta.geometric.affine.TestMaps
+import RepresentationTheory.Theta.Geometric.Projective.BaseChange
+import RepresentationTheory.Theta.Geometric.Affine.TestMaps
 
 /-! # Constant Family Projective Embedding -/
 

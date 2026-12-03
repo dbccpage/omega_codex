@@ -1,4 +1,4 @@
-import representation_theory.weil.unitary_splitting.Oscillator
+import RepresentationTheory.Weil.UnitarySplitting.Oscillator
 
 /-! # Heisenberg -/
 

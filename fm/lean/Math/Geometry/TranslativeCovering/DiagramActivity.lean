@@ -1,4 +1,4 @@
-import geometry.translative_covering.DiagramSelfBounds
+import Geometry.TranslativeCovering.DiagramSelfBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.TotalAdditiveFunctor
-import algebraic_topology.de_rham.comparison.DoubleComplexMap
+import AlgebraicGeometry.Comparison.Betti.TotalAdditiveFunctor
+import AlgebraicTopology.DeRham.Comparison.DoubleComplexMap
 import Mathlib.Algebra.Category.Grp.ZModuleEquivalence
 import Mathlib.Algebra.Homology.Embedding.Extend
 import Mathlib.Algebra.Homology.TotalComplexSymmetry

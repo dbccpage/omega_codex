@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideSpillRank
-import hierarchy.ProbeFixedWideTerminalRate
+import Hierarchy.ProbeFixedWideSpillRank
+import Hierarchy.ProbeFixedWideTerminalRate
 
 namespace OAI
 /-! # Uniform native word and clock charge for all chronological spill ranks -/

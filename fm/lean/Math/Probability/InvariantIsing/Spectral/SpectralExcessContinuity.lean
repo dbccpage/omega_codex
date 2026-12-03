@@ -1,4 +1,4 @@
-import probability.invariant_ising.spectral.SpectralExcess
+import Probability.InvariantIsing.Spectral.SpectralExcess
 import Mathlib.Topology.Order.Lattice
 
 namespace OAI

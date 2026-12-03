@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_chart.RestrictionCoordinates
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective_coordinate.Cover
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.SectionAgreement
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.PairCompatibility
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveChart.RestrictionCoordinates
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProjectiveCoordinate.Cover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.SectionAgreement
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.PairCompatibility
 
 /-! # Cech Chart Agreement -/
 

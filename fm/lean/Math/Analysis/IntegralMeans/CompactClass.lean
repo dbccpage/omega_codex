@@ -1,4 +1,4 @@
-import analysis.integral_means.Distortion
+import Analysis.IntegralMeans.Distortion
 
 namespace OAI
 

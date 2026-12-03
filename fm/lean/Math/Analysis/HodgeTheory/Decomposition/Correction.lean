@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.Dolbeault
+import Analysis.HodgeTheory.Decomposition.Dolbeault
 
 /-! # Correction -/
 

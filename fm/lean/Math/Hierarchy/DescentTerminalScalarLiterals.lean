@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPlacedLiteral
-import hierarchy.DescentTerminalVertexFields
+import Hierarchy.DescentTerminalPlacedLiteral
+import Hierarchy.DescentTerminalVertexFields
 
 namespace OAI
 /-! # Scalar decoder and ordinal tables in the original fixed instruction image -/

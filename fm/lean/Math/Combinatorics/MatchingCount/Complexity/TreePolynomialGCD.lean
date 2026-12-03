@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.matching_count.arithmetic.TreeFraction
-import combinatorics.matching_count.complexity.TreePolynomialDivision
-import combinatorics.matching_count.complexity.TreePolynomialLoop
+import Combinatorics.MatchingCount.Arithmetic.TreeFraction
+import Combinatorics.MatchingCount.Complexity.TreePolynomialDivision
+import Combinatorics.MatchingCount.Complexity.TreePolynomialLoop
 
 namespace OAI
 

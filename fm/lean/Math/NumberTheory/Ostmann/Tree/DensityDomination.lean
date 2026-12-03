@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.DensityFibers
-import number_theory.ostmann.tree.DensityValues
+import NumberTheory.Ostmann.Tree.DensityFibers
+import NumberTheory.Ostmann.Tree.DensityValues
 
 namespace OAI
 

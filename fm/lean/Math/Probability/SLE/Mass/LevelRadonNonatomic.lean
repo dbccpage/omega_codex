@@ -1,6 +1,6 @@
-import probability.sle.mass.LevelRadonTwoPoint
-import probability.sle.mass.MassGridCutoffs
-import probability.sle.gauge.ShrinkingCoverAtoms
+import Probability.SLE.Mass.LevelRadonTwoPoint
+import Probability.SLE.Mass.MassGridCutoffs
+import Probability.SLE.Gauge.ShrinkingCoverAtoms
 
 namespace OAI
 

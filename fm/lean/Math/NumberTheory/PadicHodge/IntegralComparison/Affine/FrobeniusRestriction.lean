@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine.FrobeniusSections
-import number_theory.padic_hodge.integral_comparison.PowerScalarLocalization
+import NumberTheory.PadicHodge.IntegralComparison.Affine.FrobeniusSections
+import NumberTheory.PadicHodge.IntegralComparison.PowerScalarLocalization
 
 /-! # Frobenius Restriction -/
 

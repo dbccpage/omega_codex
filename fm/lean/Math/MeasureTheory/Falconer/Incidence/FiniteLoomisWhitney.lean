@@ -1,4 +1,4 @@
-import measure_theory.falconer.incidence.LoomisWhitneyThree
+import MeasureTheory.Falconer.Incidence.LoomisWhitneyThree
 
 namespace OAI
 

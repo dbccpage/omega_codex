@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.RelativeCochainDual
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.RelativeCochainDual
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 import Mathlib.Algebra.Category.ModuleCat.Injective
 import Mathlib.LinearAlgebra.Isomorphisms
 

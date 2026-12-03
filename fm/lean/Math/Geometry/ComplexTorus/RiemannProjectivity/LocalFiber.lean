@@ -1,6 +1,6 @@
-import geometry.complex_torus.riemann_projectivity.BoundedPolynomial
-import geometry.complex_torus.riemann_projectivity.RootContinuityAt
-import geometry.complex_torus.riemann_projectivity.SeparableFibersExists
+import Geometry.ComplexTorus.RiemannProjectivity.BoundedPolynomial
+import Geometry.ComplexTorus.RiemannProjectivity.RootContinuityAt
+import Geometry.ComplexTorus.RiemannProjectivity.SeparableFibersExists
 
 /-! # Local Fiber -/
 

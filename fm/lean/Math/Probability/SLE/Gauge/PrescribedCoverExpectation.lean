@@ -1,6 +1,6 @@
-import probability.sle.gauge.PrescribedCoverEvents
-import probability.sle.gauge.PrescribedCoverLimits
-import probability.sle.geometry.BoundedTerminalMean
+import Probability.SLE.Gauge.PrescribedCoverEvents
+import Probability.SLE.Gauge.PrescribedCoverLimits
+import Probability.SLE.Geometry.BoundedTerminalMean
 
 namespace OAI
 

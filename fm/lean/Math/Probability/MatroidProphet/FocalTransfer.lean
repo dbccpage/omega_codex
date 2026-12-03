@@ -1,6 +1,6 @@
-import probability.matroid_prophet.residual.Gap
-import probability.matroid_prophet.GroupConditioning
-import probability.matroid_prophet.SafeParity
+import Probability.MatroidProphet.Residual.Gap
+import Probability.MatroidProphet.GroupConditioning
+import Probability.MatroidProphet.SafeParity
 
 namespace OAI
 

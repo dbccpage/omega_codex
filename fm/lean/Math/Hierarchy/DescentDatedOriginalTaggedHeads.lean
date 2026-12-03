@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedOriginalRegisteredHeads
-import hierarchy.DescentDatedTaggedTicketBoard
-import hierarchy.DescentNamedOrdinaryPublishedTags
+import Hierarchy.DescentDatedOriginalRegisteredHeads
+import Hierarchy.DescentDatedTaggedTicketBoard
+import Hierarchy.DescentNamedOrdinaryPublishedTags
 
 namespace OAI
 /-! Registered operand resolution on the true retained signed parent when a reset supplies only legal tags. -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.free.InfinityChart
-import algebraic_geometry.divisors.line_bundles.free.InfinityChartOpenLift
-import algebraic_geometry.divisors.line_bundles.free.InfinityCharts
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityChart
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityChartOpenLift
+import AlgebraicGeometry.Divisors.LineBundles.Free.InfinityCharts
 
 /-! # Charts Open Base Change -/
 

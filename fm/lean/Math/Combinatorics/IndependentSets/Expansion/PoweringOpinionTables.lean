@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.expansion.PoweringTest
+import Combinatorics.IndependentSets.Expansion.PoweringTest
 
 namespace OAI
 

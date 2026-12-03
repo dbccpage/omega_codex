@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgePatchContinuity
-import geometry.taming_compatibility.differential_forms.UnitTransverseLimit
+import Geometry.TamingCompatibility.Hodge.HodgePatchContinuity
+import Geometry.TamingCompatibility.DifferentialForms.UnitTransverseLimit
 
 namespace OAI
 

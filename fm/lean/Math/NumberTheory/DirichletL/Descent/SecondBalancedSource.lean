@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.SecondDensityAssembly
-import number_theory.dirichlet_l.inversion.SecondProfileUniform
+import NumberTheory.DirichletL.Descent.SecondDensityAssembly
+import NumberTheory.DirichletL.Inversion.SecondProfileUniform
 
 namespace OAI
 

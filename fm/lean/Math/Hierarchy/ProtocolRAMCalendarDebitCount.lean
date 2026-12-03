@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarPhysicalCharges
-import hierarchy.ProtocolRAMReserveUse
+import Hierarchy.ProtocolRAMCalendarPhysicalCharges
+import Hierarchy.ProtocolRAMReserveUse
 
 namespace OAI
 /-! # The released-catalyst term is exactly the sum of native reserve-use counters -/

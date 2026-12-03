@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModeledFieldPolarization
-import algebraic_geometry.isogenies.neighbor_counting.field_quotient.RosatiCondition
-import algebraic_geometry.isogenies.neighbor_counting.ActionFamilyComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModeledFieldPolarization
+import AlgebraicGeometry.Isogenies.NeighborCounting.FieldQuotient.RosatiCondition
+import AlgebraicGeometry.Isogenies.NeighborCounting.ActionFamilyComparison
 
 /-! # Modeled Field PEL -/
 

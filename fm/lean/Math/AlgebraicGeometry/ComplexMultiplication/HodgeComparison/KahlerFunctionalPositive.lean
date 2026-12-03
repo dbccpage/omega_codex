@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerProjective
-import algebraic_geometry.complex_multiplication.hodge_comparison.KahlerCohomologyFunctional
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerProjective
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.KahlerCohomologyFunctional
 
 /-! # Kahler Functional Positive -/
 

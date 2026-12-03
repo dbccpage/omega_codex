@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.AmplificationCountBounds
-import number_theory.ostmann.construction.PrimeBlockLogBounds
+import NumberTheory.Ostmann.QuadraticCenter.AmplificationCountBounds
+import NumberTheory.Ostmann.Construction.PrimeBlockLogBounds
 
 namespace OAI
 

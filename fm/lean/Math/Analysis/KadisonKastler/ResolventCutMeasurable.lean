@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ResolventCutOrder
-import analysis.kadison_kastler.HilbertCoefficientMeasurable
+import Analysis.KadisonKastler.ResolventCutOrder
+import Analysis.KadisonKastler.HilbertCoefficientMeasurable
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
 
 namespace OAI

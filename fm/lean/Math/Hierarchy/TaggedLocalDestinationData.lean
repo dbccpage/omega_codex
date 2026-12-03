@@ -1,6 +1,6 @@
-import hierarchy.TaggedAlignmentData
-import hierarchy.TaggedAlignmentPrefix
-import hierarchy.TaggedRealTransport
+import Hierarchy.TaggedAlignmentData
+import Hierarchy.TaggedAlignmentPrefix
+import Hierarchy.TaggedRealTransport
 
 namespace OAI
 /-! # The destinations of real rows and dummy rows in a sorted local block -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridRoutedUse
-import computability.border_vnp.ParseBatchWiredWitness
+import Computability.BorderVNP.PackedGridRoutedUse
+import Computability.BorderVNP.ParseBatchWiredWitness
 
 /-! # Reading a named exponent bit at its actual prewired seed-grid cell -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralGrowthEquation
-import mathematical_physics.defocusing_nls.profile.RadialExpansionDifferentiation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralGrowthEquation
+import MathematicalPhysics.DefocusingNLS.Profile.RadialExpansionDifferentiation
 
 namespace OAI
 

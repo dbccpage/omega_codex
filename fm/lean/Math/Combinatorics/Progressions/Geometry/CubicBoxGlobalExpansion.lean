@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.CubicFrozenMiddleExpansion
-import combinatorics.progressions.estimates.NativeSixVariablePatchExpansion
+import Combinatorics.Progressions.Estimates.CubicFrozenMiddleExpansion
+import Combinatorics.Progressions.Estimates.NativeSixVariablePatchExpansion
 
 namespace OAI
 

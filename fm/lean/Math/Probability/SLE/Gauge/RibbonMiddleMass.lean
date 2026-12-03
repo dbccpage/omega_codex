@@ -1,7 +1,7 @@
-import probability.sle.gauge.RibbonConcatenation
-import probability.sle.gauge.RibbonCoordinateLimit
-import probability.sle.gauge.FiniteCoverAssembly
-import probability.sle.mass.StoppedConformalPassageMass
+import Probability.SLE.Gauge.RibbonConcatenation
+import Probability.SLE.Gauge.RibbonCoordinateLimit
+import Probability.SLE.Gauge.FiniteCoverAssembly
+import Probability.SLE.Mass.StoppedConformalPassageMass
 
 namespace OAI
 

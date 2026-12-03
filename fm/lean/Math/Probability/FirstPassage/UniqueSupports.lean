@@ -1,4 +1,4 @@
-import probability.first_passage.GlobalDifferentiability
+import Probability.FirstPassage.GlobalDifferentiability
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ProductStateMarginalChange
-import analysis.kadison_kastler.PureRestrictionFactorization
+import Analysis.KadisonKastler.ProductStateMarginalChange
+import Analysis.KadisonKastler.PureRestrictionFactorization
 
 namespace OAI
 

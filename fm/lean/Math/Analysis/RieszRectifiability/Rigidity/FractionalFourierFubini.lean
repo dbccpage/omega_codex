@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.FractionalRadialSymbol
-import analysis.riesz_rectifiability.rigidity.FourierPhaseDifference
-import analysis.riesz_rectifiability.kernel.SchwartzFirstMomentTails
+import Analysis.RieszRectifiability.Rigidity.FractionalRadialSymbol
+import Analysis.RieszRectifiability.Rigidity.FourierPhaseDifference
+import Analysis.RieszRectifiability.Kernel.SchwartzFirstMomentTails
 
 namespace OAI
 

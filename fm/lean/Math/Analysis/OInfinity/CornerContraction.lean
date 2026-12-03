@@ -1,5 +1,5 @@
-import analysis.o_infinity.ZeroCornerRows
-import analysis.o_infinity.BergRotation
+import Analysis.OInfinity.ZeroCornerRows
+import Analysis.OInfinity.BergRotation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.CompactKernelFactor
+import Geometry.RCD.Heat.CompactKernelFactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.ScalarSheafUnit
-import number_theory.padic_hodge.geometric_comparison.CoefficientDiagramTwo
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.ScalarSheafUnit
+import NumberTheory.PadicHodge.GeometricComparison.CoefficientDiagramTwo
 
 /-! # Scalar Naturality -/
 

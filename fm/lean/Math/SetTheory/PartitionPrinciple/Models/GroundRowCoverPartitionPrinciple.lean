@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.RefinementValidityCodes
-import set_theory.partition_principle.geometry.GroundIndexedClassInclusions
-import set_theory.partition_principle.geometry.GroundPartialCoverPartitions
-import set_theory.partition_principle.models.GroundOrdinalPartitionInjectionAssembly
+import SetTheory.PartitionPrinciple.Definability.RefinementValidityCodes
+import SetTheory.PartitionPrinciple.Geometry.GroundIndexedClassInclusions
+import SetTheory.PartitionPrinciple.Geometry.GroundPartialCoverPartitions
+import SetTheory.PartitionPrinciple.Models.GroundOrdinalPartitionInjectionAssembly
 
 namespace OAI
 

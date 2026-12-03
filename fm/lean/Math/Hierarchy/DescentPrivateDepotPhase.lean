@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorRetainedRegister
-import hierarchy.DescentNativeDonorTape
-import hierarchy.DescentPrivateDepotPort
-import hierarchy.DescentPrivateGatherPhase
+import Hierarchy.DescentDonorRetainedRegister
+import Hierarchy.DescentNativeDonorTape
+import Hierarchy.DescentPrivateDepotPort
+import Hierarchy.DescentPrivateGatherPhase
 
 namespace OAI
 /-! # Date at which the native gather fills the ordinary ticket's actual donor bank -/

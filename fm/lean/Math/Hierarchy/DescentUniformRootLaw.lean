@@ -1,4 +1,4 @@
-import hierarchy.DescentOriginalRootLawRegion
+import Hierarchy.DescentOriginalRootLawRegion
 
 namespace OAI
 /-! # The original root-law allocation for a varying family of reset schedules -/

@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CutoffProduct
-import geometry.nodal_sets.waves.ExponentialWaveBounds
+import Geometry.NodalSets.Elliptic.CutoffProduct
+import Geometry.NodalSets.Waves.ExponentialWaveBounds
 
 namespace OAI
 

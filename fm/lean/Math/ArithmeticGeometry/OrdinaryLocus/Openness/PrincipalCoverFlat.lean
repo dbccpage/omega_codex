@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AmitsurDegreeOne
+import ArithmeticGeometry.OrdinaryLocus.Openness.AmitsurDegreeOne
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 import Mathlib.LinearAlgebra.DFinsupp

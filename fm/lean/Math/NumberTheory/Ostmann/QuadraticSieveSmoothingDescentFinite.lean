@@ -1,6 +1,6 @@
-import number_theory.ostmann.QuadraticSieveDescentScales
-import number_theory.ostmann.QuadraticSieveSmoothingColumnDyadicBasic
-import number_theory.ostmann.QuadraticSieveSmoothingStepDefinition
+import NumberTheory.Ostmann.QuadraticSieveDescentScales
+import NumberTheory.Ostmann.QuadraticSieveSmoothingColumnDyadicBasic
+import NumberTheory.Ostmann.QuadraticSieveSmoothingStepDefinition
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.recursive_potentials.VariableStability
+import Analysis.RecursivePotentials.VariableStability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import representation_theory.foulkes_howe.FirstLabels
+import RepresentationTheory.FoulkesHowe.FirstLabels
 
 namespace OAI
 

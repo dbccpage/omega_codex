@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISACellBanks
-import computability.border_vnp.RoutingISATableEvents
+import Computability.BorderVNP.RoutingISACellBanks
+import Computability.BorderVNP.RoutingISATableEvents
 
 /-! # Execution proof for the physical cell receiving directory -/
 

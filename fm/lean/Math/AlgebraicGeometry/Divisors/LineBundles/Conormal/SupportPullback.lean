@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.conormal.SupportCover
-import algebraic_geometry.divisors.line_bundles.symmetric.PrincipalChart
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.SupportCover
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.PrincipalChart
 
 /-! # Support Pullback -/
 

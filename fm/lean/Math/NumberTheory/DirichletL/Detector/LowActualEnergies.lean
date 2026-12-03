@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowColumnBounds
-import number_theory.dirichlet_l.detector.LowCauchy
+import NumberTheory.DirichletL.Detector.LowColumnBounds
+import NumberTheory.DirichletL.Detector.LowCauchy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import three_flat.diagonal.InitialMetadataActual
-import three_flat.diagonal.TraceCursorBootstrap
+import ThreeFlat.Diagonal.InitialMetadataActual
+import ThreeFlat.Diagonal.TraceCursorBootstrap
 
 namespace OAI
 /-! # Five seed scans preserve the mounted history and publish every initial node -/

@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.nuclei.SlabConfinement
-import mathematical_physics.continuum_coulomb.nuclei.SlabLineFlatness
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabConfinement
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabLineFlatness
 
 namespace OAI
 

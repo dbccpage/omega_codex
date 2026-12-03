@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.OperatorQRVal
-import number_theory.arithmetic_groups.lattices.SpectralOperatorExponential
+import NumberTheory.ArithmeticGroups.Lattices.OperatorQRVal
+import NumberTheory.ArithmeticGroups.Lattices.SpectralOperatorExponential
 
 /-! # QR Gram Intertwining -/
 

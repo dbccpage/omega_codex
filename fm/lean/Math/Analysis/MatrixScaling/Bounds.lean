@@ -1,4 +1,4 @@
-import analysis.matrix_scaling.Spectrum
+import Analysis.MatrixScaling.Spectrum
 import Mathlib.Order.Interval.Finset.Fin
 import Mathlib.Topology.Order.Compact
 

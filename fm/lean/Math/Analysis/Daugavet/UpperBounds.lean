@@ -1,4 +1,4 @@
-import analysis.daugavet.Diameter
+import Analysis.Daugavet.Diameter
 
 namespace OAI
 

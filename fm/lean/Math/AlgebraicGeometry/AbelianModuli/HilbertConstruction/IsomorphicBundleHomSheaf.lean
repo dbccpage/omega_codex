@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.BundleMapScalarNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.FunctionSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BundleMapScalarNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.FunctionSheaf
 
 /-! # Isomorphic Bundle Hom Sheaf -/
 

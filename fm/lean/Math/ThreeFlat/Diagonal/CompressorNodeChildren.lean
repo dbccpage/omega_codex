@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorNodeIncident
+import ThreeFlat.Diagonal.CompressorNodeIncident
 
 namespace OAI
 /-! # Direct physical child and owner ordinals in a shrinking stage -/

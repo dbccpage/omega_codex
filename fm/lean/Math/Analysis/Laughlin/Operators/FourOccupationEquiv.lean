@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.Quadruple
+import Analysis.Laughlin.Fock.Quadruple
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import information_theory.soft_channel.Canonical
+import InformationTheory.SoftChannel.Canonical
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticSecondMain
+import NumberTheory.Ostmann.Quadratic.QuadraticSecondMain
 
 namespace OAI
 

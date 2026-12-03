@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalFragmentCables
-import computability.border_vnp.CubeHostScatterProgram
+import Computability.BorderVNP.DiagonalExternalFragmentCables
+import Computability.BorderVNP.CubeHostScatterProgram
 
 /-! # The cable geometry image after an actual host-scatter run
 

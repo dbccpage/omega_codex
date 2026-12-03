@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.NormalRelativeHessianBound
-import analysis.biholder_transport.regularity.OuterSplitLowerTest
-import analysis.biholder_transport.linear_algebra.PositiveBilinearBound
+import Analysis.BiholderTransport.LinearAlgebra.NormalRelativeHessianBound
+import Analysis.BiholderTransport.Regularity.OuterSplitLowerTest
+import Analysis.BiholderTransport.LinearAlgebra.PositiveBilinearBound
 
 namespace OAI
 

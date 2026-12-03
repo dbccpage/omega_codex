@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.CupPrescriptions
-import combinatorics.polynomial_vacuum.algebra.NaturalCollision
+import Combinatorics.PolynomialVacuum.Algebra.CupPrescriptions
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCollision
 
 namespace OAI
 

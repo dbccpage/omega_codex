@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.CellBadCountRebase
-import analysis.riesz_rectifiability.restart.BadDepthAndRestartLossBudget
+import Analysis.RieszRectifiability.Nets.CellBadCountRebase
+import Analysis.RieszRectifiability.Restart.BadDepthAndRestartLossBudget
 
 namespace OAI
 

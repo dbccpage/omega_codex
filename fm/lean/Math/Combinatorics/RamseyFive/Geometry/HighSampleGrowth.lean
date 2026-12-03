@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.HighPairVariance
-import combinatorics.ramsey_five.entropy.FiniteGrowth
+import Combinatorics.RamseyFive.Geometry.HighPairVariance
+import Combinatorics.RamseyFive.Entropy.FiniteGrowth
 
 namespace OAI
 

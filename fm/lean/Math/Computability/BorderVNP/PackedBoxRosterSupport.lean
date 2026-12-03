@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSubdivisionBoxRoster
-import computability.border_vnp.DiagonalOriginalRowTree
+import Computability.BorderVNP.PackedSubdivisionBoxRoster
+import Computability.BorderVNP.DiagonalOriginalRowTree
 
 /-! # Which rows of the fixed physical roster depend on the original factors
 

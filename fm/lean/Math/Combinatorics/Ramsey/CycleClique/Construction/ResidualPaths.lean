@@ -1,6 +1,6 @@
-import combinatorics.ramsey.cycle_clique.construction.CliqueTraversal
-import combinatorics.ramsey.cycle_clique.construction.ColouredPathStart
-import combinatorics.ramsey.cycle_clique.construction.SingleAttachment
+import Combinatorics.Ramsey.CycleClique.Construction.CliqueTraversal
+import Combinatorics.Ramsey.CycleClique.Construction.ColouredPathStart
+import Combinatorics.Ramsey.CycleClique.Construction.SingleAttachment
 
 namespace OAI
 

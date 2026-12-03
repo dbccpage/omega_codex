@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.ArithmeticCandidateRoots
+import NumberTheory.JointDickman.Amplification.ArithmeticCandidateRoots
 
 namespace OAI
 

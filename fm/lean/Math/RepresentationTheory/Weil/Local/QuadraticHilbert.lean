@@ -1,5 +1,5 @@
-import representation_theory.weil.local.QuadraticNormUnits
-import representation_theory.weil.local.QuadraticNormAt
+import RepresentationTheory.Weil.Local.QuadraticNormUnits
+import RepresentationTheory.Weil.Local.QuadraticNormAt
 
 /-! # Quadratic Hilbert -/
 

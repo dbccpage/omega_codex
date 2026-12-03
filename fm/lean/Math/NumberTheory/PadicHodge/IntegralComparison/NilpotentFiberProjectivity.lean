@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.NilpotentFiberAmpleness
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointwiseGeometricProjectivity
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.AmpleFiberPowerSections
+import NumberTheory.PadicHodge.IntegralComparison.NilpotentFiberAmpleness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointwiseGeometricProjectivity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.AmpleFiberPowerSections
 
 /-! # Nilpotent Fiber Projectivity -/
 

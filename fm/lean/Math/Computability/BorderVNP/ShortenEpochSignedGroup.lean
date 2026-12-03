@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenEpochDirections
+import Computability.BorderVNP.ShortenEpochDirections
 import Mathlib.GroupTheory.Perm.Basic
 import Mathlib.Topology.Algebra.ConstMulAction
 

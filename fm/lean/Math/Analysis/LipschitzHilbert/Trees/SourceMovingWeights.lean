@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.MovingSegmentWeights
-import analysis.lipschitz_hilbert.phase.AngularPathLossMotion
+import Analysis.LipschitzHilbert.Estimates.MovingSegmentWeights
+import Analysis.LipschitzHilbert.Phase.AngularPathLossMotion
 
 namespace OAI
 

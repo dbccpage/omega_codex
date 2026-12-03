@@ -1,5 +1,5 @@
 import Mathlib
-import computability.max_cut.games.A4IndexCount
+import Computability.MaxCut.Games.A4IndexCount
 
 namespace OAI
 

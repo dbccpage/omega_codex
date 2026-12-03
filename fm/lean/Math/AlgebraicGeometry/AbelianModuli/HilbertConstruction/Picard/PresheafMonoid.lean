@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.ClassMonoid
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.PicardSheaf
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.ClassMonoid
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.PicardSheaf
 import Mathlib.CategoryTheory.Monoidal.Cartesian.FunctorCategory
 import Mathlib.CategoryTheory.Monoidal.CommMon_
 

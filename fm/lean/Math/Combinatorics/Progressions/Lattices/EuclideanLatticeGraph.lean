@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.EuclideanGraphNorm
-import combinatorics.progressions.estimates.EuclideanGraphResidual
+import Combinatorics.Progressions.Estimates.EuclideanGraphNorm
+import Combinatorics.Progressions.Estimates.EuclideanGraphResidual
 
 namespace OAI
 

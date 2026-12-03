@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.PartitionCompactness
+import Analysis.RieszRectifiability.Limits.PartitionCompactness
 
 namespace OAI
 

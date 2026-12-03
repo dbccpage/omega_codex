@@ -1,8 +1,8 @@
-import computability.near_square_root.PrecisionBlockPhaseRank
-import computability.near_square_root.SynchronizedAxisLayout
-import computability.near_square_root.CRTTableCoefficients
-import computability.near_square_root.SynchronizedPlacedTables
-import computability.near_square_root.SynchronizedPlacementTape
+import Computability.NearSquareRoot.PrecisionBlockPhaseRank
+import Computability.NearSquareRoot.SynchronizedAxisLayout
+import Computability.NearSquareRoot.CRTTableCoefficients
+import Computability.NearSquareRoot.SynchronizedPlacedTables
+import Computability.NearSquareRoot.SynchronizedPlacementTape
 
 /-! # Removing an axis field from a packed block address
 

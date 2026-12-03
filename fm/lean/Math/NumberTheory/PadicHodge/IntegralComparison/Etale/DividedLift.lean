@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.etale.DividedLiftIdeal
+import NumberTheory.PadicHodge.IntegralComparison.Etale.DividedLiftIdeal
 
 /-! # Divided Lift -/
 

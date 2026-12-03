@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.SpectralCompensation
+import NumberTheory.DirichletL.Detector.SpectralCompensation
 
 namespace OAI
 

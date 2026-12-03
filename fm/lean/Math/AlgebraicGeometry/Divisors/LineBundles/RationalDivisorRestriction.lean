@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.DivisorRestriction
-import algebraic_geometry.divisors.line_bundles.deformation.FunctionField
+import AlgebraicGeometry.Divisors.LineBundles.DivisorRestriction
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.FunctionField
 
 /-! # Rational Divisor Restriction -/
 

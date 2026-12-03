@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideCalendarEndpointSteps
-import hierarchy.TaggedWideCalendarCompiler
+import Hierarchy.TaggedWideCalendarEndpointSteps
+import Hierarchy.TaggedWideCalendarCompiler
 
 namespace OAI
 /-! # Width reduction from the complete chronological protocol -/

@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.geometric.Frobenius
-import number_theory.padic_hodge.integral_comparison.frobenius.Geometry
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Frobenius
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.Geometry
 
 /-! # Field Frobenius Geometry -/
 

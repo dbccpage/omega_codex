@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.NormalMultiplication
-import analysis.bounded_hochschild.PrimitiveAverages
+import Analysis.BoundedHochschild.NormalMultiplication
+import Analysis.BoundedHochschild.PrimitiveAverages
 
 namespace OAI
 

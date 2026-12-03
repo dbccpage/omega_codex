@@ -1,4 +1,4 @@
-import analysis.pde.variational.CellLIntegral
+import Analysis.PDE.Variational.CellLIntegral
 
 open Set Filter _root_.MeasureTheory
 open scoped ENNReal

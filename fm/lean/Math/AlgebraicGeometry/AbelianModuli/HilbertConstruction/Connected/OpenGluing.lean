@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.ConnectednessFieldTests
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.ConnectednessFieldTests
 import Mathlib.AlgebraicGeometry.Cover.Open
 
 /-! # Open Gluing -/

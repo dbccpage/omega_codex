@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedWalshCube
-import hierarchy.DescentGLScoreRAM
+import Hierarchy.DescentPackedWalshCube
+import Hierarchy.DescentGLScoreRAM
 
 namespace OAI
 /-! # Fixed serialization of every original binary difference for the conditional row selector -/

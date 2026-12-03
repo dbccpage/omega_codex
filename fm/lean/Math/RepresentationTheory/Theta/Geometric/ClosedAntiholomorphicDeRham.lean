@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ClosedPureDolbeaultMap
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicPrimitive
+import RepresentationTheory.Theta.Geometric.ClosedPureDolbeaultMap
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicPrimitive
 
 /-! # Closed Antiholomorphic De Rham -/
 

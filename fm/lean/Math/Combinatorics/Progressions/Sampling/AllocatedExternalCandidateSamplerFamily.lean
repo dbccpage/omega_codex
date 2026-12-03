@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedCenteredNarrowPrescribedMarginal
+import Combinatorics.Progressions.Estimates.AllocatedCenteredNarrowPrescribedMarginal
 
 namespace OAI
 

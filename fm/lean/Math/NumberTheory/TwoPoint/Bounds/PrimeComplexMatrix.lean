@@ -1,6 +1,6 @@
-import number_theory.two_point.walks.RetainedComplexMatrix
-import number_theory.two_point.bounds.PrimeLiouvilleQuadratic
-import number_theory.two_point.bounds.ProjectedLiouvilleVector
+import NumberTheory.TwoPoint.Walks.RetainedComplexMatrix
+import NumberTheory.TwoPoint.Bounds.PrimeLiouvilleQuadratic
+import NumberTheory.TwoPoint.Bounds.ProjectedLiouvilleVector
 
 namespace OAI
 

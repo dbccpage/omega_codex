@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.CanonicalHistoryLeafBulkCoupled
-import number_theory.ostmann.arithmetic.HistoryBulkDiagramParametersEvaluation
-import number_theory.ostmann.arithmetic.PermutationDiagramComparisonActual
-import number_theory.ostmann.construction.ActualRows
+import NumberTheory.Ostmann.Arithmetic.CanonicalHistoryLeafBulkCoupled
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkDiagramParametersEvaluation
+import NumberTheory.Ostmann.Arithmetic.PermutationDiagramComparisonActual
+import NumberTheory.Ostmann.Construction.ActualRows
 
 namespace OAI
 

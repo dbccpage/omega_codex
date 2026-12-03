@@ -1,5 +1,5 @@
-import geometry.periodic_tiling.GraphTests
-import geometry.periodic_tiling.CyclicCRT
+import Geometry.PeriodicTiling.GraphTests
+import Geometry.PeriodicTiling.CyclicCRT
 import Mathlib.Algebra.Ring.Periodic
 import Mathlib.Data.Finset.Piecewise
 import Mathlib.Data.Fintype.Sigma

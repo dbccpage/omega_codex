@@ -1,5 +1,5 @@
-import group_theory.thompson.StandardPL
-import group_theory.thompson.SortedSubdivision
+import GroupTheory.Thompson.StandardPL
+import GroupTheory.Thompson.SortedSubdivision
 
 namespace OAI
 

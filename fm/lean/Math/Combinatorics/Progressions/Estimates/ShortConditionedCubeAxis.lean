@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.FourierLawTransport
+import Combinatorics.Progressions.Fourier.FourierLawTransport
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.AxisFlatSecondJet
-import geometry.surface_immersion.geometry.TransverseSupport
+import Geometry.SurfaceImmersion.Geometry.AxisFlatSecondJet
+import Geometry.SurfaceImmersion.Geometry.TransverseSupport
 
 namespace OAI
 

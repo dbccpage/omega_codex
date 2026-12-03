@@ -1,8 +1,8 @@
-import hierarchy.DescentResetRosterFunctions
-import hierarchy.DescentClosedRosterCoverage
-import hierarchy.DescentPackedFallbackAllowance
-import hierarchy.DescentResetSignedScan
-import hierarchy.DescentIssuedChronology
+import Hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentPackedFallbackAllowance
+import Hierarchy.DescentResetSignedScan
+import Hierarchy.DescentIssuedChronology
 
 namespace OAI
 /-! # The full five-family packed public reset prefix and its genuine candidate count -/

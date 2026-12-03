@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.validation.ValidationCosts
-import combinatorics.sharp_ramsey.validation.ValidationReverse
+import Combinatorics.SharpRamsey.Validation.ValidationCosts
+import Combinatorics.SharpRamsey.Validation.ValidationReverse
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ExtOneLifting
+import ArithmeticGeometry.OrdinaryLocus.Openness.ExtOneLifting
 import Mathlib.CategoryTheory.Abelian.Basic
 
 /-! # Short Exact Pullback -/

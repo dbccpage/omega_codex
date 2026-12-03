@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.SetCoding
+import Computability.DegreeRigidity.Effective.SetCoding
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.hirsch.Law
+import Geometry.Hirsch.Law
 
 noncomputable section
 

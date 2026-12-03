@@ -1,7 +1,7 @@
 import Mathlib
-import computability.min_uncut.pcp.TableIteration
-import computability.min_uncut.games.GraphCounterModel
-import computability.min_uncut.machines.PCPIterationMachine
+import Computability.MinUncut.PCP.TableIteration
+import Computability.MinUncut.Games.GraphCounterModel
+import Computability.MinUncut.Machines.PCPIterationMachine
 
 namespace OAI
 

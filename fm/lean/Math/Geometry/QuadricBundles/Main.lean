@@ -1,4 +1,4 @@
-import geometry.quadric_bundles.Ampleness
+import Geometry.QuadricBundles.Ampleness
 
 namespace OAI
 

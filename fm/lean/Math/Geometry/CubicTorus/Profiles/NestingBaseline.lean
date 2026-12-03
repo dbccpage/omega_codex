@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.profiles.SharpSectionWeight
+import Geometry.CubicTorus.Profiles.SharpSectionWeight
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import probability.gamma_passage.LocalGlobalEquality
-import probability.gamma_passage.LocalRegularity
-import probability.gamma_passage.CheapPathDecay
-import probability.gamma_passage.CoordinateTails
-import probability.gamma_passage.EnvironmentScaling
+import Probability.GammaPassage.LocalGlobalEquality
+import Probability.GammaPassage.LocalRegularity
+import Probability.GammaPassage.CheapPathDecay
+import Probability.GammaPassage.CoordinateTails
+import Probability.GammaPassage.EnvironmentScaling
 
 namespace OAI
 

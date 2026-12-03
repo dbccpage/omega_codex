@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleHypergraph
-import combinatorics.triangle_removal.queries.RecordedCallForest
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraph
+import Combinatorics.TriangleRemoval.Queries.RecordedCallForest
 
 namespace OAI
 

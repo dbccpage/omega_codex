@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ResidualSupport
-import algebraic_geometry.cycle_class.thom.section.StalkNonvanishing
-import algebraic_geometry.cycle_class.thom.IsolatedEquationDimension
+import AlgebraicGeometry.CycleClass.Thom.ResidualSupport
+import AlgebraicGeometry.CycleClass.Thom.Section.StalkNonvanishing
+import AlgebraicGeometry.CycleClass.Thom.IsolatedEquationDimension
 
 /-! # Reference Section Euler Step -/
 

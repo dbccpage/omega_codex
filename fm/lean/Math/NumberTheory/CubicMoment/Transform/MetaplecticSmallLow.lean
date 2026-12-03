@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticLogCounting
-import number_theory.cubic_moment.transform.MetaplecticLongCard
+import NumberTheory.CubicMoment.Transform.MetaplecticLogCounting
+import NumberTheory.CubicMoment.Transform.MetaplecticLongCard
 
 namespace OAI
 

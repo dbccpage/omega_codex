@@ -1,9 +1,9 @@
-import number_theory.dirichlet_l.energy.CanonicalAmplifiedUniform
-import number_theory.dirichlet_l.moments.FirstAmplifiedPowerBudget
-import number_theory.dirichlet_l.moments.FirstCommonReferencePower
-import number_theory.dirichlet_l.moments.FirstMixedMainError
-import number_theory.dirichlet_l.energy.FirstLiveAdmission
-import number_theory.dirichlet_l.energy.FirstAnnularAdmission
+import NumberTheory.DirichletL.Energy.CanonicalAmplifiedUniform
+import NumberTheory.DirichletL.Moments.FirstAmplifiedPowerBudget
+import NumberTheory.DirichletL.Moments.FirstCommonReferencePower
+import NumberTheory.DirichletL.Moments.FirstMixedMainError
+import NumberTheory.DirichletL.Energy.FirstLiveAdmission
+import NumberTheory.DirichletL.Energy.FirstAnnularAdmission
 
 namespace OAI
 

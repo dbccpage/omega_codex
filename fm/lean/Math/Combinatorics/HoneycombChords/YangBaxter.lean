@@ -1,7 +1,7 @@
-import combinatorics.honeycomb_chords.YangBaxterPositive
-import combinatorics.honeycomb_chords.YangBaxterZero
-import combinatorics.honeycomb_chords.YangBaxterNegative
-import combinatorics.honeycomb_chords.YangBaxterWeights
+import Combinatorics.HoneycombChords.YangBaxterPositive
+import Combinatorics.HoneycombChords.YangBaxterZero
+import Combinatorics.HoneycombChords.YangBaxterNegative
+import Combinatorics.HoneycombChords.YangBaxterWeights
 
 namespace OAI
 

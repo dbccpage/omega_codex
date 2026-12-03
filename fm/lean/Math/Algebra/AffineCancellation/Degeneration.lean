@@ -1,4 +1,4 @@
-import algebra.affine_cancellation.Quadric
+import Algebra.AffineCancellation.Quadric
 
 namespace OAI
 

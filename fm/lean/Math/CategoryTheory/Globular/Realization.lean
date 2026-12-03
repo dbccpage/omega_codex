@@ -1,4 +1,4 @@
-import category_theory.globular.Cutoff
+import CategoryTheory.Globular.Cutoff
 
 namespace OAI
 

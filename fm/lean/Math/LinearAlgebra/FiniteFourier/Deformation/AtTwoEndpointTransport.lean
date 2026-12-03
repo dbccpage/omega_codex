@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.deformation.ConvolutionDeformationTransport
+import LinearAlgebra.FiniteFourier.Deformation.ConvolutionDeformationTransport
 
 /-! # Sparse coordinate matrices at the original endpoint of the deformation -/
 

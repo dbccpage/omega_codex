@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.slicing.EuclideanSplit
+import Geometry.CAT0Fillings.Slicing.EuclideanSplit
 
 namespace OAI
 

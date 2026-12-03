@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyReportModel
+import Computability.BorderVNP.DiagonalTallyReportModel
 
 /-! # Native reads of the six-word cell and bottom-bundle headers -/
 

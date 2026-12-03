@@ -1,5 +1,5 @@
-import algebraic_geometry.character_varieties.seams.BoundaryWords
-import algebraic_geometry.character_varieties.seams.InverseSolution
+import AlgebraicGeometry.CharacterVarieties.Seams.BoundaryWords
+import AlgebraicGeometry.CharacterVarieties.Seams.InverseSolution
 
 namespace OAI
 

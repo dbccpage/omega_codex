@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ActualSuccessorUpperBounds
-import measure_theory.falconer.recursion.ReachedStateRecursion
+import MeasureTheory.Falconer.Estimates.ActualSuccessorUpperBounds
+import MeasureTheory.Falconer.Recursion.ReachedStateRecursion
 
 namespace OAI
 

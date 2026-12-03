@@ -1,4 +1,4 @@
-import analysis.mahler.HomogeneousDensityVariation
+import Analysis.Mahler.HomogeneousDensityVariation
 
 namespace OAI
 

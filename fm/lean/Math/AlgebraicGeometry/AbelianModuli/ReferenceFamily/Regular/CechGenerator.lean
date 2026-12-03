@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.regular.TransitionCocycle
-import algebraic_geometry.abelian_moduli.reference_family.cech.LineSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.TransitionCocycle
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Cech.LineSections
 
 /-! # Cech Generator -/
 

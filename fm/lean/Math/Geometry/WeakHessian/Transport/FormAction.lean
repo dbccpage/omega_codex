@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.sobolev.CompContDiffLipschitz
+import Geometry.WeakHessian.Sobolev.CompContDiffLipschitz
 
 namespace OAI
 

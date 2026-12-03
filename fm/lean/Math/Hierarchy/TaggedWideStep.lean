@@ -1,8 +1,8 @@
-import hierarchy.TaggedWideBanks
-import hierarchy.TaggedWideFormats
-import hierarchy.TaggedShorterProfile
-import hierarchy.TaggedNarrowStrip
-import hierarchy.TaggedWidthLimit
+import Hierarchy.TaggedWideBanks
+import Hierarchy.TaggedWideFormats
+import Hierarchy.TaggedShorterProfile
+import Hierarchy.TaggedNarrowStrip
+import Hierarchy.TaggedWidthLimit
 
 namespace OAI
 /-! # The wide and narrow cases of the tagged address induction -/

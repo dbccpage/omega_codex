@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.Sum
+import Topology.ArtinGroups.Complexes.Sum
 
 namespace OAI
 

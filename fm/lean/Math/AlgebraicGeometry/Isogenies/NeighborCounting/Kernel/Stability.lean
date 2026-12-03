@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Models
-import algebraic_geometry.abelian_scheme.isogeny_quotient.BlockStability
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsChoiceIsotropy
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Models
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.BlockStability
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsChoiceIsotropy
 
 /-! # Stability -/
 

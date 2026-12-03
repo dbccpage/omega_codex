@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.reduction.IncrementNorm
-import computability.vertex_cover.reduction.ListHitMaximum
-import computability.vertex_cover.reduction.PairEventMean
+import Computability.VertexCover.Reduction.IncrementNorm
+import Computability.VertexCover.Reduction.ListHitMaximum
+import Computability.VertexCover.Reduction.PairEventMean
 
 namespace OAI
 

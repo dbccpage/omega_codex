@@ -1,5 +1,5 @@
-import combinatorics.boolean_functions.Amplification
-import combinatorics.boolean_functions.Readout
+import Combinatorics.BooleanFunctions.Amplification
+import Combinatorics.BooleanFunctions.Readout
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.finite.Intersection
+import NumberTheory.PadicHodge.GeometricComparison.Finite.Intersection
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! # Subspace Base I -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ShiftedSmoothSelectedMarginal
-import combinatorics.progressions.linear.KernelScaleIndependence
+import Combinatorics.Progressions.Estimates.ShiftedSmoothSelectedMarginal
+import Combinatorics.Progressions.Linear.KernelScaleIndependence
 
 namespace OAI
 

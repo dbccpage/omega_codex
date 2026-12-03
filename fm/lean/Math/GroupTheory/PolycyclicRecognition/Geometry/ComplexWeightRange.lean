@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.ComplexAdjointGroup
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexAdjointGroup
 
 namespace OAI
 

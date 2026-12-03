@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.LocalPencil
-import analysis.pde.green.localized.Laplacian
+import Analysis.PDE.Concentration.Lattice.LocalPencil
+import Analysis.PDE.Green.Localized.Laplacian
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

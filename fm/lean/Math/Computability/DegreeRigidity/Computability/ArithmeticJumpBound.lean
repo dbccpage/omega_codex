@@ -1,4 +1,4 @@
-import computability.degree_rigidity.computability.ArithmeticPresentationProperty
+import Computability.DegreeRigidity.Computability.ArithmeticPresentationProperty
 
 namespace OAI
 

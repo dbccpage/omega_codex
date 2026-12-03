@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.GeneratedHolomorphicFaithfulness
-import algebraic_geometry.abelian_moduli.reference_family.CommonGeneratedTwist
-import algebraic_geometry.picard.homomorphisms.SchemeGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.GeneratedHolomorphicFaithfulness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CommonGeneratedTwist
+import AlgebraicGeometry.Picard.Homomorphisms.SchemeGroup
 
 /-! # Holomorphic Faithfulness -/
 

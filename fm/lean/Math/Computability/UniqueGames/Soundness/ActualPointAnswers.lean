@@ -1,5 +1,5 @@
-import computability.unique_games.soundness.RawPrivateTable
-import computability.unique_games.soundness.RawTargetLawLemmas
+import Computability.UniqueGames.Soundness.RawPrivateTable
+import Computability.UniqueGames.Soundness.RawTargetLawLemmas
 
 namespace OAI
 

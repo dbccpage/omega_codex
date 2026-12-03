@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.ExternalTensorHom
-import algebra.auslander_reiten.tensor.ExternalTensorForget
-import algebra.auslander_reiten.homology.CochainNatTensorSigns
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHom
+import Algebra.AuslanderReiten.Tensor.ExternalTensorForget
+import Algebra.AuslanderReiten.Homology.CochainNatTensorSigns
 
 namespace OAI
 

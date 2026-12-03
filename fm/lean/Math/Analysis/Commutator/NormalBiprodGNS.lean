@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.HilbertBiprod
-import analysis.commutator.NormalGNSContinuity
-import analysis.commutator.NormalOperatorHom
+import Analysis.Commutator.HilbertBiprod
+import Analysis.Commutator.NormalGNSContinuity
+import Analysis.Commutator.NormalOperatorHom
 
 namespace OAI
 

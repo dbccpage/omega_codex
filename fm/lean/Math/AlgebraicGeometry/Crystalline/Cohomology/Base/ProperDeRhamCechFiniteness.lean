@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.base.ProperOrdinaryFormFiniteness
-import algebraic_geometry.crystalline.cohomology.ProperCoherentCech
-import number_theory.padic_hodge.integral_comparison.cech_coefficient.Total
-import number_theory.padic_hodge.integral_comparison.module.TotalFiniteness
+import AlgebraicGeometry.Crystalline.Cohomology.Base.ProperOrdinaryFormFiniteness
+import AlgebraicGeometry.Crystalline.Cohomology.ProperCoherentCech
+import NumberTheory.PadicHodge.IntegralComparison.CechCoefficient.Total
+import NumberTheory.PadicHodge.IntegralComparison.Module.TotalFiniteness
 import Mathlib.Algebra.Category.ModuleCat.AB
 
 /-! # Proper De Rham Cech Finiteness -/

@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.StudentTail
+import LinearAlgebra.SpectralBooks.StudentTail
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
 

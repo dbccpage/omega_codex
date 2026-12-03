@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CountingTerminalSchedule
-import combinatorics.contingency_tables.rooted.RootedWeightOracle
+import Combinatorics.ContingencyTables.Counting.CountingTerminalSchedule
+import Combinatorics.ContingencyTables.Rooted.RootedWeightOracle
 
 namespace OAI
 

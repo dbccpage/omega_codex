@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.local.AlignedUnusedLaw
-import combinatorics.balanced_ryser.local.LocalFourEventProbability
-import combinatorics.balanced_ryser.local.LocalUnusedTripleProbability
+import Combinatorics.BalancedRyser.Local.AlignedUnusedLaw
+import Combinatorics.BalancedRyser.Local.LocalFourEventProbability
+import Combinatorics.BalancedRyser.Local.LocalUnusedTripleProbability
 
 namespace OAI
 

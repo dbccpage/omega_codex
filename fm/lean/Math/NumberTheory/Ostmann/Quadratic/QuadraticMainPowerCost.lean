@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticCorrectionPowerCost
-import number_theory.ostmann.quadratic.QuadraticGcdMainGrowth
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionPowerCost
+import NumberTheory.Ostmann.Quadratic.QuadraticGcdMainGrowth
 
 namespace OAI
 

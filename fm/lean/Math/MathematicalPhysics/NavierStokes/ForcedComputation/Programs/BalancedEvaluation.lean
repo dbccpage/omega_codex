@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.BalancedFiniteCode
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.BalancedFiniteCode
 
 namespace OAI
 

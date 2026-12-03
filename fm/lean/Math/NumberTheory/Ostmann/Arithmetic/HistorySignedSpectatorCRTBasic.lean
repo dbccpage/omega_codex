@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorPeriodic
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorPeriodic
 
 namespace OAI
 

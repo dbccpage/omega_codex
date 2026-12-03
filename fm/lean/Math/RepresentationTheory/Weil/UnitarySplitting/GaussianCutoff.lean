@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.BilinearFourierPairing
-import representation_theory.weil.unitary_splitting.QuadraticCutoffTranslations
+import RepresentationTheory.Weil.UnitarySplitting.BilinearFourierPairing
+import RepresentationTheory.Weil.UnitarySplitting.QuadraticCutoffTranslations
 
 /-! # Gaussian Cutoff -/
 

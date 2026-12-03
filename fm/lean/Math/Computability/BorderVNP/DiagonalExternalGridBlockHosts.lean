@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalExternalGridInput
-import computability.border_vnp.DiagonalExternalSewPhysical
+import Computability.BorderVNP.DiagonalExternalGridInput
+import Computability.BorderVNP.DiagonalExternalSewPhysical
 
 /-! # Sewing the exterior fields at the retained hosts of the real bottom grids
 

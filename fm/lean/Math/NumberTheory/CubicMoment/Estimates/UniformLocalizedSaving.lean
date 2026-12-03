@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LocalizedLogSaving
+import NumberTheory.CubicMoment.Estimates.LocalizedLogSaving
 
 namespace OAI
 

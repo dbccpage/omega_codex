@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.RealizationConditions
+import Combinatorics.HadwigerCounterexample.RealizationConditions
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.ThinScale
-import analysis.fourier.restriction.Modulation
+import Analysis.Fourier.Restriction.ThinScale
+import Analysis.Fourier.Restriction.Modulation
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticInwardApproximation
-import probability.invariant_ising.magnetic.MagneticVariationalContinuity
+import Probability.InvariantIsing.Magnetic.MagneticInwardApproximation
+import Probability.InvariantIsing.Magnetic.MagneticVariationalContinuity
 
 namespace OAI
 

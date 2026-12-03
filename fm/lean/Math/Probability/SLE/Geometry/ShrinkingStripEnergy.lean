@@ -1,4 +1,4 @@
-import probability.sle.geometry.HolomorphicStripSections
+import Probability.SLE.Geometry.HolomorphicStripSections
 
 namespace OAI
 

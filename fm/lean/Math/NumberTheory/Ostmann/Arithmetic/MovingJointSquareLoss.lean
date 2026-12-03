@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingRepresentativeSquares
-import number_theory.ostmann.arithmetic.JointSquareLiftExclusions
+import NumberTheory.Ostmann.Arithmetic.MovingRepresentativeSquares
+import NumberTheory.Ostmann.Arithmetic.JointSquareLiftExclusions
 
 namespace OAI
 

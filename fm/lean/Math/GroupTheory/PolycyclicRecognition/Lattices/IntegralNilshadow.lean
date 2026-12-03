@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.analysis.IntegralSemisimpleTwist
-import group_theory.polycyclic_recognition.algebra.UnipotentFactorSystem
-import group_theory.polycyclic_recognition.lattices.KernelCompletionAction
-import group_theory.polycyclic_recognition.algebra.FactorSystemTwistAction
+import GroupTheory.PolycyclicRecognition.Analysis.IntegralSemisimpleTwist
+import GroupTheory.PolycyclicRecognition.Algebra.UnipotentFactorSystem
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionAction
+import GroupTheory.PolycyclicRecognition.Algebra.FactorSystemTwistAction
 
 namespace OAI
 

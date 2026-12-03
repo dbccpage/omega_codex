@@ -1,4 +1,4 @@
-import computability.superstring.Parsing
+import Computability.Superstring.Parsing
 
 namespace OAI
 

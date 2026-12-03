@@ -1,4 +1,4 @@
-import probability.free_ising.stochastic.BinaryFusionIntegral
+import Probability.FreeIsing.Stochastic.BinaryFusionIntegral
 
 namespace OAI
 

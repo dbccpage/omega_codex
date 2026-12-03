@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.Euler
+import AlgebraicGeometry.SheafCohomology.Projective.Euler
 
 /-! # Euler Range -/
 

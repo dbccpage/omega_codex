@@ -1,6 +1,6 @@
-import three_flat.diagonal.CompressorNativeGraph
-import three_flat.diagonal.CompressorNativeRefresh
-import three_flat.diagonal.CompressorNativeSweep
+import ThreeFlat.Diagonal.CompressorNativeGraph
+import ThreeFlat.Diagonal.CompressorNativeRefresh
+import ThreeFlat.Diagonal.CompressorNativeSweep
 
 namespace OAI
 /-! # Actual private RAMs for the two chronological graph-update scans

@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.tensor.TensorWords
-import analysis.kadison_similarity.tensor.PairingLabels
+import Analysis.KadisonSimilarity.Tensor.TensorWords
+import Analysis.KadisonSimilarity.Tensor.PairingLabels
 import Mathlib.Data.Nat.Pairing
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.relative.ChernRestriction
-import algebraic_geometry.divisor_class.chern.ReferencePurity
+import AlgebraicGeometry.DivisorClass.Chern.Relative.ChernRestriction
+import AlgebraicGeometry.DivisorClass.Chern.ReferencePurity
 
 /-! # Winding Comparison -/
 

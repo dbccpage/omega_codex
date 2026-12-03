@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.DifferentialNaturality
-import algebraic_geometry.resolution.blowups.coefficient.UnitCriterion
-import algebraic_geometry.resolution.blowups.etale.OrderBound
-import algebraic_geometry.resolution.blowups.etale.RelativeOrder
+import AlgebraicGeometry.Resolution.Blowups.Smooth.DifferentialNaturality
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.UnitCriterion
+import AlgebraicGeometry.Resolution.Blowups.Etale.OrderBound
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativeOrder
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Differential Order Bound -/

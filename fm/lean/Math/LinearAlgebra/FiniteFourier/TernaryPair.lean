@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.TernaryFourierWord
-import linear_algebra.finite_fourier.GridInputs
+import LinearAlgebra.FiniteFourier.TernaryFourierWord
+import LinearAlgebra.FiniteFourier.GridInputs
 
 /-! # Applying ternary shear words on pairs of binary coordinates -/
 

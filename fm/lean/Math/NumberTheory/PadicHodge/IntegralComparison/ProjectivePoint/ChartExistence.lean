@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterExistence
-import number_theory.padic_hodge.integral_comparison.projective_point.ParameterFrame
-import number_theory.padic_hodge.integral_comparison.finite_etale.TraceBasisRestriction
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterExistence
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ParameterFrame
+import NumberTheory.PadicHodge.IntegralComparison.FiniteEtale.TraceBasisRestriction
 
 /-! # Chart Existence -/
 

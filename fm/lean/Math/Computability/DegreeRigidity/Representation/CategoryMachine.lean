@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.CutTranscript
-import computability.degree_rigidity.computability.RationalCut
+import Computability.DegreeRigidity.Computability.CutTranscript
+import Computability.DegreeRigidity.Computability.RationalCut
 
 namespace OAI
 

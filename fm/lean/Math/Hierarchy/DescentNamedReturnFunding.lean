@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedSignedReturn
-import hierarchy.DescentSignedReturnLedger
+import Hierarchy.DescentNamedSignedReturn
+import Hierarchy.DescentSignedReturnLedger
 
 namespace OAI
 /-! # The first four native successor phases are bought on every authentic named cut -/

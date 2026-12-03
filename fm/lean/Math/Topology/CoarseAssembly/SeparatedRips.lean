@@ -1,6 +1,6 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.RipsEmbedding
-import topology.coarse_assembly.SeparatedUnion
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.RipsEmbedding
+import Topology.CoarseAssembly.SeparatedUnion
 import Mathlib.Algebra.Order.Floor.Semiring
 
 namespace OAI

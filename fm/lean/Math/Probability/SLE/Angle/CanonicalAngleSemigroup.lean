@@ -1,4 +1,4 @@
-import probability.sle.angle.RadiusAngleBounds
+import Probability.SLE.Angle.RadiusAngleBounds
 
 namespace OAI
 

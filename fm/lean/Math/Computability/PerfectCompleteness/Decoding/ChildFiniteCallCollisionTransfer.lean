@@ -1,5 +1,5 @@
-import computability.perfect_completeness.algebra.ChildBilinearCollisionTransfer
-import computability.perfect_completeness.sampling.ChildCallNumberingLaws
+import Computability.PerfectCompleteness.Algebra.ChildBilinearCollisionTransfer
+import Computability.PerfectCompleteness.Sampling.ChildCallNumberingLaws
 
 namespace OAI
 

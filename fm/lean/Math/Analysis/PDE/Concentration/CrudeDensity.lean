@@ -1,5 +1,5 @@
-import analysis.pde.concentration.lattice.Crude
-import analysis.pde.concentration.packet.Fiber
+import Analysis.PDE.Concentration.Lattice.Crude
+import Analysis.PDE.Concentration.Packet.Fiber
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

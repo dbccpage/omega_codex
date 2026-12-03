@@ -1,7 +1,7 @@
-import combinatorics.balanced_ryser.local.AlignedGlobalHistory
-import combinatorics.balanced_ryser.local.AlignedUsedObservable
-import combinatorics.balanced_ryser.local.InjectionAuxiliaryExposure
-import combinatorics.balanced_ryser.local.LocalDirectionAssignments
+import Combinatorics.BalancedRyser.Local.AlignedGlobalHistory
+import Combinatorics.BalancedRyser.Local.AlignedUsedObservable
+import Combinatorics.BalancedRyser.Local.InjectionAuxiliaryExposure
+import Combinatorics.BalancedRyser.Local.LocalDirectionAssignments
 
 namespace OAI
 

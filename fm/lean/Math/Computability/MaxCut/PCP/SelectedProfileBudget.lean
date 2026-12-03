@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.pcp.KernelIteration
-import computability.max_cut.pcp.SelectedJointGame
+import Computability.MaxCut.PCP.KernelIteration
+import Computability.MaxCut.PCP.SelectedJointGame
 
 namespace OAI
 

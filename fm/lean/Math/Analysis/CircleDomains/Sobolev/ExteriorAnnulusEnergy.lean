@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ExteriorAngularEnergy
-import analysis.circle_domains.sobolev.PolarAnnulusIntegral
+import Analysis.CircleDomains.Sobolev.ExteriorAngularEnergy
+import Analysis.CircleDomains.Sobolev.PolarAnnulusIntegral
 import Mathlib.Analysis.Calculus.FDeriv.Measurable
 
 namespace OAI

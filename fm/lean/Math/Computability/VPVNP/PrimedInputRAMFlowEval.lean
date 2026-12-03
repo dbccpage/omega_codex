@@ -1,4 +1,4 @@
-import computability.vpvnp.PrimedInputRAMFlowLinks
+import Computability.VPVNP.PrimedInputRAMFlowLinks
 
 /-!
 # Finite executions of structured burst-RAM code

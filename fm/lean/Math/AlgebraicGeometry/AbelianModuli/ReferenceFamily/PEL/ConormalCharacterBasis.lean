@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.ConormalDualCharacterSpaces
-import algebraic_geometry.abelian_moduli.reference_family.JointCharacterBasis
-import algebraic_geometry.abelian_moduli.reference_family.PrimalCharacterBasis
-import algebraic_geometry.abelian_moduli.reference_family.paired.LieRanks
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ConormalDualCharacterSpaces
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.JointCharacterBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PrimalCharacterBasis
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.LieRanks
 
 /-! # Conormal Character Basis -/
 

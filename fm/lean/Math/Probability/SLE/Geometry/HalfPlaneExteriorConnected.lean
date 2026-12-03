@@ -1,4 +1,4 @@
-import probability.sle.geometry.SimpleArcComplement
+import Probability.SLE.Geometry.SimpleArcComplement
 import Mathlib.Analysis.Convex.Topology
 
 namespace OAI

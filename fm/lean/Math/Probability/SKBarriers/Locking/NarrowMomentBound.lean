@@ -1,9 +1,9 @@
 import Mathlib
-import probability.sk_barriers.scalar.ScalarListBounds
-import probability.sk_barriers.hierarchy.WeightedListMean
-import probability.sk_barriers.hierarchy.WeightedRampBridge
-import probability.sk_barriers.scalar.VectorAverageProduct
-import probability.sk_barriers.locking.NarrowBaseFactor
+import Probability.SKBarriers.Scalar.ScalarListBounds
+import Probability.SKBarriers.Hierarchy.WeightedListMean
+import Probability.SKBarriers.Hierarchy.WeightedRampBridge
+import Probability.SKBarriers.Scalar.VectorAverageProduct
+import Probability.SKBarriers.Locking.NarrowBaseFactor
 
 namespace OAI
 

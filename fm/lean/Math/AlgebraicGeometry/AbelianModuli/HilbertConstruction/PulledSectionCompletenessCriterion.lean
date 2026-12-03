@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SectionCoefficientBasisChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.SpecifiedSectionTensorComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionTensorModelCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SectionCoefficientBasisChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SpecifiedSectionTensorComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionTensorModelCriterion
 
 /-! # Pulled Section Completeness Criterion -/
 

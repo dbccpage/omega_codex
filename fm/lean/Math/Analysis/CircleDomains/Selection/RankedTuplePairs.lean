@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RankedTupleCompatibility
-import analysis.circle_domains.selection.TuplePairCompatibility
+import Analysis.CircleDomains.Selection.RankedTupleCompatibility
+import Analysis.CircleDomains.Selection.TuplePairCompatibility
 
 namespace OAI
 

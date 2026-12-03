@@ -1,7 +1,7 @@
-import analysis.kaplansky.BundlePolynomials
-import analysis.kaplansky.Operators
-import analysis.kaplansky.TestAlgebra
-import analysis.quasitrace.Infiniteness
+import Analysis.Kaplansky.BundlePolynomials
+import Analysis.Kaplansky.Operators
+import Analysis.Kaplansky.TestAlgebra
+import Analysis.Quasitrace.Infiniteness
 
 namespace OAI
 

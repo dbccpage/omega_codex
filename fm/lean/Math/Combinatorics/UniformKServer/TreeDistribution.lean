@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.uniform_k_server.RoundedMetricStep
-import combinatorics.uniform_k_server.RoundedState
-import combinatorics.uniform_k_server.LawKernel
-import combinatorics.uniform_k_server.PositiveSupport
+import Combinatorics.UniformKServer.RoundedMetricStep
+import Combinatorics.UniformKServer.RoundedState
+import Combinatorics.UniformKServer.LawKernel
+import Combinatorics.UniformKServer.PositiveSupport
 
 namespace OAI
 

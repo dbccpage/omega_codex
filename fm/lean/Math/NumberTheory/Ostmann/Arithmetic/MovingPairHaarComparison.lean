@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingPairedPrimeResidueRate
-import number_theory.ostmann.construction.GiantHaarIntegral
+import NumberTheory.Ostmann.Arithmetic.MovingPairedPrimeResidueRate
+import NumberTheory.Ostmann.Construction.GiantHaarIntegral
 
 namespace OAI
 

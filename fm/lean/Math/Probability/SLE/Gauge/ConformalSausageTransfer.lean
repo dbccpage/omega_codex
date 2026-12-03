@@ -1,4 +1,4 @@
-import probability.sle.SausageScaling
+import Probability.SLE.SausageScaling
 
 namespace OAI
 

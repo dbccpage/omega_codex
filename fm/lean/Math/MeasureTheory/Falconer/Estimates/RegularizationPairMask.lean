@@ -1,7 +1,7 @@
-import measure_theory.falconer.estimates.RegularizationTestBad
-import measure_theory.falconer.estimates.RegularOuterMask
-import measure_theory.falconer.measures.ProductPartitionMask
-import measure_theory.falconer.estimates.PairExceptional
+import MeasureTheory.Falconer.Estimates.RegularizationTestBad
+import MeasureTheory.Falconer.Estimates.RegularOuterMask
+import MeasureTheory.Falconer.Measures.ProductPartitionMask
+import MeasureTheory.Falconer.Estimates.PairExceptional
 
 namespace OAI
 

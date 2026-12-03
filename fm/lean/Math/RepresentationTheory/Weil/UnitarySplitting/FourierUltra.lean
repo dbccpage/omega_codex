@@ -1,5 +1,5 @@
-import representation_theory.weil.unitary_splitting.ModulationMeasure
-import representation_theory.weil.unitary_splitting.UltraMultiplier
+import RepresentationTheory.Weil.UnitarySplitting.ModulationMeasure
+import RepresentationTheory.Weil.UnitarySplitting.UltraMultiplier
 
 /-! # Fourier Ultra -/
 

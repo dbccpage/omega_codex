@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ModularPositiveReal
+import Analysis.KadisonKastler.ModularPositiveReal
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.ancient_flat.evolution.InitialWindows
-import analysis.ancient_flat.evolution.InitialClosure
-import analysis.ancient_flat.geometry.InteriorSchauder
+import Analysis.AncientFlat.Evolution.InitialWindows
+import Analysis.AncientFlat.Evolution.InitialClosure
+import Analysis.AncientFlat.Geometry.InteriorSchauder
 
 namespace OAI
 noncomputable section

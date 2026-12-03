@@ -1,6 +1,6 @@
 import Mathlib.Data.Nat.Prime.Infinite
 import Mathlib.Order.Interval.Finset.Nat
-import number_theory.ostmann.Defs
+import NumberTheory.Ostmann.Defs
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.RestrictedLineEquivariance
-import algebraic_geometry.picard.poincare_bundle.tensor.CompositionForward
+import AlgebraicGeometry.Picard.PoincareBundle.RestrictedLineEquivariance
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.CompositionForward
 
 /-! # Square Comparison -/
 

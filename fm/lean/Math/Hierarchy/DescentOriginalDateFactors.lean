@@ -1,7 +1,7 @@
-import hierarchy.DescentRegisteredMiddleVolume
-import hierarchy.DescentOriginalReadVolume
-import hierarchy.DescentOriginMouthVolume
-import hierarchy.DescentRegisteredHeadCoefficient
+import Hierarchy.DescentRegisteredMiddleVolume
+import Hierarchy.DescentOriginalReadVolume
+import Hierarchy.DescentOriginMouthVolume
+import Hierarchy.DescentRegisteredHeadCoefficient
 
 namespace OAI
 /-! # Local factors on the original twelve-phase ordinary argument entry -/

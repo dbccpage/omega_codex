@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.FiniteProjectives
-import algebraic_geometry.cycle_class.thom.tor_algebra.DerivedBaseChange
-import algebraic_geometry.cycle_class.thom.tor_algebra.Flat
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.FiniteProjectives
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DerivedBaseChange
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.Flat
 
 /-! # Finite -/
 

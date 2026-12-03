@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.Generators
+import Dynamics.TriangleBilliards.Generators
 
 namespace OAI
 

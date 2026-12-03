@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.FiniteWeightedCutoffs
-import analysis.circle_domains.topology.JordanContours
+import Analysis.CircleDomains.Modulus.FiniteWeightedCutoffs
+import Analysis.CircleDomains.Topology.JordanContours
 
 namespace OAI
 

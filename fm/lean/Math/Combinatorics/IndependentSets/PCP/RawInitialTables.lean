@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.GraphTables
-import combinatorics.independent_sets.pcp.Minimum
-import combinatorics.independent_sets.pcp.AlphabetRetraction
-import combinatorics.independent_sets.encoding.BinaryCoordinates
+import Combinatorics.IndependentSets.PCP.GraphTables
+import Combinatorics.IndependentSets.PCP.Minimum
+import Combinatorics.IndependentSets.PCP.AlphabetRetraction
+import Combinatorics.IndependentSets.Encoding.BinaryCoordinates
 
 namespace OAI
 

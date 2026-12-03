@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.matrices.SquareScalarBound
-import analysis.matrix_signing.matrices.RetractH
-import analysis.matrix_signing.calculus.JetBound
+import Analysis.MatrixSigning.Matrices.SquareScalarBound
+import Analysis.MatrixSigning.Matrices.RetractH
+import Analysis.MatrixSigning.Calculus.JetBound
 
 namespace OAI
 

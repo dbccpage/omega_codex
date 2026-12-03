@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.IntrinsicDeterminantCharacter
-import representation_theory.weil.unitary_splitting.WeightedTensorGaussian
+import RepresentationTheory.Theta.Adelic.IntrinsicDeterminantCharacter
+import RepresentationTheory.Weil.UnitarySplitting.WeightedTensorGaussian
 
 /-! # Factor Scalar Algebra -/
 

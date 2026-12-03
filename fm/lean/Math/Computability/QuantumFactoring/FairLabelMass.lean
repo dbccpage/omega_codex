@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.ParallelPreparation
-import computability.quantum_factoring.ThresholdRetention
+import Computability.QuantumFactoring.ParallelPreparation
+import Computability.QuantumFactoring.ThresholdRetention
 
 namespace OAI
 

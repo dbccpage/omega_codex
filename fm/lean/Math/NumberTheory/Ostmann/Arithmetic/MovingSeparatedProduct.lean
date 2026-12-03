@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingInternalLocalFactor
+import NumberTheory.Ostmann.Arithmetic.MovingInternalLocalFactor
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryFinishCost
-import combinatorics.edit_approximation.queries.QuerySelectorGeometry
-import combinatorics.edit_approximation.queries.QueryActionInputCost
+import Combinatorics.EditApproximation.Queries.QueryFinishCost
+import Combinatorics.EditApproximation.Queries.QuerySelectorGeometry
+import Combinatorics.EditApproximation.Queries.QueryActionInputCost
 
 namespace OAI
 

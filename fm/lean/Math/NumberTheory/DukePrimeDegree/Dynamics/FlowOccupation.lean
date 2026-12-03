@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.DiscreteMaximal
+import NumberTheory.DukePrimeDegree.Geometry.DiscreteMaximal
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 
 namespace OAI

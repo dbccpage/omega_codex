@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.FiniteCutComparison
+import Analysis.Pureness.Divisibility.FiniteCutComparison
 
 namespace OAI
 noncomputable section

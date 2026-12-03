@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.NaturalLowSourceBound
-import number_theory.dirichlet_l.energy.ReferenceLowBands
-import number_theory.dirichlet_l.energy.LowBandEmpty
+import NumberTheory.DirichletL.Energy.NaturalLowSourceBound
+import NumberTheory.DirichletL.Energy.ReferenceLowBands
+import NumberTheory.DirichletL.Energy.LowBandEmpty
 
 namespace OAI
 

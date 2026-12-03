@@ -1,7 +1,7 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.heat.HeatMeanComparison
-import geometry.rcd.heat.UniformHeatComparisonParameters
-import geometry.rcd.heat.MissingHeatMass
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Heat.HeatMeanComparison
+import Geometry.RCD.Heat.UniformHeatComparisonParameters
+import Geometry.RCD.Heat.MissingHeatMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.GridChosenReceiverMapReturn
-import hierarchy.TraceReceiverJournalWires
-import hierarchy.TraceReceiverRegisteredGeometry
+import Hierarchy.GridChosenReceiverMapReturn
+import Hierarchy.TraceReceiverJournalWires
+import Hierarchy.TraceReceiverRegisteredGeometry
 
 namespace OAI
 /-! # Numeric admission for the terminal map at a selected grid receiver -/

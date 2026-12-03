@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.constructed.IntrinsicReduction
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LabeledGoodPrime
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Constructed.IntrinsicReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LabeledGoodPrime
 
 /-! # Ordinary Prime -/
 

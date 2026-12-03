@@ -1,8 +1,8 @@
-import computability.vpvnp.PairShrinkPhysicalSiteBank
-import computability.vpvnp.PairShrinkRoleCanonicalData
-import computability.vpvnp.PairShrinkRolePackedChildren
-import computability.vpvnp.PairShrinkSiteOrdinal
-import computability.vpvnp.PairShrinkPackedParent
+import Computability.VPVNP.PairShrinkPhysicalSiteBank
+import Computability.VPVNP.PairShrinkRoleCanonicalData
+import Computability.VPVNP.PairShrinkRolePackedChildren
+import Computability.VPVNP.PairShrinkSiteOrdinal
+import Computability.VPVNP.PairShrinkPackedParent
 
 /-!
 # The published operands of a shrinking site at a physical vertex call

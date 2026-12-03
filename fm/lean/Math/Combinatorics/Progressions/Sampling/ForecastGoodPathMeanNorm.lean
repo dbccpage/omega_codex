@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set
-import combinatorics.progressions.estimates.FiniteFiberTest
+import Combinatorics.Progressions.Estimates.FiniteFiberTest
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.RoundHoleOffsets
-import analysis.circle_domains.sobolev.SourceArea
+import Analysis.CircleDomains.Selection.RoundHoleOffsets
+import Analysis.CircleDomains.Sobolev.SourceArea
 import Mathlib.Analysis.Normed.Module.Ball.Pointwise
 
 namespace OAI

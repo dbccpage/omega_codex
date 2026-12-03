@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.WordMinimumDegree
+import GroupTheory.PolycyclicRecognition.Algebra.WordMinimumDegree
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.BaseCechLinearBridge
-import algebraic_geometry.sheaf_cohomology.CechLinearComparison
+import AlgebraicGeometry.SheafCohomology.Projective.BaseCechLinearBridge
+import AlgebraicGeometry.SheafCohomology.CechLinearComparison
 
 /-! # Base Cech Bridge -/
 

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.LoopDensityArcTriangle
-import geometry.surface_immersion.geometry.InteriorDensityLocal
+import Geometry.SurfaceImmersion.Whitney.LoopDensityArcTriangle
+import Geometry.SurfaceImmersion.Geometry.InteriorDensityLocal
 
 namespace OAI
 

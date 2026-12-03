@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.intrinsic.SingleDegreeEquations
+import AlgebraicGeometry.HilbertScheme.Presentations.Intrinsic.SingleDegreeEquations
 import Mathlib.RingTheory.Adjoin.FG
 
 /-! # Polynomial Coefficients -/

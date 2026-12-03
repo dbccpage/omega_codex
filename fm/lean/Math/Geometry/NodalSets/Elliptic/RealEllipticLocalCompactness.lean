@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CompactFamilyPointwiseEstimate
-import geometry.nodal_sets.elliptic.RealSmoothLocalCompactness
+import Geometry.NodalSets.Elliptic.CompactFamilyPointwiseEstimate
+import Geometry.NodalSets.Elliptic.RealSmoothLocalCompactness
 
 namespace OAI
 

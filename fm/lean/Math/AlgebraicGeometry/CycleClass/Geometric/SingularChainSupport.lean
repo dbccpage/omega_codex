@@ -1,6 +1,6 @@
-import geometry.foundations.ConvexStdSimplexMetric
-import algebraic_geometry.cycle_class.geometric.LocalHomology
-import algebraic_geometry.cycle_class.geometric.SmallSimplex
+import Geometry.Foundations.ConvexStdSimplexMetric
+import AlgebraicGeometry.CycleClass.Geometric.LocalHomology
+import AlgebraicGeometry.CycleClass.Geometric.SmallSimplex
 
 /-! # Singular Chain Support -/
 

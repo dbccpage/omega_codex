@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.SprayNonconjugacy
+import Analysis.BiholderTransport.Geodesics.SprayNonconjugacy
 
 namespace OAI
 

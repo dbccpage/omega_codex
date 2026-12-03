@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.cusp.MatrixPhases
-import number_theory.dirichlet_l.gauss_sum.SexticNormalization
+import NumberTheory.DirichletL.Cusp.MatrixPhases
+import NumberTheory.DirichletL.GaussSum.SexticNormalization
 
 namespace OAI
 

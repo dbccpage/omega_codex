@@ -1,7 +1,7 @@
 import Mathlib
-import topology.artin_groups.complexes.GeneratorVectorPureLayer
-import topology.artin_groups.complexes.NegativeTwistModern
-import topology.artin_groups.complexes.TotalVector
+import Topology.ArtinGroups.Complexes.GeneratorVectorPureLayer
+import Topology.ArtinGroups.Complexes.NegativeTwistModern
+import Topology.ArtinGroups.Complexes.TotalVector
 
 namespace OAI
 

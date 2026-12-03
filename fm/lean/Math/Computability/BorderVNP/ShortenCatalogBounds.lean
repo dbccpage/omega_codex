@@ -1,4 +1,4 @@
-import computability.border_vnp.ShortenProfileCatalog
+import Computability.BorderVNP.ShortenProfileCatalog
 
 /-!
 # Uniform charged-wire types in the next round

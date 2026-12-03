@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceBlockLineGrid
-import analysis.lipschitz_hilbert.phase.AngularBoundaryLocality
+import Analysis.LipschitzHilbert.Trees.SourceBlockLineGrid
+import Analysis.LipschitzHilbert.Phase.AngularBoundaryLocality
 
 namespace OAI
 

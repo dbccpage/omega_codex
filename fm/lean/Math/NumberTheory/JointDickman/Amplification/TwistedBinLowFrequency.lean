@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.TwistedBinMean
-import number_theory.joint_dickman.analysis.MellinLowFrequencyEnergy
+import NumberTheory.JointDickman.Amplification.TwistedBinMean
+import NumberTheory.JointDickman.Analysis.MellinLowFrequencyEnergy
 
 namespace OAI
 

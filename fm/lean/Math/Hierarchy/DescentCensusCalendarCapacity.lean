@@ -1,6 +1,6 @@
-import hierarchy.DescentCensusPrecision
-import hierarchy.DescentPrimitivePaletteCounts
-import hierarchy.DescentStateBounds
+import Hierarchy.DescentCensusPrecision
+import Hierarchy.DescentPrimitivePaletteCounts
+import Hierarchy.DescentStateBounds
 
 namespace OAI
 /-! # Capacity and word precision of the census on a reached date -/

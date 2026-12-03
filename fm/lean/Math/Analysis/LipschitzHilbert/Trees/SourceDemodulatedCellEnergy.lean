@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourceDemodulatedLong
+import Analysis.LipschitzHilbert.Trees.SourceDemodulatedLong
 
 namespace OAI
 

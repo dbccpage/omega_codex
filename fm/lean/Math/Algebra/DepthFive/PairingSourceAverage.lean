@@ -1,6 +1,6 @@
-import algebra.depth_five.BidegreeLocalProductAverage
-import algebra.depth_five.PairingOccupationAverage
-import algebra.depth_five.PairingAverageCardinality
+import Algebra.DepthFive.BidegreeLocalProductAverage
+import Algebra.DepthFive.PairingOccupationAverage
+import Algebra.DepthFive.PairingAverageCardinality
 
 namespace OAI
 

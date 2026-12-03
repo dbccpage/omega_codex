@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTCharacterLogGrowth
+import NumberTheory.TwoPoint.ShortIntervals.MRTCharacterLogGrowth
 
 namespace OAI
 

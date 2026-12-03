@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.AbsTiltedMeanLe
+import Probability.SKFluctuations.AbsTiltedMeanLe
 
 namespace OAI
 

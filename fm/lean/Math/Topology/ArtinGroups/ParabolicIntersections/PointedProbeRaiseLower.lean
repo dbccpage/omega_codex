@@ -1,11 +1,11 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCappedCandidate
-import topology.artin_groups.parabolic_intersections.PointedCapSaturation
-import topology.artin_groups.harmonic.ProbeRaiseLower
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCappedCandidate
+import Topology.ArtinGroups.ParabolicIntersections.PointedCapSaturation
+import Topology.ArtinGroups.Harmonic.ProbeRaiseLower
 import Mathlib
-import topology.artin_groups.harmonic.CappedCandidate
-import topology.artin_groups.harmonic.ProbeCoreTermNonpos
-import topology.artin_groups.harmonic.WordArtinSubtypeMem
+import Topology.ArtinGroups.Harmonic.CappedCandidate
+import Topology.ArtinGroups.Harmonic.ProbeCoreTermNonpos
+import Topology.ArtinGroups.Harmonic.WordArtinSubtypeMem
 
 namespace OAI
 

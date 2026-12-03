@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.machines.SignedSerializePrimitives
-import analysis.matrix_signing.machines.SchurCounters
-import analysis.matrix_signing.machines.SchurReadStage
-import analysis.matrix_signing.machines.CanonicalUnarySpec
+import Analysis.MatrixSigning.Machines.SignedSerializePrimitives
+import Analysis.MatrixSigning.Machines.SchurCounters
+import Analysis.MatrixSigning.Machines.SchurReadStage
+import Analysis.MatrixSigning.Machines.CanonicalUnarySpec
 
 namespace OAI
 

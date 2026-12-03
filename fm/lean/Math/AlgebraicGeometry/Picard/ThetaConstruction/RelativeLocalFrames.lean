@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeFrameRigidity
-import representation_theory.theta.geometric.local.BaseChangeFrames
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeFrameRigidity
+import RepresentationTheory.Theta.Geometric.Local.BaseChangeFrames
 
 /-! # Relative Local Frames -/
 

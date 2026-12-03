@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.boundary.IncidenceTrace
-import algebraic_geometry.resolution.blowups.etale.BoundaryAtlasPullback
-import algebraic_geometry.resolution.blowups.control_prefix.CenterComparison
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.Etale.BoundaryAtlasPullback
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.CenterComparison
 
 /-! # Incidence Trace Etale Pullback -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated.SmoothFrame
-import number_theory.padic_hodge.integral_comparison.bounded_open.Equivalence
+import NumberTheory.PadicHodge.IntegralComparison.Truncated.SmoothFrame
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.Equivalence
 
 /-! # Smooth Frame Morphism -/
 

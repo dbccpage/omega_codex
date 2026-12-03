@@ -1,5 +1,5 @@
-import three_flat.ram.TickSelectedPins
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.TickSelectedPins
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Physical pair-bit sources at original trace buckets -/

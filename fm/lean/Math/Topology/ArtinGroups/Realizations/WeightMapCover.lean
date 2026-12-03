@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.ConeWeights
+import Topology.ArtinGroups.Realizations.ConeWeights
 
 namespace OAI
 

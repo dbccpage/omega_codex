@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.LocalConstancy
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.LocalConstancy
 
 /-! # Projective Polynomial -/
 

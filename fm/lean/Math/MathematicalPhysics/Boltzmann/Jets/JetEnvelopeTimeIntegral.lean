@@ -1,7 +1,7 @@
-import mathematical_physics.boltzmann.collision.AngularPairTests
-import mathematical_physics.boltzmann.collision.CollisionMeasure
-import mathematical_physics.boltzmann.collision.SheetIntervals
-import mathematical_physics.boltzmann.jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Collision.AngularPairTests
+import MathematicalPhysics.Boltzmann.Collision.CollisionMeasure
+import MathematicalPhysics.Boltzmann.Collision.SheetIntervals
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
 
 namespace OAI
 

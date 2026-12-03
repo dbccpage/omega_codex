@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.crossings.GaussianBadCutoff
-import probability.ballisticity.walk.WienerPathMaximal
+import Probability.Ballisticity.Crossings.GaussianBadCutoff
+import Probability.Ballisticity.Walk.WienerPathMaximal
 
 namespace OAI
 

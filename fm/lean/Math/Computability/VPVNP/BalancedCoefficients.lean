@@ -1,4 +1,4 @@
-import computability.vpvnp.ParseCoefficients
+import Computability.VPVNP.ParseCoefficients
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!

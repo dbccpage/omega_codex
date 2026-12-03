@@ -1,7 +1,7 @@
-import hierarchy.DescentReachedCountRepackBill
-import hierarchy.DescentReachedCountRepitch
-import hierarchy.DescentReachedCountRate
-import hierarchy.DescentResetCanvasIngressRate
+import Hierarchy.DescentReachedCountRepackBill
+import Hierarchy.DescentReachedCountRepitch
+import Hierarchy.DescentReachedCountRate
+import Hierarchy.DescentResetCanvasIngressRate
 
 namespace OAI
 namespace Hierarchy.DescentOrdinaryAtomFieldRAM.RoleCounts.Repitch

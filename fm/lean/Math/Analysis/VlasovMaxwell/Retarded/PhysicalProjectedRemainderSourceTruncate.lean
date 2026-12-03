@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.local_pde.GeometryCutoffStableLogSum
+import Analysis.VlasovMaxwell.LocalPDE.GeometryCutoffStableLogSum
 
 namespace OAI
 

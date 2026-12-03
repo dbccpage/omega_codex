@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.LogSmoothWeights
-import number_theory.cubic_moment.estimates.BalancedSmallTwistCutoff
-import number_theory.cubic_moment.estimates.LogSmallTwist
+import NumberTheory.CubicMoment.Estimates.LogSmoothWeights
+import NumberTheory.CubicMoment.Estimates.BalancedSmallTwistCutoff
+import NumberTheory.CubicMoment.Estimates.LogSmallTwist
 
 namespace OAI
 

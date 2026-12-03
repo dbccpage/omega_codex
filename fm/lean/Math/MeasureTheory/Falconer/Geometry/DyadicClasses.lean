@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.DyadicPacking
+import MeasureTheory.Falconer.Geometry.DyadicPacking
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 namespace OAI

@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.rigidity.MaskedCoordinateStage
-import analysis.circle_domains.topology.OrderedCoordinateExhaustion
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Rigidity.MaskedCoordinateStage
+import Analysis.CircleDomains.Topology.OrderedCoordinateExhaustion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPreflightBill
-import hierarchy.DescentTerminalFundedPreflight
+import Hierarchy.DescentNamedPreflightBill
+import Hierarchy.DescentTerminalFundedPreflight
 
 namespace OAI
 /-! # Charge the three mounted native scan tables in the named terminal bill -/

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.DetectedCanonicalEarlyRadiusModelBounds
-import combinatorics.progressions.estimates.JointTupleTolerance
+import Combinatorics.Progressions.Estimates.DetectedCanonicalEarlyRadiusModelBounds
+import Combinatorics.Progressions.Estimates.JointTupleTolerance
 
 namespace OAI
 

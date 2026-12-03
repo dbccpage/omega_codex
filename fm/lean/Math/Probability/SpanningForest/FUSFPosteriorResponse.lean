@@ -1,8 +1,8 @@
-import probability.spanning_forest.CodedMarginal
-import probability.spanning_forest.USTPosteriorResponse
-import probability.spanning_forest.FUSFExistenceReduction
-import probability.spanning_forest.ExhaustionExistence
-import probability.spanning_forest.PosteriorDrift
+import Probability.SpanningForest.CodedMarginal
+import Probability.SpanningForest.USTPosteriorResponse
+import Probability.SpanningForest.FUSFExistenceReduction
+import Probability.SpanningForest.ExhaustionExistence
+import Probability.SpanningForest.PosteriorDrift
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterRestriction
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterFiber
-import algebraic_geometry.intersection_theory.projection_formula.principal.ClosedSectionCycle
-import algebraic_geometry.intersection_theory.projection_formula.projective.ParameterGerms
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Principal.ClosedSectionCycle
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.ParameterGerms
 
 /-! # Positive Parameter Fiber -/
 

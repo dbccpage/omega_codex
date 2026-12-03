@@ -1,4 +1,4 @@
-import hierarchy.GridLens
+import Hierarchy.GridLens
 
 namespace OAI
 /-! # Packing paths into a finite collection of geometric segments -/

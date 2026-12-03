@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ExceptionalSourceShell
-import number_theory.dirichlet_l.moments.SecondExceptionalCount
+import NumberTheory.DirichletL.Moments.ExceptionalSourceShell
+import NumberTheory.DirichletL.Moments.SecondExceptionalCount
 
 namespace OAI
 

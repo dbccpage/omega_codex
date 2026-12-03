@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.WholeRow
-import number_theory.dirichlet_l.reflection.FamilyTail
+import NumberTheory.DirichletL.Reflection.WholeRow
+import NumberTheory.DirichletL.Reflection.FamilyTail
 
 namespace OAI
 

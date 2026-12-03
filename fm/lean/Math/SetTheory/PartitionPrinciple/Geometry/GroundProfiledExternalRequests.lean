@@ -1,7 +1,7 @@
-import set_theory.partition_principle.definability.CompressionRequestRealization
-import set_theory.partition_principle.definability.ExternalRequestGraphCoordinates
-import set_theory.partition_principle.forcing.GroundExternalOldAction
-import set_theory.partition_principle.forcing.IdealInsertionProfileTransport
+import SetTheory.PartitionPrinciple.Definability.CompressionRequestRealization
+import SetTheory.PartitionPrinciple.Definability.ExternalRequestGraphCoordinates
+import SetTheory.PartitionPrinciple.Forcing.GroundExternalOldAction
+import SetTheory.PartitionPrinciple.Forcing.IdealInsertionProfileTransport
 
 namespace OAI
 

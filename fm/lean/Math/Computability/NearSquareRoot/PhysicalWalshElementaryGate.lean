@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshLaneIndex
-import computability.integer_multiplication.code.Dup
+import Computability.NearSquareRoot.PhysicalWalshLaneIndex
+import Computability.IntegerMultiplication.Code.Dup
 
 /-! # A four-lane gate on two physical address bits
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.BooleanCubeModeWitness
+import Combinatorics.Progressions.Estimates.BooleanCubeModeWitness
 
 namespace OAI
 

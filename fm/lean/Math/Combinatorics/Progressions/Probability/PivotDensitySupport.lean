@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.PivotOutputLipschitz
-import combinatorics.progressions.estimates.SelectedCoefficientEvaluation
+import Combinatorics.Progressions.Estimates.PivotOutputLipschitz
+import Combinatorics.Progressions.Estimates.SelectedCoefficientEvaluation
 
 namespace OAI
 

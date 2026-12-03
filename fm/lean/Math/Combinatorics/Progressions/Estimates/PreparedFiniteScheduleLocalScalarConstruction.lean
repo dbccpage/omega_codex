@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PreparedFiniteScheduleCandidateDetection
+import Combinatorics.Progressions.Estimates.PreparedFiniteScheduleCandidateDetection
 
 namespace OAI
 

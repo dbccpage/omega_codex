@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.moments.CommonAllocationBox
+import NumberTheory.DirichletL.Moments.CommonAllocationBox
 
 namespace OAI
 

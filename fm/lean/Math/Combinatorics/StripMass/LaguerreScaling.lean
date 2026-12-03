@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.WeightComparison
+import Combinatorics.StripMass.WeightComparison
 
 namespace OAI
 

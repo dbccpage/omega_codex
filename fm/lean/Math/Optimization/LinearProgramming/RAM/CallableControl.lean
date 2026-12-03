@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableBase
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.CallableBase
+import Optimization.LinearProgramming.RAM.Loops
 
 /-! Structured control flow around relocatable fragments, including native subroutine calls. -/
 

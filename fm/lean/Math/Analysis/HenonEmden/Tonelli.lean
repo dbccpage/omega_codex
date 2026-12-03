@@ -1,4 +1,4 @@
-import analysis.henon_emden.SourceEndpoints
+import Analysis.HenonEmden.SourceEndpoints
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorPoissonRadial
-import number_theory.cubic_moment.angular.AngularNoncubeRadialForm
+import NumberTheory.CubicMoment.Estimates.DivisorPoissonRadial
+import NumberTheory.CubicMoment.Angular.AngularNoncubeRadialForm
 
 namespace OAI
 

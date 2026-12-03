@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMNativeGlobalTests
-import hierarchy.ProtocolRAMCalendarScoreWords
+import Hierarchy.ProtocolRAMNativeGlobalTests
+import Hierarchy.ProtocolRAMCalendarScoreWords
 
 namespace OAI
 /-! # Uniform fixed-point precision for both public outer score thresholds -/

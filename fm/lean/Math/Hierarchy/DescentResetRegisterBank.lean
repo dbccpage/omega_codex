@@ -1,5 +1,5 @@
-import hierarchy.DescentPreviousOperandLayout
-import hierarchy.DescentResetNodeBooks
+import Hierarchy.DescentPreviousOperandLayout
+import Hierarchy.DescentResetNodeBooks
 
 namespace OAI
 namespace Hierarchy.DescentResetNodeBooks

@@ -1,4 +1,4 @@
-import probability.sle.geometry.FirstHeightScaling
+import Probability.SLE.Geometry.FirstHeightScaling
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.RAMArithmetic
+import Optimization.LinearProgramming.RAM.RAMArithmetic
 
 /-! A straight-line address expression compiler over a fixed set of input index registers. -/
 namespace OAI

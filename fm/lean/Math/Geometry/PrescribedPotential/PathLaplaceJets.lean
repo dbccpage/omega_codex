@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.PathMetricBootstrap
-import geometry.prescribed_potential.UniformCompositionFamily
+import Geometry.PrescribedPotential.PathMetricBootstrap
+import Geometry.PrescribedPotential.UniformCompositionFamily
 
 namespace OAI
 

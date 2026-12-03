@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatLevelEnergy
-import geometry.rcd.heat.HeatCutoffIntegral
+import Geometry.RCD.Heat.HeatLevelEnergy
+import Geometry.RCD.Heat.HeatCutoffIntegral
 
 namespace OAI
 

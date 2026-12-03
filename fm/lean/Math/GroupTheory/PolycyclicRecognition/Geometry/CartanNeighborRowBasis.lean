@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanUniformNeighborLabels
-import group_theory.polycyclic_recognition.geometry.CartanBasisComparison
-import group_theory.polycyclic_recognition.analysis.SequenceScaleExtraction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanUniformNeighborLabels
+import GroupTheory.PolycyclicRecognition.Geometry.CartanBasisComparison
+import GroupTheory.PolycyclicRecognition.Analysis.SequenceScaleExtraction
 
 namespace OAI
 

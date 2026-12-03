@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.StepPairings
-import analysis.riesz_rectifiability.kernel.PartitionSecondMoments
+import Analysis.RieszRectifiability.Kernel.StepPairings
+import Analysis.RieszRectifiability.Kernel.PartitionSecondMoments
 
 namespace OAI
 

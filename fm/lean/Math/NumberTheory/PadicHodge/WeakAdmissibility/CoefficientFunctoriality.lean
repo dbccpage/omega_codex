@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.weak_admissibility.CoefficientIntegers
-import number_theory.padic_hodge.weak_admissibility.FiniteFieldResidue
+import NumberTheory.PadicHodge.WeakAdmissibility.CoefficientIntegers
+import NumberTheory.PadicHodge.WeakAdmissibility.FiniteFieldResidue
 
 /-! # Coefficient Functoriality -/
 

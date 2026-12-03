@@ -1,6 +1,6 @@
-import hierarchy.DescentCanonicalRotor
-import hierarchy.DescentOrderedRotorTapLanes
-import hierarchy.DescentLaneTranspose
+import Hierarchy.DescentCanonicalRotor
+import Hierarchy.DescentOrderedRotorTapLanes
+import Hierarchy.DescentLaneTranspose
 
 namespace OAI
 /-! # Actual powered rotor calls and tap comparisons, per batch of carried digits -/

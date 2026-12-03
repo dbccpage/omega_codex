@@ -1,7 +1,7 @@
-import hierarchy.TaggedShorterGroups
-import three_flat.diagonal.TraceWordTests
-import three_flat.diagonal.TraceFormulaPacket
-import three_flat.diagonal.TraceLocalNetwork
+import Hierarchy.TaggedShorterGroups
+import ThreeFlat.Diagonal.TraceWordTests
+import ThreeFlat.Diagonal.TraceFormulaPacket
+import ThreeFlat.Diagonal.TraceLocalNetwork
 
 namespace OAI
 /-! # Reading fixed-slot occupancy from the native candidate masks -/

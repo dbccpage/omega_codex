@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.PhaseBlocks
-import analysis.irrational_rotation.sampling.LargePhaseAssembly
-import analysis.irrational_rotation.analysis.BlockAngleConstruction
+import Analysis.IrrationalRotation.Model.PhaseBlocks
+import Analysis.IrrationalRotation.Sampling.LargePhaseAssembly
+import Analysis.IrrationalRotation.Analysis.BlockAngleConstruction
 
 namespace OAI
 

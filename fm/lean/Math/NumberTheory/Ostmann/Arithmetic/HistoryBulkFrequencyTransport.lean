@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFrequencyTransportIndicator
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFrequencyTransportIndicator
 
 namespace OAI
 

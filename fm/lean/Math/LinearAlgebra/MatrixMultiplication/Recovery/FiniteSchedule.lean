@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.recovery.Staggering
+import LinearAlgebra.MatrixMultiplication.Recovery.Staggering
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 namespace OAI

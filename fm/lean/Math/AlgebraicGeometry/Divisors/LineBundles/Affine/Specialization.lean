@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.deformation.ClosedSupport
-import algebraic_geometry.divisors.line_bundles.RegularDivisor
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.ClosedSupport
+import AlgebraicGeometry.Divisors.LineBundles.RegularDivisor
 
 /-! # Specialization -/
 

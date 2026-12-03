@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.walls.CriticalWallResidual
-import analysis.conductivity.walls.ParametricWallOperators
-import analysis.conductivity.sources.ParametricSymmetricSources
+import Analysis.Conductivity.Walls.CriticalWallResidual
+import Analysis.Conductivity.Walls.ParametricWallOperators
+import Analysis.Conductivity.Sources.ParametricSymmetricSources
 
 namespace OAI
 

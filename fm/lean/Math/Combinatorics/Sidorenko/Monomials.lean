@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.SignMoments
+import Combinatorics.Sidorenko.SignMoments
 
 namespace OAI
 

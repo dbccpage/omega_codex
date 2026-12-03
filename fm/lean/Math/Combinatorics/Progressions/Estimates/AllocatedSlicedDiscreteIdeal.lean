@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedSlicedProxyQuadrature
-import combinatorics.progressions.geometry.AllocatedSlicedIdealSupport
-import combinatorics.progressions.geometry.OneCubeSliceSupport
-import combinatorics.progressions.probability.AllocatedLongIntegralMass
+import Combinatorics.Progressions.Estimates.AllocatedSlicedProxyQuadrature
+import Combinatorics.Progressions.Geometry.AllocatedSlicedIdealSupport
+import Combinatorics.Progressions.Geometry.OneCubeSliceSupport
+import Combinatorics.Progressions.Probability.AllocatedLongIntegralMass
 
 namespace OAI
 

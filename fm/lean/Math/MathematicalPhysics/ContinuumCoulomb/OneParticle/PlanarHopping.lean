@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.PlanarLowerTail
-import mathematical_physics.continuum_coulomb.one_particle.PlanarModeDerivatives
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarLowerTail
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.PlanarModeDerivatives
 import Mathlib.Analysis.Calculus.ContDiff.RCLike
 
 namespace OAI

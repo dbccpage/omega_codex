@@ -1,4 +1,4 @@
-import analysis.separable_quotients.StrictSingularity
+import Analysis.SeparableQuotients.StrictSingularity
 
 namespace OAI
 

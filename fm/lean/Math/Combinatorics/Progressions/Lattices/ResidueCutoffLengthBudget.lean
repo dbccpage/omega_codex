@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.ScalarCubeProductRiemannBudget
+import Combinatorics.Progressions.Dynamics.ScalarCubeProductRiemannBudget
 
 namespace OAI
 

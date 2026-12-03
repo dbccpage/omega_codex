@@ -1,8 +1,8 @@
-import probability.invariant_ising.haar.HaarFrobeniusGeometry
-import probability.invariant_ising.haar.SpecialSkewRotation
-import probability.invariant_ising.haar.DerivativeComparison
-import probability.invariant_ising.haar.HaarFunctionalCurvature
-import probability.invariant_ising.haar.HaarPolynomialCurvature
+import Probability.InvariantIsing.Haar.HaarFrobeniusGeometry
+import Probability.InvariantIsing.Haar.SpecialSkewRotation
+import Probability.InvariantIsing.Haar.DerivativeComparison
+import Probability.InvariantIsing.Haar.HaarFunctionalCurvature
+import Probability.InvariantIsing.Haar.HaarPolynomialCurvature
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumPacketRoutingGeometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialCrossingSupport
-import mathematical_physics.continuum_coulomb.quantum.QuantumSpatialPlanarRealization
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPacketRoutingGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialCrossingSupport
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumSpatialPlanarRealization
 
 namespace OAI
 

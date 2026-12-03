@@ -1,4 +1,4 @@
-import geometry.kahler.BaseRadialLaw
+import Geometry.Kahler.BaseRadialLaw
 
 namespace OAI
 

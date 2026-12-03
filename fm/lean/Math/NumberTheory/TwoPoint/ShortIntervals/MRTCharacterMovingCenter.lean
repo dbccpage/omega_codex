@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTAdaptiveDisk
+import NumberTheory.TwoPoint.ShortIntervals.MRTAdaptiveDisk
 
 namespace OAI
 

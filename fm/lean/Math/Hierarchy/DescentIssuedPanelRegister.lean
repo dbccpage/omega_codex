@@ -1,6 +1,6 @@
-import hierarchy.DescentPackedFieldLanePrice
-import hierarchy.DescentPackedPrivateChronology
-import hierarchy.DescentRawCableRoster
+import Hierarchy.DescentPackedFieldLanePrice
+import Hierarchy.DescentPackedPrivateChronology
+import Hierarchy.DescentRawCableRoster
 
 namespace OAI
 /-! # The actual old, arm and supply panel advances the written private register -/

@@ -1,4 +1,4 @@
-import combinatorics.crossing.OffsetVectors
+import Combinatorics.Crossing.OffsetVectors
 import Mathlib.Tactic.FunProp
 
 namespace OAI

@@ -1,5 +1,5 @@
-import measure_theory.dyadic_avoidance.GridGeometry
-import measure_theory.dyadic_avoidance.GridMeasure
+import MeasureTheory.DyadicAvoidance.GridGeometry
+import MeasureTheory.DyadicAvoidance.GridMeasure
 
 namespace OAI
 

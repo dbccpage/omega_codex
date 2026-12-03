@@ -1,4 +1,4 @@
-import analysis.character_criterion.NormUltrapower
+import Analysis.CharacterCriterion.NormUltrapower
 
 namespace OAI
 

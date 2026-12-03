@@ -1,6 +1,6 @@
 import Mathlib
-import computability.min_uncut.machines.MachineSubstitution
-import computability.min_uncut.estimates.TM2Costed
+import Computability.MinUncut.Machines.MachineSubstitution
+import Computability.MinUncut.Estimates.TM2Costed
 
 namespace OAI
 

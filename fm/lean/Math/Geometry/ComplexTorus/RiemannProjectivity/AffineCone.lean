@@ -1,5 +1,5 @@
-import geometry.complex_torus.riemann_projectivity.GraphRegular
-import geometry.complex_torus.riemann_projectivity.SmoothReferencePoint
+import Geometry.ComplexTorus.RiemannProjectivity.GraphRegular
+import Geometry.ComplexTorus.RiemannProjectivity.SmoothReferencePoint
 
 /-! # Affine Cone -/
 

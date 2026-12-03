@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshLayout
+import Hierarchy.DescentPackedWalshLayout
 
 namespace OAI
 /-! # Native Walsh pointer rows and short arithmetical lookup tables in one fixed ROM -/

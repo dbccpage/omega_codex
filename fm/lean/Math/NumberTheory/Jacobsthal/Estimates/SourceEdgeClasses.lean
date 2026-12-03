@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.SlopeCellPartition
+import NumberTheory.Jacobsthal.Partitions.SlopeCellPartition
 
 namespace OAI
 

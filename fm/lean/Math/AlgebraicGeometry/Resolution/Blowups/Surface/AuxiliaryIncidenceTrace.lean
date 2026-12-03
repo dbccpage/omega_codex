@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.surface.ProgramIncidenceTrace
-import algebraic_geometry.resolution.blowups.IncidenceTraceCarrier
-import algebraic_geometry.resolution.blowups.surface.HistorySchedule
+import AlgebraicGeometry.Resolution.Blowups.Surface.ProgramIncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceCarrier
+import AlgebraicGeometry.Resolution.Blowups.Surface.HistorySchedule
 
 /-! # Auxiliary Incidence Trace -/
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.FiniteFourPointAnchors
-import combinatorics.progressions.geometry.CommonNativeCoordinateCorrections
-import combinatorics.progressions.geometry.DependentCoordinateCorrections
-import combinatorics.progressions.linear.RankSparseFamilies
+import Combinatorics.Progressions.Estimates.FiniteFourPointAnchors
+import Combinatorics.Progressions.Geometry.CommonNativeCoordinateCorrections
+import Combinatorics.Progressions.Geometry.DependentCoordinateCorrections
+import Combinatorics.Progressions.Linear.RankSparseFamilies
 
 namespace OAI
 

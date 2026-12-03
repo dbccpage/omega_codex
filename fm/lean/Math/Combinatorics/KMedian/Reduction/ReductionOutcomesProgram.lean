@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseReduction
-import combinatorics.k_median.reduction.DeletionProgram
-import combinatorics.k_median.reduction.LocalCompletionProgram
+import Combinatorics.KMedian.Sparse.SparseReduction
+import Combinatorics.KMedian.Reduction.DeletionProgram
+import Combinatorics.KMedian.Reduction.LocalCompletionProgram
 
 namespace OAI
 

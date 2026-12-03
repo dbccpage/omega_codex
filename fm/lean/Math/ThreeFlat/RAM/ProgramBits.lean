@@ -1,6 +1,6 @@
-import three_flat.ram.ProgramEncoding
-import computability.vpvnp.RAMSerialization
-import computability.vpvnp.RAMUniform
+import ThreeFlat.RAM.ProgramEncoding
+import Computability.VPVNP.RAMSerialization
+import Computability.VPVNP.RAMUniform
 
 namespace OAI
 /-! # Supplying the interpreter's text in the bit advice

@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ScalarFlatTaylor
+import Geometry.SurfaceImmersion.Geometry.ScalarFlatTaylor
 import Mathlib.Topology.MetricSpace.HausdorffDimension
 
 namespace OAI

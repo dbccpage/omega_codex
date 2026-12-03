@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.cat0_fillings.minimizers.Minimum
-import geometry.cat0_fillings.radial.ClosedInequality
-import geometry.cat0_fillings.powers.PolynomialBound
-import geometry.cat0_fillings.euler.Contradiction
+import Geometry.CAT0Fillings.Minimizers.Minimum
+import Geometry.CAT0Fillings.Radial.ClosedInequality
+import Geometry.CAT0Fillings.Powers.PolynomialBound
+import Geometry.CAT0Fillings.Euler.Contradiction
 
 namespace OAI
 

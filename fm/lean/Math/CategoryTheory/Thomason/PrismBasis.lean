@@ -1,5 +1,5 @@
 import Mathlib
-import category_theory.thomason.TwoCellComparison
+import CategoryTheory.Thomason.TwoCellComparison
 
 namespace OAI
 

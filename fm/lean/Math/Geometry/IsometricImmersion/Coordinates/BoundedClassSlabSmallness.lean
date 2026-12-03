@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.estimates.BoundedClassQLow
-import geometry.isometric_immersion.pulses.PulseFlowDistance
-import geometry.isometric_immersion.calculus.ClosedSquareJetBounds
+import Geometry.IsometricImmersion.Estimates.BoundedClassQLow
+import Geometry.IsometricImmersion.Pulses.PulseFlowDistance
+import Geometry.IsometricImmersion.Calculus.ClosedSquareJetBounds
 
 namespace OAI
 

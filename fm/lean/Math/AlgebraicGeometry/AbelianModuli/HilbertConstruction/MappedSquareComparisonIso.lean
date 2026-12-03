@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.ComparisonIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.ComparisonIsomorphism
 
 /-! # Mapped Square Comparison Iso -/
 

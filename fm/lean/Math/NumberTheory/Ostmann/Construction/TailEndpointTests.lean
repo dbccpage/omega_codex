@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.HarmonicTestTransfer
-import number_theory.ostmann.zero_density.PrimeSumInputs
-import number_theory.ostmann.quadratic_center.RootCollisions
+import NumberTheory.Ostmann.Preliminaries.HarmonicTestTransfer
+import NumberTheory.Ostmann.ZeroDensity.PrimeSumInputs
+import NumberTheory.Ostmann.QuadraticCenter.RootCollisions
 
 namespace OAI
 

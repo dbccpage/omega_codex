@@ -1,7 +1,7 @@
-import computability.depth_three.SparseThresholds
-import computability.depth_three.SparseTree
-import computability.depth_three.SparseLeafCount
-import computability.depth_three.SparseLeafCNF
+import Computability.DepthThree.SparseThresholds
+import Computability.DepthThree.SparseTree
+import Computability.DepthThree.SparseLeafCount
+import Computability.DepthThree.SparseLeafCNF
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Tactic.FieldSimp
 

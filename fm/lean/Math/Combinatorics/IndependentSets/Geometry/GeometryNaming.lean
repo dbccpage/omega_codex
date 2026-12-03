@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.CircleCost
+import Combinatorics.IndependentSets.Reduction.CircleCost
 
 namespace OAI
 

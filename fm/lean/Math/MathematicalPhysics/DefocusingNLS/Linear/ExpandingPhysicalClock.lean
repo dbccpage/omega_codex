@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingPhysicalAmplitude
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingPhysicalAmplitude
 import Mathlib.Analysis.SpecialFunctions.Log.Deriv
 
 namespace OAI

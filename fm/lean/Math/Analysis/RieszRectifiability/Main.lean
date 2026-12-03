@@ -1,8 +1,8 @@
-import analysis.riesz_rectifiability.BallMaps
-import analysis.riesz_rectifiability.PerMeasure
+import Analysis.RieszRectifiability.BallMaps
+import Analysis.RieszRectifiability.PerMeasure
 import Mathlib
-import analysis.riesz_rectifiability.restart.OriginalADUniformRestartSurfacePieces
-import analysis.riesz_rectifiability.uniformity.Rectifiability
+import Analysis.RieszRectifiability.Restart.OriginalADUniformRestartSurfacePieces
+import Analysis.RieszRectifiability.Uniformity.Rectifiability
 
 /-!
 # Quantitative Riesz rectifiability

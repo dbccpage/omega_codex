@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarCapturedSenders
-import hierarchy.DescentCalendarSenderRoster
+import Hierarchy.DescentCalendarCapturedSenders
+import Hierarchy.DescentCalendarSenderRoster
 
 namespace OAI
 /-! # The measured sender on the chronological post-trunk memory -/

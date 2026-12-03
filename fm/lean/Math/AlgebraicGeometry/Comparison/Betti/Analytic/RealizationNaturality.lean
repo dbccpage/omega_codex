@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytic.SheafPullback
-import algebraic_geometry.comparison.betti.smooth.SheafMap
+import AlgebraicGeometry.Comparison.Betti.Analytic.SheafPullback
+import AlgebraicGeometry.Comparison.Betti.Smooth.SheafMap
 
 /-! # Realization Naturality -/
 

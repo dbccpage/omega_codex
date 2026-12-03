@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSmoothCutoff
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSmoothCutoff
 
 namespace OAI
 

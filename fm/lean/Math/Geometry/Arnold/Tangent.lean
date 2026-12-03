@@ -1,4 +1,4 @@
-import geometry.arnold.Rotation
+import Geometry.Arnold.Rotation
 
 namespace OAI
 

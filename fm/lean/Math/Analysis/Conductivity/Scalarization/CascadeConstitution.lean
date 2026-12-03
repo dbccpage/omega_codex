@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.scalarization.CascadeConnectorConstitution
-import analysis.conductivity.branching.CascadeCoefficient
+import Analysis.Conductivity.Scalarization.CascadeConnectorConstitution
+import Analysis.Conductivity.Branching.CascadeCoefficient
 
 namespace OAI
 

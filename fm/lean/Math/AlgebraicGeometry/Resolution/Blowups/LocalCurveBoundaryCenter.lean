@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.modeled.CurveBoundaryCenter
-import algebraic_geometry.resolution.blowups.mixed.CenterGeneralization
-import algebraic_geometry.resolution.blowups.boundary.LocalSmoothness
-import algebraic_geometry.resolution.blowups.PointOverClosedPoint
-import algebraic_geometry.resolution.blowups.affine.OpenDimension
+import AlgebraicGeometry.Resolution.Blowups.Modeled.CurveBoundaryCenter
+import AlgebraicGeometry.Resolution.Blowups.Mixed.CenterGeneralization
+import AlgebraicGeometry.Resolution.Blowups.Boundary.LocalSmoothness
+import AlgebraicGeometry.Resolution.Blowups.PointOverClosedPoint
+import AlgebraicGeometry.Resolution.Blowups.Affine.OpenDimension
 
 /-! # Local Curve Boundary Center -/
 

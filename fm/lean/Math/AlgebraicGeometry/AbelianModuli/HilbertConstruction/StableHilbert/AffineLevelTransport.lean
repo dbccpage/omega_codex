@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.stable_hilbert.AffineProjectiveTransport
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.PointGraphBounds
-import algebraic_geometry.abelian_moduli.hilbert_construction.hilbert_level.MarkedUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.intrinsic.LevelRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.StableHilbert.AffineProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.PointGraphBounds
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.HilbertLevel.MarkedUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Intrinsic.LevelRecovery
 
 /-! # Affine Level Transport -/
 

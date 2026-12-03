@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.LogPhaseMulConj
-import number_theory.ordinary_correlations.absolute_defect.DivisorTriangleHighAtScale
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.LogPhaseMulConj
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.DivisorTriangleHighAtScale
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.RegularProjectionParameter
-import geometry.surface_immersion.geometry.BoundedProjectionDirections
-import geometry.surface_immersion.whitney.EuclideanImmersionReduction
+import Geometry.SurfaceImmersion.Geometry.RegularProjectionParameter
+import Geometry.SurfaceImmersion.Geometry.BoundedProjectionDirections
+import Geometry.SurfaceImmersion.Whitney.EuclideanImmersionReduction
 
 namespace OAI
 

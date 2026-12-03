@@ -1,6 +1,6 @@
-import analysis.laughlin.exterior.PairConjugation
-import analysis.laughlin.operators.NormalOrderFour
-import analysis.laughlin.pair.Orthonormality
+import Analysis.Laughlin.Exterior.PairConjugation
+import Analysis.Laughlin.Operators.NormalOrderFour
+import Analysis.Laughlin.Pair.Orthonormality
 
 namespace OAI
 

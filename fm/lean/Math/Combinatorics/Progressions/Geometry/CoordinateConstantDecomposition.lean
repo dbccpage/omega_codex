@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Constructions.Pi
-import combinatorics.progressions.fourier.EuclideanJetTorus
+import Combinatorics.Progressions.Fourier.EuclideanJetTorus
 
 namespace OAI
 

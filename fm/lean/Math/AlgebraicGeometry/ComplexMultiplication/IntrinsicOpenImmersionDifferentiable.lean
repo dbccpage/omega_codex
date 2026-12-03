@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.OpenEmbeddingDifferentiable
-import algebraic_geometry.complex_multiplication.AnalyticIntrinsicAtlasRegular
-import algebraic_geometry.complex_points.analytic.IntrinsicOpenDifferential
+import AlgebraicGeometry.ComplexMultiplication.OpenEmbeddingDifferentiable
+import AlgebraicGeometry.ComplexMultiplication.AnalyticIntrinsicAtlasRegular
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicOpenDifferential
 
 /-! # Intrinsic Open Immersion Differentiable -/
 

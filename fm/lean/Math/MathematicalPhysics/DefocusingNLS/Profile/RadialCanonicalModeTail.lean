@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousOutgoingTail
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousOutgoingTail
 
 namespace OAI
 

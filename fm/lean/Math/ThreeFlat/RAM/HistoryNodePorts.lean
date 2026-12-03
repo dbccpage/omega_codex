@@ -1,6 +1,6 @@
-import three_flat.ram.HistoryStageRoot
-import three_flat.ram.PhysicalInputPhases
-import three_flat.ram.HeaderScanProcedure
+import ThreeFlat.RAM.HistoryStageRoot
+import ThreeFlat.RAM.PhysicalInputPhases
+import ThreeFlat.RAM.HeaderScanProcedure
 
 namespace OAI
 /-! # Indexed old half-ports of a selected chronology node -/

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.CounterpartNormalizationBoundTemplates
+import NumberTheory.Ostmann.Construction.CounterpartNormalizationBoundTemplates
 
 namespace OAI
 

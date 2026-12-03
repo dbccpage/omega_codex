@@ -1,5 +1,5 @@
-import probability.sle.geometry.CompleteAccessGuide
-import probability.sle.geometry.WaypointCrosscutSides
+import Probability.SLE.Geometry.CompleteAccessGuide
+import Probability.SLE.Geometry.WaypointCrosscutSides
 
 namespace OAI
 

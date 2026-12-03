@@ -1,4 +1,4 @@
-import combinatorics.sunflower.Tensor
+import Combinatorics.Sunflower.Tensor
 import Mathlib.Analysis.Complex.Basic
 
 /-! A local matrix may be chosen by a symbol at the same site. A symbol carried

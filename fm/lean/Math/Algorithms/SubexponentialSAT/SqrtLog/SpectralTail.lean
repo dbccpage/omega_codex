@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.SpectralBinomial
-import algorithms.subexponential_sat.subexp.SpectralRank
-import algorithms.subexponential_sat.subexp.TailInterval
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.SpectralBinomial
+import Algorithms.SubexponentialSAT.Subexp.SpectralRank
+import Algorithms.SubexponentialSAT.Subexp.TailInterval
 
 namespace OAI.Algorithms
 

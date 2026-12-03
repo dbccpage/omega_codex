@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalTallyRAMBroadcast
+import Computability.BorderVNP.DiagonalTallyRAMBroadcast
 import Mathlib.Data.List.SplitLengths
 
 /-! # The mode bit, auxiliary bits and subtotal fields in a common transmission header

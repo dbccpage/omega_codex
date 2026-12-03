@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.hecke.PrimeDyadic
-import number_theory.dirichlet_l.prime_counting.IdealPrimeMass
+import NumberTheory.DirichletL.Hecke.PrimeDyadic
+import NumberTheory.DirichletL.PrimeCounting.IdealPrimeMass
 
 namespace OAI
 

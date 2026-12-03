@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.CharacterFullPrimeCells
-import number_theory.ostmann.construction.ConstructedCharacterCells
-import number_theory.ostmann.construction.SelectedAnchorDiagonalSplit
+import NumberTheory.Ostmann.Characters.CharacterFullPrimeCells
+import NumberTheory.Ostmann.Construction.ConstructedCharacterCells
+import NumberTheory.Ostmann.Construction.SelectedAnchorDiagonalSplit
 
 namespace OAI
 

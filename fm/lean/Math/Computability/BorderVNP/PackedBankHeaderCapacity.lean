@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedBankCharges
+import Computability.BorderVNP.PackedBankCharges
 
 /-! # Word magnitudes in a bounded seed-site bank
 

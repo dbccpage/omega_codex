@@ -1,7 +1,7 @@
-import hierarchy.DescentObservedTreeSocketKey
-import hierarchy.DescentMeasuredTreeAbsent
-import hierarchy.DescentReachedRootRows
-import hierarchy.DescentObservedTreeRange
+import Hierarchy.DescentObservedTreeSocketKey
+import Hierarchy.DescentMeasuredTreeAbsent
+import Hierarchy.DescentReachedRootRows
+import Hierarchy.DescentObservedTreeRange
 
 namespace OAI
 /-! The observed fallback tuple with the reached grain count at unoccupied exceptional-tree node slots. -/

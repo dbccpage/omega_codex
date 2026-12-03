@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.PoweredDualQuotients
-import algebraic_geometry.abelian_scheme.central_action.QuotientPoincareDescent
+import AlgebraicGeometry.AbelianScheme.CentralAction.PoweredDualQuotients
+import AlgebraicGeometry.AbelianScheme.CentralAction.QuotientPoincareDescent
 
 /-! # Powered Side Finite -/
 

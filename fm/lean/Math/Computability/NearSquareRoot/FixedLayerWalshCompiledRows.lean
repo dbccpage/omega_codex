@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedLayerWalshCompilerFor
+import Computability.NearSquareRoot.FixedLayerWalshCompilerFor
 
 /-! # The full effective Walsh row branch from physical routing instructions
 

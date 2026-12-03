@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.CanonicalLongNormalization
-import number_theory.dirichlet_l.descent.CanonicalPunctureMaskEnergy
-import number_theory.dirichlet_l.descent.CompletedReopening
+import NumberTheory.DirichletL.Descent.CanonicalLongNormalization
+import NumberTheory.DirichletL.Descent.CanonicalPunctureMaskEnergy
+import NumberTheory.DirichletL.Descent.CompletedReopening
 
 namespace OAI
 

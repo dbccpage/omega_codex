@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.RequestRAMScan
+import Optimization.LinearProgramming.Compression.RequestRAMScan
 
 /-! Normal packed input and complete scalar-machine trace for the reduced basis scan. -/
 namespace OAI

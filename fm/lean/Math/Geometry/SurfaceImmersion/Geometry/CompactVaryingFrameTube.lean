@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.VaryingFramedCurveTube
+import Geometry.SurfaceImmersion.Whitney.VaryingFramedCurveTube
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 namespace OAI

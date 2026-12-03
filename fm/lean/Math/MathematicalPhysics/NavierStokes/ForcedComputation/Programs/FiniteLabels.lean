@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.FiniteRecorder
-import mathematical_physics.navier_stokes.forced_computation.programs.GappedSeparation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.FiniteRecorder
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.GappedSeparation
 
 namespace OAI
 

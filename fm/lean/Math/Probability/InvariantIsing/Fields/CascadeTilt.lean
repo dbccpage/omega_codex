@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.CascadeMarking
-import probability.ising_perceptron.RetainedDisplacement
+import Probability.InvariantIsing.Fields.CascadeMarking
+import Probability.IsingPerceptron.RetainedDisplacement
 
 namespace OAI
 

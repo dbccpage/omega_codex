@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FastCoefficientOperationBounds
-import combinatorics.progressions.linear.RationalSpanDerivativeSystem
+import Combinatorics.Progressions.Estimates.FastCoefficientOperationBounds
+import Combinatorics.Progressions.Linear.RationalSpanDerivativeSystem
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszTruncation
-import number_theory.ostmann.zero_density.RieszLeftEstimate
+import NumberTheory.Ostmann.ZeroDensity.RieszTruncation
+import NumberTheory.Ostmann.ZeroDensity.RieszLeftEstimate
 
 namespace OAI
 

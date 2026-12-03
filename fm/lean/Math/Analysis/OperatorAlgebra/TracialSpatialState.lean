@@ -1,5 +1,5 @@
-import analysis.operator_algebra.TracialSpatialUnitaryState
-import analysis.pure_infiniteness.UnitarySpanEquality
+import Analysis.OperatorAlgebra.TracialSpatialUnitaryState
+import Analysis.PureInfiniteness.UnitarySpanEquality
 
 namespace OAI
 

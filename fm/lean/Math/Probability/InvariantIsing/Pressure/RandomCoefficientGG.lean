@@ -1,7 +1,7 @@
-import probability.invariant_ising.pressure.RandomCoefficientIBP
-import probability.invariant_ising.arrays.ReplicaCovariance
-import probability.invariant_ising.core.GGErrorAlgebra
-import probability.ising_perceptron.JointGGClosure
+import Probability.InvariantIsing.Pressure.RandomCoefficientIBP
+import Probability.InvariantIsing.Arrays.ReplicaCovariance
+import Probability.InvariantIsing.Core.GGErrorAlgebra
+import Probability.IsingPerceptron.JointGGClosure
 
 namespace OAI
 

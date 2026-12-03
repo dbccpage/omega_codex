@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.LocalUniformConvexity
+import Geometry.SurfaceImmersion.Geometry.LocalUniformConvexity
 
 namespace OAI
 

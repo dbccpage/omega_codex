@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.cascade.Coordinates
+import Probability.SphericalField.Cascade.Coordinates
 
 namespace OAI
 

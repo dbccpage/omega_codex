@@ -1,4 +1,4 @@
-import computability.border_vnp.BranchIncidenceCount
+import Computability.BorderVNP.BranchIncidenceCount
 
 /-! # Field size for simultaneous incidence exclusions
 

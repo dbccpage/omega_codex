@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.filtered.BoundarySections
-import algebraic_geometry.comparison.betti.StalkClosedLiftCriterion
-import algebraic_geometry.comparison.betti.module.SheafStalkQuasiIso
+import AlgebraicGeometry.Comparison.Betti.Filtered.BoundarySections
+import AlgebraicGeometry.Comparison.Betti.StalkClosedLiftCriterion
+import AlgebraicGeometry.Comparison.Betti.Module.SheafStalkQuasiIso
 
 /-! # Comparison Zero -/
 

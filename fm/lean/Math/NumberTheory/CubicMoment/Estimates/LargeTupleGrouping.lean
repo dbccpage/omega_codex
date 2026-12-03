@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.LargeTupleExponents
+import NumberTheory.CubicMoment.Estimates.LargeTupleExponents
 
 namespace OAI
 

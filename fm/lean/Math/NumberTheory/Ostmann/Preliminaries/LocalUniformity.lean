@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.CollisionScale
+import NumberTheory.Ostmann.Preliminaries.CollisionScale
 
 namespace OAI
 

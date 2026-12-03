@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.PatchCoverData
+import Geometry.RCD.Coordinates.PatchCoverData
 import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
-import geometry.rcd.coordinates.FrozenJetTransport
+import Geometry.RCD.Coordinates.FrozenJetTransport
 
 namespace OAI
 

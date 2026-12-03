@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingResidueTests
+import NumberTheory.Ostmann.Arithmetic.MovingResidueTests
 
 namespace OAI
 

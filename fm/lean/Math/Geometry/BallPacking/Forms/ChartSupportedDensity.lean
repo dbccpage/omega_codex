@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.forms.FixedSpatialIntegral
+import Geometry.BallPacking.Forms.FixedSpatialIntegral
 
 namespace OAI
 

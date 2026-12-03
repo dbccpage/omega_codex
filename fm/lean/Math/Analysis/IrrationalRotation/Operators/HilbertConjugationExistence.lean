@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.operators.Conjugation
+import Analysis.IrrationalRotation.Operators.Conjugation
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

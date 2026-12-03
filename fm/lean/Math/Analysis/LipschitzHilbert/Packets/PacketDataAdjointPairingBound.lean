@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceAdjointPairingBound
-import analysis.lipschitz_hilbert.packets.PacketDataAdjoint
+import Analysis.LipschitzHilbert.Trees.SourceAdjointPairingBound
+import Analysis.LipschitzHilbert.Packets.PacketDataAdjoint
 
 namespace OAI
 

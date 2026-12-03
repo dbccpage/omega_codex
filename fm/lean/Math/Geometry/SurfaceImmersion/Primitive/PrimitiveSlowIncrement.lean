@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.PrimitiveIncrementBounds
-import geometry.surface_immersion.correction.CorrectionScaleAlgebra
+import Geometry.SurfaceImmersion.Primitive.PrimitiveIncrementBounds
+import Geometry.SurfaceImmersion.Correction.CorrectionScaleAlgebra
 
 namespace OAI
 

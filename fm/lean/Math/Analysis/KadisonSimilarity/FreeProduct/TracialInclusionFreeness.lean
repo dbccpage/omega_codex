@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.free_product.SourceConjugateFreeness
-import analysis.kadison_similarity.tracial.ConstantMomentTransport
-import analysis.kadison_similarity.tracial.GNSSeparableTransport
-import analysis.kadison_similarity.tracial.TracialInclusionQuantization
+import Analysis.KadisonSimilarity.FreeProduct.SourceConjugateFreeness
+import Analysis.KadisonSimilarity.Tracial.ConstantMomentTransport
+import Analysis.KadisonSimilarity.Tracial.GNSSeparableTransport
+import Analysis.KadisonSimilarity.Tracial.TracialInclusionQuantization
 
 namespace OAI
 

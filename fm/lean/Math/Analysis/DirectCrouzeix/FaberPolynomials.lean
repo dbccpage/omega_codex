@@ -1,4 +1,4 @@
-import analysis.direct_crouzeix.TaylorFourier
+import Analysis.DirectCrouzeix.TaylorFourier
 
 namespace OAI
 

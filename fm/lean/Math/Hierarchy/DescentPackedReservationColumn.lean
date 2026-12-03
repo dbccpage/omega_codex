@@ -1,6 +1,6 @@
-import hierarchy.DescentShortReservationPeer
-import hierarchy.DescentPackedRotorMatrix
-import hierarchy.DescentPackedFieldGather
+import Hierarchy.DescentShortReservationPeer
+import Hierarchy.DescentPackedRotorMatrix
+import Hierarchy.DescentPackedFieldGather
 
 namespace OAI
 /-! # Native bounded per-bundle rotor output coordinates from previous neighbor and ticket fields -/

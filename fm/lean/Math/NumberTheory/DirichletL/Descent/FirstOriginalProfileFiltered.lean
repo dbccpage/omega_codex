@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.descent.FirstOriginalProfileUniform
-import number_theory.dirichlet_l.descent.FirstGlobalPush
+import NumberTheory.DirichletL.Descent.FirstOriginalProfileUniform
+import NumberTheory.DirichletL.Descent.FirstGlobalPush
 
 namespace OAI
 

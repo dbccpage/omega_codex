@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.PriceBlowup
-import linear_algebra.spectral_books.TangentFlat
+import LinearAlgebra.SpectralBooks.PriceBlowup
+import LinearAlgebra.SpectralBooks.TangentFlat
 
 /-!
 # Spectral axis rigidity in a CAT(0) extension

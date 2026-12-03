@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CrudeNumericalWordSum
-import number_theory.two_point.bounds.PaddingResidueEvent
+import NumberTheory.TwoPoint.Bounds.CrudeNumericalWordSum
+import NumberTheory.TwoPoint.Bounds.PaddingResidueEvent
 
 namespace OAI
 

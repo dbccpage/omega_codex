@@ -1,4 +1,4 @@
-import probability.lattice_passage.Paths
+import Probability.LatticePassage.Paths
 import Mathlib.Probability.Distributions.Exponential
 import Mathlib.Probability.ProductMeasure
 import Mathlib.Algebra.Order.Algebra

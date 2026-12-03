@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.local.IntegralDetection
-import algebraic_geometry.hodge_conjecture.cm_extraction.IntegralCoordinates
+import RepresentationTheory.Theta.Geometric.Local.IntegralDetection
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IntegralCoordinates
 
 /-! # Matrix Lattice -/
 

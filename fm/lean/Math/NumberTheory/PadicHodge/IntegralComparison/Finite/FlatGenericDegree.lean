@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.FiniteFlatChartModule
-import algebraic_geometry.sheaf_cohomology.projective.NormalAffineGenericRank
-import algebraic_geometry.sheaf_cohomology.projective.DominantResidueDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiniteFlatChartModule
+import AlgebraicGeometry.SheafCohomology.Projective.NormalAffineGenericRank
+import AlgebraicGeometry.SheafCohomology.Projective.DominantResidueDegree
 
 /-! # Flat Generic Degree -/
 

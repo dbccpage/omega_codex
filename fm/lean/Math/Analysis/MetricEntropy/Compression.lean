@@ -1,8 +1,8 @@
-import analysis.metric_entropy.ProfilePivots
-import analysis.metric_entropy.ProfileMixtures
-import analysis.metric_entropy.CompressionDecoder
-import analysis.metric_entropy.GroupedWeights
-import analysis.metric_entropy.SignedCompression
+import Analysis.MetricEntropy.ProfilePivots
+import Analysis.MetricEntropy.ProfileMixtures
+import Analysis.MetricEntropy.CompressionDecoder
+import Analysis.MetricEntropy.GroupedWeights
+import Analysis.MetricEntropy.SignedCompression
 
 namespace OAI
 

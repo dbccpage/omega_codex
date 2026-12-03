@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.MixedGramL1
+import Geometry.RCD.Harmonic.MixedGramL1
 
 namespace OAI
 

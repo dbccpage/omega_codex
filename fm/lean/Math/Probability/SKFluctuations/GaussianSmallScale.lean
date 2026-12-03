@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ScalarFullOriginMarginality
+import Probability.SKFluctuations.ScalarFullOriginMarginality
 
 namespace OAI
 

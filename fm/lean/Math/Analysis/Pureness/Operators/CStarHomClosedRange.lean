@@ -1,4 +1,4 @@
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
 import Mathlib.Analysis.CStarAlgebra.Hom
 import Mathlib.RingTheory.TwoSidedIdeal.Kernel
 import Mathlib.RingTheory.Congruence.Hom

@@ -1,5 +1,5 @@
-import geometry.surface_immersion.primitive.AtlasJetProfiles
-import geometry.surface_immersion.geometry.CompactCompositionPrefix
+import Geometry.SurfaceImmersion.Primitive.AtlasJetProfiles
+import Geometry.SurfaceImmersion.Geometry.CompactCompositionPrefix
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalRefreshBranches
+import ThreeFlat.Diagonal.PhysicalRefreshBranches
 
 namespace OAI
 /-! # The decoded canonical histogram is the numeric publisher's count array -/

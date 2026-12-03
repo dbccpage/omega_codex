@@ -1,6 +1,6 @@
-import computability.border_vnp.TeamTapeInputEntry
-import computability.vpvnp.RAMTapeSuccessorFields
-import computability.vpvnp.RAMTapeISAPorts
+import Computability.BorderVNP.TeamTapeInputEntry
+import Computability.VPVNP.RAMTapeSuccessorFields
+import Computability.VPVNP.RAMTapeISAPorts
 
 /-! # Loading the fixed public operands from the team literal
 

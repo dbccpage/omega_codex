@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalDatedScanBefore
-import hierarchy.DescentTerminalObservedRoster
+import Hierarchy.DescentTerminalDatedScanBefore
+import Hierarchy.DescentTerminalObservedRoster
 
 namespace OAI
 /-! # The actual actor, signed cable, and peer rows at the last reset's exit -/

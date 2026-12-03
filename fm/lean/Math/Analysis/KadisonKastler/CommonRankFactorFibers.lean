@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CommonModelFactorFibers
-import analysis.kadison_kastler.CommonRankSourceModel
+import Analysis.KadisonKastler.CommonModelFactorFibers
+import Analysis.KadisonKastler.CommonRankSourceModel
 
 namespace OAI
 

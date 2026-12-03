@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedCheckedGeometry
-import computability.border_vnp.ShortenPublicPopulationBudget
+import Computability.BorderVNP.PackedCheckedGeometry
+import Computability.BorderVNP.ShortenPublicPopulationBudget
 
 /-! # Uniform sparse cost of the complete checked successor
 

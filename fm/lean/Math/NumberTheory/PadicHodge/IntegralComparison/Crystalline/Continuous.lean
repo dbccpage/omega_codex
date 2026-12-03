@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Lifts
-import number_theory.padic_hodge.integral_comparison.SiteLifts
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Lifts
+import NumberTheory.PadicHodge.IntegralComparison.SiteLifts
 
 /-! # Continuous -/
 

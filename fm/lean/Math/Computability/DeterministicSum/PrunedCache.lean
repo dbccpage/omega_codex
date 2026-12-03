@@ -1,6 +1,6 @@
 import Mathlib
-import computability.deterministic_sum.CacheRows
-import computability.deterministic_sum.PrunedProgram
+import Computability.DeterministicSum.CacheRows
+import Computability.DeterministicSum.PrunedProgram
 
 namespace OAI
 

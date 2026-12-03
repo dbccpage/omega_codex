@@ -1,4 +1,4 @@
-import dynamics.standard_map.ArrayLimitSupport
+import Dynamics.StandardMap.ArrayLimitSupport
 
 namespace OAI
 

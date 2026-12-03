@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellAddressRead
+import Computability.BorderVNP.PackedCellAddressRead
 
 /-! # Viewing one cell's physical wire inputs as a network assignment
 

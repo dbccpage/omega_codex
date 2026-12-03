@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.TokenSlot
-import number_theory.ordinary_correlations.high_trace.UntaggedEdgeCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.TokenSlot
+import NumberTheory.OrdinaryCorrelations.HighTrace.UntaggedEdgeCode
 
 namespace OAI
 

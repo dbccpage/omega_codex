@@ -1,4 +1,4 @@
-import geometry.complex_bundle.Grassmann
+import Geometry.ComplexBundle.Grassmann
 import Mathlib.Geometry.Manifold.IsManifold.Basic
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.Topology.Compactness.Lindelof

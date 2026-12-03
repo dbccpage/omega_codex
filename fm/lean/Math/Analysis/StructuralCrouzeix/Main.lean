@@ -1,8 +1,8 @@
-import analysis.structural_crouzeix.OptimizerAssembly
-import analysis.structural_crouzeix.SharedMaximum
-import analysis.structural_crouzeix.ClosedSide
-import analysis.structural_crouzeix.OrientBoundary
-import analysis.structural_crouzeix.ExteriorSupport
+import Analysis.StructuralCrouzeix.OptimizerAssembly
+import Analysis.StructuralCrouzeix.SharedMaximum
+import Analysis.StructuralCrouzeix.ClosedSide
+import Analysis.StructuralCrouzeix.OrientBoundary
+import Analysis.StructuralCrouzeix.ExteriorSupport
 
 namespace OAI
 

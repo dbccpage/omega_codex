@@ -1,7 +1,7 @@
-import three_flat.ram.NavigationNodeFields
-import three_flat.ram.HeaderScanProcedure
-import three_flat.ram.MotifRows
-import three_flat.ram.NextStage
+import ThreeFlat.RAM.NavigationNodeFields
+import ThreeFlat.RAM.HeaderScanProcedure
+import ThreeFlat.RAM.MotifRows
+import ThreeFlat.RAM.NextStage
 
 namespace OAI
 /-! # Native chronological node header, expression code, and two-column publisher -/

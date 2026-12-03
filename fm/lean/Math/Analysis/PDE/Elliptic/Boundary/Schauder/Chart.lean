@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.schauder.Coefficient
+import Analysis.PDE.Elliptic.Boundary.Schauder.Coefficient
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

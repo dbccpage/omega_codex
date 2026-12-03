@@ -1,5 +1,5 @@
-import computability.border_vnp.ParseBatchSort
-import computability.border_vnp.TeamSorting
+import Computability.BorderVNP.ParseBatchSort
+import Computability.BorderVNP.TeamSorting
 
 /-!
 # Correctness, multiplicity and size of the bit-record sort

@@ -1,6 +1,6 @@
-import probability.sle.StoppedMeasures
-import probability.sle.geometry.GeometricTubeSupport
-import probability.sle.gauge.VaryingPassageEvents
+import Probability.SLE.StoppedMeasures
+import Probability.SLE.Geometry.GeometricTubeSupport
+import Probability.SLE.Gauge.VaryingPassageEvents
 
 namespace OAI
 

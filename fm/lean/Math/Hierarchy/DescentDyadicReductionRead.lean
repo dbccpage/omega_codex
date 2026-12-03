@@ -1,4 +1,4 @@
-import hierarchy.DescentDyadicReductionLayout
+import Hierarchy.DescentDyadicReductionLayout
 
 namespace OAI
 /-! # The physical packed result after a pair of predecessor sites is replaced by its parent -/

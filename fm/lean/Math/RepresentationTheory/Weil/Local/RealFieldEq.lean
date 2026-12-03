@@ -1,7 +1,7 @@
-import representation_theory.weil.local.FieldCoordinates
-import representation_theory.weil.local.FieldFourier
-import representation_theory.weil.local.ArchimedeanNorm
-import representation_theory.weil.local.RealPower
+import RepresentationTheory.Weil.Local.FieldCoordinates
+import RepresentationTheory.Weil.Local.FieldFourier
+import RepresentationTheory.Weil.Local.ArchimedeanNorm
+import RepresentationTheory.Weil.Local.RealPower
 
 /-! # Real Field Eq -/
 

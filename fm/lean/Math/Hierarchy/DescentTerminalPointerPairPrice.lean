@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalPointerPair
-import hierarchy.DescentTerminalPointerPrice
+import Hierarchy.DescentTerminalPointerPair
+import Hierarchy.DescentTerminalPointerPrice
 
 namespace OAI
 /-! # Code size and clocks for both terminal argument banks on the actual prior-memory layout -/

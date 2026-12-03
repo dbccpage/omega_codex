@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.algebras.SimpleModule
+import Algebra.AuslanderReiten.Algebras.SimpleModule
 import Mathlib.Algebra.Module.Opposite
 
 namespace OAI

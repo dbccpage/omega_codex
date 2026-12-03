@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DescriptorPairBudget
-import measure_theory.falconer.geometry.NormalizedDescriptorFamily
+import MeasureTheory.Falconer.Estimates.DescriptorPairBudget
+import MeasureTheory.Falconer.Geometry.NormalizedDescriptorFamily
 
 namespace OAI
 

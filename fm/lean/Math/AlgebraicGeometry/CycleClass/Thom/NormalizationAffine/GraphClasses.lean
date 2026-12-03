@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normalization_affine.DivisorGysin
-import algebraic_geometry.cycle_class.thom.normalization.ParentCoordinates
+import AlgebraicGeometry.CycleClass.Thom.NormalizationAffine.DivisorGysin
+import AlgebraicGeometry.CycleClass.Thom.Normalization.ParentCoordinates
 
 /-! # Graph Classes -/
 

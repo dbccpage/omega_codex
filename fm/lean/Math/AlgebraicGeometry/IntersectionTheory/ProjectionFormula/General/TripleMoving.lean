@@ -1,6 +1,6 @@
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowMoving
-import algebraic_geometry.intersection_theory.projection_formula.finite.ClosedComponents
-import algebraic_geometry.intersection_theory.projection_formula.proper.TripleCycles
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Finite.ClosedComponents
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Proper.TripleCycles
 
 /-! # Triple Moving -/
 

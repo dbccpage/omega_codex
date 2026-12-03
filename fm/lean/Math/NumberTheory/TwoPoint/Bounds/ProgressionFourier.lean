@@ -1,4 +1,4 @@
-import number_theory.two_point.PublishedInputs
+import NumberTheory.TwoPoint.PublishedInputs
 import Mathlib.Analysis.Fourier.ZMod
 
 namespace OAI

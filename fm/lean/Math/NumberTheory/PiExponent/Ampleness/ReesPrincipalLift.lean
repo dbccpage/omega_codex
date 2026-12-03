@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.ReesExceptional
+import NumberTheory.PiExponent.Ampleness.ReesExceptional
 
 namespace OAI
 

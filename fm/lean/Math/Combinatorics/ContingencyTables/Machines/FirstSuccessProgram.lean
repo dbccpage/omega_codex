@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.machines.ListWordProgram
-import combinatorics.contingency_tables.machines.FiniteWordRejection
+import Combinatorics.ContingencyTables.Machines.ListWordProgram
+import Combinatorics.ContingencyTables.Machines.FiniteWordRejection
 
 namespace OAI
 

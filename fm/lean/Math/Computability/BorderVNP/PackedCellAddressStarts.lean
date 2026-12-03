@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedCellAddressPhysical
+import Computability.BorderVNP.PackedCellAddressPhysical
 
 /-! # Public prefix words are the compact absolute bank addresses -/
 

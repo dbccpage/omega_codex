@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactKernelLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactKernelLimit
 import Mathlib.Order.Filter.AtTopBot.CountablyGenerated
 
 namespace OAI

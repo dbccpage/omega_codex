@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.AmbientSymbols
+import MeasureTheory.Falconer.Fourier.AmbientSymbols
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 
 namespace OAI

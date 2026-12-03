@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.endomorphism.FiniteSumEuler
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreeIs
-import number_theory.padic_hodge.integral_comparison.endomorphism.DegreePolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.FiniteSumEuler
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreeIs
+import NumberTheory.PadicHodge.IntegralComparison.Endomorphism.DegreePolynomial
 
 /-! # Finite Sum Degree -/
 

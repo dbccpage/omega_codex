@@ -1,7 +1,7 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.SingularBoundary
-import algebraic_geometry.divisor_class.chern.singular.Gamma
-import algebraic_geometry.divisor_class.chern.FlasqueCechCoefficients
-import algebraic_geometry.divisor_class.chern.IntegralCechSheaf
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.SingularBoundary
+import AlgebraicGeometry.DivisorClass.Chern.Singular.Gamma
+import AlgebraicGeometry.DivisorClass.Chern.FlasqueCechCoefficients
+import AlgebraicGeometry.DivisorClass.Chern.IntegralCechSheaf
 
 /-! # Descent Cohomology -/
 

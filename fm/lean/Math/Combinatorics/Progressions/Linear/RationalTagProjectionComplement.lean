@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.FullTaggedRationalRetraction
-import combinatorics.progressions.sampling.RealMatrixSpecifiedGrid
+import Combinatorics.Progressions.Estimates.FullTaggedRationalRetraction
+import Combinatorics.Progressions.Sampling.RealMatrixSpecifiedGrid
 
 namespace OAI
 

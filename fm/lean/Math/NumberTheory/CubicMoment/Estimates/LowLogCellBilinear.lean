@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.LogCellMajorant
-import number_theory.cubic_moment.estimates.LowThinBilinear
+import NumberTheory.CubicMoment.Estimates.LogCellMajorant
+import NumberTheory.CubicMoment.Estimates.LowThinBilinear
 
 namespace OAI
 

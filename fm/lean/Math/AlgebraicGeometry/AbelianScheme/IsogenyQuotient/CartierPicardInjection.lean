@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.PicardHomomorphism
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterLineFaithfulness
-import algebraic_geometry.picard.homomorphisms.GeometricSheafification
+import AlgebraicGeometry.AbelianScheme.CartierDuality.PicardHomomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterLineFaithfulness
+import AlgebraicGeometry.Picard.Homomorphisms.GeometricSheafification
 
 /-! # Cartier Picard Injection -/
 

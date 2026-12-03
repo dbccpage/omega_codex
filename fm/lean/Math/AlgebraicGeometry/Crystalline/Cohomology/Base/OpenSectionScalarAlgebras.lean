@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.base_affine.ReductionRing
-import algebraic_geometry.crystalline.cohomology.DeRhamPullbackTo
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.ReductionRing
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamPullbackTo
 
 /-! # Open Section Scalar Algebras -/
 

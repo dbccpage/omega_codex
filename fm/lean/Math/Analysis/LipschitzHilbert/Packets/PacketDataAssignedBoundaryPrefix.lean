@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedPhysical
-import analysis.lipschitz_hilbert.packets.PacketDataScaleGeometry
-import analysis.lipschitz_hilbert.packets.PacketDataAssignedModelInterval
-import analysis.lipschitz_hilbert.packets.SourceBoundaryPacketRegroup
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedPhysical
+import Analysis.LipschitzHilbert.Packets.PacketDataScaleGeometry
+import Analysis.LipschitzHilbert.Packets.PacketDataAssignedModelInterval
+import Analysis.LipschitzHilbert.Packets.SourceBoundaryPacketRegroup
 
 namespace OAI
 

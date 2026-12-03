@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.many_body.OccupationSector
-import mathematical_physics.continuum_coulomb.many_body.FockTensorCompression
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.OccupationSector
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FockTensorCompression
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_prescribed.PairRelation
-import algebraic_geometry.pel_moduli.integral_model.family.PointEq
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPrescribed.PairRelation
+import AlgebraicGeometry.PELModuli.IntegralModel.Family.PointEq
 
 /-! # Multiplication Relation -/
 

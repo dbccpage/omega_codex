@@ -1,5 +1,5 @@
-import probability.free_ising.trees.CoordinateResponse
-import probability.free_ising.trees.LeafCovariance
+import Probability.FreeIsing.Trees.CoordinateResponse
+import Probability.FreeIsing.Trees.LeafCovariance
 
 namespace OAI
 

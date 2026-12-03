@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.SchwartzCovectorField
-import algebraic_geometry.divisor_class.chern.compact.SchwartzGradient
+import AlgebraicGeometry.DivisorClass.Chern.SchwartzCovectorField
+import AlgebraicGeometry.DivisorClass.Chern.Compact.SchwartzGradient
 
 /-! # Schwartz Covector Gradient -/
 

@@ -1,5 +1,5 @@
-import mathematical_physics.rapid_forcing.SyntaxComputable
-import mathematical_physics.rapid_forcing.JetControl
+import MathematicalPhysics.RapidForcing.SyntaxComputable
+import MathematicalPhysics.RapidForcing.JetControl
 
 namespace OAI
 

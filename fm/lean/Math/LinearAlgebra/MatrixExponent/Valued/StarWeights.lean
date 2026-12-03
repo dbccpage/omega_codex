@@ -1,11 +1,11 @@
-import linear_algebra.matrix_exponent.valued.Extension
-import linear_algebra.tensor_spectrum.TagGrowth
+import LinearAlgebra.MatrixExponent.Valued.Extension
+import LinearAlgebra.TensorSpectrum.TagGrowth
 import Mathlib.LinearAlgebra.Lagrange
-import linear_algebra.matrix_exponent.spectral.Placements
+import LinearAlgebra.MatrixExponent.Spectral.Placements
 import Mathlib.Algebra.Algebra.Tower
 import Mathlib.RingTheory.Valuation.Basic
 import Mathlib.LinearAlgebra.Dual.Lemmas
-import linear_algebra.matrix_exponent.prices.motion.TreePrice
+import LinearAlgebra.MatrixExponent.Prices.Motion.TreePrice
 
 /-! # Evaluating tensor prices on coordinate arrays -/
 

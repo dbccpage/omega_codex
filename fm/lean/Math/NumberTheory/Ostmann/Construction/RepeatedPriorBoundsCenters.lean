@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialSourceChoice
-import number_theory.ostmann.construction.NominalCenterSelectionRanges
-import number_theory.ostmann.construction.RepeatedPriorBoundsScales
+import NumberTheory.Ostmann.Construction.InitialSourceChoice
+import NumberTheory.Ostmann.Construction.NominalCenterSelectionRanges
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsScales
 
 namespace OAI
 

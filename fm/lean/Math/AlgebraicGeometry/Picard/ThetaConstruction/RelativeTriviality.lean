@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.RelativeZeroCharts
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal.BundleNormalization
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeZeroCharts
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Universal.BundleNormalization
 
 /-! # Relative Triviality -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_variety.Products
-import algebraic_geometry.hodge_conjecture.cm_reduction.Definitions
-import algebraic_geometry.complex_multiplication.cm.KnownRealization
+import AlgebraicGeometry.HodgeConjecture.CMVariety.Products
+import AlgebraicGeometry.HodgeConjecture.CMReduction.Definitions
+import AlgebraicGeometry.ComplexMultiplication.CM.KnownRealization
 
 /-! # Switch Of -/
 

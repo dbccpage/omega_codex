@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.LiteralCechPullbackClasses
-import algebraic_geometry.abelian_moduli.reference_family.StructurePullback
-import algebraic_geometry.abelian_moduli.reference_family.inverse.ImageCechCover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LiteralCechPullbackClasses
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.StructurePullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Inverse.ImageCechCover
 
 /-! # Structure Cech Pullback Data -/
 

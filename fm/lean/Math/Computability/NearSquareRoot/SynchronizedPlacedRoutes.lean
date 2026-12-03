@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedRoutedWalsh
-import computability.near_square_root.SynchronizedRoutingEmbedding
-import computability.near_square_root.SynchronizedPlacedMatching
+import Computability.NearSquareRoot.SynchronizedRoutedWalsh
+import Computability.NearSquareRoot.SynchronizedRoutingEmbedding
+import Computability.NearSquareRoot.SynchronizedPlacedMatching
 
 /-! # Eight-slot lowering of a placed batch butterfly
 

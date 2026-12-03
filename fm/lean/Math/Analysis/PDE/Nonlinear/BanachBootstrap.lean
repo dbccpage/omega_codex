@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.LocalBootstrap
-import analysis.pde.nonlinear.BanachJet
+import Analysis.PDE.Nonlinear.LocalBootstrap
+import Analysis.PDE.Nonlinear.BanachJet
 
 /-! A genuine closed-domain Hölder jet solving the Moore equation is C³ inside. -/
 

@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.row_completion.PolynomialHeight
-import number_theory.dirichlet_l.cubic_sieve.DensityBudgets
+import NumberTheory.DirichletL.RowCompletion.PolynomialHeight
+import NumberTheory.DirichletL.CubicSieve.DensityBudgets
 
 namespace OAI
 

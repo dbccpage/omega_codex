@@ -1,8 +1,8 @@
-import hierarchy.CheapISAHostClock
-import hierarchy.DescentFixedISATariff
-import hierarchy.DescentOpenStageCount
-import hierarchy.DescentTerminalChartScale
-import hierarchy.Catalyst
+import Hierarchy.CheapISAHostClock
+import Hierarchy.DescentFixedISATariff
+import Hierarchy.DescentOpenStageCount
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.Catalyst
 
 namespace OAI
 /-! # Physical instruction, register and time widths from the terminal host bill -/

@@ -1,6 +1,6 @@
-import probability.sle.mass.LevelStoppingMeasures
-import probability.sle.mass.LevelCurrentTests
-import probability.sle.mass.LevelConditionalMean
+import Probability.SLE.Mass.LevelStoppingMeasures
+import Probability.SLE.Mass.LevelCurrentTests
+import Probability.SLE.Mass.LevelConditionalMean
 
 namespace OAI
 

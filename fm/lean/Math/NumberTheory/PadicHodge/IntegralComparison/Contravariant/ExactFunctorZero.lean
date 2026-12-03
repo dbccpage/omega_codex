@@ -1,6 +1,6 @@
 import Mathlib.CategoryTheory.Limits.Preserves.Opposites
-import number_theory.padic_hodge.integral_comparison.contravariant.ExactFunctorComplex
-import number_theory.padic_hodge.integral_comparison.contravariant.ResolutionZero
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ExactFunctorComplex
+import NumberTheory.PadicHodge.IntegralComparison.Contravariant.ResolutionZero
 
 /-! # Exact Functor Zero -/
 

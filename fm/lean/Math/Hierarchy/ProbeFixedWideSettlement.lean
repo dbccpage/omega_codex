@@ -1,14 +1,14 @@
-import hierarchy.ProbeFixedWideWordRoom
-import hierarchy.ProbeFixedWideSettlementPage
-import hierarchy.ProbeFixedCatalystClosed
-import hierarchy.ProbeFixedCatalystMarkets
-import hierarchy.ProbeFixedTerminalStock
-import hierarchy.ProbeFixedPostprocessing
-import hierarchy.ProbeFixedWideGeometry
-import hierarchy.ProtocolRAMCatalogueMount
-import hierarchy.ProtocolRAMRepairCommodity
-import hierarchy.ProtocolRAMCatalystTerminalScale
-import hierarchy.TaggedWideNativeArena
+import Hierarchy.ProbeFixedWideWordRoom
+import Hierarchy.ProbeFixedWideSettlementPage
+import Hierarchy.ProbeFixedCatalystClosed
+import Hierarchy.ProbeFixedCatalystMarkets
+import Hierarchy.ProbeFixedTerminalStock
+import Hierarchy.ProbeFixedPostprocessing
+import Hierarchy.ProbeFixedWideGeometry
+import Hierarchy.ProtocolRAMCatalogueMount
+import Hierarchy.ProtocolRAMRepairCommodity
+import Hierarchy.ProtocolRAMCatalystTerminalScale
+import Hierarchy.TaggedWideNativeArena
 
 namespace OAI
 /-! # Fixed settlement on the original public placement and its own purchased endpoint records -/

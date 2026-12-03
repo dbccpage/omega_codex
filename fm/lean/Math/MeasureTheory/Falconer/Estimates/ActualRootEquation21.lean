@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.RootEquation21
-import measure_theory.falconer.estimates.RootSupremum
+import MeasureTheory.Falconer.Estimates.RootEquation21
+import MeasureTheory.Falconer.Estimates.RootSupremum
 
 namespace OAI
 

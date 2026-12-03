@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.PositiveSuffix
-import measure_theory.falconer.geometry.BinEstimates
+import MeasureTheory.Falconer.Shells.PositiveSuffix
+import MeasureTheory.Falconer.Geometry.BinEstimates
 
 namespace OAI
 

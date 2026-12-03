@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavitySplitOverlapTest
-import probability.invariant_ising.magnetic.RestrictedFullTest
-import probability.invariant_ising.magnetic.RestrictedFullTail
+import Probability.InvariantIsing.Cavity.CavitySplitOverlapTest
+import Probability.InvariantIsing.Magnetic.RestrictedFullTest
+import Probability.InvariantIsing.Magnetic.RestrictedFullTail
 
 namespace OAI
 noncomputable section

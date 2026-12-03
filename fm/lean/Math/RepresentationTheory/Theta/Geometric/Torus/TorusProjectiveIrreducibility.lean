@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.torus.Root
-import geometry.complex_torus.riemann_projectivity.AnalyticIrreducibilityEq
-import geometry.complex_torus.riemann_projectivity.ProjectiveClosureIs
-import algebraic_geometry.complex_points.analytic.PolynomialDerivative
+import RepresentationTheory.Theta.Geometric.Torus.Root
+import Geometry.ComplexTorus.RiemannProjectivity.AnalyticIrreducibilityEq
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectiveClosureIs
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialDerivative
 
 /-! # Torus Projective Irreducibility -/
 

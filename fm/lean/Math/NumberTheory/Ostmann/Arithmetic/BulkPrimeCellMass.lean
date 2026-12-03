@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.BulkCellMixtures
-import number_theory.ostmann.arithmetic.BulkLogSliceComparison
+import NumberTheory.Ostmann.Arithmetic.BulkCellMixtures
+import NumberTheory.Ostmann.Arithmetic.BulkLogSliceComparison
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.GeometricCharacterMonomorphism
-import algebraic_geometry.abelian_scheme.cartier_duality.RelativeTorsionRank
-import algebraic_geometry.abelian_scheme.cartier_duality.FiniteGroupRankIso
-import algebraic_geometry.abelian_scheme.cartier_duality.GeometricIsomorphisms
-import algebraic_geometry.picard.homomorphisms.CanonicalDualData
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GeometricCharacterMonomorphism
+import AlgebraicGeometry.AbelianScheme.CartierDuality.RelativeTorsionRank
+import AlgebraicGeometry.AbelianScheme.CartierDuality.FiniteGroupRankIso
+import AlgebraicGeometry.AbelianScheme.CartierDuality.GeometricIsomorphisms
+import AlgebraicGeometry.Picard.Homomorphisms.CanonicalDualData
 
 /-! # Relative Iso -/
 

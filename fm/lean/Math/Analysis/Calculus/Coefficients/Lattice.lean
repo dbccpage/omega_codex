@@ -1,4 +1,4 @@
-import analysis.calculus.coefficients.Elliptic
+import Analysis.Calculus.Coefficients.Elliptic
 
 open Set Filter Metric Module
 open scoped Topology

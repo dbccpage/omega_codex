@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PointwiseSymbolBudget
-import combinatorics.progressions.dynamics.ResetFromCommonQuotient
+import Combinatorics.Progressions.Dynamics.PointwiseSymbolBudget
+import Combinatorics.Progressions.Dynamics.ResetFromCommonQuotient
 
 namespace OAI
 

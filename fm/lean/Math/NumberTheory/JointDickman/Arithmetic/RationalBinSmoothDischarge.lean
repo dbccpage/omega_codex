@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.RationalBinSmooth
-import number_theory.joint_dickman.amplification.BinJointEventsDischarge
+import NumberTheory.JointDickman.Arithmetic.RationalBinSmooth
+import NumberTheory.JointDickman.Amplification.BinJointEventsDischarge
 
 namespace OAI
 

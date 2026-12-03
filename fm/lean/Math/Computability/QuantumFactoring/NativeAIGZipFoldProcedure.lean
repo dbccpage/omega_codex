@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.BitStackIteration
-import computability.quantum_factoring.NativeAIGAddWrapper
-import computability.quantum_factoring.NativeAIGZipFold
+import Computability.QuantumFactoring.BitStackIteration
+import Computability.QuantumFactoring.NativeAIGAddWrapper
+import Computability.QuantumFactoring.NativeAIGZipFold
 
 namespace OAI
 

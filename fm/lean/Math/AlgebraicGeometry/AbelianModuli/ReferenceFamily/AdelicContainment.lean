@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.AdelicLatticeNeighborhoods
-import algebraic_geometry.abelian_moduli.reference_family.Lattice
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AdelicLatticeNeighborhoods
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Lattice
 
 /-! # Adelic Containment -/
 

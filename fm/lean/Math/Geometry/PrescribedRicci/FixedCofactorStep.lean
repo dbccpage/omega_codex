@@ -1,10 +1,10 @@
 import Mathlib
-import geometry.prescribed_potential.DerivativeEllipticGain
-import geometry.prescribed_potential.NonlinearScale
-import geometry.prescribed_potential.NonlinearSobolevGain
-import geometry.prescribed_potential.WeakNonlinearCommutator
-import geometry.prescribed_ricci.FiniteCofactorPatch
-import geometry.prescribed_ricci.TameCofactorGain
+import Geometry.PrescribedPotential.DerivativeEllipticGain
+import Geometry.PrescribedPotential.NonlinearScale
+import Geometry.PrescribedPotential.NonlinearSobolevGain
+import Geometry.PrescribedPotential.WeakNonlinearCommutator
+import Geometry.PrescribedRicci.FiniteCofactorPatch
+import Geometry.PrescribedRicci.TameCofactorGain
 
 namespace OAI
 

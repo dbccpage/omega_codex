@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.FunctionalComposition
-import analysis.crouzeix.PhysicalDensity
+import Analysis.Crouzeix.FunctionalComposition
+import Analysis.Crouzeix.PhysicalDensity
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.CartierPairing
-import algebraic_geometry.isogenies.neighbor_counting.OppositeCartierComparison
-import algebraic_geometry.isogenies.neighbor_counting.CompactOpposites
-import algebraic_geometry.abelian_scheme.isogeny_quotient.PairingIsoAnnihilator
+import AlgebraicGeometry.Isogenies.NeighborCounting.CartierPairing
+import AlgebraicGeometry.Isogenies.NeighborCounting.OppositeCartierComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.CompactOpposites
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PairingIsoAnnihilator
 
 /-! # Cartier Nondegeneracy -/
 

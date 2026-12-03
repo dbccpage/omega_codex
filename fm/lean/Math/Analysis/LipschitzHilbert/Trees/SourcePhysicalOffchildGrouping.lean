@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalPathAssembly
-import analysis.lipschitz_hilbert.trees.SourceOffchildRegroup
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalPathAssembly
+import Analysis.LipschitzHilbert.Trees.SourceOffchildRegroup
 
 namespace OAI
 

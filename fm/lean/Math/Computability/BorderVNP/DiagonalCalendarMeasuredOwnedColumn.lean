@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalCalendarMeasuredPreparedColumn
-import computability.border_vnp.DiagonalCalendarFundedOwnerPair
-import computability.border_vnp.DiagonalCalendarSuppliedAtRoutes
+import Computability.BorderVNP.DiagonalCalendarMeasuredPreparedColumn
+import Computability.BorderVNP.DiagonalCalendarFundedOwnerPair
+import Computability.BorderVNP.DiagonalCalendarSuppliedAtRoutes
 
 /-! # The actual owner on the packet of the measured calendar column -/
 

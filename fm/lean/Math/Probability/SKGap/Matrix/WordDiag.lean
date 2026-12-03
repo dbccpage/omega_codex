@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_gap.gaussian.DiagonalNormTail
-import probability.sk_gap.stability.WordOrdinaryAgreement
+import Probability.SKGap.Gaussian.DiagonalNormTail
+import Probability.SKGap.Stability.WordOrdinaryAgreement
 
 namespace OAI
 

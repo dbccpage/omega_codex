@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.UpperParameter
+import Analysis.BernoulliCone.UpperParameter
 
 namespace OAI
 

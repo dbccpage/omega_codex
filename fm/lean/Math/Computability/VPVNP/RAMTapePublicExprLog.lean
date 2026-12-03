@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapePublicExprLogScan
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapePublicExprLogScan
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-! # Padded word code for the public grammar logarithms
 

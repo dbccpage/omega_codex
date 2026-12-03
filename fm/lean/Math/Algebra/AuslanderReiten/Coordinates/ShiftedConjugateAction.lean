@@ -1,4 +1,4 @@
-import algebra.auslander_reiten.coordinates.ShiftedInverse
+import Algebra.AuslanderReiten.Coordinates.ShiftedInverse
 
 namespace OAI
 

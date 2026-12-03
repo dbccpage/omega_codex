@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.GradedMap
-import algebraic_geometry.divisors.line_bundles.symmetric.GradingIdeals
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.GradedMap
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.GradingIdeals
 import Mathlib.AlgebraicGeometry.ProjectiveSpectrum.Functor
 
 /-! # Scheme -/

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.smooth.PrincipalDifferentialCriterion
-import algebraic_geometry.resolution.blowups.global.PrincipalDifferentialSmoothness
-import algebraic_geometry.resolution.blowups.global.SmoothCenterBlowup
-import algebraic_geometry.resolution.blowups.locally.PrincipalRegular
+import AlgebraicGeometry.Resolution.Blowups.Smooth.PrincipalDifferentialCriterion
+import AlgebraicGeometry.Resolution.Blowups.Global.PrincipalDifferentialSmoothness
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterBlowup
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalRegular
 
 /-! # Smooth Principal Criterion -/
 

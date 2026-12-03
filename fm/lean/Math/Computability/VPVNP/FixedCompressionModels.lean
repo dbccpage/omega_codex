@@ -1,5 +1,5 @@
-import computability.vpvnp.IteratedCompression
-import computability.vpvnp.CompressorEvaluatorAdvice
+import Computability.VPVNP.IteratedCompression
+import Computability.VPVNP.CompressorEvaluatorAdvice
 
 /-!
 # One compressor and its specializations at small-circuit lengths

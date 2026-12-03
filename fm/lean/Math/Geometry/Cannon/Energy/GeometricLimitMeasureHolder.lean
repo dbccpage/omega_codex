@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.energy.GeometricRecordAnnuli
-import geometry.cannon.scalar_limits.ReciprocalPowLog
+import Geometry.Cannon.Energy.GeometricRecordAnnuli
+import Geometry.Cannon.ScalarLimits.ReciprocalPowLog
 
 namespace OAI
 

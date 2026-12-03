@@ -1,4 +1,4 @@
-import hierarchy.DescentTerminalRoleSector
+import Hierarchy.DescentTerminalRoleSector
 
 namespace OAI
 /-! # Issuing true flattened block-reference arities from the six reached primitive banks -/

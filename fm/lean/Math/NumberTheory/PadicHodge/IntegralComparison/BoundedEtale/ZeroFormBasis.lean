@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded_etale.ZeroCoordinates
-import number_theory.padic_hodge.integral_comparison.relative_crystalline.Basis
+import NumberTheory.PadicHodge.IntegralComparison.BoundedEtale.ZeroCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCrystalline.Basis
 
 /-! # Zero Form Basis -/
 

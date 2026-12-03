@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.Order.Lemmas
-import number_theory.ostmann.arithmetic.ReducedFrequencySum
+import NumberTheory.Ostmann.Arithmetic.ReducedFrequencySum
 
 namespace OAI
 

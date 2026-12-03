@@ -1,4 +1,4 @@
-import topology.coarse_assembly.ConcreteSpaces
+import Topology.CoarseAssembly.ConcreteSpaces
 import Mathlib.Topology.MetricSpace.Bounded
 
 namespace OAI

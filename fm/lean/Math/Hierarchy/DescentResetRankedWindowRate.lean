@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRankedWindowVolume
-import hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentResetRankedWindowVolume
+import Hierarchy.DescentDatedLocalScale
 
 namespace OAI
 /-! # Structural and dyadic rates of the actual ranked-window invoice -/

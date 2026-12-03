@@ -1,4 +1,4 @@
-import geometry.immersion.closed_surface.QuadraticCorrection
+import Geometry.Immersion.ClosedSurface.QuadraticCorrection
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.ScalarGreedyPorousGain
+import MeasureTheory.Falconer.Estimates.ScalarGreedyPorousGain
 
 namespace OAI
 

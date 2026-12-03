@@ -1,6 +1,6 @@
-import analysis.fourier.local_smoothing.sharpness.AnnularPacket
-import analysis.fourier.bochner_riesz.Dilation
-import analysis.fourier.local_smoothing.L2
+import Analysis.Fourier.LocalSmoothing.Sharpness.AnnularPacket
+import Analysis.Fourier.BochnerRiesz.Dilation
+import Analysis.Fourier.LocalSmoothing.L2
 
 open OAI.Analysis.Fourier.Wave
 

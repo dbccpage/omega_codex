@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.geometry.Bellman
-import combinatorics.edit_approximation.geometry.Cones
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.Bellman
+import Combinatorics.EditApproximation.Geometry.Cones
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

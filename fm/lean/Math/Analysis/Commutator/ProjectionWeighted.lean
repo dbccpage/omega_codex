@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.ProjectionPartition
+import Analysis.Commutator.ProjectionPartition
 
 namespace OAI
 

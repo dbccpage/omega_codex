@@ -1,6 +1,6 @@
-import geometry.rcd.heat.CanonicalHeatKernel
-import geometry.rcd.heat.HeatKernelRows
-import geometry.rcd.heat.GaussianHeatInput
+import Geometry.RCD.Heat.CanonicalHeatKernel
+import Geometry.RCD.Heat.HeatKernelRows
+import Geometry.RCD.Heat.GaussianHeatInput
 
 namespace OAI
 

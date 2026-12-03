@@ -1,4 +1,4 @@
-import analysis.henon_emden.MassGrowth
+import Analysis.HenonEmden.MassGrowth
 
 namespace OAI
 

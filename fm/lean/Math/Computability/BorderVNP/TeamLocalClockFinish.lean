@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamLocalClockModel
-import computability.border_vnp.TeamTapeHandoffLink
+import Computability.BorderVNP.TeamLocalClockModel
+import Computability.BorderVNP.TeamTapeHandoffLink
 
 /-!
 # Emitting and checking the computed successor frame

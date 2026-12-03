@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ParameterCharacterSourceRestriction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CharacterLineSourceSquare
-import algebraic_geometry.abelian_scheme.cartier_duality.ParameterizedCharacterLines
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ParameterCharacterSourceRestriction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CharacterLineSourceSquare
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ParameterizedCharacterLines
 
 /-! # Parameter Character Line Source -/
 

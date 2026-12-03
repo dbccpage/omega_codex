@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.RectangleCountingEnergy
+import Analysis.LipschitzHilbert.Geometry.RectangleCountingEnergy
 
 namespace OAI
 

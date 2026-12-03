@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.Eligibility
-import measure_theory.falconer.graphs.WitnessGraph
+import MeasureTheory.Falconer.Estimates.Eligibility
+import MeasureTheory.Falconer.Graphs.WitnessGraph
 
 namespace OAI
 

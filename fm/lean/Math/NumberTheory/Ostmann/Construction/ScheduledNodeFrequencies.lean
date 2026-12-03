@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledPreorderNodes
-import number_theory.ostmann.arithmetic.RecursiveFrequencySupport
+import NumberTheory.Ostmann.Construction.ScheduledPreorderNodes
+import NumberTheory.Ostmann.Arithmetic.RecursiveFrequencySupport
 
 namespace OAI
 

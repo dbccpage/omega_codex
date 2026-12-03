@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSignedPartyTariff
-import hierarchy.ProbeFixedWidePacketRates
-import hierarchy.TaggedWideMaskWord
+import Hierarchy.ProbeFixedWideSignedPartyTariff
+import Hierarchy.ProbeFixedWidePacketRates
+import Hierarchy.TaggedWideMaskWord
 
 namespace OAI
 /-! Both live party address formats fit the actual installed native word. -/

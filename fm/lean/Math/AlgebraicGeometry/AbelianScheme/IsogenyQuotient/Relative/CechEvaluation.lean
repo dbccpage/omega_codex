@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CechConstants
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CechConstants
 
 /-! # Cech Evaluation -/
 

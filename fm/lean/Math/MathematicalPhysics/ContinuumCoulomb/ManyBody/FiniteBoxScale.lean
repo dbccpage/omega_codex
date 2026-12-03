@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.many_body.FiniteBoxMatrix
-import mathematical_physics.continuum_coulomb.nuclei.SlabPolynomialResidual
-import mathematical_physics.continuum_coulomb.programs.PolynomialConstantBounds
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteBoxMatrix
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.SlabPolynomialResidual
+import MathematicalPhysics.ContinuumCoulomb.Programs.PolynomialConstantBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.ConstituentAmplitudeEnergy
-import number_theory.ostmann.construction.FinalHistoryCount
-import number_theory.ostmann.arithmetic.RecursiveFrequencySupport
+import NumberTheory.Ostmann.Construction.ConstituentAmplitudeEnergy
+import NumberTheory.Ostmann.Construction.FinalHistoryCount
+import NumberTheory.Ostmann.Arithmetic.RecursiveFrequencySupport
 
 namespace OAI
 

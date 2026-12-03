@@ -1,8 +1,8 @@
-import algebraic_geometry.crystalline.cohomology.Foundations
-import algebraic_geometry.crystalline.cohomology.HodgePullbackLe
-import number_theory.padic_hodge.period_invariants.CrystallineFrobenius
-import number_theory.padic_hodge.period_invariants.CrystallinePullback
-import number_theory.padic_hodge.geometric_comparison.SmallCrystallineCohomologyAdapter
+import AlgebraicGeometry.Crystalline.Cohomology.Foundations
+import AlgebraicGeometry.Crystalline.Cohomology.HodgePullbackLe
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineFrobenius
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallinePullback
+import NumberTheory.PadicHodge.GeometricComparison.SmallCrystallineCohomologyAdapter
 
 /-! # Good Reduction Operators -/
 

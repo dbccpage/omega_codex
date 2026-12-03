@@ -1,4 +1,4 @@
-import three_flat.diagonal.HistoryActualPieces
+import ThreeFlat.Diagonal.HistoryActualPieces
 
 namespace OAI
 /-! # The physical half-port selected by a crossing motif wire -/

@@ -1,5 +1,5 @@
-import optimization.linear_programming.bit_ram.PacketLayout
-import optimization.linear_programming.ram.Array
+import Optimization.LinearProgramming.BitRAM.PacketLayout
+import Optimization.LinearProgramming.RAM.Array
 
 /-! The concrete scalar packet writer used to initialize the binary compression service. -/
 namespace OAI

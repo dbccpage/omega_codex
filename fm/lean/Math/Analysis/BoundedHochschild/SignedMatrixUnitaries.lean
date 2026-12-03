@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.MatrixCommutants
+import Analysis.BoundedHochschild.MatrixCommutants
 
 namespace OAI
 

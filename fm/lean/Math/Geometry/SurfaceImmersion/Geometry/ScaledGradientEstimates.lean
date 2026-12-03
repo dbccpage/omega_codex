@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.GradientSeedEstimates
+import Geometry.SurfaceImmersion.Geometry.GradientSeedEstimates
 
 namespace OAI
 

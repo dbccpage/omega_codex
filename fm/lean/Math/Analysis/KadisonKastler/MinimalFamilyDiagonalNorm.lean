@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.CentralLocalizationMinimum
-import analysis.kadison_kastler.FactorOffDiagonal
+import Analysis.KadisonKastler.CentralLocalizationMinimum
+import Analysis.KadisonKastler.FactorOffDiagonal
 
 namespace OAI
 

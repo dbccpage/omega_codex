@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorWeightedStep
-import computability.vpvnp.EvaluatorBinaryMachine
+import Computability.VPVNP.EvaluatorWeightedStep
+import Computability.VPVNP.EvaluatorBinaryMachine
 
 /-!
 # Mounting the coordinate query in the monomial scheduler

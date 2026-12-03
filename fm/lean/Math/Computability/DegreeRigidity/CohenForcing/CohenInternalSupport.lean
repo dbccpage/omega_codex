@@ -1,4 +1,4 @@
-import computability.degree_rigidity.cohen_forcing.CohenCountedAntichain
+import Computability.DegreeRigidity.CohenForcing.CohenCountedAntichain
 
 namespace OAI
 

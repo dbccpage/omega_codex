@@ -1,9 +1,9 @@
-import hierarchy.DescentPrivateAbsorption
-import hierarchy.DescentPrivateStageWidths
-import hierarchy.DescentPrivateVolume
-import hierarchy.DescentBundleReentry
-import hierarchy.DescentBundleSeed
-import hierarchy.DescentScheduledBitHistory
+import Hierarchy.DescentPrivateAbsorption
+import Hierarchy.DescentPrivateStageWidths
+import Hierarchy.DescentPrivateVolume
+import Hierarchy.DescentBundleReentry
+import Hierarchy.DescentBundleSeed
+import Hierarchy.DescentScheduledBitHistory
 
 namespace OAI
 /-! # Counting the private bits of the actual local recipes throughout a descent -/

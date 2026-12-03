@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.marking.GoodRows
-import combinatorics.sharp_ramsey.trees.GoodChronology
+import Combinatorics.SharpRamsey.Marking.GoodRows
+import Combinatorics.SharpRamsey.Trees.GoodChronology
 
 namespace OAI
 

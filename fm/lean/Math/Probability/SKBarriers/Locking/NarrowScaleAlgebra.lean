@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_barriers.replicas.TripleFiniteExpansion
+import Probability.SKBarriers.Replicas.TripleFiniteExpansion
 
 namespace OAI
 

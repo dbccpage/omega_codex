@@ -1,4 +1,4 @@
-import number_theory.ostmann.dirichlet.SmoothedExplicitContour
+import NumberTheory.Ostmann.Dirichlet.SmoothedExplicitContour
 
 namespace OAI
 

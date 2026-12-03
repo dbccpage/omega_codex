@@ -1,4 +1,4 @@
-import analysis.mahler.StripJacobian
+import Analysis.Mahler.StripJacobian
 import Mathlib.MeasureTheory.Function.Jacobian
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 

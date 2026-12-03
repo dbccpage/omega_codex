@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.sharp_ramsey.reciprocal.AuxiliaryLevels
-import combinatorics.sharp_ramsey.exposure.SupportMixtures
+import Combinatorics.SharpRamsey.Reciprocal.AuxiliaryLevels
+import Combinatorics.SharpRamsey.Exposure.SupportMixtures
 
 namespace OAI
 

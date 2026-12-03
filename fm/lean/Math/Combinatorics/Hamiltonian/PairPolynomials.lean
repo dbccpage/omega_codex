@@ -1,4 +1,4 @@
-import combinatorics.hamiltonian.PairPhases
+import Combinatorics.Hamiltonian.PairPhases
 
 namespace OAI
 

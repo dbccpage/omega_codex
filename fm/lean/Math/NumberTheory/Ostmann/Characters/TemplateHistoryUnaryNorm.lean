@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.MixedIndicator
-import number_theory.ostmann.characters.TemplateHistoryUnaryBasic
-import number_theory.ostmann.characters.TemplateInitialUnary
+import NumberTheory.Ostmann.Characters.MixedIndicator
+import NumberTheory.Ostmann.Characters.TemplateHistoryUnaryBasic
+import NumberTheory.Ostmann.Characters.TemplateInitialUnary
 
 namespace OAI
 

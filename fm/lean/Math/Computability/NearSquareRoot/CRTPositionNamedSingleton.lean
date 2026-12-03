@@ -1,5 +1,5 @@
-import computability.near_square_root.CRTPositionOpcodeCall
-import computability.near_square_root.CRTControlledEffectiveRectangle
+import Computability.NearSquareRoot.CRTPositionOpcodeCall
+import Computability.NearSquareRoot.CRTControlledEffectiveRectangle
 
 /-! # Fixed native position commands for a singleton CNOT and a tail swap -/
 

@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.matrix_signing.complexity.PolynomialLoops
-import analysis.matrix_signing.realization.OptimizeRealization
-import analysis.matrix_signing.complexity.PolynomialSearch
-import analysis.matrix_signing.complexity.PolynomialCoordinates
+import Analysis.MatrixSigning.Complexity.PolynomialLoops
+import Analysis.MatrixSigning.Realization.OptimizeRealization
+import Analysis.MatrixSigning.Complexity.PolynomialSearch
+import Analysis.MatrixSigning.Complexity.PolynomialCoordinates
 
 namespace OAI
 

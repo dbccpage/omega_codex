@@ -1,9 +1,9 @@
-import computability.unique_games.analysis.A13IndexLemmas
-import computability.unique_games.analysis.A5IndexCount
-import computability.unique_games.analysis.A5ReverseIndex
-import computability.unique_games.analysis.HybridCompositionLemmas
-import computability.unique_games.analysis.MatrixCharactersLemmas
-import computability.unique_games.analysis.RestrictionLemmas
+import Computability.UniqueGames.Analysis.A13IndexLemmas
+import Computability.UniqueGames.Analysis.A5IndexCount
+import Computability.UniqueGames.Analysis.A5ReverseIndex
+import Computability.UniqueGames.Analysis.HybridCompositionLemmas
+import Computability.UniqueGames.Analysis.MatrixCharactersLemmas
+import Computability.UniqueGames.Analysis.RestrictionLemmas
 
 namespace OAI
 

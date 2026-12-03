@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.PolynomialContinuity
+import NumberTheory.ArithmeticGroups.Lattices.PolynomialContinuity
 
 /-! # Coordinate Representation -/
 

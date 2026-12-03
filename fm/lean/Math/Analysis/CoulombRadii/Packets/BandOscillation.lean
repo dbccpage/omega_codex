@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.AmplitudeOscillation
-import analysis.coulomb_radii.random_fields.PosteriorFieldPDE
+import Analysis.CoulombRadii.FieldAnalysis.AmplitudeOscillation
+import Analysis.CoulombRadii.RandomFields.PosteriorFieldPDE
 
 namespace OAI
 

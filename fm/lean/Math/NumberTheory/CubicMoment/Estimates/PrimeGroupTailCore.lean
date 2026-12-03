@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.PrimeGroupTailSieve
-import number_theory.cubic_moment.estimates.CoreBlockGeometry
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailSieve
+import NumberTheory.CubicMoment.Estimates.CoreBlockGeometry
 
 namespace OAI
 

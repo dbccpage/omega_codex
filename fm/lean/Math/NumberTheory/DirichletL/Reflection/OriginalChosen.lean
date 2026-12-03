@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.reflection.Pullback
+import NumberTheory.DirichletL.Reflection.Pullback
 
 namespace OAI
 

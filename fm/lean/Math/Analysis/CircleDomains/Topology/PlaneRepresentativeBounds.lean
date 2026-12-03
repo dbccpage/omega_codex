@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.PlaneQuotientRepresentative
+import Analysis.CircleDomains.Topology.PlaneQuotientRepresentative
 
 namespace OAI
 

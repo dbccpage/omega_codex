@@ -1,8 +1,8 @@
-import hierarchy.DescentTerminalSliceWordRead
-import hierarchy.DescentTerminalSliceMachine
-import hierarchy.DescentTerminalDatedSliceWidth
-import hierarchy.DescentTerminalResetRoleArity
-import hierarchy.DescentTerminalPointerArchive
+import Hierarchy.DescentTerminalSliceWordRead
+import Hierarchy.DescentTerminalSliceMachine
+import Hierarchy.DescentTerminalDatedSliceWidth
+import Hierarchy.DescentTerminalResetRoleArity
+import Hierarchy.DescentTerminalPointerArchive
 
 namespace OAI
 /-! # The actual final date's primitive token, operand arity and repeated affine fields -/

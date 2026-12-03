@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.RelativeModerateUniformBudget
+import Combinatorics.Progressions.Dynamics.RelativeModerateUniformBudget
 
 namespace OAI
 

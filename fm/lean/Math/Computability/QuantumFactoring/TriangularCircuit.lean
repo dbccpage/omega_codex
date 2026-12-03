@@ -1,10 +1,10 @@
 import Mathlib
-import computability.quantum_factoring.PackedEncoding
-import computability.quantum_factoring.ControlledTranslation
-import computability.quantum_factoring.RowNetwork
-import computability.quantum_factoring.CleanPermutation
-import computability.quantum_factoring.BitResidue
-import computability.quantum_factoring.HadamardAction
+import Computability.QuantumFactoring.PackedEncoding
+import Computability.QuantumFactoring.ControlledTranslation
+import Computability.QuantumFactoring.RowNetwork
+import Computability.QuantumFactoring.CleanPermutation
+import Computability.QuantumFactoring.BitResidue
+import Computability.QuantumFactoring.HadamardAction
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.integral_poincare.DualZeroNormalization
-import algebraic_geometry.pel_moduli.integral_model.integral.OverlapBase
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.GlobalSquareFrame
-import algebraic_geometry.pel_moduli.integral_model.NormalizedGlobalFrames
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.ZeroGluing
+import AlgebraicGeometry.PELModuli.IntegralModel.IntegralPoincare.DualZeroNormalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Integral.OverlapBase
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.GlobalSquareFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.NormalizedGlobalFrames
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.ZeroGluing
 
 /-! # Dual Frame Invariance -/
 

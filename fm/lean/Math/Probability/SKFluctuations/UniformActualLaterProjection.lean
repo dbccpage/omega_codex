@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_fluctuations.ActualSpinMartingale
+import Probability.SKFluctuations.ActualSpinMartingale
 
 namespace OAI
 

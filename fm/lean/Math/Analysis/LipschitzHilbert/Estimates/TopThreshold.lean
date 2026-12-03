@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.estimates.TopAmplitudeBound
-import analysis.lipschitz_hilbert.estimates.SlopeTopNeighborhood
+import Analysis.LipschitzHilbert.Estimates.TopAmplitudeBound
+import Analysis.LipschitzHilbert.Estimates.SlopeTopNeighborhood
 
 namespace OAI
 

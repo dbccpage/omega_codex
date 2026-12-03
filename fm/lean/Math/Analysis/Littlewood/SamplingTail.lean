@@ -1,4 +1,4 @@
-import analysis.littlewood.IntervalPacking
+import Analysis.Littlewood.IntervalPacking
 
 namespace OAI
 

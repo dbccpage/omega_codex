@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteProductReplay
+import Computability.BorderVNP.FiniteProductReplay
 
 /-! # Neutral field weights on protected regions of a stack program
 

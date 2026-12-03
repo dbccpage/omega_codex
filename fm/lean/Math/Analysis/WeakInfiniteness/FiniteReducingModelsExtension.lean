@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.PolynomialCompression
+import Analysis.WeakInfiniteness.PolynomialCompression
 
 namespace OAI
 

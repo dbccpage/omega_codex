@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanControlledAction
-import group_theory.polycyclic_recognition.analysis.TemplateBoxEnvelopes
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponentialOperations
+import GroupTheory.PolycyclicRecognition.Geometry.CartanControlledAction
+import GroupTheory.PolycyclicRecognition.Analysis.TemplateBoxEnvelopes
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponentialOperations
 
 namespace OAI
 

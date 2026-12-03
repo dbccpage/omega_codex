@@ -1,6 +1,6 @@
 import Mathlib
-import topology.artin_groups.harmonic.TopBlockMatchingKey
-import topology.artin_groups.realizations.PositiveLiftedCell
+import Topology.ArtinGroups.Harmonic.TopBlockMatchingKey
+import Topology.ArtinGroups.Realizations.PositiveLiftedCell
 
 namespace OAI
 

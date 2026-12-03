@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.trees.SourceParentStoppedBound
-import analysis.lipschitz_hilbert.trees.SourceAssignedStoppedInputs
-import analysis.lipschitz_hilbert.trees.SourceStoppedMarking
-import analysis.lipschitz_hilbert.trees.SourceMarkedIntegral
+import Analysis.LipschitzHilbert.Trees.SourceParentStoppedBound
+import Analysis.LipschitzHilbert.Trees.SourceAssignedStoppedInputs
+import Analysis.LipschitzHilbert.Trees.SourceStoppedMarking
+import Analysis.LipschitzHilbert.Trees.SourceMarkedIntegral
 
 namespace OAI
 

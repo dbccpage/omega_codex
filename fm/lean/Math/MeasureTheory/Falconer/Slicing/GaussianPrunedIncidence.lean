@@ -1,5 +1,5 @@
-import measure_theory.falconer.slicing.GaussianPruningSets
-import measure_theory.falconer.measures.ProductRestrictionLoss
+import MeasureTheory.Falconer.Slicing.GaussianPruningSets
+import MeasureTheory.Falconer.Measures.ProductRestrictionLoss
 
 namespace OAI
 

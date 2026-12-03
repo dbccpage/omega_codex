@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PrimitiveNormalWinding
-import algebraic_geometry.hodge_conjecture.degree_two.WindingResidue
-import algebraic_geometry.cycle_class.geometric.ComplexLocalPurityNaturality
+import AlgebraicGeometry.DivisorClass.Chern.PrimitiveNormalWinding
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.WindingResidue
+import AlgebraicGeometry.CycleClass.Geometric.ComplexLocalPurityNaturality
 
 /-! # Plane Winding Comparison -/
 

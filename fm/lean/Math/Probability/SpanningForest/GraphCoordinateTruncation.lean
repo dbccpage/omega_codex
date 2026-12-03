@@ -1,5 +1,5 @@
-import probability.spanning_forest.Definitions
-import probability.spanning_forest.CoordinateTruncation
+import Probability.SpanningForest.Definitions
+import Probability.SpanningForest.CoordinateTruncation
 
 namespace OAI
 

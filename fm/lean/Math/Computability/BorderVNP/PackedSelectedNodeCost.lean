@@ -1,5 +1,5 @@
-import computability.border_vnp.ShortenPublicDenseReceipt
-import computability.border_vnp.ShortenPublicSelectedFrontCost
+import Computability.BorderVNP.ShortenPublicDenseReceipt
+import Computability.BorderVNP.ShortenPublicSelectedFrontCost
 
 /-!
 # Size of a selected combining node

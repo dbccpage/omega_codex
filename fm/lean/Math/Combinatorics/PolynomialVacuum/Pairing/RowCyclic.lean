@@ -1,4 +1,4 @@
-import combinatorics.polynomial_vacuum.pairing.RowTranspose
+import Combinatorics.PolynomialVacuum.Pairing.RowTranspose
 
 namespace OAI
 

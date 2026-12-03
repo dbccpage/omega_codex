@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.MixedRootSurgery
+import Probability.BenjaminiSchramm.MixedRootSurgery
 
 namespace OAI
 

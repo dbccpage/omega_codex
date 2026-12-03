@@ -1,4 +1,4 @@
-import analysis.tracial_splitting.Model
+import Analysis.TracialSplitting.Model
 
 namespace OAI
 

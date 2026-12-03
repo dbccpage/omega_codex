@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePacketMenuFields
-import hierarchy.TaggedWirePacketBanks
-import hierarchy.TaggedWirePacketGatheredCost
+import Hierarchy.TaggedWirePacketMenuFields
+import Hierarchy.TaggedWirePacketBanks
+import Hierarchy.TaggedWirePacketGatheredCost
 
 namespace OAI
 /-! # Common dated ballot fields for both immutable packet menus -/

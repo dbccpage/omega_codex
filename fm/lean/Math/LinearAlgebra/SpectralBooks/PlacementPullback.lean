@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
-import linear_algebra.spectral_books.StretchClassPrice
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+import LinearAlgebra.SpectralBooks.StretchClassPrice
 
 /-! # Pulling a price back to the indices of a placement
 

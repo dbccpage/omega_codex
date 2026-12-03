@@ -1,4 +1,4 @@
-import probability.sle.mass.RestartMassCoordinates
+import Probability.SLE.Mass.RestartMassCoordinates
 
 namespace OAI
 

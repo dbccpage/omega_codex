@@ -1,6 +1,6 @@
-import geometry.rcd.metric.CompactFactorTimeMonotone
-import geometry.rcd.metric.CompactFactorCenteredCompactness
-import geometry.rcd.heat.ScaledTimeError
+import Geometry.RCD.Metric.CompactFactorTimeMonotone
+import Geometry.RCD.Metric.CompactFactorCenteredCompactness
+import Geometry.RCD.Heat.ScaledTimeError
 
 namespace OAI
 

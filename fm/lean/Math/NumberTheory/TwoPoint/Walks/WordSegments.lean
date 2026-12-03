@@ -1,4 +1,4 @@
-import number_theory.two_point.walks.BlockGeometry
+import NumberTheory.TwoPoint.Walks.BlockGeometry
 
 namespace OAI
 

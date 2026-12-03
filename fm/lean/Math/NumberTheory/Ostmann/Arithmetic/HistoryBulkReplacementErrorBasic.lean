@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistoryBulkPriorReplacementSelected
-import number_theory.ostmann.arithmetic.PrimeCellActualErrorBudget
-import number_theory.ostmann.construction.RepeatedPriorBoundsBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkPriorReplacementSelected
+import NumberTheory.Ostmann.Arithmetic.PrimeCellActualErrorBudget
+import NumberTheory.Ostmann.Construction.RepeatedPriorBoundsBasic
 
 namespace OAI
 

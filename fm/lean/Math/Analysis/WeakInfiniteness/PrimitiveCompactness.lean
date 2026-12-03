@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.weak_infiniteness.StatePullback
+import Analysis.WeakInfiniteness.StatePullback
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.TaggedSumPresentations
+import SetTheory.PartitionPrinciple.Definability.TaggedSumPresentations
 
 namespace OAI
 

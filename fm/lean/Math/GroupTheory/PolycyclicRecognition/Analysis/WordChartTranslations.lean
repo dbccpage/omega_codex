@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.UniformDynkinDifference
-import group_theory.polycyclic_recognition.analysis.NilpotentBoxes
+import GroupTheory.PolycyclicRecognition.Algebra.UniformDynkinDifference
+import GroupTheory.PolycyclicRecognition.Analysis.NilpotentBoxes
 
 namespace OAI
 

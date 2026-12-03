@@ -1,4 +1,4 @@
-import hierarchy.GridLensWireBudget
+import Hierarchy.GridLensWireBudget
 
 namespace OAI
 /-! # Reading a geometric certificate from physical wire labels -/

@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.VectorBicentralizerLocal
-import analysis.kadison_kastler.ConjugateRightAlgebra
+import Analysis.KadisonKastler.VectorBicentralizerLocal
+import Analysis.KadisonKastler.ConjugateRightAlgebra
 
 namespace OAI
 

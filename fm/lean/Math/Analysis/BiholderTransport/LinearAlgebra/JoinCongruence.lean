@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.calculus.SecondDerivativeSlice
-import analysis.biholder_transport.regularity.CriticalChain
-import analysis.biholder_transport.coordinates.JoinCoordinates
+import Analysis.BiholderTransport.Calculus.SecondDerivativeSlice
+import Analysis.BiholderTransport.Regularity.CriticalChain
+import Analysis.BiholderTransport.Coordinates.JoinCoordinates
 
 namespace OAI
 

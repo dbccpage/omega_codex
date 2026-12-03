@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.cm_points.ClosedCoefficientPeriods
-import algebraic_geometry.pel_moduli.cm_points.CountableCompactRelations
+import AlgebraicGeometry.PELModuli.CMPoints.ClosedCoefficientPeriods
+import AlgebraicGeometry.PELModuli.CMPoints.CountableCompactRelations
 
 /-! # Fixed Coefficient Patch -/
 

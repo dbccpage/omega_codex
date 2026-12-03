@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.HilbertCutoffProfile
+import Analysis.LipschitzHilbert.Fourier.HilbertCutoffProfile
 import Mathlib.Analysis.Complex.RealDeriv
 
 namespace OAI

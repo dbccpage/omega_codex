@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.cavity.CavityCompensator
-import probability.perceptron.cavity.CavityFiniteEvaluation
-import probability.perceptron.cavity.CavityTrueShellLower
+import Probability.Perceptron.Cavity.CavityCompensator
+import Probability.Perceptron.Cavity.CavityFiniteEvaluation
+import Probability.Perceptron.Cavity.CavityTrueShellLower
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.ResidueProductError
-import number_theory.joint_dickman.counting.IntervalEnergyError
+import NumberTheory.JointDickman.Probability.ResidueProductError
+import NumberTheory.JointDickman.Counting.IntervalEnergyError
 
 namespace OAI
 

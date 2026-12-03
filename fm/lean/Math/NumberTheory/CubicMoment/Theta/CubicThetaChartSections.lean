@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPoincareSmooth
-import number_theory.cubic_moment.theta.CubicThetaCoreProfiles
+import NumberTheory.CubicMoment.Theta.CubicThetaPoincareSmooth
+import NumberTheory.CubicMoment.Theta.CubicThetaCoreProfiles
 
 namespace OAI
 

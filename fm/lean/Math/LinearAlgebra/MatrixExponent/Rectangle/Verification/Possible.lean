@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.SimpleLift
-import linear_algebra.matrix_exponent.rectangle.verification.Gaps
-import linear_algebra.matrix_exponent.rectangle.border.Model
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.SimpleLift
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Gaps
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Model
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
-import linear_algebra.matrix_exponent.rectangle.speedup.Dense
-import linear_algebra.matrix_exponent.rectangle.Mask
-import linear_algebra.matrix_exponent.rectangle.FiniteModel
-import linear_algebra.matrix_exponent.rectangle.border.Price
-import linear_algebra.matrix_exponent.rectangle.verification.geometry.Jacobian
+import LinearAlgebra.MatrixExponent.Rectangle.Speedup.Dense
+import LinearAlgebra.MatrixExponent.Rectangle.Mask
+import LinearAlgebra.MatrixExponent.Rectangle.FiniteModel
+import LinearAlgebra.MatrixExponent.Rectangle.Border.Price
+import LinearAlgebra.MatrixExponent.Rectangle.Verification.Geometry.Jacobian
 import Mathlib.Algebra.BigOperators.Fin
 
 universe u

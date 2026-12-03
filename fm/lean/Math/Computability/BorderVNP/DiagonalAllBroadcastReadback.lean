@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeRouteInverse
-import computability.border_vnp.RoutingISASignedPrepAllBroadcasts
+import Computability.BorderVNP.DiagonalNativeRouteInverse
+import Computability.BorderVNP.RoutingISASignedPrepAllBroadcasts
 
 /-! # Physical exterior and raw cube prefix of each reconstructed positive preparation -/
 

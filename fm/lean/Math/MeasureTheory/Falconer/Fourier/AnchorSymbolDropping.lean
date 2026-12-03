@@ -1,4 +1,4 @@
-import measure_theory.falconer.angular.InheritedAngularSymbols
+import MeasureTheory.Falconer.Angular.InheritedAngularSymbols
 
 namespace OAI
 

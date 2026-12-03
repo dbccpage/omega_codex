@@ -1,6 +1,6 @@
-import hierarchy.DescentHistoryLanes
-import hierarchy.DescentTerminalPorts
-import hierarchy.DescentTerminalRecipeRows
+import Hierarchy.DescentHistoryLanes
+import Hierarchy.DescentTerminalPorts
+import Hierarchy.DescentTerminalRecipeRows
 
 namespace OAI
 /-! # Real graph reads from the terminal row's ordered bundle arguments -/

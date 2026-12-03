@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.DerivedFractions
+import Combinatorics.EuclideanRamsey.DerivedFractions
 
 namespace OAI
 

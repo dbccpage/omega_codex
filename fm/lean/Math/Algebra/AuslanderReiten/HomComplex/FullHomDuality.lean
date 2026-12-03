@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.stable.SourceStableShift
-import algebra.auslander_reiten.duality.ProjectiveStablePairing
+import Algebra.AuslanderReiten.Stable.SourceStableShift
+import Algebra.AuslanderReiten.Duality.ProjectiveStablePairing
 
 namespace OAI
 

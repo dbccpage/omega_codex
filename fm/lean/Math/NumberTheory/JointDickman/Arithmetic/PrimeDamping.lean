@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterPrimeCutoff
+import NumberTheory.JointDickman.Analysis.CharacterPrimeCutoff
 
 namespace OAI
 

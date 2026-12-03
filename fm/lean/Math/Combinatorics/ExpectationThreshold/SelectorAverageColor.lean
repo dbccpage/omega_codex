@@ -1,5 +1,5 @@
-import combinatorics.expectation_threshold.SelectorDefinitionsLemmas
-import combinatorics.expectation_threshold.ScaleBounds
+import Combinatorics.ExpectationThreshold.SelectorDefinitionsLemmas
+import Combinatorics.ExpectationThreshold.ScaleBounds
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

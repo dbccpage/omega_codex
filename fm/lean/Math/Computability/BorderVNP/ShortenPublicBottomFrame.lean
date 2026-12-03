@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryRouteRows
-import computability.border_vnp.ShortenPublicBottomCapacity
-import computability.border_vnp.DiagonalExternalSewFields
+import Computability.BorderVNP.PackedHistoryRouteRows
+import Computability.BorderVNP.ShortenPublicBottomCapacity
+import Computability.BorderVNP.DiagonalExternalSewFields
 
 /-!
 # Initial public route rows of the repeated physical grid

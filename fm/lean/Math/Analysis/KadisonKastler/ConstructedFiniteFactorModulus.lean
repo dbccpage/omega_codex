@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.ConstructedFiniteFactorStability
-import analysis.kadison_kastler.FiniteFactorModulus
+import Analysis.KadisonKastler.ConstructedFiniteFactorStability
+import Analysis.KadisonKastler.FiniteFactorModulus
 
 namespace OAI
 

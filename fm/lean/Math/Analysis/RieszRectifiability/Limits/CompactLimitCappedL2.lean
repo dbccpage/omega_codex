@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.CompactWeakConvergence
-import analysis.riesz_rectifiability.limits.WeakCappedL2Bounds
-import analysis.riesz_rectifiability.kernel.RestrictedTruncationBounds
+import Analysis.RieszRectifiability.Limits.CompactWeakConvergence
+import Analysis.RieszRectifiability.Limits.WeakCappedL2Bounds
+import Analysis.RieszRectifiability.Kernel.RestrictedTruncationBounds
 
 namespace OAI
 

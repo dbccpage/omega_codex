@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.CandidateAbundance
-import number_theory.totient_asymptotic.FiniteCandidateRatio
-import number_theory.totient_asymptotic.SubpowerCandidate
+import NumberTheory.TotientAsymptotic.CandidateAbundance
+import NumberTheory.TotientAsymptotic.FiniteCandidateRatio
+import NumberTheory.TotientAsymptotic.SubpowerCandidate
 
 namespace OAI
 

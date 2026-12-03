@@ -1,5 +1,5 @@
-import algebraic_geometry.sheaf_cohomology.projective.ChartPolynomialMap
-import arithmetic_geometry.ordinary_locus.openness.BaseOpenSections
+import AlgebraicGeometry.SheafCohomology.Projective.ChartPolynomialMap
+import ArithmeticGeometry.OrdinaryLocus.Openness.BaseOpenSections
 
 /-! # Chart Scalars -/
 

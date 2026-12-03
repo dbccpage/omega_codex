@@ -1,4 +1,4 @@
-import information_theory.amplitude_damping.Holevo
+import InformationTheory.AmplitudeDamping.Holevo
 
 namespace OAI
 

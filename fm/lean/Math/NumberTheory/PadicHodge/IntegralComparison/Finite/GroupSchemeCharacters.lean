@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.TorsionPointAction
+import AlgebraicGeometry.FormalGeometry.Completion.TorsionPointAction
 
 /-! # Group Scheme Characters -/
 

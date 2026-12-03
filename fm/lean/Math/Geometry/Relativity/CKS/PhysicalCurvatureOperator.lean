@@ -1,5 +1,5 @@
-import geometry.relativity.cks.PhysicalConnectionRegularity
-import geometry.relativity.cks.PhysicalMomentumCovector
+import Geometry.Relativity.CKS.PhysicalConnectionRegularity
+import Geometry.Relativity.CKS.PhysicalMomentumCovector
 
 namespace OAI
 

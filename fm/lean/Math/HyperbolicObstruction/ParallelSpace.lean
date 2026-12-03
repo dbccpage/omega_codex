@@ -1,4 +1,4 @@
-import hyperbolic_obstruction.ParallelLines
+import HyperbolicObstruction.ParallelLines
 
 namespace OAI
 /-! # The transverse space of calibrated parallel lines

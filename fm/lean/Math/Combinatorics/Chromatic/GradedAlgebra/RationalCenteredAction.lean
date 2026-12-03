@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.RationalTorusEmbedding
-import combinatorics.chromatic.graded_algebra.MutationRootMap
+import Combinatorics.Chromatic.QuantumTorus.RationalTorusEmbedding
+import Combinatorics.Chromatic.GradedAlgebra.MutationRootMap
 
 namespace OAI
 

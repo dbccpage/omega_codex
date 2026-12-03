@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkRoleCanonicalReader
-import computability.vpvnp.PairShrinkRoleMapAcceptance
+import Computability.VPVNP.PairShrinkRoleCanonicalReader
+import Computability.VPVNP.PairShrinkRoleMapAcceptance
 
 /-! # Exact suffix of the canonical shrinking parser at a prepared parent -/
 

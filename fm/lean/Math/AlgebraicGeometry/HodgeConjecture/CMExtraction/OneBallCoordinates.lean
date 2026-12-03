@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.OneDiagonalNormalizer
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.PeriodDomain
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.OneDiagonalNormalizer
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.PeriodDomain
 
 /-! # One Ball Coordinates -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseGraphFeatures
-import combinatorics.k_median.process.RoundingUniformStep
+import Combinatorics.KMedian.Sparse.SparseGraphFeatures
+import Combinatorics.KMedian.Process.RoundingUniformStep
 
 namespace OAI
 

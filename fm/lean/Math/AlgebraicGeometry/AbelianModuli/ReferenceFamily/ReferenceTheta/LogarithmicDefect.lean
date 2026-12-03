@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference_theta.ConnectionCech
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectivePhaseDefect
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ReferenceTheta.ConnectionCech
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectivePhaseDefect
 
 /-! # Logarithmic Defect -/
 

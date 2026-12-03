@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.AffineRows
+import Optimization.LinearProgramming.Compression.AffineRows
 
 /-! Encoding bounds for evaluation of the rational affine minor representatives. -/
 

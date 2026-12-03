@@ -1,4 +1,4 @@
-import optimization.linear_programming.recovery.PairBuilderIO
+import Optimization.LinearProgramming.Recovery.PairBuilderIO
 
 /-! Relocate the matrix ROMs on finite native banks and export each actual dense table. -/
 namespace OAI

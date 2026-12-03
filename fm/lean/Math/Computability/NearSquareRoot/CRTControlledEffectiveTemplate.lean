@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionNamedBranch
-import computability.near_square_root.KernelEffectiveFamilyProduct
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.integer_multiplication.Binary
+import Computability.NearSquareRoot.CRTPositionNamedBranch
+import Computability.NearSquareRoot.KernelEffectiveFamilyProduct
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.IntegerMultiplication.Binary
 
 /-! # Packed strip programs with a rectangular interchange parameter -/
 

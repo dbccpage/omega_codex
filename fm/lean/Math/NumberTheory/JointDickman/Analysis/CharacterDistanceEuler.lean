@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.DampedPrimeMass
+import NumberTheory.JointDickman.Arithmetic.DampedPrimeMass
 
 namespace OAI
 

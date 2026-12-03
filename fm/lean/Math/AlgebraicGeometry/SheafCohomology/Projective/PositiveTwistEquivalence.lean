@@ -4,9 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: AINTLIB ModularCurves project
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorExact
-import algebraic_geometry.sheaf_cohomology.projective.InvertibleTensorCoherent
-import algebraic_geometry.sheaf_cohomology.projective.TwistPowers
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorExact
+import AlgebraicGeometry.SheafCohomology.Projective.InvertibleTensorCoherent
+import AlgebraicGeometry.SheafCohomology.Projective.TwistPowers
 
 /-! # Positive Twist Equivalence -/
 

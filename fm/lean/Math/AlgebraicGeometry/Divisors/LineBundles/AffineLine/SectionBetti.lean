@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.affine_line.ConstantSections
-import algebraic_geometry.divisors.line_bundles.affine_line.PointHomotopy
-import algebraic_geometry.betti.Scheme
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.ConstantSections
+import AlgebraicGeometry.Divisors.LineBundles.AffineLine.PointHomotopy
+import AlgebraicGeometry.Betti.Scheme
 
 /-! # Section Betti -/
 

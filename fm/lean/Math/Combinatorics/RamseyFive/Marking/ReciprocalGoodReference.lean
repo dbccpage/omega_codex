@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.GoodRepresentative
-import combinatorics.ramsey_five.marking.ReciprocalLevelProducer
+import Combinatorics.RamseyFive.Entropy.GoodRepresentative
+import Combinatorics.RamseyFive.Marking.ReciprocalLevelProducer
 
 namespace OAI
 

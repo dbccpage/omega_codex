@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.SplitCosetComponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.SplitCosetComponents
 
 /-! # Scalar Coset Exponents -/
 

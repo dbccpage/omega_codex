@@ -1,4 +1,4 @@
-import measure_theory.falconer.measures.StartingMeasures
+import MeasureTheory.Falconer.Measures.StartingMeasures
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import Mathlib.MeasureTheory.Measure.Portmanteau
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric

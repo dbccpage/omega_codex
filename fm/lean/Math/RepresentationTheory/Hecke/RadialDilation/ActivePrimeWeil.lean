@@ -1,5 +1,5 @@
-import representation_theory.hecke.radial_dilation.ActivePrimeSubstitution
-import representation_theory.hecke.radial_dilation.IndexedPrimeBareLift
+import RepresentationTheory.Hecke.RadialDilation.ActivePrimeSubstitution
+import RepresentationTheory.Hecke.RadialDilation.IndexedPrimeBareLift
 
 /-! # Active Prime Weil -/
 

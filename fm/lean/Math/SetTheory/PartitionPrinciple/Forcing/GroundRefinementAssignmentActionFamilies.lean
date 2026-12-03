@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.GroundRelationProductFamilies
-import set_theory.partition_principle.definability.RefinementIndexActionFormulas
-import set_theory.partition_principle.forcing.GroundNiceRefinementIndexActionLaws
+import SetTheory.PartitionPrinciple.Definability.GroundRelationProductFamilies
+import SetTheory.PartitionPrinciple.Definability.RefinementIndexActionFormulas
+import SetTheory.PartitionPrinciple.Forcing.GroundNiceRefinementIndexActionLaws
 
 namespace OAI
 

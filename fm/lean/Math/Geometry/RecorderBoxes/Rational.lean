@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.recorder_boxes.Encoding
-import geometry.recorder_boxes.InitialCode
-import analysis.recorder_radix.Scales
+import Geometry.RecorderBoxes.Encoding
+import Geometry.RecorderBoxes.InitialCode
+import Analysis.RecorderRadix.Scales
 
 namespace OAI
 

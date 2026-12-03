@@ -1,6 +1,6 @@
-import analysis.circle_domains.topology.RealModelExhaustion
-import analysis.circle_domains.modulus.TerminalLimitPayment
-import analysis.circle_domains.modulus.FiniteBandNorm
+import Analysis.CircleDomains.Topology.RealModelExhaustion
+import Analysis.CircleDomains.Modulus.TerminalLimitPayment
+import Analysis.CircleDomains.Modulus.FiniteBandNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.FourFormLocal
+import NumberTheory.TwoPoint.Bounds.FourFormLocal
 import Mathlib.Analysis.PSeries
 
 namespace OAI

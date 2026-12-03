@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RawPairRetention
-import probability.ballisticity.crossings.FirstHitUpward
+import Probability.Ballisticity.Estimates.RawPairRetention
+import Probability.Ballisticity.Crossings.FirstHitUpward
 
 namespace OAI
 

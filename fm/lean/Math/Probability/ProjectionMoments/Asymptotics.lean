@@ -1,4 +1,4 @@
-import probability.projection_moments.Seeded
+import Probability.ProjectionMoments.Seeded
 
 namespace OAI
 

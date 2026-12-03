@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.weak_admissibility.DeRhamEmbedding
+import NumberTheory.PadicHodge.WeakAdmissibility.DeRhamEmbedding
 
 /-! # Theta Divided Powers -/
 

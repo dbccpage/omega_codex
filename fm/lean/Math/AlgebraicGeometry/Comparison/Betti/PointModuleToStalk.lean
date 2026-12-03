@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.PointModulePresheaf
+import AlgebraicGeometry.Comparison.Betti.PointModulePresheaf
 
 /-! # Point Module To Stalk -/
 

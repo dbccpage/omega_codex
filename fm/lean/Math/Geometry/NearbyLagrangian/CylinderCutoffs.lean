@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.nearby_lagrangian.HomogeneousFunctions
-import geometry.nearby_lagrangian.CylinderTransport
-import geometry.nearby_lagrangian.Isotopies
-import geometry.nearby_lagrangian.PolarCharts
+import Geometry.NearbyLagrangian.HomogeneousFunctions
+import Geometry.NearbyLagrangian.CylinderTransport
+import Geometry.NearbyLagrangian.Isotopies
+import Geometry.NearbyLagrangian.PolarCharts
 
 namespace OAI
 

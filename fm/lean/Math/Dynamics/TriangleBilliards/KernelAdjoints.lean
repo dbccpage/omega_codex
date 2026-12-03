@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.SeamEnergy
+import Dynamics.TriangleBilliards.SeamEnergy
 
 namespace OAI
 

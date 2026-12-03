@@ -1,6 +1,6 @@
-import measure_theory.dyadic_avoidance.CenterRouteExposure
-import measure_theory.dyadic_avoidance.ExposureUnionBound
-import measure_theory.dyadic_avoidance.ExceptionalCenters
+import MeasureTheory.DyadicAvoidance.CenterRouteExposure
+import MeasureTheory.DyadicAvoidance.ExposureUnionBound
+import MeasureTheory.DyadicAvoidance.ExceptionalCenters
 
 namespace OAI
 

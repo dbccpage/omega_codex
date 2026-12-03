@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.approximation.TensorPure
+import NumberTheory.PiExponent.Approximation.TensorPure
 
 namespace OAI
 

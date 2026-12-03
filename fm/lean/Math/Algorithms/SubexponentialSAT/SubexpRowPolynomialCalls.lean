@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpRowPostfixServices
-import algorithms.subexponential_sat.SubexpRowArithmeticRelocation
-import algorithms.subexponential_sat.SubexpPolynomialAddService
-import algorithms.subexponential_sat.SubexpPolynomialMultiplyService
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpRowPostfixServices
+import Algorithms.SubexponentialSAT.SubexpRowArithmeticRelocation
+import Algorithms.SubexponentialSAT.SubexpPolynomialAddService
+import Algorithms.SubexponentialSAT.SubexpPolynomialMultiplyService
 
 namespace OAI.Algorithms
 

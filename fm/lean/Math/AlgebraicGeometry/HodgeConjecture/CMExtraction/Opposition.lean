@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.LongestWeyl
-import algebraic_geometry.hodge_conjecture.cm_extraction.HeckeIntegralConjugation
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.LongestWeyl
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.HeckeIntegralConjugation
 
 /-! # Opposition -/
 

@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.DefinitionsTorsion
-import arithmetic_geometry.ordinary_locus.openness.DegreeReduction
-import arithmetic_geometry.ordinary_locus.openness.MultiplicationDegree
+import ArithmeticGeometry.OrdinaryLocus.Openness.DefinitionsTorsion
+import ArithmeticGeometry.OrdinaryLocus.Openness.DegreeReduction
+import ArithmeticGeometry.OrdinaryLocus.Openness.MultiplicationDegree
 
 /-! # Open -/
 

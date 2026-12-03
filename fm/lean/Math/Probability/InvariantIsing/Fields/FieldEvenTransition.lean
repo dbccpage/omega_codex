@@ -1,4 +1,4 @@
-import probability.invariant_ising.fields.FieldSpinTransition
+import Probability.InvariantIsing.Fields.FieldSpinTransition
 
 namespace OAI
 

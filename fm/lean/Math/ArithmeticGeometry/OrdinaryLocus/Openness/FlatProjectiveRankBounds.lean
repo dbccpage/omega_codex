@@ -1,6 +1,6 @@
-import arithmetic_geometry.ordinary_locus.openness.FactoredProjectiveModuleFiltration
-import arithmetic_geometry.ordinary_locus.openness.WeightedSectionRankBounds
-import arithmetic_geometry.ordinary_locus.openness.ProjectivePushforwardCoefficientInjective
+import ArithmeticGeometry.OrdinaryLocus.Openness.FactoredProjectiveModuleFiltration
+import ArithmeticGeometry.OrdinaryLocus.Openness.WeightedSectionRankBounds
+import ArithmeticGeometry.OrdinaryLocus.Openness.ProjectivePushforwardCoefficientInjective
 
 /-! # Flat Projective Rank Bounds -/
 

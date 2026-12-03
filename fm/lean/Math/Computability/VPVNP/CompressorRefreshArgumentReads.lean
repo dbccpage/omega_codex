@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordRefreshArgumentAddress
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.CompressorRecordRefreshArgumentAddress
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # External reads of numbered half-wire addresses

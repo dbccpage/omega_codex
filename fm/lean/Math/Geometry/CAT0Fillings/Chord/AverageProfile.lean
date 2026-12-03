@@ -1,9 +1,9 @@
 import Mathlib
-import geometry.cat0_fillings.swept.Current
-import geometry.cat0_fillings.chord.TestIdentity
-import geometry.cat0_fillings.chord.RadialIntegral
-import geometry.cat0_fillings.chord.GroundProducts
-import geometry.cat0_fillings.radial.Extension
+import Geometry.CAT0Fillings.Swept.Current
+import Geometry.CAT0Fillings.Chord.TestIdentity
+import Geometry.CAT0Fillings.Chord.RadialIntegral
+import Geometry.CAT0Fillings.Chord.GroundProducts
+import Geometry.CAT0Fillings.Radial.Extension
 
 namespace OAI
 

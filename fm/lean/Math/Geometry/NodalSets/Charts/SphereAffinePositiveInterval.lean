@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.SphereAffineDivergenceJets
+import Geometry.NodalSets.Charts.SphereAffineDivergenceJets
 
 namespace OAI
 

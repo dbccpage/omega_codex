@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlWeightFolds
-import optimization.linear_programming.price_game.ControlAssemblyLoops
+import Optimization.LinearProgramming.PriceGame.ControlWeightFolds
+import Optimization.LinearProgramming.PriceGame.ControlAssemblyLoops
 
 /-! # Concrete finite-stack updates for the weights of a suspended market trial -/
 

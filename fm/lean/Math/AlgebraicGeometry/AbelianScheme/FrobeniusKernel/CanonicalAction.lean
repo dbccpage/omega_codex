@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CanonicalPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescriptionActions
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CanonicalPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescriptionActions
 
 /-! # Canonical Action -/
 

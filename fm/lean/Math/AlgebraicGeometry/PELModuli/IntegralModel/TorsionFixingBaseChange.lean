@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.TorsionBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.TorsionBaseChange
 
 /-! # Torsion Fixing Base Change -/
 

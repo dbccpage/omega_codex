@@ -1,5 +1,5 @@
-import probability.posterior_replicas.geometry.BaseGeometry
-import probability.posterior_replicas.geometry.SphereDensity
+import Probability.PosteriorReplicas.Geometry.BaseGeometry
+import Probability.PosteriorReplicas.Geometry.SphereDensity
 
 namespace OAI
 

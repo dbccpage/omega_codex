@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.reflection.SourcePhysical
-import number_theory.dirichlet_l.reflection.OriginalActiveReflection
-import number_theory.dirichlet_l.reflection.FixedLevel
+import NumberTheory.DirichletL.Reflection.SourcePhysical
+import NumberTheory.DirichletL.Reflection.OriginalActiveReflection
+import NumberTheory.DirichletL.Reflection.FixedLevel
 
 namespace OAI
 

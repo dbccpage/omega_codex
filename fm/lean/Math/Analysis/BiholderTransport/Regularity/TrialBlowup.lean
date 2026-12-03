@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.SplitTrial
-import analysis.biholder_transport.linear_algebra.SchurRatioTendstoBot
+import Analysis.BiholderTransport.CostGeometry.SplitTrial
+import Analysis.BiholderTransport.LinearAlgebra.SchurRatioTendstoBot
 
 namespace OAI
 

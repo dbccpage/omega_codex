@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.BicomplexTotalComparison
+import GroupTheory.PolycyclicRecognition.Finiteness.BicomplexTotalComparison
 import Mathlib.Algebra.Homology.SingleHomology
 
 namespace OAI

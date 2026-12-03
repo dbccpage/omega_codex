@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.CutFiberAverage
+import NumberTheory.Ostmann.Tree.CutFiberAverage
 
 namespace OAI
 

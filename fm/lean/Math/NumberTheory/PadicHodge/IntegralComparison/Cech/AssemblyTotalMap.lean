@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.cech_assembly.TotalFunctor
-import algebraic_geometry.crystalline.cohomology.cech.PresheafRefined
+import NumberTheory.PadicHodge.GeometricComparison.CechAssembly.TotalFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.PresheafRefined
 
 /-! # Assembly Total Map -/
 

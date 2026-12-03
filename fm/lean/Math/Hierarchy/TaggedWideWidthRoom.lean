@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideControl
-import hierarchy.TaggedGapScale
+import Hierarchy.TaggedWideControl
+import Hierarchy.TaggedGapScale
 
 namespace OAI
 /-! # Physical input-word and look-up footprint along the allowed polynomial payload range -/

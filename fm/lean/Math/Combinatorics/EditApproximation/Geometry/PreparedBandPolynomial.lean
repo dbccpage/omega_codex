@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryPreparedUnskippedWork
-import combinatorics.edit_approximation.probability.FiniteBitPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryPreparedUnskippedWork
+import Combinatorics.EditApproximation.Probability.FiniteBitPolynomial
 
 namespace OAI
 

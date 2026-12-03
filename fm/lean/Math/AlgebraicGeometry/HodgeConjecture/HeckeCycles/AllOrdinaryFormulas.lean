@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.PairFormula
-import algebraic_geometry.hodge_conjecture.hecke_cycles.intrinsic.ReductionFamily
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ordinary.DetectedPolynomial
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.PairFormula
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Intrinsic.ReductionFamily
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Ordinary.DetectedPolynomial
 
 /-! # All Ordinary Formulas -/
 

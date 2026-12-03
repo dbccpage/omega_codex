@@ -1,5 +1,5 @@
-import computability.vpvnp.RankCoordinateOrdinalABI
-import computability.vpvnp.RankCoordinateColumn
+import Computability.VPVNP.RankCoordinateOrdinalABI
+import Computability.VPVNP.RankCoordinateColumn
 
 /-! # Preparing the query-dependent Cramer row and target
 

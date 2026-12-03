@@ -1,7 +1,7 @@
-import dynamics.three_torus.Averaging
-import dynamics.three_torus.Jitter
-import dynamics.three_torus.PassageDensity
-import dynamics.three_torus.PositiveLaws
+import Dynamics.ThreeTorus.Averaging
+import Dynamics.ThreeTorus.Jitter
+import Dynamics.ThreeTorus.PassageDensity
+import Dynamics.ThreeTorus.PositiveLaws
 
 namespace OAI
 

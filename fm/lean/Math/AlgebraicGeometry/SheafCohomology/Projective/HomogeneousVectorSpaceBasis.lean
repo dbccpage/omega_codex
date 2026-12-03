@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.GradedAugmentationFinite
+import AlgebraicGeometry.SheafCohomology.Projective.GradedAugmentationFinite
 import Mathlib.LinearAlgebra.FiniteDimensional.Defs
 
 /-! # Homogeneous Vector Space Basis -/

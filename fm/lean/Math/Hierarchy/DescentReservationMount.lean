@@ -1,5 +1,5 @@
-import hierarchy.DescentReservationHeader
-import hierarchy.DescentDatedImage
+import Hierarchy.DescentReservationHeader
+import Hierarchy.DescentDatedImage
 
 namespace OAI
 /-! # A single fixed installation of the attained-depth ceiling table -/

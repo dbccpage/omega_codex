@@ -1,4 +1,4 @@
-import geometry.kahler.PinchingCompact
+import Geometry.Kahler.PinchingCompact
 
 namespace OAI
 

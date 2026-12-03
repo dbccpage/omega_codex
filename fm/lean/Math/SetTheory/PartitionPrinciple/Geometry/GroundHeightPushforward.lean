@@ -1,6 +1,6 @@
-import set_theory.partition_principle.definability.FlatCopyGraphRealization
-import set_theory.partition_principle.definability.GroundFlatCopyPresentation
-import set_theory.partition_principle.geometry.SeparationTileCodes
+import SetTheory.PartitionPrinciple.Definability.FlatCopyGraphRealization
+import SetTheory.PartitionPrinciple.Definability.GroundFlatCopyPresentation
+import SetTheory.PartitionPrinciple.Geometry.SeparationTileCodes
 
 namespace OAI
 

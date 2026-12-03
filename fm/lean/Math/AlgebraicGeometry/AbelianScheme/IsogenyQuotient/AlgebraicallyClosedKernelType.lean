@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedFinitePoints
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
-import algebraic_geometry.abelian_moduli.reference_family.IsogenyComparisonKernel
-import algebraic_geometry.pel_moduli.integral_model.Specialization
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedFinitePoints
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.IsogenyComparisonKernel
+import AlgebraicGeometry.PELModuli.IntegralModel.Specialization
 
 /-! # Algebraically Closed Kernel Type -/
 

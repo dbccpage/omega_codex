@@ -1,4 +1,4 @@
-import geometry.pinned_distances.MixtureLaw
+import Geometry.PinnedDistances.MixtureLaw
 
 namespace OAI
 

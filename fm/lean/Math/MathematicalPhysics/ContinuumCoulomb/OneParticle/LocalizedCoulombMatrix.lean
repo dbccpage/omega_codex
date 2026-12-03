@@ -1,7 +1,7 @@
-import mathematical_physics.continuum_coulomb.many_body.PairSpinOrbitals
-import mathematical_physics.continuum_coulomb.many_body.FiniteTensorFormCompression
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedLinearCoulomb
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedFockStates
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.PairSpinOrbitals
+import MathematicalPhysics.ContinuumCoulomb.ManyBody.FiniteTensorFormCompression
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedLinearCoulomb
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedFockStates
 
 namespace OAI
 

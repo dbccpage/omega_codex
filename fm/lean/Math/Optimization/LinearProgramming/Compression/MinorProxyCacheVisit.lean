@@ -1,8 +1,8 @@
-import optimization.linear_programming.compression.MinorProxyCacheCall
-import optimization.linear_programming.compression.MinorProxyCachePrepare
-import optimization.linear_programming.compression.MinorProxyCacheStore
-import optimization.linear_programming.compression.MinorProxyCacheLayout
-import optimization.linear_programming.compression.ProxySpliceFrame
+import Optimization.LinearProgramming.Compression.MinorProxyCacheCall
+import Optimization.LinearProgramming.Compression.MinorProxyCachePrepare
+import Optimization.LinearProgramming.Compression.MinorProxyCacheStore
+import Optimization.LinearProgramming.Compression.MinorProxyCacheLayout
+import Optimization.LinearProgramming.Compression.ProxySpliceFrame
 
 /-! One native logarithm call, with its real input load, return tag, scaled integer,
 preserved high buffers and counted scalar/flag stores. -/

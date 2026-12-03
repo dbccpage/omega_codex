@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.RelativePatchWeightDescent
+import Combinatorics.Progressions.Estimates.RelativePatchWeightDescent
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSewnPhysicalHistoryCost
-import computability.border_vnp.PackedTerminalStagedFields
+import Computability.BorderVNP.PackedSewnPhysicalHistoryCost
+import Computability.BorderVNP.PackedTerminalStagedFields
 
 /-! # The real post-sewing chronological source on the final staging bus -/
 

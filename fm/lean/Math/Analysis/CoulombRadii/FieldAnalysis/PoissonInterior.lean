@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.localization.HarmonicInterior
-import analysis.coulomb_radii.localization.HarmonicScale
+import Analysis.CoulombRadii.Localization.HarmonicInterior
+import Analysis.CoulombRadii.Localization.HarmonicScale
 
 namespace OAI
 

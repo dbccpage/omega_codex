@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.FixedBaseLevelRigidity
-import arithmetic_geometry.descent.cm_variety.LocalizedCanonicalIdentityCharts
-import arithmetic_geometry.descent.cm_variety.SmoothBaseNeighborhood
-import arithmetic_geometry.descent.cm_variety.AffineFamilyNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.FixedBaseLevelRigidity
+import ArithmeticGeometry.Descent.CMVariety.LocalizedCanonicalIdentityCharts
+import ArithmeticGeometry.Descent.CMVariety.SmoothBaseNeighborhood
+import ArithmeticGeometry.Descent.CMVariety.AffineFamilyNeighborhood
 
 /-! # Fixed Smooth Level Rigidity -/
 

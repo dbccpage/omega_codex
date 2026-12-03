@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleChunkIteration
-import computability.near_square_root.ScheduleChunkLoop
-import computability.near_square_root.ScheduleChunkWidth
+import Computability.NearSquareRoot.ScheduleChunkIteration
+import Computability.NearSquareRoot.ScheduleChunkLoop
+import Computability.NearSquareRoot.ScheduleChunkWidth
 
 /-! # A single costed program for variable dyadic splits -/
 

@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatPlanQuadraticEnergy
-import geometry.rcd.metric.InwardLocality
+import Geometry.RCD.Heat.HeatPlanQuadraticEnergy
+import Geometry.RCD.Metric.InwardLocality
 
 namespace OAI
 

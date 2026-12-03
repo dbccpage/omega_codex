@@ -1,6 +1,6 @@
-import hierarchy.DescentResetControlTablesPrice
-import hierarchy.DescentResetSelectedVenueWork
-import hierarchy.DescentResetReceivedVolume
+import Hierarchy.DescentResetControlTablesPrice
+import Hierarchy.DescentResetSelectedVenueWork
+import Hierarchy.DescentResetReceivedVolume
 
 namespace OAI
 /-! The repeated quantity census between signed pages and operand setup uses only the current receiver pitch. -/

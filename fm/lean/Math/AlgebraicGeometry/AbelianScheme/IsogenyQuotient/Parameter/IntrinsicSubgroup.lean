@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.GenericAmbientPullback
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.RelativeAnnihilator
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.GenericAmbientPullback
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.RelativeAnnihilator
 
 /-! # Intrinsic Subgroup -/
 

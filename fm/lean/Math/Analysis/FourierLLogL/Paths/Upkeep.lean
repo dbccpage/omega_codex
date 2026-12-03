@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.paths.Ribbon
+import Analysis.FourierLLogL.Paths.Ribbon
 /-! # The uniform output path -/
 
 open Function Set Filter

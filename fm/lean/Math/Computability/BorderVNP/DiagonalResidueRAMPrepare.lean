@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalResidueRAMStage
+import Computability.BorderVNP.DiagonalResidueRAMStage
 
 /-!
 # Complete physical staging from the delivered advice and source bits

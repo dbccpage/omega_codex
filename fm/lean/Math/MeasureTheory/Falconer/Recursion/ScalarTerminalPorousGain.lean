@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ScalarGreedyPorousGain
-import measure_theory.falconer.estimates.ScalarSingletonFibers
+import MeasureTheory.Falconer.Estimates.ScalarGreedyPorousGain
+import MeasureTheory.Falconer.Estimates.ScalarSingletonFibers
 
 namespace OAI
 

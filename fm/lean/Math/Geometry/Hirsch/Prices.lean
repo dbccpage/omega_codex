@@ -1,4 +1,4 @@
-import geometry.hirsch.Contest
+import Geometry.Hirsch.Contest
 
 noncomputable section
 

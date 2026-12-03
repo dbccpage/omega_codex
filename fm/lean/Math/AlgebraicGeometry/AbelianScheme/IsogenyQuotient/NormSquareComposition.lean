@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SquareSectionComposition
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormSectionLineIsomorphism
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormSectionBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SquareSectionComposition
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormSectionLineIsomorphism
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormSectionBaseChange
 
 /-! # Norm Square Composition -/
 

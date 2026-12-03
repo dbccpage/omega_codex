@@ -1,4 +1,4 @@
-import dynamics.three_torus.SmoothLimits
+import Dynamics.ThreeTorus.SmoothLimits
 
 namespace OAI
 

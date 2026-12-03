@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryOccurrenceVariables
+import NumberTheory.Ostmann.Arithmetic.HistoryOccurrenceVariables
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib.Data.Int.Cast.Field
-import number_theory.ostmann.construction.HistoryReplacementList
+import NumberTheory.Ostmann.Construction.HistoryReplacementList
 
 namespace OAI
 

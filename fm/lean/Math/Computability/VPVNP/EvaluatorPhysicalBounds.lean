@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorBinarySafety
-import computability.vpvnp.EvaluatorProgramInputBounds
+import Computability.VPVNP.EvaluatorBinarySafety
+import Computability.VPVNP.EvaluatorProgramInputBounds
 
 /-!
 # Literal tape clock and storage envelope of the evaluator

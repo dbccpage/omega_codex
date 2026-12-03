@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.MotifCopies
+import Computability.MultitapeWeakETH.MotifCopies
 
 /-! # Reconstructing both finite coordinates of a motif lookup -/
 

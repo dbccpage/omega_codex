@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.couplings.ConditionalMaskedTail
+import Analysis.IrrationalRotation.Couplings.ConditionalMaskedTail
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 namespace OAI

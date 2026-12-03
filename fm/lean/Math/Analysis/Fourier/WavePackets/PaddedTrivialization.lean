@@ -1,6 +1,6 @@
-import analysis.fourier.wave_packets.PhysicalTrivialization
-import analysis.fourier.wave_packets.PaddingLattice
-import analysis.pde.green.ActualSmooth
+import Analysis.Fourier.WavePackets.PhysicalTrivialization
+import Analysis.Fourier.WavePackets.PaddingLattice
+import Analysis.PDE.Green.ActualSmooth
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

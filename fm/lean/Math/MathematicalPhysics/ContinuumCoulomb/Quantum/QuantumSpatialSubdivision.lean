@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumMediatorGeometry
-import mathematical_physics.continuum_coulomb.quantum.QuantumPauliCongestion
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumMediatorGeometry
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumPauliCongestion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.single.ComplexTransport
-import number_theory.padic_hodge.integral_comparison.bounded.RelativeSheafComplex
+import NumberTheory.PadicHodge.IntegralComparison.Single.ComplexTransport
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.RelativeSheafComplex
 
 /-! # Sheaf Augmentation Zero -/
 

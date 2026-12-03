@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.comparison.MixtureMoment
-import analysis.hard_sphere.allocation.LabelEncounterAverage
+import Analysis.HardSphere.Comparison.MixtureMoment
+import Analysis.HardSphere.Allocation.LabelEncounterAverage
 
 namespace OAI
 

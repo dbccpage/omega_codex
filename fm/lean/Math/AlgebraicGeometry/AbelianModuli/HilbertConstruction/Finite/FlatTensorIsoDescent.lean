@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.IsoDescentCriterion
-import algebraic_geometry.abelian_moduli.hilbert_construction.flat.AlgebraMapDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.IsoDescentCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Flat.AlgebraMapDescent
 
 /-! # Flat Tensor Iso Descent -/
 

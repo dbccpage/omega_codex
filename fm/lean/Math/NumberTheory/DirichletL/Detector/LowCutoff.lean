@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.LowRay
-import number_theory.dirichlet_l.detector.GaussianPartition
+import NumberTheory.DirichletL.Detector.LowRay
+import NumberTheory.DirichletL.Detector.GaussianPartition
 
 namespace OAI
 

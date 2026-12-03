@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPublishedHostTables
-import computability.border_vnp.CubeScatterOwnedHostColumns
+import Computability.BorderVNP.DiagonalPublishedHostTables
+import Computability.BorderVNP.CubeScatterOwnedHostColumns
 
 /-! # Attained chooser and writer receipts for the recovered signed host tables -/
 

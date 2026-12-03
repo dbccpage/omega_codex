@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.derived.SheafNaturality
-import algebraic_geometry.comparison.betti.algebraic.Map
+import AlgebraicGeometry.Comparison.Betti.Derived.SheafNaturality
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Map
 
 /-! # Naturality -/
 

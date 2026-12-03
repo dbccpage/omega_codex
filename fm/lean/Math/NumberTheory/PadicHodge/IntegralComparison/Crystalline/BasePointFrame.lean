@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.bounded.WittBase
-import number_theory.padic_hodge.integral_comparison.divided_power.Nilpotence
+import NumberTheory.PadicHodge.IntegralComparison.Bounded.WittBase
+import NumberTheory.PadicHodge.IntegralComparison.DividedPower.Nilpotence
 
 /-! # Base Point Frame -/
 

@@ -1,4 +1,4 @@
-import computability.near_square_root.KernelPassFactors
+import Computability.NearSquareRoot.KernelPassFactors
 
 /-! # Rational width matrices of a realized column operator -/
 

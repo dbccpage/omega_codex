@@ -1,4 +1,4 @@
-import hierarchy.DescentFallbackPeriodInputs
+import Hierarchy.DescentFallbackPeriodInputs
 
 namespace OAI
 /-! # A physical stencil scan determines fallback ticket occupancy at every old host -/

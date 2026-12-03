@@ -1,4 +1,4 @@
-import analysis.quantum.ppt_square.ChannelCompletion
+import Analysis.Quantum.PPTSquare.ChannelCompletion
 
 namespace OAI
 

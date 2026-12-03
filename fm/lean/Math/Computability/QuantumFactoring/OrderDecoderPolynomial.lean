@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.PhysicalOrderDecoder
-import computability.quantum_factoring.RawDecoderPolynomial
+import Computability.QuantumFactoring.PhysicalOrderDecoder
+import Computability.QuantumFactoring.RawDecoderPolynomial
 
 namespace OAI
 

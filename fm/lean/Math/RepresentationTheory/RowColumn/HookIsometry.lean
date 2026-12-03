@@ -1,5 +1,5 @@
-import representation_theory.row_column.CopyOverlap
-import representation_theory.row_column.Sectors
+import RepresentationTheory.RowColumn.CopyOverlap
+import RepresentationTheory.RowColumn.Sectors
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedMaterialReceiver
-import hierarchy.DescentDatedMaterialFits
-import hierarchy.DescentDatedPriorHeaderHeld
-import hierarchy.DescentDatedBeforeSignedMaterial
+import Hierarchy.DescentDatedMaterialReceiver
+import Hierarchy.DescentDatedMaterialFits
+import Hierarchy.DescentDatedPriorHeaderHeld
+import Hierarchy.DescentDatedBeforeSignedMaterial
 
 namespace OAI
 /-! Derive every receiving-socket source from the original measured depot and one-hop neighbors. -/

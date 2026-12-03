@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.local_algebra.WeightedLocalLattice
-import number_theory.pi_exponent.polynomials.WeightedMonomialPole
+import NumberTheory.PiExponent.LocalAlgebra.WeightedLocalLattice
+import NumberTheory.PiExponent.Polynomials.WeightedMonomialPole
 
 namespace OAI
 

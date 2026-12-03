@@ -1,4 +1,4 @@
-import hierarchy.DescentFinalResetActorRegister
+import Hierarchy.DescentFinalResetActorRegister
 
 namespace OAI
 /-! # Last actor register at a concrete reset event on the original date tape -/

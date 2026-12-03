@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.commutator.FiniteDimensionalAverage
-import analysis.commutator.MatrixGNS
-import analysis.commutator.MatrixTowerClosure
-import analysis.commutator.WeakConvergence
+import Analysis.Commutator.FiniteDimensionalAverage
+import Analysis.Commutator.MatrixGNS
+import Analysis.Commutator.MatrixTowerClosure
+import Analysis.Commutator.WeakConvergence
 
 namespace OAI
 

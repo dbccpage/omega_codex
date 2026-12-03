@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalSelectedPhysicalRunRequest
-import computability.border_vnp.DiagonalCalendarFrozenRealization
-import computability.border_vnp.DiagonalCalendarFrozenBoots
-import computability.border_vnp.DiagonalCalendarOriginalHeader
+import Computability.BorderVNP.DiagonalSelectedPhysicalRunRequest
+import Computability.BorderVNP.DiagonalCalendarFrozenRealization
+import Computability.BorderVNP.DiagonalCalendarFrozenBoots
+import Computability.BorderVNP.DiagonalCalendarOriginalHeader
 
 /-! # Issued rows and public frames on a fixed calendar source -/
 

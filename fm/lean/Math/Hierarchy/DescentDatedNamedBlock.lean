@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedPublicBlock
-import hierarchy.DescentDatedPublicGrain
+import Hierarchy.DescentNamedPublicBlock
+import Hierarchy.DescentDatedPublicGrain
 
 namespace OAI
 /-! The exact split p-word at the native tape edge and the pointer calculated by

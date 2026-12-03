@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.intrinsic.TransportedLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.SingleTestOpenLevel
-import algebraic_geometry.hodge_conjecture.cm_extraction.cm.FiniteAway
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.Intrinsic.TransportedLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.SingleTestOpenLevel
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.CM.FiniteAway
 
 /-! # Source Test Open Level -/
 

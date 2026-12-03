@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.nets.PointCellChains
-import analysis.riesz_rectifiability.foundations.SupportDescendantCountable
+import Analysis.RieszRectifiability.Nets.PointCellChains
+import Analysis.RieszRectifiability.Foundations.SupportDescendantCountable
 
 namespace OAI
 

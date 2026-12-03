@@ -1,5 +1,5 @@
-import number_theory.two_point.circuits.CircuitEncoding
-import number_theory.two_point.bounds.ScalarComparison
+import NumberTheory.TwoPoint.Circuits.CircuitEncoding
+import NumberTheory.TwoPoint.Bounds.ScalarComparison
 import Mathlib.Data.Nat.Choose.Bounds
 
 namespace OAI

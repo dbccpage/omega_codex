@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationBudgetInput
-import computability.near_square_root.FixedCandidateTuples
+import Computability.NearSquareRoot.SynchronizedPermutationBudgetInput
+import Computability.NearSquareRoot.FixedCandidateTuples
 
 /-! # A common accounting function for the emitted fixed-candidate stages -/
 

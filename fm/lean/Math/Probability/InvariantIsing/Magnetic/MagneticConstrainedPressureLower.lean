@@ -1,5 +1,5 @@
-import probability.invariant_ising.magnetic.MagneticPhysicalIncrementLower
-import probability.invariant_ising.cavity.ConsecutivePhysicalIncrement
+import Probability.InvariantIsing.Magnetic.MagneticPhysicalIncrementLower
+import Probability.InvariantIsing.Cavity.ConsecutivePhysicalIncrement
 
 namespace OAI
 

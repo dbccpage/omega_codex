@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.vlasov_maxwell.maxwell.DifferenceFieldEnergy
-import analysis.vlasov_maxwell.flow.WithinFlow
-import analysis.vlasov_maxwell.population.LabelOccupationDurationMass
+import Analysis.VlasovMaxwell.Maxwell.DifferenceFieldEnergy
+import Analysis.VlasovMaxwell.Flow.WithinFlow
+import Analysis.VlasovMaxwell.Population.LabelOccupationDurationMass
 
 namespace OAI
 

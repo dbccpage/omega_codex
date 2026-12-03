@@ -1,6 +1,6 @@
-import hierarchy.DescentOperandResetPublic
-import hierarchy.DescentPrivateOldDonors
-import hierarchy.DescentSeedRectangleOrder
+import Hierarchy.DescentOperandResetPublic
+import Hierarchy.DescentPrivateOldDonors
+import Hierarchy.DescentSeedRectangleOrder
 
 namespace OAI
 /-! # The selected original cable and aligned word in the installed reset recipes -/

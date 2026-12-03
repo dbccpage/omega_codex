@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.AssignmentPairFrontend
-import algorithms.subexponential_sat.subexp.AssignmentInputProgram
-import algorithms.subexponential_sat.subexp.InitializedRawAssignmentProgram
-import algorithms.subexponential_sat.subexp.ScoreBuilderRawInputBounds
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.AssignmentPairFrontend
+import Algorithms.SubexponentialSAT.Subexp.AssignmentInputProgram
+import Algorithms.SubexponentialSAT.Subexp.InitializedRawAssignmentProgram
+import Algorithms.SubexponentialSAT.Subexp.ScoreBuilderRawInputBounds
 
 namespace OAI.Algorithms
 

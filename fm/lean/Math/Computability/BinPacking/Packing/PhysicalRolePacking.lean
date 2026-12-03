@@ -1,4 +1,4 @@
-import computability.bin_packing.inventory.InventoryPrefixConservation
+import Computability.BinPacking.Inventory.InventoryPrefixConservation
 
 namespace OAI
 

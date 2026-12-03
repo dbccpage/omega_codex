@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.comparison.FiniteStateComparison
-import analysis.jiang_su.cuntz_semigroup.FiniteStateRegularization
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.Comparison.FiniteStateComparison
+import Analysis.JiangSu.CuntzSemigroup.FiniteStateRegularization
 
 namespace OAI
 

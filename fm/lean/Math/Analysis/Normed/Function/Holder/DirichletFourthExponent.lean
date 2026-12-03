@@ -1,5 +1,5 @@
-import analysis.normed.function.holder.C2HolderLattice
-import analysis.normed.function.holder.banach.Interpolation
+import Analysis.Normed.Function.Holder.C2HolderLattice
+import Analysis.Normed.Function.Holder.Banach.Interpolation
 
 /-! Loss of Hölder exponent preserves the actual periodic forcing. -/
 noncomputable section

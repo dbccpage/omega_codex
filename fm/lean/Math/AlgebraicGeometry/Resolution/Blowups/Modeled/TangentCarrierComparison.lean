@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.LogarithmicTangentComparison
-import algebraic_geometry.resolution.blowups.boundary_model.LogarithmicCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Affine.LogarithmicTangentComparison
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.LogarithmicCoordinates
 
 /-! # Tangent Carrier Comparison -/
 

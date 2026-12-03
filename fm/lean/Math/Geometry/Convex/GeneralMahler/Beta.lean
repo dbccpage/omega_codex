@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.EvalGap
+import Geometry.Convex.GeneralMahler.EvalGap
 
 namespace OAI
 /-! §04 Eq15, threshold comparison. -/

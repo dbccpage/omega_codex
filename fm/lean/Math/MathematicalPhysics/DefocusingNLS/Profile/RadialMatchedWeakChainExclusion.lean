@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakChainPhysical
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakCoefficientTrace
-import mathematical_physics.defocusing_nls.certificates.FreePhysicalGeneralizedExclusion
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakChainPhysical
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakCoefficientTrace
+import MathematicalPhysics.DefocusingNLS.Certificates.FreePhysicalGeneralizedExclusion
 
 namespace OAI
 

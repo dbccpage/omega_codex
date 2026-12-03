@@ -1,7 +1,7 @@
-import hierarchy.ProbeFixedWideRowBoards
-import hierarchy.ProbeFixedRowFaces
-import hierarchy.ProbeFixedPayloadPopulation
-import hierarchy.ProbeFixedRowGeometry
+import Hierarchy.ProbeFixedWideRowBoards
+import Hierarchy.ProbeFixedRowFaces
+import Hierarchy.ProbeFixedPayloadPopulation
+import Hierarchy.ProbeFixedRowGeometry
 
 namespace OAI
 /-! # Physical repair geometry at every actual payload ballot of the wide boot -/

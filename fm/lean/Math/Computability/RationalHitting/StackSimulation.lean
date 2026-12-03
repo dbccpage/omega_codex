@@ -1,4 +1,4 @@
-import computability.rational_hitting.StackLanguage
+import Computability.RationalHitting.StackLanguage
 
 namespace OAI
 

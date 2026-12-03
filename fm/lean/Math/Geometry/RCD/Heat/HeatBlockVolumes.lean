@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.metric.VolumeRegime
-import geometry.rcd.heat.UniformDyadicHeatBounds
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Metric.VolumeRegime
+import Geometry.RCD.Heat.UniformDyadicHeatBounds
 
 namespace OAI
 

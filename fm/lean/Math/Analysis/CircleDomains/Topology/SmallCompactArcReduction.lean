@@ -1,5 +1,5 @@
-import analysis.circle_domains.modulus.ArcReductionNormBounds
-import analysis.circle_domains.topology.CompactReductionIntersections
+import Analysis.CircleDomains.Modulus.ArcReductionNormBounds
+import Analysis.CircleDomains.Topology.CompactReductionIntersections
 
 namespace OAI
 

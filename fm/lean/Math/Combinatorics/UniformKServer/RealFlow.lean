@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.uniform_k_server.GeometricMass
+import Combinatorics.UniformKServer.GeometricMass
 
 namespace OAI
 

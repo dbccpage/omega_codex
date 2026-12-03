@@ -1,4 +1,4 @@
-import combinatorics.progressions.probability.PartitionedSlicedDensityComparison
+import Combinatorics.Progressions.Probability.PartitionedSlicedDensityComparison
 
 namespace OAI
 

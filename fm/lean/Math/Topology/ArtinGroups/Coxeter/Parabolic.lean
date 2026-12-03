@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.coxeter.Signs
+import Topology.ArtinGroups.Coxeter.Signs
 
 namespace OAI
 

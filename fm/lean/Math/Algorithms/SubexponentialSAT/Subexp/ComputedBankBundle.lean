@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.GlobalBasisMatrixBytes
-import algorithms.subexponential_sat.subexp.ComputedGlobalEnumeration
-import algorithms.subexponential_sat.subexp.RawTemplateRefinement
-import algorithms.subexponential_sat.SubexpNodeBankRuntimeBound
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.GlobalBasisMatrixBytes
+import Algorithms.SubexponentialSAT.Subexp.ComputedGlobalEnumeration
+import Algorithms.SubexponentialSAT.Subexp.RawTemplateRefinement
+import Algorithms.SubexponentialSAT.SubexpNodeBankRuntimeBound
 
 namespace OAI.Algorithms
 

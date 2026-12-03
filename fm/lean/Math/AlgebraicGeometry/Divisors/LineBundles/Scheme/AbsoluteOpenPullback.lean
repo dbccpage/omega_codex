@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.scheme.SupportedOpenPullback
-import algebraic_geometry.divisors.line_bundles.scheme.AbsoluteProjection
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.SupportedOpenPullback
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.AbsoluteProjection
 
 /-! # Absolute Open Pullback -/
 

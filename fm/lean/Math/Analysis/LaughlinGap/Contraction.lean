@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_gap.PairEnergy
+import Analysis.LaughlinGap.PairEnergy
 
 namespace OAI
 

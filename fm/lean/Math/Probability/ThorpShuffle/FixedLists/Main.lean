@@ -1,5 +1,5 @@
-import probability.thorp_shuffle.fixed_lists.Lists
-import probability.thorp_shuffle.fixed_lists.FullDeck
+import Probability.ThorpShuffle.FixedLists.Lists
+import Probability.ThorpShuffle.FixedLists.FullDeck
 
 namespace OAI
 

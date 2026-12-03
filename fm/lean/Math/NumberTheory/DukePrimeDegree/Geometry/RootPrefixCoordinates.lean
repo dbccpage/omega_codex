@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.RemainingRootHolonomy
+import NumberTheory.DukePrimeDegree.Geometry.RemainingRootHolonomy
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorProgramRawInput
-import computability.vpvnp.LiveEvaluatorInitializeSweep
+import Computability.VPVNP.EvaluatorProgramRawInput
+import Computability.VPVNP.LiveEvaluatorInitializeSweep
 
 /-!
 # Exponent coordinates on the physical evaluator input

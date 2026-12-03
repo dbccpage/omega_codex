@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralCompactForcedLimit
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralCompactForcedLimit
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 
 namespace OAI

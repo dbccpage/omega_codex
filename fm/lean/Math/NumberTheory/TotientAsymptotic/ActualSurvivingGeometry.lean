@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SurvivingHeights
-import number_theory.totient_asymptotic.SurvivingGridGeometry
+import NumberTheory.TotientAsymptotic.SurvivingHeights
+import NumberTheory.TotientAsymptotic.SurvivingGridGeometry
 
 namespace OAI
 

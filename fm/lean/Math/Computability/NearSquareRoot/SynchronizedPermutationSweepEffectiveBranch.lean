@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedPermutationSweepEffectiveHeader
-import computability.near_square_root.SynchronizedPermutationSweepBranch
-import computability.near_square_root.FixedLayerEffectiveDispatch
+import Computability.NearSquareRoot.SynchronizedPermutationSweepEffectiveHeader
+import Computability.NearSquareRoot.SynchronizedPermutationSweepBranch
+import Computability.NearSquareRoot.FixedLayerEffectiveDispatch
 
 /-! # Uniform compilation of the ticket-driven Fourier permutation branch -/
 

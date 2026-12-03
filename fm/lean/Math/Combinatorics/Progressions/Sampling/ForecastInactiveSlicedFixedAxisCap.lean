@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedSupportedSlicedNaturalCap
+import Combinatorics.Progressions.Geometry.AllocatedSupportedSlicedNaturalCap
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.GNSCornerTransport
-import analysis.commutator.NormalGNSClosure
-import analysis.commutator.NormalFreeCorner
+import Analysis.Commutator.GNSCornerTransport
+import Analysis.Commutator.NormalGNSClosure
+import Analysis.Commutator.NormalFreeCorner
 
 namespace OAI
 

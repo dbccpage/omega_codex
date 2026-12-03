@@ -1,4 +1,4 @@
-import geometry.rcd.heat.UniformHeatMeanComparison
+import Geometry.RCD.Heat.UniformHeatMeanComparison
 
 namespace OAI
 

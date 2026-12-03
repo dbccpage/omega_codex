@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedAmbientLogBounds
-import combinatorics.progressions.sampling.AmbientL1SamplingBudget
+import Combinatorics.Progressions.Estimates.AllocatedAmbientLogBounds
+import Combinatorics.Progressions.Sampling.AmbientL1SamplingBudget
 
 namespace OAI
 

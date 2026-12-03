@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.RepresentedPicardTangentMorphism
-import algebraic_geometry.abelian_moduli.reference_family.polarized.PicardTangent
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.GroupTangentFunctoriality
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.Lie
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.RepresentedPicardTangentMorphism
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Polarized.PicardTangent
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.GroupTangentFunctoriality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.Lie
 
 /-! # Tangent Action -/
 

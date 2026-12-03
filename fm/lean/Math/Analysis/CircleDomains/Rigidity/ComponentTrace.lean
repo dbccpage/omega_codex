@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FinitelySuslinian
-import analysis.circle_domains.probability.CircleNullImage
+import Analysis.CircleDomains.Selection.FinitelySuslinian
+import Analysis.CircleDomains.Probability.CircleNullImage
 import Mathlib.MeasureTheory.Measure.Prod
 
 namespace OAI

@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.cartier.IsomorphicDivisorBaseChange
-import algebraic_geometry.divisors.line_bundles.cartier.IsomorphicDivisorDegree
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowIso
-import algebraic_geometry.divisors.line_bundles.integral.PulledSupport
-import algebraic_geometry.divisors.line_bundles.affine_source.ChartsPullback
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IsomorphicDivisorBaseChange
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.IsomorphicDivisorDegree
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowIso
+import AlgebraicGeometry.Divisors.LineBundles.Integral.PulledSupport
+import AlgebraicGeometry.Divisors.LineBundles.AffineSource.ChartsPullback
 
 /-! # Degree On Support -/
 

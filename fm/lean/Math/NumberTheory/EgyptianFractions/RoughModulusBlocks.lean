@@ -1,6 +1,6 @@
-import number_theory.egyptian_fractions.RoughModulusCollision
-import number_theory.egyptian_fractions.ThinSupplyBase
-import number_theory.egyptian_fractions.RestrictedRoughAsymptotic
+import NumberTheory.EgyptianFractions.RoughModulusCollision
+import NumberTheory.EgyptianFractions.ThinSupplyBase
+import NumberTheory.EgyptianFractions.RestrictedRoughAsymptotic
 
 namespace OAI
 noncomputable section

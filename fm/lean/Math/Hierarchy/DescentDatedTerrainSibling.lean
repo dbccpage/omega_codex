@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedTerrainAnchor
+import Hierarchy.DescentDatedTerrainAnchor
 
 namespace OAI
 /-! # The second original wire of an acquired newborn's pair -/

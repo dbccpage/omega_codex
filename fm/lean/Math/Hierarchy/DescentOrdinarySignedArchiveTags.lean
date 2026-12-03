@@ -1,7 +1,7 @@
-import hierarchy.DescentDatePortTaggedRead
-import hierarchy.DescentRegisteredOrdinaryMemories
-import hierarchy.DescentDatePortArchiveFits
-import hierarchy.DescentPreviousOperandLimit
+import Hierarchy.DescentDatePortTaggedRead
+import Hierarchy.DescentRegisteredOrdinaryMemories
+import Hierarchy.DescentDatePortArchiveFits
+import Hierarchy.DescentPreviousOperandLimit
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology

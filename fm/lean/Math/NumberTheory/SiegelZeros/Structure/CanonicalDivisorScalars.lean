@@ -1,6 +1,6 @@
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 import Mathlib.RingTheory.Smooth.Field
-import number_theory.siegel_zeros.intersection.DivisorSmoothness
+import NumberTheory.SiegelZeros.Intersection.DivisorSmoothness
 
 namespace OAI
 

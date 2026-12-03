@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.IntegerHistoryReconstruction
-import number_theory.ostmann.arithmetic.ClearedPolynomialRanges
+import NumberTheory.Ostmann.Arithmetic.IntegerHistoryReconstruction
+import NumberTheory.Ostmann.Arithmetic.ClearedPolynomialRanges
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingSlotSpectator
-import number_theory.ostmann.arithmetic.MovingOccurrenceUnits
-import number_theory.ostmann.characters.NormalizedFourierProfile
-import number_theory.ostmann.characters.TreeTupleProfiles
+import NumberTheory.Ostmann.Arithmetic.MovingSlotSpectator
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceUnits
+import NumberTheory.Ostmann.Characters.NormalizedFourierProfile
+import NumberTheory.Ostmann.Characters.TreeTupleProfiles
 
 namespace OAI
 

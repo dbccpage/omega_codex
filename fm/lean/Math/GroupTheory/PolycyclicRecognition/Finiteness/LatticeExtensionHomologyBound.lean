@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.finiteness.HomologyBoundTransport
-import group_theory.polycyclic_recognition.lattices.LatticeKernelTail
-import group_theory.polycyclic_recognition.finiteness.PoincareHomologyDimension
+import GroupTheory.PolycyclicRecognition.Finiteness.HomologyBoundTransport
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeKernelTail
+import GroupTheory.PolycyclicRecognition.Finiteness.PoincareHomologyDimension
 
 namespace OAI
 

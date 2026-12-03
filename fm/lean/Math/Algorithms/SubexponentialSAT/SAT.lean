@@ -1,4 +1,4 @@
-import algorithms.subexponential_sat.LeanCompat
+import Algorithms.SubexponentialSAT.LeanCompat
 
 namespace OAI.Algorithms
 

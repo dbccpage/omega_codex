@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.local_parity.LocalModel
-import geometry.borsuk.matrix_geometry.BlockParts
+import Geometry.Borsuk.LocalParity.LocalModel
+import Geometry.Borsuk.MatrixGeometry.BlockParts
 
 namespace OAI
 

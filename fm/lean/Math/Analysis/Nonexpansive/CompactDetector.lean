@@ -1,4 +1,4 @@
-import analysis.nonexpansive.Diametral
+import Analysis.Nonexpansive.Diametral
 import Mathlib.Analysis.Convex.Combination
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Analysis.SpecificLimits.Basic

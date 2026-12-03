@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.VectorCauchyTransform
-import algebraic_geometry.comparison.betti.VectorDbar
+import AlgebraicGeometry.Comparison.Betti.VectorCauchyTransform
+import AlgebraicGeometry.Comparison.Betti.VectorDbar
 import Mathlib.Analysis.Normed.Module.Dual
 
 /-! # Vector Cauchy Right Inverse -/

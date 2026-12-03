@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.over.MorphismPropertyOpenDescent
-import algebraic_geometry.abelian_moduli.hilbert_construction.MonoidHomOpenLocality
-import algebraic_geometry.abelian_moduli.hilbert_construction.isogeny.ParameterPullback
-import algebraic_geometry.pel_moduli.integral_model.PolarizationPositiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Over.MorphismPropertyOpenDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MonoidHomOpenLocality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogeny.ParameterPullback
+import AlgebraicGeometry.PELModuli.IntegralModel.PolarizationPositiveTransport
 import Mathlib.AlgebraicGeometry.Sites.EtalePoint
 
 /-! # Open Descent -/

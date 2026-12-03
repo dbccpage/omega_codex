@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailWindows
-import number_theory.cubic_moment.estimates.PrimeGroupTailProductEnvelope
-import number_theory.cubic_moment.estimates.SinglePrimeHeight
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailWindows
+import NumberTheory.CubicMoment.Estimates.PrimeGroupTailProductEnvelope
+import NumberTheory.CubicMoment.Estimates.SinglePrimeHeight
 
 namespace OAI
 

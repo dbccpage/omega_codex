@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.counting.CoefficientDyadicBoxes
+import NumberTheory.JointDickman.Counting.CoefficientDyadicBoxes
 
 namespace OAI
 

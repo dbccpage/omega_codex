@@ -1,6 +1,6 @@
-import geometry.surface_immersion.atlas.PhaseMetricRead
-import geometry.surface_immersion.geometry.PositiveTensorPullback
-import geometry.surface_immersion.atlas.AtlasMetricJetMargins
+import Geometry.SurfaceImmersion.Atlas.PhaseMetricRead
+import Geometry.SurfaceImmersion.Geometry.PositiveTensorPullback
+import Geometry.SurfaceImmersion.Atlas.AtlasMetricJetMargins
 
 namespace OAI
 

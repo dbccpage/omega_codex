@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.HomologyLengthDevissage
+import RingTheory.Multiplicity.HomologyLengthDevissage
 
 namespace OAI
 

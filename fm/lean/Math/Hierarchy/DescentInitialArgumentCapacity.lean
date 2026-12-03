@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedInitialArgumentCapacity
-import hierarchy.DescentNamedResetOutput
+import Hierarchy.DescentSeedInitialArgumentCapacity
+import Hierarchy.DescentNamedResetOutput
 
 namespace OAI
 /-! # The original three input blocks fit the retained argument capacity -/

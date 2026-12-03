@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mean_square.UniformPolynomialHeight
+import NumberTheory.DirichletL.MeanSquare.UniformPolynomialHeight
 
 namespace OAI
 

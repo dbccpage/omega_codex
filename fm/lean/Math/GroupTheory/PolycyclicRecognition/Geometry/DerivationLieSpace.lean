@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.NilpotentSemidirectNilpotence
-import group_theory.polycyclic_recognition.geometry.NilpotentLieModel
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentSemidirectNilpotence
+import GroupTheory.PolycyclicRecognition.Geometry.NilpotentLieModel
 import Mathlib.Analysis.Convex.Contractible
 
 namespace OAI

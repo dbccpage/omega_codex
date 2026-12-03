@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.candidates.CandidateDistinctLaw
-import combinatorics.balanced_ryser.selection.InitialOccupancyUniform
+import Combinatorics.BalancedRyser.Candidates.CandidateDistinctLaw
+import Combinatorics.BalancedRyser.Selection.InitialOccupancyUniform
 
 namespace OAI
 

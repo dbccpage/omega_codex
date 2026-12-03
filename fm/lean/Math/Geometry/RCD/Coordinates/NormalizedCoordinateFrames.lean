@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.GramNormalization
+import Geometry.RCD.Coordinates.GramNormalization
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 
 namespace OAI

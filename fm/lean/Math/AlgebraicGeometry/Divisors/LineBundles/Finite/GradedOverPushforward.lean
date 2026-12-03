@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_support.CycleTrace
-import algebraic_geometry.divisors.line_bundles.DimensionPointPushforward
-import algebraic_geometry.divisors.line_bundles.DimensionChow
+import AlgebraicGeometry.Divisors.LineBundles.FiniteSupport.CycleTrace
+import AlgebraicGeometry.Divisors.LineBundles.DimensionPointPushforward
+import AlgebraicGeometry.Divisors.LineBundles.DimensionChow
 
 /-! # Graded Over Pushforward -/
 

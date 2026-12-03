@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.theta_construction.ConnectionThetaCech
-import algebraic_geometry.complex_multiplication.hodge_comparison.ProjectivePhaseDefect
+import AlgebraicGeometry.Picard.ThetaConstruction.ConnectionThetaCech
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ProjectivePhaseDefect
 
 /-! # Logarithmic Defect -/
 

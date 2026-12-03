@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.localization.PlantedMarginalLaw
+import Probability.SKGap.Localization.PlantedMarginalLaw
 
 namespace OAI
 

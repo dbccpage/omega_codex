@@ -1,4 +1,4 @@
-import three_flat.ram.PhysicalPinsNat
+import ThreeFlat.RAM.PhysicalPinsNat
 
 namespace OAI
 /-! # Fixed native addressing formulas for initial gate, comparison and padding rows -/

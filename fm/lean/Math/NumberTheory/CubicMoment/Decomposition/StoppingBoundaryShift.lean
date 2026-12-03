@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.decomposition.StoppingBinShift
-import number_theory.cubic_moment.decomposition.StoppingLogBoundary
+import NumberTheory.CubicMoment.Decomposition.StoppingBinShift
+import NumberTheory.CubicMoment.Decomposition.StoppingLogBoundary
 
 namespace OAI
 

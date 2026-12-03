@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.cech_prism.Evaluation
+import NumberTheory.PadicHodge.IntegralComparison.CechPrism.Evaluation
 
 /-! # Evaluation Naturality -/
 

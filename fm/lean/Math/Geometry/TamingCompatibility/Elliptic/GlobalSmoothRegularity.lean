@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.charts.LocalWeakPatch
-import geometry.taming_compatibility.differential_forms.SmoothPatchGlue
+import Geometry.TamingCompatibility.Charts.LocalWeakPatch
+import Geometry.TamingCompatibility.DifferentialForms.SmoothPatchGlue
 
 namespace OAI
 

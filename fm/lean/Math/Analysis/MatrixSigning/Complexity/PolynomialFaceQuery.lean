@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.FaceQueryRealization
-import analysis.matrix_signing.complexity.PolynomialPotential
-import analysis.matrix_signing.complexity.PolynomialFaceBasics
+import Analysis.MatrixSigning.Realization.FaceQueryRealization
+import Analysis.MatrixSigning.Complexity.PolynomialPotential
+import Analysis.MatrixSigning.Complexity.PolynomialFaceBasics
 
 namespace OAI
 

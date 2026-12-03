@@ -1,7 +1,7 @@
-import computability.vpvnp.CursorInitialCheck
-import computability.vpvnp.PairSimulationRouteAddresses
-import computability.vpvnp.PairSimulationRouteField
-import computability.vpvnp.PairSimulationRouteGeometry
+import Computability.VPVNP.CursorInitialCheck
+import Computability.VPVNP.PairSimulationRouteAddresses
+import Computability.VPVNP.PairSimulationRouteField
+import Computability.VPVNP.PairSimulationRouteGeometry
 
 /-!
 # One native call checking a cursor routing field

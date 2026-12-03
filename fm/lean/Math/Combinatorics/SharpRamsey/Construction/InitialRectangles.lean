@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.construction.FlagConstruction
+import Combinatorics.SharpRamsey.Construction.FlagConstruction
 
 namespace OAI
 

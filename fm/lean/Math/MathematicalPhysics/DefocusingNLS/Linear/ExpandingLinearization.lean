@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingTaylorRemainder
-import mathematical_physics.defocusing_nls.linear.ExpandingEvaluation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingTaylorRemainder
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingEvaluation
 
 namespace OAI
 

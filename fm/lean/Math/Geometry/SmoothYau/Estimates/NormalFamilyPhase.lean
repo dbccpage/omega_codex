@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.AdmissibleCutoffWaveLocalizedDerivatives
-import geometry.smooth_yau.smoothness.UniformJetBoundsFiberComp
+import Geometry.SmoothYau.Smoothness.AdmissibleCutoffWaveLocalizedDerivatives
+import Geometry.SmoothYau.Smoothness.UniformJetBoundsFiberComp
 
 namespace OAI
 

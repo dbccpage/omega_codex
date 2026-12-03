@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.PathTolls
-import analysis.circle_domains.selection.PreterminalVisits
+import Analysis.CircleDomains.Topology.PathTolls
+import Analysis.CircleDomains.Selection.PreterminalVisits
 
 namespace OAI
 

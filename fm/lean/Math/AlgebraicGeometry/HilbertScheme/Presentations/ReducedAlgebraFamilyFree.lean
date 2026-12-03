@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.FiniteAlgebraFamilyFree
-import algebraic_geometry.hilbert_scheme.presentations.ReducedPrincipalDomain
-import algebraic_geometry.hilbert_scheme.presentations.IteratedPrincipalFreeRefinement
+import AlgebraicGeometry.HilbertScheme.Presentations.FiniteAlgebraFamilyFree
+import AlgebraicGeometry.HilbertScheme.Presentations.ReducedPrincipalDomain
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedPrincipalFreeRefinement
 
 /-! # Reduced Algebra Family Free -/
 

@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.dyadic.Local
+import Analysis.Fourier.SquareFunction.Dyadic.Local
 
 /-! Separating and controlling the root-average error in the sharp estimate. -/
 

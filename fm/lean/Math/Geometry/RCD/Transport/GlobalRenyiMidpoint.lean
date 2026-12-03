@@ -1,4 +1,4 @@
-import geometry.rcd.transport.ReducedMidpoint
+import Geometry.RCD.Transport.ReducedMidpoint
 
 namespace OAI
 

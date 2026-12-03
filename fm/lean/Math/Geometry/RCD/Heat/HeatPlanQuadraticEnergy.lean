@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatPlanWeakVelocity
+import Geometry.RCD.Heat.HeatPlanWeakVelocity
 
 namespace OAI
 

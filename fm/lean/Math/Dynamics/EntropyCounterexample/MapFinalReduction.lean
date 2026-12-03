@@ -1,7 +1,7 @@
-import geometry.singular_homology.MapRealizedHomology
-import dynamics.entropy_counterexample.RawSpectrumFactor
-import dynamics.entropy_counterexample.MapC1Complete
-import dynamics.entropy_counterexample.MapEntropyComplete
+import Geometry.SingularHomology.MapRealizedHomology
+import Dynamics.EntropyCounterexample.RawSpectrumFactor
+import Dynamics.EntropyCounterexample.MapC1Complete
+import Dynamics.EntropyCounterexample.MapEntropyComplete
 
 namespace OAI
 

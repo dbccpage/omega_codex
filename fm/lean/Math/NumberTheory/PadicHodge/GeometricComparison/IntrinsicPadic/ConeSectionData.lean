@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.RefinementConeCoordinates
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.TypedReferenceEdgeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.RefinementConeCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.TypedReferenceEdgeCoordinates
 
 /-! # Cone Section Data -/
 

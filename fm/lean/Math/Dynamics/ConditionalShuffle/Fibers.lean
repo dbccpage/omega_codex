@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.Trimming
+import Dynamics.ConditionalShuffle.Trimming
 
 namespace OAI
 

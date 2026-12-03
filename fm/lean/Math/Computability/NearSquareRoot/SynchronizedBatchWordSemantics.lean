@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedAxisLayout
-import computability.near_square_root.SynchronizedBatchWord
-import computability.near_square_root.SynchronizedFixedSemantics
+import Computability.NearSquareRoot.SynchronizedAxisLayout
+import Computability.NearSquareRoot.SynchronizedBatchWord
+import Computability.NearSquareRoot.SynchronizedFixedSemantics
 
 /-! # Fourier action of the batched physical block word
 

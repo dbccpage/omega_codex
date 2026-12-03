@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.Localization.Ideal
-import number_theory.pi_exponent.local_algebra.CyclicPrimeFactor
+import NumberTheory.PiExponent.LocalAlgebra.CyclicPrimeFactor
 
 namespace OAI
 

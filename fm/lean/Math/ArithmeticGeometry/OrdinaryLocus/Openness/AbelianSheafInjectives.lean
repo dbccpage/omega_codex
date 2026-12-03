@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleSheafInjectives
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleSheafInjectives
 import Mathlib.Topology.Sheaves.Skyscraper
 import Mathlib.Algebra.Category.ModuleCat.EnoughInjectives
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.FiberwiseMultiplication
+import AlgebraicGeometry.Picard.PoincareBundle.FiberwiseMultiplication
 
 /-! # Point Normal Form -/
 

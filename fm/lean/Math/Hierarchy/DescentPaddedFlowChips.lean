@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedFlowPadding
-import hierarchy.DescentIssuedReset
+import Hierarchy.DescentPackedFlowPadding
+import Hierarchy.DescentIssuedReset
 
 namespace OAI
 /-! # Old signed token and amount words at the public host and degree caps -/

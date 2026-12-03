@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.entropy.ObservationInformation
-import number_theory.duke_prime_degree.entropy.FiniteLabelEntropy
-import number_theory.duke_prime_degree.entropy.InfiniteLabelEntropy
+import NumberTheory.DukePrimeDegree.Entropy.ObservationInformation
+import NumberTheory.DukePrimeDegree.Entropy.FiniteLabelEntropy
+import NumberTheory.DukePrimeDegree.Entropy.InfiniteLabelEntropy
 
 namespace OAI
 

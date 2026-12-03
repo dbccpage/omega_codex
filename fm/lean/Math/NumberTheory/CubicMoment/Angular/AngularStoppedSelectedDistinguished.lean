@@ -1,10 +1,10 @@
-import number_theory.cubic_moment.angular.AngularKummerAlgebra
-import number_theory.cubic_moment.angular.AngularStoppedSelectedBeta
-import number_theory.cubic_moment.angular.AngularStoppedSelectedMoment
-import number_theory.cubic_moment.decomposition.StoppedSelectedDistinguished
-import number_theory.cubic_moment.decomposition.StoppedSelectedBeta
-import number_theory.cubic_moment.decomposition.DistinguishedRoughness
-import number_theory.cubic_moment.estimates.PrimaryConvolutionEnergy
+import NumberTheory.CubicMoment.Angular.AngularKummerAlgebra
+import NumberTheory.CubicMoment.Angular.AngularStoppedSelectedBeta
+import NumberTheory.CubicMoment.Angular.AngularStoppedSelectedMoment
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedDistinguished
+import NumberTheory.CubicMoment.Decomposition.StoppedSelectedBeta
+import NumberTheory.CubicMoment.Decomposition.DistinguishedRoughness
+import NumberTheory.CubicMoment.Estimates.PrimaryConvolutionEnergy
 
 namespace OAI
 

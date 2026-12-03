@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.PolynomialGrowth
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.HomogeneousExtension
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.PolynomialGrowth
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.HomogeneousExtension
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Topology.Compactness.Lindelof
 import Mathlib.Analysis.Calculus.Deriv.Polynomial

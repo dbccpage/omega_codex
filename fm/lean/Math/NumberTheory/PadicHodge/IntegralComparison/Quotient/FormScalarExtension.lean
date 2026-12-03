@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.quotient.DifferentialBasis
-import number_theory.padic_hodge.integral_comparison.quotient.ModuleFlatness
-import number_theory.padic_hodge.integral_comparison.OrdinaryFormScalars
-import number_theory.padic_hodge.integral_comparison.BasisBaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.DifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.ModuleFlatness
+import NumberTheory.PadicHodge.IntegralComparison.OrdinaryFormScalars
+import NumberTheory.PadicHodge.IntegralComparison.BasisBaseChange
 import Mathlib.RingTheory.Flat.Stability
 
 /-! # Form Scalar Extension -/

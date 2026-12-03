@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingTemplateProducts
+import NumberTheory.Ostmann.Arithmetic.MovingTemplateProducts
 
 namespace OAI
 

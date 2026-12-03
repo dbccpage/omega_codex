@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.group_ring.ShortClosure
+import Algebra.GroupRing.ShortClosure
 
 namespace OAI
 

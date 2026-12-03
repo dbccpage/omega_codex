@@ -1,6 +1,6 @@
-import probability.spanning_forest.AllPairIID
-import probability.spanning_forest.EdgeAction
-import probability.spanning_forest.FUSFLawUnique
+import Probability.SpanningForest.AllPairIID
+import Probability.SpanningForest.EdgeAction
+import Probability.SpanningForest.FUSFLawUnique
 
 namespace OAI
 

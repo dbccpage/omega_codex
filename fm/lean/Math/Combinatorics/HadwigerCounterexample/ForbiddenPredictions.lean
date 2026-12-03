@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.FiniteComparisonBounds
+import Combinatorics.HadwigerCounterexample.FiniteComparisonBounds
 
 namespace OAI
 

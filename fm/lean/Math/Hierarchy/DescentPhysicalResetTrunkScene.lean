@@ -1,4 +1,4 @@
-import hierarchy.DescentPhysicalTrunkBanks
+import Hierarchy.DescentPhysicalTrunkBanks
 
 namespace OAI
 /-! # The full reset peer, parent, stem, and compact trunk publication -/

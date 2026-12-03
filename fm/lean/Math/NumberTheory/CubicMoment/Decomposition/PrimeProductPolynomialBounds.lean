@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.FullPrimeMellinEnvelope
-import number_theory.cubic_moment.estimates.FullPrimeSlice
-import number_theory.cubic_moment.estimates.CenteredProductMellin
+import NumberTheory.CubicMoment.Estimates.FullPrimeMellinEnvelope
+import NumberTheory.CubicMoment.Estimates.FullPrimeSlice
+import NumberTheory.CubicMoment.Estimates.CenteredProductMellin
 
 namespace OAI
 

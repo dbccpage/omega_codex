@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.ResidueFieldDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.ResidueFieldDetection
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.RingTheory.Noetherian.Basic
 

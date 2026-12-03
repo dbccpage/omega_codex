@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.BlockCodeInvariants
-import analysis.circle_domains.topology.ConstantPhysicalPath
+import Analysis.CircleDomains.Selection.BlockCodeInvariants
+import Analysis.CircleDomains.Topology.ConstantPhysicalPath
 
 namespace OAI
 

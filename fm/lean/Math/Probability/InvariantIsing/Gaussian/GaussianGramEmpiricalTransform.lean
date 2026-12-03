@@ -1,5 +1,5 @@
-import probability.invariant_ising.spectral.PositiveResolventEigenbasis
-import probability.invariant_ising.gaussian.GaussianGramTransformProbability
+import Probability.InvariantIsing.Spectral.PositiveResolventEigenbasis
+import Probability.InvariantIsing.Gaussian.GaussianGramTransformProbability
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationResidentMapLoopExact
+import Computability.VPVNP.PairSimulationResidentMapLoopExact
 
 /-!
 # Acceptance of a finite row of deterministic resident maps

@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.InsertedAtomSupport
-import number_theory.ostmann.construction.PrimeTupleSupport
+import NumberTheory.Ostmann.Construction.InsertedAtomSupport
+import NumberTheory.Ostmann.Construction.PrimeTupleSupport
 
 namespace OAI
 

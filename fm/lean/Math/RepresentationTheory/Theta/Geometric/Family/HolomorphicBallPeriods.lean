@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.family.CentralNormalizer
-import representation_theory.theta.geometric.family.EmbeddingMatrices
-import representation_theory.theta.geometric.normalized.KernelCoordinates
+import RepresentationTheory.Theta.Geometric.Family.CentralNormalizer
+import RepresentationTheory.Theta.Geometric.Family.EmbeddingMatrices
+import RepresentationTheory.Theta.Geometric.Normalized.KernelCoordinates
 
 /-! # Holomorphic Ball Periods -/
 

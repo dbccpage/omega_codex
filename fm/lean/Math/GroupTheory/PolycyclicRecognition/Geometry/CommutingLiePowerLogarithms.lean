@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.RealLieAutomorphismPowerLog
+import GroupTheory.PolycyclicRecognition.Geometry.RealLieAutomorphismPowerLog
 
 namespace OAI
 

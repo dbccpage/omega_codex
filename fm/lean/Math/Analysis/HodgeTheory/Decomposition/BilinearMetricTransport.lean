@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.BilinearFormMetric
+import Analysis.HodgeTheory.Decomposition.BilinearFormMetric
 
 /-! # Bilinear Metric Transport -/
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamSiteTimedDispatch
+import Computability.BorderVNP.TeamSiteTimedDispatch
 
 /-! # The physical private-call input and signed return on the site's ordinary stacks -/
 

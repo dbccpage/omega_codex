@@ -1,5 +1,5 @@
-import algebraic_geometry.intersection_theory.projection_formula.local.SupportMultiplicity
-import algebraic_geometry.intersection_theory.projection_formula.stalk.PrimeFractions
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.SupportMultiplicity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Stalk.PrimeFractions
 
 /-! # Support Fractions -/
 

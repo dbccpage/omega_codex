@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.CentralColumnCuts
+import Analysis.BoundedHochschild.CentralColumnCuts
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.finite_factor.crossed_product.PhaseFirst
-import analysis.finite_factor.crossed_product.PhaseDecay
+import Analysis.FiniteFactor.CrossedProduct.PhaseFirst
+import Analysis.FiniteFactor.CrossedProduct.PhaseDecay
 
 namespace OAI
 

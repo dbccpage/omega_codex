@@ -1,5 +1,5 @@
-import number_theory.prime_packets.ObservationRefinement
-import number_theory.prime_packets.EntropyMixtures
+import NumberTheory.PrimePackets.ObservationRefinement
+import NumberTheory.PrimePackets.EntropyMixtures
 
 namespace OAI
 

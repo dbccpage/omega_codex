@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.ScalarExtension
+import Analysis.Normed.Function.Holder.ScalarExtension
 
 open Set
 noncomputable section

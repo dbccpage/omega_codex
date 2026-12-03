@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedLocatedFrozenRoutingShape
-import computability.border_vnp.DiagonalFrozenRawLabelEnvelope
-import computability.border_vnp.DiagonalSignedLocatedWriterRoom
-import computability.border_vnp.DiagonalSelectedRouteTable
-import computability.border_vnp.DiagonalChargedFrozenOutput
+import Computability.BorderVNP.PackedLocatedFrozenRoutingShape
+import Computability.BorderVNP.DiagonalFrozenRawLabelEnvelope
+import Computability.BorderVNP.DiagonalSignedLocatedWriterRoom
+import Computability.BorderVNP.DiagonalSelectedRouteTable
+import Computability.BorderVNP.DiagonalChargedFrozenOutput
 
 /-! # Routing the located signed table on the chosen schedule -/
 

@@ -1,8 +1,8 @@
-import hierarchy.ProtocolRAMStripColumnPrograms
-import hierarchy.ProtocolRAMCoreEdgeLookup
-import hierarchy.ProtocolRAMCatalogueEdgeID
-import hierarchy.ProbeStripDirectory
-import hierarchy.ProbeColumnAccounts
+import Hierarchy.ProtocolRAMStripColumnPrograms
+import Hierarchy.ProtocolRAMCoreEdgeLookup
+import Hierarchy.ProtocolRAMCatalogueEdgeID
+import Hierarchy.ProbeStripDirectory
+import Hierarchy.ProbeColumnAccounts
 
 namespace OAI
 /-! # Resolving a typed replacement port to its physical edge or two-hop catalyst -/

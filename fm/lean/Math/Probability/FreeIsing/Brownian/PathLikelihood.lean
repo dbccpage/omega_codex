@@ -1,5 +1,5 @@
-import probability.free_ising.brownian.Bridge
-import probability.free_ising.gaussian.IncrementLikelihood
+import Probability.FreeIsing.Brownian.Bridge
+import Probability.FreeIsing.Gaussian.IncrementLikelihood
 
 namespace OAI
 

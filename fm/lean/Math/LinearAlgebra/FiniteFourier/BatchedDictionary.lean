@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.Batched
-import linear_algebra.finite_fourier.BatchedListPrice
+import LinearAlgebra.FiniteFourier.Batched
+import LinearAlgebra.FiniteFourier.BatchedListPrice
 import Mathlib.Analysis.Convex.SpecificFunctions.Pow
 import Mathlib.Analysis.Convex.Jensen
 

@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.FlatRemainder
+import Analysis.PDE.Elliptic.Boundary.FlatRemainder
 
 /-! Controlling every tangential row of a symmetric Hessian controls all
 but its normal-normal coefficient, also for interior-to-boundary pairs. -/

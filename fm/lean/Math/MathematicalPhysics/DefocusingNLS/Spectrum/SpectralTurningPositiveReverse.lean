@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPositiveTransfer
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleNormPositive
-import mathematical_physics.defocusing_nls.spectrum.SpectralScalarReverseTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPositiveTransfer
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleNormPositive
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralScalarReverseTransfer
 
 namespace OAI
 

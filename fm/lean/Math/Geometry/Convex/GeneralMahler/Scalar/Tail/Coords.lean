@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.scalar.tail.Enclose
+import Geometry.Convex.GeneralMahler.Scalar.Tail.Enclose
 
 namespace OAI
 /-! Convert tail jets into coordinate and number operator bounds. -/

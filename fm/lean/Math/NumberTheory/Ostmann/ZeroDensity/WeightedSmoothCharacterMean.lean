@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.SmoothPrincipalMean
-import number_theory.ostmann.characters.SparseConductorCutoff
+import NumberTheory.Ostmann.ZeroDensity.SmoothPrincipalMean
+import NumberTheory.Ostmann.Characters.SparseConductorCutoff
 
 namespace OAI
 

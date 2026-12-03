@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeInputAt
-import computability.border_vnp.FiniteEvaluatorReturnedTerminalOperands
+import Computability.BorderVNP.DiagonalNativeInputAt
+import Computability.BorderVNP.FiniteEvaluatorReturnedTerminalOperands
 
 /-! # Retaining the same sparse source's public placement on a booted calendar -/
 

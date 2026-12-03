@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.SignedRadialWeight
-import geometry.rcd.heat.HeatMassSmoothing
-import geometry.rcd.heat.HeatKernelRows
+import Geometry.RCD.Harmonic.SignedRadialWeight
+import Geometry.RCD.Heat.HeatMassSmoothing
+import Geometry.RCD.Heat.HeatKernelRows
 
 namespace OAI
 

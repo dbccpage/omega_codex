@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideHistoryUnit
-import hierarchy.TaggedWideOriginalRoleShelf
+import Hierarchy.TaggedWideHistoryUnit
+import Hierarchy.TaggedWideOriginalRoleShelf
 
 namespace OAI
 /-! The calibrated size of the word reserved for every adjacent site. -/

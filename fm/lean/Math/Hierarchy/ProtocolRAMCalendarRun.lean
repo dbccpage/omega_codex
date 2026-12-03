@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendar
-import hierarchy.ProtocolRAMPurchaseStage
+import Hierarchy.ProtocolRAMCalendar
+import Hierarchy.ProtocolRAMPurchaseStage
 
 namespace OAI
 /-! # Linking temporal guards, frozen sampler scans, histogram repairs and scheduled feeds -/

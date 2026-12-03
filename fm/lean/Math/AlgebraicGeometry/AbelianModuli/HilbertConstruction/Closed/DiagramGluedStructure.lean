@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.EquifiberedOverDiagrams
-import algebraic_geometry.abelian_moduli.hilbert_construction.smooth.DiagramGluing
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.GluingClosedImmersion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EquifiberedOverDiagrams
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Smooth.DiagramGluing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.GluingClosedImmersion
 
 /-! # Diagram Glued Structure -/
 

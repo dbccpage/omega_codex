@@ -1,4 +1,4 @@
-import dynamics.standard_map.DyadicArrays
+import Dynamics.StandardMap.DyadicArrays
 
 namespace OAI
 

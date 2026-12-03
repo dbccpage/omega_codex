@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedResources
+import Computability.BorderVNP.PackedResources
 
 /-! # Gate and count-field budgets of the full public history tree
 

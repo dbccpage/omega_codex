@@ -1,4 +1,4 @@
-import measure_theory.falconer.radial.OuterRadialPruning
+import MeasureTheory.Falconer.Radial.OuterRadialPruning
 
 namespace OAI
 

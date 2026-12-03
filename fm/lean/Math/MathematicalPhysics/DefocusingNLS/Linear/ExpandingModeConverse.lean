@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingModeEquation
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingModeEquation
 
 namespace OAI
 

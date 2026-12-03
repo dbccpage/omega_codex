@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic.QuadraticFirstCorrectionIdentity
-import number_theory.ostmann.quadratic.QuadraticSmallTotalIdentity
-import number_theory.ostmann.quadratic.QuadraticSmallGcdTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstCorrectionIdentity
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallTotalIdentity
+import NumberTheory.Ostmann.Quadratic.QuadraticSmallGcdTransform
 
 namespace OAI
 

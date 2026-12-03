@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.FrequencyModelCoefficients
+import NumberTheory.Ostmann.Arithmetic.FrequencyModelCoefficients
 
 namespace OAI
 

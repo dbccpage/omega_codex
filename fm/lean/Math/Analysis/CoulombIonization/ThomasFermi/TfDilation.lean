@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_ionization.Model
-import analysis.coulomb_ionization.thomas_fermi.Pairing
+import Analysis.CoulombIonization.Model
+import Analysis.CoulombIonization.ThomasFermi.Pairing
 
 namespace OAI
 

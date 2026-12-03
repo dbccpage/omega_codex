@@ -1,7 +1,7 @@
-import computability.near_square_root.CRTPositionNamedSwapView
-import computability.near_square_root.CRTControlledEffectiveRectangle
-import computability.near_square_root.CRTControlledEffectiveRectPrep
-import computability.near_square_root.CRTControlledEffectiveRectRate
+import Computability.NearSquareRoot.CRTPositionNamedSwapView
+import Computability.NearSquareRoot.CRTControlledEffectiveRectangle
+import Computability.NearSquareRoot.CRTControlledEffectiveRectPrep
+import Computability.NearSquareRoot.CRTControlledEffectiveRectRate
 
 /-! # Named physical rectangle for a native full-width chunk swap -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.ControlledPolynomialGroupMapBounds
+import Combinatorics.Progressions.Polynomial.ControlledPolynomialGroupMapBounds
 
 namespace OAI
 

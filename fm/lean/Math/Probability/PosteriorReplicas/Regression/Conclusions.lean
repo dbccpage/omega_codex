@@ -1,2 +1,2 @@
-import probability.posterior_replicas.regression.MemoryBounds
+import Probability.PosteriorReplicas.Regression.MemoryBounds
 

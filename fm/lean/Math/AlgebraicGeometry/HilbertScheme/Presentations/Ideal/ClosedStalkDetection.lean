@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.noetherian.StalkFactorization
+import AlgebraicGeometry.HilbertScheme.Presentations.Noetherian.StalkFactorization
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
 import Mathlib.Topology.Separation.Basic
 

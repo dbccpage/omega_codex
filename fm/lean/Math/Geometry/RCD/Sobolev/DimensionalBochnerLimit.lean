@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.EnergyDensityLimits
-import geometry.rcd.sobolev.WeightedGammaJointLimit
-import geometry.rcd.sobolev.WeightedL2SquareLimit
+import Geometry.RCD.Sobolev.EnergyDensityLimits
+import Geometry.RCD.Sobolev.WeightedGammaJointLimit
+import Geometry.RCD.Sobolev.WeightedL2SquareLimit
 
 namespace OAI
 

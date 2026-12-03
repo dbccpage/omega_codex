@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.DiscCompactness
+import Analysis.SymmetricDomains.DiscCompactness
 
 namespace OAI
 

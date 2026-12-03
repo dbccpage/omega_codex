@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.NormalizedFrameRadialSmallness
+import Geometry.RCD.Coordinates.NormalizedFrameRadialSmallness
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.perfect_completeness.construction.SourcePhysicalTaggedChildren
-import computability.perfect_completeness.construction.SourceQuestionRawSwap
-import computability.perfect_completeness.sampling.CandidateCoupling
+import Computability.PerfectCompleteness.Construction.SourcePhysicalTaggedChildren
+import Computability.PerfectCompleteness.Construction.SourceQuestionRawSwap
+import Computability.PerfectCompleteness.Sampling.CandidateCoupling
 
 namespace OAI
 

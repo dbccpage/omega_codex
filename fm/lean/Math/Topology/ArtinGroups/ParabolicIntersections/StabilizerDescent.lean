@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.Consequences
+import Topology.ArtinGroups.ParabolicIntersections.Consequences
 
 namespace OAI
 

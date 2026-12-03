@@ -1,4 +1,4 @@
-import group_theory.universal_group.TreeGeometry
+import GroupTheory.UniversalGroup.TreeGeometry
 
 namespace OAI
 

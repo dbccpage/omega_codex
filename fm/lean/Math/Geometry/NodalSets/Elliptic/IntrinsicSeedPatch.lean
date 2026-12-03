@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.MatrixMetricPullback
-import geometry.nodal_sets.elliptic.SeedCoordAdmissibility
+import Geometry.NodalSets.Charts.MatrixMetricPullback
+import Geometry.NodalSets.Elliptic.SeedCoordAdmissibility
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.SmallCollarArcs
-import analysis.circle_domains.probability.DomainPhysicalOccupation
+import Analysis.CircleDomains.Topology.SmallCollarArcs
+import Analysis.CircleDomains.Probability.DomainPhysicalOccupation
 
 namespace OAI
 

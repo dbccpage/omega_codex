@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.sampling.JointSpace
+import Probability.LogConcave.Sampling.JointSpace
 
 namespace OAI
 

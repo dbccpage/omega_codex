@@ -1,5 +1,5 @@
-import combinatorics.edit_distance.DirectSums
-import combinatorics.edit_distance.Metric
+import Combinatorics.EditDistance.DirectSums
+import Combinatorics.EditDistance.Metric
 
 namespace OAI
 

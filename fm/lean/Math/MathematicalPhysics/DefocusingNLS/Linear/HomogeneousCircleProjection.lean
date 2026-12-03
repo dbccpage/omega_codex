@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousDoubleCircle
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousDoubleCircle
 import Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Idempotent
 

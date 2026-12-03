@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.CoefficientNaturality
-import algebraic_geometry.complex_multiplication.reference.HypercohomologyAdditive
+import AlgebraicGeometry.ComplexMultiplication.Reference.CoefficientNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.HypercohomologyAdditive
 
 /-! # De Rham Pullback Linear -/
 

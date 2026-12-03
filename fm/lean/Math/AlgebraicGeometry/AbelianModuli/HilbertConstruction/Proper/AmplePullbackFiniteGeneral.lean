@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.field.PointAffine
-import algebraic_geometry.abelian_moduli.hilbert_construction.ContractedAmpleFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.GeometricFiberFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Field.PointAffine
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ContractedAmpleFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.GeometricFiberFiniteness
 
 /-! # Ample Pullback Finite General -/
 

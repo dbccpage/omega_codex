@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.realization.OriginalMachine
-import combinatorics.thin_trees.encoding.InputDispatch
-import combinatorics.thin_trees.sparsification.ExplicitAlgorithm
+import Analysis.MatrixSigning.Realization.OriginalMachine
+import Combinatorics.ThinTrees.Encoding.InputDispatch
+import Combinatorics.ThinTrees.Sparsification.ExplicitAlgorithm
 
 namespace OAI
 

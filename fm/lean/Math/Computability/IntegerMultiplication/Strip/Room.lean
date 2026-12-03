@@ -1,5 +1,5 @@
-import computability.integer_multiplication.strip.Dims
-import computability.integer_multiplication.strip.Cars
+import Computability.IntegerMultiplication.Strip.Dims
+import Computability.IntegerMultiplication.Strip.Cars
 
 namespace OAI
 namespace Computability

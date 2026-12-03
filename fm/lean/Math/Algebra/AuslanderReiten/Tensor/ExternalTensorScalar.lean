@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.tensor.ExternalTensorModule
-import algebra.auslander_reiten.base_change.ScalarExtensionComplete
+import Algebra.AuslanderReiten.Tensor.ExternalTensorModule
+import Algebra.AuslanderReiten.BaseChange.ScalarExtensionComplete
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.AllocatedCommonCover
-import combinatorics.progressions.polynomial.AllocatedCommonScalePolynomial
+import Combinatorics.Progressions.Estimates.AllocatedCommonCover
+import Combinatorics.Progressions.Polynomial.AllocatedCommonScalePolynomial
 
 namespace OAI
 

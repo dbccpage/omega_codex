@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.SelectExcludedOffsets
-import analysis.symmetric_domains.WeightedUnscaleC1Error
+import Analysis.SymmetricDomains.SelectExcludedOffsets
+import Analysis.SymmetricDomains.WeightedUnscaleC1Error
 
 namespace OAI
 

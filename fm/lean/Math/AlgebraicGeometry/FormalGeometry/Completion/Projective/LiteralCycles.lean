@@ -1,7 +1,7 @@
-import algebraic_geometry.formal_geometry.completion.projective.Cycles
-import algebraic_geometry.formal_geometry.completion.CyclesTransport
-import algebraic_geometry.formal_geometry.completion.RelativeCechZeroCycles
-import algebraic_geometry.quotients.finite_descent.CechScalarCoface
+import AlgebraicGeometry.FormalGeometry.Completion.Projective.Cycles
+import AlgebraicGeometry.FormalGeometry.Completion.CyclesTransport
+import AlgebraicGeometry.FormalGeometry.Completion.RelativeCechZeroCycles
+import AlgebraicGeometry.Quotients.FiniteDescent.CechScalarCoface
 
 /-! # Literal Cycles -/
 

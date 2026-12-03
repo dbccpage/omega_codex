@@ -1,6 +1,6 @@
-import mathematical_physics.continuum_coulomb.programs.CalibratedContactProgram
-import mathematical_physics.continuum_coulomb.one_particle.ContactPositionArray
-import mathematical_physics.continuum_coulomb.one_particle.ContactCalibratedGeometry
+import MathematicalPhysics.ContinuumCoulomb.Programs.CalibratedContactProgram
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactPositionArray
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ContactCalibratedGeometry
 
 namespace OAI
 

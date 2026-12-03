@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalConjugation
+import Geometry.PrescribedPotential.GlobalConjugation
 
 namespace OAI
 

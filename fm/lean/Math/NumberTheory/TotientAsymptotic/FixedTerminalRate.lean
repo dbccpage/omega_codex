@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.UnbandedCubeCost
-import number_theory.totient_asymptotic.TailBounds
+import NumberTheory.TotientAsymptotic.UnbandedCubeCost
+import NumberTheory.TotientAsymptotic.TailBounds
 
 namespace OAI
 

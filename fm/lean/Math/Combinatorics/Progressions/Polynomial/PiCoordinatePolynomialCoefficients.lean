@@ -1,6 +1,6 @@
 import Mathlib.Basic.Real.Basic
 import Mathlib.LinearAlgebra.StdBasis
-import combinatorics.progressions.polynomial.VectorPolynomialReconstruction
+import Combinatorics.Progressions.Polynomial.VectorPolynomialReconstruction
 
 namespace OAI
 

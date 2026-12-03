@@ -1,5 +1,5 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.ApproxPolar
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.ApproxPolar
 
 namespace OAI
 

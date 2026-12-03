@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedCorrectionArithmetic
-import combinatorics.contingency_tables.transport.FiniteLawRelativeError
-import combinatorics.contingency_tables.transport.FiniteBiasedAverages
+import Combinatorics.ContingencyTables.Rooted.RootedCorrectionArithmetic
+import Combinatorics.ContingencyTables.Transport.FiniteLawRelativeError
+import Combinatorics.ContingencyTables.Transport.FiniteBiasedAverages
 
 namespace OAI
 

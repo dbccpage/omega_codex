@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.ModuleLocalFactorization
-import algebraic_geometry.isogenies.neighbor_counting.OpenHomComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.ModuleLocalFactorization
+import AlgebraicGeometry.Isogenies.NeighborCounting.OpenHomComparison
 
 /-! # Open Factorization -/
 

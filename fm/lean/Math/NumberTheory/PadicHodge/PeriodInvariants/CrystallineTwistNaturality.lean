@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.period_invariants.CrystallineTwistCohomology
-import number_theory.padic_hodge.period_invariants.CrystallineRestrictionCoherence
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineTwistCohomology
+import NumberTheory.PadicHodge.PeriodInvariants.CrystallineRestrictionCoherence
 
 /-! # Crystalline Twist Naturality -/
 

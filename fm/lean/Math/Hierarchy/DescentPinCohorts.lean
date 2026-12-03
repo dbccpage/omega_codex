@@ -1,6 +1,6 @@
-import hierarchy.DescentReached
-import hierarchy.DescentPinDigits
-import hierarchy.DescentExteriorSpine
+import Hierarchy.DescentReached
+import Hierarchy.DescentPinDigits
+import Hierarchy.DescentExteriorSpine
 
 namespace OAI
 /-! # The true external port and its current host/block coordinate -/

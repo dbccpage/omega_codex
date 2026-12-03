@@ -1,4 +1,4 @@
-import combinatorics.ryser.geometry.ProjectiveTransformBasic
+import Combinatorics.Ryser.Geometry.ProjectiveTransformBasic
 
 namespace OAI
 

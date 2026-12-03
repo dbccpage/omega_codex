@@ -1,7 +1,7 @@
 import Mathlib
-import computability.vertex_cover.fourier.Walsh
-import computability.vertex_cover.pcp.UniformRestriction
-import computability.vertex_cover.fourier.SourceContexts
+import Computability.VertexCover.Fourier.Walsh
+import Computability.VertexCover.PCP.UniformRestriction
+import Computability.VertexCover.Fourier.SourceContexts
 
 namespace OAI
 

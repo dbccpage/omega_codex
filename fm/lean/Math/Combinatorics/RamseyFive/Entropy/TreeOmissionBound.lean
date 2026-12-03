@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.trees.TreeOmissionLaw
+import Combinatorics.RamseyFive.Trees.TreeOmissionLaw
 
 namespace OAI
 

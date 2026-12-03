@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionButterflyMatrix
+import Computability.NearSquareRoot.PrecisionButterflyMatrix
 
 /-! # Error of the final odd butterfly on a perturbed even-layer output -/
 

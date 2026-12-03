@@ -1,4 +1,4 @@
-import three_flat.diagonal.TraceBucketMetadata
+import ThreeFlat.Diagonal.TraceBucketMetadata
 
 namespace OAI
 /-! # Absolute to owner-local addresses at live reservation sources -/

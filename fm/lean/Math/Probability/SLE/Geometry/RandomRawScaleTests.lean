@@ -1,6 +1,6 @@
-import probability.sle.loewner.RawScaleTests
-import probability.sle.geometry.RestartAE
-import probability.sle.mass.RandomRadonEquality
+import Probability.SLE.Loewner.RawScaleTests
+import Probability.SLE.Geometry.RestartAE
+import Probability.SLE.Mass.RandomRadonEquality
 
 namespace OAI
 

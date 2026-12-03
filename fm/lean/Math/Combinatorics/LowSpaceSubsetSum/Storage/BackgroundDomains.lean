@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.BackgroundAllocation
+import Combinatorics.LowSpaceSubsetSum.Storage.BackgroundAllocation
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Finset.Sort
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.pressure.LimitingPressure
+import Probability.InvariantIsing.Pressure.LimitingPressure
 
 namespace OAI
 

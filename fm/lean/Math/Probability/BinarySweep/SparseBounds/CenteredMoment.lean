@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.sparse_bounds.CenteredPlacement
+import Probability.BinarySweep.SparseBounds.CenteredPlacement
 
 namespace OAI
 

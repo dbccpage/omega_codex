@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.FiniteChainPotential
+import Analysis.CircleDomains.Selection.FiniteChainPotential
 
 namespace OAI
 

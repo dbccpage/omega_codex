@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundle
 import Mathlib.AlgebraicGeometry.Fiber
 
 /-! # Fiber Triviality Base Change -/

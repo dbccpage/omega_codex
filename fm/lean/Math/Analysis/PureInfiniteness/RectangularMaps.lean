@@ -1,6 +1,6 @@
-import analysis.pure_infiniteness.RectangularAlgebra
-import analysis.weak_infiniteness.MatrixMaps
-import analysis.jiang_su.nonunital.MatrixDiagonal
+import Analysis.PureInfiniteness.RectangularAlgebra
+import Analysis.WeakInfiniteness.MatrixMaps
+import Analysis.JiangSu.Nonunital.MatrixDiagonal
 
 namespace OAI
 

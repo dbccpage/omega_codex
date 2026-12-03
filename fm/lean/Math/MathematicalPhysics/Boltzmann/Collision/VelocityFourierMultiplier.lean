@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.PublishedInputs
-import mathematical_physics.boltzmann.collision.SphereIsometryMeasure
+import MathematicalPhysics.Boltzmann.Branching.PublishedInputs
+import MathematicalPhysics.Boltzmann.Collision.SphereIsometryMeasure
 import Mathlib.MeasureTheory.Measure.Haar.Disintegration
 import Mathlib.Topology.UniformSpace.Dini
 

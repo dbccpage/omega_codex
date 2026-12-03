@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlCampaignInit
-import optimization.linear_programming.price_game.ControlWireCombined
+import Optimization.LinearProgramming.PriceGame.ControlCampaignInit
+import Optimization.LinearProgramming.PriceGame.ControlWireCombined
 
 /-! First-order entry into the complete public campaign. -/
 

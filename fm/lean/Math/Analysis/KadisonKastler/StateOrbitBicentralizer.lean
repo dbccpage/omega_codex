@@ -1,6 +1,6 @@
-import analysis.kadison_kastler.StateOrbitSingleton
-import analysis.kadison_kastler.StateBicentralizerTests
-import analysis.kadison_kastler.StrongReferenceTests
+import Analysis.KadisonKastler.StateOrbitSingleton
+import Analysis.KadisonKastler.StateBicentralizerTests
+import Analysis.KadisonKastler.StrongReferenceTests
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebra.depth_five.PairingPartition
-import algebra.depth_five.PairingShifts
+import Algebra.DepthFive.PairingPartition
+import Algebra.DepthFive.PairingShifts
 
 namespace OAI
 

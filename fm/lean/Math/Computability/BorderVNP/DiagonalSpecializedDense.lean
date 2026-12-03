@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPublicReplay
-import computability.border_vnp.DiagonalSpecializedDenseStep
-import computability.border_vnp.PackedHistoryDenseProgram
+import Computability.BorderVNP.DiagonalPublicReplay
+import Computability.BorderVNP.DiagonalSpecializedDenseStep
+import Computability.BorderVNP.PackedHistoryDenseProgram
 
 /-! # Specializing a full history on the true sorted physical layouts -/
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.SpectralPoisson
+import NumberTheory.DirichletL.Detector.SpectralPoisson
 
 namespace OAI
 

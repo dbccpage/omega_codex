@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.sampling.SamplingTestContinuity
-import analysis.irrational_rotation.sampling.CharacterSamplingLimit
-import analysis.irrational_rotation.sampling.CharacterPhaseRealization
+import Analysis.IrrationalRotation.Sampling.SamplingTestContinuity
+import Analysis.IrrationalRotation.Sampling.CharacterSamplingLimit
+import Analysis.IrrationalRotation.Sampling.CharacterPhaseRealization
 
 namespace OAI
 

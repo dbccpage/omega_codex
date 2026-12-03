@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.ImageFromGeometric
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CanonicalPicardSource
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.GeometricSections
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.ImageFromGeometric
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CanonicalPicardSource
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.GeometricSections
 
 /-! # Image From Duals -/
 

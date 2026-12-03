@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.PositiveCauchySchwarz
-import analysis.commutator.PositiveWOT
+import Analysis.Commutator.PositiveCauchySchwarz
+import Analysis.Commutator.PositiveWOT
 
 namespace OAI
 

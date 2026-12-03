@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.Model
+import Probability.Ballisticity.Model
 
 namespace OAI
 

@@ -1,7 +1,7 @@
 import Mathlib.Algebra.Order.Floor.Ring
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic
-import combinatorics.balanced_ryser.profiles.MarkedExposure
+import Combinatorics.BalancedRyser.Profiles.MarkedExposure
 
 namespace OAI
 

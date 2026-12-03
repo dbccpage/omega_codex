@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.open.AntiholomorphicContraction
-import algebraic_geometry.divisor_class.chern.complex.LinearOpenPullback
+import AlgebraicGeometry.Comparison.Betti.Open.AntiholomorphicContraction
+import AlgebraicGeometry.DivisorClass.Chern.Complex.LinearOpenPullback
 
 /-! # Contraction Pullback -/
 

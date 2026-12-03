@@ -1,4 +1,4 @@
-import combinatorics.hadwiger_counterexample.PairedTemplateConcentration
+import Combinatorics.HadwigerCounterexample.PairedTemplateConcentration
 
 namespace OAI
 

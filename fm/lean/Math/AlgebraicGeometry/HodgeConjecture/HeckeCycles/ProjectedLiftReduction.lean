@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PullbackSpecialization
-import algebraic_geometry.hodge_conjecture.hecke_cycles.LiftedReduction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PullbackSpecialization
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.LiftedReduction
 
 /-! # Projected Lift Reduction -/
 

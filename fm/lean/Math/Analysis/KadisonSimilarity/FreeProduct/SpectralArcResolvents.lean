@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.DihedralHaarFunctionalCalculus
-import analysis.kadison_similarity.representation.SpectralSupportLimit
+import Analysis.KadisonSimilarity.FreeProduct.DihedralHaarFunctionalCalculus
+import Analysis.KadisonSimilarity.Representation.SpectralSupportLimit
 
 namespace OAI
 

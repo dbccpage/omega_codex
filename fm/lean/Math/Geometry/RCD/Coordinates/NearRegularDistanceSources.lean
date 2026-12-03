@@ -1,5 +1,5 @@
-import geometry.rcd.metric.NearMaximalDistanceSources
-import geometry.rcd.coordinates.RegularMovingVolume
+import Geometry.RCD.Metric.NearMaximalDistanceSources
+import Geometry.RCD.Coordinates.RegularMovingVolume
 
 namespace OAI
 

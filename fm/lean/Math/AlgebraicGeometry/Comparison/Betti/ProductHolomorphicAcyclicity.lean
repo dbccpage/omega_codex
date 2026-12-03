@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ProductAntiDolbeaultPrimitive
-import algebraic_geometry.comparison.betti.holomorphic.AcyclicityCriterion
+import AlgebraicGeometry.Comparison.Betti.ProductAntiDolbeaultPrimitive
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.AcyclicityCriterion
 
 /-! # Product Holomorphic Acyclicity -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.IntrinsicFamilyOperations
-import algebraic_geometry.abelian_moduli.hilbert_construction.family_group.Universal
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.IntrinsicFamilyOperations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyGroup.Universal
 
 /-! # Family Group Parameter -/
 

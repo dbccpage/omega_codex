@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.storage.LeafEnumeration
-import combinatorics.low_space_subset_sum.streams.FilteredStream
+import Combinatorics.LowSpaceSubsetSum.Storage.LeafEnumeration
+import Combinatorics.LowSpaceSubsetSum.Streams.FilteredStream
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.radial_bounds.PointInverseEventsCell
+import Analysis.CoulombIonization.RadialBounds.PointInverseEventsCell
 
 namespace OAI
 

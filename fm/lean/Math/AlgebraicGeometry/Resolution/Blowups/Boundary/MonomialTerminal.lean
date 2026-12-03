@@ -1,13 +1,13 @@
-import algebraic_geometry.resolution.blowups.boundary.MonomialCoordinates
-import algebraic_geometry.resolution.blowups.etale.MonomialLeaves
-import algebraic_geometry.resolution.blowups.etale.RelativeOrder
-import algebraic_geometry.resolution.blowups.boundary_model.ModelRestriction
-import algebraic_geometry.resolution.blowups.boundary_model.Operations
-import algebraic_geometry.resolution.blowups.boundary_model.Smooth
-import algebraic_geometry.resolution.blowups.boundary.Schedule
-import algebraic_geometry.resolution.blowups.smooth.ClosedPointChartTransport
-import algebraic_geometry.resolution.blowups.UnitBoundaryPrincipalNeighborhood
-import algebraic_geometry.resolution.blowups.boundary.IntersectionCenters
+import AlgebraicGeometry.Resolution.Blowups.Boundary.MonomialCoordinates
+import AlgebraicGeometry.Resolution.Blowups.Etale.MonomialLeaves
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativeOrder
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.ModelRestriction
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Operations
+import AlgebraicGeometry.Resolution.Blowups.BoundaryModel.Smooth
+import AlgebraicGeometry.Resolution.Blowups.Boundary.Schedule
+import AlgebraicGeometry.Resolution.Blowups.Smooth.ClosedPointChartTransport
+import AlgebraicGeometry.Resolution.Blowups.UnitBoundaryPrincipalNeighborhood
+import AlgebraicGeometry.Resolution.Blowups.Boundary.IntersectionCenters
 
 /-! # Monomial Terminal -/
 

@@ -1,7 +1,7 @@
-import number_theory.dirichlet_l.moments.OneReflectionScaleEnergy
-import number_theory.dirichlet_l.moments.ReflectionWeightedEnergy
-import number_theory.dirichlet_l.moments.ReflectionRetainedLength
-import number_theory.dirichlet_l.moments.ReflectionTailMass
+import NumberTheory.DirichletL.Moments.OneReflectionScaleEnergy
+import NumberTheory.DirichletL.Moments.ReflectionWeightedEnergy
+import NumberTheory.DirichletL.Moments.ReflectionRetainedLength
+import NumberTheory.DirichletL.Moments.ReflectionTailMass
 
 namespace OAI
 

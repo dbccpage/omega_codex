@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.Map
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.Map
 
 /-! # Sheaf Injectives -/
 

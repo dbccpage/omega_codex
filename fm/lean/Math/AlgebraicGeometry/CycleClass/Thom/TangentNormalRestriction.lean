@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.normal_pair.TangentCoordinates
-import algebraic_geometry.cycle_class.geometric.RelativeCohomologySections
+import AlgebraicGeometry.CycleClass.Thom.NormalPair.TangentCoordinates
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCohomologySections
 
 /-! # Tangent Normal Restriction -/
 

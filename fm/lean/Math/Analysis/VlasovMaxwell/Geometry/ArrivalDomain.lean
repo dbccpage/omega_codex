@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.retarded.SpaceConeDomain
+import Analysis.VlasovMaxwell.Retarded.SpaceConeDomain
 
 namespace OAI
 

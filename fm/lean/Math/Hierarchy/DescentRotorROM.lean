@@ -1,4 +1,4 @@
-import hierarchy.DescentRotorTables
+import Hierarchy.DescentRotorTables
 import Mathlib.Data.Fintype.Perm
 
 namespace OAI

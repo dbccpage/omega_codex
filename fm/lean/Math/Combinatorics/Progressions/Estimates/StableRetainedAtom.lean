@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.ReferenceMeanBudget
-import combinatorics.progressions.estimates.RetainedShellComparison
-import combinatorics.progressions.lattices.ResidueCellNormLengths
+import Combinatorics.Progressions.Dynamics.ReferenceMeanBudget
+import Combinatorics.Progressions.Estimates.RetainedShellComparison
+import Combinatorics.Progressions.Lattices.ResidueCellNormLengths
 
 namespace OAI
 

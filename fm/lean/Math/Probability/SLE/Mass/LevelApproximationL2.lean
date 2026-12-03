@@ -1,5 +1,5 @@
-import probability.sle.mass.LevelApproximationTests
-import probability.sle.mass.L2ConvexTails
+import Probability.SLE.Mass.LevelApproximationTests
+import Probability.SLE.Mass.L2ConvexTails
 
 namespace OAI
 

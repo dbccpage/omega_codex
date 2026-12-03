@@ -1,6 +1,6 @@
-import combinatorics.edit_distance.CutModels
-import combinatorics.edit_distance.DyadicScales
-import combinatorics.edit_distance.Windows
+import Combinatorics.EditDistance.CutModels
+import Combinatorics.EditDistance.DyadicScales
+import Combinatorics.EditDistance.Windows
 
 namespace OAI
 

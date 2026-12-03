@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedJetChartSupport
+import Combinatorics.Progressions.Geometry.AllocatedJetChartSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.spherical_field.perceptron.TimeLaw
-import probability.spherical_field.control.Filtration
+import Probability.SphericalField.Perceptron.TimeLaw
+import Probability.SphericalField.Control.Filtration
 
 namespace OAI
 

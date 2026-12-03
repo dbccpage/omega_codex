@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.UniformRealModeCoefficients
+import Geometry.SurfaceImmersion.Correction.UniformRealModeCoefficients
 import Mathlib.Topology.MetricSpace.Thickening
 
 namespace OAI

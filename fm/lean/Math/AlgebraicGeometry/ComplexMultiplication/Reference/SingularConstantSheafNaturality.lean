@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.ConstantPullback
-import algebraic_topology.singular.SheafCochainRestriction
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantPullback
+import AlgebraicTopology.Singular.SheafCochainRestriction
 
 /-! # Singular Constant Sheaf Naturality -/
 

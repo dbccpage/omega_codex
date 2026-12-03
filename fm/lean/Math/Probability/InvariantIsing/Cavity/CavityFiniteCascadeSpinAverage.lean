@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityFiniteCascadeGaussianAverage
-import probability.invariant_ising.cavity.CavitySelectedCappedAverage
+import Probability.InvariantIsing.Cavity.CavityFiniteCascadeGaussianAverage
+import Probability.InvariantIsing.Cavity.CavitySelectedCappedAverage
 
 namespace OAI
 

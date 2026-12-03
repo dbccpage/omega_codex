@@ -1,10 +1,10 @@
-import analysis.kaplansky.Main
-import analysis.kaplansky.ultrapower.QuasiValue
-import analysis.kaplansky.ultrapower.PartialIsometry
-import analysis.kaplansky.ultrapower.PartialCorners
-import analysis.kaplansky.ultrapower.Maximal
-import analysis.kaplansky.ultrapower.Polar
-import analysis.kaplansky.ultrapower.Wandering
+import Analysis.Kaplansky.Main
+import Analysis.Kaplansky.Ultrapower.QuasiValue
+import Analysis.Kaplansky.Ultrapower.PartialIsometry
+import Analysis.Kaplansky.Ultrapower.PartialCorners
+import Analysis.Kaplansky.Ultrapower.Maximal
+import Analysis.Kaplansky.Ultrapower.Polar
+import Analysis.Kaplansky.Ultrapower.Wandering
 
 namespace OAI
 

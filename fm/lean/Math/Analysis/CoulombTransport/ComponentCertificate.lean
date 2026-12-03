@@ -1,6 +1,6 @@
-import analysis.coulomb_transport.CertificateNeighborhoods
-import analysis.coulomb_transport.ComponentPotential
-import analysis.coulomb_transport.CostTopology
+import Analysis.CoulombTransport.CertificateNeighborhoods
+import Analysis.CoulombTransport.ComponentPotential
+import Analysis.CoulombTransport.CostTopology
 
 namespace OAI
 

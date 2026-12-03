@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.affine.ChartMatrixSections
+import AlgebraicGeometry.HilbertScheme.Presentations.Affine.ChartMatrixSections
 
 /-! # Chart Point Recovery -/
 

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimeNormFibers
+import NumberTheory.CubicMoment.Estimates.PrimeNormFibers
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.line.Fibers
-import algebraic_geometry.picard.poincare_bundle.bilinear.ActionLaws
-import algebraic_geometry.picard.poincare_bundle.kernel.Scheme
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Fibers
+import AlgebraicGeometry.Picard.PoincareBundle.Bilinear.ActionLaws
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Scheme
 
 /-! # Multiplicative Line Data -/
 

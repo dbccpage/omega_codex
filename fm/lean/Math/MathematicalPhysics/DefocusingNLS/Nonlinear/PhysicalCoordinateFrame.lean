@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousPhysicalFrame
-import mathematical_physics.defocusing_nls.nonlinear.DiagonalRealCoordinates
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousPhysicalFrame
+import MathematicalPhysics.DefocusingNLS.Nonlinear.DiagonalRealCoordinates
 
 namespace OAI
 

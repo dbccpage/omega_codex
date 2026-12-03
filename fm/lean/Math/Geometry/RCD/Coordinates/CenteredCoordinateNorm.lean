@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.CoarseFineCoordinateDistance
+import Geometry.RCD.Coordinates.CoarseFineCoordinateDistance
 
 namespace OAI
 

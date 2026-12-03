@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.CircleSmoothingBands
+import Analysis.CircleDomains.Sobolev.CircleSmoothingBands
 
 namespace OAI
 

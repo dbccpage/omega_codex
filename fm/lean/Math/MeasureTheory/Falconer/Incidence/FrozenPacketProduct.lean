@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.PacketScaleCombination
+import MeasureTheory.Falconer.Estimates.PacketScaleCombination
 
 namespace OAI
 

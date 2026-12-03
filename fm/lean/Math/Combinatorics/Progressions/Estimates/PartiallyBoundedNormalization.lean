@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.GridNormalizationDenominator
+import Combinatorics.Progressions.Sampling.GridNormalizationDenominator
 
 namespace OAI
 

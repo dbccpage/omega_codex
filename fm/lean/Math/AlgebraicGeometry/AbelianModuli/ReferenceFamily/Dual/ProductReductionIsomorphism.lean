@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.ReductionIso
-import algebraic_geometry.abelian_moduli.reference_family.normalized.SmoothAffineDualProduct
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.ReductionIso
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Normalized.SmoothAffineDualProduct
 
 /-! # Product Reduction Isomorphism -/
 

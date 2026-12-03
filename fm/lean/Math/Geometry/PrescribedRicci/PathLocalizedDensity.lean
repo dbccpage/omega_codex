@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.prescribed_potential.PositivePotentialLinearization
-import geometry.prescribed_ricci.LocalizedPathData
-import geometry.prescribed_ricci.PositivePathOpenness
+import Geometry.PrescribedPotential.PositivePotentialLinearization
+import Geometry.PrescribedRicci.LocalizedPathData
+import Geometry.PrescribedRicci.PositivePathOpenness
 
 namespace OAI
 

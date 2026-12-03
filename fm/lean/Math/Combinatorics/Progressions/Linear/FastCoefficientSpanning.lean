@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.FastCoefficientBlocks
+import Combinatorics.Progressions.Estimates.FastCoefficientBlocks
 
 namespace OAI
 

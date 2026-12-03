@@ -1,6 +1,6 @@
-import geometry.nikodym.TruncatedPullback
-import geometry.nikodym.DirectionChartIntegral
-import measure_theory.kakeya.Volume
+import Geometry.Nikodym.TruncatedPullback
+import Geometry.Nikodym.DirectionChartIntegral
+import MeasureTheory.Kakeya.Volume
 
 open OAI.Analysis.Fourier.Wave
 

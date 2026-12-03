@@ -1,7 +1,7 @@
-import probability.invariant_ising.magnetic.MagneticSlabEndpoint
-import probability.invariant_ising.magnetic.MagneticSlabContinuation
-import probability.invariant_ising.magnetic.MagneticSlabCoefficient
-import probability.invariant_ising.magnetic.MagneticSlabZero
+import Probability.InvariantIsing.Magnetic.MagneticSlabEndpoint
+import Probability.InvariantIsing.Magnetic.MagneticSlabContinuation
+import Probability.InvariantIsing.Magnetic.MagneticSlabCoefficient
+import Probability.InvariantIsing.Magnetic.MagneticSlabZero
 
 namespace OAI
 

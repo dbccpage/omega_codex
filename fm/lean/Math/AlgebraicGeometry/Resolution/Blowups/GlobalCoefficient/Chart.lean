@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.retracted.GlobalCoefficientChart
+import AlgebraicGeometry.Resolution.Blowups.Retracted.GlobalCoefficientChart
 
 /-! # Chart -/
 

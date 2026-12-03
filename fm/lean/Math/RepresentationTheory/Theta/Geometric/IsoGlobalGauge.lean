@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.IsoGaugeCompatibility
-import representation_theory.theta.geometric.IsoGaugeHolomorphic
-import representation_theory.theta.geometric.holomorphic.Gluing
+import RepresentationTheory.Theta.Geometric.IsoGaugeCompatibility
+import RepresentationTheory.Theta.Geometric.IsoGaugeHolomorphic
+import RepresentationTheory.Theta.Geometric.Holomorphic.Gluing
 
 /-! # Iso Global Gauge -/
 

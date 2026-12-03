@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.SubpairingCopies
+import Geometry.HyperbolicGroups.SubpairingCopies
 
 namespace OAI
 

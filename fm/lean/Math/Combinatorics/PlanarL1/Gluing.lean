@@ -1,4 +1,4 @@
-import combinatorics.planar_l1.Threshold
+import Combinatorics.PlanarL1.Threshold
 
 namespace OAI
 

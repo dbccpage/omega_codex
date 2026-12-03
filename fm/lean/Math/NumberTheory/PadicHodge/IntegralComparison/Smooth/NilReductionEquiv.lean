@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.NilpotentLinearMapLifting
-import algebraic_geometry.resolution.blowups.etale.FiniteNeighborhood
+import AlgebraicGeometry.HilbertScheme.Presentations.NilpotentLinearMapLifting
+import AlgebraicGeometry.Resolution.Blowups.Etale.FiniteNeighborhood
 import Mathlib.RingTheory.Smooth.Basic
 
 /-! # Nil Reduction Equiv -/

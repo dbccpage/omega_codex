@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.SeparatedOrbitCover
+import NumberTheory.DukePrimeDegree.Dynamics.SeparatedOrbitCover
 import Mathlib.Dynamics.Ergodic.MeasurePreserving
 import Mathlib.MeasureTheory.Measure.NullMeasurable
 import Mathlib.MeasureTheory.Measure.Real

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaHorizontalTower
-import number_theory.cubic_moment.theta.CubicThetaAngularMellin
+import NumberTheory.CubicMoment.Theta.CubicThetaHorizontalTower
+import NumberTheory.CubicMoment.Theta.CubicThetaAngularMellin
 
 namespace OAI
 

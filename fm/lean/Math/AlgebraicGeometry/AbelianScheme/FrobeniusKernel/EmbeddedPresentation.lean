@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.Embedded
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.Embedded
 
 /-! # Embedded Presentation -/
 

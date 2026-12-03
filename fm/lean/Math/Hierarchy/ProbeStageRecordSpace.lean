@@ -1,4 +1,4 @@
-import hierarchy.ProbeStageAddress
+import Hierarchy.ProbeStageAddress
 
 namespace OAI
 /-! # Static directories and private counters of the single-record allocator -/

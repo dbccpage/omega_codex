@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.lattices.IntegerSemidirectLattice
-import group_theory.polycyclic_recognition.algebra.PolynomialModelWords
+import GroupTheory.PolycyclicRecognition.Lattices.IntegerSemidirectLattice
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelWords
 
 namespace OAI
 

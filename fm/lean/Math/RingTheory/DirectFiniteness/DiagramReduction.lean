@@ -1,4 +1,4 @@
-import ring_theory.direct_finiteness.GluedGroup
+import RingTheory.DirectFiniteness.GluedGroup
 
 namespace OAI
 

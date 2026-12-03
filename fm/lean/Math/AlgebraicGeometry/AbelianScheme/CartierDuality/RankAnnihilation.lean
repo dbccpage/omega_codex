@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.HopfShear
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterGroups
+import AlgebraicGeometry.AbelianScheme.CartierDuality.HopfShear
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterGroups
 import Mathlib.LinearAlgebra.Dual.Basis
 
 /-! # Rank Annihilation -/

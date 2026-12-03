@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.complex.SectionEvaluation
-import algebraic_geometry.albanese.construction.ProjectiveCoordinates
-import algebraic_geometry.albanese.construction.ClosedPoints
+import RepresentationTheory.Theta.Geometric.Complex.SectionEvaluation
+import AlgebraicGeometry.Albanese.Construction.ProjectiveCoordinates
+import AlgebraicGeometry.Albanese.Construction.ClosedPoints
 
 /-! # Points Detect Sections -/
 

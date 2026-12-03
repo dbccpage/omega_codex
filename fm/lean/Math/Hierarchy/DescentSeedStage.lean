@@ -1,6 +1,6 @@
-import hierarchy.DescentMeasuredHistory
-import hierarchy.DescentSeedWorld
-import hierarchy.DescentCommonGroups
+import Hierarchy.DescentMeasuredHistory
+import Hierarchy.DescentSeedWorld
+import Hierarchy.DescentCommonGroups
 
 namespace OAI
 /-! # The actual first subround input for independent copies of the user's network -/

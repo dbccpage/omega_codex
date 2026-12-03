@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.TripleActions
-import combinatorics.polynomial_vacuum.algebra.HomogeneousYangBaxter
-import combinatorics.polynomial_vacuum.algebra.Unitary
+import Combinatorics.PolynomialVacuum.Algebra.TripleActions
+import Combinatorics.PolynomialVacuum.Algebra.HomogeneousYangBaxter
+import Combinatorics.PolynomialVacuum.Algebra.Unitary
 
 namespace OAI
 

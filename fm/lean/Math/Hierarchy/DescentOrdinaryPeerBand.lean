@@ -1,5 +1,5 @@
-import hierarchy.DescentSharedCableNames
-import hierarchy.DescentParallelBase
+import Hierarchy.DescentSharedCableNames
+import Hierarchy.DescentParallelBase
 
 namespace OAI
 /-! # The fixed group and block shared by actual incident signed parents -/

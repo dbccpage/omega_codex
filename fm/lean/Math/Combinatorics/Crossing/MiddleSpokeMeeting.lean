@@ -1,5 +1,5 @@
-import combinatorics.crossing.MiddlePathInjective
-import combinatorics.crossing.ExteriorSpokeMeeting
+import Combinatorics.Crossing.MiddlePathInjective
+import Combinatorics.Crossing.ExteriorSpokeMeeting
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import geometry.surface_immersion.geometry.TransverseCoefficientBounds
-import geometry.surface_immersion.primitive.PeriodicCoefficientProfiles
-import geometry.surface_immersion.correction.SurfaceMeanPolynomial
+import Geometry.SurfaceImmersion.Geometry.TransverseCoefficientBounds
+import Geometry.SurfaceImmersion.Primitive.PeriodicCoefficientProfiles
+import Geometry.SurfaceImmersion.Correction.SurfaceMeanPolynomial
 
 namespace OAI
 

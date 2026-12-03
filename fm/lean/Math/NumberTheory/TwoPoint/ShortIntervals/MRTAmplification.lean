@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTMixedPolynomial
-import number_theory.two_point.short_intervals.MRTRestrictedEnergy
+import NumberTheory.TwoPoint.ShortIntervals.MRTMixedPolynomial
+import NumberTheory.TwoPoint.ShortIntervals.MRTRestrictedEnergy
 
 namespace OAI
 

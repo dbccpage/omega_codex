@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideDatedEmitters
-import hierarchy.TaggedWireSocketFits
-import hierarchy.ProtocolRAMCatalogueRowBounds
+import Hierarchy.TaggedWideDatedEmitters
+import Hierarchy.TaggedWireSocketFits
+import Hierarchy.ProtocolRAMCatalogueRowBounds
 
 namespace OAI
 /-! # Native operand ranges of the two opposite copies of every role record -/

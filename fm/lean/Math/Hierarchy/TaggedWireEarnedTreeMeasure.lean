@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireEarnedCoordinate
-import hierarchy.ProbePaidStripTree
-import hierarchy.ProbePaidTreeArchive
-import hierarchy.ProtocolRAMSelectorChargeTable
-import hierarchy.ProtocolRAMPrefixAgreement
+import Hierarchy.TaggedWireEarnedCoordinate
+import Hierarchy.ProbePaidStripTree
+import Hierarchy.ProbePaidTreeArchive
+import Hierarchy.ProtocolRAMSelectorChargeTable
+import Hierarchy.ProtocolRAMPrefixAgreement
 
 namespace OAI
 /-! # Exact broadcast charge on the earned packet's physical tree lanes -/

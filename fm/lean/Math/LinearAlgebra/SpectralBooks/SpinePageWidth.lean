@@ -1,7 +1,7 @@
-import linear_algebra.spectral_books.book.BookNormal
-import linear_algebra.spectral_books.SpineBall
-import linear_algebra.spectral_books.SpineGaussian
-import linear_algebra.spectral_books.Width
+import LinearAlgebra.SpectralBooks.Book.BookNormal
+import LinearAlgebra.SpectralBooks.SpineBall
+import LinearAlgebra.SpectralBooks.SpineGaussian
+import LinearAlgebra.SpectralBooks.Width
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 /-!

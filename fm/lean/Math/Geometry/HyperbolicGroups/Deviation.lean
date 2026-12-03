@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.hyperbolic_groups.ExtensionConditioning
-import geometry.hyperbolic_groups.LeafFiber
-import geometry.hyperbolic_groups.Normalization
+import Geometry.HyperbolicGroups.ExtensionConditioning
+import Geometry.HyperbolicGroups.LeafFiber
+import Geometry.HyperbolicGroups.Normalization
 
 namespace OAI
 

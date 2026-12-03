@@ -1,4 +1,4 @@
-import computability.rational_hitting.Generator
+import Computability.RationalHitting.Generator
 
 namespace OAI
 

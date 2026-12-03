@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.OpenGraphIso
-import probability.critical_percolation.product_measure.MeasurableSetRestrict
-import probability.critical_percolation.gluing.TrialSelection
-import probability.critical_percolation.criticality.UniformDescendingFan
-import probability.critical_percolation.exploration.BallIncidence
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
+import Probability.CriticalPercolation.ProductMeasure.MeasurableSetRestrict
+import Probability.CriticalPercolation.Gluing.TrialSelection
+import Probability.CriticalPercolation.Criticality.UniformDescendingFan
+import Probability.CriticalPercolation.Exploration.BallIncidence
 
 namespace OAI
 

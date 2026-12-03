@@ -1,4 +1,4 @@
-import computability.mean_payoff.Traversal
+import Computability.MeanPayoff.Traversal
 
 namespace OAI
 

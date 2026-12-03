@@ -1,4 +1,4 @@
-import probability.continuum_transition.CoerciveCanonical
+import Probability.ContinuumTransition.CoerciveCanonical
 
 namespace OAI
 

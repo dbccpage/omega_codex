@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.SpatialEndpoint
+import MeasureTheory.Falconer.Estimates.SpatialEndpoint
 
 namespace OAI
 

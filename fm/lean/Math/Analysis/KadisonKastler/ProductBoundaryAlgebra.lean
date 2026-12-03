@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.ProductBoundaryLifts
+import Analysis.KadisonKastler.ProductBoundaryLifts
 
 namespace OAI
 

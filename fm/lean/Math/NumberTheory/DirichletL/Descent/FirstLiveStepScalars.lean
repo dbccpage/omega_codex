@@ -1,8 +1,8 @@
-import number_theory.dirichlet_l.descent.FirstLiveExponentCaps
-import number_theory.dirichlet_l.descent.FirstLiveColumnScale
-import number_theory.dirichlet_l.descent.FirstLiveRadiusPositive
-import number_theory.dirichlet_l.descent.FirstStepScalarCaps
-import number_theory.dirichlet_l.descent.FirstLabelCellStep
+import NumberTheory.DirichletL.Descent.FirstLiveExponentCaps
+import NumberTheory.DirichletL.Descent.FirstLiveColumnScale
+import NumberTheory.DirichletL.Descent.FirstLiveRadiusPositive
+import NumberTheory.DirichletL.Descent.FirstStepScalarCaps
+import NumberTheory.DirichletL.Descent.FirstLabelCellStep
 
 namespace OAI
 

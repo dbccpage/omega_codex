@@ -1,7 +1,7 @@
-import analysis.pde.dirichlet.linear.Continuous
-import analysis.normed.function.holder.C2HolderExt
-import analysis.pde.dirichlet.C2HolderQuaternion
-import analysis.normed.function.holder.C2HolderLattice
+import Analysis.PDE.Dirichlet.Linear.Continuous
+import Analysis.Normed.Function.Holder.C2HolderExt
+import Analysis.PDE.Dirichlet.C2HolderQuaternion
+import Analysis.Normed.Function.Holder.C2HolderLattice
 
 open Set Module
 open scoped Topology BoundedContinuousFunction Matrix.Norms.Elementwise ComplexOrder

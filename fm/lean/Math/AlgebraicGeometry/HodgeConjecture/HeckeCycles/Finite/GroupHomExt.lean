@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.GroupDecomposition
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SplitHomExt
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.GroupDecomposition
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SplitHomExt
 
 /-! # Group Hom Ext -/
 

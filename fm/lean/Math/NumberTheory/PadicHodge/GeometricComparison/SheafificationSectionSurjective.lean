@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.module.SheafLinear
-import algebraic_geometry.crystalline.cohomology.mixed_cech.Presheaf
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafLinear
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.Presheaf
 
 /-! # Sheafification Section Surjective -/
 

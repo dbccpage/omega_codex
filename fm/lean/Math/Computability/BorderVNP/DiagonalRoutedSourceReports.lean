@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalPinnedGuards
-import computability.border_vnp.DiagonalCanonicalReportDirectory
-import computability.border_vnp.RoutingISASignedPrepSourceRows
+import Computability.BorderVNP.DiagonalPinnedGuards
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.RoutingISASignedPrepSourceRows
 
 /-! # The pinned source report rows of each routed cube assignment -/
 

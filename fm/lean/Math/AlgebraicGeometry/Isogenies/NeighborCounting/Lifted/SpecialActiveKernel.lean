@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.IntegralSpecialActivePresentation
-import algebraic_geometry.isogenies.neighbor_counting.lifted.CanonicalQuotients
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Quotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.IntegralSpecialActivePresentation
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.CanonicalQuotients
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Quotients
 
 /-! # Special Active Kernel -/
 

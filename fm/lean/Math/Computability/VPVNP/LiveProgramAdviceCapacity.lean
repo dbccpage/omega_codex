@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveEvaluatorAdviceDistribution
-import computability.vpvnp.EvaluatorNativeResources
-import computability.vpvnp.CursorBounds
-import computability.vpvnp.RAMClock
+import Computability.VPVNP.LiveEvaluatorAdviceDistribution
+import Computability.VPVNP.EvaluatorNativeResources
+import Computability.VPVNP.CursorBounds
+import Computability.VPVNP.RAMClock
 
 /-!
 # Choosing the live advice exponents before the address multiplier

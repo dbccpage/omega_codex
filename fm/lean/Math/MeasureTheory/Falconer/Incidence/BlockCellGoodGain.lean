@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.BlockCellNormalGain
-import measure_theory.falconer.recursion.ProfileGoodBound
+import MeasureTheory.Falconer.Incidence.BlockCellNormalGain
+import MeasureTheory.Falconer.Recursion.ProfileGoodBound
 
 namespace OAI
 

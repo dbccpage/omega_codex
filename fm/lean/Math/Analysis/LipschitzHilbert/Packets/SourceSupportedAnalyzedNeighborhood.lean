@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.packets.AnalyzedReplacement
-import analysis.lipschitz_hilbert.packets.SourceSupportedPacketNeighborhood
+import Analysis.LipschitzHilbert.Packets.AnalyzedReplacement
+import Analysis.LipschitzHilbert.Packets.SourceSupportedPacketNeighborhood
 
 namespace OAI
 

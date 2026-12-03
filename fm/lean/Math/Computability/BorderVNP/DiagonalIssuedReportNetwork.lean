@@ -1,4 +1,4 @@
-import computability.border_vnp.DiagonalFrozenPostReportWords
+import Computability.BorderVNP.DiagonalFrozenPostReportWords
 
 /-! # Native cable bounds in the returned report's offsets pointer -/
 

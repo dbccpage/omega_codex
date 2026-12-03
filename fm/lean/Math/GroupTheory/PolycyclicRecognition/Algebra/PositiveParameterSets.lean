@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.SubexponentialBounds
+import GroupTheory.PolycyclicRecognition.Algebra.SubexponentialBounds
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 namespace OAI

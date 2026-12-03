@@ -1,6 +1,6 @@
-import combinatorics.balanced_ryser.candidates.CandidateMultiplicity
-import combinatorics.balanced_ryser.candidates.Candidates
-import combinatorics.balanced_ryser.probability.DistinctPairs
+import Combinatorics.BalancedRyser.Candidates.CandidateMultiplicity
+import Combinatorics.BalancedRyser.Candidates.Candidates
+import Combinatorics.BalancedRyser.Probability.DistinctPairs
 
 namespace OAI
 

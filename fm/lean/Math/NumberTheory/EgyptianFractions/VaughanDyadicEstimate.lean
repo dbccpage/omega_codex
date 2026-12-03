@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.VaughanDyadicDecomposition
-import number_theory.egyptian_fractions.VaughanHyperbolicNearRational
+import NumberTheory.EgyptianFractions.VaughanDyadicDecomposition
+import NumberTheory.EgyptianFractions.VaughanHyperbolicNearRational
 
 namespace OAI
 noncomputable section

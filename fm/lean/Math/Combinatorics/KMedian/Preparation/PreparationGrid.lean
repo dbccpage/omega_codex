@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.preparation.PreparationOutcome
-import combinatorics.k_median.preparation.AssignmentCopies
-import combinatorics.k_median.rounding.GridEndpoint
+import Combinatorics.KMedian.Preparation.PreparationOutcome
+import Combinatorics.KMedian.Preparation.AssignmentCopies
+import Combinatorics.KMedian.Rounding.GridEndpoint
 
 namespace OAI
 

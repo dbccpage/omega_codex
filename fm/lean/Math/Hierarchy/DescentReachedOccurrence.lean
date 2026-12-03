@@ -1,4 +1,4 @@
-import hierarchy.DescentReached
+import Hierarchy.DescentReached
 
 namespace OAI
 /-! # Fixed common terminal positions and the actual occurrence calendar at a position -/

@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverFrameProducts
+import Computability.BorderVNP.CoverFrameProducts
 
 /-!
 # Exact finite rational expansion of independently sampled frame motions

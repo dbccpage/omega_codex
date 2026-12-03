@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireHistorySockets
-import hierarchy.TaggedWireRoleSemantics
-import hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireHistorySockets
+import Hierarchy.TaggedWireRoleSemantics
+import Hierarchy.TaggedWireRoleIndices
 
 namespace OAI
 /-! # The original role and its normalized native endpoint word -/

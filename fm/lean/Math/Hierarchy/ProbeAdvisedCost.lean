@@ -1,5 +1,5 @@
-import hierarchy.ProbeMaskedRoute
-import hierarchy.ProbeParameters
+import Hierarchy.ProbeMaskedRoute
+import Hierarchy.ProbeParameters
 
 namespace OAI
 /-! # Capacity at the actual dyadic CT stage count -/

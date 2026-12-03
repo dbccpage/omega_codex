@@ -1,4 +1,4 @@
-import computability.unique_games.machines.MachineClone100Run
+import Computability.UniqueGames.Machines.MachineClone100Run
 
 namespace OAI
 

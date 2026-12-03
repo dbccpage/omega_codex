@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.realizations.NervePrismValue
+import Topology.ArtinGroups.Realizations.NervePrismValue
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.canonical.PairingValues
-import algebraic_geometry.picard.poincare_bundle.NaturalPairingOrthogonal
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.PairingValues
+import AlgebraicGeometry.Picard.PoincareBundle.NaturalPairingOrthogonal
 
 /-! # Mixed Canonical Kernel Pairing -/
 

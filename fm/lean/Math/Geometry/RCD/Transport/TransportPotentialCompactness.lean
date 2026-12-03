@@ -1,5 +1,5 @@
-import geometry.rcd.transport.RescaledTransportPotentials
-import geometry.rcd.metric.PointedDualCompactness
+import Geometry.RCD.Transport.RescaledTransportPotentials
+import Geometry.RCD.Metric.PointedDualCompactness
 
 namespace OAI
 

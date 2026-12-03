@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.SelfAdjointVectorSpace
-import analysis.kadison_kastler.BoundaryFiniteIsomorphism
+import Analysis.KadisonKastler.SelfAdjointVectorSpace
+import Analysis.KadisonKastler.BoundaryFiniteIsomorphism
 
 namespace OAI
 

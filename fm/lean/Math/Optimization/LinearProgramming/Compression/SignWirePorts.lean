@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.SignWireRepeat
-import optimization.linear_programming.compression.SignWireShellFrames
-import optimization.linear_programming.bit_ram.NativeService
+import Optimization.LinearProgramming.Compression.SignWireRepeat
+import Optimization.LinearProgramming.Compression.SignWireShellFrames
+import Optimization.LinearProgramming.BitRAM.NativeService
 
 /-! Public callback ports and the finite numerical cache remain available
 during packet reads, replies, and ordinary bit-machine transitions. -/

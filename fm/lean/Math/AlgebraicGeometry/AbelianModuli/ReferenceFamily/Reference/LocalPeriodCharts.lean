@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.ModelDerivative
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.ModelDerivative
 import Mathlib.Geometry.Manifold.ContMDiff.Atlas
 
 /-! # Local Period Charts -/

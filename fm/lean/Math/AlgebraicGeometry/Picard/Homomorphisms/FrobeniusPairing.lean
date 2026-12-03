@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.LineBundleClasses
-import algebraic_geometry.picard.homomorphisms.Group
+import AlgebraicGeometry.Picard.Homomorphisms.LineBundleClasses
+import AlgebraicGeometry.Picard.Homomorphisms.Group
 
 /-! # Frobenius Pairing -/
 

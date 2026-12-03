@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.geometry.CurveImageAffineCoordinates
+import NumberTheory.PiExponent.Geometry.CurveImageAffineCoordinates
 
 namespace OAI
 

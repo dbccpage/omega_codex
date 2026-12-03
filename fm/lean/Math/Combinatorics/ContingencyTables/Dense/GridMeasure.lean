@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.GridBoundary
+import Combinatorics.ContingencyTables.Dense.GridBoundary
 import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise

@@ -1,10 +1,10 @@
-import hierarchy.DescentMaterialSocketProgram
-import hierarchy.DescentDatedPriorHeaderPorts
-import hierarchy.DescentDatedOrdinarySignedInvoice
-import hierarchy.DescentOrdinaryMarkPhase
-import hierarchy.DescentOrdinaryMarkShape
-import hierarchy.DescentOrdinaryPeerRows
-import hierarchy.DescentOrdinaryVenueExtent
+import Hierarchy.DescentMaterialSocketProgram
+import Hierarchy.DescentDatedPriorHeaderPorts
+import Hierarchy.DescentDatedOrdinarySignedInvoice
+import Hierarchy.DescentOrdinaryMarkPhase
+import Hierarchy.DescentOrdinaryMarkShape
+import Hierarchy.DescentOrdinaryPeerRows
+import Hierarchy.DescentOrdinaryVenueExtent
 
 namespace OAI
 /-! # The common numerical program following every ordinary matching date -/

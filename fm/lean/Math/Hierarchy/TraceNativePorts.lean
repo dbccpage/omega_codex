@@ -1,4 +1,4 @@
-import hierarchy.TraceNativeScale
+import Hierarchy.TraceNativeScale
 
 namespace OAI
 /-! # Actual machine-table port count for the native trace verifier -/

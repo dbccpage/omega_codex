@@ -1,5 +1,5 @@
-import hierarchy.DescentClosedRosterCoverage
-import hierarchy.DescentResetWindowStemOrder
+import Hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentResetWindowStemOrder
 
 namespace OAI
 /-! # The first signed block of the genuine reset candidate roster -/

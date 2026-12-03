@@ -1,4 +1,4 @@
-import computability.border_vnp.CoverFrameMixing
+import Computability.BorderVNP.CoverFrameMixing
 import Mathlib.Topology.ContinuousMap.Bounded.Normed
 
 /-!

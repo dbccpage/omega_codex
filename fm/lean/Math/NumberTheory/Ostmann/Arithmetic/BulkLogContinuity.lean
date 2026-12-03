@@ -1,5 +1,5 @@
 import Mathlib.Topology.ContinuousMap.Bounded.Normed
-import number_theory.ostmann.arithmetic.BulkSmoothFactors
+import NumberTheory.Ostmann.Arithmetic.BulkSmoothFactors
 
 namespace OAI
 

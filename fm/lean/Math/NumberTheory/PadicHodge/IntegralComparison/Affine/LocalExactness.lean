@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine.ModuleHomology
-import number_theory.padic_hodge.integral_comparison.module.CoherentHomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.BasicOpenAnnihilation
+import NumberTheory.PadicHodge.IntegralComparison.Affine.ModuleHomology
+import NumberTheory.PadicHodge.IntegralComparison.Module.CoherentHomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.BasicOpenAnnihilation
 import Mathlib.Algebra.Category.Grp.Limits
 
 /-! # Local Exactness -/

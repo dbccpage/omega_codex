@@ -1,4 +1,4 @@
-import hierarchy.DescentResetCompactGeometryPhase
+import Hierarchy.DescentResetCompactGeometryPhase
 
 namespace OAI
 /-! # Both signed-root scalar observations are available on the final compact geometry state -/

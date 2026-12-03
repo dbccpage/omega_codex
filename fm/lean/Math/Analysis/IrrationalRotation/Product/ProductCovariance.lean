@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.product.ProductFields
-import analysis.irrational_rotation.product.ProductCocycle
-import analysis.irrational_rotation.analysis.FieldKoopmanGenerated
-import analysis.irrational_rotation.analysis.FieldCovariance
+import Analysis.IrrationalRotation.Product.ProductFields
+import Analysis.IrrationalRotation.Product.ProductCocycle
+import Analysis.IrrationalRotation.Analysis.FieldKoopmanGenerated
+import Analysis.IrrationalRotation.Analysis.FieldCovariance
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.SchrodingerReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.adelic.TestReindex
-import algebraic_geometry.hodge_conjecture.hecke_cycles.ReindexMeasure
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SchrodingerReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Adelic.TestReindex
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.ReindexMeasure
 
 /-! # Weil Reindex Covers -/
 

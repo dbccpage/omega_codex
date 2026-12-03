@@ -1,6 +1,6 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import number_theory.ostmann.quadratic_center.QuadraticSumBound
+import NumberTheory.Ostmann.QuadraticCenter.QuadraticSumBound
 
 namespace OAI
 

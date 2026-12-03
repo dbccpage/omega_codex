@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.OuterRootGain
+import MeasureTheory.Falconer.Estimates.OuterRootGain
 
 namespace OAI
 

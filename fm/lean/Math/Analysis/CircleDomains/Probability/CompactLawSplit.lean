@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.BoundedUpperIntegral
-import analysis.circle_domains.selection.FiniteConvexSplit
+import Analysis.CircleDomains.Sobolev.BoundedUpperIntegral
+import Analysis.CircleDomains.Selection.FiniteConvexSplit
 import Mathlib.MeasureTheory.Measure.Prokhorov
 
 namespace OAI

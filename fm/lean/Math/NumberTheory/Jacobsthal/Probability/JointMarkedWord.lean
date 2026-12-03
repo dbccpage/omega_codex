@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.RawWordBridgeInputs
+import NumberTheory.Jacobsthal.Paths.RawWordBridgeInputs
 
 namespace OAI
 

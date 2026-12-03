@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.geometric.SmallSphereHomology
-import algebraic_geometry.cycle_class.geometric.SmallCircleHomology
-import algebraic_geometry.cycle_class.geometric.SmallSingularQuasiIso
+import AlgebraicGeometry.CycleClass.Geometric.SmallSphereHomology
+import AlgebraicGeometry.CycleClass.Geometric.SmallCircleHomology
+import AlgebraicGeometry.CycleClass.Geometric.SmallSingularQuasiIso
 import Mathlib.Analysis.Normed.Module.Connected
 
 /-! # Sphere Homology Induction -/

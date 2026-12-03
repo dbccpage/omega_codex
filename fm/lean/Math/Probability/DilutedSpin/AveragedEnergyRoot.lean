@@ -1,6 +1,6 @@
-import probability.diluted_spin.CavityInsertionAlgebra
-import probability.diluted_spin.PerturbedEnergyMean
-import probability.diluted_spin.RandomInsertion
+import Probability.DilutedSpin.CavityInsertionAlgebra
+import Probability.DilutedSpin.PerturbedEnergyMean
+import Probability.DilutedSpin.RandomInsertion
 
 namespace OAI
 

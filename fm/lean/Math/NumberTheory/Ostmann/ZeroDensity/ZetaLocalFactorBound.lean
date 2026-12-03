@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.VonMangoldtLogarithmicBound
+import NumberTheory.Ostmann.ZeroDensity.VonMangoldtLogarithmicBound
 
 namespace OAI
 

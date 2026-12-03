@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireGoodsContour
-import hierarchy.TaggedWireFixedFeedTransfer
+import Hierarchy.TaggedWireGoodsContour
+import Hierarchy.TaggedWireFixedFeedTransfer
 
 namespace OAI
 /-! # The actual active, uninjected and purchased goods on both sides of every instruction block -/

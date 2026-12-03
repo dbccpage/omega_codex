@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedHistoryNormalizedEnriched
-import computability.border_vnp.PackedHistoryRouteRows
-import computability.border_vnp.PackedHistoryOuter
+import Computability.BorderVNP.PackedHistoryNormalizedEnriched
+import Computability.BorderVNP.PackedHistoryRouteRows
+import Computability.BorderVNP.PackedHistoryOuter
 
 /-! # Iterating the site-to-site frame on its complete stored rows
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.gauss_sum.BranchScaling
+import NumberTheory.DirichletL.GaussSum.BranchScaling
 
 namespace OAI
 

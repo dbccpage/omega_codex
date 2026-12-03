@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bilinear.FrameTransposeDetection
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative.ProjectiveTwistingBundle
-import algebraic_geometry.abelian_moduli.hilbert_construction.ConstructedCompatibleFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bilinear.FrameTransposeDetection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Negative.ProjectiveTwistingBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ConstructedCompatibleFrames
 
 /-! # Section Transpose -/
 

@@ -1,5 +1,5 @@
-import geometry.complex_ball.QuotientCompact
-import geometry.complex_ball.Congruence
+import Geometry.ComplexBall.QuotientCompact
+import Geometry.ComplexBall.Congruence
 
 /-! # Free -/
 

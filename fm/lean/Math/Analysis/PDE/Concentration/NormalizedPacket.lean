@@ -1,5 +1,5 @@
-import analysis.pde.concentration.packet.Restricted
-import analysis.pde.concentration.packet.Error
+import Analysis.PDE.Concentration.Packet.Restricted
+import Analysis.PDE.Concentration.Packet.Error
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

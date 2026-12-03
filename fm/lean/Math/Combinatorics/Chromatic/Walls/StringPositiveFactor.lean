@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.walls.TorusPositive
-import combinatorics.chromatic.graded_algebra.StringStripSeries
-import combinatorics.chromatic.graded_algebra.WeightedPushTwist
+import Combinatorics.Chromatic.Walls.TorusPositive
+import Combinatorics.Chromatic.GradedAlgebra.StringStripSeries
+import Combinatorics.Chromatic.GradedAlgebra.WeightedPushTwist
 
 namespace OAI
 

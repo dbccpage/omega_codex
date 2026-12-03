@@ -1,4 +1,4 @@
-import analysis.henon_emden.SphereFlux
+import Analysis.HenonEmden.SphereFlux
 
 namespace OAI
 

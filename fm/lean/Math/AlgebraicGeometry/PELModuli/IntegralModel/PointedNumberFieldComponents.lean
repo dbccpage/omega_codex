@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.ComponentBaseChange
-import algebraic_geometry.pel_moduli.integral_model.finite.ArithmeticPoints
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Tower
-import arithmetic_geometry.models.spreading_out.FiniteFieldComponents
+import AlgebraicGeometry.PELModuli.IntegralModel.ComponentBaseChange
+import AlgebraicGeometry.PELModuli.IntegralModel.Finite.ArithmeticPoints
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Tower
+import ArithmeticGeometry.Models.SpreadingOut.FiniteFieldComponents
 
 /-! # Pointed Number Field Components -/
 

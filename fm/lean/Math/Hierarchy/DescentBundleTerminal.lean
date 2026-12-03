@@ -1,7 +1,7 @@
-import hierarchy.DescentBundleHistory
-import hierarchy.DescentBundleScalar
-import hierarchy.DescentBitDescription
-import hierarchy.DescentCableUnbundling
+import Hierarchy.DescentBundleHistory
+import Hierarchy.DescentBundleScalar
+import Hierarchy.DescentBitDescription
+import Hierarchy.DescentCableUnbundling
 
 namespace OAI
 /-! # Terminal local contractions with one named field per true aligned payload -/

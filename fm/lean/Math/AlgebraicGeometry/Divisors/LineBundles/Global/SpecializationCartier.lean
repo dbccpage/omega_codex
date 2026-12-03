@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.global.SpecializationPush
-import algebraic_geometry.divisors.line_bundles.deformation.SupportClosure
-import algebraic_geometry.divisors.line_bundles.principal.CartierFiber
+import AlgebraicGeometry.Divisors.LineBundles.Global.SpecializationPush
+import AlgebraicGeometry.Divisors.LineBundles.Deformation.SupportClosure
+import AlgebraicGeometry.Divisors.LineBundles.Principal.CartierFiber
 
 /-! # Specialization Cartier -/
 

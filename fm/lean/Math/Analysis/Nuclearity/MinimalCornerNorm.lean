@@ -1,6 +1,6 @@
-import analysis.weak_infiniteness.TensorSubalgebras
-import analysis.weak_infiniteness.TensorFlipEquivalence
-import analysis.operator_algebra.IsometricCornerNorm
+import Analysis.WeakInfiniteness.TensorSubalgebras
+import Analysis.WeakInfiniteness.TensorFlipEquivalence
+import Analysis.OperatorAlgebra.IsometricCornerNorm
 
 namespace OAI
 

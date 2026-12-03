@@ -1,6 +1,6 @@
-import computability.bin_packing.pcp.PoweringEnumeration
-import computability.bin_packing.pcp.PoweringMomentBound
-import computability.bin_packing.pcp.RawInitialMachineBudget
+import Computability.BinPacking.PCP.PoweringEnumeration
+import Computability.BinPacking.PCP.PoweringMomentBound
+import Computability.BinPacking.PCP.RawInitialMachineBudget
 
 namespace OAI
 

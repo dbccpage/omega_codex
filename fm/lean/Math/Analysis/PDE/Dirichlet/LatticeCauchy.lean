@@ -1,4 +1,4 @@
-import analysis.normed.function.holder.C2HolderLattice
+import Analysis.Normed.Function.Holder.C2HolderLattice
 import Mathlib.Topology.MetricSpace.Cauchy
 
 open Set Module Filter Metric

@@ -1,6 +1,6 @@
-import hierarchy.DescentCalendarOriginalMetaRead
-import hierarchy.DescentNamedWordReturn
-import hierarchy.DescentPhysicalRankSheetIntake
+import Hierarchy.DescentCalendarOriginalMetaRead
+import Hierarchy.DescentNamedWordReturn
+import Hierarchy.DescentPhysicalRankSheetIntake
 
 namespace OAI
 /-! # The signed rank sheet after the concrete reset candidate writers -/

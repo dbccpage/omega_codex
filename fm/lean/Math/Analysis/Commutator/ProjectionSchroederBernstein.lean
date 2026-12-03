@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.ProjectionEquivalence
-import analysis.commutator.ProjectionShift
+import Analysis.Commutator.ProjectionEquivalence
+import Analysis.Commutator.ProjectionShift
 
 namespace OAI
 

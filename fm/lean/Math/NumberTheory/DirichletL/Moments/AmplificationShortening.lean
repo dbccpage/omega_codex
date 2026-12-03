@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationEnergy
-import number_theory.dirichlet_l.moments.Extraction
+import NumberTheory.DirichletL.Moments.AmplificationEnergy
+import NumberTheory.DirichletL.Moments.Extraction
 
 namespace OAI
 

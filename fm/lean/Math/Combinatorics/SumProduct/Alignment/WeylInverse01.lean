@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.NearLattice01
-import combinatorics.sum_product.alignment.PolynomialWeyl01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.NearLattice01
+import Combinatorics.SumProduct.Alignment.PolynomialWeyl01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

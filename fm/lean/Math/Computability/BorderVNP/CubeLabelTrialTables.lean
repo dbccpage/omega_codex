@@ -1,6 +1,6 @@
-import computability.border_vnp.CubeLabelTrafficRead
-import computability.border_vnp.CubeLabelBinOrdinals
-import computability.border_vnp.CubeLabelISAChooser
+import Computability.BorderVNP.CubeLabelTrafficRead
+import Computability.BorderVNP.CubeLabelBinOrdinals
+import Computability.BorderVNP.CubeLabelISAChooser
 
 /-! # Trial arithmetic on the linked rows agrees with the traffic-table minimizer -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.UnitLeftNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorPullbackFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.UnitLeftNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorPullbackFunctor
 
 /-! # Section Tensor -/
 

@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TripleSieveModel
+import NumberTheory.TotientAsymptotic.TripleSieveModel
 
 namespace OAI
 

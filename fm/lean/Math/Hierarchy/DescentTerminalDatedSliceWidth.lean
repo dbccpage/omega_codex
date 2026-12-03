@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalSliceWidth
-import hierarchy.DescentTerminalLastOverlapPitch
+import Hierarchy.DescentTerminalSliceWidth
+import Hierarchy.DescentTerminalLastOverlapPitch
 
 namespace OAI
 /-! # The actual last dated flat-arity, role and affine strips fit one original ROM -/

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.ReciprocalPaddingLaw
-import number_theory.two_point.bounds.PaddingLogMoment
+import NumberTheory.TwoPoint.Bounds.ReciprocalPaddingLaw
+import NumberTheory.TwoPoint.Bounds.PaddingLogMoment
 
 namespace OAI
 

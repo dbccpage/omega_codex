@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.dense.DenseOffsets
+import Combinatorics.ContingencyTables.Dense.DenseOffsets
 
 namespace OAI
 

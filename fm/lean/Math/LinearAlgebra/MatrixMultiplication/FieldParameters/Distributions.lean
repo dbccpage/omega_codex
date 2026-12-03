@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_parameters.Laws
+import LinearAlgebra.MatrixMultiplication.FieldParameters.Laws
 
 namespace OAI
 

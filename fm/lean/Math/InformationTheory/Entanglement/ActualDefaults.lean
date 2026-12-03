@@ -1,6 +1,6 @@
-import information_theory.entanglement.HilbertVectorMeasure
-import information_theory.entanglement.HilbertRecordMap
-import information_theory.entanglement.HilbertCoarsegrain
+import InformationTheory.Entanglement.HilbertVectorMeasure
+import InformationTheory.Entanglement.HilbertRecordMap
+import InformationTheory.Entanglement.HilbertCoarsegrain
 
 namespace OAI
 

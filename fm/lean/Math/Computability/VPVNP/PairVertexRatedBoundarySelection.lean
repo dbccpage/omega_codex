@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVertexRatedSelection
-import computability.vpvnp.PairVertexRatedEntry
-import computability.vpvnp.PairVertexRatedTerminalClock
-import computability.vpvnp.PairVirtualOrdinalCalls
-import computability.vpvnp.PairVirtualRootPayload
+import Computability.VPVNP.PairVertexRatedSelection
+import Computability.VPVNP.PairVertexRatedEntry
+import Computability.VPVNP.PairVertexRatedTerminalClock
+import Computability.VPVNP.PairVirtualOrdinalCalls
+import Computability.VPVNP.PairVirtualRootPayload
 
 /-! # Certified vertex rows on the physical shared-bit path of the selected calendar -/
 

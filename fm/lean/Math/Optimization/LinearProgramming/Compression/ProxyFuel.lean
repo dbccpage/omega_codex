@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BitBudget
-import optimization.linear_programming.lattice.OracleQuerySize
+import Optimization.LinearProgramming.Compression.BitBudget
+import Optimization.LinearProgramming.Lattice.OracleQuerySize
 
 /-! A fixed cutoff exponent for the affine comparisons on minor-log proxies in §3. -/
 

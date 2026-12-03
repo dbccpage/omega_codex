@@ -1,4 +1,4 @@
-import probability.sat_variance.PairEvolution
+import Probability.SATVariance.PairEvolution
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.functors.ComplexLowerTruncation
-import topology.artin_groups.functors.ComplexPureLayer
-import topology.artin_groups.harmonic.FusionPacketPerm
-import topology.artin_groups.harmonic.LayerExpression
+import Topology.ArtinGroups.Functors.ComplexLowerTruncation
+import Topology.ArtinGroups.Functors.ComplexPureLayer
+import Topology.ArtinGroups.Harmonic.FusionPacketPerm
+import Topology.ArtinGroups.Harmonic.LayerExpression
 
 namespace OAI
 

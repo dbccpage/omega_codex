@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.InitialCharacterStatisticScaleBasic
-import number_theory.ostmann.characters.PivotProductNormalizationCells
+import NumberTheory.Ostmann.Characters.InitialCharacterStatisticScaleBasic
+import NumberTheory.Ostmann.Characters.PivotProductNormalizationCells
 
 namespace OAI
 

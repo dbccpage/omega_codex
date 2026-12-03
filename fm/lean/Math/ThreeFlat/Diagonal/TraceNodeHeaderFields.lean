@@ -1,4 +1,4 @@
-import three_flat.diagonal.PhysicalNodeTape
+import ThreeFlat.Diagonal.PhysicalNodeTape
 
 namespace OAI
 /-! # The sixteen node-publisher fields computed from two adjacent physical stage headers -/

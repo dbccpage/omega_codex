@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.SelfAdjointSpectral
-import analysis.commutator.VonNeumannCStar
+import Analysis.Commutator.SelfAdjointSpectral
+import Analysis.Commutator.VonNeumannCStar
 
 namespace OAI
 

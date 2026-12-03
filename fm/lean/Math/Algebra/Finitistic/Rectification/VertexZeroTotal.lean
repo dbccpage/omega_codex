@@ -1,7 +1,7 @@
-import algebra.finitistic.rectification.VertexColumnComplex
-import algebra.finitistic.rectification.ZeroColumnTotal
-import algebra.finitistic.rectification.InducedRectification
-import algebra.finitistic.localization.ConcreteQuadraticDiagram
+import Algebra.Finitistic.Rectification.VertexColumnComplex
+import Algebra.Finitistic.Rectification.ZeroColumnTotal
+import Algebra.Finitistic.Rectification.InducedRectification
+import Algebra.Finitistic.Localization.ConcreteQuadraticDiagram
 
 namespace OAI
 noncomputable section

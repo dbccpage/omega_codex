@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshElementaryGate
+import Computability.NearSquareRoot.PhysicalWalshElementaryGate
 
 /-! # Physical ordinal of a four-lane address-bit gate -/
 

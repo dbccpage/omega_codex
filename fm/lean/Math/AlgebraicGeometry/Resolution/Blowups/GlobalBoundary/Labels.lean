@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.SupportedBoundaryCenterExtension
-import algebraic_geometry.resolution.blowups.global_boundary.SequenceCompatibility
-import algebraic_geometry.resolution.blowups.mixed_boundary.PartialLabelTransform
-import algebraic_geometry.resolution.blowups.global.CanonicalBoundaryAtlas
+import AlgebraicGeometry.Resolution.Blowups.SupportedBoundaryCenterExtension
+import AlgebraicGeometry.Resolution.Blowups.GlobalBoundary.SequenceCompatibility
+import AlgebraicGeometry.Resolution.Blowups.MixedBoundary.PartialLabelTransform
+import AlgebraicGeometry.Resolution.Blowups.Global.CanonicalBoundaryAtlas
 
 /-! # Labels -/
 

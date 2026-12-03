@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.free_words.RoundingMatrixUnitary
+import Analysis.FreeWords.RoundingMatrixUnitary
 
 namespace OAI
 

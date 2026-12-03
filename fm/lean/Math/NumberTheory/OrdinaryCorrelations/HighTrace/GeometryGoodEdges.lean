@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.high_trace.FlatCode
-import number_theory.ordinary_correlations.high_trace.FirstEdges
+import NumberTheory.OrdinaryCorrelations.HighTrace.FlatCode
+import NumberTheory.OrdinaryCorrelations.HighTrace.FirstEdges
 
 namespace OAI
 

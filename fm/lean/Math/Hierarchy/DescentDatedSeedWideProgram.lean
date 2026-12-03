@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedSeedNodeProgram
-import hierarchy.DescentDatedSeedTariff
-import hierarchy.DescentWideSeedFlags
-import hierarchy.DescentSeedNativeWideNode
+import Hierarchy.DescentDatedSeedNodeProgram
+import Hierarchy.DescentDatedSeedTariff
+import Hierarchy.DescentWideSeedFlags
+import Hierarchy.DescentSeedNativeWideNode
 
 namespace OAI
 

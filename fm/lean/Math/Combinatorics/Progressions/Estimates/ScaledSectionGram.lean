@@ -1,5 +1,5 @@
-import combinatorics.progressions.lattices.EuclideanDerivativeLattice
-import combinatorics.progressions.linear.GramBasisChange
+import Combinatorics.Progressions.Lattices.EuclideanDerivativeLattice
+import Combinatorics.Progressions.Linear.GramBasisChange
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.ResidueOutputSpecialization
-import computability.border_vnp.ResidueCompletion
+import Computability.BorderVNP.ResidueOutputSpecialization
+import Computability.BorderVNP.ResidueCompletion
 import Mathlib.RingTheory.Valuation.ValuationSubring
 
 /-!

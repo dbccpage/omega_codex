@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.FiniteJordanModelInput
-import analysis.circle_domains.selection.PublishedAppendingPair
-import analysis.circle_domains.uniformization.ScalarModelSequenceLimit
-import analysis.circle_domains.modulus.PersistentSavedBarriers
+import Analysis.CircleDomains.Topology.FiniteJordanModelInput
+import Analysis.CircleDomains.Selection.PublishedAppendingPair
+import Analysis.CircleDomains.Uniformization.ScalarModelSequenceLimit
+import Analysis.CircleDomains.Modulus.PersistentSavedBarriers
 
 namespace OAI
 

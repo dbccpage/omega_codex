@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.RadialUniformTransportBound
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeCrossBound
+import MathematicalPhysics.DefocusingNLS.Profile.RadialUniformTransportBound
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeCrossBound
 
 namespace OAI
 

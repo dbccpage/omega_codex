@@ -1,4 +1,4 @@
-import probability.diluted_spin.ScheduledTopology
+import Probability.DilutedSpin.ScheduledTopology
 
 namespace OAI
 

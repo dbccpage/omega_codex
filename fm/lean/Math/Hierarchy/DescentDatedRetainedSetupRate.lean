@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedChart
-import hierarchy.DescentDatedOverlapAperture
+import Hierarchy.DescentResetRetainedChart
+import Hierarchy.DescentDatedOverlapAperture
 
 namespace OAI
 /-! # Address room for the observed GL transfer of old seven-field operand panels -/

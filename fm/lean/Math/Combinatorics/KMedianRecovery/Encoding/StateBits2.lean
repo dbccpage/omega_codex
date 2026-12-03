@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median_recovery.machines.SensitiveMachine
+import Combinatorics.KMedianRecovery.Machines.SensitiveMachine
 
 namespace OAI
 

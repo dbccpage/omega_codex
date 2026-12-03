@@ -1,5 +1,5 @@
-import hierarchy.TaggedFinalRows
-import hierarchy.TaggedData
+import Hierarchy.TaggedFinalRows
+import Hierarchy.TaggedData
 import Mathlib.Data.Fin.Tuple.Sort
 import Mathlib.Data.List.Perm.Basic
 

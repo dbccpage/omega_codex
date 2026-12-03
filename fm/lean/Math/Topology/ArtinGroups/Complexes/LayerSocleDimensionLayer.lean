@@ -1,5 +1,5 @@
 import Mathlib
-import topology.artin_groups.complexes.PureLayerSelf
+import Topology.ArtinGroups.Complexes.PureLayerSelf
 
 namespace OAI
 

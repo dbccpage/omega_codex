@@ -1,4 +1,4 @@
-import three_flat.diagonal.TickChronology
+import ThreeFlat.Diagonal.TickChronology
 import Mathlib.Data.Fin.VecNotation
 
 namespace OAI

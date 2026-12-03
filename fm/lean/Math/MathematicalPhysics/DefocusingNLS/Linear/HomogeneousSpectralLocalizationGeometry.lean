@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousSpectralLocalizationEquation
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousSpectralLocalizationEquation
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 namespace OAI

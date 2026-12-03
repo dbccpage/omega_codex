@@ -1,5 +1,5 @@
-import number_theory.ordinary_correlations.absolute_defect.SharpSmoothingNumeric
-import number_theory.ordinary_correlations.absolute_defect.PrefixSet
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.SharpSmoothingNumeric
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.PrefixSet
 
 namespace OAI
 

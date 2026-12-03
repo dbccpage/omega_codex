@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.PrefixDeletionBridge
+import NumberTheory.TwoPoint.Bounds.PrefixDeletionBridge
 
 namespace OAI
 

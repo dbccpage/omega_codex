@@ -1,4 +1,4 @@
-import probability.gamma_passage.BallTravelGeometry
+import Probability.GammaPassage.BallTravelGeometry
 
 namespace OAI
 

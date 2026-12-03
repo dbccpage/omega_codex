@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedSignedSeedGuards
-import computability.border_vnp.PackedBankWiredSeedState
-import computability.border_vnp.PackedSewnBirthGuards
-import computability.border_vnp.DiagonalEnrichedSewnTagModels
-import computability.border_vnp.PackedSelectedPrivateFieldRows
+import Computability.BorderVNP.PackedSignedSeedGuards
+import Computability.BorderVNP.PackedBankWiredSeedState
+import Computability.BorderVNP.PackedSewnBirthGuards
+import Computability.BorderVNP.DiagonalEnrichedSewnTagModels
+import Computability.BorderVNP.PackedSelectedPrivateFieldRows
 
 /-! # Private guard invariants on the physically initialized signed grid -/
 

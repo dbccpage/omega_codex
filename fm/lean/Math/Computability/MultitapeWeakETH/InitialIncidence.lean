@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.PackedFormula
-import computability.vpvnp.CompressorRecordsCursor
+import Computability.MultitapeWeakETH.PackedFormula
+import Computability.VPVNP.CompressorRecordsCursor
 
 /-! # Six numeric incidence columns of the packed formula network -/
 

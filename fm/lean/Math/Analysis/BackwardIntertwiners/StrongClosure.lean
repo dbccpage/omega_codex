@@ -1,4 +1,4 @@
-import analysis.backward_intertwiners.DiagonalSymbols
+import Analysis.BackwardIntertwiners.DiagonalSymbols
 
 namespace OAI
 

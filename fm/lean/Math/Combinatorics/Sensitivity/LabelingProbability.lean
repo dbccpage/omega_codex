@@ -1,6 +1,6 @@
-import combinatorics.sensitivity.LabelingEvents
-import combinatorics.sensitivity.UniformCoordinates
-import combinatorics.sensitivity.LabelingEstimate
+import Combinatorics.Sensitivity.LabelingEvents
+import Combinatorics.Sensitivity.UniformCoordinates
+import Combinatorics.Sensitivity.LabelingEstimate
 
 namespace OAI
 

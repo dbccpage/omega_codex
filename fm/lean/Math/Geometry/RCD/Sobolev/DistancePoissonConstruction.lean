@@ -1,6 +1,6 @@
-import geometry.rcd.harmonic.DyadicDistanceReplacements
-import geometry.rcd.sobolev.DirichletSobolevConstruction
-import geometry.rcd.sobolev.GoodCutoffFromResolvent
+import Geometry.RCD.Harmonic.DyadicDistanceReplacements
+import Geometry.RCD.Sobolev.DirichletSobolevConstruction
+import Geometry.RCD.Sobolev.GoodCutoffFromResolvent
 
 namespace OAI
 

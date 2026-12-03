@@ -1,4 +1,4 @@
-import analysis.laughlin.fock.LaughlinGap
+import Analysis.Laughlin.Fock.LaughlinGap
 import Mathlib.Analysis.InnerProductSpace.Projection.Basic
 import Mathlib.LinearAlgebra.Dimension.Finrank
 

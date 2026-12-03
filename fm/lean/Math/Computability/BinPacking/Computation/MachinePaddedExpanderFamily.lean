@@ -1,5 +1,5 @@
-import computability.bin_packing.computation.MachineExpanderFamilyBoundary
-import computability.bin_packing.computation.MachineExpanderTable
+import Computability.BinPacking.Computation.MachineExpanderFamilyBoundary
+import Computability.BinPacking.Computation.MachineExpanderTable
 
 namespace OAI
 

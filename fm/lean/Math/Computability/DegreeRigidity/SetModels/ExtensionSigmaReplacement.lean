@@ -1,5 +1,5 @@
-import computability.degree_rigidity.set_models.ExtensionWitnessCover
-import computability.degree_rigidity.set_models.ExtensionSigmaSeparation
+import Computability.DegreeRigidity.SetModels.ExtensionWitnessCover
+import Computability.DegreeRigidity.SetModels.ExtensionSigmaSeparation
 
 namespace OAI
 

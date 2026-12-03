@@ -1,8 +1,8 @@
-import representation_theory.theta.adelic.FactorScalarAlgebra
-import representation_theory.theta.adelic.IntrinsicOpenCell
-import representation_theory.theta.adelic.RealDiagonalCharacter
-import representation_theory.theta.adelic.RealDeterminantCharacter
-import representation_theory.theta.adelic.NormalizedNormGaussian
+import RepresentationTheory.Theta.Adelic.FactorScalarAlgebra
+import RepresentationTheory.Theta.Adelic.IntrinsicOpenCell
+import RepresentationTheory.Theta.Adelic.RealDiagonalCharacter
+import RepresentationTheory.Theta.Adelic.RealDeterminantCharacter
+import RepresentationTheory.Theta.Adelic.NormalizedNormGaussian
 
 /-! # Real Second Factor Scalar -/
 

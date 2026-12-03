@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointProjectors
-import algebraic_geometry.abelian_scheme.frobenius_kernel.ReferencePointAlternation
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PairedEmbeddingLabels
-import algebraic_geometry.abelian_scheme.isogeny_quotient.SplitPairingFormula
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointProjectors
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.ReferencePointAlternation
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PairedEmbeddingLabels
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.SplitPairingFormula
 
 /-! # Reference Point Split Formula -/
 

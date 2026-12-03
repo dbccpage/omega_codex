@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TriangularCommutativity
+import Combinatorics.Chromatic.Walls.TriangularCommutativity
 
 namespace OAI
 

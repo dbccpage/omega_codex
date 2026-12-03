@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.SourcePhysicalPromise
-import mathematical_physics.continuum_coulomb.reduction.TargetHubbardParameters
+import MathematicalPhysics.ContinuumCoulomb.Reduction.SourcePhysicalPromise
+import MathematicalPhysics.ContinuumCoulomb.Reduction.TargetHubbardParameters
 
 namespace OAI
 

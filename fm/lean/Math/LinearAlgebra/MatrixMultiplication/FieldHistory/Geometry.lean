@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.field_history.Transitions
+import LinearAlgebra.MatrixMultiplication.FieldHistory.Transitions
 
 namespace OAI
 

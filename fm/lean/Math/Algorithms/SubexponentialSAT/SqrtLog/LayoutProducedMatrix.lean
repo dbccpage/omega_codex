@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProducedMatrixRank
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramDispatch
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramPaddedSpan
-import algorithms.subexponential_sat.sqrt_log.LayoutRankUniversal
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProducedMatrixRank
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramDispatch
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramPaddedSpan
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutRankUniversal
 
 namespace OAI.Algorithms
 

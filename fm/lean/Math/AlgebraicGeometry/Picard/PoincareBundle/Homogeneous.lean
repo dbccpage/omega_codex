@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.Functor
+import AlgebraicGeometry.Picard.PoincareBundle.Functor
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! # Homogeneous -/

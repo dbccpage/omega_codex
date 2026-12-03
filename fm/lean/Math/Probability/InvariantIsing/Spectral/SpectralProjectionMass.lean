@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.CoordinateWard
-import probability.invariant_ising.haar.SpecialPlaneRotation
+import Probability.InvariantIsing.Arrays.CoordinateWard
+import Probability.InvariantIsing.Haar.SpecialPlaneRotation
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.laughlin.four_body.RadicalCancellation
-import analysis.laughlin.pair.Conjugation
+import Analysis.Laughlin.FourBody.RadicalCancellation
+import Analysis.Laughlin.Pair.Conjugation
 
 namespace OAI
 

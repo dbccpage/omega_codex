@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.AmplificationAllocation
-import number_theory.dirichlet_l.moments.LiveDomain
+import NumberTheory.DirichletL.Moments.AmplificationAllocation
+import NumberTheory.DirichletL.Moments.LiveDomain
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.IncidenceRouting
-import computability.near_square_root.CRTControlledBenesRead
+import Computability.MultitapeWeakETH.IncidenceRouting
+import Computability.NearSquareRoot.CRTControlledBenesRead
 
 /-! # Physical preparation of the padded permutation and all its switch bits -/
 

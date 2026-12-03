@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.HermitianGlobalLower
+import Geometry.TamingCompatibility.DifferentialForms.HermitianGlobalLower
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedSewnRecordEmitter
-import computability.border_vnp.PackedFrozenSchemaBounds
-import computability.border_vnp.PackedTerminalRoutingCapacity
+import Computability.BorderVNP.PackedSewnRecordEmitter
+import Computability.BorderVNP.PackedFrozenSchemaBounds
+import Computability.BorderVNP.PackedTerminalRoutingCapacity
 
 /-! # Physical row and immutable field counts of the exterior sewing tape
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.BooleanTranscript
-import three_flat.BitNetwork
+import Computability.VPVNP.BooleanTranscript
+import ThreeFlat.BitNetwork
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fin.VecNotation
 

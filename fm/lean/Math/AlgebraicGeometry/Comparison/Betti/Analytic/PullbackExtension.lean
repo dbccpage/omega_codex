@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.analytic.InverseNaturalityInt
-import algebraic_geometry.comparison.betti.analytic.AugmentationNaturality
+import AlgebraicGeometry.Comparison.Betti.Analytic.InverseNaturalityInt
+import AlgebraicGeometry.Comparison.Betti.Analytic.AugmentationNaturality
 
 /-! # Pullback Extension -/
 

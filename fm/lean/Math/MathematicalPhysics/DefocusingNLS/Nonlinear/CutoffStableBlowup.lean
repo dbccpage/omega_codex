@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.nonlinear.CutoffStableOrbit
+import MathematicalPhysics.DefocusingNLS.Nonlinear.CutoffStableOrbit
 
 namespace OAI
 

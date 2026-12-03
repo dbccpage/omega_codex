@@ -1,9 +1,9 @@
-import hierarchy.DescentOrdinaryBornChip
-import hierarchy.DescentOrdinaryBornChart
-import hierarchy.DescentOrdinaryBornDigits
-import hierarchy.DescentOperandFamilyBook
-import hierarchy.DescentPackedPorts
-import hierarchy.DescentPackedColumnBatch
+import Hierarchy.DescentOrdinaryBornChip
+import Hierarchy.DescentOrdinaryBornChart
+import Hierarchy.DescentOrdinaryBornDigits
+import Hierarchy.DescentOperandFamilyBook
+import Hierarchy.DescentPackedPorts
+import Hierarchy.DescentPackedColumnBatch
 
 namespace OAI
 /-! # A single native lookup family publishes the six newborn operand pages -/

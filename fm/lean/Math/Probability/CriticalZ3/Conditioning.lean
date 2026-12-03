@@ -1,4 +1,4 @@
-import probability.critical_z3.SeedTrials
+import Probability.CriticalZ3.SeedTrials
 
 namespace OAI
 

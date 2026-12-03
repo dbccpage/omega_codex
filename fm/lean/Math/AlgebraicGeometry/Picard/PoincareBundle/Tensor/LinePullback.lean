@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.PullbackIsomorphisms
-import algebraic_geometry.picard.poincare_bundle.tensor.OpenPullback
-import algebraic_geometry.picard.poincare_bundle.line.Bundles
-import algebraic_geometry.picard.poincare_bundle.ModuleLocality
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.PullbackIsomorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.OpenPullback
+import AlgebraicGeometry.Picard.PoincareBundle.Line.Bundles
+import AlgebraicGeometry.Picard.PoincareBundle.ModuleLocality
 
 /-! # Line Pullback -/
 

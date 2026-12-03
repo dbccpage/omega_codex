@@ -1,5 +1,5 @@
 import Mathlib
-import probability.lattice_surface.dynamics.ProjectionDerivative
+import Probability.LatticeSurface.Dynamics.ProjectionDerivative
 
 namespace OAI
 

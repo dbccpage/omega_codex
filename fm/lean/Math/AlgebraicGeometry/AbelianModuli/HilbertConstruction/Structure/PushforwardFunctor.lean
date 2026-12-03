@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.structure.PushforwardMorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Structure.PushforwardMorphism
 
 /-! # Pushforward Functor -/
 

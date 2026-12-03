@@ -1,4 +1,4 @@
-import representation_theory.theta.adelic.DataTheta
+import RepresentationTheory.Theta.Adelic.DataTheta
 
 /-! # Intrinsic Block Siegel -/
 

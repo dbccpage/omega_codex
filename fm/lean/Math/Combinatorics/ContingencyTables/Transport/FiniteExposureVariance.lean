@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.IntegerChildVariance
+import Combinatorics.ContingencyTables.Transport.IntegerChildVariance
 
 namespace OAI
 

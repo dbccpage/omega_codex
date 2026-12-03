@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.DiagonalCommute
-import analysis.commutator.FieldAdjoint
-import analysis.commutator.ScalarIndicatorAdjoint
+import Analysis.Commutator.DiagonalCommute
+import Analysis.Commutator.FieldAdjoint
+import Analysis.Commutator.ScalarIndicatorAdjoint
 
 namespace OAI
 

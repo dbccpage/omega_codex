@@ -1,8 +1,8 @@
-import topology.artin_groups.parabolic_intersections.TreeBridge
-import topology.artin_groups.parabolic_intersections.TreeInvariantTranslate
-import topology.artin_groups.parabolic_intersections.VisualParabolicSubtree
-import topology.artin_groups.parabolic_intersections.VisualEdgeTransitive
-import topology.artin_groups.parabolic_intersections.VisualFactorMalnormal
+import Topology.ArtinGroups.ParabolicIntersections.TreeBridge
+import Topology.ArtinGroups.ParabolicIntersections.TreeInvariantTranslate
+import Topology.ArtinGroups.ParabolicIntersections.VisualParabolicSubtree
+import Topology.ArtinGroups.ParabolicIntersections.VisualEdgeTransitive
+import Topology.ArtinGroups.ParabolicIntersections.VisualFactorMalnormal
 
 namespace OAI
 

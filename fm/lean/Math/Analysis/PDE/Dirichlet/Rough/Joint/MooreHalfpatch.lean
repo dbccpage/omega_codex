@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.rough.joint.Halfpatch
-import analysis.pde.dirichlet.NonlinearParameterMoore
+import Analysis.PDE.Dirichlet.Rough.Joint.Halfpatch
+import Analysis.PDE.Dirichlet.NonlinearParameterMoore
 
 noncomputable section
 open Set

@@ -1,14 +1,14 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralFixedPoint
-import mathematical_physics.boltzmann.branching.DampedBranchingBlocks
-import mathematical_physics.boltzmann.branching.HotPhysicalSource
-import mathematical_physics.boltzmann.branching.MixedPhysicalMeasures
-import mathematical_physics.boltzmann.collision.CollisionSources
-import mathematical_physics.boltzmann.collision.GaussianLocalExistence
-import mathematical_physics.boltzmann.collision.VelocityWeight
-import mathematical_physics.boltzmann.jets.JetColdLimitComparison
-import mathematical_physics.boltzmann.jets.JetBarriers
-import mathematical_physics.boltzmann.jets.JetSupersolutions
-import mathematical_physics.boltzmann.jets.JetPeriodicDatum
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralFixedPoint
+import MathematicalPhysics.Boltzmann.Branching.DampedBranchingBlocks
+import MathematicalPhysics.Boltzmann.Branching.HotPhysicalSource
+import MathematicalPhysics.Boltzmann.Branching.MixedPhysicalMeasures
+import MathematicalPhysics.Boltzmann.Collision.CollisionSources
+import MathematicalPhysics.Boltzmann.Collision.GaussianLocalExistence
+import MathematicalPhysics.Boltzmann.Collision.VelocityWeight
+import MathematicalPhysics.Boltzmann.Jets.JetColdLimitComparison
+import MathematicalPhysics.Boltzmann.Jets.JetBarriers
+import MathematicalPhysics.Boltzmann.Jets.JetSupersolutions
+import MathematicalPhysics.Boltzmann.Jets.JetPeriodicDatum
 
 namespace OAI
 

@@ -1,9 +1,9 @@
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import Mathlib.NumberTheory.NumberField.Norm
-import number_theory.siegel_zeros.differentials.DerivativeMatrix
-import number_theory.siegel_zeros.selection.OrderedGreedyRows
-import number_theory.siegel_zeros.structure.ConcreteArchimedean
-import number_theory.siegel_zeros.structure.ThetaJetBridge
+import NumberTheory.SiegelZeros.Differentials.DerivativeMatrix
+import NumberTheory.SiegelZeros.Selection.OrderedGreedyRows
+import NumberTheory.SiegelZeros.Structure.ConcreteArchimedean
+import NumberTheory.SiegelZeros.Structure.ThetaJetBridge
 
 namespace OAI
 

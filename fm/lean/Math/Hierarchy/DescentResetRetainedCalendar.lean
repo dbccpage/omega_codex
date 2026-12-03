@@ -1,5 +1,5 @@
-import hierarchy.DescentResetRetainedCalendarWidths
-import hierarchy.DescentDenseHostOrder
+import Hierarchy.DescentResetRetainedCalendarWidths
+import Hierarchy.DescentDenseHostOrder
 
 namespace OAI
 /-! # The real static stem and fallback shape roster at a reset -/

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.boundary.VisualScale
-import geometry.cannon.conformal.Distinct
+import Geometry.Cannon.Boundary.VisualScale
+import Geometry.Cannon.Conformal.Distinct
 
 namespace OAI
 

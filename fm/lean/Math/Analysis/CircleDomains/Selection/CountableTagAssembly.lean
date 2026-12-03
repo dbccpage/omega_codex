@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TagDelay
+import Analysis.CircleDomains.Selection.TagDelay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tensor.InvariantCycles
+import Analysis.KadisonSimilarity.Tensor.InvariantCycles
 
 namespace OAI
 

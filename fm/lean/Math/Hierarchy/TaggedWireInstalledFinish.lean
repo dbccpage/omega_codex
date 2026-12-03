@@ -1,6 +1,6 @@
-import hierarchy.TaggedWireFinish
-import hierarchy.TaggedWireTurnSparseMatrix
-import hierarchy.TaggedWireTurnData
+import Hierarchy.TaggedWireFinish
+import Hierarchy.TaggedWireTurnSparseMatrix
+import Hierarchy.TaggedWireTurnData
 
 namespace OAI
 /-! # Signed terminal gate on the actual committed five-column CPU output -/

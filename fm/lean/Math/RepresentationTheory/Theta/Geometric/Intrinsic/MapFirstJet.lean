@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.dual.OpenSectionValues
-import algebraic_geometry.abelian_moduli.reference_family.SchemeDualNaturality
+import RepresentationTheory.Theta.Geometric.Dual.OpenSectionValues
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SchemeDualNaturality
 
 /-! # Map First Jet -/
 

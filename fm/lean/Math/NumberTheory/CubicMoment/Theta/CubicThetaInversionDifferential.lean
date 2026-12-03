@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaInversionHorizontalDerivative
-import number_theory.cubic_moment.theta.CubicThetaJointDifferential
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionHorizontalDerivative
+import NumberTheory.CubicMoment.Theta.CubicThetaJointDifferential
 
 namespace OAI
 

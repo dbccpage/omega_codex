@@ -1,7 +1,7 @@
-import linear_algebra.matrix_exponent.batch_descent.Compilation
-import linear_algebra.matrix_exponent.batch_descent.Encoded
-import linear_algebra.matrix_exponent.processor.Resistance
-import linear_algebra.matrix_exponent.tagged.Reduction
+import LinearAlgebra.MatrixExponent.BatchDescent.Compilation
+import LinearAlgebra.MatrixExponent.BatchDescent.Encoded
+import LinearAlgebra.MatrixExponent.Processor.Resistance
+import LinearAlgebra.MatrixExponent.Tagged.Reduction
 
 /-!
 # Exact many-list hardness over finite fields

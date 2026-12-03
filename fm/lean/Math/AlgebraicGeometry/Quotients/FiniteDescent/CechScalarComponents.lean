@@ -1,4 +1,4 @@
-import algebraic_geometry.quotients.finite_descent.CechScalarCoface
+import AlgebraicGeometry.Quotients.FiniteDescent.CechScalarCoface
 
 /-! # Cech Scalar Components -/
 

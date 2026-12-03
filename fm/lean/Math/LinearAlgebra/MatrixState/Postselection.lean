@@ -1,5 +1,5 @@
-import linear_algebra.matrix_state.QuarterRoot
-import representation_theory.row_column.SignedWords
+import LinearAlgebra.MatrixState.QuarterRoot
+import RepresentationTheory.RowColumn.SignedWords
 
 namespace OAI
 

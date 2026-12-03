@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.phase.FiniteDiagonalBandL1
-import analysis.lipschitz_hilbert.fourier.AnnularBandL1
-import analysis.lipschitz_hilbert.estimates.L1MultiplierDominatedLimit
-import analysis.lipschitz_hilbert.estimates.AmplitudeApproximationL1
+import Analysis.LipschitzHilbert.Phase.FiniteDiagonalBandL1
+import Analysis.LipschitzHilbert.Fourier.AnnularBandL1
+import Analysis.LipschitzHilbert.Estimates.L1MultiplierDominatedLimit
+import Analysis.LipschitzHilbert.Estimates.AmplitudeApproximationL1
 
 namespace OAI
 

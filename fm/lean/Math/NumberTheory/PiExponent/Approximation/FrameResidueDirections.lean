@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.jets.NormalFrameBasis
-import number_theory.pi_exponent.polynomials.PolynomialFrame
+import NumberTheory.PiExponent.Jets.NormalFrameBasis
+import NumberTheory.PiExponent.Polynomials.PolynomialFrame
 
 namespace OAI
 

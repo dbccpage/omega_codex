@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.HarmonicSummation
+import NumberTheory.JointDickman.Arithmetic.HarmonicSummation
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 
 namespace OAI

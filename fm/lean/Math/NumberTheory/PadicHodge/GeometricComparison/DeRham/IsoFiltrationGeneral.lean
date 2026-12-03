@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.Functor
-import number_theory.padic_hodge.geometric_comparison.de_rham.FiltrationPullback
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.Functor
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.FiltrationPullback
 
 /-! # Iso Filtration General -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle.ComponentSmoothSupportPurity
+import AlgebraicGeometry.Cycle.ComponentSmoothSupportPurity
 
 /-! # Component Smooth Iso Hom -/
 

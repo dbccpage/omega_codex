@@ -1,6 +1,6 @@
-import hierarchy.DescentNextSignedAll
-import hierarchy.DescentResetNativeWindows
-import hierarchy.DescentResetWindowFieldRoom
+import Hierarchy.DescentNextSignedAll
+import Hierarchy.DescentResetNativeWindows
+import Hierarchy.DescentResetWindowFieldRoom
 
 namespace OAI
 /-! Publish all successor sockets from the actual two-sided mixed reset parent stencil. -/

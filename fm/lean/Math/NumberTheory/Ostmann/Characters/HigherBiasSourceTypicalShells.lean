@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HigherBiasSourceTestShells
-import number_theory.ostmann.characters.HigherBiasSourceTypicalScale
-import number_theory.ostmann.characters.HigherBiasValue
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTestShells
+import NumberTheory.Ostmann.Characters.HigherBiasSourceTypicalScale
+import NumberTheory.Ostmann.Characters.HigherBiasValue
 
 namespace OAI
 

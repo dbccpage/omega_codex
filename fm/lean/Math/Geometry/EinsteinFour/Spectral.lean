@@ -1,4 +1,4 @@
-import geometry.einstein_four.Algebra
+import Geometry.EinsteinFour.Algebra
 
 namespace OAI
 

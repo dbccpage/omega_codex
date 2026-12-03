@@ -1,7 +1,7 @@
-import computability.vpvnp.PairSimulationStackCalls
-import computability.vpvnp.PairSimulationStackSteps
-import computability.vpvnp.PrimedInputRAMFlowEval
-import computability.vpvnp.RAMTapeSpace
+import Computability.VPVNP.PairSimulationStackCalls
+import Computability.VPVNP.PairSimulationStackSteps
+import Computability.VPVNP.PrimedInputRAMFlowEval
+import Computability.VPVNP.RAMTapeSpace
 import Mathlib.SetTheory.Cardinal.Finite
 
 /-!

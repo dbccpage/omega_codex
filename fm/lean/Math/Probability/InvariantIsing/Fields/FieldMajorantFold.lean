@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldMajorantGaussian
-import probability.invariant_ising.fields.FieldBounds
+import Probability.InvariantIsing.Fields.FieldMajorantGaussian
+import Probability.InvariantIsing.Fields.FieldBounds
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.ExactSobolevLinePayment
-import analysis.circle_domains.sobolev.IntegralPaymentAbsoluteContinuity
+import Analysis.CircleDomains.Sobolev.ExactSobolevLinePayment
+import Analysis.CircleDomains.Sobolev.IntegralPaymentAbsoluteContinuity
 
 namespace OAI
 

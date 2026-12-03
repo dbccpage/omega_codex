@@ -1,7 +1,7 @@
 import Mathlib
-import probability.critical_percolation.gluing.FreshCollar
-import probability.critical_percolation.gluing.InwardTrial
-import probability.critical_percolation.gluing.OpenTrialBound
+import Probability.CriticalPercolation.Gluing.FreshCollar
+import Probability.CriticalPercolation.Gluing.InwardTrial
+import Probability.CriticalPercolation.Gluing.OpenTrialBound
 
 namespace OAI
 

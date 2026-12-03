@@ -1,4 +1,4 @@
-import combinatorics.progressions.linear.ExternalFamilyPrecenterProjectionData
+import Combinatorics.Progressions.Linear.ExternalFamilyPrecenterProjectionData
 
 namespace OAI
 

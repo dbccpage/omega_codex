@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialMatchedSourceBalance
-import mathematical_physics.defocusing_nls.profile.RadialMatchedWeakOperator
-import mathematical_physics.defocusing_nls.spectrum.SpectralClassicalSlopePairing
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedSourceBalance
+import MathematicalPhysics.DefocusingNLS.Profile.RadialMatchedWeakOperator
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralClassicalSlopePairing
 
 namespace OAI
 

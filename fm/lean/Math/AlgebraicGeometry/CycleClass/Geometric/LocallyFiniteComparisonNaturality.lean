@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteComparison
-import algebraic_geometry.cycle_class.geometric.LocallyFiniteProperMap
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteComparison
+import AlgebraicGeometry.CycleClass.Geometric.LocallyFiniteProperMap
 
 /-! # Locally Finite Comparison Naturality -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentNamedReceivedPrice
-import hierarchy.DescentResetSelectedAtlasTraffic
-import hierarchy.DescentResetReceiptDatePrice
+import Hierarchy.DescentNamedReceivedPrice
+import Hierarchy.DescentResetSelectedAtlasTraffic
+import Hierarchy.DescentResetReceiptDatePrice
 
 namespace OAI
 /-! An invoice for the selected physical actuator-to-trunk program on its own

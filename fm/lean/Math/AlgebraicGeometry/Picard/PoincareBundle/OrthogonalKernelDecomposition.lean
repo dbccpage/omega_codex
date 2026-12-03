@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.Orthogonal
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.Orthogonal
 
 /-! # Orthogonal Kernel Decomposition -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.rigidity.HeightTemperedDistribution
-import analysis.riesz_rectifiability.rigidity.FractionalSchwartzKernel
+import Analysis.RieszRectifiability.Rigidity.HeightTemperedDistribution
+import Analysis.RieszRectifiability.Rigidity.FractionalSchwartzKernel
 
 namespace OAI
 

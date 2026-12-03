@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.GeneratedParameters
-import algebraic_geometry.abelian_moduli.hilbert_construction.truncated.ParameterProperness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.GeneratedParameters
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Truncated.ParameterProperness
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! # Parameter Finiteness -/

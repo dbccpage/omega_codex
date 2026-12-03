@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactCohomologyCup
-import algebraic_geometry.cycle_class.geometric.RelativeCupCapAdjunction
-import algebraic_topology.duality.poincare.CompactSupportDualCohomology
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactCohomologyCup
+import AlgebraicGeometry.CycleClass.Geometric.RelativeCupCapAdjunction
+import AlgebraicTopology.Duality.Poincare.CompactSupportDualCohomology
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
 
 /-! # Compact Cup Trace -/
 

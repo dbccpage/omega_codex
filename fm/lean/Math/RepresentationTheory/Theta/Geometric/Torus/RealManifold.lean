@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.torus.Manifold
-import analysis.differential_forms.manifold.Derivative
+import RepresentationTheory.Theta.Geometric.Torus.Manifold
+import Analysis.DifferentialForms.Manifold.Derivative
 
 /-! # Real Manifold -/
 

@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.HistoryPairBulkCoordinatesOrder
-import number_theory.ostmann.arithmetic.HistoryPairReferenceFlagsTransportBasic
-import number_theory.ostmann.arithmetic.HistoryPairSourceCoordinatesBasic
-import number_theory.ostmann.construction.CanonicalOccurrenceTransportSources
+import NumberTheory.Ostmann.Arithmetic.HistoryPairBulkCoordinatesOrder
+import NumberTheory.Ostmann.Arithmetic.HistoryPairReferenceFlagsTransportBasic
+import NumberTheory.Ostmann.Arithmetic.HistoryPairSourceCoordinatesBasic
+import NumberTheory.Ostmann.Construction.CanonicalOccurrenceTransportSources
 
 namespace OAI
 

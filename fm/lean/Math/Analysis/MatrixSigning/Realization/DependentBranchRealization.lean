@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.realization.ScalarRealization
+import Analysis.MatrixSigning.Realization.ScalarRealization
 
 namespace OAI
 

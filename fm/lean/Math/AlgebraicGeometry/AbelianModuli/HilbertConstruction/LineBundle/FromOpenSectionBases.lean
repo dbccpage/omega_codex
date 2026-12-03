@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ModuleFrameFromSections
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.RestrictedSectionBases
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ModuleFrameFromSections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.RestrictedSectionBases
 
 /-! # From Open Section Bases -/
 

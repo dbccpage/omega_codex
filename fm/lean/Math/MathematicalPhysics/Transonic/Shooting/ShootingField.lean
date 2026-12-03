@@ -1,6 +1,6 @@
-import mathematical_physics.transonic.shooting.ShootingBounds
-import mathematical_physics.transonic.shooting.AxisBarriersCore
-import mathematical_physics.transonic.exterior.Parameters
+import MathematicalPhysics.Transonic.Shooting.ShootingBounds
+import MathematicalPhysics.Transonic.Shooting.AxisBarriersCore
+import MathematicalPhysics.Transonic.Exterior.Parameters
 
 namespace OAI
 

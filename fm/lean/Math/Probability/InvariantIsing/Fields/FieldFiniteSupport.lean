@@ -1,5 +1,5 @@
-import probability.invariant_ising.fields.FieldFiniteDirections
-import probability.invariant_ising.fields.FieldHessianAlgebra
+import Probability.InvariantIsing.Fields.FieldFiniteDirections
+import Probability.InvariantIsing.Fields.FieldHessianAlgebra
 
 namespace OAI
 

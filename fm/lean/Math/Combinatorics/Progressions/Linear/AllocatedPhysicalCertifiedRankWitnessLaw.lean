@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AllocatedPhysicalIntegerRankLaw
+import Combinatorics.Progressions.Lattices.AllocatedPhysicalIntegerRankLaw
 
 namespace OAI
 

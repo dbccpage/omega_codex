@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.commutator.FreeSymmetrization
-import analysis.commutator.GNSCornerTransport
-import analysis.commutator.TracialSmallCorners
+import Analysis.Commutator.FreeSymmetrization
+import Analysis.Commutator.GNSCornerTransport
+import Analysis.Commutator.TracialSmallCorners
 
 namespace OAI
 

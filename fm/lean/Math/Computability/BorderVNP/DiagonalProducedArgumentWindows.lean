@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalProducedArgumentCells
-import computability.border_vnp.RoutingISASignedPhysicalRoomStride
+import Computability.BorderVNP.DiagonalProducedArgumentCells
+import Computability.BorderVNP.RoutingISASignedPhysicalRoomStride
 
 /-! # The actual emitted task fits the physical signed argument windows -/
 

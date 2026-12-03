@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.sharp_ramsey.bounds.SumFiberCenter
+import Combinatorics.SharpRamsey.Bounds.SumFiberCenter
 
 namespace OAI
 

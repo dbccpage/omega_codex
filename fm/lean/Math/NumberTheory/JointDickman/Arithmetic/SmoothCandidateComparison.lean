@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CandidateCoefficientRemoval
-import number_theory.joint_dickman.amplification.CandidateRemainderRemoval
+import NumberTheory.JointDickman.Counting.CandidateCoefficientRemoval
+import NumberTheory.JointDickman.Amplification.CandidateRemainderRemoval
 
 namespace OAI
 

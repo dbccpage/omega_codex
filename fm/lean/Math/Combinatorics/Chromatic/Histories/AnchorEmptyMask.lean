@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.histories.PacketSortedWords
+import Combinatorics.Chromatic.Histories.PacketSortedWords
 
 namespace OAI
 

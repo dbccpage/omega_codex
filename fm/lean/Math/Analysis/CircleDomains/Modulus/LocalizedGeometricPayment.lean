@@ -1,4 +1,4 @@
-import analysis.circle_domains.transfer.RetainedRegionAvoidance
+import Analysis.CircleDomains.Transfer.RetainedRegionAvoidance
 
 namespace OAI
 

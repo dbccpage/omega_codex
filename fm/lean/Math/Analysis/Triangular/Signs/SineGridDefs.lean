@@ -1,4 +1,4 @@
-import analysis.triangular.signs.SineBarrierBase
+import Analysis.Triangular.Signs.SineBarrierBase
 
 namespace OAI
 

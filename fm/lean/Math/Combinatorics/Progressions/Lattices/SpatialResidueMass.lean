@@ -1,5 +1,5 @@
-import combinatorics.progressions.geometry.PrincipalSpatialSiteComparison
-import combinatorics.progressions.geometry.SupportedMeanBounds
+import Combinatorics.Progressions.Geometry.PrincipalSpatialSiteComparison
+import Combinatorics.Progressions.Geometry.SupportedMeanBounds
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.etale_line.CurveTangentStep
-import algebraic_geometry.resolution.blowups.component.ChoiceBounds
-import algebraic_geometry.resolution.blowups.coefficient.Bound
-import algebraic_geometry.resolution.blowups.etale_line.BlowupCover
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.CurveTangentStep
+import AlgebraicGeometry.Resolution.Blowups.Component.ChoiceBounds
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.Bound
+import AlgebraicGeometry.Resolution.Blowups.EtaleLine.BlowupCover
 
 /-! # Tangent Bounded Choices -/
 

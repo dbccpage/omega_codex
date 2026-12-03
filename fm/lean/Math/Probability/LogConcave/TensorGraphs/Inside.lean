@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.tensor_graphs.Vertex
-import probability.log_concave.jet_estimates.MultisetProd
+import Probability.LogConcave.TensorGraphs.Vertex
+import Probability.LogConcave.JetEstimates.MultisetProd
 
 namespace OAI
 

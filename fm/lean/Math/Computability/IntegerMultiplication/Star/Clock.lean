@@ -1,5 +1,5 @@
-import computability.integer_multiplication.star.Arc
-import computability.integer_multiplication.fourier.Window
+import Computability.IntegerMultiplication.Star.Arc
+import Computability.IntegerMultiplication.Fourier.Window
 
 namespace OAI
 namespace Computability

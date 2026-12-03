@@ -1,5 +1,5 @@
 import Mathlib
-import probability.log_concave.numerics.RowGaussian
+import Probability.LogConcave.Numerics.RowGaussian
 
 namespace OAI
 

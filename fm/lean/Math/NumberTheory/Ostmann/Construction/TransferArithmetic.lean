@@ -1,5 +1,5 @@
 import Mathlib.Data.Nat.Prime.Basic
-import number_theory.ostmann.arithmetic.ArithmeticSupport
+import NumberTheory.Ostmann.Arithmetic.ArithmeticSupport
 
 namespace OAI
 

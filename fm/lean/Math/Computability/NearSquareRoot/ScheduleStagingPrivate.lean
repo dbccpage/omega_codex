@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleStagingPorts
+import Computability.NearSquareRoot.ScheduleStagingPorts
 
 /-! # Erasing and reusing the private digit tapes
 

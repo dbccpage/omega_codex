@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.counting.CompanionMetropolisWordSemantics
-import combinatorics.contingency_tables.machines.ScalarScheduleProgram
+import Combinatorics.ContingencyTables.Counting.CompanionMetropolisWordSemantics
+import Combinatorics.ContingencyTables.Machines.ScalarScheduleProgram
 
 namespace OAI
 

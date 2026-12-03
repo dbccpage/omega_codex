@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.partial_permutation.Polytabloids
+import RepresentationTheory.PartialPermutation.Polytabloids
 
 namespace OAI
 

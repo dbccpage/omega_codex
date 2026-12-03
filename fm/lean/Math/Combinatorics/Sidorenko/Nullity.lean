@@ -1,4 +1,4 @@
-import combinatorics.sidorenko.FormGluing
+import Combinatorics.Sidorenko.FormGluing
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.descent.FirstGlobalSourceEnergy
-import number_theory.dirichlet_l.descent.PriorityProfile
-import number_theory.dirichlet_l.descent.FirstChildWindowsCells
+import NumberTheory.DirichletL.Descent.FirstGlobalSourceEnergy
+import NumberTheory.DirichletL.Descent.PriorityProfile
+import NumberTheory.DirichletL.Descent.FirstChildWindowsCells
 
 namespace OAI
 

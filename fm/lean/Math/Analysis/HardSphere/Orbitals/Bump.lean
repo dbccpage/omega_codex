@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.hard_sphere.geometry.TorusLiftBox
-import analysis.hard_sphere.geometry.HeadLift
-import analysis.hard_sphere.cutoffs.Near
-import analysis.hard_sphere.operators.Regularize
+import Analysis.HardSphere.Geometry.TorusLiftBox
+import Analysis.HardSphere.Geometry.HeadLift
+import Analysis.HardSphere.Cutoffs.Near
+import Analysis.HardSphere.Operators.Regularize
 
 namespace OAI
 

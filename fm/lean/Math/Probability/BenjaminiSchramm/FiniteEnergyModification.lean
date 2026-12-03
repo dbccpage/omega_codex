@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.PeakFiniteEnergy
-import probability.benjamini_schramm.LayerFreshSelection
+import Probability.BenjaminiSchramm.PeakFiniteEnergy
+import Probability.BenjaminiSchramm.LayerFreshSelection
 
 namespace OAI
 

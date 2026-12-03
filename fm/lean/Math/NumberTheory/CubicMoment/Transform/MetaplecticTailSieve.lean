@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.transform.MetaplecticSmoothBilinear
-import number_theory.cubic_moment.transform.MetaplecticTailLevel
+import NumberTheory.CubicMoment.Transform.MetaplecticSmoothBilinear
+import NumberTheory.CubicMoment.Transform.MetaplecticTailLevel
 
 namespace OAI
 

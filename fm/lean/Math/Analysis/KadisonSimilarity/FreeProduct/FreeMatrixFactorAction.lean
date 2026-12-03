@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreeMatrixConjugation
-import analysis.kadison_similarity.tracial.MatrixConjugateAutomorphism
+import Analysis.KadisonSimilarity.FreeProduct.FreeMatrixConjugation
+import Analysis.KadisonSimilarity.Tracial.MatrixConjugateAutomorphism
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PacketDataSignedBoxSeparation
+import Analysis.LipschitzHilbert.Packets.PacketDataSignedBoxSeparation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentHaloRankRAM
+import Hierarchy.DescentHaloRankRAM
 
 namespace OAI
 /-! # Native row ranks from the physically printed four-hop endpoints -/

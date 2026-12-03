@@ -1,6 +1,6 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.contraction.SymmetricPairs
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Contraction.SymmetricPairs
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.zariski.LocalFineIsoParameter
-import algebraic_geometry.abelian_moduli.hilbert_construction.FamilyLevelIsoRestriction
-import algebraic_geometry.abelian_moduli.hilbert_construction.SubterminalOpenChartRepresentation
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Zariski.LocalFineIsoParameter
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.FamilyLevelIsoRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SubterminalOpenChartRepresentation
 
 /-! # Iso Open Chart -/
 

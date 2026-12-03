@@ -1,6 +1,6 @@
-import algebraic_topology.cohomology.singular.Evaluation
-import algebraic_topology.cohomology.singular.RepresentativesNaturality
-import algebraic_topology.cohomology.singular.UniversalCoefficient
+import AlgebraicTopology.Cohomology.Singular.Evaluation
+import AlgebraicTopology.Cohomology.Singular.RepresentativesNaturality
+import AlgebraicTopology.Cohomology.Singular.UniversalCoefficient
 
 /-! # Evaluation Naturality -/
 

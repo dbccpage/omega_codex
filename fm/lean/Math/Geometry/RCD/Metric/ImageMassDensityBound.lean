@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.RegularImageMassEstimate
-import geometry.rcd.metric.RescalingVolumeDensity
+import Geometry.RCD.Coordinates.RegularImageMassEstimate
+import Geometry.RCD.Metric.RescalingVolumeDensity
 
 namespace OAI
 

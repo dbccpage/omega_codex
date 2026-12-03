@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.CutRectangle
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.CutRectangle
 
 namespace OAI
 

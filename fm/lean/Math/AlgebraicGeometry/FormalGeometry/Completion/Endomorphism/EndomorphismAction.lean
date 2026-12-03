@@ -1,5 +1,5 @@
-import algebraic_geometry.formal_geometry.completion.geometric.Primitivity
-import algebraic_geometry.formal_geometry.completion.PrimitiveAction
+import AlgebraicGeometry.FormalGeometry.Completion.Geometric.Primitivity
+import AlgebraicGeometry.FormalGeometry.Completion.PrimitiveAction
 
 /-! # Endomorphism Action -/
 

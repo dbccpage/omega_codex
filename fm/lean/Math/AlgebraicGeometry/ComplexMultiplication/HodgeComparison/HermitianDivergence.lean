@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.HolomorphicMatrixCalculus
-import algebraic_geometry.complex_multiplication.hodge_comparison.HermitianMatrixPositive
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HolomorphicMatrixCalculus
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.HermitianMatrixPositive
 
 /-! # Hermitian Divergence -/
 

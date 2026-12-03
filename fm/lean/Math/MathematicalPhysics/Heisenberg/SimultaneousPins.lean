@@ -1,4 +1,4 @@
-import mathematical_physics.heisenberg.StablePinLaw
+import MathematicalPhysics.Heisenberg.StablePinLaw
 
 namespace OAI
 

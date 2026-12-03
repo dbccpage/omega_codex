@@ -1,4 +1,4 @@
-import analysis.laughlin.four_body.FactorialCoefficient
+import Analysis.Laughlin.FourBody.FactorialCoefficient
 
 namespace OAI
 

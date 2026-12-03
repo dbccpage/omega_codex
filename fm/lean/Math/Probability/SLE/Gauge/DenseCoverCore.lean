@@ -1,4 +1,4 @@
-import probability.sle.gauge.CoverLimits
+import Probability.SLE.Gauge.CoverLimits
 
 namespace OAI
 

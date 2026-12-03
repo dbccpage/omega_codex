@@ -1,4 +1,4 @@
-import computability.degree_rigidity.effective.PrefixComputability
+import Computability.DegreeRigidity.Effective.PrefixComputability
 import Mathlib.Data.Set.Finite.Range
 import Lean.Elab.Tactic.Omega
 

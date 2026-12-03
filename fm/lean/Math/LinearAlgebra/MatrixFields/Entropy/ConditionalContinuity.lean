@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.extraction.ConditionalLabels
+import LinearAlgebra.MatrixFields.Extraction.ConditionalLabels
 
 namespace OAI
 

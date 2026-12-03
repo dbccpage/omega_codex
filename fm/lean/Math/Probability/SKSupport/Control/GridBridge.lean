@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.regularity.AbsExtend
-import probability.sk_support.foundations.FiniteValue
-import probability.sk_support.control.VariableGrid
+import Probability.SKSupport.Regularity.AbsExtend
+import Probability.SKSupport.Foundations.FiniteValue
+import Probability.SKSupport.Control.VariableGrid
 
 namespace OAI
 

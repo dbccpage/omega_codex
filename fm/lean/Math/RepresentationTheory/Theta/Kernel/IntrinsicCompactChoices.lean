@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.Data
-import representation_theory.theta.kernel.IntrinsicSecondDescent
-import representation_theory.theta.kernel.IntrinsicSmooth
+import RepresentationTheory.Theta.Adelic.Data
+import RepresentationTheory.Theta.Kernel.IntrinsicSecondDescent
+import RepresentationTheory.Theta.Kernel.IntrinsicSmooth
 
 /-! # Intrinsic Compact Choices -/
 

@@ -1,8 +1,8 @@
-import category_theory.thomason.gray.GrayMappingInterchangeEvaluation
-import category_theory.thomason.gray.SimplexCylinderGeneration
-import category_theory.thomason.simplicial.HornWeakEquivalences
-import category_theory.thomason.simplicial.TruncationCongruence
-import category_theory.thomason.simplicial.TruncationQuotientComposition
+import CategoryTheory.Thomason.Gray.GrayMappingInterchangeEvaluation
+import CategoryTheory.Thomason.Gray.SimplexCylinderGeneration
+import CategoryTheory.Thomason.Simplicial.HornWeakEquivalences
+import CategoryTheory.Thomason.Simplicial.TruncationCongruence
+import CategoryTheory.Thomason.Simplicial.TruncationQuotientComposition
 import Mathlib.AlgebraicTopology.SimplicialSet.Monoidal
 import Mathlib.Data.Finset.Sort
 import Mathlib.Data.Finsupp.Order

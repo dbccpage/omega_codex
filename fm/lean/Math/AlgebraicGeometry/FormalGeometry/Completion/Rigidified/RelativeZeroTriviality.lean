@@ -1,6 +1,6 @@
-import algebraic_geometry.formal_geometry.completion.rigidified.ZeroChartSheaf
-import algebraic_geometry.quotients.finite_descent.Seesaw
-import algebraic_geometry.quotients.finite_descent.BaseChanged
+import AlgebraicGeometry.FormalGeometry.Completion.Rigidified.ZeroChartSheaf
+import AlgebraicGeometry.Quotients.FiniteDescent.Seesaw
+import AlgebraicGeometry.Quotients.FiniteDescent.BaseChanged
 
 /-! # Relative Zero Triviality -/
 

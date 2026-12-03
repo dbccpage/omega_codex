@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.GeneratedImages
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.GeneratedImages
 
 /-! # Generation Criterion -/
 

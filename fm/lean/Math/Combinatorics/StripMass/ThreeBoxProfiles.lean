@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.strip_mass.ThreeBoxCertificates
+import Combinatorics.StripMass.ThreeBoxCertificates
 
 namespace OAI
 

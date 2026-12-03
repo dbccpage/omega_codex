@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.MetricPullbackCurve
-import analysis.hodge_theory.decomposition.SymbolDifferential
+import Analysis.HodgeTheory.Decomposition.MetricPullbackCurve
+import Analysis.HodgeTheory.Decomposition.SymbolDifferential
 
 /-! # Covector Symbol Action -/
 

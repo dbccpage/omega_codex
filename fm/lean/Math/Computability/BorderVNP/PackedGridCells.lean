@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedGrid
-import computability.border_vnp.PackedSubdivision
-import computability.border_vnp.ShortenEpochLocalRecords
+import Computability.BorderVNP.PackedGrid
+import Computability.BorderVNP.PackedSubdivision
+import Computability.BorderVNP.ShortenEpochLocalRecords
 
 /-! # Public Cayley cells for the private routes of Proposition 7.2
 

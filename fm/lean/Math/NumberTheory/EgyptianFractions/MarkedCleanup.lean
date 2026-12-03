@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.Defs
-import number_theory.egyptian_fractions.RemoveRepetitions
+import NumberTheory.EgyptianFractions.Defs
+import NumberTheory.EgyptianFractions.RemoveRepetitions
 
 namespace OAI
 noncomputable section

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.dimension.CoefficientProgram
-import algebraic_geometry.resolution.blowups.CanonicalCenterIncidenceTrace
-import algebraic_geometry.resolution.blowups.IncidenceTraceFixedComposition
+import AlgebraicGeometry.Resolution.Blowups.Dimension.CoefficientProgram
+import AlgebraicGeometry.Resolution.Blowups.CanonicalCenterIncidenceTrace
+import AlgebraicGeometry.Resolution.Blowups.IncidenceTraceFixedComposition
 
 /-! # Logarithmic Program -/
 

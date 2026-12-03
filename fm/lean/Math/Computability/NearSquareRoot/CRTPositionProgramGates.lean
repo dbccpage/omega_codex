@@ -1,4 +1,4 @@
-import computability.near_square_root.CRTPositionTableAction
+import Computability.NearSquareRoot.CRTPositionTableAction
 
 /-! # A round of 36 directed XOR gates
 

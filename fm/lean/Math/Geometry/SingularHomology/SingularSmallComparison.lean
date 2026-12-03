@@ -1,6 +1,6 @@
-import geometry.singular_homology.SingularSmallNaturality
-import geometry.singular_homology.SubdivisionQuasiIso
-import geometry.singular_homology.SingularAcyclicModels
+import Geometry.SingularHomology.SingularSmallNaturality
+import Geometry.SingularHomology.SubdivisionQuasiIso
+import Geometry.SingularHomology.SingularAcyclicModels
 
 namespace OAI
 

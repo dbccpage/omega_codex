@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.integral.CharacteristicPolynomial
+import NumberTheory.PadicHodge.IntegralComparison.Integral.CharacteristicPolynomial
 import Mathlib.LinearAlgebra.Lagrange
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.Algebra.Algebra.Rat

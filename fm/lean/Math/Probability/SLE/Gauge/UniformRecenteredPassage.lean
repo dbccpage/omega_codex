@@ -1,5 +1,5 @@
-import probability.sle.gauge.RecenteredRibbonPassage
-import probability.sle.geometry.BoundaryScaleLaw
+import Probability.SLE.Gauge.RecenteredRibbonPassage
+import Probability.SLE.Geometry.BoundaryScaleLaw
 
 namespace OAI
 

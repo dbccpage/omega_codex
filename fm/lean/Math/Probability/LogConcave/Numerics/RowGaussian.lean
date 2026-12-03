@@ -1,8 +1,8 @@
 import Mathlib
-import probability.log_concave.oracle_programs.SlotTransformAddShift
-import probability.log_concave.numerics.Forward
-import probability.log_concave.numerics.RowTape
-import probability.log_concave.dynamics.AbsorbFixed
+import Probability.LogConcave.OraclePrograms.SlotTransformAddShift
+import Probability.LogConcave.Numerics.Forward
+import Probability.LogConcave.Numerics.RowTape
+import Probability.LogConcave.Dynamics.AbsorbFixed
 
 namespace OAI
 

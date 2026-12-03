@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.moser.PlanarCovectorPrimitive
+import Geometry.BallPacking.Moser.PlanarCovectorPrimitive
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalScheduledGuardedReports
-import computability.border_vnp.DiagonalReceivedCoreSound
+import Computability.BorderVNP.DiagonalScheduledGuardedReports
+import Computability.BorderVNP.DiagonalReceivedCoreSound
 
 /-! # Passing of the actual received cells on an original guarded source -/
 

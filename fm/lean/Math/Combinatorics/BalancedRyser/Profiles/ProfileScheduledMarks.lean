@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.probability.ExposureInterleaving
-import combinatorics.balanced_ryser.profiles.ProfileMarkedOrders
+import Combinatorics.BalancedRyser.Probability.ExposureInterleaving
+import Combinatorics.BalancedRyser.Profiles.ProfileMarkedOrders
 
 namespace OAI
 

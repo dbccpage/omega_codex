@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.KMSAnalyticHybridEnergyImageSplit
+import Computability.DirectedFeedback.Games.KMSAnalyticHybridEnergyImageSplit
 
 namespace OAI
 

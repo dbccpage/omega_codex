@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ProjectionLocalRepresentatives
+import Geometry.SurfaceImmersion.Geometry.ProjectionLocalRepresentatives
 
 namespace OAI
 

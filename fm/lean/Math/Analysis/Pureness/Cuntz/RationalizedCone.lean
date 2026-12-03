@@ -1,5 +1,5 @@
-import analysis.pureness.cuntz.RationalizedGroup
-import analysis.pureness.cuntz.RationalConeStates
+import Analysis.Pureness.Cuntz.RationalizedGroup
+import Analysis.Pureness.Cuntz.RationalConeStates
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 

@@ -1,8 +1,8 @@
-import number_theory.two_point.bounds.WeightedCenteredWord
-import number_theory.two_point.bounds.ObservedReciprocalBound
-import number_theory.two_point.walks.RetainedMainProbability
-import number_theory.two_point.bounds.FiniteSupportAverage
-import number_theory.two_point.bounds.ForcedSingletonDifference
+import NumberTheory.TwoPoint.Bounds.WeightedCenteredWord
+import NumberTheory.TwoPoint.Bounds.ObservedReciprocalBound
+import NumberTheory.TwoPoint.Walks.RetainedMainProbability
+import NumberTheory.TwoPoint.Bounds.FiniteSupportAverage
+import NumberTheory.TwoPoint.Bounds.ForcedSingletonDifference
 
 namespace OAI
 

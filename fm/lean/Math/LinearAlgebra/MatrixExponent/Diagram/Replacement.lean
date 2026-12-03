@@ -1,6 +1,6 @@
-import linear_algebra.matrix_exponent.diagram.Basic
-import linear_algebra.matrix_exponent.CompareExchange
-import linear_algebra.matrix_exponent.spectral.Rule
+import LinearAlgebra.MatrixExponent.Diagram.Basic
+import LinearAlgebra.MatrixExponent.CompareExchange
+import LinearAlgebra.MatrixExponent.Spectral.Rule
 
 section
 /-! # Comparing size and volume conventions -/

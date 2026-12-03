@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.CompletedFiniteLogDerivative
-import number_theory.ostmann.zero_density.CompletedQuotientGrowth
-import number_theory.ostmann.zero_density.LogarithmicDiskRate
+import NumberTheory.Ostmann.ZeroDensity.CompletedFiniteLogDerivative
+import NumberTheory.Ostmann.ZeroDensity.CompletedQuotientGrowth
+import NumberTheory.Ostmann.ZeroDensity.LogarithmicDiskRate
 
 namespace OAI
 

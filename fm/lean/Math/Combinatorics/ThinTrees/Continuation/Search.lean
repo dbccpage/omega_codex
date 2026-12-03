@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.thin_trees.continuation.PencilCorrectness
+import Combinatorics.ThinTrees.Continuation.PencilCorrectness
 
 namespace OAI
 

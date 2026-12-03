@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.PrimeWindow
+import NumberTheory.TotientAsymptotic.PrimeWindow
 
 namespace OAI
 

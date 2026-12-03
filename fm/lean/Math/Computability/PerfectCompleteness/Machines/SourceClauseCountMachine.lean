@@ -1,9 +1,9 @@
 import Mathlib.Tactic.DeriveFintype
-import computability.perfect_completeness.machines.SourceClauseReaderMachineLemmas
-import computability.perfect_completeness.machines.UnaryBlockSkipMachine
-import computability.unique_games.machines.MachineCopy
-import computability.unique_games.machines.MachineDrain
-import computability.unique_games.pcp.SourceMachine
+import Computability.PerfectCompleteness.Machines.SourceClauseReaderMachineLemmas
+import Computability.PerfectCompleteness.Machines.UnaryBlockSkipMachine
+import Computability.UniqueGames.Machines.MachineCopy
+import Computability.UniqueGames.Machines.MachineDrain
+import Computability.UniqueGames.PCP.SourceMachine
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.RootedPenaltyEvaluateProgram
+import Combinatorics.ContingencyTables.Rooted.RootedPenaltyEvaluateProgram
 
 namespace OAI
 

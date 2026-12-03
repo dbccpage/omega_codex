@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Kernel
-import algebraic_geometry.divisors.line_bundles.projective.SurjectiveRange
-import algebraic_geometry.divisors.line_bundles.symmetric.AffineCompactification
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Kernel
+import AlgebraicGeometry.Divisors.LineBundles.Projective.SurjectiveRange
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.AffineCompactification
 
 /-! # Inclusion -/
 

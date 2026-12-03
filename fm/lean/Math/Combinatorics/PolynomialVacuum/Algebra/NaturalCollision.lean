@@ -1,5 +1,5 @@
-import combinatorics.polynomial_vacuum.algebra.NaturalCovariance
-import combinatorics.polynomial_vacuum.algebra.NaturalUnitary
+import Combinatorics.PolynomialVacuum.Algebra.NaturalCovariance
+import Combinatorics.PolynomialVacuum.Algebra.NaturalUnitary
 
 namespace OAI
 

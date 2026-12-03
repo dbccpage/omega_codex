@@ -1,6 +1,6 @@
-import computability.near_square_root.BoundedBranch
-import computability.integer_multiplication.strip.Room
-import computability.integer_multiplication.loom.Arrivals
+import Computability.NearSquareRoot.BoundedBranch
+import Computability.IntegerMultiplication.Strip.Room
+import Computability.IntegerMultiplication.Loom.Arrivals
 
 /-! # Uniform reversal of one contiguous field in a packed stream
 

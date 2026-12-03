@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedJointWindowIntegral
+import Combinatorics.Progressions.Estimates.AllocatedJointWindowIntegral
 
 namespace OAI
 

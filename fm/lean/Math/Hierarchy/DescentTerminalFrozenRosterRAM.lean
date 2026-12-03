@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalFrozenRoster
-import hierarchy.DescentTerminalPacketSlotRAM
+import Hierarchy.DescentTerminalFrozenRoster
+import Hierarchy.DescentTerminalPacketSlotRAM
 
 namespace OAI
 /-! # A word per surviving exterior cohort builds the short list for all local operands -/

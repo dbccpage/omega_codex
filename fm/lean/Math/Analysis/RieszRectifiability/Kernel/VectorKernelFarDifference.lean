@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.kernel.RenormalizedFarPairing
+import Analysis.RieszRectifiability.Kernel.RenormalizedFarPairing
 
 namespace OAI
 

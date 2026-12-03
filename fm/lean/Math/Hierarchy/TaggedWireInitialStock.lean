@@ -1,6 +1,6 @@
-import hierarchy.TaggedWirePayload
-import hierarchy.TaggedWireMatching
-import hierarchy.TaggedWireBoardLayout
+import Hierarchy.TaggedWirePayload
+import Hierarchy.TaggedWireMatching
+import Hierarchy.TaggedWireBoardLayout
 
 namespace OAI
 /-! # Initial payload and catalyst stock on the literal core-board endpoints -/

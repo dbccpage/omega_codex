@@ -1,4 +1,4 @@
-import analysis.operator_algebra.GNSBundledIntertwining
+import Analysis.OperatorAlgebra.GNSBundledIntertwining
 
 namespace OAI
 

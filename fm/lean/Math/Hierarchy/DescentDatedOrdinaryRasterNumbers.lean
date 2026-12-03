@@ -1,9 +1,9 @@
-import hierarchy.DescentReachedCountRepackSpace
-import hierarchy.DescentOrdinaryRasterReturn
-import hierarchy.DescentPaidSweepLayout
-import hierarchy.DescentOrdinaryShapeSlots
-import hierarchy.DescentDatedOrdinaryDimensions
-import hierarchy.DescentStageVenueDate
+import Hierarchy.DescentReachedCountRepackSpace
+import Hierarchy.DescentOrdinaryRasterReturn
+import Hierarchy.DescentPaidSweepLayout
+import Hierarchy.DescentOrdinaryShapeSlots
+import Hierarchy.DescentDatedOrdinaryDimensions
+import Hierarchy.DescentStageVenueDate
 
 namespace OAI
 /-! # Space for the measured ordinary paid and occupied sites in the next host order -/

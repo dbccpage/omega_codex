@@ -1,4 +1,4 @@
-import computability.multitape_weak_eth.HistoryField
+import Computability.MultitapeWeakETH.HistoryField
 
 /-! # Computing the exact number of private bits for a child argument -/
 

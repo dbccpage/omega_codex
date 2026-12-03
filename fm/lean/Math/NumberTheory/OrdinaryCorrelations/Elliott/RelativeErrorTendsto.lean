@@ -1,10 +1,10 @@
-import number_theory.ordinary_correlations.absolute_defect.AnalyticCentering
-import number_theory.ordinary_correlations.elliott.BiasedSequenceOfFailure
-import number_theory.ordinary_correlations.elliott.BinIndex
-import number_theory.ordinary_correlations.elliott.ConstantsA
-import number_theory.ordinary_correlations.elliott.MeanZeroOfNonpretentious
-import number_theory.ordinary_correlations.elliott.ProductOneBounded
-import number_theory.ordinary_correlations.elliott.SmoothCutoffExists
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.AnalyticCentering
+import NumberTheory.OrdinaryCorrelations.Elliott.BiasedSequenceOfFailure
+import NumberTheory.OrdinaryCorrelations.Elliott.BinIndex
+import NumberTheory.OrdinaryCorrelations.Elliott.ConstantsA
+import NumberTheory.OrdinaryCorrelations.Elliott.MeanZeroOfNonpretentious
+import NumberTheory.OrdinaryCorrelations.Elliott.ProductOneBounded
+import NumberTheory.OrdinaryCorrelations.Elliott.SmoothCutoffExists
 
 namespace OAI
 

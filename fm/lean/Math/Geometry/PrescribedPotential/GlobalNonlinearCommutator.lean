@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.prescribed_potential.CommutatorSupport
-import geometry.prescribed_potential.NonlinearCoreCommutator
-import geometry.prescribed_potential.PatchCutoffs
-import geometry.prescribed_potential.RealSobolev
+import Geometry.PrescribedPotential.CommutatorSupport
+import Geometry.PrescribedPotential.NonlinearCoreCommutator
+import Geometry.PrescribedPotential.PatchCutoffs
+import Geometry.PrescribedPotential.RealSobolev
 
 namespace OAI
 

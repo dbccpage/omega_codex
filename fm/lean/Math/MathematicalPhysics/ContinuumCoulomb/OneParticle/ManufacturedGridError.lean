@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.ManufacturedFarGrid
-import mathematical_physics.continuum_coulomb.nuclei.TransportedNearGrid
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.ManufacturedFarGrid
+import MathematicalPhysics.ContinuumCoulomb.Nuclei.TransportedNearGrid
 
 namespace OAI
 

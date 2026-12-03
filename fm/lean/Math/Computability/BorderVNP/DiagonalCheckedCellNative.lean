@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCheckedCellReport
-import computability.border_vnp.FiniteDiagonalCellTraceUnsigned
+import Computability.BorderVNP.DiagonalCheckedCellReport
+import Computability.BorderVNP.FiniteDiagonalCellTraceUnsigned
 
 /-! # Unique real report and auxiliary return tape for one fixed passing cell -/
 

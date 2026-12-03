@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.rational.FiberEuler
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.AtIdentity
-import algebraic_geometry.abelian_moduli.hilbert_construction.picard.TestFamilyPullback
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.TensorBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Rational.FiberEuler
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.AtIdentity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Picard.TestFamilyPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.TensorBaseChange
 
 /-! # Family Euler -/
 

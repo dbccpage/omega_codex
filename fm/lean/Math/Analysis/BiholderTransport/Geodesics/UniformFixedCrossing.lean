@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.UniformRegularSplit
+import Analysis.BiholderTransport.CostGeometry.UniformRegularSplit
 
 namespace OAI
 

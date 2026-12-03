@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.PairSquareMoment
-import number_theory.ostmann.characters.SquareRatioCoefficient
+import NumberTheory.Ostmann.Tree.PairSquareMoment
+import NumberTheory.Ostmann.Characters.SquareRatioCoefficient
 
 namespace OAI
 

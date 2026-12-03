@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.DeRhamSemilinearA
-import number_theory.padic_hodge.period_invariants.SemilinearComplexRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.DeRhamSemilinearA
+import NumberTheory.PadicHodge.PeriodInvariants.SemilinearComplexRestriction
 import Mathlib.Algebra.Category.ModuleCat.EpiMono
 
 /-! # De Rham Semilinear Left -/

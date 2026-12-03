@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundRepresentedDomainConditions
+import SetTheory.PartitionPrinciple.Forcing.GroundRepresentedDomainConditions
 
 namespace OAI
 

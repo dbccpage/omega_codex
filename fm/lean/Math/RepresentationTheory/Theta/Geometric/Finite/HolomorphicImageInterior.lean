@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.FinitePullback
-import algebraic_geometry.complex_groups.holomorphic_algebraicity.ZeroLocus
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.FinitePullback
+import AlgebraicGeometry.ComplexGroups.HolomorphicAlgebraicity.ZeroLocus
 
 /-! # Holomorphic Image Interior -/
 

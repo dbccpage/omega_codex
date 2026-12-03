@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.optimization.TruncatedOptimization
-import combinatorics.k_median.compression.CircuitBitBound
-import combinatorics.k_median.optimization.SubgradientDenominator
+import Combinatorics.KMedian.Optimization.TruncatedOptimization
+import Combinatorics.KMedian.Compression.CircuitBitBound
+import Combinatorics.KMedian.Optimization.SubgradientDenominator
 
 namespace OAI
 

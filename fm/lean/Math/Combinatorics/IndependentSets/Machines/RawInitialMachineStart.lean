@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineFiniteTable
+import Combinatorics.IndependentSets.Machines.MachineFiniteTable
 
 namespace OAI
 

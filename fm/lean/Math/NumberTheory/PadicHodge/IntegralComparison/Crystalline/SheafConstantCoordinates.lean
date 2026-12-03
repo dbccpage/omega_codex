@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.crystalline.ConstantCochainCoordinates
-import number_theory.padic_hodge.integral_comparison.sheafified.ConstantCochainCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.ConstantCochainCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.Sheafified.ConstantCochainCoordinates
 
 /-! # Sheaf Constant Coordinates -/
 

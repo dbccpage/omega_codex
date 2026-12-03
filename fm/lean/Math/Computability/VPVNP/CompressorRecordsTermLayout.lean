@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkTermPhases
-import computability.vpvnp.CompressorRecordsSelectedScoreRun
+import Computability.VPVNP.CompressorShrinkTermPhases
+import Computability.VPVNP.CompressorRecordsSelectedScoreRun
 
 /-!
 # Choosing the common layout after the native term scan

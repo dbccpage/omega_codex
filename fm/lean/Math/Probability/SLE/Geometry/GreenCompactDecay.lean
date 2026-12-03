@@ -1,5 +1,5 @@
-import probability.sle.geometry.GreenMeanDecay
-import probability.sle.mass.LevelCurrentLimit
+import Probability.SLE.Geometry.GreenMeanDecay
+import Probability.SLE.Mass.LevelCurrentLimit
 import Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence
 
 namespace OAI

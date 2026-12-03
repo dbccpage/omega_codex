@@ -1,5 +1,5 @@
-import number_theory.jacobsthal.probability.HighPrefixKernel
-import number_theory.jacobsthal.sieve.AdmittedExponentMarginal
+import NumberTheory.Jacobsthal.Probability.HighPrefixKernel
+import NumberTheory.Jacobsthal.Sieve.AdmittedExponentMarginal
 
 namespace OAI
 

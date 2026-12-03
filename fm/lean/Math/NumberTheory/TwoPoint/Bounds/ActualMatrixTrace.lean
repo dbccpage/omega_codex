@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.MatrixTraceSummation
+import NumberTheory.TwoPoint.Bounds.MatrixTraceSummation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.brouwer.Scarf
+import Geometry.Convex.GeneralMahler.Brouwer.Scarf
 
 namespace OAI
 /-! Add labeled slack/ghost vertices. -/

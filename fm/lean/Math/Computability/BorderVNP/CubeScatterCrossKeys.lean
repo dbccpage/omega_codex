@@ -1,4 +1,4 @@
-import computability.border_vnp.CubeScatterPacketStreams
+import Computability.BorderVNP.CubeScatterPacketStreams
 import Mathlib.Data.List.NodupEquivFin
 
 /-! # Decoding arbitrary raw cut bits in physical packet order

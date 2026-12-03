@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.stability.CavityReference
-import combinatorics.triangle_removal.process.TriangleHypergraphReindex
+import Combinatorics.TriangleRemoval.Stability.CavityReference
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraphReindex
 
 namespace OAI
 

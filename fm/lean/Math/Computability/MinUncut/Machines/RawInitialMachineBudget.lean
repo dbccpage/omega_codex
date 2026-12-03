@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.pcp.GraphTableComplexity
+import Computability.MinUncut.PCP.GraphTableComplexity
 
 namespace OAI
 

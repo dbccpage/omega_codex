@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.HistoryFrequencyBudgetBasic
-import number_theory.ostmann.characters.TemplateOneSidedBudgetModulus
-import number_theory.ostmann.characters.TemplateOneSidedBudgetStructure
+import NumberTheory.Ostmann.Characters.HistoryFrequencyBudgetBasic
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetModulus
+import NumberTheory.Ostmann.Characters.TemplateOneSidedBudgetStructure
 
 namespace OAI
 

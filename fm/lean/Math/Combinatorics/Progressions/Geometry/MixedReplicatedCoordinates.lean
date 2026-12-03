@@ -1,5 +1,5 @@
 import Mathlib.Data.List.OfFn
-import combinatorics.progressions.estimates.NativeBinaryAssignments
+import Combinatorics.Progressions.Estimates.NativeBinaryAssignments
 
 namespace OAI
 

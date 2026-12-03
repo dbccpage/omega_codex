@@ -1,5 +1,5 @@
-import representation_theory.theta.adelic.LatticeIdentification
-import representation_theory.theta.CompletionAnalysis
+import RepresentationTheory.Theta.Adelic.LatticeIdentification
+import RepresentationTheory.Theta.CompletionAnalysis
 
 /-! # Covariance -/
 

@@ -1,6 +1,6 @@
-import hierarchy.DescentUniformColony
-import hierarchy.DescentGLScoreRAM
-import hierarchy.ProtocolRAMCheapCode
+import Hierarchy.DescentUniformColony
+import Hierarchy.DescentGLScoreRAM
+import Hierarchy.ProtocolRAMCheapCode
 
 namespace OAI
 /-! # Native pullback of the actual prior load bank by a multiplier -/

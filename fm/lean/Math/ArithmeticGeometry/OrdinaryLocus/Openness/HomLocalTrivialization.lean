@@ -1,5 +1,5 @@
-import arithmetic_geometry.ordinary_locus.openness.SheafHomUnit
-import arithmetic_geometry.ordinary_locus.openness.LineBundleQuasicoherent
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafHomUnit
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundleQuasicoherent
 
 /-! # Hom Local Trivialization -/
 

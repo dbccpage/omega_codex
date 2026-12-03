@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedSeedPublic
+import Hierarchy.DescentDatedSeedPublic
 
 namespace OAI
 /-! # Allowed startup instructions and original seed words after header clearance -/

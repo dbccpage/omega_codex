@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.SquareMapEquality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.SquareMapEquality
 
 /-! # Square Module Maps -/
 

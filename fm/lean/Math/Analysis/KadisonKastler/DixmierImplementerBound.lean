@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.PublishedDixmier
-import analysis.kadison_kastler.SelfAdjointApproximation
+import Analysis.KadisonKastler.PublishedDixmier
+import Analysis.KadisonKastler.SelfAdjointApproximation
 
 namespace OAI
 

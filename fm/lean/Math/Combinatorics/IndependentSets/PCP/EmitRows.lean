@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Semantics2
-import combinatorics.independent_sets.pcp.Addresses
+import Combinatorics.IndependentSets.PCP.Semantics2
+import Combinatorics.IndependentSets.PCP.Addresses
 
 namespace OAI
 

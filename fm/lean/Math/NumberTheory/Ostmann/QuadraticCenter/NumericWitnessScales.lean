@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.CutoffBounds
-import number_theory.ostmann.quadratic_center.NumericWitnessCosts
+import NumberTheory.Ostmann.QuadraticCenter.CutoffBounds
+import NumberTheory.Ostmann.QuadraticCenter.NumericWitnessCosts
 
 namespace OAI
 

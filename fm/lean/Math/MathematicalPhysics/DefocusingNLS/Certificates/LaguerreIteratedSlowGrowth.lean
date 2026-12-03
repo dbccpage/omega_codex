@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerreIteratedSlowJet
-import mathematical_physics.defocusing_nls.certificates.PolynomialProjection
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreIteratedSlowJet
+import MathematicalPhysics.DefocusingNLS.Certificates.PolynomialProjection
 
 namespace OAI
 

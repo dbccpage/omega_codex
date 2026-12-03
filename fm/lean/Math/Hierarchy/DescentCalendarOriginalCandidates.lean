@@ -1,5 +1,5 @@
-import hierarchy.DescentCalendarCandidateSectors
-import hierarchy.DescentCalendarContactMeta
+import Hierarchy.DescentCalendarCandidateSectors
+import Hierarchy.DescentCalendarContactMeta
 
 namespace OAI
 /-! # Contact and private headers from the original reset sources -/

@@ -1,5 +1,5 @@
-import optimization.linear_programming.recovery.MaskedInput
-import optimization.linear_programming.recovery.MaskedTable
+import Optimization.LinearProgramming.Recovery.MaskedInput
+import Optimization.LinearProgramming.Recovery.MaskedTable
 
 /-! The fixed support-mask input program and its dimension-only instruction budget,
 shared by rational and ordered-field decision and witness callers. -/

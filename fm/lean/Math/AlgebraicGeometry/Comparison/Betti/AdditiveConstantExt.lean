@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.complex.SheafCohomology
+import AlgebraicGeometry.Comparison.Betti.Complex.SheafCohomology
 
 /-! # Additive Constant Ext -/
 

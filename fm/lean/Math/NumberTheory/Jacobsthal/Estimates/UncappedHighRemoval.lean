@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.primes.PrimeCompactWeights
+import NumberTheory.Jacobsthal.Primes.PrimeCompactWeights
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.rigidity.MaskedFilledEnergy
+import Analysis.CircleDomains.Rigidity.MaskedFilledEnergy
 
 namespace OAI
 

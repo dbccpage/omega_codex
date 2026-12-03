@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenTapeNamed
-import computability.border_vnp.PackedFrozenTapeSections
-import computability.border_vnp.PackedHistoryPrivateNamedRows
+import Computability.BorderVNP.PackedFrozenTapeNamed
+import Computability.BorderVNP.PackedFrozenTapeSections
+import Computability.BorderVNP.PackedHistoryPrivateNamedRows
 
 /-! # Public row sections on the exact sparse name table of a named save -/
 

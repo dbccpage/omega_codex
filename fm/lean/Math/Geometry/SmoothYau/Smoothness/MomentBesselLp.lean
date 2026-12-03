@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.smooth_yau.estimates.PartialBilinearExtension
-import geometry.smooth_yau.spectrum.AnisotropicConstant
+import Geometry.SmoothYau.Estimates.PartialBilinearExtension
+import Geometry.SmoothYau.Spectrum.AnisotropicConstant
 
 namespace OAI
 

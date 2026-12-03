@@ -1,6 +1,6 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.PointedLifts
-import algebraic_geometry.pel_moduli.integral_model.PointedLift
-import algebraic_geometry.pel_moduli.integral_model.IsogenyFactorizationIs
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.PointedLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedLift
+import AlgebraicGeometry.PELModuli.IntegralModel.IsogenyFactorizationIs
 
 /-! # Fpqc Pointed Lifts -/
 

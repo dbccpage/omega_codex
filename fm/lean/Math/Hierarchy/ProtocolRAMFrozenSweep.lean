@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMSchedule
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

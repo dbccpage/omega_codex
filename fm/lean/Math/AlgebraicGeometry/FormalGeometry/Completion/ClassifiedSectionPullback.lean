@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.UniversalModelSection
+import AlgebraicGeometry.FormalGeometry.Completion.UniversalModelSection
 
 /-! # Classified Section Pullback -/
 

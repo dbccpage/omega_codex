@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.DepthLimit
+import LinearAlgebra.SpectralBooks.DepthLimit
 import Mathlib.Data.List.FinRange
 
 /-! # Cycling the marked indices in a relocation tree

@@ -1,5 +1,5 @@
-import optimization.linear_programming.compression.BinaryPublicNumerator
-import optimization.linear_programming.compression.ServiceReadHeader
+import Optimization.LinearProgramming.Compression.BinaryPublicNumerator
+import Optimization.LinearProgramming.Compression.ServiceReadHeader
 
 namespace OAI
 namespace Optimization

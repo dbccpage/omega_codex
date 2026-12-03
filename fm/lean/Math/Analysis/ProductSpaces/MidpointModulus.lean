@@ -1,4 +1,4 @@
-import analysis.product_spaces.CoefficientBounds
+import Analysis.ProductSpaces.CoefficientBounds
 
 namespace OAI
 

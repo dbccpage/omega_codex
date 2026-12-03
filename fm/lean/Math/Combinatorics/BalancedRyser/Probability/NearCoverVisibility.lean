@@ -1,5 +1,5 @@
-import combinatorics.balanced_ryser.profiles.PoissonProfile
-import combinatorics.balanced_ryser.profiles.ProfileVisibilityConcrete
+import Combinatorics.BalancedRyser.Profiles.PoissonProfile
+import Combinatorics.BalancedRyser.Profiles.ProfileVisibilityConcrete
 
 namespace OAI
 

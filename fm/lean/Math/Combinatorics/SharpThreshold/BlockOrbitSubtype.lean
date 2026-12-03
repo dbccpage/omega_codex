@@ -1,5 +1,5 @@
-import combinatorics.sharp_threshold.BlockOrbits
-import combinatorics.sharp_threshold.BlockRestrictionSymmetry
+import Combinatorics.SharpThreshold.BlockOrbits
+import Combinatorics.SharpThreshold.BlockRestrictionSymmetry
 
 namespace OAI
 

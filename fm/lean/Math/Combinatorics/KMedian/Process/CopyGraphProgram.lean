@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.process.BatchOrdinalArrays
-import combinatorics.k_median.process.TaperGraphProgram
-import combinatorics.k_median.process.CopyListEncoding
-import combinatorics.k_median.process.TaperReindex
+import Combinatorics.KMedian.Process.BatchOrdinalArrays
+import Combinatorics.KMedian.Process.TaperGraphProgram
+import Combinatorics.KMedian.Process.CopyListEncoding
+import Combinatorics.KMedian.Process.TaperReindex
 
 namespace OAI
 

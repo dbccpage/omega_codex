@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hyperbolic_groups.WalkFacePosition
-import geometry.hyperbolic_groups.WalkFanCapacity
-import geometry.hyperbolic_groups.WalkInstanceAt
-import geometry.hyperbolic_groups.FrozenPrevious
+import Geometry.HyperbolicGroups.WalkFacePosition
+import Geometry.HyperbolicGroups.WalkFanCapacity
+import Geometry.HyperbolicGroups.WalkInstanceAt
+import Geometry.HyperbolicGroups.FrozenPrevious
 
 namespace OAI
 

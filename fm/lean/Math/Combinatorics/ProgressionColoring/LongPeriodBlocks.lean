@@ -1,5 +1,5 @@
-import combinatorics.progression_coloring.AdaptiveMesh
-import combinatorics.progression_coloring.RationalSeparation
+import Combinatorics.ProgressionColoring.AdaptiveMesh
+import Combinatorics.ProgressionColoring.RationalSeparation
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Data.Finset.Card
 import Mathlib.Tactic.FieldSimp

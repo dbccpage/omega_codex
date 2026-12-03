@@ -1,4 +1,4 @@
-import analysis.modular_theory.TraceExplicitConjugation
+import Analysis.ModularTheory.TraceExplicitConjugation
 
 namespace OAI
 

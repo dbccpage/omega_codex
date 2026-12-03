@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.intersection.TwoSupportCup
+import AlgebraicGeometry.CycleClass.Thom.Intersection.TwoSupportCup
 
 /-! # Exterior Pair Pullback -/
 

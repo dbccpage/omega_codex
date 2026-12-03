@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.ActiveStateBudget
+import NumberTheory.TwoPoint.Bounds.ActiveStateBudget
 
 namespace OAI
 

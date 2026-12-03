@@ -1,6 +1,6 @@
-import number_theory.ostmann.quadratic_center.WitnessArraySplit
-import number_theory.ostmann.quadratic_center.WitnessLiftCount
-import number_theory.ostmann.quadratic_center.WitnessProbability
+import NumberTheory.Ostmann.QuadraticCenter.WitnessArraySplit
+import NumberTheory.Ostmann.QuadraticCenter.WitnessLiftCount
+import NumberTheory.Ostmann.QuadraticCenter.WitnessProbability
 
 namespace OAI
 

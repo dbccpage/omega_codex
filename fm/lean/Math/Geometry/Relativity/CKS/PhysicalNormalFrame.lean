@@ -1,5 +1,5 @@
-import geometry.relativity.cks.PhysicalFrameConnection
-import geometry.relativity.cks.FoliationOrthonormalFrame
+import Geometry.Relativity.CKS.PhysicalFrameConnection
+import Geometry.Relativity.CKS.FoliationOrthonormalFrame
 
 namespace OAI
 

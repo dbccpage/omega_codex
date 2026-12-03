@@ -1,5 +1,5 @@
-import geometry.relativity.cks.CKSFoliationJet
-import geometry.relativity.cks.ConeSupport
+import Geometry.Relativity.CKS.CKSFoliationJet
+import Geometry.Relativity.CKS.ConeSupport
 
 namespace OAI
 

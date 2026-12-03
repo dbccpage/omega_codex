@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global.EtaleBlowupCover
-import algebraic_geometry.resolution.blowups.global.PointedCoefficientBound
-import algebraic_geometry.resolution.blowups.affine.ComplexNaturality
+import AlgebraicGeometry.Resolution.Blowups.Global.EtaleBlowupCover
+import AlgebraicGeometry.Resolution.Blowups.Global.PointedCoefficientBound
+import AlgebraicGeometry.Resolution.Blowups.Affine.ComplexNaturality
 
 /-! # Pointed Bounds -/
 

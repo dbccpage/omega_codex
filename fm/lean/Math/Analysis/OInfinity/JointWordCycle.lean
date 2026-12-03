@@ -1,4 +1,4 @@
-import analysis.o_infinity.FinitePermutation
+import Analysis.OInfinity.FinitePermutation
 
 namespace OAI
 

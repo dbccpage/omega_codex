@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.PrimeWordCellGeometry
-import number_theory.ostmann.construction.UnitPrimeCellSupport
-import number_theory.ostmann.construction.FrozenPrimeDeletions
+import NumberTheory.Ostmann.Arithmetic.PrimeWordCellGeometry
+import NumberTheory.Ostmann.Construction.UnitPrimeCellSupport
+import NumberTheory.Ostmann.Construction.FrozenPrimeDeletions
 
 namespace OAI
 

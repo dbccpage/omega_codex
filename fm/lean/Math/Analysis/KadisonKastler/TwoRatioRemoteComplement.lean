@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.TwoRatioRemoteBlock
+import Analysis.KadisonKastler.TwoRatioRemoteBlock
 
 namespace OAI
 

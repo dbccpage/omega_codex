@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative.CartierPicard
-import algebraic_geometry.abelian_scheme.isogeny_quotient.relative_picard.FactorGroup
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Relative.CartierPicard
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RelativePicard.FactorGroup
 
 /-! # Map -/
 

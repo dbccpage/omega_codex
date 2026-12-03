@@ -1,5 +1,5 @@
-import projection_obstruction.factorization.AuthorizationBoundary
-import projection_obstruction.factorization.authorization_boundary.TwoMarkCoboundary
+import ProjectionObstruction.Factorization.AuthorizationBoundary
+import ProjectionObstruction.Factorization.AuthorizationBoundary.TwoMarkCoboundary
 
 namespace ProjectionObstruction.Factorization.TwoMarkReport
 

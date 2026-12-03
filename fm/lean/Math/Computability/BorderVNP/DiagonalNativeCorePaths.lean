@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPrivateCoreEquiv
-import computability.border_vnp.DiagonalTaggedNativeCellGuard
+import Computability.BorderVNP.DiagonalPrivateCoreEquiv
+import Computability.BorderVNP.DiagonalTaggedNativeCellGuard
 
 /-! # Bijection between actual guarded private cores and the tagged cube paths -/
 

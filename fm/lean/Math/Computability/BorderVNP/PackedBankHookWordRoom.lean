@@ -1,8 +1,8 @@
-import computability.border_vnp.PackedBankSelectedWordRoom
-import computability.border_vnp.PackedBankLocalPopulation
-import computability.border_vnp.PackedFrozenHookSection
-import computability.border_vnp.PackedHistorySeedWord
-import computability.border_vnp.PackedInheritedWorkHorizon
+import Computability.BorderVNP.PackedBankSelectedWordRoom
+import Computability.BorderVNP.PackedBankLocalPopulation
+import Computability.BorderVNP.PackedFrozenHookSection
+import Computability.BorderVNP.PackedHistorySeedWord
+import Computability.BorderVNP.PackedInheritedWorkHorizon
 
 /-! # Hook address room at every selected inner node
 

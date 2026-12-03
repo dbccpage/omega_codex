@@ -1,4 +1,4 @@
-import combinatorics.edit_approximation.binary.BitMemoOn
+import Combinatorics.EditApproximation.Binary.BitMemoOn
 
 namespace OAI
 

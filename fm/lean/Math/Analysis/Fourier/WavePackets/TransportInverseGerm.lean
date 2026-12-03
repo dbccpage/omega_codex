@@ -1,5 +1,5 @@
-import analysis.fourier.wave_packets.TransportRegular
-import analysis.fourier.wave_packets.CalculusPacketPushbackGeometry
+import Analysis.Fourier.WavePackets.TransportRegular
+import Analysis.Fourier.WavePackets.CalculusPacketPushbackGeometry
 
 noncomputable section
 namespace OAI.Analysis.Fourier.WavePackets

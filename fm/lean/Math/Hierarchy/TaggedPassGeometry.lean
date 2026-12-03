@@ -1,4 +1,4 @@
-import hierarchy.TaggedRadixPack
+import Hierarchy.TaggedRadixPack
 import Mathlib.Data.Nat.Log
 import Mathlib.Tactic
 

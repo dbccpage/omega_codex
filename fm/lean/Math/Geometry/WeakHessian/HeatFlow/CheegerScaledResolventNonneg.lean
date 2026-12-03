@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.weak_hessian.heat_flow.CheegerHeatLaplacianIntegral
+import Geometry.WeakHessian.HeatFlow.CheegerHeatLaplacianIntegral
 
 namespace OAI
 

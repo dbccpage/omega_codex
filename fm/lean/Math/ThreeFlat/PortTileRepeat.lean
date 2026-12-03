@@ -1,5 +1,5 @@
-import three_flat.PortRepeatWiring
-import linear_algebra.spectral_books.port_graph.PortWiringClass
+import ThreeFlat.PortRepeatWiring
+import LinearAlgebra.SpectralBooks.PortGraph.PortWiringClass
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

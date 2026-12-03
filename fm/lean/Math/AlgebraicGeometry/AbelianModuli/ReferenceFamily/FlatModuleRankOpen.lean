@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.open.ParameterPoints
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Open.ParameterPoints
 import Mathlib.RingTheory.Spectrum.Prime.FreeLocus
 import Mathlib.AlgebraicGeometry.ResidueField
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure

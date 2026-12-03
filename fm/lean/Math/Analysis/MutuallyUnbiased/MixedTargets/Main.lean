@@ -1,7 +1,7 @@
-import analysis.mutually_unbiased.mixed_targets.KeyAll
-import analysis.mutually_unbiased.mixed_targets.OriginalCollection
-import analysis.mutually_unbiased.mixed_targets.ReductionFinal
-import analysis.mutually_unbiased.gram_assembly.Semantics
+import Analysis.MutuallyUnbiased.MixedTargets.KeyAll
+import Analysis.MutuallyUnbiased.MixedTargets.OriginalCollection
+import Analysis.MutuallyUnbiased.MixedTargets.ReductionFinal
+import Analysis.MutuallyUnbiased.GramAssembly.Semantics
 
 namespace OAI
 

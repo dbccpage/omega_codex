@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.bounded.PolarizedLevelIntersection
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservationProperties
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Bounded.PolarizedLevelIntersection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservationProperties
 
 /-! # Polarized Level Universal Conditions -/
 

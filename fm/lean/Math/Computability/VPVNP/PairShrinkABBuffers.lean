@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkABSliceTable
-import computability.vpvnp.PairNodeArguments
+import Computability.VPVNP.CompressorShrinkABSliceTable
+import Computability.VPVNP.PairNodeArguments
 
 /-!
 # AB demand buffers of a resident shrinking map

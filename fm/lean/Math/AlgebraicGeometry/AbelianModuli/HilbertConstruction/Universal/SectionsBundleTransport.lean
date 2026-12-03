@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.SectionCompletenessOpen
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient.SectionBundleTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.SectionCompletenessOpen
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coefficient.SectionBundleTransport
 
 /-! # Sections Bundle Transport -/
 

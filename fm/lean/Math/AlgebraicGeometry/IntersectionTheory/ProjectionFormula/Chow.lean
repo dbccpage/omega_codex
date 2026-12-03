@@ -1,9 +1,9 @@
-import algebraic_geometry.intersection_theory.projection_formula.Cohomology
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowMoving
-import algebraic_geometry.intersection_theory.projection_formula.general.GeneralChowIntersection
-import algebraic_geometry.intersection_theory.projection_formula.general.ChowPullback
-import algebraic_geometry.intersection_theory.projection_formula.general.Chow
-import algebraic_geometry.intersection_theory.projection_formula.Definitions
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Cohomology
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowMoving
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.GeneralChowIntersection
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.ChowPullback
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.General.Chow
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Definitions
 
 /-! # Chow -/
 

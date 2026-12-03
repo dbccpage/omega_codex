@@ -1,5 +1,5 @@
-import geometry.covering_density.Model
-import geometry.lattice_covering.Main
+import Geometry.CoveringDensity.Model
+import Geometry.LatticeCovering.Main
 
 namespace OAI
 

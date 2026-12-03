@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.etale.LocalOrder
+import AlgebraicGeometry.Resolution.Blowups.Etale.LocalOrder
 import Mathlib.RingTheory.Nullstellensatz
 
 /-! # Closed Order -/

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.GenericFlatness
+import ArithmeticGeometry.OrdinaryLocus.Openness.GenericFlatness
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import Mathlib.RingTheory.Finiteness.ModuleFinitePresentation

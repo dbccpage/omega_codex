@@ -1,6 +1,6 @@
-import geometry.rcd.sobolev.BochnerProductDensity
-import geometry.rcd.metric.LocalMeasureProduct
-import geometry.rcd.sobolev.SignedTestFunctional
+import Geometry.RCD.Sobolev.BochnerProductDensity
+import Geometry.RCD.Metric.LocalMeasureProduct
+import Geometry.RCD.Sobolev.SignedTestFunctional
 
 namespace OAI
 

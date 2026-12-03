@@ -1,6 +1,6 @@
-import three_flat.diagonal.HistogramPartyAdmission
-import three_flat.diagonal.MotifSelectorChecks
-import three_flat.diagonal.MotifBinaryPacking
+import ThreeFlat.Diagonal.HistogramPartyAdmission
+import ThreeFlat.Diagonal.MotifSelectorChecks
+import ThreeFlat.Diagonal.MotifBinaryPacking
 
 namespace OAI
 /-! # The histogram admission gate on the actual selector half-port bits -/

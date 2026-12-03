@@ -1,7 +1,7 @@
 import Mathlib.Data.Fintype.Pi
 import Mathlib.Data.Fintype.Sigma
 import Mathlib.Data.List.OfFn
-import geometry.nodal_sets.elliptic.RealFinitePositiveBounds
+import Geometry.NodalSets.Elliptic.RealFinitePositiveBounds
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.renewal.FiniteAdmittedOccupation
+import NumberTheory.Jacobsthal.Renewal.FiniteAdmittedOccupation
 
 namespace OAI
 

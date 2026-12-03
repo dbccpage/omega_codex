@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalMetricEntries
-import geometry.prescribed_ricci.PathUniformForcing
+import Geometry.PrescribedPotential.GlobalMetricEntries
+import Geometry.PrescribedRicci.PathUniformForcing
 
 namespace OAI
 

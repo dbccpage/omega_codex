@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.velocity_detection.UniformDerivativesFderiv
+import MathematicalPhysics.NavierStokes.VelocityDetection.UniformDerivativesFderiv
 
 namespace OAI
 

@@ -1,16 +1,16 @@
-import linear_algebra.matrix_exponent.batch_descent.beat.HeaderCost
-import linear_algebra.matrix_exponent.assembly.attachment.Factor
-import linear_algebra.matrix_exponent.rounds.contraction.Access
-import linear_algebra.matrix_exponent.assembly.attachment.Apply
-import linear_algebra.matrix_exponent.assembly.attachment.ShortNet
-import linear_algebra.matrix_exponent.rounds.contraction.beat.Fanout
-import linear_algebra.matrix_exponent.assembly.template.Issue
-import linear_algebra.matrix_exponent.assembly.Volumes
-import linear_algebra.matrix_exponent.rounds.contraction.reset.Label
-import linear_algebra.matrix_exponent.rounds.contraction.Shipment
-import linear_algebra.matrix_exponent.assembly.SpanSupplies
-import linear_algebra.matrix_exponent.packing.FieldLift
-import linear_algebra.matrix_exponent.rounds.contraction.Pass
+import LinearAlgebra.MatrixExponent.BatchDescent.Beat.HeaderCost
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Factor
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Access
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.Apply
+import LinearAlgebra.MatrixExponent.Assembly.Attachment.ShortNet
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Beat.Fanout
+import LinearAlgebra.MatrixExponent.Assembly.Template.Issue
+import LinearAlgebra.MatrixExponent.Assembly.Volumes
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Reset.Label
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Shipment
+import LinearAlgebra.MatrixExponent.Assembly.SpanSupplies
+import LinearAlgebra.MatrixExponent.Packing.FieldLift
+import LinearAlgebra.MatrixExponent.Rounds.Contraction.Pass
 
 /-! # Shared parameters of a contraction with its border attached -/
 

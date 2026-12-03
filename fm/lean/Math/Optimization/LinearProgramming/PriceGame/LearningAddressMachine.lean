@@ -1,6 +1,6 @@
-import optimization.linear_programming.oracle_spec.Arithmetic
-import optimization.linear_programming.price_game.Experts
-import optimization.linear_programming.price_game.VertexEncoding
+import Optimization.LinearProgramming.OracleSpec.Arithmetic
+import Optimization.LinearProgramming.PriceGame.Experts
+import Optimization.LinearProgramming.PriceGame.VertexEncoding
 
 /-! # Recover the original coordinate of a mixed-radix vertex on the bit machine
 

@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableTwoHeader
-import optimization.linear_programming.ram.CallableBoot
+import Optimization.LinearProgramming.RAM.CallableTwoHeader
+import Optimization.LinearProgramming.RAM.CallableBoot
 import Mathlib.Tactic.IntervalCases
 
 /-! An ordinary two-dimension header and contiguous scalar tape are passed to the

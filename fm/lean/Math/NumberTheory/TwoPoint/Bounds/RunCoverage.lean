@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.CompressedRuns
-import number_theory.two_point.bounds.RunPartitionProperties
+import NumberTheory.TwoPoint.Bounds.CompressedRuns
+import NumberTheory.TwoPoint.Bounds.RunPartitionProperties
 
 namespace OAI
 

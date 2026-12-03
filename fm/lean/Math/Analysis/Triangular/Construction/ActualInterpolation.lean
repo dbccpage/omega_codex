@@ -1,4 +1,4 @@
-import analysis.triangular.construction.FiniteInterpolation
+import Analysis.Triangular.Construction.FiniteInterpolation
 
 namespace OAI
 

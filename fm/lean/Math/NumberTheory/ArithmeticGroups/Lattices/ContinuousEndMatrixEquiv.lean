@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.ContinuousOperatorExponentialDeterminant
+import NumberTheory.ArithmeticGroups.Lattices.ContinuousOperatorExponentialDeterminant
 import Mathlib.Topology.Algebra.Algebra.Equiv
 import Mathlib.Topology.Algebra.Group.Units
 

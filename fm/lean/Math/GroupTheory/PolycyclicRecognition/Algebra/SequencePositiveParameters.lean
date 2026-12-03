@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PositiveParameterSets
-import group_theory.polycyclic_recognition.algebra.SequenceSubexponential
+import GroupTheory.PolycyclicRecognition.Algebra.PositiveParameterSets
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceSubexponential
 
 namespace OAI
 

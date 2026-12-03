@@ -1,6 +1,6 @@
-import probability.posterior_replicas.regression.AffineTubes
-import probability.posterior_replicas.regression.GramDistances
-import probability.posterior_replicas.regression.PiLast
+import Probability.PosteriorReplicas.Regression.AffineTubes
+import Probability.PosteriorReplicas.Regression.GramDistances
+import Probability.PosteriorReplicas.Regression.PiLast
 
 namespace OAI
 

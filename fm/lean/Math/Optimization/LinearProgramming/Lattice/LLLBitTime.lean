@@ -1,5 +1,5 @@
-import optimization.linear_programming.lattice.LLLBitWidth
-import optimization.linear_programming.lattice.LLLReachNative
+import Optimization.LinearProgramming.Lattice.LLLBitWidth
+import Optimization.LinearProgramming.Lattice.LLLReachNative
 
 /-! A cubic unary clock in the physical input tape suffices for the actual native integer
 LLL trajectory. Running that many steps returns the exact native basis. -/

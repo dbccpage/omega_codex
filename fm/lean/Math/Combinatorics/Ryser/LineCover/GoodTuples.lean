@@ -1,5 +1,5 @@
-import combinatorics.ryser.line_cover.CleanCover
-import combinatorics.ryser.line_cover.TupleConcentration
+import Combinatorics.Ryser.LineCover.CleanCover
+import Combinatorics.Ryser.LineCover.TupleConcentration
 
 namespace OAI
 

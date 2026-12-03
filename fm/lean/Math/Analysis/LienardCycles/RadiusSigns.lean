@@ -1,4 +1,4 @@
-import analysis.lienard_cycles.BaseLimits
+import Analysis.LienardCycles.BaseLimits
 
 namespace OAI
 

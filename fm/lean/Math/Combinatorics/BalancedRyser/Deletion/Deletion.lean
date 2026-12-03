@@ -1,7 +1,7 @@
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Data.Fintype.Powerset
 import Mathlib.Probability.Distributions.Poisson.Basic
-import combinatorics.balanced_ryser.incidence.Affine
+import Combinatorics.BalancedRyser.Incidence.Affine
 
 namespace OAI
 

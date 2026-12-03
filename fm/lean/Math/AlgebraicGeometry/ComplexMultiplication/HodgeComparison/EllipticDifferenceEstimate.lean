@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceProduct
-import algebraic_geometry.complex_multiplication.hodge_comparison.EuclideanGradient
-import algebraic_geometry.complex_multiplication.hodge_comparison.DifferenceCriterion
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceProduct
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.EuclideanGradient
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.DifferenceCriterion
 
 /-! # Elliptic Difference Estimate -/
 

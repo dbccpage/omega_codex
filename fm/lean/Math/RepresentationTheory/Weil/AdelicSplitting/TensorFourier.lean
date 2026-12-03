@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.OneCoordinate
-import representation_theory.weil.adelic_splitting.NonarchimedeanIntertwiner
+import RepresentationTheory.Weil.AdelicSplitting.OneCoordinate
+import RepresentationTheory.Weil.AdelicSplitting.NonarchimedeanIntertwiner
 
 /-! # Tensor Fourier -/
 

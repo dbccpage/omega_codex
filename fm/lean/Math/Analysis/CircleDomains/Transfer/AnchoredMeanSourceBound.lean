@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.RecursiveMeanExclusion
-import analysis.circle_domains.selection.MeanExclusionRadius
-import analysis.circle_domains.selection.ExteriorZeroAnchor
+import Analysis.CircleDomains.Selection.RecursiveMeanExclusion
+import Analysis.CircleDomains.Selection.MeanExclusionRadius
+import Analysis.CircleDomains.Selection.ExteriorZeroAnchor
 
 namespace OAI
 

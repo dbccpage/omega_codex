@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPacketSupplementalBatch
-import computability.border_vnp.RoutingISATypedBatchMemory
+import Computability.BorderVNP.CellPacketSupplementalBatch
+import Computability.BorderVNP.RoutingISATypedBatchMemory
 
 /-! # Reading each patched typed initializer from the completed supplemental batch -/
 

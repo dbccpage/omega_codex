@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.FiberMomentIntegration
+import Geometry.Perimeter.Regularity.FiberMomentIntegration
 
 namespace OAI
 

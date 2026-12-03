@@ -1,9 +1,9 @@
 import Mathlib
-import combinatorics.triangle_removal.process.ReindexSetImage
-import combinatorics.triangle_removal.process.SparseScalingOne
-import combinatorics.triangle_removal.process.SuffixBoundary
-import combinatorics.triangle_removal.process.Within
-import combinatorics.triangle_removal.embeddings.BirthGraph
+import Combinatorics.TriangleRemoval.Process.ReindexSetImage
+import Combinatorics.TriangleRemoval.Process.SparseScalingOne
+import Combinatorics.TriangleRemoval.Process.SuffixBoundary
+import Combinatorics.TriangleRemoval.Process.Within
+import Combinatorics.TriangleRemoval.Embeddings.BirthGraph
 
 namespace OAI
 

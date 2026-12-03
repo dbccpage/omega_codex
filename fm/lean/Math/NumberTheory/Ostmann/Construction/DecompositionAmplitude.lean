@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.HistorySmoothWeightBins
-import number_theory.ostmann.construction.ActualAmplitude
-import number_theory.ostmann.construction.FavorableGiant
+import NumberTheory.Ostmann.Arithmetic.HistorySmoothWeightBins
+import NumberTheory.Ostmann.Construction.ActualAmplitude
+import NumberTheory.Ostmann.Construction.FavorableGiant
 
 namespace OAI
 

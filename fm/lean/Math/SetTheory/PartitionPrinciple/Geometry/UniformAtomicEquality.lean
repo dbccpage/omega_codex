@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.BoundedAtomicEquality
+import SetTheory.PartitionPrinciple.Definability.BoundedAtomicEquality
 
 namespace OAI
 

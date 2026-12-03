@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedScalarLogBounds
+import Combinatorics.Progressions.Estimates.AllocatedScalarLogBounds
 
 namespace OAI
 

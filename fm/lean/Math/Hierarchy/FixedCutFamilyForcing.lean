@@ -1,7 +1,7 @@
-import hierarchy.FixedGraphForcing
-import hierarchy.ForcedRankSums
-import hierarchy.OrthogonalCutLoad
-import hierarchy.GraphWirePrice
+import Hierarchy.FixedGraphForcing
+import Hierarchy.ForcedRankSums
+import Hierarchy.OrthogonalCutLoad
+import Hierarchy.GraphWirePrice
 
 namespace OAI
 /-! # A fixed family of cuts with large orthogonal load forces large summand rank -/

@@ -1,5 +1,5 @@
-import computability.degree_rigidity.computability.ArithmeticOutputSyntax
-import computability.degree_rigidity.syntax.DefinedOutputTailCone
+import Computability.DegreeRigidity.Computability.ArithmeticOutputSyntax
+import Computability.DegreeRigidity.Syntax.DefinedOutputTailCone
 
 namespace OAI
 

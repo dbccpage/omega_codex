@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedHistoryDenseCodec
-import computability.border_vnp.PackedHistoryDenseReady
+import Computability.BorderVNP.PackedHistoryDenseCodec
+import Computability.BorderVNP.PackedHistoryDenseReady
 
 /-! # Canonical physical state of the shared shortening traversal
 

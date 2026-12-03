@@ -1,9 +1,9 @@
-import hierarchy.ProbeFixedWideSpillOriginalWords
-import hierarchy.ProbeFixedWideSpillTurns
-import hierarchy.ProtocolRAMDateSpillRankRun
-import hierarchy.ProtocolRAMTurnAuthenticatedChart
-import hierarchy.ProtocolRAMPaidOriginalEndpoints
-import hierarchy.ProbeFixedWideSignedFits
+import Hierarchy.ProbeFixedWideSpillOriginalWords
+import Hierarchy.ProbeFixedWideSpillTurns
+import Hierarchy.ProtocolRAMDateSpillRankRun
+import Hierarchy.ProtocolRAMTurnAuthenticatedChart
+import Hierarchy.ProtocolRAMPaidOriginalEndpoints
+import Hierarchy.ProbeFixedWideSignedFits
 
 namespace OAI
 /-! # Every live native dated turn reads the original commodity, including those exhausted later -/

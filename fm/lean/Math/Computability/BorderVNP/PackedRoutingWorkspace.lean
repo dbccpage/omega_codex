@@ -1,6 +1,6 @@
-import computability.border_vnp.TransmissionCoverWorkspace
-import computability.border_vnp.PackedDirectoryAddressWidth
-import computability.border_vnp.PackedRoutingControls
+import Computability.BorderVNP.TransmissionCoverWorkspace
+import Computability.BorderVNP.PackedDirectoryAddressWidth
+import Computability.BorderVNP.PackedRoutingControls
 
 /-! # Placement workspace for the actual selected geometry output
 

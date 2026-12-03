@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.NonzeroGraphAtoms
+import NumberTheory.JointDickman.Amplification.NonzeroGraphAtoms
 import Mathlib.RingTheory.Coprime.Lemmas
 
 namespace OAI

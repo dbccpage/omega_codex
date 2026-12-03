@@ -1,4 +1,4 @@
-import geometry.rcd.transport.LocalizedPlanEnergy
+import Geometry.RCD.Transport.LocalizedPlanEnergy
 
 namespace OAI
 

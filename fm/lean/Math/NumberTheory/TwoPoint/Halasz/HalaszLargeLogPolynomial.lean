@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszLargeDegrees
-import number_theory.two_point.halasz.HalaszMomentRoot
+import NumberTheory.TwoPoint.Halasz.HalaszLargeDegrees
+import NumberTheory.TwoPoint.Halasz.HalaszMomentRoot
 
 namespace OAI
 

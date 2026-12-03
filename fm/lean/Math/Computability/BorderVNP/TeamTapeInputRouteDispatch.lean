@@ -1,4 +1,4 @@
-import computability.border_vnp.TeamTapeInputRouteSite
+import Computability.BorderVNP.TeamTapeInputRouteSite
 
 /-! # Dispatching one or two virtual sorter banks from pinned geometry bits
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.NativeDetectorContradiction
-import combinatorics.progressions.estimates.PositiveShiftTestingGowers
-import combinatorics.progressions.geometry.CoordinateExceptionUnion
-import combinatorics.progressions.nilpotent.MixedPrimitiveNiltest
+import Combinatorics.Progressions.Estimates.NativeDetectorContradiction
+import Combinatorics.Progressions.Estimates.PositiveShiftTestingGowers
+import Combinatorics.Progressions.Geometry.CoordinateExceptionUnion
+import Combinatorics.Progressions.Nilpotent.MixedPrimitiveNiltest
 
 namespace OAI
 

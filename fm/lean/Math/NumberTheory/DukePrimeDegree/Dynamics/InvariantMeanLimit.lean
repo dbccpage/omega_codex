@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.dynamics.InvariantMeanGenericSet
+import NumberTheory.DukePrimeDegree.Dynamics.InvariantMeanGenericSet
 
 namespace OAI
 

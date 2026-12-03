@@ -1,4 +1,4 @@
-import combinatorics.square_difference.IntervalLift
+import Combinatorics.SquareDifference.IntervalLift
 
 namespace OAI
 

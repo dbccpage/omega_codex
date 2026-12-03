@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.estimates.ActualHighEquation
+import Geometry.IsometricImmersion.Estimates.ActualHighEquation
 
 namespace OAI
 

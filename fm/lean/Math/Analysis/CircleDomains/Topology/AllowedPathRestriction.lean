@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.AffinePhysicalRestriction
-import analysis.circle_domains.selection.AffineResidualBounds
-import analysis.circle_domains.probability.AffineResidualNull
+import Analysis.CircleDomains.Selection.AffinePhysicalRestriction
+import Analysis.CircleDomains.Selection.AffineResidualBounds
+import Analysis.CircleDomains.Probability.AffineResidualNull
 
 namespace OAI
 

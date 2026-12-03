@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.MorphismResolution
-import number_theory.padic_hodge.geometric_comparison.module.SheafCoproducts
-import number_theory.padic_hodge.geometric_comparison.cech_cone.TotalLevelMap
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.MorphismResolution
+import NumberTheory.PadicHodge.GeometricComparison.Module.SheafCoproducts
+import NumberTheory.PadicHodge.GeometricComparison.CechCone.TotalLevelMap
 
 /-! # Morphism Cech -/
 

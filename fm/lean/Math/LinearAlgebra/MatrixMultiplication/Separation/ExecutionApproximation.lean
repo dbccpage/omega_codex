@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.polynomial.ComplexPolynomialKernelExecution
+import LinearAlgebra.MatrixMultiplication.Polynomial.ComplexPolynomialKernelExecution
 
 namespace OAI
 

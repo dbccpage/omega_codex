@@ -1,4 +1,4 @@
-import hierarchy.TaggedWireCalendarPorts
+import Hierarchy.TaggedWireCalendarPorts
 
 namespace OAI
 /-! # The final party boundary inside the same fixed public calendar tape -/

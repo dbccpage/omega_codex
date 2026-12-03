@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.ScalarNormSqIntegral
-import analysis.hard_sphere.cutoffs.DifferentialFormula
+import Analysis.HardSphere.Geometry.ScalarNormSqIntegral
+import Analysis.HardSphere.Cutoffs.DifferentialFormula
 
 namespace OAI
 

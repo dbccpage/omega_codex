@@ -1,4 +1,4 @@
-import computability.border_vnp.ResiduePinsPolynomial
+import Computability.BorderVNP.ResiduePinsPolynomial
 import Mathlib.Data.Nat.Log
 
 /-! # One bounded extraction power for all residue matrices

@@ -1,4 +1,4 @@
-import analysis.pureness.traces.DimensionContentRecovery
+import Analysis.Pureness.Traces.DimensionContentRecovery
 import Mathlib.MeasureTheory.Integral.Layercake
 
 namespace OAI

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralHarmonicCutoff
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralHarmonicCutoff
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

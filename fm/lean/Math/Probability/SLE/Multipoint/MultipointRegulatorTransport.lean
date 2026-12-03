@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointPhysicalBudget
+import Probability.SLE.Multipoint.MultipointPhysicalBudget
 
 namespace OAI
 

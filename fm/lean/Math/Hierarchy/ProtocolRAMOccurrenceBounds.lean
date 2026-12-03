@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMOccurrenceHeader
-import hierarchy.ProtocolRAMSchedule
+import Hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProtocolRAMSchedule
 
 namespace OAI
 /-! # Lookup bounds of the four physical repair occurrence columns -/

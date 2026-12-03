@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedInheritedEndpointViews
-import computability.border_vnp.DiagonalExternalSewFieldFrame
-import computability.border_vnp.ShortenPublicEndpointSemantics
+import Computability.BorderVNP.PackedInheritedEndpointViews
+import Computability.BorderVNP.DiagonalExternalSewFieldFrame
+import Computability.BorderVNP.ShortenPublicEndpointSemantics
 
 /-! # Physical endpoint fields at an intermediate stored history node
 

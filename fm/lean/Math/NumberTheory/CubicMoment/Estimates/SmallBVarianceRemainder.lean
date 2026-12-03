@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.SmallBNonzeroVariance
+import NumberTheory.CubicMoment.Estimates.SmallBNonzeroVariance
 
 namespace OAI
 

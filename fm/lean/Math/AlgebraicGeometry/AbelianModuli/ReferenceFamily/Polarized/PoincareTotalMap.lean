@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.TotalGroupMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.TotalGroupMaps
 
 /-! # Poincare Total Map -/
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.lattices.KernelCompletionCyclicStep
-import group_theory.polycyclic_recognition.lattices.KernelCompletionUnipotentLift
-import group_theory.polycyclic_recognition.lattices.KernelCompletionTransport
-import group_theory.polycyclic_recognition.algebra.CyclicKernelSplitting
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionCyclicStep
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionUnipotentLift
+import GroupTheory.PolycyclicRecognition.Lattices.KernelCompletionTransport
+import GroupTheory.PolycyclicRecognition.Algebra.CyclicKernelSplitting
 
 namespace OAI
 

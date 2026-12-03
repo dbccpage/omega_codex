@@ -1,4 +1,4 @@
-import computability.fourier_circuit.AmplificationMaster
+import Computability.FourierCircuit.AmplificationMaster
 
 namespace OAI
 

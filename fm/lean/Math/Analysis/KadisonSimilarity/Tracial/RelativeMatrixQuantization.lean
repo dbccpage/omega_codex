@@ -1,6 +1,6 @@
-import analysis.kadison_similarity.tracial.MatrixExpectationIdentification
-import analysis.kadison_similarity.tracial.MatrixStageGrowth
-import analysis.bounded_hochschild.RankOneQuantization
+import Analysis.KadisonSimilarity.Tracial.MatrixExpectationIdentification
+import Analysis.KadisonSimilarity.Tracial.MatrixStageGrowth
+import Analysis.BoundedHochschild.RankOneQuantization
 
 namespace OAI
 

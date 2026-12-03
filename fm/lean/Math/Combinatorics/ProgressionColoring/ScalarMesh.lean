@@ -1,4 +1,4 @@
-import combinatorics.progression_coloring.Parameters
+import Combinatorics.ProgressionColoring.Parameters
 import Mathlib.Tactic.FieldSimp
 import Lean.Elab.Tactic.Omega
 

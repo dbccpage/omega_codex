@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMPaidWidthReplay
-import hierarchy.ProtocolRAMCalendarPaidSlices
+import Hierarchy.ProtocolRAMPaidWidthReplay
+import Hierarchy.ProtocolRAMCalendarPaidSlices
 
 namespace OAI
 /-! # Paid width of every chronological calendar prefix on a concrete native tape -/

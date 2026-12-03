@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.StructuralPreparationSourceImages
+import SetTheory.PartitionPrinciple.Geometry.StructuralPreparationSourceImages
 
 namespace OAI
 

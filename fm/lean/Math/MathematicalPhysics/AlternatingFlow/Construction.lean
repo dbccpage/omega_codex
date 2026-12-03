@@ -1,6 +1,6 @@
-import mathematical_physics.alternating_flow.LocalRules
-import mathematical_physics.alternating_flow.SpatialCurls
-import mathematical_physics.alternating_flow.TimeGlue
+import MathematicalPhysics.AlternatingFlow.LocalRules
+import MathematicalPhysics.AlternatingFlow.SpatialCurls
+import MathematicalPhysics.AlternatingFlow.TimeGlue
 
 namespace OAI
 

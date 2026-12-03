@@ -1,5 +1,5 @@
-import geometry.nodal_sets.charts.IntrinsicLiftGeometry
-import geometry.nodal_sets.charts.SphereOperatorInvariance
+import Geometry.NodalSets.Charts.IntrinsicLiftGeometry
+import Geometry.NodalSets.Charts.SphereOperatorInvariance
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.spanning_forest.PicardNonnegativeTime
+import Probability.SpanningForest.PicardNonnegativeTime
 
 namespace OAI
 

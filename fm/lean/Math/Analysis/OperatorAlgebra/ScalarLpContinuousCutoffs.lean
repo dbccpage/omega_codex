@@ -1,4 +1,4 @@
-import analysis.operator_algebra.ScalarLpStrongConvergence
+import Analysis.OperatorAlgebra.ScalarLpStrongConvergence
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Commute
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Unique
 import Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Basic

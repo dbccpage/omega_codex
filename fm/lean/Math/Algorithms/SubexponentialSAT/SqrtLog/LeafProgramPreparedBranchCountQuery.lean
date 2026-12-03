@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafProgramPreparedBranchCount
-import algorithms.subexponential_sat.sqrt_log.LeafProgramNodeConcreteQueryPlan
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryPackingInput
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendSemantics
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedBranchCount
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramNodeConcreteQueryPlan
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryPackingInput
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendSemantics
 
 namespace OAI.Algorithms
 

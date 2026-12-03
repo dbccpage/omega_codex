@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Loops
+import Optimization.LinearProgramming.RAM.Loops
 import Mathlib.Tactic
 
 /-! The fixed prefix of a bordered determinant request. -/

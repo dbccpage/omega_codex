@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.pd.FormSlots
+import AlgebraicGeometry.Crystalline.Cohomology.PD.FormSlots
 
 /-! # PD Forms -/
 

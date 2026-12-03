@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.framed_crystalline.CrystallineRestriction
+import AlgebraicGeometry.Crystalline.Cohomology.FramedCrystalline.CrystallineRestriction
 
 /-! # Sieves -/
 

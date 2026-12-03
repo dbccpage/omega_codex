@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityFrameOrbit
+import Probability.InvariantIsing.Cavity.CavityFrameOrbit
 import Mathlib.Probability.Distributions.Gaussian.Fernique
 
 namespace OAI

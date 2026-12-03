@@ -1,4 +1,4 @@
-import topology.artin_groups.parabolic_intersections.RelativeLowerComparison
+import Topology.ArtinGroups.ParabolicIntersections.RelativeLowerComparison
 
 namespace OAI
 

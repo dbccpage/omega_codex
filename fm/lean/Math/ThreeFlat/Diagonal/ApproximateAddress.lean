@@ -1,5 +1,5 @@
-import three_flat.diagonal.BoundaryAddress
-import three_flat.diagonal.ApproximateNetwork
+import ThreeFlat.Diagonal.BoundaryAddress
+import ThreeFlat.Diagonal.ApproximateNetwork
 
 namespace OAI
 /-! # Word addresses for every field of one approximating block -/

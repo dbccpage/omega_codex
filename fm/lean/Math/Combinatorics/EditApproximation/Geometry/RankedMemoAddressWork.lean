@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.geometry.MemoCodeWork
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Geometry.MemoCodeWork
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

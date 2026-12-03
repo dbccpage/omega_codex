@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkRoutingData
-import mathematical_physics.continuum_coulomb.quantum.QuantumForkListInitialSpatial
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkRoutingData
+import MathematicalPhysics.ContinuumCoulomb.Quantum.QuantumForkListInitialSpatial
 
 namespace OAI
 

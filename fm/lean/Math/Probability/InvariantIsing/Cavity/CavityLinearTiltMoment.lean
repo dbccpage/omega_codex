@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityLogCap
-import probability.invariant_ising.cavity.CavityGaussianEnvelope
+import Probability.InvariantIsing.Cavity.CavityLogCap
+import Probability.InvariantIsing.Cavity.CavityGaussianEnvelope
 
 namespace OAI
 

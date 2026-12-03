@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.angular.AngularStructuredWeightScaling
-import number_theory.cubic_moment.angular.AngularCommonFirstStructuredMoment
+import NumberTheory.CubicMoment.Angular.AngularStructuredWeightScaling
+import NumberTheory.CubicMoment.Angular.AngularCommonFirstStructuredMoment
 
 namespace OAI
 

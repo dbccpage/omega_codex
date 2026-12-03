@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.ProductExpectation
+import NumberTheory.Ostmann.Arithmetic.ProductExpectation
 
 namespace OAI
 

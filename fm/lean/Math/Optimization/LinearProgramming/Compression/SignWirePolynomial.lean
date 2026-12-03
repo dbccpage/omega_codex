@@ -1,5 +1,5 @@
 import Mathlib.Tactic.Linarith
-import optimization.linear_programming.compression.SignWireCost
+import Optimization.LinearProgramming.Compression.SignWireCost
 
 /-! Explicit polynomial majorants for the complete numerical word comparator
 and the linked adaptive bisection, including all register and packet costs. -/

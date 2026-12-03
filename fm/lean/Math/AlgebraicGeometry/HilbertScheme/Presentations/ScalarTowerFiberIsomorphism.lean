@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.ScalarTowerTensorDetection
-import algebraic_geometry.hilbert_scheme.presentations.flat.ExactKernels
+import AlgebraicGeometry.HilbertScheme.Presentations.ScalarTowerTensorDetection
+import AlgebraicGeometry.HilbertScheme.Presentations.Flat.ExactKernels
 
 /-! # Scalar Tower Fiber Isomorphism -/
 

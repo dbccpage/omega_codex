@@ -1,4 +1,4 @@
-import analysis.steinitz.Scales
+import Analysis.Steinitz.Scales
 
 namespace OAI
 

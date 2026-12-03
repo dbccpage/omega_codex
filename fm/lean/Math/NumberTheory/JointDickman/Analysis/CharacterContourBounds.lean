@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.analysis.CharacterContourSeries
+import NumberTheory.JointDickman.Analysis.CharacterContourSeries
 
 namespace OAI
 

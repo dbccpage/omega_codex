@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.symmetric_domains.AnalyticNashRank
+import Analysis.SymmetricDomains.AnalyticNashRank
 
 namespace OAI
 

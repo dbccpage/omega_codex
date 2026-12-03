@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticMiddleDivisor
-import number_theory.ostmann.quadratic.QuadraticSqrtCoefficients
+import NumberTheory.Ostmann.Quadratic.QuadraticMiddleDivisor
+import NumberTheory.Ostmann.Quadratic.QuadraticSqrtCoefficients
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.GluingComparison
+import AlgebraicGeometry.Picard.PoincareBundle.GluingComparison
 
 /-! # Comparison Congr -/
 

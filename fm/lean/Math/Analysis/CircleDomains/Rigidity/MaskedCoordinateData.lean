@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.MeanMaskedPhysicalData
-import analysis.circle_domains.selection.MarkedPhysicalBranches
+import Analysis.CircleDomains.Rigidity.MeanMaskedPhysicalData
+import Analysis.CircleDomains.Selection.MarkedPhysicalBranches
 
 namespace OAI
 

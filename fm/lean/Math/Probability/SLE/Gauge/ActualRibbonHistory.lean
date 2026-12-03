@@ -1,4 +1,4 @@
-import probability.sle.gauge.RibbonFrontStops
+import Probability.SLE.Gauge.RibbonFrontStops
 
 namespace OAI
 

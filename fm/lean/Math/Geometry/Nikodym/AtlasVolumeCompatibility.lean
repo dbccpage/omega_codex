@@ -1,6 +1,6 @@
-import geometry.nikodym.AtlasVolumeCompatibilityMetric
-import geometry.nikodym.abstract.Volume
-import geometry.nikodym.riemannian.VolumeMap
+import Geometry.Nikodym.AtlasVolumeCompatibilityMetric
+import Geometry.Nikodym.Abstract.Volume
+import Geometry.Nikodym.Riemannian.VolumeMap
 
 noncomputable section
 open Set _root_.MeasureTheory Manifold Bundle

@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingSignedUnits
-import number_theory.ostmann.arithmetic.MovingOccurrenceSquares
+import NumberTheory.Ostmann.Arithmetic.MovingSignedUnits
+import NumberTheory.Ostmann.Arithmetic.MovingOccurrenceSquares
 
 namespace OAI
 

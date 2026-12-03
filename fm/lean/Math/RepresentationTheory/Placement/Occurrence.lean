@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.placement.Chart
-import representation_theory.young.Classification
-import analysis.matrix.TensorMoment
+import RepresentationTheory.Placement.Chart
+import RepresentationTheory.Young.Classification
+import Analysis.Matrix.TensorMoment
 
 namespace OAI
 

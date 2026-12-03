@@ -1,6 +1,6 @@
-import probability.sle.gauge.ActualDenseConditional
-import probability.sle.gauge.WindowDenseTests
-import probability.sle.gauge.CoverRadiusLevels
+import Probability.SLE.Gauge.ActualDenseConditional
+import Probability.SLE.Gauge.WindowDenseTests
+import Probability.SLE.Gauge.CoverRadiusLevels
 
 namespace OAI
 

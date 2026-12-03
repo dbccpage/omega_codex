@@ -1,6 +1,6 @@
-import analysis.circle_domains.selection.AffineResidualExposure
-import analysis.circle_domains.selection.NarrowedResidualBounds
-import analysis.circle_domains.modulus.TimeIncidenceReparametrization
+import Analysis.CircleDomains.Selection.AffineResidualExposure
+import Analysis.CircleDomains.Selection.NarrowedResidualBounds
+import Analysis.CircleDomains.Modulus.TimeIncidenceReparametrization
 import Mathlib.Topology.Order.IntermediateValue
 
 namespace OAI

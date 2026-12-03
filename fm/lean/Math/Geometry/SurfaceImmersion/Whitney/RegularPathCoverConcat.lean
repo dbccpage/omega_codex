@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RegularPathCover
+import Geometry.SurfaceImmersion.Whitney.RegularPathCover
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloChartHeader
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentHaloChartHeader
+import Hierarchy.DescentStaticWordColumn
 
 namespace OAI
 /-! # One static chart image shared by the ordinal and hub broadcasts -/

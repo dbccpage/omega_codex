@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.walls.WallHomogeneous
-import analysis.conductivity.flux.FiberDivergenceBounds
+import Analysis.Conductivity.Walls.WallHomogeneous
+import Analysis.Conductivity.Flux.FiberDivergenceBounds
 
 namespace OAI
 

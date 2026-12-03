@@ -1,4 +1,4 @@
-import probability.diluted_spin.RegularCovarianceLimit
+import Probability.DilutedSpin.RegularCovarianceLimit
 
 namespace OAI
 

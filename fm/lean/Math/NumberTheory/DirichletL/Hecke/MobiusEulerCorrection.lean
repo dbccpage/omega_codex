@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.mellin.SixthPowerAverage
+import NumberTheory.DirichletL.Mellin.SixthPowerAverage
 
 namespace OAI
 

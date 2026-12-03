@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.RowInterchange
+import NumberTheory.DirichletL.Detector.RowInterchange
 import Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform
 
 namespace OAI

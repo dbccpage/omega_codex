@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.SpatialNet
-import geometry.nodal_sets.waves.LatticeGaussianSmallBall
-import geometry.nodal_sets.waves.NetProbability
+import Geometry.NodalSets.Elliptic.SpatialNet
+import Geometry.NodalSets.Waves.LatticeGaussianSmallBall
+import Geometry.NodalSets.Waves.NetProbability
 
 namespace OAI
 

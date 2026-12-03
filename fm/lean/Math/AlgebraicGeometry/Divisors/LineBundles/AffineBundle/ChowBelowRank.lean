@@ -1,8 +1,8 @@
-import algebraic_geometry.divisors.line_bundles.affine_bundle.Localization
-import algebraic_geometry.divisors.line_bundles.affine_bundle.ChowExtension
-import algebraic_geometry.divisors.line_bundles.affine_bundle.TrivialChow
-import algebraic_geometry.divisors.line_bundles.closed.ComplementInduction
-import algebraic_geometry.divisors.line_bundles.affine_space.ChowVanishing
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.Localization
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.ChowExtension
+import AlgebraicGeometry.Divisors.LineBundles.AffineBundle.TrivialChow
+import AlgebraicGeometry.Divisors.LineBundles.Closed.ComplementInduction
+import AlgebraicGeometry.Divisors.LineBundles.AffineSpace.ChowVanishing
 
 /-! # Chow Below Rank -/
 

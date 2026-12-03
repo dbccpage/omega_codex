@@ -1,4 +1,4 @@
-import computability.vpvnp.LiveHeaderBits
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # Copying payload and validating zero padding in a live cut

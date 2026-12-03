@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.coupling.StageSeedProfile
-import probability.ballisticity.estimates.RetainedComposition
+import Probability.Ballisticity.Coupling.StageSeedProfile
+import Probability.Ballisticity.Estimates.RetainedComposition
 
 namespace OAI
 

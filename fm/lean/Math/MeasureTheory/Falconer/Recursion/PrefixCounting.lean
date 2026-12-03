@@ -1,4 +1,4 @@
-import measure_theory.falconer.estimates.RegularizationCardinality
+import MeasureTheory.Falconer.Estimates.RegularizationCardinality
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.zero_density.CharacterContourGrowth
+import NumberTheory.Ostmann.ZeroDensity.CharacterContourGrowth
 
 namespace OAI
 

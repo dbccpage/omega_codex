@@ -1,4 +1,4 @@
-import information_theory.secret_key.ChoiTransfer
+import InformationTheory.SecretKey.ChoiTransfer
 
 namespace OAI
 

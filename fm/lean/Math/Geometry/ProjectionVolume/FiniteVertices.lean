@@ -1,4 +1,4 @@
-import geometry.projection_volume.PolytopeDefinitions
+import Geometry.ProjectionVolume.PolytopeDefinitions
 import Mathlib.Analysis.Convex.KreinMilman
 import Mathlib.Tactic.FunProp
 import Mathlib.Tactic.Linarith

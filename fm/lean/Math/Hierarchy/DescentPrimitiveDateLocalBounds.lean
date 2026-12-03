@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryBookMouthRate
-import hierarchy.DescentSeedTokenWidths
+import Hierarchy.DescentOrdinaryBookMouthRate
+import Hierarchy.DescentSeedTokenWidths
 
 namespace OAI
 /-! The small numerical parameters of every ordinary primitive update satisfy one

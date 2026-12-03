@@ -1,4 +1,4 @@
-import probability.signed_sweeps.IrreducibleClassification
+import Probability.SignedSweeps.IrreducibleClassification
 
 namespace OAI
 

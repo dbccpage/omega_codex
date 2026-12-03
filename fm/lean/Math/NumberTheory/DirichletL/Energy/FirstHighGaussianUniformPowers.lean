@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.FirstGaussianProfileWeights
-import number_theory.dirichlet_l.energy.FirstHighNormalizedGaussianPowers
+import NumberTheory.DirichletL.Energy.FirstGaussianProfileWeights
+import NumberTheory.DirichletL.Energy.FirstHighNormalizedGaussianPowers
 
 namespace OAI
 

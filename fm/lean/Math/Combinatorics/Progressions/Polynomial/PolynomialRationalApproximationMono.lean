@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.PairedDiagonalApproximation
+import Combinatorics.Progressions.Estimates.PairedDiagonalApproximation
 
 namespace OAI
 

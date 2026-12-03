@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PointedWordReduction
+import Analysis.KadisonKastler.PointedWordReduction
 
 namespace OAI
 

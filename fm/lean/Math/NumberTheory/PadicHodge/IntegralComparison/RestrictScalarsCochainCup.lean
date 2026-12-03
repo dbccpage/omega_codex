@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.mapped.CochainCup
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.CochainCup
 import Mathlib.Algebra.Category.ModuleCat.ChangeOfRingsExact
 
 /-! # Restrict Scalars Cochain Cup -/

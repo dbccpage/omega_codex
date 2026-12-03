@@ -1,5 +1,5 @@
-import topology.coarse_assembly.OrthogonalExtensionBoundary
-import topology.coarse_assembly.EmbeddingBoundaryComparison
+import Topology.CoarseAssembly.OrthogonalExtensionBoundary
+import Topology.CoarseAssembly.EmbeddingBoundaryComparison
 
 namespace OAI
 

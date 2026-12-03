@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.quotient.BaseChange
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.BaseChange
 import Mathlib.RingTheory.Flat.Basic
 
 /-! # Module Flatness -/

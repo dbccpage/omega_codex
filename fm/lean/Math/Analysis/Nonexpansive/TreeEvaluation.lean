@@ -1,4 +1,4 @@
-import analysis.nonexpansive.WeightedTree
+import Analysis.Nonexpansive.WeightedTree
 import Mathlib.Analysis.Convex.Combination
 import Mathlib.Analysis.Normed.Group.Basic
 import Mathlib.Analysis.Normed.Module.Basic

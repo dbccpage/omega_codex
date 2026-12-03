@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.LinearIndependent.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Tower
-import combinatorics.progressions.geometry.ControlledLayerOneCoordinates
-import combinatorics.progressions.geometry.LayerOneTransportBudget
+import Combinatorics.Progressions.Geometry.ControlledLayerOneCoordinates
+import Combinatorics.Progressions.Geometry.LayerOneTransportBudget
 
 namespace OAI
 

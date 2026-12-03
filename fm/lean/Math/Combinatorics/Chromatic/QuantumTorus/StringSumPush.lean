@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.StringSumProduct
-import combinatorics.chromatic.graded_algebra.EnergyLimit
-import combinatorics.chromatic.walls.StringRay
+import Combinatorics.Chromatic.QuantumTorus.StringSumProduct
+import Combinatorics.Chromatic.GradedAlgebra.EnergyLimit
+import Combinatorics.Chromatic.Walls.StringRay
 
 namespace OAI
 

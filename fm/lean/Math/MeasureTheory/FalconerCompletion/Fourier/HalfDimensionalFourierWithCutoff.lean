@@ -1,7 +1,7 @@
 import Mathlib
-import measure_theory.falconer.fourier.DistanceSincCollision
-import measure_theory.falconer.Model
-import measure_theory.falconer_completion.shells.IntegralDyadicShellBound
+import MeasureTheory.Falconer.Fourier.DistanceSincCollision
+import MeasureTheory.Falconer.Model
+import MeasureTheory.FalconerCompletion.Shells.IntegralDyadicShellBound
 
 namespace OAI
 

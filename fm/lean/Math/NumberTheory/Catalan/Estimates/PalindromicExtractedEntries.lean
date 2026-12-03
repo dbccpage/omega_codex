@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Ring
-import number_theory.catalan.determinants.PalindromicRowFrobenius
-import number_theory.catalan.estimates.PalindromicBlockInverse
+import NumberTheory.Catalan.Determinants.PalindromicRowFrobenius
+import NumberTheory.Catalan.Estimates.PalindromicBlockInverse
 
 namespace OAI
 

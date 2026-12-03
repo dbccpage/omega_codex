@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.Characters
-import algebraic_geometry.isogenies.neighbor_counting.kernel.Properties
-import algebraic_geometry.abelian_scheme.frobenius_kernel.EtaleSubgroups
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.Characters
+import AlgebraicGeometry.Isogenies.NeighborCounting.Kernel.Properties
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.EtaleSubgroups
 
 /-! # Finite Flat Kernels -/
 

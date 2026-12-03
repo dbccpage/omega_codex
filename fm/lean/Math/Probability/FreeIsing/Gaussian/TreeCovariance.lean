@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Integral.Marginal
-import probability.free_ising.gaussian.Attenuation
-import probability.free_ising.trees.RootCovariance
+import Probability.FreeIsing.Gaussian.Attenuation
+import Probability.FreeIsing.Trees.RootCovariance
 
 namespace OAI
 

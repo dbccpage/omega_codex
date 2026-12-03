@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.Interface
+import AlgebraicGeometry.AbelianScheme.TateComparison.Interface
 
 /-! # Tate Comparison Point Equation -/
 

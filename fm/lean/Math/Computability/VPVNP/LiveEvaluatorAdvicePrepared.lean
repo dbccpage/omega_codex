@@ -1,6 +1,6 @@
-import computability.vpvnp.LiveEvaluatorAdviceDistribution
-import computability.vpvnp.LiveEvaluatorAdviceFrameReadback
-import computability.vpvnp.LiveEvaluatorAdvicePackStage
+import Computability.VPVNP.LiveEvaluatorAdviceDistribution
+import Computability.VPVNP.LiveEvaluatorAdviceFrameReadback
+import Computability.VPVNP.LiveEvaluatorAdvicePackStage
 
 /-!
 # Preparing the evaluator's advice banks in physical memory

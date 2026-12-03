@@ -1,5 +1,5 @@
 import Mathlib
-import probability.subsphere.mixture.Latitude
+import Probability.Subsphere.Mixture.Latitude
 
 namespace OAI
 

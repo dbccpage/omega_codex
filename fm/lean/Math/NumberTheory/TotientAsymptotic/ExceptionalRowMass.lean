@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.DyadicCoordinateRow
-import number_theory.totient_asymptotic.FiniteDyadicPowerMass
+import NumberTheory.TotientAsymptotic.DyadicCoordinateRow
+import NumberTheory.TotientAsymptotic.FiniteDyadicPowerMass
 
 namespace OAI
 

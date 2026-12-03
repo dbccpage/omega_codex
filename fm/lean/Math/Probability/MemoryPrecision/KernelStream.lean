@@ -1,8 +1,8 @@
 import Mathlib
-import probability.gaussian_regression.Main
-import probability.memory_precision.KernelEllipsoid
-import probability.memory_precision.StreamArithmetic
-import probability.memory_precision.StreamZero
+import Probability.GaussianRegression.Main
+import Probability.MemoryPrecision.KernelEllipsoid
+import Probability.MemoryPrecision.StreamArithmetic
+import Probability.MemoryPrecision.StreamZero
 
 namespace OAI
 

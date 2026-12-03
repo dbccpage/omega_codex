@@ -1,6 +1,6 @@
-import computability.near_square_root.PhysicalWalshCompile
-import computability.near_square_root.KernelPassComputableEncode
-import computability.near_square_root.KernelPassComputableRelation
+import Computability.NearSquareRoot.PhysicalWalshCompile
+import Computability.NearSquareRoot.KernelPassComputableEncode
+import Computability.NearSquareRoot.KernelPassComputableRelation
 
 /-! # Correctness of the exact command emitted by the prefix compiler -/
 

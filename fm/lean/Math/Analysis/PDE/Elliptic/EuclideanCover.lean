@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.CubeGeometry
+import Analysis.PDE.Elliptic.CubeGeometry
 
 open Set BoxIntegral _root_.MeasureTheory
 open scoped ENNReal

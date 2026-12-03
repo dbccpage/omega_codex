@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite.GradedOverPushforward
-import algebraic_geometry.divisors.line_bundles.finite.CycleClassZero
-import algebraic_geometry.divisors.line_bundles.scheme.GradedAbsoluteClass
+import AlgebraicGeometry.Divisors.LineBundles.Finite.GradedOverPushforward
+import AlgebraicGeometry.Divisors.LineBundles.Finite.CycleClassZero
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedAbsoluteClass
 
 /-! # Graded Class Zero -/
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingErrorBound
-import number_theory.joint_dickman.probability.SingularSeriesMoments
+import NumberTheory.JointDickman.Counting.CountingErrorBound
+import NumberTheory.JointDickman.Probability.SingularSeriesMoments
 
 namespace OAI
 

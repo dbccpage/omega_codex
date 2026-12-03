@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.conductivity.flux.WeakFluxClassicalC1
-import analysis.conductivity.geometry.TorusTraceFiniteEnd
-import analysis.conductivity.geometry.TorusAffineField
-import analysis.conductivity.sobolev.AxialExtension
-import analysis.conductivity.variational.WeakPairOverlap
+import Analysis.Conductivity.Flux.WeakFluxClassicalC1
+import Analysis.Conductivity.Geometry.TorusTraceFiniteEnd
+import Analysis.Conductivity.Geometry.TorusAffineField
+import Analysis.Conductivity.Sobolev.AxialExtension
+import Analysis.Conductivity.Variational.WeakPairOverlap
 
 namespace OAI
 

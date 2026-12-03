@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.ShortConvolutionExpansion
-import number_theory.cubic_moment.estimates.PrimaryWeightedConvolution
+import NumberTheory.CubicMoment.Estimates.ShortConvolutionExpansion
+import NumberTheory.CubicMoment.Estimates.PrimaryWeightedConvolution
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszCountMonotone
+import NumberTheory.TwoPoint.Halasz.HalaszCountMonotone
 import Mathlib.NumberTheory.Chebyshev
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 

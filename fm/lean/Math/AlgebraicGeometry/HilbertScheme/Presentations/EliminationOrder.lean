@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.WeightedOrder
+import AlgebraicGeometry.HilbertScheme.Presentations.WeightedOrder
 import Mathlib.Algebra.MvPolynomial.Supported
 
 /-! # Elimination Order -/

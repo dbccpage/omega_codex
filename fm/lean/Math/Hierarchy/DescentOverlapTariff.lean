@@ -1,5 +1,5 @@
-import hierarchy.DescentOverlapRAM
-import hierarchy.DescentOverlapCount
+import Hierarchy.DescentOverlapRAM
+import Hierarchy.DescentOverlapCount
 
 namespace OAI
 /-! # The installed cost of an arbitrary-width packed handoff -/

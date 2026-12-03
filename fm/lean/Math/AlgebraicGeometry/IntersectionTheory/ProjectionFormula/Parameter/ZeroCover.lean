@@ -1,8 +1,8 @@
-import algebraic_geometry.intersection_theory.projection_formula.parameter.LocalMap
-import algebraic_geometry.intersection_theory.projection_formula.local.IntegralModelLift
-import algebraic_geometry.intersection_theory.projection_formula.PositiveOrder
-import algebraic_geometry.intersection_theory.projection_formula.ModelImage
-import algebraic_geometry.intersection_theory.projection_formula.FunctionDivisor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Parameter.LocalMap
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Local.IntegralModelLift
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.PositiveOrder
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.ModelImage
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.FunctionDivisor
 
 /-! # Zero Cover -/
 

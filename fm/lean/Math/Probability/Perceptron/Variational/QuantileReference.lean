@@ -1,8 +1,8 @@
 import Mathlib
-import probability.perceptron.cavity.FreshGGLogUniqueness
-import probability.perceptron.control.LabelProfileControl
-import probability.perceptron.variational.LabelProfileReferenceFull
-import probability.perceptron.control.QuantileControlTail
+import Probability.Perceptron.Cavity.FreshGGLogUniqueness
+import Probability.Perceptron.Control.LabelProfileControl
+import Probability.Perceptron.Variational.LabelProfileReferenceFull
+import Probability.Perceptron.Control.QuantileControlTail
 
 namespace OAI
 

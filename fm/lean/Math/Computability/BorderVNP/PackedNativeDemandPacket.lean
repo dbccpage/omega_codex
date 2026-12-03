@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedNativeDemandLabels
-import computability.border_vnp.DiagonalFixedCube
+import Computability.BorderVNP.PackedNativeDemandLabels
+import Computability.BorderVNP.DiagonalFixedCube
 
 /-! # The signed physical packet for the numbered cell and cable directories -/
 

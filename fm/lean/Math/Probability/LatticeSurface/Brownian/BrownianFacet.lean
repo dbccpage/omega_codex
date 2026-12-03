@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.brownian.BrownianVector
-import probability.lattice_surface.skorokhod.SkorokhodFacet
+import Probability.LatticeSurface.Brownian.BrownianVector
+import Probability.LatticeSurface.Skorokhod.SkorokhodFacet
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.metric_entropy.SymmetricForms
+import Analysis.MetricEntropy.SymmetricForms
 import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.BigOperators
 

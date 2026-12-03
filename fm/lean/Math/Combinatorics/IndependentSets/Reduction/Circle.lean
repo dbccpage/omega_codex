@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.reduction.DyadicPrecision
-import combinatorics.independent_sets.reduction.PairEnergy
+import Combinatorics.IndependentSets.Reduction.DyadicPrecision
+import Combinatorics.IndependentSets.Reduction.PairEnergy
 
 namespace OAI
 

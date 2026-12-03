@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.PreparedNodeReadyBase
-import algorithms.subexponential_sat.sqrt_log.LeafProgramQueryPreparationState
-import algorithms.subexponential_sat.sqrt_log.LeafHeadSetupProgramNativeQuery
-import algorithms.subexponential_sat.sqrt_log.PackingCallerProgramOutput
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.PreparedNodeReadyBase
+import Algorithms.SubexponentialSAT.SqrtLog.LeafProgramQueryPreparationState
+import Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramNativeQuery
+import Algorithms.SubexponentialSAT.SqrtLog.PackingCallerProgramOutput
 
 namespace OAI.Algorithms
 

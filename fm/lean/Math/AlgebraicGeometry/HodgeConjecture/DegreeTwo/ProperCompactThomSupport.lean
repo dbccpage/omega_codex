@@ -1,7 +1,7 @@
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomCupSupport
-import algebraic_geometry.hodge_conjecture.degree_two.CompactThomZero
-import algebraic_geometry.hodge_conjecture.degree_two.LocalSupportNaturality
-import algebraic_topology.de_rham.comparison.GeometricCycleTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomCupSupport
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactThomZero
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalSupportNaturality
+import AlgebraicTopology.DeRham.Comparison.GeometricCycleTrace
 
 /-! # Proper Compact Thom Support -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ClosedFppfCovers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ClosedFppfCovers
 import Mathlib.CategoryTheory.Sites.LocallyBijective
 
 /-! # Closed Sheafification -/

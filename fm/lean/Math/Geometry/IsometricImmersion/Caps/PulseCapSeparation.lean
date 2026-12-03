@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.pulses.PulseFlowDistance
-import geometry.isometric_immersion.pulses.PulseNeighborhood
-import geometry.isometric_immersion.metrics.MetricLocality
+import Geometry.IsometricImmersion.Pulses.PulseFlowDistance
+import Geometry.IsometricImmersion.Pulses.PulseNeighborhood
+import Geometry.IsometricImmersion.Metrics.MetricLocality
 
 namespace OAI
 

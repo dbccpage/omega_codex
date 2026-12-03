@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedPermutationSweepKernel
-import computability.near_square_root.SynchronizedPermutationSweepGeometryRow
+import Computability.NearSquareRoot.SynchronizedPermutationSweepKernel
+import Computability.NearSquareRoot.SynchronizedPermutationSweepGeometryRow
 
 /-! # Completing the permutation branch from its native batched switch command -/
 

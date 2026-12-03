@@ -1,6 +1,6 @@
-import measure_theory.falconer.graphs.PolicyGraphStep
-import measure_theory.falconer.estimates.PolicyFarStep
-import measure_theory.falconer.recursion.BranchExponentAlgebra
+import MeasureTheory.Falconer.Graphs.PolicyGraphStep
+import MeasureTheory.Falconer.Estimates.PolicyFarStep
+import MeasureTheory.Falconer.Recursion.BranchExponentAlgebra
 
 namespace OAI
 

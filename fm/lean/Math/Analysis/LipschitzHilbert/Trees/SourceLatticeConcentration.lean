@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceScaledTopGood
-import analysis.lipschitz_hilbert.trees.SourceLatticeRawData
+import Analysis.LipschitzHilbert.Trees.SourceScaledTopGood
+import Analysis.LipschitzHilbert.Trees.SourceLatticeRawData
 
 namespace OAI
 

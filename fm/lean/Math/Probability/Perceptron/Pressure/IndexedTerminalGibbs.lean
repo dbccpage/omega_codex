@@ -1,7 +1,7 @@
 import Mathlib
-import probability.perceptron.variational.IndexedLeafTotal
-import probability.perceptron.variational.IntegrableGibbs
-import probability.perceptron.variational.IndexedPathCorrelation
+import Probability.Perceptron.Variational.IndexedLeafTotal
+import Probability.Perceptron.Variational.IntegrableGibbs
+import Probability.Perceptron.Variational.IndexedPathCorrelation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.kervaire.IncidenceTangent
+import GroupTheory.Kervaire.IncidenceTangent
 
 namespace OAI
 

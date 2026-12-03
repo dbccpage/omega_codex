@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.normalized_product.Transitions
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.NormalizedProduct.Transitions
 
 /-! # Restriction Square -/
 

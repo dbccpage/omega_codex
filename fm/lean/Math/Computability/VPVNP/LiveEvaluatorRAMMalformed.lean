@@ -1,7 +1,7 @@
-import computability.vpvnp.LiveEvaluatorNativeGroup
-import computability.vpvnp.LiveEvaluatorRawCells
-import computability.vpvnp.LiveEvaluatorRawPrepare
-import computability.vpvnp.LiveEvaluatorRAMSegmentCost
+import Computability.VPVNP.LiveEvaluatorNativeGroup
+import Computability.VPVNP.LiveEvaluatorRawCells
+import Computability.VPVNP.LiveEvaluatorRawPrepare
+import Computability.VPVNP.LiveEvaluatorRAMSegmentCost
 
 /-!
 # Native evaluator-group counts on arbitrary configuration words

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.SheafActions
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsPerfectKernel
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.SheafActions
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsPerfectKernel
 
 /-! # Points Sheaf Kernel -/
 

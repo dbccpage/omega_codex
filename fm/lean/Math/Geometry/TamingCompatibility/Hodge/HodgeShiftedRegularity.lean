@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.LinearUniform
-import geometry.taming_compatibility.hodge.HodgeScalarSquare
+import Geometry.TamingCompatibility.DifferentialForms.LinearUniform
+import Geometry.TamingCompatibility.Hodge.HodgeScalarSquare
 
 namespace OAI
 

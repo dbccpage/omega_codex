@@ -1,4 +1,4 @@
-import combinatorics.second_neighborhood.GenericRankColumns
+import Combinatorics.SecondNeighborhood.GenericRankColumns
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OpenNormal
-import algebraic_geometry.hodge_conjecture.degree_two.ChartCupNaturality
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenNormal
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ChartCupNaturality
 
 /-! # Normal Residue Chart Naturality -/
 

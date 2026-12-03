@@ -1,4 +1,4 @@
-import representation_theory.theta.PoissonAutomorphyNormalizationData
+import RepresentationTheory.Theta.PoissonAutomorphyNormalizationData
 import Mathlib.Analysis.Fourier.AddCircleMulti
 
 /-! # Real Fourier -/

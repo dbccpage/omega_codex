@@ -1,7 +1,7 @@
 import Mathlib.Analysis.Calculus.MeanValue
-import geometry.nodal_sets.elliptic.NeighborhoodJetBound
-import geometry.nodal_sets.waves.LatticeGaussianSmallBall
-import geometry.nodal_sets.waves.SeededLatticeFieldBounds
+import Geometry.NodalSets.Elliptic.NeighborhoodJetBound
+import Geometry.NodalSets.Waves.LatticeGaussianSmallBall
+import Geometry.NodalSets.Waves.SeededLatticeFieldBounds
 
 namespace OAI
 

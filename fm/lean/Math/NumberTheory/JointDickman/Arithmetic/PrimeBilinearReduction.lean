@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.probability.GeometricSquareKernel
-import number_theory.joint_dickman.arithmetic.PrimePairCorrelations
-import number_theory.joint_dickman.amplification.ChebyshevDischarge
+import NumberTheory.JointDickman.Probability.GeometricSquareKernel
+import NumberTheory.JointDickman.Arithmetic.PrimePairCorrelations
+import NumberTheory.JointDickman.Amplification.ChebyshevDischarge
 
 namespace OAI
 

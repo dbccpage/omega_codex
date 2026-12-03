@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.variational.PhysicalRepresentativeGluing
+import Analysis.Conductivity.Variational.PhysicalRepresentativeGluing
 
 namespace OAI
 

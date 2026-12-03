@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.equations.CubicEnvelopeMean
-import probability.sk_value.gaussian.ShiftedBrownianCoordinates
+import Probability.SKValue.Equations.CubicEnvelopeMean
+import Probability.SKValue.Gaussian.ShiftedBrownianCoordinates
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.determinantal.QuotientFields
+import Algebra.Determinantal.QuotientFields
 
 namespace OAI
 

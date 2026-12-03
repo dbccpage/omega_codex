@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.FreePropagation
-import analysis.commutator.FreeRepeatedWords
+import Analysis.Commutator.FreePropagation
+import Analysis.Commutator.FreeRepeatedWords
 
 namespace OAI
 

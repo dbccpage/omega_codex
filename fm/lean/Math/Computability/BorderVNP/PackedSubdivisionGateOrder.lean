@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSubdivisionGateActive
+import Computability.BorderVNP.PackedSubdivisionGateActive
 
 /-! # Physical row order of original endpoint copies and inserted equality relays -/
 

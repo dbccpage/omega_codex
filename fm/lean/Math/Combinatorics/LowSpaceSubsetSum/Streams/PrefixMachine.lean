@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.streams.ParentPrefixSearch
-import combinatorics.low_space_subset_sum.search.Watchdog
+import Combinatorics.LowSpaceSubsetSum.Streams.ParentPrefixSearch
+import Combinatorics.LowSpaceSubsetSum.Search.Watchdog
 
 namespace OAI
 

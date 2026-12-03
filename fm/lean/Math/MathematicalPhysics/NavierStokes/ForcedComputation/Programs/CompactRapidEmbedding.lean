@@ -1,4 +1,4 @@
-import mathematical_physics.rapid_forcing.Support
+import MathematicalPhysics.RapidForcing.Support
 
 namespace OAI
 

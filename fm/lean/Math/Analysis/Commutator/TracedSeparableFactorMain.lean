@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.NormalGNSSeparable
-import analysis.commutator.NormalTracedFactorMain
+import Analysis.Commutator.NormalGNSSeparable
+import Analysis.Commutator.NormalTracedFactorMain
 
 namespace OAI
 

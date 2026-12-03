@@ -1,7 +1,7 @@
-import algebraic_geometry.picard.theta_construction.IntrinsicConnection
-import algebraic_geometry.picard.theta_construction.ConnectionPullbackChange
-import analysis.differential_forms.manifold.IntrinsicOpenEquivalence
-import algebraic_geometry.complex_multiplication.hodge_comparison.ConnectionTransgression
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicConnection
+import AlgebraicGeometry.Picard.ThetaConstruction.ConnectionPullbackChange
+import Analysis.DifferentialForms.Manifold.IntrinsicOpenEquivalence
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.ConnectionTransgression
 
 /-! # Connection Theta Cech -/
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.IntegralHyperplaneCorrection
+import Combinatorics.Progressions.Estimates.IntegralHyperplaneCorrection
 
 namespace OAI
 

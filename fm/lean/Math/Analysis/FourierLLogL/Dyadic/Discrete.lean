@@ -1,5 +1,5 @@
-import analysis.fourier_l_log_l.dyadic.Grid
-import analysis.fourier_l_log_l.finite.Complex
+import Analysis.FourierLLogL.Dyadic.Grid
+import Analysis.FourierLLogL.Finite.Complex
 
 /-! # Cyclic grid, characters and averaged Fourier coefficients -/
 open Function Set Filter

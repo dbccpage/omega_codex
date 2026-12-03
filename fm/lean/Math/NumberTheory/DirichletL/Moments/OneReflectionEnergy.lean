@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ReflectedUniformPair
-import number_theory.dirichlet_l.moments.TwistedReflection
+import NumberTheory.DirichletL.Moments.ReflectedUniformPair
+import NumberTheory.DirichletL.Moments.TwistedReflection
 
 namespace OAI
 

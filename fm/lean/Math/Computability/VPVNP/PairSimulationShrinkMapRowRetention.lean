@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationShrinkGatherSource
-import computability.vpvnp.PairTraversalResidentHandoff
+import Computability.VPVNP.PairSimulationShrinkGatherSource
+import Computability.VPVNP.PairTraversalResidentHandoff
 
 /-!
 # Retaining the shrinking map row on a chronological branch

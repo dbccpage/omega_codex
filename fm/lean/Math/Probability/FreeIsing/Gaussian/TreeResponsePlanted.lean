@@ -1,5 +1,5 @@
-import probability.free_ising.gaussian.TreeResponseMixture
-import probability.free_ising.posterior.PlantedSymmetry
+import Probability.FreeIsing.Gaussian.TreeResponseMixture
+import Probability.FreeIsing.Posterior.PlantedSymmetry
 
 namespace OAI
 

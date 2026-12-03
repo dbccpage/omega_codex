@@ -1,5 +1,5 @@
-import analysis.circle_domains.rigidity.ActualAxialSlice
-import analysis.circle_domains.topology.CompactRelationCoordinateTest
+import Analysis.CircleDomains.Rigidity.ActualAxialSlice
+import Analysis.CircleDomains.Topology.CompactRelationCoordinateTest
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.poincare.VerticalUnits
-import algebraic_geometry.abelian_scheme.isogeny_quotient.FiberPointEquality
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Poincare.VerticalUnits
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FiberPointEquality
 
 /-! # Unit Frame Targets -/
 

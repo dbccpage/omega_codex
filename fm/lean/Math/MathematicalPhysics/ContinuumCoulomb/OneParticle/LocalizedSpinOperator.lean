@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.one_particle.LocalizedTensorResidual
-import mathematical_physics.continuum_coulomb.one_particle.OneElectronComplexLaplacian
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.LocalizedTensorResidual
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.OneElectronComplexLaplacian
 
 namespace OAI
 

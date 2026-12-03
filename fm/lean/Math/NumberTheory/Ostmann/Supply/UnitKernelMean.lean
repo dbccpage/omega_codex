@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.ContractionConstants
-import number_theory.ostmann.supply.KernelMoments
+import NumberTheory.Ostmann.Supply.ContractionConstants
+import NumberTheory.Ostmann.Supply.KernelMoments
 
 namespace OAI
 

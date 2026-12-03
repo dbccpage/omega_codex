@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.cost_geometry.StrictDividedAction
-import analysis.biholder_transport.regularity.FiniteNonnegativeWeightPos
+import Analysis.BiholderTransport.CostGeometry.StrictDividedAction
+import Analysis.BiholderTransport.Regularity.FiniteNonnegativeWeightPos
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningCaseIData
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningComparison
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningCaseIData
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningComparison
 
 namespace OAI
 

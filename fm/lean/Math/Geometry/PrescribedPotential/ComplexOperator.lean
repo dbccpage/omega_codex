@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.GlobalPartition
-import geometry.prescribed_potential.GlobalOperator
+import Geometry.PrescribedPotential.GlobalPartition
+import Geometry.PrescribedPotential.GlobalOperator
 
 namespace OAI
 

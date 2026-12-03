@@ -1,4 +1,4 @@
-import number_theory.power_free.SelectedPrimes
+import NumberTheory.PowerFree.SelectedPrimes
 
 namespace OAI
 

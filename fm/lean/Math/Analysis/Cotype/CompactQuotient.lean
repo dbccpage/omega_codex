@@ -1,4 +1,4 @@
-import analysis.cotype.WeightedCompact
+import Analysis.Cotype.WeightedCompact
 import Mathlib.Analysis.Normed.Group.Quotient
 import Mathlib.Topology.Algebra.Module.ContinuousLinearMap.Quotient
 

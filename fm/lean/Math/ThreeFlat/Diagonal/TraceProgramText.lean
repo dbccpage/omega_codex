@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceWordTests
-import three_flat.ram.ProgramEncoding
+import ThreeFlat.Diagonal.TraceWordTests
+import ThreeFlat.RAM.ProgramEncoding
 
 namespace OAI
 /-! # Program text coordinates and word equality tests -/

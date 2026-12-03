@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.counting.CountingEnergyBound
-import number_theory.joint_dickman.amplification.PrefixFromIntervals
+import NumberTheory.JointDickman.Counting.CountingEnergyBound
+import NumberTheory.JointDickman.Amplification.PrefixFromIntervals
 
 namespace OAI
 

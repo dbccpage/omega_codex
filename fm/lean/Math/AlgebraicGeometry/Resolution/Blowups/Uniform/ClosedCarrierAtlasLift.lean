@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.uniform.ClosedCarrierPointedLift
-import algebraic_geometry.resolution.blowups.uniform.CenterAtlasGluing
-import algebraic_geometry.resolution.blowups.IntrinsicNormalOpenRefinement
-import algebraic_geometry.resolution.blowups.global.MixedCenterSupportCharts
+import AlgebraicGeometry.Resolution.Blowups.Uniform.ClosedCarrierPointedLift
+import AlgebraicGeometry.Resolution.Blowups.Uniform.CenterAtlasGluing
+import AlgebraicGeometry.Resolution.Blowups.IntrinsicNormalOpenRefinement
+import AlgebraicGeometry.Resolution.Blowups.Global.MixedCenterSupportCharts
 
 /-! # Closed Carrier Atlas Lift -/
 

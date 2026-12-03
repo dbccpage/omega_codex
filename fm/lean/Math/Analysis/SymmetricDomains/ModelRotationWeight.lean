@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.FlatWeightedEuler
-import analysis.symmetric_domains.AnalyticSecondJetCoordinates
+import Analysis.SymmetricDomains.FlatWeightedEuler
+import Analysis.SymmetricDomains.AnalyticSecondJetCoordinates
 
 namespace OAI
 

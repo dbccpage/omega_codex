@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.section.ConormalDerivations
+import AlgebraicGeometry.PELModuli.IntegralModel.Section.ConormalDerivations
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-! # Conormal Eigenquotient -/

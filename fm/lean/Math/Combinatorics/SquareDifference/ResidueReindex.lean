@@ -1,4 +1,4 @@
-import combinatorics.square_difference.SelectedPair
+import Combinatorics.SquareDifference.SelectedPair
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionScheme
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionScheme
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Isogeny Kernel Scheme -/

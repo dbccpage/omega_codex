@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.coordinate.LocalRingPullbackConstants
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.GlobalFunctionsLocalCriterion
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Coordinate.LocalRingPullbackConstants
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.GlobalFunctionsLocalCriterion
 
 /-! # Universal Constants -/
 

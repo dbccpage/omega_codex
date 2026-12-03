@@ -1,4 +1,4 @@
-import analysis.markov_type.OrbitDisplacement
+import Analysis.MarkovType.OrbitDisplacement
 import Mathlib.Data.Int.Interval
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Analysis.SpecificLimits.Basic

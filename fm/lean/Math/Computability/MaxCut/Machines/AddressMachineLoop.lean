@@ -1,8 +1,8 @@
 import Mathlib
-import computability.max_cut.encoding.TableKeysAddressGame
-import computability.max_cut.machines.MachineSingleOrbitProgram
-import computability.max_cut.machines.AddressMachineInitial
-import computability.max_cut.games.OccurrenceTupleOrder
+import Computability.MaxCut.Encoding.TableKeysAddressGame
+import Computability.MaxCut.Machines.MachineSingleOrbitProgram
+import Computability.MaxCut.Machines.AddressMachineInitial
+import Computability.MaxCut.Games.OccurrenceTupleOrder
 
 namespace OAI
 

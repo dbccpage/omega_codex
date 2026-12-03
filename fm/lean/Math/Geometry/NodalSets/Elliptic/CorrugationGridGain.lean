@@ -1,7 +1,7 @@
-import geometry.nodal_sets.elliptic.CorrugationCellGain
-import geometry.nodal_sets.elliptic.CorrugationClosedCubeLocality
-import geometry.nodal_sets.elliptic.CorrugationCubeIntegral
-import geometry.nodal_sets.elliptic.CorrugationGridProperties
+import Geometry.NodalSets.Elliptic.CorrugationCellGain
+import Geometry.NodalSets.Elliptic.CorrugationClosedCubeLocality
+import Geometry.NodalSets.Elliptic.CorrugationCubeIntegral
+import Geometry.NodalSets.Elliptic.CorrugationGridProperties
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import analysis.circle_domains.topology.SphereLevels
-import analysis.circle_domains.probability.PhysicalOccupationCode
-import analysis.circle_domains.probability.CodePathLaws
-import analysis.circle_domains.probability.CodeLawMeasures
+import Analysis.CircleDomains.Topology.SphereLevels
+import Analysis.CircleDomains.Probability.PhysicalOccupationCode
+import Analysis.CircleDomains.Probability.CodePathLaws
+import Analysis.CircleDomains.Probability.CodeLawMeasures
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.central_action.Descent
-import algebraic_geometry.abelian_scheme.tate_comparison.PELIsogenies
+import AlgebraicGeometry.AbelianScheme.CentralAction.Descent
+import AlgebraicGeometry.AbelianScheme.TateComparison.PELIsogenies
 import Mathlib.AlgebraicGeometry.Sites.Fpqc
 
 /-! # Quotient -/

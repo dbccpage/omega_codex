@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.vlasov_maxwell.population.RepresentativeClosedBinSourceIndices
+import Analysis.VlasovMaxwell.Population.RepresentativeClosedBinSourceIndices
 
 namespace OAI
 

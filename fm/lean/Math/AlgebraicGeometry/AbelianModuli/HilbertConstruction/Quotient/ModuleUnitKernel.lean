@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.quotient.ModuleDescent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quotient.ModuleDescent
 import Mathlib.RingTheory.Ideal.Quotient.Basic
 
 /-! # Module Unit Kernel -/

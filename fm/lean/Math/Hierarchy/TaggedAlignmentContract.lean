@@ -1,4 +1,4 @@
-import hierarchy.TaggedAlign
+import Hierarchy.TaggedAlign
 
 namespace OAI
 /-! # Contracting an aligned block with its padding

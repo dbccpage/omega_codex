@@ -1,8 +1,8 @@
-import computability.vpvnp.PairVirtualRootBudget
-import computability.vpvnp.PairShrinkSelectedOccurrence
-import computability.vpvnp.PairShrinkPackedCapacity
-import computability.vpvnp.PairShrinkPreparedCall
-import computability.vpvnp.PairShrinkCallABI
+import Computability.VPVNP.PairVirtualRootBudget
+import Computability.VPVNP.PairShrinkSelectedOccurrence
+import Computability.VPVNP.PairShrinkPackedCapacity
+import Computability.VPVNP.PairShrinkPreparedCall
+import Computability.VPVNP.PairShrinkCallABI
 
 /-! # Private hidden-field capacity at a decoded shrinking site of the virtual pair -/
 

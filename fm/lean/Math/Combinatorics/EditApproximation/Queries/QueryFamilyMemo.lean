@@ -1,9 +1,9 @@
-import combinatorics.edit_approximation.queries.QueryChargedFamily
-import combinatorics.edit_approximation.binary.BitSourceRanked
-import combinatorics.edit_approximation.binary.BitRankedNormalize
-import combinatorics.edit_approximation.refinement.PhysicalRequestGrid
-import combinatorics.edit_approximation.refinement.PhysicalFamilyProgram
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryChargedFamily
+import Combinatorics.EditApproximation.Binary.BitSourceRanked
+import Combinatorics.EditApproximation.Binary.BitRankedNormalize
+import Combinatorics.EditApproximation.Refinement.PhysicalRequestGrid
+import Combinatorics.EditApproximation.Refinement.PhysicalFamilyProgram
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.circle_domains.uniformization.TrackedTestLimits
-import analysis.circle_domains.sobolev.SphericalGradientEnergyNorm
+import Analysis.CircleDomains.Uniformization.TrackedTestLimits
+import Analysis.CircleDomains.Sobolev.SphericalGradientEnergyNorm
 
 namespace OAI
 

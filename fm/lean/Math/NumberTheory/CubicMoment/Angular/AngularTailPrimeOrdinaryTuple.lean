@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.TailPrimeOrdinaryTuple
-import number_theory.cubic_moment.angular.AngularTailPrimeOrdinaryBounds
+import NumberTheory.CubicMoment.Estimates.TailPrimeOrdinaryTuple
+import NumberTheory.CubicMoment.Angular.AngularTailPrimeOrdinaryBounds
 
 namespace OAI
 

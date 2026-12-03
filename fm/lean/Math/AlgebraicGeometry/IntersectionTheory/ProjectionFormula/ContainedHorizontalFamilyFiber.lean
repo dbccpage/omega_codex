@@ -1,7 +1,7 @@
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyGrading
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFiberClosedRestriction
-import algebraic_geometry.intersection_theory.projection_formula.HorizontalFamilyFiber
-import algebraic_geometry.intersection_theory.projection_formula.projective.FamilyRegularity
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyGrading
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFiberClosedRestriction
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HorizontalFamilyFiber
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Projective.FamilyRegularity
 
 /-! # Contained Horizontal Family Fiber -/
 

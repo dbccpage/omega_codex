@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.EmbeddedLinearGroup
-import algebraic_geometry.abelian_moduli.reference_family.hermitian.IsometryEmbedding
-import geometry.complex_ball.PrescribedSignsB
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.EmbeddedLinearGroup
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Hermitian.IsometryEmbedding
+import Geometry.ComplexBall.PrescribedSignsB
 
 /-! # Embedded Bilinear Isometry -/
 

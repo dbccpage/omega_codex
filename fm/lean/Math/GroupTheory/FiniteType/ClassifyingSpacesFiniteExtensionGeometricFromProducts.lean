@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.FiniteIndexRegular
+import GroupTheory.FiniteType.FiniteIndexRegular
 
 namespace OAI
 

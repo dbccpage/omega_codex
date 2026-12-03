@@ -1,5 +1,5 @@
-import hierarchy.DescentResetControlRegisterRun
-import hierarchy.DescentResetQuantityFunded
+import Hierarchy.DescentResetControlRegisterRun
+import Hierarchy.DescentResetQuantityFunded
 
 namespace OAI
 /-! The control quantities and the following native scalar activation dictionary

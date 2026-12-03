@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.CentralVectorMatrixLimit
+import Analysis.KadisonKastler.CentralVectorMatrixLimit
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

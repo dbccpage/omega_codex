@@ -1,7 +1,7 @@
-import number_theory.pi_exponent.geometry.CurveContactSum
-import number_theory.pi_exponent.geometry.CurveGlobalCoordinateOrder
-import number_theory.pi_exponent.geometry.WeightedProjectiveLineBundle
-import number_theory.pi_exponent.polynomials.WeightedMonomialFamilyLattice
+import NumberTheory.PiExponent.Geometry.CurveContactSum
+import NumberTheory.PiExponent.Geometry.CurveGlobalCoordinateOrder
+import NumberTheory.PiExponent.Geometry.WeightedProjectiveLineBundle
+import NumberTheory.PiExponent.Polynomials.WeightedMonomialFamilyLattice
 
 namespace OAI
 

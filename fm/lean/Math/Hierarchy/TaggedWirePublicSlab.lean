@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnShelf
-import hierarchy.TaggedWireRoleProgram
+import Hierarchy.TaggedWireTurnShelf
+import Hierarchy.TaggedWireRoleProgram
 
 namespace OAI
 /-! # Fixed physical role-and-lane placement on the two-word barrel input -/

@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.SmallBRadialForm
-import number_theory.cubic_moment.estimates.HeightPoissonAnnulus
+import NumberTheory.CubicMoment.Estimates.SmallBRadialForm
+import NumberTheory.CubicMoment.Estimates.HeightPoissonAnnulus
 
 namespace OAI
 

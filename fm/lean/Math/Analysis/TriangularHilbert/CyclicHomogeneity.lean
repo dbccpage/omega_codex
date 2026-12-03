@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.CyclicMaxMoment
+import Analysis.TriangularHilbert.CyclicMaxMoment
 
 namespace OAI
 

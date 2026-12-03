@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.PositiveWordBins
+import NumberTheory.Ostmann.Construction.PositiveWordBins
 
 namespace OAI
 

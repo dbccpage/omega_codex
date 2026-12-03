@@ -1,4 +1,4 @@
-import algebraic_geometry.character_varieties.cutting.AtomicFrames
+import AlgebraicGeometry.CharacterVarieties.Cutting.AtomicFrames
 
 namespace OAI
 

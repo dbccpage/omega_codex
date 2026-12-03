@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.SmallQuotientLevel
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.IntegralSourceAssemblyLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.SmallQuotientLevel
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.IntegralSourceAssemblyLevel
 
 /-! # Integral Coefficient Level -/
 

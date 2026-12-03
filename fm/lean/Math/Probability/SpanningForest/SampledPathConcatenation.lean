@@ -1,5 +1,5 @@
-import probability.spanning_forest.SampledUnitPath
-import probability.spanning_forest.PathConcatenation
+import Probability.SpanningForest.SampledUnitPath
+import Probability.SpanningForest.PathConcatenation
 
 namespace OAI
 

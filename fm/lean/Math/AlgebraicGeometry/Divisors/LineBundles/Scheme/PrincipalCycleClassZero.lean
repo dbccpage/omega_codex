@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.scheme.NormalizedGradedPush
-import algebraic_geometry.divisors.line_bundles.scheme.GradedOpenClass
-import algebraic_geometry.divisors.line_bundles.scheme_normalization.Ambient
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.NormalizedGradedPush
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.GradedOpenClass
+import AlgebraicGeometry.Divisors.LineBundles.SchemeNormalization.Ambient
 
 /-! # Principal Cycle Class Zero -/
 

@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.NormCongruence
-import analysis.hyperbolic_cones.NormLimits
+import Analysis.HyperbolicCones.NormCongruence
+import Analysis.HyperbolicCones.NormLimits
 
 namespace OAI
 

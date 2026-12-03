@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.convexity.UniformEnvelope
+import Analysis.BiholderTransport.Convexity.UniformEnvelope
 
 namespace OAI
 

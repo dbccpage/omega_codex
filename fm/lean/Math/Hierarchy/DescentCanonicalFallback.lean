@@ -1,7 +1,7 @@
 import Mathlib.Data.List.OfFn
-import hierarchy.DescentRosterOrder
-import hierarchy.DescentInstalledHops
-import hierarchy.DescentRelativeContacts
+import Hierarchy.DescentRosterOrder
+import Hierarchy.DescentInstalledHops
+import Hierarchy.DescentRelativeContacts
 
 namespace OAI
 /-! # The complete common leaf roster used by every physical fallback tree -/

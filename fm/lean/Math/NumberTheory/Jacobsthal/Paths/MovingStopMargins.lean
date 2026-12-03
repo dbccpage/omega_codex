@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import number_theory.jacobsthal.sieve.LastPrimeModulusCount
+import NumberTheory.Jacobsthal.Sieve.LastPrimeModulusCount
 
 namespace OAI
 

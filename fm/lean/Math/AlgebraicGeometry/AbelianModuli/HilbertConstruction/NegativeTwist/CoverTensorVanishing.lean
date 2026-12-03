@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.negative_twist.TensorCechVanishing
-import algebraic_geometry.abelian_moduli.hilbert_construction.additive.FunctorZeroCoproducts
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.NegativeTwistCover
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.NegativeTwist.TensorCechVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Additive.FunctorZeroCoproducts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.NegativeTwistCover
 
 /-! # Cover Tensor Vanishing -/
 

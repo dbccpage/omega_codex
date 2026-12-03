@@ -1,5 +1,5 @@
-import algebraic_geometry.stable_coordinate.ZeroFiberTransport
-import algebraic_geometry.stable_coordinate.Presentation
+import AlgebraicGeometry.StableCoordinate.ZeroFiberTransport
+import AlgebraicGeometry.StableCoordinate.Presentation
 
 namespace OAI
 

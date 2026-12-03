@@ -1,7 +1,7 @@
-import hierarchy.GridEvaluatorHardware
-import hierarchy.TraceReceiverProgram
-import hierarchy.GridReceiverTickDirectory
-import computability.vpvnp.RAMClock
+import Hierarchy.GridEvaluatorHardware
+import Hierarchy.TraceReceiverProgram
+import Hierarchy.GridReceiverTickDirectory
+import Computability.VPVNP.RAMClock
 
 namespace OAI
 /-! # Hardware of the independent receiving computation -/

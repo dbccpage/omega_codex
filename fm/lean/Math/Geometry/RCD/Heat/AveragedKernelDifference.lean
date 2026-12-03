@@ -1,4 +1,4 @@
-import geometry.rcd.heat.HeatKernelDifferenceInput
+import Geometry.RCD.Heat.HeatKernelDifferenceInput
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.ActualDriftCoefficients
-import geometry.isometric_immersion.darboux.Drift
+import Geometry.IsometricImmersion.Darboux.ActualDriftCoefficients
+import Geometry.IsometricImmersion.Darboux.Drift
 import Mathlib.Analysis.Normed.Group.Bounded
 
 namespace OAI

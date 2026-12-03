@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.SurjectivityMinors
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine_projective.Charts
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.SurjectivityMinors
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AffineProjective.Charts
 
 /-! # Surjectivity Open -/
 

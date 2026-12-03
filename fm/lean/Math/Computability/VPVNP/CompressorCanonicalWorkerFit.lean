@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorSelectedTermWorker
-import computability.vpvnp.CursorDescriptorWords
+import Computability.VPVNP.CompressorSelectedTermWorker
+import Computability.VPVNP.CursorDescriptorWords
 
 /-!
 # Uniform word bounds for the canonical dense term-worker input

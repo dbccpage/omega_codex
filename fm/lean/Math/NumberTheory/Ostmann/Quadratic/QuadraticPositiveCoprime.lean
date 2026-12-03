@@ -1,5 +1,5 @@
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
-import number_theory.ostmann.quadratic.QuadraticUniformPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticUniformPoisson
 
 namespace OAI
 

@@ -1,8 +1,8 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.SeparatedCoarseAssembly
-import topology.coarse_assembly.IndexFamilyTransport
-import topology.coarse_assembly.ExplicitBoundaryRepresentative
-import topology.coarse_assembly.RipsReindex
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.SeparatedCoarseAssembly
+import Topology.CoarseAssembly.IndexFamilyTransport
+import Topology.CoarseAssembly.ExplicitBoundaryRepresentative
+import Topology.CoarseAssembly.RipsReindex
 
 namespace OAI
 

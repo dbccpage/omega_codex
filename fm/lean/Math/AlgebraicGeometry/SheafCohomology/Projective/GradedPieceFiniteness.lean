@@ -1,6 +1,6 @@
-import algebraic_geometry.hilbert_scheme.presentations.finite.GradedPolynomialModules
-import algebraic_geometry.hilbert_scheme.presentations.IntegerPolynomialGrading
-import algebraic_geometry.hilbert_scheme.presentations.graded.Exactness
+import AlgebraicGeometry.HilbertScheme.Presentations.Finite.GradedPolynomialModules
+import AlgebraicGeometry.HilbertScheme.Presentations.IntegerPolynomialGrading
+import AlgebraicGeometry.HilbertScheme.Presentations.Graded.Exactness
 import Mathlib.LinearAlgebra.Dimension.Finite
 
 /-! # Graded Piece Finiteness -/

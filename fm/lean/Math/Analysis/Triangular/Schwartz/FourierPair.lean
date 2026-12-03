@@ -1,6 +1,6 @@
-import analysis.triangular.schwartz.InputCLM
-import analysis.triangular.schwartz.FourierCLM
-import analysis.triangular.schwartz.Realness
+import Analysis.Triangular.Schwartz.InputCLM
+import Analysis.Triangular.Schwartz.FourierCLM
+import Analysis.Triangular.Schwartz.Realness
 
 namespace OAI
 

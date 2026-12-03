@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.AdjointExponentialConjugation
-import number_theory.arithmetic_groups.lattices.minkowski.LieLocalExponential
+import NumberTheory.ArithmeticGroups.Lattices.AdjointExponentialConjugation
+import NumberTheory.ArithmeticGroups.Lattices.Minkowski.LieLocalExponential
 
 /-! # Exponential Conjugation -/
 

@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.MajorTranslationJointLower
-import combinatorics.progressions.estimates.MajorTranslationPureFactorValues
-import combinatorics.progressions.estimates.WeightedTranslationRealPureFactors
-import combinatorics.progressions.polynomial.FormalPolynomialCorrectionStep
+import Combinatorics.Progressions.Estimates.MajorTranslationJointLower
+import Combinatorics.Progressions.Estimates.MajorTranslationPureFactorValues
+import Combinatorics.Progressions.Estimates.WeightedTranslationRealPureFactors
+import Combinatorics.Progressions.Polynomial.FormalPolynomialCorrectionStep
 
 namespace OAI
 

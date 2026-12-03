@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.LocalEnergyMap
-import geometry.rcd.coordinates.NormalizedPlanMeanEnergy
+import Geometry.RCD.Sobolev.LocalEnergyMap
+import Geometry.RCD.Coordinates.NormalizedPlanMeanEnergy
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.ram.Basic
+import Optimization.LinearProgramming.RAM.Basic
 import Mathlib.Data.Fin.Tuple.Basic
 
 /-! Scalar arithmetic expressions and their straight-line execution on the paper's RAM. -/

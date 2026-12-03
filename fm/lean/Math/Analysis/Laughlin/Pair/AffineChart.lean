@@ -1,5 +1,5 @@
-import analysis.laughlin.pair.SpinorCube
-import analysis.laughlin.spin.OrbitalExpansion
+import Analysis.Laughlin.Pair.SpinorCube
+import Analysis.Laughlin.Spin.OrbitalExpansion
 
 namespace OAI
 

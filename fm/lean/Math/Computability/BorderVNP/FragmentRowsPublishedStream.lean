@@ -1,6 +1,6 @@
-import computability.border_vnp.FragmentRows
-import computability.border_vnp.PackedCableColumns
-import computability.border_vnp.PackedDirectoryRowFields
+import Computability.BorderVNP.FragmentRows
+import Computability.BorderVNP.PackedCableColumns
+import Computability.BorderVNP.PackedDirectoryRowFields
 
 /-! # The public fragment scans consume the genuinely published seven-word rows -/
 

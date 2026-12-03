@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityPhysicalGibbsSplit
-import probability.invariant_ising.cavity.CavityFullCutoff
+import Probability.InvariantIsing.Cavity.CavityPhysicalGibbsSplit
+import Probability.InvariantIsing.Cavity.CavityFullCutoff
 
 namespace OAI
 

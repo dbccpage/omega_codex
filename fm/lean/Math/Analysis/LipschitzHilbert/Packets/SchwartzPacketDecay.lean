@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.PolynomialPacket
+import Analysis.LipschitzHilbert.Packets.PolynomialPacket
 import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
 
 namespace OAI

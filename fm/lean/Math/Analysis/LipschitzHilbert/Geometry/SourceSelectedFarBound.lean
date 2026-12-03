@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.geometry.SourceTreeFarEnergy
-import analysis.lipschitz_hilbert.trees.SourceTrimInteractions
-import analysis.lipschitz_hilbert.geometry.SourceSelectedInteractionPacking
-import analysis.lipschitz_hilbert.trees.SourceSelectedTopGeometry
+import Analysis.LipschitzHilbert.Geometry.SourceTreeFarEnergy
+import Analysis.LipschitzHilbert.Trees.SourceTrimInteractions
+import Analysis.LipschitzHilbert.Geometry.SourceSelectedInteractionPacking
+import Analysis.LipschitzHilbert.Trees.SourceSelectedTopGeometry
 
 namespace OAI
 

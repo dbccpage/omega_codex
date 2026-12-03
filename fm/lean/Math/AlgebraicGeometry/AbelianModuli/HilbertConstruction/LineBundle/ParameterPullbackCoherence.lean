@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ParameterLevelPointComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.GroupPullbackComposition
-import algebraic_geometry.abelian_moduli.hilbert_construction.pullback.Comparisons
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ParameterLevelPointComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GroupPullbackComposition
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Pullback.Comparisons
 
 /-! # Parameter Pullback Coherence -/
 

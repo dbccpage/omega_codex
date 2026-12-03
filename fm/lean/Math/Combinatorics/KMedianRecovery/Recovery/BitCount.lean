@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median_recovery.encoding.IndexedFiniteExperiment
-import combinatorics.k_median_recovery.geometry.Metric
-import combinatorics.k_median_recovery.recovery.Failure
-import combinatorics.k_median_recovery.encoding.RecoveryIndex
+import Combinatorics.KMedianRecovery.Encoding.IndexedFiniteExperiment
+import Combinatorics.KMedianRecovery.Geometry.Metric
+import Combinatorics.KMedianRecovery.Recovery.Failure
+import Combinatorics.KMedianRecovery.Encoding.RecoveryIndex
 
 namespace OAI
 

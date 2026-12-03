@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.PrimeRoutedCharged
-import linear_algebra.finite_fourier.PrimeRoutedFree
-import linear_algebra.finite_fourier.PrimeRoutedPadding
+import LinearAlgebra.FiniteFourier.PrimeRoutedCharged
+import LinearAlgebra.FiniteFourier.PrimeRoutedFree
+import LinearAlgebra.FiniteFourier.PrimeRoutedPadding
 
 /-! # Rectangle programs on the full routing-label bank
 

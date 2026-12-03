@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.signed_program.SignedProgramActionBits
-import linear_algebra.spectral_books.signed_program.SignedProgramHot
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramActionBits
+import LinearAlgebra.SpectralBooks.SignedProgram.SignedProgramHot
 
 /-! # Reading instruction fields for one transition
 

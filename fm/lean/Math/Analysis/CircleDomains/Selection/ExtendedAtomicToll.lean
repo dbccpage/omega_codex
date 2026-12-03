@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.CostPerturbation
+import Analysis.CircleDomains.Modulus.CostPerturbation
 
 namespace OAI
 

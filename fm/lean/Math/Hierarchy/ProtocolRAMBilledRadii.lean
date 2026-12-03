@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMCorePadded
-import hierarchy.ProtocolRAMStripPriceCode
-import hierarchy.ProtocolRAMCalendarStripPorts
+import Hierarchy.ProtocolRAMCorePadded
+import Hierarchy.ProtocolRAMStripPriceCode
+import Hierarchy.ProtocolRAMCalendarStripPorts
 
 namespace OAI
 /-! # The two price-bearing native radius indices of a genuine catalyst row -/

@@ -1,5 +1,5 @@
-import algebraic_topology.cohomology.singular.CubicalTriangulation
-import algebraic_topology.de_rham.comparison.CubicalDegeneracyOperators
+import AlgebraicTopology.Cohomology.Singular.CubicalTriangulation
+import AlgebraicTopology.DeRham.Comparison.CubicalDegeneracyOperators
 import Mathlib.AlgebraicTopology.SimplicialSet.Degenerate
 import Mathlib.LinearAlgebra.StdBasis
 

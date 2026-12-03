@@ -1,5 +1,5 @@
-import arithmetic_geometry.models.spreading_out.FieldComponentDescent
-import arithmetic_geometry.models.spreading_out.SplitComponentsBaseChange
+import ArithmeticGeometry.Models.SpreadingOut.FieldComponentDescent
+import ArithmeticGeometry.Models.SpreadingOut.SplitComponentsBaseChange
 
 /-! # Finite Field Components -/
 

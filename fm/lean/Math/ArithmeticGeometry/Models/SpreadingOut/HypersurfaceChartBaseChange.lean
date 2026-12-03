@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.spreading_out.RootScalarExtension
+import ArithmeticGeometry.Models.SpreadingOut.RootScalarExtension
 import Mathlib.RingTheory.Localization.BaseChange
 
 /-! # Hypersurface Chart Base Change -/

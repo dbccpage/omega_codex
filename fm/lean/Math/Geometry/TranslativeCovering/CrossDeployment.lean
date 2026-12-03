@@ -1,4 +1,4 @@
-import geometry.translative_covering.PatternWitness
+import Geometry.TranslativeCovering.PatternWitness
 
 namespace OAI
 

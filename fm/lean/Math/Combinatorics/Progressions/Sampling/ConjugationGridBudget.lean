@@ -1,4 +1,4 @@
-import combinatorics.progressions.dynamics.CandidateFrontSourceLossBudget
+import Combinatorics.Progressions.Dynamics.CandidateFrontSourceLossBudget
 
 namespace OAI
 

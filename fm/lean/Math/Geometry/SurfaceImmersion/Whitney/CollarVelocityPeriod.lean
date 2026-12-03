@@ -1,5 +1,5 @@
-import geometry.surface_immersion.whitney.CollarVelocityReparam
-import geometry.surface_immersion.correction.SmoothPeriodicCalculus
+import Geometry.SurfaceImmersion.Whitney.CollarVelocityReparam
+import Geometry.SurfaceImmersion.Correction.SmoothPeriodicCalculus
 
 namespace OAI
 

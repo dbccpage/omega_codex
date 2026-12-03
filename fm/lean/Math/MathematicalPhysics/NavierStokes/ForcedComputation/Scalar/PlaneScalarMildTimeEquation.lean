@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneHeatDuhamelEquation
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneScalarMildSourceRegularity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneHeatDuhamelEquation
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneScalarMildSourceRegularity
 
 namespace OAI
 

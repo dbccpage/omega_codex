@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.module.SheafGlobalSections
-import algebraic_geometry.crystalline.cohomology.crystalline_zariski.GlobalSections
-import number_theory.padic_hodge.integral_comparison.InjectiveSectionCohomology
+import AlgebraicGeometry.Crystalline.Cohomology.Module.SheafGlobalSections
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallineZariski.GlobalSections
+import NumberTheory.PadicHodge.IntegralComparison.InjectiveSectionCohomology
 
 /-! # Global Ext Sections -/
 

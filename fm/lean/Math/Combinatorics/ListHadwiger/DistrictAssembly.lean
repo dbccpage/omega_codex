@@ -1,4 +1,4 @@
-import combinatorics.list_hadwiger.District
+import Combinatorics.ListHadwiger.District
 
 namespace OAI
 

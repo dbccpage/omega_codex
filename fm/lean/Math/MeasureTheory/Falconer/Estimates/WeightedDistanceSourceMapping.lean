@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.WeightedDistanceFourier
+import MeasureTheory.Falconer.Fourier.WeightedDistanceFourier
 import Mathlib.MeasureTheory.Integral.Prod
 
 namespace OAI

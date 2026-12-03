@@ -1,5 +1,5 @@
-import probability.diluted_spin.MarkerScheduledIdentity
-import probability.diluted_spin.RegularOverlapGeometry
+import Probability.DilutedSpin.MarkerScheduledIdentity
+import Probability.DilutedSpin.RegularOverlapGeometry
 
 namespace OAI
 

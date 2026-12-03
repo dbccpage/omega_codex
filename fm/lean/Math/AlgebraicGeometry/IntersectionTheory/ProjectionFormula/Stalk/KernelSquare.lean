@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.generic.StalkSquare
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Generic.StalkSquare
 
 /-! # Kernel Square -/
 

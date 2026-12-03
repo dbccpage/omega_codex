@@ -1,4 +1,4 @@
-import probability.free_ising.martingales.ContinuousMaximal
+import Probability.FreeIsing.Martingales.ContinuousMaximal
 
 namespace OAI
 

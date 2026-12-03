@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalBootLookupOwnership
-import computability.border_vnp.DiagonalPhysicalReportSourceWords
+import Computability.BorderVNP.DiagonalBootLookupOwnership
+import Computability.BorderVNP.DiagonalPhysicalReportSourceWords
 
 /-! # Retrieving the same arrived candidate along a selected source inverse -/
 

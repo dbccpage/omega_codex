@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistoryBulkSupportConverseTests
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkSupportConverseTests
 
 namespace OAI
 

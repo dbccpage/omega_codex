@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.geometry.AffineCylinder
+import Analysis.Conductivity.Geometry.AffineCylinder
 
 namespace OAI
 

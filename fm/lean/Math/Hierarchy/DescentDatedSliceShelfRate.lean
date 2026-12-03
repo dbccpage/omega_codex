@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedTerminalAperture
-import hierarchy.DescentTerminalSliceShelf
+import Hierarchy.DescentDatedTerminalAperture
+import Hierarchy.DescentTerminalSliceShelf
 
 namespace OAI
 /-! # Retaining the six terminal operand slices before the ancestor replay -/

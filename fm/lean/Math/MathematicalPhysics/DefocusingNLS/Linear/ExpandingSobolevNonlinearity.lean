@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.linear.ExpandingSobolevEquiv
-import mathematical_physics.defocusing_nls.linear.ExpandingNonlinearity
-import mathematical_physics.defocusing_nls.linear.SchrodingerGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingSobolevEquiv
+import MathematicalPhysics.DefocusingNLS.Linear.ExpandingNonlinearity
+import MathematicalPhysics.DefocusingNLS.Linear.SchrodingerGenerator
 
 namespace OAI
 

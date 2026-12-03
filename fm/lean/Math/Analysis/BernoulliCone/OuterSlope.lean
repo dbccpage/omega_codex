@@ -1,4 +1,4 @@
-import analysis.bernoulli_cone.SeamCalibration
+import Analysis.BernoulliCone.SeamCalibration
 
 namespace OAI
 

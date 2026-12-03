@@ -1,10 +1,10 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.PointedCandidateComparison
-import topology.artin_groups.parabolic_intersections.PointedProfile
-import topology.artin_groups.harmonic.Candidate
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.PointedCandidateComparison
+import Topology.ArtinGroups.ParabolicIntersections.PointedProfile
+import Topology.ArtinGroups.Harmonic.Candidate
 import Mathlib
-import topology.artin_groups.harmonic.Harmonic
-import topology.artin_groups.harmonic.ProbePositiveWordLeft
+import Topology.ArtinGroups.Harmonic.Harmonic
+import Topology.ArtinGroups.Harmonic.ProbePositiveWordLeft
 
 namespace OAI
 

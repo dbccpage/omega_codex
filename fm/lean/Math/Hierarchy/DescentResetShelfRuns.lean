@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateNativePhase
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPrivateNativePhase
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Installing every reset window in a single deterministic memory

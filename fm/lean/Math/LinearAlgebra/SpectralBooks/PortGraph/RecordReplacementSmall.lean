@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.port_graph.RecordReplacementSmallShape
-import linear_algebra.spectral_books.BoundedPatchReplacementSmall
+import LinearAlgebra.SpectralBooks.PortGraph.RecordReplacementSmallShape
+import LinearAlgebra.SpectralBooks.BoundedPatchReplacementSmall
 
 /-! # The one-role patch coefficient and its circuit
 

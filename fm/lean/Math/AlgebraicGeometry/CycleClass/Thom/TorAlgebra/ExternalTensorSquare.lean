@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.DoubleTensorRepresentation
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExternalTensorProjectives
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.DoubleTensorRepresentation
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExternalTensorProjectives
 import Mathlib.Algebra.Category.ModuleCat.Monoidal.Symmetric
 
 /-! # External Tensor Square -/

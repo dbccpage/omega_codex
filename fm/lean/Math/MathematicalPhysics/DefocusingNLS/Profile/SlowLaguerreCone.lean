@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.profile.SlowLaguerreRecurrence
-import mathematical_physics.defocusing_nls.certificates.TailCone
+import MathematicalPhysics.DefocusingNLS.Profile.SlowLaguerreRecurrence
+import MathematicalPhysics.DefocusingNLS.Certificates.TailCone
 
 namespace OAI
 

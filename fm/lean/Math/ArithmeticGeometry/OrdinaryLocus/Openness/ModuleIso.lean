@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.ModuleLocalIso
+import ArithmeticGeometry.OrdinaryLocus.Openness.ModuleLocalIso
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! # Module Iso -/

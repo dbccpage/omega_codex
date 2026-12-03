@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.TableOrderCircuit
-import computability.quantum_factoring.TotientCircuit
+import Computability.QuantumFactoring.TableOrderCircuit
+import Computability.QuantumFactoring.TotientCircuit
 
 namespace OAI
 

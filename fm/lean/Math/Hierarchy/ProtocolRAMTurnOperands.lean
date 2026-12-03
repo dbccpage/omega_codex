@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMTurnRoleData
-import hierarchy.TaggedWireOldOperands
-import hierarchy.ProtocolRAMTurnRead
-import hierarchy.TaggedShorterCommonScan
+import Hierarchy.ProtocolRAMTurnRoleData
+import Hierarchy.TaggedWireOldOperands
+import Hierarchy.ProtocolRAMTurnRead
+import Hierarchy.TaggedShorterCommonScan
 
 namespace OAI
 /-! # Actual role-compiler and weighted occurrence banks on the same terminal CPU state -/

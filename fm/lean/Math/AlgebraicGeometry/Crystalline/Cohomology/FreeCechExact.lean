@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.FreeCechEvaluation
+import AlgebraicGeometry.Crystalline.Cohomology.FreeCechEvaluation
 
 /-! # Free Cech Exact -/
 

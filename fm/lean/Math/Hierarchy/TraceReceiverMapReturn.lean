@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverMapExecution
-import hierarchy.TraceReceiverTerminalIssued
+import Hierarchy.TraceReceiverMapExecution
+import Hierarchy.TraceReceiverTerminalIssued
 
 namespace OAI
 /-! # Framing live input pins and physical task/node words through the terminal writer -/

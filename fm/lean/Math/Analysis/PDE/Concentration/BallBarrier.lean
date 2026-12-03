@@ -1,6 +1,6 @@
-import analysis.pde.concentration.DirichletComparison
-import analysis.pde.concentration.BarrierDeterminant
-import analysis.pde.dirichlet.Translation
+import Analysis.PDE.Concentration.DirichletComparison
+import Analysis.PDE.Concentration.BarrierDeterminant
+import Analysis.PDE.Dirichlet.Translation
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

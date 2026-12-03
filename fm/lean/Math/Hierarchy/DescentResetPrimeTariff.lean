@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetReceipt
-import hierarchy.DescentCanvasDateBill
-import hierarchy.DescentMeasuredLaneRoom
+import Hierarchy.DescentPhysicalResetReceipt
+import Hierarchy.DescentCanvasDateBill
+import Hierarchy.DescentMeasuredLaneRoom
 
 namespace OAI
 /-! The real Canvas and estimator instruction bill at the address supplied by the ingress. -/

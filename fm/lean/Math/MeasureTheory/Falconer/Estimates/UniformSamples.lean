@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.SamplingGrid
+import MeasureTheory.Falconer.Geometry.SamplingGrid
 import Mathlib.Analysis.Normed.Lp.MeasurableSpace
 
 namespace OAI

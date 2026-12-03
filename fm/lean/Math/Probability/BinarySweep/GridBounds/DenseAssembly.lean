@@ -1,7 +1,7 @@
 import Mathlib
-import probability.binary_sweep.young_theory.GenericHookAux
-import probability.binary_sweep.young_theory.PhysicalHookInduced
-import probability.binary_sweep.conditional.CycleAugmentation
+import Probability.BinarySweep.YoungTheory.GenericHookAux
+import Probability.BinarySweep.YoungTheory.PhysicalHookInduced
+import Probability.BinarySweep.Conditional.CycleAugmentation
 
 namespace OAI
 

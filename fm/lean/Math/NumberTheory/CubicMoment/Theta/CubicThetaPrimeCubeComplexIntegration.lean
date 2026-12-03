@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCubeDilationNorm
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCubeDilationNorm
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.cech.CoalgebraFullness
-import algebraic_geometry.picard.poincare_bundle.canonical.CechCoaction
-import algebraic_geometry.picard.poincare_bundle.FullyFaithfulLift
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.CoalgebraFullness
+import AlgebraicGeometry.Picard.PoincareBundle.Canonical.CechCoaction
+import AlgebraicGeometry.Picard.PoincareBundle.FullyFaithfulLift
 
 /-! # Morphism Descent -/
 

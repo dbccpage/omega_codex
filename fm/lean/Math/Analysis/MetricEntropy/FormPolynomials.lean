@@ -1,5 +1,5 @@
-import analysis.metric_entropy.SymmetricForms
-import analysis.metric_entropy.SymmetricMultiplicity
+import Analysis.MetricEntropy.SymmetricForms
+import Analysis.MetricEntropy.SymmetricMultiplicity
 import Mathlib.Algebra.MvPolynomial.Degrees
 import Mathlib.Algebra.MvPolynomial.Rename
 import Mathlib.Data.Finsupp.Multiset

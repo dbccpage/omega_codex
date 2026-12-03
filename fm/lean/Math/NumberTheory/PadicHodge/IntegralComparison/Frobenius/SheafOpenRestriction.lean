@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.frobenius.PresheafRestriction
-import number_theory.padic_hodge.integral_comparison.open.SectionAlgebraIso
-import number_theory.padic_hodge.integral_comparison.module.SheafificationRestriction
-import number_theory.padic_hodge.integral_comparison.frobenius.DeRhamGlobal
-import number_theory.padic_hodge.integral_comparison.SchemeModuleSheafification
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.PresheafRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Open.SectionAlgebraIso
+import NumberTheory.PadicHodge.IntegralComparison.Module.SheafificationRestriction
+import NumberTheory.PadicHodge.IntegralComparison.Frobenius.DeRhamGlobal
+import NumberTheory.PadicHodge.IntegralComparison.SchemeModuleSheafification
 
 /-! # Sheaf Open Restriction -/
 

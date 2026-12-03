@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.geometry.CurveGeometricFunctionField
-import number_theory.pi_exponent.local_algebra.IntegralAffineOpenDimension
-import number_theory.pi_exponent.local_algebra.OpenIsoFunctionField
+import NumberTheory.PiExponent.Geometry.CurveGeometricFunctionField
+import NumberTheory.PiExponent.LocalAlgebra.IntegralAffineOpenDimension
+import NumberTheory.PiExponent.LocalAlgebra.OpenIsoFunctionField
 
 namespace OAI
 

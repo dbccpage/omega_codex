@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.dynamics.ConjugationOrbit
-import number_theory.prime_packets.RootRelations
+import NumberTheory.DukePrimeDegree.Dynamics.ConjugationOrbit
+import NumberTheory.PrimePackets.RootRelations
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.PlaneDiskBoundary
-import algebraic_geometry.divisor_class.chern.OrthantCircleNormalization
-import algebraic_geometry.divisor_class.chern.CircleNormalFilling
+import AlgebraicGeometry.DivisorClass.Chern.PlaneDiskBoundary
+import AlgebraicGeometry.DivisorClass.Chern.OrthantCircleNormalization
+import AlgebraicGeometry.DivisorClass.Chern.CircleNormalFilling
 
 /-! # Disk Generator -/
 

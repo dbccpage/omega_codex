@@ -1,5 +1,5 @@
-import geometry.einstein_four.CoupledOperator
-import geometry.einstein_four.BianchiSlices
+import Geometry.EinsteinFour.CoupledOperator
+import Geometry.EinsteinFour.BianchiSlices
 
 namespace OAI
 

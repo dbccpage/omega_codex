@@ -1,4 +1,4 @@
-import analysis.triangular_hilbert.GaussianMax
+import Analysis.TriangularHilbert.GaussianMax
 
 namespace OAI
 

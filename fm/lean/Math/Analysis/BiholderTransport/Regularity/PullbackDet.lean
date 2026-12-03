@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.linear_algebra.InverseProfile
+import Analysis.BiholderTransport.LinearAlgebra.InverseProfile
 
 namespace OAI
 

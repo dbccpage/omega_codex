@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeChargesControl
-import computability.vpvnp.RAMTapeRoutinePorts
+import Computability.VPVNP.RAMTapeChargesControl
+import Computability.VPVNP.RAMTapeRoutinePorts
 
 /-!
 # Precharging startup, probes and instruction dispatch

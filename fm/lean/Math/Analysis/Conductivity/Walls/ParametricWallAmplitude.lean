@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.walls.ParametricWallTensors
+import Analysis.Conductivity.Walls.ParametricWallTensors
 
 namespace OAI
 

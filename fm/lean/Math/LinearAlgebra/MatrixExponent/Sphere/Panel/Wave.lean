@@ -1,13 +1,13 @@
-import linear_algebra.matrix_exponent.sphere.concentration.Kits
-import linear_algebra.matrix_exponent.sphere.order.History
-import linear_algebra.matrix_exponent.assembly.Neighborhood
+import LinearAlgebra.MatrixExponent.Sphere.Concentration.Kits
+import LinearAlgebra.MatrixExponent.Sphere.Order.History
+import LinearAlgebra.MatrixExponent.Assembly.Neighborhood
 import Mathlib.Data.Fintype.Card
 import Mathlib.Data.Finset.Card
-import linear_algebra.matrix_exponent.assembly.AppendAddress
-import linear_algebra.matrix_exponent.assembly.Compute
-import linear_algebra.matrix_exponent.sphere.control.View
-import linear_algebra.matrix_exponent.sphere.control.Reorder
-import linear_algebra.matrix_exponent.sphere.control.Update
+import LinearAlgebra.MatrixExponent.Assembly.AppendAddress
+import LinearAlgebra.MatrixExponent.Assembly.Compute
+import LinearAlgebra.MatrixExponent.Sphere.Control.View
+import LinearAlgebra.MatrixExponent.Sphere.Control.Reorder
+import LinearAlgebra.MatrixExponent.Sphere.Control.Update
 
 /-!
 # Emission of a terminal configuration

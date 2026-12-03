@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.MemSupport
+import NumberTheory.OrdinaryCorrelations.HighTrace.MemSupport
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicCartierNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.IntrinsicCartierSheafSource
-import algebraic_geometry.abelian_scheme.frobenius_kernel.MorphismSquares
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicCartierNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.IntrinsicCartierSheafSource
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.MorphismSquares
 
 /-! # Intrinsic Cartier Sheaf Naturality -/
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.theta.CubicThetaThetaObservation
-import number_theory.cubic_moment.theta.CubicThetaResidueConstant
-import number_theory.cubic_moment.theta.CubicThetaFunction
-import number_theory.cubic_moment.theta.CubicThetaNonzeroSpectralResidue
+import NumberTheory.CubicMoment.Theta.CubicThetaThetaObservation
+import NumberTheory.CubicMoment.Theta.CubicThetaResidueConstant
+import NumberTheory.CubicMoment.Theta.CubicThetaFunction
+import NumberTheory.CubicMoment.Theta.CubicThetaNonzeroSpectralResidue
 
 namespace OAI
 

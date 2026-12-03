@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.ChildRows
-import number_theory.dirichlet_l.hecke.UnitRows
+import NumberTheory.DirichletL.Moments.ChildRows
+import NumberTheory.DirichletL.Hecke.UnitRows
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.LogLogPrimeBandSupport
+import NumberTheory.Ostmann.Construction.LogLogPrimeBandSupport
 
 namespace OAI
 

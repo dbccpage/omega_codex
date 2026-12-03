@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CompactSobolevJacobian
-import analysis.circle_domains.sobolev.LocalSobolevSmoothing
+import Analysis.CircleDomains.Sobolev.CompactSobolevJacobian
+import Analysis.CircleDomains.Sobolev.LocalSobolevSmoothing
 
 namespace OAI
 

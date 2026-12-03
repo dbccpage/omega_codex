@@ -1,6 +1,6 @@
-import analysis.laughlin.fock.MatrixQuadratic
-import analysis.laughlin.four_body.EndExpansion
-import analysis.laughlin.four_body.WedgeCompression
+import Analysis.Laughlin.Fock.MatrixQuadratic
+import Analysis.Laughlin.FourBody.EndExpansion
+import Analysis.Laughlin.FourBody.WedgeCompression
 
 namespace OAI
 

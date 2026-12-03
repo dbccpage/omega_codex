@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordColumn
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordColumn
 import Mathlib.Algebra.BigOperators.Fin
 
 namespace OAI

@@ -1,4 +1,4 @@
-import computability.near_square_root.PrecisionFlatWalshNodeIdeal
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIdeal
 
 /-! # Fusion of adjacent Walsh fields in packed order -/
 

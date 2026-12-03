@@ -1,4 +1,4 @@
-import measure_theory.kakeya.Hausdorff
+import MeasureTheory.Kakeya.Hausdorff
 import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
 
 open OAI.Analysis.Fourier.Wave

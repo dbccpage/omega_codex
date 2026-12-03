@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.OrthogonalFilteredProjection
-import number_theory.arithmetic_groups.lattices.OrthogonalSymmetricExponential
-import number_theory.arithmetic_groups.lattices.split.FilteredBracketGroup
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalFilteredProjection
+import NumberTheory.ArithmeticGroups.Lattices.OrthogonalSymmetricExponential
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredBracketGroup
 
 /-! # Split Filtered Disjoint -/
 

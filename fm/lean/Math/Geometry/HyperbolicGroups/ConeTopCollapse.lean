@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.hyperbolic_groups.ConeLetterCollapse
-import geometry.hyperbolic_groups.MacroGroup
+import Geometry.HyperbolicGroups.ConeLetterCollapse
+import Geometry.HyperbolicGroups.MacroGroup
 
 namespace OAI
 

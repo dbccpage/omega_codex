@@ -1,4 +1,4 @@
-import geometry.convex.general_mahler.Reduction
+import Geometry.Convex.GeneralMahler.Reduction
 
 namespace OAI
 

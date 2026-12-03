@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialMatrixScalarExtension
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialMatrixScalarExtension
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra
 import Mathlib.GroupTheory.Finiteness
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.thom.tor_algebra.ExactSequence
+import AlgebraicGeometry.CycleClass.Thom.TorAlgebra.ExactSequence
 import Mathlib.Algebra.Homology.Linear
 import Mathlib.Algebra.Homology.ShortComplex.Linear
 import Mathlib.CategoryTheory.Monoidal.Linear

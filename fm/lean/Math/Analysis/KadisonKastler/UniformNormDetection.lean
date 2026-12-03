@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.NormUltraproduct
+import Analysis.KadisonKastler.NormUltraproduct
 import Mathlib.Analysis.Normed.Operator.NNNorm
 
 namespace OAI

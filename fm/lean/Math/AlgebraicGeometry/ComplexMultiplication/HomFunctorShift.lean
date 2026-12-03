@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.HomFunctorMap
+import AlgebraicGeometry.ComplexMultiplication.HomFunctorMap
 import Mathlib.Algebra.Homology.HomotopyCategory.Shift
 
 /-! # Hom Functor Shift -/

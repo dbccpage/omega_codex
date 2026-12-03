@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ModelAmbientBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.AmbientGluedRecovery
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ModelNoetherianCoefficients
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.ProjectiveModelExtension
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ModelAmbientBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.AmbientGluedRecovery
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ModelNoetherianCoefficients
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.ProjectiveModelExtension
 
 /-! # Projective Ambient Models -/
 

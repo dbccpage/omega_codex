@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.CompactSamplingMean
-import group_theory.polycyclic_recognition.analysis.LinearProfilesOnBall
+import GroupTheory.PolycyclicRecognition.Analysis.CompactSamplingMean
+import GroupTheory.PolycyclicRecognition.Analysis.LinearProfilesOnBall
 
 namespace OAI
 

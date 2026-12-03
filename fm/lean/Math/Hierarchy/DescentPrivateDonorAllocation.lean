@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateInstalledWidth
-import hierarchy.DescentDepotRoom
+import Hierarchy.DescentPrivateInstalledWidth
+import Hierarchy.DescentDepotRoom
 
 namespace OAI
 /-! # Append an ordinary fee meter to the prior physical matching output -/

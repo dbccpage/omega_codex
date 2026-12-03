@@ -1,4 +1,4 @@
-import three_flat.ram.HistoryNodeDirectory
+import ThreeFlat.RAM.HistoryNodeDirectory
 
 namespace OAI
 /-! # Native forward scan over a selected slot's compact node IDs

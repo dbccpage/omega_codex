@@ -1,5 +1,5 @@
-import dynamics.standard_map.EntropyEndpoint
-import dynamics.standard_map.bernoulli.ReverseFano
+import Dynamics.StandardMap.EntropyEndpoint
+import Dynamics.StandardMap.Bernoulli.ReverseFano
 
 namespace OAI
 

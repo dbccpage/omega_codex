@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStoredStageColumns
-import hierarchy.ProtocolRAMColumnSelectFits
-import hierarchy.ProbeStageExport
+import Hierarchy.ProtocolRAMStoredStageColumns
+import Hierarchy.ProtocolRAMColumnSelectFits
+import Hierarchy.ProbeStageExport
 
 namespace OAI
 /-! Bounds of the stored stage and payload column instructions. -/

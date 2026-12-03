@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.control_prefix.FixedLabels
-import algebraic_geometry.resolution.blowups.uniform.PrefixBoundaryReindex
-import algebraic_geometry.resolution.blowups.control_prefix.Composition
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.FixedLabels
+import AlgebraicGeometry.Resolution.Blowups.Uniform.PrefixBoundaryReindex
+import AlgebraicGeometry.Resolution.Blowups.ControlPrefix.Composition
 
 /-! # Fixed Label Composition -/
 

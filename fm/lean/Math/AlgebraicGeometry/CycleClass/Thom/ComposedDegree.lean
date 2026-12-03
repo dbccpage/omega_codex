@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.ComposedEnlargement
-import algebraic_geometry.cycle_class.thom.intersection.GysinDegree
+import AlgebraicGeometry.CycleClass.Thom.ComposedEnlargement
+import AlgebraicGeometry.CycleClass.Thom.Intersection.GysinDegree
 
 /-! # Composed Degree -/
 

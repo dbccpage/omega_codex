@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedRegisteredHeaders
-import hierarchy.DescentOrdinaryMountedBirth
+import Hierarchy.DescentDatedRegisteredHeaders
+import Hierarchy.DescentOrdinaryMountedBirth
 
 namespace OAI
 /-! # Recovering the measured input chip and its room from the actual earlier donor tape -/

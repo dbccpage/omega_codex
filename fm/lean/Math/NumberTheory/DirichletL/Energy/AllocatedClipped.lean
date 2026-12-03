@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.energy.AllocatedPaid
-import number_theory.dirichlet_l.energy.AllocatedZero
+import NumberTheory.DirichletL.Energy.AllocatedPaid
+import NumberTheory.DirichletL.Energy.AllocatedZero
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.probability.SymmetricSplitLaw
-import number_theory.joint_dickman.amplification.RegularAmplificationMass
+import NumberTheory.JointDickman.Probability.SymmetricSplitLaw
+import NumberTheory.JointDickman.Amplification.RegularAmplificationMass
 
 namespace OAI
 

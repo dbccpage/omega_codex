@@ -1,5 +1,5 @@
-import combinatorics.honeycomb_chords.FiniteFunctional
-import combinatorics.honeycomb_chords.BetaKernel
+import Combinatorics.HoneycombChords.FiniteFunctional
+import Combinatorics.HoneycombChords.BetaKernel
 
 namespace OAI
 

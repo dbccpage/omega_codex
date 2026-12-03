@@ -1,5 +1,5 @@
-import combinatorics.perfect_matching.SecondVariation
-import combinatorics.perfect_matching.Face
+import Combinatorics.PerfectMatching.SecondVariation
+import Combinatorics.PerfectMatching.Face
 
 namespace OAI
 

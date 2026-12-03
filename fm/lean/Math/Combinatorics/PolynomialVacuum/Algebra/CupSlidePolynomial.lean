@@ -1,6 +1,6 @@
-import combinatorics.polynomial_vacuum.algebra.FirstCupInterpolation
-import combinatorics.polynomial_vacuum.algebra.CupPointwiseSlide
-import combinatorics.polynomial_vacuum.algebra.InterpolatedExchanges
+import Combinatorics.PolynomialVacuum.Algebra.FirstCupInterpolation
+import Combinatorics.PolynomialVacuum.Algebra.CupPointwiseSlide
+import Combinatorics.PolynomialVacuum.Algebra.InterpolatedExchanges
 
 namespace OAI
 

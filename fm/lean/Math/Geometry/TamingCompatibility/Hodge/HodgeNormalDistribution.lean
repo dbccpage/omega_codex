@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.AntiEnergyWeak
-import geometry.taming_compatibility.charts.LocalFormalAdjoint
-import geometry.taming_compatibility.hodge.HodgeNormalEnergy
+import Geometry.TamingCompatibility.DifferentialForms.AntiEnergyWeak
+import Geometry.TamingCompatibility.Charts.LocalFormalAdjoint
+import Geometry.TamingCompatibility.Hodge.HodgeNormalEnergy
 
 namespace OAI
 

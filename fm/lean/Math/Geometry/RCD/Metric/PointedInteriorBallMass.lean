@@ -1,7 +1,7 @@
-import geometry.rcd.metric.MetricLawMass
-import geometry.rcd.metric.ProbabilityClosedMass
-import geometry.rcd.metric.RescaledBallVolume
-import geometry.rcd.harmonic.PointedRadialDistance
+import Geometry.RCD.Metric.MetricLawMass
+import Geometry.RCD.Metric.ProbabilityClosedMass
+import Geometry.RCD.Metric.RescaledBallVolume
+import Geometry.RCD.Harmonic.PointedRadialDistance
 
 namespace OAI
 

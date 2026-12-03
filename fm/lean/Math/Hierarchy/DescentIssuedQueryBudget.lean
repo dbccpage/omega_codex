@@ -1,6 +1,6 @@
-import hierarchy.DescentResetRosterFunctions
-import hierarchy.DescentPhysicalSelectedDigits
-import hierarchy.DescentRotorFlatFields
+import Hierarchy.DescentResetRosterFunctions
+import Hierarchy.DescentPhysicalSelectedDigits
+import Hierarchy.DescentRotorFlatFields
 
 namespace OAI
 /-! Numerical bounds on the queried ordinal at the actual three-way receiver. -/

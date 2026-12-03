@@ -1,6 +1,6 @@
-import geometry.relativity.cks.SourcePhysicalFoliation
-import geometry.relativity.cks.CollarRadialFields
-import geometry.relativity.cks.InducedSphereCalculus
+import Geometry.Relativity.CKS.SourcePhysicalFoliation
+import Geometry.Relativity.CKS.CollarRadialFields
+import Geometry.Relativity.CKS.InducedSphereCalculus
 
 namespace OAI
 

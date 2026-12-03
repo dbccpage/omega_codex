@@ -1,4 +1,4 @@
-import number_theory.two_point.bounds.RegularQuotient
+import NumberTheory.TwoPoint.Bounds.RegularQuotient
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Basic.Real.Basic

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_point.Koszul
-import number_theory.padic_hodge.integral_comparison.principal.OrientedKoszulCoordinates
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.Koszul
+import NumberTheory.PadicHodge.IntegralComparison.Principal.OrientedKoszulCoordinates
 
 /-! # Product Point Coordinates -/
 

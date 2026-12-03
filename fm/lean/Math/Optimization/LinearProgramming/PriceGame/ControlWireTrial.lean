@@ -1,5 +1,5 @@
-import optimization.linear_programming.price_game.ControlWire
-import optimization.linear_programming.price_game.ControlTrialPackets
+import Optimization.LinearProgramming.PriceGame.ControlWire
+import Optimization.LinearProgramming.PriceGame.ControlTrialPackets
 
 /-! First-order encodings for every stack frame and program counter of the trial evaluator.
 The control tag uses exactly two bits; every payload is ordinary binary data. -/

@@ -1,4 +1,4 @@
-import analysis.ancient_flat.evolution.VariableSpace
+import Analysis.AncientFlat.Evolution.VariableSpace
 
 namespace OAI
 noncomputable section

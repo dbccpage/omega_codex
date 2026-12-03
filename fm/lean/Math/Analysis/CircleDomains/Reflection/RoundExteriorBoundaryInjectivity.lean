@@ -1,4 +1,4 @@
-import analysis.circle_domains.reflection.RoundExteriorBoundaryChart
+import Analysis.CircleDomains.Reflection.RoundExteriorBoundaryChart
 
 namespace OAI
 

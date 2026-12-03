@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.pro_etale.AlgebraBaseChange
+import AlgebraicGeometry.FormalGeometry.Completion.ProEtale.AlgebraBaseChange
 import Mathlib.Algebra.Category.Ring.Constructions
 
 /-! # Cech Square -/

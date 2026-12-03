@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.RealEnergyTwoProduct
+import NumberTheory.Catalan.Estimates.RealEnergyTwoProduct
 
 namespace OAI
 

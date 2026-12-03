@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference_smooth.Hypercohomology
-import algebra.homology.MapExtend
+import AlgebraicGeometry.ComplexMultiplication.ReferenceSmooth.Hypercohomology
+import Algebra.Homology.MapExtend
 
 /-! # Global Forms -/
 

@@ -1,4 +1,4 @@
-import analysis.pde.green.CutoffIntegral
+import Analysis.PDE.Green.CutoffIntegral
 
 /-! Tangential-flux integration by parts from smooth cutoffs and dominated
 convergence, without postulating a surface divergence theorem. -/

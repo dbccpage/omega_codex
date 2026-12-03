@@ -1,6 +1,6 @@
 import Mathlib
-import computability.directed_feedback.rank_graph.OutputDef
-import computability.directed_feedback.rank_graph.LastBias
+import Computability.DirectedFeedback.RankGraph.OutputDef
+import Computability.DirectedFeedback.RankGraph.LastBias
 
 namespace OAI
 

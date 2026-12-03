@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.WeightedDilationLayer
+import Analysis.LipschitzHilbert.Estimates.WeightedDilationLayer
 
 namespace OAI
 

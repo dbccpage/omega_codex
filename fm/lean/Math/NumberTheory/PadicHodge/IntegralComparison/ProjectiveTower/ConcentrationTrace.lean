@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.IndexedConcentrationTrace
-import number_theory.padic_hodge.integral_comparison.projective_tower.TotalTrace
-import number_theory.padic_hodge.integral_comparison.MixedPureSerreMap
+import NumberTheory.PadicHodge.IntegralComparison.IndexedConcentrationTrace
+import NumberTheory.PadicHodge.IntegralComparison.ProjectiveTower.TotalTrace
+import NumberTheory.PadicHodge.IntegralComparison.MixedPureSerreMap
 
 /-! # Concentration Trace -/
 

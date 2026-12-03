@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.TensorFiltrationInterchange
+import Combinatorics.Chromatic.Walls.TensorFiltrationInterchange
 
 namespace OAI
 

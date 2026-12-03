@@ -1,6 +1,6 @@
 import Mathlib
-import probability.ballisticity.estimates.RawDropBounds
-import probability.ballisticity.stationary.BadArraySampling
+import Probability.Ballisticity.Estimates.RawDropBounds
+import Probability.Ballisticity.Stationary.BadArraySampling
 
 namespace OAI
 

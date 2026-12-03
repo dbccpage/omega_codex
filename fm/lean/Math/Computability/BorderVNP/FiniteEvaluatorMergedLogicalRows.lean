@@ -1,4 +1,4 @@
-import computability.border_vnp.FiniteEvaluatorMergedHostScore
+import Computability.BorderVNP.FiniteEvaluatorMergedHostScore
 
 /-! # Host factors on decoded logical cells for both real argument formats -/
 

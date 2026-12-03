@@ -1,6 +1,6 @@
-import geometry.surface_immersion.whitney.SupportedFormalImmersion
-import geometry.surface_immersion.geometry.C1ImmersionJets
-import geometry.surface_immersion.correction.CompactSmoothCutoffs
+import Geometry.SurfaceImmersion.Whitney.SupportedFormalImmersion
+import Geometry.SurfaceImmersion.Geometry.C1ImmersionJets
+import Geometry.SurfaceImmersion.Correction.CompactSmoothCutoffs
 
 namespace OAI
 

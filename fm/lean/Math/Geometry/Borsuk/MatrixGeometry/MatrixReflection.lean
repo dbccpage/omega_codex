@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.MatrixTransport
-import geometry.borsuk.matrix_geometry.ReflectionTransport
+import Geometry.Borsuk.MatrixGeometry.MatrixTransport
+import Geometry.Borsuk.MatrixGeometry.ReflectionTransport
 
 namespace OAI
 

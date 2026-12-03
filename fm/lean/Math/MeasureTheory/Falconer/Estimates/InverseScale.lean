@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.DistanceInverse
-import measure_theory.falconer.fourier.StationaryScales
+import MeasureTheory.Falconer.Shells.DistanceInverse
+import MeasureTheory.Falconer.Fourier.StationaryScales
 
 namespace OAI
 

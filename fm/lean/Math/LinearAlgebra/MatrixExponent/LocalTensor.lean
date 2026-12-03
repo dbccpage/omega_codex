@@ -1,4 +1,4 @@
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 
 namespace OAI.LinearAlgebra.MatrixExponent.LocalTensor
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.RawThomasFermiEnergy
-import analysis.coulomb_radii.thomas_fermi.TfFunctionalUniformBound
+import Analysis.CoulombRadii.FieldAnalysis.RawThomasFermiEnergy
+import Analysis.CoulombRadii.ThomasFermi.TfFunctionalUniformBound
 
 namespace OAI
 

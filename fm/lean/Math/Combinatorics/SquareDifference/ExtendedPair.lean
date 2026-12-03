@@ -1,4 +1,4 @@
-import combinatorics.square_difference.PrimeExtension
+import Combinatorics.SquareDifference.PrimeExtension
 
 namespace OAI
 

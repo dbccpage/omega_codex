@@ -1,8 +1,8 @@
-import analysis.lipschitz_hilbert.trees.SourceWeightedTreeEnergy
-import analysis.lipschitz_hilbert.fourier.ScaledAnnularVariation
-import analysis.lipschitz_hilbert.fourier.LocalizedAnnularVariation
-import analysis.lipschitz_hilbert.estimates.IntervalOscillation
-import analysis.lipschitz_hilbert.estimates.VariationContinuous
+import Analysis.LipschitzHilbert.Trees.SourceWeightedTreeEnergy
+import Analysis.LipschitzHilbert.Fourier.ScaledAnnularVariation
+import Analysis.LipschitzHilbert.Fourier.LocalizedAnnularVariation
+import Analysis.LipschitzHilbert.Estimates.IntervalOscillation
+import Analysis.LipschitzHilbert.Estimates.VariationContinuous
 
 namespace OAI
 

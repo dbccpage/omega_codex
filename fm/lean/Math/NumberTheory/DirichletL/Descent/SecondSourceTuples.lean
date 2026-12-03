@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.inversion.InitialArithmetic
-import number_theory.dirichlet_l.descent.SecondGenerator
+import NumberTheory.DirichletL.Inversion.InitialArithmetic
+import NumberTheory.DirichletL.Descent.SecondGenerator
 
 namespace OAI
 

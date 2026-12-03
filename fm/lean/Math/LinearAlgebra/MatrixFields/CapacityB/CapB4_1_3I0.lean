@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.certificates.Terminal4_1_3
+import LinearAlgebra.MatrixFields.Certificates.Terminal4_1_3
 
 namespace OAI
 

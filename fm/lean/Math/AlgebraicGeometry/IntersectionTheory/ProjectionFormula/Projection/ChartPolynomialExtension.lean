@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.HomogeneousChartRenaming
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.HomogeneousChartRenaming
 
 /-! # Chart Polynomial Extension -/
 

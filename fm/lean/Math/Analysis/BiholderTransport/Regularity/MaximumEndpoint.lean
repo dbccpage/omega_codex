@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.JointMovingPrefix
-import analysis.biholder_transport.regularity.MaximumDiagonal
-import analysis.biholder_transport.regularity.MaximumReindex
+import Analysis.BiholderTransport.Regularity.JointMovingPrefix
+import Analysis.BiholderTransport.Regularity.MaximumDiagonal
+import Analysis.BiholderTransport.Regularity.MaximumReindex
 
 namespace OAI
 

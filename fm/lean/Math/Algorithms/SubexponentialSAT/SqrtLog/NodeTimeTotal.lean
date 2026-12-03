@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.NodeTimeHead
-import algorithms.subexponential_sat.sqrt_log.NodeTimeDense
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimeHead
+import Algorithms.SubexponentialSAT.SqrtLog.NodeTimeDense
 
 namespace OAI.Algorithms
 

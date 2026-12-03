@@ -1,12 +1,12 @@
-import linear_algebra.matrix_exponent.assembly.Boundary
-import linear_algebra.matrix_exponent.packing.Frame
-import linear_algebra.matrix_exponent.sphere.order.History
-import linear_algebra.matrix_exponent.sphere.surface.Accounting
-import linear_algebra.matrix_exponent.sphere.layout.Squares
-import linear_algebra.matrix_exponent.sphere.print.Shows
-import linear_algebra.matrix_exponent.sphere.geometry.Boundary
-import linear_algebra.matrix_exponent.sphere.debit.Legs
-import linear_algebra.matrix_exponent.sphere.proof.Initial
+import LinearAlgebra.MatrixExponent.Assembly.Boundary
+import LinearAlgebra.MatrixExponent.Packing.Frame
+import LinearAlgebra.MatrixExponent.Sphere.Order.History
+import LinearAlgebra.MatrixExponent.Sphere.Surface.Accounting
+import LinearAlgebra.MatrixExponent.Sphere.Layout.Squares
+import LinearAlgebra.MatrixExponent.Sphere.Print.Shows
+import LinearAlgebra.MatrixExponent.Sphere.Geometry.Boundary
+import LinearAlgebra.MatrixExponent.Sphere.Debit.Legs
+import LinearAlgebra.MatrixExponent.Sphere.Proof.Initial
 
 /-! # Counting linked spans and exterior pins at one station -/
 

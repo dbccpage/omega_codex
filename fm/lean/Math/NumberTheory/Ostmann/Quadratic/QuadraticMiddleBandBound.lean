@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticCorrectionWeights
+import NumberTheory.Ostmann.Quadratic.QuadraticCorrectionWeights
 
 namespace OAI
 

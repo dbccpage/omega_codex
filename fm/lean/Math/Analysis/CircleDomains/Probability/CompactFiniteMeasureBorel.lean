@@ -1,6 +1,6 @@
-import analysis.circle_domains.probability.CompactFiniteMeasureMeasurability
-import analysis.circle_domains.probability.CompactProbabilityBorel
-import analysis.circle_domains.selection.CompleteEmbeddingGDelta
+import Analysis.CircleDomains.Probability.CompactFiniteMeasureMeasurability
+import Analysis.CircleDomains.Probability.CompactProbabilityBorel
+import Analysis.CircleDomains.Selection.CompleteEmbeddingGDelta
 
 namespace OAI
 

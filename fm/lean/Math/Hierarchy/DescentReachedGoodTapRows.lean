@@ -1,7 +1,7 @@
-import hierarchy.DescentGoodTapIssuedWord
-import hierarchy.DescentMeasuredRotorDonors
-import hierarchy.DescentRecordedPublicBoard
-import hierarchy.DescentRecordedRotorLayers
+import Hierarchy.DescentGoodTapIssuedWord
+import Hierarchy.DescentMeasuredRotorDonors
+import Hierarchy.DescentRecordedPublicBoard
+import Hierarchy.DescentRecordedRotorLayers
 
 namespace OAI
 /-! # Measured public rotor operands on the reached reset date -/

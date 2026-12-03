@@ -1,5 +1,5 @@
-import representation_theory.young_symmetry.Polytabloid
-import representation_theory.finite_unitary.Characters
+import RepresentationTheory.YoungSymmetry.Polytabloid
+import RepresentationTheory.FiniteUnitary.Characters
 
 namespace OAI
 

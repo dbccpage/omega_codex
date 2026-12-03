@@ -1,4 +1,4 @@
-import algebraic_geometry.isogenies.neighbor_counting.AmbientKernelFactors
+import AlgebraicGeometry.Isogenies.NeighborCounting.AmbientKernelFactors
 
 /-! # Composite Kernel Square -/
 

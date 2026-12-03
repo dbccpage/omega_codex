@@ -1,5 +1,5 @@
-import representation_theory.theta.kernel.IntrinsicLocalJacobiPhase
-import representation_theory.theta.kernel.IntrinsicMomentumCoordinates
+import RepresentationTheory.Theta.Kernel.IntrinsicLocalJacobiPhase
+import RepresentationTheory.Theta.Kernel.IntrinsicMomentumCoordinates
 
 /-! # Intrinsic Dual Momentum -/
 

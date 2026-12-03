@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorWalkObservation
-import hierarchy.DescentObservedDonor
-import hierarchy.DescentPackedActorPath
+import Hierarchy.DescentDonorWalkObservation
+import Hierarchy.DescentObservedDonor
+import Hierarchy.DescentPackedActorPath
 
 namespace OAI
 /-! # The physical four-hop chart supplies each of the five donor observations -/

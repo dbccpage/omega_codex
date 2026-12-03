@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.IdeleClassClosed
-import representation_theory.theta.adelic.SpecialUnitary
-import representation_theory.weil.adelic_splitting.CompactQuotient
+import RepresentationTheory.Theta.Adelic.IdeleClassClosed
+import RepresentationTheory.Theta.Adelic.SpecialUnitary
+import RepresentationTheory.Weil.AdelicSplitting.CompactQuotient
 
 /-! # Idele Class Embedding -/
 

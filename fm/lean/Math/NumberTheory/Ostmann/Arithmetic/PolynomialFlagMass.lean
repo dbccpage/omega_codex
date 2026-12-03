@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PolynomialFlagReplacementWeighted
-import number_theory.ostmann.arithmetic.PolynomialRootMass
+import NumberTheory.Ostmann.Arithmetic.PolynomialFlagReplacementWeighted
+import NumberTheory.Ostmann.Arithmetic.PolynomialRootMass
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.BulkLeafPolynomials
-import number_theory.ostmann.arithmetic.MovingRealSmooth
-import number_theory.ostmann.arithmetic.MovingFourierVariation
+import NumberTheory.Ostmann.Arithmetic.BulkLeafPolynomials
+import NumberTheory.Ostmann.Arithmetic.MovingRealSmooth
+import NumberTheory.Ostmann.Arithmetic.MovingFourierVariation
 
 namespace OAI
 

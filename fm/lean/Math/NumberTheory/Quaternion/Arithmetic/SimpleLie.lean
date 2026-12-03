@@ -1,7 +1,7 @@
-import number_theory.quaternion.arithmetic.TensorInvariantSubspaces
+import NumberTheory.Quaternion.Arithmetic.TensorInvariantSubspaces
 import Mathlib.Algebra.Lie.BaseChange
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Basic
-import number_theory.quaternion.arithmetic.LieScalarSimplicity
+import NumberTheory.Quaternion.Arithmetic.LieScalarSimplicity
 
 /-! # Simple Lie -/
 

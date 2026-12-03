@@ -1,4 +1,4 @@
-import probability.sat_computability.DyadicMoment
+import Probability.SATComputability.DyadicMoment
 
 namespace OAI
 

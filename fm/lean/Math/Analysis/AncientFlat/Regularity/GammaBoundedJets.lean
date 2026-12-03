@@ -1,6 +1,6 @@
-import analysis.ancient_flat.regularity.GammaCorrection
-import analysis.ancient_flat.evolution.ClassicalEvolution
-import analysis.ancient_flat.evolution.EvolutionCore
+import Analysis.AncientFlat.Regularity.GammaCorrection
+import Analysis.AncientFlat.Evolution.ClassicalEvolution
+import Analysis.AncientFlat.Evolution.EvolutionCore
 
 namespace OAI
 noncomputable section

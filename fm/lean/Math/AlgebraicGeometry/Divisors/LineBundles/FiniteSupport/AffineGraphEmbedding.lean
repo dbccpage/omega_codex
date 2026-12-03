@@ -1,4 +1,4 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.OpenChart
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.OpenChart
 
 /-! # Affine Graph Embedding -/
 

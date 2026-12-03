@@ -1,5 +1,5 @@
-import computability.border_vnp.CellPrivateTranslate
-import computability.border_vnp.CellLocalSweepStatic
+import Computability.BorderVNP.CellPrivateTranslate
+import Computability.BorderVNP.CellLocalSweepStatic
 
 /-! # Physical clocks for the signed and range passes on the isolated directory -/
 

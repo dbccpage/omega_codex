@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.chart.OverlapRings
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Chart.OverlapRings
 
 /-! # Overlap Maps -/
 

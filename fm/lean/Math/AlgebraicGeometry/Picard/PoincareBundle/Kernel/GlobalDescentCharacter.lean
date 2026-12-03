@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.kernel.GlobalFrameProducts
-import algebraic_geometry.picard.poincare_bundle.ConcreteKernelPairing
+import AlgebraicGeometry.Picard.PoincareBundle.Kernel.GlobalFrameProducts
+import AlgebraicGeometry.Picard.PoincareBundle.ConcreteKernelPairing
 
 /-! # Global Descent Character -/
 

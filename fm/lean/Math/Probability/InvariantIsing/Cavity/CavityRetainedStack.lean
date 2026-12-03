@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityRetainedFrame
+import Probability.InvariantIsing.Cavity.CavityRetainedFrame
 
 namespace OAI
 

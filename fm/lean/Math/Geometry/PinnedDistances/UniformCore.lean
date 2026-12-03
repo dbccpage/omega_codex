@@ -1,4 +1,4 @@
-import geometry.pinned_distances.ExtremalCore
+import Geometry.PinnedDistances.ExtremalCore
 
 namespace OAI
 

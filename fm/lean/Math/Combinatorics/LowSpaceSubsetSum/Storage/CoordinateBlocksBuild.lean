@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.storage.CoordinateRowBuild
+import Combinatorics.LowSpaceSubsetSum.Storage.CoordinateRowBuild
 
 namespace OAI
 

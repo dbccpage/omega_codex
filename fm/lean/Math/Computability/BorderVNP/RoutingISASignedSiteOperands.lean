@@ -1,5 +1,5 @@
-import computability.border_vnp.RoutingISASignedFrame
-import computability.border_vnp.TransmissionChosenPhysical
+import Computability.BorderVNP.RoutingISASignedFrame
+import Computability.BorderVNP.TransmissionChosenPhysical
 
 /-! # Placing the shared frame and fixed Fourier-entry pointer in actual signed site literals -/
 

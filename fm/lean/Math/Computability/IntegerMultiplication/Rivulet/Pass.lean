@@ -1,6 +1,6 @@
-import computability.integer_multiplication.rivulet.Order
-import computability.integer_multiplication.Match
-import computability.integer_multiplication.code.Iter
+import Computability.IntegerMultiplication.Rivulet.Order
+import Computability.IntegerMultiplication.Match
+import Computability.IntegerMultiplication.Code.Iter
 
 namespace OAI
 namespace Computability

@@ -1,4 +1,4 @@
-import number_theory.ostmann.conclusion.BulkPositionShapeBasic
+import NumberTheory.Ostmann.Conclusion.BulkPositionShapeBasic
 
 namespace OAI
 

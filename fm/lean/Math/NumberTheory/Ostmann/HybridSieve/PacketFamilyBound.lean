@@ -1,4 +1,4 @@
-import number_theory.ostmann.hybrid_sieve.PacketBound
+import NumberTheory.Ostmann.HybridSieve.PacketBound
 
 namespace OAI
 

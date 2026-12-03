@@ -1,5 +1,5 @@
 import Mathlib.Probability.Distributions.Uniform
-import combinatorics.balanced_ryser.probability.SlotEdges2
+import Combinatorics.BalancedRyser.Probability.SlotEdges2
 
 namespace OAI
 

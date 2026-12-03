@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic_center.Amplifier
-import number_theory.ostmann.quadratic_center.LocalCorrelationBound
+import NumberTheory.Ostmann.QuadraticCenter.Amplifier
+import NumberTheory.Ostmann.QuadraticCenter.LocalCorrelationBound
 
 namespace OAI
 

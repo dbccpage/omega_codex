@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.FrameBlockCoordinates
-import algebraic_geometry.abelian_scheme.tate_comparison.BlockLatticeBounds
+import AlgebraicGeometry.AbelianScheme.TateComparison.FrameBlockCoordinates
+import AlgebraicGeometry.AbelianScheme.TateComparison.BlockLatticeBounds
 
 /-! # Framed Block Lattices -/
 

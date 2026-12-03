@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.coulomb_radii.random_fields.JointSlice
-import analysis.coulomb_radii.random_fields.LocalizedEnsemble
+import Analysis.CoulombRadii.RandomFields.JointSlice
+import Analysis.CoulombRadii.RandomFields.LocalizedEnsemble
 
 namespace OAI
 

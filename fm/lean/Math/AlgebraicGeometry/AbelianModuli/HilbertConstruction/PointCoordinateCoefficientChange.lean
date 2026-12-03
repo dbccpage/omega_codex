@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.ProjectiveTransport
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.ProjectiveTransport
 import Mathlib.RingTheory.TensorProduct.Pi
 
 /-! # Point Coordinate Coefficient Change -/

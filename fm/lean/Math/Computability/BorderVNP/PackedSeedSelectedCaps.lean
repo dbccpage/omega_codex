@@ -1,4 +1,4 @@
-import computability.border_vnp.PackedSeedBaseCaps
+import Computability.BorderVNP.PackedSeedBaseCaps
 
 /-!
 # The two final cell thresholds for the actual initialized grid

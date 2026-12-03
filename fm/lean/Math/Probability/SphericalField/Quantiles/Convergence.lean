@@ -1,7 +1,7 @@
 import Mathlib
-import probability.spherical_field.quantiles.Entropy
-import probability.spherical_field.fields.BoundedPressure
-import probability.spherical_field.quantiles.Stationary
+import Probability.SphericalField.Quantiles.Entropy
+import Probability.SphericalField.Fields.BoundedPressure
+import Probability.SphericalField.Quantiles.Stationary
 
 namespace OAI
 

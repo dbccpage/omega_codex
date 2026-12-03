@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSignedCalibratedWriters
-import computability.border_vnp.CubeRouteExteriorTables
+import Computability.BorderVNP.DiagonalSignedCalibratedWriters
+import Computability.BorderVNP.CubeRouteExteriorTables
 
 /-! # The calibrated reference route on the common geometric cell owners -/
 

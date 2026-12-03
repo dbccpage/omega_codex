@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.CoarserPencilDirections
-import measure_theory.falconer.estimates.GeometricRegularFiber
+import MeasureTheory.Falconer.Incidence.CoarserPencilDirections
+import MeasureTheory.Falconer.Estimates.GeometricRegularFiber
 
 namespace OAI
 

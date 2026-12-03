@@ -1,5 +1,5 @@
-import hierarchy.TaggedWirePacketOperands
-import hierarchy.TaggedWirePacketPrimary
+import Hierarchy.TaggedWirePacketOperands
+import Hierarchy.TaggedWirePacketPrimary
 
 namespace OAI
 /-! # Descriptor operands built from the mounted local parties and primary/mate stream -/

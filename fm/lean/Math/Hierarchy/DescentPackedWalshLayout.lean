@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedWalshRAM
+import Hierarchy.DescentPackedWalshRAM
 
 namespace OAI
 /-! # Literal Walsh controller headers and one ordered working page per chronological layer -/

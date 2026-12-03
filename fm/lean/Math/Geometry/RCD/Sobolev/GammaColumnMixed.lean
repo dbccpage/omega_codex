@@ -1,4 +1,4 @@
-import geometry.rcd.harmonic.GramDirectionalError
+import Geometry.RCD.Harmonic.GramDirectionalError
 
 namespace OAI
 

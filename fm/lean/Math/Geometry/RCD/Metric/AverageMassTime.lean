@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.CoordinateHeatInput
-import geometry.rcd.metric.ShortAverageMass
-import geometry.rcd.heat.HeatBlockIntegrals
+import Geometry.RCD.Coordinates.CoordinateHeatInput
+import Geometry.RCD.Metric.ShortAverageMass
+import Geometry.RCD.Heat.HeatBlockIntegrals
 
 namespace OAI
 

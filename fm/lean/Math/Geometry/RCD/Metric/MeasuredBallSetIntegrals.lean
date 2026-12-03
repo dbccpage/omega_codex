@@ -1,4 +1,4 @@
-import geometry.rcd.metric.MeasuredBallLaw
+import Geometry.RCD.Metric.MeasuredBallLaw
 
 namespace OAI
 

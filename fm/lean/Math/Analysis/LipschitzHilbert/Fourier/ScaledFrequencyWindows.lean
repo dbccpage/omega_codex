@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.fourier.FrequencyProfileNormalization
+import Analysis.LipschitzHilbert.Fourier.FrequencyProfileNormalization
 
 namespace OAI
 

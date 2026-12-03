@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.proper.ConnectedFunctions
+import AlgebraicGeometry.FormalGeometry.Completion.Proper.ConnectedFunctions
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-! # Connected Field -/

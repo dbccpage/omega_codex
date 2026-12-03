@@ -1,10 +1,10 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.c_star_algebras.ConnectedStageReduction
-import analysis.jiang_su.dimension_drop.Matching
-import analysis.jiang_su.dimension_drop.DimensionDropSquareTransfer
-import analysis.jiang_su.tensor_products.StarTensorMap
-import analysis.jiang_su.absorption.ConnectedUnitaryLift
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CStarAlgebras.ConnectedStageReduction
+import Analysis.JiangSu.DimensionDrop.Matching
+import Analysis.JiangSu.DimensionDrop.DimensionDropSquareTransfer
+import Analysis.JiangSu.TensorProducts.StarTensorMap
+import Analysis.JiangSu.Absorption.ConnectedUnitaryLift
 
 namespace OAI
 

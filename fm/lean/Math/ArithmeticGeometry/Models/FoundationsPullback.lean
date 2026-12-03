@@ -1,4 +1,4 @@
-import arithmetic_geometry.models.Scheme
+import ArithmeticGeometry.Models.Scheme
 
 /-! # Foundations Pullback -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.HolomorphicAlgebra
+import Analysis.Crouzeix.HolomorphicAlgebra
 
 namespace OAI
 

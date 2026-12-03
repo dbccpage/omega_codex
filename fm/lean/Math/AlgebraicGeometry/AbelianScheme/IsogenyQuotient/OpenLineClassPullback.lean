@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.LineEqualityBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.LineEqualityBaseChange
 
 /-! # Open Line Class Pullback -/
 

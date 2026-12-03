@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sum_product.alignment.HierarchyRates01
-import combinatorics.sum_product.alignment.PivotPaths01
-import geometry.nilpotent_charts.Main
+import Combinatorics.SumProduct.Alignment.HierarchyRates01
+import Combinatorics.SumProduct.Alignment.PivotPaths01
+import Geometry.NilpotentCharts.Main
 
 namespace OAI
 

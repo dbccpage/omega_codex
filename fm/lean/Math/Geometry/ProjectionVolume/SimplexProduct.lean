@@ -1,7 +1,7 @@
-import geometry.projection_volume.GeneralProduct
-import geometry.projection_volume.SimplexPolytope
-import geometry.projection_volume.SimplexValue
-import geometry.projection_volume.Arithmetic
+import Geometry.ProjectionVolume.GeneralProduct
+import Geometry.ProjectionVolume.SimplexPolytope
+import Geometry.ProjectionVolume.SimplexValue
+import Geometry.ProjectionVolume.Arithmetic
 
 namespace OAI
 

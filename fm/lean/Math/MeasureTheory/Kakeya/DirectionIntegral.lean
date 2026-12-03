@@ -1,6 +1,6 @@
-import measure_theory.kakeya.DirectionNets
-import measure_theory.kakeya.MaximalDiscrete
-import measure_theory.kakeya.Maximal
+import MeasureTheory.Kakeya.DirectionNets
+import MeasureTheory.Kakeya.MaximalDiscrete
+import MeasureTheory.Kakeya.Maximal
 
 open OAI.Analysis.Fourier.Wave
 

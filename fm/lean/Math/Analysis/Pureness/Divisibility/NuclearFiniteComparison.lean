@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.NuclearFiniteFamilyAdditivity
+import Analysis.Pureness.Divisibility.NuclearFiniteFamilyAdditivity
 
 namespace OAI
 noncomputable section

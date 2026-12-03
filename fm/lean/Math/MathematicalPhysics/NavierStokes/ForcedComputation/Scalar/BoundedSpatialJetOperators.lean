@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.BoundedSpatialJetProduct
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.BoundedSpatialJetProduct
 
 namespace OAI
 

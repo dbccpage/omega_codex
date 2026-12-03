@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.TorusHeatGaussianBound
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.TorusHeatGaussianBound
 
 namespace OAI
 

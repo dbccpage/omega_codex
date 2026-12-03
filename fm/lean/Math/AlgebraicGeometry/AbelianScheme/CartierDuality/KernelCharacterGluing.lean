@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.cartier_duality.HopfScalarsOf
-import algebraic_geometry.abelian_scheme.cartier_duality.ScalarLineGluing
-import algebraic_geometry.picard.homomorphisms.KernelCharacterDetection
+import AlgebraicGeometry.AbelianScheme.CartierDuality.HopfScalarsOf
+import AlgebraicGeometry.AbelianScheme.CartierDuality.ScalarLineGluing
+import AlgebraicGeometry.Picard.Homomorphisms.KernelCharacterDetection
 
 /-! # Kernel Character Gluing -/
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.relative.CartierBaseChangeIdeal
-import algebraic_geometry.divisors.line_bundles.conormal.CompactificationNoetherian
-import algebraic_geometry.divisors.line_bundles.cartier.CurveChowDegree
-import algebraic_geometry.divisors.line_bundles.line_bundle.SeparatedChowIso
+import AlgebraicGeometry.Divisors.LineBundles.Relative.CartierBaseChangeIdeal
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.CompactificationNoetherian
+import AlgebraicGeometry.Divisors.LineBundles.Cartier.CurveChowDegree
+import AlgebraicGeometry.Divisors.LineBundles.LineBundle.SeparatedChowIso
 
 /-! # Curve Degree Base Change -/
 

@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.geometric_comparison.integral.ChosenCoverNaturality
-import number_theory.padic_hodge.geometric_comparison.intrinsic_integral.DeRhamLattice
-import number_theory.padic_hodge.geometric_comparison.HeckeScalar
+import NumberTheory.PadicHodge.GeometricComparison.Integral.ChosenCoverNaturality
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicIntegral.DeRhamLattice
+import NumberTheory.PadicHodge.GeometricComparison.HeckeScalar
 
 /-! # Generic Fiber Naturality -/
 

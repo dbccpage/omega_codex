@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.similarity.SimilarityMetric
-import analysis.kadison_similarity.derivation.Derivations
+import Analysis.KadisonSimilarity.Similarity.SimilarityMetric
+import Analysis.KadisonSimilarity.Derivation.Derivations
 
 namespace OAI
 

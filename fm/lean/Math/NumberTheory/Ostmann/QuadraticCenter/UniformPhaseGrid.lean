@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic_center.RationalPhaseBlock
+import NumberTheory.Ostmann.QuadraticCenter.RationalPhaseBlock
 
 namespace OAI
 

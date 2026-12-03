@@ -1,5 +1,5 @@
-import geometry.rcd.heat.HeatDensityTails
-import geometry.rcd.metric.BoundedRegionVolume
+import Geometry.RCD.Heat.HeatDensityTails
+import Geometry.RCD.Metric.BoundedRegionVolume
 
 namespace OAI
 

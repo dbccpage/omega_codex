@@ -1,4 +1,4 @@
-import geometry.nikodym.abstract.EndpointLength
+import Geometry.Nikodym.Abstract.EndpointLength
 
 noncomputable section
 open Set Bundle Manifold

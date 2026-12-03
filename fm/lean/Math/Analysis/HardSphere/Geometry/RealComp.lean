@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.hard_sphere.geometry.InnerClmRealRight
-import analysis.hard_sphere.geometry.TorusLiftBox
+import Analysis.HardSphere.Geometry.InnerClmRealRight
+import Analysis.HardSphere.Geometry.TorusLiftBox
 
 namespace OAI
 

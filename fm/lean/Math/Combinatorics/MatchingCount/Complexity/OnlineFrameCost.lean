@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.matching_count.complexity.TreeNumericCosts
-import combinatorics.matching_count.complexity.TreePolynomialGrid
-import combinatorics.matching_count.machines.OnlineFrame
-import combinatorics.matching_count.complexity.OnlineCost
+import Combinatorics.MatchingCount.Complexity.TreeNumericCosts
+import Combinatorics.MatchingCount.Complexity.TreePolynomialGrid
+import Combinatorics.MatchingCount.Machines.OnlineFrame
+import Combinatorics.MatchingCount.Complexity.OnlineCost
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.HalaszCauchySchwarz
-import number_theory.two_point_correlations.HalaszPerronWindowKernel
+import NumberTheory.TwoPointCorrelations.HalaszCauchySchwarz
+import NumberTheory.TwoPointCorrelations.HalaszPerronWindowKernel
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.acyclic.InjectiveReplacement
-import algebraic_geometry.comparison.betti.InjectiveHomCohomology
+import AlgebraicGeometry.Comparison.Betti.Acyclic.InjectiveReplacement
+import AlgebraicGeometry.Comparison.Betti.InjectiveHomCohomology
 
 /-! # Hom Derived -/
 

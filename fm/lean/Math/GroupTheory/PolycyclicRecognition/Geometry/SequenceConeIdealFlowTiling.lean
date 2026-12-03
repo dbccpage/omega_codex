@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.ConeIdealFlowTiling
-import group_theory.polycyclic_recognition.algebra.SequenceRealExtension
+import GroupTheory.PolycyclicRecognition.Geometry.ConeIdealFlowTiling
+import GroupTheory.PolycyclicRecognition.Algebra.SequenceRealExtension
 
 namespace OAI
 

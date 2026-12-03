@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalPositiveOwnedReportInputs
-import computability.border_vnp.DiagonalNativeReportBindings
-import computability.border_vnp.DiagonalNativeArgumentCells
-import computability.border_vnp.DiagonalNativeTerminalCell
+import Computability.BorderVNP.DiagonalPositiveOwnedReportInputs
+import Computability.BorderVNP.DiagonalNativeReportBindings
+import Computability.BorderVNP.DiagonalNativeArgumentCells
+import Computability.BorderVNP.DiagonalNativeTerminalCell
 
 /-! # The sparse typed source of a received original bank and its actual report -/
 

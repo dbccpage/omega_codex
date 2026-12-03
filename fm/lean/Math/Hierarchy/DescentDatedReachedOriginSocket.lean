@@ -1,6 +1,6 @@
-import hierarchy.DescentReachedOrdinaryRange
-import hierarchy.DescentDatedOriginalStampPage
-import hierarchy.DescentDatedSortedPathSocket
+import Hierarchy.DescentReachedOrdinaryRange
+import Hierarchy.DescentDatedOriginalStampPage
+import Hierarchy.DescentDatedSortedPathSocket
 
 namespace OAI
 /-! # The actual selected stamp, its path, block, seat and party on the original W row -/

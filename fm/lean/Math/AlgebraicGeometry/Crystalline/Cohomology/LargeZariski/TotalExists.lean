@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.Colimits
-import algebraic_geometry.sheaf_cohomology.cech.TotalComplexUpNat
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.Colimits
+import AlgebraicGeometry.SheafCohomology.Cech.TotalComplexUpNat
 
 /-! # Total Exists -/
 

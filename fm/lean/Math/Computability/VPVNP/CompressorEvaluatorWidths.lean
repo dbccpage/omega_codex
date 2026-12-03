@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorEvaluatorAdvice
-import computability.vpvnp.CompressorLabelReadback
-import computability.vpvnp.EvaluatorCanonicalLiteral
+import Computability.VPVNP.CompressorEvaluatorAdvice
+import Computability.VPVNP.CompressorLabelReadback
+import Computability.VPVNP.EvaluatorCanonicalLiteral
 
 /-!
 # Uniform field widths and the canonical compressor presentation

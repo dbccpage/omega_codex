@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.MellinStrip
+import NumberTheory.CubicMoment.Estimates.MellinStrip
 
 namespace OAI
 

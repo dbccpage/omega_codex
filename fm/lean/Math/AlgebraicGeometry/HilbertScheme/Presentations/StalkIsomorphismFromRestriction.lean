@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.IteratedPullbackIsomorphism
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedPullbackIsomorphism
 import Mathlib.AlgebraicGeometry.Stalk
 
 /-! # Stalk Isomorphism From Restriction -/

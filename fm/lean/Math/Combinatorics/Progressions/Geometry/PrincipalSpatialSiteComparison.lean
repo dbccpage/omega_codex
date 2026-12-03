@@ -1,6 +1,6 @@
-import combinatorics.progressions.lattices.SpatialSiteResidueIdentity
-import combinatorics.progressions.lattices.TupleResidueConditioning
-import combinatorics.progressions.probability.SmoothVectorSpatialLaw
+import Combinatorics.Progressions.Lattices.SpatialSiteResidueIdentity
+import Combinatorics.Progressions.Lattices.TupleResidueConditioning
+import Combinatorics.Progressions.Probability.SmoothVectorSpatialLaw
 
 namespace OAI
 

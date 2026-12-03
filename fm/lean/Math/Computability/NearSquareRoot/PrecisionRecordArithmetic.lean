@@ -1,5 +1,5 @@
-import computability.near_square_root.Precision
-import computability.near_square_root.PrecisionGrid
+import Computability.NearSquareRoot.Precision
+import Computability.NearSquareRoot.PrecisionGrid
 
 /-! # Recovering digit convolution in fixed-width records
 

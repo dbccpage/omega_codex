@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.SubsetMonomialTransform
-import algebraic_geometry.resolution.blowups.etale.BlowupChart
+import AlgebraicGeometry.Resolution.Blowups.SubsetMonomialTransform
+import AlgebraicGeometry.Resolution.Blowups.Etale.BlowupChart
 
 /-! # Monomial Step -/
 

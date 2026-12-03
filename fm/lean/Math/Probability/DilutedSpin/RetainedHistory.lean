@@ -1,4 +1,4 @@
-import probability.diluted_spin.TreeMarkLaw
+import Probability.DilutedSpin.TreeMarkLaw
 
 namespace OAI
 

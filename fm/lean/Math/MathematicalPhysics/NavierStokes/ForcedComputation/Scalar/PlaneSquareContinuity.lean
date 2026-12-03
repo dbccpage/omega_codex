@@ -1,4 +1,4 @@
-import mathematical_physics.navier_stokes.forced_computation.scalar.PlaneMassContinuity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Scalar.PlaneMassContinuity
 
 namespace OAI
 

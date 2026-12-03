@@ -1,4 +1,4 @@
-import computability.fourier_circuit.PiTensor
+import Computability.FourierCircuit.PiTensor
 
 namespace OAI
 

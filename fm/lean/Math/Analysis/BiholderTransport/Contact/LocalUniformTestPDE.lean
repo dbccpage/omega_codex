@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.contact.SmoothTestPDE
+import Analysis.BiholderTransport.Contact.SmoothTestPDE
 
 namespace OAI
 

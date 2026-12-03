@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanEnergyDifferentiation
+import Geometry.RCD.Sobolev.EuclideanEnergyDifferentiation
 
 namespace OAI
 

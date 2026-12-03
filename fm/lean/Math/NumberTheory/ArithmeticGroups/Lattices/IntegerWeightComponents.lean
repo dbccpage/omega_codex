@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.IntegerWeightDerivation
-import number_theory.arithmetic_groups.lattices.finite.Eigencomponents
+import NumberTheory.ArithmeticGroups.Lattices.IntegerWeightDerivation
+import NumberTheory.ArithmeticGroups.Lattices.Finite.Eigencomponents
 
 /-! # Integer Weight Components -/
 

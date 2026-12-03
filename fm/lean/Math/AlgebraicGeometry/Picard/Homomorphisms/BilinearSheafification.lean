@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.homomorphisms.PresheafTensorHom
+import AlgebraicGeometry.Picard.Homomorphisms.PresheafTensorHom
 
 /-! # Bilinear Sheafification -/
 

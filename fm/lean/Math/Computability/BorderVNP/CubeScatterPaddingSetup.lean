@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeScatterPaddingLayout
-import computability.border_vnp.CubeSharedRowsSetup
+import Computability.BorderVNP.CubeScatterPaddingLayout
+import Computability.BorderVNP.CubeSharedRowsSetup
 
 /-! # Loading the padding verifier from the genuine RAM frame and powers table -/
 

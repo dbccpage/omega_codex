@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpComputation
-import algorithms.subexponential_sat.SubexpExponentArithmetic
-import algorithms.subexponential_sat.SubexpPackingParameters
-import algorithms.subexponential_sat.RuntimeAssembly
-import algorithms.subexponential_sat.QuantitativeBranchTree
-import algorithms.subexponential_sat.ExecQuantitativeSparsify
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpComputation
+import Algorithms.SubexponentialSAT.SubexpExponentArithmetic
+import Algorithms.SubexponentialSAT.SubexpPackingParameters
+import Algorithms.SubexponentialSAT.RuntimeAssembly
+import Algorithms.SubexponentialSAT.QuantitativeBranchTree
+import Algorithms.SubexponentialSAT.ExecQuantitativeSparsify
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.partitions.PaperGeometricRegularity
+import NumberTheory.Jacobsthal.Partitions.PaperGeometricRegularity
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.planar_surgery.PlanarFirstReturn
-import geometry.hyperbolic_groups.BoundaryList
+import LinearAlgebra.SpectralBooks.PlanarSurgery.PlanarFirstReturn
+import Geometry.HyperbolicGroups.BoundaryList
 
 /-! # The return permutation inside each glued occurrence -/
 

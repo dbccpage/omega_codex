@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.LechFactorizationMap
+import RingTheory.Multiplicity.LechFactorizationMap
 
 namespace OAI
 

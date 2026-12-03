@@ -1,5 +1,5 @@
-import computability.multitape_weak_eth.ShrinkDemandAddress
-import computability.multitape_weak_eth.PacketSpan
+import Computability.MultitapeWeakETH.ShrinkDemandAddress
+import Computability.MultitapeWeakETH.PacketSpan
 
 /-! # Reading the unsplit shrinking demand directly from the placed child packets -/
 

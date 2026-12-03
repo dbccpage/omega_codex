@@ -1,8 +1,8 @@
-import computability.border_vnp.DiagonalCalendarPinReturnChecks
-import computability.border_vnp.DiagonalReturnedWriterEligibilityTerm
-import computability.border_vnp.DiagonalCalendarNativeEligibility
-import computability.border_vnp.DiagonalCalendarRoutedAt
-import computability.border_vnp.DiagonalParsedBroadcastAdmission
+import Computability.BorderVNP.DiagonalCalendarPinReturnChecks
+import Computability.BorderVNP.DiagonalReturnedWriterEligibilityTerm
+import Computability.BorderVNP.DiagonalCalendarNativeEligibility
+import Computability.BorderVNP.DiagonalCalendarRoutedAt
+import Computability.BorderVNP.DiagonalParsedBroadcastAdmission
 
 /-! # The installed calendar's physical broadcast tests -/
 

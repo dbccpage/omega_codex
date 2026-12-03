@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeTeamDeclarationReturn
-import computability.border_vnp.CubeTeamOwnedSelectorRows
-import computability.border_vnp.CubeISAOwnedStrictSideInverse
-import computability.border_vnp.CubeTeamOwnedVertexCount
+import Computability.BorderVNP.CubeTeamDeclarationReturn
+import Computability.BorderVNP.CubeTeamOwnedSelectorRows
+import Computability.BorderVNP.CubeISAOwnedStrictSideInverse
+import Computability.BorderVNP.CubeTeamOwnedVertexCount
 
 /-! # Constructing declaration-check evidence from the actual stage returns -/
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundTemplateIntervalFamilies
+import SetTheory.PartitionPrinciple.Geometry.GroundTemplateIntervalFamilies
 
 namespace OAI
 

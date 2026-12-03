@@ -1,8 +1,8 @@
-import analysis.irrational_rotation.spectral.DeterminantSemicontinuity
-import analysis.irrational_rotation.spectral.DeterminantContinuity
-import analysis.irrational_rotation.analysis.ExponentialDecay
-import analysis.irrational_rotation.spectral.RotationDeterminant
-import analysis.irrational_rotation.spectral.ProductSpectralBundle
+import Analysis.IrrationalRotation.Spectral.DeterminantSemicontinuity
+import Analysis.IrrationalRotation.Spectral.DeterminantContinuity
+import Analysis.IrrationalRotation.Analysis.ExponentialDecay
+import Analysis.IrrationalRotation.Spectral.RotationDeterminant
+import Analysis.IrrationalRotation.Spectral.ProductSpectralBundle
 
 namespace OAI
 

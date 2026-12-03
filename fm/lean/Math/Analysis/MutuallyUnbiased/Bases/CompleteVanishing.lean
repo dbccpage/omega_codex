@@ -1,6 +1,6 @@
-import analysis.mutually_unbiased.fourier.FourierTheorem
-import analysis.mutually_unbiased.tao.TaoCompleteFamily
-import analysis.mutually_unbiased.mixed_moments.MixedAlpha
+import Analysis.MutuallyUnbiased.Fourier.FourierTheorem
+import Analysis.MutuallyUnbiased.Tao.TaoCompleteFamily
+import Analysis.MutuallyUnbiased.MixedMoments.MixedAlpha
 
 namespace OAI
 

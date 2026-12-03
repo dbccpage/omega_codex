@@ -1,5 +1,5 @@
-import probability.signed_sweeps.GroupedTypes
-import probability.signed_sweeps.OccupiedCounts
+import Probability.SignedSweeps.GroupedTypes
+import Probability.SignedSweeps.OccupiedCounts
 
 namespace OAI
 

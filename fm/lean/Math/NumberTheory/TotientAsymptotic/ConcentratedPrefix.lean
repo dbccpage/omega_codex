@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.HeadLimitedFamily
+import NumberTheory.TotientAsymptotic.HeadLimitedFamily
 
 namespace OAI
 

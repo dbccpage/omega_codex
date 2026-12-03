@@ -1,6 +1,6 @@
-import geometry.rcd.coordinates.DyadicRadialFitEstimates
-import geometry.rcd.coordinates.DyadicCovectorGrowth
-import geometry.rcd.coordinates.RadialFitEnvelope
+import Geometry.RCD.Coordinates.DyadicRadialFitEstimates
+import Geometry.RCD.Coordinates.DyadicCovectorGrowth
+import Geometry.RCD.Coordinates.RadialFitEnvelope
 
 namespace OAI
 

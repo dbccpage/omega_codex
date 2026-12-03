@@ -1,5 +1,5 @@
-import probability.signed_sweeps.MatrixTwirl
-import probability.signed_sweeps.HullLift
+import Probability.SignedSweeps.MatrixTwirl
+import Probability.SignedSweeps.HullLift
 
 namespace OAI
 

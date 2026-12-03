@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.paired.PELQuotients
-import algebraic_geometry.abelian_scheme.isogeny_quotient.AlgebraicallyClosedKernelType
-import algebraic_geometry.abelian_scheme.isogeny_quotient.geometric.TateFiniteness
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Paired.PELQuotients
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.AlgebraicallyClosedKernelType
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Geometric.TateFiniteness
 import Mathlib.Algebra.Module.ZMod
 
 /-! # Paired Kernel Module -/

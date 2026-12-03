@@ -1,8 +1,8 @@
 import Mathlib
-import analysis.tracial_splitting.PreparedBlocks
-import analysis.jiang_su.central_sequences.CentralSequenceSigmaIdeal
-import analysis.jiang_su.excision.FiniteIdentityExcision
-import analysis.jiang_su.central_sequences.IdentitySaturation
+import Analysis.TracialSplitting.PreparedBlocks
+import Analysis.JiangSu.CentralSequences.CentralSequenceSigmaIdeal
+import Analysis.JiangSu.Excision.FiniteIdentityExcision
+import Analysis.JiangSu.CentralSequences.IdentitySaturation
 
 namespace OAI
 

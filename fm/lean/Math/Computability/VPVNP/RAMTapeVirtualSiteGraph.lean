@@ -1,7 +1,7 @@
-import computability.vpvnp.RAMTapeVirtualSite
-import computability.vpvnp.RAMProcessorCallRun
-import computability.vpvnp.RAMProcessorInitRun
-import computability.vpvnp.RAMProcessorChargedRun
+import Computability.VPVNP.RAMTapeVirtualSite
+import Computability.VPVNP.RAMProcessorCallRun
+import Computability.VPVNP.RAMProcessorInitRun
+import Computability.VPVNP.RAMProcessorChargedRun
 
 /-!
 # The call graph on the parsed site's own incoming and outgoing fields

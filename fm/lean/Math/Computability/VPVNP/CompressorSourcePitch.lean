@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorSourceLaunch
+import Computability.VPVNP.CompressorSourceLaunch
 
 /-! # Preservation of the online calendar's level stride -/
 

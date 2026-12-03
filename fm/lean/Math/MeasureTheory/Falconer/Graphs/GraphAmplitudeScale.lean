@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.GraphAmplitudeDerivatives
-import measure_theory.falconer.geometry.InactiveBinScales
+import MeasureTheory.Falconer.Graphs.GraphAmplitudeDerivatives
+import MeasureTheory.Falconer.Geometry.InactiveBinScales
 
 namespace OAI
 

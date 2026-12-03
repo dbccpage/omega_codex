@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.fourth.FieldEquation
-import analysis.normed.function.holder.DirichletFourthSourceHolder
+import Analysis.PDE.Dirichlet.Fourth.FieldEquation
+import Analysis.Normed.Function.Holder.DirichletFourthSourceHolder
 
 /-! The first differentiated equation is a smooth function of an explicit
 finite jet. Its derivative uses only the third jet of the unknown. -/

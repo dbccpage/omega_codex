@@ -1,5 +1,5 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.GroupBranchLaws
+import LinearAlgebra.MatrixFields.Entropy.GroupBranchLaws
 
 namespace OAI
 

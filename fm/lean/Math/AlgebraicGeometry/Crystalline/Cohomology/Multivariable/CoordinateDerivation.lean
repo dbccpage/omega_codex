@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.multivariable.Envelope
-import algebraic_geometry.crystalline.cohomology.polynomial.EnvelopeForms
-import algebraic_geometry.crystalline.cohomology.pd.DerivationTransport
+import AlgebraicGeometry.Crystalline.Cohomology.Multivariable.Envelope
+import AlgebraicGeometry.Crystalline.Cohomology.Polynomial.EnvelopeForms
+import AlgebraicGeometry.Crystalline.Cohomology.PD.DerivationTransport
 
 /-! # Coordinate Derivation -/
 

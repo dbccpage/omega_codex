@@ -1,6 +1,6 @@
-import hierarchy.DescentOrdinaryDonorPathStage
-import hierarchy.DescentDonorRetainedRegister
-import hierarchy.DescentMaskedLookupBook
+import Hierarchy.DescentOrdinaryDonorPathStage
+import Hierarchy.DescentDonorRetainedRegister
+import Hierarchy.DescentMaskedLookupBook
 
 namespace OAI
 /-! # The signed path compiler reads the actual private-donor gather register in place -/

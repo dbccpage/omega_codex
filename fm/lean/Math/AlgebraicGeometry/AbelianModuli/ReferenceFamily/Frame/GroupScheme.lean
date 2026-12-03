@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.reference_family.UniversalFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniversalFrames
 
 /-! # Group Scheme -/
 

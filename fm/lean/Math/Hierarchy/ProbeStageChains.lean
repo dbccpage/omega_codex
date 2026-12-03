@@ -1,5 +1,5 @@
-import hierarchy.ProbeSampler
-import hierarchy.ProbeStagePorts
+import Hierarchy.ProbeSampler
+import Hierarchy.ProbeStagePorts
 
 namespace OAI
 /-! # Tile-disjoint chains on the actual input/output rows of each subdivision stage -/

@@ -1,6 +1,6 @@
-import computability.near_square_root.ScheduleRegisterSelect
-import computability.near_square_root.ScheduleRegisterConstructors
-import computability.near_square_root.KernelScaleRecord
+import Computability.NearSquareRoot.ScheduleRegisterSelect
+import Computability.NearSquareRoot.ScheduleRegisterConstructors
+import Computability.NearSquareRoot.KernelScaleRecord
 
 /-! # One register budget for all finite dyadic matrices
 

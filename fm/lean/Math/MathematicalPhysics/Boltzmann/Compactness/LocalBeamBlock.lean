@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.branching.PerturbedFiniteBlock
-import mathematical_physics.boltzmann.jets.BeamNormalOutgoing
+import MathematicalPhysics.Boltzmann.Branching.PerturbedFiniteBlock
+import MathematicalPhysics.Boltzmann.Jets.BeamNormalOutgoing
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordModel
-import group_theory.polycyclic_recognition.geometry.CartanFactorModel
-import group_theory.polycyclic_recognition.geometry.ExponentialSubsetVolume
-import group_theory.polycyclic_recognition.analysis.SubgroupPacking
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordModel
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorModel
+import GroupTheory.PolycyclicRecognition.Geometry.ExponentialSubsetVolume
+import GroupTheory.PolycyclicRecognition.Analysis.SubgroupPacking
 
 namespace OAI
 

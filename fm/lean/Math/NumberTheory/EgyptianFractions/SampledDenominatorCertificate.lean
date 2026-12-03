@@ -1,5 +1,5 @@
-import number_theory.egyptian_fractions.SampledResidueDenominator
-import number_theory.egyptian_fractions.ResidueDenominatorCertificate
+import NumberTheory.EgyptianFractions.SampledResidueDenominator
+import NumberTheory.EgyptianFractions.ResidueDenominatorCertificate
 
 namespace OAI
 noncomputable section

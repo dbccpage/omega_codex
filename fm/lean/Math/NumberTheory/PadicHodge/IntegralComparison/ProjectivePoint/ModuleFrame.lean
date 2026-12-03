@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.projective_point.ScalarValue
-import number_theory.padic_hodge.integral_comparison.principal_point.FrameScalarValue
+import NumberTheory.PadicHodge.IntegralComparison.ProjectivePoint.ScalarValue
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalPoint.FrameScalarValue
 
 /-! # Module Frame -/
 

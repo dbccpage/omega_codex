@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.DyadicCallbackWordBounds
-import algorithms.subexponential_sat.sqrt_log.AsymptoticTarget
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.DyadicCallbackWordBounds
+import Algorithms.SubexponentialSAT.SqrtLog.AsymptoticTarget
 
 namespace OAI.Algorithms
 

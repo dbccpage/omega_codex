@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.linear.PeriodicSchwartzPairing
+import MathematicalPhysics.DefocusingNLS.Linear.PeriodicSchwartzPairing
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundRowAssignmentCuts
+import SetTheory.PartitionPrinciple.Geometry.GroundRowAssignmentCuts
 
 namespace OAI
 

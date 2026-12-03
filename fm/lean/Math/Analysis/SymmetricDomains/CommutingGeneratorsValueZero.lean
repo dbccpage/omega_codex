@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.symmetric_domains.HermPartUnit
-import analysis.symmetric_domains.FieldSecondJet
+import Analysis.SymmetricDomains.HermPartUnit
+import Analysis.SymmetricDomains.FieldSecondJet
 
 namespace OAI
 

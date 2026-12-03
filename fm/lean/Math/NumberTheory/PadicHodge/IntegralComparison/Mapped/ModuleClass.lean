@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.mapped.HomologyProjection
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.HomologyProjection
 import Mathlib.Algebra.Homology.ShortComplex.ModuleCat
 import Mathlib.Algebra.Homology.ShortComplex.Abelian
 

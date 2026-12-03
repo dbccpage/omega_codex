@@ -1,4 +1,4 @@
-import probability.radial_transition.LinearInteractions
+import Probability.RadialTransition.LinearInteractions
 
 namespace OAI
 

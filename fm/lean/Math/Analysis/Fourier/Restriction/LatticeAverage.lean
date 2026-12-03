@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Cell
-import analysis.fourier.restriction.Average
+import Analysis.Fourier.Restriction.Cell
+import Analysis.Fourier.Restriction.Average
 
 open OAI.Analysis.Fourier.Wave
 

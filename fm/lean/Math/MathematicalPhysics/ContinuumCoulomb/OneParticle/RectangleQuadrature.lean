@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.reduction.UniformSamplesOn
+import MathematicalPhysics.ContinuumCoulomb.Reduction.UniformSamplesOn
 
 namespace OAI
 

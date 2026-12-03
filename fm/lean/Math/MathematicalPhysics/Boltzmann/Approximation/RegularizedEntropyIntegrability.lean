@@ -1,6 +1,6 @@
-import mathematical_physics.boltzmann.branching.BoundedEntropyProduction
-import mathematical_physics.boltzmann.compactness.EntropyIntegralBalance
-import mathematical_physics.boltzmann.compactness.KineticEntropyErrorLimit
+import MathematicalPhysics.Boltzmann.Branching.BoundedEntropyProduction
+import MathematicalPhysics.Boltzmann.Compactness.EntropyIntegralBalance
+import MathematicalPhysics.Boltzmann.Compactness.KineticEntropyErrorLimit
 
 namespace OAI
 

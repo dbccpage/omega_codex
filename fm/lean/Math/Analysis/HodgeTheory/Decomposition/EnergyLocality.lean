@@ -1,5 +1,5 @@
-import analysis.hodge_theory.decomposition.CodifferentialSupport
-import analysis.hodge_theory.decomposition.RealMultiplier
+import Analysis.HodgeTheory.Decomposition.CodifferentialSupport
+import Analysis.HodgeTheory.Decomposition.RealMultiplier
 
 /-! # Energy Locality -/
 

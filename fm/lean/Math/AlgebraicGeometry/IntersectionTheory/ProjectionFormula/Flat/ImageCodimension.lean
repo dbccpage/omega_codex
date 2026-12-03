@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.IntermediateSupports
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.IntermediateSupports
 import Mathlib.AlgebraicGeometry.Morphisms.UniversallyOpen
 
 /-! # Image Codimension -/

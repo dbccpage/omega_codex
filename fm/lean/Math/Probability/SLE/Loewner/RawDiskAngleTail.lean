@@ -1,4 +1,4 @@
-import probability.sle.loewner.RawDiskRadiusLaw
+import Probability.SLE.Loewner.RawDiskRadiusLaw
 
 namespace OAI
 

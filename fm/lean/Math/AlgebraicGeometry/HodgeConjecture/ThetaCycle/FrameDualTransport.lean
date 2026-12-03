@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SourceIntrinsicFrameDeterminant
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SourceIntrinsicFrameDeterminant
 
 /-! # Frame Dual Transport -/
 

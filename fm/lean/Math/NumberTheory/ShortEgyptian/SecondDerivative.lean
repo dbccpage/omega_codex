@@ -1,4 +1,4 @@
-import number_theory.short_egyptian.FirstDerivative
+import NumberTheory.ShortEgyptian.FirstDerivative
 
 namespace OAI
 

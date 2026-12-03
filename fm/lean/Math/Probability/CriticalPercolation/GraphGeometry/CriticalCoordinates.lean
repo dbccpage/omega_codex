@@ -1,9 +1,9 @@
 import Mathlib
-import probability.critical_percolation.product_measure.BitMeasure
-import probability.critical_percolation.graph_geometry.CoordinateRotation
-import probability.critical_percolation.clusters.PercolationTail
-import probability.critical_percolation.graph_geometry.EllipseUniform
-import probability.critical_percolation.graph_geometry.StripCritical
+import Probability.CriticalPercolation.ProductMeasure.BitMeasure
+import Probability.CriticalPercolation.GraphGeometry.CoordinateRotation
+import Probability.CriticalPercolation.Clusters.PercolationTail
+import Probability.CriticalPercolation.GraphGeometry.EllipseUniform
+import Probability.CriticalPercolation.GraphGeometry.StripCritical
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.CoefficientSheaf
-import algebraic_geometry.resolution.blowups.global.SmoothCenterCriterion
-import algebraic_geometry.resolution.blowups.smooth.CenterComponents
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.CoefficientSheaf
+import AlgebraicGeometry.Resolution.Blowups.Global.SmoothCenterCriterion
+import AlgebraicGeometry.Resolution.Blowups.Smooth.CenterComponents
 
 /-! # Zero Center -/
 

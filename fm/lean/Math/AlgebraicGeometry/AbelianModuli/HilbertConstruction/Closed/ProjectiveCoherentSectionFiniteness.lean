@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.projective.CoherentSectionFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.quasicoherent.PullbackIsoFiniteness
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.LineBundleSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Projective.CoherentSectionFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Quasicoherent.PullbackIsoFiniteness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.LineBundleSectionFiniteness
 
 /-! # Projective Coherent Section Finiteness -/
 

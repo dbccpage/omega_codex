@@ -1,6 +1,6 @@
 import Mathlib.RingTheory.Ideal.MinimalPrime.Noetherian
-import number_theory.pi_exponent.geometry.ConePrimeProperties
-import number_theory.pi_exponent.local_algebra.RetainedIntersectionCycles
+import NumberTheory.PiExponent.Geometry.ConePrimeProperties
+import NumberTheory.PiExponent.LocalAlgebra.RetainedIntersectionCycles
 
 namespace OAI
 

@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.taming_compatibility.differential_forms.LinearUniform
-import geometry.taming_compatibility.hodge.HodgeScalarSquare
-import geometry.taming_compatibility.hodge.HodgeNormalDistribution
-import geometry.taming_compatibility.hodge.HodgeFrameH1
+import Geometry.TamingCompatibility.DifferentialForms.LinearUniform
+import Geometry.TamingCompatibility.Hodge.HodgeScalarSquare
+import Geometry.TamingCompatibility.Hodge.HodgeNormalDistribution
+import Geometry.TamingCompatibility.Hodge.HodgeFrameH1
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryProductComponent
+import Algebra.Finitistic.Ordinary.OrdinaryProductComponent
 
 namespace OAI
 noncomputable section

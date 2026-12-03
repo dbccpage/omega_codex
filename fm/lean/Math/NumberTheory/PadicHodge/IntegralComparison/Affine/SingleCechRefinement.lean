@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.affine.OrderedInjective
-import number_theory.padic_hodge.integral_comparison.additive.OrderedCoverRefinement
-import number_theory.padic_hodge.integral_comparison.additive.AugmentedCechRefinement
-import number_theory.padic_hodge.integral_comparison.cech.RefinementProductReflect
-import number_theory.padic_hodge.integral_comparison.relative_cech.RefinementQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Affine.OrderedInjective
+import NumberTheory.PadicHodge.IntegralComparison.Additive.OrderedCoverRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Additive.AugmentedCechRefinement
+import NumberTheory.PadicHodge.IntegralComparison.Cech.RefinementProductReflect
+import NumberTheory.PadicHodge.IntegralComparison.RelativeCech.RefinementQuasiIso
 
 /-! # Single Cech Refinement -/
 

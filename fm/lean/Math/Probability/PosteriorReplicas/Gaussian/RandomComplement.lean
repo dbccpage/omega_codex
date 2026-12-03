@@ -1,5 +1,5 @@
-import probability.posterior_replicas.gaussian.GaussianLogMoment
-import probability.posterior_replicas.geometry.BaseFunProp
+import Probability.PosteriorReplicas.Gaussian.GaussianLogMoment
+import Probability.PosteriorReplicas.Geometry.BaseFunProp
 
 namespace OAI
 

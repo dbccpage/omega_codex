@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.ModelsFromPureFactory
-import algebraic_geometry.pel_moduli.integral_model.UniformStableGraphClassification
-import algebraic_geometry.abelian_moduli.reference_family.UniformAuxiliaryParameters
-import algebraic_geometry.pel_moduli.integral_model.Alternative
+import AlgebraicGeometry.PELModuli.IntegralModel.ModelsFromPureFactory
+import AlgebraicGeometry.PELModuli.IntegralModel.UniformStableGraphClassification
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.UniformAuxiliaryParameters
+import AlgebraicGeometry.PELModuli.IntegralModel.Alternative
 
 /-! # Models From Graph Factory -/
 

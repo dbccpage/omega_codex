@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.balanced.SheafifiedSectionsIdentity
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.SheafifiedSectionsIdentity
 
 /-! # Section Map Quasi Iso -/
 

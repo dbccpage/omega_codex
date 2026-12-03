@@ -1,8 +1,8 @@
-import hierarchy.DescentPackedCensusPhaseWidth
-import hierarchy.DescentPackedMatchPolynomial
-import hierarchy.DescentPackedMatchFee
-import hierarchy.DescentPackedSixBirths
-import hierarchy.DescentSignedCableCodec
+import Hierarchy.DescentPackedCensusPhaseWidth
+import Hierarchy.DescentPackedMatchPolynomial
+import Hierarchy.DescentPackedMatchFee
+import Hierarchy.DescentPackedSixBirths
+import Hierarchy.DescentSignedCableCodec
 
 namespace OAI
 /-! # A single physical lane width for the census, matching and six births -/

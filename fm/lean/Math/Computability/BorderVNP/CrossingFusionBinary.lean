@@ -1,6 +1,6 @@
-import computability.border_vnp.CrossingFusionTables
-import computability.border_vnp.CrossingStateIndex
-import computability.vpvnp.LiveHeaderBits
+import Computability.BorderVNP.CrossingFusionTables
+import Computability.BorderVNP.CrossingStateIndex
+import Computability.VPVNP.LiveHeaderBits
 
 /-!
 # Binary fields for a uniformly checkable fused cut

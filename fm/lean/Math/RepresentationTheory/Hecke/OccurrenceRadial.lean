@@ -1,8 +1,8 @@
-import representation_theory.hecke.ThetaOccurrence
-import representation_theory.hecke.Theta
-import representation_theory.hecke.IntrinsicConclusion
-import representation_theory.hecke.SphericalAction
-import algebraic_geometry.hodge_conjecture.cm_extraction.AuxiliaryCoordinate
+import RepresentationTheory.Hecke.ThetaOccurrence
+import RepresentationTheory.Hecke.Theta
+import RepresentationTheory.Hecke.IntrinsicConclusion
+import RepresentationTheory.Hecke.SphericalAction
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.AuxiliaryCoordinate
 
 /-! # Occurrence Radial -/
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.QuotientBilinearEquivariance
-import algebraic_geometry.picard.poincare_bundle.product.ParameterSchemes
-import algebraic_geometry.picard.poincare_bundle.FiberBilinearGluing
+import AlgebraicGeometry.Picard.PoincareBundle.QuotientBilinearEquivariance
+import AlgebraicGeometry.Picard.PoincareBundle.Product.ParameterSchemes
+import AlgebraicGeometry.Picard.PoincareBundle.FiberBilinearGluing
 
 /-! # Transport Gluing -/
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_cech.CechPullback
-import number_theory.padic_hodge.geometric_comparison.AdjunctionResolutionPostcomp
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicCech.CechPullback
+import NumberTheory.PadicHodge.GeometricComparison.AdjunctionResolutionPostcomp
 
 /-! # Pullback Adjoint -/
 

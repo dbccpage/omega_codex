@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.WeightedCoefficientTransform
-import algebraic_geometry.resolution.blowups.ClosedWeightedOrder
-import algebraic_geometry.resolution.blowups.NoetherianCoordinateTransform
+import AlgebraicGeometry.Resolution.Blowups.WeightedCoefficientTransform
+import AlgebraicGeometry.Resolution.Blowups.ClosedWeightedOrder
+import AlgebraicGeometry.Resolution.Blowups.NoetherianCoordinateTransform
 
 /-! # Weighted Hypersurface Transform -/
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.GlobalBandLocalization
-import analysis.lipschitz_hilbert.fourier.NegativeBandOperator
+import Analysis.LipschitzHilbert.Fourier.GlobalBandLocalization
+import Analysis.LipschitzHilbert.Fourier.NegativeBandOperator
 
 namespace OAI
 

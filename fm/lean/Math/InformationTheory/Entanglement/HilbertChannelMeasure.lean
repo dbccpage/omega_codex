@@ -1,4 +1,4 @@
-import information_theory.entanglement.HilbertVectorMeasure
+import InformationTheory.Entanglement.HilbertVectorMeasure
 
 namespace OAI
 

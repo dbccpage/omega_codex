@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanWordPacking
-import group_theory.polycyclic_recognition.geometry.CoarsePathHeightWords
+import GroupTheory.PolycyclicRecognition.Geometry.CartanWordPacking
+import GroupTheory.PolycyclicRecognition.Geometry.CoarsePathHeightWords
 
 namespace OAI
 

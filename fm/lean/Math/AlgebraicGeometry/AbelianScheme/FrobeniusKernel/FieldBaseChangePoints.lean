@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.AffineFieldRestriction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.GroupFieldPointTransport
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterBaseChange
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.AffineFieldRestriction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.GroupFieldPointTransport
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterBaseChange
 
 /-! # Field Base Change Points -/
 

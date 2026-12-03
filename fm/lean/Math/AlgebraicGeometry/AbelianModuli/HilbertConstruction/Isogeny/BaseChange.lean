@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.Isogenies
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.BaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Isogenies
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.BaseChange
 
 /-! # Base Change -/
 

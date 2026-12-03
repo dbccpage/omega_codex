@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.hom_complex.FullHomShiftedProducts
-import algebra.auslander_reiten.hom_complex.FullHomDegreeProducts
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedProducts
+import Algebra.AuslanderReiten.HomComplex.FullHomDegreeProducts
 
 namespace OAI
 

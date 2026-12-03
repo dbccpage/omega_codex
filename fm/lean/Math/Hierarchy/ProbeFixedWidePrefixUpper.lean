@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWideFundedPrefix
-import hierarchy.ProbeFixedCatalystMemoryUpper
+import Hierarchy.ProbeFixedWideFundedPrefix
+import Hierarchy.ProbeFixedCatalystMemoryUpper
 
 namespace OAI
 /-! # Fresh fixed-ROM words above the entire authenticated original settlement -/

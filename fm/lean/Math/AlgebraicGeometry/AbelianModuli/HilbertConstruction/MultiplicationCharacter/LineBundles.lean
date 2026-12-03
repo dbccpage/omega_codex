@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.multiplication_character.AffineRankOne
-import algebraic_geometry.abelian_moduli.hilbert_construction.line_bundle.OfAffineRankOne
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MultiplicationCharacter.AffineRankOne
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.LineBundle.OfAffineRankOne
 
 /-! # Line Bundles -/
 

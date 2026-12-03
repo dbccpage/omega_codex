@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.CoordinatedBohrMatching
+import Combinatorics.Progressions.Fourier.CoordinatedBohrMatching
 
 namespace OAI
 

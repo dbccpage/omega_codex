@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.ExceptionalValueCount
+import NumberTheory.TotientAsymptotic.ExceptionalValueCount
 
 namespace OAI
 

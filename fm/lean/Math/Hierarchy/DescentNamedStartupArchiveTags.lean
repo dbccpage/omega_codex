@@ -1,5 +1,5 @@
-import hierarchy.DescentSeedArchiveTags
-import hierarchy.DescentDatedSeedActualTokens
+import Hierarchy.DescentSeedArchiveTags
+import Hierarchy.DescentDatedSeedActualTokens
 
 namespace OAI
 namespace Hierarchy.DescentDatedSeedStartup.Input

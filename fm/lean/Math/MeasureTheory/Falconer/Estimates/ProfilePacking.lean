@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ProfileEnvelopes
-import measure_theory.falconer.estimates.OccupiedPacking
+import MeasureTheory.Falconer.Estimates.ProfileEnvelopes
+import MeasureTheory.Falconer.Estimates.OccupiedPacking
 
 namespace OAI
 

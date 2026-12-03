@@ -1,6 +1,6 @@
-import computability.vpvnp.PairTerminalPackedBudget
-import computability.vpvnp.PairTerminalVertexPackedThreshold
-import computability.vpvnp.PairTraversalControllerSelectedRun
+import Computability.VPVNP.PairTerminalPackedBudget
+import Computability.VPVNP.PairTerminalVertexPackedThreshold
+import Computability.VPVNP.PairTraversalControllerSelectedRun
 
 /-!
 # Uniform numerical conditions of the packed terminal prefix

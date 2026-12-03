@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.universal.GraphPowerEnhancementUniqueness
-import algebraic_geometry.abelian_moduli.hilbert_construction.graph_power.EnhancementTransportIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Universal.GraphPowerEnhancementUniqueness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GraphPower.EnhancementTransportIso
 
 /-! # Graph Power Enhancement Uniqueness -/
 

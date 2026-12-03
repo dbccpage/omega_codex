@@ -1,6 +1,6 @@
-import probability.invariant_ising.fields.FieldAdjacentDerivative
-import probability.invariant_ising.fields.FieldScalarSquareOrder
-import probability.invariant_ising.fields.FieldParameterOrder
+import Probability.InvariantIsing.Fields.FieldAdjacentDerivative
+import Probability.InvariantIsing.Fields.FieldScalarSquareOrder
+import Probability.InvariantIsing.Fields.FieldParameterOrder
 
 namespace OAI
 

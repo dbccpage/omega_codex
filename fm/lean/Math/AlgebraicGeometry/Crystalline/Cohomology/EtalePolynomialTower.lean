@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.EtalePolynomialC
+import AlgebraicGeometry.Crystalline.Cohomology.EtalePolynomialC
 
 /-! # Etale Polynomial Tower -/
 

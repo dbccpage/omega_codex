@@ -1,4 +1,4 @@
-import geometry.isometric_immersion.darboux.SixVariableQ
+import Geometry.IsometricImmersion.Darboux.SixVariableQ
 
 namespace OAI
 

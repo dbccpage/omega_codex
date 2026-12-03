@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.fixed_fiber.IntrinsicPair
-import algebraic_geometry.abelian_scheme.isogeny_quotient.reference.CechCoverTransport
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.FixedFiber.IntrinsicPair
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Reference.CechCoverTransport
 
 /-! # Translation -/
 

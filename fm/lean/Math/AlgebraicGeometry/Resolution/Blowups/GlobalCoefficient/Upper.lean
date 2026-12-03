@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_coefficient.Transform
-import algebraic_geometry.resolution.blowups.global_controlled.HypersurfaceCoefficient
-import algebraic_geometry.resolution.blowups.global_blowup.Nonzero
+import AlgebraicGeometry.Resolution.Blowups.GlobalCoefficient.Transform
+import AlgebraicGeometry.Resolution.Blowups.GlobalControlled.HypersurfaceCoefficient
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.Nonzero
 
 /-! # Upper -/
 

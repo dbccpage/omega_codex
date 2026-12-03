@@ -1,4 +1,4 @@
-import computability.vpvnp.GroupContraction
+import Computability.VPVNP.GroupContraction
 
 /-!
 # Summing the compiled processor over the live groups' actual shared bits

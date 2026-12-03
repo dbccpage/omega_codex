@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.ConnectionChartDerivative
+import AlgebraicGeometry.DivisorClass.Chern.ConnectionChartDerivative
 
 /-! # Zero Connection Chart -/
 

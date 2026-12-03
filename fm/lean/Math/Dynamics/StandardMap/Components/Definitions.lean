@@ -1,4 +1,4 @@
-import dynamics.standard_map.lyapunov.Definitions
+import Dynamics.StandardMap.Lyapunov.Definitions
 
 namespace OAI
 

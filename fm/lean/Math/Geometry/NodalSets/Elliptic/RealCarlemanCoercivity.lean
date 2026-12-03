@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.RealTransportQuadratic
-import geometry.nodal_sets.elliptic.RealWeightedShift
+import Geometry.NodalSets.Elliptic.RealTransportQuadratic
+import Geometry.NodalSets.Elliptic.RealWeightedShift
 
 namespace OAI
 

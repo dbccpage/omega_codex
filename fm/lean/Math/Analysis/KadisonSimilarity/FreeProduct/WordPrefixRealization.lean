@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.TracialRepeatedWords
-import analysis.kadison_similarity.representation.ReducedCreationBlocks
+import Analysis.KadisonSimilarity.FreeProduct.TracialRepeatedWords
+import Analysis.KadisonSimilarity.Representation.ReducedCreationBlocks
 
 namespace OAI
 

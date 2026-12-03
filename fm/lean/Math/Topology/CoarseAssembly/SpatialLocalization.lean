@@ -1,7 +1,7 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.PartitionSpatialControl
-import topology.coarse_assembly.IsometricExtension
-import topology.coarse_assembly.UnitalStructureAlgebra
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.PartitionSpatialControl
+import Topology.CoarseAssembly.IsometricExtension
+import Topology.CoarseAssembly.UnitalStructureAlgebra
 
 namespace OAI
 

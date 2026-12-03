@@ -1,5 +1,5 @@
-import three_flat.ram.TraceAddressExpr
-import three_flat.ram.GuardedDescriptorRecord
+import ThreeFlat.RAM.TraceAddressExpr
+import ThreeFlat.RAM.GuardedDescriptorRecord
 
 namespace OAI
 /-! # Two ROM readers for every copy of a fixed local trace gate table -/

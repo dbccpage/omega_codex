@@ -1,4 +1,4 @@
-import geometry.projection_bodies.NormEstimates
+import Geometry.ProjectionBodies.NormEstimates
 
 namespace OAI
 

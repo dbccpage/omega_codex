@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.UniformIndex
+import Optimization.LinearProgramming.Compression.UniformIndex
 
 /-! A single eligible summation index in Bird's division-free determinant recurrence. -/
 

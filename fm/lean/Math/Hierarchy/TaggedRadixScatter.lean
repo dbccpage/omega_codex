@@ -1,5 +1,5 @@
-import hierarchy.TaggedRadixStaticNetwork
-import hierarchy.TaggedRadixStages
+import Hierarchy.TaggedRadixStaticNetwork
+import Hierarchy.TaggedRadixStages
 import Mathlib.Logic.Equiv.Fin.Basic
 
 namespace OAI

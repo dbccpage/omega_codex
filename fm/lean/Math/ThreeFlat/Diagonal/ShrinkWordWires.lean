@@ -1,5 +1,5 @@
-import three_flat.ram.HistoryStageChartAddresses
-import three_flat.diagonal.ShrinkChildAssemblyOrder
+import ThreeFlat.RAM.HistoryStageChartAddresses
+import ThreeFlat.Diagonal.ShrinkChildAssemblyOrder
 
 namespace OAI
 /-! # Numerical pin relocation for the literal shrink word step -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.mumford_shah.RotationRigidity
+import Analysis.MumfordShah.RotationRigidity
 
 namespace OAI
 

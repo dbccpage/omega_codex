@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRefreshLevelDirectory
-import computability.vpvnp.PairTraversalRoles
+import Computability.VPVNP.CompressorRefreshLevelDirectory
+import Computability.VPVNP.PairTraversalRoles
 
 /-!
 # Singleton child rows of a selected refresh

@@ -1,4 +1,4 @@
-import probability.continuum_transition.TriangleSeparation
+import Probability.ContinuumTransition.TriangleSeparation
 
 namespace OAI
 

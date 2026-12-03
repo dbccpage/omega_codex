@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.SortedEncoding
-import computability.quantum_factoring.ChildQueue
+import Computability.QuantumFactoring.SortedEncoding
+import Computability.QuantumFactoring.ChildQueue
 
 namespace OAI
 

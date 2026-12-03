@@ -1,5 +1,5 @@
 import Mathlib
-import probability.sk_gap.brownian.ContinuousPosteriorMass
+import Probability.SKGap.Brownian.ContinuousPosteriorMass
 
 namespace OAI
 

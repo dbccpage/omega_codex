@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalNativeTimedScaleModes
-import computability.border_vnp.TransmissionStartupArena
+import Computability.BorderVNP.DiagonalNativeTimedScaleModes
+import Computability.BorderVNP.TransmissionStartupArena
 
 /-! # Installed broadcast operands from the physical timed startup arena -/
 

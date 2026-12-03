@@ -1,5 +1,5 @@
-import measure_theory.falconer.geometry.ProjectionRows
-import measure_theory.falconer.incidence.FiniteBallBounds
+import MeasureTheory.Falconer.Geometry.ProjectionRows
+import MeasureTheory.Falconer.Incidence.FiniteBallBounds
 
 namespace OAI
 

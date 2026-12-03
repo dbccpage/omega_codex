@@ -1,7 +1,7 @@
-import computability.border_vnp.ShortenPublicDenseOperands
-import computability.border_vnp.PackedInheritedHookLive
-import computability.border_vnp.PackedRoundCost
-import computability.border_vnp.ShortenPublicDenseReceiptKernel
+import Computability.BorderVNP.ShortenPublicDenseOperands
+import Computability.BorderVNP.PackedInheritedHookLive
+import Computability.BorderVNP.PackedRoundCost
+import Computability.BorderVNP.ShortenPublicDenseReceiptKernel
 
 /-! # Clipped intervals and histogram counts of the selected physical operand frame
 

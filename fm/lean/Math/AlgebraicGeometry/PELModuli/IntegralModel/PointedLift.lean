@@ -1,7 +1,7 @@
-import algebraic_geometry.pel_moduli.integral_model.PointedLifts
-import algebraic_geometry.pel_moduli.integral_model.arithmetic.Parameters
-import algebraic_geometry.hilbert_scheme.presentations.EquationLoci
-import algebraic_geometry.hilbert_scheme.presentations.HomFunctor
+import AlgebraicGeometry.PELModuli.IntegralModel.PointedLifts
+import AlgebraicGeometry.PELModuli.IntegralModel.Arithmetic.Parameters
+import AlgebraicGeometry.HilbertScheme.Presentations.EquationLoci
+import AlgebraicGeometry.HilbertScheme.Presentations.HomFunctor
 
 /-! # Pointed Lift -/
 

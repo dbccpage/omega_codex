@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.forced_computation.flow.CompactEuclideanEnergy
-import mathematical_physics.alternating_flow.DerivativeBounds
-import mathematical_physics.navier_stokes.forced_computation.programs.ResidualScaling
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.CompactEuclideanEnergy
+import MathematicalPhysics.AlternatingFlow.DerivativeBounds
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.ResidualScaling
 
 namespace OAI
 

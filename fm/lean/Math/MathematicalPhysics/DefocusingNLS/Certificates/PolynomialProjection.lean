@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.LaguerreProjection
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreProjection
 
 namespace OAI
 

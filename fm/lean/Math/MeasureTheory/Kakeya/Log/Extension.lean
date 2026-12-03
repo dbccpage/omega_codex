@@ -1,4 +1,4 @@
-import analysis.fourier.restriction.Extension
+import Analysis.Fourier.Restriction.Extension
 
 open OAI.Analysis.Fourier.Wave
 

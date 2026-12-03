@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.LabelCoverData
-import combinatorics.independent_sets.reduction.FullAbsorptionSquare
+import Combinatorics.IndependentSets.PCP.LabelCoverData
+import Combinatorics.IndependentSets.Reduction.FullAbsorptionSquare
 
 namespace OAI
 

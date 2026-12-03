@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.EuclideanWeakHarmonicMean
+import Geometry.RCD.Sobolev.EuclideanWeakHarmonicMean
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.pde.dirichlet.path.Solution
-import analysis.normed.function.holder.C2HolderEquationLimit
-import analysis.normed.function.holder.C2HolderLattice
+import Analysis.PDE.Dirichlet.Path.Solution
+import Analysis.Normed.Function.Holder.C2HolderEquationLimit
+import Analysis.Normed.Function.Holder.C2HolderLattice
 
 open Set Module Filter
 open scoped Topology BoundedContinuousFunction Matrix.Norms.Elementwise ComplexOrder

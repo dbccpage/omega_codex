@@ -1,8 +1,8 @@
-import geometry.isometric_immersion.coordinates.ActualCentralShearMargins
-import geometry.isometric_immersion.pulses.ActualPulseMetricCloseness
-import geometry.isometric_immersion.taylor.ActualTaylorFiniteJets
-import geometry.isometric_immersion.darboux.QClosedStripMargins
-import geometry.isometric_immersion.pulses.QReferenceForcingMargins
+import Geometry.IsometricImmersion.Coordinates.ActualCentralShearMargins
+import Geometry.IsometricImmersion.Pulses.ActualPulseMetricCloseness
+import Geometry.IsometricImmersion.Taylor.ActualTaylorFiniteJets
+import Geometry.IsometricImmersion.Darboux.QClosedStripMargins
+import Geometry.IsometricImmersion.Pulses.QReferenceForcingMargins
 
 namespace OAI
 

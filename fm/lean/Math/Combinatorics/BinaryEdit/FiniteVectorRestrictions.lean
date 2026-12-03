@@ -1,4 +1,4 @@
-import combinatorics.binary_edit.FiniteVectors
+import Combinatorics.BinaryEdit.FiniteVectors
 
 namespace OAI
 

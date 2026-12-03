@@ -1,6 +1,6 @@
-import algebraic_geometry.quotients.finite_descent.MultiplicationQuotient
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalPowerIn
-import algebraic_geometry.abelian_scheme.torsion_quotient.LocalUnramified
+import AlgebraicGeometry.Quotients.FiniteDescent.MultiplicationQuotient
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalPowerIn
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.LocalUnramified
 import Mathlib.RingTheory.Unramified.LocalStructure
 
 /-! # Characteristic Zero Is -/

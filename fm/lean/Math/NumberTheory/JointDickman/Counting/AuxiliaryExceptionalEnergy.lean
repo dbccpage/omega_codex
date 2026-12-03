@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.AuxiliaryBandEnergy
-import number_theory.joint_dickman.amplification.CanonicalExceptionalSamples
-import number_theory.joint_dickman.amplification.RamareIntegralBound
+import NumberTheory.JointDickman.Counting.AuxiliaryBandEnergy
+import NumberTheory.JointDickman.Amplification.CanonicalExceptionalSamples
+import NumberTheory.JointDickman.Amplification.RamareIntegralBound
 
 namespace OAI
 

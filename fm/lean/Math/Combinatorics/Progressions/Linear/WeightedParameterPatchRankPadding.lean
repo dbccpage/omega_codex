@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.WeightedPatchReparam
+import Combinatorics.Progressions.Estimates.WeightedPatchReparam
 
 namespace OAI
 

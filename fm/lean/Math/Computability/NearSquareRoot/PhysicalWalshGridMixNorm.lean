@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshGrid
-import computability.near_square_root.KernelPassMixNorm
+import Computability.NearSquareRoot.PhysicalWalshGrid
+import Computability.NearSquareRoot.KernelPassMixNorm
 
 /-! # Accuracy and headroom of the physical mix on a finite row of records -/
 

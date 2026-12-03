@@ -1,6 +1,6 @@
-import algebraic_geometry.stable_coordinate.CoordinateToQuadric
-import algebraic_geometry.stable_coordinate.LiftObstruction
-import algebraic_geometry.stable_coordinate.Rigidity
+import AlgebraicGeometry.StableCoordinate.CoordinateToQuadric
+import AlgebraicGeometry.StableCoordinate.LiftObstruction
+import AlgebraicGeometry.StableCoordinate.Rigidity
 
 namespace OAI
 

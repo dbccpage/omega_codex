@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.PrincipalFourthMoment
-import number_theory.ostmann.characters.GaussFourier
+import NumberTheory.Ostmann.ZeroDensity.PrincipalFourthMoment
+import NumberTheory.Ostmann.Characters.GaussFourier
 
 namespace OAI
 

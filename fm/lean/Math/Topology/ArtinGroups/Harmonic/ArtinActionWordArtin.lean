@@ -1,8 +1,8 @@
 import Mathlib
-import topology.artin_groups.harmonic.ReducedExpression
-import topology.artin_groups.harmonic.ArtinAction
-import topology.artin_groups.complexes.InverseWordActionAppend
-import topology.artin_groups.complexes.NegativeTwistCapDisjoint
+import Topology.ArtinGroups.Harmonic.ReducedExpression
+import Topology.ArtinGroups.Harmonic.ArtinAction
+import Topology.ArtinGroups.Complexes.InverseWordActionAppend
+import Topology.ArtinGroups.Complexes.NegativeTwistCapDisjoint
 
 namespace OAI
 

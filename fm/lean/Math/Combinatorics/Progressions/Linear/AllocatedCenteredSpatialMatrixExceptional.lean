@@ -1,7 +1,7 @@
-import combinatorics.progressions.estimates.AllocatedCenteredNarrowAmplitudeNormalization
-import combinatorics.progressions.estimates.CenteredFiniteNoiseEventBound
-import combinatorics.progressions.estimates.NormalizedDeterminantCutoff
-import combinatorics.progressions.geometry.SelectedJointSpatialCutoff
+import Combinatorics.Progressions.Estimates.AllocatedCenteredNarrowAmplitudeNormalization
+import Combinatorics.Progressions.Estimates.CenteredFiniteNoiseEventBound
+import Combinatorics.Progressions.Estimates.NormalizedDeterminantCutoff
+import Combinatorics.Progressions.Geometry.SelectedJointSpatialCutoff
 
 namespace OAI
 

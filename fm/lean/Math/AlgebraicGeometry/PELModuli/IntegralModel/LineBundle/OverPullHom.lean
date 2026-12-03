@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.line_bundle.PullHom
-import algebraic_geometry.picard.poincare_bundle.DescentReindexing
+import AlgebraicGeometry.PELModuli.IntegralModel.LineBundle.PullHom
+import AlgebraicGeometry.Picard.PoincareBundle.DescentReindexing
 
 /-! # Over Pull Hom -/
 

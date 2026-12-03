@@ -1,7 +1,7 @@
-import analysis.irrational_rotation.sampling.ProductSamplingWeightAssembly
-import analysis.irrational_rotation.sampling.ProductSamplingIdealBounds
-import analysis.irrational_rotation.sampling.ProductSamplingTestAlmostSure
-import analysis.irrational_rotation.sampling.ProductSamplingUniformL2
+import Analysis.IrrationalRotation.Sampling.ProductSamplingWeightAssembly
+import Analysis.IrrationalRotation.Sampling.ProductSamplingIdealBounds
+import Analysis.IrrationalRotation.Sampling.ProductSamplingTestAlmostSure
+import Analysis.IrrationalRotation.Sampling.ProductSamplingUniformL2
 
 namespace OAI
 

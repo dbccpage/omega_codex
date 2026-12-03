@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_radii.field_analysis.ComplexMollify
+import Analysis.CoulombRadii.FieldAnalysis.ComplexMollify
 
 namespace OAI
 

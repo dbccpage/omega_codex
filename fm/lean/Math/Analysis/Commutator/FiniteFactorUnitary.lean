@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.commutator.FiniteFactorMatrices
+import Analysis.Commutator.FiniteFactorMatrices
 
 namespace OAI
 

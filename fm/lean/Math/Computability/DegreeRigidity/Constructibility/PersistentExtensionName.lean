@@ -1,5 +1,5 @@
-import computability.degree_rigidity.constructibility.RelativePersistentExtension
-import computability.degree_rigidity.representation.CommonGenericModels
+import Computability.DegreeRigidity.Constructibility.RelativePersistentExtension
+import Computability.DegreeRigidity.Representation.CommonGenericModels
 
 namespace OAI
 

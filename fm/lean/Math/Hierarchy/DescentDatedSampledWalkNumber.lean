@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPhysicalWalkValue
-import hierarchy.DescentDatedOperandPhysicalRead
+import Hierarchy.DescentDatedPhysicalWalkValue
+import Hierarchy.DescentDatedOperandPhysicalRead
 
 namespace OAI
 

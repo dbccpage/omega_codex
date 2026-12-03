@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.GoodSample
-import analysis.circle_domains.transfer.GridSummability
+import Analysis.CircleDomains.Selection.GoodSample
+import Analysis.CircleDomains.Transfer.GridSummability
 
 namespace OAI
 

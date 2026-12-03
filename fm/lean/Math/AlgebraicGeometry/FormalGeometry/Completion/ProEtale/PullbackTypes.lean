@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.ProetalePullback
+import AlgebraicGeometry.FormalGeometry.Completion.ProetalePullback
 import Mathlib.CategoryTheory.Functor.KanExtension.Preserves
 import Mathlib.CategoryTheory.Sites.PreservesSheafification
 import Mathlib.Algebra.Category.Grp.FilteredColimits

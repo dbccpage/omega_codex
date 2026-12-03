@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.holomorphic_green.CutoffNeighborhood
-import algebraic_geometry.divisor_class.chern.holomorphic_smooth.Gluing
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicGreen.CutoffNeighborhood
+import AlgebraicGeometry.DivisorClass.Chern.HolomorphicSmooth.Gluing
 
 /-! # Smooth Representative -/
 

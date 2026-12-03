@@ -1,5 +1,5 @@
-import probability.free_ising.estimates.ArrayInnovationLaw
-import probability.free_ising.ising.Innovation
+import Probability.FreeIsing.Estimates.ArrayInnovationLaw
+import Probability.FreeIsing.Ising.Innovation
 
 namespace OAI
 

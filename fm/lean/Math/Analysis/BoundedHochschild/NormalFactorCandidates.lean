@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.RepresentedAveragingOrbit
-import analysis.bounded_hochschild.NormalGNSWeakTopology
+import Analysis.BoundedHochschild.RepresentedAveragingOrbit
+import Analysis.BoundedHochschild.NormalGNSWeakTopology
 
 namespace OAI
 

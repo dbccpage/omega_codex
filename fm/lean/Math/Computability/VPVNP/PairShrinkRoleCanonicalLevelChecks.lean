@@ -1,7 +1,7 @@
-import computability.vpvnp.PairShrinkRoleIndexedUpdate
-import computability.vpvnp.PairShrinkRoleIndexedSuffix
-import computability.vpvnp.PairShrinkRoleLevelChecks
-import computability.vpvnp.PairShrinkSiteOrdinal
+import Computability.VPVNP.PairShrinkRoleIndexedUpdate
+import Computability.VPVNP.PairShrinkRoleIndexedSuffix
+import Computability.VPVNP.PairShrinkRoleLevelChecks
+import Computability.VPVNP.PairShrinkSiteOrdinal
 
 /-!
 # Checking the selected physical shrinking level

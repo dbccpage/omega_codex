@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.EvenCupPresheaf
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupSheaf
+import AlgebraicGeometry.CycleClass.Thom.EvenCupPresheaf
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupSheaf
 
 /-! # Even Cup Sheaf -/
 

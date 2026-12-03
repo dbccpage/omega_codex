@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.cohomology.CohomologyIso
-import number_theory.pi_exponent.geometry.CurveNormalizationDegree
+import NumberTheory.PiExponent.Cohomology.CohomologyIso
+import NumberTheory.PiExponent.Geometry.CurveNormalizationDegree
 
 namespace OAI
 

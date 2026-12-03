@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.FiniteTypePicardUniversality
-import representation_theory.theta.geometric.dual.PicardData
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.FiniteTypePicardUniversality
+import RepresentationTheory.Theta.Geometric.Dual.PicardData
 
 /-! # All Test Picard Universality -/
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ExtExactFunctorNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ExtExactFunctorNaturality
 
 /-! # Ext Exact Functor Composition -/
 

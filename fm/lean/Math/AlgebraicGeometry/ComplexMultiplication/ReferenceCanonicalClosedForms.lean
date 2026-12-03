@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_multiplication.reference.CanonicalGlobalNormalization
-import analysis.differential_forms.manifold.ClosedPullback
+import AlgebraicGeometry.ComplexMultiplication.Reference.CanonicalGlobalNormalization
+import Analysis.DifferentialForms.Manifold.ClosedPullback
 
 /-! # Reference Canonical Closed Forms -/
 

@@ -1,4 +1,4 @@
-import hierarchy.TaggedWirePacketScan
+import Hierarchy.TaggedWirePacketScan
 
 namespace OAI
 /-! # Numerical work of the bounded native candidate scans -/

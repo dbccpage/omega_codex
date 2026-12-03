@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.SubspaceCounts
-import algebraic_geometry.isogenies.neighbor_counting.parameter.MultisetEnumeration
+import AlgebraicGeometry.Isogenies.NeighborCounting.SubspaceCounts
+import AlgebraicGeometry.Isogenies.NeighborCounting.Parameter.MultisetEnumeration
 
 /-! # Three Parameter Counts -/
 

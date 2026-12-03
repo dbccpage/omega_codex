@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.MovingAmplitudeSymmetrizedDiagonal
+import NumberTheory.Ostmann.Arithmetic.MovingAmplitudeSymmetrizedDiagonal
 
 namespace OAI
 

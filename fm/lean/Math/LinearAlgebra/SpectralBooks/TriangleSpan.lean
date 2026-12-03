@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.MinkowskiSupport
-import linear_algebra.spectral_books.TriangleMeasure
-import linear_algebra.spectral_books.RieszSplit
+import LinearAlgebra.SpectralBooks.MinkowskiSupport
+import LinearAlgebra.SpectralBooks.TriangleMeasure
+import LinearAlgebra.SpectralBooks.RieszSplit
 import Mathlib.Analysis.LocallyConvex.Separation
 import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
 import Mathlib.Topology.ContinuousMap.Compact

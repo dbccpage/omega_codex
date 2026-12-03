@@ -1,4 +1,4 @@
-import analysis.calculus.current.Periodization
+import Analysis.Calculus.Current.Periodization
 
 /-! Structural properties of the source's concrete regularized current. -/
 

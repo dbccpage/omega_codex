@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.GiantWindowScale
-import number_theory.ostmann.construction.HalfListMean
-import number_theory.ostmann.construction.SourcePriors
+import NumberTheory.Ostmann.Construction.GiantWindowScale
+import NumberTheory.Ostmann.Construction.HalfListMean
+import NumberTheory.Ostmann.Construction.SourcePriors
 
 namespace OAI
 

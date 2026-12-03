@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.weight.BlockProjection
+import NumberTheory.ArithmeticGroups.Lattices.Weight.BlockProjection
 import Mathlib.Basic.Real.Basic
 
 /-! # Block Diagonal Commutation -/

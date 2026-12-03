@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.CupAlternatingTensor
-import algebraic_geometry.abelian_moduli.reference_family.finite.OpenSubcover
-import algebraic_geometry.abelian_moduli.reference_family.regular.RefinementOperations
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.CupAlternatingTensor
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Finite.OpenSubcover
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Regular.RefinementOperations
 
 /-! # Cover Cup Tensor -/
 

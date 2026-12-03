@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.machines.StackTransferSpecs
+import Analysis.MatrixSigning.Machines.StackTransferSpecs
 
 namespace OAI
 

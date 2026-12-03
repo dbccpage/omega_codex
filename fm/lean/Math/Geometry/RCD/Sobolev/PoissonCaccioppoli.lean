@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.PoissonLocality
-import geometry.rcd.harmonic.UnboundedCaccioppoli
+import Geometry.RCD.Sobolev.PoissonLocality
+import Geometry.RCD.Harmonic.UnboundedCaccioppoli
 
 namespace OAI
 

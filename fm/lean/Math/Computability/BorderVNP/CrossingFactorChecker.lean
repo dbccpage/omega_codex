@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingCoefficientFrame
-import computability.border_vnp.CrossingFusionVerifierAPI
+import Computability.BorderVNP.CrossingCoefficientFrame
+import Computability.BorderVNP.CrossingFusionVerifierAPI
 
 /-!
 # Wiring a local Fock-space coefficient verifier to a fused crossing

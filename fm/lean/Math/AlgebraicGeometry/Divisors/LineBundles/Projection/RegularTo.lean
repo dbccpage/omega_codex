@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.projection.RegularAnalytic
-import algebraic_geometry.divisors.line_bundles.projection.RegularModels
-import algebraic_geometry.divisors.line_bundles.scheme.RegularProjectionClass
-import algebraic_geometry.cycle_class.thom.CommutingSquare
+import AlgebraicGeometry.Divisors.LineBundles.Projection.RegularAnalytic
+import AlgebraicGeometry.Divisors.LineBundles.Projection.RegularModels
+import AlgebraicGeometry.Divisors.LineBundles.Scheme.RegularProjectionClass
+import AlgebraicGeometry.CycleClass.Thom.CommutingSquare
 
 /-! # Regular To -/
 

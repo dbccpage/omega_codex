@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.walls.PolynomialIncomingPerturbation
+import Combinatorics.Chromatic.Walls.PolynomialIncomingPerturbation
 
 namespace OAI
 

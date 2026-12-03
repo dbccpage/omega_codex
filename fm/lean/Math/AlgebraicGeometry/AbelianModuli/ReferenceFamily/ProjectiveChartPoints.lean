@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.ProjectiveChartCoefficients
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
-import algebraic_geometry.divisor_class.chern.AnalyticTransitions
-import algebraic_geometry.complex_points.analytic.ProjectiveScheme
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.ProjectiveChartCoefficients
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.DivisorClass.Chern.AnalyticTransitions
+import AlgebraicGeometry.ComplexPoints.Analytic.ProjectiveScheme
 
 /-! # Projective Chart Points -/
 

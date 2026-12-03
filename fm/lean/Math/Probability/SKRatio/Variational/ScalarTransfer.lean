@@ -1,11 +1,11 @@
 import Mathlib
-import probability.sk_ratio.quantization.BinWeightContinuity
-import probability.sk_ratio.quantization.BinEmpirical
-import probability.sk_ratio.quantization.QuantizedPopulation
-import probability.sk_ratio.quantization.ConditionalBins
-import probability.sk_ratio.finite_chain.FieldSize
-import probability.sk_ratio.finite_chain.ResidualBounds
-import probability.sk_ratio.gaussian.PlantedCriterion
+import Probability.SKRatio.Quantization.BinWeightContinuity
+import Probability.SKRatio.Quantization.BinEmpirical
+import Probability.SKRatio.Quantization.QuantizedPopulation
+import Probability.SKRatio.Quantization.ConditionalBins
+import Probability.SKRatio.FiniteChain.FieldSize
+import Probability.SKRatio.FiniteChain.ResidualBounds
+import Probability.SKRatio.Gaussian.PlantedCriterion
 
 namespace OAI
 

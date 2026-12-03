@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.local.QuotientEulerEquiv
-import algebraic_geometry.cycle_class.thom.open.StalkSupport
-import algebraic_geometry.cycle_class.thom.StalkPrimeQuotient
+import AlgebraicGeometry.CycleClass.Thom.Local.QuotientEulerEquiv
+import AlgebraicGeometry.CycleClass.Thom.Open.StalkSupport
+import AlgebraicGeometry.CycleClass.Thom.StalkPrimeQuotient
 
 /-! # Support Euler -/
 

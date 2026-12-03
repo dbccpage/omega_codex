@@ -1,6 +1,6 @@
-import number_theory.arithmetic_groups.lattices.AlgebraicLieRadical
-import number_theory.arithmetic_groups.lattices.BaseChange
-import number_theory.arithmetic_groups.lattices.SemisimpleLieCharacters
+import NumberTheory.ArithmeticGroups.Lattices.AlgebraicLieRadical
+import NumberTheory.ArithmeticGroups.Lattices.BaseChange
+import NumberTheory.ArithmeticGroups.Lattices.SemisimpleLieCharacters
 
 /-! # Geometric Lie Semisimple -/
 

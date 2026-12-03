@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.LineBundle
+import ArithmeticGeometry.OrdinaryLocus.Openness.LineBundle
 import Mathlib.Algebra.Category.ModuleCat.Sheaf.LocallyFree
 import Mathlib.CategoryTheory.Sites.Spaces
 

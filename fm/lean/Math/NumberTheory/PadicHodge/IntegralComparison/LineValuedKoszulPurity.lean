@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.ConormalKoszulPurity
-import number_theory.padic_hodge.integral_comparison.OrientedPurityTargetFrame
-import number_theory.padic_hodge.integral_comparison.DeterminantAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.ConormalKoszulPurity
+import NumberTheory.PadicHodge.IntegralComparison.OrientedPurityTargetFrame
+import NumberTheory.PadicHodge.IntegralComparison.DeterminantAdjunction
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! # Line Valued Koszul Purity -/

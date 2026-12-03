@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.rcd_heat.VariableHeatQuadratic
+import Analysis.RCDHeat.VariableHeatQuadratic
 
 namespace OAI
 

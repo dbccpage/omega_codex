@@ -1,7 +1,7 @@
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.IntervalCases
 import Mathlib.Tactic.Ring
-import analysis.laughlin.four_body.Basic
+import Analysis.Laughlin.FourBody.Basic
 
 namespace OAI
 

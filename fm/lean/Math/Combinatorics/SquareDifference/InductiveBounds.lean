@@ -1,4 +1,4 @@
-import combinatorics.square_difference.InductionParameters
+import Combinatorics.SquareDifference.InductionParameters
 
 namespace OAI
 

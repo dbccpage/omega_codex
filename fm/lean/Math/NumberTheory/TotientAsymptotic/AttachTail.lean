@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.MassTailSupport
+import NumberTheory.TotientAsymptotic.MassTailSupport
 
 namespace OAI
 

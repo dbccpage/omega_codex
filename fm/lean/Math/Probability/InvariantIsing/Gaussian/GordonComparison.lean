@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GordonCurveMean
+import Probability.InvariantIsing.Gaussian.GordonCurveMean
 
 namespace OAI
 

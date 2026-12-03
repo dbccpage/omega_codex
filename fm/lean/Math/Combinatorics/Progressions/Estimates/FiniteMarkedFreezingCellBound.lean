@@ -1,4 +1,4 @@
-import combinatorics.progressions.polynomial.UniformFiniteMarkedPolynomialFreezing
+import Combinatorics.Progressions.Polynomial.UniformFiniteMarkedPolynomialFreezing
 
 namespace OAI
 

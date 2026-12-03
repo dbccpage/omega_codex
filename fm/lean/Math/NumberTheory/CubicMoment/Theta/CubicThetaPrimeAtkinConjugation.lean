@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.theta.CubicThetaPrimeCharacterAverage
-import number_theory.cubic_moment.theta.CubicThetaInversionCharacter
+import NumberTheory.CubicMoment.Theta.CubicThetaPrimeCharacterAverage
+import NumberTheory.CubicMoment.Theta.CubicThetaInversionCharacter
 
 namespace OAI
 

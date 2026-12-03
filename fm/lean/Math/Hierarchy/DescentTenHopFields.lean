@@ -1,5 +1,5 @@
-import hierarchy.DescentHaloWalkRAM
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentHaloWalkRAM
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Reading a fixed sequence of old neighbor slots from the actual shared roster -/

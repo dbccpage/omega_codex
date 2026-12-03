@@ -1,6 +1,6 @@
-import computability.degree_rigidity.representation.SourceTPresentationComparison
-import computability.degree_rigidity.representation.SourceTCountability
-import computability.degree_rigidity.set_models.SetModelPersistenceDecoding
+import Computability.DegreeRigidity.Representation.SourceTPresentationComparison
+import Computability.DegreeRigidity.Representation.SourceTCountability
+import Computability.DegreeRigidity.SetModels.SetModelPersistenceDecoding
 
 namespace OAI
 

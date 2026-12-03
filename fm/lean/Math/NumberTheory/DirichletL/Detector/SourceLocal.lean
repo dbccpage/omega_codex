@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SpectralWeights
-import number_theory.dirichlet_l.detector.ZeroIndex
+import NumberTheory.DirichletL.Detector.SpectralWeights
+import NumberTheory.DirichletL.Detector.ZeroIndex
 
 namespace OAI
 

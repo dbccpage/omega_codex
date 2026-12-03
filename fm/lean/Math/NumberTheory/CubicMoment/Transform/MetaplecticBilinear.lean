@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DispersionAlgebra
-import number_theory.cubic_gram.SieveImprovement
+import NumberTheory.CubicMoment.Estimates.DispersionAlgebra
+import NumberTheory.CubicGram.SieveImprovement
 
 namespace OAI
 

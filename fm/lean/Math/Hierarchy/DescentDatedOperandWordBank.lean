@@ -1,4 +1,4 @@
-import hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentDatedPriorOperand
 
 namespace OAI
 /-! The physical packed output bank of an ordinary resolver job. -/

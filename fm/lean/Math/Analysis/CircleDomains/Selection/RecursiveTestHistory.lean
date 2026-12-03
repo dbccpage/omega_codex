@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.TrackedTestSequence
+import Analysis.CircleDomains.Selection.TrackedTestSequence
 
 namespace OAI
 

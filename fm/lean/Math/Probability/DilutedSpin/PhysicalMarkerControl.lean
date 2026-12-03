@@ -1,5 +1,5 @@
-import probability.diluted_spin.FullRegularSelection
-import probability.diluted_spin.RootMarkerEstimate
+import Probability.DilutedSpin.FullRegularSelection
+import Probability.DilutedSpin.RootMarkerEstimate
 
 namespace OAI
 

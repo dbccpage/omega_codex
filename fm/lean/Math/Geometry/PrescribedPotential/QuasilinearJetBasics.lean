@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.FrozenEllipticJets
-import geometry.prescribed_potential.HigherJetCommutator
+import Geometry.PrescribedPotential.FrozenEllipticJets
+import Geometry.PrescribedPotential.HigherJetCommutator
 
 namespace OAI
 

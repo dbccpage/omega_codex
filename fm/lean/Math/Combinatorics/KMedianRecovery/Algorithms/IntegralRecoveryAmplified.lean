@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median_recovery.algorithms.IntegralRecoveryRepeat
-import combinatorics.k_median_recovery.sampling.MetricBestProbability
+import Combinatorics.KMedianRecovery.Algorithms.IntegralRecoveryRepeat
+import Combinatorics.KMedianRecovery.Sampling.MetricBestProbability
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.support.FiniteActiveGraph
-import geometry.weak_mtw.support.FiberHullCompact
+import Geometry.WeakMTW.Support.FiniteActiveGraph
+import Geometry.WeakMTW.Support.FiberHullCompact
 
 namespace OAI
 

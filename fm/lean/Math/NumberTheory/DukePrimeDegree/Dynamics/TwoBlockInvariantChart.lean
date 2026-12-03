@@ -1,6 +1,6 @@
-import number_theory.duke_prime_degree.dynamics.TwoBlockIndexTransport
-import number_theory.duke_prime_degree.dynamics.NeutralBlockLocalInvariance
-import number_theory.duke_prime_degree.geometry.RightHaarProduct
+import NumberTheory.DukePrimeDegree.Dynamics.TwoBlockIndexTransport
+import NumberTheory.DukePrimeDegree.Dynamics.NeutralBlockLocalInvariance
+import NumberTheory.DukePrimeDegree.Geometry.RightHaarProduct
 
 namespace OAI
 

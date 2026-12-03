@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.RieszCharacterMainSum
-import number_theory.ostmann.zero_density.RieszResidueError
+import NumberTheory.Ostmann.ZeroDensity.RieszCharacterMainSum
+import NumberTheory.Ostmann.ZeroDensity.RieszResidueError
 
 namespace OAI
 

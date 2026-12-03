@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.FlagIntersectionCount
-import analysis.circle_domains.selection.SquareVisitTolls
+import Analysis.CircleDomains.Selection.FlagIntersectionCount
+import Analysis.CircleDomains.Selection.SquareVisitTolls
 
 namespace OAI
 

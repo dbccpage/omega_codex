@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Padic
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Padic
 import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.LinearAlgebra.Span.Defs
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.arithmetic.MovingPatternKernelCost
-import number_theory.ostmann.arithmetic.MovingSpectatorCost
-import number_theory.ostmann.arithmetic.BulkWeightedErrorRate
+import NumberTheory.Ostmann.Arithmetic.MovingPatternKernelCost
+import NumberTheory.Ostmann.Arithmetic.MovingSpectatorCost
+import NumberTheory.Ostmann.Arithmetic.BulkWeightedErrorRate
 
 namespace OAI
 

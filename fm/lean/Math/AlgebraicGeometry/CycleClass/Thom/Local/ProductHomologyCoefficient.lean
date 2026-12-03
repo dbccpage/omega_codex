@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.local.HomologyCoordinates
-import algebraic_geometry.hodge_conjecture.degree_two.LocalProductCoefficient
+import AlgebraicGeometry.CycleClass.Thom.Local.HomologyCoordinates
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalProductCoefficient
 
 /-! # Product Homology Coefficient -/
 

@@ -1,7 +1,7 @@
-import analysis.lipschitz_hilbert.packets.SourceSupportedSelectorIntervalMotion
-import analysis.lipschitz_hilbert.packets.SourceSelectorMotion
-import analysis.lipschitz_hilbert.trees.SourcePhysicalNormalizedMotion
-import analysis.lipschitz_hilbert.packets.SourceSupportedBandStops
+import Analysis.LipschitzHilbert.Packets.SourceSupportedSelectorIntervalMotion
+import Analysis.LipschitzHilbert.Packets.SourceSelectorMotion
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalNormalizedMotion
+import Analysis.LipschitzHilbert.Packets.SourceSupportedBandStops
 
 namespace OAI
 

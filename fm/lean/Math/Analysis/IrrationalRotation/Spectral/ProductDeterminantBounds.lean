@@ -1,5 +1,5 @@
-import analysis.irrational_rotation.spectral.ProductDeterminant
-import analysis.irrational_rotation.product.ProductBlockCost
+import Analysis.IrrationalRotation.Spectral.ProductDeterminant
+import Analysis.IrrationalRotation.Product.ProductBlockCost
 
 namespace OAI
 

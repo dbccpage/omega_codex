@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.BigOperators
 import Mathlib.Tactic.Positivity
-import computability.unique_games.foundations.SamplingLemmas
+import Computability.UniqueGames.Foundations.SamplingLemmas
 
 namespace OAI
 

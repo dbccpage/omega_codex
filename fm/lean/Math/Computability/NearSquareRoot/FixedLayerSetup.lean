@@ -1,6 +1,6 @@
-import computability.near_square_root.FixedLayerFrame
-import computability.near_square_root.PrecisionActualPhaseClock
-import computability.near_square_root.PrecisionDigitInput
+import Computability.NearSquareRoot.FixedLayerFrame
+import Computability.NearSquareRoot.PrecisionActualPhaseClock
+import Computability.NearSquareRoot.PrecisionDigitInput
 
 /-! # Constructing a polynomial schedule from an operand-width ruler -/
 

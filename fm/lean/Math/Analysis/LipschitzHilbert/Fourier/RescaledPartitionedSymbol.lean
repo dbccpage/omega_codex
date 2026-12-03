@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.RescaledAnnularSymbol
-import analysis.lipschitz_hilbert.fourier.PartitionedSymbolIdentity
+import Analysis.LipschitzHilbert.Fourier.RescaledAnnularSymbol
+import Analysis.LipschitzHilbert.Fourier.PartitionedSymbolIdentity
 
 namespace OAI
 

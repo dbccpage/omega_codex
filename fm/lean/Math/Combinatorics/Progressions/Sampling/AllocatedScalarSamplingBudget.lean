@@ -1,4 +1,4 @@
-import combinatorics.progressions.fourier.AllocatedErrorFourierBudget
+import Combinatorics.Progressions.Fourier.AllocatedErrorFourierBudget
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.GenericPolynomial
+import Computability.DirectedFeedback.Games.GenericPolynomial
 
 namespace OAI
 

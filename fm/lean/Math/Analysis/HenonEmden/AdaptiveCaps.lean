@@ -1,4 +1,4 @@
-import analysis.henon_emden.CutoffOscillation
+import Analysis.HenonEmden.CutoffOscillation
 
 namespace OAI
 

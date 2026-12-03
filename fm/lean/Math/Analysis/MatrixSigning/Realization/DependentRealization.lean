@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.realization.FaceArrayRealization
+import Analysis.MatrixSigning.Realization.FaceArrayRealization
 
 namespace OAI
 

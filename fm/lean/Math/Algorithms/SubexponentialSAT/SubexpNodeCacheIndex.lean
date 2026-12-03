@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpNodeCacheReady
-import algorithms.subexponential_sat.SubexpNodeCacheTyped
-import algorithms.subexponential_sat.SubexpNodeWideIndex
-import algorithms.subexponential_sat.SubexpNodeWidePipeline
-import algorithms.subexponential_sat.SubexpNodeStoreTransitions
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpNodeCacheReady
+import Algorithms.SubexponentialSAT.SubexpNodeCacheTyped
+import Algorithms.SubexponentialSAT.SubexpNodeWideIndex
+import Algorithms.SubexponentialSAT.SubexpNodeWidePipeline
+import Algorithms.SubexponentialSAT.SubexpNodeStoreTransitions
 
 namespace OAI.Algorithms
 

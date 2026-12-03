@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.FrameChanges
-import algebraic_geometry.abelian_moduli.hilbert_construction.relative.SectionLinearCoordinateAction
-import algebraic_geometry.abelian_moduli.hilbert_construction.GeneratingSectionFrameChanges
-import algebraic_geometry.abelian_moduli.hilbert_construction.section.ProjectiveTargetIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.FrameChanges
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Relative.SectionLinearCoordinateAction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GeneratingSectionFrameChanges
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Section.ProjectiveTargetIso
 
 /-! # Coordinate Transitivity -/
 

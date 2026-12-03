@@ -1,6 +1,6 @@
 import Mathlib
-import probability.log_concave.sampling.PrimitiveExpectedField
-import probability.log_concave.sampling.TerminalTransportConstant
+import Probability.LogConcave.Sampling.PrimitiveExpectedField
+import Probability.LogConcave.Sampling.TerminalTransportConstant
 
 namespace OAI
 

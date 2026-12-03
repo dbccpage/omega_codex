@@ -1,5 +1,5 @@
-import three_flat.diagonal.PhysicalArchiveRows
-import three_flat.diagonal.CompressorWordEncoding
+import ThreeFlat.Diagonal.PhysicalArchiveRows
+import ThreeFlat.Diagonal.CompressorWordEncoding
 
 namespace OAI
 /-! # Native ordinal of a site in the chronological archive -/

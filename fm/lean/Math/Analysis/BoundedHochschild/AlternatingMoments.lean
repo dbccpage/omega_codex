@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.bounded_hochschild.FreeCoefficients
-import analysis.bounded_hochschild.UltrapowerMoments
+import Analysis.BoundedHochschild.FreeCoefficients
+import Analysis.BoundedHochschild.UltrapowerMoments
 
 namespace OAI
 

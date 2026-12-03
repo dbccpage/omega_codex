@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.frobenius_obstruction.SquareZero
+import Algebra.FrobeniusObstruction.SquareZero
 
 namespace OAI
 

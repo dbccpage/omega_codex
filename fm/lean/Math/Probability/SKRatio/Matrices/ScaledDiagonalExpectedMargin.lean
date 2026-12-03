@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_ratio.matrices.UnitBall
-import probability.sk_ratio.matrices.GaussianProductUpperTailLipschitz
-import probability.sk_ratio.matrices.DiagonalSum
+import Probability.SKRatio.Matrices.UnitBall
+import Probability.SKRatio.Matrices.GaussianProductUpperTailLipschitz
+import Probability.SKRatio.Matrices.DiagonalSum
 
 namespace OAI
 

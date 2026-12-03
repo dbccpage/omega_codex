@@ -1,9 +1,9 @@
-import hierarchy.DescentNamedPrivateArchive
-import hierarchy.DescentTerminalMaskCounter
-import hierarchy.DescentTerminalPrivateRowsVolume
-import hierarchy.DescentTerminalPrivateReferences
-import hierarchy.DescentTerminalPrivateArguments
-import hierarchy.DescentPrivateNativeReplay
+import Hierarchy.DescentNamedPrivateArchive
+import Hierarchy.DescentTerminalMaskCounter
+import Hierarchy.DescentTerminalPrivateRowsVolume
+import Hierarchy.DescentTerminalPrivateReferences
+import Hierarchy.DescentTerminalPrivateArguments
+import Hierarchy.DescentPrivateNativeReplay
 
 namespace OAI
 /-! # The mounted terminal mask and the authentic named branch's scalar -/

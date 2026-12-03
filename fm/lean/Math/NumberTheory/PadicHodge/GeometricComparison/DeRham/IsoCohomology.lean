@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.de_rham.IsoEq
-import number_theory.padic_hodge.geometric_comparison.DerivedEquivalenceIs
+import NumberTheory.PadicHodge.GeometricComparison.DeRham.IsoEq
+import NumberTheory.PadicHodge.GeometricComparison.DerivedEquivalenceIs
 
 /-! # Iso Cohomology -/
 

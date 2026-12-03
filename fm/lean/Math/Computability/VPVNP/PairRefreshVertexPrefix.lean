@@ -1,7 +1,7 @@
-import computability.vpvnp.PairRefreshVertexAssembly
-import computability.vpvnp.PairRefreshVertexPacket
-import computability.vpvnp.PairVertexStageRun
-import computability.vpvnp.PairVertexStageChildren
+import Computability.VPVNP.PairRefreshVertexAssembly
+import Computability.VPVNP.PairRefreshVertexPacket
+import Computability.VPVNP.PairVertexStageRun
+import Computability.VPVNP.PairVertexStageChildren
 
 /-!
 # Locating and decoding the unique child at a refresh visit

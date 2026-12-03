@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedPriorOperand
-import hierarchy.DescentOperandStateBanks
+import Hierarchy.DescentDatedPriorOperand
+import Hierarchy.DescentOperandStateBanks
 
 namespace OAI
 /-! Physical banks used for every dated job in the original operand program. -/

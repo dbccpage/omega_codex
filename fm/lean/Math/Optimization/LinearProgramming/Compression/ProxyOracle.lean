@@ -1,6 +1,6 @@
-import optimization.linear_programming.compression.Proxy
-import optimization.linear_programming.compression.ProxyRange
-import optimization.linear_programming.compression.ProxySeries
+import Optimization.LinearProgramming.Compression.Proxy
+import Optimization.LinearProgramming.Compression.ProxyRange
+import Optimization.LinearProgramming.Compression.ProxySeries
 
 /-! Rational construction and exact affine comparisons of the logarithm proxies of §3.4. -/
 

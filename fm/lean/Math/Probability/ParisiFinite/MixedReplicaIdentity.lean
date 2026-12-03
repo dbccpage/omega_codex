@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.ThermalDeviation
+import Probability.ParisiFinite.ThermalDeviation
 
 namespace OAI
 

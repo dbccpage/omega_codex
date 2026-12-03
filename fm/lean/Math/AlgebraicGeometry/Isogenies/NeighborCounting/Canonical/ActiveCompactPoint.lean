@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.canonical.ChosenPointComparison
-import algebraic_geometry.isogenies.neighbor_counting.canonical.OneStepKernel
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.ChosenPointComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.Canonical.OneStepKernel
 
 /-! # Active Compact Point -/
 

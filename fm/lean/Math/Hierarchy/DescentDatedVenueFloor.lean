@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedStageVenue
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentDatedStageVenue
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Reserving more space after the actual dated inputs -/

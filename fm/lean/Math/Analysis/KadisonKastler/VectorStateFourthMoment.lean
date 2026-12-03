@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.MatrixStateMoments
-import analysis.kadison_kastler.FiniteSignFourthMoment
+import Analysis.KadisonKastler.MatrixStateMoments
+import Analysis.KadisonKastler.FiniteSignFourthMoment
 
 namespace OAI
 

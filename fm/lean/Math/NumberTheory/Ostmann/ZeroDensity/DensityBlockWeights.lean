@@ -1,5 +1,5 @@
-import number_theory.ostmann.zero_density.DensityDyadicMean
-import number_theory.ostmann.zero_density.DensityBlockCauchy
+import NumberTheory.Ostmann.ZeroDensity.DensityDyadicMean
+import NumberTheory.Ostmann.ZeroDensity.DensityBlockCauchy
 
 namespace OAI
 

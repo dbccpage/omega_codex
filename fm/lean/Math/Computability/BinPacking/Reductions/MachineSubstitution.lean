@@ -1,4 +1,4 @@
-import computability.bin_packing.computation.PoweringMachineRow
+import Computability.BinPacking.Computation.PoweringMachineRow
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundSemanticFairPreparationLimits
+import SetTheory.PartitionPrinciple.Definability.GroundSemanticFairPreparationLimits
 
 namespace OAI
 

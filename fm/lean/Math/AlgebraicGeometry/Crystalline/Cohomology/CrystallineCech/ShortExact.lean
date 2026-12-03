@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.SectionLifting
-import algebraic_geometry.crystalline.cohomology.module.ProductSurjectivity
+import AlgebraicGeometry.Crystalline.Cohomology.SectionLifting
+import AlgebraicGeometry.Crystalline.Cohomology.Module.ProductSurjectivity
 import Mathlib.Algebra.Homology.HomologicalComplexAbelian
 
 /-! # Short Exact -/

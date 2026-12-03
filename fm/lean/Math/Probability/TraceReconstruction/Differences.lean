@@ -1,6 +1,6 @@
-import probability.trace_reconstruction.Model
-import probability.trace_reconstruction.Parity
-import probability.trace_reconstruction.Ranks
+import Probability.TraceReconstruction.Model
+import Probability.TraceReconstruction.Parity
+import Probability.TraceReconstruction.Ranks
 
 namespace OAI
 

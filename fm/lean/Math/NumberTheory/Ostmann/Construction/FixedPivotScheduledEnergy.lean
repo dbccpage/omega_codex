@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.FixedPivotPrior
-import number_theory.ostmann.construction.ScheduledSampledEnergy
+import NumberTheory.Ostmann.Construction.FixedPivotPrior
+import NumberTheory.Ostmann.Construction.ScheduledSampledEnergy
 
 namespace OAI
 

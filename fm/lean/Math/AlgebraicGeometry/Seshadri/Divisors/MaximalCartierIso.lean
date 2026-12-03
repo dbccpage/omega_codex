@@ -1,5 +1,5 @@
 import Mathlib
-import algebraic_geometry.seshadri.divisors.MaximalCartier
+import AlgebraicGeometry.Seshadri.Divisors.MaximalCartier
 
 namespace OAI
 

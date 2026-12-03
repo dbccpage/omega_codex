@@ -1,8 +1,8 @@
-import hierarchy.GridChosenReceiverSpendingSetup
-import hierarchy.GridReceiverGatherSpending
-import hierarchy.TraceReceiverElectedReplay
-import hierarchy.TraceReceiverRegisteredGeometry
-import hierarchy.TraceReceiverJointRoot
+import Hierarchy.GridChosenReceiverSpendingSetup
+import Hierarchy.GridReceiverGatherSpending
+import Hierarchy.TraceReceiverElectedReplay
+import Hierarchy.TraceReceiverRegisteredGeometry
+import Hierarchy.TraceReceiverJointRoot
 
 namespace OAI
 /-! # Charging the chronological receiver and its terminal forest to the selected S43 records -/

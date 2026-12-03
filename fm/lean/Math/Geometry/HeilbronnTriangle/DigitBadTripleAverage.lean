@@ -1,6 +1,6 @@
-import geometry.heilbronn_triangle.DigitColumnLaw
-import geometry.heilbronn_triangle.BadTripleAverage
-import geometry.heilbronn_triangle.FiniteFieldLabels
+import Geometry.HeilbronnTriangle.DigitColumnLaw
+import Geometry.HeilbronnTriangle.BadTripleAverage
+import Geometry.HeilbronnTriangle.FiniteFieldLabels
 
 namespace OAI
 

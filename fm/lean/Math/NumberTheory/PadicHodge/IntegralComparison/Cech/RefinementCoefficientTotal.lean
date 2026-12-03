@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.ordered_cech.RefinementCoefficients
-import number_theory.padic_hodge.integral_comparison.ordered_cech.CoefficientTotal
-import number_theory.padic_hodge.integral_comparison.augmented_ordered.CechRefinementTotal
-import number_theory.padic_hodge.integral_comparison.augmented_cech.CoefficientForget
-import number_theory.padic_hodge.integral_comparison.finite.TotalCoefficientSquare
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.RefinementCoefficients
+import NumberTheory.PadicHodge.IntegralComparison.OrderedCech.CoefficientTotal
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedOrdered.CechRefinementTotal
+import NumberTheory.PadicHodge.IntegralComparison.AugmentedCech.CoefficientForget
+import NumberTheory.PadicHodge.IntegralComparison.Finite.TotalCoefficientSquare
 
 /-! # Refinement Coefficient Total -/
 

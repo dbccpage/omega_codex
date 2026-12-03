@@ -1,7 +1,7 @@
-import hierarchy.ProbeStripBroadcastTree
-import hierarchy.ProbeDisjointStrips
-import hierarchy.ProbePayloadPlacement
-import hierarchy.ProtocolRAMLocalCharge
+import Hierarchy.ProbeStripBroadcastTree
+import Hierarchy.ProbeDisjointStrips
+import Hierarchy.ProbePayloadPlacement
+import Hierarchy.ProtocolRAMLocalCharge
 
 namespace OAI
 /-! # Per-reporter occupancy of all original local and selector wires in one event -/

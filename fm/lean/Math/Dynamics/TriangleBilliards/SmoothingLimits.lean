@@ -1,4 +1,4 @@
-import dynamics.triangle_billiards.ClearanceAverages
+import Dynamics.TriangleBilliards.ClearanceAverages
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.HighRowsSelectedCancellation
+import NumberTheory.DirichletL.Detector.HighRowsSelectedCancellation
 
 namespace OAI
 

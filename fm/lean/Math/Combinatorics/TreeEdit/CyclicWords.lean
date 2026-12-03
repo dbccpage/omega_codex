@@ -1,4 +1,4 @@
-import combinatorics.tree_edit.CycleCharging
+import Combinatorics.TreeEdit.CycleCharging
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ConditionalKernelFiber
+import GroupTheory.PolycyclicRecognition.Algebra.ConditionalKernelFiber
 
 namespace OAI
 

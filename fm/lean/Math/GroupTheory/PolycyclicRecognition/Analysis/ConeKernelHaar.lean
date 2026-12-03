@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.analysis.ConeIdealInnerHaar
-import group_theory.polycyclic_recognition.analysis.KernelHaarTransport
+import GroupTheory.PolycyclicRecognition.Analysis.ConeIdealInnerHaar
+import GroupTheory.PolycyclicRecognition.Analysis.KernelHaarTransport
 
 namespace OAI
 

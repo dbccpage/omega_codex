@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.TopRawPacketData
+import Analysis.LipschitzHilbert.Packets.TopRawPacketData
 
 namespace OAI
 

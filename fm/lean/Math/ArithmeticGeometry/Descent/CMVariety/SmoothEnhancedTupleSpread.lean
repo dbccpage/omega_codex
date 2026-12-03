@@ -1,5 +1,5 @@
-import arithmetic_geometry.descent.cm_variety.EnhancedTupleExtension
-import arithmetic_geometry.descent.cm_variety.SmoothAbelianTupleSpread
+import ArithmeticGeometry.Descent.CMVariety.EnhancedTupleExtension
+import ArithmeticGeometry.Descent.CMVariety.SmoothAbelianTupleSpread
 
 /-! # Smooth Enhanced Tuple Spread -/
 

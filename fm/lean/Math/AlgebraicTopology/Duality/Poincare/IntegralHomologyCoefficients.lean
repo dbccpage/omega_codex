@@ -1,5 +1,5 @@
-import algebraic_topology.duality.poincare.IntegralCapCoefficients
-import algebraic_topology.cohomology.singular.EvaluationNaturality
+import AlgebraicTopology.Duality.Poincare.IntegralCapCoefficients
+import AlgebraicTopology.Cohomology.Singular.EvaluationNaturality
 import Mathlib.LinearAlgebra.Isomorphisms
 
 /-! # Integral Homology Coefficients -/

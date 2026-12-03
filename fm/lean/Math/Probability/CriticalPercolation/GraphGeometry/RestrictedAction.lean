@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.GraphActionCoordinates
-import probability.critical_percolation.graph_geometry.InducedAutomorphism
+import Probability.CriticalPercolation.GraphGeometry.GraphActionCoordinates
+import Probability.CriticalPercolation.GraphGeometry.InducedAutomorphism
 
 namespace OAI
 

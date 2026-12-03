@@ -1,5 +1,5 @@
-import probability.free_ising.trees.CutContinuations
-import probability.free_ising.trees.CutLevelConcentration
+import Probability.FreeIsing.Trees.CutContinuations
+import Probability.FreeIsing.Trees.CutLevelConcentration
 
 namespace OAI
 

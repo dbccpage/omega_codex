@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.BarFunctor
+import Algebra.Finitistic.Bar.BarFunctor
 import Mathlib.Algebra.Homology.Homotopy
 
 namespace OAI

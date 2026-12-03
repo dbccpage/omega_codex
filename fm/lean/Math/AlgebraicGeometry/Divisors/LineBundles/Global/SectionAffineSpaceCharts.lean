@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.conormal.AffineSpaceChart
-import algebraic_geometry.divisors.line_bundles.affine.SectionChartConormal
-import algebraic_geometry.divisors.line_bundles.section.AffineNeighborhoodInside
+import AlgebraicGeometry.Divisors.LineBundles.Conormal.AffineSpaceChart
+import AlgebraicGeometry.Divisors.LineBundles.Affine.SectionChartConormal
+import AlgebraicGeometry.Divisors.LineBundles.Section.AffineNeighborhoodInside
 
 /-! # Section Affine Space Charts -/
 

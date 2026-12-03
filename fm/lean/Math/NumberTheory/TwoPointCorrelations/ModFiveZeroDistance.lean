@@ -1,5 +1,5 @@
-import number_theory.two_point_correlations.ModFiveLowZeros
-import number_theory.two_point_correlations.ModFiveZeroCount
+import NumberTheory.TwoPointCorrelations.ModFiveLowZeros
+import NumberTheory.TwoPointCorrelations.ModFiveZeroCount
 
 namespace OAI
 

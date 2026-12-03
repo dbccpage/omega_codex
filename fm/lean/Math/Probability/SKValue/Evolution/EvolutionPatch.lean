@@ -1,6 +1,6 @@
 import Mathlib
-import probability.sk_value.evolution.SmoothEvolution
-import probability.sk_value.evolution.TimePatch
+import Probability.SKValue.Evolution.SmoothEvolution
+import Probability.SKValue.Evolution.TimePatch
 
 namespace OAI
 

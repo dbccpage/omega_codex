@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.geometry.RectangleLineCoordinates
-import analysis.lipschitz_hilbert.geometry.LaceyLiSelectionCover
+import Analysis.LipschitzHilbert.Geometry.RectangleLineCoordinates
+import Analysis.LipschitzHilbert.Geometry.LaceyLiSelectionCover
 
 namespace OAI
 

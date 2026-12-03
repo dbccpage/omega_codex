@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ReductionKernelNilpotence
-import algebraic_geometry.abelian_moduli.hilbert_construction.ReductionKernelRestriction
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ReductionKernelNilpotence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ReductionKernelRestriction
 
 /-! # Reduction Kernel Nilpotence -/
 

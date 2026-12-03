@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.HilbertWeakSubsequence
+import Analysis.CircleDomains.Sobolev.HilbertWeakSubsequence
 import Mathlib.MeasureTheory.Function.L2Space
 import Mathlib.MeasureTheory.Measure.SeparableMeasure
 

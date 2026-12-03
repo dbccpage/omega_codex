@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.FiberFlatCriterion
+import ArithmeticGeometry.OrdinaryLocus.Openness.FiberFlatCriterion
 import Mathlib.RingTheory.TensorProduct.Basic
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.LinearAlgebra.TensorProduct.Basis

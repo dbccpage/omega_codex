@@ -1,10 +1,10 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LayoutProgramScalar
-import algorithms.subexponential_sat.BinaryPrograms
-import algorithms.subexponential_sat.sqrt_log.LayoutScalarEmitter
-import algorithms.subexponential_sat.sqrt_log.LayoutCoefficientRecurrenceScan
-import algorithms.subexponential_sat.ArithmeticExpressionSupport
-import algorithms.subexponential_sat.UnaryForPrograms
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutProgramScalar
+import Algorithms.SubexponentialSAT.BinaryPrograms
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutScalarEmitter
+import Algorithms.SubexponentialSAT.SqrtLog.LayoutCoefficientRecurrenceScan
+import Algorithms.SubexponentialSAT.ArithmeticExpressionSupport
+import Algorithms.SubexponentialSAT.UnaryForPrograms
 
 namespace OAI.Algorithms
 

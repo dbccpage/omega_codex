@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationRouteSchedule
-import computability.vpvnp.PairSimulationRouteClock
+import Computability.VPVNP.PairSimulationRouteSchedule
+import Computability.VPVNP.PairSimulationRouteClock
 
 /-!
 # Exact tick counts for the native routing checker

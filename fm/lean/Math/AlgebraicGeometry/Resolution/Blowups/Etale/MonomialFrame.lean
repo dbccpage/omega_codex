@@ -1,8 +1,8 @@
-import algebraic_geometry.resolution.blowups.etale.EtaleMonomialResolution
-import algebraic_geometry.resolution.blowups.etale.RelativeOrder
-import algebraic_geometry.resolution.blowups.DualFrameBlowupSmooth
-import algebraic_geometry.resolution.blowups.DualFrameCenterSmooth
-import algebraic_geometry.resolution.blowups.smooth.AffineEtaleControlTree
+import AlgebraicGeometry.Resolution.Blowups.Etale.EtaleMonomialResolution
+import AlgebraicGeometry.Resolution.Blowups.Etale.RelativeOrder
+import AlgebraicGeometry.Resolution.Blowups.DualFrameBlowupSmooth
+import AlgebraicGeometry.Resolution.Blowups.DualFrameCenterSmooth
+import AlgebraicGeometry.Resolution.Blowups.Smooth.AffineEtaleControlTree
 
 /-! # Monomial Frame -/
 

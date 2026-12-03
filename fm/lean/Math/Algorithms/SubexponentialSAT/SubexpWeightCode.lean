@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.Moments
-import algorithms.subexponential_sat.Separation
-import algorithms.subexponential_sat.SubexpSeparation
-import algorithms.subexponential_sat.SymbolicCost
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Moments
+import Algorithms.SubexponentialSAT.Separation
+import Algorithms.SubexponentialSAT.SubexpSeparation
+import Algorithms.SubexponentialSAT.SymbolicCost
 
 namespace OAI.Algorithms
 

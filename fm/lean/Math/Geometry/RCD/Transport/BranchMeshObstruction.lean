@@ -1,4 +1,4 @@
-import geometry.rcd.transport.BranchEntropyDeficit
+import Geometry.RCD.Transport.BranchEntropyDeficit
 import Mathlib.Analysis.SpecificLimits.Basic
 
 namespace OAI

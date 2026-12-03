@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryOverlapReserve
-import hierarchy.DescentPackedChunkWork
+import Hierarchy.DescentOrdinaryOverlapReserve
+import Hierarchy.DescentPackedChunkWork
 
 namespace OAI
 /-! # The two public ordinary operand and primitive-role retile bills at physical word cost -/

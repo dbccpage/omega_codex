@@ -1,6 +1,6 @@
-import computability.vpvnp.RAMFinite
-import three_flat.diagonal.TraceAdjacent
-import three_flat.diagonal.TraceBankExecution
+import Computability.VPVNP.RAMFinite
+import ThreeFlat.Diagonal.TraceAdjacent
+import ThreeFlat.Diagonal.TraceBankExecution
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Data.List.OfFn
 

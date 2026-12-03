@@ -1,7 +1,7 @@
-import algebraic_geometry.crystalline.cohomology.affine.IntersectionLocalization
-import algebraic_geometry.crystalline.cohomology.finite.PrincipalIntersections
-import algebraic_geometry.crystalline.cohomology.PresheafProduct
-import algebraic_geometry.crystalline.cohomology.cech.SectionsExactness
+import AlgebraicGeometry.Crystalline.Cohomology.Affine.IntersectionLocalization
+import AlgebraicGeometry.Crystalline.Cohomology.Finite.PrincipalIntersections
+import AlgebraicGeometry.Crystalline.Cohomology.PresheafProduct
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.SectionsExactness
 
 /-! # Cech Exactness -/
 

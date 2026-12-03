@@ -1,6 +1,6 @@
-import hierarchy.DescentResetPeerJointPacked
-import hierarchy.DescentResetPeerJointBroadcast
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentResetPeerJointPacked
+import Hierarchy.DescentResetPeerJointBroadcast
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Four original compact peer coordinates and their shared packed broadcast -/

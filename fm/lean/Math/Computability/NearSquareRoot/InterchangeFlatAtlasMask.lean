@@ -1,5 +1,5 @@
-import computability.near_square_root.InterchangeFlatAtlasTypes
-import computability.near_square_root.InterchangeStageLedger
+import Computability.NearSquareRoot.InterchangeFlatAtlasTypes
+import Computability.NearSquareRoot.InterchangeStageLedger
 
 namespace OAI
 namespace Computability

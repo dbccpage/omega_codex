@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkPackedRows
+import Computability.VPVNP.PairShrinkPackedRows
 
 /-!
 # The output packet of a selected shrink in the packed terminal arena

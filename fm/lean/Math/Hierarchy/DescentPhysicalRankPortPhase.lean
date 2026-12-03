@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedResetOutput
-import hierarchy.DescentPhysicalResetPeers
-import hierarchy.DescentRankPortRoster
-import hierarchy.DescentRankPortChartSpace
+import Hierarchy.DescentDatedResetOutput
+import Hierarchy.DescentPhysicalResetPeers
+import Hierarchy.DescentRankPortRoster
+import Hierarchy.DescentRankPortChartSpace
 
 namespace OAI
 /-! # Compact ranked-window ports from the actor directory and the four stored sparse peers -/

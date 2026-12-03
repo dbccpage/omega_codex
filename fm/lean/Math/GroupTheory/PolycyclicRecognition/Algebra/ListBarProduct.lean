@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ListBarPairHomotopy
+import GroupTheory.PolycyclicRecognition.Algebra.ListBarPairHomotopy
 
 namespace OAI
 

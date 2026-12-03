@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.BaseChangeComplex
-import algebraic_geometry.abelian_moduli.hilbert_construction.module.TensorFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.BaseChangeComplex
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Module.TensorFunctor
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Change Tensor Exactness -/

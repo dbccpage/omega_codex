@@ -1,4 +1,4 @@
-import combinatorics.euclidean_ramsey.UltrafilterStrings
+import Combinatorics.EuclideanRamsey.UltrafilterStrings
 
 namespace OAI
 

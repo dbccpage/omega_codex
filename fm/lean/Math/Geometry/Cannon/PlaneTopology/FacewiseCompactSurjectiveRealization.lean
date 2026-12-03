@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.cannon.plane_topology.FaceHull
-import geometry.cannon.uniformization.LocalCompactSurjection
+import Geometry.Cannon.PlaneTopology.FaceHull
+import Geometry.Cannon.Uniformization.LocalCompactSurjection
 
 namespace OAI
 

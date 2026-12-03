@@ -1,8 +1,8 @@
 import Mathlib
-import representation_theory.saxl.Main
-import representation_theory.universal_square.balance.WordPackingGeometry
-import representation_theory.universal_square.specht.PieriInduction
-import representation_theory.universal_square.balance.WordPackingPairs
+import RepresentationTheory.Saxl.Main
+import RepresentationTheory.UniversalSquare.Balance.WordPackingGeometry
+import RepresentationTheory.UniversalSquare.Specht.PieriInduction
+import RepresentationTheory.UniversalSquare.Balance.WordPackingPairs
 
 namespace OAI
 

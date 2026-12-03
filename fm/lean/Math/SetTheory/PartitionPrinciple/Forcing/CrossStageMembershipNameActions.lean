@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.FinitePrincipalNameSupports
+import SetTheory.PartitionPrinciple.Forcing.FinitePrincipalNameSupports
 
 namespace OAI
 

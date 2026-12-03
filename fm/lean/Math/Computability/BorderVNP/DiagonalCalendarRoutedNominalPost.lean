@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalCalendarRoutedPostClock
-import computability.border_vnp.DiagonalIssuedHeaderPostFamily
+import Computability.BorderVNP.DiagonalCalendarRoutedPostClock
+import Computability.BorderVNP.DiagonalIssuedHeaderPostFamily
 
 /-! # The full original issued post family at the calibrated phase clock -/
 

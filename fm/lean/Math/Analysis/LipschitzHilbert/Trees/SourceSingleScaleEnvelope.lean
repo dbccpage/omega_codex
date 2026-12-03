@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.fourier.LatticeCoefficientConvolution
-import analysis.lipschitz_hilbert.trees.SourceSlopeLabels
+import Analysis.LipschitzHilbert.Fourier.LatticeCoefficientConvolution
+import Analysis.LipschitzHilbert.Trees.SourceSlopeLabels
 
 namespace OAI
 

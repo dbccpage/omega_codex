@@ -1,6 +1,6 @@
-import number_theory.two_point.halasz.HalaszTypicalGlobalRange
-import number_theory.two_point.fourier.MajorArcPerturbedSharp
-import number_theory.two_point.short_intervals.MRTCorrectionQuotient
+import NumberTheory.TwoPoint.Halasz.HalaszTypicalGlobalRange
+import NumberTheory.TwoPoint.Fourier.MajorArcPerturbedSharp
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionQuotient
 
 namespace OAI
 

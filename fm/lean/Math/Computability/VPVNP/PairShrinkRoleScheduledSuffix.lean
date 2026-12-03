@@ -1,4 +1,4 @@
-import computability.vpvnp.PairShrinkRoleTreeSuffix
+import Computability.VPVNP.PairShrinkRoleTreeSuffix
 
 /-!
 # Exact suffix of a selected shrinking term

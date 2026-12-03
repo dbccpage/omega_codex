@@ -1,4 +1,4 @@
-import analysis.mahler.DCForms
+import Analysis.Mahler.DCForms
 import Mathlib.Analysis.Calculus.ContDiff.CPolynomial
 import Mathlib.Analysis.Normed.Module.FiniteDimension
 import Mathlib.LinearAlgebra.Basis.VectorSpace

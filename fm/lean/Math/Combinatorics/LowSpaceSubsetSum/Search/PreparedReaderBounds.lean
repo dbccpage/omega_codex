@@ -1,4 +1,4 @@
-import combinatorics.low_space_subset_sum.search.PreparedReaderContext
+import Combinatorics.LowSpaceSubsetSum.Search.PreparedReaderContext
 
 namespace OAI
 

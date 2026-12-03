@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.cech.ModelUnits
-import algebraic_geometry.picard.poincare_bundle.cech.CoalgebraMorphisms
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.ModelUnits
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.CoalgebraMorphisms
 
 /-! # Unit Coaction -/
 

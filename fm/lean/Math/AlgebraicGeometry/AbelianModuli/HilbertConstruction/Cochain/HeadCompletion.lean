@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.Head
-import algebraic_geometry.abelian_moduli.hilbert_construction.CompletionAdjacent
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.Head
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CompletionAdjacent
 
 /-! # Head Completion -/
 

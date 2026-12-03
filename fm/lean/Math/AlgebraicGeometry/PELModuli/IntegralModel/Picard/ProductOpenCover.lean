@@ -1,5 +1,5 @@
-import algebraic_geometry.isogenies.neighbor_counting.PoincareNormalization
-import algebraic_geometry.pel_moduli.integral_model.picard.OpenImmersionGluing
+import AlgebraicGeometry.Isogenies.NeighborCounting.PoincareNormalization
+import AlgebraicGeometry.PELModuli.IntegralModel.Picard.OpenImmersionGluing
 
 /-! # Product Open Cover -/
 

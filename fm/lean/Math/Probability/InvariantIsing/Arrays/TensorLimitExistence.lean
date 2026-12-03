@@ -1,4 +1,4 @@
-import probability.invariant_ising.arrays.TensorLimitingDiagonal
+import Probability.InvariantIsing.Arrays.TensorLimitingDiagonal
 
 namespace OAI
 

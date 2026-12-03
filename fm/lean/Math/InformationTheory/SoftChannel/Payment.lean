@@ -1,4 +1,4 @@
-import information_theory.soft_channel.RateWindow
+import InformationTheory.SoftChannel.RateWindow
 
 namespace OAI
 

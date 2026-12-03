@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateGateScale
+import Hierarchy.DescentPrivateGateScale
 
 namespace OAI
 /-! # Integer costs for the actual terminal row shelf and the final partial bin -/

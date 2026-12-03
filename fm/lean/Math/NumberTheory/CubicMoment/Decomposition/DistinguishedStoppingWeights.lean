@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.NormPartitionVariation
-import number_theory.cubic_moment.decomposition.DistinguishedScalePartition
+import NumberTheory.CubicMoment.Estimates.NormPartitionVariation
+import NumberTheory.CubicMoment.Decomposition.DistinguishedScalePartition
 
 namespace OAI
 

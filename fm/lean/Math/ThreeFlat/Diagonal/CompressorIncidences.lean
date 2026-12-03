@@ -1,4 +1,4 @@
-import three_flat.diagonal.CompressorPackingCounts
+import ThreeFlat.Diagonal.CompressorPackingCounts
 
 namespace OAI
 /-! # Thin incidences assigned to a bundle

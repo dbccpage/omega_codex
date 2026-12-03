@@ -1,7 +1,7 @@
-import hierarchy.TaggedWideParentCPUs
-import hierarchy.TaggedWideOriginalPins
-import hierarchy.TaggedWideWorkspaceTariff
-import hierarchy.TaggedWideGuardedBill
+import Hierarchy.TaggedWideParentCPUs
+import Hierarchy.TaggedWideOriginalPins
+import Hierarchy.TaggedWideWorkspaceTariff
+import Hierarchy.TaggedWideGuardedBill
 
 namespace OAI
 /-! # The original records charged by the installed native parent frame -/

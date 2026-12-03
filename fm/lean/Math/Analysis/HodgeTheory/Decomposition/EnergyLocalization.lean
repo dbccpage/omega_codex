@@ -1,4 +1,4 @@
-import analysis.hodge_theory.decomposition.LocalBound
+import Analysis.HodgeTheory.Decomposition.LocalBound
 
 /-! # Energy Localization -/
 

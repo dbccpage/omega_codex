@@ -1,4 +1,4 @@
-import geometry.surface_immersion.atlas.JetMetricCoordinatePullback
+import Geometry.SurfaceImmersion.Atlas.JetMetricCoordinatePullback
 
 namespace OAI
 

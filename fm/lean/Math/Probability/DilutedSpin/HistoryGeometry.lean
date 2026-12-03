@@ -1,4 +1,4 @@
-import probability.diluted_spin.Core
+import Probability.DilutedSpin.Core
 
 namespace OAI
 

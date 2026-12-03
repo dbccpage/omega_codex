@@ -1,10 +1,10 @@
-import analysis.mutually_unbiased.certificate.GramPolynomial
-import analysis.mutually_unbiased.gram_functions.Block4
-import analysis.mutually_unbiased.gram_keys.Block4
-import analysis.mutually_unbiased.gram_keys.Block5
-import analysis.mutually_unbiased.gram_keys.Block6
-import analysis.mutually_unbiased.gram_keys.Block14
-import analysis.mutually_unbiased.gram_keys.Block15
+import Analysis.MutuallyUnbiased.Certificate.GramPolynomial
+import Analysis.MutuallyUnbiased.GramFunctions.Block4
+import Analysis.MutuallyUnbiased.GramKeys.Block4
+import Analysis.MutuallyUnbiased.GramKeys.Block5
+import Analysis.MutuallyUnbiased.GramKeys.Block6
+import Analysis.MutuallyUnbiased.GramKeys.Block14
+import Analysis.MutuallyUnbiased.GramKeys.Block15
 
 namespace OAI
 

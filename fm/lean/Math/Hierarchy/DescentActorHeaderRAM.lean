@@ -1,7 +1,7 @@
-import hierarchy.DescentPackedZip
-import hierarchy.DescentStaticWordCheap
-import hierarchy.ProbeStageColumnScan
-import hierarchy.DescentNativeBankLookup
+import Hierarchy.DescentPackedZip
+import Hierarchy.DescentStaticWordCheap
+import Hierarchy.ProbeStageColumnScan
+import Hierarchy.DescentNativeBankLookup
 
 namespace OAI
 /-! # Numerical scalar root headers followed by a shared packed-word broadcast -/

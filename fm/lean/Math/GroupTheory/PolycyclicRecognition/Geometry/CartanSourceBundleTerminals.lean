@@ -1,8 +1,8 @@
-import group_theory.polycyclic_recognition.geometry.CartanCommonBundlePaths
-import group_theory.polycyclic_recognition.geometry.CartanSourceProfile
-import group_theory.polycyclic_recognition.analysis.SourceBundleTerminalPaths
-import group_theory.polycyclic_recognition.algebra.CenteredSourceTerminals
-import group_theory.polycyclic_recognition.algebra.CoupledBundleStates
+import GroupTheory.PolycyclicRecognition.Geometry.CartanCommonBundlePaths
+import GroupTheory.PolycyclicRecognition.Geometry.CartanSourceProfile
+import GroupTheory.PolycyclicRecognition.Analysis.SourceBundleTerminalPaths
+import GroupTheory.PolycyclicRecognition.Algebra.CenteredSourceTerminals
+import GroupTheory.PolycyclicRecognition.Algebra.CoupledBundleStates
 
 namespace OAI
 

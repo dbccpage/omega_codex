@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.CharacterWeightedOperators
-import algebraic_geometry.abelian_moduli.hilbert_construction.dual.CharacterSums
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CharacterWeightedOperators
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Dual.CharacterSums
 
 /-! # Character Average Sum -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.matrix_signing.machines.SchurCounters
-import analysis.matrix_signing.matrices.PivotRowClassify
+import Analysis.MatrixSigning.Machines.SchurCounters
+import Analysis.MatrixSigning.Matrices.PivotRowClassify
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import computability.border_vnp.RoutingISASignedReaderImage
+import Computability.BorderVNP.RoutingISASignedReaderImage
 
 /-! # Uniform startup and continuation addresses for the actual lead reader -/
 

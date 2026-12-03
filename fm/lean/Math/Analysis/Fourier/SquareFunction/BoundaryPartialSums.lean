@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.BoundaryPartition
+import Analysis.Fourier.SquareFunction.BoundaryPartition
 
 /-! Exact finite boundary partitions, with a uniform integrable majorant
 for passage through the inverse Fourier integral. -/

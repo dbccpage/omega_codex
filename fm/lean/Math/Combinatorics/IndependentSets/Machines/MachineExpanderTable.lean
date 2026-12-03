@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineExpanderFamilyTransfer
-import combinatorics.independent_sets.machines.MachineExpanderTableLoop
+import Combinatorics.IndependentSets.Machines.MachineExpanderFamilyTransfer
+import Combinatorics.IndependentSets.Machines.MachineExpanderTableLoop
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityRetainedWeight
+import Probability.InvariantIsing.Cavity.CavityRetainedWeight
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.estimates.UniformGrid
+import Computability.MinUncut.Estimates.UniformGrid
 
 namespace OAI
 

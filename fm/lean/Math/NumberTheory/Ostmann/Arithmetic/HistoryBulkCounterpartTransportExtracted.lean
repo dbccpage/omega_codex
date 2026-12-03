@@ -1,8 +1,8 @@
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferenceLaws
-import number_theory.ostmann.arithmetic.HistoryBulkFibreOriginalReferencePermutation
-import number_theory.ostmann.construction.AssignmentReinsert
-import number_theory.ostmann.construction.CanonicalEnumeration
-import number_theory.ostmann.construction.DiagonalRegroupingCounterpart
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferenceLaws
+import NumberTheory.Ostmann.Arithmetic.HistoryBulkFibreOriginalReferencePermutation
+import NumberTheory.Ostmann.Construction.AssignmentReinsert
+import NumberTheory.Ostmann.Construction.CanonicalEnumeration
+import NumberTheory.Ostmann.Construction.DiagonalRegroupingCounterpart
 
 namespace OAI
 

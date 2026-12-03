@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_line.IsoInvariance
-import algebraic_geometry.abelian_moduli.reference_family.SplitFrameReduction
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualLine.IsoInvariance
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.SplitFrameReduction
 
 /-! # Reduction Frame Independence -/
 

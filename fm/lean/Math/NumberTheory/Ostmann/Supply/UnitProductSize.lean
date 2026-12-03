@@ -1,5 +1,5 @@
-import number_theory.ostmann.supply.KernelProducts
-import number_theory.ostmann.supply.UnitKernelGenerating
+import NumberTheory.Ostmann.Supply.KernelProducts
+import NumberTheory.Ostmann.Supply.UnitKernelGenerating
 
 namespace OAI
 

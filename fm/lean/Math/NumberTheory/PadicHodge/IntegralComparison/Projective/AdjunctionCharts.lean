@@ -1,8 +1,8 @@
-import number_theory.padic_hodge.integral_comparison.projective.LocalAdjunction
-import number_theory.padic_hodge.integral_comparison.projective.ComplementAdjunction
-import number_theory.padic_hodge.integral_comparison.smooth.ClosedCoordinateNeighborhood
-import number_theory.padic_hodge.integral_comparison.closed.ComplementNeighborhood
-import number_theory.padic_hodge.integral_comparison.projective.RelativeDimension
+import NumberTheory.PadicHodge.IntegralComparison.Projective.LocalAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Projective.ComplementAdjunction
+import NumberTheory.PadicHodge.IntegralComparison.Smooth.ClosedCoordinateNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Closed.ComplementNeighborhood
+import NumberTheory.PadicHodge.IntegralComparison.Projective.RelativeDimension
 
 /-! # Adjunction Charts -/
 

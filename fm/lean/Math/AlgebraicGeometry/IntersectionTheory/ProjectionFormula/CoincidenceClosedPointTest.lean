@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.closed.Equalizer
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.Closed.Equalizer
 
 /-! # Coincidence Closed Point Test -/
 

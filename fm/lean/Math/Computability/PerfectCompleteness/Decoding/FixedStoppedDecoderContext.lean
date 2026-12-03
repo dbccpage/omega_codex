@@ -1,7 +1,7 @@
-import computability.perfect_completeness.decoding.DecoderFamilyLawLemmas
-import computability.perfect_completeness.foundations.CanonicalDirections
-import computability.perfect_completeness.foundations.GeometricPrefixSplit
-import computability.perfect_completeness.repetition.StoppedCleanGeometry
+import Computability.PerfectCompleteness.Decoding.DecoderFamilyLawLemmas
+import Computability.PerfectCompleteness.Foundations.CanonicalDirections
+import Computability.PerfectCompleteness.Foundations.GeometricPrefixSplit
+import Computability.PerfectCompleteness.Repetition.StoppedCleanGeometry
 
 namespace OAI
 

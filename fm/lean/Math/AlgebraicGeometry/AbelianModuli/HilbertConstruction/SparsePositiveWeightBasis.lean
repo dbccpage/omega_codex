@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.SparseHighWeightSpanning
-import algebraic_geometry.abelian_moduli.hilbert_construction.BasisWithMarkedLabel
-import algebraic_geometry.abelian_moduli.hilbert_construction.MarkedThresholdPositiveSum
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.SparseHighWeightSpanning
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.BasisWithMarkedLabel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.MarkedThresholdPositiveSum
 import Mathlib.LinearAlgebra.Dimension.Finrank
 
 /-! # Sparse Positive Weight Basis -/

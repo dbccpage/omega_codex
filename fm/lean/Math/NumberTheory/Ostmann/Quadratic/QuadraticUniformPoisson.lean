@@ -1,4 +1,4 @@
-import number_theory.ostmann.quadratic.QuadraticPoissonParameters
+import NumberTheory.Ostmann.Quadratic.QuadraticPoissonParameters
 
 namespace OAI
 

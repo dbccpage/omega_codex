@@ -1,4 +1,4 @@
-import probability.invariant_ising.cavity.CavityOriginalCutoff
+import Probability.InvariantIsing.Cavity.CavityOriginalCutoff
 
 namespace OAI
 

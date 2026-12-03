@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.SplitBlockPullback
-import algebraic_geometry.isogenies.neighbor_counting.evaluated.BlockSplitting
-import algebraic_geometry.isogenies.neighbor_counting.intrinsic.BlockBaseChange
-import algebraic_geometry.isogenies.neighbor_counting.lifted.GeometricBlockIso
+import AlgebraicGeometry.Isogenies.NeighborCounting.SplitBlockPullback
+import AlgebraicGeometry.Isogenies.NeighborCounting.Evaluated.BlockSplitting
+import AlgebraicGeometry.Isogenies.NeighborCounting.Intrinsic.BlockBaseChange
+import AlgebraicGeometry.Isogenies.NeighborCounting.Lifted.GeometricBlockIso
 
 /-! # Block Group Comparison -/
 

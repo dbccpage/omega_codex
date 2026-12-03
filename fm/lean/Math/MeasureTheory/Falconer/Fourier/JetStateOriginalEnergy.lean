@@ -1,6 +1,6 @@
-import measure_theory.falconer.estimates.EnergyOriginalKernel
-import measure_theory.falconer.fourier.NoncomparableOriginalIntegral
-import measure_theory.falconer.fourier.JetStateEnvelope
+import MeasureTheory.Falconer.Estimates.EnergyOriginalKernel
+import MeasureTheory.Falconer.Fourier.NoncomparableOriginalIntegral
+import MeasureTheory.Falconer.Fourier.JetStateEnvelope
 
 namespace OAI
 

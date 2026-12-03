@@ -1,5 +1,5 @@
-import combinatorics.triangle_face.Faces
-import combinatorics.triangle_face.MatchingImage
+import Combinatorics.TriangleFace.Faces
+import Combinatorics.TriangleFace.MatchingImage
 
 namespace OAI
 

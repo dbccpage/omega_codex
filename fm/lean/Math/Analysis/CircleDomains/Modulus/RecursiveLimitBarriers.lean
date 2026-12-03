@@ -1,6 +1,6 @@
-import analysis.circle_domains.modulus.CompactBarrierData
-import analysis.circle_domains.modulus.SavedModelBarriers
-import analysis.circle_domains.topology.RecursiveCircleModels
+import Analysis.CircleDomains.Modulus.CompactBarrierData
+import Analysis.CircleDomains.Modulus.SavedModelBarriers
+import Analysis.CircleDomains.Topology.RecursiveCircleModels
 
 namespace OAI
 

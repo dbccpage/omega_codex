@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactDiskRayBounds
+import Analysis.CircleDomains.Topology.CompactDiskRayBounds
 
 namespace OAI
 

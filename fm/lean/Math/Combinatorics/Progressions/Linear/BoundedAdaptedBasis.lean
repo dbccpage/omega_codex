@@ -1,8 +1,8 @@
 import Mathlib.LinearAlgebra.Basis.Basic
 import Mathlib.Order.Interval.Finset.Fin
-import combinatorics.progressions.estimates.RealifiedMultidegree
-import combinatorics.progressions.linear.SpanningFlagSelection
-import combinatorics.progressions.linear.WeightedFlagBasis
+import Combinatorics.Progressions.Estimates.RealifiedMultidegree
+import Combinatorics.Progressions.Linear.SpanningFlagSelection
+import Combinatorics.Progressions.Linear.WeightedFlagBasis
 
 namespace OAI
 

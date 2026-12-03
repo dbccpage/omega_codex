@@ -1,18 +1,18 @@
-import analysis.mutually_unbiased.mixed_semantics.Coordinates
-import analysis.mutually_unbiased.mixed_semantics.Values70
-import analysis.mutually_unbiased.mixed_semantics.SoundPriority
-import analysis.mutually_unbiased.mixed_semantics.Sound16
-import analysis.mutually_unbiased.mixed_semantics.Sound17
-import analysis.mutually_unbiased.mixed_semantics.Sound25
-import analysis.mutually_unbiased.mixed_semantics.Sound26
-import analysis.mutually_unbiased.mixed_semantics.Sound27
-import analysis.mutually_unbiased.mixed_semantics.Sound28
-import analysis.mutually_unbiased.mixed_semantics.Sound29
-import analysis.mutually_unbiased.mixed_semantics.Sound30
-import analysis.mutually_unbiased.mixed_semantics.Sound34
-import analysis.mutually_unbiased.mixed_semantics.Sound50
-import analysis.mutually_unbiased.mixed_semantics.Zeros70
-import analysis.mutually_unbiased.mixed_semantics.Singletons70
+import Analysis.MutuallyUnbiased.MixedSemantics.Coordinates
+import Analysis.MutuallyUnbiased.MixedSemantics.Values70
+import Analysis.MutuallyUnbiased.MixedSemantics.SoundPriority
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound16
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound17
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound25
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound26
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound27
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound28
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound29
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound30
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound34
+import Analysis.MutuallyUnbiased.MixedSemantics.Sound50
+import Analysis.MutuallyUnbiased.MixedSemantics.Zeros70
+import Analysis.MutuallyUnbiased.MixedSemantics.Singletons70
 
 namespace OAI
 

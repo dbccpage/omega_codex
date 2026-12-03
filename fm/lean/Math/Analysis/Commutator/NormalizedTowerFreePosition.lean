@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.MatrixIndexEquiv
-import analysis.commutator.RelativeEquivFreePosition
+import Analysis.Commutator.MatrixIndexEquiv
+import Analysis.Commutator.RelativeEquivFreePosition
 
 namespace OAI
 

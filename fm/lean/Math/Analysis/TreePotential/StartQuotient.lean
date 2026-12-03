@@ -1,4 +1,4 @@
-import analysis.tree_potential.StartRepresentation
+import Analysis.TreePotential.StartRepresentation
 
 namespace OAI
 

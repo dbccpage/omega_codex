@@ -1,4 +1,4 @@
-import hierarchy.DescentPrivateHomeClock
+import Hierarchy.DescentPrivateHomeClock
 
 namespace OAI
 /-! # Public hardware size of the terminal private scalar on its physical host shelf -/

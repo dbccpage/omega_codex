@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.RegularFunctions
-import algebraic_geometry.comparison.betti.algebraic.Sheaves
+import AlgebraicGeometry.Comparison.Betti.RegularFunctions
+import AlgebraicGeometry.Comparison.Betti.Algebraic.Sheaves
 
 /-! # Section Algebra -/
 

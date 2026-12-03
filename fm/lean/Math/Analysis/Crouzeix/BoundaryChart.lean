@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.crouzeix.BoundaryModulus
-import analysis.crouzeix.HolomorphicReflection
+import Analysis.Crouzeix.BoundaryModulus
+import Analysis.Crouzeix.HolomorphicReflection
 
 namespace OAI
 

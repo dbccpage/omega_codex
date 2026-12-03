@@ -1,7 +1,7 @@
-import algebraic_geometry.divisors.line_bundles.symmetric.LinearEquiv
-import algebraic_geometry.divisors.line_bundles.symmetric_infinity.Kernel
-import algebraic_geometry.divisors.line_bundles.augmented.SymmetricRegular
-import algebraic_geometry.divisors.line_bundles.RegularRingEquiv
+import AlgebraicGeometry.Divisors.LineBundles.Symmetric.LinearEquiv
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricInfinity.Kernel
+import AlgebraicGeometry.Divisors.LineBundles.Augmented.SymmetricRegular
+import AlgebraicGeometry.Divisors.LineBundles.RegularRingEquiv
 
 /-! # Split Hyperplane -/
 

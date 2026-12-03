@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.ReverseRegular
+import Analysis.BiholderTransport.Regularity.ReverseRegular
 
 namespace OAI
 

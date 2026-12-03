@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.amplification.LatentRowSquareBound
-import number_theory.joint_dickman.amplification.CandidateExpectedDegree
+import NumberTheory.JointDickman.Amplification.LatentRowSquareBound
+import NumberTheory.JointDickman.Amplification.CandidateExpectedDegree
 
 namespace OAI
 

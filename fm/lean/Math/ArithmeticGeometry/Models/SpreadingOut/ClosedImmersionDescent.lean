@@ -1,6 +1,6 @@
-import arithmetic_geometry.models.spreading_out.ClosedImmersion
-import arithmetic_geometry.models.Isomorphisms
-import arithmetic_geometry.models.FoundationsPullback
+import ArithmeticGeometry.Models.SpreadingOut.ClosedImmersion
+import ArithmeticGeometry.Models.Isomorphisms
+import ArithmeticGeometry.Models.FoundationsPullback
 
 /-! # Closed Immersion Descent -/
 

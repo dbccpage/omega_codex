@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.WeakMapPerturbation
-import geometry.rcd.coordinates.NormalizedUniformMean
+import Geometry.RCD.Sobolev.WeakMapPerturbation
+import Geometry.RCD.Coordinates.NormalizedUniformMean
 
 namespace OAI
 

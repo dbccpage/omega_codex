@@ -1,4 +1,4 @@
-import algebraic_geometry.formal_geometry.completion.StalkFlat
+import AlgebraicGeometry.FormalGeometry.Completion.StalkFlat
 import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiFinite
 import Mathlib.AlgebraicGeometry.SpreadingOut

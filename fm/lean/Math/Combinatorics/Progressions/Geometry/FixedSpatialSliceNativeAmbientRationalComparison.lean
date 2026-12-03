@@ -1,5 +1,5 @@
-import combinatorics.progressions.sampling.ForecastLawOriginalNativeHaarJointMean
-import combinatorics.progressions.sampling.ForecastLawPhysicalAmbientHaarComparison
+import Combinatorics.Progressions.Sampling.ForecastLawOriginalNativeHaarJointMean
+import Combinatorics.Progressions.Sampling.ForecastLawPhysicalAmbientHaarComparison
 
 namespace OAI
 

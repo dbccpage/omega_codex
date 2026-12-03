@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.SixthDecomposition
-import number_theory.dirichlet_l.detector.SpectralSupport
+import NumberTheory.DirichletL.Detector.SixthDecomposition
+import NumberTheory.DirichletL.Detector.SpectralSupport
 
 namespace OAI
 

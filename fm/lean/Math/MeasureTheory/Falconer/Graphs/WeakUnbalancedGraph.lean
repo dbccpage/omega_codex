@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.RegularUnbalancedGraph
-import measure_theory.falconer.graphs.RegularGraphRadiusCosts
+import MeasureTheory.Falconer.Graphs.RegularUnbalancedGraph
+import MeasureTheory.Falconer.Graphs.RegularGraphRadiusCosts
 
 namespace OAI
 

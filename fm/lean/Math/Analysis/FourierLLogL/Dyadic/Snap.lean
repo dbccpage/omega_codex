@@ -1,4 +1,4 @@
-import analysis.fourier_l_log_l.dyadic.Node
+import Analysis.FourierLLogL.Dyadic.Node
 
 /-! # Subgrids, snapping and projecting -/
 open Function Set Filter

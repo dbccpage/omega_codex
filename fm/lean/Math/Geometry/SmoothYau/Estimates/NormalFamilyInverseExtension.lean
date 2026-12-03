@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.smooth_yau.smoothness.NormalInverseVecNorm
+import Geometry.SmoothYau.Smoothness.NormalInverseVecNorm
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemRead
+import Hierarchy.DescentResetStemRead
 
 namespace OAI
 /-! # The small stem ticket addresses one shared descriptor per receiver -/

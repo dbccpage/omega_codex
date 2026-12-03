@@ -1,13 +1,13 @@
-import category_theory.thomason.chains.FinalPositiveSimplexSupport
-import category_theory.thomason.chains.SimplexChainHeight
-import category_theory.thomason.gray.OrderedAtomGrouping
-import category_theory.thomason.gray.PosetPrismEndpoints
-import category_theory.thomason.gray.StrictAbelianization
-import category_theory.thomason.simplicial.CanonicalExtensionCartesian
-import category_theory.thomason.simplicial.NonsingularFaceCarriers
-import category_theory.thomason.simplicial.SimplicialSpanFactorization
-import category_theory.thomason.strict.StrictTerminalConeFunctor
-import category_theory.thomason.strict.UnderlyingCategory
+import CategoryTheory.Thomason.Chains.FinalPositiveSimplexSupport
+import CategoryTheory.Thomason.Chains.SimplexChainHeight
+import CategoryTheory.Thomason.Gray.OrderedAtomGrouping
+import CategoryTheory.Thomason.Gray.PosetPrismEndpoints
+import CategoryTheory.Thomason.Gray.StrictAbelianization
+import CategoryTheory.Thomason.Simplicial.CanonicalExtensionCartesian
+import CategoryTheory.Thomason.Simplicial.NonsingularFaceCarriers
+import CategoryTheory.Thomason.Simplicial.SimplicialSpanFactorization
+import CategoryTheory.Thomason.Strict.StrictTerminalConeFunctor
+import CategoryTheory.Thomason.Strict.UnderlyingCategory
 import Mathlib.Data.List.Sort
 
 namespace OAI

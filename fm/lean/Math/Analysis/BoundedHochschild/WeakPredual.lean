@@ -1,4 +1,4 @@
-import analysis.bounded_hochschild.PositiveOrbitCompactness
+import Analysis.BoundedHochschild.PositiveOrbitCompactness
 import Mathlib.Analysis.LocallyConvex.WeakSpace
 
 namespace OAI

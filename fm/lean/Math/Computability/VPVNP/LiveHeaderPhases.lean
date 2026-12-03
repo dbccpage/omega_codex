@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveHeaderWidthCode
-import computability.vpvnp.LiveHeaderScan
+import Computability.VPVNP.LiveHeaderWidthCode
+import Computability.VPVNP.LiveHeaderScan
 
 /-!
 # Live group flags computed from the scanned header

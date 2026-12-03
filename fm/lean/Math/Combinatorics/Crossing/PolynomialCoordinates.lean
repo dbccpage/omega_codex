@@ -1,5 +1,5 @@
-import combinatorics.crossing.PolynomialKernel
-import combinatorics.crossing.RankSpecialization
+import Combinatorics.Crossing.PolynomialKernel
+import Combinatorics.Crossing.RankSpecialization
 import Mathlib.LinearAlgebra.Basis.Basic
 
 namespace OAI

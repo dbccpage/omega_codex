@@ -1,4 +1,4 @@
-import computability.vpvnp.CircuitComposition
+import Computability.VPVNP.CircuitComposition
 import Mathlib.Algebra.MvPolynomial.CommRing
 import Mathlib.Data.Fintype.BigOperators
 

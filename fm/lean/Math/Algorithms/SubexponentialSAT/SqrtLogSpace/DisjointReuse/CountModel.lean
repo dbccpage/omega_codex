@@ -1,5 +1,5 @@
-import algorithms.subexponential_sat.Encoding
-import algorithms.subexponential_sat.ExecCNF
+import Algorithms.SubexponentialSAT.Encoding
+import Algorithms.SubexponentialSAT.ExecCNF
 import Mathlib.Data.Nat.Digits.Lemmas
 import Mathlib.Data.Nat.Size
 

@@ -1,4 +1,4 @@
-import number_theory.pi_exponent.ampleness.AmpleCurveDegreePositive
+import NumberTheory.PiExponent.Ampleness.AmpleCurveDegreePositive
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.progressions.estimates.CommonMarkedMultidegree
-import combinatorics.progressions.estimates.MarkedEvaluationJointBounds
-import combinatorics.progressions.estimates.MultidegreeIntegralModel
+import Combinatorics.Progressions.Estimates.CommonMarkedMultidegree
+import Combinatorics.Progressions.Estimates.MarkedEvaluationJointBounds
+import Combinatorics.Progressions.Estimates.MultidegreeIntegralModel
 
 namespace OAI
 

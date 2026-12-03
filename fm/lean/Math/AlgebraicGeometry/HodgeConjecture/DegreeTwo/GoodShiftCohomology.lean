@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.RelativeCupHomotopy
-import algebraic_geometry.hodge_conjecture.degree_two.RegularThomSheafPurity
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RelativeCupHomotopy
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.RegularThomSheafPurity
 
 /-! # Good Shift Cohomology -/
 

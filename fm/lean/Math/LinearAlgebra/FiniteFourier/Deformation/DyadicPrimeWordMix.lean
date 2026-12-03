@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.TransvectionLayer
+import LinearAlgebra.FiniteFourier.TransvectionLayer
 
 /-! # The singleton and constant frequency in the dyadic prime transform
 

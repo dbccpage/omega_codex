@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.PhysicalInputEncoding
-import combinatorics.edit_approximation.geometry.StateDomain
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Refinement.PhysicalInputEncoding
+import Combinatorics.EditApproximation.Geometry.StateDomain
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

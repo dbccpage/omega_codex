@@ -1,6 +1,6 @@
-import linear_algebra.tensor_spectrum.multiplicative.FixedPoint
-import linear_algebra.tensor_spectrum.multiplicative.Finite
-import linear_algebra.tensor_spectrum.multiplicative.States
+import LinearAlgebra.TensorSpectrum.Multiplicative.FixedPoint
+import LinearAlgebra.TensorSpectrum.Multiplicative.Finite
+import LinearAlgebra.TensorSpectrum.Multiplicative.States
 import Mathlib.Basic.NNReal.Defs
 
 /-!

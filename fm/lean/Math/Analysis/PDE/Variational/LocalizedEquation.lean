@@ -1,5 +1,5 @@
-import analysis.pde.variational.LocalEquation
-import analysis.pde.variational.LocalH1
+import Analysis.PDE.Variational.LocalEquation
+import Analysis.PDE.Variational.LocalH1
 
 open Set Filter _root_.MeasureTheory
 open scoped ContDiff Topology

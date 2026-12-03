@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.ScalarGridGainAlgebra
+import MeasureTheory.Falconer.Geometry.ScalarGridGainAlgebra
 
 namespace OAI
 

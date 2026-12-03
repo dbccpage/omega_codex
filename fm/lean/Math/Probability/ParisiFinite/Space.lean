@@ -1,5 +1,5 @@
 import Mathlib
-import probability.parisi_finite.PacketRegular
+import Probability.ParisiFinite.PacketRegular
 
 namespace OAI
 

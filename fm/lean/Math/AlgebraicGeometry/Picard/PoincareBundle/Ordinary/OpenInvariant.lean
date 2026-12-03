@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.open.GluingNormalization
-import algebraic_geometry.picard.poincare_bundle.geometric.CechObjectChange
+import AlgebraicGeometry.Picard.PoincareBundle.Open.GluingNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Geometric.CechObjectChange
 
 /-! # Open Invariant -/
 

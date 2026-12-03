@@ -1,4 +1,4 @@
-import probability.continuum_transition.PackingGeometry
+import Probability.ContinuumTransition.PackingGeometry
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.module.OpenSectionPullback
-import algebraic_geometry.divisors.line_bundles.module.PullbackSquareSections
+import AlgebraicGeometry.Divisors.LineBundles.Module.OpenSectionPullback
+import AlgebraicGeometry.Divisors.LineBundles.Module.PullbackSquareSections
 
 /-! # Pullback Open Iso -/
 

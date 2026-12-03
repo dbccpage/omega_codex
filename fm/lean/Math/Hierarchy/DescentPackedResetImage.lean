@@ -1,5 +1,5 @@
-import hierarchy.DescentPackedLookupHeader
-import hierarchy.DescentPackedFallbackTree
+import Hierarchy.DescentPackedLookupHeader
+import Hierarchy.DescentPackedFallbackTree
 
 namespace OAI
 /-! # Compiling all five metadata words at every local cable in one packed reset lookup -/

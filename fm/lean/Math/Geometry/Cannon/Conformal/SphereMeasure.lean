@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.conformal.OpenMapMaxSphere
+import Geometry.Cannon.Conformal.OpenMapMaxSphere
 
 namespace OAI
 

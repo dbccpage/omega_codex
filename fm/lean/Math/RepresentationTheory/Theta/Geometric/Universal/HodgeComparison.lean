@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.universal.BallPeriods
-import representation_theory.theta.geometric.universal.DistinguishedRank
-import representation_theory.theta.geometric.relative.MarkedTransport
+import RepresentationTheory.Theta.Geometric.Universal.BallPeriods
+import RepresentationTheory.Theta.Geometric.Universal.DistinguishedRank
+import RepresentationTheory.Theta.Geometric.Relative.MarkedTransport
 
 /-! # Hodge Comparison -/
 

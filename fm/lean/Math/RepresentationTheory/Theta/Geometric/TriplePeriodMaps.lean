@@ -1,4 +1,4 @@
-import representation_theory.theta.geometric.ProductPeriodData
+import RepresentationTheory.Theta.Geometric.ProductPeriodData
 
 /-! # Triple Period Maps -/
 

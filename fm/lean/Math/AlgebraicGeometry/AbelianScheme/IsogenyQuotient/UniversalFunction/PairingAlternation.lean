@@ -1,9 +1,9 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.universal_function.PairingBaseChange
-import algebraic_geometry.abelian_scheme.isogeny_quotient.field.PolarizationAlternating
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.MapGeometricDetection
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.PairingTarget
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Multiplicative
-import algebraic_geometry.abelian_scheme.isogeny_quotient.torsion.Construction
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.UniversalFunction.PairingBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Field.PolarizationAlternating
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.MapGeometricDetection
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.PairingTarget
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Multiplicative
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Torsion.Construction
 
 /-! # Pairing Alternation -/
 

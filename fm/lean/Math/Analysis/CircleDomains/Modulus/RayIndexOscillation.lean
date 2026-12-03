@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.MeanGeometricIndex
+import Analysis.CircleDomains.Selection.MeanGeometricIndex
 
 namespace OAI
 

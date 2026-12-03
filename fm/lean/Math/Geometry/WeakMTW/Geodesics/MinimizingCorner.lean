@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.geodesics.GeodesicDistance
-import geometry.weak_mtw.geodesics.NoCorner
+import Geometry.WeakMTW.Geodesics.GeodesicDistance
+import Geometry.WeakMTW.Geodesics.NoCorner
 
 namespace OAI
 

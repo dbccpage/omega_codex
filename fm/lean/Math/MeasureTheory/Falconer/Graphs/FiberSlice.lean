@@ -1,4 +1,4 @@
-import measure_theory.falconer.fourier.FiberSchwartz
+import MeasureTheory.Falconer.Fourier.FiberSchwartz
 
 namespace OAI
 

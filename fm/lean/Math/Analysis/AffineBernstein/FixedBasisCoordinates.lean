@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.affine_bernstein.CapInverseBound
-import analysis.affine_bernstein.ActualFlatInverse
+import Analysis.AffineBernstein.CapInverseBound
+import Analysis.AffineBernstein.ActualFlatInverse
 
 namespace OAI
 

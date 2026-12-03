@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.limits.OriginalExcessSequenceLimit
-import analysis.riesz_rectifiability.foundations.ExcessPropagationSchedule
+import Analysis.RieszRectifiability.Limits.OriginalExcessSequenceLimit
+import Analysis.RieszRectifiability.Foundations.ExcessPropagationSchedule
 
 namespace OAI
 

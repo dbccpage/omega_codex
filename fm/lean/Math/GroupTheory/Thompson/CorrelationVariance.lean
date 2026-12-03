@@ -1,5 +1,5 @@
-import group_theory.thompson.FiniteAverage
-import group_theory.thompson.HilbertAverage
+import GroupTheory.Thompson.FiniteAverage
+import GroupTheory.Thompson.HilbertAverage
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith

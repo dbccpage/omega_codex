@@ -1,4 +1,4 @@
-import algebraic_geometry.cycle_class.geometric.HomologyWithSupports
+import AlgebraicGeometry.CycleClass.Geometric.HomologyWithSupports
 import Mathlib.Algebra.Homology.HomologySequenceLemmas
 
 /-! # Support Mayer Vietoris Naturality -/

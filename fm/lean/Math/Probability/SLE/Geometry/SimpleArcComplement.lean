@@ -1,4 +1,4 @@
-import probability.sle.geometry.ArcRealRetraction
+import Probability.SLE.Geometry.ArcRealRetraction
 
 namespace OAI
 

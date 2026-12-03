@@ -1,6 +1,6 @@
-import probability.sle.geometry.NormalizedRestartDensity
-import probability.sle.geometry.NormalizedCanonicalRestart
-import probability.sle.loewner.RawDiskRadiusLaw
+import Probability.SLE.Geometry.NormalizedRestartDensity
+import Probability.SLE.Geometry.NormalizedCanonicalRestart
+import Probability.SLE.Loewner.RawDiskRadiusLaw
 
 namespace OAI
 

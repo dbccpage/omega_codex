@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.LocalNormalityMass
-import number_theory.totient_asymptotic.PPTNormalWitnessCount
-import number_theory.totient_asymptotic.CountingEnvelopeReal
+import NumberTheory.TotientAsymptotic.LocalNormalityMass
+import NumberTheory.TotientAsymptotic.PPTNormalWitnessCount
+import NumberTheory.TotientAsymptotic.CountingEnvelopeReal
 
 namespace OAI
 

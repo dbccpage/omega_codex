@@ -1,7 +1,7 @@
-import algebraic_geometry.resolution.blowups.LocalCurveBoundaryCenter
-import algebraic_geometry.resolution.blowups.quotient.MixedBoundaryCenterLift
-import algebraic_geometry.resolution.blowups.coefficient.TangentNaturality
-import algebraic_geometry.resolution.blowups.curve.IntrinsicStep
+import AlgebraicGeometry.Resolution.Blowups.LocalCurveBoundaryCenter
+import AlgebraicGeometry.Resolution.Blowups.Quotient.MixedBoundaryCenterLift
+import AlgebraicGeometry.Resolution.Blowups.Coefficient.TangentNaturality
+import AlgebraicGeometry.Resolution.Blowups.Curve.IntrinsicStep
 
 /-! # Coefficient Boundary Center -/
 

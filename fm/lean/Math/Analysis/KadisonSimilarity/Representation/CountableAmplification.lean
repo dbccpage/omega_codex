@@ -1,7 +1,7 @@
-import analysis.kadison_similarity.free_product.StrongCompressionTransfer
-import analysis.kadison_similarity.representation.FiniteAmplificationReduction
-import analysis.kadison_similarity.tracial.UltrapowerCommutators
-import analysis.kadison_similarity.tracial.GNSTracialGeometry
+import Analysis.KadisonSimilarity.FreeProduct.StrongCompressionTransfer
+import Analysis.KadisonSimilarity.Representation.FiniteAmplificationReduction
+import Analysis.KadisonSimilarity.Tracial.UltrapowerCommutators
+import Analysis.KadisonSimilarity.Tracial.GNSTracialGeometry
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Topology.Algebra.InfiniteSum.NatInt
 

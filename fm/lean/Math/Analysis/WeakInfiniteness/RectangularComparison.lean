@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.weak_infiniteness.ElementaryComparison
-import analysis.weak_infiniteness.RectangularPolar
+import Analysis.WeakInfiniteness.ElementaryComparison
+import Analysis.WeakInfiniteness.RectangularPolar
 
 namespace OAI
 

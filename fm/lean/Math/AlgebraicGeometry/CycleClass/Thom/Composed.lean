@@ -1,6 +1,6 @@
-import algebraic_geometry.cycle_class.thom.ComposedRestriction
-import algebraic_geometry.cycle_class.thom.ThomOpenRestriction
-import algebraic_geometry.cycle_class.thom.immersion.SheafPurity
+import AlgebraicGeometry.CycleClass.Thom.ComposedRestriction
+import AlgebraicGeometry.CycleClass.Thom.ThomOpenRestriction
+import AlgebraicGeometry.CycleClass.Thom.Immersion.SheafPurity
 
 /-! # Composed -/
 

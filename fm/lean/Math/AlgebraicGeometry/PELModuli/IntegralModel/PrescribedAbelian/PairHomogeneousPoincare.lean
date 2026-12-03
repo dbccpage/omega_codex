@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.prescribed_abelian.PairLocalPoincare
-import algebraic_geometry.pel_moduli.integral_model.PairHomogeneousDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.PrescribedAbelian.PairLocalPoincare
+import AlgebraicGeometry.PELModuli.IntegralModel.PairHomogeneousDescent
 
 /-! # Pair Homogeneous Poincare -/
 

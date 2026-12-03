@@ -1,5 +1,5 @@
-import hierarchy.TraceReceiverElectedRoot
-import hierarchy.TraceReceiverRegisteredGeometry
+import Hierarchy.TraceReceiverElectedRoot
+import Hierarchy.TraceReceiverRegisteredGeometry
 
 namespace OAI
 /-! # Site ordinals and external origins on the actual selected terminal layer -/

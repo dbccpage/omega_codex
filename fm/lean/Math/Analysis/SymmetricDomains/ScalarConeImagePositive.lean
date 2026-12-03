@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.symmetric_domains.HolQuadraticSmul
-import analysis.symmetric_domains.QuadraticDomainConnectedComponent
-import analysis.symmetric_domains.ModelChartOpen
+import Analysis.SymmetricDomains.HolQuadraticSmul
+import Analysis.SymmetricDomains.QuadraticDomainConnectedComponent
+import Analysis.SymmetricDomains.ModelChartOpen
 
 namespace OAI
 

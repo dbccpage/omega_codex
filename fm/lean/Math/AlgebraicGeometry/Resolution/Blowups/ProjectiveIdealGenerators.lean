@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.projective.IdealEquivalence
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.IdealEquivalence
 import Mathlib.RingTheory.MvPolynomial.Ideal
 import Mathlib.RingTheory.Noetherian.Basic
 import Mathlib.Data.Fintype.Option

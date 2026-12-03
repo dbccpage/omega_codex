@@ -1,4 +1,4 @@
-import geometry.unit_distances.SmallHeight
+import Geometry.UnitDistances.SmallHeight
 
 namespace OAI
 

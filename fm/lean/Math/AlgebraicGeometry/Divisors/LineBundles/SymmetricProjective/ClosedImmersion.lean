@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.projective.ClosedImmersion
-import algebraic_geometry.divisors.line_bundles.symmetric_projective.Scheme
+import AlgebraicGeometry.Divisors.LineBundles.Projective.ClosedImmersion
+import AlgebraicGeometry.Divisors.LineBundles.SymmetricProjective.Scheme
 
 /-! # Closed Immersion -/
 

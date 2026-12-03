@@ -1,4 +1,4 @@
-import algebra.finitistic.ordinary.OrdinaryFreeTensor
+import Algebra.Finitistic.Ordinary.OrdinaryFreeTensor
 import Mathlib.LinearAlgebra.Finsupp.Defs
 
 namespace OAI

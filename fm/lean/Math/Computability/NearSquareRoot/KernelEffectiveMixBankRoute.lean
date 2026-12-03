@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelEffectiveMixBankPacket
-import computability.near_square_root.KernelEffectiveMixParameters
-import computability.near_square_root.PhysicalWalshCompileSound
-import computability.near_square_root.PhysicalWalshContext
+import Computability.NearSquareRoot.KernelEffectiveMixBankPacket
+import Computability.NearSquareRoot.KernelEffectiveMixParameters
+import Computability.NearSquareRoot.PhysicalWalshCompileSound
+import Computability.NearSquareRoot.PhysicalWalshContext
 
 /-! # Soundness of a generated matrix mixer in the recursive stream grammar
 

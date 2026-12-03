@@ -1,5 +1,5 @@
-import analysis.fourier.restriction.Basic
-import analysis.fourier.bochner_riesz.DualityNorm
+import Analysis.Fourier.Restriction.Basic
+import Analysis.Fourier.BochnerRiesz.DualityNorm
 
 open OAI.Analysis.Fourier.Wave
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.EvaluationProjectiveFrame
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.IndexedProjectiveFrames
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.EvaluationProjectiveFrame
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.IndexedProjectiveFrames
 
 /-! # Finite Indexed Frame -/
 

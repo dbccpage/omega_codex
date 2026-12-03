@@ -1,5 +1,5 @@
-import algebra.auslander_reiten.cocycles.CocycleClosure
-import algebra.auslander_reiten.cocycles.CocycleDetector
+import Algebra.AuslanderReiten.Cocycles.CocycleClosure
+import Algebra.AuslanderReiten.Cocycles.CocycleDetector
 
 namespace OAI
 

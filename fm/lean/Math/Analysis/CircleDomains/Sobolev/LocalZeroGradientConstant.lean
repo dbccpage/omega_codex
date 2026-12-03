@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.LocalComplexWeyl
+import Analysis.CircleDomains.Sobolev.LocalComplexWeyl
 import Mathlib.Analysis.Complex.OpenMapping
 
 namespace OAI

@@ -1,5 +1,5 @@
-import algebraic_geometry.crystalline.cohomology.large_zariski.CechPresheafSheaf
-import algebraic_geometry.crystalline.cohomology.cech.CoefficientChange
+import AlgebraicGeometry.Crystalline.Cohomology.LargeZariski.CechPresheafSheaf
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.CoefficientChange
 import Mathlib.CategoryTheory.Sites.GlobalSections
 
 /-! # Cech Section Coordinates -/

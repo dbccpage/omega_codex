@@ -1,6 +1,6 @@
 import Mathlib
-import probability.critical_percolation.graph_geometry.OpenGraphIso
-import probability.critical_percolation.criticality.CylinderApproximation
+import Probability.CriticalPercolation.GraphGeometry.OpenGraphIso
+import Probability.CriticalPercolation.Criticality.CylinderApproximation
 
 namespace OAI
 

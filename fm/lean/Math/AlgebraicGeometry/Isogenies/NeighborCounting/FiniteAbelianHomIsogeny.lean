@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.finite.Hom
-import algebraic_geometry.abelian_scheme.isogeny_quotient.Fiberwise
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Finite.Hom
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Fiberwise
 
 /-! # Finite Abelian Hom Isogeny -/
 

@@ -1,5 +1,5 @@
-import representation_theory.weil.adelic_splitting.FourierTransport
-import representation_theory.weil.adelic_splitting.FiniteFourier
+import RepresentationTheory.Weil.AdelicSplitting.FourierTransport
+import RepresentationTheory.Weil.AdelicSplitting.FiniteFourier
 
 /-! # Archimedean Fourier Covers -/
 

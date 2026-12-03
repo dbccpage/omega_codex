@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.ample.TranslationQuotientLine
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceEq
-import algebraic_geometry.formal_geometry.completion.FppfPairLift
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Ample.TranslationQuotientLine
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceEq
+import AlgebraicGeometry.FormalGeometry.Completion.FppfPairLift
 
 /-! # Translation Picard Injection -/
 

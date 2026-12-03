@@ -1,4 +1,4 @@
-import number_theory.two_point.fourier.ModFivePrimes
+import NumberTheory.TwoPoint.Fourier.ModFivePrimes
 import Mathlib.NumberTheory.AbelSummation
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts
 

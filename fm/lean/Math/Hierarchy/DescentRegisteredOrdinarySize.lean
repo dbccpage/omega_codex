@@ -1,6 +1,6 @@
-import hierarchy.DescentRegisteredOrdinaryBooks
-import hierarchy.DescentDatedOperandOriginUniform
-import hierarchy.DescentDatedOperandEarlyUniform
+import Hierarchy.DescentRegisteredOrdinaryBooks
+import Hierarchy.DescentDatedOperandOriginUniform
+import Hierarchy.DescentDatedOperandEarlyUniform
 
 namespace OAI
 /-! # The two relative memory reservations of the registered ordinary date -/

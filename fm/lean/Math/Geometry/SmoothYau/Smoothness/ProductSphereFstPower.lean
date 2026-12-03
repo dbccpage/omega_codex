@@ -1,7 +1,7 @@
 import Mathlib
-import geometry.smooth_yau.estimates.ComplexGramTrace
-import geometry.smooth_yau.estimates.DirectionalLinearComp
-import geometry.smooth_yau.estimates.ProductSphereFstContraction
+import Geometry.SmoothYau.Estimates.ComplexGramTrace
+import Geometry.SmoothYau.Estimates.DirectionalLinearComp
+import Geometry.SmoothYau.Estimates.ProductSphereFstContraction
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import optimization.linear_programming.recovery.ConstraintBases
-import optimization.linear_programming.recovery.Layout
-import optimization.linear_programming.primal_dual.InputSize
+import Optimization.LinearProgramming.Recovery.ConstraintBases
+import Optimization.LinearProgramming.Recovery.Layout
+import Optimization.LinearProgramming.PrimalDual.InputSize
 
 /-! Entry heights for the physical row-packing/Gram route. Both rounds use inputs
 from the original stored pair and freshly installed zero/one flags. -/

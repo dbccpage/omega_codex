@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.GroundNameSequenceValues
+import SetTheory.PartitionPrinciple.Forcing.GroundNameSequenceValues
 
 namespace OAI
 

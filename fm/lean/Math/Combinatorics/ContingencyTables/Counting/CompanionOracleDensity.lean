@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.rooted.ForestScaledBounds
-import combinatorics.contingency_tables.dense.DenseWeights
+import Combinatorics.ContingencyTables.Rooted.ForestScaledBounds
+import Combinatorics.ContingencyTables.Dense.DenseWeights
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.lipschitz_hilbert.trees.SourceDropSize
-import analysis.lipschitz_hilbert.trees.SourceOrdinaryTreeEstimate
+import Analysis.LipschitzHilbert.Trees.SourceDropSize
+import Analysis.LipschitzHilbert.Trees.SourceOrdinaryTreeEstimate
 
 namespace OAI
 

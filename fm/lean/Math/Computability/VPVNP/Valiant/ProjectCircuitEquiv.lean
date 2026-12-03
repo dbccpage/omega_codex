@@ -1,5 +1,5 @@
-import computability.vpvnp.valiant.ProjectModel
-import computability.vpvnp.CircuitSize
+import Computability.VPVNP.Valiant.ProjectModel
+import Computability.VPVNP.CircuitSize
 
 /-! # Exact circuit correspondence for the project permanent-completeness statement -/
 

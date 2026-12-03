@@ -1,5 +1,5 @@
-import hierarchy.DescentPackMass
-import hierarchy.DescentPaidHostGain
+import Hierarchy.DescentPackMass
+import Hierarchy.DescentPaidHostGain
 
 namespace OAI
 /-! # The actual packs represented at one merged star -/

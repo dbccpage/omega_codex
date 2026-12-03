@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.poincare_bundle.tensor.ComparisonPaths
-import algebraic_geometry.picard.poincare_bundle.cech.MateNormalization
+import AlgebraicGeometry.Picard.PoincareBundle.Tensor.ComparisonPaths
+import AlgebraicGeometry.Picard.PoincareBundle.Cech.MateNormalization
 
 /-! # Pullback Gluing -/
 

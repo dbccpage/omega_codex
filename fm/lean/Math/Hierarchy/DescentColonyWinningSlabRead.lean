@@ -1,6 +1,6 @@
-import hierarchy.DescentWinningRows
-import hierarchy.DescentColonyWinningSlabs
-import hierarchy.DescentColonyMaterialized
+import Hierarchy.DescentWinningRows
+import Hierarchy.DescentColonyWinningSlabs
+import Hierarchy.DescentColonyMaterialized
 
 namespace OAI
 /-! # The winning multiplier's physical slabs after materializing its columns -/

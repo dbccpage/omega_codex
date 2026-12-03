@@ -1,6 +1,6 @@
-import geometry.nodal_sets.elliptic.CoordinatePartialJets
-import geometry.nodal_sets.elliptic.RealInteriorWeakUniqueness
-import geometry.nodal_sets.elliptic.RealTransportDerivatives
+import Geometry.NodalSets.Elliptic.CoordinatePartialJets
+import Geometry.NodalSets.Elliptic.RealInteriorWeakUniqueness
+import Geometry.NodalSets.Elliptic.RealTransportDerivatives
 
 namespace OAI
 

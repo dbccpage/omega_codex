@@ -1,7 +1,7 @@
 import Mathlib
-import representation_theory.signed_tensor.Basic
-import representation_theory.tensor.Postselection
-import analysis.matrix.TensorMoment
+import RepresentationTheory.SignedTensor.Basic
+import RepresentationTheory.Tensor.Postselection
+import Analysis.Matrix.TensorMoment
 
 namespace OAI
 

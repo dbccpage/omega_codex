@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.TailCoordinateTransport
-import number_theory.ostmann.construction.PrimeFamilyEnumeration
+import NumberTheory.Ostmann.Construction.TailCoordinateTransport
+import NumberTheory.Ostmann.Construction.PrimeFamilyEnumeration
 
 namespace OAI
 

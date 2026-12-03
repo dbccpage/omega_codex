@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalReplayReportStages
-import computability.border_vnp.DiagonalCandidateControlTests
+import Computability.BorderVNP.DiagonalReplayReportStages
+import Computability.BorderVNP.DiagonalCandidateControlTests
 
 /-! # Read the observed opener at its common published frame -/
 

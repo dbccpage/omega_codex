@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.LiteralSources
+import NumberTheory.DirichletL.CubicSieve.LiteralSources
 
 namespace OAI
 

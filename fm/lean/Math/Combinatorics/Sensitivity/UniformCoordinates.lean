@@ -1,4 +1,4 @@
-import combinatorics.sensitivity.FixedCoordinates
+import Combinatorics.Sensitivity.FixedCoordinates
 import Mathlib.Probability.Distributions.Uniform
 
 namespace OAI

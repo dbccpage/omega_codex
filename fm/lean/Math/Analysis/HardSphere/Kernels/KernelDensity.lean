@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.kernels.TrialKernel
+import Analysis.HardSphere.Kernels.TrialKernel
 
 namespace OAI
 

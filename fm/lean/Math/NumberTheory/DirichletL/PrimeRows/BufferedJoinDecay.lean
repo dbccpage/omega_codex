@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.prime_rows.BufferedHeightGrowth
-import number_theory.dirichlet_l.prime_rows.BufferedSlices
+import NumberTheory.DirichletL.PrimeRows.BufferedHeightGrowth
+import NumberTheory.DirichletL.PrimeRows.BufferedSlices
 
 namespace OAI
 

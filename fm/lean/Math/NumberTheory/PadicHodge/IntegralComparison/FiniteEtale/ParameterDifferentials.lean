@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.DeRhamTrace
-import number_theory.padic_hodge.integral_comparison.affine_open.DifferentialBasis
-import number_theory.padic_hodge.integral_comparison.IdealSheafPrincipalEquations
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DeRhamTrace
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.DifferentialBasis
+import NumberTheory.PadicHodge.IntegralComparison.IdealSheafPrincipalEquations
 
 /-! # Parameter Differentials -/
 

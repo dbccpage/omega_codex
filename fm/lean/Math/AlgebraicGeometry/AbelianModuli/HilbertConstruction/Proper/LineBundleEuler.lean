@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper.FieldCohomologyModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyEulerCharacteristic
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Proper.FieldCohomologyModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyEulerCharacteristic
 
 /-! # Line Bundle Euler -/
 

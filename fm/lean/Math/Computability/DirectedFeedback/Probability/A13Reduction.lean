@@ -1,5 +1,5 @@
 import Mathlib
-import computability.directed_feedback.games.UpperMobius
+import Computability.DirectedFeedback.Games.UpperMobius
 
 namespace OAI
 

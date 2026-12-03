@@ -1,5 +1,5 @@
-import measure_theory.falconer.graphs.UniformDistancePairDegree
-import measure_theory.falconer.estimates.DistanceMatrixData
+import MeasureTheory.Falconer.Graphs.UniformDistancePairDegree
+import MeasureTheory.Falconer.Estimates.DistanceMatrixData
 
 namespace OAI
 

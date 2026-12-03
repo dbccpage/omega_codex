@@ -1,4 +1,4 @@
-import analysis.daugavet.WholeBallCoefficients
+import Analysis.Daugavet.WholeBallCoefficients
 
 namespace OAI
 

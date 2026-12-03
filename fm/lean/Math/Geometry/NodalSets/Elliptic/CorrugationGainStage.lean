@@ -1,5 +1,5 @@
-import geometry.nodal_sets.elliptic.CorrugationFixedStage
-import geometry.nodal_sets.elliptic.CorrugationGridGain
+import Geometry.NodalSets.Elliptic.CorrugationFixedStage
+import Geometry.NodalSets.Elliptic.CorrugationGridGain
 
 namespace OAI
 

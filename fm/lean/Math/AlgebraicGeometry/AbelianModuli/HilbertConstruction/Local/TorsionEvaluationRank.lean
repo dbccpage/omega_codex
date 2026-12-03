@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.TorsionEvaluationCokernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.TorsionConfigurationEvaluationKernel
-import algebraic_geometry.abelian_moduli.hilbert_construction.configuration.MonomialMatrix
-import algebraic_geometry.abelian_moduli.hilbert_construction.local.ProjectiveQuotientRank
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.TorsionEvaluationCokernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.TorsionConfigurationEvaluationKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Configuration.MonomialMatrix
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Local.ProjectiveQuotientRank
 
 /-! # Torsion Evaluation Rank -/
 

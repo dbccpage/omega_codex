@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_barriers.replicas.MatrixMultiplierGap
-import probability.sk_barriers.replicas.PairEndpoint
-import probability.sk_barriers.replicas.PairPenalty
+import Probability.SKBarriers.Replicas.MatrixMultiplierGap
+import Probability.SKBarriers.Replicas.PairEndpoint
+import Probability.SKBarriers.Replicas.PairPenalty
 
 namespace OAI
 

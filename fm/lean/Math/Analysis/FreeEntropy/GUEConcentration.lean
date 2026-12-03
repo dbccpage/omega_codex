@@ -1,4 +1,4 @@
-import analysis.free_entropy.MatrixReparam
+import Analysis.FreeEntropy.MatrixReparam
 
 namespace OAI
 

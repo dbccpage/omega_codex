@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.GroupRetractPoints
-import algebraic_geometry.hodge_conjecture.hecke_cycles.PolarizedCartierRepresentative
-import algebraic_geometry.pel_moduli.cm_points.BlockRetraction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.GroupRetractPoints
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.PolarizedCartierRepresentative
+import AlgebraicGeometry.PELModuli.CMPoints.BlockRetraction
 
 /-! # Block Coordinates -/
 

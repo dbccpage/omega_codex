@@ -1,4 +1,4 @@
-import representation_theory.theta.kernel.IntrinsicSecondProjection
+import RepresentationTheory.Theta.Kernel.IntrinsicSecondProjection
 
 /-! # Intrinsic Smooth -/
 

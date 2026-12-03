@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.holomorphic.AnalytificationOpenFrames
-import algebraic_geometry.comparison.betti.holomorphic.AnalytificationUnit
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.AnalytificationOpenFrames
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.AnalytificationUnit
 
 /-! # Open Trivialization -/
 

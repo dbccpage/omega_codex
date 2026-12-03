@@ -1,8 +1,8 @@
-import hierarchy.TaggedWireTerminalVector
-import hierarchy.TaggedWireFundedCursor
-import hierarchy.ProbeFixedWirePaidEnds
-import hierarchy.ProbeFixedWideFundedAlignment
-import hierarchy.ProbeFixedWidePaidTotal
+import Hierarchy.TaggedWireTerminalVector
+import Hierarchy.TaggedWireFundedCursor
+import Hierarchy.ProbeFixedWirePaidEnds
+import Hierarchy.ProbeFixedWideFundedAlignment
+import Hierarchy.ProbeFixedWidePaidTotal
 
 namespace OAI
 /-! # Original numbered terminal report for every complete path -/

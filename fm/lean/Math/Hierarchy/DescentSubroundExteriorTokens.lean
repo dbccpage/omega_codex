@@ -1,6 +1,6 @@
-import hierarchy.DescentExteriorTokenLedger
-import hierarchy.DescentSubroundHubCapacity
-import hierarchy.DescentStageReindex
+import Hierarchy.DescentExteriorTokenLedger
+import Hierarchy.DescentSubroundHubCapacity
+import Hierarchy.DescentStageReindex
 
 namespace OAI
 /-! # Invariance of the real original exterior fibres on a selected physical subround -/

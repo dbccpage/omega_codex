@@ -1,6 +1,6 @@
 import Mathlib.Data.Fintype.Card
 import Mathlib.Tactic.Ring
-import computability.unique_games.gadgets.AdaptivePathsLemmas
+import Computability.UniqueGames.Gadgets.AdaptivePathsLemmas
 
 namespace OAI
 

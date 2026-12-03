@@ -1,6 +1,6 @@
 import Mathlib
-import probability.binary_sweep.tensor_bounds.EvenPostselection
-import probability.binary_sweep.matrix_bounds.SparsePinching
+import Probability.BinarySweep.TensorBounds.EvenPostselection
+import Probability.BinarySweep.MatrixBounds.SparsePinching
 
 namespace OAI
 

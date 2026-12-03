@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.taming_compatibility.hodge.HodgeL2Coefficients
+import Geometry.TamingCompatibility.Hodge.HodgeL2Coefficients
 
 namespace OAI
 

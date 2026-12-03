@@ -1,7 +1,7 @@
-import algebraic_geometry.isogenies.neighbor_counting.CartierDualityKernelOrthogonal
-import algebraic_geometry.isogenies.neighbor_counting.IsogenyComplement
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CartierDualityCanonical
-import algebraic_geometry.abelian_scheme.frobenius_kernel.UnbundledPicardComparison
+import AlgebraicGeometry.Isogenies.NeighborCounting.CartierDualityKernelOrthogonal
+import AlgebraicGeometry.Isogenies.NeighborCounting.IsogenyComplement
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CartierDualityCanonical
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.UnbundledPicardComparison
 
 /-! # Polarized Kernel Orthogonal -/
 

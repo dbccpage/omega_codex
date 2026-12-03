@@ -1,4 +1,4 @@
-import analysis.hilbert_crouzeix.Definitions
+import Analysis.HilbertCrouzeix.Definitions
 
 namespace OAI
 

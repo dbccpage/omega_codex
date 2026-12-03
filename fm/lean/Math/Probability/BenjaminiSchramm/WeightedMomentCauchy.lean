@@ -1,4 +1,4 @@
-import probability.benjamini_schramm.LayerMomentCauchy
+import Probability.BenjaminiSchramm.LayerMomentCauchy
 
 namespace OAI
 

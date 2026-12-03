@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BoundaryErgodicReduction
-import analysis.pureness.completion.ClosedStarIdealQuotientCStar
+import Analysis.KadisonKastler.BoundaryErgodicReduction
+import Analysis.Pureness.Completion.ClosedStarIdealQuotientCStar
 import Mathlib.Topology.ContinuousMap.Bounded.Star
 
 namespace OAI

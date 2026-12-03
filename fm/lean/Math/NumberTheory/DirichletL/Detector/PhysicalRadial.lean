@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.RadialSpectral
-import number_theory.dirichlet_l.detector.Transformed
+import NumberTheory.DirichletL.Detector.RadialSpectral
+import NumberTheory.DirichletL.Detector.Transformed
 
 namespace OAI
 

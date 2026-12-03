@@ -1,7 +1,7 @@
-import analysis.calculus.smooth_extension.periodic.extension.Regular
-import analysis.normed.function.holder.SmoothPeriodicExtensionJets
-import analysis.pde.weak.PeriodicDirichletSublevel
-import analysis.normed.function.holder.C2HolderLattice
+import Analysis.Calculus.SmoothExtension.Periodic.Extension.Regular
+import Analysis.Normed.Function.Holder.SmoothPeriodicExtensionJets
+import Analysis.PDE.Weak.PeriodicDirichletSublevel
+import Analysis.Normed.Function.Holder.C2HolderLattice
 
 /-! Actual smooth periodic representatives of closed-domain Banach jets. -/
 

@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.geometry.LargeCells
+import Combinatorics.RamseyFive.Geometry.LargeCells
 
 namespace OAI
 

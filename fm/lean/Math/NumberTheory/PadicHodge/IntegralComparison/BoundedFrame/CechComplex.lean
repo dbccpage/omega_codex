@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.NonemptyCechNerve
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.Products
-import number_theory.padic_hodge.integral_comparison.bounded_crystalline.CrystallineCohomology
-import number_theory.padic_hodge.integral_comparison.crystalline.StructureDescent
+import NumberTheory.PadicHodge.IntegralComparison.NonemptyCechNerve
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.Products
+import NumberTheory.PadicHodge.IntegralComparison.BoundedCrystalline.CrystallineCohomology
+import NumberTheory.PadicHodge.IntegralComparison.Crystalline.StructureDescent
 
 /-! # Cech Complex -/
 

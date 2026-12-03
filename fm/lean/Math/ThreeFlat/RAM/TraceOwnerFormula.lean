@@ -1,5 +1,5 @@
-import three_flat.diagonal.TraceSourceDigits
-import three_flat.ram.PhysicalPinsFit
+import ThreeFlat.Diagonal.TraceSourceDigits
+import ThreeFlat.RAM.PhysicalPinsFit
 
 namespace OAI
 /-! # Fixed native word formulas for source ownership and padded hidden slots -/

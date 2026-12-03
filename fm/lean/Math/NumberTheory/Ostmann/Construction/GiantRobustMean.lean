@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.GiantBlockError
+import NumberTheory.Ostmann.Construction.GiantBlockError
 
 namespace OAI
 

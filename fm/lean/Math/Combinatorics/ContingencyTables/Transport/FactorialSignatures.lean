@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.machines.BinaryContraction
+import Combinatorics.ContingencyTables.Machines.BinaryContraction
 
 namespace OAI
 

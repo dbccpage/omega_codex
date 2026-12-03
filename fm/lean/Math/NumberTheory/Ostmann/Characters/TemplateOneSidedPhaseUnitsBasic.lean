@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateAmplitudeRecurrenceUnitAmplitude
-import number_theory.ostmann.characters.TemplateOneSidedPhase
+import NumberTheory.Ostmann.Characters.TemplateAmplitudeRecurrenceUnitAmplitude
+import NumberTheory.Ostmann.Characters.TemplateOneSidedPhase
 
 namespace OAI
 

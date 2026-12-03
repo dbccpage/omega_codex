@@ -1,6 +1,6 @@
-import number_theory.ostmann.preliminaries.Sizes
-import number_theory.ostmann.supply.FiniteCoverage
-import number_theory.ostmann.supply.NaturalWeight
+import NumberTheory.Ostmann.Preliminaries.Sizes
+import NumberTheory.Ostmann.Supply.FiniteCoverage
+import NumberTheory.Ostmann.Supply.NaturalWeight
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.QuantitativeFixedScale
-import number_theory.two_point.bounds.ProgressionMeanIdentity
-import number_theory.two_point.QuantitativeAffineTransfer
-import number_theory.two_point.bounds.LogSavingScale
+import NumberTheory.TwoPoint.Bounds.QuantitativeFixedScale
+import NumberTheory.TwoPoint.Bounds.ProgressionMeanIdentity
+import NumberTheory.TwoPoint.QuantitativeAffineTransfer
+import NumberTheory.TwoPoint.Bounds.LogSavingScale
 
 namespace OAI
 

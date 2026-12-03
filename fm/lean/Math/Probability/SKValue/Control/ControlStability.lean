@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.LipschitzCompMemLpFinite
-import probability.sk_value.control.Controls
-import probability.sk_value.evolution.BoundedSmooth
+import Probability.SKValue.Equations.LipschitzCompMemLpFinite
+import Probability.SKValue.Control.Controls
+import Probability.SKValue.Evolution.BoundedSmooth
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import number_theory.ostmann.characters.PolynomialWeightPair
-import number_theory.ostmann.construction.OneSidedCauchy
-import number_theory.ostmann.characters.PeriodicPolynomialCharacterSum
+import NumberTheory.Ostmann.Characters.PolynomialWeightPair
+import NumberTheory.Ostmann.Construction.OneSidedCauchy
+import NumberTheory.Ostmann.Characters.PeriodicPolynomialCharacterSum
 
 namespace OAI
 

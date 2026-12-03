@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.hard_sphere.geometry.LocalizedNearLabels
+import Analysis.HardSphere.Geometry.LocalizedNearLabels
 
 namespace OAI
 

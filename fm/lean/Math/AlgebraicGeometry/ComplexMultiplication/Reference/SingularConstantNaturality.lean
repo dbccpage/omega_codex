@@ -1,6 +1,6 @@
-import algebraic_geometry.complex_multiplication.reference.SingularInverseImage
-import algebraic_geometry.complex_multiplication.reference.SingularConstantSheafNaturality
-import algebraic_geometry.complex_multiplication.reference.ConstantDeRhamNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularInverseImage
+import AlgebraicGeometry.ComplexMultiplication.Reference.SingularConstantSheafNaturality
+import AlgebraicGeometry.ComplexMultiplication.Reference.ConstantDeRhamNaturality
 
 /-! # Singular Constant Naturality -/
 

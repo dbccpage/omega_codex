@@ -1,5 +1,5 @@
 import Mathlib
-import number_theory.prime_packets.InverseEntropy
+import NumberTheory.PrimePackets.InverseEntropy
 
 namespace OAI
 

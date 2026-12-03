@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_value.equations.ShiftedPairing
-import probability.sk_value.evolution.UniformGridRiemannBound
-import probability.sk_value.processes.MeshRaw
+import Probability.SKValue.Equations.ShiftedPairing
+import Probability.SKValue.Evolution.UniformGridRiemannBound
+import Probability.SKValue.Processes.MeshRaw
 
 namespace OAI
 

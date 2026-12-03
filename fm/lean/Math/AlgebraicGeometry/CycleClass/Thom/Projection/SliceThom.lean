@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.thom.projection.SliceRestriction
-import algebraic_geometry.cycle_class.thom.projection.ProjectionSliceThomPoint
-import algebraic_geometry.cycle_class.thom.FixedNormalPair
-import algebraic_geometry.cycle_class.thom.finite.PreimageNeighborhood
+import AlgebraicGeometry.CycleClass.Thom.Projection.SliceRestriction
+import AlgebraicGeometry.CycleClass.Thom.Projection.ProjectionSliceThomPoint
+import AlgebraicGeometry.CycleClass.Thom.FixedNormalPair
+import AlgebraicGeometry.CycleClass.Thom.Finite.PreimageNeighborhood
 
 /-! # Slice Thom -/
 

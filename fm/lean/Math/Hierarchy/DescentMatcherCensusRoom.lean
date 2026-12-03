@@ -1,6 +1,6 @@
-import hierarchy.DescentCensusPrecision
-import hierarchy.DescentTerminalChartScale
-import hierarchy.DescentCalendarNumbers
+import Hierarchy.DescentCensusPrecision
+import Hierarchy.DescentTerminalChartScale
+import Hierarchy.DescentCalendarNumbers
 
 namespace OAI
 /-! # The actual signed census precision fits within one ordinary block count -/

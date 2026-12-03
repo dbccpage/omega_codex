@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.packets.ShortPacketBoxes
+import Analysis.LipschitzHilbert.Packets.ShortPacketBoxes
 
 namespace OAI
 

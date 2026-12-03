@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.DescriptorPairBudget
-import measure_theory.falconer.estimates.RotatedInverseRemainder
+import MeasureTheory.Falconer.Estimates.DescriptorPairBudget
+import MeasureTheory.Falconer.Estimates.RotatedInverseRemainder
 
 namespace OAI
 

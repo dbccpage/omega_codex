@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.free_product.FreeCentralWords
-import analysis.kadison_similarity.tensor.SubalgebraCentralPairing
+import Analysis.KadisonSimilarity.FreeProduct.FreeCentralWords
+import Analysis.KadisonSimilarity.Tensor.SubalgebraCentralPairing
 
 namespace OAI
 

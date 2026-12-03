@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.chromatic.graded_algebra.RootTruncation
-import combinatorics.chromatic.walls.HNTorusFactor
-import combinatorics.chromatic.graded_algebra.SeriesApproximation
-import combinatorics.chromatic.walls.RootClosureFacts
+import Combinatorics.Chromatic.GradedAlgebra.RootTruncation
+import Combinatorics.Chromatic.Walls.HNTorusFactor
+import Combinatorics.Chromatic.GradedAlgebra.SeriesApproximation
+import Combinatorics.Chromatic.Walls.RootClosureFacts
 
 namespace OAI
 

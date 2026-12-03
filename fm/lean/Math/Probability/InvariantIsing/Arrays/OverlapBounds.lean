@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.Overlaps
-import probability.invariant_ising.pressure.PressureLipschitz
+import Probability.InvariantIsing.Arrays.Overlaps
+import Probability.InvariantIsing.Pressure.PressureLipschitz
 
 namespace OAI
 

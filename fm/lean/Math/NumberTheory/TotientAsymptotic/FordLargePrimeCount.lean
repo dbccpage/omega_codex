@@ -1,6 +1,6 @@
-import number_theory.totient_asymptotic.FordFactorization
-import number_theory.totient_asymptotic.NormalTotientBands
-import number_theory.totient_asymptotic.SquarefreeCollisionMass
+import NumberTheory.TotientAsymptotic.FordFactorization
+import NumberTheory.TotientAsymptotic.NormalTotientBands
+import NumberTheory.TotientAsymptotic.SquarefreeCollisionMass
 
 namespace OAI
 

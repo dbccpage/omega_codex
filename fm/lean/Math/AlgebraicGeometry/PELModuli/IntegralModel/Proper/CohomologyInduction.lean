@@ -1,8 +1,8 @@
-import algebraic_geometry.pel_moduli.integral_model.proper.AcyclicLine
-import algebraic_geometry.pel_moduli.integral_model.GenericLineFrame
-import algebraic_geometry.pel_moduli.integral_model.GenericModuleTrivialization
-import algebraic_geometry.pel_moduli.integral_model.CohomologyFiniteCoproducts
-import algebraic_geometry.pel_moduli.integral_model.CoherentSupportSplit
+import AlgebraicGeometry.PELModuli.IntegralModel.Proper.AcyclicLine
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericLineFrame
+import AlgebraicGeometry.PELModuli.IntegralModel.GenericModuleTrivialization
+import AlgebraicGeometry.PELModuli.IntegralModel.CohomologyFiniteCoproducts
+import AlgebraicGeometry.PELModuli.IntegralModel.CoherentSupportSplit
 
 /-! # Cohomology Induction -/
 

@@ -1,6 +1,6 @@
-import hierarchy.GridPinPublisher
-import hierarchy.GridPinArenaRoom
-import hierarchy.GridPinReceiverPrefix
+import Hierarchy.GridPinPublisher
+import Hierarchy.GridPinArenaRoom
+import Hierarchy.GridPinReceiverPrefix
 
 namespace OAI
 /-! # Interval starts computed from the receiver's four registered word tables -/

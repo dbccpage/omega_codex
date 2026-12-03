@@ -1,8 +1,8 @@
 import Mathlib.Data.Nat.Size
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
-import computability.perfect_completeness.Model
-import computability.unique_games.pcp.NameCompaction
+import Computability.PerfectCompleteness.Model
+import Computability.UniqueGames.PCP.NameCompaction
 
 namespace OAI
 

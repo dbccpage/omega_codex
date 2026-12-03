@@ -1,6 +1,6 @@
-import computability.vpvnp.PrimedCounterCall
-import computability.vpvnp.PrimedInputRAMFlowComplete
-import computability.vpvnp.PrimedStackRAMNodeTable
+import Computability.VPVNP.PrimedCounterCall
+import Computability.VPVNP.PrimedInputRAMFlowComplete
+import Computability.VPVNP.PrimedStackRAMNodeTable
 
 /-!
 # Straight-line executions of scheduled calls

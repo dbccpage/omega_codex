@@ -1,6 +1,6 @@
-import probability.signed_sweeps.InjectionRestriction
-import probability.signed_sweeps.CoefficientPositivity
-import probability.signed_sweeps.BlockRestriction
+import Probability.SignedSweeps.InjectionRestriction
+import Probability.SignedSweeps.CoefficientPositivity
+import Probability.SignedSweeps.BlockRestriction
 
 namespace OAI
 

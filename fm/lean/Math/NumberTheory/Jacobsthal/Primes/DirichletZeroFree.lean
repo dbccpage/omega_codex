@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.estimates.PrimitiveTransfer
+import NumberTheory.Jacobsthal.Estimates.PrimitiveTransfer
 
 namespace OAI
 

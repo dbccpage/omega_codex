@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalResidueRAMLoad
-import computability.border_vnp.RoutingISAInverse
+import Computability.BorderVNP.DiagonalResidueRAMLoad
+import Computability.BorderVNP.RoutingISAInverse
 
 /-!
 # Native evaluation of an advised bit circuit on a residue-entry query

@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.arithmetic.PrimePairPushforward
-import number_theory.joint_dickman.counting.CoefficientEventBound
+import NumberTheory.JointDickman.Arithmetic.PrimePairPushforward
+import NumberTheory.JointDickman.Counting.CoefficientEventBound
 
 namespace OAI
 

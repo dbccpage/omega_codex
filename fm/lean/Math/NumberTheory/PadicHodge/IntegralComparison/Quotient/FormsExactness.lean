@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Isomorphisms
-import number_theory.padic_hodge.integral_comparison.BaseChangeQuotient
-import number_theory.padic_hodge.integral_comparison.quotient.FormScalarExtension
+import NumberTheory.PadicHodge.IntegralComparison.BaseChangeQuotient
+import NumberTheory.PadicHodge.IntegralComparison.Quotient.FormScalarExtension
 
 /-! # Forms Exactness -/
 

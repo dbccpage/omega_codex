@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.Principal
-import number_theory.padic_hodge.integral_comparison.truncated_model.IncomingRestriction
-import number_theory.padic_hodge.integral_comparison.bounded_open.SectionSubsite
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.Principal
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.IncomingRestriction
+import NumberTheory.PadicHodge.IntegralComparison.BoundedOpen.SectionSubsite
 
 /-! # Principal Sections -/
 

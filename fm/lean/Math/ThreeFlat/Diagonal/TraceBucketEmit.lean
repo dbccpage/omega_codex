@@ -1,5 +1,5 @@
-import three_flat.diagonal.LaneCursorReverse
-import three_flat.ram.ContractionMemory
+import ThreeFlat.Diagonal.LaneCursorReverse
+import ThreeFlat.RAM.ContractionMemory
 
 namespace OAI
 /-! # Numeric owner and canonical-mask tests recover precisely the emitted variable -/

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankInheritedRead
-import computability.border_vnp.PackedOldDirectory
+import Computability.BorderVNP.PackedBankInheritedRead
+import Computability.BorderVNP.PackedOldDirectory
 
 /-! # Inherited site words in public sparse and dense cable order
 

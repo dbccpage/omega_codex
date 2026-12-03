@@ -1,6 +1,6 @@
-import geometry.isometric_immersion.flows.FlowJointSmooth
-import geometry.isometric_immersion.darboux.ModelPrincipal
-import geometry.isometric_immersion.energy.MultiplierIntegral
+import Geometry.IsometricImmersion.Flows.FlowJointSmooth
+import Geometry.IsometricImmersion.Darboux.ModelPrincipal
+import Geometry.IsometricImmersion.Energy.MultiplierIntegral
 
 namespace OAI
 

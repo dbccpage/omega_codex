@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralPhysicalGaugeBoundary
-import mathematical_physics.defocusing_nls.spectrum.SpectralGaugeRobinDerivative
-import mathematical_physics.defocusing_nls.spectrum.SpectralFluxBoundaryDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralPhysicalGaugeBoundary
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralGaugeRobinDerivative
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFluxBoundaryDerivative
 
 namespace OAI
 

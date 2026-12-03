@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.deformation.Differential
-import analysis.pde.schauder.calculus.ImplicitLinearizationAlgebra
+import Analysis.PDE.Schauder.Calculus.Deformation.Differential
+import Analysis.PDE.Schauder.Calculus.ImplicitLinearizationAlgebra
 
 open Set Module
 open scoped ContDiff Matrix.Norms.Elementwise

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedMaximality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedNaturality
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PrescribedIsotropy
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedMaximality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedNaturality
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PrescribedIsotropy
 
 /-! # Prescribed Self Annihilator -/
 

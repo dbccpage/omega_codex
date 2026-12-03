@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.weak_infiniteness.BoundedImplementation
-import analysis.weak_infiniteness.FinalAssembly
-import analysis.weak_infiniteness.IndividualInfiniteness
+import Analysis.WeakInfiniteness.BoundedImplementation
+import Analysis.WeakInfiniteness.FinalAssembly
+import Analysis.WeakInfiniteness.IndividualInfiniteness
 
 namespace OAI
 

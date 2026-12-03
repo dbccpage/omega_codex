@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.matrix.SurjectivityBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Matrix.SurjectivityBaseChange
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.Algebra.Module.Projective
 

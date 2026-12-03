@@ -1,5 +1,5 @@
-import combinatorics.crossing.NodeMoments
-import combinatorics.crossing.TwoTriangleBasis
+import Combinatorics.Crossing.NodeMoments
+import Combinatorics.Crossing.TwoTriangleBasis
 import Mathlib.LinearAlgebra.Matrix.Rank
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring

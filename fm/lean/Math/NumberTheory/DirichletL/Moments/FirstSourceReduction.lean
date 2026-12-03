@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.moments.FirstRetainedNorm
-import number_theory.dirichlet_l.moments.SourceInputFirstRemainder
+import NumberTheory.DirichletL.Moments.FirstRetainedNorm
+import NumberTheory.DirichletL.Moments.SourceInputFirstRemainder
 
 namespace OAI
 

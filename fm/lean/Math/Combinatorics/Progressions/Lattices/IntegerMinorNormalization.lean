@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.RationalHeight
-import combinatorics.progressions.geometry.NormalizedMinorCoordinates
+import Combinatorics.Progressions.Estimates.RationalHeight
+import Combinatorics.Progressions.Geometry.NormalizedMinorCoordinates
 
 namespace OAI
 

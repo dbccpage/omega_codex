@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.k_median.compression.GaussianStates
-import combinatorics.k_median.compression.GaussianListMachine
+import Combinatorics.KMedian.Compression.GaussianStates
+import Combinatorics.KMedian.Compression.GaussianListMachine
 
 namespace OAI
 

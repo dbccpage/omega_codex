@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.CommonNativeSquareFactors
+import Combinatorics.Progressions.Estimates.CommonNativeSquareFactors
 
 namespace OAI
 

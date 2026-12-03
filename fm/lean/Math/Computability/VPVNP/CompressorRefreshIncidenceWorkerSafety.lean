@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorRecordRefreshPrepareAllocation
-import computability.vpvnp.CompressorRefreshStageFrame
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorRecordRefreshPrepareAllocation
+import Computability.VPVNP.CompressorRefreshStageFrame
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Per-call memory regions of refreshed incidence workers

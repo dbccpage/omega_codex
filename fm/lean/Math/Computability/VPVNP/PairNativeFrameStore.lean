@@ -1,5 +1,5 @@
-import computability.vpvnp.PairNativeFrameTable
-import computability.vpvnp.PairSimulationLeafCacheWrite
+import Computability.VPVNP.PairNativeFrameTable
+import Computability.VPVNP.PairSimulationLeafCacheWrite
 
 /-! # Installing the terminal geometry in actual private memory
 

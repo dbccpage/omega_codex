@@ -1,7 +1,7 @@
-import analysis.nuclearity.MinimalFactorExtension
-import analysis.nuclearity.RepresentedFactorTensor
-import analysis.nuclearity.RepresentedImageData
-import analysis.weak_infiniteness.CrossUniverseTensorLaws
+import Analysis.Nuclearity.MinimalFactorExtension
+import Analysis.Nuclearity.RepresentedFactorTensor
+import Analysis.Nuclearity.RepresentedImageData
+import Analysis.WeakInfiniteness.CrossUniverseTensorLaws
 
 namespace OAI
 

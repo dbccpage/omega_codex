@@ -1,6 +1,6 @@
-import probability.invariant_ising.cavity.CavityCanonicalBlockLimit
-import probability.invariant_ising.cavity.CavityCascadeCovarianceLaw
-import probability.invariant_ising.cavity.CavityGaussianJointTest
+import Probability.InvariantIsing.Cavity.CavityCanonicalBlockLimit
+import Probability.InvariantIsing.Cavity.CavityCascadeCovarianceLaw
+import Probability.InvariantIsing.Cavity.CavityGaussianJointTest
 
 namespace OAI
 

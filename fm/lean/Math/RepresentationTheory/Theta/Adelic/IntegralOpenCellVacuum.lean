@@ -1,7 +1,7 @@
-import representation_theory.theta.adelic.IntegralTensor
-import representation_theory.theta.adelic.IntegralWeakVacuum
-import representation_theory.theta.adelic.IntegralNormalizationScalars
-import representation_theory.theta.adelic.UnramifiedPlace
+import RepresentationTheory.Theta.Adelic.IntegralTensor
+import RepresentationTheory.Theta.Adelic.IntegralWeakVacuum
+import RepresentationTheory.Theta.Adelic.IntegralNormalizationScalars
+import RepresentationTheory.Theta.Adelic.UnramifiedPlace
 
 /-! # Integral Open Cell Vacuum -/
 

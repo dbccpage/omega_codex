@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.CrossPairMajorant
-import number_theory.ostmann.characters.SquareAverage
+import NumberTheory.Ostmann.Tree.CrossPairMajorant
+import NumberTheory.Ostmann.Characters.SquareAverage
 
 namespace OAI
 

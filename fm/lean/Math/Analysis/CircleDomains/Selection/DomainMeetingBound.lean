@@ -1,5 +1,5 @@
-import analysis.circle_domains.probability.PointHitPairOccupation
-import analysis.circle_domains.probability.MeetingFatou
+import Analysis.CircleDomains.Probability.PointHitPairOccupation
+import Analysis.CircleDomains.Probability.MeetingFatou
 
 namespace OAI
 

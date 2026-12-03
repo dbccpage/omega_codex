@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.Coefficients
-import linear_algebra.matrix_multiplication.tensor.ComplexTensorRestrictionComposition
+import LinearAlgebra.MatrixExponent.Coefficients
+import LinearAlgebra.MatrixMultiplication.Tensor.ComplexTensorRestrictionComposition
 
 open OAI.LinearAlgebra.MatrixExponent
 

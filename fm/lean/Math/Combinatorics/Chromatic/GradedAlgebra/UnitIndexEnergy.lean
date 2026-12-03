@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.WeakStrictUnitSelections
+import Combinatorics.Chromatic.QuantumTorus.WeakStrictUnitSelections
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.MixedCoordinateTransfer
+import Combinatorics.Progressions.Geometry.MixedCoordinateTransfer
 
 namespace OAI
 

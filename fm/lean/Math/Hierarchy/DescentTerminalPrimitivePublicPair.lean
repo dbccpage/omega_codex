@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPointerArity
-import hierarchy.DescentTerminalPointerPair
-import hierarchy.DescentTerminalPointerFromPages
+import Hierarchy.DescentTerminalPointerArity
+import Hierarchy.DescentTerminalPointerPair
+import Hierarchy.DescentTerminalPointerFromPages
 
 namespace OAI
 /-! # Both true public and operand-reference fields in one attained terminal memory -/

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.ComplexBlockBasis
-import algebraic_geometry.abelian_moduli.hilbert_construction.polarized.FiberProjectivity
-import algebraic_geometry.abelian_moduli.reference_family.intrinsic.ProjectiveAdapter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ComplexBlockBasis
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Polarized.FiberProjectivity
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Intrinsic.ProjectiveAdapter
 
 /-! # Polarized Block Basis -/
 

@@ -1,7 +1,7 @@
-import hierarchy.DescentDonorNumericHeads
-import hierarchy.DescentPackedDonorPrimitives
-import hierarchy.DescentPackedPhysicalWalk
-import hierarchy.DescentPackedDonorGrains
+import Hierarchy.DescentDonorNumericHeads
+import Hierarchy.DescentPackedDonorPrimitives
+import Hierarchy.DescentPackedPhysicalWalk
+import Hierarchy.DescentPackedDonorGrains
 
 namespace OAI
 /-! # Decode the donor selection and chosen row at the actual old source -/

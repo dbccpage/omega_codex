@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.FiniteKernelPairing
-import number_theory.ostmann.supply.ElementaryPolynomial
+import NumberTheory.Ostmann.Characters.FiniteKernelPairing
+import NumberTheory.Ostmann.Supply.ElementaryPolynomial
 
 namespace OAI
 

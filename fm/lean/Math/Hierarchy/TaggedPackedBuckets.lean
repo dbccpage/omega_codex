@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOrder
-import hierarchy.TaggedLocalSortBuckets
+import Hierarchy.TaggedWideOrder
+import Hierarchy.TaggedLocalSortBuckets
 
 namespace OAI
 /-! # Reading individual words and digit buckets from packed records -/

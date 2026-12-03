@@ -1,8 +1,8 @@
-import computability.vpvnp.CompressionDegreeCoverage
-import computability.vpvnp.RefreshProcedureRecords
-import computability.vpvnp.RefreshProcedureWitness
-import computability.vpvnp.ShrinkProcedureHistory
-import computability.vpvnp.ShrinkProcedureWitness
+import Computability.VPVNP.CompressionDegreeCoverage
+import Computability.VPVNP.RefreshProcedureRecords
+import Computability.VPVNP.RefreshProcedureWitness
+import Computability.VPVNP.ShrinkProcedureHistory
+import Computability.VPVNP.ShrinkProcedureWitness
 
 /-!
 # Parameter degrees of the local compressor maps

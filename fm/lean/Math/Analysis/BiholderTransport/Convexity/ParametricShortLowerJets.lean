@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.biholder_transport.regularity.HopfApproximation
-import analysis.biholder_transport.regularity.UniformShortMinima
-import analysis.biholder_transport.calculus.ShortPoleIdentities
+import Analysis.BiholderTransport.Regularity.HopfApproximation
+import Analysis.BiholderTransport.Regularity.UniformShortMinima
+import Analysis.BiholderTransport.Calculus.ShortPoleIdentities
 
 namespace OAI
 

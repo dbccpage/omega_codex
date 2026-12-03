@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.machines.MachineAffineLookup
-import combinatorics.independent_sets.expansion.PortTableLookup
+import Combinatorics.IndependentSets.Machines.MachineAffineLookup
+import Combinatorics.IndependentSets.Expansion.PortTableLookup
 
 namespace OAI
 

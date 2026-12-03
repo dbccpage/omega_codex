@@ -1,8 +1,8 @@
-import analysis.pde.elliptic.boundary.third.Absorption
-import analysis.pde.elliptic.boundary.PhysicalSmoothChart
-import analysis.pde.elliptic.boundary.HalfPatchClosure
-import analysis.pde.schauder.calculus.boundary.PathSolution
-import analysis.pde.schauder.dirichlet.PathThirdGlobal
+import Analysis.PDE.Elliptic.Boundary.Third.Absorption
+import Analysis.PDE.Elliptic.Boundary.PhysicalSmoothChart
+import Analysis.PDE.Elliptic.Boundary.HalfPatchClosure
+import Analysis.PDE.Schauder.Calculus.Boundary.PathSolution
+import Analysis.PDE.Schauder.Dirichlet.PathThirdGlobal
 
 /-! The boundary third-order estimate for actual nonlinear density-path
 solutions. Its chart, forcing, lower jets, and original third-jet field

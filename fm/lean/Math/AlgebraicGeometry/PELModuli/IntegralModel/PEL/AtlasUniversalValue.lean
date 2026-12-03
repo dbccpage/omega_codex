@@ -1,5 +1,5 @@
-import algebraic_geometry.pel_moduli.integral_model.relative.ActionFunctorDescent
-import algebraic_geometry.pel_moduli.integral_model.reduced.AtlasCoverValues
+import AlgebraicGeometry.PELModuli.IntegralModel.Relative.ActionFunctorDescent
+import AlgebraicGeometry.PELModuli.IntegralModel.Reduced.AtlasCoverValues
 
 /-! # Atlas Universal Value -/
 

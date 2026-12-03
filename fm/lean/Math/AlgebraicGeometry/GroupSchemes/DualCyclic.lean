@@ -1,7 +1,7 @@
-import algebraic_geometry.group_schemes.MultiplicativeLevels
-import algebraic_geometry.group_schemes.PowerCoordinates
-import algebraic_geometry.group_schemes.NontrivialMultiplication
-import algebraic_geometry.group_schemes.EtaleCyclic
+import AlgebraicGeometry.GroupSchemes.MultiplicativeLevels
+import AlgebraicGeometry.GroupSchemes.PowerCoordinates
+import AlgebraicGeometry.GroupSchemes.NontrivialMultiplication
+import AlgebraicGeometry.GroupSchemes.EtaleCyclic
 
 /-! # Dual Cyclic -/
 

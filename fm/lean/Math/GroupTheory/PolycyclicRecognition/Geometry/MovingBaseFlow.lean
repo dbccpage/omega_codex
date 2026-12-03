@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.geometry.CompactFlowNeighborhood
+import GroupTheory.PolycyclicRecognition.Geometry.CompactFlowNeighborhood
 
 namespace OAI
 

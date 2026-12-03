@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityUniformComparison
-import probability.invariant_ising.cavity.CavityBoundedSecant
+import Probability.InvariantIsing.Cavity.CavityUniformComparison
+import Probability.InvariantIsing.Cavity.CavityBoundedSecant
 
 namespace OAI
 

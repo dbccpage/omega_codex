@@ -1,5 +1,5 @@
-import probability.first_passage.SphereCharts
-import probability.first_passage.NormBoundary
+import Probability.FirstPassage.SphereCharts
+import Probability.FirstPassage.NormBoundary
 
 namespace OAI
 

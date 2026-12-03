@@ -1,5 +1,5 @@
-import measure_theory.falconer.incidence.RegularCoarsePencils
-import measure_theory.falconer.estimates.IncidentCoarseRounding
+import MeasureTheory.Falconer.Incidence.RegularCoarsePencils
+import MeasureTheory.Falconer.Estimates.IncidentCoarseRounding
 
 namespace OAI
 

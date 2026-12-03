@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.CompactClopenPartition
+import Analysis.CircleDomains.Topology.CompactClopenPartition
 
 namespace OAI
 

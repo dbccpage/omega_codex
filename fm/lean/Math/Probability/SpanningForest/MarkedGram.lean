@@ -1,4 +1,4 @@
-import probability.spanning_forest.PolynomialGramUpdate
+import Probability.SpanningForest.PolynomialGramUpdate
 
 namespace OAI
 

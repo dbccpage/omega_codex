@@ -1,4 +1,4 @@
-import computability.vpvnp.CompressorRecordsBundleRank
+import Computability.VPVNP.CompressorRecordsBundleRank
 
 /-!
 # Fixed-degree rank worker indexed by the old outgoing port

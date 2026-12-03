@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.cm.PeriodRiemannForm
+import AlgebraicGeometry.ComplexMultiplication.CM.PeriodRiemannForm
 import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
 
 /-! # Period Hermitian -/

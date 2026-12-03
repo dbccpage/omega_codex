@@ -1,7 +1,7 @@
-import computability.vpvnp.CompressorSliceAdjacency
-import computability.vpvnp.PairTerminalPrefixWorker
-import computability.vpvnp.LiveHeaderUnique
-import computability.vpvnp.CompressorSourceTransport
+import Computability.VPVNP.CompressorSliceAdjacency
+import Computability.VPVNP.PairTerminalPrefixWorker
+import Computability.VPVNP.LiveHeaderUnique
+import Computability.VPVNP.CompressorSourceTransport
 
 /-!
 # Execution of the live terminal-prefix pass

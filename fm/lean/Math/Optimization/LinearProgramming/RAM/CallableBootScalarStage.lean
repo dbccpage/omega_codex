@@ -1,5 +1,5 @@
-import optimization.linear_programming.ram.CallableBootOps
-import optimization.linear_programming.ram.StrideCopy
+import Optimization.LinearProgramming.RAM.CallableBootOps
+import Optimization.LinearProgramming.RAM.StrideCopy
 
 /-! Stage the ordinary scalar input above the cap before scattering it. Saving
 scalar zero first makes that register available to the fixed gather/scatter kernel. -/

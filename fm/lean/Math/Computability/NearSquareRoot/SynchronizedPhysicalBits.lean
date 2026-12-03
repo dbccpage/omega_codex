@@ -1,5 +1,5 @@
-import computability.near_square_root.SynchronizedBoxLayout
-import computability.near_square_root.SynchronizedAddress
+import Computability.NearSquareRoot.SynchronizedBoxLayout
+import Computability.NearSquareRoot.SynchronizedAddress
 
 /-! # Selected Walsh bits in the physical tape address
 

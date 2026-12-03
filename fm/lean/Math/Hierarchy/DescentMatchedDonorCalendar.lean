@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateMatchedDate
-import hierarchy.DescentIssuedDonorTotal
-import hierarchy.DescentChronologicalGrains
+import Hierarchy.DescentPrivateMatchedDate
+import Hierarchy.DescentIssuedDonorTotal
+import Hierarchy.DescentChronologicalGrains
 
 namespace OAI
 /-! # Register one real matched ordinary date on the same traced and metered path -/

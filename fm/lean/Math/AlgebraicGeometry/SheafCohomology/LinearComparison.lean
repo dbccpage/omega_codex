@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.AffineComparison
-import algebraic_geometry.sheaf_cohomology.ExtNaturality
-import algebraic_geometry.sheaf_cohomology.Scalars
+import AlgebraicGeometry.SheafCohomology.AffineComparison
+import AlgebraicGeometry.SheafCohomology.ExtNaturality
+import AlgebraicGeometry.SheafCohomology.Scalars
 
 /-! # Linear Comparison -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.variational.LabelRestorationKernel
-import probability.perceptron.variational.LabelRestorationPair
+import Probability.Perceptron.Variational.LabelRestorationKernel
+import Probability.Perceptron.Variational.LabelRestorationPair
 
 namespace OAI
 

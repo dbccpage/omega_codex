@@ -1,5 +1,5 @@
-import analysis.pde.nonlinear.EllipticLimit
-import analysis.pde.schauder.calculus.schauder.DifferenceForcing
+import Analysis.PDE.Nonlinear.EllipticLimit
+import Analysis.PDE.Schauder.Calculus.Schauder.DifferenceForcing
 
 /-! One derivative of gain for a genuine linear elliptic equation with C¹,α data. -/
 

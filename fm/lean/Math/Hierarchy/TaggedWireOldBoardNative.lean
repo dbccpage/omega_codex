@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireTurnBoardNative
-import hierarchy.TaggedWireRoleIndices
+import Hierarchy.TaggedWireTurnBoardNative
+import Hierarchy.TaggedWireRoleIndices
 
 namespace OAI
 /-! # Native direction and width of the old item in the true turn chart -/

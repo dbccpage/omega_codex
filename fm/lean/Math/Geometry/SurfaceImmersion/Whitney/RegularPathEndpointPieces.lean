@@ -1,4 +1,4 @@
-import geometry.surface_immersion.whitney.RegularPathCornerPieces
+import Geometry.SurfaceImmersion.Whitney.RegularPathCornerPieces
 
 namespace OAI
 

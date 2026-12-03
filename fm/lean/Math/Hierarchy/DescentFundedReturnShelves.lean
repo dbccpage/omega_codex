@@ -1,5 +1,5 @@
-import hierarchy.DescentOrdinaryReturnBill
-import hierarchy.DescentOrdinaryArgumentWidths
+import Hierarchy.DescentOrdinaryReturnBill
+import Hierarchy.DescentOrdinaryArgumentWidths
 import Mathlib.Algebra.Order.Floor.Div
 
 namespace OAI

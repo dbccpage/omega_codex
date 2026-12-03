@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.RationalReindex
+import Combinatorics.ContingencyTables.Transport.RationalReindex
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedOperandTableFrame
-import hierarchy.DescentTerminalResetDatedFields
+import Hierarchy.DescentDatedOperandTableFrame
+import Hierarchy.DescentTerminalResetDatedFields
 
 namespace OAI
 /-! Sources in the actual operand lookup input after the final change of packed width. -/

@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.laughlin_fock.RationalFour
+import Analysis.LaughlinFock.RationalFour
 
 namespace OAI
 

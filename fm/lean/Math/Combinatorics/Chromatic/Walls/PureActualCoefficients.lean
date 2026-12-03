@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.chromatic.quantum_torus.LatticeHahn
-import combinatorics.chromatic.walls.PolynomialAdjointCoefficients
-import combinatorics.chromatic.graded_algebra.PureCoefficient
+import Combinatorics.Chromatic.QuantumTorus.LatticeHahn
+import Combinatorics.Chromatic.Walls.PolynomialAdjointCoefficients
+import Combinatorics.Chromatic.GradedAlgebra.PureCoefficient
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTMovingGrowth
+import NumberTheory.TwoPoint.ShortIntervals.MRTMovingGrowth
 
 namespace OAI
 

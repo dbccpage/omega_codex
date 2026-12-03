@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.NetworkModularPowerEmission
-import computability.quantum_factoring.TriangularProgramEmission
-import computability.quantum_factoring.PhysicalListEmission
+import Computability.QuantumFactoring.NetworkModularPowerEmission
+import Computability.QuantumFactoring.TriangularProgramEmission
+import Computability.QuantumFactoring.PhysicalListEmission
 
 namespace OAI
 

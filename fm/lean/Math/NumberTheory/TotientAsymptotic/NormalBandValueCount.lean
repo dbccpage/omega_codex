@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.FordNormalBandLower
-import number_theory.totient_asymptotic.PartitionedBandMass
+import NumberTheory.TotientAsymptotic.FordNormalBandLower
+import NumberTheory.TotientAsymptotic.PartitionedBandMass
 
 namespace OAI
 

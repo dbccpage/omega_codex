@@ -1,8 +1,8 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseMarginalTools
-import combinatorics.k_median.sparse.SparseMap
-import combinatorics.k_median.sparse.SparseRealLaw
-import combinatorics.k_median.sparse.SparseBind
+import Combinatorics.KMedian.Sparse.SparseMarginalTools
+import Combinatorics.KMedian.Sparse.SparseMap
+import Combinatorics.KMedian.Sparse.SparseRealLaw
+import Combinatorics.KMedian.Sparse.SparseBind
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.finiteness.TensorProjectiveTower
+import GroupTheory.PolycyclicRecognition.Finiteness.TensorProjectiveTower
 import Mathlib.Algebra.Algebra.Bilinear
 
 namespace OAI

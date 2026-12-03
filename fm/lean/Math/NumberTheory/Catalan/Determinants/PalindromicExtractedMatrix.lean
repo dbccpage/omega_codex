@@ -1,4 +1,4 @@
-import number_theory.catalan.estimates.PalindromicExtractedEntries
+import NumberTheory.Catalan.Estimates.PalindromicExtractedEntries
 
 namespace OAI
 

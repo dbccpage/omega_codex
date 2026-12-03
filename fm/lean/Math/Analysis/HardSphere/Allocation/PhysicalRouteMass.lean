@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.hard_sphere.bridges.RouteInsertion
-import analysis.hard_sphere.bridges.RouteMass
-import analysis.hard_sphere.allocation.RouteCenters
-import analysis.hard_sphere.allocation.PhysicalLikelihood
-import analysis.hard_sphere.collisions.PhysicalCollisionReference
+import Analysis.HardSphere.Bridges.RouteInsertion
+import Analysis.HardSphere.Bridges.RouteMass
+import Analysis.HardSphere.Allocation.RouteCenters
+import Analysis.HardSphere.Allocation.PhysicalLikelihood
+import Analysis.HardSphere.Collisions.PhysicalCollisionReference
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import arithmetic_geometry.ordinary_locus.openness.AbelianSheafInjectives
+import ArithmeticGeometry.OrdinaryLocus.Openness.AbelianSheafInjectives
 import Mathlib.Topology.Sheaves.Functors
 
 /-! # Abelian Sheaf Pullback -/

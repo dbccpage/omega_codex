@@ -1,6 +1,6 @@
-import computability.border_vnp.CellFactorEmit
-import computability.border_vnp.CellCQFPolynomialDegree
-import computability.border_vnp.CellCQFMeter
+import Computability.BorderVNP.CellFactorEmit
+import Computability.BorderVNP.CellCQFPolynomialDegree
+import Computability.BorderVNP.CellCQFMeter
 
 /-! # Printing a factor from its short local packet
 

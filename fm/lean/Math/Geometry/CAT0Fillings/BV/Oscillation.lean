@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cat0_fillings.bv.Poincare
+import Geometry.CAT0Fillings.BV.Poincare
 
 namespace OAI
 

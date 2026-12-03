@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.k_median.sparse.SparseIterationHeight
-import combinatorics.k_median.process.CountStepProgram
-import combinatorics.k_median.process.CountRunHeight
+import Combinatorics.KMedian.Sparse.SparseIterationHeight
+import Combinatorics.KMedian.Process.CountStepProgram
+import Combinatorics.KMedian.Process.CountRunHeight
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.queries.QueryFamilyActive
-import combinatorics.edit_approximation.queries.QueryFamilyRefinementCost
-import combinatorics.edit_approximation.queries.QueryPhysicalProgramWidth
-import combinatorics.edit_approximation.queries.QuerySemanticRestriction
+import Combinatorics.EditApproximation.Queries.QueryFamilyActive
+import Combinatorics.EditApproximation.Queries.QueryFamilyRefinementCost
+import Combinatorics.EditApproximation.Queries.QueryPhysicalProgramWidth
+import Combinatorics.EditApproximation.Queries.QuerySemanticRestriction
 
 namespace OAI
 

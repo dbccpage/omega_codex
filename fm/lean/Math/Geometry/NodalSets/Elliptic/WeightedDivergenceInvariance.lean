@@ -1,4 +1,4 @@
-import geometry.nodal_sets.charts.ComplexMetricFlux
+import Geometry.NodalSets.Charts.ComplexMetricFlux
 
 namespace OAI
 

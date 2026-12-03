@@ -1,5 +1,5 @@
 import Mathlib
-import probability.spherical_field.perceptron.TimeLaw
+import Probability.SphericalField.Perceptron.TimeLaw
 
 namespace OAI
 

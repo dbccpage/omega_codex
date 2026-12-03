@@ -1,6 +1,6 @@
 import Mathlib
-import linear_algebra.matrix_fields.entropy.JointAmbientRateLimit
-import linear_algebra.matrix_fields.entropy.JointCompatibilityEntropyBound
+import LinearAlgebra.MatrixFields.Entropy.JointAmbientRateLimit
+import LinearAlgebra.MatrixFields.Entropy.JointCompatibilityEntropyBound
 
 namespace OAI
 

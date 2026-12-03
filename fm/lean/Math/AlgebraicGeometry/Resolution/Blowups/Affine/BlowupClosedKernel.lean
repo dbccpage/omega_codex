@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.affine.BlowupKernelSheaf
-import algebraic_geometry.resolution.blowups.blowup.Equivalence
+import AlgebraicGeometry.Resolution.Blowups.Affine.BlowupKernelSheaf
+import AlgebraicGeometry.Resolution.Blowups.Blowup.Equivalence
 
 /-! # Blowup Closed Kernel -/
 

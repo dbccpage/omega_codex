@@ -1,7 +1,7 @@
-import analysis.pure_infiniteness.UltrapowerCopiesExact
-import analysis.nuclearity.FourPositiveParts
-import analysis.pure_infiniteness.CommutativeCoefficientAlgebra
-import analysis.pure_infiniteness.InnerHomCompression
+import Analysis.PureInfiniteness.UltrapowerCopiesExact
+import Analysis.Nuclearity.FourPositiveParts
+import Analysis.PureInfiniteness.CommutativeCoefficientAlgebra
+import Analysis.PureInfiniteness.InnerHomCompression
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.cylinder_covering.nilpotent.SmoothRateTheorem
+import Geometry.CylinderCovering.Nilpotent.SmoothRateTheorem
 
 namespace OAI
 

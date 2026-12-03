@@ -1,4 +1,4 @@
-import probability.sle.multipoint.MultipointDiscountedField
+import Probability.SLE.Multipoint.MultipointDiscountedField
 
 namespace OAI
 

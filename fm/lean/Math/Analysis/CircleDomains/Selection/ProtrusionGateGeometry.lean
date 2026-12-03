@@ -1,5 +1,5 @@
-import analysis.circle_domains.selection.ProtrusionTestGeometry
-import analysis.circle_domains.topology.GatedQuotientMap
+import Analysis.CircleDomains.Selection.ProtrusionTestGeometry
+import Analysis.CircleDomains.Topology.GatedQuotientMap
 
 namespace OAI
 

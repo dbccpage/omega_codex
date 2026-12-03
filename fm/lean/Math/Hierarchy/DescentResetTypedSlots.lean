@@ -1,4 +1,4 @@
-import hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentClosedRosterCoverage
 
 namespace OAI
 /-! # Which genuine receiver-owned parent occupies each contact or private slot -/

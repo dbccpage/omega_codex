@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.arithmetic.PrimeSubsetCount
+import NumberTheory.JointDickman.Arithmetic.PrimeSubsetCount
 
 namespace OAI
 

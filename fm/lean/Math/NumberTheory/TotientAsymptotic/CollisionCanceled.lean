@@ -1,5 +1,5 @@
-import number_theory.totient_asymptotic.SurvivingCollision
-import number_theory.totient_asymptotic.CollisionDyadicSize
+import NumberTheory.TotientAsymptotic.SurvivingCollision
+import NumberTheory.TotientAsymptotic.CollisionDyadicSize
 
 namespace OAI
 

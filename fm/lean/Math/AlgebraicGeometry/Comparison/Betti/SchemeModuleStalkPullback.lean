@@ -1,6 +1,6 @@
-import algebraic_geometry.comparison.betti.holomorphic.SchemeStalkPullback
-import algebraic_geometry.comparison.betti.sheaf.ModulePushforwardStalk
-import algebraic_geometry.comparison.betti.SeparatedPointTopology
+import AlgebraicGeometry.Comparison.Betti.Holomorphic.SchemeStalkPullback
+import AlgebraicGeometry.Comparison.Betti.Sheaf.ModulePushforwardStalk
+import AlgebraicGeometry.Comparison.Betti.SeparatedPointTopology
 
 /-! # Scheme Module Stalk Pullback -/
 

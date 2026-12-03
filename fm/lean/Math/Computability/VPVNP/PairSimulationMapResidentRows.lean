@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkResidentLayout
-import computability.vpvnp.CompressorShrinkTermSelection
-import computability.vpvnp.PairSimulationMapResidentInputs
+import Computability.VPVNP.CompressorShrinkResidentLayout
+import Computability.VPVNP.CompressorShrinkTermSelection
+import Computability.VPVNP.PairSimulationMapResidentInputs
 
 /-!
 # Reading a shrinking map occurrence and its demand-grid point

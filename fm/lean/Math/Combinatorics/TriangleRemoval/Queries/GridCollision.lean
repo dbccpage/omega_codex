@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.triangle_removal.process.TriangleHypergraph
-import combinatorics.triangle_removal.stability.GridCavityError
+import Combinatorics.TriangleRemoval.Process.TriangleHypergraph
+import Combinatorics.TriangleRemoval.Stability.GridCavityError
 
 namespace OAI
 

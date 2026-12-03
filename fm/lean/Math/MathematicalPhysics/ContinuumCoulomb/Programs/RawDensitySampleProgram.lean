@@ -1,4 +1,4 @@
-import mathematical_physics.continuum_coulomb.programs.RawDensitySample
+import MathematicalPhysics.ContinuumCoulomb.Programs.RawDensitySample
 
 namespace OAI
 

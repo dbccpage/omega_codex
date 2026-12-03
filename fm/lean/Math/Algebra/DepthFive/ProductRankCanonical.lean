@@ -1,5 +1,5 @@
-import algebra.depth_five.ProductRank
-import algebra.depth_five.OperatorRankBridge
+import Algebra.DepthFive.ProductRank
+import Algebra.DepthFive.OperatorRankBridge
 
 namespace OAI
 

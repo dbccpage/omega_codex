@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PointedSquares
-import number_theory.padic_hodge.integral_comparison.affine_section.EquivCompatibility
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PointedSquares
+import NumberTheory.PadicHodge.IntegralComparison.AffineSection.EquivCompatibility
 
 /-! # Pointed Restriction -/
 

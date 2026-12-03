@@ -1,7 +1,7 @@
-import number_theory.duke_prime_degree.geometry.RegularLusinSets
-import number_theory.duke_prime_degree.geometry.RootPairSourceSet
-import number_theory.duke_prime_degree.geometry.LeafClosedRadius
-import number_theory.duke_prime_degree.geometry.HorosphereFreeness
+import NumberTheory.DukePrimeDegree.Geometry.RegularLusinSets
+import NumberTheory.DukePrimeDegree.Geometry.RootPairSourceSet
+import NumberTheory.DukePrimeDegree.Geometry.LeafClosedRadius
+import NumberTheory.DukePrimeDegree.Geometry.HorosphereFreeness
 
 namespace OAI
 

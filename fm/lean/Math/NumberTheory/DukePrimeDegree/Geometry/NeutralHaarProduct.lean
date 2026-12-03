@@ -1,5 +1,5 @@
-import number_theory.duke_prime_degree.geometry.NeutralCoordinateMeasure
-import number_theory.duke_prime_degree.dynamics.TranslationInvariantProduct
+import NumberTheory.DukePrimeDegree.Geometry.NeutralCoordinateMeasure
+import NumberTheory.DukePrimeDegree.Dynamics.TranslationInvariantProduct
 
 namespace OAI
 

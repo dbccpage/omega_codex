@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.base_affine.OrdinaryFormCoherence
-import algebraic_geometry.crystalline.cohomology.OrdinaryFormSheaf
-import number_theory.padic_hodge.geometric_comparison.LocalizingPresheafSheafification
+import AlgebraicGeometry.Crystalline.Cohomology.BaseAffine.OrdinaryFormCoherence
+import AlgebraicGeometry.Crystalline.Cohomology.OrdinaryFormSheaf
+import NumberTheory.PadicHodge.GeometricComparison.LocalizingPresheafSheafification
 
 /-! # Ordinary Form Global -/
 

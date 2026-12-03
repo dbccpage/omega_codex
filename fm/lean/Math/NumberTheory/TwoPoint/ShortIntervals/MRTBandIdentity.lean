@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTBandProducts
+import NumberTheory.TwoPoint.ShortIntervals.MRTBandProducts
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
 namespace OAI

@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.Fourier
+import NumberTheory.Ostmann.Tree.Fourier
 
 namespace OAI
 

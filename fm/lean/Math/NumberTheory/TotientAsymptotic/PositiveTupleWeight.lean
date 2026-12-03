@@ -1,7 +1,7 @@
-import number_theory.totient_asymptotic.FullPrefixRatio
-import number_theory.totient_asymptotic.BoundedRatioValues
-import number_theory.totient_asymptotic.WeightedFiniteMap
-import number_theory.totient_asymptotic.UniqueValueNegligible
+import NumberTheory.TotientAsymptotic.FullPrefixRatio
+import NumberTheory.TotientAsymptotic.BoundedRatioValues
+import NumberTheory.TotientAsymptotic.WeightedFiniteMap
+import NumberTheory.TotientAsymptotic.UniqueValueNegligible
 
 namespace OAI
 

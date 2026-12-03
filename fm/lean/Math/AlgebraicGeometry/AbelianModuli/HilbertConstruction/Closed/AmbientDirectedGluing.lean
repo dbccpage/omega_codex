@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.closed.DiagramAmbientIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.DiagramPullbackProjection
-import algebraic_geometry.abelian_moduli.hilbert_construction.EquifiberedOverDiagrams
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Closed.DiagramAmbientIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.DiagramPullbackProjection
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.EquifiberedOverDiagrams
 
 /-! # Ambient Directed Gluing -/
 

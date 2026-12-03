@@ -1,4 +1,4 @@
-import analysis.mahler.WedgeAlgebra
+import Analysis.Mahler.WedgeAlgebra
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 namespace OAI

@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.RealCompatibleBallLimits
+import Geometry.NodalSets.Elliptic.RealCompatibleBallLimits
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedBankPrivateScalarHistory
-import computability.border_vnp.PackedSelectedPrivateFieldRows
+import Computability.BorderVNP.PackedBankPrivateScalarHistory
+import Computability.BorderVNP.PackedSelectedPrivateFieldRows
 
 /-! # Terminal scalar fields on the selected physical machine -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual.NormalizedLocalFrames
-import algebraic_geometry.abelian_moduli.reference_family.LineFrameAtlas
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.NormalizedLocalFrames
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.LineFrameAtlas
 
 /-! # Normalized Frame Cover -/
 

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.fourth.Tensor
-import analysis.pde.elliptic.boundary.third.Jet
+import Analysis.PDE.Elliptic.Boundary.Fourth.Tensor
+import Analysis.PDE.Elliptic.Boundary.Third.Jet
 
 open Set
 noncomputable section

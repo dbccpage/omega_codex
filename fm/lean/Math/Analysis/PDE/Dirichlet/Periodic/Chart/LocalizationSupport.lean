@@ -1,4 +1,4 @@
-import analysis.pde.nonlinear.LocalHolder
+import Analysis.PDE.Nonlinear.LocalHolder
 
 open Set Metric
 noncomputable section

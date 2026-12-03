@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.model.FieldOperator
+import Analysis.IrrationalRotation.Model.FieldOperator
 import Mathlib.Analysis.InnerProductSpace.Adjoint
 import Mathlib.MeasureTheory.Function.LpSpace.Indicator
 import Mathlib.Tactic

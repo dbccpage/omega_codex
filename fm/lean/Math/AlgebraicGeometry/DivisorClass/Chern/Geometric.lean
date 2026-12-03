@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.SupportCodimension
-import algebraic_geometry.divisor_class.chern.Support
-import algebraic_geometry.divisor_class.chern.Classes
+import AlgebraicGeometry.DivisorClass.Chern.SupportCodimension
+import AlgebraicGeometry.DivisorClass.Chern.Support
+import AlgebraicGeometry.DivisorClass.Chern.Classes
 
 /-! # Geometric -/
 

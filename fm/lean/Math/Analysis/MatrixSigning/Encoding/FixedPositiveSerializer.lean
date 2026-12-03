@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.matrix_signing.machines.MachineCombinators
-import analysis.matrix_signing.encoding.PositiveWireSerializer
-import analysis.matrix_signing.machines.NormalizeOutput
+import Analysis.MatrixSigning.Machines.MachineCombinators
+import Analysis.MatrixSigning.Encoding.PositiveWireSerializer
+import Analysis.MatrixSigning.Machines.NormalizeOutput
 
 namespace OAI
 

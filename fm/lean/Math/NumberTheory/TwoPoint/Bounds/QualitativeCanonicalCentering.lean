@@ -1,7 +1,7 @@
-import number_theory.two_point.bounds.QualitativePartialCentering
-import number_theory.two_point.walks.CanonicalTupleSmooth
-import number_theory.two_point.bounds.ComplexCenteredBridge
-import number_theory.two_point.bounds.PaddingSmoothBound
+import NumberTheory.TwoPoint.Bounds.QualitativePartialCentering
+import NumberTheory.TwoPoint.Walks.CanonicalTupleSmooth
+import NumberTheory.TwoPoint.Bounds.ComplexCenteredBridge
+import NumberTheory.TwoPoint.Bounds.PaddingSmoothBound
 
 namespace OAI
 

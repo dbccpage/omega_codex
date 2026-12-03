@@ -1,6 +1,6 @@
-import computability.border_vnp.DiagonalSelectedReportRows
-import computability.border_vnp.DiagonalReplayReportAssembly
-import computability.border_vnp.PackedNamedEndpointTransport
+import Computability.BorderVNP.DiagonalSelectedReportRows
+import Computability.BorderVNP.DiagonalReplayReportAssembly
+import Computability.BorderVNP.PackedNamedEndpointTransport
 
 /-! # Coordinates of the selected report continuation on a replayed signed frame -/
 

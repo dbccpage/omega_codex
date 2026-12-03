@@ -1,5 +1,5 @@
-import probability.gaussian_regression.Nets
-import probability.gaussian_regression.Projection
+import Probability.GaussianRegression.Nets
+import Probability.GaussianRegression.Projection
 
 namespace OAI
 

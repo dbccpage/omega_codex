@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.bounded_hilbert.Immersion
-import algebraic_geometry.hilbert_scheme.presentations.grassmannian.BaseChange
+import AlgebraicGeometry.HilbertScheme.Presentations.BoundedHilbert.Immersion
+import AlgebraicGeometry.HilbertScheme.Presentations.Grassmannian.BaseChange
 
 /-! # Structure Properties -/
 

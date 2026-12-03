@@ -1,5 +1,5 @@
 import Mathlib.MeasureTheory.Integral.IntegralEqImproper
-import number_theory.ostmann.zero_density.SmoothLeftContourBound
+import NumberTheory.Ostmann.ZeroDensity.SmoothLeftContourBound
 
 namespace OAI
 

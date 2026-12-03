@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.PeriodicWeightPoisson
-import number_theory.ostmann.quadratic.QuadraticGaussMultiplier
+import NumberTheory.Ostmann.Arithmetic.PeriodicWeightPoisson
+import NumberTheory.Ostmann.Quadratic.QuadraticGaussMultiplier
 
 namespace OAI
 

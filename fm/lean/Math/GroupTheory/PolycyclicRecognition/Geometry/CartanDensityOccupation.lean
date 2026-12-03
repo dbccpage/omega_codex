@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.geometry.CartanFactorCharts
-import group_theory.polycyclic_recognition.algebra.ModelDensityOccupation
+import GroupTheory.PolycyclicRecognition.Geometry.CartanFactorCharts
+import GroupTheory.PolycyclicRecognition.Algebra.ModelDensityOccupation
 
 namespace OAI
 

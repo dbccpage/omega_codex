@@ -1,5 +1,5 @@
-import computability.near_square_root.PrecisionPlanNode
-import computability.near_square_root.PrecisionFlatWalshNodeIndex
+import Computability.NearSquareRoot.PrecisionPlanNode
+import Computability.NearSquareRoot.PrecisionFlatWalshNodeIndex
 
 /-! # Finite-lane isometry for the physical XOR instruction
 

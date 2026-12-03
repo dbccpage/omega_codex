@@ -1,7 +1,7 @@
-import representation_theory.theta.geometric.dual.TensorPointDiagram
-import representation_theory.theta.geometric.dual.TensorLocalHolomorphic
-import representation_theory.theta.geometric.dual.SectionEvaluation
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.Lifts
+import RepresentationTheory.Theta.Geometric.Dual.TensorPointDiagram
+import RepresentationTheory.Theta.Geometric.Dual.TensorLocalHolomorphic
+import RepresentationTheory.Theta.Geometric.Dual.SectionEvaluation
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.Lifts
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Over
 
 /-! # Affine Base Change Chart -/

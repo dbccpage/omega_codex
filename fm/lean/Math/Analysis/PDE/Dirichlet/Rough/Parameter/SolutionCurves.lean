@@ -1,4 +1,4 @@
-import analysis.pde.dirichlet.rough.parameter.Pushback
+import Analysis.PDE.Dirichlet.Rough.Parameter.Pushback
 
 noncomputable section
 open Set Metric Filter Module

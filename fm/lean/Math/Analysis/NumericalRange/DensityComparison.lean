@@ -1,4 +1,4 @@
-import analysis.numerical_range.OrderedDensities
+import Analysis.NumericalRange.OrderedDensities
 
 namespace OAI
 

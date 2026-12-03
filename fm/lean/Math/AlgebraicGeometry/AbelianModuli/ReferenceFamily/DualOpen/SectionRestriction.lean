@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.SectionEquivalence
-import algebraic_geometry.abelian_moduli.reference_family.dual.ReducedOpenMaps
-import algebraic_geometry.abelian_moduli.reference_family.dual_open.CoefficientPullback
-import algebraic_geometry.abelian_moduli.reference_family.open.TopSectionNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.SectionEquivalence
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Dual.ReducedOpenMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.DualOpen.CoefficientPullback
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Open.TopSectionNaturality
 
 /-! # Section Restriction -/
 

@@ -1,18 +1,18 @@
-import algebra.depth_five.ImmFirstMomentBound
-import algebra.depth_five.LocalProductAverage
-import algebra.depth_five.LocalMomentPairing
-import algebra.depth_five.QuadPathReindex
-import algebra.depth_five.ImmPairingCompatibility
-import algebra.depth_five.ImmSecondLocalBound
-import algebra.depth_five.ImmFiniteMatrix
-import algebra.depth_five.FourPathTrace
-import algebra.depth_five.FirstTraceBound
-import algebra.depth_five.PathOccupationAverage
-import algebra.depth_five.BidegreeOccupationSum
-import algebra.depth_five.PairingPartition
-import algebra.depth_five.PairingWeights
-import algebra.depth_five.ExtendedLocalMoment
-import algebra.depth_five.FactorialOccupation
-import algebra.depth_five.FactorialGeometricValue
+import Algebra.DepthFive.ImmFirstMomentBound
+import Algebra.DepthFive.LocalProductAverage
+import Algebra.DepthFive.LocalMomentPairing
+import Algebra.DepthFive.QuadPathReindex
+import Algebra.DepthFive.ImmPairingCompatibility
+import Algebra.DepthFive.ImmSecondLocalBound
+import Algebra.DepthFive.ImmFiniteMatrix
+import Algebra.DepthFive.FourPathTrace
+import Algebra.DepthFive.FirstTraceBound
+import Algebra.DepthFive.PathOccupationAverage
+import Algebra.DepthFive.BidegreeOccupationSum
+import Algebra.DepthFive.PairingPartition
+import Algebra.DepthFive.PairingWeights
+import Algebra.DepthFive.ExtendedLocalMoment
+import Algebra.DepthFive.FactorialOccupation
+import Algebra.DepthFive.FactorialGeometricValue
 
 /-! Finite trace-moment estimates for iterated matrix multiplication. -/

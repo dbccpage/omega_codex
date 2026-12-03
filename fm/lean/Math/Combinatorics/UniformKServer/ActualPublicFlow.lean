@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.uniform_k_server.ActualRoundedStep
-import combinatorics.uniform_k_server.ActualRoundingChain
-import combinatorics.uniform_k_server.PublicFlow
+import Combinatorics.UniformKServer.ActualRoundedStep
+import Combinatorics.UniformKServer.ActualRoundingChain
+import Combinatorics.UniformKServer.PublicFlow
 
 namespace OAI
 

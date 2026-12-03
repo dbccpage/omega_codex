@@ -1,5 +1,5 @@
-import number_theory.ostmann.tree.DensityAlgebra
-import number_theory.ostmann.tree.PairCoordinates
+import NumberTheory.Ostmann.Tree.DensityAlgebra
+import NumberTheory.Ostmann.Tree.PairCoordinates
 
 namespace OAI
 

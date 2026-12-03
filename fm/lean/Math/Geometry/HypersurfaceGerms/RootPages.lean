@@ -1,8 +1,8 @@
 import Mathlib
-import geometry.hypersurface_germs.InnerGeometry
-import geometry.hypersurface_germs.Preparation
-import geometry.hypersurface_germs.RelativeChains
-import geometry.hypersurface_germs.RootBounds
+import Geometry.HypersurfaceGerms.InnerGeometry
+import Geometry.HypersurfaceGerms.Preparation
+import Geometry.HypersurfaceGerms.RelativeChains
+import Geometry.HypersurfaceGerms.RootBounds
 
 namespace OAI
 

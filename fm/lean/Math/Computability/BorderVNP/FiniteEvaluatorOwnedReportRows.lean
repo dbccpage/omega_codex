@@ -1,6 +1,6 @@
-import computability.border_vnp.FiniteEvaluatorPrepareReportsAllocation
-import computability.border_vnp.FiniteEvaluatorReportStart
-import computability.border_vnp.RoutingISATypedTaskAllocation
+import Computability.BorderVNP.FiniteEvaluatorPrepareReportsAllocation
+import Computability.BorderVNP.FiniteEvaluatorReportStart
+import Computability.BorderVNP.RoutingISATypedTaskAllocation
 
 /-! # Actual compact scalar-report rows of the native control publisher -/
 

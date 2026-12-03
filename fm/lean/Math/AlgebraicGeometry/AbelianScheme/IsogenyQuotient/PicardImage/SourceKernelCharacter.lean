@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.RigidifiedPullbackClassTrivial
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product.LineKernelCharacter
-import algebraic_geometry.abelian_scheme.isogeny_quotient.picard_image.SourceKernelValue
-import algebraic_geometry.abelian_scheme.isogeny_quotient.product_picard.ImageLineValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.RigidifiedPullbackClassTrivial
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Product.LineKernelCharacter
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.PicardImage.SourceKernelValue
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.ProductPicard.ImageLineValue
 
 /-! # Source Kernel Character -/
 

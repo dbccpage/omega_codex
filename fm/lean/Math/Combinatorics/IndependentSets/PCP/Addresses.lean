@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.pcp.Queries
-import combinatorics.independent_sets.pcp.Emitter
+import Combinatorics.IndependentSets.PCP.Queries
+import Combinatorics.IndependentSets.PCP.Emitter
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStemProjected
+import Hierarchy.DescentResetStemProjected
 
 namespace OAI
 /-! # Comparing the public native stem programs at two presentations of a date -/

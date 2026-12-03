@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.commutator.DeMarrCenter
-import analysis.commutator.MinimalNormCompact
+import Analysis.Commutator.DeMarrCenter
+import Analysis.Commutator.MinimalNormCompact
 
 namespace OAI
 

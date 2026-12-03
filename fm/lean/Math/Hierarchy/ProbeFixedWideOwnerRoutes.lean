@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWideSettlement
-import hierarchy.ProtocolRAMCatalystStripOwnerCost
-import hierarchy.ProtocolRAMCatalystArchiveGrowth
+import Hierarchy.ProbeFixedWideSettlement
+import Hierarchy.ProtocolRAMCatalystStripOwnerCost
+import Hierarchy.ProtocolRAMCatalystArchiveGrowth
 
 namespace OAI
 /-! # Fixed resources of the actual dated owner and route selectors -/

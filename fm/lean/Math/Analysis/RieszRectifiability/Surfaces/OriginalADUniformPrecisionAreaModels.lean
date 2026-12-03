@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.riesz_rectifiability.restart.OriginalADActiveRegionAllRadiusAreaModel
+import Analysis.RieszRectifiability.Restart.OriginalADActiveRegionAllRadiusAreaModel
 
 namespace OAI
 

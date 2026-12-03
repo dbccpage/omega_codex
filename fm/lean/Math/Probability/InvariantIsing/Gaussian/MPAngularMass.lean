@@ -1,5 +1,5 @@
-import probability.invariant_ising.gaussian.MPTrigonometricCritical
-import probability.invariant_ising.gaussian.MPEdgeArithmetic
+import Probability.InvariantIsing.Gaussian.MPTrigonometricCritical
+import Probability.InvariantIsing.Gaussian.MPEdgeArithmetic
 
 namespace OAI
 

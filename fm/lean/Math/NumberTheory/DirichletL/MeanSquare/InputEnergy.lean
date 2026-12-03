@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.eisenstein.DirichletForm
+import NumberTheory.DirichletL.Eisenstein.DirichletForm
 
 namespace OAI
 

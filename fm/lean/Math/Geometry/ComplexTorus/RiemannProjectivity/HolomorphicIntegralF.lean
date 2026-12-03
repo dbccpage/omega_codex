@@ -1,4 +1,4 @@
-import geometry.complex_torus.riemann_projectivity.HolomorphicRegularityAt
+import Geometry.ComplexTorus.RiemannProjectivity.HolomorphicRegularityAt
 import Mathlib.Analysis.Calculus.ParametricIntegral
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 

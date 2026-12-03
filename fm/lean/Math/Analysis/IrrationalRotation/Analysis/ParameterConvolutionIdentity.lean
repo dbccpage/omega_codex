@@ -1,4 +1,4 @@
-import analysis.irrational_rotation.analysis.ParameterOrbitIdentity
+import Analysis.IrrationalRotation.Analysis.ParameterOrbitIdentity
 
 namespace OAI
 

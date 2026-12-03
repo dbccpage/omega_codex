@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.collision.AngularGainTranslationTests
-import mathematical_physics.boltzmann.collision.VelocitySmoothingError
+import MathematicalPhysics.Boltzmann.Collision.AngularGainTranslationTests
+import MathematicalPhysics.Boltzmann.Collision.VelocitySmoothingError
 
 namespace OAI
 

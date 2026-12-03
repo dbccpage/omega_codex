@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.regularity.OutwardWeightCap
+import Analysis.BiholderTransport.Regularity.OutwardWeightCap
 
 namespace OAI
 

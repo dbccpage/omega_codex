@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey_five.entropy.ClassSelection
+import Combinatorics.RamseyFive.Entropy.ClassSelection
 
 namespace OAI
 

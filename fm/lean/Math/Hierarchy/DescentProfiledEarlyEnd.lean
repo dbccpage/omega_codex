@@ -1,6 +1,6 @@
-import hierarchy.DescentEarlyRotationReel
-import hierarchy.DescentEarlyMatrixBudget
-import hierarchy.DescentDatedEventualAddress
+import Hierarchy.DescentEarlyRotationReel
+import Hierarchy.DescentEarlyMatrixBudget
+import Hierarchy.DescentDatedEventualAddress
 
 namespace OAI
 /-! # The early matrix reel starts above both the dated registers and the old compact sheet -/

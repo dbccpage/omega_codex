@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.module.StalkUnitNormalization
-import algebraic_geometry.comparison.betti.analytification.ModuleStalk
+import AlgebraicGeometry.Comparison.Betti.Module.StalkUnitNormalization
+import AlgebraicGeometry.Comparison.Betti.Analytification.ModuleStalk
 
 /-! # Stalk Unit Normalization -/
 

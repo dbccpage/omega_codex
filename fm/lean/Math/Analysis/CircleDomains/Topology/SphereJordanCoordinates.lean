@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.QuotientCollarJordan
-import analysis.circle_domains.topology.DiskCrossingInput
+import Analysis.CircleDomains.Topology.QuotientCollarJordan
+import Analysis.CircleDomains.Topology.DiskCrossingInput
 
 namespace OAI
 

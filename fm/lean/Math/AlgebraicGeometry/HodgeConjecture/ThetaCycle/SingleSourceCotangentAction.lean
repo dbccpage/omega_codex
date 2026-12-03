@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.theta_cycle.SingleAdaptedDualSlots
-import algebraic_geometry.hodge_conjecture.theta_cycle.ConcreteApproximationFrameAction
-import algebraic_geometry.hodge_conjecture.theta_cycle.BallProjectiveCotangent
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.SingleAdaptedDualSlots
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.ConcreteApproximationFrameAction
+import AlgebraicGeometry.HodgeConjecture.ThetaCycle.BallProjectiveCotangent
 
 /-! # Single Source Cotangent Action -/
 

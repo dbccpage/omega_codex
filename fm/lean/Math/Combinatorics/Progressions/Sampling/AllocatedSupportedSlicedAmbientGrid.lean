@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.AllocatedSupportedSlicedUniformPhysicalSource
+import Combinatorics.Progressions.Geometry.AllocatedSupportedSlicedUniformPhysicalSource
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.StrongRefiltrationReconstruction
+import Combinatorics.Progressions.Estimates.StrongRefiltrationReconstruction
 
 namespace OAI
 

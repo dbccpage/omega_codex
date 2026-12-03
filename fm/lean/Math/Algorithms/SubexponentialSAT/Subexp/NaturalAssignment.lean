@@ -1,7 +1,7 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.subexp.LocalExpectation
-import algorithms.subexponential_sat.subexp.AssignmentEnumeration
-import algorithms.subexponential_sat.subexp.PaddedCompletion
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.Subexp.LocalExpectation
+import Algorithms.SubexponentialSAT.Subexp.AssignmentEnumeration
+import Algorithms.SubexponentialSAT.Subexp.PaddedCompletion
 
 namespace OAI.Algorithms
 

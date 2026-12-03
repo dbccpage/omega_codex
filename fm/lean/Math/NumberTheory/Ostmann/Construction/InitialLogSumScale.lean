@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.InitialHalfListWeights
-import number_theory.ostmann.construction.SpectatorBulkScale
-import number_theory.ostmann.construction.OneSidedDecayBudget
+import NumberTheory.Ostmann.Construction.InitialHalfListWeights
+import NumberTheory.Ostmann.Construction.SpectatorBulkScale
+import NumberTheory.Ostmann.Construction.OneSidedDecayBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import mathematical_physics.defocusing_nls.certificates.BoundaryEvenPolynomial
+import MathematicalPhysics.DefocusingNLS.Certificates.BoundaryEvenPolynomial
 
 namespace OAI
 

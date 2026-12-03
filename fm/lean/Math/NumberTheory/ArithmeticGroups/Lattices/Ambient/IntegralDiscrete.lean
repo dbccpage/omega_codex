@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.integral.OperatorBracketStability
+import NumberTheory.ArithmeticGroups.Lattices.Integral.OperatorBracketStability
 
 /-! # Integral Discrete -/
 

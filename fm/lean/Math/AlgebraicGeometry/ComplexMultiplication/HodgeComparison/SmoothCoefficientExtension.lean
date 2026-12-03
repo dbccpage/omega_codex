@@ -1,4 +1,4 @@
-import algebraic_geometry.complex_multiplication.hodge_comparison.Elliptic
+import AlgebraicGeometry.ComplexMultiplication.HodgeComparison.Elliptic
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.MeanValue
 

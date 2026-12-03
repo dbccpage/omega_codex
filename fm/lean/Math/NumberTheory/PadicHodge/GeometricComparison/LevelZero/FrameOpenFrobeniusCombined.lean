@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.level_zero.FrameOpenFrobenius
-import number_theory.padic_hodge.geometric_comparison.bounded_frame.PullbackCoordinates
+import NumberTheory.PadicHodge.GeometricComparison.LevelZero.FrameOpenFrobenius
+import NumberTheory.PadicHodge.GeometricComparison.BoundedFrame.PullbackCoordinates
 
 /-! # Frame Open Frobenius Combined -/
 

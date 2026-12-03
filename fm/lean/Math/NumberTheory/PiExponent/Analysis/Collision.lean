@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.analysis.AnalyticDeterminantCollision
-import number_theory.pi_exponent.analysis.PeriodAnalytic
-import number_theory.pi_exponent.polynomials.SimplexLog
+import NumberTheory.PiExponent.Analysis.AnalyticDeterminantCollision
+import NumberTheory.PiExponent.Analysis.PeriodAnalytic
+import NumberTheory.PiExponent.Polynomials.SimplexLog
 
 namespace OAI
 

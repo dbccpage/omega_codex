@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.Basic
+import Analysis.Fourier.SquareFunction.Basic
 
 open _root_.MeasureTheory Set
 open scoped ENNReal

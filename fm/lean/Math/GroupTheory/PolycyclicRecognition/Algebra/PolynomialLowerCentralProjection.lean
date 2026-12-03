@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PolynomialSubalgebraNilpotence
-import group_theory.polycyclic_recognition.algebra.InvariantLinearLayer
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialSubalgebraNilpotence
+import GroupTheory.PolycyclicRecognition.Algebra.InvariantLinearLayer
 
 namespace OAI
 

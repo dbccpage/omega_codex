@@ -1,6 +1,6 @@
-import algebraic_geometry.resolution.blowups.global_blowup.FunctorialMap
-import algebraic_geometry.resolution.blowups.locally.PrincipalIdealCancellation
-import algebraic_geometry.resolution.blowups.integral.IdealSheafProducts
+import AlgebraicGeometry.Resolution.Blowups.GlobalBlowup.FunctorialMap
+import AlgebraicGeometry.Resolution.Blowups.Locally.PrincipalIdealCancellation
+import AlgebraicGeometry.Resolution.Blowups.Integral.IdealSheafProducts
 
 /-! # Map Controlled Ideal -/
 

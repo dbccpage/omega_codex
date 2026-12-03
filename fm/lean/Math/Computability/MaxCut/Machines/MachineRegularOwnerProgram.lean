@@ -1,6 +1,6 @@
 import Mathlib
-import computability.max_cut.machines.MachineRegularOriginalBody
-import computability.max_cut.pcp.PreprocessingRegularLoopWords
+import Computability.MaxCut.Machines.MachineRegularOriginalBody
+import Computability.MaxCut.PCP.PreprocessingRegularLoopWords
 
 namespace OAI
 

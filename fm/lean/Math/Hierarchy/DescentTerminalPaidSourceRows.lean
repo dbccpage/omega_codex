@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalPaidCandidate
-import hierarchy.DescentTerminalEmittedChip
-import hierarchy.DescentTerminalEmitterAllocFrames
+import Hierarchy.DescentTerminalPaidCandidate
+import Hierarchy.DescentTerminalEmittedChip
+import Hierarchy.DescentTerminalEmitterAllocFrames
 
 namespace OAI
 /-! # Joined hidden and public streams at the chip's concrete physical raw bank -/

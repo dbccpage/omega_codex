@@ -1,6 +1,6 @@
-import algebraic_geometry.foundations.scheme.SmoothLocalDomain
-import algebraic_geometry.foundations.scheme.AffineOpenSmooth
-import algebraic_geometry.foundations.scheme.SmoothProjectiveComponents
+import AlgebraicGeometry.Foundations.Scheme.SmoothLocalDomain
+import AlgebraicGeometry.Foundations.Scheme.AffineOpenSmooth
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveComponents
 
 /-! # Smooth Projective Decomposition -/
 

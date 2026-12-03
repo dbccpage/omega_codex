@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.CoerciveOpenMapping
-import geometry.rcd.coordinates.ChartTopology
+import Geometry.RCD.Sobolev.CoerciveOpenMapping
+import Geometry.RCD.Coordinates.ChartTopology
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.circle_domains.sobolev.EnergyTransportIntegrability
-import analysis.circle_domains.sobolev.ComplexRealEnergy
-import analysis.circle_domains.transfer.TransportedTerminalBranches
+import Analysis.CircleDomains.Sobolev.EnergyTransportIntegrability
+import Analysis.CircleDomains.Sobolev.ComplexRealEnergy
+import Analysis.CircleDomains.Transfer.TransportedTerminalBranches
 
 namespace OAI
 

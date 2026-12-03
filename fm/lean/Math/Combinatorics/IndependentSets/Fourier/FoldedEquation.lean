@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.independent_sets.fourier.Folding
-import combinatorics.independent_sets.pcp.CloneGap
+import Combinatorics.IndependentSets.Fourier.Folding
+import Combinatorics.IndependentSets.PCP.CloneGap
 
 namespace OAI
 

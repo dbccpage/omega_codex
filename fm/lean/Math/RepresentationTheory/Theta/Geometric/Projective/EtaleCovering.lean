@@ -1,5 +1,5 @@
-import algebraic_geometry.cycles.functoriality.Covering
-import algebraic_geometry.betti.ProjectiveCohomology
+import AlgebraicGeometry.Cycles.Functoriality.Covering
+import AlgebraicGeometry.Betti.ProjectiveCohomology
 
 /-! # Etale Covering -/
 

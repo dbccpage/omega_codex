@@ -1,5 +1,5 @@
-import probability.benjamini_schramm.GhostTiltedTransport
-import probability.critical_percolation.modular.ModularIncidence
+import Probability.BenjaminiSchramm.GhostTiltedTransport
+import Probability.CriticalPercolation.Modular.ModularIncidence
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.picard.homomorphisms.FunctionDescent
-import algebraic_geometry.picard.homomorphisms.UnitPullbackScalars
+import AlgebraicGeometry.Picard.Homomorphisms.FunctionDescent
+import AlgebraicGeometry.Picard.Homomorphisms.UnitPullbackScalars
 
 /-! # Unit End Descent -/
 

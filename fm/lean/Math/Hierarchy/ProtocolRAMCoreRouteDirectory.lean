@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCatalystLayoutTypes
-import hierarchy.ProtocolRAMCoreRouteOrder
-import hierarchy.ProtocolRAMCoreRouteHops
-import hierarchy.ProtocolRAMRouteDirectory
+import Hierarchy.ProtocolRAMCatalystLayoutTypes
+import Hierarchy.ProtocolRAMCoreRouteOrder
+import Hierarchy.ProtocolRAMCoreRouteHops
+import Hierarchy.ProtocolRAMRouteDirectory
 
 namespace OAI
 /-! # Native settlement directory from the permutation and the original CT catalogue -/

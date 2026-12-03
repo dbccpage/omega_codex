@@ -1,4 +1,4 @@
-import analysis.kaplansky.Main
+import Analysis.Kaplansky.Main
 
 namespace OAI
 

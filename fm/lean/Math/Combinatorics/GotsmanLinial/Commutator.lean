@@ -1,4 +1,4 @@
-import combinatorics.gotsman_linial.ProjectionBlocks
+import Combinatorics.GotsmanLinial.ProjectionBlocks
 import Mathlib.LinearAlgebra.UnitaryGroup
 import Mathlib.Tactic
 

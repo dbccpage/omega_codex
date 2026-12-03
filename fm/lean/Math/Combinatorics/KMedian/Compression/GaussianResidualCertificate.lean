@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.k_median.compression.GaussianCircuit
+import Combinatorics.KMedian.Compression.GaussianCircuit
 
 namespace OAI
 

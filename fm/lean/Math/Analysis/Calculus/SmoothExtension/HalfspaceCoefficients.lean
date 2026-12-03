@@ -1,4 +1,4 @@
-import analysis.calculus.smooth_extension.HalfspaceMoments
+import Analysis.Calculus.SmoothExtension.HalfspaceMoments
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.Topology.Algebra.InfiniteSum.Real
 

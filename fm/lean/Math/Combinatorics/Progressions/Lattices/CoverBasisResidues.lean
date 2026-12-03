@@ -1,6 +1,6 @@
 import Mathlib.GroupTheory.QuotientGroup.Basic
-import combinatorics.progressions.estimates.LinearQuotientCoverAverage
-import combinatorics.progressions.lattices.ResidueRefinedPeriod
+import Combinatorics.Progressions.Estimates.LinearQuotientCoverAverage
+import Combinatorics.Progressions.Lattices.ResidueRefinedPeriod
 
 namespace OAI
 

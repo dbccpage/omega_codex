@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.PrimitiveNormalWinding
-import algebraic_geometry.cycle_class.geometric.TraceNormalization
+import AlgebraicGeometry.DivisorClass.Chern.PrimitiveNormalWinding
+import AlgebraicGeometry.CycleClass.Geometric.TraceNormalization
 
 /-! # Winding Normalization -/
 

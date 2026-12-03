@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.HistoryResidueGate
-import number_theory.ostmann.characters.PolynomialRangeGuards
-import number_theory.ostmann.arithmetic.HarmonicPeriodicBound
+import NumberTheory.Ostmann.Construction.HistoryResidueGate
+import NumberTheory.Ostmann.Characters.PolynomialRangeGuards
+import NumberTheory.Ostmann.Arithmetic.HarmonicPeriodicBound
 
 namespace OAI
 

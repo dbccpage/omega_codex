@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.holomorphic.MapEqualityLocus
-import representation_theory.theta.geometric.AnalyticCountableSelection
+import RepresentationTheory.Theta.Geometric.Holomorphic.MapEqualityLocus
+import RepresentationTheory.Theta.Geometric.AnalyticCountableSelection
 
 /-! # Manifold Selection -/
 

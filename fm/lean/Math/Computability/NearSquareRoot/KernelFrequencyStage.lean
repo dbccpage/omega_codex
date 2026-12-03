@@ -1,7 +1,7 @@
-import computability.near_square_root.KernelPassStageFrequency
-import computability.near_square_root.KernelPassGeometry
-import computability.near_square_root.KernelBinaryQueryRational
-import computability.near_square_root.KernelPassSaving
+import Computability.NearSquareRoot.KernelPassStageFrequency
+import Computability.NearSquareRoot.KernelPassGeometry
+import Computability.NearSquareRoot.KernelBinaryQueryRational
+import Computability.NearSquareRoot.KernelPassSaving
 
 /-! # Dyadic coefficients of the physical rectangle pencil
 

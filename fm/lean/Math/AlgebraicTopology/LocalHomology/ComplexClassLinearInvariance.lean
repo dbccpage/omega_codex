@@ -14,8 +14,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 This file has been modified.
 -/
-import algebraic_topology.singular.RelativeHomotopyInvariance
-import algebraic_topology.local_homology.ComplexClass
+import AlgebraicTopology.Singular.RelativeHomotopyInvariance
+import AlgebraicTopology.LocalHomology.ComplexClass
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Analysis.SpecialFunctions.Complex.Log
 import Mathlib.Analysis.Normed.Module.FiniteDimension

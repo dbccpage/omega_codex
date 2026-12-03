@@ -1,6 +1,6 @@
 import Mathlib
-import probability.perceptron.cavity.CavityResidualUncap
-import probability.perceptron.variational.KernelProductIntegral
+import Probability.Perceptron.Cavity.CavityResidualUncap
+import Probability.Perceptron.Variational.KernelProductIntegral
 
 namespace OAI
 

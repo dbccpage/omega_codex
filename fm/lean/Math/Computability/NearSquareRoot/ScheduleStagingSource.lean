@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleStagingCall
-import computability.near_square_root.CommonAlphabetIOPipelineSource
+import Computability.NearSquareRoot.ScheduleStagingCall
+import Computability.NearSquareRoot.CommonAlphabetIOPipelineSource
 
 /-! # Converting a source digit rule only at the short-multiplication boundary -/
 

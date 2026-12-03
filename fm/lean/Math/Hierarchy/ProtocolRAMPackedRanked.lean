@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMPackedInputs
-import hierarchy.ProtocolRAMPackedCommon
-import hierarchy.TaggedShorterReportAdvice
+import Hierarchy.ProtocolRAMPackedInputs
+import Hierarchy.ProtocolRAMPackedCommon
+import Hierarchy.TaggedShorterReportAdvice
 
 namespace OAI
 /-! # From translated row anchors to the physically available mask/ID input banks -/

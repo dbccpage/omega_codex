@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetSigned
-import hierarchy.DescentOperandFieldJoin
-import hierarchy.DescentOperandColumnProgram
+import Hierarchy.DescentPhysicalResetSigned
+import Hierarchy.DescentOperandFieldJoin
+import Hierarchy.DescentOperandColumnProgram
 
 namespace OAI
 /-! # The last measured reset pass on the actual signed stage and retained operand pages -/

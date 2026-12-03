@@ -1,4 +1,4 @@
-import algebraic_geometry.resolution.blowups.ideal_sheaf.AffinePullback
+import AlgebraicGeometry.Resolution.Blowups.IdealSheaf.AffinePullback
 
 /-! # Principal Ideal Sheaf -/
 

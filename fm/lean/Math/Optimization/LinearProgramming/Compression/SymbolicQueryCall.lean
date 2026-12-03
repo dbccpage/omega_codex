@@ -1,12 +1,12 @@
-import optimization.linear_programming.compression.SymbolicQueryLayout
-import optimization.linear_programming.compression.SymbolicQueryTime
-import optimization.linear_programming.compression.SymbolicSerialize
-import optimization.linear_programming.compression.SymbolicPackingBounds
-import optimization.linear_programming.compression.CallableReentrantOffset
-import optimization.linear_programming.compression.CallableReentrantProxy
-import optimization.linear_programming.compression.PowerPairCaller
-import optimization.linear_programming.ram.CallableOddLeaf
-import optimization.linear_programming.field_transfer.ProxyPacking
+import Optimization.LinearProgramming.Compression.SymbolicQueryLayout
+import Optimization.LinearProgramming.Compression.SymbolicQueryTime
+import Optimization.LinearProgramming.Compression.SymbolicSerialize
+import Optimization.LinearProgramming.Compression.SymbolicPackingBounds
+import Optimization.LinearProgramming.Compression.CallableReentrantOffset
+import Optimization.LinearProgramming.Compression.CallableReentrantProxy
+import Optimization.LinearProgramming.Compression.PowerPairCaller
+import Optimization.LinearProgramming.RAM.CallableOddLeaf
+import Optimization.LinearProgramming.FieldTransfer.ProxyPacking
 
 /-! Fixed native call for a materialized affine query with at least one symbolic
 logarithm. The numerator cache, offset evaluation, operand compaction, scalar

@@ -1,8 +1,8 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.DyadicCallbackInputs
-import algorithms.subexponential_sat.SparsificationThresholdTable
-import algorithms.subexponential_sat.ExecQuantitativeSparsify
-import algorithms.subexponential_sat.ExecClauseRelationScanEncoding
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.DyadicCallbackInputs
+import Algorithms.SubexponentialSAT.SparsificationThresholdTable
+import Algorithms.SubexponentialSAT.ExecQuantitativeSparsify
+import Algorithms.SubexponentialSAT.ExecClauseRelationScanEncoding
 
 namespace OAI.Algorithms
 

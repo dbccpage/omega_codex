@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.KernelAxisNormalization
-import representation_theory.theta.geometric.DifferenceKernelLinearization
+import RepresentationTheory.Theta.Geometric.KernelAxisNormalization
+import RepresentationTheory.Theta.Geometric.DifferenceKernelLinearization
 
 /-! # Difference Axis Transport -/
 

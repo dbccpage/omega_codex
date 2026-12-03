@@ -1,5 +1,5 @@
-import geometry.perimeter.regularity.GeometricHolderAlgebra
-import geometry.perimeter.regularity.GeoRegularity
+import Geometry.Perimeter.Regularity.GeometricHolderAlgebra
+import Geometry.Perimeter.Regularity.GeoRegularity
 
 namespace OAI
 

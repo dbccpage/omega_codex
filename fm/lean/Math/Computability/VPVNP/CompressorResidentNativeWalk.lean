@@ -1,6 +1,6 @@
-import computability.vpvnp.CompressorShrinkResidentPackets
-import computability.vpvnp.CompressorResidentPacketScans
-import computability.vpvnp.CompressorShrinkResidentFootprint
+import Computability.VPVNP.CompressorShrinkResidentPackets
+import Computability.VPVNP.CompressorResidentPacketScans
+import Computability.VPVNP.CompressorShrinkResidentFootprint
 
 /-! # Chronological native source walk of the resident directories -/
 

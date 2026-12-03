@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.InternalHomCechTotal
+import NumberTheory.PadicHodge.IntegralComparison.InternalHomCechTotal
 
 /-! # Internal Hom Total Transport -/
 

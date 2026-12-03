@@ -1,5 +1,5 @@
-import linear_algebra.finite_fourier.OpenConvolution
-import linear_algebra.finite_fourier.FixedConvolution
+import LinearAlgebra.FiniteFourier.OpenConvolution
+import LinearAlgebra.FiniteFourier.FixedConvolution
 
 /-! # Polynomial and vector forms of open convolution -/
 

@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.IngressCore
+import Optimization.LinearProgramming.Compression.IngressCore
 
 /-! Short address-only subroutines for bootstrapping the online request tape. -/
 namespace OAI

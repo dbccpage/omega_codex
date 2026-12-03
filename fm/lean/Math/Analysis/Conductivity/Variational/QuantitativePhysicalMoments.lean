@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.variational.UniformC1Bounds
-import analysis.conductivity.variational.GlobalRegularCorrection
+import Analysis.Conductivity.Variational.UniformC1Bounds
+import Analysis.Conductivity.Variational.GlobalRegularCorrection
 
 namespace OAI
 

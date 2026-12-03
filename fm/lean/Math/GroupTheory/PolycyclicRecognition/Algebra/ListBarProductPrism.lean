@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.ListBarProduct
-import group_theory.polycyclic_recognition.algebra.ListBarHomogeneous
+import GroupTheory.PolycyclicRecognition.Algebra.ListBarProduct
+import GroupTheory.PolycyclicRecognition.Algebra.ListBarHomogeneous
 
 namespace OAI
 

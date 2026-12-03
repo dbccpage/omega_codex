@@ -1,4 +1,4 @@
-import computability.integer_multiplication.brief.Mantissa
+import Computability.IntegerMultiplication.Brief.Mantissa
 
 namespace OAI
 namespace Computability

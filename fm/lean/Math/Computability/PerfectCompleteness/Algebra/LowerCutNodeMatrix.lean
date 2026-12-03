@@ -1,4 +1,4 @@
-import computability.perfect_completeness.decoding.LowerCutNodeCoordinates
+import Computability.PerfectCompleteness.Decoding.LowerCutNodeCoordinates
 
 namespace OAI
 

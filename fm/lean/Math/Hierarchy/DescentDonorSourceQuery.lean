@@ -1,6 +1,6 @@
-import hierarchy.DescentDonorSourceReturnRAM
-import hierarchy.DescentHaloRebaseRAM
-import hierarchy.DescentPackedChildNeighborSIMDROM
+import Hierarchy.DescentDonorSourceReturnRAM
+import Hierarchy.DescentHaloRebaseRAM
+import Hierarchy.DescentPackedChildNeighborSIMDROM
 
 namespace OAI
 /-! # Three short digits identify the source's prior-role window without a wide halo LUT -/

@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.NoncubeSieveAssembly
+import NumberTheory.CubicMoment.Estimates.NoncubeSieveAssembly
 
 namespace OAI
 

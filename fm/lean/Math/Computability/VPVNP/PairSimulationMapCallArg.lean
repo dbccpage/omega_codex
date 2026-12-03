@@ -1,4 +1,4 @@
-import computability.vpvnp.PairSimulationMapLookup
+import Computability.VPVNP.PairSimulationMapLookup
 
 /-!
 # Word fields of the private motif-call descriptor

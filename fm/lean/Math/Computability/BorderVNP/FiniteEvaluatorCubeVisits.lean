@@ -1,5 +1,5 @@
-import computability.border_vnp.CubeISAOwnedVertexReadout
-import computability.border_vnp.CubeTeamRowFold
+import Computability.BorderVNP.CubeISAOwnedVertexReadout
+import Computability.BorderVNP.CubeTeamRowFold
 
 /-! # The actual packet and vertex ordinals of a native team directory
 

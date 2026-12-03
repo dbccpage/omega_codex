@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.segre.ChartProjections
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Segre.ChartProjections
 
 /-! # Projection Gluing -/
 

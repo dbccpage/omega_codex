@@ -1,4 +1,4 @@
-import number_theory.ostmann.preliminaries.DivisorCollision
+import NumberTheory.Ostmann.Preliminaries.DivisorCollision
 import PrimeNumberTheoremAnd.Erdos970.MertensClassical
 
 namespace OAI

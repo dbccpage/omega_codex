@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.high_trace.DivisorFamily
+import NumberTheory.OrdinaryCorrelations.HighTrace.DivisorFamily
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare_stalk.StructuralCohomology
-import algebraic_geometry.abelian_moduli.hilbert_construction.CohomologyPullbackIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.coefficient_cohomology.BaseCongruence
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PoincareStalk.StructuralCohomology
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CohomologyPullbackIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.CoefficientCohomology.BaseCongruence
 
 /-! # Pullback Cohomology -/
 

@@ -1,5 +1,5 @@
-import representation_theory.hecke.OccurrenceRadial
-import representation_theory.hecke.Theta
+import RepresentationTheory.Hecke.OccurrenceRadial
+import RepresentationTheory.Hecke.Theta
 
 /-! # Occurrence -/
 

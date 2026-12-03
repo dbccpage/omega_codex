@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.OneSidedScaleGapLong
-import number_theory.ostmann.characters.OneSidedScaleGapNumerics
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapLong
+import NumberTheory.Ostmann.Characters.OneSidedScaleGapNumerics
 
 namespace OAI
 

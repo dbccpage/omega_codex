@@ -1,4 +1,4 @@
-import algebraic_geometry.divisor_class.chern.CovectorTensorAlgebra
+import AlgebraicGeometry.DivisorClass.Chern.CovectorTensorAlgebra
 import Mathlib.Analysis.InnerProductSpace.PiL2
 
 /-! # Gradient Tensor Coordinates -/

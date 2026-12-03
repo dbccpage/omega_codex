@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.MarkingAutomorphism
-import algebraic_geometry.abelian_scheme.tate_comparison.GeometricFlags
+import AlgebraicGeometry.AbelianScheme.TateComparison.MarkingAutomorphism
+import AlgebraicGeometry.AbelianScheme.TateComparison.GeometricFlags
 
 /-! # Marking Fiber Family -/
 

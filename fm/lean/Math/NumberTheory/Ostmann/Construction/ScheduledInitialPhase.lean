@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledPrimePhase
-import number_theory.ostmann.construction.ScheduleWordUnary
+import NumberTheory.Ostmann.Construction.ScheduledPrimePhase
+import NumberTheory.Ostmann.Construction.ScheduleWordUnary
 
 namespace OAI
 

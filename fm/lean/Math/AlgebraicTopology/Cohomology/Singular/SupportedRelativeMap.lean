@@ -1,7 +1,7 @@
-import algebraic_geometry.cycle_class.geometric.SupportStalkVanishes
-import algebraic_topology.cohomology.singular.RelativeOpenSupport
-import algebraic_topology.cohomology.singular.SurjectiveQuasiIso
-import algebraic_topology.cohomology.singular.ShortExactQuasiIso
+import AlgebraicGeometry.CycleClass.Geometric.SupportStalkVanishes
+import AlgebraicTopology.Cohomology.Singular.RelativeOpenSupport
+import AlgebraicTopology.Cohomology.Singular.SurjectiveQuasiIso
+import AlgebraicTopology.Cohomology.Singular.ShortExactQuasiIso
 
 /-! # Supported Relative Map -/
 

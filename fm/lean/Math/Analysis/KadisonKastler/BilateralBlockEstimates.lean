@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.BilateralBlockFunctions
-import analysis.kadison_kastler.IndependentUnitaryVariance
+import Analysis.KadisonKastler.BilateralBlockFunctions
+import Analysis.KadisonKastler.IndependentUnitaryVariance
 
 namespace OAI
 

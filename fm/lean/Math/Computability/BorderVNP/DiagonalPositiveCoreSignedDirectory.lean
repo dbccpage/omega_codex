@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPositiveCoreDirectories
-import computability.border_vnp.DiagonalSignedReportEntry
+import Computability.BorderVNP.DiagonalPositiveCoreDirectories
+import Computability.BorderVNP.DiagonalSignedReportEntry
 
 /-! # Global original-cell ordinals at the actual signed arena's host and bundle boundaries -/
 

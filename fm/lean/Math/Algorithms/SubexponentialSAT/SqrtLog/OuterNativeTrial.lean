@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.OuterNativePreparedContexts
-import algorithms.subexponential_sat.sqrt_log.OuterNativeMassWitness
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativePreparedContexts
+import Algorithms.SubexponentialSAT.SqrtLog.OuterNativeMassWitness
 
 namespace OAI.Algorithms
 

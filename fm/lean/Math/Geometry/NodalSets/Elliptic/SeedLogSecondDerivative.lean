@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.SeedLogarithmicBranch
+import Geometry.NodalSets.Elliptic.SeedLogarithmicBranch
 
 namespace OAI
 

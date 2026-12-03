@@ -1,5 +1,5 @@
 import Mathlib
-import ring_theory.multiplicity.RootOverlap
+import RingTheory.Multiplicity.RootOverlap
 
 namespace OAI
 

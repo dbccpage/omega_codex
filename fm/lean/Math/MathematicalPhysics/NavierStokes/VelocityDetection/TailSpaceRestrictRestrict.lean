@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.velocity_detection.TailSpaceIntegrableKernelValue
-import mathematical_physics.navier_stokes.velocity_detection.IntegrableSumNormed
+import MathematicalPhysics.NavierStokes.VelocityDetection.TailSpaceIntegrableKernelValue
+import MathematicalPhysics.NavierStokes.VelocityDetection.IntegrableSumNormed
 
 namespace OAI
 

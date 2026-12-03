@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorReportStart
-import computability.border_vnp.FiniteEvaluatorTaskMatrices
+import Computability.BorderVNP.FiniteEvaluatorReportStart
+import Computability.BorderVNP.FiniteEvaluatorTaskMatrices
 
 /-! # Finite field matrices of native report returns
 

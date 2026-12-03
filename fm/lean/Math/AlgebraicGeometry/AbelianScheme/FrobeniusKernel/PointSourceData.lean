@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PointQuotient
-import algebraic_geometry.abelian_scheme.frobenius_kernel.PolarizedDataSourceEq
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PointQuotient
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.PolarizedDataSourceEq
 
 /-! # Point Source Data -/
 

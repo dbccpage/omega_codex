@@ -1,6 +1,6 @@
-import measure_theory.falconer.angular.CapLocalization
-import measure_theory.falconer.angular.AngularPairSwap
-import measure_theory.falconer.shells.ShellNonstationary
+import MeasureTheory.Falconer.Angular.CapLocalization
+import MeasureTheory.Falconer.Angular.AngularPairSwap
+import MeasureTheory.Falconer.Shells.ShellNonstationary
 
 namespace OAI
 

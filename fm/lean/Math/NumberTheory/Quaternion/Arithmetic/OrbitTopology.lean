@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.OrbitReconstruction
-import number_theory.quaternion.arithmetic.CompactReconstruction
-import number_theory.quaternion.arithmetic.IntegralCompact
+import NumberTheory.Quaternion.Arithmetic.OrbitReconstruction
+import NumberTheory.Quaternion.Arithmetic.CompactReconstruction
+import NumberTheory.Quaternion.Arithmetic.IntegralCompact
 
 /-! # Orbit Topology -/
 

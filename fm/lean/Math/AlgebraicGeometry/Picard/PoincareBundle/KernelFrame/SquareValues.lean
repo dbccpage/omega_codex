@@ -1,4 +1,4 @@
-import algebraic_geometry.picard.poincare_bundle.kernel_frame.PullbackSquare
+import AlgebraicGeometry.Picard.PoincareBundle.KernelFrame.PullbackSquare
 
 /-! # Square Values -/
 

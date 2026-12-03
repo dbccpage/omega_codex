@@ -1,5 +1,5 @@
-import hierarchy.TaggedWideOrderedFacts
-import hierarchy.TaggedWideSpillOrder
+import Hierarchy.TaggedWideOrderedFacts
+import Hierarchy.TaggedWideSpillOrder
 
 namespace OAI
 /-! # Retaining all four kinds of observations of the actual corrected spill sheets -/

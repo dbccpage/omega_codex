@@ -1,4 +1,4 @@
-import probability.diluted_spin.BranchingEvaluation
+import Probability.DilutedSpin.BranchingEvaluation
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.mahler.Splitting
+import Analysis.Mahler.Splitting
 
 namespace OAI
 

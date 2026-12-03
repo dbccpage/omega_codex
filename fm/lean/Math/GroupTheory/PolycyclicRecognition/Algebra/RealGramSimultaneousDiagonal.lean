@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RealGramDeterminantOrder
+import GroupTheory.PolycyclicRecognition.Algebra.RealGramDeterminantOrder
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 
 namespace OAI

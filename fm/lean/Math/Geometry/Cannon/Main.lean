@@ -1,15 +1,15 @@
 import Mathlib
-import geometry.cannon.plane_topology.HomeoPlane
-import geometry.cannon.boundary.BoundaryUniformComplementGraph
-import geometry.cannon.boundary.BoundaryUniformConnectedComplement
-import geometry.cannon.plane_topology.ChartTameFaceCount
-import geometry.cannon.plane_topology.BoundaryBallCover
-import geometry.cannon.plane_topology.InteriorRadiusControl
-import geometry.cannon.boundary.BoundaryUniformRingPacking
-import geometry.cannon.uniformization.BoundaryUniformizationInputs
-import geometry.cannon.conformal.QuasiMobius
-import geometry.cannon.conformal.PlaneWeakQSBounded
-import geometry.cannon.actions.BoundaryAction
+import Geometry.Cannon.PlaneTopology.HomeoPlane
+import Geometry.Cannon.Boundary.BoundaryUniformComplementGraph
+import Geometry.Cannon.Boundary.BoundaryUniformConnectedComplement
+import Geometry.Cannon.PlaneTopology.ChartTameFaceCount
+import Geometry.Cannon.PlaneTopology.BoundaryBallCover
+import Geometry.Cannon.PlaneTopology.InteriorRadiusControl
+import Geometry.Cannon.Boundary.BoundaryUniformRingPacking
+import Geometry.Cannon.Uniformization.BoundaryUniformizationInputs
+import Geometry.Cannon.Conformal.QuasiMobius
+import Geometry.Cannon.Conformal.PlaneWeakQSBounded
+import Geometry.Cannon.Actions.BoundaryAction
 
 namespace OAI
 

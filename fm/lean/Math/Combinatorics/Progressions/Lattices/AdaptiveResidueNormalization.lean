@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AdaptiveRatioNormalization
+import Combinatorics.Progressions.Estimates.AdaptiveRatioNormalization
 
 namespace OAI
 

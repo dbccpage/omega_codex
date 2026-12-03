@@ -1,5 +1,5 @@
-import topology.coarse_assembly.Definitions
-import topology.coarse_assembly.AnalyticKHomology
+import Topology.CoarseAssembly.Definitions
+import Topology.CoarseAssembly.AnalyticKHomology
 import Mathlib.Tactic.NoncommRing
 
 namespace OAI

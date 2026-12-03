@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.ClosedSupportExactnessShift
-import algebraic_geometry.hodge_conjecture.degree_two.IntersectSupportComplex
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ClosedSupportExactnessShift
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntersectSupportComplex
 
 /-! # Supported Thom Relative -/
 

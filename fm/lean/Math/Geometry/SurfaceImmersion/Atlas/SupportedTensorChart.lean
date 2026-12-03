@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SupportedChartEquiv
-import geometry.immersion.closed_surface.PullbackBounds
+import Geometry.SurfaceImmersion.Atlas.SupportedChartEquiv
+import Geometry.Immersion.ClosedSurface.PullbackBounds
 
 namespace OAI
 

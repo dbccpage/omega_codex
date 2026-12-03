@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.geometric_comparison.intrinsic_padic.FrameInjective
-import number_theory.padic_hodge.geometric_comparison.cech.TotalOneQuasiIso
+import NumberTheory.PadicHodge.GeometricComparison.IntrinsicPadic.FrameInjective
+import NumberTheory.PadicHodge.GeometricComparison.Cech.TotalOneQuasiIso
 
 /-! # Frame Cech One -/
 

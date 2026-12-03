@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.GeneratedAlgebraGap
-import analysis.kadison_kastler.QuotientUnitBall
+import Analysis.KadisonKastler.GeneratedAlgebraGap
+import Analysis.KadisonKastler.QuotientUnitBall
 
 namespace OAI
 

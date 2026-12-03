@@ -1,7 +1,7 @@
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.arithmetic.NatExpressionBounds
-import computability.bin_packing.machines.FrameEmitMachine
-import computability.bin_packing.machines.PackingPowerProgram
+import Computability.BinPacking.Arithmetic.NatExpressionBounds
+import Computability.BinPacking.Machines.FrameEmitMachine
+import Computability.BinPacking.Machines.PackingPowerProgram
 
 namespace OAI
 

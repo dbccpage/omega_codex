@@ -1,5 +1,5 @@
-import algebraic_geometry.hilbert_scheme.presentations.closed.AmbientRepresentation
-import algebraic_geometry.hilbert_scheme.presentations.projective.PresentationProper
+import AlgebraicGeometry.HilbertScheme.Presentations.Closed.AmbientRepresentation
+import AlgebraicGeometry.HilbertScheme.Presentations.Projective.PresentationProper
 
 /-! # Representation Projective Reduction -/
 

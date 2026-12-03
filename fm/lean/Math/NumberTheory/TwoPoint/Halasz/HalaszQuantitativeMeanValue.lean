@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszSmallDefect
-import number_theory.two_point.halasz.HalaszConstantGrowth
+import NumberTheory.TwoPoint.Halasz.HalaszSmallDefect
+import NumberTheory.TwoPoint.Halasz.HalaszConstantGrowth
 
 namespace OAI
 

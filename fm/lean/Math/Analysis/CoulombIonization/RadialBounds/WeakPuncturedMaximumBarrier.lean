@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.coulomb_ionization.field_analysis.WeakPositiveComparisonBarrier
+import Analysis.CoulombIonization.FieldAnalysis.WeakPositiveComparisonBarrier
 
 namespace OAI
 

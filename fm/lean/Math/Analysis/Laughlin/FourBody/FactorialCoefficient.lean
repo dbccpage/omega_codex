@@ -1,6 +1,6 @@
-import analysis.laughlin.four_body.Basic
-import analysis.laughlin.four_body.CoefficientLimit
-import analysis.laughlin.polynomial.SourceEqualSpinPolynomial
+import Analysis.Laughlin.FourBody.Basic
+import Analysis.Laughlin.FourBody.CoefficientLimit
+import Analysis.Laughlin.Polynomial.SourceEqualSpinPolynomial
 
 namespace OAI
 

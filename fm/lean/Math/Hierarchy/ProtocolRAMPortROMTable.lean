@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMOccurrenceHeader
-import hierarchy.ProtocolRAMStaticSlabs
+import Hierarchy.ProtocolRAMOccurrenceHeader
+import Hierarchy.ProtocolRAMStaticSlabs
 
 namespace OAI
 /-! # Finite bank allocation for public row and port directories -/

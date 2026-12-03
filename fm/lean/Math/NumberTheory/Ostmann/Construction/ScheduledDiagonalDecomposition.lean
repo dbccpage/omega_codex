@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledArithmeticIteration
-import number_theory.ostmann.construction.ConstituentDiagonalSupport
+import NumberTheory.Ostmann.Construction.ScheduledArithmeticIteration
+import NumberTheory.Ostmann.Construction.ConstituentDiagonalSupport
 
 namespace OAI
 

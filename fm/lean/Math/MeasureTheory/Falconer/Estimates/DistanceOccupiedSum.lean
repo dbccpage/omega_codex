@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ProductOccupiedSum
-import measure_theory.falconer.measures.DistanceMatrixSchur
+import MeasureTheory.Falconer.Estimates.ProductOccupiedSum
+import MeasureTheory.Falconer.Measures.DistanceMatrixSchur
 
 namespace OAI
 

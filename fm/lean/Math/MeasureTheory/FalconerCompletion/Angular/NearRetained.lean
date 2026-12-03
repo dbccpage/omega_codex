@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphRetainedDirect
-import measure_theory.falconer_completion.graphs.NearGrid
+import MeasureTheory.FalconerCompletion.Graphs.GraphRetainedDirect
+import MeasureTheory.FalconerCompletion.Graphs.NearGrid
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.weil.local.QuarterTurnStructure
-import representation_theory.weil.local.BareGeneration
-import representation_theory.weil.local.NormalizedFresnel
+import RepresentationTheory.Weil.Local.QuarterTurnStructure
+import RepresentationTheory.Weil.Local.BareGeneration
+import RepresentationTheory.Weil.Local.NormalizedFresnel
 
 /-! # Quarter Turn Kernel -/
 

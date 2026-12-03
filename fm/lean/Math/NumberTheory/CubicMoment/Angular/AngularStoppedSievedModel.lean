@@ -1,8 +1,8 @@
-import number_theory.cubic_moment.angular.AngularStoppedCoefficient
-import number_theory.cubic_moment.angular.AngularStoppedFullModel
-import number_theory.cubic_moment.decomposition.StoppedSievedModel
-import number_theory.cubic_moment.decomposition.StoppedFullModel
-import number_theory.cubic_moment.estimates.SieveTruncationScale
+import NumberTheory.CubicMoment.Angular.AngularStoppedCoefficient
+import NumberTheory.CubicMoment.Angular.AngularStoppedFullModel
+import NumberTheory.CubicMoment.Decomposition.StoppedSievedModel
+import NumberTheory.CubicMoment.Decomposition.StoppedFullModel
+import NumberTheory.CubicMoment.Estimates.SieveTruncationScale
 
 namespace OAI
 

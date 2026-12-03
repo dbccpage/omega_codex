@@ -1,6 +1,6 @@
-import hierarchy.DescentRecordedActorsAfterRoots
-import hierarchy.DescentDatedActorAperture
-import hierarchy.DescentResetNewActorDirectory
+import Hierarchy.DescentRecordedActorsAfterRoots
+import Hierarchy.DescentDatedActorAperture
+import Hierarchy.DescentResetNewActorDirectory
 
 namespace OAI
 /-! Feed the actual published stencil and retained old geometry through the prepared root pages

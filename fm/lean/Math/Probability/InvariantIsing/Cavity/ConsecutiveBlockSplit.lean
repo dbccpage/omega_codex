@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.ConsecutiveBlockPrior
-import probability.invariant_ising.magnetic.RestrictedProductPrior
+import Probability.InvariantIsing.Cavity.ConsecutiveBlockPrior
+import Probability.InvariantIsing.Magnetic.RestrictedProductPrior
 
 namespace OAI
 

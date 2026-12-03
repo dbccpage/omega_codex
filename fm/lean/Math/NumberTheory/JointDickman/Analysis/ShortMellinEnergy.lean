@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.ShortMellinComparison
-import number_theory.joint_dickman.arithmetic.LogarithmicEnergyTransfer
+import NumberTheory.JointDickman.Analysis.ShortMellinComparison
+import NumberTheory.JointDickman.Arithmetic.LogarithmicEnergyTransfer
 
 namespace OAI
 

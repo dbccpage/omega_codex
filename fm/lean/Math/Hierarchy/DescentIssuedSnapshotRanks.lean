@@ -1,8 +1,8 @@
-import hierarchy.DescentRecordedPeriod
-import hierarchy.DescentRegisteredFinalEvent
-import hierarchy.DescentRegisterInstructionRun
-import hierarchy.DescentSnapshotRankCapture
-import hierarchy.DescentExteriorSnapshotCalendar
+import Hierarchy.DescentRecordedPeriod
+import Hierarchy.DescentRegisteredFinalEvent
+import Hierarchy.DescentRegisterInstructionRun
+import Hierarchy.DescentSnapshotRankCapture
+import Hierarchy.DescentExteriorSnapshotCalendar
 
 namespace OAI
 /-! # Snapshot ranks along an actual path of the registered native program -/

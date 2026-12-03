@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.transport.CompletionCounts
+import Combinatorics.ContingencyTables.Transport.CompletionCounts
 
 namespace OAI
 

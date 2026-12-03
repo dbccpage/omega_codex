@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.tensor.AmpleLineBundles
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.ProductOpens
-import algebraic_geometry.abelian_moduli.hilbert_construction.power.SectionNonvanishingPullback
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Tensor.AmpleLineBundles
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.ProductOpens
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Power.SectionNonvanishingPullback
 
 /-! # Tensor Ampleness -/
 

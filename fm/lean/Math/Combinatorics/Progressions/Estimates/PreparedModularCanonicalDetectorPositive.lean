@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.PreparedModularCanonicalDetectorBudgetedConsumer
-import combinatorics.progressions.estimates.PreparedModularGeneralProductivityEarlyGain
+import Combinatorics.Progressions.Dynamics.PreparedModularCanonicalDetectorBudgetedConsumer
+import Combinatorics.Progressions.Estimates.PreparedModularGeneralProductivityEarlyGain
 
 namespace OAI
 

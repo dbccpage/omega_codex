@@ -1,6 +1,6 @@
 import Mathlib
-import probability.lattice_surface.convexity.HeatBath
-import probability.lattice_surface.dynamics.IntervalResampling
+import Probability.LatticeSurface.Convexity.HeatBath
+import Probability.LatticeSurface.Dynamics.IntervalResampling
 
 namespace OAI
 

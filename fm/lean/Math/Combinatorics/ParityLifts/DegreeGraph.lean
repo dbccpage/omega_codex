@@ -1,4 +1,4 @@
-import combinatorics.parity_lifts.DegreeForm
+import Combinatorics.ParityLifts.DegreeForm
 
 namespace OAI
 

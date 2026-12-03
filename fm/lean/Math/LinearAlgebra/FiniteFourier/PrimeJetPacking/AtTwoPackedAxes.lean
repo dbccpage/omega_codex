@@ -1,6 +1,6 @@
-import linear_algebra.finite_fourier.deformation.AtTwoPrimeAxis
-import linear_algebra.finite_fourier.convolution_grid.AtTwoGridSectorCircuit
-import linear_algebra.finite_fourier.PackedParameters
+import LinearAlgebra.FiniteFourier.Deformation.AtTwoPrimeAxis
+import LinearAlgebra.FiniteFourier.ConvolutionGrid.AtTwoGridSectorCircuit
+import LinearAlgebra.FiniteFourier.PackedParameters
 
 /-! # The actual two-local axes of a prime jet packing
 

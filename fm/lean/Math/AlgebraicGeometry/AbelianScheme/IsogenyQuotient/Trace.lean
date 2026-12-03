@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.NormBaseChange
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.NormBaseChange
 import Mathlib.RingTheory.Trace.Defs
 
 /-! # Trace -/

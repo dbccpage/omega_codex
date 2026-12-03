@@ -1,5 +1,5 @@
-import hierarchy.ProbeFixedWidePacketBody
-import hierarchy.TaggedWirePacketMiddleFields
+import Hierarchy.ProbeFixedWidePacketBody
+import Hierarchy.TaggedWirePacketMiddleFields
 
 namespace OAI
 /-! # Both original strip templates publish their concrete intermediate role records -/

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.conductivity.branching.ParentComplementPartition
-import analysis.conductivity.branching.ChildComplementPartition
+import Analysis.Conductivity.Branching.ParentComplementPartition
+import Analysis.Conductivity.Branching.ChildComplementPartition
 
 namespace OAI
 

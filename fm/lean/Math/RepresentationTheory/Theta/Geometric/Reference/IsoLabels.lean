@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.rational.ReferenceMatrices
-import representation_theory.theta.geometric.intrinsic.IsoKernelComparison
-import representation_theory.theta.geometric.BaseChangeCancellation
+import RepresentationTheory.Theta.Geometric.Rational.ReferenceMatrices
+import RepresentationTheory.Theta.Geometric.Intrinsic.IsoKernelComparison
+import RepresentationTheory.Theta.Geometric.BaseChangeCancellation
 
 /-! # Iso Labels -/
 

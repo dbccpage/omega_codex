@@ -1,4 +1,4 @@
-import hierarchy.DescentPackedMatchInstalled
+import Hierarchy.DescentPackedMatchInstalled
 
 namespace OAI
 /-! # Later original selector words survive every native matching pass -/

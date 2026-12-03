@@ -1,8 +1,8 @@
 import Mathlib
-import probability.critical_percolation.gluing.MoveExit
-import probability.critical_percolation.gluing.StripMoves
-import probability.critical_percolation.graph_geometry.StripContinuity
-import probability.critical_percolation.graph_geometry.StripLinear
+import Probability.CriticalPercolation.Gluing.MoveExit
+import Probability.CriticalPercolation.Gluing.StripMoves
+import Probability.CriticalPercolation.GraphGeometry.StripContinuity
+import Probability.CriticalPercolation.GraphGeometry.StripLinear
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import topology.coarse_assembly.BinaryCycle
-import topology.coarse_assembly.CharacterExtension
-import topology.coarse_assembly.ProjectionSwap
-import topology.coarse_assembly.UniformCycleNormalization
+import Topology.CoarseAssembly.BinaryCycle
+import Topology.CoarseAssembly.CharacterExtension
+import Topology.CoarseAssembly.ProjectionSwap
+import Topology.CoarseAssembly.UniformCycleNormalization
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.complex_points.analytic.SmoothSchemeManifold
-import algebraic_geometry.complex_points.analytic.PolynomialEvaluation
+import AlgebraicGeometry.ComplexPoints.Analytic.SmoothSchemeManifold
+import AlgebraicGeometry.ComplexPoints.Analytic.PolynomialEvaluation
 
 /-! # Polynomial Regular Chart -/
 

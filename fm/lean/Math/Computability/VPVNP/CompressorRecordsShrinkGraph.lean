@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorRecordsShrinkScan
-import computability.vpvnp.CompressorRecordsShrinkWords
+import Computability.VPVNP.CompressorRecordsShrinkScan
+import Computability.VPVNP.CompressorRecordsShrinkWords
 
 /-!
 # Placement columns on the typed shrinking graph

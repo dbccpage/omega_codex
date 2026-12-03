@@ -1,5 +1,5 @@
 import Mathlib.RingTheory.RootsOfUnity.Complex
-import analysis.laughlin.spin.Mixing
+import Analysis.Laughlin.Spin.Mixing
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import probability.invariant_ising.arrays.NSpinTensorCascade
-import probability.invariant_ising.core.FiniteGaussianVariance
+import Probability.InvariantIsing.Arrays.NSpinTensorCascade
+import Probability.InvariantIsing.Core.FiniteGaussianVariance
 
 namespace OAI
 

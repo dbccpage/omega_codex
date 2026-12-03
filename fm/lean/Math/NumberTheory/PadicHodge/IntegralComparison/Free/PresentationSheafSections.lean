@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.free.PresentationSections
-import number_theory.padic_hodge.integral_comparison.free.YonedaSliceSections
+import NumberTheory.PadicHodge.IntegralComparison.Free.PresentationSections
+import NumberTheory.PadicHodge.IntegralComparison.Free.YonedaSliceSections
 
 /-! # Presentation Sheaf Sections -/
 

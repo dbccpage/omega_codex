@@ -1,4 +1,4 @@
-import number_theory.two_point_correlations.ModFiveAbelContinuation
+import NumberTheory.TwoPointCorrelations.ModFiveAbelContinuation
 
 namespace OAI
 

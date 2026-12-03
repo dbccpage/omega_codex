@@ -1,7 +1,7 @@
-import number_theory.ostmann.arithmetic.MovingReducedPair
-import number_theory.ostmann.arithmetic.MovingReducedModulus
-import number_theory.ostmann.arithmetic.MovingSupportedOuterFactor
-import number_theory.ostmann.arithmetic.GuardedRegularCRT
+import NumberTheory.Ostmann.Arithmetic.MovingReducedPair
+import NumberTheory.Ostmann.Arithmetic.MovingReducedModulus
+import NumberTheory.Ostmann.Arithmetic.MovingSupportedOuterFactor
+import NumberTheory.Ostmann.Arithmetic.GuardedRegularCRT
 
 namespace OAI
 

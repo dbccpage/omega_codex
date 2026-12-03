@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.trees.SourcePhysicalGoodPath
+import Analysis.LipschitzHilbert.Trees.SourcePhysicalGoodPath
 
 namespace OAI
 

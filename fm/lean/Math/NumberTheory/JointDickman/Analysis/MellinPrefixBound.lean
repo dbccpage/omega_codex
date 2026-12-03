@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.analysis.MellinAngularEnergy
-import number_theory.joint_dickman.amplification.ComplexPartialSummation
-import number_theory.joint_dickman.analysis.DirichletGrowth
+import NumberTheory.JointDickman.Analysis.MellinAngularEnergy
+import NumberTheory.JointDickman.Amplification.ComplexPartialSummation
+import NumberTheory.JointDickman.Analysis.DirichletGrowth
 
 namespace OAI
 

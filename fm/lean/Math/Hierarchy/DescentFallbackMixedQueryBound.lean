@@ -1,5 +1,5 @@
-import hierarchy.DescentFallbackRelayBounds
-import hierarchy.DescentPublicTapQueryBound
+import Hierarchy.DescentFallbackRelayBounds
+import Hierarchy.DescentPublicTapQueryBound
 
 namespace OAI
 /-! # Bound the public fallback-tree query before the signed lookup -/

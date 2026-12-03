@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.AllShortMoments
+import NumberTheory.CubicMoment.Estimates.AllShortMoments
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import analysis.calculus.coefficients.Cofactor
-import analysis.calculus.coefficients.Lattice
+import Analysis.Calculus.Coefficients.Cofactor
+import Analysis.Calculus.Coefficients.Lattice
 
 open Set Filter Module Metric InnerProductSpace
 open scoped Topology ContDiff Matrix.Norms.Elementwise ComplexOrder

@@ -1,5 +1,5 @@
-import analysis.pde.schauder.calculus.boundary.EvenExtension
-import analysis.normed.function.holder.banach.Construct
+import Analysis.PDE.Schauder.Calculus.Boundary.EvenExtension
+import Analysis.Normed.Function.Holder.Banach.Construct
 
 /-! A compactly supported halfspace Hölder datum has a global extension with an
 explicit norm bound. The exponent and the Hölder constant are preserved. -/

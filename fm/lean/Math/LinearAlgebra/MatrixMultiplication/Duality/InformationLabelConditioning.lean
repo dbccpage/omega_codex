@@ -1,5 +1,5 @@
-import linear_algebra.matrix_multiplication.entropy.IndependentConditioning
-import linear_algebra.matrix_multiplication.duality.Information
+import LinearAlgebra.MatrixMultiplication.Entropy.IndependentConditioning
+import LinearAlgebra.MatrixMultiplication.Duality.Information
 
 namespace OAI
 

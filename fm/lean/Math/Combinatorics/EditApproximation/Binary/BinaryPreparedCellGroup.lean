@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.binary.BinaryCellGroupKernel
-import combinatorics.edit_approximation.binary.BinaryPreparedUnskipped
+import Combinatorics.EditApproximation.Binary.BinaryCellGroupKernel
+import Combinatorics.EditApproximation.Binary.BinaryPreparedUnskipped
 
 namespace OAI
 

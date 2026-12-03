@@ -1,4 +1,4 @@
-import algebra.finitistic.bar.Splitting
+import Algebra.Finitistic.Bar.Splitting
 
 namespace OAI
 open scoped TensorProduct

@@ -1,5 +1,5 @@
-import computability.border_vnp.CrossingNetwork
-import computability.border_vnp.CrossingSelectorProfile
+import Computability.BorderVNP.CrossingNetwork
+import Computability.BorderVNP.CrossingSelectorProfile
 
 /-!
 # The fixed profile network

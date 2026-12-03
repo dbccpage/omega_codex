@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.RealEndComplexification
+import GroupTheory.PolycyclicRecognition.Algebra.RealEndComplexification
 
 namespace OAI
 

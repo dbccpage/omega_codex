@@ -1,5 +1,5 @@
-import algebraic_geometry.cartier_sections.FieldTopology
-import algebraic_geometry.cartier_sections.FieldRetraction
+import AlgebraicGeometry.CartierSections.FieldTopology
+import AlgebraicGeometry.CartierSections.FieldRetraction
 
 namespace OAI
 

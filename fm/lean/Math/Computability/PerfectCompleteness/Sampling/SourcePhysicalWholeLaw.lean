@@ -1,6 +1,6 @@
-import computability.perfect_completeness.repetition.CleanPhysicalReplayLaw
-import computability.perfect_completeness.sampling.RationalFiniteLawLemmas
-import computability.perfect_completeness.sampling.SourceChildKernelMarginalLemmas
+import Computability.PerfectCompleteness.Repetition.CleanPhysicalReplayLaw
+import Computability.PerfectCompleteness.Sampling.RationalFiniteLawLemmas
+import Computability.PerfectCompleteness.Sampling.SourceChildKernelMarginalLemmas
 
 namespace OAI
 

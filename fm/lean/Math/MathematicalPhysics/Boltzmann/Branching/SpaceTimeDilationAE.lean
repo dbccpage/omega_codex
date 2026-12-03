@@ -1,5 +1,5 @@
-import mathematical_physics.boltzmann.jets.SpatialDilationAE
-import mathematical_physics.boltzmann.branching.WeightedNetLoss
+import MathematicalPhysics.Boltzmann.Jets.SpatialDilationAE
+import MathematicalPhysics.Boltzmann.Branching.WeightedNetLoss
 
 namespace OAI
 

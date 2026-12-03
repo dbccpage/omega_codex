@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.DyadicCount
-import number_theory.dirichlet_l.energy.Profiles
-import number_theory.dirichlet_l.moments.SmoothedWindowEnergy
+import NumberTheory.DirichletL.Moments.DyadicCount
+import NumberTheory.DirichletL.Energy.Profiles
+import NumberTheory.DirichletL.Moments.SmoothedWindowEnergy
 
 namespace OAI
 

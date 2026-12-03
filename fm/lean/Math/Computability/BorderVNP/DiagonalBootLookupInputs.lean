@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalSourceBootLookup
-import computability.border_vnp.DiagonalTallySignedHeaderRoom
+import Computability.BorderVNP.DiagonalSourceBootLookup
+import Computability.BorderVNP.DiagonalTallySignedHeaderRoom
 
 /-! # The writer and boot evidence for a recovered ownership lookup -/
 

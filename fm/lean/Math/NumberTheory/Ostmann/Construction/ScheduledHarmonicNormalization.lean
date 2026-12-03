@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.ScheduledBulkMatchingCount
-import number_theory.ostmann.construction.BadMatchingHarmonicBudget
+import NumberTheory.Ostmann.Construction.ScheduledBulkMatchingCount
+import NumberTheory.Ostmann.Construction.BadMatchingHarmonicBudget
 
 namespace OAI
 

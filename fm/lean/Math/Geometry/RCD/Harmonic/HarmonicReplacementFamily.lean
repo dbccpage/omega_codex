@@ -1,5 +1,5 @@
-import geometry.rcd.harmonic.AnnularHarmonicReplacement
-import geometry.rcd.metric.MeasuredAnnularMass
+import Geometry.RCD.Harmonic.AnnularHarmonicReplacement
+import Geometry.RCD.Metric.MeasuredAnnularMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralRegularState
-import mathematical_physics.defocusing_nls.spectrum.SpectralFiniteUniqueness
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralRegularState
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralFiniteUniqueness
 
 namespace OAI
 

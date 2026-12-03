@@ -1,6 +1,6 @@
-import analysis.irrational_rotation.model.Hyperfinite
-import analysis.irrational_rotation.analysis.GeneratedVonNeumann
-import analysis.irrational_rotation.analysis.VonNeumannStrongClosure
+import Analysis.IrrationalRotation.Model.Hyperfinite
+import Analysis.IrrationalRotation.Analysis.GeneratedVonNeumann
+import Analysis.IrrationalRotation.Analysis.VonNeumannStrongClosure
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.PairSimulationMapHandlerImage
-import computability.vpvnp.PairSimulationMapWrittenCall
+import Computability.VPVNP.PairSimulationMapHandlerImage
+import Computability.VPVNP.PairSimulationMapWrittenCall
 
 /-!
 # Executing the selected grid and party handler

@@ -1,5 +1,5 @@
-import computability.vpvnp.LiveOutsidePreparedPair
-import computability.vpvnp.LiveOutsideGroupTraces
+import Computability.VPVNP.LiveOutsidePreparedPair
+import Computability.VPVNP.LiveOutsideGroupTraces
 
 /-!
 # Charging the prepared first-half branch at the actual native cap

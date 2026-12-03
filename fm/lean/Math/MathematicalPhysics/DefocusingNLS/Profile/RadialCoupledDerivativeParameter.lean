@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.profile.RadialCoupledParameterLimit
-import mathematical_physics.defocusing_nls.profile.RadialAverageUniform
-import mathematical_physics.defocusing_nls.profile.RadialPressurePrimitive
+import MathematicalPhysics.DefocusingNLS.Profile.RadialCoupledParameterLimit
+import MathematicalPhysics.DefocusingNLS.Profile.RadialAverageUniform
+import MathematicalPhysics.DefocusingNLS.Profile.RadialPressurePrimitive
 
 namespace OAI
 

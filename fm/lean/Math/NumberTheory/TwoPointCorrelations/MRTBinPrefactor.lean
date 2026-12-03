@@ -1,6 +1,6 @@
-import number_theory.two_point_correlations.MRTResolution
-import number_theory.two_point_correlations.MRTBandPowerSaving
-import number_theory.two_point_correlations.MRTBinMomentSum
+import NumberTheory.TwoPointCorrelations.MRTResolution
+import NumberTheory.TwoPointCorrelations.MRTBandPowerSaving
+import NumberTheory.TwoPointCorrelations.MRTBinMomentSum
 
 namespace OAI
 

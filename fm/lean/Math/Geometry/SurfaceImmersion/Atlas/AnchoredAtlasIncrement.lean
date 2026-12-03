@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.SelectedGridGeometry
-import geometry.surface_immersion.atlas.GridGeometricIncrement
+import Geometry.SurfaceImmersion.Atlas.SelectedGridGeometry
+import Geometry.SurfaceImmersion.Atlas.GridGeometricIncrement
 
 namespace OAI
 

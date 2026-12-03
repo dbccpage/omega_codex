@@ -1,9 +1,9 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.SubexpMainLayoutProgram
-import algorithms.subexponential_sat.SubexpMainPackingCanonical
-import algorithms.subexponential_sat.SubexpMainLocalBasis
-import algorithms.subexponential_sat.SubexpMainCoefficientsSelected
-import algorithms.subexponential_sat.BitProgramSpace
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SubexpMainLayoutProgram
+import Algorithms.SubexponentialSAT.SubexpMainPackingCanonical
+import Algorithms.SubexponentialSAT.SubexpMainLocalBasis
+import Algorithms.SubexponentialSAT.SubexpMainCoefficientsSelected
+import Algorithms.SubexponentialSAT.BitProgramSpace
 
 namespace OAI.Algorithms
 

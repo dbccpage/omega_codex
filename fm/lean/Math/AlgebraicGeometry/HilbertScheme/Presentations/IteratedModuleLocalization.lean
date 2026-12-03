@@ -1,4 +1,4 @@
-import algebraic_geometry.hilbert_scheme.presentations.IteratedModuleFractions
+import AlgebraicGeometry.HilbertScheme.Presentations.IteratedModuleFractions
 
 /-! # Iterated Module Localization -/
 

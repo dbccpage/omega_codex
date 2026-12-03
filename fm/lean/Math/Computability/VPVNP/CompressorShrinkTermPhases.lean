@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkTermSelection
-import computability.vpvnp.CompressorShrinkDemandFrame
+import Computability.VPVNP.CompressorShrinkTermSelection
+import Computability.VPVNP.CompressorShrinkDemandFrame
 
 /-!
 # The consecutive demand-gather and term-selection segments

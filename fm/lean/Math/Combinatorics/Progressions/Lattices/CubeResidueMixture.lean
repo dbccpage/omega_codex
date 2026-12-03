@@ -1,5 +1,5 @@
-import combinatorics.progressions.probability.RawWeightCellMixture
-import combinatorics.progressions.probability.RefinedSliceLaws
+import Combinatorics.Progressions.Probability.RawWeightCellMixture
+import Combinatorics.Progressions.Probability.RefinedSliceLaws
 
 namespace OAI
 

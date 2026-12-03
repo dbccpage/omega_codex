@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCombinedRole
-import hierarchy.DescentSIMDLookup
+import Hierarchy.DescentTerminalCombinedRole
+import Hierarchy.DescentSIMDLookup
 
 namespace OAI
 /-! # Six packed numerical columns of the combined role writer, in original group and node order -/

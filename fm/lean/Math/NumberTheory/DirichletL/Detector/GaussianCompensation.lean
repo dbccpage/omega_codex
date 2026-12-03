@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.detector.GaussianPhysicalTuple
-import number_theory.dirichlet_l.detector.PhysicalNorms
+import NumberTheory.DirichletL.Detector.GaussianPhysicalTuple
+import NumberTheory.DirichletL.Detector.PhysicalNorms
 
 namespace OAI
 

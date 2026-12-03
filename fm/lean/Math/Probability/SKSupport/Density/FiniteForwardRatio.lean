@@ -1,7 +1,7 @@
 import Mathlib
-import probability.sk_support.backward.GaussianBackwardShapes
-import probability.sk_support.density.Certificate
-import probability.sk_support.density.RatioComparison
+import Probability.SKSupport.Backward.GaussianBackwardShapes
+import Probability.SKSupport.Density.Certificate
+import Probability.SKSupport.Density.RatioComparison
 
 namespace OAI
 

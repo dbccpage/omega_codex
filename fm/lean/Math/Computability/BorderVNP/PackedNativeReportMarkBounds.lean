@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedSeedLiteralReportRoom
-import computability.border_vnp.DiagonalCanonicalReportDirectory
+import Computability.BorderVNP.PackedSeedLiteralReportRoom
+import Computability.BorderVNP.DiagonalCanonicalReportDirectory
 
 /-! # Actual parameter and exponent indices on every original report sidecar -/
 

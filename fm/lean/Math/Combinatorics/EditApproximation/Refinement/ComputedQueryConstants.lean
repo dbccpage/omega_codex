@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedQueryMemo
-import combinatorics.edit_approximation.refinement.ComputedPreparedWords
-import combinatorics.edit_approximation.refinement.ComputedQueryBudgetAlgebra
+import Combinatorics.EditApproximation.Refinement.ComputedQueryMemo
+import Combinatorics.EditApproximation.Refinement.ComputedPreparedWords
+import Combinatorics.EditApproximation.Refinement.ComputedQueryBudgetAlgebra
 
 namespace OAI
 

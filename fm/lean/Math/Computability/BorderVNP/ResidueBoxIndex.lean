@@ -1,4 +1,4 @@
-import computability.border_vnp.ResidueBox
+import Computability.BorderVNP.ResidueBox
 import Mathlib.Data.Fintype.BigOperators
 
 /-! # Finite indexing of the Laurent monomial tests in §10.2 -/

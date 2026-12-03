@@ -1,4 +1,4 @@
-import geometry.surface_immersion.correction.PolynomialModeResidual
+import Geometry.SurfaceImmersion.Correction.PolynomialModeResidual
 
 namespace OAI
 

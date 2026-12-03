@@ -1,4 +1,4 @@
-import geometry.nodal_sets.elliptic.UniformTaylor
+import Geometry.NodalSets.Elliptic.UniformTaylor
 
 namespace OAI
 

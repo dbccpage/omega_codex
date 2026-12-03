@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairBilinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.PairNaturality
-import algebraic_geometry.abelian_moduli.hilbert_construction.base.PointTranslations
-import algebraic_geometry.abelian_moduli.hilbert_construction.PointLineBundleTriviality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairBilinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.PairNaturality
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Base.PointTranslations
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.PointLineBundleTriviality
 
 /-! # Point Bundle -/
 

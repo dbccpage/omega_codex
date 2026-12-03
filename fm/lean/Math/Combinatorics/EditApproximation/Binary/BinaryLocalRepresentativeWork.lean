@@ -1,7 +1,7 @@
-import combinatorics.edit_approximation.binary.BinaryRefinementLists
-import combinatorics.edit_approximation.binary.BinaryLocalGuardWork
-import combinatorics.edit_approximation.binary.BinaryWideChildWork
-import combinatorics.edit_approximation.geometry.InitialInputBudget
+import Combinatorics.EditApproximation.Binary.BinaryRefinementLists
+import Combinatorics.EditApproximation.Binary.BinaryLocalGuardWork
+import Combinatorics.EditApproximation.Binary.BinaryWideChildWork
+import Combinatorics.EditApproximation.Geometry.InitialInputBudget
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import geometry.rcd.heat.LocalLogarithmGammaByValue
+import Geometry.RCD.Heat.LocalLogarithmGammaByValue
 
 namespace OAI
 

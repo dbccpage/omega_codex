@@ -1,5 +1,5 @@
-import algebraic_geometry.resolution.blowups.ChartFlatBaseChange
-import algebraic_geometry.resolution.blowups.etale.RefinementHelpers
+import AlgebraicGeometry.Resolution.Blowups.ChartFlatBaseChange
+import AlgebraicGeometry.Resolution.Blowups.Etale.RefinementHelpers
 
 /-! # Transform Regular Elements -/
 

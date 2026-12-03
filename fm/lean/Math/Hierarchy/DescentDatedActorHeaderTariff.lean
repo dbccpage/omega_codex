@@ -1,5 +1,5 @@
-import hierarchy.DescentPhysicalResetActors
-import hierarchy.DescentSharedBookTariff
+import Hierarchy.DescentPhysicalResetActors
+import Hierarchy.DescentSharedBookTariff
 
 namespace OAI
 /-! The scalar depth and common-book passes, three literal header pages,

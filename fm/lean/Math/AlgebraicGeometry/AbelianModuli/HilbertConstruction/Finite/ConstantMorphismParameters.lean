@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.finite.FamilyPowers
-import algebraic_geometry.abelian_moduli.hilbert_construction.constant.FamilyMorphismLabels
-import algebraic_geometry.abelian_moduli.hilbert_construction.geometric.MorphismFunctor
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Finite.FamilyPowers
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Constant.FamilyMorphismLabels
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Geometric.MorphismFunctor
 
 /-! # Constant Morphism Parameters -/
 

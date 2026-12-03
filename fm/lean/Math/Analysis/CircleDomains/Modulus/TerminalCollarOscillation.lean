@@ -1,5 +1,5 @@
-import analysis.circle_domains.topology.TerminalBoundaryLimits
-import analysis.circle_domains.selection.RoundHoleOffsets
+import Analysis.CircleDomains.Topology.TerminalBoundaryLimits
+import Analysis.CircleDomains.Selection.RoundHoleOffsets
 import Mathlib.Topology.Order.Compact
 
 namespace OAI

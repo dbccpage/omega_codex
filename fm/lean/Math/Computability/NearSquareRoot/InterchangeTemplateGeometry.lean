@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeAtlasVerifier
-import computability.near_square_root.InterchangeMinorVerifier
-import computability.near_square_root.InterchangeFlatAtlasMask
+import Computability.NearSquareRoot.InterchangeAtlasVerifier
+import Computability.NearSquareRoot.InterchangeMinorVerifier
+import Computability.NearSquareRoot.InterchangeFlatAtlasMask
 
 /-! # Numbering the labels and rectangle keys of a finite template
 

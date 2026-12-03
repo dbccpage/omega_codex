@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTBinPrefactor
+import NumberTheory.TwoPoint.ShortIntervals.MRTBinPrefactor
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.FactorExtensionTopology
-import group_theory.polycyclic_recognition.lattices.IntegralLatticePowerIndex
+import GroupTheory.PolycyclicRecognition.Algebra.FactorExtensionTopology
+import GroupTheory.PolycyclicRecognition.Lattices.IntegralLatticePowerIndex
 
 namespace OAI
 

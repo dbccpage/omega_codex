@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.cech.GlobalAugmentationExactness
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cech.GlobalAugmentationExactness
 
 /-! # Degree Zero -/
 

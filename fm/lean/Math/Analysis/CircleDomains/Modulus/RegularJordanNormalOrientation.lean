@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.RegularJordanNormalSides
+import Analysis.CircleDomains.Modulus.RegularJordanNormalSides
 
 namespace OAI
 

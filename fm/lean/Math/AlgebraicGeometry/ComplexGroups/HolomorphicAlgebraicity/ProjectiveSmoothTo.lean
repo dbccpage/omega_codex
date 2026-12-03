@@ -1,5 +1,5 @@
-import algebraic_geometry.foundations.scheme.ProjectiveChart
-import algebraic_geometry.foundations.scheme.SmoothProjectiveDecomposition
+import AlgebraicGeometry.Foundations.Scheme.ProjectiveChart
+import AlgebraicGeometry.Foundations.Scheme.SmoothProjectiveDecomposition
 
 /-! # Projective Smooth To -/
 

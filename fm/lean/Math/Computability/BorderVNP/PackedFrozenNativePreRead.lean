@@ -1,7 +1,7 @@
-import computability.border_vnp.PackedFrozenPrepRoom
-import computability.border_vnp.PackedFrozenPrepHeader
-import computability.border_vnp.PackedFrozenSelectedPreRead
-import computability.border_vnp.PackedSelectedPrivateFieldRows
+import Computability.BorderVNP.PackedFrozenPrepRoom
+import Computability.BorderVNP.PackedFrozenPrepHeader
+import Computability.BorderVNP.PackedFrozenSelectedPreRead
+import Computability.BorderVNP.PackedSelectedPrivateFieldRows
 
 /-! # The complete prepared history on the machine's original grouped port numbering
 

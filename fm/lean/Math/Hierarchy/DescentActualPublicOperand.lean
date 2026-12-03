@@ -1,7 +1,7 @@
-import hierarchy.DescentDatedOriginalIncoming
-import hierarchy.DescentOrdinaryRawEmittedOperand
-import hierarchy.DescentReachedTransportPublic
-import hierarchy.DescentDatedSignedCapacity
+import Hierarchy.DescentDatedOriginalIncoming
+import Hierarchy.DescentOrdinaryRawEmittedOperand
+import Hierarchy.DescentReachedTransportPublic
+import Hierarchy.DescentDatedSignedCapacity
 
 namespace OAI
 /-! The native public argument after the two original quotients and naming. -/

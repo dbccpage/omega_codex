@@ -1,5 +1,5 @@
-import algebraic_geometry.comparison.betti.ProductCoordinateHigherElimination
-import algebraic_geometry.comparison.betti.coordinate.ContractionVanishing
+import AlgebraicGeometry.Comparison.Betti.ProductCoordinateHigherElimination
+import AlgebraicGeometry.Comparison.Betti.Coordinate.ContractionVanishing
 
 /-! # Product Higher Dolbeault -/
 

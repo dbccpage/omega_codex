@@ -1,5 +1,5 @@
-import hierarchy.ProtocolRAMCalendarSegments
-import hierarchy.ProtocolRAMCalendarModeLaw
+import Hierarchy.ProtocolRAMCalendarSegments
+import Hierarchy.ProtocolRAMCalendarModeLaw
 
 namespace OAI
 /-! # Authentic mode archives on the actual interval and reserve chronology -/

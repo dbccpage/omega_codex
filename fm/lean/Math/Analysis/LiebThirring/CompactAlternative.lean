@@ -1,4 +1,4 @@
-import analysis.lieb_thirring.PotentialCompactness
+import Analysis.LiebThirring.PotentialCompactness
 
 namespace OAI
 

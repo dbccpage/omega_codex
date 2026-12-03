@@ -4,9 +4,9 @@ Derived from AINTLIB:
 The upstream AINTLIB repository is licensed under Apache 2.0.
 This file has been modified.
 -/
-import algebraic_geometry.sheaf_cohomology.projective.Evaluation
-import algebraic_geometry.sheaf_cohomology.projective.RestrictionUnit
-import algebraic_geometry.sheaf_cohomology.projective.AffineRankOne
+import AlgebraicGeometry.SheafCohomology.Projective.Evaluation
+import AlgebraicGeometry.SheafCohomology.Projective.RestrictionUnit
+import AlgebraicGeometry.SheafCohomology.Projective.AffineRankOne
 
 /-! # Section Identities -/
 

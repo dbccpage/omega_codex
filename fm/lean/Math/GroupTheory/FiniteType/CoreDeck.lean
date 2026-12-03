@@ -1,5 +1,5 @@
 import Mathlib
-import group_theory.finite_type.SingularAction
+import GroupTheory.FiniteType.SingularAction
 
 namespace OAI
 

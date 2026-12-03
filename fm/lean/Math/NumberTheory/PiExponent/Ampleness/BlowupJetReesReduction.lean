@@ -1,5 +1,5 @@
-import number_theory.pi_exponent.ampleness.FiniteReesComparison
-import number_theory.pi_exponent.ampleness.GlobalBlowupJetSurjectivity
+import NumberTheory.PiExponent.Ampleness.FiniteReesComparison
+import NumberTheory.PiExponent.Ampleness.GlobalBlowupJetSurjectivity
 
 namespace OAI
 

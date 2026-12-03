@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.ParityPermutations
-import number_theory.ostmann.characters.TemplateGraphFibers
+import NumberTheory.Ostmann.Characters.ParityPermutations
+import NumberTheory.Ostmann.Characters.TemplateGraphFibers
 
 namespace OAI
 

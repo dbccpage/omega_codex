@@ -1,7 +1,7 @@
 import Mathlib
-import combinatorics.sharp_ramsey.entropy.LargeCard
-import combinatorics.ramsey_five.geometry.ScorePairCapturedNormalized
-import combinatorics.ramsey_five.entropy.HighMomentBudget
+import Combinatorics.SharpRamsey.Entropy.LargeCard
+import Combinatorics.RamseyFive.Geometry.ScorePairCapturedNormalized
+import Combinatorics.RamseyFive.Entropy.HighMomentBudget
 
 namespace OAI
 

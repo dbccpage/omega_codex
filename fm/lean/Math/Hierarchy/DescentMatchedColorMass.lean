@@ -1,6 +1,6 @@
-import hierarchy.DescentMatchedCost
-import hierarchy.DescentMatchedSlabs
-import hierarchy.DescentOccurrenceColors
+import Hierarchy.DescentMatchedCost
+import Hierarchy.DescentMatchedSlabs
+import Hierarchy.DescentOccurrenceColors
 
 namespace OAI
 /-! # Coloring the ordered old occurrence streams retains the required actual pairs -/

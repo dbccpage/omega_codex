@@ -1,7 +1,7 @@
 import Mathlib
-import computability.quantum_factoring.BooleanFold
-import computability.quantum_factoring.SplitCandidate
-import computability.quantum_factoring.BoundedStack
+import Computability.QuantumFactoring.BooleanFold
+import Computability.QuantumFactoring.SplitCandidate
+import Computability.QuantumFactoring.BoundedStack
 
 namespace OAI
 

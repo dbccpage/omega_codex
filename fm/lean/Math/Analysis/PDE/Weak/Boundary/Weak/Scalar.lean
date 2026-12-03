@@ -1,4 +1,4 @@
-import analysis.pde.weak.boundary.weak.NormalComponents
+import Analysis.PDE.Weak.Boundary.Weak.NormalComponents
 
 /-! Scalar L² distributional algebra used in recovering the normal
 second derivative from the divergence-form equation. -/

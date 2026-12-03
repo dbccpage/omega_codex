@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.MovingIndexedProbability
-import number_theory.ostmann.arithmetic.MovingLineIntegration
+import NumberTheory.Ostmann.Arithmetic.MovingIndexedProbability
+import NumberTheory.Ostmann.Arithmetic.MovingLineIntegration
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.ForceLegBound
-import hierarchy.ForceSelection
-import hierarchy.ForceCutRank
+import Hierarchy.ForceLegBound
+import Hierarchy.ForceSelection
+import Hierarchy.ForceCutRank
 
 namespace OAI
 /-! # Approximate forces and simultaneous rank bounds on an actual summand -/

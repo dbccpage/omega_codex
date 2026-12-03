@@ -1,4 +1,4 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.FiberwiseVanishing
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.FiberwiseVanishing
 
 /-! # Cartesian Vanishing Reflection -/
 

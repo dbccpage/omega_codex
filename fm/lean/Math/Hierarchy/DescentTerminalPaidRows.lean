@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalCandidateType
-import hierarchy.DescentTerminalTraceSum
+import Hierarchy.DescentTerminalCandidateType
+import Hierarchy.DescentTerminalTraceSum
 
 namespace OAI
 /-! # A finite pool for actual active terminal bits across all graph branches -/

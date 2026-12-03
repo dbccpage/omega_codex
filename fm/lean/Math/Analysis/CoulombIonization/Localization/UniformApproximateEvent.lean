@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.fermionic.ApproximateEventTilt
-import analysis.coulomb_ionization.localization.UniformEventGraph
-import analysis.coulomb_ionization.form_domain.UniformFormResidual
+import Analysis.CoulombIonization.Fermionic.ApproximateEventTilt
+import Analysis.CoulombIonization.Localization.UniformEventGraph
+import Analysis.CoulombIonization.FormDomain.UniformFormResidual
 
 namespace OAI
 

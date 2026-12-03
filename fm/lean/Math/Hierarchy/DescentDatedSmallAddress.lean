@@ -1,5 +1,5 @@
-import hierarchy.DescentDatedLocalScale
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentDatedLocalScale
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 namespace Hierarchy.DescentDatedAddressBook.SmallAt

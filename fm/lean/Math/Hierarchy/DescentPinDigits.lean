@@ -1,5 +1,5 @@
-import hierarchy.DescentResetDigits
-import hierarchy.DescentExteriorCoordinates
+import Hierarchy.DescentResetDigits
+import Hierarchy.DescentExteriorCoordinates
 
 namespace OAI
 /-! # Exact binary places of the physical group and port row -/

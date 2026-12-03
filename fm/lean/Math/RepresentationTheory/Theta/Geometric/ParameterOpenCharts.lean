@@ -1,5 +1,5 @@
-import representation_theory.theta.geometric.ParameterBaseChange
-import representation_theory.theta.geometric.CommutingOpenMaps
+import RepresentationTheory.Theta.Geometric.ParameterBaseChange
+import RepresentationTheory.Theta.Geometric.CommutingOpenMaps
 
 /-! # Parameter Open Charts -/
 

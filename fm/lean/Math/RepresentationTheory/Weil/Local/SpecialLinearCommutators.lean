@@ -1,4 +1,4 @@
-import representation_theory.weil.local.LinearOscillatorHom
+import RepresentationTheory.Weil.Local.LinearOscillatorHom
 import Mathlib.LinearAlgebra.Matrix.Permutation
 
 /-! # Special Linear Commutators -/

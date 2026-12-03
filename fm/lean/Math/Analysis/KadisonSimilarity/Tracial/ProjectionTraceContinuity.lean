@@ -1,5 +1,5 @@
-import analysis.kadison_similarity.representation.CountableProjectionJoin
-import analysis.kadison_similarity.representation.MonotoneProjectionLimits
+import Analysis.KadisonSimilarity.Representation.CountableProjectionJoin
+import Analysis.KadisonSimilarity.Representation.MonotoneProjectionLimits
 
 namespace OAI
 

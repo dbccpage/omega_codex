@@ -1,7 +1,7 @@
-import hierarchy.DescentResetReceivedContactScale
-import hierarchy.DescentResetStemFunded
-import hierarchy.DescentResetEvidenceScale
-import hierarchy.DescentResetReceivedTariff
+import Hierarchy.DescentResetReceivedContactScale
+import Hierarchy.DescentResetStemFunded
+import Hierarchy.DescentResetEvidenceScale
+import Hierarchy.DescentResetReceivedTariff
 
 namespace OAI
 /-! All five sections of a genuine actor-to-trunk receipt use the same clipped

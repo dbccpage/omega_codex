@@ -1,6 +1,6 @@
-import number_theory.ostmann.zero_density.DensityDetectorDichotomy
-import number_theory.ostmann.zero_density.DensityFourierContour
-import number_theory.ostmann.zero_density.DensityKernelPacking
+import NumberTheory.Ostmann.ZeroDensity.DensityDetectorDichotomy
+import NumberTheory.Ostmann.ZeroDensity.DensityFourierContour
+import NumberTheory.Ostmann.ZeroDensity.DensityKernelPacking
 
 namespace OAI
 

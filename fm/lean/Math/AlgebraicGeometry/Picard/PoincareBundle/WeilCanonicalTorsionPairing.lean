@@ -1,6 +1,6 @@
-import algebraic_geometry.picard.poincare_bundle.WeilKernelPairingComparison
-import algebraic_geometry.picard.poincare_bundle.TorsionPairing
-import algebraic_geometry.picard.poincare_bundle.TorsionPairingApply
+import AlgebraicGeometry.Picard.PoincareBundle.WeilKernelPairingComparison
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionPairing
+import AlgebraicGeometry.Picard.PoincareBundle.TorsionPairingApply
 
 /-! # Weil Canonical Torsion Pairing -/
 

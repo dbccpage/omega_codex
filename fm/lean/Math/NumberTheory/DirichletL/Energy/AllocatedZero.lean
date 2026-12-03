@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.energy.AllocatedBound
-import number_theory.dirichlet_l.energy.AllocatedProfiles
-import number_theory.dirichlet_l.energy.Bands
+import NumberTheory.DirichletL.Energy.AllocatedBound
+import NumberTheory.DirichletL.Energy.AllocatedProfiles
+import NumberTheory.DirichletL.Energy.Bands
 
 namespace OAI
 

@@ -1,5 +1,5 @@
 import Mathlib
-import probability.ballisticity.estimates.ClassSelection
+import Probability.Ballisticity.Estimates.ClassSelection
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import combinatorics.honeycomb_chords.ClosedRows
-import combinatorics.honeycomb_chords.BoundarySystems
-import combinatorics.honeycomb_chords.BulkFusionEquation
+import Combinatorics.HoneycombChords.ClosedRows
+import Combinatorics.HoneycombChords.BoundarySystems
+import Combinatorics.HoneycombChords.BulkFusionEquation
 
 namespace OAI
 

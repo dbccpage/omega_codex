@@ -1,9 +1,9 @@
-import hierarchy.DescentDatedSortedOperandCharge
-import hierarchy.DescentDatedReadPipelineFee
-import hierarchy.DescentDatedNativeTicketWork
-import hierarchy.DescentOrdinaryDatedEntry
-import hierarchy.DescentFundedClipChoice
-import hierarchy.DescentSelectorWordScale
+import Hierarchy.DescentDatedSortedOperandCharge
+import Hierarchy.DescentDatedReadPipelineFee
+import Hierarchy.DescentDatedNativeTicketWork
+import Hierarchy.DescentOrdinaryDatedEntry
+import Hierarchy.DescentFundedClipChoice
+import Hierarchy.DescentSelectorWordScale
 
 namespace OAI
 /-! # Prices of the actual sorted origin and five ticket batches after the two immutable source retile passes -/

@@ -1,4 +1,4 @@
-import analysis.pde.concentration.GaussianJets
+import Analysis.PDE.Concentration.GaussianJets
 
 noncomputable section
 namespace OAI.Analysis.PDE.Concentration

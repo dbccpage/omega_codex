@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundExternalGenerators
+import SetTheory.PartitionPrinciple.Geometry.GroundExternalGenerators
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.CompressorShrinkSlotScheduledRuns
-import computability.vpvnp.CompressorFormulaFootprint
+import Computability.VPVNP.CompressorShrinkSlotScheduledRuns
+import Computability.VPVNP.CompressorFormulaFootprint
 
 /-!
 # Reads of the twenty-two shrinking slot planners

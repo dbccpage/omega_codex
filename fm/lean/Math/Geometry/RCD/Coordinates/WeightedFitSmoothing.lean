@@ -1,4 +1,4 @@
-import geometry.rcd.coordinates.AffineFitSmoothing
+import Geometry.RCD.Coordinates.AffineFitSmoothing
 
 namespace OAI
 

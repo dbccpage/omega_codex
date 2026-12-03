@@ -1,4 +1,4 @@
-import analysis.diamond_distortion.AMUC
+import Analysis.DiamondDistortion.AMUC
 
 namespace OAI
 

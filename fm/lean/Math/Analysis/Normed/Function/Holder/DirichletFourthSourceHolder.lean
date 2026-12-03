@@ -1,6 +1,6 @@
-import analysis.normed.function.holder.banach.Composition
-import analysis.normed.function.holder.banach.Operator
-import analysis.normed.function.holder.banach.Linear
+import Analysis.Normed.Function.Holder.Banach.Composition
+import Analysis.Normed.Function.Holder.Banach.Operator
+import Analysis.Normed.Function.Holder.Banach.Linear
 import Mathlib.Analysis.Calculus.ContDiff.Comp
 
 /-! Quantitative Hölder calculus for finite-jet expressions. Constants are chosen

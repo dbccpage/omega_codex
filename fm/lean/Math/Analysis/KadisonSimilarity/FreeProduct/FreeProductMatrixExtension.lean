@@ -1,4 +1,4 @@
-import analysis.kadison_similarity.tracial.TracialBaseGeometry
+import Analysis.KadisonSimilarity.Tracial.TracialBaseGeometry
 import Mathlib.LinearAlgebra.UnitaryGroup
 
 namespace OAI

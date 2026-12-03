@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.tensor.ExternalTensorHomKunneth
-import algebra.auslander_reiten.hom_complex.HomCochainNativeClass
-import algebra.auslander_reiten.homology.VectorCochainKunnethLiteral
+import Algebra.AuslanderReiten.Tensor.ExternalTensorHomKunneth
+import Algebra.AuslanderReiten.HomComplex.HomCochainNativeClass
+import Algebra.AuslanderReiten.Homology.VectorCochainKunnethLiteral
 
 namespace OAI
 

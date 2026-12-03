@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.row_completion.InitialDensity
+import NumberTheory.DirichletL.RowCompletion.InitialDensity
 
 namespace OAI
 

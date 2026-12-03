@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.RowReplication
+import Analysis.KadisonKastler.RowReplication
 
 namespace OAI
 

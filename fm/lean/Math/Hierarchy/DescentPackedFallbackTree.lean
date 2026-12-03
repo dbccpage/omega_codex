@@ -1,6 +1,6 @@
-import hierarchy.DescentPrivateTreeGeometry
-import hierarchy.DescentPackedPayloadBudget
-import hierarchy.ProtocolRAMGeneratedWrite
+import Hierarchy.DescentPrivateTreeGeometry
+import Hierarchy.DescentPackedPayloadBudget
+import Hierarchy.ProtocolRAMGeneratedWrite
 
 namespace OAI
 /-! # Compiling all local arrivals of one private reset root from a bounded word panel -/

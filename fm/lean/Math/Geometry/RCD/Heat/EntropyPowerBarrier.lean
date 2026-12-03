@@ -1,4 +1,4 @@
-import geometry.rcd.transport.EntropicDirectionalBound
+import Geometry.RCD.Transport.EntropicDirectionalBound
 
 namespace OAI
 

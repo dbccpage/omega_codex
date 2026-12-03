@@ -1,5 +1,5 @@
-import probability.spanning_forest.InnovationAdapted
-import probability.spanning_forest.BrownianFamilyPast
+import Probability.SpanningForest.InnovationAdapted
+import Probability.SpanningForest.BrownianFamilyPast
 
 namespace OAI
 

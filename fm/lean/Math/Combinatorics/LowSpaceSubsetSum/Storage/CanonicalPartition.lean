@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.representation.RepresentationSurvival
-import combinatorics.low_space_subset_sum.counting.SamplerExecution
+import Combinatorics.LowSpaceSubsetSum.Representation.RepresentationSurvival
+import Combinatorics.LowSpaceSubsetSum.Counting.SamplerExecution
 
 namespace OAI
 

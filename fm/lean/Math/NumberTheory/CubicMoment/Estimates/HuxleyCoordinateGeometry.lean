@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.HuxleyPhase
-import number_theory.cubic_gram.EuclideanDomain
+import NumberTheory.CubicMoment.Estimates.HuxleyPhase
+import NumberTheory.CubicGram.EuclideanDomain
 
 namespace OAI
 

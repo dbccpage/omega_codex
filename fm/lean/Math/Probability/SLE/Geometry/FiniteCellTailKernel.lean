@@ -1,5 +1,5 @@
-import probability.sle.gauge.PrescribedDiskTestKernel
-import probability.sle.gauge.PrescribedDiskConditional
+import Probability.SLE.Gauge.PrescribedDiskTestKernel
+import Probability.SLE.Gauge.PrescribedDiskConditional
 
 namespace OAI
 

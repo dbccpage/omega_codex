@@ -1,5 +1,5 @@
-import combinatorics.edit_approximation.refinement.StageComparisonBad
-import combinatorics.edit_approximation.refinement.PhysicalOnlineBand
+import Combinatorics.EditApproximation.Refinement.StageComparisonBad
+import Combinatorics.EditApproximation.Refinement.PhysicalOnlineBand
 
 namespace OAI
 

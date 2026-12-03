@@ -1,8 +1,8 @@
 import Mathlib
-import measure_theory.falconer.Model
-import measure_theory.falconer.recursion.Ledger
-import measure_theory.falconer_completion.angular.AngularHCongr
-import measure_theory.falconer_completion.graphs.GraphFixedAngularBudget
+import MeasureTheory.Falconer.Model
+import MeasureTheory.Falconer.Recursion.Ledger
+import MeasureTheory.FalconerCompletion.Angular.AngularHCongr
+import MeasureTheory.FalconerCompletion.Graphs.GraphFixedAngularBudget
 
 namespace OAI
 

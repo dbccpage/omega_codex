@@ -1,5 +1,5 @@
-import representation_theory.row_column.Dephasing
-import representation_theory.row_column.TensorFilter
+import RepresentationTheory.RowColumn.Dephasing
+import RepresentationTheory.RowColumn.TensorFilter
 
 namespace OAI
 

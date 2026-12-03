@@ -1,5 +1,5 @@
-import number_theory.ostmann.characters.TemplateInitialUnary
-import number_theory.ostmann.characters.TemplatePhaseReindex
+import NumberTheory.Ostmann.Characters.TemplateInitialUnary
+import NumberTheory.Ostmann.Characters.TemplatePhaseReindex
 
 namespace OAI
 

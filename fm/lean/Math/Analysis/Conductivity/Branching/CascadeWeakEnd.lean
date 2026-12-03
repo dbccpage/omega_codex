@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.conductivity.variational.CrossingEllipticity
-import analysis.conductivity.scalarization.CascadeConstitution
-import analysis.conductivity.flux.C1WeakDivergence
+import Analysis.Conductivity.Variational.CrossingEllipticity
+import Analysis.Conductivity.Scalarization.CascadeConstitution
+import Analysis.Conductivity.Flux.C1WeakDivergence
 
 namespace OAI
 

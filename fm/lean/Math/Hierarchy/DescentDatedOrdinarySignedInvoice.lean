@@ -1,8 +1,8 @@
-import hierarchy.DescentDatedSignedLimits
-import hierarchy.DescentDatedOrdinarySignedPhase
-import hierarchy.DescentSignedPrefixInvoice
-import hierarchy.DescentOrdinarySignedInvoice
-import hierarchy.DescentOrdinaryControlWork
+import Hierarchy.DescentDatedSignedLimits
+import Hierarchy.DescentDatedOrdinarySignedPhase
+import Hierarchy.DescentSignedPrefixInvoice
+import Hierarchy.DescentOrdinarySignedInvoice
+import Hierarchy.DescentOrdinaryControlWork
 
 namespace OAI
 /-! The fixed ordinary signed date is charged for the two actual traversals,

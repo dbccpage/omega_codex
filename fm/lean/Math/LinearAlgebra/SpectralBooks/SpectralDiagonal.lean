@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.site_tensor.TensorGrouping
-import linear_algebra.spectral_books.site_tensor.Nonzero
+import LinearAlgebra.SpectralBooks.SiteTensor.TensorGrouping
+import LinearAlgebra.SpectralBooks.SiteTensor.Nonzero
 
 /-! # The binary diagonal price on occupied sites
 

@@ -1,6 +1,6 @@
-import number_theory.joint_dickman.counting.CountingSampling
-import number_theory.joint_dickman.counting.CountingKernelBound
-import number_theory.joint_dickman.counting.CountingSlowMean
+import NumberTheory.JointDickman.Counting.CountingSampling
+import NumberTheory.JointDickman.Counting.CountingKernelBound
+import NumberTheory.JointDickman.Counting.CountingSlowMean
 
 namespace OAI
 

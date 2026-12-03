@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.estimates.FiniteUnitAverageL1
+import Analysis.LipschitzHilbert.Estimates.FiniteUnitAverageL1
 
 namespace OAI
 

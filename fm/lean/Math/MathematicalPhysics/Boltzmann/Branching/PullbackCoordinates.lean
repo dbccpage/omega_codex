@@ -1,4 +1,4 @@
-import mathematical_physics.boltzmann.branching.SubmersionNullPreimage
+import MathematicalPhysics.Boltzmann.Branching.SubmersionNullPreimage
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 import Mathlib.Topology.Separation.Regular
 

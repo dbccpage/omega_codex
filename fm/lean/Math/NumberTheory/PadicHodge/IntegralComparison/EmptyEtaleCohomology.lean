@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.Cohomology
-import number_theory.padic_hodge.integral_comparison.zero.ObjectExt
+import NumberTheory.PadicHodge.IntegralComparison.Cohomology
+import NumberTheory.PadicHodge.IntegralComparison.Zero.ObjectExt
 
 /-! # Empty Etale Cohomology -/
 

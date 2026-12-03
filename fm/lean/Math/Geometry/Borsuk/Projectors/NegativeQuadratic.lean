@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.borsuk.matrix_geometry.MatrixCompression
-import geometry.borsuk.sphere_geometry.HemisphereChart
+import Geometry.Borsuk.MatrixGeometry.MatrixCompression
+import Geometry.Borsuk.SphereGeometry.HemisphereChart
 
 namespace OAI
 

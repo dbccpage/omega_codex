@@ -1,4 +1,4 @@
-import probability.signed_sweeps.InvariantObstruction
+import Probability.SignedSweeps.InvariantObstruction
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.ParabolicRetractionAction
-import topology.artin_groups.coxeter.ArtinCoxeter
+import Topology.ArtinGroups.ParabolicIntersections.ParabolicRetractionAction
+import Topology.ArtinGroups.Coxeter.ArtinCoxeter
 
 namespace OAI
 

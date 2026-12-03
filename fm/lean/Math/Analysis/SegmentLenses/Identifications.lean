@@ -1,4 +1,4 @@
-import analysis.segment_lenses.Subspaces
+import Analysis.SegmentLenses.Subspaces
 
 namespace OAI
 

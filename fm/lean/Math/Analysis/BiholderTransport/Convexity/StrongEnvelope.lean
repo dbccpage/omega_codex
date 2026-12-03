@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.contact.MatchedSupports
-import analysis.biholder_transport.linear_algebra.OuterDisplacementJetBound
+import Analysis.BiholderTransport.Contact.MatchedSupports
+import Analysis.BiholderTransport.LinearAlgebra.OuterDisplacementJetBound
 
 namespace OAI
 

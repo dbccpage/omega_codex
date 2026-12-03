@@ -1,6 +1,6 @@
-import computability.border_vnp.ShortenPreparedChildren
-import computability.border_vnp.ShortenFramedPublicPlacement
-import computability.border_vnp.ShortenCatalogFixed
+import Computability.BorderVNP.ShortenPreparedChildren
+import Computability.BorderVNP.ShortenFramedPublicPlacement
+import Computability.BorderVNP.ShortenCatalogFixed
 
 /-!
 # The finite successor catalog of the sampled physical children

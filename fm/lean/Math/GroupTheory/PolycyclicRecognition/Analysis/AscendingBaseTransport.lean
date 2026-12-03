@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.AscendingBaseCoordinates
+import GroupTheory.PolycyclicRecognition.Algebra.AscendingBaseCoordinates
 import Mathlib.GroupTheory.Abelianization.Defs
 
 namespace OAI

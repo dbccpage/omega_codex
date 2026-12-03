@@ -1,6 +1,6 @@
-import representation_theory.weil.unitary_splitting.WeightedCayleyMultiplication
-import representation_theory.weil.unitary_splitting.GenericCentralizers
-import representation_theory.weil.unitary_splitting.GroupTopology
+import RepresentationTheory.Weil.UnitarySplitting.WeightedCayleyMultiplication
+import RepresentationTheory.Weil.UnitarySplitting.GenericCentralizers
+import RepresentationTheory.Weil.UnitarySplitting.GroupTopology
 
 /-! # Weighted -/
 

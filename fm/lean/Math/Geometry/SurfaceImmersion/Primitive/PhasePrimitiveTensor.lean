@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.LocalizedTensorPullbackBound
-import geometry.immersion.closed_surface.MetricCoordinates
+import Geometry.SurfaceImmersion.Geometry.LocalizedTensorPullbackBound
+import Geometry.Immersion.ClosedSurface.MetricCoordinates
 
 namespace OAI
 

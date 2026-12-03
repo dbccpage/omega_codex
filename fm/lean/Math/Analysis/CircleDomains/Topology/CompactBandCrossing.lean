@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.BandGraph
+import Analysis.CircleDomains.Selection.BandGraph
 import Mathlib.Topology.Connected.Basic
 
 namespace OAI

@@ -1,5 +1,5 @@
-import number_theory.two_point.short_intervals.MRTCorrectionParameters
-import number_theory.two_point.short_intervals.MRTShortSubdivision
+import NumberTheory.TwoPoint.ShortIntervals.MRTCorrectionParameters
+import NumberTheory.TwoPoint.ShortIntervals.MRTShortSubdivision
 
 namespace OAI
 

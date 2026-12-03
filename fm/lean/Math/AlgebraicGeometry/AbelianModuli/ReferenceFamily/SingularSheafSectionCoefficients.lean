@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.CoefficientSingularSheafNaturality
-import algebraic_geometry.abelian_moduli.reference_family.InjectiveSingularSheafSections
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.CoefficientSingularSheafNaturality
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.InjectiveSingularSheafSections
 
 /-! # Singular Sheaf Section Coefficients -/
 

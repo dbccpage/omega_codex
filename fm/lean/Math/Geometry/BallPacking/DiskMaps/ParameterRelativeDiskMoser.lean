@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.ball_packing.disk_maps.NormalizedRoundedBoxes
+import Geometry.BallPacking.DiskMaps.NormalizedRoundedBoxes
 
 namespace OAI
 

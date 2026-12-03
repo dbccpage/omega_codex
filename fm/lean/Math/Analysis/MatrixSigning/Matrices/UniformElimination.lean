@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.matrix_signing.matrices.RationalElimination
+import Analysis.MatrixSigning.Matrices.RationalElimination
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.packets.SourcePacketLongCell
-import analysis.lipschitz_hilbert.trees.SourceTreeCells
-import analysis.lipschitz_hilbert.trees.SourceWhitneyGluing
+import Analysis.LipschitzHilbert.Packets.SourcePacketLongCell
+import Analysis.LipschitzHilbert.Trees.SourceTreeCells
+import Analysis.LipschitzHilbert.Trees.SourceWhitneyGluing
 
 namespace OAI
 

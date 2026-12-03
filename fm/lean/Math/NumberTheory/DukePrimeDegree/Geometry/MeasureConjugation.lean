@@ -1,4 +1,4 @@
-import number_theory.duke_prime_degree.geometry.NormalizerKernelCovariance
+import NumberTheory.DukePrimeDegree.Geometry.NormalizerKernelCovariance
 
 namespace OAI
 

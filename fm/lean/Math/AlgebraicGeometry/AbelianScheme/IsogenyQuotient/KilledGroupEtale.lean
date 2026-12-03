@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.torsion_quotient.Power
-import algebraic_geometry.abelian_scheme.cartier_duality.CharacterTorsionFactor
+import AlgebraicGeometry.AbelianScheme.TorsionQuotient.Power
+import AlgebraicGeometry.AbelianScheme.CartierDuality.CharacterTorsionFactor
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! # Killed Group Etale -/

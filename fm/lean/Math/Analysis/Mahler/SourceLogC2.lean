@@ -1,5 +1,5 @@
-import analysis.mahler.HolomorphicLogC2
-import analysis.mahler.SourceRescaling
+import Analysis.Mahler.HolomorphicLogC2
+import Analysis.Mahler.SourceRescaling
 
 namespace OAI
 

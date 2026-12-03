@@ -1,4 +1,4 @@
-import hierarchy.ProtocolRAMCatalogueRowFields
+import Hierarchy.ProtocolRAMCatalogueRowFields
 
 namespace OAI
 /-! # Address and native instruction bounds for the common row serializer -/

@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.strip_mass.LastRow
-import combinatorics.strip_mass.PfaffianSupport
+import Combinatorics.StripMass.LastRow
+import Combinatorics.StripMass.PfaffianSupport
 
 namespace OAI
 

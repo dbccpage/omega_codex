@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.biholder_transport.geodesics.DoubleMountain
+import Analysis.BiholderTransport.Geodesics.DoubleMountain
 
 namespace OAI
 

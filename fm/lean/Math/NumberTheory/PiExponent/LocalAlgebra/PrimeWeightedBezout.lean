@@ -1,6 +1,6 @@
-import number_theory.pi_exponent.approximation.CoordinateSliceComparison
-import number_theory.pi_exponent.jets.PrimeNormalCotangent
-import number_theory.pi_exponent.local_algebra.WeightedBezoutBound
+import NumberTheory.PiExponent.Approximation.CoordinateSliceComparison
+import NumberTheory.PiExponent.Jets.PrimeNormalCotangent
+import NumberTheory.PiExponent.LocalAlgebra.WeightedBezoutBound
 
 namespace OAI
 

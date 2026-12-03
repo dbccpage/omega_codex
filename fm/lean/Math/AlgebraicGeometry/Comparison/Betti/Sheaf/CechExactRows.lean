@@ -1,4 +1,4 @@
-import algebraic_geometry.comparison.betti.sheaf.CechAugmentation
+import AlgebraicGeometry.Comparison.Betti.Sheaf.CechAugmentation
 import Mathlib.Algebra.Homology.ShortComplex.HomologicalComplex
 
 /-! # Cech Exact Rows -/

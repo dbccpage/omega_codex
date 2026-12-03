@@ -1,4 +1,4 @@
-import geometry.rcd.sobolev.QuadraticBochnerCutoffLimit
+import Geometry.RCD.Sobolev.QuadraticBochnerCutoffLimit
 
 namespace OAI
 

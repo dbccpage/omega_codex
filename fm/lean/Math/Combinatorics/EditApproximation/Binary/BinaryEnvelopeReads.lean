@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryActualBandOptimizer
-import combinatorics.edit_approximation.binary.BinaryReadComposition
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Binary.BinaryActualBandOptimizer
+import Combinatorics.EditApproximation.Binary.BinaryReadComposition
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

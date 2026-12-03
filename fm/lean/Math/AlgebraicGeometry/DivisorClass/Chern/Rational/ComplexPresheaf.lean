@@ -1,6 +1,6 @@
-import algebraic_geometry.divisor_class.chern.rational.ComplexCochains
-import algebraic_geometry.divisor_class.chern.ModuleSheafificationForget
-import algebraic_topology.de_rham.comparison.SingularPresheaf
+import AlgebraicGeometry.DivisorClass.Chern.Rational.ComplexCochains
+import AlgebraicGeometry.DivisorClass.Chern.ModuleSheafificationForget
+import AlgebraicTopology.DeRham.Comparison.SingularPresheaf
 
 /-! # Complex Presheaf -/
 

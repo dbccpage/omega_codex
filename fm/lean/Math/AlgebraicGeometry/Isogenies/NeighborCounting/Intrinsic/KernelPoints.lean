@@ -1,6 +1,6 @@
-import algebraic_geometry.isogenies.neighbor_counting.TupleKernelPoints
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsAction
-import algebraic_geometry.abelian_scheme.frobenius_kernel.CMPointsAt
+import AlgebraicGeometry.Isogenies.NeighborCounting.TupleKernelPoints
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsAction
+import AlgebraicGeometry.AbelianScheme.FrobeniusKernel.CMPointsAt
 
 /-! # Kernel Points -/
 

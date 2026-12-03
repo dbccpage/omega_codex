@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.degree_two.OpenEmbeddingExtension
-import algebraic_geometry.hodge_conjecture.degree_two.CompactPointNaturality
-import algebraic_topology.duality.poincare.ComplexManifoldTrace
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.OpenEmbeddingExtension
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.CompactPointNaturality
+import AlgebraicTopology.Duality.Poincare.ComplexManifoldTrace
 
 /-! # Nested Open Point Class -/
 

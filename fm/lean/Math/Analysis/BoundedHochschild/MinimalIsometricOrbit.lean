@@ -1,5 +1,5 @@
-import analysis.bounded_hochschild.WeakCompactFragment
-import analysis.bounded_hochschild.CompactInvariantSets
+import Analysis.BoundedHochschild.WeakCompactFragment
+import Analysis.BoundedHochschild.CompactInvariantSets
 import Mathlib.Topology.MetricSpace.Pseudo.Basic
 
 namespace OAI

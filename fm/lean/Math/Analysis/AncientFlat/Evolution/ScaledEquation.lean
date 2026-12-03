@@ -1,5 +1,5 @@
-import analysis.ancient_flat.regularity.ScaledJets
-import analysis.ancient_flat.profile.ProfileScaling
+import Analysis.AncientFlat.Regularity.ScaledJets
+import Analysis.AncientFlat.Profile.ProfileScaling
 
 namespace OAI
 noncomputable section

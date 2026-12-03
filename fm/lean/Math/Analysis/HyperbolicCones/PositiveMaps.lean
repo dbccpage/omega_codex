@@ -1,5 +1,5 @@
-import analysis.hyperbolic_cones.PencilKernel
-import analysis.hyperbolic_cones.PencilTopology
+import Analysis.HyperbolicCones.PencilKernel
+import Analysis.HyperbolicCones.PencilTopology
 
 namespace OAI
 

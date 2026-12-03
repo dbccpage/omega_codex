@@ -1,5 +1,5 @@
-import mathematical_physics.continuum_coulomb.reduction.BinaryAmplification
-import mathematical_physics.continuum_coulomb.one_particle.IsolatedPerturbation
+import MathematicalPhysics.ContinuumCoulomb.Reduction.BinaryAmplification
+import MathematicalPhysics.ContinuumCoulomb.OneParticle.IsolatedPerturbation
 
 namespace OAI
 

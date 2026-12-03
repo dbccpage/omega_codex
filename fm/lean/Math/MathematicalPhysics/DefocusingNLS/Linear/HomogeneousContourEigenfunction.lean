@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.linear.HomogeneousEigenfunctionPDE
-import mathematical_physics.defocusing_nls.linear.HomogeneousContourGenerator
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousEigenfunctionPDE
+import MathematicalPhysics.DefocusingNLS.Linear.HomogeneousContourGenerator
 
 namespace OAI
 

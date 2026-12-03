@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityRetainedNorm
-import probability.invariant_ising.cavity.CavityConcreteFrameOrbit
+import Probability.InvariantIsing.Cavity.CavityRetainedNorm
+import Probability.InvariantIsing.Cavity.CavityConcreteFrameOrbit
 
 namespace OAI
 

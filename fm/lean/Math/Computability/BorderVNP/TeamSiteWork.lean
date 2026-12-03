@@ -1,5 +1,5 @@
-import computability.border_vnp.TeamSiteLoop
-import computability.border_vnp.TeamBurstCallbackReplay
+import Computability.BorderVNP.TeamSiteLoop
+import Computability.BorderVNP.TeamBurstCallbackReplay
 
 /-! # Work stacks at a team processor's instruction boundaries
 

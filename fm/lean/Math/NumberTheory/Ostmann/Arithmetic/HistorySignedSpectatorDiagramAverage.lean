@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramAverageCRT
-import number_theory.ostmann.arithmetic.HistorySignedSpectatorDiagramAverageLocal
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramAverageCRT
+import NumberTheory.Ostmann.Arithmetic.HistorySignedSpectatorDiagramAverageLocal
 
 namespace OAI
 

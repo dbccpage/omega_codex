@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_mtw.potentials.PotentialActiveLogs
-import geometry.weak_mtw.potentials.FiniteGlobalSupport
+import Geometry.WeakMTW.Potentials.PotentialActiveLogs
+import Geometry.WeakMTW.Potentials.FiniteGlobalSupport
 
 namespace OAI
 

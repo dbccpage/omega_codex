@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.detector.SourceCoefficient
+import NumberTheory.DirichletL.Detector.SourceCoefficient
 
 namespace OAI
 

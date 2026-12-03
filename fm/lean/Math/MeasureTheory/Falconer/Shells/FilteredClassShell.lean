@@ -1,5 +1,5 @@
-import measure_theory.falconer.shells.FiniteWeightedShell
-import measure_theory.falconer.shells.TwoSidedShell
+import MeasureTheory.Falconer.Shells.FiniteWeightedShell
+import MeasureTheory.Falconer.Shells.TwoSidedShell
 
 namespace OAI
 

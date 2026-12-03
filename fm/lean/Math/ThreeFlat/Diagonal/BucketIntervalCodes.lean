@@ -1,5 +1,5 @@
-import three_flat.diagonal.HistoryBucketRows
-import three_flat.diagonal.TickGroupIntervals
+import ThreeFlat.Diagonal.HistoryBucketRows
+import ThreeFlat.Diagonal.TickGroupIntervals
 
 namespace OAI
 /-! # Decoding the physical comparison map from the original bucket rows -/

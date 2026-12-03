@@ -1,5 +1,5 @@
-import probability.signed_sweeps.PolytabloidNonzero
-import probability.signed_sweeps.YoungLemma
+import Probability.SignedSweeps.PolytabloidNonzero
+import Probability.SignedSweeps.YoungLemma
 
 namespace OAI
 

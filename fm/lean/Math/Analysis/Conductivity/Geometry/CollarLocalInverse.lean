@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.conductivity.flux.CollarCartesianDifferential
+import Analysis.Conductivity.Flux.CollarCartesianDifferential
 
 namespace OAI
 

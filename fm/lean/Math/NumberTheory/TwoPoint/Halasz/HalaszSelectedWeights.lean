@@ -1,4 +1,4 @@
-import number_theory.two_point.halasz.HalaszLogWeightCost
+import NumberTheory.TwoPoint.Halasz.HalaszLogWeightCost
 
 namespace OAI
 

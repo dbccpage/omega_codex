@@ -1,5 +1,5 @@
-import computability.near_square_root.PhysicalWalshEffectiveHeaders
-import computability.near_square_root.PhysicalWalshSweep
+import Computability.NearSquareRoot.PhysicalWalshEffectiveHeaders
+import Computability.NearSquareRoot.PhysicalWalshSweep
 
 /-! # Effective emitted source for the complete recursive Walsh-piece sweep
 

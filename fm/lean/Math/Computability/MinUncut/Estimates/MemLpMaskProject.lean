@@ -1,5 +1,5 @@
 import Mathlib
-import computability.min_uncut.analysis.HermiteComponent
+import Computability.MinUncut.Analysis.HermiteComponent
 
 namespace OAI
 

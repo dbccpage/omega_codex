@@ -1,6 +1,6 @@
 import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Push
-import algebraic_geometry.plane_curves.Forms
+import AlgebraicGeometry.PlaneCurves.Forms
 
 namespace OAI
 

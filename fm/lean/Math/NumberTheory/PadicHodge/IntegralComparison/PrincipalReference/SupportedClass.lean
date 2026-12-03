@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.principal_reference.Concentration
-import number_theory.padic_hodge.integral_comparison.principal.ClosedSingleSupport
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalReference.Concentration
+import NumberTheory.PadicHodge.IntegralComparison.Principal.ClosedSingleSupport
 
 /-! # Supported Class -/
 

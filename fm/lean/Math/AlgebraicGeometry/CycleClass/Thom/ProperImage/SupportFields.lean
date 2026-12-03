@@ -1,5 +1,5 @@
-import algebraic_geometry.cycle_class.thom.proper_image.SupportMap
-import algebraic_geometry.cycle_class.thom.proper_image.FunctionFields
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.SupportMap
+import AlgebraicGeometry.CycleClass.Thom.ProperImage.FunctionFields
 
 /-! # Support Fields -/
 

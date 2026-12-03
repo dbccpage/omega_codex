@@ -1,5 +1,5 @@
-import geometry.surface_immersion.atlas.PhaseReparametrization
-import geometry.immersion.closed_surface.AtlasPhases
+import Geometry.SurfaceImmersion.Atlas.PhaseReparametrization
+import Geometry.Immersion.ClosedSurface.AtlasPhases
 
 namespace OAI
 

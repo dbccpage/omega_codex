@@ -1,5 +1,5 @@
-import hierarchy.DescentSelectedBoardPaletteBirth
-import hierarchy.DescentRegisteredBirthRoleToken
+import Hierarchy.DescentSelectedBoardPaletteBirth
+import Hierarchy.DescentRegisteredBirthRoleToken
 
 namespace OAI
 namespace Hierarchy.DescentSixParty.Chronology.PhysicalOrdinary

@@ -1,4 +1,4 @@
-import computability.fourier_circuit.FiniteSeparation
+import Computability.FourierCircuit.FiniteSeparation
 
 namespace OAI
 

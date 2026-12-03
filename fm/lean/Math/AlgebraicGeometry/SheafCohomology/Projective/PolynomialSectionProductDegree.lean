@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialSectionProductCriterion
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialSectionProductCriterion
 
 /-! # Polynomial Section Product Degree -/
 

@@ -1,5 +1,5 @@
-import combinatorics.progressions.dynamics.AllocatedFiniteIdealMaskBudget
-import combinatorics.progressions.sampling.AllocatedSlicedGridResourceBudget
+import Combinatorics.Progressions.Dynamics.AllocatedFiniteIdealMaskBudget
+import Combinatorics.Progressions.Sampling.AllocatedSlicedGridResourceBudget
 
 namespace OAI
 

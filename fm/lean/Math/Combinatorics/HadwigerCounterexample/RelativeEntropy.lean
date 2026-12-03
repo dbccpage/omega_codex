@@ -1,5 +1,5 @@
-import combinatorics.hadwiger_counterexample.FiniteEntropy
-import combinatorics.hadwiger_counterexample.WalshBounds
+import Combinatorics.HadwigerCounterexample.FiniteEntropy
+import Combinatorics.HadwigerCounterexample.WalshBounds
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.local_bounds.WeightedEnergySpace
-import geometry.weak_hessian.local_bounds.IdentifiedConservation
+import Geometry.WeakHessian.LocalBounds.WeightedEnergySpace
+import Geometry.WeakHessian.LocalBounds.IdentifiedConservation
 
 namespace OAI
 

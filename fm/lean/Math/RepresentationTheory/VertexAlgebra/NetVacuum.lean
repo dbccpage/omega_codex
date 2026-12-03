@@ -1,5 +1,5 @@
-import representation_theory.vertex_algebra.NetAxioms
-import representation_theory.vertex_algebra.MobiusRepresentation
+import RepresentationTheory.VertexAlgebra.NetAxioms
+import RepresentationTheory.VertexAlgebra.MobiusRepresentation
 
 namespace OAI
 

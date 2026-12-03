@@ -1,5 +1,5 @@
-import algebra.finitistic.rectification.TotalFunctorial
-import algebra.finitistic.rectification.ZeroColumnTotal
+import Algebra.Finitistic.Rectification.TotalFunctorial
+import Algebra.Finitistic.Rectification.ZeroColumnTotal
 
 namespace OAI
 noncomputable section

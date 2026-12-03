@@ -1,4 +1,4 @@
-import number_theory.ordinary_correlations.absolute_defect.FinEquivApply
+import NumberTheory.OrdinaryCorrelations.AbsoluteDefect.FinEquivApply
 
 namespace OAI
 

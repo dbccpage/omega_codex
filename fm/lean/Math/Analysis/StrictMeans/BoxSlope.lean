@@ -1,4 +1,4 @@
-import analysis.strict_means.BoxTransport
+import Analysis.StrictMeans.BoxTransport
 
 namespace OAI
 

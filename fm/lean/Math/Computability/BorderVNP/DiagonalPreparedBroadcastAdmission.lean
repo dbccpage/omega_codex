@@ -1,5 +1,5 @@
-import computability.border_vnp.DiagonalPinnedDeclarationImage
-import computability.border_vnp.DiagonalPreparedBroadcastGuards
+import Computability.BorderVNP.DiagonalPinnedDeclarationImage
+import Computability.BorderVNP.DiagonalPreparedBroadcastGuards
 
 /-! # Exact checked input to the global pinned routing equivalence -/
 

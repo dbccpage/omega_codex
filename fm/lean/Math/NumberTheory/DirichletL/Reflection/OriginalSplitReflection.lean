@@ -1,5 +1,5 @@
-import number_theory.dirichlet_l.reflection.MarkedTuples
-import number_theory.dirichlet_l.reflection.OriginalSlotSupport
+import NumberTheory.DirichletL.Reflection.MarkedTuples
+import NumberTheory.DirichletL.Reflection.OriginalSlotSupport
 
 namespace OAI
 

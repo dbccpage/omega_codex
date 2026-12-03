@@ -1,5 +1,5 @@
-import computability.integer_multiplication.code.List
-import computability.integer_multiplication.code.Finite
+import Computability.IntegerMultiplication.Code.List
+import Computability.IntegerMultiplication.Code.Finite
 import Mathlib.Tactic.FunProp
 
 namespace OAI

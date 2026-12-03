@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.lattices.NilpotentLatticeCoordinates
-import group_theory.polycyclic_recognition.lattices.LatticeWordExtension
-import group_theory.polycyclic_recognition.algebra.PolynomialModelHom
+import GroupTheory.PolycyclicRecognition.Lattices.NilpotentLatticeCoordinates
+import GroupTheory.PolycyclicRecognition.Lattices.LatticeWordExtension
+import GroupTheory.PolycyclicRecognition.Algebra.PolynomialModelHom
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import representation_theory.theta.geometric.reference.LevelTransport
-import algebraic_geometry.abelian_moduli.reference_family.level.Stabilizers
-import algebraic_geometry.abelian_scheme.tate_comparison.Marking
+import RepresentationTheory.Theta.Geometric.Reference.LevelTransport
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Level.Stabilizers
+import AlgebraicGeometry.AbelianScheme.TateComparison.Marking
 
 /-! # Reference Level -/
 

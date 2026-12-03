@@ -1,4 +1,4 @@
-import number_theory.two_point.short_intervals.MRTSampling
+import NumberTheory.TwoPoint.ShortIntervals.MRTSampling
 
 namespace OAI
 

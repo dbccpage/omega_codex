@@ -1,6 +1,6 @@
-import representation_theory.theta.adelic.PrincipalSubgroup
-import representation_theory.theta.adelic.CoefficientOrderFinite
-import representation_theory.theta.adelic.FiniteRingTorsion
+import RepresentationTheory.Theta.Adelic.PrincipalSubgroup
+import RepresentationTheory.Theta.Adelic.CoefficientOrderFinite
+import RepresentationTheory.Theta.Adelic.FiniteRingTorsion
 
 /-! # Principal Torsion -/
 

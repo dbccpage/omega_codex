@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.analysis.FiniteIndexQuasiUnipotentAction
+import GroupTheory.PolycyclicRecognition.Analysis.FiniteIndexQuasiUnipotentAction
 import Mathlib.LinearAlgebra.TensorProduct.Tower
 import Mathlib.RingTheory.Flat.TorsionFree
 

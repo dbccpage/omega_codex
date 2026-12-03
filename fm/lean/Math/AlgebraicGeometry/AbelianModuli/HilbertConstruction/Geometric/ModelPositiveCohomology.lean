@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.proper_flat.GeometricCechModel
-import algebraic_geometry.abelian_moduli.hilbert_construction.positive.ModelBaseChangeLinearity
-import algebraic_geometry.abelian_moduli.hilbert_construction.affine.CoverCechAcyclicity
-import algebraic_geometry.abelian_moduli.hilbert_construction.cochain.ScalarExtensionKernel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.ProperFlat.GeometricCechModel
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Positive.ModelBaseChangeLinearity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Affine.CoverCechAcyclicity
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Cochain.ScalarExtensionKernel
 
 /-! # Model Positive Cohomology -/
 

@@ -1,5 +1,5 @@
-import computability.vpvnp.EvaluatorReadInterface
-import computability.vpvnp.RoutineSpace
+import Computability.VPVNP.EvaluatorReadInterface
+import Computability.VPVNP.RoutineSpace
 
 /-! # Installing a scalar coordinate query in the weighted evaluator
 

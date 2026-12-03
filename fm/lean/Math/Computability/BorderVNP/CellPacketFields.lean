@@ -1,5 +1,5 @@
-import computability.border_vnp.CellDirectoryWire
-import computability.border_vnp.CellDirectoryCompact
+import Computability.BorderVNP.CellDirectoryWire
+import Computability.BorderVNP.CellDirectoryCompact
 
 /-! # Numerical fields actually sent in a sparse private cell packet
 

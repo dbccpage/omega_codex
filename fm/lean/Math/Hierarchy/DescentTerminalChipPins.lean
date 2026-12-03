@@ -1,5 +1,5 @@
-import hierarchy.DescentTerminalTransposePins
-import hierarchy.DescentTerminalSeedRawHeader
+import Hierarchy.DescentTerminalTransposePins
+import Hierarchy.DescentTerminalSeedRawHeader
 
 namespace OAI
 

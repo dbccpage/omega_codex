@@ -1,5 +1,5 @@
-import hierarchy.TaggedWireChronologicalMatrix
-import hierarchy.TaggedWireTurnScatterRead
+import Hierarchy.TaggedWireChronologicalMatrix
+import Hierarchy.TaggedWireTurnScatterRead
 
 namespace OAI
 /-! # Direct use of the committed CPU turn table in the fixed local equality circuit -/

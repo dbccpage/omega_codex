@@ -1,5 +1,5 @@
-import number_theory.joint_dickman.analysis.CharacterTruncation
-import number_theory.joint_dickman.arithmetic.RoughAuxiliaryExpansion
+import NumberTheory.JointDickman.Analysis.CharacterTruncation
+import NumberTheory.JointDickman.Arithmetic.RoughAuxiliaryExpansion
 
 namespace OAI
 

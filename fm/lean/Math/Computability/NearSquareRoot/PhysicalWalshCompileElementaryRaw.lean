@@ -1,4 +1,4 @@
-import computability.near_square_root.PhysicalWalshCompileElementaryRelease
+import Computability.NearSquareRoot.PhysicalWalshCompileElementaryRelease
 
 /-! # Raw-template addressing of the named elementary XOR sweep -/
 

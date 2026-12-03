@@ -1,5 +1,5 @@
-import mathematical_physics.navier_stokes.forced_computation.programs.NormalizedDormantVelocity
-import mathematical_physics.navier_stokes.forced_computation.flow.SparseSuspension
+import MathematicalPhysics.NavierStokes.ForcedComputation.Programs.NormalizedDormantVelocity
+import MathematicalPhysics.NavierStokes.ForcedComputation.Flow.SparseSuspension
 
 namespace OAI
 

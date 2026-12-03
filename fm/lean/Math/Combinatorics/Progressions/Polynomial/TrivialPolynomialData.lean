@@ -1,5 +1,5 @@
-import combinatorics.progressions.estimates.ProductOrbitCongruence
-import combinatorics.progressions.nilpotent.IdealInvariantNiltestBudget
+import Combinatorics.Progressions.Estimates.ProductOrbitCongruence
+import Combinatorics.Progressions.Nilpotent.IdealInvariantNiltestBudget
 
 namespace OAI
 

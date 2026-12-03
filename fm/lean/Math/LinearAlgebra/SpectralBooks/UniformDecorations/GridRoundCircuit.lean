@@ -1,6 +1,6 @@
-import linear_algebra.spectral_books.uniform_decorations.GridUniversalPolynomial
-import linear_algebra.spectral_books.grid_pin.GridPinInitial
-import linear_algebra.spectral_books.independent_set_grid.GridPinEdgeless
+import LinearAlgebra.SpectralBooks.UniformDecorations.GridUniversalPolynomial
+import LinearAlgebra.SpectralBooks.GridPin.GridPinInitial
+import LinearAlgebra.SpectralBooks.IndependentSetGrid.GridPinEdgeless
 
 /-! # Gate and width accounting for the uniform planar compression round -/
 

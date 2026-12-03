@@ -1,5 +1,5 @@
-import linear_algebra.spectral_books.dyadic_segment.GeodesicExtensionGrid
-import linear_algebra.spectral_books.dyadic_segment.GeodesicExtensionTimes
+import LinearAlgebra.SpectralBooks.DyadicSegment.GeodesicExtensionGrid
+import LinearAlgebra.SpectralBooks.DyadicSegment.GeodesicExtensionTimes
 
 /-! Exact midpoints generate a constant-speed segment by successive dyadic subdivision. -/
 

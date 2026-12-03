@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.theta.CubicThetaRadialTestMass
+import NumberTheory.CubicMoment.Theta.CubicThetaRadialTestMass
 
 namespace OAI
 

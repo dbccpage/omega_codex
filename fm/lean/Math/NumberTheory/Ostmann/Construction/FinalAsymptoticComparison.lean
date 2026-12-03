@@ -1,6 +1,6 @@
-import number_theory.ostmann.construction.FinalHistoryComparison
-import number_theory.ostmann.construction.FinalHistoryCount
-import number_theory.ostmann.construction.FinalExponentialContradiction
+import NumberTheory.Ostmann.Construction.FinalHistoryComparison
+import NumberTheory.Ostmann.Construction.FinalHistoryCount
+import NumberTheory.Ostmann.Construction.FinalExponentialContradiction
 
 namespace OAI
 

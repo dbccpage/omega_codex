@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.geometric_comparison.WeilDeterminantNorm
+import NumberTheory.PadicHodge.GeometricComparison.WeilDeterminantNorm
 import Mathlib.LinearAlgebra.Determinant
 
 /-! # Weil Frobenius Invertibility -/

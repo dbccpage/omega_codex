@@ -1,6 +1,6 @@
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.ParameterKernels
-import algebraic_geometry.hodge_conjecture.cm_extraction.isogeny_quotient.FineKernelData
-import algebraic_geometry.abelian_scheme.isogeny_quotient.cm.PointsIntrinsicFamily
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.ParameterKernels
+import AlgebraicGeometry.HodgeConjecture.CMExtraction.IsogenyQuotient.FineKernelData
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.CM.PointsIntrinsicFamily
 
 /-! # Fine Projectors -/
 

@@ -1,4 +1,4 @@
-import analysis.circle_domains.sobolev.RegularPieceCoarea
+import Analysis.CircleDomains.Sobolev.RegularPieceCoarea
 import Mathlib.Analysis.Normed.Operator.Banach
 
 namespace OAI

@@ -1,5 +1,5 @@
-import analysis.pde.elliptic.boundary.HolderActions
-import analysis.pde.elliptic.boundary.fourth.ChainRule
+import Analysis.PDE.Elliptic.Boundary.HolderActions
+import Analysis.PDE.Elliptic.Boundary.Fourth.ChainRule
 
 noncomputable section
 namespace OAI.Analysis.PDE.Elliptic

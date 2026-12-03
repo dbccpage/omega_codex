@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.CartanLinkedChainConcentration
-import group_theory.polycyclic_recognition.geometry.CartanLinkedProfileSelection
-import group_theory.polycyclic_recognition.analysis.CellProfileRestriction
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLinkedChainConcentration
+import GroupTheory.PolycyclicRecognition.Geometry.CartanLinkedProfileSelection
+import GroupTheory.PolycyclicRecognition.Analysis.CellProfileRestriction
 
 namespace OAI
 

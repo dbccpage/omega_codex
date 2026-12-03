@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.riesz_rectifiability.flatness.NormalHeightFromPlaneMoments
-import analysis.riesz_rectifiability.packing.FittingPlaneFrameSubsequence
+import Analysis.RieszRectifiability.Flatness.NormalHeightFromPlaneMoments
+import Analysis.RieszRectifiability.Packing.FittingPlaneFrameSubsequence
 
 namespace OAI
 

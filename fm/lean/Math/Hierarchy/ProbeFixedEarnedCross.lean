@@ -1,6 +1,6 @@
-import hierarchy.ProtocolRAMStripOriginalReads
-import hierarchy.TaggedWireEarnedSites
-import hierarchy.TaggedWireEarnedStock
+import Hierarchy.ProtocolRAMStripOriginalReads
+import Hierarchy.TaggedWireEarnedSites
+import Hierarchy.TaggedWireEarnedStock
 
 namespace OAI
 /-! # The original placement operands fit below the current histogram slab -/

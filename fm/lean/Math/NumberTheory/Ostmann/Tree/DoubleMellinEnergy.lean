@@ -1,4 +1,4 @@
-import number_theory.ostmann.tree.DifferenceConvolution
+import NumberTheory.Ostmann.Tree.DifferenceConvolution
 
 namespace OAI
 

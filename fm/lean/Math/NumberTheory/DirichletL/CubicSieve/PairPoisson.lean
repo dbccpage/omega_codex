@@ -1,4 +1,4 @@
-import number_theory.dirichlet_l.cubic_sieve.PairPrimes
+import NumberTheory.DirichletL.CubicSieve.PairPrimes
 
 namespace OAI
 

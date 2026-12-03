@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.phase.AngularErrorConvolution
-import analysis.lipschitz_hilbert.fourier.ActualErrorConvolution
-import analysis.lipschitz_hilbert.fourier.ErrorLineConcentration
+import Analysis.LipschitzHilbert.Phase.AngularErrorConvolution
+import Analysis.LipschitzHilbert.Fourier.ActualErrorConvolution
+import Analysis.LipschitzHilbert.Fourier.ErrorLineConcentration
 
 namespace OAI
 

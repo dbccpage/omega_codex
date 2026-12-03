@@ -1,4 +1,4 @@
-import analysis.circle_domains.topology.EuclideanPlaneCoordinates
+import Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates
 import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
 import Mathlib.Analysis.Calculus.Deriv.Support
 

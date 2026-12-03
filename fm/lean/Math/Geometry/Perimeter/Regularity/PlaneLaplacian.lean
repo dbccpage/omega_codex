@@ -1,4 +1,4 @@
-import geometry.perimeter.regularity.NormalWindowTest
+import Geometry.Perimeter.Regularity.NormalWindowTest
 
 namespace OAI
 

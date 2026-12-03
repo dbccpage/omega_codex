@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.SwappedDarboux
-import geometry.isometric_immersion.darboux.SixVariableLinearization
+import Geometry.IsometricImmersion.Darboux.SwappedDarboux
+import Geometry.IsometricImmersion.Darboux.SixVariableLinearization
 
 namespace OAI
 

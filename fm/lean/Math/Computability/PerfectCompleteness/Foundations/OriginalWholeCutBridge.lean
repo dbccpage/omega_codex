@@ -1,5 +1,5 @@
-import computability.perfect_completeness.construction.OriginalChildBlocks
-import computability.perfect_completeness.sampling.OriginalWholeCutLaw
+import Computability.PerfectCompleteness.Construction.OriginalChildBlocks
+import Computability.PerfectCompleteness.Sampling.OriginalWholeCutLaw
 
 namespace OAI
 

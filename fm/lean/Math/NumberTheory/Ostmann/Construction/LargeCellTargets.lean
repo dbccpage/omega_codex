@@ -1,4 +1,4 @@
-import number_theory.ostmann.construction.RoundedCellTargets
+import NumberTheory.Ostmann.Construction.RoundedCellTargets
 
 namespace OAI
 

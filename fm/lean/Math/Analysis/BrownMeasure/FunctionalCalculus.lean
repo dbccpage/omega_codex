@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.brown_measure.Modulus
-import analysis.finite_factor.matrix.Covariance
-import analysis.finite_factor.matrix.Integrals
+import Analysis.BrownMeasure.Modulus
+import Analysis.FiniteFactor.Matrix.Covariance
+import Analysis.FiniteFactor.Matrix.Integrals
 
 namespace OAI
 

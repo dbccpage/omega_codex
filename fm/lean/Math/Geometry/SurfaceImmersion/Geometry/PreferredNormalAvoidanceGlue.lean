@@ -1,5 +1,5 @@
-import geometry.surface_immersion.geometry.PreferredNormalGluing
-import geometry.surface_immersion.primitive.CrossingNormalPath
+import Geometry.SurfaceImmersion.Geometry.PreferredNormalGluing
+import Geometry.SurfaceImmersion.Primitive.CrossingNormalPath
 
 namespace OAI
 

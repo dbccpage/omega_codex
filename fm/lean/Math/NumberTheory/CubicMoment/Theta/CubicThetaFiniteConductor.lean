@@ -1,4 +1,4 @@
-import number_theory.cubic_moment.estimates.PrimitiveResidueConductorKernel
+import NumberTheory.CubicMoment.Estimates.PrimitiveResidueConductorKernel
 
 namespace OAI
 

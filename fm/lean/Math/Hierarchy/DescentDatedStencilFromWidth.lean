@@ -1,4 +1,4 @@
-import hierarchy.DescentResetStencilPitch
+import Hierarchy.DescentResetStencilPitch
 
 namespace OAI
 /-! # Native stencil bounds at a smaller lane pitch of the same date -/

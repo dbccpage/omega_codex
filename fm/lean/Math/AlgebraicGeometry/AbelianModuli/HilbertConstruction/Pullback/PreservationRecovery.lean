@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.moduli.IsomorphismDualDetermination
-import algebraic_geometry.abelian_moduli.hilbert_construction.poincare.CompatibilityBaseChange
-import algebraic_geometry.abelian_moduli.hilbert_construction.level.PreservationProperties
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Moduli.IsomorphismDualDetermination
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Poincare.CompatibilityBaseChange
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.Level.PreservationProperties
 
 /-! # Preservation Recovery -/
 

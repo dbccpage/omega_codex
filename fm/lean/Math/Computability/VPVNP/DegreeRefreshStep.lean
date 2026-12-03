@@ -1,6 +1,6 @@
-import computability.vpvnp.DegreeRefreshExpansion
-import computability.vpvnp.DegreeRefreshIncidence
-import computability.vpvnp.NetworkKernel
+import Computability.VPVNP.DegreeRefreshExpansion
+import Computability.VPVNP.DegreeRefreshIncidence
+import Computability.VPVNP.NetworkKernel
 
 /-!
 # The degree refresh as a placed wire-kernel step

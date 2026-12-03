@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.binary.BinaryLocalWarmupWork
-import combinatorics.edit_approximation.binary.BinaryPreparedKernelWork
-import combinatorics.edit_approximation.probability.FiniteBitPolynomial
+import Combinatorics.EditApproximation.Binary.BinaryLocalWarmupWork
+import Combinatorics.EditApproximation.Binary.BinaryPreparedKernelWork
+import Combinatorics.EditApproximation.Probability.FiniteBitPolynomial
 
 namespace OAI
 

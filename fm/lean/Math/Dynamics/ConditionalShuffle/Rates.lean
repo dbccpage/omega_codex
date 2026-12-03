@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.CanonicalBridge
+import Dynamics.ConditionalShuffle.CanonicalBridge
 
 namespace OAI
 

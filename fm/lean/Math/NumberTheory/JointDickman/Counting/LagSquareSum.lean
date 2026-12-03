@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.probability.CandidateSiteMean
+import NumberTheory.JointDickman.Probability.CandidateSiteMean
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.arithmetic_groups.lattices.positive.TriangularMatrices
+import NumberTheory.ArithmeticGroups.Lattices.Positive.TriangularMatrices
 
 /-! # Matrix KAN Uniqueness -/
 

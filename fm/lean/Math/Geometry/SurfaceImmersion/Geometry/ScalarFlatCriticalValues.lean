@@ -1,4 +1,4 @@
-import geometry.surface_immersion.geometry.ScalarFlatHolder
+import Geometry.SurfaceImmersion.Geometry.ScalarFlatHolder
 
 namespace OAI
 

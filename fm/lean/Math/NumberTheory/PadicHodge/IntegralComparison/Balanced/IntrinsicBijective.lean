@@ -1,6 +1,6 @@
-import number_theory.padic_hodge.integral_comparison.balanced.IntrinsicFrameAugmentation
-import number_theory.padic_hodge.integral_comparison.mapped.TotalQuasiIso
-import number_theory.padic_hodge.integral_comparison.lifted.Bijective
+import NumberTheory.PadicHodge.IntegralComparison.Balanced.IntrinsicFrameAugmentation
+import NumberTheory.PadicHodge.IntegralComparison.Mapped.TotalQuasiIso
+import NumberTheory.PadicHodge.IntegralComparison.Lifted.Bijective
 
 /-! # Intrinsic Bijective -/
 

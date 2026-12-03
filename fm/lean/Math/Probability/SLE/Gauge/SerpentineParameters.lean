@@ -1,5 +1,5 @@
-import probability.sle.gauge.SerpentineEscape
-import probability.sle.gauge.SerpentineShadow
+import Probability.SLE.Gauge.SerpentineEscape
+import Probability.SLE.Gauge.SerpentineShadow
 
 namespace OAI
 

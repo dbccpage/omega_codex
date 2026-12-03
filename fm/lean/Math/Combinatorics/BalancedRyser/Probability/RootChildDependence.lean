@@ -1,4 +1,4 @@
-import combinatorics.balanced_ryser.probability.RootChildCount
+import Combinatorics.BalancedRyser.Probability.RootChildCount
 
 namespace OAI
 

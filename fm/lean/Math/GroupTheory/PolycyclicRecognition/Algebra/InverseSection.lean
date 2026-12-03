@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.PairCoupling
-import group_theory.polycyclic_recognition.analysis.HaarProduct
+import GroupTheory.PolycyclicRecognition.Algebra.PairCoupling
+import GroupTheory.PolycyclicRecognition.Analysis.HaarProduct
 
 namespace OAI
 

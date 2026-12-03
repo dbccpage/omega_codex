@@ -1,4 +1,4 @@
-import number_theory.ostmann.QuadraticSieveMellinBoundary
+import NumberTheory.Ostmann.QuadraticSieveMellinBoundary
 
 namespace OAI
 

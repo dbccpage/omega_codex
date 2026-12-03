@@ -1,5 +1,5 @@
-import measure_theory.falconer.radial.WeakRadialDeletionBudget
-import measure_theory.falconer.estimates.RegularizationSubpower
+import MeasureTheory.Falconer.Radial.WeakRadialDeletionBudget
+import MeasureTheory.Falconer.Estimates.RegularizationSubpower
 
 namespace OAI
 

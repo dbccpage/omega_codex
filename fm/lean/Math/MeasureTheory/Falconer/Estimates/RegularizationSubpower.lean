@@ -1,5 +1,5 @@
-import measure_theory.falconer.estimates.ClassPruning
-import measure_theory.falconer.estimates.RegularizationScales
+import MeasureTheory.Falconer.Estimates.ClassPruning
+import MeasureTheory.Falconer.Estimates.RegularizationScales
 import Mathlib.Analysis.SpecificLimits.Normed
 
 namespace OAI

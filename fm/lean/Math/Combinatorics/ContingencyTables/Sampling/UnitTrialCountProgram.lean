@@ -1,5 +1,5 @@
-import combinatorics.contingency_tables.sampling.UnitTerminalProgram
-import combinatorics.contingency_tables.transport.IntegerMatrixPoint
+import Combinatorics.ContingencyTables.Sampling.UnitTerminalProgram
+import Combinatorics.ContingencyTables.Transport.IntegerMatrixPoint
 
 namespace OAI
 

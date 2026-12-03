@@ -1,5 +1,5 @@
-import analysis.calculus.current.BoundaryDecay
-import linear_algebra.moore.CalculusCofactorBounds
+import Analysis.Calculus.Current.BoundaryDecay
+import LinearAlgebra.Moore.CalculusCofactorBounds
 
 /-! Bounds for the actual fiber Hessian and its regularizing cofactor. -/
 

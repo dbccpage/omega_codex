@@ -1,4 +1,4 @@
-import geometry.lattice_covering.Sections
+import Geometry.LatticeCovering.Sections
 
 namespace OAI
 

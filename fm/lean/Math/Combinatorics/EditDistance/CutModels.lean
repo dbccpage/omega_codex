@@ -1,4 +1,4 @@
-import combinatorics.edit_distance.MeanHistograms
+import Combinatorics.EditDistance.MeanHistograms
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import hierarchy.TaggedWideInstalledHistory
-import hierarchy.TaggedWidePrivateReceipt
-import hierarchy.TaggedWidePrivateTariff
+import Hierarchy.TaggedWideInstalledHistory
+import Hierarchy.TaggedWidePrivateReceipt
+import Hierarchy.TaggedWidePrivateTariff
 
 namespace OAI
 /-! # The paid reporter's private-equality circuit in the full fixed parent frame -/

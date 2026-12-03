@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.GroupBaseChangePoints
-import algebraic_geometry.formal_geometry.completion.CubeIdentity
-import algebraic_geometry.formal_geometry.completion.SmoothGeometricIntegrality
-import algebraic_geometry.picard.theta_construction.RelativeDifferenceBundle
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.GroupBaseChangePoints
+import AlgebraicGeometry.FormalGeometry.Completion.CubeIdentity
+import AlgebraicGeometry.FormalGeometry.Completion.SmoothGeometricIntegrality
+import AlgebraicGeometry.Picard.ThetaConstruction.RelativeDifferenceBundle
 
 /-! # Relative Cube Classes -/
 

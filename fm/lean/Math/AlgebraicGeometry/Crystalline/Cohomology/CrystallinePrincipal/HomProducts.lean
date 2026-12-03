@@ -1,4 +1,4 @@
-import algebraic_geometry.crystalline.cohomology.crystalline_principal.ProductLift
+import AlgebraicGeometry.Crystalline.Cohomology.CrystallinePrincipal.ProductLift
 
 /-! # Hom Products -/
 

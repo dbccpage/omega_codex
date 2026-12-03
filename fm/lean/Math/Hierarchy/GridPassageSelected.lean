@@ -1,5 +1,5 @@
-import hierarchy.GridThroughSelect
-import hierarchy.GridPassageVariableScan
+import Hierarchy.GridThroughSelect
+import Hierarchy.GridPassageVariableScan
 
 namespace OAI
 /-! # The corrected native mark is the selected-passage predicate of the actual wiring -/

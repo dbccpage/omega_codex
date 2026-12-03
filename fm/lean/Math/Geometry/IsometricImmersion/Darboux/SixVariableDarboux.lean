@@ -1,5 +1,5 @@
-import geometry.isometric_immersion.darboux.DarbouxEquation
-import geometry.isometric_immersion.estimates.HighFactorOrders
+import Geometry.IsometricImmersion.Darboux.DarbouxEquation
+import Geometry.IsometricImmersion.Estimates.HighFactorOrders
 
 namespace OAI
 

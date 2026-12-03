@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.source_adelic.ThetaThetaComparison
-import algebraic_geometry.hodge_conjecture.hecke_cycles.finite.FunctionAction
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.SourceAdelic.ThetaThetaComparison
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.Finite.FunctionAction
 
 /-! # Theta Function Coordinates -/
 

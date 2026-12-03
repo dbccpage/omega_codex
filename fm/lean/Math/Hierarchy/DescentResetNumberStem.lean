@@ -1,6 +1,6 @@
-import hierarchy.DescentResetStemHostRender
-import hierarchy.DescentResetOriginalSlots
-import hierarchy.DescentOperandPairBook
+import Hierarchy.DescentResetStemHostRender
+import Hierarchy.DescentResetOriginalSlots
+import Hierarchy.DescentOperandPairBook
 
 namespace OAI
 /-! Public code for the two oriented stem-word laws on the common original-number shelf. -/

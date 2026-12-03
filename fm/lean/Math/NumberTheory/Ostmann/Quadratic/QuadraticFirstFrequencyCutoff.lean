@@ -1,5 +1,5 @@
-import number_theory.ostmann.quadratic.QuadraticFirstCoprimeTransform
-import number_theory.ostmann.quadratic.QuadraticSignedFiniteCutoff
+import NumberTheory.Ostmann.Quadratic.QuadraticFirstCoprimeTransform
+import NumberTheory.Ostmann.Quadratic.QuadraticSignedFiniteCutoff
 
 namespace OAI
 

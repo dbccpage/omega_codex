@@ -1,6 +1,6 @@
-import computability.border_vnp.CellSparseExteriorNativeArena
-import computability.border_vnp.CellSparseExteriorBatchRun
-import computability.border_vnp.RoutingISASignedTaskArena
+import Computability.BorderVNP.CellSparseExteriorNativeArena
+import Computability.BorderVNP.CellSparseExteriorBatchRun
+import Computability.BorderVNP.RoutingISASignedTaskArena
 
 /-! # Independence of all sparse exterior writes in the genuine task arena -/
 

@@ -1,6 +1,6 @@
-import mathematical_physics.defocusing_nls.certificates.ShiftedSlowSolution
-import mathematical_physics.defocusing_nls.profile.SlowGrowth
-import mathematical_physics.defocusing_nls.certificates.LaguerreProjection
+import MathematicalPhysics.DefocusingNLS.Certificates.ShiftedSlowSolution
+import MathematicalPhysics.DefocusingNLS.Profile.SlowGrowth
+import MathematicalPhysics.DefocusingNLS.Certificates.LaguerreProjection
 import Mathlib.Analysis.Complex.Asymptotics
 
 namespace OAI

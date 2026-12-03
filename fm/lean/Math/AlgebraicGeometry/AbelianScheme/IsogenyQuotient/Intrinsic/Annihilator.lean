@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.isogeny_quotient.intrinsic.SheafSubobjects
-import algebraic_geometry.cartier_duality.PolarizedTorsion
+import AlgebraicGeometry.AbelianScheme.IsogenyQuotient.Intrinsic.SheafSubobjects
+import AlgebraicGeometry.CartierDuality.PolarizedTorsion
 
 /-! # Annihilator -/
 

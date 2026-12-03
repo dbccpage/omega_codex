@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.port_graph.RootedMapRelabel
+import LinearAlgebra.SpectralBooks.PortGraph.RootedMapRelabel
 
 /-! # Recognizing a numbered rooted map from local names
 

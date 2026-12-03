@@ -1,7 +1,7 @@
-import computability.border_vnp.DiagonalStoredOriginalFieldFacts
-import computability.border_vnp.DiagonalCalendarOriginalStoredCoordinateInputs
-import computability.border_vnp.DiagonalCalendarOriginalStoredMarkInputs
-import computability.border_vnp.DiagonalCalendarOriginalReportScan
+import Computability.BorderVNP.DiagonalStoredOriginalFieldFacts
+import Computability.BorderVNP.DiagonalCalendarOriginalStoredCoordinateInputs
+import Computability.BorderVNP.DiagonalCalendarOriginalStoredMarkInputs
+import Computability.BorderVNP.DiagonalCalendarOriginalReportScan
 
 /-! # Coordinates, layout and marks of a single funded original report -/
 

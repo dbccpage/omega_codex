@@ -1,4 +1,4 @@
-import analysis.modular_theory.DualAction
+import Analysis.ModularTheory.DualAction
 
 namespace OAI
 

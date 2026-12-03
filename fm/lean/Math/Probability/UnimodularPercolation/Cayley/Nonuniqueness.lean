@@ -1,7 +1,7 @@
 import Mathlib
-import probability.unimodular_percolation.criticality.FullFiniteness
-import probability.unimodular_percolation.cayley.Folner
-import probability.unimodular_percolation.criticality.Phase
+import Probability.UnimodularPercolation.Criticality.FullFiniteness
+import Probability.UnimodularPercolation.Cayley.Folner
+import Probability.UnimodularPercolation.Criticality.Phase
 
 namespace OAI
 

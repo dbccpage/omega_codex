@@ -1,4 +1,4 @@
-import computability.vpvnp.VerifierMachineNetwork
+import Computability.VPVNP.VerifierMachineNetwork
 
 /-!
 # Adding a fixed table entry to a binary rank

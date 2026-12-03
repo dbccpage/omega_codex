@@ -1,4 +1,4 @@
-import number_theory.padic_hodge.integral_comparison.ResultantNorm
+import NumberTheory.PadicHodge.IntegralComparison.ResultantNorm
 import Mathlib.Algebra.Polynomial.OfFn
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.Topology.NhdsWithin

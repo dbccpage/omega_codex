@@ -1,4 +1,4 @@
-import analysis.circle_domains.modulus.ResidualIncidence
+import Analysis.CircleDomains.Modulus.ResidualIncidence
 
 namespace OAI
 

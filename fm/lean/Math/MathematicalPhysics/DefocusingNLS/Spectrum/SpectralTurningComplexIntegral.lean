@@ -1,5 +1,5 @@
-import mathematical_physics.defocusing_nls.spectrum.SpectralTurningPositiveScale
-import mathematical_physics.defocusing_nls.spectrum.SpectralLiouvilleResidualContinuity
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralTurningPositiveScale
+import MathematicalPhysics.DefocusingNLS.Spectrum.SpectralLiouvilleResidualContinuity
 
 namespace OAI
 

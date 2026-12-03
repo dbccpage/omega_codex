@@ -1,6 +1,6 @@
-import number_theory.quaternion.arithmetic.LocalAdeles
-import number_theory.arithmetic_groups.lattices.Realizations
-import representation_theory.weil.adelic_splitting.LocalCompact
+import NumberTheory.Quaternion.Arithmetic.LocalAdeles
+import NumberTheory.ArithmeticGroups.Lattices.Realizations
+import RepresentationTheory.Weil.AdelicSplitting.LocalCompact
 
 /-! # Integral Compact -/
 

@@ -1,6 +1,6 @@
 import Mathlib
-import analysis.biholder_transport.regularity.SplitEndpointCost
-import analysis.biholder_transport.contact.ActualPoleJet
+import Analysis.BiholderTransport.Regularity.SplitEndpointCost
+import Analysis.BiholderTransport.Contact.ActualPoleJet
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib.Algebra.Group.Units.Equiv
-import number_theory.ostmann.characters.PeriodicCharacterSum
-import number_theory.ostmann.characters.WeightedPhaseExtraction
+import NumberTheory.Ostmann.Characters.PeriodicCharacterSum
+import NumberTheory.Ostmann.Characters.WeightedPhaseExtraction
 
 namespace OAI
 

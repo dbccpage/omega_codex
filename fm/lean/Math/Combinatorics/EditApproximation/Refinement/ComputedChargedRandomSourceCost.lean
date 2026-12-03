@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.refinement.ComputedGlobalSourceCost
-import combinatorics.edit_approximation.geometry.ChargedRandomCost
-import combinatorics.edit_approximation.geometry.ChargedTerminalCost
+import Combinatorics.EditApproximation.Refinement.ComputedGlobalSourceCost
+import Combinatorics.EditApproximation.Geometry.ChargedRandomCost
+import Combinatorics.EditApproximation.Geometry.ChargedTerminalCost
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.vpvnp.CursorBranchBudget
-import computability.vpvnp.CompressorRecordsCursorCoordinates
-import computability.vpvnp.RAMApplications
-import computability.vpvnp.PolynomialBounds
+import Computability.VPVNP.CursorBranchBudget
+import Computability.VPVNP.CompressorRecordsCursorCoordinates
+import Computability.VPVNP.RAMApplications
+import Computability.VPVNP.PolynomialBounds
 
 /-!
 # Integer parameters of the fixed live and virtual machines

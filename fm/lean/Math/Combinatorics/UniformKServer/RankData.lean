@@ -1,6 +1,6 @@
 import Mathlib
-import combinatorics.uniform_k_server.RankTracking
-import combinatorics.uniform_k_server.RankFunctions
+import Combinatorics.UniformKServer.RankTracking
+import Combinatorics.UniformKServer.RankFunctions
 
 namespace OAI
 

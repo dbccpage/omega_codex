@@ -1,5 +1,5 @@
-import measure_theory.falconer.angular.SphereModel
-import measure_theory.falconer.fourier.StationaryInverse
+import MeasureTheory.Falconer.Angular.SphereModel
+import MeasureTheory.Falconer.Fourier.StationaryInverse
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 namespace OAI

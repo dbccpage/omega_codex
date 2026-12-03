@@ -1,6 +1,6 @@
-import hierarchy.DescentPhysicalResetDate
-import hierarchy.DescentTerminalExecUnique
-import hierarchy.DescentDatedSavedRotation
+import Hierarchy.DescentPhysicalResetDate
+import Hierarchy.DescentTerminalExecUnique
+import Hierarchy.DescentDatedSavedRotation
 
 namespace OAI
 /-! # The original selected matrix survives a complete physical reset -/

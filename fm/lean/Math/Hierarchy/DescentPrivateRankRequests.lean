@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivatePanelProjection
-import hierarchy.DescentContactJointGeometry
+import Hierarchy.DescentPrivatePanelProjection
+import Hierarchy.DescentContactJointGeometry
 
 namespace OAI
 /-! The mounted private panel identifies both true endpoints at every positive local slot. -/

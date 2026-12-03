@@ -1,4 +1,4 @@
-import analysis.fourier.square_function.square.Extension
+import Analysis.Fourier.SquareFunction.Square.Extension
 
 noncomputable section
 open _root_.MeasureTheory Set Filter

@@ -1,5 +1,5 @@
-import computability.vpvnp.RAMTapeRecordWord
-import computability.vpvnp.RAMTapeSuccessorFields
+import Computability.VPVNP.RAMTapeRecordWord
+import Computability.VPVNP.RAMTapeSuccessorFields
 import Mathlib.Data.List.FinRange
 
 /-!

@@ -1,8 +1,8 @@
-import hierarchy.TaggedWirePacketMiddle
-import hierarchy.TaggedWirePacketTurnMatrix
-import hierarchy.TaggedWidePacketHidden
-import hierarchy.TaggedWireTransportAt
-import hierarchy.TaggedShorterPullCost
+import Hierarchy.TaggedWirePacketMiddle
+import Hierarchy.TaggedWirePacketTurnMatrix
+import Hierarchy.TaggedWidePacketHidden
+import Hierarchy.TaggedWireTransportAt
+import Hierarchy.TaggedShorterPullCost
 
 namespace OAI
 /-! # A fixed packet install circuit on the hidden intermediate port states -/

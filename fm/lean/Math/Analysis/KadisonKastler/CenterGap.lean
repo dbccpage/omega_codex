@@ -1,4 +1,4 @@
-import analysis.kadison_kastler.PublishedDixmier
+import Analysis.KadisonKastler.PublishedDixmier
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import set_theory.partition_principle.models.IncidenceQuotient
+import SetTheory.PartitionPrinciple.Models.IncidenceQuotient
 
 namespace OAI
 

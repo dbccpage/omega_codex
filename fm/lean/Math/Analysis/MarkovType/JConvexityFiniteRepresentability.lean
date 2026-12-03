@@ -1,5 +1,5 @@
-import analysis.markov_type.JConvexityBasic
-import analysis.markov_type.FinitelyRepresentable
+import Analysis.MarkovType.JConvexityBasic
+import Analysis.MarkovType.FinitelyRepresentable
 import Mathlib.Data.Set.Finite.Range
 import Mathlib.Tactic.Positivity
 

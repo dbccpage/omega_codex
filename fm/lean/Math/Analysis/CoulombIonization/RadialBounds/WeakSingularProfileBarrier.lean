@@ -1,7 +1,7 @@
 import Mathlib
-import analysis.coulomb_ionization.thomas_fermi.TfInfiniteFieldDominatesDilation
-import analysis.coulomb_ionization.field_analysis.WeakExteriorDecayBarrier
-import analysis.coulomb_ionization.thomas_fermi.WeakSommerfeldAsymptoticBarrier
+import Analysis.CoulombIonization.ThomasFermi.TfInfiniteFieldDominatesDilation
+import Analysis.CoulombIonization.FieldAnalysis.WeakExteriorDecayBarrier
+import Analysis.CoulombIonization.ThomasFermi.WeakSommerfeldAsymptoticBarrier
 
 namespace OAI
 

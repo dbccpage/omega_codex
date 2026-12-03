@@ -1,6 +1,6 @@
-import number_theory.dirichlet_l.moments.SecondEnergySplit
-import number_theory.dirichlet_l.moments.SecondBlockHarmonicMass
-import number_theory.dirichlet_l.moments.ExceptionalAmplitudePair
+import NumberTheory.DirichletL.Moments.SecondEnergySplit
+import NumberTheory.DirichletL.Moments.SecondBlockHarmonicMass
+import NumberTheory.DirichletL.Moments.ExceptionalAmplitudePair
 
 namespace OAI
 

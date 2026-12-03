@@ -1,5 +1,5 @@
-import number_theory.ostmann.construction.SelectedProductBudget
-import number_theory.ostmann.arithmetic.MovingProductRigidity
+import NumberTheory.Ostmann.Construction.SelectedProductBudget
+import NumberTheory.Ostmann.Arithmetic.MovingProductRigidity
 
 namespace OAI
 

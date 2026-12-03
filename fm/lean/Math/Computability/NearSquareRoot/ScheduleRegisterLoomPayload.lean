@@ -1,5 +1,5 @@
-import computability.near_square_root.ScheduleRegisterLoomAlignedCost
-import computability.near_square_root.InterchangeROMTable
+import Computability.NearSquareRoot.ScheduleRegisterLoomAlignedCost
+import Computability.NearSquareRoot.InterchangeROMTable
 
 /-!
 # Literal P192 table programs for aligned records and their contiguous payloads

@@ -1,4 +1,4 @@
-import computability.border_vnp.CrossingWordPorts
+import Computability.BorderVNP.CrossingWordPorts
 
 /-! # Signed binomial-weight lookup for one padded field factor -/
 

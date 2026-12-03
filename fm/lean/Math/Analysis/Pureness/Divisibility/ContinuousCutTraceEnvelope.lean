@@ -1,4 +1,4 @@
-import analysis.pureness.stabilization.RankBounds
+import Analysis.Pureness.Stabilization.RankBounds
 
 namespace OAI
 noncomputable section

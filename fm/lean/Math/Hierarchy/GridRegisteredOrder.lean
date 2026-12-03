@@ -1,8 +1,8 @@
-import hierarchy.GridRegisteredSetting
-import three_flat.diagonal.TraceArchiveSource
-import hierarchy.TraceSeedDirectories
-import three_flat.diagonal.PhysicalSeedLayer
-import three_flat.diagonal.TraceResourceDimensions
+import Hierarchy.GridRegisteredSetting
+import ThreeFlat.Diagonal.TraceArchiveSource
+import Hierarchy.TraceSeedDirectories
+import ThreeFlat.Diagonal.PhysicalSeedLayer
+import ThreeFlat.Diagonal.TraceResourceDimensions
 
 namespace OAI
 /-! # The fixed physical register order in the selected grid

@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.AffineCoefficientLaw
+import Combinatorics.Progressions.Lattices.AffineCoefficientLaw
 
 namespace OAI
 

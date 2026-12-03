@@ -1,4 +1,4 @@
-import analysis.pureness.divisibility.NonUnitalHereditaryBridge
+import Analysis.Pureness.Divisibility.NonUnitalHereditaryBridge
 
 namespace OAI
 noncomputable section

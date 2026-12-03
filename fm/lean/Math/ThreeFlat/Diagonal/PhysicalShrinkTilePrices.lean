@@ -1,6 +1,6 @@
-import three_flat.diagonal.PhysicalLocalTariff
-import three_flat.diagonal.ShrinkAssemblyOrder
-import three_flat.diagonal.ShrinkActiveCopyBudget
+import ThreeFlat.Diagonal.PhysicalLocalTariff
+import ThreeFlat.Diagonal.ShrinkAssemblyOrder
+import ThreeFlat.Diagonal.ShrinkActiveCopyBudget
 
 namespace OAI
 /-! # Tariff, sorter height and census of the elected shrink tiles -/

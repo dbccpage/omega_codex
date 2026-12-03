@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.spectral_placement_prices.ShortenPrice
+import LinearAlgebra.SpectralBooks.SpectralPlacementPrices.ShortenPrice
 
 /-! # The four-terminal tensor and its two opposite cuts -/
 

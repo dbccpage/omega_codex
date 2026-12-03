@@ -1,6 +1,6 @@
-import mathematical_physics.navier_stokes.velocity_detection.Cutoff
-import mathematical_physics.navier_stokes.velocity_detection.ChartRouting
-import mathematical_physics.navier_stokes.velocity_detection.SmoothBump
+import MathematicalPhysics.NavierStokes.VelocityDetection.Cutoff
+import MathematicalPhysics.NavierStokes.VelocityDetection.ChartRouting
+import MathematicalPhysics.NavierStokes.VelocityDetection.SmoothBump
 
 namespace OAI
 

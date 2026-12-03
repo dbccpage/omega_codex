@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.IsogenyKernel
-import representation_theory.theta.geometric.IsogenyKernelDegree
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.IsogenyKernel
+import RepresentationTheory.Theta.Geometric.IsogenyKernelDegree
 
 /-! # Isogeny Type -/
 

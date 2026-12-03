@@ -1,4 +1,4 @@
-import probability.invariant_ising.gaussian.GaussianComparisonSign
+import Probability.InvariantIsing.Gaussian.GaussianComparisonSign
 
 namespace OAI
 

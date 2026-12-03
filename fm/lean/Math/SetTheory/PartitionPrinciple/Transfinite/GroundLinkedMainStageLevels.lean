@@ -1,4 +1,4 @@
-import set_theory.partition_principle.geometry.GroundSerializedCandidateLevels
+import SetTheory.PartitionPrinciple.Geometry.GroundSerializedCandidateLevels
 
 namespace OAI
 

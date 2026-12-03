@@ -1,5 +1,5 @@
-import group_theory.polycyclic_recognition.algebra.RationalNilpotentQuotient
-import group_theory.polycyclic_recognition.algebra.IntertwinedActionWords
+import GroupTheory.PolycyclicRecognition.Algebra.RationalNilpotentQuotient
+import GroupTheory.PolycyclicRecognition.Algebra.IntertwinedActionWords
 
 namespace OAI
 

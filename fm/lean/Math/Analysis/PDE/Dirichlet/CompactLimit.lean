@@ -1,5 +1,5 @@
-import analysis.pde.dirichlet.JetCompactness
-import analysis.pde.dirichlet.EquationLimit
+import Analysis.PDE.Dirichlet.JetCompactness
+import Analysis.PDE.Dirichlet.EquationLimit
 
 open Set Metric Filter
 open scoped Topology Matrix ComplexOrder

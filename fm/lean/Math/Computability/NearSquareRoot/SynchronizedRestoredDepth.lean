@@ -1,6 +1,6 @@
-import computability.near_square_root.SynchronizedBorrowedPhases
-import computability.near_square_root.SynchronizedDilationLayer
-import computability.near_square_root.SynchronizedPrimitiveHalf
+import Computability.NearSquareRoot.SynchronizedBorrowedPhases
+import Computability.NearSquareRoot.SynchronizedDilationLayer
+import Computability.NearSquareRoot.SynchronizedPrimitiveHalf
 
 /-! # Primitive-layer depth of the exact restored circuit -/
 

@@ -1,5 +1,5 @@
-import algebraic_geometry.hodge_conjecture.degree_two.LocalParameterCoordinates
-import algebraic_geometry.hodge_conjecture.degree_two.EquationNormalPair
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.LocalParameterCoordinates
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.EquationNormalPair
 
 /-! # Local Parameter Normal Pair -/
 

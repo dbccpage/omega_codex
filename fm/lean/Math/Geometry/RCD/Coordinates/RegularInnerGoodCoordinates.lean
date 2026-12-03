@@ -1,5 +1,5 @@
-import geometry.rcd.coordinates.FirstOrderInnerCoordinates
-import geometry.rcd.coordinates.RegularLargeGoodSets
+import Geometry.RCD.Coordinates.FirstOrderInnerCoordinates
+import Geometry.RCD.Coordinates.RegularLargeGoodSets
 
 namespace OAI
 

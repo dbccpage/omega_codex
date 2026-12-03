@@ -1,4 +1,4 @@
-import analysis.calculus.finite_extension.halfspace.extension.Ball
+import Analysis.Calculus.FiniteExtension.Halfspace.Extension.Ball
 
 /-! Passing from a one-sided boundary chart to a genuine classical
 extension on a physical neighborhood. -/

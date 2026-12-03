@@ -1,5 +1,5 @@
-import probability.invariant_ising.cavity.CavityQuadraticStepWeight
-import probability.invariant_ising.cavity.CavityInnovationTree
+import Probability.InvariantIsing.Cavity.CavityQuadraticStepWeight
+import Probability.InvariantIsing.Cavity.CavityInnovationTree
 
 namespace OAI
 

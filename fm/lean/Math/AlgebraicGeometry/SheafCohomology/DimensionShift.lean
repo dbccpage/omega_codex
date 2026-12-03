@@ -1,6 +1,6 @@
-import algebraic_geometry.sheaf_cohomology.Exact
-import algebraic_geometry.sheaf_cohomology.Module
-import algebraic_geometry.sheaf_cohomology.AffineCoverMono
+import AlgebraicGeometry.SheafCohomology.Exact
+import AlgebraicGeometry.SheafCohomology.Module
+import AlgebraicGeometry.SheafCohomology.AffineCoverMono
 
 /-! # Dimension Shift -/
 

@@ -1,4 +1,4 @@
-import geometry.projection_bodies.Homothety
+import Geometry.ProjectionBodies.Homothety
 
 namespace OAI
 

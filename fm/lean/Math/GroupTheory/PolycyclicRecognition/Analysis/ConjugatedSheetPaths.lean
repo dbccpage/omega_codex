@@ -1,4 +1,4 @@
-import group_theory.polycyclic_recognition.algebra.ShortSheetBridges
+import GroupTheory.PolycyclicRecognition.Algebra.ShortSheetBridges
 
 namespace OAI
 

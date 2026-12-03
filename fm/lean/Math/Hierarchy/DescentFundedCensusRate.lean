@@ -1,5 +1,5 @@
-import hierarchy.DescentFundedCensusLayout
-import hierarchy.DescentDatedAddressRate
+import Hierarchy.DescentFundedCensusLayout
+import Hierarchy.DescentDatedAddressRate
 
 namespace OAI
 /-! # Address bound for every shape's funded reset columns -/

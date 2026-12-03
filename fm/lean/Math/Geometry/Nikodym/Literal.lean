@@ -1,6 +1,6 @@
-import geometry.nikodym.GeodesicEstimate
-import geometry.nikodym.GeodesicDimension
-import geometry.nikodym.abstract.Sectional
+import Geometry.Nikodym.GeodesicEstimate
+import Geometry.Nikodym.GeodesicDimension
+import Geometry.Nikodym.Abstract.Sectional
 
 open OAI.Analysis.Fourier.Wave
 

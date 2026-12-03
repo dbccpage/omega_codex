@@ -1,5 +1,5 @@
-import hierarchy.DescentGLNielsenReduction
-import hierarchy.DescentGLNativeSelection
+import Hierarchy.DescentGLNielsenReduction
+import Hierarchy.DescentGLNativeSelection
 
 namespace OAI
 /-! # A single quadratic instruction schedule for every measured invertible binary basis -/

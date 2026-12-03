@@ -1,7 +1,7 @@
 import Mathlib.Data.List.Basic
 import Mathlib.Tactic.Linarith
-import computability.bin_packing.pcp.NormalizationEmitMachine
-import computability.bin_packing.pcp.NormalizationReadMachine
+import Computability.BinPacking.PCP.NormalizationEmitMachine
+import Computability.BinPacking.PCP.NormalizationReadMachine
 
 namespace OAI
 

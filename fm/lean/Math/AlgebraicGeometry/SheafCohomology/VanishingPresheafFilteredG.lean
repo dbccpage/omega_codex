@@ -1,4 +1,4 @@
-import algebraic_geometry.sheaf_cohomology.PresheafFilteredColimit
+import AlgebraicGeometry.SheafCohomology.PresheafFilteredColimit
 
 /-! # Vanishing Presheaf Filtered G -/
 

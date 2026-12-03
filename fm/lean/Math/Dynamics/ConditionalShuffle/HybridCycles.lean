@@ -1,4 +1,4 @@
-import dynamics.conditional_shuffle.CycleIterate
+import Dynamics.ConditionalShuffle.CycleIterate
 
 namespace OAI
 

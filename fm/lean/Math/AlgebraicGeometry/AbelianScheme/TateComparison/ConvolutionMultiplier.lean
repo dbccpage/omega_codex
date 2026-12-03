@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_scheme.tate_comparison.LatticeNeighbor
-import algebraic_geometry.abelian_scheme.tate_comparison.ScalarCosetExponents
+import AlgebraicGeometry.AbelianScheme.TateComparison.LatticeNeighbor
+import AlgebraicGeometry.AbelianScheme.TateComparison.ScalarCosetExponents
 
 /-! # Convolution Multiplier -/
 

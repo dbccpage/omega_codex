@@ -1,5 +1,5 @@
-import topology.artin_groups.parabolic_intersections.PointedWeighted
-import topology.artin_groups.parabolic_intersections.RelativeNullLayer
+import Topology.ArtinGroups.ParabolicIntersections.PointedWeighted
+import Topology.ArtinGroups.ParabolicIntersections.RelativeNullLayer
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import geometry.rcd.heat.LocalLogarithmicLaplacian
-import geometry.rcd.coordinates.KernelHeatBoundedRegularity
-import geometry.rcd.heat.KernelHeatSpatialSource
-import geometry.rcd.heat.KernelHeatProductDerivative
+import Geometry.RCD.Heat.LocalLogarithmicLaplacian
+import Geometry.RCD.Coordinates.KernelHeatBoundedRegularity
+import Geometry.RCD.Heat.KernelHeatSpatialSource
+import Geometry.RCD.Heat.KernelHeatProductDerivative
 
 namespace OAI
 

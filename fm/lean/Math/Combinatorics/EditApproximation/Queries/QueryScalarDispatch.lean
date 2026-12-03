@@ -1,6 +1,6 @@
-import combinatorics.edit_approximation.queries.QueryHistoryCodeBounds
-import combinatorics.edit_approximation.binary.BinaryScaleGrid
-import combinatorics.edit_approximation.Definitions
+import Combinatorics.EditApproximation.Queries.QueryHistoryCodeBounds
+import Combinatorics.EditApproximation.Binary.BinaryScaleGrid
+import Combinatorics.EditApproximation.Definitions
 
 
 namespace OAI

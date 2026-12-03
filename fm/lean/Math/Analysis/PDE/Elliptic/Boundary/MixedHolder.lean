@@ -1,4 +1,4 @@
-import analysis.pde.elliptic.boundary.Correction
+import Analysis.PDE.Elliptic.Boundary.Correction
 
 /-! Extraction of the actual mixed Hessian from the tangent-field estimate. -/
 

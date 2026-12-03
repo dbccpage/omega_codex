@@ -1,4 +1,4 @@
-import number_theory.ostmann.arithmetic.HistorySupportReductionLocal
+import NumberTheory.Ostmann.Arithmetic.HistorySupportReductionLocal
 
 namespace OAI
 

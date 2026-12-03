@@ -1,7 +1,7 @@
-import hierarchy.DescentPaddedFlowChips
-import hierarchy.DescentResetStencilSlots
-import hierarchy.DescentResetStencilPorts
-import hierarchy.DescentPaddedSites
+import Hierarchy.DescentPaddedFlowChips
+import Hierarchy.DescentResetStencilSlots
+import Hierarchy.DescentResetStencilPorts
+import Hierarchy.DescentPaddedSites
 
 namespace OAI
 /-! # The total padded physical stencil agrees with the recorded old vertex at every genuine site -/

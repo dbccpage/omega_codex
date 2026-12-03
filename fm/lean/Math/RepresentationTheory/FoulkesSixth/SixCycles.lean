@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.SourceNewton
+import RepresentationTheory.FoulkesSixth.SourceNewton
 
 namespace OAI
 

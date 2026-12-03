@@ -1,6 +1,6 @@
-import hierarchy.DescentDatedRetainedSetupRate
-import hierarchy.DescentRetainedControlLayout
-import hierarchy.DescentPackedWalshPrice
+import Hierarchy.DescentDatedRetainedSetupRate
+import Hierarchy.DescentRetainedControlLayout
+import Hierarchy.DescentPackedWalshPrice
 
 namespace OAI
 /-! # Both genuine pitches of the retained GL and its selected donor stripe -/

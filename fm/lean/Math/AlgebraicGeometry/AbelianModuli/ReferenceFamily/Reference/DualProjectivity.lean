@@ -1,5 +1,5 @@
-import algebraic_geometry.abelian_moduli.reference_family.reference.Discriminant
-import geometry.complex_torus.riemann_projectivity.ProjectivityCriterion
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.Reference.Discriminant
+import Geometry.ComplexTorus.RiemannProjectivity.ProjectivityCriterion
 
 /-! # Dual Projectivity -/
 

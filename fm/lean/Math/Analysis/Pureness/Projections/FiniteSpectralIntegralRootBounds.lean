@@ -1,5 +1,5 @@
-import analysis.pureness.operators.FiniteDimensionPowers
-import analysis.pureness.projections.FiniteSpectralIntegralBounds
+import Analysis.Pureness.Operators.FiniteDimensionPowers
+import Analysis.Pureness.Projections.FiniteSpectralIntegralBounds
 
 namespace OAI
 noncomputable section

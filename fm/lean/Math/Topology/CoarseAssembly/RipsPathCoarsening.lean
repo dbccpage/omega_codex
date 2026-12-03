@@ -1,5 +1,5 @@
-import topology.coarse_assembly.CocyclePathLifting
-import topology.coarse_assembly.LoopCircle
+import Topology.CoarseAssembly.CocyclePathLifting
+import Topology.CoarseAssembly.LoopCircle
 
 namespace OAI
 

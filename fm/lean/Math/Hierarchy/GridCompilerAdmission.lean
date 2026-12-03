@@ -1,8 +1,8 @@
-import hierarchy.GridControllerIdle
-import hierarchy.GridSelectorSwitch
-import hierarchy.GridCompilerEmitter
-import hierarchy.GridSelfHeader
-import hierarchy.GridAdmissionContinuation
+import Hierarchy.GridControllerIdle
+import Hierarchy.GridSelectorSwitch
+import Hierarchy.GridCompilerEmitter
+import Hierarchy.GridSelfHeader
+import Hierarchy.GridAdmissionContinuation
 
 namespace OAI
 /-! # Loading X, admitted controller output and the physical contraction-image writer -/

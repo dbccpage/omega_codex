@@ -1,7 +1,7 @@
-import computability.border_vnp.CoverDeckFrameOperations
-import computability.border_vnp.CoverDeckLookupFrame
-import computability.border_vnp.CoverMotionFibers
-import computability.border_vnp.CrossingParallelFrame
+import Computability.BorderVNP.CoverDeckFrameOperations
+import Computability.BorderVNP.CoverDeckLookupFrame
+import Computability.BorderVNP.CoverMotionFibers
+import Computability.BorderVNP.CrossingParallelFrame
 
 /-!
 # Computing the tile of a moved relative pattern

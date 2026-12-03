@@ -1,6 +1,6 @@
-import algorithms.subexponential_sat.LeanCompat
-import algorithms.subexponential_sat.sqrt_log.LeafQueryFrontendCore
-import algorithms.subexponential_sat.sqrt_log.CostAssemblyProducedGuards
+import Algorithms.SubexponentialSAT.LeanCompat
+import Algorithms.SubexponentialSAT.SqrtLog.LeafQueryFrontendCore
+import Algorithms.SubexponentialSAT.SqrtLog.CostAssemblyProducedGuards
 
 namespace OAI.Algorithms
 

@@ -1,4 +1,4 @@
-import algebraic_geometry.hodge_conjecture.hecke_cycles.HeckeCharacters
+import AlgebraicGeometry.HodgeConjecture.HeckeCycles.HeckeCharacters
 
 /-! # Coefficient Occurrence -/
 

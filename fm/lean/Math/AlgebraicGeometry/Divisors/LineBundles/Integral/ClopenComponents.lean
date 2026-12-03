@@ -1,5 +1,5 @@
-import algebraic_geometry.divisors.line_bundles.integral.ClosedImage
-import algebraic_geometry.divisors.line_bundles.FiberFundamentalCycle
+import AlgebraicGeometry.Divisors.LineBundles.Integral.ClosedImage
+import AlgebraicGeometry.Divisors.LineBundles.FiberFundamentalCycle
 import Mathlib.Topology.Connected.Clopen
 
 /-! # Clopen Components -/

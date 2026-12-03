@@ -1,6 +1,6 @@
-import combinatorics.progressions.dynamics.AllocatedBudgetedCutoffReference
-import combinatorics.progressions.dynamics.AllocatedCutoffWindowBudget
-import combinatorics.progressions.geometry.AllocatedAmbientBoxTests
+import Combinatorics.Progressions.Dynamics.AllocatedBudgetedCutoffReference
+import Combinatorics.Progressions.Dynamics.AllocatedCutoffWindowBudget
+import Combinatorics.Progressions.Geometry.AllocatedAmbientBoxTests
 
 namespace OAI
 

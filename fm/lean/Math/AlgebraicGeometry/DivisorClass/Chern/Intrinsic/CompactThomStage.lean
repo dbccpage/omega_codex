@@ -1,5 +1,5 @@
-import algebraic_geometry.divisor_class.chern.intrinsic.ThomSupportEquality
-import algebraic_geometry.divisor_class.chern.compact.ImageSupport
+import AlgebraicGeometry.DivisorClass.Chern.Intrinsic.ThomSupportEquality
+import AlgebraicGeometry.DivisorClass.Chern.Compact.ImageSupport
 
 /-! # Compact Thom Stage -/
 

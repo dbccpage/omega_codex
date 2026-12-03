@@ -1,4 +1,4 @@
-import analysis.lipschitz_hilbert.geometry.SourceTransverseTreeVariation
+import Analysis.LipschitzHilbert.Geometry.SourceTransverseTreeVariation
 
 namespace OAI
 

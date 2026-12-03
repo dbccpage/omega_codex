@@ -1,5 +1,5 @@
-import hierarchy.DescentPrivateNativeReplay
-import hierarchy.DescentPrivateMeterAny
+import Hierarchy.DescentPrivateNativeReplay
+import Hierarchy.DescentPrivateMeterAny
 
 namespace OAI
 /-! # The replayed program executes on arbitrary operands at every date -/

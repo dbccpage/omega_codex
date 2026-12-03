@@ -1,4 +1,4 @@
-import analysis.circle_domains.selection.ProtrusionGeometry
+import Analysis.CircleDomains.Selection.ProtrusionGeometry
 
 namespace OAI
 

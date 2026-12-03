@@ -1,4 +1,4 @@
-import analysis.c0_absorption.Coordinates
+import Analysis.C0Absorption.Coordinates
 
 namespace OAI
 

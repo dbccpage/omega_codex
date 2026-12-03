@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularBound
-import number_theory.cubic_moment.estimates.SemiprimeGaussTailAngularSplit
-import number_theory.cubic_moment.estimates.SemiprimeCentralWindow
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularBound
+import NumberTheory.CubicMoment.Estimates.SemiprimeGaussTailAngularSplit
+import NumberTheory.CubicMoment.Estimates.SemiprimeCentralWindow
 
 namespace OAI
 

@@ -1,6 +1,6 @@
 import Mathlib
-import measure_theory.falconer_completion.graphs.GraphFiniteHFBound2
-import measure_theory.falconer_completion.graphs.NearGrid
+import MeasureTheory.FalconerCompletion.Graphs.GraphFiniteHFBound2
+import MeasureTheory.FalconerCompletion.Graphs.NearGrid
 
 namespace OAI
 

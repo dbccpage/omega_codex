@@ -1,6 +1,6 @@
 import Mathlib
-import probability.parisi_finite.SumLeCode
-import probability.parisi_finite.Tensor
+import Probability.ParisiFinite.SumLeCode
+import Probability.ParisiFinite.Tensor
 
 namespace OAI
 

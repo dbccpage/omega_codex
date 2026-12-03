@@ -1,5 +1,5 @@
-import number_theory.cubic_moment.estimates.DivisorLowHeightBlocks
-import number_theory.cubic_moment.estimates.LowHeightBracketLog
+import NumberTheory.CubicMoment.Estimates.DivisorLowHeightBlocks
+import NumberTheory.CubicMoment.Estimates.LowHeightBracketLog
 
 namespace OAI
 

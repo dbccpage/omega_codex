@@ -1,6 +1,6 @@
-import computability.near_square_root.InterchangeROMStageSelectGate
-import computability.near_square_root.InterchangeROMStageTablePhysical
-import computability.near_square_root.InterchangeROMRepairPhysicalLocalBank
+import Computability.NearSquareRoot.InterchangeROMStageSelectGate
+import Computability.NearSquareRoot.InterchangeROMStageTablePhysical
+import Computability.NearSquareRoot.InterchangeROMRepairPhysicalLocalBank
 
 /-! # The common serialized bank at the two ends of a grouped stage -/
 

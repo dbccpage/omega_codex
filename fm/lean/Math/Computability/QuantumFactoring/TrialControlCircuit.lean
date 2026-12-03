@@ -1,6 +1,6 @@
 import Mathlib
-import computability.quantum_factoring.LabelValidationCircuit
-import computability.quantum_factoring.RetentionCircuit
+import Computability.QuantumFactoring.LabelValidationCircuit
+import Computability.QuantumFactoring.RetentionCircuit
 
 namespace OAI
 

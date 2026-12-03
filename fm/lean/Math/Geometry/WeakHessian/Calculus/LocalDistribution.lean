@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.weak_hessian.geodesics.LocalMidpoint
-import geometry.weak_hessian.calculus.ScalarLocalBound
+import Geometry.WeakHessian.Geodesics.LocalMidpoint
+import Geometry.WeakHessian.Calculus.ScalarLocalBound
 
 namespace OAI
 

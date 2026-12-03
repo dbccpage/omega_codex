@@ -1,5 +1,5 @@
-import geometry.rcd.sobolev.FirstOrderTestMetricDefect
-import geometry.rcd.metric.InwardDistance
+import Geometry.RCD.Sobolev.FirstOrderTestMetricDefect
+import Geometry.RCD.Metric.InwardDistance
 
 namespace OAI
 

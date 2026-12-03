@@ -1,5 +1,5 @@
-import hierarchy.DescentNamedCutResolverKeys
-import hierarchy.DescentNamedCutResolverMemory
+import Hierarchy.DescentNamedCutResolverKeys
+import Hierarchy.DescentNamedCutResolverMemory
 
 namespace OAI
 /-! The normalized packed words at their observed chronological ordinary cut. -/

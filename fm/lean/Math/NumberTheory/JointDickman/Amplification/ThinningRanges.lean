@@ -1,4 +1,4 @@
-import number_theory.joint_dickman.amplification.SubsetThinning
+import NumberTheory.JointDickman.Amplification.SubsetThinning
 
 namespace OAI
 

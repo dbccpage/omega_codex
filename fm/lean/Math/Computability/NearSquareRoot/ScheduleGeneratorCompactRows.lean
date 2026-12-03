@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorCompactRanks
+import Computability.NearSquareRoot.ScheduleGeneratorCompactRanks
 import Batteries.Tactic.OpenPrivate
 
 /-! # The effective row function for the public block decoder -/

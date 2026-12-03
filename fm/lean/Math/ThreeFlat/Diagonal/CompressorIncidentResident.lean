@@ -1,5 +1,5 @@
-import three_flat.diagonal.CompressorIncidentRows
-import three_flat.diagonal.CompressorResidentInput
+import ThreeFlat.Diagonal.CompressorIncidentRows
+import ThreeFlat.Diagonal.CompressorResidentInput
 
 namespace OAI
 /-! # Incident enumeration directly from the resident, title-addressed old graph -/

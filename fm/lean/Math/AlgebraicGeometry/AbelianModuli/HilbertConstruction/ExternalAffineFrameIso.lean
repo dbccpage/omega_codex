@@ -1,6 +1,6 @@
-import algebraic_geometry.abelian_moduli.hilbert_construction.AmbientExternalPullbackComparison
-import algebraic_geometry.abelian_moduli.hilbert_construction.open_pullback.SectionToIso
-import algebraic_geometry.abelian_moduli.hilbert_construction.external.SectionTensorIsomorphism
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.AmbientExternalPullbackComparison
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.OpenPullback.SectionToIso
+import AlgebraicGeometry.AbelianModuli.HilbertConstruction.External.SectionTensorIsomorphism
 
 /-! # External Affine Frame Iso -/
 

@@ -1,5 +1,5 @@
-import hierarchy.DescentResetTerminalRegisterLayout
-import hierarchy.DescentMountedResetRegister
+import Hierarchy.DescentResetTerminalRegisterLayout
+import Hierarchy.DescentMountedResetRegister
 
 namespace OAI
 /-! # The four pointer header fields in the mounted reset register -/

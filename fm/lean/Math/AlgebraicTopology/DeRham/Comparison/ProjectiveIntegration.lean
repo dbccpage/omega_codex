@@ -1,5 +1,5 @@
-import algebraic_geometry.betti.ProjectiveCohomology
-import algebraic_topology.de_rham.comparison.SimplexIntegrationCochain
+import AlgebraicGeometry.Betti.ProjectiveCohomology
+import AlgebraicTopology.DeRham.Comparison.SimplexIntegrationCochain
 
 /-! # Projective Integration -/
 

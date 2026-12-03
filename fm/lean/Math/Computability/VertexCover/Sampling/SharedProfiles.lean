@@ -1,5 +1,5 @@
 import Mathlib
-import computability.vertex_cover.sampling.LabelBound
+import Computability.VertexCover.Sampling.LabelBound
 
 namespace OAI
 

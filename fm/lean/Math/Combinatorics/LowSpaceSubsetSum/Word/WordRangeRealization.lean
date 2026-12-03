@@ -1,5 +1,5 @@
-import combinatorics.low_space_subset_sum.word.WordRealization
-import combinatorics.low_space_subset_sum.counting.FiniteProductSamplerCoupling
+import Combinatorics.LowSpaceSubsetSum.Word.WordRealization
+import Combinatorics.LowSpaceSubsetSum.Counting.FiniteProductSamplerCoupling
 
 namespace OAI
 

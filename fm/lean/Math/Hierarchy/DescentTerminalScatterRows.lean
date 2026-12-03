@@ -1,6 +1,6 @@
-import hierarchy.DescentTerminalHeaderScatter
-import hierarchy.DescentTerminalExteriorHeaders
-import hierarchy.DescentTerminalSparseHeader
+import Hierarchy.DescentTerminalHeaderScatter
+import Hierarchy.DescentTerminalExteriorHeaders
+import Hierarchy.DescentTerminalSparseHeader
 
 namespace OAI
 /-! # Actual source and destination row addresses at both ends of a clipped cable -/

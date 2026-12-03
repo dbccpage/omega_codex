@@ -1,4 +1,4 @@
-import combinatorics.progressions.sampling.JointMeasureProductiveNarrowSampler
+import Combinatorics.Progressions.Sampling.JointMeasureProductiveNarrowSampler
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.cubic_moment.estimates.LargeTupleCutoffBoxes
-import number_theory.cubic_moment.estimates.LargeTupleRoughScales
-import number_theory.cubic_moment.estimates.PrimeTupleSupportChange
-import number_theory.cubic_moment.estimates.GramStructuredRows
+import NumberTheory.CubicMoment.Estimates.LargeTupleCutoffBoxes
+import NumberTheory.CubicMoment.Estimates.LargeTupleRoughScales
+import NumberTheory.CubicMoment.Estimates.PrimeTupleSupportChange
+import NumberTheory.CubicMoment.Estimates.GramStructuredRows
 
 namespace OAI
 

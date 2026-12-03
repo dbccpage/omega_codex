@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.hyperbolic_groups.FragmentSlots
+import Geometry.HyperbolicGroups.FragmentSlots
 
 namespace OAI
 

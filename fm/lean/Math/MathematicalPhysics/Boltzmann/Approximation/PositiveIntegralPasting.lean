@@ -1,8 +1,8 @@
-import mathematical_physics.boltzmann.approximation.PositiveIntegralTime
-import mathematical_physics.boltzmann.approximation.PositiveIntegralFixedPoint
-import mathematical_physics.boltzmann.branching.FlightMeasure
-import mathematical_physics.boltzmann.branching.PhaseDecompositionNorm
-import mathematical_physics.boltzmann.collision.GaussianLocalExistence
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralTime
+import MathematicalPhysics.Boltzmann.Approximation.PositiveIntegralFixedPoint
+import MathematicalPhysics.Boltzmann.Branching.FlightMeasure
+import MathematicalPhysics.Boltzmann.Branching.PhaseDecompositionNorm
+import MathematicalPhysics.Boltzmann.Collision.GaussianLocalExistence
 
 namespace OAI
 

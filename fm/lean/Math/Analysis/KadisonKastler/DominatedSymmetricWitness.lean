@@ -1,5 +1,5 @@
-import analysis.kadison_kastler.HaagerupProjectionWitness
-import analysis.kadison_kastler.DominatedVectorState
+import Analysis.KadisonKastler.HaagerupProjectionWitness
+import Analysis.KadisonKastler.DominatedVectorState
 
 namespace OAI
 

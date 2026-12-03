@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cubic_torus.estimates.BVMovingTrappedDecay
+import Geometry.CubicTorus.Estimates.BVMovingTrappedDecay
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import analysis.free_group_factor.Operators
+import Analysis.FreeGroupFactor.Operators
 import Mathlib.Analysis.InnerProductSpace.l2Space
 import Mathlib.Analysis.VonNeumannAlgebra.Basic
 import Mathlib.Tactic.Linarith

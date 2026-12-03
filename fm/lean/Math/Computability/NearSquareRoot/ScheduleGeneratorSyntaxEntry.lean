@@ -1,4 +1,4 @@
-import computability.near_square_root.ScheduleGeneratorSyntaxPackInput
+import Computability.NearSquareRoot.ScheduleGeneratorSyntaxPackInput
 
 /-! # Effective initial addresses of the closed-program compiler -/
 

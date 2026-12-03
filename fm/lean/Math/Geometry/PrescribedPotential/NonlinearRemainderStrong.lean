@@ -1,6 +1,6 @@
 import Mathlib
-import geometry.prescribed_potential.NonlinearHessianCommutator
-import geometry.prescribed_potential.NonlinearRemainder
+import Geometry.PrescribedPotential.NonlinearHessianCommutator
+import Geometry.PrescribedPotential.NonlinearRemainder
 
 namespace OAI
 

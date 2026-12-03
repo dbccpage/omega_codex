@@ -1,4 +1,4 @@
-import algebraic_geometry.intersection_theory.projection_formula.DiagonalTensor
+import AlgebraicGeometry.IntersectionTheory.ProjectionFormula.DiagonalTensor
 
 /-! # Diagonal Tensor Naturality -/
 

@@ -1,6 +1,6 @@
-import algebra.auslander_reiten.coordinates.CubicShiftNaturality
-import algebra.auslander_reiten.hom_complex.FullHomShiftedProducts
-import algebra.auslander_reiten.complete.TateKoszul
+import Algebra.AuslanderReiten.Coordinates.CubicShiftNaturality
+import Algebra.AuslanderReiten.HomComplex.FullHomShiftedProducts
+import Algebra.AuslanderReiten.Complete.TateKoszul
 
 namespace OAI
 

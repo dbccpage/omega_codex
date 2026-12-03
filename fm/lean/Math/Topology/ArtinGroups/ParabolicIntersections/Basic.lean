@@ -1,4 +1,4 @@
-import topology.artin_groups.DeligneDefinitions
+import Topology.ArtinGroups.DeligneDefinitions
 
 namespace OAI
 

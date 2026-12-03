@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.DyadicSuffix
+import NumberTheory.TotientAsymptotic.DyadicSuffix
 
 namespace OAI
 

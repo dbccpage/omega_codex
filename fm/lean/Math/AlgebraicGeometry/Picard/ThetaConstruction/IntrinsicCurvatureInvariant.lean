@@ -1,7 +1,7 @@
-import algebraic_geometry.abelian_moduli.reference_family.PeriodCurvatureInvariance
-import algebraic_geometry.picard.theta_construction.IntrinsicChernComparison
-import algebraic_geometry.abelian_moduli.reference_family.AmpleChernInvariant
-import algebraic_geometry.hodge_conjecture.degree_two.IntrinsicProductMaps
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.PeriodCurvatureInvariance
+import AlgebraicGeometry.Picard.ThetaConstruction.IntrinsicChernComparison
+import AlgebraicGeometry.AbelianModuli.ReferenceFamily.AmpleChernInvariant
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.IntrinsicProductMaps
 
 /-! # Intrinsic Curvature Invariant -/
 

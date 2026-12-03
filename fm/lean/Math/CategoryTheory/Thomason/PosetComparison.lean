@@ -1,6 +1,6 @@
 import Mathlib
-import category_theory.thomason.FiberComparisons
-import category_theory.thomason.FiniteChains
+import CategoryTheory.Thomason.FiberComparisons
+import CategoryTheory.Thomason.FiniteChains
 
 namespace OAI
 

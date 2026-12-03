@@ -1,5 +1,5 @@
-import analysis.circle_domains.sobolev.CirclePartitionSmoothing
-import analysis.circle_domains.sobolev.PatchBandPreservation
+import Analysis.CircleDomains.Sobolev.CirclePartitionSmoothing
+import Analysis.CircleDomains.Sobolev.PatchBandPreservation
 
 namespace OAI
 

@@ -1,6 +1,6 @@
-import algebraic_geometry.divisors.line_bundles.finite_affine.DivisorRegularImage
-import algebraic_geometry.divisors.line_bundles.finite_affine.PrimeGraphRange
-import algebraic_geometry.cycle_class.thom.scheme_divisor.GraphImage
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.DivisorRegularImage
+import AlgebraicGeometry.Divisors.LineBundles.FiniteAffine.PrimeGraphRange
+import AlgebraicGeometry.CycleClass.Thom.SchemeDivisor.GraphImage
 
 /-! # Divisor Graph Image -/
 

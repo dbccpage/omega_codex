@@ -1,7 +1,7 @@
-import hierarchy.ProtocolRAMCoreCatalogueRowBudget
-import hierarchy.ProtocolRAMCoreCatalogueNative
-import hierarchy.ProtocolRAMCoreCatalogueFrame
-import hierarchy.ProbeCoreFootprint
+import Hierarchy.ProtocolRAMCoreCatalogueRowBudget
+import Hierarchy.ProtocolRAMCoreCatalogueNative
+import Hierarchy.ProtocolRAMCoreCatalogueFrame
+import Hierarchy.ProbeCoreFootprint
 
 namespace OAI
 /-! # Physical footprint for the permutation-to-core-catalogue decoder -/

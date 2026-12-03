@@ -1,5 +1,5 @@
-import analysis.mahler.PrimitiveEquality
-import analysis.mahler.PlanarSymmetry
+import Analysis.Mahler.PrimitiveEquality
+import Analysis.Mahler.PlanarSymmetry
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import number_theory.padic_hodge.integral_comparison.truncated_model.PrincipalSheafValue
-import number_theory.padic_hodge.integral_comparison.truncated_model.SourceTransportedRefinement
-import number_theory.padic_hodge.integral_comparison.principal_source.IntrinsicSupport
-import number_theory.padic_hodge.integral_comparison.principal_residue.ResidueRestriction
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.PrincipalSheafValue
+import NumberTheory.PadicHodge.IntegralComparison.TruncatedModel.SourceTransportedRefinement
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalSource.IntrinsicSupport
+import NumberTheory.PadicHodge.IntegralComparison.PrincipalResidue.ResidueRestriction
 
 /-! # Transported Principal Data -/
 

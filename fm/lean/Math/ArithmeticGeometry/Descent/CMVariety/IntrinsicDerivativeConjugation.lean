@@ -1,7 +1,7 @@
-import arithmetic_geometry.descent.cm_variety.ExponentialNaturality
-import arithmetic_geometry.descent.cm_variety.IntrinsicFiberLieGroup
-import algebraic_geometry.hodge_conjecture.degree_two.ExponentialLocal
-import algebraic_geometry.complex_points.analytic.IntrinsicDerivativeScalars
+import ArithmeticGeometry.Descent.CMVariety.ExponentialNaturality
+import ArithmeticGeometry.Descent.CMVariety.IntrinsicFiberLieGroup
+import AlgebraicGeometry.HodgeConjecture.DegreeTwo.ExponentialLocal
+import AlgebraicGeometry.ComplexPoints.Analytic.IntrinsicDerivativeScalars
 import Mathlib.Geometry.Manifold.MFDeriv.Atlas
 
 /-! # Intrinsic Derivative Conjugation -/

@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.integral_model.DescentCocycleChange
+import AlgebraicGeometry.PELModuli.IntegralModel.DescentCocycleChange
 
 /-! # Descent Cocycle Base Kernel -/
 

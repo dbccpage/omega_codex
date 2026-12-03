@@ -1,4 +1,4 @@
-import combinatorics.progressions.lattices.ResidueIntervalFactors
+import Combinatorics.Progressions.Lattices.ResidueIntervalFactors
 
 namespace OAI
 

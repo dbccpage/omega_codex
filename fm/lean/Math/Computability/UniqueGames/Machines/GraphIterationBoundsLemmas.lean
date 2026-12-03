@@ -1,10 +1,10 @@
-import computability.unique_games.machines.FinalCNFOutputLemmas
-import computability.unique_games.machines.GraphCounterStartLemmas
-import computability.unique_games.machines.MachineFiniteAlphabet
-import computability.unique_games.machines.MachineRepeat
-import computability.unique_games.machines.MachineUnaryLessAtLemmas
-import computability.unique_games.pcp.MachineRawInitialTable
-import computability.unique_games.pcp.TableIteration
+import Computability.UniqueGames.Machines.FinalCNFOutputLemmas
+import Computability.UniqueGames.Machines.GraphCounterStartLemmas
+import Computability.UniqueGames.Machines.MachineFiniteAlphabet
+import Computability.UniqueGames.Machines.MachineRepeat
+import Computability.UniqueGames.Machines.MachineUnaryLessAtLemmas
+import Computability.UniqueGames.PCP.MachineRawInitialTable
+import Computability.UniqueGames.PCP.TableIteration
 
 namespace OAI
 

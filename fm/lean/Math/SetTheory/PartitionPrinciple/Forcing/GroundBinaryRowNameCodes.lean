@@ -1,4 +1,4 @@
-import set_theory.partition_principle.definability.GroundBinaryRowSets
+import SetTheory.PartitionPrinciple.Definability.GroundBinaryRowSets
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import number_theory.quaternion.arithmetic.IntegralCompact
+import NumberTheory.Quaternion.Arithmetic.IntegralCompact
 
 /-! # Compact Factor Projection -/
 

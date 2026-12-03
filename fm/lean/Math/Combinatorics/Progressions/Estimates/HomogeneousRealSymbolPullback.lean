@@ -1,4 +1,4 @@
-import combinatorics.progressions.geometry.RestrictedChartPrefixControl
+import Combinatorics.Progressions.Geometry.RestrictedChartPrefixControl
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import computability.border_vnp.CubeScatterPaddingBanksSide
-import computability.border_vnp.CubeTeamOwnedSelectorRows
-import computability.border_vnp.CubeISALocalRowChecked
-import computability.border_vnp.CubeTeamOwnedGroups
+import Computability.BorderVNP.CubeScatterPaddingBanksSide
+import Computability.BorderVNP.CubeTeamOwnedSelectorRows
+import Computability.BorderVNP.CubeISALocalRowChecked
+import Computability.BorderVNP.CubeTeamOwnedGroups
 
 /-! # The complete native diagonal role on an authentic declaration
 

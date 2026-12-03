@@ -1,4 +1,4 @@
-import optimization.linear_programming.compression.RequestNativeRAM
+import Optimization.LinearProgramming.Compression.RequestNativeRAM
 
 /-! Bounded rational rounding from a strict affine comparison oracle for an
 arbitrary real vector. -/

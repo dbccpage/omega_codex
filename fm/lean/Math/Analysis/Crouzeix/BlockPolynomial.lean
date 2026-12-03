@@ -1,5 +1,5 @@
 import Mathlib
-import analysis.crouzeix.Vectorization
+import Analysis.Crouzeix.Vectorization
 
 namespace OAI
 

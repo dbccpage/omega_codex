@@ -1,5 +1,5 @@
-import algebraic_topology.de_rham.comparison.CubicalDegenerateQ
-import algebraic_topology.de_rham.comparison.CubicalDegenerateIntegration
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateQ
+import AlgebraicTopology.DeRham.Comparison.CubicalDegenerateIntegration
 import Mathlib.LinearAlgebra.Finsupp.LinearCombination
 
 /-! # Complex Normalized Integration -/

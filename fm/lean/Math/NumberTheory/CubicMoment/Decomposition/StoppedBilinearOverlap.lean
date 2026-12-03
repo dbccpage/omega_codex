@@ -1,6 +1,6 @@
-import number_theory.cubic_moment.decomposition.StoppedMixedModel
-import number_theory.cubic_moment.estimates.ModelOverlapBound
-import number_theory.cubic_moment.estimates.OverlapScale
+import NumberTheory.CubicMoment.Decomposition.StoppedMixedModel
+import NumberTheory.CubicMoment.Estimates.ModelOverlapBound
+import NumberTheory.CubicMoment.Estimates.OverlapScale
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.padic_hodge.integral_comparison.affine_open.LinearHom
-import arithmetic_geometry.ordinary_locus.openness.SheafHomEvaluation
+import NumberTheory.PadicHodge.IntegralComparison.AffineOpen.LinearHom
+import ArithmeticGeometry.OrdinaryLocus.Openness.SheafHomEvaluation
 
 /-! # Hom Evaluation -/
 

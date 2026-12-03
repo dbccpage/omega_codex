@@ -1,4 +1,4 @@
-import algebraic_geometry.pel_moduli.cm_points.IntrinsicLattice
+import AlgebraicGeometry.PELModuli.CMPoints.IntrinsicLattice
 
 /-! # Intrinsic Torus Action -/
 

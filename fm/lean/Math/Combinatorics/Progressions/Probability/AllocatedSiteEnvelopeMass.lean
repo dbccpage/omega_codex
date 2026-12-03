@@ -1,4 +1,4 @@
-import combinatorics.progressions.estimates.AllocatedSiteBufferLog
+import Combinatorics.Progressions.Estimates.AllocatedSiteBufferLog
 
 namespace OAI
 

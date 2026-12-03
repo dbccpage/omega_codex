@@ -1,6 +1,6 @@
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Order
-import combinatorics.progressions.estimates.FiniteFiberVolumeBound
-import combinatorics.progressions.polynomial.UnivariatePolynomialSublevel
+import Combinatorics.Progressions.Estimates.FiniteFiberVolumeBound
+import Combinatorics.Progressions.Polynomial.UnivariatePolynomialSublevel
 
 namespace OAI
 

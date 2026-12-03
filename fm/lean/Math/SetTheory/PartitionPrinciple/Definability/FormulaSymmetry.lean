@@ -1,4 +1,4 @@
-import set_theory.partition_principle.forcing.OrbitPairGraphNames
+import SetTheory.PartitionPrinciple.Forcing.OrbitPairGraphNames
 
 namespace OAI
 

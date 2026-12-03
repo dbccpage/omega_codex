@@ -1,6 +1,6 @@
-import analysis.lipschitz_hilbert.geometry.LocalMinimaSelection
-import analysis.lipschitz_hilbert.phase.DiagonalPhaseSelection
-import analysis.lipschitz_hilbert.geometry.SeparatedPacking
+import Analysis.LipschitzHilbert.Geometry.LocalMinimaSelection
+import Analysis.LipschitzHilbert.Phase.DiagonalPhaseSelection
+import Analysis.LipschitzHilbert.Geometry.SeparatedPacking
 
 namespace OAI
 

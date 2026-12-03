@@ -1,5 +1,5 @@
 import Mathlib
-import probability.perceptron.Model
+import Probability.Perceptron.Model
 
 namespace OAI
 

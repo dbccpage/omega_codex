@@ -1,6 +1,6 @@
-import computability.border_vnp.PackedFrozenHookOrder
-import computability.border_vnp.PackedInheritedHookSavedBlock
-import computability.border_vnp.PackedFrozenTapeRows
+import Computability.BorderVNP.PackedFrozenHookOrder
+import Computability.BorderVNP.PackedInheritedHookSavedBlock
+import Computability.BorderVNP.PackedFrozenTapeRows
 
 /-! # Frozen-tape schema of the immutable terminal hooks
 

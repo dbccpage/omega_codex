@@ -1,4 +1,4 @@
-import topology.coarse_assembly.DiagonalMultiplier
+import Topology.CoarseAssembly.DiagonalMultiplier
 
 namespace OAI
 

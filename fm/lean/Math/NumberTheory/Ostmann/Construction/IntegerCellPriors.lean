@@ -1,5 +1,5 @@
-import number_theory.ostmann.arithmetic.WeightedIntegerIntervals
-import number_theory.ostmann.construction.FiniteCellPrior
+import NumberTheory.Ostmann.Arithmetic.WeightedIntegerIntervals
+import NumberTheory.Ostmann.Construction.FiniteCellPrior
 
 namespace OAI
 

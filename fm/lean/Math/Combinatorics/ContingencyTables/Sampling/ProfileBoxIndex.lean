@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.transport.BoundedProfileSemantics
-import combinatorics.contingency_tables.dense.GridIndexProgram
-import combinatorics.contingency_tables.transport.BoxCompletion
+import Combinatorics.ContingencyTables.Transport.BoundedProfileSemantics
+import Combinatorics.ContingencyTables.Dense.GridIndexProgram
+import Combinatorics.ContingencyTables.Transport.BoxCompletion
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import number_theory.two_point.bounds.FinitePrimePhases
-import number_theory.two_point.bounds.WeightedFourierIntegration
+import NumberTheory.TwoPoint.Bounds.FinitePrimePhases
+import NumberTheory.TwoPoint.Bounds.WeightedFourierIntegration
 import Mathlib.Analysis.Fourier.Inversion
 
 namespace OAI

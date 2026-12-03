@@ -1,7 +1,7 @@
-import hierarchy.DescentResetSignedPositions
-import hierarchy.DescentResetHeaderPlacement
-import hierarchy.DescentClosedRosterCoverage
-import hierarchy.DescentNextSignedRAM
+import Hierarchy.DescentResetSignedPositions
+import Hierarchy.DescentResetHeaderPlacement
+import Hierarchy.DescentClosedRosterCoverage
+import Hierarchy.DescentNextSignedRAM
 
 namespace OAI
 /-! # Eight numeric fields on the executed reset's original mixed cable roster -/

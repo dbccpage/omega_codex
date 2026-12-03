@@ -1,5 +1,5 @@
 import Mathlib
-import geometry.cannon.boundary.Thin
+import Geometry.Cannon.Boundary.Thin
 
 namespace OAI
 

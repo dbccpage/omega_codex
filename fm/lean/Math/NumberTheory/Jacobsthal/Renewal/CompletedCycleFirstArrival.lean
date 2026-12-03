@@ -1,4 +1,4 @@
-import number_theory.jacobsthal.paths.FiniteVisitMass
+import NumberTheory.Jacobsthal.Paths.FiniteVisitMass
 
 namespace OAI
 

@@ -1,5 +1,5 @@
-import computability.border_vnp.PackedGridSeedValue
-import computability.border_vnp.DiagonalBottomSubstitution
+import Computability.BorderVNP.PackedGridSeedValue
+import Computability.BorderVNP.DiagonalBottomSubstitution
 
 /-! # Survival of the original physically grouped tile on its independent copies -/
 

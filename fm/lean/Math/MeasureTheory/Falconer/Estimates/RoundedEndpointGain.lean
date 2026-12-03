@@ -1,5 +1,5 @@
-import measure_theory.falconer.recursion.ProfileApplicationBudget
-import measure_theory.falconer.recursion.RoundedProfileGain
+import MeasureTheory.Falconer.Recursion.ProfileApplicationBudget
+import MeasureTheory.Falconer.Recursion.RoundedProfileGain
 
 namespace OAI
 

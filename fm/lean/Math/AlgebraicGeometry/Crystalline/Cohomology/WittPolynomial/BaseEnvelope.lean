@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.witt_polynomial.BasePowers
-import algebraic_geometry.crystalline.cohomology.PrincipalBase
-import algebraic_geometry.crystalline.cohomology.pd.EnvelopeDp
+import AlgebraicGeometry.Crystalline.Cohomology.WittPolynomial.BasePowers
+import AlgebraicGeometry.Crystalline.Cohomology.PrincipalBase
+import AlgebraicGeometry.Crystalline.Cohomology.PD.EnvelopeDp
 
 /-! # Base Envelope -/
 

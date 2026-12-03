@@ -1,7 +1,7 @@
-import combinatorics.contingency_tables.machines.PairedDemandProgram
-import combinatorics.contingency_tables.machines.PairedFactorialProgram
-import combinatorics.contingency_tables.rooted.RootedEstimatorMedianLaw
-import combinatorics.contingency_tables.rooted.RootedWeightOracle
+import Combinatorics.ContingencyTables.Machines.PairedDemandProgram
+import Combinatorics.ContingencyTables.Machines.PairedFactorialProgram
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorMedianLaw
+import Combinatorics.ContingencyTables.Rooted.RootedWeightOracle
 
 namespace OAI
 

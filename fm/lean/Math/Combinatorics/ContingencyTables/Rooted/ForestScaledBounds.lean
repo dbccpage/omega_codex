@@ -1,4 +1,4 @@
-import combinatorics.contingency_tables.rooted.ForestScaledIdentification
+import Combinatorics.ContingencyTables.Rooted.ForestScaledIdentification
 
 namespace OAI
 

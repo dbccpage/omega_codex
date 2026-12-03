@@ -1,4 +1,4 @@
-import hierarchy.TaggedWideCalendarControlRoom
+import Hierarchy.TaggedWideCalendarControlRoom
 
 namespace OAI
 /-! # Address bounds of the dated sparse turn shelf in the selected native gate -/

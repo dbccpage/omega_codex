@@ -1,4 +1,4 @@
-import number_theory.totient_asymptotic.TailHeadCount
+import NumberTheory.TotientAsymptotic.TailHeadCount
 
 namespace OAI
 

@@ -1,4 +1,4 @@
-import measure_theory.falconer.geometry.NormalizedGainBudget
+import MeasureTheory.Falconer.Geometry.NormalizedGainBudget
 
 namespace OAI
 

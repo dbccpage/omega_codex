@@ -1,4 +1,4 @@
-import linear_algebra.finite_fourier.PhasePrice
+import LinearAlgebra.FiniteFourier.PhasePrice
 
 /-! # A common normalized point for a Fourier rectangle
 

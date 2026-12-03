@@ -1,5 +1,5 @@
-import number_theory.two_point.halasz.HalaszBoundedLogPolynomial
-import number_theory.two_point.halasz.HalaszPhaseFromPolynomial
+import NumberTheory.TwoPoint.Halasz.HalaszBoundedLogPolynomial
+import NumberTheory.TwoPoint.Halasz.HalaszPhaseFromPolynomial
 
 namespace OAI
 

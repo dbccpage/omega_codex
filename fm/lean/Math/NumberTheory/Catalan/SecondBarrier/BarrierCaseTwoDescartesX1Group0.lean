@@ -1,4 +1,4 @@
-import number_theory.catalan.second_barrier.BarrierCaseTwoBracketYGroup0
+import NumberTheory.Catalan.SecondBarrier.BarrierCaseTwoBracketYGroup0
 
 namespace OAI
 

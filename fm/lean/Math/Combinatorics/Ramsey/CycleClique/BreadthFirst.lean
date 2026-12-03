@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.ramsey.cycle_clique.DistanceLayers
+import Combinatorics.Ramsey.CycleClique.DistanceLayers
 
 namespace OAI
 

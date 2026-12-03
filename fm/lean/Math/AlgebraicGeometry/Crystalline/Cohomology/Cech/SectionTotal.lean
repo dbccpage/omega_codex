@@ -1,6 +1,6 @@
-import algebraic_geometry.crystalline.cohomology.cech.GlobalSectionFunctor
-import algebraic_geometry.crystalline.cohomology.mixed_cech.ComplexResolution
-import number_theory.padic_hodge.geometric_comparison.finite.TotalIso
+import AlgebraicGeometry.Crystalline.Cohomology.Cech.GlobalSectionFunctor
+import AlgebraicGeometry.Crystalline.Cohomology.MixedCech.ComplexResolution
+import NumberTheory.PadicHodge.GeometricComparison.Finite.TotalIso
 
 /-! # Section Total -/
 

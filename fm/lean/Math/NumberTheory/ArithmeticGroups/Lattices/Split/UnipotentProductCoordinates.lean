@@ -1,5 +1,5 @@
-import number_theory.arithmetic_groups.lattices.split.FilteredSection
-import number_theory.arithmetic_groups.lattices.split.ExtensionCoordinates
+import NumberTheory.ArithmeticGroups.Lattices.Split.FilteredSection
+import NumberTheory.ArithmeticGroups.Lattices.Split.ExtensionCoordinates
 
 /-! # Unipotent Product Coordinates -/
 

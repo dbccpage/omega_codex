@@ -1,9 +1,9 @@
 import Mathlib
-import analysis.matrix_signing.matrices.UniformEliminationHeight
-import analysis.matrix_signing.optimization.PivotDescentMachine
-import analysis.matrix_signing.matrices.PivotReplayLoop
-import analysis.matrix_signing.complexity.TerminalWitnessCost
-import analysis.matrix_signing.optimization.EliminationWitnessHeight
+import Analysis.MatrixSigning.Matrices.UniformEliminationHeight
+import Analysis.MatrixSigning.Optimization.PivotDescentMachine
+import Analysis.MatrixSigning.Matrices.PivotReplayLoop
+import Analysis.MatrixSigning.Complexity.TerminalWitnessCost
+import Analysis.MatrixSigning.Optimization.EliminationWitnessHeight
 
 namespace OAI
 

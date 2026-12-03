@@ -1,5 +1,5 @@
-import computability.border_vnp.FiniteEvaluatorCubeHostDest
-import computability.border_vnp.CubeScatterPaddingArenaRoom
+import Computability.BorderVNP.FiniteEvaluatorCubeHostDest
+import Computability.BorderVNP.CubeScatterPaddingArenaRoom
 
 /-! # Address space of the actual host cable scatter
 

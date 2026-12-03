@@ -1,5 +1,5 @@
 import Mathlib
-import combinatorics.matching_count.sampling.Endpoints
+import Combinatorics.MatchingCount.Sampling.Endpoints
 
 namespace OAI
 

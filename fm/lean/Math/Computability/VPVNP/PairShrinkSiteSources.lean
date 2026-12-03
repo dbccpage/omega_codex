@@ -1,5 +1,5 @@
-import computability.vpvnp.PairShrinkResidentPublication
-import computability.vpvnp.PairShrinkCanonicalReadAreas
+import Computability.VPVNP.PairShrinkResidentPublication
+import Computability.VPVNP.PairShrinkCanonicalReadAreas
 
 /-!
 # The native source rows of a selected shrinking site

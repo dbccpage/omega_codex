@@ -1,5 +1,5 @@
 import Mathlib
-import algebra.finite_tensor.ArtinCoefficients
+import Algebra.FiniteTensor.ArtinCoefficients
 
 namespace OAI
 

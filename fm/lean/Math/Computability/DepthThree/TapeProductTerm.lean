@@ -1,5 +1,5 @@
-import computability.depth_three.TapeArray
-import computability.depth_three.TapeArithmetic
+import Computability.DepthThree.TapeArray
+import Computability.DepthThree.TapeArithmetic
 
 namespace OAI
 

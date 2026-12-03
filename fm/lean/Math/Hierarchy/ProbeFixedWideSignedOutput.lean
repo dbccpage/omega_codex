@@ -1,6 +1,6 @@
-import hierarchy.ProbeFixedWidePrefixLayouts
-import hierarchy.ProbeFixedWideSignedBoot
-import hierarchy.ProbeFixedCatalystMemoryUpper
+import Hierarchy.ProbeFixedWidePrefixLayouts
+import Hierarchy.ProbeFixedWideSignedBoot
+import Hierarchy.ProbeFixedCatalystMemoryUpper
 
 namespace OAI
 /-! # Signed role, site, and inventory ROMs at the actual wide terminal output -/

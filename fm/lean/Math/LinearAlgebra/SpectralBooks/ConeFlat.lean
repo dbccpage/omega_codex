@@ -1,4 +1,4 @@
-import linear_algebra.spectral_books.ConeTranslate
+import LinearAlgebra.SpectralBooks.ConeTranslate
 
 /-!
 # Euclidean flats spanned by orthogonal axes

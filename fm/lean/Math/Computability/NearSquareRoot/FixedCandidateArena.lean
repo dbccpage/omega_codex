@@ -1,4 +1,4 @@
-import computability.near_square_root.FixedCandidateEffectiveInterface
+import Computability.NearSquareRoot.FixedCandidateEffectiveInterface
 
 /-! # Executing every candidate tuple with its certified time and arena
 

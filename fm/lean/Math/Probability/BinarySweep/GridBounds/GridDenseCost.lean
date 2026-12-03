@@ -1,5 +1,5 @@
 import Mathlib
-import probability.binary_sweep.grid_bounds.GridSplitCost
+import Probability.BinarySweep.GridBounds.GridSplitCost
 
 namespace OAI
 

@@ -1,7 +1,7 @@
-import algebraic_geometry.sheaf_cohomology.projective.PresentationPolynomialModule
-import algebraic_geometry.sheaf_cohomology.projective.GradedCokernelDegree
-import algebraic_geometry.sheaf_cohomology.projective.PolynomialMatrixComponents
-import algebraic_geometry.sheaf_cohomology.projective.PresentedTargetCoordinates
+import AlgebraicGeometry.SheafCohomology.Projective.PresentationPolynomialModule
+import AlgebraicGeometry.SheafCohomology.Projective.GradedCokernelDegree
+import AlgebraicGeometry.SheafCohomology.Projective.PolynomialMatrixComponents
+import AlgebraicGeometry.SheafCohomology.Projective.PresentedTargetCoordinates
 
 /-! # Presentation Degree Map -/
 

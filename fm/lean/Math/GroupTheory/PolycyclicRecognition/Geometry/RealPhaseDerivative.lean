@@ -1,6 +1,6 @@
-import group_theory.polycyclic_recognition.geometry.ComplexPhaseDerivative
-import group_theory.polycyclic_recognition.geometry.TangentRotationRepresentation
-import group_theory.polycyclic_recognition.geometry.WeightRotationDerivation
+import GroupTheory.PolycyclicRecognition.Geometry.ComplexPhaseDerivative
+import GroupTheory.PolycyclicRecognition.Geometry.TangentRotationRepresentation
+import GroupTheory.PolycyclicRecognition.Geometry.WeightRotationDerivation
 
 namespace OAI
 

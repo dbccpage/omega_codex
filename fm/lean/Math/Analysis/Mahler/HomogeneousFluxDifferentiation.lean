@@ -1,6 +1,6 @@
-import analysis.mahler.SphereFluxDifferentiation
-import analysis.mahler.HomogeneousDensityVariation
-import analysis.mahler.BoundaryJet
+import Analysis.Mahler.SphereFluxDifferentiation
+import Analysis.Mahler.HomogeneousDensityVariation
+import Analysis.Mahler.BoundaryJet
 
 namespace OAI
 

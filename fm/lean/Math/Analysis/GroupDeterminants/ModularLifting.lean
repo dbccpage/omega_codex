@@ -1,4 +1,4 @@
-import analysis.group_determinants.Defects
+import Analysis.GroupDeterminants.Defects
 
 namespace OAI
 

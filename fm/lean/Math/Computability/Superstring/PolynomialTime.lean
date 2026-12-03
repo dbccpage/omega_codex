@@ -1,4 +1,4 @@
-import computability.superstring.Clock
+import Computability.Superstring.Clock
 
 namespace OAI
 

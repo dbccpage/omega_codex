@@ -1,5 +1,5 @@
-import linear_algebra.matrix_exponent.rounds.Scale
-import linear_algebra.matrix_exponent.packing.Beat
+import LinearAlgebra.MatrixExponent.Rounds.Scale
+import LinearAlgebra.MatrixExponent.Packing.Beat
 
 /-! # Combining the local and beat selectors -/
 

@@ -1,4 +1,4 @@
-import three_flat.Profile
+import ThreeFlat.Profile
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
 
 namespace OAI

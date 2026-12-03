@@ -1,6 +1,6 @@
-import combinatorics.contingency_tables.rooted.RootedEstimatorAmplification
-import combinatorics.contingency_tables.rooted.RootedAnnealing
-import combinatorics.contingency_tables.counting.CompanionWeightOracle
+import Combinatorics.ContingencyTables.Rooted.RootedEstimatorAmplification
+import Combinatorics.ContingencyTables.Rooted.RootedAnnealing
+import Combinatorics.ContingencyTables.Counting.CompanionWeightOracle
 
 namespace OAI
 

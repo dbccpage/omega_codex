@@ -1,5 +1,5 @@
 import Mathlib
-import representation_theory.foulkes_sixth.InvariantPolarization
+import RepresentationTheory.FoulkesSixth.InvariantPolarization
 
 namespace OAI
 
